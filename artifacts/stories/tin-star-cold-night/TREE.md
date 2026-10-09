@@ -7,7 +7,7 @@
 
 Spice: Warm (`text`) + Hot (`textHot`), same choice ids. Each version runs 900–1,200 words. MC: `[player_name]`, she/her, **26**, runaway bride. LI: **Gideon Pruett**, **35**, disgraced ex-marshal and ranch hand. Pressure: **Lyman Stroud** (47; bank, sheriff, town) + the wedding-night killing + the January 9–11, 1887 blizzard.
 
-**Ambiguity lock:** The shooter (Stroud / Kimbrough in Stroud's coat / Bligh), whether Gideon cashed the draft, and whether the certificate makes her a wife all stay contested through L6. Stroud is confirmed as the shooter only in L8–9.
+**Ambiguity lock:** The shooter (Stroud / Kimbrough in Stroud's coat / Bligh), whether Gideon cashed the draft, and whether the marriage holds (Doak's standing, the night she ran) all stay contested through L6. Stroud is confirmed as the shooter only in L8–9.
 
 **Romance lock:** First kiss L4–5 at the earliest. Kissing only in L6. **First sex no earlier than L7** (`7c`, `7k`), and on slower lines `8j`. One LI. Never Stroud.
 
@@ -53,7 +53,7 @@ Spice: Warm (`text`) + Hot (`textHot`), same choice ids. Each version runs 900�
 - **`scene3b` — Two Hundred Dollars and a Trestle** — He gives her the short version of August '84: Jory in his cell, the stranglers, a $200 draft on Stroud's bank in his name, which he swears he never cashed. Snow begins, and riders sit on the ridge. *Changes:* She learns the bank was behind his ruin. Trust becomes conditional both ways, and he asks what *she* is hiding.
   - → `scene4c` "Take the derringer out of her stocking and put it in his hand"
   - → `scene4d` "Keep the derringer and make him walk ahead of her"
-- **`scene3c` — One Witness Short** — The marriage certificate carries Stroud's hand, hers, and Kimbrough's as witness. The second witness line is blank. Gideon reads it like a warrant: unwitnessed, maybe never recorded, and a wife can't testify against her husband. *Changes:* She learns the paper is a weapon that cuts both ways. Stroud needs it, and so might she.
+- **`scene3c` — The Preacher's Hand** — The marriage certificate carries Stroud's hand, hers, Kimbrough's as witness, and the officiant's: *Rev. Ephraim Doak, Bismarck, D.T.* The second witness line is blank. Gideon reads it like a warrant. He never heard of a Doak with a pulpit in this territory, the paper was never filed in Lodestone, and a wife can't testify against her husband. *Changes:* She learns the paper is a weapon that cuts both ways. It binds her to Stroud, and it names the man who may unmake the marriage.
   - → `scene4e` "Sew the certificate into the lining of her corset"
   - → `scene4f` "Hide the certificate in the widow's flour barrel"
 - **`scene3d` — Rotten Ice** — She walks. At the creek crossing the ice gives, and Gideon, who followed, drags her out. With the storm coming in and her soaked to the waist, he gets her to the Hoodoo cabin. *Changes:* She tried to leave him and nearly died. She's in one room with no dry clothes and a man she lied to.
@@ -176,7 +176,7 @@ L5→L6 map: 5a→6a/6b, 5b→6c/6d, 5c→6e/6f, 5d→6g/6h, 5e→6c/6g, 5f→6a
 - **`scene6h` — Tracks Around the Cabin** — She goes out alone. Snowshoe tracks circle the cabin, and a glove is frozen in the drift. *Changes:* She knows before he does that they're watched.
   - → `scene7g` "Bar the door and lay the cartridges out in rows"
   - → `scene7h` "Start digging through the old trapper's hole behind the woodbox"
-- **`scene6i` — Ash in the Stove** — The certificate burns. *Changes:* There's no paper making her a wife, but the paper proving it was never recorded is gone too.
+- **`scene6i` — Ash in the Stove** — The certificate burns. *Changes:* There's no paper making her a wife, but Doak's signature and the blank line are ash too. Kimbrough can still swear he saw her say the words.
   - → `scene7i` "Ask him what she is in law now that it's ash"
   - → `scene7k` "Climb for the coffee can wedged in the rafters"
 - **`scene6j` — Against Her Skin** — The certificate is sewn shut against her ribs. *Changes:* It remains both a weapon and a leash, and if she's caught, Kimbrough gets it.
@@ -231,7 +231,7 @@ L6→L7 map: 6a→7a/7l, 6b→7b/7i, 6c→7c/7d, 6d→7b/7d, 6e→7e/7f, 6f→7c
 - **`scene7h` — Out Through the Hill** — Through the trapper's hole into the cutbank, into the last of the storm. *Changes:* They've escaped the cabin, but the cold is now the bigger danger.
   - → `scene8c` "Crawl back into the root hole while he leads them off"
   - → `scene8d` "Stay at his shoulder down the draw"
-- **`scene7i` — A Wife in Law** — The law of wives: a wife can't testify against her husband, and a wife can't steal from him. The only way out is to prove the marriage was never recorded. *Changes:* She understands that Stroud needs her a wife, and that freedom makes her a thief.
+- **`scene7i` — A Wife in Law** — The law of wives: a wife can't steal from her husband, and she can't testify against him without his consent. At her own trial she may speak in her own defense, but she can never swear Stroud into the dock. The way out is Doak. He had no Montana congregation, so the statute counts him no lawful officiant, and it saves such a marriage only if it was consummated, which hers never was. Stroud will call it a marriage at common law anyway. *Changes:* She understands that Stroud needs her a wife, and that freedom makes her a thief.
   - → `scene8f` "Ask him how a woman stops being a wife in Montana"
   - → `scene8n` "Ask what the law would call the two of them in one bed"
 - **`scene7j` — Kimbrough's Terms** — Kimbrough's voice comes through the snow: send out the woman and the paper, and Pruett walks. *Changes:* Gideon's life is on the table, priced in her.
@@ -252,7 +252,7 @@ L6→L7 map: 6a→7a/7l, 6b→7b/7i, 6c→7c/7d, 6d→7b/7d, 6e→7e/7f, 6f→7c
 - **`scene7o` — How Far to the Milk River** — The miles, the horses, the money, Fort Assinniboine, the boundary mounds. *Changes:* North turns from a wish into a plan with a price.
   - → `scene8k` "Leave for the Milk River at first light"
   - → `scene8o` "Ask him what he leaves behind if they go"
-- **`scene7p` — How a Grand Jury Listens** — He teaches her how a grand jury listens, what Blessing will ask, and where Bligh is soft. *Changes:* Justice turns from a wish into a plan with a price.
+- **`scene7p` — How a Grand Jury Listens** — He teaches her how a grand jury listens, what Blessing will ask, and where Bligh is soft. At her own trial she can always speak for herself. To speak against Stroud, she has to stand there as no wife of his. *Changes:* Justice turns from a wish into a plan with a price.
   - → `scene8f` "Make him explain how the law might set her loose"
   - → `scene8l` "Start down the coulee toward Lodestone"
 
@@ -279,9 +279,9 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
 - **`scene8e` — Lodgepole Station** — Pettibone, the sounder, and whatever answer from Helena is waiting. *Changes:* The outside law is reached, and Stroud is reading over its shoulder.
   - → `scene9a` "Buy two tickets on the westbound to Helena"
   - → `scene9h` "Wire the judge and wait at the cabin for his answer"
-- **`scene8f` — The Probate Book** — Unrecorded means unmarried. The proof is the clerk's book in Lodestone, showing nothing filed. *Changes:* She knows exactly what document sets her free.
+- **`scene8f` — The Preacher from Bismarck** — Gideon lays it out. A preacher settled over no Montana congregation, and a marriage never consummated, is one the statute won't save. The proof is in Lodestone: Doak's line in Signe Lund's boardinghouse register, where he wrote "evangelist, of Bismarck, D.T." The recorder's empty book and the blank witness line only help. Stroud's answer will be common-law marriage. *Changes:* She knows exactly what proof could set her free, and that it makes the marriage arguable, not dead.
   - → `scene9a` "Go to Helena and swear before the judge"
-  - → `scene9e` "Go to Lodestone for the clerk's book that shows nothing filed"
+  - → `scene9e` "Go to Lodestone for the register the preacher signed"
 - **`scene8g` — The Empty Slot** — The case in Stroud's study has two velvet beds, and No. 1 is either there or isn't. *Changes:* The shooter now has a likely name: Stroud.
   - → `scene9f` "Go into Stroud's house for the cased pair"
   - → `scene9g` "Take what they know to Bligh and watch him sweat"
@@ -303,7 +303,7 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
 - **`scene8m` — Oilcloth** — The pages are sent sealed, slow, and out of Pettibone's reach. *Changes:* The truth is out of her hands and traveling.
   - → `scene9a` "Follow the pages to Helena"
   - → `scene9h` "Wait for the judge's answer at the cabin"
-- **`scene8n` — Under the Statute** — If she's a wife, loving him is a crime too. *Changes:* She sees that the marriage poisons everything, not just the testimony.
+- **`scene8n` — Under the Statute** — Gideon says it from memory. A wife who deserts and "lives and cohabits" with another man gets sixty days, and the man gets up to six months and a fine. One night under a roof wouldn't make the charge, but days snowed into one room with one bunk might, and Stroud's lawyer will say so. If she's no wife at all, the same section still reaches a single man living with a woman. *Changes:* She sees that the marriage poisons everything, not just the testimony, and the cabin itself is now evidence. *(Sex-state neutral: the charge rests on the days together, not on anything that happened in them.)*
   - → `scene9b` "Send word to Stroud that she'll talk terms"
   - → `scene9f` "Go after the proof she was never his wife"
 - **`scene8o` — What North Costs Him** — Running means his name is never cleared, and Jory's never is either. *Changes:* She sees exactly what love-first takes from him.
@@ -334,7 +334,7 @@ L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a
 - **`scene9d` — The Same Cell** — Gideon is in the cell Jory was taken from, and Ashby has the keys. *Changes:* History is repeating, and she decides whether it does.
   - → `scene10i` "Go to Stroud's door and offer herself for the key"
   - → `scene10g` "Walk into the courthouse and swear to everything with him in irons"
-- **`scene9e` — Signe Lund's Kitchen** — The woman who hates him hides them. The clerk's book shows no recording. *Changes:* The grudge has turned into an ally, and the marriage is provably void.
+- **`scene9e` — Signe Lund's Kitchen** — The woman who hates him hides them. Her boardinghouse register shows the preacher who married Stroud. Ephraim Doak signed in on December 18 as "evangelist, of Bismarck, D.T." and left on the morning eastbound. *Changes:* The grudge has turned into an ally, and the marriage is arguably void, in the preacher's own hand.
   - → `scene10c` "Speak at the reopened inquest in the Odd Fellows hall"
   - → `scene10b` "Give her deposition at Signe's table and go home to the creek"
 - **`scene9f` — The Cased Pair** — Stroud's study: the case, the empty slot, the stub book in the Hall's safe. *Changes:* She holds proof of both crimes.
@@ -352,7 +352,7 @@ L9→L10: 16 arrows onto 10 endings: 9a→10a/10g, 9b→10i/10j, 9c→10d/10f, 9
 ## Layer 10 — endings (`choices: []`)
 
 **Spine 1, both (justice and love)**
-- **`scene10a` — Recorded** — Grand jury true bill, the marriage shown never recorded, both names cleared. Gideon is offered the star back. Love in daylight.
+- **`scene10a` — Settled Over No Congregation** — Blessing finds no marriage the statute will save: an itinerant preacher, and a bride who ran before her husband came upstairs. She swears against Stroud as no man's wife. Grand jury true bill, both names cleared. Gideon is offered the star back. Love in daylight.
 - **`scene10b` — The Lund Creek Claim** — A deposition instead of a courtroom. Signe leases them Jory's creek. Quiet, hard-won, together.
 - **`scene10c` — Lodestone Says Her Name** — The reopened inquest. Bligh breaks. Jory's name is cleared too. The town learns to say Gideon's name, and she keeps her own.
 

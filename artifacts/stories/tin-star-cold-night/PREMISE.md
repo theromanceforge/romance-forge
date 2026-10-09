@@ -36,6 +36,7 @@ No love triangle. No second romance. Stroud is a husband on paper and an antagon
 | **Gideon Pruett** *(LOCKED 2026-10-09)* | Male LI **only**. **Age 35.** Disgraced ex-city-marshal of Lodestone, now an O-Bar ranch hand. Quiet and exact. He keeps a ledger in his head of everything he owes. Not a clean-cut hero. |
 | **Lyman Stroud** *(LOCKED)* | Groom / antagonist. **Age 47.** President of the Lodestone Stockmen's Bank, owner of the mercantile and the Lodestar Hotel, holder of paper on half the ranches in the county, and paymaster of the sheriff's last election. Courteous and patient. He never raises his voice. **Never a romantic or sexual partner on the page.** |
 | **Royal Kimbrough** | **Age 39.** Range (stock) detective on Stroud's payroll. He leads the hunt, and in the summer of '84 he led the stranglers. He signed the marriage certificate as a witness. |
+| **The Rev. Ephraim Doak** | **Age 58.** The man who married them. He's a traveling revival preacher out of Bismarck, Dakota Territory, and is settled over no congregation in Montana. Stroud brought him up on the Northern Pacific for one night and sent him back on the morning eastbound. He signed the certificate as officiant and boarded at Signe Lund's, where he wrote "evangelist, of Bismarck, D.T." in the register. Offstage after the wedding. |
 | **Sheriff Orrin Bligh** | **Age 54.** County sheriff, bought and frightened. He posted the $500 county reward. He helped move a body. He is the weak plank in Stroud's floor. |
 | **Deputy Lon Ashby** | **Age 31.** Bligh's deputy. In '84 he was Gideon's deputy, the man holding the keys the night Jory Lund was taken. He calls Gideon "Judas" loudest. |
 | **Hob Gentry** | **Age 28.** One of Kimbrough's riders. He was at the wedding and looks at "Mrs. Gage" too long. On some lines he can be turned. |
@@ -59,6 +60,7 @@ Every character is an adult. There are **no children in this cast**: no ranch ch
 | Gideon Pruett | **35** |
 | Lyman Stroud | 47 |
 | Royal Kimbrough | 39 |
+| Ephraim Doak | 58 |
 | Orrin Bligh | 54 |
 | Lon Ashby | 31 |
 | Hob Gentry | 28 |
@@ -98,9 +100,9 @@ Every character is an adult. There are **no children in this cast**: no ranch ch
 - **Weather:** Sundogs before the storm; a falling glass (barometer); a sky the color of a skillet; a wind that packs snow into keyholes; cottonwoods cracking like rifle shots in the cold; rope strung from cabin to shed so nobody gets lost in a whiteout ten steps from the door.
 - **Money:** $35/month hand's wage; double eagles ($20 gold); the Stockmen's Bank's own national bank notes; bank drafts and stub books; a $500 county reward (dead or alive); Stroud's private $1,000 (alive and unmarked); the widow's $1,100 note.
 - **Law** *(see Legal check below)*: a county sheriff vs a city marshal vs a deputy U.S. marshal; the territorial district court and grand jury in Helena; the coroner's inquest in a public hall; printed reward circulars, with her likeness engraved from her wedding cabinet card. Three legal facts carry the plot:
-  1. **Spousal disqualification:** at common law a wife can't testify against her husband.
+  1. **Spousal disqualification:** a wife can't testify for or against her husband without his consent (RS 1879 §629). She can still testify in her own defense at her own trial, but not against Stroud while she's his wife.
   2. **Larceny between spouses:** a wife couldn't be convicted of stealing her husband's goods.
-  3. **Recording:** a marriage certificate has to be returned for recording. Stroud's never was, and its second witness line is blank.
+  3. **The officiant:** the Rev. Ephraim Doak wasn't qualified under RS 1879 §856, which requires a minister "settled over any congregation in this territory". §862 saves a marriage made by an unqualified officiant only if it was consummated in good faith, and she ran before Stroud came upstairs. So the marriage is arguably void. Stroud will argue it holds as a common-law marriage anyway. Two weaker points remain as proof trouble, not as grounds for voiding it: the certificate was never filed with the county recorder, and its second witness line is blank.
 - **Range history:** The stranglers' summer of 1884 (stockgrowers' vigilantes); range detectives; brand books; the stock association's "retainer" paid quietly to town lawmen.
 
 **Sensory anchors (rotate):** Lye-red knuckles; wet wool steaming on the stove rail; the tick of sheet iron cooling; Gideon's pocketknife squaring a match; the peppermint stick from the coffee sack; the derringer's cold weight in a stocking; horses screaming in the shed; frost feathers on the inside of the one window; the smell of scorched paper.
@@ -109,7 +111,7 @@ Every character is an adult. There are **no children in this cast**: no ranch ch
 
 The wedding (Dec 18, 1886) is governed by [Rev. Stat. 1879](https://archive.org/details/revisedstatuteso00unse) 5th Div. §§854–865. The license act ([Comp. Stat. 1887](https://archive.org/details/compiledstatutes00unse) 5th Div. §§1411–1431) took effect only Sept 1, 1887.
 
-1. **Recording: fails; tweak.** Recording was the officiant's duty, enforced by a $20–50 fine (§§857, 860). The certificate is only "presumptive evidence" (§863), and form rules are directory ([Meister v. Moore](https://www.law.cornell.edu/supremecourt/text/96/76)). The two witness names in the §858 form aren't a validity condition. **Tweak:** the officiant wasn't qualified under §856 (e.g. a preacher not "settled over any congregation in this territory"). §862 cures that only if the marriage was "consummated", and this one never was. So it's *arguably* void, though Stroud will plead common-law marriage. The blank line stays as proof trouble. *Medium-high.*
+1. **Recording: fails; tweak (adopted: Doak).** Recording was the officiant's duty, enforced by a $20–50 fine (§§857, 860). The certificate is only "presumptive evidence" (§863), and form rules are directory ([Meister v. Moore](https://www.law.cornell.edu/supremecourt/text/96/76)). The two witness names in the §858 form aren't a validity condition. **Tweak:** the officiant wasn't qualified under §856 (e.g. a preacher not "settled over any congregation in this territory"). §862 cures that only if the marriage was "consummated", and this one never was. So it's *arguably* void, though Stroud will plead common-law marriage. The blank line stays as proof trouble. *Medium-high.*
 2. **Spousal testimony: holds.** "Nor a wife for or against her husband without his consent," except for a crime "by one against the other" (Comp. Stat. 1st Div. §650; Rev. Stat. §629). 3d Div. §294 applies it in criminal trials. It bars her only in a case *against Stroud*. At her own trial she may testify (4th Div. §15). *High.*
 3. **Larceny: holds.** At common law, marital unity barred a wife's larceny of her husband's goods ([note](https://repository.law.umich.edu/cgi/viewcontent.cgi?article=12213&context=mlr)). The 1872 married women's act (Rev. Stat. §866) only protects *her* property. No Montana case was found. *Medium.*
 4. **Adultery: holds with tweak.** Rev. Stat. 4th Div. §146 (Comp. Stat. §161) punishes a deserting wife who "live[s] and cohabit[s] with another man" with up to 60 days in jail. An unmarried man cohabiting with a married *or* unmarried woman gets up to $300 plus 60 days–6 months. Prosecution is public, with no spouse-complaint bar. The charge needs ongoing cohabitation, not one night. Federal single-act adultery ([Edmunds–Tucker §3](https://bhroberts.org/records/0O4NVz-S7u6yb/full_text_of_the_1887_edmunds_tucker_act)) starts Mar 3, 1887. *Medium-high.*
@@ -148,9 +150,9 @@ A Kimbrough rider and a sheriff's deputy are riding up the O-Bar lane at dusk on
 
 Sheriff Bligh was a wedding guest. He helped drag the body into the alley behind the bank and called it a robbery. When the bride turned up gone by morning, along with seventeen double eagles from the safe, Stroud rewrote the story. His wife shot the cashier, robbed him, and fled. Bligh papered her for murder at $500, dead or alive. Stroud quietly offered $1,000 for her **alive and unmarked**, because he needs her home as a wife:
 
-- **A wife can't testify against her husband.** If she's Mrs. Stroud, her witness is worthless and the murder charge can be "withdrawn as a misunderstanding."
+- **A wife can't testify against her husband.** If she's Mrs. Stroud, her witness is worthless and the murder charge can be "withdrawn as a misunderstanding." At her own trial she can speak in her own defense, but she can never put Stroud in the dock.
 - **A wife can't be a thief of her husband's goods.** If she's Mrs. Stroud, the theft disappears.
-- **The certificate was never recorded.** Bligh was meant to sign as second witness and stepped out to the carriage house. Stroud kept the paper back to hold over her, and then she took it. Without it recorded, she may be no one's wife. That makes her a witness, and a thief.
+- **The preacher was nobody's minister.** Stroud didn't want a Lodestone pulpit gossiping about his bride, so he brought in the Rev. Ephraim Doak, an itinerant from Bismarck settled over no Montana congregation. Under RS 1879 §856 that makes Doak no lawful officiant. §862 saves such a marriage only if it was consummated in good faith, and she ran before Stroud came upstairs. So she may be no one's wife, which makes her a witness, and a thief. Stroud will answer that she said the words before witnesses, which makes it a marriage at common law. Bligh was meant to sign as second witness and stepped out to the carriage house. Stroud never filed the certificate, keeping it to hold over her, and then she took it. The blank line and the unfiled paper are proof trouble, not the flaw itself.
 
 **Why clearing her name clears his:** Coyle's death, the stub book, and derringer No. 1 sitting in its case in Stroud's study tie the wedding-night murder to the 1884 forgery. Whoever proves Stroud shot Coyle proves why: Coyle could unmake the lie that ruined Gideon. **Clearing her name clears his.** It also exposes the $40 a month Gideon really did take (see buried teeth). Justice doesn't come clean for anyone.
 
@@ -160,19 +162,19 @@ Through **L1–6**, do **not** settle:
 
 - whether the shooter was Stroud, Kimbrough in Stroud's fur-collared coat, or Bligh;
 - whether Gideon cashed the draft;
-- whether the certificate makes her a wife;
+- whether the marriage holds (Doak's standing, the night she ran, Stroud's common-law claim);
 - whether the widow will sell her.
 
-She saw a lantern, a fur collar, a small flat crack and a man going down. She did not see a face. The drip runs through ink on the dead man's cuffs, the "No. 2" stamp, the blank witness line, the copied wires, Ashby's too-loud "Judas", and Kimbrough's handwriting. Names and mechanisms land in **L5–8**. The shooter is confirmed only in **L8–9**: the empty slot in the case, Bligh's confession, or the stub book.
+She saw a lantern, a fur collar, a small flat crack and a man going down. She did not see a face. The drip runs through ink on the dead man's cuffs, the "No. 2" stamp, the preacher's Bismarck signature, the blank witness line, the copied wires, Ashby's too-loud "Judas", and Kimbrough's handwriting. Names and mechanisms land in **L5–8**. The shooter is confirmed only in **L8–9**: the empty slot in the case, Bligh's confession, or the stub book.
 
 ### Escalation ladder (both threats revealed in layers)
 
 | Phase | Layers | Threat A — the groom who owns the town | Threat B — the wedding-night killing | Stake |
 |------:|--------|------------------------------------------|----------------------------------------|-------|
 | 1 | L1–2 | County handbill, $500 dead or alive, posted by Bligh. On 2b: Stroud's private $1,000, alive only. Ashby's "Judas". | "She saw a man killed." No name, no face. | Discovery, the riders at the gate, the storm coming |
-| 2 | L3–4 | The bank's $200 draft ruined Gideon (3b). The certificate's blank line (3c). Pettibone copies wires to Stroud (4a). The widow's $1,100 note (4e). | The carriage house told (3a/5g). The derringer is "No. 2" of a pair (4c). | Flight into the blizzard; one cabin, one bed |
+| 2 | L3–4 | The bank's $200 draft ruined Gideon (3b). The preacher's name and the blank witness line on the certificate (3c). Pettibone copies wires to Stroud (4a). The widow's $1,100 note (4e). | The carriage house told (3a/5g). The derringer is "No. 2" of a pair (4c). | Flight into the blizzard; one cabin, one bed |
 | 3 | L5–6 | Kimbrough is a range detective with riders in the storm. The certificate is the key: "He wants the paper more than the woman" (5k). | The dead man named: **Abner Coyle**, the cashier who swore against Gideon (5n/6a). | Cold, horses, wood, hunger, a stranger in the room |
-| 4 | L7–8 | Kimbrough led the '84 stranglers (7e). The law of wives: privilege, larceny, recording (7i/8f). Bligh is afraid (8h). | The pair proves the gun (8g). Bligh moved the body (8h/9g). | Siege, capture, a shot fired; Gideon's teeth bared |
+| 4 | L7–8 | Kimbrough led the '84 stranglers (7e). The law of wives: privilege, larceny, the unqualified preacher (7i/8f). The cohabitation statute (8n). Bligh is afraid (8h). | The pair proves the gun (8g). Bligh moved the body (8h/9g). | Siege, capture, a shot fired; Gideon's teeth bared |
 | 5 | L9–10 | Stroud comes himself, in a cutter, with terms (9b). | Stroud fired the shot: proven, sworn, or bargained away. | Justice or love, and what each one costs |
 
 Every danger beat costs **time, warmth, a horse, trust, money or skin**. Never only atmosphere.
@@ -240,7 +242,7 @@ She married for money, knowingly. She took $340 from the safe, so the theft char
 
 The CEO lock is **justice or love, and the endings honor both.** No spine treats either choice as the wrong answer, and each leaves something real for the other value.
 
-1. **Both — the truth on the record.** She testifies, the marriage is shown never recorded, Stroud is indicted, and both names are cleared. Love in daylight. → `10a` Recorded · `10b` The Lund Creek Claim · `10c` Lodestone Says Her Name
+1. **Both — the truth on the record.** The marriage is found void (an unqualified preacher, never consummated), she testifies against Stroud as no man's wife, Stroud is indicted, and both names are cleared. Love in daylight. → `10a` Settled Over No Congregation · `10b` The Lund Creek Claim · `10c` Lodestone Says Her Name
 2. **Love first — north.** They choose each other over the courtroom. Names stay uncleared, but the truth still travels (an affidavit mailed, a deposition left behind). → `10d` The Boundary Mound · `10e` Chinook · `10f` Posted at Fort Assinniboine
 3. **Justice first — the cost.** The truth wins, and love pays for it: Gideon serves time for the forty dollars, or she takes the eastbound alone. The door is left open. → `10g` Deer Lodge · `10h` Eastbound
 4. **The bargain — silence sold.** Stroud is not tried. She trades herself or her silence for Gideon's life, or for both their freedom. Love survives under a debt. Dark-honey, mid-want. → `10i` Mrs. Stroud · `10j` Cold Night
@@ -333,7 +335,7 @@ Layer 10: `choices: []`.
 - [x] **Keep `10g`:** Gideon serves a year in Deer Lodge for the $40 retainer his own testimony exposes.
 - [x] **Slug: `tin-star-cold-night`.**
 - [x] **Length: 900–1,200 words per version** (house rule; overrides FOUNDATION.md).
-- [x] Legal points checked; see **Legal check (2026-10-09)** under Period detail. The recording mechanism is swapped to an unqualified officiant plus an unconsummated marriage.
+- [x] Legal points checked; see **Legal check (2026-10-09)** under Period detail. The recording mechanism is swapped to an unqualified officiant (the Rev. Ephraim Doak) plus an unconsummated marriage, and it's applied in PREMISE and TREE. The cohabitation caveat is in 8n, and the own-defense caveat is in 7i/7p.
 
 ---
 
