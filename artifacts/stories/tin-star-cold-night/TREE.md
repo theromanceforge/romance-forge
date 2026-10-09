@@ -1,13 +1,13 @@
 # Tin Star, Cold Night — Choice tree (Layers 1–10) SKELETON
 
 **Status:** Outline only: ids, titles, a one-line situation, one **Changes** line per scene, and two draft choice labels per non-ending scene. No prose.  
-**PREMISE:** draft for CEO lock, 2026-10-09. Names, town, year and territory are OPEN (recommended values used below). **Publish:** held until CEO Jake approves.
+**PREMISE:** locked by CEO Jake 2026-10-09 (LI Gideon Pruett, groom Lyman Stroud, Lodestone, Montana Territory, Hard Winter 1886–87). **Publish:** held until CEO Jake approves.
 
 **Total: 97 scenes.** Every non-ending scene has exactly 2 outbound ids. Layer 10 holds 10 endings (`choices: []`). Every scene is reachable from `scene1` (checked; see the bottom of this file).
 
-Spice: Warm (`text`) + Hot (`textHot`), same choice ids. Each version runs 900–1,200 words. MC: `[player_name]`, she/her, **26**, runaway bride. LI: **Ransom Teague**, **35**, disgraced ex-marshal and ranch hand. Pressure: **Lyman Stroud** (47; bank, sheriff, town) + the wedding-night killing + the January 9–11, 1887 blizzard.
+Spice: Warm (`text`) + Hot (`textHot`), same choice ids. Each version runs 900–1,200 words. MC: `[player_name]`, she/her, **26**, runaway bride. LI: **Gideon Pruett**, **35**, disgraced ex-marshal and ranch hand. Pressure: **Lyman Stroud** (47; bank, sheriff, town) + the wedding-night killing + the January 9–11, 1887 blizzard.
 
-**Ambiguity lock:** The shooter (Stroud / Kimbrough in Stroud's coat / Bligh), whether Ransom cashed the draft, and whether the certificate makes her a wife all stay contested through L6. Stroud is confirmed as the shooter only in L8–9.
+**Ambiguity lock:** The shooter (Stroud / Kimbrough in Stroud's coat / Bligh), whether Gideon cashed the draft, and whether the certificate makes her a wife all stay contested through L6. Stroud is confirmed as the shooter only in L8–9.
 
 **Romance lock:** First kiss L4–5 at the earliest. Kissing only in L6. **First sex no earlier than L7** (`7c`, `7k`), and on slower lines `8j`. One LI. Never Stroud.
 
@@ -30,33 +30,33 @@ Spice: Warm (`text`) + Hot (`textHot`), same choice ids. Each version runs 900�
 
 ## Layer 1
 
-- **`scene1` — Kindling** — Dusk, January 8, 1887, in the O-Bar bunkhouse kitchen. Ransom lights the stove with a handbill: her face, MRS. LYMAN STROUD, WANTED FOR MURDER, $500. He pinches it out, looks at her, and the dogs go up as two riders reach the gate, one wearing a deputy's star. *Changes:* Ransom knows exactly who "Mrs. Gage" is, and the law is at the door.
+- **`scene1` — Kindling** — Dusk, January 8, 1887, in the O-Bar bunkhouse kitchen. Gideon lights the stove with a handbill: her face, MRS. LYMAN STROUD, WANTED FOR MURDER, $500. He pinches it out, looks at her, and the dogs go up as two riders reach the gate, one wearing a deputy's star. *Changes:* Gideon knows exactly who "Mrs. Gage" is, and the law is at the door.
   - → `scene2a` "Go down the root-cellar ladder and let him answer the door"
   - → `scene2b` "Pick up the egg basket and walk out to meet the riders"
 
 ## Layer 2
 
-- **`scene2a` — Under the Floorboards** — In the cellar dark among the seed potatoes she hears Ransom lie flat-voiced to Deputy Lon Ashby and Hob Gentry. She hears Ashby call him Judas and say the name Jory Lund. *Changes:* She owes Ransom a lie, and she learns he was the marshal the town believes sold a man to a rope.
+- **`scene2a` — Under the Floorboards** — In the cellar dark among the seed potatoes she hears Gideon lie flat-voiced to Deputy Lon Ashby and Hob Gentry. She hears Ashby call him Judas and say the name Jory Lund. *Changes:* She owes Gideon a lie, and she learns he was the marshal the town believes sold a man to a rope.
   - → `scene3a` "Climb up and tell him what she saw on her wedding night"
   - → `scene3b` "Climb up and ask him who Jory Lund was"
-- **`scene2b` — Eggs in the Snow** — She meets the riders as the widow's cook. Ashby doesn't know her, but Gentry was at the wedding and looks too long. She learns the county pays $500 dead or alive, and that Stroud privately pays $1,000 for her alive and unmarked. Ransom watched from the hayloft with the Winchester. *Changes:* She learns her husband wants her back, not dead. Ransom has seen how well she lies.
-  - → `scene3c` "Show Ransom the paper she carried out of Lodestone"
+- **`scene2b` — Eggs in the Snow** — She meets the riders as the widow's cook. Ashby doesn't know her, but Gentry was at the wedding and looks too long. She learns the county pays $500 dead or alive, and that Stroud privately pays $1,000 for her alive and unmarked. Gideon watched from the hayloft with the Winchester. *Changes:* She learns her husband wants her back, not dead. Gideon has seen how well she lies.
+  - → `scene3c` "Show Gideon the paper she carried out of Lodestone"
   - → `scene3d` "Fill a flour sack and start north on foot before dark"
 
 2a → 3a/3b; 2b → 3c/3d
 
 ## Layer 3
 
-- **`scene3a` — The Carriage House** — She tells him: the landing window, a lantern, a fur collar, a small flat crack, a man going down in the snow. No face, no name. The glass is falling, and Gentry will be back with Kimbrough. *Changes:* Ransom believes she's a witness, not a killer, and commits to hiding her.
+- **`scene3a` — The Carriage House** — She tells him: the landing window, a lantern, a fur collar, a small flat crack, a man going down in the snow. No face, no name. The glass is falling, and Gentry will be back with Kimbrough. *Changes:* Gideon believes she's a witness, not a killer, and commits to hiding her.
   - → `scene4a` "Ride with him to the station and wire a judge in Helena"
   - → `scene4b` "Ride straight up the creek before the snow shuts the coulee"
 - **`scene3b` — Two Hundred Dollars and a Trestle** — He gives her the short version of August '84: Jory in his cell, the stranglers, a $200 draft on Stroud's bank in his name, which he swears he never cashed. Snow begins, and riders sit on the ridge. *Changes:* She learns the bank was behind his ruin. Trust becomes conditional both ways, and he asks what *she* is hiding.
   - → `scene4c` "Take the derringer out of her stocking and put it in his hand"
   - → `scene4d` "Keep the derringer and make him walk ahead of her"
-- **`scene3c` — One Witness Short** — The marriage certificate carries Stroud's hand, hers, and Kimbrough's as witness. The second witness line is blank. Ransom reads it like a warrant: unwitnessed, maybe never recorded, and a wife can't testify against her husband. *Changes:* She learns the paper is a weapon that cuts both ways. Stroud needs it, and so might she.
+- **`scene3c` — One Witness Short** — The marriage certificate carries Stroud's hand, hers, and Kimbrough's as witness. The second witness line is blank. Gideon reads it like a warrant: unwitnessed, maybe never recorded, and a wife can't testify against her husband. *Changes:* She learns the paper is a weapon that cuts both ways. Stroud needs it, and so might she.
   - → `scene4e` "Sew the certificate into the lining of her corset"
   - → `scene4f` "Hide the certificate in the widow's flour barrel"
-- **`scene3d` — Rotten Ice** — She walks. At the creek crossing the ice gives, and Ransom, who followed, drags her out. With the storm coming in and her soaked to the waist, he gets her to the Hoodoo cabin. *Changes:* She tried to leave him and nearly died. She's in one room with no dry clothes and a man she lied to.
+- **`scene3d` — Rotten Ice** — She walks. At the creek crossing the ice gives, and Gideon, who followed, drags her out. With the storm coming in and her soaked to the waist, he gets her to the Hoodoo cabin. *Changes:* She tried to leave him and nearly died. She's in one room with no dry clothes and a man she lied to.
   - → `scene4g` "Tell him the name of the man she married"
   - → `scene4h` "Tell him she married a banker and leave it there"
 
@@ -66,7 +66,7 @@ Spice: Warm (`text`) + Hot (`textHot`), same choice ids. Each version runs 900�
 
 - **`scene4a` — Sounder at the Siding** — At Lodgepole station, Pettibone's key is ready, with the wire to Judge Blessing drafted. Pettibone admits every wire is copied to Stroud. The snow comes hard behind them. *Changes:* Help is possible, and Stroud will read whatever she sends.
   - → `scene5a` "Sign the wire with her own name and Stroud's"
-  - → `scene5b` "Let Ransom sign it alone"
+  - → `scene5b` "Let Gideon sign it alone"
 - **`scene4b` — Hoodoo Cabin** — One room, one rope-strung bunk, a sheet-iron stove, a buffalo robe. The drift closes the door behind them. *Changes:* Forced proximity begins. Nobody knows where they are, and that means no help either.
   - → `scene5c` "Take the bunk and leave him the floor by the stove"
   - → `scene5d` "Pull the buffalo robe over both of them"
@@ -79,10 +79,10 @@ Spice: Warm (`text`) + Hot (`textHot`), same choice ids. Each version runs 900�
 - **`scene4e` — Corset Lining** — Sewing by lamplight in the widow's kitchen. Delphine admits she owes Stroud's bank $1,100, and that Kimbrough offered to forgive it. *Changes:* The certificate travels on her body, and she learns the widow could sell her.
   - → `scene5i` "Leave the widow the seventeen double eagles against her note"
   - → `scene5j` "Keep the gold and make the widow swear to silence"
-- **`scene4f` — The Flour Barrel** — Paper buried in flour. They flee to the Hoodoo cabin. At dawn Ransom sees Kimbrough's horses at the O-Bar from the ridge. *Changes:* The certificate is out of her hands and maybe in Kimbrough's.
+- **`scene4f` — The Flour Barrel** — Paper buried in flour. They flee to the Hoodoo cabin. At dawn Gideon sees Kimbrough's horses at the O-Bar from the ridge. *Changes:* The certificate is out of her hands and maybe in Kimbrough's.
   - → `scene5k` "Strap on the webs and go back down for the certificate"
   - → `scene5l` "Let the paper go and keep watch from the ridge"
-- **`scene4g` — The Name She Married** — "Lyman Stroud." Ransom goes still, then tells her whose bank ruined him. *Changes:* They share an enemy, and she wonders whether she's his rescue or his revenge.
+- **`scene4g` — The Name She Married** — "Lyman Stroud." Gideon goes still, then tells her whose bank ruined him. *Changes:* They share an enemy, and she wonders whether she's his rescue or his revenge.
   - → `scene5m` "Ask him plainly if she's his revenge"
   - → `scene5n` "Describe the dead man's face for him"
 - **`scene4h` — Double Eagles** — Drying her coat, he sees gold through the torn hem, wrapped in canvas stamped LODESTONE STOCKMEN'S BANK. *Changes:* He knows which banker. She doesn't know he knows.
@@ -95,7 +95,7 @@ L4→L5 is 1:1 (8×2=16): 4a→5a/5b … 4h→5o/5p
 
 *(The storm is fully on. Wood, water, horses and light are counted out loud. The shooter is still contested.)*
 
-- **`scene5a` — Her Name on the Wire** — The wire goes to Helena with her name and Stroud's on it, and Pettibone's copy goes to Lodestone. In the cabin Ransom asks what she'll swear to. *Changes:* She's a witness on paper, and Stroud knows she's accusing him.
+- **`scene5a` — Her Name on the Wire** — The wire goes to Helena with her name and Stroud's on it, and Pettibone's copy goes to Lodestone. In the cabin Gideon asks what she'll swear to. *Changes:* She's a witness on paper, and Stroud knows she's accusing him.
   - → `scene6a` "Tell him the dead man's face, down to the ink on his cuffs"
   - → `scene6b` "Tell him about the carriage house and nothing about the safe"
 - **`scene5b` — Sheep Shears** — He signed the wire alone. In the cabin he crops her hair with the widow's shears so the handbill face won't fit. An almost-kiss over the shears is allowed. *Changes:* He has spent his name for her, and her face is now someone else's.
@@ -103,7 +103,7 @@ L4→L5 is 1:1 (8×2=16): 4a→5a/5b … 4h→5o/5p
   - → `scene6d` "Take the shears from him and finish it herself"
 - **`scene5c` — The Floor by the Stove** — Separate beds. She listens to him not sleep. Before dawn, a man's voice calls in the wind. *Changes:* Distance is kept, and she sees he keeps watch like a man who once didn't.
   - → `scene6e` "Lift the bar and haul the stranger in"
-  - → `scene6f` "Let Ransom go out alone toward the voice"
+  - → `scene6f` "Let Gideon go out alone toward the voice"
 - **`scene5d` — One Robe** — Clothed, under one robe, on one bunk. He's careful, and she's not asleep. *Changes:* Body trust arrives before word trust. Heat is named but not acted on.
   - → `scene6g` "Follow him out on the rope at first light"
   - → `scene6h` "Slip out for wood alone while he sleeps"
@@ -119,22 +119,22 @@ L4→L5 is 1:1 (8×2=16): 4a→5a/5b … 4h→5o/5p
 - **`scene5h` — Gun in Her Lap** — Neither of them sleeps. He talks about '84 to keep her awake, then asks why her coat hem clinks. *Changes:* She knows the outline of his story, and he knows she's hiding money.
   - → `scene6b` "Tell him the clinking is only buttons"
   - → `scene6d` "Put the gun away and keep to her own side of the room"
-- **`scene5i` — Gold for the Widow** — She left Delphine the $340, and rode out broke. Ransom says the widow bought them a day. He asks what burning the certificate would make her. *Changes:* The widow is loyal, she has no money, and the certificate question is on the table.
+- **`scene5i` — Gold for the Widow** — She left Delphine the $340, and rode out broke. Gideon says the widow bought them a day. He asks what burning the certificate would make her. *Changes:* The widow is loyal, she has no money, and the certificate question is on the table.
   - → `scene6i` "Feed the certificate to the stove"
   - → `scene6j` "Sew the last stitch shut over it"
-- **`scene5j` — Hold Your Tongue** — She kept the gold. Delphine's face closed. Ransom: "She'll talk by noon." *Changes:* She has money for passage, the clock is short, and the widow may sell them.
+- **`scene5j` — Hold Your Tongue** — She kept the gold. Delphine's face closed. Gideon: "She'll talk by noon." *Changes:* She has money for passage, the clock is short, and the widow may sell them.
   - → `scene6i` "Burn it so nobody can make her Mrs. Stroud with it"
   - → `scene6j` "Keep it where only a knife will reach it"
 - **`scene5k` — Webs in the Dark** — They snowshoe down in the storm and take the certificate back from the flour barrel. She overhears Kimbrough: "Mr. Stroud wants the paper more than the woman." *Changes:* She holds the paper again and knows it's the key.
-  - → `scene6k` "Tell Ransom she'll stand up in court as nobody's wife"
-  - → `scene6l` "Tell Ransom she wants no name the law can find"
+  - → `scene6k` "Tell Gideon she'll stand up in court as nobody's wife"
+  - → `scene6l` "Tell Gideon she wants no name the law can find"
 - **`scene5l` — Two Lamps in the Window** — Delphine's signal: two lamps means they found it. *Changes:* Kimbrough holds the certificate, and Stroud can wave a marriage.
   - → `scene6k` "Ask him how a woman stops being a man's wife in court"
   - → `scene6l` "Say she'll be nobody's anything, and mean it"
 - **`scene5m` — Revenge, Said Plain** — He answers yes: he wants Stroud ruined, and he wants her, and he can't untangle the two. First kiss, unfinished. *Changes:* Their motives are honest between them, and the first kiss has happened.
   - → `scene6m` "Get the pencil and write down what she saw while he holds the lamp"
   - → `scene6n` "Make him tell all of '84 before she says another word"
-- **`scene5n` — Ink on His Cuffs** — Thin man, spectacles, sleeve garters, ink on the cuffs. Ransom names him **Abner Coyle**, the cashier who swore to the draft. *Changes:* Her witness and his disgrace are now one case.
+- **`scene5n` — Ink on His Cuffs** — Thin man, spectacles, sleeve garters, ink on the cuffs. Gideon names him **Abner Coyle**, the cashier who swore to the draft. *Changes:* Her witness and his disgrace are now one case.
   - → `scene6m` "Write it all down and have him sign beneath her"
   - → `scene6n` "Ask him what Coyle swore to, word for word"
 - **`scene5o` — Half the Gold** — She offers half for the Medicine Line. He takes one double eagle "for the horse" and pushes the rest back. His price is the truth. *Changes:* She learns he can't be bought, and he learns she'd run.
@@ -152,7 +152,7 @@ L5→L6 map: 5a→6a/6b, 5b→6c/6d, 5c→6e/6f, 5d→6g/6h, 5e→6c/6g, 5f→6a
 
 *(Day two of the storm. Kisses are allowed; no sex.)*
 
-- **`scene6a` — Coyle** — The dead man is named. Ransom tells what Coyle swore in '84. *Changes:* She sees that proving the wedding-night killing would prove Ransom's innocence of the sale. *Merge note: works from 5a or 5f. Don't assert how the face was described.*
+- **`scene6a` — Coyle** — The dead man is named. Gideon tells what Coyle swore in '84. *Changes:* She sees that proving the wedding-night killing would prove Gideon's innocence of the sale. *Merge note: works from 5a or 5f. Don't assert how the face was described.*
   - → `scene7a` "Lay her derringer on the table under the lamp"
   - → `scene7l` "Ask him who else Coyle's oath put in the ground"
 - **`scene6b` — What the Hem Weighs** — She has held back the safe. He weighs her coat in one hand and says nothing. *Changes:* Her credibility with him is cracked, and the theft charge is partly true.
@@ -166,8 +166,8 @@ L5→L6 map: 5a→6a/6b, 5b→6c/6d, 5c→6e/6f, 5d→6g/6h, 5e→6c/6g, 5f→6a
   - → `scene7d` "Cross the room and sit on his side of the stove"
 - **`scene6e` — The Rider at the Door** — Hob Gentry, Kimbrough's man, half-frozen and taken in. A hunter is in their one room. *Changes:* The danger is now inside, and so is a man who might talk.
   - → `scene7e` "Rub the rider's frozen hands and ask him who sent him"
-  - → `scene7f` "Sleep, and leave Ransom to sit up with the rider"
-- **`scene6f` — Overdue** — Ransom went out and didn't come back. She goes along the rope blind and finds him in the shed beside a dead horse. *Changes:* She has saved his life, and they're down to one horse. *Merge note: from 5c or 5f. Don't assert why he went out.*
+  - → `scene7f` "Sleep, and leave Gideon to sit up with the rider"
+- **`scene6f` — Overdue** — Gideon went out and didn't come back. She goes along the rope blind and finds him in the shed beside a dead horse. *Changes:* She has saved his life, and they're down to one horse. *Merge note: from 5c or 5f. Don't assert why he went out.*
   - → `scene7c` "Get him warm by the stove, then under the robe with her"
   - → `scene7f` "Turn the last horse loose for home with a note braided in its mane"
 - **`scene6g` — The Shed** — Together on the rope. In the shed, a frozen man: Clem Haskins, a Kimbrough rider, with pencil orders in his coat. There's a kiss against the horse's warmth. *Changes:* They've been found once already, and the hunt is real.
@@ -182,13 +182,13 @@ L5→L6 map: 5a→6a/6b, 5b→6c/6d, 5c→6e/6f, 5d→6g/6h, 5e→6c/6g, 5f→6a
 - **`scene6j` — Against Her Skin** — The certificate is sewn shut against her ribs. *Changes:* It remains both a weapon and a leash, and if she's caught, Kimbrough gets it.
   - → `scene7j` "Answer the voice calling her Mrs. Stroud through the snow"
   - → `scene7n` "Wait out the last of the storm with the paper against her ribs"
-- **`scene6k` — Witness, Not Wife** — She decides she'll fight in court. *Changes:* She has committed to the justice road, aloud, and Ransom's face changes when she says it.
+- **`scene6k` — Witness, Not Wife** — She decides she'll fight in court. *Changes:* She has committed to the justice road, aloud, and Gideon's face changes when she says it.
   - → `scene7j` "Go to the window when Kimbrough calls her name"
   - → `scene7p` "Ask him to teach her how a grand jury listens"
 - **`scene6l` — No Name at All** — She decides to vanish. *Changes:* She has committed to escape, and she sees what it costs him: his name stays dirty.
   - → `scene7h` "Help him open the old trapper's hole behind the woodbox"
   - → `scene7o` "Ask how far it is to the Milk River on webs"
-- **`scene6m` — Written in Pencil** — Her sworn account, dated January 10, 1887, with Ransom signing as a former officer. *Changes:* The truth now exists outside her head and could outlive her.
+- **`scene6m` — Written in Pencil** — Her sworn account, dated January 10, 1887, with Gideon signing as a former officer. *Changes:* The truth now exists outside her head and could outlive her.
   - → `scene7a` "Describe the derringer for the page, engraving and all"
   - → `scene7m` "Sign it, and let him sign beneath her"
 - **`scene6n` — His Version of August** — The whole of '84: the fire, the keys, Ashby. Not the forty dollars yet. *Changes:* She knows his guilt and his innocence are different things.
@@ -219,11 +219,11 @@ L6→L7 map: 6a→7a/7l, 6b→7b/7i, 6c→7c/7d, 6d→7b/7d, 6e→7e/7f, 6f→7c
 - **`scene7d` — Not Yet** — Want, named and held. They talk about after. *Changes:* There's trust without sex, and the restraint itself becomes intimate.
   - → `scene8j` "Blow out the lamp and go to him"
   - → `scene8p` "Ask him for something to keep instead"
-- **`scene7e` — What Kimbrough Wants** — From Gentry's mouth or Haskins's pencil: bring her in alive, and the other one doesn't matter. Kimbrough rode with the stranglers in '84. *Changes:* She learns Ransom is marked to die and she is marked to be returned. *Merge note: source differs, Gentry in 6e and Haskins in 6g. Prose must name only Kimbrough's words, not the source.*
+- **`scene7e` — What Kimbrough Wants** — From Gentry's mouth or Haskins's pencil: bring her in alive, and the other one doesn't matter. Kimbrough rode with the stranglers in '84. *Changes:* She learns Gideon is marked to die and she is marked to be returned. *Merge note: source differs, Gentry in 6e and Haskins in 6g. Prose must name only Kimbrough's words, not the source.*
   - → `scene8g` "Ask what the orders say about her derringer"
   - → `scene8h` "Ask which man in Lodestone is frightened enough to talk"
 - **`scene7f` — On Foot** — No horse: Gentry stole it, or the last one went home with a note. *Changes:* Their way out is on webs, and the hunters know it.
-  - → `scene8b` "Let Ransom walk out to the riders alone"
+  - → `scene8b` "Let Gideon walk out to the riders alone"
   - → `scene8d` "Walk out beside him with the derringer up her sleeve"
 - **`scene7g` — Siege at Dusk** — As the snow thins, riders take the cutbank and the first shot hits the stovepipe. *Changes:* The hunt has become a fight.
   - → `scene8a` "Load for him while he works the Winchester"
@@ -234,16 +234,16 @@ L6→L7 map: 6a→7a/7l, 6b→7b/7i, 6c→7c/7d, 6d→7b/7d, 6e→7e/7f, 6f→7c
 - **`scene7i` — A Wife in Law** — The law of wives: a wife can't testify against her husband, and a wife can't steal from him. The only way out is to prove the marriage was never recorded. *Changes:* She understands that Stroud needs her a wife, and that freedom makes her a thief.
   - → `scene8f` "Ask him how a woman stops being a wife in Montana"
   - → `scene8n` "Ask what the law would call the two of them in one bed"
-- **`scene7j` — Kimbrough's Terms** — Kimbrough's voice comes through the snow: send out the woman and the paper, and Teague walks. *Changes:* Ransom's life is on the table, priced in her.
-  - → `scene8a` "Tell Ransom to answer Kimbrough with the Winchester"
-  - → `scene8b` "Let Ransom open the door with his hands empty"
+- **`scene7j` — Kimbrough's Terms** — Kimbrough's voice comes through the snow: send out the woman and the paper, and Pruett walks. *Changes:* Gideon's life is on the table, priced in her.
+  - → `scene8a` "Tell Gideon to answer Kimbrough with the Winchester"
+  - → `scene8b` "Let Gideon open the door with his hands empty"
 - **`scene7k` — The Tin Star** — The badge from the coffee can. He never turned it in. What it meant, and what it means now. First sex, chosen. *Changes:* She knows what he still believes he is, and they're lovers.
   - → `scene8i` "Stay under the robe until the stove ticks cold"
   - → `scene8p` "Pin the star on his shirt with her own hands"
 - **`scene7l` — Signe's Brother** — Jory Lund, and Signe, who keeps a boardinghouse in Lodestone and spits his name. *Changes:* The town's grudge has a face, and clearing his name means facing it.
   - → `scene8h` "Ask who else stood under the trestle that night"
   - → `scene8l` "Tell him to take her down to Lodestone"
-- **`scene7m` — Both Names on the Page** — The account is signed by both. The question is how it travels. *Changes:* Ransom has put his own name beside hers on the record.
+- **`scene7m` — Both Names on the Page** — The account is signed by both. The question is how it travels. *Changes:* Gideon has put his own name beside hers on the record.
   - → `scene8e` "Carry the pages to the station the hour the snow quits"
   - → `scene8m` "Seal the pages in oilcloth for the mail"
 - **`scene7n` — The Storm Breaks** — Stillness, minus forty, sundogs, the crust hard enough to walk. *Changes:* The cabin is no longer safe, and staying is a decision now.
@@ -264,17 +264,17 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
 
 *(The storm is over and it's minus forty. Everything is decided out in the open.)*
 
-- **`scene8a` — Kimbrough Falls** — Ransom kills Kimbrough in the snow at the cutbank. *Changes:* The hunt has lost its leader, and Ransom has a killing to answer for.
+- **`scene8a` — Kimbrough Falls** — Gideon kills Kimbrough in the snow at the cutbank. *Changes:* The hunt has lost its leader, and Gideon has a killing to answer for.
   - → `scene9g` "Lash Kimbrough across his saddle and take him to Sheriff Bligh"
   - → `scene9h` "Stay with the body and wait for law that isn't Stroud's"
-- **`scene8b` — Hands Empty** — Ransom gives himself up so she stays hidden or unharmed. They take him toward Lodestone. *Changes:* She's alone, free, and responsible for him.
+- **`scene8b` — Hands Empty** — Gideon gives himself up so she stays hidden or unharmed. They take him toward Lodestone. *Changes:* She's alone, free, and responsible for him.
   - → `scene9b` "Wait at the cabin for the man who sent them"
   - → `scene9d` "Follow the riders' tracks down to Lodestone"
 - **`scene8c` — The Root Hole** — From under the floor she hears them take him, and hears Ashby laugh. *Changes:* She knows where they're taking him and who will be holding the keys again.
   - → `scene9d` "Follow the drag marks down the coulee"
   - → `scene9f` "Go for the gun case in Stroud's study while every rider is out hunting"
-- **`scene8d` — The Second Barrel** — She fires for the first time and wounds a Kimbrough man to save Ransom. *Changes:* She has fired the gun everyone says she fired once before.
-  - → `scene9d` "Let Ransom swear the shot was his"
+- **`scene8d` — The Second Barrel** — She fires for the first time and wounds a Kimbrough man to save Gideon. *Changes:* She has fired the gun everyone says she fired once before.
+  - → `scene9d` "Let Gideon swear the shot was his"
   - → `scene9g` "Bring the wounded man to Bligh herself"
 - **`scene8e` — Lodgepole Station** — Pettibone, the sounder, and whatever answer from Helena is waiting. *Changes:* The outside law is reached, and Stroud is reading over its shoulder.
   - → `scene9a` "Buy two tickets on the westbound to Helena"
@@ -298,7 +298,7 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
   - → `scene9b` "Hear Stroud out where his cutter blocks the trail"
   - → `scene9c` "Ride wide around the cutter and keep north"
 - **`scene8l` — Back Down the Coulee** — Lodestone in sight. The town will know him on sight. *Changes:* The grudge is now a physical danger.
-  - → `scene9d` "Let Ransom go into town first, alone"
+  - → `scene9d` "Let Gideon go into town first, alone"
   - → `scene9e` "Knock at Signe Lund's back door"
 - **`scene8m` — Oilcloth** — The pages are sent sealed, slow, and out of Pettibone's reach. *Changes:* The truth is out of her hands and traveling.
   - → `scene9a` "Follow the pages to Helena"
@@ -322,16 +322,16 @@ L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a
 
 ## Layer 9
 
-- **`scene9a` — Helena** — The courthouse, the grand jury room, and Blessing's spectacles. *Changes:* She gets to speak where Stroud can't buy the room, and Ransom has to decide what he'll admit.
-  - → `scene10a` "Swear to the carriage house and let Ransom answer for himself"
+- **`scene9a` — Helena** — The courthouse, the grand jury room, and Blessing's spectacles. *Changes:* She gets to speak where Stroud can't buy the room, and Gideon has to decide what he'll admit.
+  - → `scene10a` "Swear to the carriage house and let Gideon answer for himself"
   - → `scene10g` "Swear to all of it, his forty dollars a month included"
-- **`scene9b` — Stroud's Cutter** — Stroud comes himself, courteous, with terms. *Changes:* She learns the price of Ransom's life, set by her husband.
-  - → `scene10i` "Get into Stroud's cutter so Ransom walks free"
+- **`scene9b` — Stroud's Cutter** — Stroud comes himself, courteous, with terms. *Changes:* She learns the price of Gideon's life, set by her husband.
+  - → `scene10i` "Get into Stroud's cutter so Gideon walks free"
   - → `scene10j` "Sign Stroud's paper for both their lives and leave the territory"
 - **`scene9c` — The Milk River** — River ice and Fort Assinniboine's flag, with the boundary mounds three days on. *Changes:* Freedom is in reach, and the truth is still in her pocket.
   - → `scene10d` "Ride past the boundary mound into the Queen's country"
   - → `scene10f` "Post her sworn pages to Helena from the fort before the line"
-- **`scene9d` — The Same Cell** — Ransom is in the cell Jory was taken from, and Ashby has the keys. *Changes:* History is repeating, and she decides whether it does.
+- **`scene9d` — The Same Cell** — Gideon is in the cell Jory was taken from, and Ashby has the keys. *Changes:* History is repeating, and she decides whether it does.
   - → `scene10i` "Go to Stroud's door and offer herself for the key"
   - → `scene10g` "Walk into the courthouse and swear to everything with him in irons"
 - **`scene9e` — Signe Lund's Kitchen** — The woman who hates him hides them. The clerk's book shows no recording. *Changes:* The grudge has turned into an ally, and the marriage is provably void.
@@ -339,7 +339,7 @@ L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a
   - → `scene10b` "Give her deposition at Signe's table and go home to the creek"
 - **`scene9f` — The Cased Pair** — Stroud's study: the case, the empty slot, the stub book in the Hall's safe. *Changes:* She holds proof of both crimes.
   - → `scene10a` "Carry the case and the stub book straight to the judge"
-  - → `scene10h` "Put the case in Ransom's hands and take the eastbound alone"
+  - → `scene10h` "Put the case in Gideon's hands and take the eastbound alone"
 - **`scene9g` — Bligh's Price** — The sheriff will turn if he's spared. *Changes:* The bought law confesses, and she decides what mercy costs.
   - → `scene10c` "Make Bligh say it in front of the coroner's jury"
   - → `scene10h` "Take Bligh's confession and buy a ticket east"
@@ -352,9 +352,9 @@ L9→L10: 16 arrows onto 10 endings: 9a→10a/10g, 9b→10i/10j, 9c→10d/10f, 9
 ## Layer 10 — endings (`choices: []`)
 
 **Spine 1, both (justice and love)**
-- **`scene10a` — Recorded** — Grand jury true bill, the marriage shown never recorded, both names cleared. Ransom is offered the star back. Love in daylight.
+- **`scene10a` — Recorded** — Grand jury true bill, the marriage shown never recorded, both names cleared. Gideon is offered the star back. Love in daylight.
 - **`scene10b` — The Lund Creek Claim** — A deposition instead of a courtroom. Signe leases them Jory's creek. Quiet, hard-won, together.
-- **`scene10c` — Lodestone Says Her Name** — The reopened inquest. Bligh breaks. Jory's name is cleared too. The town learns to say Ransom's name, and she keeps her own.
+- **`scene10c` — Lodestone Says Her Name** — The reopened inquest. Bligh breaks. Jory's name is cleared too. The town learns to say Gideon's name, and she keeps her own.
 
 **Spine 2, love first**
 - **`scene10d` — The Boundary Mound** — Into the Queen's country under new names, together, unpardoned.
@@ -362,11 +362,11 @@ L9→L10: 16 arrows onto 10 endings: 9a→10a/10g, 9b→10i/10j, 9c→10d/10f, 9
 - **`scene10f` — Posted at Fort Assinniboine** — Love first, with justice by mail: her pages reach Blessing, and Stroud is indicted. They can never go back.
 
 **Spine 3, justice first**
-- **`scene10g` — Deer Lodge** — Stroud is indicted. Ransom pleads to the forty dollars and serves a year, and she waits at the gate in spring. Mid-want.
+- **`scene10g` — Deer Lodge** — Stroud is indicted. Gideon pleads to the forty dollars and serves a year, and she waits at the gate in spring. Mid-want.
 - **`scene10h` — Eastbound** — Both cleared. She takes the train east to free her father and herself, and he stays with the star. Letters, and an open door.
 
 **Spine 4, the bargain**
-- **`scene10i` — Mrs. Stroud** — She goes back so Ransom walks free. Derringer No. 2 is in her stocking and she has a plan. Dark, mid-want. No intimacy with Stroud.
+- **`scene10i` — Mrs. Stroud** — She goes back so Gideon walks free. Derringer No. 2 is in her stocking and she has a plan. Dark, mid-want. No intimacy with Stroud.
 - **`scene10j` — Cold Night** — Warrants withdrawn, both leave the territory owing silence, and Coyle and Jory stay unavenged. The tin star is left in the snow.
 
 ## Path map (Layers 1–4)

@@ -1,9 +1,9 @@
-# Tin Star, Cold Night — Premise (DRAFT for CEO lock — Story 6)
+# Tin Star, Cold Night — Premise (**LOCKED** 2026-10-09, CEO Jake — Story 6)
 
-> **AUTHOR NOTE (one paragraph):** *Tin Star, Cold Night* is a Western frontier romance in which romance and danger carry **equal weight**. The tin star is the city marshal's badge Ransom Teague was stripped of. The cold night is two nights: her wedding night, when she watched a man die in the snow, and the January blizzard that shuts them into one cabin with one bed while her husband's men hunt them. Original IP only, with no bleed from Quiet Breaks, Sister Kept, Living Key, Soft Alibi or Null Corridor. Period grit rather than cowboy wallpaper: no saloon brawls, no "yeehaw", no tumbleweed, no high-noon walkdown. Hand-written and specific. No meta or planning language in story text. Names, town, year and territory are **OPEN** until the CEO locks them (see Locks).
+> **AUTHOR NOTE (one paragraph):** *Tin Star, Cold Night* is a Western frontier romance in which romance and danger carry **equal weight**. The tin star is the city marshal's badge Gideon Pruett was stripped of. The cold night is two nights: her wedding night, when she watched a man die in the snow, and the January blizzard that shuts them into one cabin with one bed while her husband's men hunt them. Original IP only, with no bleed from Quiet Breaks, Sister Kept, Living Key, Soft Alibi or Null Corridor. Period grit rather than cowboy wallpaper: no saloon brawls, no "yeehaw", no tumbleweed, no high-noon walkdown. Hand-written and specific. No meta or planning language in story text. Names, town, year and territory are **LOCKED** (CEO Jake, 2026-10-09; see Locks).
 
 **Title:** *Tin Star, Cold Night* (set by the CEO brief)  
-**Slug:** `tin-star-cold-night` (proposed; folder created)  
+**Slug:** `tin-star-cold-night` (locked)  
 **Audience:** Wine-and-smut / BookTok-mom. Adult, not YA. Western suspense with slow-burn heat.  
 **Bar (CEO, Oct 8):** Readers should find it hard to tell our prose from a real author's. Every choice must change something real: who she trusts, what she learns, or what it costs.  
 **Structure:** 10 layers, two-choice branching, 97 scenes. Same layer counts and id scheme as *Null Corridor*. Warm + Hot on every scene, with identical choice IDs.  
@@ -14,7 +14,7 @@
 
 ## Logline
 
-Three weeks after she ran from her own wedding night, **[player_name]** finds her face on a murder handbill. Ransom Teague, the disgraced ex-marshal who works the ranch where she's hiding, is using it to light the stove. Her husband owns the town, the sheriff and the bank, and he wants her back alive, because a wife can't testify against her husband. With a blizzard coming and his men riding in, the only shelter is a one-room line cabin with one bed. The killing she saw is the one thing that can clear Ransom's name. It may also be the thing that gets them both hanged.
+Three weeks after she ran from her own wedding night, **[player_name]** finds her face on a murder handbill. Gideon Pruett, the disgraced ex-marshal who works the ranch where she's hiding, is using it to light the stove. Her husband owns the town, the sheriff and the bank, and he wants her back alive, because a wife can't testify against her husband. With a blizzard coming and his men riding in, the only shelter is a one-room line cabin with one bed. The killing she saw is the one thing that can clear Gideon's name. It may also be the thing that gets them both hanged.
 
 ---
 
@@ -22,7 +22,7 @@ Three weeks after she ran from her own wedding night, **[player_name]** finds he
 
 [player_name] is **26**, she/her. She was raised in St. Louis, the daughter of a dry-goods merchant whose $9,000 note was bought up by a Montana banker. She came west and married **Lyman Stroud** in the Stroud parlor in Lodestone on the night of **December 18, 1886**, with the note torn up as her bride price. She knew what she was selling. Before her new husband came upstairs, she saw from the landing window a man shot dead in the snow behind the carriage house. She ran that night in a borrowed ulster, carrying seventeen double eagles from Stroud's safe and the marriage certificate from his desk. Now she cooks for the Widow Ostrander on Lodgepole Creek, forty miles out, under the name Mrs. Gage.
 
-**Ransom Teague** is **35**, he/him. He was Lodestone's city marshal until August 1884, when a prisoner in his jail was taken out by stranglers and hanged from the Northern Pacific trestle. A $200 draft on Stroud's bank, made out to him, turned up a week later, and the bank's cashier swore Ransom had cashed it. He wasn't indicted, but he wasn't forgiven either. He rides for the widow at $35 a month, and Lodestone still spits when it says his name.
+**Gideon Pruett** is **35**, he/him. He was Lodestone's city marshal until August 1884, when a prisoner in his jail was taken out by stranglers and hanged from the Northern Pacific trestle. A $200 draft on Stroud's bank, made out to him, turned up a week later, and the bank's cashier swore Gideon had cashed it. He wasn't indicted, but he wasn't forgiven either. He rides for the widow at $35 a month, and Lodestone still spits when it says his name.
 
 No love triangle. No second romance. Stroud is a husband on paper and an antagonist in fact, never a love interest.
 
@@ -33,14 +33,14 @@ No love triangle. No second romance. Stroud is a husband on paper and an antagon
 | Name | Role |
 |------|------|
 | **[player_name]** | Female protagonist only (`she/her`). **Age 26.** Runaway bride; alias "Mrs. Gage" at the O-Bar. Fill-in name. |
-| **Ransom Teague** *(OPEN: alts Lute Darrow, Gideon Pruett)* | Male LI **only**. **Age 35.** Disgraced ex-city-marshal of Lodestone, now an O-Bar ranch hand. Quiet and exact. He keeps a ledger in his head of everything he owes. Not a clean-cut hero. |
-| **Lyman Stroud** *(OPEN: alt Ambrose Kittredge)* | Groom / antagonist. **Age 47.** President of the Lodestone Stockmen's Bank, owner of the mercantile and the Lodestar Hotel, holder of paper on half the ranches in the county, and paymaster of the sheriff's last election. Courteous and patient. He never raises his voice. **Never a romantic or sexual partner on the page.** |
+| **Gideon Pruett** *(LOCKED 2026-10-09)* | Male LI **only**. **Age 35.** Disgraced ex-city-marshal of Lodestone, now an O-Bar ranch hand. Quiet and exact. He keeps a ledger in his head of everything he owes. Not a clean-cut hero. |
+| **Lyman Stroud** *(LOCKED)* | Groom / antagonist. **Age 47.** President of the Lodestone Stockmen's Bank, owner of the mercantile and the Lodestar Hotel, holder of paper on half the ranches in the county, and paymaster of the sheriff's last election. Courteous and patient. He never raises his voice. **Never a romantic or sexual partner on the page.** |
 | **Royal Kimbrough** | **Age 39.** Range (stock) detective on Stroud's payroll. He leads the hunt, and in the summer of '84 he led the stranglers. He signed the marriage certificate as a witness. |
 | **Sheriff Orrin Bligh** | **Age 54.** County sheriff, bought and frightened. He posted the $500 county reward. He helped move a body. He is the weak plank in Stroud's floor. |
-| **Deputy Lon Ashby** | **Age 31.** Bligh's deputy. In '84 he was Ransom's deputy, the man holding the keys the night Jory Lund was taken. He calls Ransom "Judas" loudest. |
+| **Deputy Lon Ashby** | **Age 31.** Bligh's deputy. In '84 he was Gideon's deputy, the man holding the keys the night Jory Lund was taken. He calls Gideon "Judas" loudest. |
 | **Hob Gentry** | **Age 28.** One of Kimbrough's riders. He was at the wedding and looks at "Mrs. Gage" too long. On some lines he can be turned. |
 | **Delphine Ostrander** | **Age 61.** Widow who owns the O-Bar. Hard and fair, and she owes Stroud's bank $1,100. Her loyalty can be bought from either side. |
-| **Signe Lund** | **Age 31.** Jory Lund's sister. Keeps a boardinghouse in Lodestone and hates Ransom on principle. The town's grudge has her face. |
+| **Signe Lund** | **Age 31.** Jory Lund's sister. Keeps a boardinghouse in Lodestone and hates Gideon on principle. The town's grudge has her face. |
 | **Amos Pettibone** | **Age 52.** Northern Pacific telegrapher at Lodgepole station. Copies every wire to Stroud because he's told to, and is ashamed of it. |
 | **Judge Hiram Blessing** | **Age 63.** Territorial district judge in Helena. Outside Stroud's pocket, and far away. |
 | **Deputy U.S. Marshal Tobias Quarles** | **Age 40.** Comes up the coulee on Blessing's order (late layers only). |
@@ -49,14 +49,14 @@ No love triangle. No second romance. Stroud is a husband on paper and an antagon
 | *(deceased)* **Clem Haskins** | **Age 33.** Kimbrough rider found frozen in the line-camp shed (6g only). |
 | *(offstage)* **[player_name]'s father** | **Age 58.** In St. Louis. The debt she married to pay. |
 
-### Stated ages (proposed for lock)
+### Stated ages (**LOCKED** 2026-10-09)
 
 Every character is an adult. There are **no children in this cast**: no ranch children, no town children, no child in backstory. No minor (under 18) may be present, watching, named or remembered in any sexual or explicit moment (Warm or Hot). No minor's objects (letters, clothing, photos, toys and the like) appear in a heat scene. If a later pass adds a town child for texture, list them here with an age, and they never appear in or near a heat scene.
 
 | Name | Age |
 |------|-----|
 | [player_name] | **26** |
-| Ransom Teague | **35** |
+| Gideon Pruett | **35** |
 | Lyman Stroud | 47 |
 | Royal Kimbrough | 39 |
 | Orrin Bligh | 54 |
@@ -76,11 +76,11 @@ Every character is an adult. There are **no children in this cast**: no ranch ch
 
 ---
 
-## Setting — Lodestone, Montana Territory, the Hard Winter of 1886–87 *(era, territory and town OPEN; recommended)*
+## Setting — Lodestone, Montana Territory, the Hard Winter of 1886–87 *(locked)*
 
 **When:** December 18, 1886 (the wedding) to mid-January 1887. L1 opens at dusk on **January 8, 1887**. The real blizzard of **January 9–11, 1887** (seventy-two hours, temperatures in the minus forties, mercury frozen in the bulb) is the storm. This is the winter that killed most of the open-range cattle in Montana. Dead steers drift against fences and pile in the coulees. That is set dressing with teeth: Stroud's herds are dying too, and his paper is coming due.
 
-**Lodestone:** County seat on the Northern Pacific main line in central Montana. It has a brick bank (the Stockmen's Bank, with a Hall's safe), the Stroud Mercantile, the Lodestar Hotel, a courthouse with the sheriff's office and a four-cell jail, the Odd Fellows hall (where the coroner's inquests sit), stock pens by the depot, and the trestle over the creek. The town owes Stroud money, and it believes Ransom sold a man to a rope.
+**Lodestone:** County seat on the Northern Pacific main line in central Montana. It has a brick bank (the Stockmen's Bank, with a Hall's safe), the Stroud Mercantile, the Lodestar Hotel, a courthouse with the sheriff's office and a four-cell jail, the Odd Fellows hall (where the coroner's inquests sit), stock pens by the depot, and the trestle over the creek. The town owes Stroud money, and it believes Gideon sold a man to a rope.
 
 **The O-Bar:** Delphine Ostrander's ranch on Lodgepole Creek, forty miles northwest of town. It has a log house, a bunkhouse with a cookstove, a root cellar under the kitchen floor, a horse barn, and haystacks fenced against starving cattle.
 
@@ -92,7 +92,7 @@ Every character is an adult. There are **no children in this cast**: no ranch ch
 
 ### Period detail (use; rotate; never stack)
 
-- **Guns:** Ransom's Winchester '73 and Colt Single Action are both in .44-40, so one box of cartridges feeds both. Her gun is a **Remington double derringer, .41 rimfire, one of a cased pair**. It is engraved *L.S. to his bride* and stamped No. 2. Its twin, No. 1, killed Coyle.
+- **Guns:** Gideon's Winchester '73 and Colt Single Action are both in .44-40, so one box of cartridges feeds both. Her gun is a **Remington double derringer, .41 rimfire, one of a cased pair**. It is engraved *L.S. to his bride* and stamped No. 2. Its twin, No. 1, killed Coyle.
 - **Cold gear:** Buffalo coat; blanket-lined canvas; German socks and felt overshoes; a mackinaw; webs (snowshoes) strung with rawhide; a lantern with coal oil that gels in the cold; a candle stub in a tin can for a hand-warmer; snow-blindness from sun on crust, worked off with lampblack under the eyes.
 - **Food:** Arbuckles' Ariosa coffee (a peppermint stick in every package); sowbelly; sourdough kept alive against her body at night; canned tomatoes for thirst; frozen beef sawed, not cut.
 - **Weather:** Sundogs before the storm; a falling glass (barometer); a sky the color of a skillet; a wind that packs snow into keyholes; cottonwoods cracking like rifle shots in the cold; rope strung from cabin to shed so nobody gets lost in a whiteout ten steps from the door.
@@ -105,22 +105,22 @@ Every character is an adult. There are **no children in this cast**: no ranch ch
   Possible flag: adultery as a territorial crime (verify the statute; it's used in 8n).
 - **Range history:** The stranglers' summer of 1884 (stockgrowers' vigilantes); range detectives; brand books; the stock association's "retainer" paid quietly to town lawmen.
 
-**Sensory anchors (rotate):** Lye-red knuckles; wet wool steaming on the stove rail; the tick of sheet iron cooling; Ransom's pocketknife squaring a match; the peppermint stick from the coffee sack; the derringer's cold weight in a stocking; horses screaming in the shed; frost feathers on the inside of the one window; the smell of scorched paper.
+**Sensory anchors (rotate):** Lye-red knuckles; wet wool steaming on the stove rail; the tick of sheet iron cooling; Gideon's pocketknife squaring a match; the peppermint stick from the coffee sack; the derringer's cold weight in a stocking; horses screaming in the shed; frost feathers on the inside of the one window; the smell of scorched paper.
 
 ---
 
 ## Hook
 
-A Kimbrough rider and a sheriff's deputy are riding up the O-Bar lane at dusk on January 8, with the glass falling. [player_name] has just watched Ransom Teague pinch out a burning handbill with her face on it. He knows who she is, and the town hates him. Her husband wants her back alive, and the county will take her dead. The question *what did she actually see on the wedding night, and whose gun was it?* must **linger** into L7–8. Do not resolve it early.
+A Kimbrough rider and a sheriff's deputy are riding up the O-Bar lane at dusk on January 8, with the glass falling. [player_name] has just watched Gideon Pruett pinch out a burning handbill with her face on it. He knows who she is, and the town hates him. Her husband wants her back alive, and the county will take her dead. The question *what did she actually see on the wedding night, and whose gun was it?* must **linger** into L7–8. Do not resolve it early.
 
 ### Layer 1 cold open (fast hook — locked requirement)
 
-**Cold-open image:** In the bunkhouse kitchen, Ransom feeds the stove a folded paper from the mail sack. The flame takes the corner, and her own face, cut in wood from her wedding portrait, browns and curls in the stove-mouth above the words **MRS. LYMAN STROUD — WANTED FOR MURDER — $500**. He pinches the fire out with his bare fingers.
+**Cold-open image:** In the bunkhouse kitchen, Gideon feeds the stove a folded paper from the mail sack. The flame takes the corner, and her own face, cut in wood from her wedding portrait, browns and curls in the stove-mouth above the words **MRS. LYMAN STROUD — WANTED FOR MURDER — $500**. He pinches the fire out with his bare fingers.
 
 **First line (draft):**
-> The handbill had her face on it, cut in wood from her wedding portrait, and Ransom Teague was using it to light the stove.
+> The handbill had her face on it, cut in wood from her wedding portrait, and Gideon Pruett was using it to light the stove.
 
-*(Alt: "Her face went into the stove headfirst, and Ransom Teague, who never wasted a match, reached in after it.")*
+*(Alt: "Her face went into the stove headfirst, and Gideon Pruett, who never wasted a match, reached in after it.")*
 
 **Within ~100 words:** He sees the face, then looks at her and holds her eyes. Outside, the dogs go up, and two riders are at the gate. One wears a deputy's star.
 
@@ -137,7 +137,7 @@ A Kimbrough rider and a sheriff's deputy are riding up the O-Bar lane at dusk on
 
 ### Author-only lock — what happened on December 18, 1886
 
-**Stroud fired the shot.** Abner Coyle, cashier of the Stockmen's Bank, came to the back door during the wedding supper. He was drunk, frightened and in debt. He demanded $2,000 and passage east, or he would go to Judge Blessing in Helena with the stub book that proved he forged Ransom's 1884 draft on Stroud's order. He would also tell how Kimbrough's stranglers were paid through the bank, and how Jory Lund's creek came to Stroud by foreclosure the month after the hanging. Stroud walked Coyle out behind the carriage house and shot him once with derringer No. 1 of a cased pair. No. 2 he had given his bride with a ribbon that evening.
+**Stroud fired the shot.** Abner Coyle, cashier of the Stockmen's Bank, came to the back door during the wedding supper. He was drunk, frightened and in debt. He demanded $2,000 and passage east, or he would go to Judge Blessing in Helena with the stub book that proved he forged Gideon's 1884 draft on Stroud's order. He would also tell how Kimbrough's stranglers were paid through the bank, and how Jory Lund's creek came to Stroud by foreclosure the month after the hanging. Stroud walked Coyle out behind the carriage house and shot him once with derringer No. 1 of a cased pair. No. 2 he had given his bride with a ribbon that evening.
 
 Sheriff Bligh was a wedding guest. He helped drag the body into the alley behind the bank and called it a robbery. When the bride turned up gone by morning, along with seventeen double eagles from the safe, Stroud rewrote the story. His wife shot the cashier, robbed him, and fled. Bligh papered her for murder at $500, dead or alive. Stroud quietly offered $1,000 for her **alive and unmarked**, because he needs her home as a wife:
 
@@ -145,14 +145,14 @@ Sheriff Bligh was a wedding guest. He helped drag the body into the alley behind
 - **A wife can't be a thief of her husband's goods.** If she's Mrs. Stroud, the theft disappears.
 - **The certificate was never recorded.** Bligh was meant to sign as second witness and stepped out to the carriage house. Stroud kept the paper back to hold over her, and then she took it. Without it recorded, she may be no one's wife. That makes her a witness, and a thief.
 
-**Why clearing her name clears his:** Coyle's death, the stub book, and derringer No. 1 sitting in its case in Stroud's study tie the wedding-night murder to the 1884 forgery. Whoever proves Stroud shot Coyle proves why: Coyle could unmake the lie that ruined Ransom. **Clearing her name clears his.** It also exposes the $40 a month Ransom really did take (see buried teeth). Justice doesn't come clean for anyone.
+**Why clearing her name clears his:** Coyle's death, the stub book, and derringer No. 1 sitting in its case in Stroud's study tie the wedding-night murder to the 1884 forgery. Whoever proves Stroud shot Coyle proves why: Coyle could unmake the lie that ruined Gideon. **Clearing her name clears his.** It also exposes the $40 a month Gideon really did take (see buried teeth). Justice doesn't come clean for anyone.
 
 ### Ambiguity lock (critical)
 
 Through **L1–6**, do **not** settle:
 
 - whether the shooter was Stroud, Kimbrough in Stroud's fur-collared coat, or Bligh;
-- whether Ransom cashed the draft;
+- whether Gideon cashed the draft;
 - whether the certificate makes her a wife;
 - whether the widow will sell her.
 
@@ -163,9 +163,9 @@ She saw a lantern, a fur collar, a small flat crack and a man going down. She di
 | Phase | Layers | Threat A — the groom who owns the town | Threat B — the wedding-night killing | Stake |
 |------:|--------|------------------------------------------|----------------------------------------|-------|
 | 1 | L1–2 | County handbill, $500 dead or alive, posted by Bligh. On 2b: Stroud's private $1,000, alive only. Ashby's "Judas". | "She saw a man killed." No name, no face. | Discovery, the riders at the gate, the storm coming |
-| 2 | L3–4 | The bank's $200 draft ruined Ransom (3b). The certificate's blank line (3c). Pettibone copies wires to Stroud (4a). The widow's $1,100 note (4e). | The carriage house told (3a/5g). The derringer is "No. 2" of a pair (4c). | Flight into the blizzard; one cabin, one bed |
-| 3 | L5–6 | Kimbrough is a range detective with riders in the storm. The certificate is the key: "He wants the paper more than the woman" (5k). | The dead man named: **Abner Coyle**, the cashier who swore against Ransom (5n/6a). | Cold, horses, wood, hunger, a stranger in the room |
-| 4 | L7–8 | Kimbrough led the '84 stranglers (7e). The law of wives: privilege, larceny, recording (7i/8f). Bligh is afraid (8h). | The pair proves the gun (8g). Bligh moved the body (8h/9g). | Siege, capture, a shot fired; Ransom's teeth bared |
+| 2 | L3–4 | The bank's $200 draft ruined Gideon (3b). The certificate's blank line (3c). Pettibone copies wires to Stroud (4a). The widow's $1,100 note (4e). | The carriage house told (3a/5g). The derringer is "No. 2" of a pair (4c). | Flight into the blizzard; one cabin, one bed |
+| 3 | L5–6 | Kimbrough is a range detective with riders in the storm. The certificate is the key: "He wants the paper more than the woman" (5k). | The dead man named: **Abner Coyle**, the cashier who swore against Gideon (5n/6a). | Cold, horses, wood, hunger, a stranger in the room |
+| 4 | L7–8 | Kimbrough led the '84 stranglers (7e). The law of wives: privilege, larceny, recording (7i/8f). Bligh is afraid (8h). | The pair proves the gun (8g). Bligh moved the body (8h/9g). | Siege, capture, a shot fired; Gideon's teeth bared |
 | 5 | L9–10 | Stroud comes himself, in a cutter, with terms (9b). | Stroud fired the shot: proven, sworn, or bargained away. | Justice or love, and what each one costs |
 
 Every danger beat costs **time, warmth, a horse, trust, money or skin**. Never only atmosphere.
@@ -174,9 +174,9 @@ Every danger beat costs **time, warmth, a horse, trust, money or skin**. Never o
 
 ## Romantic axis and arc
 
-Ransom is **35**. He has frostbite scars on two fingertips and squares a match with his knife before he strikes it. He's patient in a way that reads as gentleness until she sees it's penance. He doesn't touch her without asking. He doesn't lie to her face, but he lets silence do it. He wants Stroud ruined, and he wants her, and early on he can't tell which want is steering.
+Gideon is **35**. He has frostbite scars on two fingertips and squares a match with his knife before he strikes it. He's patient in a way that reads as gentleness until she sees it's penance. He doesn't touch her without asking. He doesn't lie to her face, but he lets silence do it. He wants Stroud ruined, and he wants her, and early on he can't tell which want is steering.
 
-[player_name] is **26**. She sold herself once with her eyes open, and she won't be bought twice. She's quick, a good liar under pressure, and better with a needle than a gun, until she isn't. She wants her name, her freedom and the truth said out loud in a room Stroud can't buy. Ransom is the first man who has asked her what she saw rather than what she's worth.
+[player_name] is **26**. She sold herself once with her eyes open, and she won't be bought twice. She's quick, a good liar under pressure, and better with a needle than a gun, until she isn't. She wants her name, her freedom and the truth said out loud in a room Stroud can't buy. Gideon is the first man who has asked her what she saw rather than what she's worth.
 
 **Trust is the real plot.** Attraction runs on cold, close quarters, and two people who each did something they can't take back.
 
@@ -198,20 +198,20 @@ On lines that refuse intimacy, heat stays charged denial into L8 without punishi
 
 ### Branching intent (early)
 
-- **scene2a (hidden; Ransom lies for her):** The debt line. She owes him, and she learns what the town thinks he is.
-- **scene2b (she bluffs the riders herself):** The nerve line. She learns what Stroud wants, and Ransom learns she lies well.
+- **scene2a (hidden; Gideon lies for her):** The debt line. She owes him, and she learns what the town thinks he is.
+- **scene2b (she bluffs the riders herself):** The nerve line. She learns what Stroud wants, and Gideon learns she lies well.
 - **L3–4:** Tell vs probe; arm vs disarm; the certificate kept on her body vs hidden; the first wire to Helena vs silence.
-- **L5–7:** The blizzard, the stranger, the dead man named, the law of wives, Ransom's teeth, first sex when earned.
+- **L5–7:** The blizzard, the stranger, the dead man named, the law of wives, Gideon's teeth, first sex when earned.
 - **L8–9:** Kimbrough, capture, the cased pair, Bligh, Stroud's cutter, Helena vs the Medicine Line.
 - **L10:** Ten endings (`choices: []`).
 
 ---
 
-## Ransom Teague — buried teeth (author lock)
+## Gideon Pruett — buried teeth (author lock)
 
 **The wound (specific):**
 
-- For fourteen months as marshal, Ransom drew **$40 a month** in "association money" through Stroud's bank. Every Lodestone marshal did. It was a bribe with manners, and he took it.
+- For fourteen months as marshal, Gideon drew **$40 a month** in "association money" through Stroud's bank. Every Lodestone marshal did. It was a bribe with manners, and he took it.
 - In August 1884 he arrested **Jory Lund** on Stroud's complaint of rustled calves. He knew the evidence was thin, and he told himself a cell would keep Jory from the stranglers.
 - That night the livery caught fire. He went to the fire and left Deputy Lon Ashby holding the keys. By dawn Jory was hanging from the trestle.
 - He **never cashed** the $200 draft, but he did take the forty dollars and he did leave the jail.
@@ -225,7 +225,7 @@ On lines that refuse intimacy, heat stays charged denial into L8 without punishi
 
 ## [player_name] — her own teeth
 
-She married for money, knowingly. She took $340 from the safe, so the theft charge is partly true. She lies easily and well, and she has to decide when to stop. Every one of these surfaces on some line and costs her credibility with Ransom, with a jury, or with herself.
+She married for money, knowingly. She took $340 from the safe, so the theft charge is partly true. She lies easily and well, and she has to decide when to stop. Every one of these surfaces on some line and costs her credibility with Gideon, with a jury, or with herself.
 
 ---
 
@@ -235,8 +235,8 @@ The CEO lock is **justice or love, and the endings honor both.** No spine treats
 
 1. **Both — the truth on the record.** She testifies, the marriage is shown never recorded, Stroud is indicted, and both names are cleared. Love in daylight. → `10a` Recorded · `10b` The Lund Creek Claim · `10c` Lodestone Says Her Name
 2. **Love first — north.** They choose each other over the courtroom. Names stay uncleared, but the truth still travels (an affidavit mailed, a deposition left behind). → `10d` The Boundary Mound · `10e` Chinook · `10f` Posted at Fort Assinniboine
-3. **Justice first — the cost.** The truth wins, and love pays for it: Ransom serves time for the forty dollars, or she takes the eastbound alone. The door is left open. → `10g` Deer Lodge · `10h` Eastbound
-4. **The bargain — silence sold.** Stroud is not tried. She trades herself or her silence for Ransom's life, or for both their freedom. Love survives under a debt. Dark-honey, mid-want. → `10i` Mrs. Stroud · `10j` Cold Night
+3. **Justice first — the cost.** The truth wins, and love pays for it: Gideon serves time for the forty dollars, or she takes the eastbound alone. The door is left open. → `10g` Deer Lodge · `10h` Eastbound
+4. **The bargain — silence sold.** Stroud is not tried. She trades herself or her silence for Gideon's life, or for both their freedom. Love survives under a debt. Dark-honey, mid-want. → `10i` Mrs. Stroud · `10j` Cold Night
 
 ---
 
@@ -278,9 +278,9 @@ Layer 10: `choices: []`.
 
 ## Craft bar (can't-close-the-tab; CEO Oct 8 bar)
 
-1. **Length:** each scene version (Warm `text` and Hot `textHot`) runs **900–1,200 words**, endings included. *(This brief overrides the older ">1500" floors in FOUNDATION.md and earlier PREMISEs; CEO to reconcile.)*
+1. **Length:** each scene version (Warm `text` and Hot `textHot`) runs **900–1,200 words**, endings included. *(Current house rule, confirmed by CEO Jake 2026-10-09; overrides the older ">1500" note in FOUNDATION.md.)*
 2. **Fast hook:** L1 follows the cold-open spec above, with an event within 100 words and the first choice at the end of scene1. Every later scene opens in motion. No weather overture, no recap.
-3. **No choice menus in prose,** spoken or narrated. Banned forms: "She could X. Or Y."; "Two ways…"; "Either…or"; "If you X… If you Z"; "X meant… Y meant…". **Allowed:** push/pull. Ransom urges the siding while she wants the coulee; Delphine says burn it while she wants it kept.
+3. **No choice menus in prose,** spoken or narrated. Banned forms: "She could X. Or Y."; "Two ways…"; "Either…or"; "If you X… If you Z"; "X meant… Y meant…". **Allowed:** push/pull. Gideon urges the siding while she wants the coulee; Delphine says burn it while she wants it kept.
 4. **Choice labels** are concrete actions in story voice ("Lift the bar and haul the stranger in"), never abstractions ("Trust him"). Each choice changes **who she trusts, what she learns, or what it costs**. TREE gives one "changes" line per scene.
 5. **No meta words** in titles or labels: path, fork, branch, beat, hinge, payoff, route, spec, reader, menu.
 6. **Hand-written specificity:** one exact period object per scene beats three generic ones. Rotate anchors. No stock phrasing ("a breath she didn't know she was holding", "something shifted", "electric", "orbs", "ministrations") and no repeated beats across siblings.
@@ -318,21 +318,21 @@ Layer 10: `choices: []`.
 - [x] All ages listed; no children in cast; no minors or minors' objects in heat scenes
 - [x] Spice meter: Warm/Hot defined; Hot told through her body; no throat/choke imagery; first sex no earlier than L7
 - [x] Scene length 900–1,200 words per version; L1 fast-hook spec; no menus in prose; no meta words in titles or labels
-- [ ] **OPEN — LI name.** Rec **Ransom Teague** (Ransom: a real 19th-c. given name, and he becomes the price paid for her). Alts: **Lute (Lucius) Darrow**, **Gideon Pruett**.
-- [ ] **OPEN — Groom's name.** Rec **Lyman Stroud** (Stroud near "shroud"; the courteous banker). Alt: **Ambrose Kittredge**.
-- [ ] **OPEN — Town.** Rec **Lodestone** (it pulls everything toward Stroud). Alt: **Bannerman**.
-- [ ] **OPEN — Era/year.** Rec **Dec 1886 – Jan 1887**, the Hard Winter, using the real Jan 9–11, 1887 blizzard.
-- [ ] **OPEN — Territory.** Rec **Montana Territory** (Northern Pacific, the 1884 stranglers, Helena court, Medicine Line). Alt: Wyoming Territory, same winter (Union Pacific, Cheyenne; the north escape weakens).
-- [ ] **OPEN — Spine 3 harshness.** `10g`: Ransom serves a year in Deer Lodge for the $40 retainer his own testimony exposes. Rec **keep**. It makes "justice" cost the hero too, and the door stays open.
-- [ ] **OPEN — Slug.** Rec `tin-star-cold-night` (matches title and folder).
-- [ ] **OPEN — Word-floor reconcile.** This brief says 900–1,200; FOUNDATION.md says >1500. Rec **900–1,200** for this title.
+- [x] **LI name: Gideon Pruett** (CEO pick 2026-10-09; replaced Ransom Teague).
+- [x] **Groom: Lyman Stroud.**
+- [x] **Town: Lodestone.**
+- [x] **Era: Dec 1886 – Jan 1887**, the Hard Winter, with the real Jan 9–11, 1887 blizzard.
+- [x] **Territory: Montana Territory.**
+- [x] **Keep `10g`:** Gideon serves a year in Deer Lodge for the $40 retainer his own testimony exposes.
+- [x] **Slug: `tin-star-cold-night`.**
+- [x] **Length: 900–1,200 words per version** (house rule; overrides FOUNDATION.md).
 - [ ] Research flags (not CEO decisions; verify before prose): the 1887 Montana marriage-recording requirement, spousal-disqualification wording, larceny-between-spouses rule, and adultery statute (8n). If any doesn't hold, swap the mechanism without changing the tree.
 
 ---
 
 ## Build status
 
-- **PREMISE:** this file. Draft for CEO lock, 2026-10-09.
+- **PREMISE:** this file. Locked by CEO Jake 2026-10-09.
 - **TREE:** `TREE.md`. Full skeleton: 97 ids, titles, a "changes" line per scene, two draft labels per non-ending, and parent→child maps L1→L10. Reachability checked.
 - **Scenes:** none written (planning only; no scene files, no catalog wiring).
 - Art / catalog: per the Romance Forge pipeline after PREMISE + TREE lock.
