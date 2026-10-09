@@ -278,7 +278,7 @@ Layer 10: `choices: []`.
 
 ## Craft bar (can't-close-the-tab; CEO Oct 8 bar)
 
-1. **Length:** each scene version (Warm `text` and Hot `textHot`) runs **900–1,200 words**, endings included. *(This brief overrides the older ">1500" floors in FOUNDATION.md and earlier PREMISEs; Master to reconcile.)*
+1. **Length:** each scene version (Warm `text` and Hot `textHot`) runs **900–1,200 words**, endings included. *(This brief overrides the older ">1500" floors in FOUNDATION.md and earlier PREMISEs; CEO to reconcile.)*
 2. **Fast hook:** L1 follows the cold-open spec above, with an event within 100 words and the first choice at the end of scene1. Every later scene opens in motion. No weather overture, no recap.
 3. **No choice menus in prose,** spoken or narrated. Banned forms: "She could X. Or Y."; "Two ways…"; "Either…or"; "If you X… If you Z"; "X meant… Y meant…". **Allowed:** push/pull. Ransom urges the siding while she wants the coulee; Delphine says burn it while she wants it kept.
 4. **Choice labels** are concrete actions in story voice ("Lift the bar and haul the stranger in"), never abstractions ("Trust him"). Each choice changes **who she trusts, what she learns, or what it costs**. TREE gives one "changes" line per scene.
@@ -307,7 +307,7 @@ Layer 10: `choices: []`.
 
 ---
 
-## Locks (checklist for Master / CEO)
+## Locks (checklist for CEO)
 
 - [x] Western frontier romance; romance and danger **equal weight**
 - [x] Heroine `[player_name]`, she/her, runaway bride hiding on a remote ranch; **age 26**
@@ -335,4 +335,4 @@ Layer 10: `choices: []`.
 - **PREMISE:** this file. Draft for CEO lock, 2026-10-09.
 - **TREE:** `TREE.md`. Full skeleton: 97 ids, titles, a "changes" line per scene, two draft labels per non-ending, and parent→child maps L1→L10. Reachability checked.
 - **Scenes:** none written (planning only; no scene files, no catalog wiring).
-- Art / catalog: per Master pipeline after PREMISE + TREE lock.
+- Art / catalog: per the Romance Forge pipeline after PREMISE + TREE lock.

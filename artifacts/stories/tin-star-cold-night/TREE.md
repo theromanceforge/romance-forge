@@ -1,7 +1,7 @@
 # Tin Star, Cold Night — Choice tree (Layers 1–10) SKELETON
 
 **Status:** Outline only: ids, titles, a one-line situation, one **Changes** line per scene, and two draft choice labels per non-ending scene. No prose.  
-**PREMISE:** draft for CEO lock, 2026-10-09. Names, town, year and territory are OPEN (recommended values used below). **Publish:** held until Master says.
+**PREMISE:** draft for CEO lock, 2026-10-09. Names, town, year and territory are OPEN (recommended values used below). **Publish:** held until CEO Jake approves.
 
 **Total: 97 scenes.** Every non-ending scene has exactly 2 outbound ids. Layer 10 holds 10 endings (`choices: []`). Every scene is reachable from `scene1` (checked; see the bottom of this file).
 
