@@ -97,15 +97,22 @@ Every character is an adult. There are **no children in this cast**: no ranch ch
 - **Food:** Arbuckles' Ariosa coffee (a peppermint stick in every package); sowbelly; sourdough kept alive against her body at night; canned tomatoes for thirst; frozen beef sawed, not cut.
 - **Weather:** Sundogs before the storm; a falling glass (barometer); a sky the color of a skillet; a wind that packs snow into keyholes; cottonwoods cracking like rifle shots in the cold; rope strung from cabin to shed so nobody gets lost in a whiteout ten steps from the door.
 - **Money:** $35/month hand's wage; double eagles ($20 gold); the Stockmen's Bank's own national bank notes; bank drafts and stub books; a $500 county reward (dead or alive); Stroud's private $1,000 (alive and unmarked); the widow's $1,100 note.
-- **Law** *(research flags: verify against the 1887 Montana codes before prose)*: a county sheriff vs a city marshal vs a deputy U.S. marshal; the territorial district court and grand jury in Helena; the coroner's inquest in a public hall; printed reward circulars, with her likeness engraved from her wedding cabinet card. Three legal facts carry the plot:
+- **Law** *(see Legal check below)*: a county sheriff vs a city marshal vs a deputy U.S. marshal; the territorial district court and grand jury in Helena; the coroner's inquest in a public hall; printed reward circulars, with her likeness engraved from her wedding cabinet card. Three legal facts carry the plot:
   1. **Spousal disqualification:** at common law a wife can't testify against her husband.
   2. **Larceny between spouses:** a wife couldn't be convicted of stealing her husband's goods.
   3. **Recording:** a marriage certificate has to be returned for recording. Stroud's never was, and its second witness line is blank.
-  
-  Possible flag: adultery as a territorial crime (verify the statute; it's used in 8n).
 - **Range history:** The stranglers' summer of 1884 (stockgrowers' vigilantes); range detectives; brand books; the stock association's "retainer" paid quietly to town lawmen.
 
 **Sensory anchors (rotate):** Lye-red knuckles; wet wool steaming on the stove rail; the tick of sheet iron cooling; Gideon's pocketknife squaring a match; the peppermint stick from the coffee sack; the derringer's cold weight in a stocking; horses screaming in the shed; frost feathers on the inside of the one window; the smell of scorched paper.
+
+### Legal check (2026-10-09)
+
+The wedding (Dec 18, 1886) is governed by [Rev. Stat. 1879](https://archive.org/details/revisedstatuteso00unse) 5th Div. §§854–865. The license act ([Comp. Stat. 1887](https://archive.org/details/compiledstatutes00unse) 5th Div. §§1411–1431) took effect only Sept 1, 1887.
+
+1. **Recording: fails; tweak.** Recording was the officiant's duty, enforced by a $20–50 fine (§§857, 860). The certificate is only "presumptive evidence" (§863), and form rules are directory ([Meister v. Moore](https://www.law.cornell.edu/supremecourt/text/96/76)). The two witness names in the §858 form aren't a validity condition. **Tweak:** the officiant wasn't qualified under §856 (e.g. a preacher not "settled over any congregation in this territory"). §862 cures that only if the marriage was "consummated", and this one never was. So it's *arguably* void, though Stroud will plead common-law marriage. The blank line stays as proof trouble. *Medium-high.*
+2. **Spousal testimony: holds.** "Nor a wife for or against her husband without his consent," except for a crime "by one against the other" (Comp. Stat. 1st Div. §650; Rev. Stat. §629). 3d Div. §294 applies it in criminal trials. It bars her only in a case *against Stroud*. At her own trial she may testify (4th Div. §15). *High.*
+3. **Larceny: holds.** At common law, marital unity barred a wife's larceny of her husband's goods ([note](https://repository.law.umich.edu/cgi/viewcontent.cgi?article=12213&context=mlr)). The 1872 married women's act (Rev. Stat. §866) only protects *her* property. No Montana case was found. *Medium.*
+4. **Adultery: holds with tweak.** Rev. Stat. 4th Div. §146 (Comp. Stat. §161) punishes a deserting wife who "live[s] and cohabit[s] with another man" with up to 60 days in jail. An unmarried man cohabiting with a married *or* unmarried woman gets up to $300 plus 60 days–6 months. Prosecution is public, with no spouse-complaint bar. The charge needs ongoing cohabitation, not one night. Federal single-act adultery ([Edmunds–Tucker §3](https://bhroberts.org/records/0O4NVz-S7u6yb/full_text_of_the_1887_edmunds_tucker_act)) starts Mar 3, 1887. *Medium-high.*
 
 ---
 
@@ -326,7 +333,7 @@ Layer 10: `choices: []`.
 - [x] **Keep `10g`:** Gideon serves a year in Deer Lodge for the $40 retainer his own testimony exposes.
 - [x] **Slug: `tin-star-cold-night`.**
 - [x] **Length: 900–1,200 words per version** (house rule; overrides FOUNDATION.md).
-- [ ] Research flags (not CEO decisions; verify before prose): the 1887 Montana marriage-recording requirement, spousal-disqualification wording, larceny-between-spouses rule, and adultery statute (8n). If any doesn't hold, swap the mechanism without changing the tree.
+- [x] Legal points checked; see **Legal check (2026-10-09)** under Period detail. The recording mechanism is swapped to an unqualified officiant plus an unconsummated marriage.
 
 ---
 
