@@ -1,6 +1,6 @@
 # Off the Clock — Premise (draft for CEO lock)
 
-> **AUTHOR NOTE (one paragraph):** *Off the Clock* is Story 7 (slug `off-the-clock`, matching the coming-soon card's `data-story-id`). It grew out of the 2026-10-08 r/RomanceBooks trend report: the caretaking thread, the request for "sexual chemistry that's worked on, not instantly perfect," intimacy that feels earned, and the complaints about the stock "good girl" line and the surprise dom. **Locked brief (CEO Jake):** an Outer Banks beach town after the season; a burnt-out ER doctor on forced leave who froze in a trauma bay; a stern ex-firefighter rental manager who lost the crewmate he was supposed to cover; he takes her phone and feeds her; a late-season hurricane cuts the island off and she rides it out at his place; someone is hurt in the storm, she works the call with him beside her, and whether she freezes decides who she becomes. **Voice update (CEO Jake, 2026-10-08):** this book gets its own voice (see **Voice**), with the same quality bar and every hard rule and lint. **Editor revision (2026-10-09):** Lonnie's fate now turns on what happens at the scalpel (L8), with one injury on every route; the medicine and the fish-house fire are corrected; the story runs ten days across two storm nights. Original IP only: no Somerton diner, Sister Kept pier, Living Key wards, Crownspire glass, *Solace*, and no cameos.
+> **AUTHOR NOTE (one paragraph):** *Off the Clock* is Story 7 (slug `off-the-clock`, matching the coming-soon card's `data-story-id`). It grew out of the 2026-10-08 r/RomanceBooks trend report: the caretaking thread, the request for "sexual chemistry that's worked on, not instantly perfect," intimacy that feels earned, and the complaints about the stock "good girl" line and the surprise dom. **Locked brief (CEO Jake):** an Outer Banks beach town after the season; a burnt-out ER doctor on forced leave who froze in a trauma bay; a stern ex-firefighter rental manager who lost the crewmate he was supposed to cover; he takes her phone and feeds her; a late-season hurricane cuts the island off and she rides it out at his place; someone is hurt in the storm, she works the call with him beside her, and whether she freezes decides who she becomes. **Voice update (CEO Jake, 2026-10-08):** this book gets its own voice (see **Voice**), with the same quality bar and every hard rule and lint. **Editor revision (2026-10-09):** Lonnie's fate now turns on what happens at the scalpel (L8), with one injury on every route; the medicine and the fish-house fire are corrected; the story runs eleven days across two storm nights. Original IP only: no Somerton diner, Sister Kept pier, Living Key wards, Crownspire glass, *Solace*, and no cameos.
 
 **Title:** *Off the Clock* (CEO brief, locked)  
 **Slug:** `off-the-clock` (already used by the landing coming-soon card)  
@@ -20,7 +20,7 @@ Five weeks after she froze over a dying man's airway, an ER doctor on forced lea
 
 ## Who this story is
 
-[player_name] is **34**, she/her, an emergency medicine attending at **St. Brendan’s Medical Center** in Raleigh, a Level I trauma center. Colleagues call her **Dr. Merritt** (working surname, see **Name options**). Five weeks ago, in **Bay Three**, a 46-year-old roofer named **Curtis Mabry** came in off a motorcycle with his face broken and an airway nobody could intubate. She had the scalpel over his cricothyroid membrane and **froze for forty-one seconds**. Her senior resident, **Dr. Priya Natarajan**, took the blade and made the cut. Curtis arrested and died. Peer review meets November 2. Nobody can tell her whether those forty-one seconds changed anything, and nobody ever will. The medical director, **Dr. Anita Rowe**, put her on leave pending peer review and a fitness-for-duty evaluation.
+[player_name] is **34**, she/her, an emergency medicine attending at **St. Brendan’s Medical Center** in Raleigh, a Level I trauma center. Colleagues call her **Dr. Whitfield** (default name Laurel Whitfield, see **Names**). Five weeks ago, in **Bay Three**, a 46-year-old roofer named **Curtis Mabry** came in off a motorcycle with his face broken and an airway nobody could intubate. She had the scalpel over his cricothyroid membrane and **froze for forty-one seconds**. Her senior resident, **Dr. Priya Natarajan**, took the blade and made the cut. Curtis arrested and died. Peer review meets November 2. Nobody can tell her whether those forty-one seconds changed anything, and nobody ever will. The medical director, **Dr. Anita Rowe**, put her on leave pending peer review and a fitness-for-duty evaluation.
 
 She rented a cottage on **Pelican Shoal** because October is cheap and nobody there knows her. Day three: two saltines, a flat ginger ale, and a phone face-down on the counter with 38 unread messages.
 
@@ -34,7 +34,7 @@ He knows from the inside what she's doing to herself. He did it for two years.
 
 | Name | Role |
 |------|------|
-| **[player_name]** | Female protagonist only (`she/her`). **Age 34.** ER attending on forced leave. Reader = heroine. Fill-in first name; working surname **Merritt** (“Dr. Merritt”) for dialogue. |
+| **[player_name]** | Female protagonist only (`she/her`). **Age 34.** ER attending on forced leave. Reader = heroine. Fill-in first name; surname **Whitfield** (“Dr. Whitfield”) for dialogue. Default name for catalog copy: Laurel Whitfield. |
 | **Hollis Tillett** | Male LI **only** (v1). **Age 39.** Ex–county firefighter-paramedic, still on the volunteer roster. Manages Gaskins Island Rentals. Stern and plain-spoken; feeds people before he thinks about it. Never a growler, never a surprise dom. One love interest only. |
 | **Lonnie Gaskins** | **Age 67.** Owns Gaskins Island Rentals. Retired waterman. Captain of the Pelican Shoal Volunteer Fire Company the night of the fish-house fire; he sent Hollis and Danny inside with no rapid intervention team staffed. Ornery and fond. Refuses to evacuate. **The person hurt in the storm.** Calls her **Doc**, every time, and nothing else. |
 | **Dr. Anita Rowe** | Medical director at St. Brendan’s. Pressure by email and voicemail: leave, peer review date, fitness-for-duty. Never on-island. |
@@ -70,7 +70,7 @@ Every character is an adult, **21 or older**. No minor appears anywhere in this 
 
 **Hurricane Celeste** (working name). It forms in the western Caribbean the week she arrives, crosses Cuba, and is forecast to curve out to sea. On day five the trough that was supposed to steer it away lifts out, and the cone swings west onto the Outer Banks. It comes ashore as a Category 2. Tropical-storm winds arrive about thirty hours ahead of the eye.
 
-### Timeline (ten days)
+### Timeline (eleven days)
 
 | Day | Date | What happens | Layers |
 |-----|------|--------------|--------|
@@ -81,6 +81,7 @@ Every character is an adult, **21 or older**. No minor appears anywhere in this 
 | 7 | Sun Oct 25 | Tropical-storm winds by afternoon. The bridge closes at 6 p.m. when sustained winds pass 45 mph. **Storm night one:** bands, power out by ten, generator. | L6 |
 | 8 | Mon Oct 26 | A grey day of rising wind. **Storm night two:** hurricane winds after dark. | L7 |
 | 9 | Tue Oct 27 | The eye passes over around 3 a.m. and lasts about forty minutes; the call; the back eyewall. The Coast Guard helicopter out of Elizabeth City can't fly until the winds drop. It lands on the beach road at **10:50 a.m.** | L8–L9 |
+| 10 | Wed Oct 28 | Cleanup. No cell service, no bridge, power on the island's south end only. | L9 |
 | 11 | Thu Oct 29 | The bridge reopens after the state inspects it. | L9–L10 |
 | — | Mon Nov 2 | Peer review in Raleigh. Endings run from here into the next year. | L10 |
 
@@ -109,7 +110,7 @@ This book has no mystery. The engine is **two frozen moments** and a storm that 
 
 **Her wound, Bay Three:** forty-one seconds with the blade over the membrane. Priya made the cut, and Curtis Mabry died anyway, or because of her, and peer review can't say which. It will rule on standard of care. It can't tell her what she wants to know. She has stopped eating and mostly stopped sleeping, and she lets the phone ring. Work was the only thing holding her up, and she isn't allowed to work.
 
-**His wound, the fish house:** six years ago, off duty from the county, Hollis rode with Lonnie's volunteer company to a fish-house fire on the sound at two in the morning. The company was short. Lonnie, as captain, sent Hollis and Danny in on an interior attack with nobody staffed as a rapid intervention team. Inside, Hollis heard what he was sure was a voice behind a cold-storage door and left the hoseline to check. There was nobody. Danny left the line to find him, got turned around, and ran out of air. His PASS alarm went off, but nobody outside heard it over the pump and the wind for almost four minutes. The state's line-of-duty death report listed separation from the hoseline, freelancing, a PASS alarm detected late, and no rapid intervention team. Nobody was charged. All three names are in it. Lonnie sat outside Hollis's door for a week, and neither of them has said out loud that Lonnie carries part of it. Hollis quit the county a year later. He takes her phone because he recognizes what she's doing.
+**His wound, the fish house:** six years ago, off duty from the county, Hollis rode with Lonnie's volunteer company to a fish-house fire on the sound at two in the morning. The company was short. Lonnie, as captain, sent Hollis and Danny in on an interior attack with nobody staffed as a rapid intervention team. Inside, Hollis heard what he was sure was a voice behind a cold-storage door and left the hoseline to check. There was nobody. Danny left the line to find him, got turned around, and ran out of air. Danny's bottle had eleven minutes in it. Hollis was gone nine. His PASS alarm went off, but nobody outside heard it over the pump and the wind for almost four minutes. The state's line-of-duty death report listed separation from the hoseline, freelancing, a PASS alarm detected late, and no rapid intervention team. Nobody was charged. All three names are in it. Lonnie sat outside Hollis's door for a week, and neither of them has said out loud that Lonnie carries part of it. Hollis quit the county a year later. He takes her phone because he recognizes what she's doing.
 
 **Ambiguity lock (critical):** Early and middle layers must **not** settle whether she freezes again. Whether Bay Three's forty-one seconds killed Curtis Mabry is **never** settled; peer review can clear her and she still won't know. On the paths where Lonnie dies, the prose never rules on whether anyone's seconds killed him either. Hollis's fish-house story comes out in full by L7 on every path, never in L1–L4. Plant early: the pager he lets ring, the burn scar on his forearm, the turnout coat in his closet, Lonnie saying *he quit for a reason*, the paramedic jump bag he kept with its seal unbroken.
 
@@ -117,14 +118,14 @@ This book has no mystery. The engine is **two frozen moments** and a storm that 
 
 ## The storm call (Layers 7–9)
 
-**One injury, every route.** In the eye, around 3:05 a.m., Lonnie goes out on his own sound-side porch to check his boat lift. On the paths where he came to Hollis's, he slips out of the back bedroom while they're upstairs or asleep, walks the two lots home, and they find his door open. On the paths where he stayed home, they're watching his flashlight from Hollis's window when it goes out. Both routes end on the same porch. The sagging roof comes down. A beam catches him across the face. Roof tin opens his left thigh.
+**One injury, every route.** In the eye, around 3:05 a.m., Lonnie goes out on his own sound-side porch to check his boat lift. On the paths where he came to Hollis's, he slips out of the back bedroom while they're upstairs or asleep, walks the two lots home, and they find his door open. On the paths where he stayed home, they're watching his flashlight from Hollis's window when it goes out. Both routes end on the same porch. The sagging roof comes down. A beam catches him across the face. Roof tin opens his left leg just below the knee.
 
 - **Face:** midface and jaw fractures. The upper jaw moves when she touches it; teeth and clots in his mouth; blood running into the back of his throat. **The front of his neck is intact.** That's why a cric is right and possible.  
-- **Leg:** a bleeding thigh wound. Hollis gets a tourniquet on high and tight and writes the time on Lonnie's forehead in marker: **T 0312.**  
+- **Leg:** the roof tin opens his left leg just below the knee, and it bleeds hard. Hollis puts a tourniquet on the lower thigh and writes the time on Lonnie's forehead in marker: **T 0312.**  
 - **The airway, in order:** sit him up and lean him forward so the blood drains; sweep the teeth and clots out with two fingers; try a jaw thrust (the jaw moves in pieces); try the bag-valve mask (no seal on a broken face). Can't intubate, can't oxygenate. That leaves the knife.  
 - **The kit:** Hollis's old jump bag, seal unbroken for six years. The sterile dates on the cric kit expired four years ago. She uses it anyway and says so.  
 - **The cric (9f technique, every path that cuts):** vertical skin incision over the membrane; finger in to find it; horizontal stab through the membrane; rotate the blade; bougie in; a 6.0 tube over the bougie; cuff up; bag; listen; tie the tube in with the trach tape from the kit.  
-- **After:** they carry him on his own screen door to Hollis's house before the back eyewall hits. Then about seven hours of bagging by hand in shifts, counting breaths, until the Coast Guard lands at 10:50. The tourniquet stays on the whole time. On the paths where Lonnie lives, he keeps his life and loses the leg below the knee.
+- **After:** they carry him on his own screen door to Hollis's house before the back eyewall hits. Then **nearly eight hours (03:12–10:50)** of bagging by hand in shifts, counting breaths, until the Coast Guard lands. Around 05:15, with the bleeding quiet, they try to convert the tourniquet to a pressure dressing. It rebleeds within a minute and Hollis re-tightens it. The flight medic leaves it for the surgeon. **Approved (CEO Jake):** on the paths where Lonnie lives, he keeps his life and loses the leg below the knee.
 
 **Lonnie's fate is decided at the scalpel (L8), not by where he spent the storm.** Every group of paths can reach both outcomes. In L8 the reader chooses who she is in that second. Letting Hollis be crew, saying "I'm freezing" out loud, or handing him the blade keeps Lonnie alive. Hiding a freeze, or fighting it alone in silence, costs time Lonnie doesn't have. In one outcome she works it clean and loses him anyway, because she gave Hollis his place at Lonnie's head as family and Hollis couldn't let go of his hand. Full map in `TREE.md`.
 
@@ -136,7 +137,7 @@ Endings differ on: *works the call / freezes and comes back / freezes and talks 
 
 Hollis is **39**. He's stern because it gets things done. He talks in short declaratives and notices everything. His care looks like control until you see what it costs him. He feeds people and doesn't explain himself. Plant early: food left without comment, the pager, a flinch at the word *partner*. Don't dump the fish house in L1–L4.
 
-[player_name] is **34**. She's very good at her job and running on nothing. She can be funny when she remembers to be, and she's furious at being managed while she's starving for it. She wants the phone back. He wants her fed and asleep. He wants her, too, and won't let himself, because wanting someone is how he lost track of Danny. One LI only.
+[player_name] is **34**. She's very good at her job and running on nothing. She can be funny when she remembers to be, and she's furious at being managed while she's starving for it. She wants the phone back. He wants her fed and asleep. He wants her, too, and won't let himself: the last time his attention went somewhere else, Danny went looking for him. One LI only.
 
 ### Romance arc (locked guide)
 
@@ -157,7 +158,7 @@ Branching intent:
 - L6: storm night one. First kiss on most paths.  
 - L7: day eight and storm night two. The fish house in full, Bay Three in full, sleep, and then the eye.  
 - L8: the call, with the scalpel in her hand.  
-- L9: what her hands did, the seven hours, and the helicopter.  
+- L9: what her hands did, the long wait, and the helicopter.  
 - L10: endings (`choices: []`).
 
 ---
@@ -276,21 +277,14 @@ Word floors (prose): Layer 1 ~550; Layers 2–9 >1500; Layer 10 endings ~800–1
 
 ---
 
-## Name options (for CEO pick)
+## Names (locked)
 
-House convention: the heroine's first name is the reader's `[player_name]`, so her options are a **working surname** for dialogue ("Dr. ___") plus a **default first name** for catalog and art copy only. Every option was checked against every branch in the repo (`git grep` across all refs) with no collisions. *Calloway* was dropped because Soft Alibi uses Calloway Mews.
+House convention: the heroine's first name is the reader's `[player_name]`, so she has a **default name** for catalog and art copy and a **surname** for dialogue. Locked by CEO Jake (2026-10-10): **Laurel Whitfield** ("Dr. Whitfield") and **Hollis Tillett**. Both were checked against every branch in the repo (`git grep` across all refs): no collisions.
 
-**Heroine (working: Tessa Merritt, "Dr. Merritt")**
+- **Laurel Whitfield.** Mountain laurel and an old Piedmont surname: a North Carolina woman from the red-clay middle of the state, out of her element on sand. "Dr. Whitfield" is what the ED and Rowe call her. In-engine her first name is always `[player_name]`; "Laurel" appears only in catalog and art copy.  
+- **Hollis Tillett.** *Hollis* is plain and old-Southern and doesn't shorten into a pet name. *Tillett* is an old Outer Banks family name from the Wanchese side of the sound, so he's island-born, and she can call him "Tillett" when she's mad.
 
-1. **Tessa Merritt** *(working pick)*. "Dr. Merritt" sounds right paged overhead in a trauma bay. The surname echoes *merit*, which is how she measures herself.  
-2. **Maren Pruitt.** *Maren* means "of the sea," which suits an inland doctor washed up on the Outer Banks. Pruitt is an old Carolina surname.  
-3. **Laurel Whitfield.** Mountain laurel and an old Piedmont surname: a North Carolina woman from the red-clay middle of the state, out of her element on sand.
-
-**Hero (working: Hollis Tillett)**
-
-1. **Hollis Tillett** *(working pick)*. *Hollis* is plain and old-Southern, and it doesn't shorten into a pet name. *Tillett* is an old Outer Banks family name from the Wanchese side of the sound, so he's island-born, and she can call him "Tillett" when she's mad.  
-2. **Wade Etheridge.** Plain speech and water. *Etheridge* is an old Outer Banks surname tied to the lifesaving stations. (The Pea Island keeper Richard Etheridge is a real historical figure; the surname is common locally, but flag it if we want zero real-name echo.)  
-3. **Silas Scarborough.** Old-fashioned and weathered. *Scarborough* is a big Hatteras Island family name, right for a local firefighter whose people go back generations.
+Retired options (not used anywhere): Tessa Merritt, Maren Pruitt, Wade Etheridge, Silas Scarborough. *Calloway* was dropped earlier because Soft Alibi uses Calloway Mews.
 
 Supporting names are also collision-checked: Lonnie Gaskins, Danny Oakes, Curtis Mabry, Anita Rowe, Priya Natarajan, Pelican Shoal, Hurricane Celeste, the Sandpiper.
 
@@ -306,17 +300,19 @@ Supporting names are also collision-checked: Lonnie Gaskins, Danny Oakes, Curtis
 - [x] Pressure: a hurricane cuts off the island; she rides it out at his place (all paths, L5→L6)  
 - [x] Climax: Lonnie is hurt in the storm; she works the call with Hollis beside her; what she does at the scalpel decides who she becomes and whether Lonnie lives (L8→L9→L10)  
 - [x] Warm: caretaking is the intimacy; imperfect first kisses. Hot: learned out loud; Hollis-specific praise; no "good girl"; no surprise dom  
-- [x] Slow burn across ten days and two storm nights: no kiss before night one; no sex before night two, and only after she sleeps  
+- [x] Slow burn across eleven days and two storm nights: no kiss before night one; no sex before night two, and only after she sleeps  
 - [x] Own voice: second person, present, close interior (CEO update 2026-10-08)  
 - [x] Editor revision 2026-10-09 applied (Lonnie's fate at L8, medicine, fish-house fire, timeline, romance lock)  
-- [ ] CEO pick: names (working Tessa Merritt / Hollis Tillett)  
-- [ ] CEO confirm: storm name *Celeste*, hospital *St. Brendan’s*, town *Pelican Shoal*; Lonnie loses the leg on the paths where he lives
+- [x] Names locked: Laurel Whitfield ("Dr. Whitfield") / Hollis Tillett
+- [x] Second-person present voice approved  
+- [ ] CEO confirm: storm name *Celeste*, hospital *St. Brendan’s*, town *Pelican Shoal*
+- [x] Lonnie's below-knee amputation on the paths where he lives (approved)
 
 ---
 
 ## Build status
 
-- **PREMISE:** this file. Draft for CEO lock (brief locked; voice update 2026-10-08; editor revision 2026-10-09; names pending)  
+- **PREMISE:** this file. Draft for CEO lock (locked 2026-10-10: names, voice, amputation; editor notes applied)  
 - **TREE:** `TREE.md`. All 97 IDs, titles, beats and draft choice labels; convergence mapped; continuity groups listed  
 - **Scenes:** not written. Held until CEO Jake approves PREMISE + TREE (no catalog wiring this pass)  
 - Art / catalog: per Master pipeline after PREMISE + TREE lock. Art direction for Forge Artist: **storm-blue and sea-glass** (the landing card's palette test already uses it). Motifs: the sea-glass jar on his windowsill, the lit kitchen window in the storm, the stilted soundside house.
