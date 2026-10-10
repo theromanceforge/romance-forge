@@ -97,10 +97,10 @@ It stops there, the way previews do, mid-sentence, like a monitor alarm that cut
 
 Fifty-one unread. Your thumb is over it.
 
-Down the road, the office will be dark by now. There's a green safe in the corner of it with a door as thick as your hand.`,
+Down the road the rental office will be dark by now. On Monday this phone rode in his jacket pocket for all of ten minutes, and for ten minutes nobody could reach you.`,
   textHot: `You hold out your hand.
 
-He looks at it a second. Then he takes the phone from his jacket and sets it in your palm, still warm from him and still buzzing, and the buzz goes up your arm and lands somewhere you weren't expecting.
+He looks at it a second. Then he takes the phone from his jacket and sets it in your palm, still warm from him and still buzzing, and the buzz goes up your arm and into your chest.
 
 "Suit yourself," he says.
 
@@ -191,7 +191,7 @@ It stops there, the way previews do, like an alarm that cuts out before you can 
 
 Fifty-one unread. Your thumb is over it.
 
-Down the road the office is dark by now. There's a green safe in the corner with a door as thick as your hand, and a man who'd put this in it without a word.`,
+Down the road the rental office is dark by now. On Monday this phone rode in his jacket pocket against his hip, and for ten minutes the only thing it touched was him.`,
   choices: [
     { id: "scene3c", text: "Open the peer-review email tonight", textHot: "Open the email tonight, alone, with his plate still on the counter" },
     { id: "scene3d", text: "Walk the phone to the rental office and ask him to keep it", textHot: "Walk the phone to the office and put it in his hand yourself" }

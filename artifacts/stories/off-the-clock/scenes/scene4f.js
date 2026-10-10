@@ -27,13 +27,13 @@ You sit there on the floor with it.
 
 Did anybody hold his hand.
 
-You try to remember. You go back into the bay on purpose, which you haven't done once in five weeks without it doing it to you first. The light. The board. The collar full of blood. Priya at the head. A tech on compressions later, the big one, Marcus. The respiratory therapist. A nurse at the IV. You try to see his hands. You try to see whether anybody's hand was in them.
+You try to remember. You go back into the bay on purpose, which you haven't done once in five weeks without it doing it to you first. The light. The board. The collar full of blood. Priya at the head. A tech on compressions later, the big one, Dewayne. The respiratory therapist. A nurse at the IV. You try to see his hands. You try to see whether anybody's hand was in them.
 
 You don't know.
 
 You were looking at his neck.
 
-The chart voice comes up and tries to help. Pt unresponsive on arrival. GCS 6. You shove it back down. That isn't the question. That's the only kind of question you've ever known how to answer.
+Your head starts the note anyway, to help. Pt unresponsive on arrival. GCS 6. You shove it back down. That isn't the question. That's the only kind of question you've ever known how to answer.
 
 At some point you get up off the floor. You eat four bites of what's on the plate, which is chicken and pastry and still a little warm in the middle, and you put the rest in the refrigerator next to the slaw from Tuesday. You don't call 4471. You look at it on the magnet for a long time.
 
@@ -80,9 +80,7 @@ You stand in the half-dark with the coffee can.
 
 On the kitchen counter downstairs your phone is face-down, and in it, in a folder you've never once used before tonight, there's a letter you didn't send. He's going to ask you for screws in about a minute. He's going to be in this house all afternoon.
 
-You could go down and get the phone and hand it to him. Show him what you almost did at 1:12 in the morning.
-
-Or you could leave it face-down, and keep handing him screws, and not say a word about it.`,
+He holds out his hand for a screw without looking, and you give him one. The phone stays where it is for now, a staircase away, with 1:12 in the morning saved inside it.`,
   textHot: `"Go," you say. "Please."
 
 He looks at you one long second. Then he nods, like a man who's been refused something he had every right to offer, and takes it. He sets the plate on the counter. He opens the door, and the cold comes in, and he turns around in it, big in the doorframe, and you almost take it back.
@@ -104,13 +102,13 @@ Under it, smaller, added later: He was a good man. He'd have wanted somebody to 
 
 Did anybody hold his hand.
 
-You go back into the bay on purpose, which you haven't done once in five weeks without it doing it to you first. The light. The collar full of blood. Priya at the head. Marcus on compressions, later. The respiratory therapist. A nurse at the IV. You try to see his hands. You try to see if anybody's hand was in them.
+You go back into the bay on purpose, which you haven't done once in five weeks without it doing it to you first. The light. The collar full of blood. Priya at the head. Dewayne on compressions, later. The respiratory therapist. A nurse at the IV. You try to see his hands. You try to see if anybody's hand was in them.
 
 You don't know.
 
 You were looking at his neck.
 
-The chart voice tries to help. Pt unresponsive on arrival. GCS 6. You shove it down. That isn't the question.
+Your head starts the note, to help. Pt unresponsive on arrival. GCS 6. You shove it down. That isn't the question.
 
 You eat four bites of chicken and pastry, still warm in the middle, standing at the counter. You don't call 4471. You look at the number on the magnet for a long time, and you think about his voice saying it, and what it would sound like at eleven at night on the other end of a line.
 
@@ -157,9 +155,7 @@ You stand in the half-dark with the coffee can and your pulse going.
 
 Downstairs your phone is face-down on the counter, and in a folder you never used before tonight there's a letter you didn't send. He's going to ask you for screws in about a minute. He's going to be in this house all afternoon, this close.
 
-You could go get the phone and hand it to him. Show him what you almost did at 1:12 in the morning.
-
-Or you could leave it face-down, and keep handing him screws, and not say a word about it.`,
+He holds his palm out for the next screw without looking. You set it there without touching him. The phone is a staircase away, with 1:12 in the morning saved inside it.`,
   choices: [
     { id: "scene5k", text: "Show him the letter", textHot: "Bring him the phone and show him the letter" },
     { id: "scene5l", text: "Hide it and hand him screws while he works", textHot: "Hide it and hand him screws, close, while he works" }

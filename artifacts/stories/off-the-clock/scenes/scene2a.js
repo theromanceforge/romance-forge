@@ -100,9 +100,7 @@ Lunch at twelve: clam chowder in a paper cup from the Shoal Market, the island k
 
 The house is very quiet without the phone in it. At ten-fifty you're on the couch with every lamp on, reading the same page of a paperback somebody left in the drawer. It's a thriller about a submarine. The index card is on the fridge under a magnet shaped like a crab. At ten-fifty-eight you get up and look at it again.
 
-Tomorrow could be one whole day of doing what you're told. You haven't done that since intern year, and you were good at it then.
-
-Or you could find out what Hollis Tillett does when somebody breaks his rules.`,
+You haven't spent a whole day doing what you're told since intern year, and you were good at it then. The card still has no line for what happens if you don't. At the door he as good as dared you to find out, and then he called it a rule.`,
   textHot: `You eat the eggs. Both. The fork scrapes the plate, too loud in all that kitchen, and you set it down as if you've been caught.
 
 Hollis takes the plate to the sink. He washes it, and the pan, then dries the pan over the burner until the last bead hisses off. He doesn't say good. He sets an index card on the island and goes back downstairs to the north shutters, and you hear him through the floor, latch by latch.
@@ -187,7 +185,7 @@ On the porch, Lonnie's rocker stops.
 The rocker starts again.
 
 
-Lunch: clam chowder from the Shoal Market, the island kind, clear broth and no cream, which Lonnie says is the only kind that counts. Supper: flounder Hollis cleans on his tailgate under the Sandpiper, dredged in cornmeal and fried in his pan. He eats standing at the stove. You eat at the island and watch the muscle in his forearm when he lifts the pan. Neither of you says that you were at the window at five-forty, waiting for the truck.
+Lunch: clam chowder from the Shoal Market, the island kind, clear broth and no cream, which Lonnie says is the only kind that counts. Supper: flounder Hollis cleans on his tailgate under the Sandpiper, dredged in cornmeal and fried in his pan. He eats standing at the stove. You eat at the island and watch him lift the heavy pan one-handed. Neither of you says that you were at the window at five-forty, waiting for the truck.
 
 "Lights out at eleven," he says at the door.
 
@@ -201,9 +199,7 @@ Lunch: clam chowder from the Shoal Market, the island kind, clear broth and no c
 
 The house is very quiet without the phone. At ten-fifty you're on the couch with every lamp on, reading the same page of a submarine thriller somebody left in a drawer. The index card is on the fridge under a crab-shaped magnet. At ten-fifty-eight you get up and look at it again, and think about his voice saying you're going to want to.
 
-Tomorrow you could do every single thing on that card. You were good at that once.
-
-Or you could find out what Hollis Tillett does when somebody breaks his rules.`,
+Every line on that card is something you used to be good at. The line you keep looking for is the one he left off: what he does when somebody breaks them.`,
   choices: [
     { id: "scene3a", text: "Follow his rules for one whole day", textHot: "Follow every rule on his card for one whole day" },
     { id: "scene3b", text: "Break a rule on purpose and see what he does", textHot: "Break one of his rules on purpose and find out what he does" }

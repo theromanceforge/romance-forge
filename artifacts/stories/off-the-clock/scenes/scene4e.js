@@ -52,7 +52,7 @@ You move your hand across the floor. It takes a long time. It feels like the end
 
 You put it in his.
 
-His hand closes. Not hard. Warm, dry, rough at the heel, and solid in a way you can't describe and don't try to. He doesn't pull you any closer. He just holds on, and when the count goes to hold he presses, once, gently, and when it goes to out he lets the pressure go.
+His hand closes. Not hard. Warm, dry, rough at the heel. He doesn't pull you any closer. He just holds on, and when the count goes to hold he presses, once, gently, and when it goes to out he lets the pressure go.
 
 Out. Two, three, four, five, six.
 
@@ -90,13 +90,11 @@ Hollis's eyes go to it, then back to you.
 
 He leaves it. The screen goes dark on its own.
 
-You sit there on the floor with him for a while. Neither of you lets go. Above you on the counter, the foil on the plate has stopped steaming a long time ago. Chicken and pastry, he says, when you ask. His aunt's way. It'll heat up.
+You sit there on the floor with him for a while. Neither of you lets go. Above you on the counter, the foil on the plate stopped steaming a long time ago. Chicken and pastry, he says, when you ask. His aunt's way. It'll heat up.
 
 You notice, at some point, that you're breathing the way he did. Four, hold, six. Without anybody counting. You notice it like noticing the rain has quit.
 
-You could ask him where he learned to do that. Firefighters learn a lot of things. That isn't one they teach.
-
-Or you could not ask anything at all, and just keep hold of his hand a while longer now that you don't strictly need it.`,
+Firefighters learn a lot of things. That isn't one they teach. Somebody sat on a floor and did it for him once, and the question is right there. His hand is still around yours. You don't strictly need it anymore, and he hasn't let go.`,
   textHot: `"Sit," you say. It comes out as half a word.
 
 He sits. He doesn't come close to do it. He lowers himself onto the tile right where he is, a body's length away, back against the end of the island, knees up, forearms on his knees, hands hanging. He's taken up the least room a man his size can.
@@ -171,7 +169,7 @@ Hollis looks at the letter. He doesn't pick it up.
 
 "She says she wants to know if anybody," and you stop, because that's where your eyes stopped the first time.
 
-He doesn't finish it for you. His thumb moves once across your knuckles, slow, and you feel that single stroke all the way down your spine. Then his thumb is still again, as if he's caught himself.
+He doesn't finish it for you. His thumb moves once across your knuckles, slow, and you feel that one stroke at the backs of your knees. Then his thumb is still again, as if he's caught himself.
 
 "You don't have to read the rest tonight," he says. "It'll keep."
 
@@ -191,9 +189,7 @@ On the counter, the foil has quit steaming. Chicken and pastry, he says, when yo
 
 At some point you're breathing the way he did. Four, hold, six. Nobody counting.
 
-You could ask where he learned to breathe like that. Firefighters learn a lot of things. That isn't one they teach.
-
-Or you could ask nothing at all, and keep hold of his hand now that you don't strictly need it, and find out how long he'll let you.`,
+Firefighters learn a lot of things. That isn't one they teach. Somebody sat on a floor and counted for him once; you'd bet your license on it. His hand is still around yours. You don't strictly need it now, and you want to know how long he'll let you keep it.`,
   choices: [
     { id: "scene5i", text: "Keep hold of his hand after your breathing evens out", textHot: "Keep hold of his hand after your breathing evens out, and don't let him take it back" },
     { id: "scene5j", text: "Ask where a firefighter learns to breathe like that", textHot: "Ask him where a firefighter learns to breathe like that" }
