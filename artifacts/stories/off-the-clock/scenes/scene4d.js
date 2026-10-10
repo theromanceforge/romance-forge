@@ -58,11 +58,11 @@ Friday the plate at eight is grits and two fried eggs and a slice of tomato, and
 
 YOU ATE HALF. EAT THE OTHER HALF. THEN TELL ME I'M NOT YOUR KEEPER. —H.
 
-You laugh out loud in the empty kitchen. It's the first time since Wednesday. It comes out wrong, too high, and then it doesn't stop for a while, and you have to sit down on the kitchen floor.
+You laugh out loud in the empty kitchen. It's the first time you've laughed since Raleigh. It comes out wrong, too high, and then it doesn't stop for a while, and you have to sit down on the kitchen floor.
 
 He's been watching what comes back. The tins and the cups and the bags, he's been checking what's left in them like an intake chart. Of course he has.
 
-At eleven the phone says it in red. Hurricane watch, Cape Lookout to the Virginia line. The cone on the National Hurricane Center map has swung like a door, and the white line down the middle of it runs right up the Outer Banks. Dare County Emergency Management says a mandatory evacuation for visitors is likely to be ordered tomorrow.
+At eleven the phone says it in red. Hurricane watch, Cape Lookout to the Virginia line. The cone on the National Hurricane Center map has swung west, and the white line down the middle of it runs right up the Outer Banks. Dare County Emergency Management says a mandatory evacuation for visitors is likely to be ordered tomorrow.
 
 You watch his truck go by on the road twice that afternoon. It doesn't slow down.
 
@@ -70,9 +70,7 @@ At six there's a pie tin on the step and nobody on the stairs. You take it in. Y
 
 You miss the list. You'd never in your life tell him so, and you miss it. Breakfast at eight. Walk at sunrise. A man at the bottom of the stairs at seven-twenty who'd been there for ten minutes already, pretending he'd just pulled in. You hated it, and it was holding you up. You can feel exactly where it used to be.
 
-The rental office is a mile up the road. He'll be there till seven; you know his hours now the way you used to know the shift schedule.
-
-Or you could peel back the foil and eat every bite and put the tin on the step, and let it say whatever it says.`,
+The rental office is a mile up the road. He'll be there till seven; you know his hours now the way you used to know the shift schedule. The tin is still warm under your palms. Whatever's in it smells of onion and black pepper, and it's the only thing he's said to you in two days.`,
   textHot: `You stand up. The coat stays on your shoulders, which ruins the effect a little, and you don't care. You turn around, and he's closer than you thought, close enough that you have to tip your head back to look at him.
 
 "You're not my keeper."
@@ -133,9 +131,9 @@ YOU ATE HALF. EAT THE OTHER HALF. THEN TELL ME I'M NOT YOUR KEEPER. —H.
 
 You laugh out loud in the empty kitchen. It comes out too high, and then it doesn't stop, and you have to sit down on the kitchen floor.
 
-He's been checking what comes back in the tins, like an intake chart. Of course he has. He's been paying attention from a mile away, and you've been eating for him without admitting it.
+He's been checking what comes back in the tins, like an intake chart. Of course he has. He's been paying attention from a mile away.
 
-At eleven the phone says it in red. Hurricane watch, Cape Lookout to the Virginia line. The cone on the hurricane center map has swung like a door, its white center line running straight up the Outer Banks. Dare County says a mandatory evacuation for visitors is likely tomorrow.
+At eleven the phone says it in red. Hurricane watch, Cape Lookout to the Virginia line. The cone on the hurricane center map has swung west, its white center line running straight up the Outer Banks. Dare County says a mandatory evacuation for visitors is likely tomorrow.
 
 His truck goes by twice that afternoon and doesn't slow. Both times you're at the window before it reaches the house.
 
@@ -143,9 +141,7 @@ At six there's a pie tin on the step and nobody on the stairs. You stand at the 
 
 You miss the list. Breakfast at eight. Walk at sunrise. A man at the bottom of the stairs at seven-twenty who'd been there ten minutes already and pretended he'd just pulled in. You hated it, and it was holding you up, and you miss him in a way that's in your hands.
 
-The rental office is a mile up the road. He'll be there till seven.
-
-Or you could peel back the foil and eat every bite and put the tin on the step, and let it say whatever it says.`,
+The rental office is a mile up the road. He'll be there till seven. The tin is warm under your palms, onion and black pepper coming through the foil, and it's the only thing he's said to you in two days.`,
   choices: [
     { id: "scene5g", text: "Walk to the rental office and apologize", textHot: "Walk to the rental office in his coat and apologize to his face" },
     { id: "scene5h", text: "Eat what he leaves and say nothing", textHot: "Eat what he leaves, every bite, and say nothing" }

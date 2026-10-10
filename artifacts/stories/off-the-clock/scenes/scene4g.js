@@ -28,7 +28,7 @@ You sit on the bucket. He pours you coffee from a thermos into a mug that says O
 
 "Yes."
 
-"Six years ago this January. Fish house down at the end of Pound Net Road caught at two in the morning. Old wooden building, ice plant and all, been there since my granddaddy's time. I was captain of the company then." He taps his chest, once, with two fingers. "Me. I had four men on the truck. Should have had eight. It was January, half the roster was off-island or sick or drunk, and I had four, and Hollis was one of them. He was county then. He was off duty. He come because I called him."
+"Six years ago this January. Fish house down at the end of Pound Net Road caught at two in the morning. Old wooden building, ice plant and all, been there since my granddaddy's time. I was captain of the company then." He taps his chest, once, with two fingers. "Me. I had four on the truck, counting me. Should have had eight. One on the pump, me in the yard, two to go in. It was January, half the roster was off-island or sick or drunk, and I had four, and Hollis was one of them. He was county then. He was off duty. He come because I called him."
 
 The VHF says something about Oregon Inlet. Lonnie reaches over and turns it down without looking.
 
@@ -38,7 +38,7 @@ The VHF says something about Oregon Inlet. Lonnie reaches over and turns it down
 
 The water slaps the pilings under the dock.
 
-"Whatever Hollis tells you about it, Doc, it wasn't him." Lonnie says it flat, like a fact he's read off a gauge. "There was a report. The state come down and wrote it all up. There's three names in that report, and the first one ought to be mine. I sent them in short."
+"Whatever Hollis tells you about it, Doc, it wasn't him." Lonnie says it flat, like a fact he's read off a tide table. "There was a report. The state come down and wrote it all up. There's three names in that report, and the first one ought to be mine. I sent them in short."
 
 "Is your name first?"
 
@@ -66,7 +66,7 @@ He looks at you. He looks at Lonnie. He looks at the crab pot and the thermos an
 
 "She's learning."
 
-Hollis drops the tailgate and starts sliding plywood out. "You're going to the mainland Monday."
+Hollis drops the tailgate and starts sliding plywood out. "You're going to the mainland tomorrow."
 
 "I'm not."
 
@@ -74,9 +74,7 @@ Hollis drops the tailgate and starts sliding plywood out. "You're going to the m
 
 You get up off the bucket. You go hold the plywood while he drives screws into Lonnie's window trim, and he doesn't ask you what you're doing on Lonnie's porch, and you don't say. Behind you Lonnie closes up crab pots and hums something that might be a hymn.
 
-You know something Hollis didn't tell you. He's eighteen inches away from you with a drill in his hand. You could tell him what Lonnie said.
-
-Or you could keep it. Hand him the next screw. Let him tell it himself, if he ever does.`,
+You know something Hollis didn't tell you. He's eighteen inches away with a drill in his hand, and he hasn't asked what Lonnie said. He's the kind who won't. The next screw is warm in your fist.`,
   textHot: `"Not here," Lonnie says, his eyes on the fire station. "Come by the house tomorrow. I'll have the coffee on. Hollis'll be up to his neck in shutters."
 
 So on Friday, after the eleven o'clock advisory, you walk to Lonnie's.
@@ -105,7 +103,7 @@ You sit on the bucket. He pours thermos coffee into a mug that says OREGON INLET
 
 "Yes."
 
-"Six years ago this January. Fish house at the end of Pound Net Road caught at two in the morning. Old wooden building, ice plant and all. I was captain of the company then." He taps his chest once with two fingers. "Me. I had four men on the truck. Should have had eight. Half the roster was off-island or sick or drunk, and Hollis was off duty from the county. He come because I called him."
+"Six years ago this January. Fish house at the end of Pound Net Road caught at two in the morning. Old wooden building, ice plant and all. I was captain of the company then." He taps his chest once with two fingers. "Me. I had four on the truck, counting me. Should have had eight. One on the pump, me in the yard, two to go in. Half the roster was off-island or sick or drunk, and Hollis was off duty from the county. He come because I called him."
 
 The VHF says something about Oregon Inlet. He turns it down without looking.
 
@@ -115,7 +113,7 @@ The VHF says something about Oregon Inlet. He turns it down without looking.
 
 The water slaps the pilings.
 
-"Whatever Hollis tells you, Doc, it wasn't him." Flat, like a reading off a gauge. "The state come down and wrote a report. There's three names in it, and the first one ought to be mine. I sent them in short."
+"Whatever Hollis tells you, Doc, it wasn't him." Flat, like reading off a tide table. "The state come down and wrote a report. There's three names in it, and the first one ought to be mine. I sent them in short."
 
 "Is your name first?"
 
@@ -139,19 +137,17 @@ He looks at you. At Lonnie. At the thermos and the fishing-center mug. You watch
 
 "She's learning."
 
-Hollis drops the tailgate. "You're going to the mainland Monday."
+Hollis drops the tailgate. "You're going to the mainland tomorrow."
 
 "I'm not."
 
 "You are." He carries a sheet to the window by the porch door. "Doctor. You want to hold this?"
 
-You go and hold the plywood flat against Lonnie's window trim while he drives screws, and he's right behind you to reach the top corner, his arm along the edge above your head, his chest close enough to your shoulder blades that you feel the drill's kick through the air between you. He doesn't ask what you're doing on Lonnie's porch. His breathing is uneven. So is yours.
+You go and hold the plywood flat against Lonnie's window trim. He kneels to drive the bottom row first, and you stand over him with both palms on the sheet and look down at the back of his neck, the hair that wants cutting, the red line where his collar rubs. Every screw he drives comes up through the wood into your hands. He doesn't ask what you're doing on Lonnie's porch. When he stands for the top row, his shoulder passes an inch from your mouth, and his breathing isn't even. Neither is yours.
 
 Behind you Lonnie hums something that might be a hymn.
 
-You know something Hollis didn't tell you. He's a few inches away with a drill in his hand. You could turn around, right here, inside the little space his arm makes, and tell him what Lonnie said.
-
-Or you could keep it. Hand him the next screw. Let him tell it himself, if he ever does.`,
+You know something Hollis didn't tell you. He's a few inches away with a drill in his hand, and he hasn't asked what Lonnie said, and he won't. The words are sitting right behind your teeth. The heat off him is on your back. The next screw is warm in your fist.`,
   choices: [
     { id: "scene5m", text: "Tell Hollis what Lonnie told you", textHot: "Turn around and tell Hollis what Lonnie told you" },
     { id: "scene5n", text: "Keep it, and wait for Hollis to tell you himself", textHot: "Keep it, and wait for him to tell you himself" }

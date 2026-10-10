@@ -42,7 +42,7 @@ At five-thirty he comes up the stairs without a plate.
 
 "It's an address."
 
-His house is on the sound side, three miles down the road and a world away from the oceanfront glass. Old cedar shakes gone silver, a deep porch, pilings tall enough that the front steps feel like climbing up into a tree. Inside it's small and plain and warm. A barometer in a brass case hangs in the hall, and he taps the glass with one knuckle on his way past, like knocking on a door he knows is open.
+His house is on the sound side, three miles down the road and a world away from the oceanfront glass. Old cedar shakes gone silver, a deep porch, pilings tall enough that the front steps feel like climbing up into a tree. Inside it's small and plain and warm. A barometer in a brass case hangs in the hall, and he taps the glass with one knuckle on his way past.
 
 "Thirty point one," he says. "Steady."
 
@@ -76,7 +76,7 @@ You don't know what this is.
 
 He picks up your empty bowl. "There's more," he says, and his voice is exactly the same as it was before the pager went off.
 
-The jar of sea glass is behind his shoulder, and it's too dark now to see the colors.`,
+The pager sits quiet on his belt. Across the counter from it you have five weeks you haven't said out loud to anybody, and this is the first kitchen where you've thought about saying them.`,
   textHot: `You turn the lamps off at eight-fifteen, which is within the rules, and lie down on top of the covers to prove a point about not being able to sleep.
 
 The next thing you know is the truck.
@@ -153,7 +153,7 @@ You don't know what this is. You know you want to.
 
 He takes your empty bowl by the far rim, nowhere near your hand. "There's more," he says, in exactly the voice he had before.
 
-Behind his shoulder the jar of sea glass has gone too dark to show its colors.`,
+The pager is quiet on his belt now. Across the counter you have five weeks nobody here has heard, and his knee is still a few inches from yours, and he hasn't moved it.`,
   choices: [
     { id: "scene4a", text: "Ask about the pager he lets ring", textHot: "Ask him why he lets the pager ring" },
     { id: "scene4b", text: "Tell him why you’re really on leave", textHot: "Tell him the real reason you're on leave, across his counter" }

@@ -18,7 +18,7 @@ At the top of the Sandpiper stairs you take the coat off and hold it out. He tak
 
 "I've got a while."
 
-You leave the bedroom door open about a foot. You lie on your side facing it, and you hear him come down the hall in his socks. He left his boots by the front door, and that's the detail that gets you. You hear him sit down with his back against the wall, a slow slide and a small grunt when he gets to the floor, and then nothing.
+You leave the bedroom door open about a foot. You lie on your side facing it, and you hear him come down the hall in his socks. He left his boots by the front door. You lie there thinking about his boots by the door. You hear him sit down with his back against the wall, a slow slide and a small grunt when he gets to the floor, and then nothing.
 
 The house ticks. The wind finds the gap under the deck door and plays it like a bottle.
 
@@ -84,14 +84,14 @@ You turn it off.
 
 Through the deck door you can see the corner of the quilt and his sock foot and the thermos lid, tilted, about to fall. In five weeks you have not once wanted to cook anything. You find you're looking in the refrigerator. He's stocked it, at some point this week, without saying so. Eggs. Bacon. A loaf of white bread. Half a pound of Lonnie's fig preserves in a jar with masking tape on the lid.
 
-He's sat up outside your door. He's slept on your swing. He's never once told you who taught him to do it, or who ever did it for him.
+He's never once said who taught him to sit up outside a door, or who ever sat outside his.
 
 The thermos lid falls. It hits the boards with a small hollow knock, and on the swing he stirs and doesn't wake.`,
   textHot: `You give him the phone back before you leave the dock. You don't hand it to him. You slide it into the pocket of his coat, which you're wearing, and his eyes follow your hand down into the pocket and stay there a second too long, and he says nothing. That's the deal.
 
-He follows your car home in the truck. Three miles of his headlights filling your rearview mirror, steady, never closer and never farther. You keep checking that they're still there, and every time they are, something low in your stomach pulls tight.
+He follows your car home in the truck. Three miles of his headlights filling your rearview mirror, steady, never closer and never farther. You keep checking that they're still there, and every time they are, the pull of it sits low in you, under the seat belt.
 
-At the top of the Sandpiper stairs you take the coat off and hold it out. He takes it, and the warmth of you is in it now instead of him. You both know it.
+At the top of the Sandpiper stairs you take the coat off and hold it out. He takes it, and the warmth in it now is yours.
 
 "Go to bed," he says. "I'll be in the hall."
 
@@ -103,7 +103,7 @@ At the top of the Sandpiper stairs you take the coat off and hold it out. He tak
 
 "I've got a while."
 
-You leave the bedroom door open about a foot. You lie on your side facing it and hear him come down the hall in his socks. He left his boots at the front door, and that undoes you a little. A slow slide down the wall outside, a small grunt when he reaches the floor, and then his breathing, three feet and one open door away.
+You leave the bedroom door open about a foot. You lie on your side facing it and hear him come down the hall in his socks. He left his boots at the front door, and you can't stop picturing them there. A slow slide down the wall outside, a small grunt when he reaches the floor, and then his breathing, three feet and one open door away.
 
 You lie very still and listen to it.
 
@@ -121,7 +121,7 @@ His voice in the dark is lower than in daylight. You feel it on the back of your
 
 "What about the bridge?"
 
-"Whether they'll build a new one before the old one falls in the inlet. They've been at it since I was in the eighth grade." A pause. "It's a good fight. Everybody gets to be right."
+"Whether they'll build a new one before the old one falls in the inlet. They've been at it thirty years." A pause. "It's a good fight. Everybody gets to be right."
 
 "Do you go to the funerals?"
 
@@ -169,7 +169,7 @@ You turn it off.
 
 In five weeks you haven't wanted to cook anything. You're looking in the refrigerator. He's stocked it at some point this week without saying so. Eggs. Bacon. White bread. Lonnie's fig preserves in a jar with masking tape on the lid.
 
-He's sat up outside your door. He's slept on your swing. He's never said who taught him to do that, or who ever did it for him.
+He's never said who taught him to keep watch like that, or who ever kept it for him.
 
 The thermos lid falls. It hits the boards with a small hollow knock, and on the swing he stirs and doesn't wake.`,
   choices: [

@@ -22,7 +22,7 @@ You've been a doctor for eight years. Your mother has never once had a reason to
 
 At ten-fifteen a white pickup pulls in under the house. GASKINS ISLAND RENTALS is on the door in vinyl letters that have been peeling since before you were out of residency. Boots on the stairs. Two knocks.
 
-The man on the deck is about forty, in a canvas jacket with the sleeves pushed up, a clipboard under one arm. He has the weathered squint of somebody who works outside in all of it.
+The man on the deck is about forty, in a canvas jacket buttoned at the cuffs, a clipboard under one arm. He has the weathered squint of somebody who works outside in all of it.
 
 "Hollis Tillett. Gaskins Rentals." He tips his head south, as if you can see Jamaica from here. "Tropical storm down in the Caribbean. Probably nothing. I'm checking shutters on the oceanfront houses anyway. Ms. Whitfield."
 
@@ -46,7 +46,7 @@ You follow him out, because it's your deck, technically. The wind off the water 
 
 "You keep saying probably."
 
-"Storm's nine hundred miles off." A beat. "I keep saying it."
+"Storm's eleven hundred miles off." A beat. "I keep saying it."
 
 He works the accordion shutters along the deck, latch by latch, then comes inside to check the ice maker shut-off, because the owner wants every one of them off before a storm. He opens the left refrigerator. A lime gone hard. Mustard. He opens the right one. Nothing at all, and the light comes on for it anyway.
 
@@ -119,7 +119,7 @@ Eight years a doctor, and your mother has never had a reason to know your medica
 
 At ten-fifteen a white pickup pulls in under the house, GASKINS ISLAND RENTALS peeling off the door in old vinyl. Boots on the stairs, unhurried. Two knocks.
 
-The man on the deck is about forty. Canvas jacket, sleeves shoved to the elbow, forearms browned and roped from work that isn't done at a desk. A clipboard under one arm. He looks at you once, steadily, like you're a patient who walked in under her own power and isn't to be trusted about it.
+The man on the deck is about forty. Canvas jacket buttoned at the cuffs, hands browned and nicked from work that isn't done at a desk. A clipboard under one arm. He looks at you once, steadily, like you're a patient who walked in under her own power and isn't to be trusted about it.
 
 "Hollis Tillett. Gaskins Rentals." He tips his head south. "Tropical storm down in the Caribbean. Probably nothing. I'm checking shutters on the oceanfront houses anyway. Ms. Whitfield."
 
@@ -143,7 +143,7 @@ You follow him out, because it's your deck, technically. The wind off the water 
 
 "You keep saying probably."
 
-"Storm's nine hundred miles off." He glances back at you over his shoulder and holds it. "I keep saying it."
+"Storm's eleven hundred miles off." He glances back at you over his shoulder and holds it. "I keep saying it."
 
 He works the shutters along the deck, latch by latch. You lean in the doorway and watch his hands, which is not something you meant to do. Inside, he checks the ice maker shut-off, because the owner wants every one off before a storm. He opens the left refrigerator. A lime gone hard. Mustard. The right one: nothing, lit up anyway.
 
@@ -165,7 +165,7 @@ He goes down to the truck and comes back with a paper sack from the Shoal Market
 
 "Those are somebody's groceries."
 
-"Lonnie's. He'll live." He looks at the rental's nonstick pans over the stove like they insulted his mother. "Those are trash."
+"Lonnie's. He'll live." He looks at the rental's nonstick pans over the stove the way you'd look at a reused needle. "Those are trash."
 
 He doesn't ask if you're hungry. Butter in the pan, low. Two eggs cracked one-handed, a pinch of salt from his fingertips. His shoulders move under the canvas when he works the spatula.
 

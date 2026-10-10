@@ -12,9 +12,9 @@ He's at the sink with your bowl under the tap. He finishes rinsing it. He sets i
 
 "It's the one I've got." He takes his keys off the hook by the door. "I'll run you home."
 
-The truck smells like WD-40 and old coffee. Neither of you says a word for three miles. When he pulls in under the Sandpiper he leaves the engine running, and you sit there with your hand on the door handle, and the pager on his belt is a small black thing with a clip, the plastic worn grey at the corners from years of thumbs.
+The truck smells like WD-40 and old coffee. Neither of you says a word for three miles. When he pulls in under the Sandpiper he leaves the engine running. You sit there with your hand on the door handle. The pager on his belt is a small black thing with a clip, the plastic worn grey at the corners from years of thumbs.
 
-"You were a medic," you say. "You hold the radio like one. You looked at my refrigerator like one."
+"You were a medic," you say. "You clocked my saltines like one. You looked at my refrigerator like one."
 
 He looks out the windshield at the pilings.
 
@@ -42,7 +42,7 @@ Hollis lifts one finger off the wheel. He doesn't slow down. He doesn't look ove
 
 You don't say anything. You've seen people drive past a hospital like that.
 
-He turns the radio on. The AM station out of the mainland is running the eleven o'clock advisory early because it came in early.
+He turns the radio on. The AM station out of the mainland is reading the five a.m. advisory again.
 
 The trough that was expected to steer Hurricane Celeste out to sea is lifting out faster than forecast. Most guidance now brings the center closer to the North Carolina coast late Monday into Tuesday. A hurricane watch may be required for portions of the Outer Banks later today.
 
@@ -78,9 +78,9 @@ On the bridge going back the water underneath is a hard wind-scraped blue and fu
 
 He drives back past the fire station. The pumper's inside now and the bay door is half down, and nobody waves this time. He doesn't slow down this time either.
 
-At the Sandpiper he unloads the plywood under the house and stacks it on the slab against a piling, and you hand him the last sheet, and he says, "Supper's at six," and starts for the stairs with the bag of groceries he bought at the Shoal Market while you were in the truck. You didn't see him buy them. You were watching the line of cars.
+At the Sandpiper he unloads the plywood under the house and stacks it on the slab against a piling. You hand him the last sheet. He says, "Supper's at six," and starts for the stairs with the bag of groceries he bought at the Shoal Market while you were in the truck. You didn't see him buy them. You were watching the line of cars.
 
-You could let it go. Let him cook. Eat whatever he puts in front of you and not ask about the pager or the man with his arm in the air.
+He'd like you to let it go. You can hear it in the way he takes the stairs, steady, the day already put away: let him cook, eat whatever he puts in front of you, and don't ask about the pager or the man with his arm in the air.
 
 You know exactly what this looks like. You've charted it. You've watched it walk out of your department against medical advice.`,
   textHot: `"Why don't you answer it?"
@@ -95,7 +95,7 @@ He's at the sink with your bowl under the tap. He finishes rinsing it and sets i
 
 The truck smells like WD-40 and old coffee and him. Three miles of silence. When he pulls in under the Sandpiper he leaves the engine running. You sit with your hand on the door handle, very aware of the width of the bench seat and how little of it there is, and the pager on his belt is a small black thing with a clip, worn grey at the corners from years of thumbs.
 
-"You were a medic," you say. "You hold the radio like one. You looked at my refrigerator like one."
+"You were a medic," you say. "You clocked my saltines like one. You looked at my refrigerator like one."
 
 He looks out the windshield at the pilings. You watch his throat work.
 
@@ -119,11 +119,11 @@ The volunteer fire company is one cinder-block bay with a flagpole and a picnic 
 
 "Hollis!"
 
-Hollis lifts one finger off the wheel. He doesn't slow. He doesn't look. The needle stays on thirty-five, and you watch the man lower his arm in the side mirror, getting smaller, and then you look at Hollis's profile and the muscle jumping in his cheek.
+Hollis lifts one finger off the wheel. He doesn't slow. He doesn't look. The needle stays on thirty-five, and you watch the man lower his arm in the side mirror, getting smaller, and then you look at Hollis's profile, and nothing on it moves at all.
 
 You've seen people drive past a hospital like that.
 
-He turns on the radio. The AM station out of the mainland is running the advisory early because it came in early.
+He turns on the radio. The AM station out of the mainland is reading the five a.m. advisory again.
 
 The trough that was expected to steer Hurricane Celeste out to sea is lifting out faster than forecast. Most guidance now brings the center closer to the North Carolina coast late Monday into Tuesday. A hurricane watch may be required for portions of the Outer Banks later today.
 
@@ -159,9 +159,9 @@ He takes a long time. "I'm telling you what they'll do."
 
 Past the fire station again. Bay door half down. Nobody waves. He doesn't slow.
 
-At the Sandpiper he stacks the plywood against a piling. You hand him the last sheet and your fingers brush his through work gloves, which shouldn't count and does. "Supper's at six," he says, roughly, and takes the grocery bag up the stairs. You never saw him buy groceries. You were watching the line of cars.
+At the Sandpiper he stacks the plywood against a piling. You hand him the last sheet, and his gloved fingers stop a half inch short of yours, which shouldn't count and does. "Supper's at six," he says, roughly, and takes the grocery bag up the stairs. You never saw him buy groceries. You were watching the line of cars.
 
-You could let it go. Let him cook. Eat what he puts in front of you and not ask about the pager or the man with his arm in the air.
+He'd like you to let it go. Let him cook, close, in your kitchen; eat what he puts in front of you; don't ask about the pager or the man with his arm in the air.
 
 You know exactly what this looks like. You've charted it. You've watched it walk out of your department against medical advice.`,
   choices: [

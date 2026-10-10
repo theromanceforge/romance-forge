@@ -60,7 +60,7 @@ He says it to the door. Then he takes his hand off it and looks at you, and he s
 
 "I wasn't trying to fix you."
 
-"You were waiting on Lonnie's porch for three hours."
+"You sat in Lonnie's chair three hours waiting on me."
 
 You open your mouth and close it.
 
@@ -70,11 +70,9 @@ That almost gets a laugh out of you. Not quite.
 
 The barometer says thirty point oh and falling. He looks at it, and you watch him read it like a face.
 
-Bay Three comes up in you: the forty-one seconds, the camera in the corner of the room. You've told nobody here a single word about it, and he's standing in his own hallway being asked to bleed in front of a woman who hasn't once gone first.
+Bay Three is right there: the forty-one seconds, the camera in the corner of the room. You haven't told anybody on this island a word of it. And he's standing in his own hallway being asked to bleed in front of a woman who hasn't once gone first.
 
-You could offer him a deal. You won't try to fix him, if he'll quit trying to fix you.
-
-Or you could tell him yourself, right here in the hall, so he doesn't have to be the one who goes first.`,
+He's still holding the dish towel. He looks like a man waiting to hear what terms you're about to offer.`,
   textHot: `You wait for him on the office porch.
 
 Lonnie gives up around one and goes to nap on the couch in the back room, and you sit in his rocker with the weather radio and the Nabs wrapper and a view of the fire station's open bay. The pumper sits in it, red and patient. The radio says Hurricane Celeste every eight minutes.
@@ -101,9 +99,9 @@ He doesn't say hello. He says, "Sit," and points at a stool, and cooks, and you 
 
 Bluefish, a whole side, somebody's cousin's catch off the point, because the blues are in. He paints it with mayonnaise and lemon and black pepper and slides it under the broiler. Rice with a towel under the lid. Stewed tomatoes with bacon and a lot of sugar, which sounds wrong until he holds out the spoon and you taste it off it, his eyes on your mouth while you do.
 
-He talks the whole time, which is how you know something's off. The blues come through so thick the water boils. The Midgetts' flashing is older than he is. The barometer in the hall was his grandfather's, in this house since it went up in 1962. He taps it passing. Reaching across you for the pepper, his knuckles brush your sleeve, and he says "Sorry" like he's stepped on your foot, and you feel it in your sleeve for a full minute after. He tells you nothing at all.
+He talks the whole time, which is how you know something's off. The blues come through so thick the water boils. The Midgetts' flashing is older than he is. The barometer in the hall was his grandfather's, in this house since it went up in 1962. He taps it passing. Reaching across you for the pepper, his knuckles pass an inch from your sleeve, and he says "Sorry" anyway, like he's stepped on your foot, and you feel the inch for a full minute after. He tells you nothing at all.
 
-You let him. You eat everything, and a second spoonful of rice, and he watches you finish with an expression you'd pay money to understand.
+You let him. You eat everything, and a second spoonful of rice, and he watches you finish and doesn't say a word about the clean plate.
 
 After, while he's at the sink, you go looking for the bathroom and open the wrong door.
 
@@ -129,7 +127,7 @@ He says it to the door. Then he turns his head and says it to you, a few inches 
 
 "I wasn't trying to fix you."
 
-"You waited on Lonnie's porch three hours."
+"You sat in Lonnie's chair three hours waiting on me."
 
 You open your mouth and close it.
 
@@ -139,11 +137,9 @@ It almost gets a laugh out of you.
 
 He takes his hand off the door, slowly, and the space where his arm was goes cold. He doesn't step back. Neither do you. The barometer says thirty point oh and falling, and he glances at it, and you watch him read it like a face, and then he looks back at yours and reads that too.
 
-Bay Three comes up in you. The forty-one seconds, the camera in the corner. You've told nobody here a single word, and he's standing in his own hallway being asked to bleed for a woman who hasn't gone first.
+Bay Three is right there: the forty-one seconds, the camera in the corner. You've told nobody here a single word, and he's standing in his own hallway being asked to bleed for a woman who hasn't gone first.
 
-You could offer him a deal. You won't fix him, if he quits fixing you.
-
-Or you could tell him yourself, right here in his hall, close enough to touch, so he doesn't have to be the one who goes first.`,
+He's close enough to touch, and he doesn't. He's waiting, the dish towel balled in his fist, to hear what terms you're going to offer him.`,
   choices: [
     { id: "scene5o", text: "Offer a deal: you won't fix him if he stops fixing you", textHot: "Offer him a deal, close: you won't fix him if he stops fixing you" },
     { id: "scene5p", text: "Tell him about Bay Three so he doesn't have to go first", textHot: "Tell him about Bay Three, right there in his hall, so he doesn't have to go first" }

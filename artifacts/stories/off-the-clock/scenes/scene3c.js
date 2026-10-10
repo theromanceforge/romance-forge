@@ -78,7 +78,7 @@ You look up. He's standing just inside with the plate from the top step in one h
 
 He sets the plate down on the counter without looking at where he's setting it.
 
-"I can sit," he says. "Or I can go."
+"I'd like to sit down," he says. "Right here. You don't have to talk."
 
 The letter is face-up by your hand. You haven't read the end of the sentence.`,
   textHot: `You open it.
@@ -93,7 +93,7 @@ That's the only question they're allowed to answer.
 
 The standard has no line for forty-one seconds with your hand not moving and Priya saying your name. It doesn't say what would have happened if your hand had moved on the first second. Nobody can say. You've known it for five weeks, and you've been waiting for somebody official to say it anyway.
 
-The standard says you place the scalpel, make the cut, get the tube in. You did two of those, eventually, through somebody else's hands.
+The standard says you place the scalpel, make the cut, get the tube in. You did the first one. Priya did the other two.
 
 You go out on the deck in the wind and stand there until your ears ache.
 
@@ -157,7 +157,7 @@ You look up. He's just inside with the plate from the step, foil still crimped, 
 
 He sets the plate on the counter without looking where he puts it.
 
-"I can sit," he says, low. "Or I can go."
+"I'd like to sit down with you," he says, low. "You don't have to say anything."
 
 You want him on the floor next to you so badly that it scares you. The letter is face-up by your hand. You haven't read the end of the sentence.`,
   choices: [

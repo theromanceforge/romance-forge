@@ -4,7 +4,7 @@ export default {
   title: "Midnight Dock",
   text: `It's Lonnie who gives you the combination, and he does it to get under Hollis's skin.
 
-Wednesday breakfast is at the office again. Hollis is inside on the landline with an owner in Ohio who wants to know whether his shutters are rated for a storm that is, at this moment, a smudge on a map eleven hundred miles away. You can hear him through the screen door saying, "Yes, sir," in a voice that sounds like a man sanding a board.
+Wednesday breakfast is at the office again. Hollis is inside on the landline with an owner in Ohio who wants to know whether his shutters are rated for a storm that is, at this moment, a smudge on a map eleven hundred miles away. You can hear him through the screen door saying, "Yes, sir," for the fourth time, flat as a level.
 
 Lonnie rocks. He has the VHF on the rail and a honey bun on his knee, and he's been watching Hollis through the screen like a pot he's set to boil.
 
@@ -41,7 +41,7 @@ There's a flashlight in the drawer of the Sandpiper's hurricane kit, and you bro
 
 Out back, on the dock, the skiff's bow says NC 6208 TL in faded white paint. Sixty-two. Eight. Fifty.
 
-The dial is stiff. You get it wrong once. The second time the handle drops under your palm with a heavy, satisfying clunk, and the door swings out. Ledgers, a cash box, a stack of rental agreements, and on the top shelf your phone, face-down, exactly where he put it.
+The dial is stiff. You get it wrong once. The second time the handle drops under your palm with a heavy, satisfying clunk, and the door swings out. Ledgers, a cash box, and on the top shelf your phone, face-down, exactly where he put it.
 
 Eleven-oh-one. Eight percent battery.
 
@@ -49,7 +49,7 @@ You take it out to the end of the dock behind the office and sit on the boards w
 
 Sixty-three unread.
 
-Priya, mostly. Rowe, three times. Your mother, once, a long one you don't open. And one from the Medical Staff Office with a subject line you've been dreading in your sleep.
+Priya, mostly. Rowe, three times. Your mother, once, a long one you don't open. And one from the Medical Staff Office with a subject line you already know by heart.
 
 The committee will convene Monday, November 2, at 7:30 a.m. in Conference Room B. You may submit a written statement. You may be accompanied by.
 
@@ -94,7 +94,7 @@ The coat smells like cold air and salt and woodsmoke. The phone in your hand is 
 He's standing there, waiting, with his hands in his pockets, like a man who'll stand there until morning.`,
   textHot: `It's Lonnie who gives you the combination, and he does it to get under Hollis's skin.
 
-Wednesday breakfast is at the office again. Hollis is inside on the landline with an owner in Ohio who wants to know whether his shutters are rated for a storm that is a smudge on a map eleven hundred miles away. Through the screen door you hear him say, "Yes, sir," in a voice like a man sanding a board, and you watch his back while he says it.
+Wednesday breakfast is at the office again. Hollis is inside on the landline with an owner in Ohio who wants to know whether his shutters are rated for a storm that is a smudge on a map eleven hundred miles away. Through the screen door you hear him say, "Yes, sir," for the fourth time, flat as a level, and you watch his back while he says it.
 
 Lonnie rocks, a honey bun on his knee, the VHF on the rail. He's been watching you watch Hollis.
 
@@ -115,15 +115,15 @@ Through the screen, Hollis has gone quiet on the phone.
 "Somebody ought to mommuck him a little," Lonnie says. "He's got too comfortable being in charge of things."
 
 
-You keep every rule that day. You walk with him and don't look at his mouth when he talks, mostly. Lunch is the clear clam chowder on the office porch. Supper is pork chops and butter beans at the Sandpiper with the window open, his sleeves pushed up, grease ticking in the pan. "There isn't a next renter," you say, when he says the window's for the next renter, and he says, "There's always a next renter," and goes home at seven, and the house feels wrong after.
+You keep every rule that day. You walk with him and don't look at his mouth when he talks, mostly. Lunch is the clear clam chowder on the office porch. Supper is pork chops and butter beans at the Sandpiper with the window open, his back to you, grease ticking in the pan. "There isn't a next renter," you say, when he says the window's for the next renter, and he says, "There's always a next renter," and goes home at seven, and the house feels wrong after.
 
 At ten-fifty you put your shoes on.
 
-Your car starts on the second try. It hasn't moved since Saturday. The main road is empty in both directions, and by the Methodist church a doe is standing on the center line. You sit with your high beams on her until she walks off into the wax myrtles, in no hurry at all, as if October belongs to her. Every house is dark, chained and shuttered, and the only light for three miles is the blinking yellow at the Shoal Market. The office gravel is loud under your tires.
+Your car starts on the second try. It hasn't moved since Saturday. The main road is empty in both directions, and by the Methodist church a doe is standing on the center line. You sit with your high beams on her and count eleven seconds before she walks off into the wax myrtles, in no hurry at all. Every house is dark, chained and shuttered, and the only light for three miles is the blinking yellow at the Shoal Market. The office gravel is loud under your tires.
 
 The back door isn't locked. Lonnie said it wouldn't be.
 
-You cross the dark office with the hurricane-kit flashlight and crouch in front of the safe. Out back, the skiff's bow says NC 6208 TL in faded paint. Sixty-two. Eight. Fifty. You get it wrong once. The second time the handle drops under your palm with a heavy clunk, and the door swings open on ledgers, a cash box, a stack of rental agreements, and there's your phone on the top shelf, face-down, right where his hand left it.
+You cross the dark office with the hurricane-kit flashlight and crouch in front of the safe. Out back, the skiff's bow says NC 6208 TL in faded paint. Sixty-two. Eight. Fifty. You get it wrong once. The second time the handle drops under your palm with a heavy clunk, and the door swings open on ledgers and a cash box, and there's your phone on the top shelf, face-down, right where his hand left it.
 
 Eleven-oh-one. Eight percent.
 
@@ -155,7 +155,7 @@ The channel marker blinks. You can feel him behind you deciding what to say and 
 
 The screen goes dark in your hand. In the dark you're a person on a dock in October with no coat, and you're cold all the way in, and you've been shaking for a while without noticing.
 
-He takes his coat off. You hear the canvas. He settles it over your shoulders, careful, so that his hands never quite land, and it's heavy and warm all through from him, and for a second you can't breathe right for a reason that has nothing to do with the cold.
+He takes his coat off. You hear the canvas. He settles it over your shoulders, careful, so that his hands never quite land, and it's heavy and warm all through from him, and you stop shaking before you've stopped being cold.
 
 "You broke the rule," he says. Very level. The anger is in there and he's holding it somewhere you can't reach.
 
