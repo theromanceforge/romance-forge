@@ -6,9 +6,9 @@ export default {
 
 "Upstairs," [player_name] said. "Her room. If you're going to dig, dig where I actually live with it."
 
-Will's half-smile flickered, approval or hunger, hard to separate on a man who wore charm like a blade left casually on the table. He wiped his boots on the mat without being asked. Shoulder holster a dark suggestion under the coat, notebook already half-open as if the building itself were a statement. His scarred knuckles whitened once on the stair rail. "Lead the way. I'll try not to touch what you don't put in my hands."
+Will's half-smile flickered, approval of some kind, on a man who wore charm like a blade left casually on the table. He wiped his boots on the mat without being asked. Shoulder holster a dark suggestion under the coat, notebook already half-open as if the building itself were a statement. His scarred knuckles whitened once on the stair rail. "Lead the way. I won't touch anything you don't hand me."
 
-The stairwell smelled of old carpet and pier salt that never fully left Harborwick drywall. Second floor. The door she almost never opened without bracing first. Renny's room: curtains drawn against the warehouse glare, a twin bed made too neatly, posters faded at the corners, a dust line on the desk where a laptop used to sit. On the dresser, a silver charm bracelet lay in a shallow dish, every charm present except the tiny anchor. [player_name] had kept it the way some people kept vigil lights. Not as proof of death. As proof of unfinishedness.
+The stairwell smelled of old carpet and pier salt that never fully left Harborwick drywall. Second floor. The door she never opened without bracing first. Renny's room: curtains drawn against the warehouse glare, a twin bed made too neatly, posters faded at the corners, a dust line on the desk where a laptop used to sit. On the dresser, a silver charm bracelet lay in a shallow dish, every charm present except the tiny anchor. [player_name] had kept it the way some people kept vigil lights. Not as proof of death. As proof that nothing had ended.
 
 Will stood in the doorway a full three seconds before entering, as if this threshold needed a different warrant than the one in his pocket. He stepped in quietly. He set the evidence bag on the desk blotter so the upriver charm lay parallel to the empty link on Renny's bracelet. Side by side they looked like a question asked twice in different dialects. Unidentified remains, lab pending, Cho's caution, Ellison's pressure: none of that lived in this room the way the missing charm did.
 
@@ -34,26 +34,26 @@ He glanced over his shoulder. The smile he gave her belonged to a man with secre
 
 "I enjoy finishing things." He turned fully. Coat open, rain-dark at the hem, eyes tired and bright at once. "I don't enjoy watching sisters vanish into fog while families edit the night into something livable. There's a difference, even if it uses the same mouth." His knuckles flexed against the notebook. "I had a different life before cold cases. There are folders I don't open if I need to be decent to a witness. Sealed ones. There was a—" The word partner rose and he flinched from it as if it burned. Whatever name belonged there stayed unspoken. "Anyway. Today I need accuracy. Tell me what you saw on the pier that you never wrote down."
 
-The lamp buzzed. In the open drawer, Renny's hoodie showed a frayed cuff [player_name] had meant to mend for seven years. She could put Owen on the record right here: name him at the water, hand Will the kept thing like a live wire. Or she could keep Owen off the page a little longer and push Will toward festival witnesses first. Buy time. Protect whatever fragile architecture still held the family together while Cho's lab argued with bone.
+The lamp buzzed. In the open drawer, Renny's hoodie showed a frayed cuff [player_name] had been going to mend for seven years. Will was waiting for Owen. She could feel the name sitting there between them, a live wire, and she didn't pick it up.
 
-Will waited with his notebook open and his body too present for a professional visit. He smelled like rain and precinct coffee and something metallic underneath, like a man who'd stood too close to violence and never fully washed it off. He looked at her as if cooperation and confession were neighboring doors and he intended to lean on both.
+Will waited with his notebook open. He smelled like rain and precinct coffee and something metallic underneath, like a man who'd stood too close to violence and never fully washed it off. He looked at her as if cooperation and confession were neighboring doors and he intended to lean on both.
 
-"Kids in hallways learn which doors not to open," he said suddenly, almost a joke. The joke died mid-air, gone hollow, gone somewhere sealed. He didn't apologize for the silence that followed. He only tapped the evidence bag once, lightly.
+"Kids in hallways learn which doors not to open," he said suddenly, half a joke. The joke died mid-air, gone hollow, gone somewhere sealed. He didn't apologize for the silence that followed. He only tapped the evidence bag once, lightly.
 
-"Ellison wants a status note by morning. I can write that we reviewed personal effects and you're cooperative. I can write that a familial witness amended the festival timeline regarding Owen Vale. Or I can write that we're pivoting to carnival vendors and the security gap between 11:40 and 12:15, and leave your stepfather's name where you left it seven years ago. For now." His voice hardened. "Those remains are still unidentified. That charm might be hers. I won't stand in this room and call your sister dead to make a captain's spreadsheet prettier. I also won't let a maybe go soft while somebody who was on that pier sleeps easy."
+"Ellison wants a status note by morning. Right now it says a carnival vendor thinks he saw your sister arguing near the fry booth, and pier security has a gap between 11:40 and 12:15 that nobody ever explained. I'd rather it said a familial witness amended the festival timeline regarding Owen Vale." His voice hardened. "Those remains are still unidentified. That charm might be hers. I won't stand in this room and call your sister dead to make a captain's spreadsheet prettier. I also won't let a maybe go soft while somebody who was on that pier sleeps easy."
 
-[player_name] stood. The room felt smaller with both of them in it. She thought of Renny's looping DO NOT, of Owen's voice in the fog, of Will's scarred eyebrow and the partner-shaped flinch he wouldn't explain. The choice wasn't between truth and silence exactly. It was about which door she opened first, while hope still fit in her lungs.
+[player_name] stood. The room felt smaller with both of them in it. She thought of Renny's looping DO NOT, of Owen's voice in the fog, of Will's scarred eyebrow and the partner-shaped flinch he wouldn't explain. What she wanted was to send him after the vendor and that hole in the security log, anywhere but Owen, and buy a few more hours while Cho's lab argued with bone. Hope still fit in her lungs. She wasn't ready to learn what Owen's name would do to it.
 
-Rain thickened on the glass. Across the street a warehouse window reflected their lamp like a second, colder room. Will closed the distance by half a step. Not touching. Close enough that the rain on his coat was a weather system she could enter.
+Rain thickened on the glass. Across the street a warehouse window reflected their lamp like a second, colder room. Will stayed by the desk, between her and the door, and came no closer.
 
-"Tell me about Owen on the pier," he said quietly, "or tell me to chase witnesses and keep his name off my page tonight. Either way, [player_name], I leave this room with more than I brought. That's the deal when you invite a man like me upstairs: badge, buried files, and a bad habit of hearing the cuts in a story."
+"Tell me about Owen on the pier," he said quietly. "Tonight, while it's still yours to tell. I leave this room with more than I brought, [player_name]. That's the deal when you let a detective into a room like this: badge, buried files, and a bad habit of hearing the cuts in a story."
 
-The fog horn called from the water. The bracelet in the dish did not move. The bagged charm did not confess. And [player_name] understood that whatever she said next would rearrange the furniture of the next seven years—or the last ones.`,
-  textHot: `She kept Will on the stoop until fog beaded on the evidence bag and on her own mouth. Then she stepped back and let the apartment take them: rain-damp wool and burnt coffee.
+The fog horn called from the water. The bracelet in the dish did not move. The bagged charm did not confess. And [player_name] understood that whatever she said next would rearrange the furniture of the next seven years, and maybe the last seven too.`,
+  textHot: `She kept Will on the stoop until fog beaded on the evidence bag. Then she stepped back and let the apartment take them: rain-damp wool and burnt coffee.
 
 "Upstairs," [player_name] said. "Her room. If you're digging, dig where I live with it."
 
-Will's half-smile cut and warmed at once. He wiped his boots and followed, notebook already hungry, holster a dark line under the coat, scarred knuckles whitening on the stair rail. He had the kind of body that made stairwells feel narrower. "Lead. I'll touch what you give me. I'm worse when I'm patient."
+Will's half-smile cut and warmed at once. He wiped his boots and followed, notebook already out, holster a dark line under the coat, scarred knuckles whitening on the stair rail. "Lead. I won't touch anything you don't hand me."
 
 Second floor. The door she braced for. Renny's room opened around them like a held breath: drawn curtains, too-neat bed, faded posters, the silver bracelet in its dish missing the tiny anchor. [player_name] had kept it the way the body keeps a bruise, tender, informing every movement. Will paused in the doorway, then entered quiet. He set the bagged upriver charm on the blotter beside the empty bracelet link. Two silvers. One question. Remains still unidentified. Cho still cautious.
 
@@ -61,7 +61,7 @@ Second floor. The door she braced for. Renny's room opened around them like a he
 
 She nodded. His fingers, careful and sure, opened the top drawer. Hoodies. Festival bands. A notebook that said DO NOT in Renny's loops, a heart beside the warning. He didn't open it. He set it down and looked at [player_name] as if she were the document.
 
-"Your statement said friends," he said. "Friends said alone toward the water. Somebody edited. Kindness gets people missing." The ugliness in his charm smoothed into something almost gentle and somehow more dangerous. "I'm not calling you a killer. I'm saying the night had more rooms than your paperwork showed."
+"Your statement said friends," he said. "Friends said alone toward the water. Somebody edited. Kindness gets people missing." The ugliness in his charm smoothed into something close to gentle and somehow more dangerous. "I'm not calling you a killer. I'm saying the night had more rooms than your paperwork showed."
 
 She sat on the edge of Renny's bed. Mattress sigh. Rain on glass. "I searched till dawn. Owen said she'd run off. Money, friends, don't put it on a report. I was eighteen. I wanted the version that kept her breathing and the family off the sidewalk."
 
@@ -69,27 +69,31 @@ Will wrote without looking at the page. "Estranged now?"
 
 "He calls. I don't let him up." The kept thing surged: Owen on the pier with a stranger whose posture said business while the festival sang. She had seen it. She had swallowed it. She had left him off the page.
 
-He circled once and stopped at the photo of the two sisters on the pier, wind and sun and bracelet flashing. His finger hovered. "Ellison thinks a bedroom contaminates. She'll side-eye this in the morning." Dry. Almost bitter. "Cho thinks charms are promiscuous. Me? I think people tell the truth faster inside what they lost."
+He circled once and stopped at the photo of the two sisters on the pier, wind and sun and bracelet flashing. His finger hovered. "Ellison thinks a bedroom contaminates. She'll side-eye this in the morning." Dry, with an edge on it. "Cho thinks charms are promiscuous. Me? I think people tell the truth faster inside what they lost."
 
 "You enjoy this."
 
-"I enjoy finishing." He turned, coat open, tired eyes bright. "I don't enjoy sisters vanishing while families smooth the night over. Different appetites. Same mouth." His knuckles flexed against the notebook. "I had another life before cold cases. Folders I don't open when I need to be soft. Sealed." He started to say partner and flinched from the word as if it had teeth. "Today I need what you saw and never wrote. Pier. Owen. The detail that still lives under your tongue."
+"I enjoy finishing." He turned, coat open, tired eyes bright. "I don't enjoy sisters vanishing while families smooth the night over. Different appetites. Same badge." His knuckles flexed against the notebook. "I had another life before cold cases. Folders I don't open when I need to be soft. Sealed." He started to say partner and flinched from the word as if it had teeth. "Today I need what you saw and never wrote. Pier. Owen. The detail that still lives under your tongue."
 
-The lamp buzzed. She could hand him Owen now, a live wire, a name at the water. Or she could keep Owen off the record, push him toward festival witnesses, and buy hours before the family architecture collapsed.
+The lamp buzzed. Owen's name sat under her tongue like a live wire. What she wanted was to push Will toward festival witnesses and buy a few hours before the family architecture collapsed.
 
-"Kids in hallways learn which doors not to open," he said, almost joking. The joke died mid-air, sealed away. He didn't explain. "Ellison wants a morning note. I can write cooperative, personal effects reviewed. I can write amended timeline: Owen Vale at the pier. Or I can write witness pivot, carnival vendors and the 11:40 to 12:15 security gap, and leave your stepfather where you buried him in the paperwork. For now. Remains unidentified. Charm might be hers. I won't kill your sister with a maybe to please a captain."
+"Kids in hallways learn which doors not to open," he said, half joking. The joke died mid-air, sealed away. He didn't explain. "Ellison wants a morning note. Right now it says carnival vendor, fry booth, an 11:40 to 12:15 hole in pier security. I'd rather it said amended timeline: Owen Vale at the pier. Remains unidentified. Charm might be hers. I won't kill your sister with a maybe to please a captain."
 
-They stepped out onto the landing so she could breathe, and the door to Renny's room swung half-shut behind them. Out here the air was only stairwell and rain. Will closed the half-step. Still not touching. Close enough that if she rose onto her toes she'd taste rain on his mouth. The almost hurt. Her body betrayed her by noticing the way his throat moved when he swallowed.
+She needed air. She went out onto the landing, he followed, and she pulled the door shut behind them both.
 
-His coat sleeve brushed her forearm when he shifted, accidental or practiced enough to look it, and heat ran from the contact straight to the base of her spine. [player_name] didn't step back. Neither did he.
+Out here it was only stairwell and rain: old carpet, a bulb that wanted changing, a pipe knocking somewhere below. She put a hand on the banister and let her lungs work.
 
-"You don't have to trust me," Will said, softer now, mouth close enough that the words warmed the air between them. "You only have to decide whether Owen gets tonight or the vendors do. I'll still be standing here either way, wanting the truth, wanting—" He cut himself off with that half-smile that was half wound. "Wanting more than Ellison would approve. That's what happens when you invite a man like me upstairs. Badge, bad history, sealed files I won't open even for you yet."
+Will closed the half-step. Still not touching. Close enough that if she rose onto her toes she'd taste rain on his mouth. Her body betrayed her by noticing the way his jaw moved when he swallowed.
 
-The fog horn called from the water, lower, and her pulse answered it. She could feel Ellison's side-eye already moving inland like weather. She could feel Will waiting, not clean, not safe, charming the way a blade is charming when you're the one who asked it upstairs.
+His coat sleeve brushed her forearm when he shifted, accidental or practiced enough to look it, and heat ran from the contact straight to the base of her spine. [player_name] didn't step back. He stayed exactly where he was.
+
+"You don't have to trust me," Will said, softer now, mouth close enough that the words warmed the air between them. "You only have to give me Owen. I'll still be standing here after, wanting the truth, wanting—" He cut himself off with that half-smile that was half wound. "Wanting more than Ellison would approve. That's what happens when you let a man like me through your door. Badge, bad history, sealed files I won't open even for you yet."
+
+The fog horn called from the water, lower, and her pulse answered it. She could feel Ellison's side-eye already moving inland like weather. She could feel Will waiting, not clean, not safe, charming the way a blade is charming when you're the one who let it in.
 
 Whatever she gave him next wouldn't only move the case. It would move something in her that seven years of quiet had tried to keep still, something low and shameless that had woken the moment his sleeve brushed her arm and refused to go back to sleep.`,
   choices: [
-    { id: "scene3c", text: "Tell Will you saw Owen on the pier that night", textHot: "Tell Will you saw Owen on the pier — put the kept heat in his hands" },
-    { id: "scene3d", text: "Keep Owen off the record — push festival witnesses first", textHot: "Keep Owen off the record — push witnesses while this tension holds" }
+    { id: "scene3c", text: "Tell Will you saw Owen on the pier that night", textHot: "Tell Will you saw Owen on the pier, and watch what that name does to him" },
+    { id: "scene3d", text: "Keep Owen off the record — push festival witnesses first", textHot: "Keep Owen off the page and send Will after the vendors, with Ellison's note due by morning" }
   ]
 };
