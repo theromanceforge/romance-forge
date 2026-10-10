@@ -96,7 +96,7 @@ Hollis stands on his porch with his hands in his pockets and watches the sound f
 
 The night is coming. The first real one in his house. You don't know what tonight will be like. You know you won't sleep. You haven't slept in a strange house in five weeks.
 
-You could ask him to keep you company when you can't. Or you could ask him to keep everything the way it's been: the card on the fridge, breakfast at eight, lights out at eleven.`,
+Down the hall, Lonnie's radio murmurs behind his door. Hollis is at the sink rinsing two mugs. The index card from the Sandpiper's fridge is in your duffel, folded once, where you put it this morning without telling him. BREAKFAST 8. LIGHTS OUT 11.`,
   textHot: `"Stay," you say. "For supper. Sit down and eat it with me, at the table, like a person."
 
 He's holding the onion. He looks at it, then at the table, which has four chairs and has never had two people at it while you've been here.
@@ -107,7 +107,7 @@ He's holding the onion. He looks at it, then at the table, which has four chairs
 
 "Says who?"
 
-"Says a doctor." You take the onion out of his hand, and your fingers close over his for one second before he lets it go, the first time you've touched him on purpose, and neither of you says a word about it. "I'll chop. You do the part you're good at."
+"Says a doctor." You take the onion out of his hand by the root end, careful, and his fingers open around it without touching yours. "I'll chop. You do the part you're good at."
 
 You chop it badly, too big. He looks at the pieces. You say, "I'm an emergency physician, not a surgeon," and he says, "I can tell," and laughs, one breath out through his nose, and you feel it go down your spine.
 
@@ -179,7 +179,7 @@ Hollis stands on the porch with his hands in his pockets. You stand beside him. 
 
 The first night in his house is coming. He's going to be one wall away. You're not going to sleep.
 
-You could ask him to keep you company when you can't. Or ask him to keep everything exactly as it's been: the card on the fridge, breakfast at eight, lights out at eleven, a door between you.`,
+The index card from the Sandpiper's fridge is in your duffel, folded once, where you put it this morning without telling him. LIGHTS OUT 11, it says. It doesn't say which side of the wall.`,
   choices: [
     { id: "scene6f", text: "Ask him to keep you company when you can't sleep", textHot: "Ask him to keep you company when you can't sleep" },
     { id: "scene6l", text: "Ask him to keep the rules exactly as they are", textHot: "Ask him to keep the rules exactly as they are, door and all" }

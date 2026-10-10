@@ -96,7 +96,7 @@ You stand at the window. Lonnie's out on his porch now, a small figure in a cap,
 
 It's Lonnie's house. Lonnie's life. A man of sixty-seven who's ridden out every storm since he was a boy has a right to decide where he'll be when this one comes.
 
-And it's Lonnie, two lots down, in a house that took four feet of water once already, with a porch roof that sags in the middle.`,
+Two lots down, in a house that took four feet of water once already, the porch roof sags in the middle. Downstairs, Hollis hasn't taken his hand off the phone.`,
   textHot: `You don't ask.
 
 You take the grocery bag from him at the top of the stairs and carry it in yourself, and he lets you. Your fingers close on the handles just below his, and he lets go a second later than he has to.
@@ -185,7 +185,7 @@ Out the window, Lonnie's on his porch with a wrench at the boat lift. He looks u
 
 It's Lonnie's house and Lonnie's life. A man of sixty-seven who's ridden out every storm since he was a boy has a right to decide where he'll be for this one.
 
-And it's Lonnie, two lots down, in a house that took four feet of water once already, under a porch roof that sags in the middle.`,
+Two lots down, in a house that took four feet of water once already, the porch roof sags in the middle. Downstairs, Hollis hasn't taken his hand off the phone.`,
   choices: [
     { id: "scene6m", text: "Tell Hollis it's Lonnie's call to make", textHot: "Go down and tell Hollis it's Lonnie's call to make" },
     { id: "scene6a", text: "Help Hollis bring Lonnie in, then sit up with them both", textHot: "Help Hollis bring Lonnie in, then sit up with them both through the night" }

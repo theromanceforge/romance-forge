@@ -98,7 +98,7 @@ He doesn't explain it. His mouth has gone thin.
 
 Lonnie's sixty-seven years old and has the right to choose his own storm. You know exactly what it feels like to be managed when you didn't ask for it.
 
-And Hollis is standing in front of you with his keys in his fist, about to walk back down that road and try again, and his knuckles are white around them.`,
+Hollis is standing in front of you with his keys in his fist, about to walk back down that road and try again, and his knuckles are white around them.`,
   textHot: `"What's eleven minutes?"
 
 You ask at the table, after. He cooked the shrimp and andouille with onion and rice in one pan, red with tomato and smoky from the sausage, and you ate two plates, and then, because you asked him to, he sat down across from you with a glass of water he isn't drinking.
@@ -191,7 +191,7 @@ He doesn't explain it. His mouth has gone thin.
 
 Lonnie's sixty-seven and has the right to choose his own storm. You know what being managed feels like.
 
-And Hollis is standing in front of you with his keys in his fist and that look on his face, a foot away, about to walk back down that road and try again, and you want to put your hand flat on his chest and stop him.`,
+Hollis is standing in front of you with his keys in his fist and that look on his face, a foot away, about to walk back down that road and try again, and you want to put your hand flat on his chest and stop him.`,
   choices: [
     { id: "scene6m", text: "Back Lonnie. You know what being managed feels like", textHot: "Back Lonnie. You know what being managed feels like" },
     { id: "scene6g", text: "Back Hollis and help him make Lonnie come", textHot: "Back Hollis, and walk down that road beside him to make Lonnie come" }

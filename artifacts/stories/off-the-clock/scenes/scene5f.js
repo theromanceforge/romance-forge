@@ -102,12 +102,10 @@ Hollis comes back down the stairs. He stops in the kitchen doorway and looks at 
 
 "What did he say?"
 
-You could tell him. Eight nights. A kitchen chair in the hall.
-
-Or you could let the question go for now, and carry your own things up to his spare room.`,
+Eight nights. A kitchen chair in the hall. It's right behind your teeth. Your duffel is at the foot of the stairs, where he set it down to come and look at you.`,
   textHot: `You pick the thermos lid up off the boards and sit down on the far end of the swing.
 
-It tips. He's a lot heavier than you, and the chains creak, and the swing tilts you toward him on its hooks, and his eyes come open at once, one sock foot hitting the boards. The swing stops. You've slid most of the way down it. Your hip is against his knees.
+It tips. He's a lot heavier than you, and the chains creak, and the swing tilts you toward him on its hooks, and his eyes come open at once, one sock foot hitting the boards. The swing stops. You've slid most of the way down it. Your hip stops an inch from his knees.
 
 "Morning," you say.
 
@@ -119,7 +117,7 @@ He looks at you, at the quilt over him, at the thermos and the grey light, and p
 
 "I was going to be gone before you were up."
 
-"I know that too." You hand him the thermos lid. His fingers close over yours on it, warm from sleep. "You sat outside my door Wednesday night."
+"I know that too." You hand him the thermos lid. He takes it by the edge. "You sat outside my door Wednesday night."
 
 He takes the lid. He screws it onto the thermos, lining up the threads with great care.
 
@@ -129,7 +127,7 @@ He takes the lid. He screws it onto the thermos, lining up the threads with grea
 
 "Five-fifty," you say. "And last night you came back and slept on my swing."
 
-He sits up, and the swing tilts again, the other way, and you put your hand down to catch yourself and it lands flat on his thigh through the quilt. You both look at it. You leave it there one second, two, and feel the muscle go tight under your palm, and take it back.
+He sits up, and the swing tilts again, the other way, and you put your hand down to catch yourself and it stops on the slat an inch from his thigh. You both look at it. Neither of you moves it, and then you do.
 
 Beyond the screen the sound is flat and pewter-colored. Across the road you can hear the ocean, the swells coming in long and slow.
 
@@ -145,9 +143,9 @@ He looks at you, surprised that you've let it go. You haven't, quite.
 
 He's very close. The swing is narrow, and he's sitting up now, his arm along the back of it behind your shoulders without touching them. You could lean back an inch and it'd be around you. You can feel it there in the heat on your neck.
 
-You lean back the inch.
+You lean back half of it.
 
-His arm doesn't move. It stays where it is, against your shoulders now, solid and warm, and his breathing goes uneven, and you turn your head and he's looking down at you from very close, and his eyes go to your mouth and stay.
+His arm doesn't move, and neither do you. There's a strip of air between your shoulders and his sleeve so thin you can feel the heat across it, and his breathing goes uneven, and you turn your head and he's looking down at you from very close, and his eyes go to your mouth and stay.
 
 "[player_name]," he says, low. It's the first time he's used your first name.
 
@@ -201,9 +199,7 @@ Hollis comes down and stops in the kitchen doorway and looks at the empty chair,
 
 "What did he say?"
 
-You could tell him. Eight nights in a kitchen chair.
-
-Or let it go for now, and carry your own things up to his spare room, with your shoulders still warm where his arm was.`,
+Eight nights in a kitchen chair. It's right behind your teeth. Your duffel is at the foot of the stairs, and he's waiting in the doorway with his face shut, and the back of your neck is still hot.`,
   choices: [
     { id: "scene6e", text: "Tell him somebody's sitting up with him tonight", textHot: "Tell him somebody's sitting up with him tonight" },
     { id: "scene6k", text: "Let the question go and pack for his spare room", textHot: "Let the question go and carry your things up to his spare room" }

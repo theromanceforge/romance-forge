@@ -42,7 +42,7 @@ The ocean has changed overnight. It's glassy and slow, and the swells are long a
 
 At eleven he comes up the stairs.
 
-He doesn't knock. He stands on the landing in a T-shirt in the wind with no coat, because you've got his coat, and his face is wind-red and tired and very set.
+He doesn't knock. He stands on the landing in a flannel shirt buttoned to the cuffs and no coat, because you've got his coat, and his face is wind-red and tired and very set.
 
 "Pack," he says.
 
@@ -50,7 +50,7 @@ You look at him.
 
 "The Sandpiper's glass on sticks," he says. "When it comes it'll come straight through that wall. You're at my house. Spare room. Generator. Pack."
 
-He's not asking. He's not going to argue, either; you can see that. He's going to stand there on the landing in a T-shirt until you do it.
+He's not asking. He's not going to argue, either; you can see that. He's going to stand there on the landing in his shirt until you do it.
 
 "Lonnie's in the truck," he says.
 
@@ -74,9 +74,7 @@ Lonnie rolls down the window as you come down the stairs.
 
 You stand at the passenger door with your hand on the handle. Hollis is putting your duffel in the bed of the truck next to Lonnie's cooler. He doesn't look at you over the side of the truck.
 
-You could tell him you missed the rules. That the card on the plate was the first thing you'd read in five weeks that made you want to do what it said.
-
-Or you could get in the truck and keep your silence, and let it go on saying whatever it's been saying for two days.`,
+Your hand is cold on the door handle. Through the back window Lonnie is very carefully studying his radio. Hollis slams the tailgate and comes around to the far side, and across the hood, for the first time in two days, he looks straight at you and waits.`,
   textHot: `You peel the foil back.
 
 A crab cake the size of your palm, more crab than cracker, butter beans cooked soft with ham, half a sweet potato split open with the butter already in it. Still warm. You eat it standing at the counter, every bite, and then sit down on the kitchen floor with the tin in your lap and scrape the bottom with your fork until there's nothing left but shine.
@@ -111,13 +109,13 @@ You don't pack. You sit on the deck in his coat with the collar turned up over y
 
 At eleven he comes up the stairs.
 
-He doesn't knock. He stands on the landing in a T-shirt in the wind, because you've got his coat, his arms bare and goosefleshed and his face wind-red and very set. You look at his arms. You look at his mouth.
+He doesn't knock. He stands on the landing in a flannel shirt in the wind, buttoned to the cuffs, because you've got his coat, his face wind-red and very set. You look at his hands, red with cold. You look at his mouth.
 
 "Pack," he says.
 
 "The Sandpiper's glass on sticks. You're at my house. Spare room. Generator. Pack."
 
-He's going to stand there in a T-shirt until you do.
+He's going to stand there in his shirt until you do.
 
 "Lonnie's in the truck."
 
@@ -127,11 +125,11 @@ He is, in the middle of the bench seat in his cap, a VHF in his lap. He lifts tw
 
 "His porch post's rotted clean through at the bottom. I got up on a ladder at six this morning and made him look at it." Hollis's jaw works. "He wouldn't have heard it from anybody else."
 
-You pack badly. You fold the same sweater twice and forget your toothbrush and go back for it, and the whole time you can hear him out on the landing, not moving, the wind snapping his T-shirt. You come back out with your duffel and stand in the doorway, which puts you one step above him, and your faces are level for the first time.
+You pack badly. You fold the same sweater twice and forget your toothbrush and go back for it, and the whole time you can hear him out on the landing, not moving, the wind snapping his shirttail. You come back out with your duffel and stand in the doorway, which puts you one step above him, and your faces are level for the first time.
 
 He hasn't slept. There are lines under his eyes that weren't there Wednesday.
 
-He reaches for the duffel. You don't let go. For a second you're both holding the strap, your knuckles against his, and he's so close you can smell sawdust and cold and coffee on him, and feel his breath on your mouth. He doesn't step back. You don't either. His eyes go from your eyes to your mouth and stay there, and his hand tightens on the strap over yours until you feel each of his fingers.
+He reaches for the duffel. You don't let go. For a second you're both holding the strap, your hand an inch below his, and he's so close you can smell sawdust and cold and coffee on him, and feel his breath on your mouth. He doesn't step back. You don't either. His eyes go from your eyes to your mouth and stay there, and his hand tightens on the strap above yours until his knuckles go white.
 
 You lean. A quarter inch. So does he.
 
@@ -149,9 +147,7 @@ Lonnie rolls the window down. "Doc. Middle's mine. You get the window."
 
 You stand at the passenger door. Hollis is putting your duffel in the truck bed by Lonnie's cooler, not looking at you over the side.
 
-You could tell him you missed the rules. That his card was the first thing in five weeks that made you want to do what it said.
-
-Or get in the truck and keep your silence, and let it say whatever it's been saying for two days.`,
+Your hand is cold on the door handle. Lonnie is very carefully studying his radio. Hollis slams the tailgate and comes around to the far side, and across the hood, for the first time in two days, he looks straight at you and waits.`,
   choices: [
     { id: "scene6f", text: "Tell him you missed the rules", textHot: "Tell him you missed the rules, right there over the side of the truck" },
     { id: "scene6l", text: "Get in the truck and keep your silence", textHot: "Get in the truck and keep your silence, his coat still on your shoulders" }

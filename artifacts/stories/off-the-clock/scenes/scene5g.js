@@ -155,7 +155,7 @@ The corner of his mouth goes, almost. "All right."
 
 You take the coat off. You hold it out. He takes it by the collar, and you're both holding it, and the wind comes straight through your thin sweater and you shiver, and he sees you shiver.
 
-He steps in. He lifts the coat and puts it around your shoulders again, slowly, from the front, and his hands stay on the lapels, holding it closed at your collarbones. His knuckles are against your skin, just under your throat, and your pulse is going right there against them, and he can feel it. You know he can.
+He steps in. He lifts the coat and puts it around your shoulders again, slowly, from the front, and his hands stay on the lapels, holding it closed at your collarbones, his knuckles a half inch from your throat. Your pulse is going right there, and he's looking at it.
 
 He doesn't let go. He pulls, very slightly, on the lapels. You come forward an inch. Your face is turned up. His is turned down. You can see a little scar in his eyebrow you've never noticed and the grey coming in at his temple.
 
@@ -199,7 +199,7 @@ At two he takes you to his house, old and tall on its pilings on the sound side,
 
 At six the light comes on in Lonnie's kitchen. Hollis is on his own porch watching it, hands in his pockets, and doesn't come in when you call him for supper.
 
-You go out. You stand next to him, close enough that your arm is against his through the coat, and he doesn't move away.
+You go out. You stand next to him, close enough to feel the heat off his arm through the coat without touching, and he doesn't move away.
 
 "I could go get him," he says. "Pick him up and put him in the truck."
 

@@ -127,7 +127,7 @@ He sits up. The quilt falls to his waist. His hair is flat on one side and wild 
 
 "Because you slept on my swing. Because you sat outside my door Wednesday. Because somebody stocked my refrigerator this week and didn't say a word about it. Take the plate, Hollis, my arms are getting tired."
 
-He takes it. His fingers cover yours on the rim for a second. Warm from sleep. Then he has it on his knees, and you sit down on the boards with your back against the rail, close, close enough that your shoulder is by his knee.
+He takes it by the far rim, nowhere near your fingers. Then he has it on his knees, and you sit down on the boards with your back against the rail, close, close enough that your shoulder is by his knee.
 
 He eats it, slow at first, then not slow at all. You watch him the way he's watched you every day for five days, and you see why he does it. He runs the fork through the last of the preserves.
 
