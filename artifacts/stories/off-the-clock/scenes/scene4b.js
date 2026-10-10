@@ -6,7 +6,7 @@ export default {
 
 "His name was Curtis Mabry."
 
-Hollis puts down the bowl he was about to fill. He doesn't sit. He leans his hip against the stove and folds his arms and waits, and the waiting is a kind of room you can walk into.
+Hollis puts down the bowl he was about to fill. He doesn't sit. He leans his hip against the stove and folds his arms and waits. The pot of grits ticks on the cooling burner.
 
 "Forty-six. He roofed houses. He came off a motorcycle on Capital Boulevard at one-thirty on a Tuesday morning, and he hit a light pole with his face."
 
@@ -38,7 +38,7 @@ You wait for it. It's not your fault. You did everything you could. Anybody woul
 
 He doesn't say it.
 
-He looks at you for a long time, and his face isn't soft. It's attentive and nothing else, and you find you can stand it.
+He looks at you for a long time. He keeps his eyes on yours, and he lets you see him do it.
 
 "What did your hand feel like?" he asks.
 
@@ -50,7 +50,7 @@ He nods once. Slowly. Then he looks at the window too, at the dark sound, and hi
 
 "Eleven minutes," he says.
 
-That's all. He doesn't explain it. He doesn't look at you while he says it. It sits there in the kitchen between the stove and the counter, a number with nothing around it.
+He doesn't explain it. He doesn't look at you while he says it. It sits there in the kitchen between the stove and the counter, a number with nothing around it.
 
 "What?" you say.
 
@@ -62,9 +62,9 @@ You eat it. Your hands are shaking a little on the spoon, and he doesn't comment
 
 He drives you home at nine-thirty. In the truck he turns the radio off before it can say anything.
 
-Thursday nothing is different and everything is. The rules. The walk. He walks a half step closer on the sand than he did on Tuesday, and when a dog off its leash comes barreling down the beach at you he puts himself between you and it without breaking stride, and then looks embarrassed about it when the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins.
+Thursday you keep the rules. On the walk he's a half step closer on the sand than he did on Tuesday, and when a dog off its leash comes barreling down the beach at you he puts himself between you and it without breaking stride, and then looks embarrassed about it when the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins.
 
-Neither of you mentions the number. You think about it while he's frying fish. You think about it on the dune walkover at the beach access, sitting in the cold. Eleven minutes. Long enough to do almost anything. Long enough for almost anything to happen.
+Neither of you mentions the number. It's in your head while he fries fish, and on the dune walkover at the beach access where you sit in the cold. Eleven minutes. Long enough to do almost anything. Long enough for almost anything to happen.
 
 Friday the weather radio on his truck's dash starts saying things in its flat voice that make him pull over on the shoulder to listen. The trough is lifting out early. The storm is turning. By three there's a hurricane watch from Cape Lookout to the Virginia line, and the Shoal Market has a line out the door for ice.
 
@@ -77,7 +77,7 @@ Or you could leave it where he put it. And ask him, for once, to sit down at the
 
 "His name was Curtis Mabry."
 
-Hollis sets down the bowl he was about to fill. He doesn't sit. He leans his hip against the stove and folds his arms, and the waiting he does is a room you can walk into.
+Hollis sets down the bowl he was about to fill. He doesn't sit. He leans his hip against the stove and folds his arms and waits. The pot of grits ticks on the cooling burner.
 
 "Forty-six. He roofed houses. He came off a motorcycle on Capital Boulevard at one-thirty on a Tuesday morning and hit a light pole with his face."
 
@@ -107,7 +107,7 @@ You wait for it. It's not your fault. Anybody would have. You've had it from thr
 
 He doesn't say it.
 
-He looks at you a long time. His face isn't soft. It's steady and close and entirely on you, and being looked at like that makes your skin feel too thin.
+He looks at you a long time. His eyes stay on yours, steady and close, and your skin feels too thin.
 
 "What did your hand feel like?" he asks.
 
@@ -119,7 +119,7 @@ He nods once, slowly. Then he looks at the dark window too, and his arms tighten
 
 "Eleven minutes," he says.
 
-That's all. He doesn't look at you while he says it. It sits in the kitchen between you, a number with nothing around it.
+He doesn't look at you while he says it. It sits in the kitchen between you, a number with nothing around it.
 
 "What?"
 
@@ -131,9 +131,9 @@ You eat. Your hands shake on the spoon. He stays at the stove until you're done,
 
 He drives you home at nine-thirty. In the truck he turns the radio off before it can say anything, and the dark cab is very small, and you're aware of every inch of the seat between you.
 
-Thursday nothing is different and everything is. On the walk he's a half step closer than on Tuesday. When a dog comes barreling down the beach he puts himself between you and it without breaking stride, his arm out across in front of you, close enough that you feel the warmth of it and not the arm. Then the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins, and Hollis steps away and looks at the ocean, and his ears have gone red.
+Thursday you keep the rules. On the walk he's a half step closer than on Tuesday. When a dog comes barreling down the beach he puts himself between you and it without breaking stride, his arm out across in front of you, close enough that you feel the warmth of it and not the arm. Then the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins, and Hollis steps away and looks at the ocean, and his ears have gone red.
 
-Neither of you mentions the number. You think about it while he fries fish, watching his forearms. You think about it at night with the lamps off, which is new; you used to think about Bay Three. Eleven minutes. Long enough for almost anything to happen.
+Neither of you mentions the number. It's in your head while he fries fish and you watch his forearms, and at night with the lamps off, where Bay Three used to be. Eleven minutes. Long enough for almost anything to happen.
 
 Friday the weather radio on his dash says things that make him pull onto the shoulder to listen. The trough is lifting out early. The storm is turning. By three there's a hurricane watch from Cape Lookout to the Virginia line, and the Shoal Market line runs out the door for ice.
 

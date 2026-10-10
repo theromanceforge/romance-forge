@@ -8,7 +8,7 @@ He's at the sink with your bowl under the tap. He finishes rinsing it. He sets i
 
 "Because I don't."
 
-"That's not a reason. That's a sentence."
+"That's a sentence. I asked for a reason."
 
 "It's the one I've got." He takes his keys off the hook by the door. "I'll run you home."
 
@@ -89,7 +89,7 @@ He's at the sink with your bowl under the tap. He finishes rinsing it and sets i
 
 "Because I don't."
 
-"That's not a reason. That's a sentence."
+"That's a sentence. I asked for a reason."
 
 "It's the one I've got." He takes his keys off the hook. "I'll run you home."
 
@@ -147,7 +147,7 @@ It's small. A man walking stops walking. His eyes go somewhere you can't follow,
 
 "On three," he says, and counts, and you lift together. When the sheet slides onto the bed his hand lands on the edge an inch from yours. Neither of you moves. You can feel the heat of it in that inch, and his eyes drop to the space between your fingers and stay there, and then he takes his hand back like it costs him something.
 
-Eleven more. Neither of you says the word again. You're careful where you put your hands, and so is he, and the care is worse than touching would be.
+Eleven more. Neither of you says the word again. You're careful where you put your hands, and so is he.
 
 On the bridge back the water is wind-scraped blue and full of whitecaps. A long line of cars comes the other way, off the island, bikes on the back and coolers on the roofs. You count them and stop yourself at nine.
 

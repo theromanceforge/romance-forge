@@ -42,7 +42,7 @@ You don't touch it. You stand there with the door open.
 
 "Not that one," he says behind you.
 
-You didn't hear him come down the hall. He's standing by the barometer with a dish towel in his hand. His voice isn't angry. It's very quiet, the quietest you've heard it.
+You didn't hear him come down the hall. He's standing by the barometer with a dish towel in his hand. His voice is very quiet, the quietest you've heard it.
 
 "I wasn't going to."
 
@@ -70,7 +70,7 @@ That almost gets a laugh out of you. Not quite.
 
 The barometer says thirty point oh and falling. He looks at it, and you watch him read it like a face.
 
-You think about Bay Three. You think about the forty-one seconds and the camera in the corner of the room, and how you've told nobody here a single word about it, and how he's standing in his own hallway being asked to bleed in front of a woman who hasn't once gone first.
+Bay Three comes up in you: the forty-one seconds, the camera in the corner of the room. You've told nobody here a single word about it, and he's standing in his own hallway being asked to bleed in front of a woman who hasn't once gone first.
 
 You could offer him a deal. You won't try to fix him, if he'll quit trying to fix you.
 
@@ -139,7 +139,7 @@ It almost gets a laugh out of you.
 
 He takes his hand off the door, slowly, and the space where his arm was goes cold. He doesn't step back. Neither do you. The barometer says thirty point oh and falling, and he glances at it, and you watch him read it like a face, and then he looks back at yours and reads that too.
 
-You think about Bay Three. The forty-one seconds, the camera in the corner. You've told nobody here a single word, and he's standing in his own hallway being asked to bleed for a woman who hasn't gone first.
+Bay Three comes up in you. The forty-one seconds, the camera in the corner. You've told nobody here a single word, and he's standing in his own hallway being asked to bleed for a woman who hasn't gone first.
 
 You could offer him a deal. You won't fix him, if he quits fixing you.
 

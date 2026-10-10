@@ -28,7 +28,7 @@ The man on the deck is about forty, in a canvas jacket with the sleeves pushed u
 
 "Doctor," you say, and hate yourself a little for it.
 
-"Doctor." He writes something on the clipboard. That's all.
+"Doctor." He writes something on the clipboard and goes back to the latch.
 
 You follow him out, because it's your deck, technically. The wind off the water has an edge to it this morning, and the sea oats on the dune all lean the same way.
 

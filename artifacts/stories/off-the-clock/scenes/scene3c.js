@@ -10,7 +10,7 @@ The Peer Review Committee will convene on Monday, November 2, at 7:30 a.m. in Co
 
 You read it the way you'd read a CT report on yourself. Then you read the last part again. Whether care met the applicable standard.
 
-That's the question they're allowed to answer. It isn't the one you lie awake on.
+That's the only question they're allowed to answer.
 
 The applicable standard says you place the scalpel, you make the cut, you get the tube in. The standard has no column for forty-one seconds with your hand not moving and Priya saying your name. It doesn't ask what would have happened if your hand had moved on the first second. Nobody can tell you that. You've known it for five weeks, and you've been waiting for somebody official to tell you anyway.
 
@@ -48,7 +48,7 @@ The nurse who called me said there were three doctors with him at the end. One w
 
 You stop.
 
-It isn't a decision. Your eyes stop. The letter is still in your hand and you can see the next word and you can't make your eyes go to it, and then your chest closes like a fist.
+Your eyes stop on their own. The letter is still in your hand and you can see the next word and you can't make your eyes go to it, and then your chest closes like a fist.
 
 HR 130s. You can feel it in your neck. Resp rate up. Tingling in your hands, both hands, which is hyperventilation, which is a panic attack, which you know, because you have diagnosed this four hundred times in drunk college students and new fathers and a state trooper once, and knowing doesn't do a thing.
 
@@ -89,7 +89,7 @@ The Peer Review Committee will convene on Monday, November 2, at 7:30 a.m. in Co
 
 You read it the way you'd read a CT report on yourself, and then the last part again. Whether care met the applicable standard.
 
-That's the question they're allowed to answer. It isn't the one that keeps you awake.
+That's the only question they're allowed to answer.
 
 The standard has no line for forty-one seconds with your hand not moving and Priya saying your name. It doesn't say what would have happened if your hand had moved on the first second. Nobody can say. You've known it for five weeks, and you've been waiting for somebody official to say it anyway.
 

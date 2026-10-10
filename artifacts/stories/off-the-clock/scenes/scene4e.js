@@ -34,7 +34,7 @@ You get to two. You stop.
 
 "That's fine," he says. "Out. Two, three, four, five, six."
 
-You don't follow him. You listen to him do it. The stove clock says 7:06. The refrigerator hums. He does it again, the same way, and again, the same, so that after a while the count stops being words and turns into a kind of weather in the room, something that's just happening, like the wind on the glass.
+You don't follow him. You listen to him do it. The stove clock says 7:06. The refrigerator hums. He does it again, the same way, and again, the same, until the count stops being words and runs under everything, steady as the refrigerator hum.
 
 On the fifth one you get to three.
 
@@ -129,7 +129,7 @@ You get to two and stop.
 
 "That's fine. Out. Two, three, four, five, six."
 
-You listen to him do it. The stove clock says 7:06. The refrigerator hums at your back. The wind leans on the glass and lets go. He does it again, the same, and again, until the count stops being words and becomes weather in the room. You find yourself watching his mouth shape the numbers.
+You listen to him do it. The stove clock says 7:06. The refrigerator hums at your back. The wind leans on the glass and lets go. He does it again, the same, and again, until the count stops being words and runs under everything like the refrigerator hum. You find yourself watching his mouth shape the numbers.
 
 On the fifth one you get to three. On the seventh, four, then the hold, which is terrible, then out, and you run dry at four and he keeps going, five, six, carrying it the rest of the way for you.
 
@@ -183,7 +183,7 @@ His eyes go to it, then back to you.
 
 He leaves it. The screen goes dark on its own, and his hand tightens around yours for a second, like he's glad.
 
-You sit on the floor with him for a long time. Neither of you lets go. You could move your thumb the way he moved his. You think about it. You think about the sound he'd make. You don't, and the not doing it hums between your palms.
+You sit on the floor with him for a long time. Neither of you lets go. You could move your thumb the way he moved his. You picture the sound he'd make. You don't, and the not doing it hums between your palms.
 
 On the counter, the foil has quit steaming. Chicken and pastry, he says, when you ask. His aunt's way. It'll heat up.
 

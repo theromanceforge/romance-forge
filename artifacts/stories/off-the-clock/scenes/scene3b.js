@@ -61,7 +61,7 @@ Six percent.
 
 You don't hear the truck. You hear the gravel, and then you hear him walking out the dock, not fast, every board taking his weight. He stops behind you. You don't turn around.
 
-"Lonnie," he says. It isn't a question.
+"Lonnie," he says.
 
 "Lonnie."
 

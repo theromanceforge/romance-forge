@@ -4,7 +4,7 @@ export default {
   title: "Porch Swing",
   text: `You give him the phone back before you leave the dock. You don't hand it to him. You put it in the pocket of his coat, which you're wearing, and he watches you do it and says nothing, and that's the deal.
 
-He follows your car home in the truck. Three miles of his headlights filling your rearview mirror, steady, never closer and never farther. You've been followed home by a man exactly once before, a resident who wanted to talk about his evaluation, and you called security. This is different. You keep checking that the headlights are still there.
+He follows your car home in the truck. Three miles of his headlights filling your rearview mirror, steady, never closer and never farther. You've been followed home by a man exactly once before, a resident who wanted to talk about his evaluation, and you called security. Tonight you keep checking that the headlights are still there.
 
 At the top of the Sandpiper stairs you take the coat off and hold it out. He takes it. The phone's weight swings in the pocket.
 
@@ -127,7 +127,7 @@ His voice in the dark is lower than in daylight. You feel it on the back of your
 
 Longer. "Most of them."
 
-You think about saying come in. You think about it very specifically: the sound the door would make, the cold of his hands, how the bed would tip. You don't say it. He doesn't move. Somewhere in there the wind plays its note again, and the quilt is heavy, and then it's grey in the room and there are gulls.
+Come in. You get as far as the shape of it: the sound the door would make, the cold of his hands, how the bed would tip. You don't say it. He doesn't move. Somewhere in there the wind plays its note again, and the quilt is heavy, and then it's grey in the room and there are gulls.
 
 He's gone. On the nightstand, on the back of a Gaskins work order:
 

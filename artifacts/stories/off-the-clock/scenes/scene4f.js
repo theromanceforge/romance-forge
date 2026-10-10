@@ -33,7 +33,7 @@ You don't know.
 
 You were looking at his neck.
 
-The chart voice comes up and tries to help. Pt unresponsive on arrival. GCS 6. You shove it back down. That isn't the question. That's the only kind of question you've ever known how to answer.
+The chart voice comes up and tries to help. Pt unresponsive on arrival. GCS 6. You shove it back down. It has an answer for everything in that bay except his hands.
 
 At some point you get up off the floor. You eat four bites of what's on the plate, which is chicken and pastry and still a little warm in the middle, and you put the rest in the refrigerator next to the slaw from Tuesday. You don't call 4471. You look at it on the magnet for a long time.
 
@@ -110,7 +110,7 @@ You don't know.
 
 You were looking at his neck.
 
-The chart voice tries to help. Pt unresponsive on arrival. GCS 6. You shove it down. That isn't the question.
+The chart voice tries to help. Pt unresponsive on arrival. GCS 6. You shove it down. It has nothing on his hands.
 
 You eat four bites of chicken and pastry, still warm in the middle, standing at the counter. You don't call 4471. You look at the number on the magnet for a long time, and you think about his voice saying it, and what it would sound like at eleven at night on the other end of a line.
 

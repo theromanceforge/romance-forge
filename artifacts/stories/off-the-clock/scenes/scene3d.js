@@ -67,7 +67,7 @@ Lonnie doesn't answer right away. A truck goes by on the road, and the driver li
 
 "He quit for a reason, Doc," he says finally. "That's all I'll say about it. That's his."
 
-You think about the phone in the safe behind you, behind the wall, face-down on the top shelf where he set it so carefully. You think about the way he walked past the fire station this morning without looking at it, not once, which takes a kind of effort you recognize.
+Your phone is in the safe behind the wall, face-down on the top shelf where he set it so carefully. This morning he walked past the fire station without looking at it, not once. You know how much work it is to not look at a building.
 
 The weather radio starts over from the top. Hurricane Celeste.
 
@@ -141,7 +141,7 @@ A truck goes by. Two fingers off the wheel. Lonnie lifts two back.
 
 "He quit for a reason, Doc," he says. "That's all I'll say. That's his."
 
-You think about his hands on the safe, how careful they were with your phone. You think about the way he walked past the fire station this morning and never once looked at it. You know what it takes not to look at something, and the knowing makes you want to touch him, which you don't let yourself think about for long.
+His hands on the safe were so careful with your phone. This morning he walked past the fire station and never once looked at it. You know how much work it is to not look at a building, and you want to put your hand on his arm, and you keep your hands around the crackers.
 
 The weather radio starts again from the top. Hurricane Celeste.
 
