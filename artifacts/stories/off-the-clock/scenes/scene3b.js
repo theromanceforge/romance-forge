@@ -151,7 +151,7 @@ The channel marker blinks. You can feel him behind you deciding what to say and 
 
 "How did you know I was here?"
 
-"I drive the road at night. Check the empty houses." A beat. "Your car's in my lot."
+"I drive the road at night. Check the empty houses." He waits. "Your car's in my lot."
 
 The screen goes dark in your hand. In the dark you're a person on a dock in October with no coat, and you're cold all the way in, and you've been shaking for a while without noticing.
 

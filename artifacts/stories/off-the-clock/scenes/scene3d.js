@@ -8,7 +8,7 @@ At six-forty you take it out of the drawer and put on your shoes.
 
 The rental office is a mile up the main road, past the shuttered surf shop, the Shoal Market with its CLOSED sign still up, and a church with a sign out front that says OYSTER ROAST NOV 7 / ALL WELCOME / BRING A KNIFE. There's no shoulder, so you walk on the white line. Two cars pass the whole way. Both of them slow down to look at you, and one of the drivers lifts two fingers off the steering wheel, and you lift a hand back because it seems to be the rule.
 
-The office is a low cedar building with a gravel lot and a porch with two rockers. Next door, the volunteer fire station: two bay doors, one of them up, a pumper inside with its chrome dull in the early light. PELICAN SHOAL VFD, EST. 1961.
+The office is a low cedar building with a gravel lot and a porch with two rockers. Next door, the volunteer fire station: one bay, its door rolled up, a pumper inside with its chrome dull in the early light. PELICAN SHOAL VFD, EST. 1961.
 
 Hollis's truck is in the lot. He's on the porch with a key in the lock and a coffee in his other hand, and he turns around at the sound of your shoes on the gravel.
 
@@ -78,7 +78,7 @@ At six-forty you take it out of the drawer and put on your shoes.
 
 The rental office is a mile up the main road, past the shuttered surf shop, the Shoal Market with its CLOSED sign still up, and a church sign that says OYSTER ROAST NOV 7 / ALL WELCOME / BRING A KNIFE. No shoulder, so you walk the white line. Two cars pass. One driver lifts two fingers off the wheel, and you lift a hand back because it seems to be the rule.
 
-Next door to the office is the volunteer fire station, one bay door up, a pumper inside with its chrome dull in the early light. PELICAN SHOAL VFD, EST. 1961.
+Next door to the office is the volunteer fire station, one bay with its door rolled up, a pumper inside with its chrome dull in the early light. PELICAN SHOAL VFD, EST. 1961.
 
 Hollis is on the office porch with a key in the lock and a coffee in his other hand. He turns at the sound of your shoes on the gravel, and his whole body goes still in a way that makes your pulse jump.
 
