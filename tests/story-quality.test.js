@@ -11,6 +11,8 @@
  *   - empty text / textHot
  *   - a minor (name, age, childhood cue, or her objects) within one paragraph of
  *     explicit content, or near sensual / attraction language (MINOR_ALLOW below)
+ *   - "family on stage" (a sibling of the LI or heroine, FAMILY_NAMES) near
+ *     sensual / attraction language
  * Short scenes and long sentences are reported as warnings only (for now).
  *
  * Known false positives are allowlisted explicitly below (sentence substrings).
@@ -22,7 +24,7 @@ import {
   STORY_IDS, loadStoryScenes, repeatedPadding, findMetaHits, findLabelMeta,
   findOldNames, isTruncatedLabel, endingNamePatterns, wc, splitParagraphs, splitSentences,
 } from '../scripts/lib/story-quality.mjs';
-import { minorProximityHits, HEAT_TERMS, isHeat } from '../scripts/lib/minor-proximity.mjs';
+import { minorProximityHits, HEAT_TERMS, isHeat, MINOR_NAMES, FAMILY_NAMES } from '../scripts/lib/minor-proximity.mjs';
 
 /* ------------------------------------------------------------------------- *
  * MINOR-PROXIMITY HARD CHECK — reviewer-auditable config lives in
@@ -44,6 +46,19 @@ import { minorProximityHits, HEAT_TERMS, isHeat } from '../scripts/lib/minor-pro
  * QB: Clara is 21 now (canon) and was 6 at the accident. Adult Clara by name
  * counts only for the EXPLICIT rule; HEAT needs Clara's childhood (Clara + six /
  * kid / school / small hands / "when she was", schoolbooks, "I raised Clara").
+ *   FAMILY rule (any age): a sibling of the love interest or of the heroine who
+ *     is named / speaking / referred to ("his sister") in a paragraph is "family
+ *     on stage". FAIL if HEAT_TERMS appear within ±1 paragraph in Hot, or in the
+ *     same paragraph in Warm. Two paragraphs away passes ("Clara's car in the
+ *     drive" two paragraphs from a kiss is fine; the next paragraph is not).
+ *
+ * Per-story config (scripts/lib/minor-proximity.mjs), side by side:
+ *   MINOR_NAMES  — minors in the cast (QB: Clara as a child; SK: Renny/Irene).
+ *   FAMILY_NAMES — siblings of the LI / heroine, from each PREMISE.md cast table:
+ *     until-the-quiet-breaks: Clara (John's younger sister, 21)
+ *     what-the-sister-kept:   Renny / Irene / Renee (the heroine's younger sister)
+ *     the-living-key, the-soft-alibi (and tin-star-cold-night): none — no sibling
+ *     of the LI or heroine in the cast.
  * The ONLY way past it is an explicit MINOR_ALLOW entry with a real reason.
  * Keep this list tiny.
  * ------------------------------------------------------------------------- */
@@ -236,7 +251,11 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
     expect(minorProximityHits(sk, 't', 'textHot', `${memory}\n\nRain.\n\n${heat}`)).toHaveLength(0);
     const named = 'Will said Renny was still unconfirmed.';
     expect(minorProximityHits(sk, 't', 'textHot', `${named}\n\n${heat}`)).toHaveLength(1);
-    expect(minorProximityHits(sk, 't', 'text', `${named} ${heat}`)).toHaveLength(0);
+    // a bare name in Warm is not a HEAT-rule marker…
+    expect(minorProximityHits(sk, 't', 'text', `${named} ${heat}`).filter((h) => h.rule === 'heat')).toHaveLength(0);
+    // …but Renny is the heroine's sister, so the FAMILY rule catches it (same paragraph)
+    expect(minorProximityHits(sk, 't', 'text', `${named} ${heat}`).map((h) => h.rule)).toEqual(['family']);
+    expect(minorProximityHits(sk, 't', 'text', `${named}\n\n${heat}`)).toHaveLength(0);
     // her objects
     const photo = 'The charm photograph lay face-up between them.';
     expect(minorProximityHits(sk, 't', 'textHot', `${photo}\n\nHis voice felt like fingers at the nape.`)).toHaveLength(1);
@@ -248,14 +267,48 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
   it('QB: adult Clara by name is not a HEAT marker; Clara\'s childhood is (self-test)', () => {
     const qb = 'until-the-quiet-breaks';
     const heat = 'Her body was already leaning toward him.';
-    expect(minorProximityHits(qb, 't', 'textHot', `Clara set the stack on the counter.\n\n${heat}`)).toHaveLength(0);
-    expect(minorProximityHits(qb, 't', 'textHot', `Clara tossed her an apron, twenty-one going on forty.\n\n${heat}`)).toHaveLength(0);
+    const heatRule = (t) => minorProximityHits(qb, 't', 'textHot', t).filter((h) => h.rule === 'heat');
+    // adult Clara is not a minor marker (the FAMILY rule covers her as John's sister; see below)
+    expect(heatRule(`Clara set the stack on the counter.\n\n${heat}`)).toHaveLength(0);
+    expect(heatRule(`Clara tossed her an apron, twenty-one going on forty.\n\n${heat}`)).toHaveLength(0);
     for (const kid of ['Clara was six that winter.', 'Clara was a kid then, small hands in his.', 'When she was little, Clara slept in the booth.',
       'Clara drew in her schoolbooks.', 'I raised Clara beside the diner lights.', 'I kept this place alive after our mother stopped being someone we could reach.']) {
       expect(minorProximityHits(qb, 't', 'textHot', `${kid}\n\n${heat}`), kid).toHaveLength(1);
     }
     // adult Clara by name still may not sit next to explicit content
     expect(minorProximityHits(qb, 't', 'text', 'Clara read the ledger.\n\nShe was wet for him.')).toHaveLength(1);
+  });
+
+  it('FAMILY_NAMES: every checked story has an entry next to MINOR_NAMES (self-test)', () => {
+    for (const id of STORY_IDS) {
+      expect(Array.isArray(FAMILY_NAMES[id]), `FAMILY_NAMES.${id}`).toBe(true);
+      expect(Array.isArray(MINOR_NAMES[id]), `MINOR_NAMES.${id}`).toBe(true);
+    }
+    expect(FAMILY_NAMES['until-the-quiet-breaks']).toEqual(['Clara']);
+    expect(FAMILY_NAMES['what-the-sister-kept']).toEqual(expect.arrayContaining(['Renny', 'Irene']));
+  });
+
+  it('FAMILY rule: sibling on stage — Hot ±1 fails, two paragraphs away passes; Warm same paragraph only (self-test)', () => {
+    const qb = 'until-the-quiet-breaks';
+    const kiss = 'He kissed her against the door.';
+    const car = "Clara's car sat in the drive.";
+    const fam = (f, t) => minorProximityHits(qb, 't', f, t).filter((h) => h.rule === 'family');
+    expect(fam('textHot', `${car}\n\n${kiss}`)).toHaveLength(1);
+    expect(fam('textHot', `${kiss}\n\n${car}`)).toHaveLength(1);
+    expect(fam('textHot', `${car}\n\nRain on the slate.\n\n${kiss}`)).toHaveLength(0);
+    expect(fam('text', `${car}\n\n${kiss}`)).toHaveLength(0);
+    expect(fam('text', `${car} ${kiss}`)).toHaveLength(1);
+    // speaking / referred to also counts
+    expect(fam('textHot', `"Five minutes," Clara called down the stairwell.\n\nShe nodded against his mouth.`)).toHaveLength(1);
+    expect(fam('text', 'I want my sister shielded, and I want to kiss you.')).toHaveLength(1);
+    // no heat, no hit; stories without siblings never fire
+    expect(fam('textHot', `${car}\n\nHe poured the coffee.`)).toHaveLength(0);
+    expect(minorProximityHits('the-soft-alibi', 't', 'textHot', `Vivienne's car sat in the drive.\n\n${kiss}`)).toHaveLength(0);
+    // calibration: speaking aloud, a lighter's "kiss", a sibling's peck on the cheek are not heat
+    for (const t of ['"Read it with your mouth," Clara said.', 'A lighter\'s kiss, a phone dying.', "She kissed John's cheek and taped up a sketch.",
+      'Her body leaned toward the door without permission.', 'Unfinished questions pressed against her ribs.']) {
+      expect(fam('text', `Clara was there. ${t}`), t).toHaveLength(0);
+    }
   });
 
   describe('real past text (fixtures = verbatim `git show` of the old scene files)', () => {
@@ -274,7 +327,18 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
 
     it('pre-Editor 58a06c8 QB scene2a Hot ("our mother … we" next to the remembered-sex lines) fails', async () => {
       const s = await load('qb-scene2a-58a06c8');
-      expect(idx('until-the-quiet-breaks', s, 'textHot')).toEqual([15]);
+      expect(idx('until-the-quiet-breaks', s, 'textHot')).toEqual(expect.arrayContaining([15]));
+    });
+
+    it('pre-Editor 58a06c8 QB scene2a: every family-on-stage spot Editor fixed (c8d25ab) fails', async () => {
+      const s = await load('qb-scene2a-58a06c8');
+      const fam = (f) => minorProximityHits('until-the-quiet-breaks', s.id, f, s[f]).filter((h) => h.rule === 'family')
+        .map((h) => [h.paragraphIndex, h.at]);
+      // Hot #11-12: "Clara found papers," he said … close enough that she felt his breath on her temple (+ "old ache of almost" at #10)
+      // Hot #32: "Clara's voice rose again, closer." in the paragraph after "A flicker of grey-eyed heat"
+      expect(fam('textHot')).toEqual([[11, 10], [12, 11], [32, 31]]);
+      // Warm #26: "What Clara found." in the near-touch paragraph (Editor: "What the papers say.")
+      expect(fam('text')).toEqual([[26, 26]]);
     });
 
     it('pre-Editor 58a06c8 SK scene1 (charm bag beside the warm chain; anchor beside "where his finger had been") fails', async () => {
@@ -283,11 +347,14 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
       expect(idx('what-the-sister-kept', s, 'text')).toEqual([27]);
     });
 
-    it('pre-Editor 58a06c8 QB scene2b: Editor\'s edits there space ADULT Clara (21) and her sketches from heat — not minor markers by canon', async () => {
-      // Not flagged by design: flagging adult Clara / her charcoal would block ~60 ordinary
-      // adult-Clara paragraphs in the live tree (e.g. 3a "twenty-one going on forty").
+    it('pre-Editor 58a06c8 QB scene2b: adult Clara is not a MINOR marker there, but every family-on-stage spot Editor fixed fails', async () => {
       const s = await load('qb-scene2b-58a06c8');
-      expect(idx('until-the-quiet-breaks', s, 'textHot')).toEqual([]);
+      const hits = minorProximityHits('until-the-quiet-breaks', s.id, 'textHot', s.textHot);
+      expect(hits.filter((h) => h.rule !== 'family')).toEqual([]);
+      // #11 "Clara won't forgive a half-measure" next to "a way to hide how her body leaned toward Market Street" (#10)
+      // #24 Clara's sketches/papers paragraph next to the attraction paragraph (#23)
+      // #31 "Soft footsteps … Clara didn't appear, but her presence pressed the air" next to the heat paragraph (#32)
+      expect(hits.map((h) => [h.paragraphIndex, h.at])).toEqual([[11, 10], [24, 23], [31, 32]]);
     });
 
     it('the current tree versions of the same scenes pass', () => {

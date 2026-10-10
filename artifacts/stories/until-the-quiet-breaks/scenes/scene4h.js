@@ -59,7 +59,7 @@ She lifted her face. Almost a kiss. A shared breath instead, more intimate for t
 
 "I hated how tidy the town's story was," John said, voice wrecked. "I hated that believing it kept the diner open. I hated waking hard for a ghost. And I hate how good your hand feels right now while we rebuild the theft, because it means the quiet didn't kill this. It only delayed it."
 
-She told him, carefully, about the weight of Henry's request without every ugly noun. She had been asked to carry a cleaner shape so he could become a man without watching ruin swallow the Shaw name. She had said yes. Saying yes hadn't stopped her wanting him on the platform. Practicing ambition had been a second full-time job under the first.
+She told him, carefully, about the weight of Henry's request without every ugly noun. She had been asked to carry a cleaner shape so he could become a man without watching ruin swallow the Shaw name. She had said yes. Saying yes hadn't stopped her loving him on the platform. Practicing ambition had been a second full-time job under the first.
 
 In the front room, Clara's laugh pealed and then cut off mid-note.
 
@@ -79,9 +79,9 @@ John didn't answer his sister. He waited on [player_name].
 
 Clara exhaled hard and went toward the front, her hand hovering over the lock.
 
-John turned [player_name] toward him in the hall's shadow for one last private second and dragged his thumb across her lower lip, a filthy promise, a kiss still owed. "I waited fifteen years for a train that might bring you back," he whispered. "I can wait two more minutes for your answer. But not for another Shaw silence dressed as strategy while your hand still smells like me."
+John turned [player_name] toward him in the hall's shadow for one last private second and dragged his thumb across her lower lip, a promise still owed. "I waited fifteen years for a train that might bring you back," he whispered. "I can wait two more minutes for your answer. But not for another Shaw silence dressed as strategy."
 
-Rain intensified on the roof. The knock still echoed in the frame of the blue door, and his thumb rested on her lip, and Clara's hand waited on the lock.`,
+Rain intensified on the roof. The knock still echoed in the frame of the blue door, and out front, Clara's hand waited on the lock.`,
   choices: [
     { id: "scene5o", text: "Open the blue door together — face whoever knocks", textHot: "Open the blue door together — face whoever knocks with desire still unfinished between you" },
     { id: "scene5p", text: "Lock it — finish rebuilding the night before any uncle enters", textHot: "Lock it — finish rebuilding the night with mouths and memory before any uncle enters" }

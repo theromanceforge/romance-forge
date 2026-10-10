@@ -28,7 +28,9 @@ He kissed her. Slow, coffee-bitter, unfinished. Then he rested his forehead agai
 
 "If I finish it this morning," she said carefully, "I'm not asking the vow to be kind. I'm asking it to survive the ledger in the same breath. If I keep what remains one more day, I'm not protecting Henry. I'm putting love before paper. That day might save us. Or it might give the wound one more soft hour before it learns its real name."
 
-John's thumb stroked her pulse at the throat. "This morning means we walk into Willow, or Clara's room, or Henry's kitchen with love already spoken and what ugly words still need saying right behind it. No corridor where I get to pretend the vow erased the winter."
+John's thumb stroked her pulse at the throat.
+
+"This morning means we walk into Willow, or Clara's room, or Henry's kitchen with love already spoken and what ugly words still need saying right behind it. No corridor where I get to pretend the vow erased the winter."
 
 "One more day means I hold you through a full turn of Market Street light while what remains waits in your coat. I'll take that day if you offer it. But I won't pretend it's mercy forever. Clara found papers. Henry's letter cracked what was left. My body knows you're here. My name still needs what truth we haven't finished."
 

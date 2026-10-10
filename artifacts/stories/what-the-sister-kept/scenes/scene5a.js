@@ -42,7 +42,7 @@ Ellison's jaw tightened at her first name used like a dare. "Partnership isn't a
 
 The office hummed with fluorescent honesty and human heat. [player_name]'s palms were damp against her thighs. Will watched her like a man who'd already decided she mattered more than was safe for either of them, and who would still dig if she walked. Ellison watched like a fuse waiting for a match.
 
-One path meant leaning into Will: the pier night finally spoken where it could become evidence instead of shame, Renny's locked secrets opened under his notebook and Ellison's reluctant seal. The other meant holding the line, family first, one more night of protection that might already be poison, while access bled out of the room and rumor sprinted ahead of science.
+One path meant trusting Will: the pier night finally spoken where it could become evidence instead of shame, Renny's locked secrets opened under his notebook and Ellison's reluctant seal. The other meant holding the line, family first, one more night of protection that might already be poison, while access bled out of the room and rumor sprinted ahead of science.
 
 The shelf clock ticked like a second interrogation she hadn't agreed to and couldn't postpone. The kept secret pressed its whole weight into her mouth.`,
   textHot: `Captain Mara Ellison's office smelled like policy ink, reheated coffee and rain on wool. Under that was the low animal thrum of two people who shouldn't want each other this hard under a captain's eye.

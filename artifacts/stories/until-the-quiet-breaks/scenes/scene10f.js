@@ -46,7 +46,9 @@ When the last customer left, John locked the blue door from inside and leaned hi
 
 "I used to think forgiving him meant pretending none of it happened," he said. "Tonight I think it means refusing to let the worst day own every day after. You taught me that, coming back with your spine intact."
 
-She crossed the floor and kissed him against the door that stuck. Coffee and metal and the salt of a long day. "I left once to protect you. I'm staying because protection without truth was never protection. Henry gets his smaller chair. We get each other. Clara gets to keep rewriting without me smoothing her sentences. That's an ending I can sleep inside."
+She crossed the floor and kissed him against the door that stuck. Coffee and metal and the salt of a long day.
+
+"I left once to protect you. I'm staying because protection without truth was never protection. Henry gets his smaller chair. We get each other. Clara gets to keep rewriting without me smoothing her sentences. That's an ending I can sleep inside."
 
 John's arms banded around her. Outside, Somerton settled into its night noises. Willow Lane waited with a thinner quiet and a man learning how to be useful without being sovereign. The letter that had cracked everything open had done its work. What grew in the break was not pretty. But it was theirs.
 
@@ -59,7 +61,7 @@ She went. The stairs creaked like a house learning a new language. Above the din
 "I love you," she answered, and she meant the work of it. The Sundays at Willow, the chore lists, the blue door, the smaller chair, the refusal to resurrect the lie.
 
 Outside, freight shifted in the yard. Inside, John's mouth found hers in the dark above Market Street. Somerton would learn, one open morning at a time, that the Shaw quiet had broken into something that could finally hold the truth without choking on it.`,
-  textHot: `Willow Lane smelled of wet boxwood and woodsmoke the morning forgiveness became furniture. [player_name]'s mouth still felt swollen. John had kissed her hard in the upstairs hall before they came down, and she kept the heat of it under her skin. This room needed something else.
+  textHot: `Willow Lane smelled of wet boxwood and woodsmoke the morning forgiveness became furniture. [player_name] kept the upstairs hall to herself. This room needed something else.
 
 Henry sat in the smaller chair on purpose. The old armchair beneath the mantel clock stayed empty, like a retired throne. The papers lay face-up. Clara watched from the doorway with charcoal under her nails and no patience for pretty lies.
 

@@ -10,7 +10,9 @@ Owen was still unnamed on any official page. Her secret pressed her tongue while
 
 Will found her by the piling where the fog was thickest, away from the loudest speakers. Rain silvered his stubble. The scar at his eyebrow caught the lantern light. His knuckles flexed once at his sides, as if arguing with the urge to grab. He didn't grab. He stopped close enough that she felt his heat through the damp.
 
-"You came," he said, low under the music. "Anniversary is a cruel word. It pretends time is a circle that comforts. Time is a knife that learned our names. Renny is still missing in the only way that matters, until Cho or a confession says otherwise. I'm still a detective with a sealed drawer humming. You're still the woman who kept something. And I still want you, in a crowd that thinks this is a memorial."
+"You came," he said, low under the music. "Anniversary is a cruel word. It pretends time is a circle that comforts. Time is a knife that learned our names. Renny is still missing in the only way that matters, until Cho or a confession says otherwise.
+
+"I'm still a detective with a sealed drawer humming. You're still the woman who kept something. And I still want you, in a crowd that thinks this is a memorial."
 
 [player_name] almost laughed. Almost cried. "If I meet you here, I'm choosing the place she vanished."
 

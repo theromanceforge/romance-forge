@@ -81,7 +81,9 @@ Henry's throat clicked. "John asked me to sit with the word. I'm sitting."
 
 "He started a name on the porch and stopped," Clara said. "I erased the syllable because I was scared. Don't make me guess again."
 
-Rain sheeted the windows. She had almost kissed him on the climb up the hill. She could still map where his mouth would have landed. She hated how easy her body was for him. She loved it more.
+Rain sheeted the windows.
+
+She had almost kissed him on the climb up the hill. She could still map where his mouth would have landed. She hated how easy her body was for him. She loved it more.
 
 "I can wait," she said to Henry, and felt John's exhale stir her hair. "What I won't do is leave so you can soften the yes overnight into something you can mail."
 
@@ -105,7 +107,7 @@ John leaned down. His mouth brushed the hinge of her jaw. Not quite a kiss. Heat
 
 "Your call," he murmured, only for her. "I already used my loud. I can use it again. Or I stand here and make sure he watches your mouth while you decide."
 
-His hand slid from her shoulder to the side of her neck, thumb at her pulse, a claim held quiet because Clara was six feet away and Henry was breaking in a chair. "Either way, I'm taking you out of this room after. Not as a reward. As a fact. I'm done pretending truth cancels wanting you."
+His hand settled on her shoulder, quiet because Clara was six feet away and Henry was breaking in a chair. "Either way, I'm taking you out of this room after. Not as a reward. As a fact. I'm done pretending truth cancels this."
 
 His other hand stayed on the chair, knuckles white. Restraint shook in him. She wanted to ruin it. She wanted Henry to finish breaking first.
 
@@ -129,9 +131,9 @@ She felt John's agreement in the way his chest brushed her shoulder blade, and t
 
 Rain hissed in the chimney. Henry's knuckles whitened. His mouth opened on the edge of a name, then stopped when he saw her face, as if her choosing were already a verdict he could feel on his skin.
 
-John's lips brushed her ear. "Now," he breathed. "Before he softens it. Whatever you pick, I'm taking you apart after." His thumb returned to her throat for one devastating second, felt her swallow, and retreated.
+John bent to her ear. "Now," he breathed. "Before he softens it. Whatever you pick, I'm taking you home after."
 
-Clara's pencil tapped once against the cover. Henry's half-spoken name hung in the air like a page no one had turned. [player_name] sat furious and brave in her chair, John shaking behind her, the clock stabbing seconds into her ribs. The kiss he owed her stayed unfinished at her jaw. The truth Henry owed stayed unfinished on his tongue. She had to move before either one went soft again.`,
+Clara's pencil tapped once against the cover. Henry's half-spoken name hung in the air like a page no one had turned. [player_name] sat furious and brave in her chair, John shaking behind her, the clock stabbing seconds into her ribs. The truth Henry owed stayed unfinished on his tongue. She had to move before either one went soft again.`,
   choices: [
     { id: "scene6g", text: "Strip your cover first — confess before Henry finds his next sentence", textHot: "Strip your cover first — confess while his hand is still on your pulse" },
     { id: "scene6h", text: "Weaponize Market Street — threaten the regulars with the whole truth", textHot: "Weaponize Market Street — threaten the regulars, then let John take you apart" }

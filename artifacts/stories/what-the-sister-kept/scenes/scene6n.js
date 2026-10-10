@@ -20,13 +20,15 @@ Will looked at [player_name] then, tired, hungry for a break that wouldn't eat t
 
 Rhee made a note. "Noble. Also relevant to the closeness question." She set a recorder on the table with a click like a small verdict. "For now, this is a shadow briefing. No formal charges. Inquiry posture. Captain Ellison flagged proximity concerns after repeated off-procedure contact between Akers and the sister of the missing girl. Separately, a vendor tip about badge-adjacent numbers on the festival night has entered our intake. We connect dots for a living. You'll decide how loud those dots get."
 
-[player_name] sat because her knees suggested it. Rain ticked the high windows. Owen was still unnamed on any official page, her own pier sighting still pressing her tongue while the machine inspected Will for wanting her. The irony tasted like salt. "Renny spat something that sounded like a badge," she said carefully. "Marta wasn't sure of the digits. Starting with two or five. Or the word badge and then noise. My sister looked like she knew what the numbers meant. That's the scrap. I didn't invent it to hurt him."
+[player_name] sat because her knees suggested it. Rain ticked the high windows. Owen was still unnamed on any official page, her own pier sighting still pressing her tongue while the machine inspected Will for wanting her. The irony tasted like salt.
+
+"Renny spat something that sounded like a badge," she said carefully. "Marta wasn't sure of the digits. Starting with two or five. Or the word badge and then noise. My sister looked like she knew what the numbers meant. That's the scrap. I didn't invent it to hurt him."
 
 "No one accused you of inventing," Rhee said. "We accused the situation of being combustible." She glanced at Will. "Detective, step into the hall for three minutes. Sister first."
 
 Will hesitated, loyalty and protocol at war in his mouth, then stood. His hand brushed [player_name]'s shoulder once, claim and apology, and he left the glass door half open like a man who refused full exile. Rhee's recorder kept listening.
 
-"Off-record preference," Rhee said, softer. "Is Akers compromising the hunt for your sister because he wants you? Or are you protecting him because you want him? Both answers come with paperwork."
+"Off-record preference," Rhee said, softer. "Is Akers compromising the hunt because he wants you? Or are you protecting him because you want him? Both answers come with paperwork."
 
 [player_name] thought of Renny's hoodie folded in a drawer. Of bones upriver that might not be hers. Of Will's cracked knuckles and the way he flinched when someone said partner.
 
@@ -42,7 +44,9 @@ Will exhaled through his nose. "If she stands for me in review, I won't let her 
 
 "Cho won't name the remains because a microphone appears," Will added quietly. "Owen stays your private weather until you put him on a page, and public storms don't respect the secrets you still keep." He pinched the bridge of his nose. "Stand for me under IA review. Or go public to protect me. Pick before Rhee starts enjoying the silence."
 
-Rhee waited with a professional patience that felt like a held breath. [player_name] looked at Will's mouth, the scar, the ink line scoring badge? into the pulp of his open notebook. Could she trust a badge after the system failed Renny? Could he trust a woman who'd kept a stepfather off paper while lighting Internal weather with a sister's words?
+Rhee waited with a professional patience that felt like a held breath. [player_name] looked at Will's mouth, the scar, the ink line scoring badge? into the pulp of his open notebook.
+
+Could she trust a badge after the system failed Renny? Could he trust a woman who'd kept a stepfather off paper while lighting Internal weather with a sister's words?
 
 "If I stand for you," [player_name] said, "I am saying the machine still deserves a chance to hunt without becoming theater."
 

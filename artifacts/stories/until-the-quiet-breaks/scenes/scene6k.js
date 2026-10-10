@@ -50,7 +50,7 @@ Silence roared under the clock's tick. Clara waited on the stairs with restless 
 
 Outside, Willow Lane dripped into the gutters. Inside, the glass weight sat askew on papers that had tried to tidy guilt into innocence. Either way would hurt. John's face while Henry spoke. Or John's face later, when she arrived as the messenger again.
 
-"Choose the shape of it," John said, his voice rough. "Bring me in and let me stand in the no while Henry's money dies on the table. Or shield me and carry it yourself, then put the whole truth in my hands on Market Street. Before Clara sketches a verdict. Before I kiss you and forget which mercy we were arguing about."
+"Choose the shape of it," John said, his voice rough. "Bring me in and let me stand in the no while Henry's money dies on the table. Or shield me and carry it yourself, then put the whole truth in my hands on Market Street. Before Clara sketches a verdict. Before I forget which mercy we were arguing about."
 
 His pulse hammered. Hers answered. The envelope stayed closed. The truth did not.
 
@@ -117,11 +117,11 @@ He turned her toward the sink for half a second of stolen privacy, Henry looking
 
 "Bring me in, and I stand through the surgery with my cock still interested like a bastard," he whispered. "Shield me, and you walk to Market Street after with the whole ugly shape in your mouth. I'll unlock the blue door, bend you over the counter, and make you recite every seam while I fuck you through it. Stop trying to make mercy look like celibacy. Mercy can be loud. Mercy can leave marks."
 
-She nodded against his mouth, aching, pulse wild. The mantel clock ticked through their almost like it was billing them by the second. When he released her, her lips felt branded.
+She nodded, pulse wild. The mantel clock ticked through their almost like it was billing them by the second.
 
 "Five minutes," Clara called down the stairwell.
 
-The envelope stayed closed. The truth didn't. [player_name] kept John's wrist in her fist, his pulse hammering under her thumb, and turned toward Henry with her mouth still wet from his, the next word already pressing at her teeth.`,
+The envelope stayed closed. The truth didn't. [player_name] kept John's wrist in her fist and turned toward Henry, the next word already pressing at her teeth.`,
   choices: [
     { id: "scene7e", text: "Pull John into the refusal — let him stand in the no", textHot: "Pull John into the refusal — then take the surgery to bed" },
     { id: "scene7g", text: "Shield him — carry the extraction yourself", textHot: "Shield him — then deliver truth behind his locked door with your body" }

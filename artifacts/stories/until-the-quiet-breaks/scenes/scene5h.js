@@ -22,7 +22,9 @@ John locked the door behind them. The click was a decision.
 
 "Or we keep this between us first," she said. "You and me. Locked door. The full story. Then we decide how she hears it. From us, not from Henry practicing soft drafts over cold tea."
 
-John braced both hands on the counter and hung his head. Rain dripped from his hair onto the laminate. "I want both. That's the problem. I want my sister shielded, and I want your mouth telling me everything without an audience, including the parts where you agreed to leave for me. I want to be furious, and I want to kiss you until the fluorescent light looks kind."
+John braced both hands on the counter and hung his head. Rain dripped from his hair onto the laminate. "I want both. That's the problem. I want my sister shielded, and I want you telling me everything without an audience, including the parts where you agreed to leave for me.
+
+"I want to be furious, and I want to kiss you until the fluorescent light looks kind."
 
 She stepped close enough to feel his warmth. Not touching yet. "Then let's not pretend either way is kindness. We tell Clara first, so she isn't blindsided when the surname lands. Or we tell only you tonight, behind this lock, and let the two of us carry it before the family does."
 

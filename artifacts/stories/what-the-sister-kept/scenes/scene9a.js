@@ -20,7 +20,7 @@ In the gallery, Will's knuckles flexed against his notebook's spine. The defense
 
 Cross-examination tried to make her a liar who slept with the detective. Will's jaw flexed. He didn't stand. He let her own the answer.
 
-"Detective Akers asked me for the truth," [player_name] said. "I gave him less than that for too long. Attraction doesn't invent Warehouse C. Grief doesn't invent Owen at the pier. The journal is in Renny's hand. The USB and the map copies are logged. Anyone who wants a funeral before Dr. Cho speaks can wait in the rain."
+"Detective Akers asked me for the truth," [player_name] said. "I gave him less than that for too long. Feelings don't invent Warehouse C. Grief doesn't invent Owen at the pier. The journal is in Renny's hand. The USB and the map copies are logged. Anyone who wants a funeral before Dr. Cho speaks can wait in the rain."
 
 The recess smelled like burnt vending-machine coffee. Will found her in a narrow witness anteroom that hummed with the same ugly clock tone as an interview room. His notebook was closed for once. Pier salt still clung to his coat from the walk over.
 

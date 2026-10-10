@@ -56,7 +56,7 @@ He slid out of the booth and stood beside her, close enough that their breath mi
 
 John's thumb stroked [player_name]'s knuckles. Somewhere off Market Street, a church bell marked the quarter hour. Mae's window was closing.
 
-[player_name] kissed him once, slow and deliberate, a promise rather than a question. She did it in full view of the window, Clara's charcoal, and the papers that had waited under glass too long. When she drew back, the fryer was still cold, the coffee still breathing, the street still watching through the rain.
+[player_name] took his hand once, slow and deliberate, a promise rather than a question. She did it in full view of the window, Clara's charcoal, and the papers that had waited under glass too long. When she drew back, the fryer was still cold, the coffee still breathing, the street still watching through the rain.
 
 "Public consequences aren't optional anymore," she said. "Only the shape of them."
 
@@ -77,7 +77,9 @@ Heat moved low in her belly at his touch, out here where anyone could see. She l
 
 He bent to her ear before he reached for the key. "Whatever we choose," he murmured, "tonight I lock this door, take you upstairs, and don't let you sleep. Honesty is a body we share." His breath on her neck made her knees loosen. Then he straightened, and his voice went back to business.
 
-John unlocked the blue door with the practiced twist that always fought him for a second. Inside, the fryer was cold. The coffee urn breathed anyway. Clara looked up. "They're going to talk either way," she said. "The question is whether Henry's voice is in the talk, or only his absence."
+John unlocked the blue door with the practiced twist that always fought him for a second. Inside, the fryer was cold. The coffee urn breathed anyway.
+
+Clara looked up. "They're going to talk either way," she said. "The question is whether Henry's voice is in the talk, or only his absence."
 
 "If we push for his public accounting," [player_name] said carefully, "we force the wound into daylight with his mouth on it. Costly justice. Henry cut from the diner's future in a way the town can quote. People will remember the shape of his apology longer than the shape of his care."
 
@@ -99,7 +101,7 @@ Clara slid one page forward. A date, a winter night, a note in Henry's hand abou
 
 "If accounting means he reads this aloud on Market Street," Clara said, "then the town hears the keeper name himself. If it's the gentler truth, we summarize without putting him on a spit. The town still hears. But Henry gets to live with the summary instead of performing his own hanging." She looked at [player_name]. "I love my uncle the complicated way you love someone who raised half your childhood and wrote half your wound. I still want the wound named. I'm asking you and John to choose how loud."
 
-John's knee pressed [player_name]'s under the table. Steady. Asking. Rain thickened. A freight called from the yard.
+John's hand found [player_name]'s on the table. Steady. Asking. Rain thickened. A freight called from the yard.
 
 He slid out of the booth and stood beside her, close enough that their breath mixed. The street beyond the glass became rumor instead of jury. "I love you in the accounting and in the gentler truth," he said. "I need you to tell me which public we can survive without turning our life into someone else's morality play."
 
@@ -107,7 +109,7 @@ He slid out of the booth and stood beside her, close enough that their breath mi
 
 John's thumb stroked [player_name]'s knuckles. Somewhere off Market Street, a church bell marked the quarter hour. Mae's window was closing.
 
-[player_name] kissed him once, slow and deliberate, a promise rather than a question. The want she had carried in from the street sat under her skin, patient, waiting for the locked door. She did it in full view of the window, Clara's charcoal, and the papers that had waited under glass too long. When she drew back, the fryer was still cold, the coffee still breathing, the street still watching through the rain.
+[player_name] took his hand once, slow and deliberate, a promise rather than a question. She did it in full view of the window, Clara's charcoal, and the papers that had waited under glass too long. When she drew back, the fryer was still cold, the coffee still breathing, the street still watching through the rain.
 
 "Public consequences aren't optional anymore," she said. "Only the shape of them."
 

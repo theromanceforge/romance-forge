@@ -26,7 +26,9 @@ A delivery truck hissed past toward the freight yard. Inside the diner glass, th
 
 "If we face Market Street tomorrow," she said, "I need you angry and present, not polite. Polite is how the cover lasted. If we leave for a week, I need the leaving to be oxygen, not exile—tickets with return dates, hands that do not let go on the platform, no ambition story reinvented for the women who sort mail."
 
-"Return dates," John agreed, his thumb stroking her pulse through the coat pocket. "Or tomorrow's OPEN sign flipped by my hand, with yours on the latch. Facing the noise together isn't spectacle for sport. It's refusing to let Henry's weather be the last thing this street says. Leaving isn't cowardice, if the burn would eat Clara before she's finished drawing her arrows. Order still matters."
+"Return dates," John agreed, his thumb stroking her pulse through the coat pocket. "Or tomorrow's OPEN sign flipped by my hand, with yours on the latch. Facing the noise together isn't spectacle for sport. It's refusing to let Henry's weather be the last thing this street says.
+
+"Leaving isn't cowardice, if the burn would eat Clara before she's finished drawing her arrows. Order still matters."
 
 [player_name] thought of Clara on Willow with graphite on her fingers. She thought of fifteen years of practiced belief, and how Market Street had helped turn it into something close to civic virtue. Ending the quiet meant feeding the town something true. Surviving it was the hard part.
 
@@ -61,7 +63,9 @@ John slid two fingers past her waistband, found cotton soaked through, and press
 
 She tasted herself and rain and him. Desire and dread argued in one pulse.
 
-Her phone buzzed in her pocket. She stepped half out of his arms to look. Clara. Three words, no punctuation: "theyre already talking." [player_name] showed John the screen. His face sobered at once.
+Her phone buzzed in her pocket. She stepped half out of his arms to look.
+
+Clara. Three words, no punctuation: "theyre already talking." [player_name] showed John the screen. His face sobered at once.
 
 "She doesn't wake into a chorus alone," he said. "If we face tomorrow, we bring her to the diner before the regulars. Coffee first, truth second. If we leave for a week, we tell her the dates to her face on Willow. Not in a message."
 

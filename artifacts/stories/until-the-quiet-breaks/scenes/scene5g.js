@@ -113,7 +113,7 @@ She reached back and gripped his thigh, high, warning and claim at once, and fel
 
 Clara slammed the sketchbook down. The paperweight trembled. "Don't buy anything with us as the change."
 
-John's mouth found the hinge of [player_name]'s jaw, open and unfinished, then tore away as if the contact burned. "He's offering a road trip to guilt's ATM," he said against her skin. "Or his mouth telling me the rest without a receipt. You forced the name. You decide. I'll follow either way."
+John's hand tightened on [player_name]'s shoulder, then let go as if the contact burned. "He's offering a road trip to guilt's ATM," he said low. "Or his mouth telling me the rest without a receipt. You forced the name. You decide. I'll follow either way."
 
 "This isn't distraction. It's me refusing to let this surname make you leverage again. After this, I'm putting my hands on you somewhere this house can't reach. If I don't, I'll break something that isn't furniture."
 
@@ -121,7 +121,7 @@ Henry's lips parted on more explanation.
 
 "Don't," John said, eyes on [player_name]'s mouth. "She has the floor."
 
-Firelight threw a pale oval onto Henry's cheek. [player_name] walked to the side table and set the letter face-up beside the cold tea. John followed so close his chest brushed her back when she stopped.
+Firelight threw a pale oval onto Henry's cheek. [player_name] walked to the side table and set the letter face-up beside the cold tea. John followed and stopped at her shoulder.
 
 "You wrote around him," she said to Henry, her voice steady while her body wasn't. "Clara drew over him. John lived under him without a noun. I'm done with shadows that only have a first letter."
 

@@ -22,7 +22,9 @@ John drank, then passed her the cup and watched her mouth on the rim as if it ma
 
 A signal bell clanged at the crossing. Rain sheeted the tracks. [player_name] thought of the papers under the glass weight on Willow, of Clara's charcoal, of Henry's letter: I thought you should know. She thought of John's unfinished almost from fifteen years ago. It had lived in diner light while she practiced wanting more in cities that never learned his coffee. Honesty without forever was not coldness. It was refusing to drug a sister with a permanence she had not earned the right to swear.
 
-"If I book it," she said, "I want the date spoken in your hearing and Clara's. No soft fade into maybe. I want you angry if you need to be angry, and still touching my wrist if anger isn't the only true thing. If I cancel, I want no victory parade. Staying without promises means mornings when I can say I'm scared without that sentence turning into a ticket. Your hands and my fear learning the same kitchen."
+"If I book it," she said, "I want the date spoken in your hearing and Clara's. No soft fade into maybe.
+
+"I want you angry if you need to be angry, and still touching my wrist if anger isn't the only true thing. If I cancel, I want no victory parade. Staying without promises means mornings when I can say I'm scared without that sentence turning into a ticket. Your hands and my fear learning the same kitchen."
 
 John's hand found her wrist under the wet sleeve, his thumb on her pulse. "Either way I'm here tonight," he murmured. "Booking and a date means I mark a calendar like a man who refuses rumor. Canceling means I cook breakfast like a man who refuses fairy tales. What I can't do is watch you rehearse both futures on this platform until a train arrives and chooses for you."
 
@@ -32,7 +34,9 @@ John's hand found her wrist under the wet sleeve, his thumb on her pulse. "Eithe
 
 John's thumb stroked once. "Then stop explaining and choose," he said. Almost gentle, which from John was sharper than shouting. "The hiss isn't going to get quieter for your courage. Clara will ask which sentence you brought home. I'll ask whether I'm loving a date or an open day. Both questions deserve an answer."
 
-Freight lights moved in the yard like slow thoughts. [player_name] looked at her phone, at John's mouth, at the tracks that had carried her out and the rain that had carried her back. On Clara's rug she had chosen honesty's blade over a promise to stay. Now the blade needed a ticket decision to finish cutting.
+Freight lights moved in the yard like slow thoughts. [player_name] looked at her phone, at John's mouth, at the tracks that had carried her out and the rain that had carried her back.
+
+On Clara's rug she had chosen honesty's blade over a promise to stay. Now the blade needed a ticket decision to finish cutting.
 
 John shifted closer until their shoulders shared the weather. "I'm not asking you to marry the town," he said. "I'm asking you not to ghost it. A date isn't a punishment. Canceling isn't a trophy. Both can be love if they stop hiding. Both can be cruelty if they pretend to be weather. My hands are steady enough for either. My heart is tired of seasons with the edges filed off."
 

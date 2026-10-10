@@ -53,7 +53,7 @@ John's thumb stroked once at her pulse. "Choose while the ink can still smear. S
 [player_name] drew a breath that tasted of wet boxwood and old coins and woodsmoke. The pad waited under her coat. The kitchen light held steady.`,
   textHot: `Henry's kitchen table on Willow Lane smelled of woodsmoke and ink. The heat had ridden in [player_name]'s body all the way from the refused microphone to this pad. John was still unfinished against her nerves, like a held kiss with a crowbar in it.
 
-She stood behind Henry's chair with John close at her back, his coat open, his chest to her spine. His hand rested at her hip under the hem of her sweater, warm and possessive. Wet boxwood pressed the glass. Rain needled the slate. The pad filled slowly. Clara's footsteps moved upstairs.
+She stood behind Henry's chair with John close at her back, his coat open, his chest to her spine. His hand rested at her hip under the hem of her sweater, warm and possessive. Wet boxwood pressed the glass. Rain needled the slate. The pad filled slowly.
 
 "Write it plain," John said, loud enough for Henry. "Ice. The whiskey you called tea. Voss. Her yes at twenty. Ambition as the cover. Sign it."
 

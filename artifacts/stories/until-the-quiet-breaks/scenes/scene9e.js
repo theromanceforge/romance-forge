@@ -4,7 +4,9 @@ export default {
   title: "Mercy and Deadlines",
   text: `Willow Lane smelled of wet boxwood and woodsmoke the morning the calendar became a weapon. [player_name] stood in Henry's kitchen with John Shaw at her back. Above the sink, a week was circled in red on the wall calendar. Seven days Henry had begged for. Seven days the cover story could still breathe, if someone was soft enough to let it.
 
-John's hand rested at the base of her spine, warm through her sweater. He had not slept. Neither had she. Clara's charcoal sketches lay scattered across the table beside the glass weight that had once pressed guilt into tidy stacks. Faces of men who had lied. Ledgers with Voss's neat cruelty in the margins. Henry's cramped handwriting, promising silence as if it were a gift instead of a sentence.
+John's hand rested at the base of her spine, warm through her sweater. He had not slept. Neither had she.
+
+Clara's charcoal sketches lay scattered across the table beside the glass weight that had once pressed guilt into tidy stacks. Faces of men who had lied. Ledgers with Voss's neat cruelty in the margins. Henry's cramped handwriting, promising silence as if it were a gift instead of a sentence.
 
 "He wants until next Friday," John said. His voice was low and diner-rough, the voice that had learned to keep other people's secrets because his own family had too many. "Says he needs time to settle the last of the debt language. Says mercy costs nothing if we already know the truth."
 

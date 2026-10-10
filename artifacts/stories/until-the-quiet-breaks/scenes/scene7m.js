@@ -69,11 +69,13 @@ Clara's footsteps stopped at the study threshold. "John will come up this hill e
 Henry's unsent ink sat half-alive on the blotter. John's absence sat heavier. [player_name] drew a breath that tasted of rain and old coins and the lemon-oil lie of clean surfaces.`,
   textHot: `Henry's study smelled of lemon oil and old ink. [player_name]'s body did not care that searching a dead man's quiet was supposed to be celibate work.
 
-Clara had gone down to the front porch to watch the lane for Henry's truck. "Shout if you find anything," she had said. "I'll shout if he turns in." Her footsteps faded down the stairs. The front door clicked. [player_name] was alone with the stuck left drawer, the rain on the window, and the wet boxwood pressed to the glass.
+Clara had gone down to the front porch to watch the lane for Henry's truck. "Shout if you find anything," she had said. "I'll shout if he turns in." Her footsteps faded down the stairs. The front door clicked.
+
+[player_name] was alone with the stuck left drawer, the rain on the window, and the wet boxwood pressed to the glass.
 
 Wanting him ran under her coat like a second pulse. She could still feel the ghost of his thigh against hers, still taste coffee and the almost-kiss. John was not here.
 
-The drawer fought. She put her weight into it the way she wanted to put her mouth on him, with no polite stop when it resisted. Wood complained. Paper whispered. The folder inside was thinner than Clara's find, dressed as nothing, Henry's favorite costume for ugliness. [player_name] clicked the desk lamp on and opened the folder on the blotter.
+The drawer fought. She put her weight into it the way she wanted to put her mouth on him, with no polite stop when it resisted. Wood complained. Paper whispered. The folder inside was thinner than the first find, dressed as nothing, Henry's favorite costume for ugliness. [player_name] clicked the desk lamp on and opened the folder on the blotter.
 
 Grocery list. Bank slip. A letter addressed to John's father that was never mailed. "Dear brother." Then scratched lines. Then "I kept her quiet because I thought quiet was love," ending mid-sentence, as if Henry's courage had died in his throat.
 

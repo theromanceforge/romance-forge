@@ -42,7 +42,9 @@ He shook his head. Rain caught in his hair. "Wanting you was never the hard part
 
 She stepped into him until her forehead rested against his. "I'm not erasing the years I was gone," she said. "I'm not pretending the silence was noble. I'm staying. With you. In the light."
 
-"Good." His thumb traced her cheek, rough from work, warm from the day. "Because I rebuilt this diner listening for a train that might bring you back. I don't want to listen anymore. I want to cook. I want Clara to stop drawing ghosts. I want to wake up and know the story we told is one we can live inside without flinching every time someone says Shaw."
+"Good." His thumb traced her cheek, rough from work, warm from the day.
+
+"Because I rebuilt this diner listening for a train that might bring you back. I don't want to listen anymore. I want to cook. I want Clara to stop drawing ghosts. I want to wake up and know the story we told is one we can live inside without flinching every time someone says Shaw."
 
 They walked Market Street after close, the blue door locked behind them. Somewhere distant, the station platform hissed, suddenly irrelevant. Somerton did not become kind. Kindness was not the point. Honesty was. Redemption, if it came, would come in the slow currency of mornings like this one. Henry's name still lived in the floorboards of Willow Lane, but it no longer wrote the ending alone.
 

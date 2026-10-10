@@ -18,7 +18,9 @@ She wiped mist from her cheek and tasted rain. Relief at leaving Henry's furnitu
 
 "I want a plan that isn't just surviving his next apology," she said. "Clara found the papers. You named the lie. Tomorrow he'll try to arrange the uglier lines into something we can swallow. We need to decide the order first. Who speaks. Who writes. Who gets protected, and who gets the truth without a cushion."
 
-John exhaled, a short white ghost in the cold. "Private family council," he said. "Clara at the table. Not Mae. Not the regulars. Not the pie-case gossip that turns a ledger into entertainment." His mouth twitched without humor. "Or we steal an hour that has nothing to do with ledgers and everything to do with the fact that I haven't kissed you since the hill, and my hands are tired of being useful."
+John exhaled, a short white ghost in the cold. "Private family council," he said. "Clara at the table. Not Mae. Not the regulars. Not the pie-case gossip that turns a ledger into entertainment."
+
+His mouth twitched without humor. "Or we steal an hour that has nothing to do with ledgers and everything to do with the fact that I haven't kissed you since the hill, and my hands are tired of being useful."
 
 The choice settled in her chest like a coin deciding which face to show.
 
@@ -32,7 +34,9 @@ John stopped where the hedge met the fence. One work-rough hand lifted as if to 
 
 "Both are true," she murmured. "That's the problem. Or the gift."
 
-"Not a problem." His voice dropped. "Clara will wait twenty minutes if we ask. Henry will sit with his yes whether we watch or not. The town will invent a story by breakfast if we give it nothing better. So. A council, planned hard and private. Or one honest hour in this wet green where I stop being careful with your mouth."
+"Not a problem." His voice dropped. "Clara will wait twenty minutes if we ask. Henry will sit with his yes whether we watch or not. The town will invent a story by breakfast if we give it nothing better.
+
+"So. A council, planned hard and private. Or one honest hour in this wet green where I stop being careful with your mouth."
 
 She opened her eyes. Mist silvered his lashes. Desire lived under the dread, unfinished and adult. The way he had spoken for her in the front room had unbound something in her that still wanted his hands.
 
@@ -40,7 +44,9 @@ A branch dripped cold onto her collar. She shivered, and John's other hand found
 
 "If we plan the council," [player_name] said, testing the shape of it, "we do it tonight. Call her out here. Three of us under this hedge if we have to. The order of speaking. What Henry doesn't get to soft-pedal. What you need written down so you stop guessing at your own life."
 
-"And if we don't," John said, his forehead finally tipping to hers, "I kiss you until the boxwood knows our names, and we walk back inside with our mouths honest even if the ledgers aren't finished. Clara can have her council at dawn. I'm not made of paper, [player_name]. Neither are you."
+"And if we don't," John said, his forehead finally tipping to hers, "I kiss you until the boxwood knows our names, and we walk back inside with our mouths honest even if the ledgers aren't finished.
+
+"Clara can have her council at dawn. I'm not made of paper, [player_name]. Neither are you."
 
 Rain thickened into a soft sheet. Somewhere a freight muttered in the yard the way it always did, never quite leaving.
 
@@ -60,14 +66,16 @@ Boxwood dripped onto her wrist. His thumb rested beside her lip and didn't cross
 
 The porch seam brightened. Footsteps. A hesitant knock from the inside, the sound of a man who had remembered he could still interrupt. Clara's voice, muffled: "They're still out there—"
 
-John's forehead stayed against hers. His breath shook. The kiss hung between them unfinished, a live wire in the rain. Clara was twenty feet away, ready to be called. [player_name]'s pulse hammered where his thumb almost touched her mouth, and she had seconds before the door opened.`,
+John's forehead stayed against hers. His breath shook. Clara was twenty feet away, ready to be called. [player_name] had seconds before the door opened.`,
   textHot: `Mist wet [player_name]'s mouth before John did. Willow Lane was black underfoot, the porch light a pale coin on the boards. The second they cleared Henry's door, John's hand slid from her cuff to the small of her back, fingers splayed, warm through her coat, as if he needed proof she was still solid after the yes.
 
 "Outside," she said, breath fogging. "Not the diner yet. Here. We decide what this family says next before Market Street decides for us."
 
 He made a sound that was half agreement, half groan, and steered her into the boxwood corridor along the house. Leaves slapped damp against her sleeve.
 
-Clara hesitated in the doorway. [player_name] tipped her chin: stay, watch him. Clara nodded and shut the door behind her, leaving only a seam of lemon-warm light under it. Alone enough. Not alone forever.
+Clara hesitated in the doorway. [player_name] tipped her chin: stay, watch him. Clara nodded and shut the door behind her, leaving only a seam of lemon-warm light under it.
+
+Alone enough. Not alone forever.
 
 John backed her one step into the hedge until boxwood spines pricked her shoulders through cloth. He didn't kiss her. He breathed against her cheek, nose brushing her temple, and let her feel how hard restraint sat in his body. Chest tight. Hips held carefully off hers. Hands shaking once at her waist before they steadied.
 

@@ -46,7 +46,9 @@ Will's refusal to kiss her felt like the only honest procedure left in the room.
 
 "I'll have a net with a hole shaped like you." Will picked up the notebook, closed it on compromised, and tucked it inside his coat. "I'll also have Ellison asking why the family witness fled a briefing. Captains love flight. Flight looks like guilt even when guilt is already on the table. Shield me and we control the story for one more hour. Walk and the story controls us."
 
-[player_name] nodded once, not yet choosing. Outside, fog erased the curb the way the system had erased Renny into a cold file for seven years. Inside, Will waited with his badge honest on his belt, a man who had admitted wanting her and still put obstruction first, because that was the only way the wanting might survive.
+[player_name] nodded once, not yet choosing. Outside, fog erased the curb the way the system had erased Renny into a cold file for seven years.
+
+Inside, Will waited with his badge honest on his belt, a man who had admitted wanting her and still put obstruction first, because that was the only way the wanting might survive.
 
 "Clock," he said softly. "Shield me from Ellison, or walk out and make me chase both. Either way I leave this entry changed. Choose the one you can live with."`,
   textHot: `The fallout walked in with Will and a face stripped of the late smile. Before the door had even clicked, he said it in the entry: "You tipped him."

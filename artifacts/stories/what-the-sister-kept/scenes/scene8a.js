@@ -6,7 +6,7 @@ export default {
 
 The scar through his left eyebrow. Eyes bloodshot and sharp. His charm was filed down to a public edge; he watched the press pack gathering at the bottom of the steps like a second interrogation room with worse lighting. Captain Mara Ellison had wanted a sealed drip. She wasn't getting one. The journal was going into daylight: Warehouse C, midnight trucks that didn't match any shipping board, clerk initials M.H., Owen Vale's late nights in a teenager's looping script. Harborwick was about to learn that Renny had been looking at the city's throat while the official story still pretended she'd run.
 
-"Last chance to walk it back," Will said quietly, his mouth near her ear, not quite touching. "Once your sister's handwriting hits those mics, Ellison can't soft-pedal the clerk. Owen's name stops being a family whisper. The press will invent a corpse before Cho finishes speaking. Don't let them. You name the chain. You don't name bone."
+"Last chance to walk it back," Will said quietly, his mouth near her ear, not quite touching. "Once that handwriting hits those mics, Ellison can't soft-pedal the clerk. Owen's name stops being a family whisper. The press will invent a corpse before Cho finishes speaking. Don't let them. You name the chain. You don't name bone."
 
 [player_name] had bitten her cheek. Dr. Lila Cho's unidentified remains upriver still waited in careful language: an age range that could fit, a charm that could match the missing bracelet piece still upstairs in Renny's room, lab ID pending.
 

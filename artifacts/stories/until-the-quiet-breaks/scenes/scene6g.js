@@ -73,7 +73,7 @@ Smoke, graphite, wet wool. Fury braided with pity braided with the heat of John 
 
 He had crowded her against the porch post in the rain, mouth hungry, thigh pushed between hers. "Your part first," he had whispered. "Before he finds a sentence. And keep my hand on you while you do it, so you don't float away into penance."
 
-His palm had stayed at the small of her back when Henry opened the door. It stayed there now in the front room, fingers splayed at the small of her back. A secret claim while she stripped the cover aloud.
+His palm had stayed at her back when Henry opened the door. It stayed there now in the front room, steadying. A secret claim while she stripped the cover aloud.
 
 "I said yes," [player_name] began, her voice steady. "You asked me to carry the winter. Debts. Ice. Voss. Clara as leverage in sentences that made you shake. I loved John. Silence sounded like armor. I said yes. I left on a story about brighter rooms. I enforced the lie with my absence, aching in other cities for a man who thought I wanted maps more than him."
 
@@ -93,9 +93,9 @@ Henry's voice scraped. "I was trying to protect—"
 
 She stepped closer to the grate, and the movement pressed her back against him. Neither of them moved away.
 
-"I was wrong too," she said to Henry, while her body answered John. "Wrong and trying. Both. John lived inside the lie. Clara sketched around it. You called fear stewardship. My yes is on the table. So is my return. So is the fact that your nephew's hand is on me right now, because we're done pretending tenderness and truth belong in different rooms."
+"I was wrong too," she said to Henry. "Wrong and trying. Both. John lived inside the lie. Clara sketched around it. You called fear stewardship. My yes is on the table. So is my return. So is the fact that your nephew's hand is on me right now, because we're done pretending tenderness and truth belong in different rooms."
 
-Henry stared. The mantel clock ticked like a metronome for sin. John's mouth found the hinge of her jaw for one open kiss, possessive and brief, then stopped so she could keep speaking.
+Henry stared. The mantel clock ticked like a metronome for sin.
 
 "I can ask you for forgiveness I may not give," she said, each word vibrating through the place where his chest met her back. "Put absolution in your hands like bait and decide later whether mercy is possible. Or I can refuse forgiveness and demand restitution. The truth where it counts. Papers copied. The cover ended. The cost on your name, where it belongs."
 

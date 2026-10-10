@@ -57,7 +57,7 @@ Henry aged a year seeing them together. Lemon polish. Old books. The copper edge
 
 "John," Henry began. "I—"
 
-"She didn't leave because Somerton was small," John said. His voice carried the diner, level and public, and under it ran the rasp of a man who had spent the walk wanting her and chose this fight instead. "She left because you asked her to become a cleaner story than the winter deserved. Clara found the margins. I found the gap in my own memory. Now you'll say the thing without softening it."
+"She didn't leave because Somerton was small," John said. His voice carried the diner, level and public, and under it ran the rasp of a man who had chosen this fight over everything else on the walk. "She left because you asked her to become a cleaner story than the winter deserved. Clara found the margins. I found the gap in my own memory. Now you'll say the thing without softening it."
 
 His jaw set. "You'll say it while she stands here with my heat still on her skin, so you understand she isn't a footnote I borrowed for leverage. She's the woman I intend to take home after you stop lying."
 
@@ -65,7 +65,7 @@ The room absorbed the indictment like heat sinking into slate. [player_name] let
 
 Henry sank into the chair by the mantel. His hands shook once and stilled. Clara hovered in the kitchen arch with her sketchbook closed, eyes bright with fierce relief.
 
-John kept going, not cruel and not soft. The diner's lean years. The nights he had invented reasons for [player_name]'s leaving that made him the fool instead of the abandoned. Foolishness hurt less than wondering whether his uncle had arranged an exit and called it love. It hurt less than waking hard with her name in his mouth and nowhere honest to put it. Clara's false-bottomed desk. The winter as he half-remembered it, handed to him like a plate he was expected to finish without asking what was underneath.
+John kept going, not cruel and not soft. The diner's lean years. The nights he had invented reasons for [player_name]'s leaving that made him the fool instead of the abandoned. Foolishness hurt less than wondering whether his uncle had arranged an exit and called it love. It hurt less than waking hard with her name in his mouth and nowhere honest to put it. Henry's false-bottomed desk. The winter as he half-remembered it, handed to him like a plate he was expected to finish without asking what was underneath.
 
 "You told me she wanted a bigger life," John said. "You told the town until even I half believed it. I'm here because I won't take the rest secondhand. Say what you asked her. Say why. Say it where she can hear you admit the cost, and where I can keep wanting her without your lie under the wanting."
 
@@ -75,13 +75,13 @@ Henry looked at [player_name] as if seeing the price written in real time. The w
 
 Rain softened to mist on the windows. Clara's breath sounded loud in the archway.
 
-John's hand found [player_name]'s, brief and fierce and public. Then, for her alone, his thumb stroked the inside of her wrist over her pulse, a private little metronome. "Then you'll say it again tomorrow, where Clara can write it down. Tonight you don't get to explain it into softness. No debts tidied into metaphors. Just the yes."
+John's hand found [player_name]'s, brief and fierce and public. "Then you'll say it again tomorrow, where Clara can write it down. Tonight you don't get to explain it into softness. No debts tidied into metaphors. Just the yes."
 
-Henry nodded, eyes wet, mouth shut. The silence that followed wasn't the old quiet. The old quiet had been a construction: polished furniture, rehearsed weather talk. This was a man without a script. The mantel clock ticked like a verdict while John's thumb kept time on her pulse.
+Henry nodded, eyes wet, mouth shut. The silence that followed wasn't the old quiet. The old quiet had been a construction: polished furniture, rehearsed weather talk. This was a man without a script. The mantel clock ticked like a verdict while John held on.
 
 "I carried what you asked," [player_name] told Henry. "I became the exit wound so John wouldn't have to watch the whole of it. I practiced wanting more in cities that never smelled like boxwood."
 
-She held Henry's eyes. "I'm done being the cleaner story. He spoke because I asked him to. That doesn't absolve either of us. It only means the lie has a name in this room at last, and wanting him is no longer something I have to hide behind ambition."
+She held Henry's eyes. "I'm done being the cleaner story. He spoke because I asked him to. That doesn't absolve either of us. It only means the lie has a name in this room at last, and loving him is no longer something I have to hide behind ambition."
 
 Clara stepped forward with her sketchbook open to a margin study: the station platform, a suitcase inked too dark, a younger John half-hidden behind a pillar. "I drew this before I found the desk," she said. "I drew the feeling. You filled in the facts by hiding them. Don't take the yes back in the morning."
 

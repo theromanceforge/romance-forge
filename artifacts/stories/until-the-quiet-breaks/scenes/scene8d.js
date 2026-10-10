@@ -18,7 +18,9 @@ Rain drummed the awning tin. The blue door's latch pressed her shoulder blade wh
 
 John laughed once. Not kind, not cruel. Tired. "You always could cut clean. All right. If we choose us first, we sit upstairs or at Willow or in the truck and say every ugly line until there's nothing left for Henry to rearrange. Then family. Then the town, if we still need it. If we choose public, we walk Henry into the light. Mae, the regulars, whoever holds the chorus. And we don't get to hide in each other's mouths while he performs remorse."
 
-His other hand found her wrist under the shared coat, his thumb on her pulse. Their bodies wanted each other even while justice argued. Neither of them apologized for it. "Clara will hate being second if we choose us first," he said. "Henry will hide in the spectacle if we choose public. You pick the order. I'll keep standing here."
+His other hand found her wrist under the shared coat, his thumb on her pulse. Their bodies wanted each other even while justice argued. Neither of them apologized for it.
+
+"Clara will hate being second if we choose us first," he said. "Henry will hide in the spectacle if we choose public. You pick the order. I'll keep standing here."
 
 [player_name] thought of the shed and the crowbar, and the night above the diner when love became a question about the woman who lied. She thought of Voss's coin and fifteen years of practiced belief. Protecting him had once meant leaving. Protecting herself now meant refusing to become only his easy comfort.
 
@@ -34,7 +36,9 @@ A delivery truck hissed past toward the freight yard. [player_name] used the ord
 
 "Spectacle is not the same as justice," [player_name] said. "Sometimes it is just noise with better lighting. Couples honesty is not the same as hiding. Sometimes it is the only way two people stop using family as a shield for unfinished fear."
 
-John's eyes tracked the rain off the awning. "Agreed. So if we choose us first, we set a clock. Tonight, dawn. Not a week of softer coffee. We say the winter debt, the yes at twenty, the years, the anger, the wanting. Then we bring Clara in before Mae's slots invent a version. If we choose public, we don't do it as revenge theater. We do it so Henry's private remorse can't become another cover. Market Street hears. We get through the gossip together."
+John's eyes tracked the rain off the awning. "Agreed. So if we choose us first, we set a clock. Tonight, dawn. Not a week of softer coffee. We say the winter debt, the yes at twenty, the years, the anger, the wanting.
+
+"Then we bring Clara in before Mae's slots invent a version. If we choose public, we don't do it as revenge theater. We do it so Henry's private remorse can't become another cover. Market Street hears. We get through the gossip together."
 
 [player_name] pressed her palm to the blue door behind her, feeling the stick through paint. "I left once believing silence would protect you. I will not stay by becoming silence in a different dress. Neither eats the other."
 

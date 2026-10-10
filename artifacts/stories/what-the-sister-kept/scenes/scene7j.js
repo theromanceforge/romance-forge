@@ -10,9 +10,11 @@ Owen Vale was out: released on conditions Captain Ellison hated, bail pressure d
 
 [player_name] tasted rain. She was done pretending alone was always bravery, and still not ready for the sound of her own voice asking a stepfather for a chain map while Will listened through an earpiece. "What if he makes me?"
 
-"Then we survive the fail," Will said, honest because comfort was a lie he refused. "The van moves. Backup's already floated. Ellison gets a story she'll hate less than a dead witness. You don't become a clearance story. Renny doesn't get a false funeral because a wire went loud." His hand found the small of her back, heat through her coat, then fell away as if the pier cameras were Ellison's eyes. "Or, if the talk dies and the SIM chain is cleaner than his mouth, we take the municipal messages to a press conference and stop pretending quiet nets can hold a clerk who moves paper for crates. Surviving keeps you breathing. Going to the press keeps the city from swallowing another maybe."
+"Then we survive the fail," Will said, honest because comfort was a lie he refused. "The van moves. Backup's already floated. Ellison gets a story she'll hate less than a dead witness. You don't become a clearance story. Renny doesn't get a false funeral because a wire went loud."
 
-Attraction hummed, unwanted: his competence, his refusal to make an early entry, the way his cracked knuckle brushed hers when he checked the mic pack one last time. She wanted his steadiness and hated that she wanted it while Renny's fate stayed silt and rumor.
+His hand found the small of her back, heat through her coat, then fell away as if the pier cameras were Ellison's eyes. "Or, if the talk dies and the SIM chain is cleaner than his mouth, we take the municipal messages to a press conference and stop pretending quiet nets can hold a clerk who moves paper for crates. Surviving keeps you breathing. Going to the press keeps the city from swallowing another maybe."
+
+Attraction hummed, unwanted: his competence, his refusal to make an early entry, the way his cracked knuckle brushed hers when he checked the mic pack one last time. She wanted his steadiness and hated that she wanted it while the remains stayed silt and rumor.
 
 Owen waited under a warehouse eave where festival fog still lived in [player_name]'s memory: funnel-cake sugar, Renny pointing east, a stranger on the pier, seven years of silence. Dryer-sheet scent cut through salt and rust. He looked thinner without cuffs. Thin ice looked like a man who thought release meant winning.
 

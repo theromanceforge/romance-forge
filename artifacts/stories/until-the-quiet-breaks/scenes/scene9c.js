@@ -18,7 +18,9 @@ Spectacle waited downstairs in the shape of Henry's name, Clara's papers, Voss's
 
 She stood and crossed to him. Willow Lane's woodsmoke lived faintly in her hair from the afternoon. His hands smelled like the diner. "Say what you're afraid of."
 
-John laughed once. "That you'll stay for duty and leave for air. That I'll ask you to erase the woman who survived without me because it's easier on my pride. That Clara will need a public story before we've finished the private one." He finally looked at her. Gold. Raw. "That I want you so much I'll accept a back door just to keep you in the room tonight."
+John laughed once. "That you'll stay for duty and leave for air. That I'll ask you to erase the woman who survived without me because it's easier on my pride. That Clara will need a public story before we've finished the private one."
+
+He finally looked at her. Gold. Raw. "That I want you so much I'll accept a back door just to keep you in the room tonight."
 
 She set her palm on his chest over his heart. "My years away aren't a debt you collect. They're part of why I can stand here and not lie."
 

@@ -28,7 +28,9 @@ At four she washed her face in water that never quite got hot. At five the freig
 
 She replayed the dish-pit hour while the radiator knocked. John bracing the steel sink, water beading on his wrist, the burn scar going white as he gripped metal instead of her. She had given him debts and ice and Henry's request without softening any of it. He had given her an hour of not-kind, then asked for a night, because kindness and cruelty were braiding too tight to touch safely. Walking away had felt like tearing fabric. Staying might have felt like burning it.
 
-She could go back with Clara and the sketches. The drawings weren't decoration. They were maps laid over ledgers, restless honesty in charcoal, the crack Henry could no longer plaster. Bringing them meant arriving together. It meant John would look at paper before he looked at her mouth. It meant the night apart would say: I left to gather what you need, not to vanish.
+She could go back with Clara and the sketches. The drawings weren't decoration. They were maps laid over ledgers, restless honesty in charcoal, the crack Henry could no longer plaster.
+
+Bringing them meant arriving together. It meant John would look at paper before he looked at her mouth. It meant the night apart would say: I left to gather what you need, not to vanish.
 
 Or she could go back alone. No margins between their bodies. The rest of the confession, the creditor's shadow, the exact shape of Henry's hospital promise, spoken in his closed diner with wet hair and no witness. Spoken while wanting him openly, with her hands on him. He might hear desire as manipulation. She didn't think it was. She thought it was the last honest currency she had after fifteen years of counterfeit ambition.
 

@@ -36,7 +36,9 @@ Midweek, they walked the pier without cameras. [player_name] told Will about Ren
 
 They bought bad pier coffee and drank it anyway. A stranger recognized [player_name] from a news photo and offered awkward condolences. Will's hand found hers in public, without making the moment about the badge.
 
-That night she dreamed of Renny laughing, not vanishing. She woke to find Will already watching her, patient. "Still here," he said. "Sealed page and all." She kissed him for the practice of it: love as repetition, healing as weather that sometimes cleared.`,
+That night she dreamed of Renny laughing, not vanishing.
+
+She woke to find Will already watching her, patient. "Still here," he said. "Sealed page and all." She kissed him for the practice of it: love as repetition, healing as weather that sometimes cleared.`,
   textHot: `The soft rebuild woke [player_name] already wet. Not frantic precinct wet, not interrogation-edge wet: the slow heat of safety earning its own. Will slept on his stomach beside her, his scarred brow relaxed, his body warm, one hand splayed on her bare thigh, as if even asleep he refused to lose contact.
 
 She shifted. His fingers flexed. He woke the way detectives wake, alert first, then soft when he found her face. "Morning," he rasped, and the word went straight through her. "You smell like sleep and me."

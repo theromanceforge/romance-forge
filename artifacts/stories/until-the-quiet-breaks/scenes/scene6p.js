@@ -20,7 +20,9 @@ John paced, three steps and back, the floor complaining under him. "Unforgivenes
 
 He stopped close enough that she smelled fryer oil and rain and the clean sweat of a man who had been angry for hours. Desire flared. She wanted his hands. She wanted the vow to hold even when his mouth found hers. Especially then.
 
-"Clara will ask where I stand," John said. "Henry will ask for grace like it is a utility included with the house. Voss does not ask; Voss collects. And you ask me to keep my fist closed around not-yet." His gaze dropped to her mouth. "I can do that. I can also feel how badly I want to open my hands on your skin and call that mercy by mistake."
+"Clara will ask where I stand," John said. "Henry will ask for grace like it is a utility included with the house. Voss does not ask; Voss collects. And you ask me to keep my fist closed around not-yet."
+
+His gaze dropped to her mouth. "I can do that. I can also feel how badly I want to open my hands on your skin and call that mercy by mistake."
 
 "Then don't mistake it," she said. "Touch me as a man who hasn't forgiven him. Not as a man using my body to practice absolution."
 

@@ -4,7 +4,9 @@ export default {
   title: "Hour in Boxwood",
   text: `The wet boxwood took them the way Willow Lane always took secrets: close, green, and smelling faintly of rot under rain.
 
-Henry's silhouette still moved behind the kitchen glass. The mantel clock, the glass that wasn't water, the half-broken silence of a man who had remembered he could interrupt. Clara had already called out that they were still out here. John didn't care. He backed [player_name] into the hedge until the leaves soaked through her coat, and his mouth found hers like a man finishing a sentence the town had cut short fifteen years ago.
+Henry's silhouette still moved behind the kitchen glass. The mantel clock, the glass that wasn't water, the half-broken silence of a man who had remembered he could interrupt. Clara had already called out that they were still out here.
+
+John didn't care. He backed [player_name] into the hedge until the leaves soaked through her coat, and his mouth found hers like a man finishing a sentence the town had cut short fifteen years ago.
 
 Rain needled the slate roof. Woodsmoke from the Shaw chimney braided into the wet. Somewhere a power saw whined into wet lumber, ordinary Somerton continuing without permission. Inside the house the cover story waited with papers under a glass weight. Outside, John's hands framed her jaw and the kiss was not polite.
 
@@ -30,7 +32,9 @@ Rain thickened. The boxwood dripped down her collar in cold rivulets. A light fl
 
 [player_name] thought of the flat above the diner, years of laundry soap and fryer smell. She thought of Clara somewhere with papers and restless loyalty, keys like a fuse in her pocket. She thought of Henry's fear pacing the kitchen like a third person. Leaving either road would hurt in a way she could already feel in her ribs.
 
-"I want the hour to grow teeth," she said. "I want it to become a night where we stop performing for the Shaw quiet. Your flat. Your bed. I want to finish the kiss without listening for the door." Her throat worked. "And I know Clara is holding those keys like a fuse. Cutting this short might be the only mercy that keeps her from walking in on Henry alone, with half the truth and all of her courage burning."
+"I want the hour to grow teeth," she said. "I want it to become a night where we stop performing for the Shaw quiet. Your flat. Your bed. I want to finish the kiss without listening for the door."
+
+Her throat worked. "And I know Clara is holding those keys like a fuse. Cutting this short might be the only mercy that keeps her from walking in on Henry alone, with half the truth and all of her courage burning."
 
 John's hands tightened at her waist hard enough to promise bruises she would not mind. "You are choosing between my mouth and my sister's safety and calling it an hour. That is the most Somerton sentence I have ever heard."
 
@@ -38,7 +42,9 @@ John's hands tightened at her waist hard enough to promise bruises she would not
 
 He kissed her again, harder, coffee-bitter, with a sound in his chest that was almost a groan. When he pulled back, his eyes had gone bright with something between fury and devotion.
 
-"Then hear me clear," John said. "If we cut this short for Clara, I'm not pretending the heat went cold. I'll walk into that house wanting you and dreading him, and I'll still choose you in front of Henry's clock. If we let the hour become a night, I'm not pretending the papers vanish. They'll be on the counter at dawn. Either way, I'll taste rain on your mouth when we move."
+"Then hear me clear," John said. "If we cut this short for Clara, I'm not pretending the heat went cold.
+
+"I'll walk into that house wanting you and dreading him, and I'll still choose you in front of Henry's clock. If we let the hour become a night, I'm not pretending the papers vanish. They'll be on the counter at dawn. Either way, I'll taste rain on your mouth when we move."
 
 [player_name] felt the unfinished kiss like a live wire between them. Leaves soaked her shoulders. His thigh stayed a careful pressure that made thinking cost more than it should. The mantel clock ticked somewhere behind glass. Freight complained again, farther now. Her pulse hammered where his thumbs still framed her jaw.
 
@@ -48,7 +54,7 @@ The stolen hour wasn't only desire. It was a refusal to let the house narrate th
 
 "You are shaking," John said, not unkind. His thumbs stroked once along her jaw, then stilled as if kindness itself were dangerous. "Cold or wanting?"
 
-"Both. Don't separate them for me." She caught his wrist and held his palm to her throat so he could feel the hammer there. "Somerton taught us to keep everything in separate rooms. Anger in one. Want in another. Truth in a drawer under a glass weight. I'm done with drawers. If we go to your flat, I'm bringing the whole mess upstairs. If we go in for Clara, I'm walking into that kitchen with the mess still on my mouth."
+"Both. Don't separate them for me." She caught his wrist and held his palm to her throat so he could feel the hammer there. "Somerton taught us to keep everything in separate rooms. Anger in one. Want in another. Truth in a drawer under a glass weight. I'm done with drawers. If we go to your flat, I'm bringing the whole mess upstairs. If we go in for Clara, I'm walking into that kitchen with the mess still on me."
 
 John's eyes shone. "Good. I was afraid you'd try to make the hour pretty. Pretty is how we lost fifteen years." He glanced at the upstairs light again. "She'll come down with keys and questions. My sister doesn't knock when the truth is outside in the wet. Before her feet hit the stairs, I need to know where you want me."
 

@@ -62,7 +62,7 @@ She tasted metal and old anger and a pity she didn't trust. Under it, shameless,
 
 Desire didn't belong here. It lived anyway, a second fire under the grate. John kept walking through Henry's sentences like a man crossing a diner floor toward her, and her body kept answering yes before her ethics finished the ledger.
 
-"John has lived with a version of that night that never fit," Henry went on. "Your face on the station steps. My hand on your shoulder. He tried to make the pieces fit while he ran the diner and held the family together. I told myself I was sparing him. What I spared him was the chance to know why the woman he wanted looked at him like a door he wasn't allowed to open." His voice thinned. "He wanted you. God help me, I knew. I sent you away anyway."
+"John has lived with a version of that night that never fit," Henry went on. "Your face on the station steps. My hand on your shoulder. He tried to make the pieces fit while he ran the diner and held the family together. I told myself I was sparing him. What I spared him was the chance to know why the woman he wanted looked at him like a door he wasn't allowed to open." His voice thinned. "He loved you. God help me, I knew. I sent you away anyway."
 
 Soft footsteps. Clara stood in the kitchen doorway, sketchbook hugged to her chest, charcoal on her knuckle. She didn't apologize for listening. Her gaze flicked over [player_name]'s rain-dark coat and the flush at her throat, reading the room the way she read margins.
 
@@ -86,9 +86,9 @@ Clara stepped fully into the room. Her margins were crowded with the blue door, 
 
 "I know where he tucked the rest," she said. "False panel in the desk. Envelope taped under the bottom drawer. The sketchbook he thought was only mine. If you want the map instead of his speech, I'll give it to you. If you want John first, I'll wait. Another hour won't kill me. It might kill the tidy version. Good." A ghost of a smile. "And he's been wiping the same stretch of counter since dusk. Like a man waiting for a woman, not a rumor."
 
-The diner's closing hour beat in [player_name]'s bones like a second clock. She pictured walking into that steam with Henry's confession warm on her tongue and her body already half-undone. Open hands on John's chest, or open hands offering paper. Either way close enough to smell his skin.
+The diner's closing hour beat in [player_name]'s bones like a second clock. She pictured walking into that steam with Henry's confession warm on her tongue and her body already half-undone. Open hands on John's chest, or open hands offering paper. Either way, within reach of him.
 
-Henry waited. Clara waited. The taped envelope waited under a drawer an arm's length away. Between [player_name]'s legs, traitorous and alive, her body had already voted for John, and her mind was still weighing the dark corners of the house.`,
+Henry waited. Clara waited. The taped envelope waited under a drawer an arm's length away. Her heart had already voted for John, and her mind was still weighing the dark corners of the house.`,
   choices: [
     { id: "scene4e", text: "Believe Henry enough to go find John with open hands", textHot: "Believe him — find John with open hands and unfinished wanting" },
     { id: "scene4f", text: "Doubt him — search the house with Clara's sketches as a map", textHot: "Doubt him — hunt the house with Clara's map before you go to John" }

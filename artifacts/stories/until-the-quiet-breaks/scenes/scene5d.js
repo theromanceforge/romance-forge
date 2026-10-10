@@ -18,7 +18,9 @@ The solid heat of his chest. Rain-cool cotton. The clean scent of his throat whe
 
 John's hand moved slow circles on her back. Not climbing. Mapping. "Tell me something that isn't the debt," he murmured into her hair. "A kitchen that didn't smell like this one. A morning you almost bought a ticket home and didn't. I'll tell you about the lean years, and the way the blue door sticks every November like it's trying to teach me patience."
 
-So they traded small truths while the rain held the larger ones at bay. She told him about cities that never smelled like wet boxwood, apartments where the quiet was empty instead of conspiratorial. He told her about raising Clara beside diner lights, about cooking grief into specials. His thumb found the hinge of her jaw and rested there without pressing for the kiss she had postponed. She felt him want it. She felt him keep the vow. The restraint was its own intimacy, adult and aching.
+So they traded small truths while the rain held the larger ones at bay. She told him about cities that never smelled like wet boxwood, apartments where the quiet was empty instead of conspiratorial. He told her about raising Clara beside diner lights, about cooking grief into specials.
+
+His thumb found the hinge of her jaw and rested there without pressing for the kiss she had postponed. She felt him want it. She felt him keep the vow. The restraint was its own intimacy, adult and aching.
 
 Somewhere past midnight the thunder softened. The letter slipped from the table edge. John caught it without looking and set it on the far side of the booth. [player_name] shifted until she was half in his lap, blanket around them both, his arms a closed circuit against the cold leaking through the glass.
 
@@ -34,7 +36,9 @@ He rose once to check the back bolt and pour water that tasted faintly of pipes 
 
 "Then we tear the tape at first light," John said. No drama. A plan. His fingers squeezed her hip, comfort and claim both. "If it hurts, we hurt in the same room. I'm done hurting in separate weathers."
 
-They dozed and woke and traded more fragments. The first special he burned after the funeral. The first apartment she painted a color Somerton didn't own. Clara's charcoal phase that turned every margin into an interrogation. Desire ran under the talk like a low current, in their synced breathing and in the almost-kiss that hovered whenever she shifted and his mouth was suddenly close. It didn't feel like denial. It felt like two adults shaping a night that could bear morning's weight.
+They dozed and woke and traded more fragments. The first special he burned after the funeral. The first apartment she painted a color Somerton didn't own. Clara's charcoal phase that turned every margin into an interrogation.
+
+Desire ran under the talk like a low current, in their synced breathing and in the almost-kiss that hovered whenever she shifted and his mouth was suddenly close. It didn't feel like denial. It felt like two adults shaping a night that could bear morning's weight.
 
 At six the landline rang. John let it ring out. It was almost certainly Henry, calling to ask whether anyone had said anything yet. He would already be drafting the softer version for morning. The night in each other's arms had bought them sleep. It had also bought Henry a head start.
 

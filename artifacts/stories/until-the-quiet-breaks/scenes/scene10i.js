@@ -33,7 +33,9 @@ Clara texted once from Willow Lane: "Drawer locked. Watching for rot. Love you b
 "Watching for rot is part of the vow," he said. "So is this." He laced their fingers on the laminate, where customers could have seen and somehow did not. The sealed archive lived at Willow. Their mornings lived here. The split would always ache a little. They opened anyway.
 
 [player_name] slept eventually, with John's arm over her waist and one hand curled as if it could still feel cold glass. It was not victory. It was a sealed drawer, a shared bed, a blue door opening on curated mornings. Some endings keep you by asking you to carry a little quiet again. On purpose, together, eyes open, the cost counted every time the rain began.`,
-  textHot: `The glass weight went back onto the papers at 2:17 a.m. Wet boxwood. Woodsmoke. Rain on slate. Earlier, Clara had marked a charcoal X on the manila folder and gone up to bed. Henry had given a relieved nod. Market Street would keep the prettier exit story. One drawer locked. Love with careful silence.
+  textHot: `The glass weight went back onto the papers at 2:17 a.m. Wet boxwood. Woodsmoke. Rain on slate. Earlier, Clara had marked a charcoal X on the manila folder and gone up to bed.
+
+Henry had given a relieved nod. Market Street would keep the prettier exit story. One drawer locked. Love with careful silence.
 
 [player_name] stood in the empty parlor with John close behind her. In the hallway before the decision, he had pressed her to the wall and kissed her until she shook. They had stopped to come and make this ugly choice. She could still feel him, half-hard, against the small of her back.
 

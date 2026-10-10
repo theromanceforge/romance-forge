@@ -70,7 +70,7 @@ His voice roughened. "God help me, standing this close I feel more than answers.
 
 Beyond the swing door, the dining room murmured. She shifted. Her hip brushed his. Neither apologized. She felt him, thick and insistent, and her own slick answer made standing still a kind of fucking without moving.
 
-"I remember you crying on the station steps and pretending you weren't," he said, softer. "Henry's hand on your suitcase like a blessing and a shove. Being told you wanted more. Not believing it, and believing it anyway, because belief kept the diner open and Clara fed and my hands from breaking things."
+"I remember you crying on the station steps and pretending you weren't," he said, softer. "Henry's hand on your suitcase like a blessing and a shove. Being told you wanted more. Not believing it, and believing it anyway, because belief kept the diner open and the family fed and my hands from breaking things."
 
 His voice dropped further. "I remember wanting you on those steps. Wanting you every year after. That part never got softened. I remember getting hard in this hall on worse nights than this and hating myself for it. I don't hate it tonight. You're here."
 

@@ -32,7 +32,9 @@ Rain thickened against the bay glass. Will paced the choice with his voice, coun
 
 She almost laughed. Almost cried. Could she love a man with a badge after the badge had failed Renny? Could he love the woman who'd kept her pier secret this long?
 
-"Renny left me a map," she said, voice gone thin. "I left a lie on top of it. Owen had a clerk on speed dial. Hale had the habit of vanishing. You had a hallway under seal. Cho still has bones and no name. Everybody keeps something. The question is which keeping still protects a living hope while you hunt, and which only protects me from wanting you back."
+"Renny left me a map," she said, voice gone thin. "I left a lie on top of it. Owen had a clerk on speed dial. Hale had the habit of vanishing. You had a hallway under seal. Cho still has bones and no name.
+
+"Everybody keeps something. The question is which keeping still protects a living hope while you hunt, and which only protects me from wanting you back."
 
 Will had been writing desk codes even crouched. His pen stopped. His face changed, and what it changed into was respect. His mouth came close enough to feel, and no closer.
 

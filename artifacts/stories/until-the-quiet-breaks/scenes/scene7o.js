@@ -20,7 +20,7 @@ Clara's pencil paused. "So what is the prep? Duck and cover? Or speak?"
 
 Clara finally looked up. Her eyes shone with anger, not tears. A Shaw specialty. "And you? Where do you stand when my brother walks in angry enough to break the quiet with his bare hands?"
 
-[player_name] tasted copper and rain. She wanted John: his mouth, his fury, his need to put the letter somewhere that was not only paper. She also wanted Clara unbroken by the wanting. "I stand where the truth is. Not where comfort is. If that puts me in his path, fine."
+[player_name] tasted copper and rain. She wanted John's fury and his need to put the letter somewhere that was not only paper. She also wanted Clara unbroken. "I stand where the truth is. Not where comfort is. If that puts me in his path, fine."
 
 Clara snorted. "Pathwork. Cute. Try again without brochure language."
 
@@ -95,11 +95,11 @@ Clara closed the sketchbook on one finger. "Promises, then. The real prep. Your 
 
 Clara's throat worked. Young. Ancient. "I want the promise you can keep. I also want not to wake up alone in this museum again. Those wants fight. Your job isn't to make them pretty. Your job is to pick a spine and hand it to me before the door opens."
 
-[player_name]'s laugh broke. "I left at twenty thinking quiet would protect him. It protected a cover. I won't use you to invent a prettier quiet. Whatever I swear, I swear it knowing exactly how much I want him. If I pretend I don't, the promise turns into Henry."
+[player_name]'s laugh broke. "I left at twenty thinking quiet would protect him. It protected a cover. I won't use you to invent a prettier quiet. Whatever I swear, I swear it knowing exactly how much I love him. If I pretend I don't, the promise turns into Henry."
 
 "Good," Clara whispered. "Say it before tires hit the gravel. Before Uncle's errands end. Before John's rage makes us both reach for soft words because soft feels like shelter. Shelter starved us."
 
-[player_name] stood again. The want for John sat low and constant, the same coat as the rage he would bring through the door. "When he kisses me," she said bluntly, "or when he doesn't, it doesn't mean I forgot the papers. And you don't have to be in the room for it."
+[player_name] stood again. "When he reaches for me," she said bluntly, "or when he doesn't, it doesn't mean I forgot the papers. And you don't have to be in the room for it."
 
 Clara grimaced, then nodded. "Thank you for not making it poetry. Poetry is how Market Street digests scandal. I prefer nouns."
 
@@ -111,7 +111,7 @@ Clara hugged the sketchbook harder. "Pick. I'm full of tea and out of patience w
 
 They stood. The porch boards creaked under them. Woodsmoke thickened. Wet boxwood scraped the glass. [player_name] tasted copper and cedar and refused to settle for an easy answer on principle.
 
-Later there would be John, his hands on her hips and his mouth on hers, somewhere with a locked door. Whichever promise she made now would be in that room with them too. She held the thought a moment longer and then put it away. Clara deserved her whole attention.
+Later there would be John, somewhere with a locked door. Whichever promise she made now would be in that room with them too. She held the thought a moment longer and then put it away. Clara deserved her whole attention.
 
 "Clock," Clara said.
 

@@ -36,7 +36,9 @@ Clara stood. The photocopies slid. One charcoal circle stared up like an eye. "T
 
 "Back me even if it scares you. Walk downstairs with me and stand in the doorway so Henry can't pretend this is still weather. Or ask me to wait for John. And accept that waiting has edges. I won't hold forever. I won't lie to Mae if she asks me a direct question tomorrow over stamps. Waiting isn't perjury. It's a pause on a sister's clock."
 
-John's hand found [player_name]'s wrist, his thumb on her pulse. "I rebuilt the diner," he said. "I kept those lights burning. I listened for a train that might bring you back. I can hear Henry say the ugly words tonight with you beside me. Or I can take one more day to put my hands flat on the truth first. Don't invent a third road where Clara's courage goes soft because you think I'm too fragile for his confession."
+John's hand found [player_name]'s wrist, his thumb on her pulse.
+
+"I rebuilt the diner," he said. "I kept those lights burning. I listened for a train that might bring you back. I can hear Henry say the ugly words tonight with you beside me. Or I can take one more day to put my hands flat on the truth first. Don't invent a third road where Clara's courage goes soft because you think I'm too fragile for his confession."
 
 Outside, the rain thinned to mist. Two streets away, the blue door stuck. Mae's gold lettering fogged and cleared. Voss's shadow owned a corner of every page on the quilt.
 
@@ -73,11 +75,11 @@ The rain eased to a hiss in the gutters. The cracked stool leaned two streets aw
 
 "If I back you," [player_name] said, "John doesn't soften the walk to the kitchen. He stays angry and present while Henry learns winter was never only weather. If I ask you to wait, we don't waste the pause on Henry's tea. We use it to put John inside the truth before your clock runs out."
 
-"Either way," John said. His hand moved from her waist to her wrist, his thumb on her pulse. "Back Clara even if it scares you, or ask her to wait for me. I won't love you less."
+"Either way," John said. "Back Clara even if it scares you, or ask her to wait for me. I won't love you less."
 
 Clara hugged the folder to her chest. "Now," she said. "Boots get muddy either direction."
 
-[player_name] tasted copper and charcoal and woodsmoke. Rain sheeted Willow Lane. Her pulse beat hard under John's thumb, and she let it. Henry's name trembled downstairs. Clara waited.
+[player_name] tasted copper and charcoal and woodsmoke. Rain sheeted Willow Lane. Her pulse beat hard, and she let it. Henry's name trembled downstairs. Clara waited.
 
 "I raised you beside the diner lights," John told his sister. "I can survive Henry's mouth tonight." He looked at [player_name]. "What I can't survive is watching you invent a softer stage because you think I'm too fragile for his confession. Back her loud, or ask her to wait. Don't invent a third road where nobody gets muddy."
 

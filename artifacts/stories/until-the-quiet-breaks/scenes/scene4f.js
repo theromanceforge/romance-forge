@@ -101,11 +101,11 @@ He saw them. The sketchbook. The charcoal on [player_name]'s hand. Water ran fro
 
 It wasn't only accusation. It was hurt. It was invitation.
 
-She stepped toward him and touched his jaw, and charcoal transferred from her fingertip to his skin, branding him with Clara's margins. Clara looked pointedly at the shed path.
+She stepped toward him, and charcoal from her fingertip left a smear on his jaw. Clara looked pointedly at the shed path.
 
 "Proof first," Clara muttered. "Or proof in your hands. Just decide before Uncle invents a softer key."
 
-John stayed at the gate, rain running off his jacket. "I'm not setting foot in his house tonight," he said, low. "Bring the sketches down to the diner, and I'll read every page with you in my own light. Or take that key to the shed first and bring me the ledger after." His jaw set. "If you come with me, he gets a night alone with that shed. If you go to the shed, he gets a night alone with these sketches, and I wait at the blue door wanting you and not knowing what you found."
+John stayed at the gate, rain running off his jacket. "I'm not setting foot in his house tonight," he said, low. "Bring the sketches down to the diner, and I'll read every page with you in my own light. Or take that key to the shed first and bring me the ledger after." His jaw set. "If you come with me, he gets a night alone with that shed. If you go to the shed, he gets a night alone with these sketches, and I wait at the blue door not knowing what you found."
 
 The charcoal sat on her skin like a vow. Behind them, the shed waited under oilcloth. Ahead of her, John had already half turned toward Market Street.`,
   choices: [

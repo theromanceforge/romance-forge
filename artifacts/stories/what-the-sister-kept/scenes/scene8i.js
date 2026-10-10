@@ -14,7 +14,9 @@ Foghorns complained inland. Renny's absence filled the booth like a fourth perso
 
 "What if he only gives fragments?"
 
-"Then fragments become warrants," Will had said. He didn't offer comfort; comfort was a lie he refused. "Ellison gets a story she'll hate less than a dead witness. You don't become a clearance story. Renny doesn't get a false funeral because a wire went soft." His hand had found the small of her back, warm through her coat, then fallen away as if the cameras were Ellison's eyes.
+"Then fragments become warrants," Will had said. He didn't offer comfort; comfort was a lie he refused. "Ellison gets a story she'll hate less than a dead witness. You don't become a clearance story. Renny doesn't get a false funeral because a wire went soft."
+
+His hand had found the small of her back, warm through her coat, then fallen away as if the cameras were Ellison's eyes.
 
 Owen watched her sit. He looked like a man who'd taught her to scrub silhouettes and was learning too late that scrubbing had an expiration date. He still believed panic could outrun a stepdaughter with a mic taped to her sternum.
 

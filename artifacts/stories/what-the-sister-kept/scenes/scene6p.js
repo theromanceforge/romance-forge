@@ -28,7 +28,7 @@ They reached the chain-link that bordered a cold-storage row Marta had pointed t
 
 "If I reunite at the pier festival—" she started.
 
-"Then I meet you under sodium light and posters like a man who can still be soft in public," Will said. "Hand on your back. Eyes on the crowd. Mouth pretending this is a memorial instead of an unfinished kiss." His voice dropped. "If you circle back to the locked box, I give you the key-hour, alone or with me, your call, and I take the warehouse lead while you decide what Renny's paper does to hope. Either way, I chase. Either way, you walked first."
+"Then I meet you under sodium light and posters like a man who can still be soft in public," Will said. "Hand on your back. Eyes on the crowd. Mouth pretending this is a memorial instead of an unfinished kiss." His voice dropped. "If you circle back to the locked box, I give you the key-hour, alone or with me, your call, and I take the warehouse lead while you decide what the paper does to hope. Either way, I chase. Either way, you walked first."
 
 Rain thickened. Another foghorn spoke across Harborwick. Will stepped closer without touching. "I won't pretend I don't want the festival reunion. Call that selfish; it is. Offering the box anyway makes me slightly less. Slightly."
 

@@ -40,7 +40,7 @@ The red light blinked its patient accusation. Soft nets were gone. The kept secr
 
 [player_name]'s palms left damp prints on the table edge. "If I ride the leak, I gamble that public weather is safer than private burial. If I breach with you, I gamble that the warehouse still holds something Cho's tray does not—rust, paper, a clerk's ghost, a last hour that might still argue Renny walked away from the river's rumor."
 
-"Neither one's free," Will said. "Neither lets you put the red light back in its bottle. Your sister's case has your voice in it now, the way it should have had seven years ago. I'm not clean enough to pretend I'm only proud of you. I'm also the detective who wants you, and the man who knows wanting a witness is how sealed files get born." His gaze flicked to his own ribs and away. "Choose the audience for what you just said. Press weather, or warehouse dark with me before Ellison turns this tape into her clearance hammer."
+"Neither one's free," Will said. "Neither lets you put the red light back in its bottle. The case has your voice in it now, the way it should have had seven years ago. I'm not clean enough to pretend I'm only proud of you. I'm also the detective who wants you, and the man who knows wanting a witness is how sealed files get born." His gaze flicked to his own ribs and away. "Choose the audience for what you just said. Press weather, or warehouse dark with me before Ellison turns this tape into her clearance hammer."
 
 The clock's hum deepened. Coffee cooled into bitterness. Outside, pier fog thinned and thickened as if Harborwick could not decide what to reveal. Inside, the recorder held enough syllables to ruin a house and maybe save a name that still refused to sit on an evidence tag.
 

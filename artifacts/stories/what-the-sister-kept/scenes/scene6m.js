@@ -38,13 +38,15 @@ The room felt smaller. [player_name] heard her heartbeat louder than the clock. 
 
 "If I enter the raid," she said carefully, "I am choosing the building over the machine for one night."
 
-"If you face IA with me," Will answered, "you're choosing the machine before the building. Either way, Renny stays a pointed finger. Either way, I still want to finish the kiss we keep parking behind case maps." He scrubbed a palm along his jaw. "So choose. Enter the raid under pressure: backup, warrant, fish-rot, me between you and the dark. Or face IA over how close I am to you: questions, proximity language, old raid ash stirring because every review smells like old smoke."
+"If you face IA with me," Will answered, "you're choosing the machine before the building. Either way, the case stays a pointed finger. Either way, I still want to finish the kiss we keep parking behind case maps." He scrubbed a palm along his jaw. "So choose. Enter the raid under pressure: backup, warrant, fish-rot, me between you and the dark. Or face IA over how close I am to you: questions, proximity language, old raid ash stirring because every review smells like old smoke."
 
 He slid the warrant draft toward her. The language was clean of Owen and clean of romance, dirty with geography and a sister's seven-year silence. [player_name] read without fully seeing, pulse in her throat. A foghorn spoke across Harborwick. Will waited, cracked knuckles on the table.
 
 "Ellison's night desk wants an answer by two," he said. "Raid package or review posture. I can sell either with a smile that lies. I can't sell hesitation while a red door listens." His voice dropped. "Cho won't name the remains to make this easier. Your stepfather stays weather you haven't put on paper. What changes is whether dawn finds us in cold-storage air or under fluorescent questions about how close a detective is allowed to stand to the woman who kept something."
 
-[player_name] looked at the whiteboard's black lines, at the coffee ring on the roster, at Will's mouth. Could she love a badge after the system failed Renny? Could he love a woman who still kept a pier secret while planning a raid that might finally make concrete speak?
+[player_name] looked at the whiteboard's black lines, at the coffee ring on the roster, at Will's mouth.
+
+Could she love a badge after the system failed Renny? Could he love a woman who still kept a pier secret while planning a raid that might finally make concrete speak?
 
 Will's phone buzzed once on the table—Ellison's name a small bright threat. He did not answer. He watched [player_name] instead, notebook spine cracked on the chair beside him like a small black altar.
 

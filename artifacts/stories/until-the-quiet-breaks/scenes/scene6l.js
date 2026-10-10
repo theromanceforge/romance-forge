@@ -22,7 +22,9 @@ John didn't interrupt. His hand found hers on the booth table and held hard enou
 
 "Yes," [player_name] said. Rain needled the awning. "I know naming isn't absolution. I also know you asked for presence without anything smoothed over. This is me refusing to leave the indictment face-down between us."
 
-He laughed—cracked, fond, furious. "Clara circled lines until the paper tore. She will want into this room. Henry will knock before dawn like a man allergic to unfinished quiet. We have a locked door and a story that is almost whole and a night that will not stay ours." His knee pressed hers. "When you finish—when the last seam is spoken—what do we do with the air after?"
+He laughed—cracked, fond, furious. "Clara circled lines until the paper tore. She will want into this room. Henry will knock before dawn like a man allergic to unfinished quiet. We have a locked door and a story that is almost whole and a night that will not stay ours."
+
+His knee pressed hers. "When you finish—when the last seam is spoken—what do we do with the air after?"
 
 [player_name] tasted burnt coffee and copper. She thought of Clara. Charcoal in the margins of old schoolbooks. A sister who had found the crack and deserved not to be blindsided by a locked-door monopoly on truth. She thought of Henry on Willow Lane with his mantel clock and his woodsmoke. A letter that said only I thought you should know. A man running out of silence, owed a confrontation before dawn gave him time to invent something new.
 
@@ -42,7 +44,9 @@ John's jaw flexed. Outside, a pickup idled at the light. Inside, the mop bucket 
 
 She spoke the last pieces then. How Henry's letter had cracked both their shrines. How returning wasn't penance theater. How wanting John had never quit, even when cities tried to teach her longer maps. How Voss's shadow had eaten at the Shaw name from a distance while Market Street practiced kinder myths. When she was done, the booth felt smaller. The locked door felt louder. John's eyes were bright with something that wasn't only grief.
 
-"It's finished enough to act on," he said. "Not finished enough to forgive. Those are different instruments." His thumb stroked her knuckles. "Clara first, while the story is still raw. Or Henry before dawn, while his silence is still breakable. Before I put my mouth on yours and forget which loyalty we were spending."
+"It's finished enough to act on," he said. "Not finished enough to forgive. Those are different instruments." His thumb stroked her knuckles.
+
+"Clara first, while the story is still raw. Or Henry before dawn, while his silence is still breakable. Before I forget which loyalty we were spending."
 
 Rain sheeted harder. The cracked stool leaned. The coffee steam thinned. [player_name] felt her pulse hammer under his thumb.
 
@@ -54,7 +58,9 @@ When the last seam of the story landed, the diner seemed to exhale. Fryer oil ti
 
 [player_name] looked at the CLOSED sign, at the cracked stool, at the sink where the winter had spilled before. "Inviting her means we stop hoarding the wound. Going to Willow means we stop letting Henry sleep on a version of tonight that still has corners. I keep trying to feel which loyalty is cleaner. Neither is clean. Clean left town when I did."
 
-"Then go dirty on purpose," John said. "That's the only adult move left." He lifted her knuckles and kissed them, then held her gaze. "I'll unlock for Clara and watch my sister become a third pillar under this truth. Or I'll start the truck and drive us into the woodsmoke before dawn, with the indictment still hot enough to burn his clock. I'm done guessing for the Shaw quiet. I won't pretend both keys feel the same in my hand."
+"Then go dirty on purpose," John said. "That's the only adult move left." He lifted her knuckles and kissed them, then held her gaze.
+
+"I'll unlock for Clara and watch my sister become a third pillar under this truth. Or I'll start the truck and drive us into the woodsmoke before dawn, with the indictment still hot enough to burn his clock. I'm done guessing for the Shaw quiet. I won't pretend both keys feel the same in my hand."
 
 His pulse showed at his throat. Behind him, the blue door's deadbolt caught the light from the pie case, and [player_name] found herself staring at it as if it might turn on its own.`,
   textHot: `The blue door stuck, then sealed, and [player_name]'s body understood the lock as foreplay before her mind caught up.

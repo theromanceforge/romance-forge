@@ -22,7 +22,7 @@ They moved. The flashlight painted blistered paint. A generator carcass in a cor
 
 Will stopped at a frost-latched door. His breath ghosted. "Two ways from here," he said quietly, for her. "We catch the clerk in the warehouse: the live link, the routing stamp, the warm shredder, the man Renny's initials dared. Or we press Owen with what this room already proves until he partly confesses, dates, companions, who taught the lullaby, without waiting for a clerk who might already be reading tip-sheets and burning the rest. Both move. Neither confirms Renny among the dead. Cho still speaks first on bone."
 
-Rain began again on the roof like needlepoint. [player_name] looked at the warm shredder basket, the ledger page, Will's knuckles whitening on the flashlight. His sealed past smoked under the silence. Attraction braided into fear until she couldn't tell if she wanted to chase the clerk for Renny or for the man who would walk through the frost-latch first.
+Rain began again on the roof like needlepoint. [player_name] looked at the warm shredder basket, the ledger page, Will's knuckles whitening on the flashlight. His sealed past smoked under the silence. Attraction braided into fear until she couldn't tell if she wanted to chase the clerk for justice or for the man who would walk through the frost-latch first.
 
 "If we catch the clerk," she said, "we spend the breach on the living link Renny mapped. If we press Owen, we spend the breach as proof and put Vale in a room before the clerk finishes erasing."
 

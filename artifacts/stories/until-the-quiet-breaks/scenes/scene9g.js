@@ -14,7 +14,7 @@ Henry's hands trembled on the arms of the chair. He looked older than the winter
 
 Clara didn't look at him. "Accepting isn't the same as earning. Earning would have started fifteen years ago when you wrote quiet over a wound and called it love."
 
-John's fingers found [player_name]'s and laced tight. The whole return lived in that grip. Unfinished heat, adult trust, and the question of whether tenderness could survive the secret that had made her leave. Rain on slate. The clock's stubborn tick. Faint diner grease on John's cuffs from the morning shift. Charcoal dust on Clara's sleeve.
+John's fingers found [player_name]'s and laced tight. The whole return lived in that grip. Adult trust, and the question of whether tenderness could survive the secret that had made her leave. Rain on slate. The clock's stubborn tick. Faint diner grease on John's cuffs from the morning shift. Charcoal dust on Clara's sleeve.
 
 "If we keep him in grace," John said, "it's a smaller honest place. Forgiveness with work attached. Willow reopens around a thinner quiet. The diner doesn't erase him from the family, even if it takes away his ownership of the story. He earns the salt. He doesn't inherit the narrative."
 
@@ -54,7 +54,7 @@ Henry listened without interrupting. When Clara finished, he nodded once. "If yo
 
 [player_name] watched John's face through that sentence. Love and anger lived in the same muscle of his jaw. She reached for his hand again. "Whatever we vote," she said, "Market Street will smell it on us by morning. Coffee steam won't hide it. The blue door won't stick hard enough to keep gossip out. I just need the vote to be ours. Not Henry's fear. Not the town's appetite."
 
-John lifted their joined hands and kissed her knuckles, slowly. Public enough for Clara, private enough to hurt. "Then we stop delaying. Grace with work, or exile with a named wound. Either way we're together if we choose like adults. Either way I'll want you when the ink dries."
+John lifted their joined hands to his chest, slowly. Public enough for Clara, private enough to hurt. "Then we stop delaying. Grace with work, or exile with a named wound. Either way we're together if we choose like adults. Either way I'll be here when the ink dries."
 
 The papers waited. The quiet that had kept Somerton intact was too cracked now to mend with manners. Clara held out the pen. The mantel clock listened like a judge that had finally learned their names.`,
   textHot: `The Shaw parlor on Willow Lane held its breath like a room that knew it was about to become a courtroom. [player_name] sat on the worn sofa beside John Shaw, their thighs touching. Henry waited in the armchair beneath the mantel clock. Clara stood by the window with charcoal-stained fingers and a face that refused to soften for anyone's comfort.
@@ -69,7 +69,7 @@ Henry's hands trembled on the arms of the chair. He looked older than the winter
 
 "Accepting isn't the same as earning," Clara said, without looking at him. "Earning would have started fifteen years ago, when you wrote quiet over a wound and called it love."
 
-John's fingers found [player_name]'s and laced tight. The whole return lived in that grip. Unfinished heat, adult trust, and the question of whether tenderness could survive the secret that had made her leave. Rain on slate. The clock's stubborn tick. Faint diner grease on John's cuffs from the morning shift.
+John's fingers found [player_name]'s and laced tight. The whole return lived in that grip. Adult trust, and the question of whether tenderness could survive the secret that had made her leave. Rain on slate. The clock's stubborn tick. Faint diner grease on John's cuffs from the morning shift.
 
 "If we keep him in grace," John said, "it's a smaller honest place. Forgiveness with work attached. Willow reopens around a thinner quiet. The diner doesn't erase him from the family, even if it takes away his ownership of the story. He earns the salt. He doesn't inherit the narrative."
 
@@ -99,7 +99,7 @@ Henry listened without interrupting. When Clara finished, he nodded once. "If yo
 
 [player_name] watched John's face through that sentence. Love and anger lived in the same muscle of his jaw. She reached for his hand again. "Whatever we vote," she said, "Market Street will smell it on us by morning. Coffee steam won't hide it. The blue door won't stick hard enough to keep gossip out. I just need the vote to be ours. Not Henry's fear. Not the town's appetite."
 
-John lifted their joined hands and kissed her knuckles, slowly. Public enough for Clara, private enough to hurt. "Then we stop delaying. Grace with work, or exile with a named wound. Either way we're together if we choose like adults. Either way I'll want you when the ink dries."
+John lifted their joined hands to his chest, slowly. Public enough for Clara, private enough to hurt. "Then we stop delaying. Grace with work, or exile with a named wound. Either way we're together if we choose like adults. Either way I'll be here when the ink dries."
 
 The papers waited. The quiet that had kept Somerton intact was too cracked now to mend with manners. Clara held out the pen. The mantel clock listened like a judge that had finally learned their names.`,
   choices: [

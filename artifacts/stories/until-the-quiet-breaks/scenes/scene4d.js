@@ -97,7 +97,7 @@ Henry didn't argue. He sat as if the chair had finally admitted his weight.
 
 Clara set her sketchbook on the table, open to a fresh page. "I'm staying," she said. "Someone should watch him not tidy. I've gotten good at margins. Tonight I want the center."
 
-John offered [player_name] his arm without demanding she take it. When she did, the contact was brief lightning: rain-cold sleeve, warm forearm, the scar she could feel through cloth. He drew her a fraction closer than politeness required. His hip nudged hers.
+John offered [player_name] his arm without demanding she take it. When she did, the contact was brief lightning: rain-cold sleeve, warm forearm, the scar she could feel through cloth. He drew her a fraction closer than politeness required.
 
 "Thank you," he said, low, "for not letting him narrate you into a footnote again. And for saying you still want me with his letter in your hand. That nearly put me on my knees in front of the man who taught me to kneel for silence."
 

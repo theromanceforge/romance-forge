@@ -10,7 +10,9 @@ Captain Mara Ellison's memo had already arrived by tablet: success with footnote
 
 "You stayed," Will said. It wasn't an accusation. It wasn't quite gratitude. It was something more dangerous: recognition. "CT clear enough. Stitch count boring. Ellison's calling this a win in ink that tastes like caution. The clerk got the hours we spent on machines. I offered you the chase anyway. You chose dawn."
 
-[player_name] almost laughed. Almost cried. Want pressed under the quiet: soap and salt under the gauze smell, every unfinished almost-kiss from rain nights and festival lanterns. Could she love a badge after the system failed Renny? Could he love the woman who still kept a pier secret?
+[player_name] almost laughed. Almost cried. Want pressed under the quiet: soap and salt under the gauze smell, every unfinished almost-kiss from rain nights and festival lanterns.
+
+Could she love a badge after the system failed Renny? Could he love the woman who still kept a pier secret?
 
 "If dawn is a future," she said carefully, "I need to know which kind. Together in truth: the case closed enough for daylight, Renny's fate spoken honestly as contested science. Or a soft rebuild with one sealed page still healing. Solis. Your hallway. My pier night. The pages we haven't opened."
 

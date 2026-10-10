@@ -24,7 +24,9 @@ Mae's mouth tilted, not quite a smile. "Sympathy isn't my job. Slots are my job.
 
 She tapped the counter once. "If you release this now, those memories rearrange by noon. If you ask me for forty-eight hours, I'll hold. I've held worse for less honest people. But I won't hold forever, and I won't lie if someone asks me a direct question over the counter. Holding isn't perjury. It's a pause with a clock."
 
-John's hand found [player_name]'s wrist under the counter edge, his thumb on her pulse. "Forty-eight hours is enough to wake Clara into the truth before Mae's slots do it for us," he murmured, for her alone. "It's also enough for Henry to invent another softer morning if we waste it. Owning it now means eggs go cold today while someone asks whether my father died on ice or on a lie. I'll stand with either. I won't love you less for the noise or the pause."
+John's hand found [player_name]'s wrist under the counter edge, his thumb on her pulse.
+
+"Forty-eight hours is enough to wake Clara into the truth before Mae's slots do it for us," he murmured, for her alone. "It's also enough for Henry to invent another softer morning if we waste it. Owning it now means eggs go cold today while someone asks whether my father died on ice or on a lie. I'll stand with either. I won't love you less for the noise or the pause."
 
 Outside, rain sheeted harder against Market Street. Behind the diner glass, the cracked counter stool leaned its half-degree left. On Willow, Henry sat with his paperweight. Voss's name sat under [player_name]'s tongue like a coin Mae could stamp into public circulation, or hold in a drawer for two days.
 

@@ -10,7 +10,7 @@ John's hand finished the journey it had begun an hour earlier and settled agains
 
 The kiss was not careful. It was fifteen years arriving at once: station steps and suitcase and the unfinished almost of two people who had believed they had time. His mouth tasted of the coffee he preferred burnt. She fisted her fingers in his shirt, and he answered with a sound soft enough to undo her and fierce enough to mean he had been practicing restraint for too long.
 
-For a handful of heartbeats Somerton fell away. No letter in a coat pocket. No uncle rehearsing kindness into a lie. No ledger pages Clara had hunted like prey. Only the locked blue door, the tick of the pie case cooling, and the heat of him choosing her in the quiet before the quiet broke.
+For a handful of heartbeats Somerton fell away. No letter in a coat pocket. No uncle rehearsing kindness into a lie. No ledger pages hunted like prey. Only the locked blue door, the tick of the pie case cooling, and the heat of him choosing her in the quiet before the quiet broke.
 
 His other hand found her waist. She stepped into him until the counter edge pressed her hip and the years pressed everywhere else. Somewhere a car hissed through a puddle and kept going, as if the town had decided not to interrupt. John tipped his forehead against hers between kisses, grey eyes open and searching, as if he needed to confirm she was solid. Then he kissed her again, slower, a kiss that asked a question and answered it in the same motion.
 
@@ -24,7 +24,7 @@ Clara stood on the landing with a stack of papers hugged to her ribs and a charc
 
 "If you're going to do that," Clara said, voice cracking toward adult and then steadying, "you should know what you're standing on."
 
-John's hand stayed at [player_name]'s waist. He didn't shove her behind him or step away in shame. He turned to face his sister, and [player_name] felt the tremor run through him. Not fear of Clara. Fear of the papers, and of the almost becoming a reckoning before it had finished being a kiss.
+John's hand stayed at [player_name]'s waist. He didn't shove her behind him or step away in shame. He turned to face his sister, and [player_name] felt the tremor run through him. Not fear of Clara. Fear of the papers, and of the almost becoming a reckoning before it had finished.
 
 Clara came down two steps and held out the top page. A winter date fifteen years old. Henry's handwriting, slanted with the care of a man who believed neatness could redeem a choice. [player_name]'s name underlined twice beside a note: she agreed to go—for him.
 
@@ -46,11 +46,11 @@ Rain hammered the glass in a sudden sheet. John took the page with his free hand
 
 Clara came down the last steps and set the stack on the counter beside the cracked stool. She flipped one page: a quick study of open hands dropping something too heavy. Beneath it, in Henry's careful script: If she stays, he learns the whole of it.
 
-John made a low sound in his throat. He looked from his sister to the woman he had just kissed as if the next sentence would decide the shape of every year after this one. The kiss still lived on [player_name]'s mouth, braided now with the ink that named her both exit wound and mercy.
+John made a low sound in his throat. He looked from his sister to [player_name] as if the next sentence would decide the shape of every year after this one. The ink had named her both exit wound and mercy.
 
 "I'm not leaving," [player_name] said. The old pattern wanted her to vanish between the bell and the weather, and she refused it. "Not between this page and morning. Not because the almost got interrupted."
 
-John nodded once. His grey eyes were bright and hard and unbearably tender. "Good. Because I'm done rehearsing loss, and I'm also done kissing you on top of a lie I only half understand." He set the page down as if it might bruise. "Clara. Is there anything in this stack that names the people he owed?"
+John nodded once. His grey eyes were bright and hard and unbearably tender. "Good. Because I'm done rehearsing loss, and I'm also done building anything on top of a lie I only half understand." He set the page down as if it might bruise. "Clara. Is there anything in this stack that names the people he owed?"
 
 Clara's chin lifted. "There is a name. More than one. I was waiting until she was real and not a rumor." She glanced toward the front windows.
 
@@ -107,9 +107,9 @@ Clara came down two steps and held out the top page. A winter date fifteen years
 
 She read the line once. It landed like cold water poured over heat. She had lived that sentence.
 
-John read over her shoulder. His thumb brushed her hip once, apology and promise and warning, and stayed. The papers had interrupted the act, not the wanting.
+John read over her shoulder. His hand settled at her side, apology and promise and warning, and stayed.
 
-"Clara," he said, voice rough from her mouth. "How long have you had that?"
+"Clara," he said, voice rough. "How long have you had that?"
 
 "Long enough to mail a ghost to Henry's conscience." Clara's gaze flicked to [player_name], then back to her brother. "I found it in the desk he swore was empty, under a false bottom he thought I was too young to notice. There are more. Receipts. A draft of what he meant to tell you and never sent. Sketches I made before I had the words. Your face on the station steps. Her suitcase. Uncle Henry standing between like a door."
 
@@ -119,13 +119,13 @@ Rain hammered the glass. John took the page with his free hand. His body stayed 
 
 "She agreed," John repeated, low. "For me."
 
-"I did," [player_name] said, steady even with her lips kiss-bruised. "He asked. I said yes. I thought silence would protect you from the debts and the winter road and a father who shouldn't have been driving with that weight on him. I practiced being the girl who wanted more until it became a life. The letter broke the practice. Your hands broke the rest."
+"I did," [player_name] said, steady. "He asked. I said yes. I thought silence would protect you from the debts and the winter road and a father who shouldn't have been driving with that weight on him. I practiced being the girl who wanted more until it became a life. The letter broke the practice. Your hands broke the rest."
 
 Clara set the stack on the counter beside the cracked stool and flipped one page: a charcoal study of open hands dropping something too heavy. Beneath it, in Henry's careful script: If she stays, he learns the whole of it.
 
-John made a sound low in his throat, half growl, half grief. The kiss still lived on [player_name]'s mouth, braided now with ink that named her both exit wound and mercy.
+John made a sound low in his throat, half growl, half grief, at ink that named her both exit wound and mercy.
 
-"I'm not leaving," she said. The old pattern wanted her to vanish. Her body wanted the opposite. "Not between this page and morning. Not because the almost got interrupted."
+"I'm not leaving," she said. The old pattern wanted her to vanish. Everything in her wanted the opposite. "Not between this page and morning. Not because the almost got interrupted."
 
 John nodded once, pupils still wide. "Good. Because I'm done rehearsing loss. And I'm done building anything on top of a lie I only half understand." His hand squeezed her waist. "Clara. Is there anything in this stack that names the people he owed?"
 
@@ -135,7 +135,7 @@ Outside, under the Market Street lamp, a figure paused with an umbrella tilted t
 
 Clara whispered, "He's here."
 
-John didn't look away from [player_name]. "Then the night ends with a knock. Whatever he says, we hear it together, and we don't let him soften it again." A flicker of unfinished heat, kept for later. "After that, we finish what we started. Or we don't. But we decide with the truth in the room."
+John didn't look away from [player_name]. "Then the night ends with a knock. Whatever he says, we hear it together, and we don't let him soften it again." "After that, we finish what we started. Or we don't. But we decide with the truth in the room."
 
 The papers waited on the counter like a second pulse. Henry's shadow lengthened toward the door. [player_name] tasted coffee and John and herself on his mouth, her body still humming, his hand still hot at her waist, the stack close enough to touch.`,
   choices: [

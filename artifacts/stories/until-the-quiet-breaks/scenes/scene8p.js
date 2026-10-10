@@ -53,11 +53,13 @@ Clara's silhouette filled the back doorway of the house, her sketchbook hugged u
 
 "We hear you," [player_name] called back.
 
-Clara nodded once. "Then I'm starting on the papers. Face-up." The door shut behind her. A kitchen light came on.
+Clara nodded once. "Then I'm starting on the papers. Face-up." The door shut behind her.
+
+A kitchen light came on.
 
 John let out a breath and crowded [player_name] against the warped siding, his scraped knuckles bracketing her hips. "We chose living over smashing every board," he growled against her mouth. "That doesn't make the wreckage imaginary."
 
-"Go back inside and start cleaning the truth. I'll wash my hands at the sink and stack pages beside my sister until the work is done. Then I'll take you somewhere with a lock that holds. Or walk with me to the station in this rain with the ending undecided. No ticket, no speech. Just my coat around you on the platform until stay-or-go stops being philosophy. Soft would be apologizing to the mud and calling it careful."
+"Go back inside and start cleaning the truth. I'll wash my hands at the sink and stack pages at the table until the work is done. Then I'll take you somewhere with a lock that holds. Or walk with me to the station in this rain with the ending undecided. No ticket, no speech. Just my coat around you on the platform until stay-or-go stops being philosophy. Soft would be apologizing to the mud and calling it careful."
 
 She gripped his wrist hard enough to feel the burn scar. "Cleaning the truth isn't lemon-oil theology," she said, wrecked and steady. "It's pages face-up, the lock photographed, your knuckles washed, every hard question at that table answered without Henry's permission."
 

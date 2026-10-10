@@ -77,7 +77,9 @@ Out front, the rush had thinned to a few wet coats. John didn't look at her ever
 
 Clara slid onto the stool beside her for thirty seconds. "You told him." Not a question. "Good. Ugly-good. He's cooking like a man who needs the grill to be louder than his head. Stay if you can weather it. Or come get the rest of the proof from Willow first. Either way I'm drawing the crack so nobody gets to pretend it didn't happen." Then she took her sketchbook and went out the back into the rain, headed up the hill to Willow.
 
-The hour compressed. Every time John passed her end of the counter, his hip brushed her knee, or his fingers dragged once across her knuckles, or his eyes dropped to her mouth with a promise that anger would soften into wanting if she stayed long enough. She counted the times her body clenched when he said her name to a customer like an ordinary word.
+The hour compressed.
+
+Every time John passed her end of the counter, his hip brushed her knee, or his fingers dragged once across her knuckles, or his eyes dropped to her mouth with a promise that anger would soften into wanting if she stayed long enough. She counted the times her body clenched when he said her name to a customer like an ordinary word.
 
 He came to her when the last wet coat left and the bolt was thrown. "I'm still in the hour," he said. "But it's ending. Tell me one line again. Just one. So I know I didn't invent the spill because I wanted an excuse to shove you against the dish pit and fuck the lie out of both of us."
 

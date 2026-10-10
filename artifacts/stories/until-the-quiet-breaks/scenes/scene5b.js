@@ -2,11 +2,11 @@ export default {
   id: "scene5b",
   layer: 5,
   title: "Kiss Then Evidence",
-  text: `The kiss he gave her after Clara's interruption was not the first of the night. It was the one that insisted the first had not been a mistake.
+  text: `The kiss he gave her after the interruption was not the first of the night. It was the one that insisted the first had not been a mistake.
 
 Rain still sheeted Market Street into a dark river of slate and lamplight. Henry's umbrella tilted under the lamp like a moth that refused to learn a locked door. Inside, fluorescent light lay soft on the laminate. John Shaw put both hands on her face, as if the papers on the counter were weather he would walk into only after he had anchored himself to her mouth.
 
-"Once more," he said. Soft. Unyielding. "Then you and Clara take the stack. I'll hold the door against my uncle until you say I can listen. I won't pretend I don't want to hear every line. I also won't pretend I can kiss you cleanly with his shadow on the glass."
+"Once more," he said. Soft. Unyielding. "Then you two take the stack. I'll hold the door against my uncle until you say I can listen. I won't pretend I don't want to hear every line. I also won't pretend I can kiss you cleanly with his shadow on the glass."
 
 [player_name] rose onto her toes.
 
@@ -16,7 +16,7 @@ When he drew back, he rested his forehead against hers. His grey eyes were brigh
 
 "Go," he murmured. "Be braver than I am for ten minutes. I'll keep Henry on the porch if he knocks himself raw. You read. Clara guides. Then you call me in, or you don't. I'm done deciding the order of truth alone."
 
-Clara was already gathering the papers. She glanced once at her brother's kiss-bruised mouth and did not smirk. She only nodded toward the back booth, as if the vinyl seats were a courtroom she had prepared with margins and circles.
+Clara was already gathering the papers. She glanced once at her brother and did not smirk. She only nodded toward the back booth, as if the vinyl seats were a courtroom she had prepared with margins and circles.
 
 [player_name] followed. Her mouth still hummed. She sat.
 
@@ -40,14 +40,16 @@ She swallowed. "I can narrate around it, or through it. When you call him over, 
 
 Outside, Henry's umbrella dipped and lifted. John's shoulders blocked the lamp. The blue door shivered in its frame and held.
 
-[player_name] looked at Clara's charcoal hands, at the papers that had cracked Somerton's quiet, at the man holding the door with his body because he had decided love meant standing guard as much as kissing. Henry knocked once more, softer, as if he finally understood the room had changed owners for the evening.
+[player_name] looked at Clara's charcoal hands, at the papers that had cracked Somerton's quiet, at the man holding the door with his body because he had decided love meant standing guard as much as tenderness. Henry knocked once more, softer, as if he finally understood the room had changed owners for the evening.
 
-John didn't look back. Clara waited, the red ink bright under the fluorescent light, ready to begin or ready to climb the stairs. The kiss still hummed in [player_name]'s blood, and she could feel exactly where his hands had been.`,
-  textHot: `The kiss he gave her after Clara's interruption was not the first of the night. It was the one that insisted the first had not been a mistake, and that stopping had nearly undone him.
+John didn't look back. Clara waited, the red ink bright under the fluorescent light, ready to begin or ready to climb the stairs.
+
+The kiss still hummed in [player_name]'s blood, and she could feel exactly where his hands had been.`,
+  textHot: `The kiss he gave her after the interruption was not the first of the night. It was the one that insisted the first had not been a mistake, and that stopping had nearly undone him.
 
 Rain sheeted Market Street into slate and lamplight. Henry's umbrella tilted under the lamp. John Shaw put both hands on [player_name]'s face as if he meant to memorize her with his mouth before the papers could steal the heat from under his skin.
 
-"Once more," he said, voice rough. "Deep enough that I feel it while I'm standing at that door pretending I'm only angry. Then you and Clara take the stack, and I hold Henry off. Give me something true to carry while I stand guard."
+"Once more," he said, voice rough. "Deep enough that I feel it while I'm standing at that door pretending I'm only angry. Then you two take the stack, and I hold Henry off. Give me something true to carry while I stand guard."
 
 [player_name] rose onto her toes and gave him exactly that.
 
@@ -73,11 +75,11 @@ Clara's finger stopped on a page not yet fully shown. Red ink, a warning and a d
 
 "There's a red circle," she said. "Blue is what didn't fit. Red is what Voss threatened. What Henry traded besides money. A signature on a line that shouldn't exist if that winter road was clean." She swallowed. "I can narrate every circled line when you call him over. I've practiced. Or I go upstairs with headphones, like I promised during the storm, and you ask my brother what he wants from you tonight while this stack sits here cooling. Both are honest. They aren't the same honesty."
 
-From the front, John's voice came again, quieter: "If you came to confess, you can wait until she's finished deciding how much of you she still owes the rain." Something in [player_name] loosened at that. Desire braided with loyalty. The relief of being defended without being handled.
+From the front, John's voice came again, quieter: "If you came to confess, you can wait until she's finished deciding how much of you she still owes the rain." Something in [player_name] loosened at that. Gratitude braided with loyalty. The relief of being defended without being handled.
 
-"For what it's worth," Clara said, almost a whisper, "I didn't bring the papers down to stop you wanting him. I brought them so the wanting would have ground under it. Either way, don't soften anything just because his mouth made you dizzy. Dizzy is allowed. Softening the ledger is how we got the lie."
+"For what it's worth," Clara said, almost a whisper, "I didn't bring the papers down to stop you two. I brought them so whatever this is would have ground under it. Either way, don't soften anything just because he made you dizzy. Dizzy is allowed. Softening the ledger is how we got the lie."
 
-Henry knocked again, softer, resigned. John didn't look back. [player_name]'s skin still remembered his bare fingers at her waist, and her mouth still tasted like him, and Clara sat across from her with the red page half-turned, waiting to read or to leave.`,
+Henry knocked again, softer, resigned. John didn't look back. Clara sat across from her with the red page half-turned, waiting to read or to leave.`,
   choices: [
     { id: "scene6b", text: "Let Clara narrate what she found", textHot: "Let Clara narrate what she found while your mouth still tastes like him" },
     { id: "scene6c", text: "Send Clara out — ask John what he wants from you tonight", textHot: "Send Clara out — ask John what he wants from your body tonight" }

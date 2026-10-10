@@ -16,7 +16,9 @@ Clara watched her face the way she watched a sketch take shape: ruthless, tender
 
 "He will say he protected us," Clara said when [player_name] finished the worst page aloud, voice raw from cold and confession. "He will say Voss would have taken the diner, the house, the story we tell strangers. He will say you left for bigger rooms and expect us to keep nodding like trained dogs who love the hand that files the leash." Her jaw flexed. "I am done nodding. The question is what we do with the original while it is still ours and not his again."
 
-[player_name] sat back on her heels. Cold seeped through denim into bone. Desire flickered anyway, traitor heat for John and the unfinished almosts waiting wherever his hands were tonight. The body didn't clock out when evidence arrived. She wanted him here with his palms on the pages. She also knew why Clara had fixed the order. Secondhand truth had already stolen fifteen years and called the theft maturity.
+[player_name] sat back on her heels. Cold seeped through denim into bone. Desire flickered anyway, traitor heat for John and the unfinished almosts waiting wherever his hands were tonight. The body didn't clock out when evidence arrived. She wanted him here with his palms on the pages.
+
+She also knew why Clara had fixed the order. Secondhand truth had already stolen fifteen years and called the theft maturity.
 
 "Two roads," [player_name] said. "Photograph every page, so there are copies Henry can't burn when panic shows up dressed as errands. Or walk the original into his face and confront him before noon invents another speech about protection."
 
@@ -71,9 +73,9 @@ She stood. She paced the aisle between the crates and felt every step as frictio
 
 Clara rose, fierce in the bulb's swing. "Then choose. Before his truck comes back smelling like invented errands. Before the bulb dies. Before waiting for perfect courage turns into another cover story with better lighting."
 
-The pages fluttered. Face-up. She could copy every wound for safekeeping while soaked and shaking. Or she could carry the original into Henry's kitchen, make him look, then go find John hard and furious and unfinished, the ledger's cold ink still on her hands when she reached for his belt.
+The pages fluttered. Face-up. She could copy every wound for safekeeping while soaked and shaking. Or she could carry the original into Henry's kitchen, make him look, then go find John, the ledger's cold ink still on her hands.
 
-She tasted rain on her lip and the ghost of John's coffee-bitter kiss. Her palm pressed flat to the ledger as if she could pin the winter in place. Photographing meant twenty minutes bent over these pages while her body counted the minutes until she could get to her knees for him and apologize for the order with her mouth. Confronting meant walking into Henry's woodsmoke with proof and coming out needing John so badly she couldn't pretend it had only been righteous.
+She tasted rain on her lip. Her palm pressed flat to the ledger as if she could pin the winter in place. Photographing meant twenty minutes bent over these pages while John waited downhill. Confronting meant walking into Henry's woodsmoke with proof and coming out shaking.
 
 "Both are honest," Clara said, as if she had heard the shape of it if not the words. She nudged the phone toward [player_name] with one charcoal finger, then nudged the ledger toward the door with her boot. "I found the crack. You decide whether we document it or shove it in his face while Market Street still thinks the Shaw quiet holds."
 

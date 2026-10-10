@@ -49,11 +49,11 @@ She stood hip to hip with John, his scarred thumb locked over her knuckles, his 
 
 John's grip tightened. His pulse slammed against [player_name]'s palm. "Keep talking," he rasped. "While she holds me. Say ice and whiskey and her yes, so I don't have to decide alone whether I can still stand in this kitchen."
 
-[player_name] felt the heat of him all down her side and kept it to herself. This was not the room for it. "I hear you," she told Henry, steadier than her pulse. "Now I choose. Forgive you in John's hearing. Speak grace over this table while his hand stays in mine and Clara listens from the stair. Or refuse, and keep holding him. Loyalty to the wound without letting you off easy. Neither one invents manners."
+"I hear you," she told Henry, steadier than her pulse. "Now I choose. Forgive you in John's hearing. Speak grace over this table while his hand stays in mine and Clara listens from the stair. Or refuse, and keep holding him. Loyalty to the wound without letting you off easy. Neither one invents manners."
 
 Henry's eyes flicked to their joined hands and away. "I don't deserve forgiveness," he said. "I'm asking to be seen without weather."
 
-Clara's footsteps stopped on the stair. Listening. John leaned close, his mouth near [player_name]'s ear, his voice for her alone. "Forgive him in my hearing, and I'll still want you against the wet boxwood after we leave. Mercy doesn't make me soft. Refuse him, and I'll take that refusal upstairs with you, because honesty has always undone me more than absolution."
+Clara's footsteps stopped on the stair. Listening. John leaned close, his voice for her alone. "Forgive him in my hearing, and I'll still be yours after we leave. Mercy doesn't make me soft. Refuse him, and I'll take that refusal home with you, because honesty has always undone me more than absolution."
 
 [player_name] gripped John's hand and the counter edge. "If I forgive you in his hearing," she told Henry, her voice rough, "I'm letting mercy sit beside the ledger without erasing it. If I refuse and keep holding him, I'm putting grace behind consequence. Not cruelty for sport. Loyalty to the ice, to Clara's charcoal, and to the years your quiet stole."
 

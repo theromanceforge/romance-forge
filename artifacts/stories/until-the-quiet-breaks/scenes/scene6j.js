@@ -28,7 +28,7 @@ Henry's mouth twitched. "The account. The story never closes. You know that. Pay
 
 "And if we expose instead," John said, voice flat as a ticket total, "we stop renting our quiet from a dead arrangement. We let Somerton hear the winter. We let the regulars on Market Street learn that Shaw protection was a kind of theft." He looked at [player_name]. "I am not romantic about ruin. I am tired of shrines. Tell me which hunger you are feeding: the one that ends the leash, or the one that ends the lie."
 
-Rain thickened against the glass. The mantel clock ticked with ugly patience. What [player_name] felt wasn't the woodsmoke's poetry. It was John's attention on her mouth, Henry's keys waiting, Clara's charcoal poised like a blade.
+Rain thickened against the glass. The mantel clock ticked with ugly patience. What [player_name] felt wasn't the woodsmoke's poetry. It was John's attention, Henry's keys waiting, Clara's charcoal poised like a blade.
 
 "Riding with you means I lend my body to your receipt," [player_name] told Henry. "I sit in that cab and watch you buy a quieter town with money that should have been truth years ago. John will wait here smelling like rain and fryer ghost, wondering if payment is another costume."
 
@@ -109,7 +109,7 @@ Henry cleared his throat like a man who had heard enough heat to understand he w
 
 "Decide before I decide for you with a text," Clara called down the stairwell.
 
-Rain sheeted the glass. The mantel clock ticked like a metronome for wanting. The choice was cash or exposure. Under both lived the unfinished pressure of his fingers at her thigh, and the knowledge that going gentle would kill them.
+Rain sheeted the glass. The mantel clock ticked on. The choice was cash or exposure. Under both lived the knowledge that going gentle would kill them.
 
 She pulled back enough to speak for the whole kitchen, though her pulse still hammered under his thumb. "Close the ledger with Henry in daylight, or refuse payment and drag Voss's debt into the open." Then, low, for John: "My body already voted for you either way. The vote that matters for Somerton is keys or noon."
 

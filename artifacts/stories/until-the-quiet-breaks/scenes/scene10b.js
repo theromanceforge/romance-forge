@@ -24,7 +24,9 @@ They had agreed. The glass weight no longer pressed guilt into false innocence o
 
 Market Street gossip eased into speculation instead of spectacle. John poured coffee. [player_name] learned the lunch rush. Henry kept to the back rooms and short visits, his redemption unfinished. Grace came in doses that sometimes felt like weakness and sometimes like the only way the Shaw name could keep a roof.
 
-The freight yard whistled. Life went on in small currency. A hand at the small of her back when a question came too close to the sealed drawer. A kiss behind the locked blue door that tasted of coffee and careful hope. Clara laughing once, really laughing, over burnt toast.
+The freight yard whistled. Life went on in small currency. A hand at the small of her back when a question came too close to the sealed drawer. A kiss behind the locked blue door that tasted of coffee and careful hope.
+
+Clara laughing once, really laughing, over burnt toast.
 
 Want still lived between [player_name] and John, unfinished even in tenderness. Soft did not mean cold. It meant they chose not to set the whole town on fire while their trust was still knitting. At night he kissed her like a man who hated the lock and loved the woman enough to carry both into sleep. She woke to rainlight and his breath. The quiet had not won. It had only been thinned, made survivable, made shared.
 

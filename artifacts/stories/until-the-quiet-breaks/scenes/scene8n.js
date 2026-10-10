@@ -45,7 +45,9 @@ Clara stepped one pace into the room, not touching the desk. "Uncle taught us sp
 The second letter waited in [player_name]'s hands. It had already waited fifteen years too long.`,
   textHot: `Henry's study smelled of lemon oil. A secret had ridden in [player_name]'s body all the way from the stuck drawer to this lamp, and John in the doorway did not make paper feel celibate. Rain needled the glass. Wet boxwood scraped. His coat dripped. He was already wound tight from the walk up Willow and the sight of her holding an envelope with his name in Henry's script, as if she had stolen a piece of his throat.
 
-Clara was downstairs in the kitchen, keeping Henry company over cold tea. For a few minutes, the study was theirs.
+Clara was downstairs in the kitchen, keeping Henry company over cold tea.
+
+For a few minutes, the study was theirs.
 
 "You found it," John said. He stepped in and crowded her against the desk until the blotter's edge bit her and his thigh pressed between hers. His scarred thumb braced beside the letter. "Henry's second mouth. Read it to me. Aloud, here, while I'm still shaking enough to remember this isn't another quiet morning. Or put it in my hands and let me choose. Open it, burn it, or have you first, so my body has somewhere to put the sentences. Soft would be sliding it back under the panel because you think I'm too fragile for grief and wanting in the same hour."
 

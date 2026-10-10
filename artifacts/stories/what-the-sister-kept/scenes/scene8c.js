@@ -44,7 +44,7 @@ She thought of Ellison's tablet light, of Warehouse C and clerk M.H., of Owen's 
 
 The radiator knocked again. Fog pressed the glass. [player_name] set the letter face-up on the pillow between them, evidence and grief and invitation. Reading it aloud hadn't ended the kept secret. It had opened the next door.
 
-Will's mouth was an inch from hers, unfinished. Renny's only if had become now. "I'll walk either," he said, forehead nearly touching hers. "I won't walk a third, where we pretend reading this aloud finished the wanting." [player_name] traced Renny's loops once more with a fingertip that shook.`,
+Will's mouth was an inch from hers, unfinished. The page's only if had become now. "I'll walk either," he said, forehead nearly touching hers. "I won't walk a third, where we pretend reading this aloud finished the wanting." [player_name] traced the inked loops once more with a fingertip that shook.`,
   textHot: `Rain needled the warehouse glass after midnight, and the air between [player_name] and Will was already too warm. The cream letter lay open on the pillow between them, the loops facing up. The desk lamp threw yellow across Will's scar, his unbuttoned throat, the hard line of restraint in his eyes.
 
 His badge was on the dresser, his notebook on the floor. Will lay facing her, knees bracketing hers under the sheet, soap and salt in every breath.

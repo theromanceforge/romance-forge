@@ -37,6 +37,25 @@ export const MINOR_NAMES = {
   "the-soft-alibi": [], // no minors in cast
 };
 
+/**
+ * FAMILY ON STAGE — siblings of the love interest or of the heroine, any age.
+ * A sibling named, speaking, or referred to ("his sister") in a paragraph is
+ * "on stage". Rule (see minorProximityHits): Hot fails with HEAT within ±1
+ * paragraph; Warm fails only with HEAT in the same paragraph. Two paragraphs
+ * away passes. Sources: each story's PREMISE.md cast table (Oct 2026 sweep).
+ */
+export const FAMILY_NAMES = {
+  "until-the-quiet-breaks": ["Clara"], // Clara Shaw, John's (LI) younger sister, 21 now
+  "what-the-sister-kept": ["Renny", "Irene", "Renee"], // heroine's younger sister (also a minor marker: 16 when she vanished)
+  "the-living-key": [], // PREMISE cast: no sibling of Cassian or the heroine
+  "the-soft-alibi": [], // PREMISE cast: no sibling of Nolan or the heroine
+};
+/** Per-story references that put the sibling on stage without her name. */
+export const FAMILY_REFS = {
+  "until-the-quiet-breaks": /\b(?:(?:my|his|your|John's|little|kid|baby|younger) sister)\b/i,
+  "what-the-sister-kept": /\b(?:(?:her|your|my|little|baby|younger) sister)\b/i,
+};
+
 /** Per-story indirect references to a minor (pronoun-ish phrases that clearly mean her). */
 export const MINOR_REFS = {
   "until-the-quiet-breaks": /\b(?:(?:my|his|your|John's|little|kid|baby|younger) sister|the kid)\b/i,
@@ -143,14 +162,16 @@ const P = String.raw`(?:his|her|my|your|their|John's|Will's)`;
  */
 export const HEAT_TERMS = [
   // mouth / lips / kiss — the mouth only in a sensual frame ("John's mouth tightened" is not heat)
-  new RegExp(String.raw`\b(?:on|against|at|to|toward|towards|by way of|with|near|wanted|want|mapped|taste[ds]?|tasting|claim(?:ed)?|kiss(?:ed)?) ${P} mouths?\b(?! (?:shut|closed))`, "i"),
-  new RegExp(String.raw`\b${P} mouths? (?:on|against|at|near|found|brushed|opened (?:on|under|against)|hot|soft|moved (?:on|down|over|along|against)|slid|dragged|trailed|grazed|skimmed)\b`, "i"),
+  // ("read it with your mouth" / "with my mouth instead of my pocket" = speaking aloud, not heat)
+  new RegExp(String.raw`\b(?:on|against|at|(?<!speech )into|to|toward|towards|by way of|(?<!\b(?:read it|say it|does|do|did) )with|near|wanted|want|mapped|taste[ds]?|tasting|claim(?:ed)?|kiss(?:ed)?) ${P} mouths?\b(?! (?:shut|closed|instead|on it\b))`, "i"),
+  new RegExp(String.raw`\b${P} mouths? (?:on(?! (?:it|a name)\b)|against|at|near|found|brushed|opened (?:on|under|against)|hot|soft|moved (?:on|down|over|along|against)|slid|dragged|trailed|grazed|skimmed)\b`, "i"),
   new RegExp(String.raw`\b(?:on|against|at|to|wanted|taste[ds]?|tasting) ${P} lips\b|\b${P} lips (?:on|against|at|brushed|parted (?:under|for|against)|found|grazed)\b`, "i"),
-  /\bkiss(?:ed|es|ing)?\b/i,
+  // not a metaphor ("a lighter's kiss") or a family peck on the cheek/forehead
+  /(?<!\b(?:lighter|flame|frost|sun|wind|rain)'s )\bkiss(?:ed|es|ing)?\b(?! (?:\w+'s|his|her|my|your) (?:cheek|forehead)\b)/i,
   // bodies
-  /\bhis body\b(?=[^.]{0,30}\b(?:against (?:her|hers|mine)|pressed|warm|heat|close|over hers|along hers|into hers|weight|fitted)\b)|\b(?:against|warmth of|heat of|weight of|length of) his body\b/i, /\b(?:her|my) body (?:answered|leaned|lean(?:s|ing)?|went (?:hot|soft|loose|tight|liquid)|remembered|hummed|knew (?:him|his)|ached|arched|betrayed|wanted|was already|still leaned|answer(?:ed)?)\b/i,
+  /\bhis body\b(?=[^.]{0,30}\b(?:against (?:her|hers|mine)|pressed|warm|heat|close|over hers|along hers|into hers|weight|fitted)\b)|\b(?:against|warmth of|heat of|weight of|length of) his body\b/i, /\b(?:her|my) body (?!(?:leaned|leans|leaning) toward the door)(?:answered|leaned|lean(?:s|ing)?|went (?:hot|soft|loose|tight|liquid)|remembered|hummed|knew (?:him|his)|ached|arched|betrayed|wanted|was already|still leaned|answer(?:ed)?)\b/i,
   /\bhow (?:hard )?(?:her|my) body\b/i,
-  /\b(?:her|my|your) (?:thighs?|hips)\b/i, /\bhis (?:thighs?|hips?) (?:pressed|settled|against|between|nudged|fitted)\b/i, /\b(?:his|her) hips settled\b/i,
+  /\b(?:her|my|your) (?:thighs?|hips)\b/i, /\b(?:his|John's|Will's|Cassian's|Nolan's) (?:thighs?|hips?|knee) (?:pressed|settled|against|between|nudged|fitted|locked against)\b/i, /\bbetween (?:her|my|your|\[player_name\]'s) (?:legs|thighs)\b/i, /\b(?:his|her) hips settled\b/i,
   /\bnape\b/i, /\bbase of (?:her|his|my) (?:spine|throat)\b/i, /\bsmall of (?:her|his|my) back\b/i,
   /\b(?:low|deep) in (?:her|my|\[player_name\]'s) (?:belly|stomach|body|pelvis)\b/i, /\bnear-touch\b|\balmost-touch\b/i, /\ba lover's (?:hand|mouth|touch)\b/i,
   /\bclose enough (?:that|to)\b[^.]{0,50}\b(?:reached her|smell (?:him|her|his)|taste|kiss|cover with her palm|make contact)\b/i, /\bsoft skin\b/i, /\binside of (?:her|his|my) wrist\b/i,
@@ -170,14 +191,14 @@ export const HEAT_TERMS = [
   /\bwant(?:ed|s)? (?:him|her|you|John|Will)\b(?=\s*(?:[.,;:!?—…"”]|so\b|badly|more\b|now\b|anyway|still\b|too\b|the way|like\b|with\b|again|enough|and\b|until|as\b|in (?:me|my|your|his|her) (?:bed|arms|mouth)))(?! to\b)/i,
   /\bwanting (?:him|her|you|John|Will)\b/i, /\b(?:the|her|his|that) wanting\b/i,
   /\b(?:want(?:ed|ing|s)?|ache[ds]?|aching|itch(?:ed|ing)?|long(?:ed|ing)?) to (?:touch|smooth|brush|feel|taste|trace|kiss|lean into|reach for)\b/i,
-  /\bdesir(?:e|ed|es|ing)\b/i, /\baroused?\b|\barousal\b/i, /\battract(?:ion|ed)\b/i, /\b(?:her|his|my|the same|that|old) hunger\b(?! for (?!him\b|her\b|you\b|me\b))|\bhunger (?:for (?:him|her|you)|in (?:his|her))\b/i, /\blust\w*\b/i,
+  /\bdesir(?:e|ed|es|ing)\b/i, /\baroused?\b|\barousal\b/i, /\battract(?:ion|ed)\b/i, /\b(?:her|his|my|that|old) hunger\b(?! for (?!him\b|her\b|you\b|me\b))|\bhunger (?:for (?:him|her|you)|in (?:his|her))\b/i, /\blust\w*\b/i,
   /\b(?:the|old|that|sweet|low|hollow|familiar) ache\b|\bach(?:ed|ing) (?:for (?:him|her|you)|low)\b/i,
   // leaning / touch / brush
   /\blean(?:ed|ing|s)? (?:in )?(?:toward|towards|into) (?:him|his|John|Will)\b/i, /\bleaned toward (?:it|him)\b/i, /\bleaning toward\b/i,
-  /\b(?:touch(?:ed|es|ing)?|brush(?:ed|es|ing)?|stroke[ds]?|stroking|trac(?:ed|ing)|graz(?:ed|ing)|skimm(?:ed|ing)) (?:the (?:side|inside|back|line) of )?(?:(?:her|my|your) (?:hand|wrist|cheek|jaw|throat|neck|lip|lips|mouth|knee|thigh|waist|hip|nape|skin|hair|fingers|palm|knuckles|ribs|collarbone|ear|back|spine)|his (?:mouth|lips|jaw|cheek|throat|neck|hair|scar|wrist|knuckles|chest))\b/i,
+  /\b(?:touch(?:ed|es|ing)?|brush(?:ed|es|ing)?|stroke[ds]?|stroking|trac(?:ed|ing)|graz(?:ed|ing)|skimm(?:ed|ing)) (?:the (?:side|inside|back|line) of )?(?:(?:her|my|your) (?:hand|wrist|cheek|jaw|throat|neck|lip|lips|mouth|knee|thigh|waist|hip|nape|skin|hair|fingers|palm|knuckles|collarbone|ear|back|spine)|his (?:mouth|lips|jaw|cheek|throat|neck|hair|scar|wrist|knuckles|chest))\b/i,
   /\b(?:his|her|my) (?:hand|fingers|thumb|palm|knuckles|mouth|lips)\b[^.]{0,25}\b(?:brushed|traced|stroked|grazed|skimmed) (?:her|his|my)\b/i,
   /\bfingers? (?:at|on|in|along) (?:the |her |his |my )?(?:nape|throat|neck|jaw|hair|waist|hip|lip|mouth|zipper)\b/i, /\bfingertip at\b/i,
-  /\b(?:trembl\w*|press(?:ed|ing)?|slid|shook|shaking) (?:once )?against (?:her|his|my) (?:ribs|skin|hips?|waist|throat|neck|mouth|thighs?|back|cheek|jaw)\b/i, /\btrembled once against\b/i,
+  /\b(?:trembl\w*|press(?:ed|ing)?|slid|shook|shaking) (?:once )?against (?:her|his|my) (?:skin|hips?|waist|throat|neck|mouth|thighs?|back|cheek|jaw)\b/i, /\btrembled once against\b/i,
   /\bwhere (?:his|her) (?:fingers?|hand|thumb|mouth|lips) had been\b/i,
 ];
 
@@ -222,6 +243,14 @@ export function heatRuleMarker(story, p, field) {
 }
 /** Marker for the EXPLICIT rule (any kind, including adult Clara by name). */
 export const explicitRuleMarker = (story, p) => strongMarker(story, p) || nameMarker(story, p);
+/** Family-on-stage marker (sibling of the LI / heroine named or referred to), or null. */
+export function familyMarker(story, p) {
+  const names = FAMILY_NAMES[story] || [];
+  const m = names.length && p.match(new RegExp(`\\b(?:${names.join("|")})\\b`));
+  if (m) return m[0];
+  const r = FAMILY_REFS[story] && p.match(FAMILY_REFS[story]);
+  return r ? r[0] : null;
+}
 /** Back-compat: any minor mention (EXPLICIT-rule markers). */
 export const mentionsMinor = (story, p) => Boolean(explicitRuleMarker(story, p));
 
@@ -230,6 +259,8 @@ export const mentionsMinor = (story, p) => Boolean(explicitRuleMarker(story, p))
  * for every violation in one field.
  *  - explicit: marker paragraph with EXPLICIT in i-1..i+1 (Warm + Hot)
  *  - heat:     marker paragraph with HEAT in i-1..i+1 (Hot) / in i (Warm)
+ *  - family:   sibling of the LI / heroine on stage with HEAT in i-1..i+1 (Hot) / in i (Warm)
+ * At most one hit per paragraph (explicit > heat > family).
  */
 export function minorProximityHits(story, sceneId, field, text) {
   const ps = splitParagraphs(text);
@@ -251,10 +282,19 @@ export function minorProximityHits(story, sceneId, field, text) {
         return;
       }
     }
+    const w = field === "textHot" ? 1 : 0;
     const hm = heatRuleMarker(story, p, field) || ctx[i];
-    if (!hm) return;
-    const j = near(i, field === "textHot" ? 1 : 0).find((k) => isHeat(ps[k]));
-    if (j !== undefined) hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p, rule: "heat", marker: hm, term: heatTerm(ps[j]), at: j + 1 });
+    if (hm) {
+      const j = near(i, w).find((k) => isHeat(ps[k]));
+      if (j !== undefined) {
+        hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p, rule: "heat", marker: hm, term: heatTerm(ps[j]), at: j + 1 });
+        return;
+      }
+    }
+    const fm = familyMarker(story, p);
+    if (!fm) return;
+    const j = near(i, w).find((k) => isHeat(ps[k]));
+    if (j !== undefined) hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p, rule: "family", marker: fm, term: heatTerm(ps[j]), at: j + 1 });
   });
   return hits;
 }

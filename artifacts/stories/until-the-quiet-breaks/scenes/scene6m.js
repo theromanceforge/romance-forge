@@ -18,7 +18,7 @@ That was the wound wearing a civilized name. However the night had brought her h
 
 Rain needled the window in patient sheets. [player_name] crossed to the mantel and touched the clock's glass, cool and slightly dusty. If she didn't touch something solid, she might walk back into the Market Street rain and put her mouth on John's before he finished reading the ugliest line. Waiting hurt on purpose. She had already chosen it, and the choosing didn't make the receipt stop burning.
 
-Clara watched her with an artist's accuracy, the kind that sketched people without asking permission. "You look like someone who left a half-kiss on a counter and then pretended space was mercy."
+Clara watched her with an artist's accuracy, the kind that sketched people without asking permission. "You look like someone who left something unfinished on a counter and then pretended space was mercy."
 
 "Space can be mercy."
 
@@ -61,25 +61,25 @@ The mantel clock struck a thin half hour that vibrated in [player_name]'s teeth.
 
 Rain still clung to her jeans from Market Street. She stood in the Shaw front room with Clara's sketchbook on the coffee table and Henry's absence loud as a slammed drawer.
 
-All she could think about was John alone with that letter. His jaw locked. Hard under denim from anger and unfinished almost-kisses. Reading Henry's pen while she stood here pretending space was mercy instead of a slow torture she had chosen with her eyes open.
+All she could think about was John alone with that letter. His jaw locked. Furious and unfinished. Reading Henry's pen while she stood here pretending space was mercy instead of a slow torture she had chosen with her eyes open.
 
 "He texted don't come," Clara said, charcoal under her nails like war paint. "Said the letter needs a room without an audience. Which means he wants you there and he's punishing both of you for it."
 
-[player_name] hung her coat. The house remembered her. That made the ache worse. "How long has Henry been gone?"
+[player_name] hung her coat. The house remembered her. That made it worse. "How long has Henry been gone?"
 
 "Errands." Clara's mouth twisted. "Men who bury debts under glass weights don't run errands. They run. The shed key's still on the peg. The desk is still full of whatever he thinks we're too polite to find twice."
 
-Waiting hurt between [player_name]'s legs as much as in her chest. That was the indecent truth. Desire didn't pause for strategy. It soaked through cotton. She shifted her weight and felt how slick she already was, from nothing but imagining his hands on her while he hated the story. She paced. The cracked floorboard creaked near the rug. The mantel clock ticked like a finger on a bruise she kept pressing.
+Waiting hurt as much as anything in her chest. That was the indecent truth. She paced. The cracked floorboard creaked near the rug. The mantel clock ticked like a finger on a bruise she kept pressing.
 
-Clara watched her with ruthless accuracy. "You look like someone who left a half-kiss on a counter and then pretended space was mercy."
+Clara watched her with ruthless accuracy. "You look like someone who left something unfinished on a counter and then pretended space was mercy."
 
-[player_name] laughed once—cracked glass. Heat climbed her throat, a flush she could not hide. "Fair. Brutally fair."
+[player_name] laughed once—cracked glass. A flush climbed her throat, one she could not hide. "Fair. Brutally fair."
 
 "Two roads," [player_name] said, her voice rough. "Search Henry's desk again and get what's underneath before he comes home smelling like errands and lemon oil. Or get you ready for John, for when the letter finishes eating him and he walks up this hill furious."
 
 "Rage prep," Clara said. "Or evidence theft. Both honest. Neither pretty." She opened the sketchbook. Winter road, circled numbers, graphite over a creditor thread. "If we prep, I'm a witness. Not a doodler with pretty margins. If we search, we look for the letter under the letter. The one he never mailed."
 
-They moved through the house. [player_name] stopped in the hallway outside Henry's study. Dark lamp. The stuck left drawer she remembered from when she was twenty and stupid with love. The smell of old ink and dust. Her palm flattened on the doorframe. She imagined John's thumb on her pulse the way it had been at the diner sink, counting, claiming. Shame tried to arrive. Want arrived first.
+They moved through the house. [player_name] stopped in the hallway outside Henry's study. Dark lamp. The stuck left drawer she remembered from when she was twenty and stupid with love. The smell of old ink and dust. Her palm flattened on the doorframe.
 
 "Christ," she muttered.
 
@@ -87,11 +87,11 @@ Behind her, Clara said, "Say it out loud. So we stop lying to the mantel clock."
 
 "I want to be the one he comes to," [player_name] said. "Not the one he hears about later."
 
-She didn't say the rest. She wanted him in her while he was still angry about the letter. Waiting here was supposed to give him room. It was also leaving her soaked and useless.
+She didn't say the rest. Waiting here was supposed to give him room. It was also leaving her useless.
 
 "Good," Clara said. "Gentle built the cover story. Use the wait like a weapon." She tipped her chin at the study, then at her own chest. "Desk or me. The clock won't wait. Neither will his truck. And if you pick me, I need you sharp, not staring at the door."
 
-[player_name] turned back toward the front room. Rain sheeted the slate. The way his mouth had almost finished the kiss and left her aching around absence.
+[player_name] turned back toward the front room. Rain sheeted the slate.
 
 Clara had poured fresh tea that neither of them would drink. [player_name] sat on the edge of the sofa and waited.
 
@@ -99,7 +99,7 @@ Clara had poured fresh tea that neither of them would drink. [player_name] sat o
 
 Clara nodded once, eyes bright. "Either way I stay in the room. Decide before Henry's headlights catch us looking decorative."
 
-The mantel clock struck. Wet boxwood breathed against the glass. Somewhere on Market Street John was furious and reading, and [player_name]'s whole body was turned toward the hill. She stood, her thighs still damp, and her hand found the cold brass of the study doorknob while her eyes stayed on the window and the empty road.`,
+The mantel clock struck. Wet boxwood breathed against the glass. Somewhere on Market Street John was furious and reading, and [player_name]'s whole body was turned toward the hill. She stood, and her hand found the cold brass of the study doorknob while her eyes stayed on the window and the empty road.`,
   choices: [
     { id: "scene7m", text: "Ransack Henry's desk — find the letter under the letter", textHot: "Ransack his desk aching — steal the letter under the letter" },
     { id: "scene7o", text: "Steel Clara for the blast — meet John's rage as kin", textHot: "Steel Clara — then take John's rage with your body honest" }

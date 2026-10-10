@@ -10,7 +10,9 @@ Harborwick had hung the same cheap lanterns. The same funnel-cake smoke. The sam
 
 Will found her by the piling where the fog was thickest, away from the loudest speakers. Dark stubble, wet. Scar catching the lantern light. His knuckles flexed once at his sides, as if arguing with the urge to grab. He didn't grab. He stopped close enough that she felt his heat through the damp. His late smile came and went, replaced by something more honest.
 
-"You came," Will said, voice low under the music. "I chased the warehouse scrap and your fog and Ellison's distrust and Internal's ash-smell, and somehow the chase ends on the boards where everything failed her first." His eyes held hers, tired, hungry, dangerous. "Anniversary is a cruel word. It pretends time is a circle that comforts. Time is a knife that learned our names. Renny is still missing in the only way that matters until Cho or a confession says otherwise. I'm still a detective with a sealed drawer humming. You're still the woman who kept something. And I still want you, in a crowd that thinks this is a memorial instead of an unfinished kiss."
+"You came," Will said, voice low under the music. "I chased the warehouse scrap and your fog and Ellison's distrust and Internal's ash-smell, and somehow the chase ends on the boards where everything failed her first." His eyes held hers, tired, hungry, dangerous. "Anniversary is a cruel word. It pretends time is a circle that comforts. Time is a knife that learned our names. Renny is still missing in the only way that matters until Cho or a confession says otherwise.
+
+"I'm still a detective with a sealed drawer humming. You're still the woman who kept something. And I still want you, in a crowd that thinks this is a memorial instead of an unfinished kiss."
 
 [player_name] almost laughed. Almost cried. Trust under interrogation lights had become trust under lanterns. "If I reunite here, I am choosing the place she vanished."
 

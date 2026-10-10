@@ -42,7 +42,7 @@ A flatbed rumbled past on the access road, headlights cutting Will's scar into a
 
 "If the remains are not her," [player_name] said quietly, "and I help you break Owen anyway, what am I? A daughter of convenience? A witness who needed a villain so the waiting would end?"
 
-"You're a woman standing in rain with a detective who wants you, a captain who wants clearance, and a medical examiner who won't let you lie to yourself with a name." Will's mouth twitched, almost the old smile, then not. "Villains are earned. Owen earned a lean. He hasn't earned a funeral for your sister. Those are different receipts. I can hold both if you can."
+"You're a woman standing in rain with a detective who wants you, a captain who wants clearance, and a medical examiner who won't let you lie to yourself with a name." Will's mouth twitched, almost the old smile, then not. "Villains are earned. Owen earned a lean. He hasn't earned a funeral. Those are different receipts. I can hold both if you can."
 
 She thought of Owen's kitchen light inland, of bleach and old arguments, of the way he'd said Renny ran off with friends with his hands too clean and his eyes too careful. Cho's timing didn't name the silhouette beside him. It only cracked the across-town lie. The rest was still hers to spend or keep.
 

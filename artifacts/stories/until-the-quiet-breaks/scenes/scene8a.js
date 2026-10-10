@@ -83,7 +83,7 @@ Henry's voice cracked. "Insurance is fear—"
 
 "You don't get to name her fear," John said, not looking at him. Looking at [player_name]. "You get to sit with the red light and wait."
 
-[player_name] tasted copper and wet boxwood and coffee. Rain sheeted Willow Lane. Her body still hummed with the counter's unfinished heat, a private weather she kept to herself. Henry's name trembled in the woodsmoke. John's hand stayed on her wrist, warm and marked, refusing to steer, refusing to leave.
+[player_name] tasted copper and wet boxwood and coffee. Rain sheeted Willow Lane. Henry's name trembled in the woodsmoke. John's hand stayed on her wrist, warm and marked, refusing to steer, refusing to leave.
 
 "I rebuilt that diner around a wound," John said. "I can survive a file in Clara's hands. I can survive hearing it live without a spare key. What I can't survive is watching you choose something softer because you think I'm too fragile for the truth. Don't invent a road where nobody gets muddy."
 

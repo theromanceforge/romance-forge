@@ -43,7 +43,7 @@ Outside, wet boxwood scraped the glass. Inside, patience had run out of places t
 Stand behind Clara as she rewrote the family aloud. Or ask Clara to let Henry speak last, for redemption.`,
   textHot: `Clara Shaw had cleared the dining table on Willow Lane like a stage. Charcoal shadowed her fingers. Wet boxwood tapped the glass. Henry's clock heckled. The papers waited like bodies.
 
-[player_name]'s mouth still felt swollen. John had kissed her hard in the dark hall before they came in, his hands spread on her back, his breath ragged against her ear. Then he had let her go, because this room needed something else. She kept the heat under her skin and out of her face. This was not the room for it.
+[player_name] kept the dark hall to herself. John had let her go at the door, because this room needed something else.
 
 "I'm done letting adults whisper over my head," Clara said. Exact. "I found the papers. I drew on them so I could stand to look. Now I talk. Out loud. With an audience I choose."
 

@@ -14,7 +14,7 @@ Rain ticked the faded evidence stake: UNIDENTIFIED / PENDING ID. The silver char
 
 "You think I brought you here to kiss the case better?" His voice went flat, then soft—weapon finding a new angle. "I brought you because festival memory lives in bodies better than in statements. Because Owen's alibi still smells wrong. Because you almost told me under fluorescents what you will not tell me in the rain if I let this become about us."
 
-"There is no us." The lie tasted like metal. Attraction sat under it anyway, her pulse stupid for a detective who wasn't safe, who carried a raid under his badge. "Call Cho. Put her on speaker. I want the ME update on the remains as unidentified. Not as Renny, not as closure theater. Science. Now."
+"There is no us." The lie tasted like metal. Attraction sat under it anyway, her pulse stupid for a detective who wasn't safe, who carried a raid under his badge. "Call Cho. Put her on speaker. I want the ME update on the remains as unidentified. Not as a name, not as closure theater. Science. Now."
 
 Will stared at her for a long wet second, cataloguing the refusal the way he catalogued lies. Then he laughed once, humorless, and the charm came back wrong-side out: respect edged with hunger he didn't get to spend. "Copy that. Witness declines romance. Demands forensics." He thumbed Cho and put her on speaker, sheltering the phone under his coat between them. Close enough that [player_name] still smelled soap and salt. Far enough that the refused kiss stayed refused.
 
@@ -42,7 +42,7 @@ She wiped rain from her lashes and tasted salt that might have been the channel 
 
 "If I bring you, he bolts or lawyers up or plays wounded stepfather. I know his faces. I helped him invent half of them the night Renny vanished." Will stepped back half a pace, giving the refusal its physical space even while his eyes stayed hungry.
 
-"Cho bought you a crack, not a conviction," he said. "Use it like someone who understands unidentified still means Renny could walk out of a bus station tomorrow, or never walk anywhere again. I'll follow your lead to his door, or I'll wait in the car with my hands empty of you. But I won't pretend this pier ended clean just because you wouldn't kiss me."
+"Cho bought you a crack, not a conviction," he said. "Use it like someone who understands unidentified still means Renny could walk out of a bus station tomorrow, or never walk anywhere again. I'll follow your lead to his door, or I'll wait in the car with my hands empty of you. But I won't pretend this pier ended clean just because you walked away from it."
 
 A warehouse door slammed inland, and the sound ran along the water like festival music ending mid-song. [player_name] squared her shoulders against pier wind and against Will's gravity. Owen Vale was no longer only a kept silhouette; Cho had made him a timing problem with soft edges that still cut. She had refused Will's mouth. She couldn't refuse the night she'd kept.
 

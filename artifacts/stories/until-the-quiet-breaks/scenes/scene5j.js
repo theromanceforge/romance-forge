@@ -44,7 +44,9 @@ John set the pages down carefully, as if glass might be involved. He didn't look
 
 John laughed once, no humor in it, only release under pressure. Rainlight and fluorescent light met on his face and made the early silver at his temples look like weather.
 
-"Clara found enough to ask questions," he said. "Henry mailed enough to crack the quiet. You walked far enough to put the crack on my counter. I should throw you out for fifteen years of silence. I should kiss you for bringing the paper instead of another speech." His throat worked. "I'm doing neither until I finish being furious at the neatness of his pen."
+"Clara found enough to ask questions," he said. "Henry mailed enough to crack the quiet. You walked far enough to put the crack on my counter.
+
+"I should throw you out for fifteen years of silence. I should kiss you for bringing the paper instead of another speech." His throat worked. "I'm doing neither until I finish being furious at the neatness of his pen."
 
 He picked the pages up again. He read the margins where Henry had crossed out a phrase and rewritten it softer. He read the place where Voss's name appeared once, then hid behind the word "arrangements." He read the closing line, which wasn't come home, only I thought you should know, as if knowledge were a gift and not a blade wrapped in stationery.
 

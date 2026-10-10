@@ -34,7 +34,7 @@ Will's voice dropped further, almost kind. "I'm not Ellison. I'm not a clearance
 
 Marta crushed the cigarette out harder than ash required. "You lean on me, detective, and I forget even the fog. That is not a bluff. Pier people know how to go blank."
 
-Will's smile showed teeth. "Blank is a skill. So is memory under pressure. I've used both. I prefer the version where nobody's lease burns and a missing girl's last argument still has edges." He angled his body to include [player_name], hand finding the small of her back under her coat: claiming, steadying, threatening comfort. "She's Renny's sister. She asked me not to start with family throats. She asked for witnesses. You're the witness. Don't make a liar of her kindness."
+Will's smile showed teeth. "Blank is a skill. So is memory under pressure. I've used both. I prefer the version where nobody's lease burns and a missing girl's last argument still has edges." He angled his body to include [player_name], hand finding the small of her back under her coat: claiming, steadying, threatening comfort. "She's family here. She asked me not to start with family throats. She asked for witnesses. You're the witness. Don't make a liar of her kindness."
 
 The appeal was skill and manipulation braided. [player_name] hated how well it worked on her own spine. She hated more that she wanted his hand to stay. A detective who could beg and threaten in the same breath, who made loyalty feel like standing too close to a heat lamp.
 

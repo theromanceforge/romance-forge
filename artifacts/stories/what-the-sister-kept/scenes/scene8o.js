@@ -34,9 +34,9 @@ A foghorn spoke. A phone buzzed through a pillow: Ellison, Rhee, unknown. Will i
 
 "If you choose the storm again," he said, "you're choosing volume as mercy's cousin. Loud enough that Internal can't quietly bury a detective for closeness without looking like they buried a missing girl's last scrap." His late smile arrived, wrong and fond. "Either way Cho's bones stay unnamed. And the press already dug toward Owen once, so private is a thinner wall than this paint."
 
-His notebook lay open on the scarred table, pages dry for once. [player_name] looked at Renny's folded flyer, at Will's mouth, at the deadbolt.
+His notebook lay open on the scarred table, pages dry for once. [player_name] looked at the folded flyer, at Will's mouth, at the deadbolt.
 
-He almost kissed her then. He stopped a breath away, because the muted television flashed Renny's age-progressed face and the room needed a word more than a mouth. Instead he filled a chipped mug with water that tasted like pipes and handed it to her without looking away.
+He almost kissed her then. He stopped a breath away, because the room needed a word more than a mouth. Instead he filled a chipped mug with water that tasted like pipes and handed it to her without looking away.
 
 "Hydrate," he said, soft and ridiculous. "Flashbulbs dehydrate. Hiding dehydrates. Loving a detective with a sealed drawer dehydrates." He almost smiled. "I'm trying to be a man who offers water before he offers choices."
 
@@ -48,7 +48,7 @@ Thought of Will's flinch when someone said partner in the bullpen, and how it ha
 
 A floorboard creaked above them. A neighbor, not a raid. They both froze anyway. Will's hand found her hip, steadying. The creak didn't come again. The refrigerator hummed. The ginger cooled in its carton.
 
-"I won't let a safehouse invent a name," Will said, "or a muted chyron invent a funeral. Remains stay unnamed. Your sister stays missing." He watched her drink the last of the water like it was evidence. "Pier dawn or the storm. Either way I want to finish the kiss we keep parking behind warrants, reviews, flashbulbs, and now tape."
+"I won't let a safehouse invent a name," Will said, "or a muted chyron invent a funeral. Remains stay unnamed. The file stays open." He watched her drink the last of the water like it was evidence. "Pier dawn or the storm. Either way I want to finish the kiss we keep parking behind warrants, reviews, flashbulbs, and now tape."
 
 Outside, Harborwick shouted. Inside, the quiet held for one more hour.
 

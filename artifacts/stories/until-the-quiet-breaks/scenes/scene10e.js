@@ -69,7 +69,7 @@ Before sleep took them, he kissed down her stomach again, lazy and reverent. She
 
 She slept sore and claimed.
 
-Morning found her thighs aching in the good way and his arm across her waist.
+Morning found his arm across her waist.
 
 Downstairs, the blue door was sticking, and Clara was already waiting at the end booth with her list. Somerton woke to a story no quiet could revise.`,
   choices: []

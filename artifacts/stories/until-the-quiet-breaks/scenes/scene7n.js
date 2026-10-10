@@ -79,7 +79,7 @@ She pictured John's face when he saw Voss in pixel clarity, and kept shooting.
 
 She photographed a page that mentioned "platform" in a margin Henry had tried to erase with pressure instead of ink. The paper was scarred lighter where the apology had been scraped away. The flash made the scar glow. The want did not derail the archive. It funded it.
 
-Then she made herself still. Wanting John in a shed full of Voss felt like letting Henry narrate her body too. She was going to stay sharp. Sharp was the point.
+Then she made herself still. Thinking of John in a shed full of Voss felt like letting Henry narrate her body too. She was going to stay sharp. Sharp was the point.
 
 The door banged again. Clara came in shaking rain off her hood and handed over the charger. [player_name] plugged in and finished the last pages with steady hands. Freight horn. Ordinary Somerton. Inside: rope smell, oil, rain-cold, the ledger's ugly math.
 
@@ -103,7 +103,7 @@ Rain hammered harder. Woodsmoke ghosted from the house. [player_name] tasted cop
 
 Clara waited. The ledger waited. The phone grew warm in her hand as it charged.
 
-[player_name] could still feel John's knee against hers from the diner. She could still taste coffee and almost. She would spend that heat on outside teeth or on the family vault. Not on pretending the camera had made her pure.
+She would spend what she had on outside teeth or on the family vault. Not on pretending the camera had made her pure.
 
 Clara's nod was a blade approving another blade. Rain wrote its last impatient sentence on the tin. The ledger's scar watched.`,
   choices: [

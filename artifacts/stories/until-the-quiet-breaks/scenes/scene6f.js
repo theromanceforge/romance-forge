@@ -42,7 +42,9 @@ The fluorescent lights hummed. Something in her chest that had been clenched sin
 
 John kissed her then. Not unfinished, not a tease. Full and claiming and coffee-bitter, his mouth open, his hand sliding to the nape of her neck as if he could keep her from becoming a train whistle again by touch alone. She kissed back like a woman who had practiced absence and was done practicing. When they broke, his breath shook against her lip.
 
-"Now the hard part," he said. "We walk out that sticking door with my hand in yours while Mae unlocks the post office and the regulars invent tomorrow's gospel. Or we keep the claim between us until Clara and Henry and Voss's shadow are handled, without turning our wanting into the town's entertainment." His thumb stroked her pulse. "I won't choose that for you. I already spent my choosing on your name."
+"Now the hard part," he said. "We walk out that sticking door with my hand in yours while Mae unlocks the post office and the regulars invent tomorrow's gospel. Or we keep the claim between us until Clara and Henry and Voss's shadow are handled, without turning our wanting into the town's entertainment."
+
+His thumb stroked her pulse. "I won't choose that for you. I already spent my choosing on your name."
 
 Clara texted once while they stood there. Three words, like charcoal: Is he okay.
 

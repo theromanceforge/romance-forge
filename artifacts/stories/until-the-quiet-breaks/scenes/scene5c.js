@@ -59,9 +59,9 @@ John's grey eyes darkened. She saw the thought of pulling her into his lap cross
 
 "Say it," he murmured. "All of it. I can want you and hear ruin in the same breath. I've been practicing both since you caught my wrist and said not yet like the filthiest kind of promise."
 
-"Forty-eight thousand first." She kept her hand on his knee, a tether. "Your father owed Voss. Not a polite bank. Voss. Loans behind jokes and overtime until the jokes died. The night of the ice, he shouldn't have been driving with that weight. Henry called it weather. Weather was the stage. The debt was the script. I heard the quiet part in Willow's kitchen. If the story went wide, Voss wouldn't stop at money. The diner. Clara, used as leverage."
+"Forty-eight thousand first." She kept her hand on his knee, a tether. "Your father owed Voss. Not a polite bank. Voss. Loans behind jokes and overtime until the jokes died. The night of the ice, he shouldn't have been driving with that weight. Henry called it weather. Weather was the stage. The debt was the script. I heard the quiet part in Willow's kitchen. If the story went wide, Voss wouldn't stop at money. The diner. The family, used as leverage."
 
-John's jaw jumped. Under the table his hand covered hers and squeezed, grief and gratitude braided so tight she felt both in her wrist. "Clara found the name. She waited until you were real. I told myself morning. Morning came early because you're brave and I'm done being softened."
+John's jaw jumped. Under the table his hand covered hers and squeezed, grief and gratitude braided so tight she felt both in her wrist. "I told myself morning. Morning came early because you're brave and I'm done being softened."
 
 "Henry paid what he could," [player_name] said. "Settled in kindness. His phrase. His religion. Kindness meant my suitcase and a speech about wanting more. Kindness meant you believing it in the rain so this diner stayed lit." His thumb stroked her knuckles in a rhythm that wasn't innocent and wasn't hidden. "There was more. Twelve thousand. Terms that weren't only money. Threats. Henry kept an exchange number like a relic and a weapon. I saw it the week I left and memorized it, because I was twenty and terrified and thorough. I still know it."
 

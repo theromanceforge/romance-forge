@@ -52,7 +52,7 @@ A radio crackled: the second suspect lost in dock fog. The crates yielded nothin
 
 Dock fog took the ambulance light and made it look like a second moon. Will sat on the bumper with gauze at his temple, lip split, still trying to run the scene. Behind them the zip-tied man swore. The clerk-shaped shadow was gone. [player_name] felt the shot's unfinished thunder in her ribs.
 
-"Stay with me at the hospital," Will said quietly, "or testify for me at the hearing. Both keep Renny's finger alive. Either way I want to finish the kiss we keep parking behind warrants, and now behind gauze."`,
+"Stay with me at the hospital," Will said quietly, "or testify for me at the hearing. Both keep the pointed finger alive. Either way I want to finish the kiss we keep parking behind warrants, and now behind gauze."`,
   textHot: `Raid air smelled like fish-rot and generator oil, and like the filthy unfinished want that danger always woke in [player_name] when Will put his body between her and the dark.
 
 Entry A. Dock side. The borrowed vest was too tight across her chest, her nipples peaked from cold and adrenaline. Will's voice in her earpiece felt like fingers. "[player_name], six," he murmured. She felt the word in her cunt, a ridiculous and true answer to procedural dread.

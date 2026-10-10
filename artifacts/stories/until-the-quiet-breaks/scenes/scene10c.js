@@ -16,7 +16,9 @@ Clara had hugged her at Willow Lane that afternoon, charcoal on her fingers, and
 
 "I'll write," [player_name] said.
 
-"Write when you want. Not as penance." His thumb traced her knuckles. "Clara has my number, and my swear that I won't turn into Henry the minute you're gone. The papers stay face-up where they need to. The town can talk. I'll pour coffee through it. Voss's name can sit in daylight without you serving eggs beside it every morning."
+"Write when you want. Not as penance." His thumb traced her knuckles.
+
+"Clara has my number, and my swear that I won't turn into Henry the minute you're gone. The papers stay face-up where they need to. The town can talk. I'll pour coffee through it. Voss's name can sit in daylight without you serving eggs beside it every morning."
 
 She laughed once, low and broken. Freight waited in the yard like an old argument. Fifteen years ago she had left believing silence would protect him. Tonight she was leaving believing the truth had already done what silence never could. Loving him sometimes meant not making him the geography of her freedom.
 

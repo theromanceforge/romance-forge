@@ -36,7 +36,7 @@ John would follow her lead. She felt that in his hand. The responsibility sat he
 
 She remembered the station lamp's unkind yellow. The weight of the suitcase. Saying yes because silence sounded like armor. That armor stood dripping on the mat now in the shape of an old man who had loved them wrongly. Loving wrongly was still love. It was also still wrong. The diner held both facts without collapsing. That was new.
 
-John leaned his mouth near her ear, his voice for her alone. "Your call. Our night. His arrival. I can let him past me, and we refuse every soft edge together. Or Clara speaks first, and we stand behind what she found. I can still taste the hall on you. His umbrella didn't cool that."
+John leaned close, his voice for her alone. "Your call. Our night. His arrival. I can let him past me, and we refuse every soft edge together. Or Clara speaks first, and we stand behind what she found. I can still taste the hall on you. His umbrella didn't cool that."
 
 [player_name] squeezed his wrist behind her back, out of Henry's sight. She tasted rain on her lip from the draft. Henry's letter sat in her pocket, still not read in full between them, still a third heartbeat.
 
@@ -47,9 +47,9 @@ Henry didn't step forward. He didn't step back. He waited with the patience of d
 Rain drummed the awning. The empty stool creaked, as if Somerton furniture had opinions. Clara pressed the circled Voss receipt into [player_name]'s palm without looking away from Henry. John's hand stayed warm at her back through the wool. [player_name] drew breath to decide who would speak first before Henry found the voice that turned everything soft.`,
   textHot: `The blue door stuck, then yielded, and the draft that came in with Henry did nothing to cool what the hall had started.
 
-Rain and woodsmoke entered on his coat. His umbrella dripped onto the mat. Under Clara's bent menus, a receipt with Voss's exchange number circled in charcoal waited for whoever refused soft edges next. [player_name] felt John's hand spread at the small of her back, bracing and claiming. His thumb stroked once at her spine like a secret the threshold wasn't invited to hear.
+Rain and woodsmoke entered on his coat. His umbrella dripped onto the mat. Under Clara's bent menus, a receipt with Voss's exchange number circled in charcoal waited for whoever refused soft edges next. [player_name] felt John's hand at her back, bracing.
 
-The hall still lived in her mouth. The station steps they had rebuilt together. His knee between hers by the dish pit. His hardness admitted and left unfinished when the knock arrived. Now Henry stood in the gap smelling of Willow and fear. Clara hugged the menus hard. The CLOSED sign watched the street. [player_name] was still tender from wanting, and her past was dripping on the linoleum like it had a body.
+The hall still lived in her. The station steps they had rebuilt together. Now Henry stood in the gap smelling of Willow and fear. Clara hugged the menus hard. The CLOSED sign watched the street. [player_name]'s past was dripping on the linoleum like it had a body.
 
 "I thought you should know," Henry said.
 
@@ -85,9 +85,9 @@ Henry flinched, small and human. John's forehead dropped briefly to the back of 
 
 The fantasy hit. She rejected it, because heat had to move them forward, not erase what came next. Still she clenched.
 
-John's mouth brushed her ear, rough enough to count as a touch. "Your call. I can let him past, and we refuse every soft edge with my hand on you. Or Clara speaks first, and I stand beside you while she does. Either way I'm not polite. Either way, you don't get to step forward and pretend your thighs aren't still shaking."
+John spoke at her ear. "Your call. I can let him past, and we refuse every soft edge with my hand on you. Or Clara speaks first, and I stand beside you while she does. Either way I'm not polite."
 
-She squeezed his wrist. The rain draft cooled her lip and did nothing to the heat. She thought of Clara's charcoal. Henry's letter against her ribs. John upstairs after this, finishing what the knock had stolen.
+She squeezed his wrist. The rain draft cooled her face. She thought of Clara's charcoal. Henry's letter against her ribs.
 
 Henry waited on the mat. Clara waited with bent menus. The blue door stayed ajar.
 

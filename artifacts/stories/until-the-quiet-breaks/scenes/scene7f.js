@@ -26,7 +26,9 @@ John's jaw worked. He did not look at [player_name] yet. He kept his eyes on Hen
 
 Henry's throat worked. "I told him you wanted more than Somerton. I told him the diner would always be small if he waited on a platform for a train that had already chosen its destination. I told him grief makes people invent romance out of exits. I smoothed every edge that might have led him to ask why my hands shook the winter his father died."
 
-John laughed once, wrecked, without humor. "You raised me on a lie and called it stewardship. You let me rebuild Market Street around a wound you designed. You let Clara find the papers because even paper got tired of your quiet." He finally looked at [player_name], grey eyes bright. The look held fifteen years of unfinished heat and something new and sharper: partnership in the hearing. "I needed this in stereo. Not relayed. Not softened. His voice breaking where I could watch."
+John laughed once, wrecked, without humor. "You raised me on a lie and called it stewardship. You let me rebuild Market Street around a wound you designed. You let Clara find the papers because even paper got tired of your quiet."
+
+He finally looked at [player_name], grey eyes bright. The look held fifteen years of unfinished heat and something new and sharper: partnership in the hearing. "I needed this in stereo. Not relayed. Not softened. His voice breaking where I could watch."
 
 Henry set the empty mug down too carefully, as if porcelain might confess next. "I am out of quieter lies," he said. "Voss still owns a shadow in the ledger. Clara's circles are accurate. The letter I sent [player_name] was not mercy—it was the sound of a cover cracking from the inside. You wanted confession in front of John. You have it. What you do with the shape of it is no longer only mine to arrange."
 

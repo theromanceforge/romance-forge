@@ -28,7 +28,9 @@ Ellison exhaled through her nose. "Forty-eight hours of rope. Controlled access.
 
 They left Ellison's glass for the bullpen. Detectives glanced and glanced away. Will didn't touch her until the stairwell. Then his hand found the small of her back, steadying, professional enough to deny if a camera blinked. "You lied pretty," he murmured. "You also told a truth that saved my badge for two days. That's politics. That's you standing between me and a captain who prefers numbers to names." His late smile arrived wrong and fond. "My old partner took a fall I should've shared. You just refused to let Ellison make you my next one. I don't know how to thank you without sounding like a bastard."
 
-[player_name] leaned into his hand despite herself. "Thank me by not becoming the push that makes witnesses go blank. Thank me by keeping Cho's pending sacred. Thank me by remembering Renny is still a pointed finger and unidentified bones, not a clearance metric."
+[player_name] leaned into his hand despite herself.
+
+"Thank me by not becoming the push that makes witnesses go blank. Thank me by keeping Cho's pending sacred. Thank me by remembering Renny is still a pointed finger and unidentified bones, not a clearance metric."
 
 "Done," Will said. "Also not done. Shielding me bought rope, and rope has two ends. One end is the machine: memos, briefings, me smiling captains into patience while you sit in chairs looking soft enough to keep Internal bored. The other end is volume: cameras, the sister's story, Renny's festival night loud enough that Internal can't quietly bury closeness without looking like they buried a missing girl." He stopped on the landing. "You can speak to the cameras for me, your voice as the shield instead of your chair. Or you can meet me at the pier anniversary: crowds under sodium light and fog, Renny's night said out loud in public. What we keep interrupting waits for somewhere warm afterward, away from the boards, without giving Ellison a press clipping yet."
 

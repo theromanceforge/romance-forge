@@ -26,7 +26,9 @@ Upstairs, the flat smelled of coffee and rain-damp wool. [player_name] shrugged 
 
 John kissed her slowly. Rain needled on. Woodsmoke from a morning errand at Willow Lane lived faintly in her hair. Downstairs, the cracked stool waited like a witness that had finally heard the real story.
 
-"We endure the noise together," he murmured against her lips. "Clara keeps rewriting without apology. You take the cracked stool whenever you want it. I take your hand on Market Street, and I don't flinch when someone says your name wrong. Wrong names starve if we stop feeding them."
+"We endure the noise together," he murmured against her lips.
+
+"Clara keeps rewriting without apology. You take the cracked stool whenever you want it. I take your hand on Market Street, and I don't flinch when someone says your name wrong. Wrong names starve if we stop feeding them."
 
 She slept with his arm over her waist and the rain arguing with the slate. Morning came with coffee steam from downstairs before the sign flipped, his sleepy mouth at her temple, and the blue door waiting to stick open on another day of being known. [player_name] woke beside John Shaw and chose it again before her feet hit the floor. Market Street loud beyond the glass. Love louder in the small warm space between them.
 

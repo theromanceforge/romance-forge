@@ -2,7 +2,9 @@ export default {
   id: "scene6c",
   layer: 6,
   title: "What He Wants Tonight",
-  text: `Clara was gone, out into the rain. The kiss was still on [player_name]'s mouth. Henry's letter lay open on the counter between the sugar jar and the cash register, his cramped hand facing up. John read the first line, I thought you should know, and set his palm flat beside the page without reading further. [player_name] crossed to the blue door and turned the lock.
+  text: `Clara was gone, out into the rain.
+
+The kiss was still on [player_name]'s mouth. Henry's letter lay open on the counter between the sugar jar and the cash register, his cramped hand facing up. John read the first line, I thought you should know, and set his palm flat beside the page without reading further. [player_name] crossed to the blue door and turned the lock.
 
 The bolt held. Fryer oil ticked toward cold. Upstairs, above the diner, a flat waited with a bed that had practiced emptiness for fifteen years. But John didn't lead [player_name] there. He stood with his back to the pie case, grey eyes on her mouth, hands open at his sides like a man who had put down every tool except the question.
 

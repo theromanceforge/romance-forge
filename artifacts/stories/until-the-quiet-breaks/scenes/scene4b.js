@@ -77,15 +77,15 @@ Neither version was complete. Together they made a shape with missing teeth: roo
 
 "I'm angry," John said, once the silence had stretched long enough to become part of the confession. "Not only at you. At the shape of the kindness. At myself for swallowing it." He looked up. "And I'm glad you're sitting across from me anyway. And I'm so fucking hard for you right now it hurts, and I'm still not kissing you until you say the truth is in the room enough for your mouth to trust mine."
 
-Thunder rolled closer. Footsteps sounded on the stairs. Clara came down with blankets hugged to her chest.
+Thunder rolled closer. Footsteps sounded on the stairs.
 
-"Roads are closed toward the ridge," she reported, dropping them on the bench. "Flash flood warning on the radio. You're both stuck. I put the papers upstairs where the drip can't reach them. Henry called the landline. I told him the hill was a river. He can wait until morning like the rest of us."
+Clara came down with blankets hugged to her chest. "Roads are closed toward the ridge," she reported, dropping them on the bench. "Flash flood warning on the radio. You're both stuck. I put the papers upstairs where the drip can't reach them. Henry called the landline. I told him the hill was a river. He can wait until morning like the rest of us."
 
 John almost smiled. "You staying upstairs?"
 
 "Not tonight." Clara jerked her chin toward Market Street. "Mae's spare room. I can walk it before the curb drowns. Papers stay upstairs. Don't soften anything just because the storm makes you feel temporary."
 
-She locked the back, pulled on her coat, and went out toward Mae's porch light. The diner narrowed again to rain and half-light. Two people choosing not to look away, and choosing, still, not to take the kiss.
+She locked the back, pulled on her coat, and went out toward Mae's porch light. The diner narrowed again to rain and half-light. Two people choosing not to look away, and choosing, still, to wait.
 
 John checked the back bolt and slid into the booth. His knee found hers again. "I'm still angry. I'm still glad. Those can sit in the same booth overnight." He nodded at her coat on the hook by the pass. "The letter. Read it aloud. So I hear Henry's careful voice in this room and decide what I ask him tomorrow with my own ears."
 

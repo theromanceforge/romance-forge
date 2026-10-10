@@ -16,7 +16,9 @@ John closed the door with a soft click that sounded louder than Henry's mantel c
 
 "Softening is how Henry talks when he wants love to do restitution's work," John said. "If you blunt what he said to protect me, you become him with better hair and a ticket stub. If you speak every ugliness, you risk watching me break in ways Clara's margins never drew. I'm not asking whether I'm strong enough. I already know I'm not too fragile. I want to know whether you trust me with the full temperature."
 
-[player_name] walked to the window. Rain sheeted the glass. Below, Mae's post office lamp threw a gold rectangle onto the wet walk. The cracked counter stool leaned its half-degree left inside the closed diner like a listener waiting for upstairs news. Wet boxwood lived in her memory. Woodsmoke. Papers under glass. Clara asleep or not asleep with graphite under her nails. Voss's shadow still owned a corner of the ledger even while desire owned the air between her and John.
+[player_name] walked to the window. Rain sheeted the glass. Below, Mae's post office lamp threw a gold rectangle onto the wet walk. The cracked counter stool leaned its half-degree left inside the closed diner like a listener waiting for upstairs news. Wet boxwood lived in her memory. Woodsmoke. Papers under glass. Clara asleep or not asleep with graphite under her nails.
+
+Voss's shadow still owned a corner of the ledger even while desire owned the air between her and John.
 
 "There are parts," she said carefully, "that would destroy you the specific way people get destroyed. Not killed. Rewritten. The part where Henry watched you rebuild the diner and called your maturity proof the cover had worked. The part where he practiced your father's death as weather until even he almost believed it. The part where my leaving was praised at Shaw breakfasts as the town's luck. Softening those is triage. Or it's another theft. I can't tell which yet."
 

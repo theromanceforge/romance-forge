@@ -67,11 +67,11 @@ Rain thickened until speech had to lean closer. Clara's shoulder pressed [player
 Henry's voice carried faintly from the porch. Her name, then John's, then nothing, as if even he understood that entering the shed would make him the story again. The notebook's rubber band waited to snap. A draft from the warped door lifted the ledger's next page, almost turning it on its own.
 
 "I'm not leaving this crate blank," Clara said. "Someone turns the page. Tell me who."`,
-  textHot: `Rain made the yard a black sheet. The shed key bit [player_name]'s palm, brass cold, string rough, while the rest of her stayed stupidly fixed on John. His wet diner jacket clung to his shoulders. His throat worked. The heat of him walked one step behind her like a hand at the small of her back that hadn't landed yet. Digging shouldn't have her thinking about his hands. It did. Fear and wanting shared a bloodstream, and she had stopped pretending otherwise somewhere on his climb up the wet hill.
+  textHot: `Rain made the yard a black sheet. The shed key bit [player_name]'s palm, brass cold, string rough, while the rest of her stayed stupidly fixed on John. His wet diner jacket clung to his shoulders. His throat worked. Digging shouldn't have her thinking about his hands. It did. Fear and wanting shared a bloodstream, and she had stopped pretending otherwise somewhere on his climb up the wet hill.
 
 Clara took the key. "Margins first. Then the tin. He doesn't narrate."
 
-Henry stayed in the study. John followed them through the boxwood into the shed's gasoline-and-rope dark. When Clara pulled the bulb chain, yellow light hit John's mouth, and [player_name] felt the want for him land hard, traitorous and honest, and put it away for later. She wanted his hands on the evidence. She also wanted his hands on her. The night wasn't going to rank those cleanly.
+Henry stayed in the study. John followed them through the boxwood into the shed's gasoline-and-rope dark. When Clara pulled the bulb chain, yellow light hit John's face. [player_name] wanted his hands on the evidence first. The night wasn't going to rank anything cleanly.
 
 "Open it," John said, his voice rough. He stood close behind her, and when she braced the tin, his chest brushed her shoulder blades, solid and damp and breathing too fast. She kept her eyes on the tin and didn't step away.
 

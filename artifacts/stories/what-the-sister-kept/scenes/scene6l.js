@@ -10,17 +10,19 @@ Will stood sleep-deprived, scar through the eyebrow, cracked notebook closed har
 
 "Say it plain," Will said, voice flat as planed wood. "You obstructed a homicide revival to protect a stepfather who made breakfast with clean hands and a pier silhouette you hid for seven years. You dialed. You warned. Soft failed partly because panic found a stairwell. I can work with guilt. I can't work with a partner who pretends the tip was weather."
 
-[player_name] licked rain from her lip. She was still not ready to hear a detective offer breaking up and breaking open in the same breath. "I was afraid you'd push early. I was afraid Owen would burn the map. I was afraid Renny's maybe-bones would become a clearance story before Cho finished speaking. Fear isn't a virtue. It's also not the same as wanting you gone."
+[player_name] licked rain from her lip. She was still not ready to hear a detective offer breaking up and breaking open in the same breath. "I was afraid you'd push early. I was afraid Owen would burn the map. I was afraid the maybe-bones would become a clearance story before Cho finished speaking. Fear isn't a virtue. It's also not the same as wanting you gone."
 
 "Wanting me gone would be cleaner." Will's late smile arrived wrong, no velvet. "Cleaner than standing in your kitchen asking whether we break up so Ellison gets a tidy witness file, or break open so the tip becomes a scar we both touch instead of a silence I already know how to wear." His knuckles whitened on the chair back. A hallway joke almost rose, kids in hallways, and died mid-breath. "I pushed early once. A partner took the official weather. I kept a badge. Going soft on Owen was me spending that on your ask. You spent a tip on your fear. Ledger entries, both of us. Now we deal with what comes after."
 
-The radiator knocked like a second interrogation clock. [player_name] thought of festival fog, funnel-cake sugar, Renny pointing east, Owen's careful breath on a stairwell line, Will Akers is coming, and the deleted call log that had deleted nothing from her ribs. Attraction flickered anyway, the heat of being seen while obstruction still wore her name.
+The radiator knocked like a second interrogation clock. [player_name] thought of festival fog, funnel-cake sugar, Renny pointing east, Owen's careful breath on a stairwell line, Will Akers is coming, and the deleted call log that had deleted nothing from her ribs.
+
+Attraction flickered anyway, the heat of being seen while obstruction still wore her name.
 
 "Ellison wants proximity language in a memo," Will went on. "If we break up, professionally and the rest of it, I brief her alone with a hole shaped like your empty chair and a tip I can call panic instead of partnership. If we break open, we walk upstairs together and tell her the leak and the soft net and the ash dig in one ugly paragraph. And we keep choosing each other while Cho's bones stay unnamed and a warehouse raid waits for warrant ink. Breaking up protects optics. Breaking open protects the only trust we have left."
 
 [player_name] stepped closer despite herself. Dryer-sheet ghost from Owen's house still lived in her memory; here the air smelled like Will's wet wool and precinct bitterness and the peach-plastic perfume faint in Renny's hoodie. "If we break up, do you stop hunting with me?"
 
-"I stop fucking my judgment with your mouth in stairwells," Will said, blunt, honest without porn diction. "I do not stop the case. Renny does not get abandoned because romance failed a stress test. Soft nets and sink traps and clerk ghosts still get dug. You become a familial contact with a lawyer and a distance I will hate and honor. Break-up is not surrender of the file. It is surrender of this—" he gestured at the narrow space between their bodies, at the unfinished kiss hanging like a hook "—before Ellison weaponizes it."
+"I stop fucking my judgment with your mouth in stairwells," Will said, blunt, honest without porn diction. "I do not stop the case. The case does not get abandoned because romance failed a stress test. Soft nets and sink traps and clerk ghosts still get dug. You become a familial contact with a lawyer and a distance I will hate and honor. Break-up is not surrender of the file. It is surrender of this—" he gestured at the narrow space between their bodies, at the unfinished kiss hanging like a hook "—before Ellison weaponizes it."
 
 "And break open?"
 

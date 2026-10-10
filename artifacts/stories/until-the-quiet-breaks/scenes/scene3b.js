@@ -46,7 +46,7 @@ The fire popped. Boxwood dripped onto the porch boards. John glanced at [player_
 
 John left the tickets with Clara and promised to be back before close. Clara's mouth flattened into something older than twenty-one. "Bring her back in one piece," she told him.
 
-Then she looked at [player_name], and the look missed nothing: the hover of John's hand near her waist, the flush high on her cheekbones, the way she walked as if her thighs were negotiating unfinished business. "Bring yourself back able to look at me. Don't let Henry tidy this. I've drawn the untidy one." Her chin jerked toward the rain-freckled glass. "And if you're going to climb that hill wanting each other that loudly, keep your hands free for the door. God help me, I can smell the almost on both of you."
+Then she looked at [player_name], and the look missed nothing: the hover of John's hand near her waist, the flush high on her cheekbones, the way she couldn't quite stand still. "Bring yourself back able to look at me. Don't let Henry tidy this. I've drawn the untidy one." Her chin jerked toward the rain-freckled glass. "And if you're going to climb that hill like this, keep your hands free for the door. God help me, I can smell the almost on both of you."
 
 John shrugged a dark jacket over his diner shirt and put his shoulder to the blue door. Cold air rushed in: wet iron, slate. The cold should have cooled what the diner had banked. It didn't. Wet wool only made her more aware of her nipples scraping her blouse, her thighs brushing with every step. She walked half a step behind him so she could watch the line of his throat, and hated herself a little for wanting her mouth there before Henry's porch light ruined the hill.
 

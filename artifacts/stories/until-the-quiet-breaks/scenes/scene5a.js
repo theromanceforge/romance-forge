@@ -6,11 +6,11 @@ export default {
 
 [player_name] did not go to the door.
 
-She caught Clara's wrist, felt the pulse jumping under it, and tugged her toward the back booth before the second round of knocks could become a voice. John came with them, the unfinished kiss still on his mouth, his hand still warm from her waist. The stack of papers rode Clara's arm like a second heartbeat.
+She caught Clara's wrist, felt the pulse jumping under it, and tugged her toward the back booth before the second round of knocks could become a voice. John came with them, his hand still warm from her waist. The stack of papers rode Clara's arm like a second heartbeat.
 
 "Booth," [player_name] said. Not loud. Not for Henry. "All of us. Now."
 
-Clara slid in first, papers hugged to her ribs. John took the outer edge, angled so he could see both the front glass and [player_name]'s face. [player_name] sat between evidence and the man the evidence had been built to spare, and the booth became a small country with its own weather. Rain on the roof. The grill ticking as it cooled. John's thigh against hers, accidental and then not.
+Clara slid in first, papers hugged to her ribs. John took the outer edge, angled so he could see both the front glass and [player_name]'s face. [player_name] sat between evidence and the man the evidence had been built to spare, and the booth became a small country with its own weather. Rain on the roof. The grill ticking as it cooled.
 
 Henry knocked again. Louder. Then a pause, as if he were rehearsing the face he would wear when the quiet finally answered.
 
@@ -53,27 +53,25 @@ Henry's next knock was softer, almost resigned. The coffee had gone cold in the 
 
 [player_name] did not go to the door.
 
-She caught Clara's wrist and tugged her toward the back booth before the second knock could become a voice. John came with them, eyes dark, the unfinished kiss still on his mouth.
-
-His body remembered hers: the press of hips at the counter, the sound she had made into his mouth, the hard heat the papers had interrupted but not cancelled.
+She caught Clara's wrist and tugged her toward the back booth before the second knock could become a voice. John came with them, eyes dark.
 
 "Booth," [player_name] said. Not loud. Not for Henry. "All of us. Now."
 
-Clara slid in first. John took the outer edge, angled to watch the glass and [player_name]'s face, his knee locked against hers. The booth became a small country with weather made of rain and the low thrum of unfinished desire. Henry knocked again. Louder.
+Clara slid in first. John took the outer edge, angled to watch the glass and [player_name]'s face. The booth became a small country with weather made of rain and ink. Henry knocked again. Louder.
 
-John didn't rise. His hand found [player_name]'s under the table and laced their fingers hard enough to say mine, still, even now. "He can wait in the rain he helped invent," he said, voice rough from her mouth. "Clara. Show us."
+John didn't rise. His hand found [player_name]'s under the table and laced their fingers hard enough to say mine, still, even now. "He can wait in the rain he helped invent," he said, voice rough. "Clara. Show us."
 
 Clara set the stack between the abandoned mugs. The top page carried [player_name]'s name underlined twice. Beneath it: bank slips, a draft letter, sketches of the station steps. Blue circles bloomed in the margins.
 
 "I circled what didn't fit," Clara said. "Dates that skip. Numbers that don't add. A name that shows up three times and vanishes. Look at the winter ledger first. Not the pretty summary. The glove-box photocopy. The original is still somewhere he thinks is safe."
 
-John turned the sheet with his free hand. His thumb stroked the inside of [player_name]'s wrist while he read, slow and absent and devastating. She could still taste the kiss: burnt coffee and the sweetness of being chosen. Desire and dread braided so tight she couldn't tell which pulse was which.
+John turned the sheet with his free hand and read slowly, jaw tight. Dread sat so hard under her ribs she could feel her own pulse.
 
 "Forty-eight thousand," John read. A landing. "Then twelve more. Settled in kindness. What the hell does kindness settle, Clara?"
 
 "A debt that wasn't only money," Clara said. "Receipts from a man named Voss. An old exchange number on the back." She slid a softer page free. "And this is the draft Henry never mailed you. He makes it softer each try. The first try still has the accident. Ice. Your father. The glove box. The part where she agreed to become the story so you wouldn't carry the uglier one."
 
-The booth shrank around heat and ink. John's thigh pressed hers, deliberate now, a brace and a claim. Shame sat in her like a swallowed coin. [player_name] read her own exile written as mercy.
+The booth shrank around the ink. John's shoulder pressed hers, a brace. Shame sat in her like a swallowed coin. [player_name] read her own exile written as mercy.
 
 "There's more," Clara whispered, eyes on her brother. "A page I almost didn't bring. The ugliest one. It names what Voss threatened. What Henry traded besides money. Your father's signature on a line that shouldn't exist if the story was clean." She swallowed. "I circled it in red. Red means it scared me. Red means I didn't know how to draw it."
 
@@ -87,7 +85,9 @@ The red-circled page came out last. Voss in the header like a stain. Terms. A wi
 
 Clara went upstairs for water and a moment of air.
 
-In that brief absence John turned fully toward [player_name]. His mouth found the hinge of her jaw. Not a kiss. A brand of heat. His hand slid higher on her thigh, still over denim, still waiting on her word.
+In that brief absence John turned fully toward [player_name].
+
+His mouth found the hinge of her jaw. Not a kiss. A brand of heat. His hand slid higher on her thigh, still over denim, still waiting on her word.
 
 "I keep thinking about the counter," he murmured against her skin. "Your sound in my mouth. How close we were." He drew back enough to meet her eyes, grey gone nearly black. "The papers don't cancel that. They make it mean more. If I learn the worst with you beside me, I want to know you'll still let me touch you after. Not as forgetting. As proof."
 

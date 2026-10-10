@@ -66,7 +66,9 @@ They stood like that until the rain eased and the woodsmoke thinned, until the l
 
 John tipped her chin up. "Full disclosure. A life in daylight. Or a sealed family archive, love with careful silence. No half measures. No pretending the papers aren't already face-up."
 
-She nodded. The kiss still lived on her lips. Clara's charcoal stared from the margin like a witness. Outside, a car hissed past on wet asphalt and faded, leaving only the clock and the man whose gravity had pulled her home.
+She nodded. The kiss still lived on her lips.
+
+Clara's charcoal stared from the margin like a witness. Outside, a car hissed past on wet asphalt and faded, leaving only the clock and the man whose gravity had pulled her home.
 
 The mantel clock ticked.
 
@@ -81,7 +83,7 @@ He had not taken off his jacket. Coffee and night clung to the wool. Clara's cha
 
 "You asked me to choose with you," she said. "Not for you."
 
-"Because if I choose alone, I choose sleep." His hands found her hips. "I'm done sleeping on someone else's story."
+"Because if I choose alone, I choose sleep." His hands found hers. "I'm done sleeping on someone else's story."
 
 "If we disclose," she said, "your sister hears it raw. The diner hears it by noon. You become more than coffee and that blue door."
 

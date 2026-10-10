@@ -50,13 +50,13 @@ The apron was still tied at her ribs. The coffee cooled between them. Upstairs, 
 
 She stayed.
 
-Clara tossed her an apron, charcoal smudging the hem. "If you're here, you're useful," she said, twenty-one going on forty. "[player_name], right? Henry wrote you. John practiced what he'd say if you came back. Don't make him use the polite version." Her eyes flicked once to John's mouth and back, as if she had already scored the wanting in the room. Then she was gone with a ladle.
+Clara tossed her an apron, charcoal smudging the hem. "If you're here, you're useful," she said, twenty-one going on forty. "[player_name], right? Henry wrote you. John practiced what he'd say if you came back. Don't make him use the polite version." Her eyes flicked once to John and back, as if she had already scored the room. Then she was gone with a ladle.
 
 [player_name] tied the apron.
 
 She slid plates. She refilled coffee. When she rose from the cracked stool between tickets, John's eyes went to the empty wood, then her face, then, hungrier, to the cinch of the apron at her waist. Gratitude. Fear. A hard almost, held behind a counter and fifteen years of practice.
 
-Passing him toward the pie case, she brushed close enough to catch the burn scar at the base of his thumb. Neither of them said accident. She wanted her mouth on that scar. The rush allowed only hips nearly touching at the pass and the smell of his skin under coffee and fryer oil.
+Passing him toward the pie case, she brushed close enough to catch the burn scar at the base of his thumb. Neither of them said accident. The rush allowed only hips nearly touching at the pass and the smell of his skin under coffee and fryer oil.
 
 Clara passed with a pie. "Henry's letter smelled like fear," she murmured. "Good."
 
@@ -86,7 +86,7 @@ He stood and came closer: coffee, rain, clean male heat. He lifted a hand toward
 
 "We can have this before the papers and the uncle and the rest," John said, voice dropped low. "Or we do this clean. Truth first, whatever follows. I won't hate either answer. My hands shake either way." His eyes didn't hide the hunger.
 
-He swallowed. "Clara cracked Henry. Henry wrote you home. What happens next is ours. If you want every ugly line before I touch you, you'll get them, even if standing this close without my tongue in your mouth kills me a little."
+He swallowed. "The papers cracked Henry. Henry wrote you home. What happens next is ours. If you want every ugly line before I touch you, you'll get them, even if standing this close without my tongue in your mouth kills me a little."
 
 The apron was still knotted at her ribs. His hand hovered at her jaw, and her thighs had already parted under the apron, as if her body had answered before she had.`,
   choices: [

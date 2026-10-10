@@ -73,7 +73,11 @@ He waited, too close. His eyes stayed bright with anger that had begun, dangerou
 His pulse showed at his throat. Hers answered. Not forgiveness yet, not exile. Only a man waiting to learn whether her next sentence would kneel or stand, and a woman whose body already leaned toward both.`,
   textHot: `The blue door stayed locked, and the lock did nothing for the heat under [player_name]'s skin.
 
-Henry's knock had faded into the rain. Clara had fled to Willow with charcoal under her nails and a sister's accurate mercy, after reading the page he had slid under the door: shed, oilcloth, key on the hook. That left the closed diner. The note still damp on the mat. Fryer oil cooling. Lemon cleaner on the prep board. And John's anger pacing the linoleum like a third person who smelled of coffee and clean sweat and wanted, obscenely, to put his hands on the woman who had just ruined his evening.
+Henry's knock had faded into the rain. Clara had fled to Willow with charcoal under her nails and a sister's accurate mercy, after reading the page he had slid under the door: shed, oilcloth, key on the hook.
+
+That left the closed diner. The note still damp on the mat. Fryer oil cooling. Lemon cleaner on the prep board.
+
+And John's anger pacing the linoleum like a third person who smelled of coffee and clean sweat and wanted, obscenely, to put his hands on the woman who had just ruined his evening.
 
 [player_name]'s shirt still clung damp at the small of her back. She sat at the far end of the counter with coffee she wasn't drinking, a pulse that had no business showing up for an apology loud in her throat, and watched John wipe the same laminate until the towel squeaked.
 

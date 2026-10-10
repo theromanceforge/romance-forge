@@ -18,6 +18,6 @@ for (const id of fs.readdirSync(dir).filter((d) => fs.existsSync(path.join(dir, 
   const scenes = await loadStoryScenes(root, id);
   const hits = scenes.flatMap((s) => ["text", "textHot"].flatMap((f) => minorProximityHits(id, s.id, f, s[f])));
   const c = (f, r) => hits.filter((h) => h.field === f && h.rule === r).length;
-  console.log(`${id}: ${scenes.length} scenes, ${hits.length} hits (Warm explicit ${c("text", "explicit")}, Warm heat ${c("text", "heat")}, Hot explicit ${c("textHot", "explicit")}, Hot heat ${c("textHot", "heat")})`);
+  console.log(`${id}: ${scenes.length} scenes, ${hits.length} hits (Warm explicit ${c("text", "explicit")}, Warm heat ${c("text", "heat")}, Hot explicit ${c("textHot", "explicit")}, Hot heat ${c("textHot", "heat")}, Warm family ${c("text", "family")}, Hot family ${c("textHot", "family")})`);
   if (verbose) for (const h of hits) console.log(`  ${h.sceneId}.${h.field} #${h.paragraphIndex} [${h.rule}] marker="${h.marker}" term="${h.term}" @#${h.at}: ${h.paragraph.slice(0, 140)}`);
 }

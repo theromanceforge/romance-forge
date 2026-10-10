@@ -75,7 +75,7 @@ He drew her in until their foreheads touched. He was already half-hard against h
 
 "I won't vanish," she said against his forehead. "That was the old kindness. Put your hands where you want them. Just don't ask me to soften what he said."
 
-He huffed a breath that was almost a laugh, almost a sob, almost a curse. Then he went back to the ritual of closing. Every circuit of the room ended with his palm at her waist, her hip, the small of her back under her soaked sweater. He told her fragments as he worked. The night Clara laid papers on this counter. The years he swallowed Henry's weather reports. The nights he woke hard and angry and worked it off alone with her name in his mouth like a prayer he didn't believe he deserved.
+He huffed a breath that was almost a laugh, almost a sob, almost a curse. Then he went back to the ritual of closing. Every circuit of the room ended with his palm at her waist, her hip, the small of her back under her soaked sweater. He told her fragments as he worked. The night the papers landed on this counter. The years he swallowed Henry's weather reports. The nights he woke hard and angry and worked it off alone with her name in his mouth like a prayer he didn't believe he deserved.
 
 She told him fragments in return. Henry's cup clicking against the saucer. The hospital bedside. And how saying the indictment aloud had made her press her thighs together, shame and power braided, wanting him as proof the lie hadn't killed the wanting.
 

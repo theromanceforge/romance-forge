@@ -14,7 +14,7 @@ Will walked half a step ahead, coat dark with water, the scar through his left e
 
 Will turned, sleep-starved and too alive. The velvet-blade smile flickered: weapon, then wound. "Quiet is a full-time job. I know. I've paid for quieter mistakes than yours." He didn't say Nina. His ribs knew. "Owen's alibi puts him across town. Festival witnesses put Renny arguing with a man near this rail. Your statement puts you home. One of those sentences is a lie wearing work clothes."
 
-Attraction moved under the rain like a second weather. She wanted to step into his coat. She wanted to shove him for making her body care while Renny's fate stayed contested. His charm wasn't sweet. It was the kind that made you confess against a railing while your mouth remembered how near his was.
+Attraction moved under the rain like a second weather. She wanted to step into his coat. She wanted to shove him for making her body care while the remains stayed contested. His charm wasn't sweet. It was the kind that made you confess against a railing while your mouth remembered how near his was.
 
 He stepped closer. Rain beaded on his lashes. "I am not asking you to declare the remains hers. Cho will do that or she won't. I am asking what you saw when the lights were still up and Renny was still a person with a pulse you could argue with."
 

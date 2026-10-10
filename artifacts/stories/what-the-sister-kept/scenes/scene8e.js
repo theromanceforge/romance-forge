@@ -24,7 +24,9 @@ Flipping had blown the house apart. Owen's lawyers were already calling grief co
 
 Rain blurred the west glass. A foghorn rolled inland, low enough to feel in the sternum. [player_name] thought of Renny's hoodie still folded in a drawer across town, the festival night, the bracelet missing one charm that could match the silver upriver. She thought of a second silhouette Cho wouldn't swear to yet, and felt dread grow a second set of teeth without killing hope.
 
-Widening wasn't burying Renny. It was refusing to let one family's unfinished pier be the only thing Harborwick was allowed to remember. Will stepped half a pace nearer. Not touching. Close enough that his sleeplessness reached her like a hand on the back of her neck.
+Widening wasn't burying Renny. It was refusing to let one family's unfinished pier be the only thing Harborwick was allowed to remember.
+
+Will stepped half a pace nearer. Not touching. Close enough that his sleeplessness reached her like a hand on the back of her neck.
 
 "I'll dig the chain," he said quietly, for her. "Clerk. Routing. Whoever needed teenagers quiet about crates. I won't let you bury hope under Ellison's clearance or turn the second pattern into a funeral because her mug is empty. Your call on the next spend: full trial testimony, every name the flip unlocked, in daylight. Or name Renny's killer when the clerk is caught and he talks. Either keeps science honest."
 

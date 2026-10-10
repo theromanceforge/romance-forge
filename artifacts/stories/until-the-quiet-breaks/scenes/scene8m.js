@@ -14,7 +14,7 @@ John wiped his hands on a towel that had seen fifteen years of his staying. Coff
 
 [player_name] tasted copper and rain and coffee steam. Blue paint under her palm. Wet boxwood still ghosting her coat. Tenderness sharp enough to cut. Fear of jinxing a fragile morning. And want for John, with nothing polite left in it.
 
-"Fragile hope is a dangerous dish," she said. "Serve it too hot and it scalds. Serve it cold and it tastes like another cover. If we reopen for the family, we're practicing a future with salt and plates. Clara watching us not leave. You cooking like the diner belongs to daylight again. Me learning to sit without a ticket tucked under my thigh. If we skip it and go to the station, we're testing the vow against the place I once used as an exit wound. Either way, Henry doesn't get to turn our joy into weather."
+"Fragile hope is a dangerous dish," she said. "Serve it too hot and it scalds. Serve it cold and it tastes like another cover. If we reopen for the family, we're practicing a future with salt and plates. Clara watching us not leave. You cooking like the diner belongs to daylight again. Me learning to sit without a ticket tucked in my pocket. If we skip it and go to the station, we're testing the vow against the place I once used as an exit wound. Either way, Henry doesn't get to turn our joy into weather."
 
 Clara spun once on the stool, her charcoal-dark eyes bright. "I didn't ask for a party," she said. "I asked not to be abandoned mid-sentence. A quiet reopening isn't a parade. It's proof. The station's proof too, just colder. It smells like the night you left. I'll sketch either ending. I won't sketch you inventing a third road where nobody eats and nobody decides."
 
@@ -47,11 +47,11 @@ He poured three mugs without asking. Clara's first, then [player_name]'s, then h
 Clara tapped the closed sketchbook once. "Real is good. Soft isn't. Pick."
 
 The rain kept on against the slate. The blue door would stick either way.`,
-  textHot: `The diner's blue door stuck, and [player_name] shoved it with her hip. John's hand was already at the small of her back under her coat, rain-wet and possessive, and fragile hope arrived in her body before it arrived in the room. Coffee steam. The CLOSED sign. Only the pie-case lamps lit. The cracked counter stool leaned its half-degree left. The fryer slept. Clara sat at the counter with charcoal under her nails and her sketchbook closed, which was its own kind of permission and its own kind of knife.
+  textHot: `The diner's blue door stuck, and [player_name] shoved it with her hip. John's hand was already at her back, rain-wet, and fragile hope arrived in her body before it arrived in the room. Coffee steam. The CLOSED sign. Only the pie-case lamps lit. The cracked counter stool leaned its half-degree left. The fryer slept. Clara sat at the counter with charcoal under her nails and her sketchbook closed, which was its own kind of permission and its own kind of knife.
 
 John kicked the door shut behind them. "You swore to Clara you wouldn't abandon us," he said. "She believed you. That buys us a quiet reopening. Family only. Eggs, this stool, my hands on the grill. Or we skip the plates and walk to the station in the rain, and you tell me in front of the timetable whether the vow survives the platform hiss. Soft would be pretending paid paper means you've stopped packing exits."
 
-[player_name] felt the word exits low in her body. Hours of unfinished wanting had left her aching. Willow woodsmoke, the ledger closing, John so near. She kept the ache to herself. "Fragile hope is a dangerous dish," she said. "If we reopen for the family, I sit on that cracked stool and let you feed me while Clara watches us not leave. If we go to the station, I want your hand in mine the whole walk, and no speeches. Only the hiss, and the question of whether I'm staying because I swore it or because I can't stop wanting the man who stayed."
+[player_name] felt the word exits in her chest. Willow woodsmoke, the ledger closing, John so near. "Fragile hope is a dangerous dish," she said. "If we reopen for the family, I sit on that cracked stool and let you feed me while Clara watches us not leave. If we go to the station, I want your hand in mine the whole walk, and no speeches. Only the hiss, and the question of whether I'm staying because I swore it or because I can't stop loving the man who stayed."
 
 Clara spun on the stool, eyes bright. "I didn't ask for a parade," she said. "I asked not to be abandoned mid-sentence. The reopening is proof. The station is proof that smells like the night she left. Pick one. I won't sketch you inventing a third road where nobody eats and nobody decides."
 
@@ -65,7 +65,7 @@ Outside, rain sheeted. Freight complained. Voss's shadow had thinned. Henry's ab
 
 Clara cleared her throat. "Coffee's dying. Spine is the question."
 
-[player_name] planted both palms on the Formica. A vow made over plates would bind her to booth light and Clara's morning questions, and to John above the diner when the lights went out. A vow made on the platform would bind her to saying the date, or the refusal, where tickets are sold. She wanted his hands on her either way, later, behind a locked door. She let that wanting sit quietly under everything else.
+[player_name] planted both palms on the Formica. A vow made over plates would bind her to booth light and Clara's morning questions, and to John above the diner when the lights went out. A vow made on the platform would bind her to saying the date, or the refusal, where tickets are sold.
 
 John poured coffee one-handed. Clara's mug first. "Hope isn't a parade," he said. "If we reopen, I feed you both first. If we go to the station, I keep your hand in mine so the platform can't pretend this is only philosophy. Choose. Stop letting your heart and your courage argue in two different languages."
 

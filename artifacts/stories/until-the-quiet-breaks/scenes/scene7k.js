@@ -6,7 +6,7 @@ export default {
 
 Market Street hummed faintly through the floorboards. The CLOSED sign hung crooked downstairs. Fryer oil ticked toward cold. The blue door stuck the way it always stuck, as if Somerton required a shove before it would admit anyone honest. Mae's post office lamp threw a gold rectangle onto the wet walk two storefronts away. In the narrow room, with Clara's early sketches pinned above the dresser and a bed that smelled of clean sheets and coffee, John locked the door. The click sounded like a choice finishing its sentence.
 
-"You grew the hour," he said. Grey eyes bright. Burn scar white where his thumb worried the key. "You could have cut it for Clara's keys. You came up here instead. I need to know what that means before I put my mouth on you and forget how to ask."
+"You grew the hour," he said. Grey eyes bright. Burn scar white where his thumb worried the key. "You could have cut it for the keys. You came up here instead. I need to know what that means before I put my mouth on you and forget how to ask."
 
 [player_name] set her coat on the chair with the cracked vinyl seat. Her pulse still carried the boxwood. Wet leaves, Henry's distant glass, the stolen heat of John's hands under her sweater while the house watched. Coffee steam drifted from a pot he had started the moment they climbed the stairs, because empty hands invited trembling.
 
@@ -20,9 +20,11 @@ She almost laughed. It hurt in her ribs. The cracked counter stool leaned its ha
 
 "If you ask the question," John answered, his voice low, "you're giving me room to flinch, and room to refuse the flinch. You're admitting the lie still lives between us like a third person in the bed. I can love you through ugliness. I've been practicing on quieter wounds for years. What I can't do is guess which hunger you climbed these stairs to feed. The hunger to stay, or the hunger to be forgiven for not staying the first time."
 
-Rain needled the roof harder. The coffee finished brewing with a sigh. John poured two mugs, black, and set them on the dresser beneath Clara's charcoal roofs and blue door. [player_name] wrapped her hands around the ceramic until her fingers stopped shaking. The radiator clicked. Desire and dread shared a bloodstream.
+Rain needled the roof harder. The coffee finished brewing with a sigh. John poured two mugs, black, and set them on the dresser beneath Clara's charcoal roofs and blue door.
 
-John's hand found her wrist, his thumb at her pulse. "I almost kissed you stupid in the boxwood," he said. "I almost forgot Clara's keys and Henry's glass and Voss's shadow. Up here I won't almost. I'll kiss you until your mouth remembers my name. Then I'll stop long enough for you to say the sentence that ends this night's almost."
+[player_name] wrapped her hands around the ceramic until her fingers stopped shaking. The radiator clicked. Desire and dread shared a bloodstream.
+
+John's hand found her wrist, his thumb at her pulse. "I almost kissed you stupid in the boxwood," he said. "I almost forgot the keys and Henry's glass and Voss's shadow. Up here I won't almost. I'll kiss you until your mouth remembers my name. Then I'll stop long enough for you to say the sentence that ends this night's almost."
 
 She stepped into him. The unfinished almost of his mouth met hers—coffee, rain, woodsmoke, the metallic bright of a night that refused to land soft. The kiss was not polite. It was fifteen years of station platforms and fryer hymn and letters that refused to say come home. When they broke, her lip felt bitten and her pulse argued with strategy against his thumb.
 

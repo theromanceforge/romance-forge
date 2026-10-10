@@ -22,7 +22,7 @@ John did not sit. He listened like a man holding a diner together with both hand
 
 "If I read them aloud until nothing is left unsaid," [player_name] said carefully, "I'm asking this bed to hold the whole burn. Ice, tea, Voss, my yes, ambition as the cover. Without leaving Henry a single softer page to tell later. If I stop midway, because some pages are Henry's alone to confess, I'm making his mouth part of the reckoning. Some words should cost him breath in a kitchen, not just toner on a quilt."
 
-John finally sat on the edge of the mattress, close enough that his coat brushed her knee. "Reading everything means we walk into Willow or Clara's room or Mae's light already finished. No corridor where Henry pretends we still need his weather. Stopping midway means we carry what's ours and drag him into the rest. Make him say the drafts he wrote about my father while he looks at my face."
+John finally sat on the edge of the mattress beside her. "Reading everything means we walk into Willow or Clara's room or Mae's light already finished. No corridor where Henry pretends we still need his weather. Stopping midway means we carry what's ours and drag him into the rest. Make him say the drafts he wrote about my father while he looks at my face."
 
 "I'll stand with either. I won't love you less for the whole burn or for the pages you save for him. Just choose while the papers are face-up, not after we've folded them like laundry."
 
