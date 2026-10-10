@@ -37,13 +37,13 @@ Outside, a foghorn called. [player_name] closed her fingers on the bracelet dish
 "[player_name]," Will said, and her name in his mouth still sounded like evidence, and like something softer he refused to admit. "Soft net means I watch him without cuffs first. A tip means you warn him I'm coming. Either way, you're responsible for what Harborwick does next."
 
 Outside, a foghorn called once, low and unfinished. Inside, Renny's room held its breath, and [player_name] understood that whichever door she opened would still smell like loyalty—and still cost.`,
-  textHot: `Rain freckled the glass in Renny's room. [player_name] had finally said it: Owen on the pier, Owen with someone wrong, Owen's runaway-friends story swallowed because family meant silence. Her eyes stung. Her hands shook.
+  textHot: `She went back in because the bracelet was in there, and because Will wouldn't cross that threshold without her. [player_name] pushed Renny's door open and sat on the edge of the bed, since her knees had decided for her. Rain freckled the glass. The radiator ticked. And there, with the door open behind them, she finally said it: Owen on the pier, Owen with someone wrong, Owen's runaway-friends story swallowed because family meant silence. Her eyes stung. Her hands shook.
 
-Will stood just inside the doorway, sleep-bruised, the half-smile failing into something raw. "Again. For me. Owen on the pier. You saw him. You erased him."
+Will stopped just inside the doorway, sleep-bruised, the half-smile failing into something raw. "Again. For me. Owen on the pier. You saw him. You erased him."
 
 She said it again. Her voice broke. Will absorbed it like a man who'd taken worse hits in hallways he wouldn't name. The partner-flinch flashed; Solis half-shaped on his tongue and died there. He paced three steps to the window and three back, measuring the room like a cell.
 
-"That puts him in reach." He stopped in front of her where she sat on the edge of the bed. "Hard: cuffs, Ellison, fireworks. Or soft: you beg me for a net instead of a door kick, and I decide if restraint is mercy or you obstructing with prettier words." His hand flexed. "I'm not clean. A raid went wrong. There's a folder that doesn't open. Asking me for soft means asking sealed guilt to choose patience. Warning Owen means I'll smell your tip on him even if I smile while I do."
+"That puts him in reach." He stopped in front of her where she sat on the edge of the bed. "Ellison will want cuffs and fireworks. You'll want a net instead of a door kick, and I'll be the one deciding whether that's mercy." His hand flexed. "I'm not clean. A raid went wrong. There's a folder that doesn't open. Asking me for soft means asking sealed guilt to choose patience. Warning Owen means I'll smell your tip on him even if I smile while I do."
 
 "Cho hasn't ID'd anyone," he went on, quieter. "We also don't pretend your silence was nothing. You told me. That matters. What you do in the next hour matters more."
 
