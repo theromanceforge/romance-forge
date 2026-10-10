@@ -173,7 +173,7 @@ Her fingers tightened on the basket until the wire printed her palm.
 
 The knock came. Three times, flat-handed, patient, and she felt every one of them behind her breastbone.`,
   choices: [
-    { id: "scene2a", text: "Go down the cellar ladder and let him answer the door", textHot: "Put her hand in his scarred one, go down the ladder, and let him answer the door" },
-    { id: "scene2b", text: "Take the egg basket and walk out to meet the riders", textHot: "Walk out to the riders with his look still warm on her mouth" }
+    { id: "scene2a", text: "Go down the cellar ladder and let him answer the door", textHot: "Put your hand in his scarred one, go down the ladder, and let him answer the door" },
+    { id: "scene2b", text: "Take the egg basket and walk out to meet the riders", textHot: "Walk out to the riders with his look still warm on your mouth" }
   ]
 };

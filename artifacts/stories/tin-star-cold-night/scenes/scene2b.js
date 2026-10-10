@@ -96,7 +96,7 @@ The hay door swung open above her. Gideon came down the outside ladder one-hande
 
 The broken egg had begun to thaw in her palm.
 
-She thought of the flour sacks in the widow's pantry, and how far north the Missouri was. She thought of the folded paper sewn into the lining of her valise, the one thing she had carried out of Lyman's study besides his gold, and how it would look in Gideon's hands.
+The folded paper was sewn into the lining of her valise, the one thing besides his gold she had carried out of Lyman's study.
 
 "You'll want to run," he said. "On foot, in this, with dark coming. I'd rather you told me what else you brought out of Lodestone."
 
@@ -189,7 +189,7 @@ Gideon came down the loft ladder one-handed with the Winchester in the other. He
 
 "He'll be sure by the time he's warm. Kimbrough comes tomorrow, if the glass gives him room."
 
-The broken egg was thawing in her palm. Her whole body wanted the flour sack in the widow's pantry, the road north, her own two feet moving. And it wanted to stay right here, an arm's length from him, and find out what he would do with the truth.
+The broken egg was thawing in her palm. She stood an arm's length from him and felt the cold come up through her soles.
 
 "You'll want to run," he said. "On foot, with dark coming. I'd rather you showed me what else you carried out of Lodestone."
 
@@ -199,7 +199,7 @@ The paper was sewn into the lining of her valise, the one thing besides the gold
 
 He didn't move. He didn't reach. The gun had slid down her thigh again, warm now, warm as skin, and the light was going down the lane after the riders.`,
   choices: [
-    { id: "scene3c", text: "Show Gideon the paper she carried out of Lodestone", textHot: "Take him to her valise and open the lining in front of him" },
-    { id: "scene3d", text: "Fill a flour sack and start north on foot before dark", textHot: "Fill a flour sack and walk north with his eyes on her back" }
+    { id: "scene3c", text: "Show Gideon the paper you carried out of Lodestone", textHot: "Take him to your valise and open the lining in front of him" },
+    { id: "scene3d", text: "Fill a flour sack and start north on foot before dark", textHot: "Fill a flour sack and walk north with his eyes on your back" }
   ]
 };

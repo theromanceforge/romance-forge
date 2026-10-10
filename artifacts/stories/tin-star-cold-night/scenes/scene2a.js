@@ -193,7 +193,7 @@ Her hand was still warm in the shape of his. Her palms still held the grain of t
 
 The glass by the door had fallen again. Grit was in her hair. She owed him a lie now, and the debt sat in her body like heat that had nowhere to go, and in her mouth, both at once, were a lantern in the snow and a dead man's name.`,
   choices: [
-    { id: "scene3a", text: "Sit him down and tell him what she saw on her wedding night", textHot: "Go to him at the door and tell him what she saw from the landing window" },
-    { id: "scene3b", text: "Ask him who Jory Lund was before she gives him a word of her own", textHot: "Lay her hand on the bar beside his and ask him who Jory Lund was" }
+    { id: "scene3a", text: "Sit him down and tell him what you saw on your wedding night", textHot: "Go to him at the door and tell him what you saw from the landing window" },
+    { id: "scene3b", text: "Ask him who Jory Lund was before you give him a word of your own", textHot: "Lay your hand on the bar beside his and ask him who Jory Lund was" }
   ]
 };
