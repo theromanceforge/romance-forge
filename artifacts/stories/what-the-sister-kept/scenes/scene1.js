@@ -135,7 +135,7 @@ He drew the bag out of his coat and held it up to the gap again, the way he'd st
 
 Rain started on the warehouse glass across the street. The horn called again, lower, nearer the shore, and went into her breastbone like the first one had.
 
-The brass was cooling where his finger had been. She could still feel the exact place. She hadn't let go of it. She hadn't let him in.
+The brass was cooling where his finger had been. She hadn't let go of it. She hadn't let him in.
 
 Four inches from her face the anchor turned in its bag, catching the streetlight and letting it go, and in his pocket the phone was gathering itself to ring.`,
   choices: [
