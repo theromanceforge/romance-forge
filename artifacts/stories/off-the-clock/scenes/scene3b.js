@@ -33,7 +33,7 @@ You keep every rule that day. You walk. You eat. Lunch is a cup of the clear cla
 
 At ten-fifty you put your shoes on.
 
-Your car hasn't moved since Saturday. It starts on the second try. The main road is empty in both directions. Every house you pass is dark, chained, and shuttered, and the only light for three miles is the blinking yellow at the Shoal Market. The office lot is gravel and it's very loud under your tires.
+Your car hasn't moved since Saturday. It starts on the second try. The main road is empty in both directions. By the Methodist church a doe is standing on the center line, and you sit with your high beams on her until she walks off into the wax myrtles, in no hurry at all. Every house you pass is dark, chained, and shuttered, and the only light for three miles is the blinking yellow at the Shoal Market. The office lot is gravel and it's very loud under your tires.
 
 The back door isn't locked. Lonnie told you it wouldn't be. You don't think he meant it as permission, exactly. You think he meant it as a fact about the island.
 
@@ -119,11 +119,11 @@ You keep every rule that day. You walk with him and don't look at his mouth when
 
 At ten-fifty you put your shoes on.
 
-Your car starts on the second try. The main road is empty in both directions. Every house is dark, chained and shuttered, and the only light for three miles is the blinking yellow at the Shoal Market. The office gravel is loud under your tires.
+Your car starts on the second try. It hasn't moved since Saturday. The main road is empty in both directions, and by the Methodist church a doe is standing on the center line. You sit with your high beams on her until she walks off into the wax myrtles, in no hurry at all, as if October belongs to her. Every house is dark, chained and shuttered, and the only light for three miles is the blinking yellow at the Shoal Market. The office gravel is loud under your tires.
 
 The back door isn't locked. Lonnie said it wouldn't be.
 
-You cross the dark office with the hurricane-kit flashlight and crouch in front of the safe. Out back, the skiff's bow says NC 6208 TL in faded paint. Sixty-two. Eight. Fifty. You get it wrong once. The second time the handle drops under your palm with a heavy clunk, and the door swings open, and there's your phone on the top shelf, face-down, right where his hand left it.
+You cross the dark office with the hurricane-kit flashlight and crouch in front of the safe. Out back, the skiff's bow says NC 6208 TL in faded paint. Sixty-two. Eight. Fifty. You get it wrong once. The second time the handle drops under your palm with a heavy clunk, and the door swings open on ledgers, a cash box, a stack of rental agreements, and there's your phone on the top shelf, face-down, right where his hand left it.
 
 Eleven-oh-one. Eight percent.
 

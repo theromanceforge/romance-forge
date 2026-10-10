@@ -42,7 +42,13 @@ At five-thirty he comes up the stairs without a plate.
 
 "It's an address."
 
-His house is on the sound side, three miles down the road and a world away from the oceanfront glass. Old cedar shakes gone silver, a deep porch, pilings tall enough that the front steps feel like climbing up into a tree. Inside it's small and plain and warm. A barometer in a brass case hangs in the hall. On the kitchen windowsill there's a mason jar of sea glass, blue and green and one piece of cloudy brown, catching the last light off the water.
+His house is on the sound side, three miles down the road and a world away from the oceanfront glass. Old cedar shakes gone silver, a deep porch, pilings tall enough that the front steps feel like climbing up into a tree. Inside it's small and plain and warm. A barometer in a brass case hangs in the hall, and he taps the glass with one knuckle on his way past, like knocking on a door he knows is open.
+
+"Thirty point one," he says. "Steady."
+
+"Do you always do that?"
+
+"My granddaddy did it every morning for forty years." He's already in the kitchen. "Then I started." On the kitchen windowsill there's a mason jar of sea glass, blue and green and one piece of cloudy brown, catching the last light off the water.
 
 He points at a stool at the counter, and you sit, and he cooks.
 
@@ -111,7 +117,13 @@ At five-thirty he comes up the stairs empty-handed. "Your back burner's going. S
 
 "It's an address."
 
-His house is on the sound side, three miles down the road. Old cedar shakes gone silver, a deep porch, pilings so tall the front steps feel like climbing into a tree. Inside, small and plain and warm. A barometer in a brass case in the hall. On the kitchen sill a mason jar of sea glass, blue and green and one cloudy brown, catching the last light off the water.
+His house is on the sound side, three miles down the road. Old cedar shakes gone silver, a deep porch, pilings so tall the front steps feel like climbing into a tree. Inside, small and plain and warm. A barometer in a brass case in the hall. He taps the glass with one knuckle as he passes it.
+
+"Thirty point one," he says. "Steady."
+
+"Do you always do that?"
+
+"My granddaddy did it every morning for forty years." He looks back at you from the kitchen doorway. "Then I started." On the kitchen sill a mason jar of sea glass, blue and green and one cloudy brown, catching the last light off the water.
 
 He points at a stool. You sit. He cooks, and you watch him do it.
 
@@ -123,7 +135,9 @@ A burn scar, wrist to mid-forearm, shiny and pale, with the faint cross-hatching
 
 He sets a bowl in front of you. "Eat."
 
-It's very good. You say so. "It's grits," he says, and leans on the counter across from you with his own bowl, close enough that his knee is a few inches from yours under the overhang. Outside, the sound goes from blue to dark.
+It's very good. You tell him it's the best thing you've eaten in a month.
+
+"From what I've seen of your refrigerators," he says, "that's a low bar." Then, a beat late, the corner of his mouth goes. He leans on the counter across from you with his own bowl, close enough that his knee is a few inches from yours under the overhang. Outside, the sound goes from blue to dark.
 
 At six-forty the pager on his belt goes off.
 

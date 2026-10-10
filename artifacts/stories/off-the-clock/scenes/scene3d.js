@@ -119,7 +119,11 @@ It doesn't. Hollis is out on the north end with a roofer, and you feel his absen
 
 "Hollis said." He holds out a hand without getting up. "Lonnie Gaskins. Sit down. You make me tired standing."
 
-You sit. The radio says, in a voice that gives every word the same weight: Hurricane Celeste. Maximum sustained winds near eighty miles per hour. Movement north-northwest at nine.
+You sit. He digs in his shirt pocket and hands you a pack of orange peanut-butter crackers, slightly crushed. "Nabs," he says. "Hollis says you don't eat."
+
+"Hollis says a lot for a man who doesn't talk."
+
+"About you he does." He seems pleased to have said it. The radio says, in a voice that gives every word the same weight: Hurricane Celeste. Maximum sustained winds near eighty miles per hour. Movement north-northwest at nine.
 
 "Hurricane now," Lonnie says. "Going out to sea, they say. They always say."
 

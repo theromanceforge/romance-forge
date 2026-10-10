@@ -12,6 +12,14 @@ Your phone lies face-down on the counter. It buzzes, stops, buzzes. Each time th
 
 Thirty-eight unread. You looked once, at three in the morning, and that was a mistake.
 
+The lock screen showed you the top three in the dark.
+
+Priya: you don't have to call. just tell me you got there
+Mom: Honey, a Dr. Rowe called the house??
+Anita Rowe: Voicemail (1:12)
+
+You've been a doctor for eight years. Your mother has never once had a reason to know your medical director's name.
+
 At ten-fifteen a white pickup pulls in under the house. GASKINS ISLAND RENTALS is on the door in vinyl letters that have been peeling since before you were out of residency. Boots on the stairs. Two knocks.
 
 The man on the deck is about forty, in a canvas jacket with the sleeves pushed up, a clipboard under one arm. He has the weathered squint of somebody who works outside in all of it.
@@ -21,6 +29,24 @@ The man on the deck is about forty, in a canvas jacket with the sleeves pushed u
 "Doctor," you say, and hate yourself a little for it.
 
 "Doctor." He writes something on the clipboard. That's all.
+
+You follow him out, because it's your deck, technically. The wind off the water has an edge to it this morning, and the sea oats on the dune all lean the same way.
+
+"Do you do this for every renter?"
+
+"Every oceanfront house, October through November." He tests a latch, frowns at it, works it loose and back. "Renters mostly aren't here."
+
+"Then why check?"
+
+"Houses are." He moves to the next shutter. "You got a car?"
+
+"Yes."
+
+"Keep gas in it. The bridge shuts when the wind hits forty-five, and 12 goes under at the S-curves if you look at it wrong." He says it like a discharge instruction. "Probably won't matter."
+
+"You keep saying probably."
+
+"Storm's nine hundred miles off." A beat. "I keep saying it."
 
 He works the accordion shutters along the deck, latch by latch, then comes inside to check the ice maker shut-off, because the owner wants every one of them off before a storm. He opens the left refrigerator. A lime gone hard. Mustard. He opens the right one. Nothing at all, and the light comes on for it anyway.
 
@@ -40,13 +66,19 @@ The phone buzzes again. He picks it up the way you'd take a pan off the heat and
 
 You open your mouth to answer and find you don't have the number.
 
-He goes down to the truck. You hear the tailgate. When he comes back he's carrying a carton of eggs, a stick of butter in its paper, and a cast-iron pan with a handle worn smooth.
+He goes down to the truck. You hear the tailgate. When he comes back he's carrying a paper sack from the Shoal Market with LONNIE written on it in grease pencil, and a cast-iron pan with a handle worn smooth. Out of the sack come a carton of eggs and a stick of butter in its paper. You can see what's left at the bottom: a can of Vienna sausages, a box of Goody's powders, a quart of buttermilk.
 
 "Those are somebody's groceries."
 
 "Lonnie's. He'll live." He turns on the burner and glances at the rental's nonstick pans hanging over the stove. "Those are trash."
 
-He doesn't ask if you're hungry. He doesn't ask anything. Butter in the pan, low. Two eggs cracked one-handed. A pinch of salt from his fingers. He stands at the stove with his back to you, and the kitchen fills with a smell you'd forgotten belonged to mornings.
+He doesn't ask if you're hungry. He doesn't ask anything. Butter in the pan, low. Two eggs cracked one-handed. A pinch of salt from his fingers. He stands at the stove with his back to you.
+
+"What kind of doctor?" he asks the pan.
+
+"Emergency."
+
+He nods once, like that accounts for the refrigerators. The kitchen fills with a smell you'd forgotten belonged to mornings.
 
 His pocket buzzes.
 
@@ -62,6 +94,10 @@ Three minutes and some. He slides the plate across the island with a fork on it.
 
 "Then you've got a while to get used to it."
 
+"And if I call the police?"
+
+"On what?" He's wiping the pan out with a paper towel. "Dare County sends one deputy down here in October. That's Tommy. He's my cousin." He sets it on the back burner, off. "He'll tell you to eat."
+
 The eggs are steaming. Down the beach the man in waders reels in empty again. In Hollis Tillett's jacket the phone starts up, stops, and starts again.`,
   textHot: `PO intake, day three: saltines x2, ginger ale ~150 mL, flat. Pt denies hunger.
 
@@ -73,6 +109,14 @@ Your phone lies face-down on the counter. It buzzes, stops, buzzes, and the scre
 
 Thirty-eight unread. You looked once, at three in the morning. That was a mistake.
 
+The lock screen showed you the top three in the dark.
+
+Priya: you don't have to call. just tell me you got there
+Mom: Honey, a Dr. Rowe called the house??
+Anita Rowe: Voicemail (1:12)
+
+Eight years a doctor, and your mother has never had a reason to know your medical director's name.
+
 At ten-fifteen a white pickup pulls in under the house, GASKINS ISLAND RENTALS peeling off the door in old vinyl. Boots on the stairs, unhurried. Two knocks.
 
 The man on the deck is about forty. Canvas jacket, sleeves shoved to the elbow, forearms browned and roped from work that isn't done at a desk. A clipboard under one arm. He looks at you once, steadily, like you're a patient who walked in under her own power and isn't to be trusted about it.
@@ -83,7 +127,25 @@ The man on the deck is about forty. Canvas jacket, sleeves shoved to the elbow, 
 
 "Doctor." He writes something down. His mouth doesn't move, but something near it does.
 
-He works the shutters along the deck, latch by latch. You stand in the doorway because sitting would look like giving up, and you watch his hands, which is not something you meant to do. Inside, he checks the ice maker shut-off, because the owner wants every one off before a storm. He opens the left refrigerator. A lime gone hard. Mustard. The right one: nothing, lit up anyway.
+You follow him out, because it's your deck, technically. The wind off the water has an edge this morning, and the sea oats on the dune all lean one way.
+
+"Do you do this for every renter?"
+
+"Every oceanfront house, October through November." He tests a latch, works it loose and back. "Renters mostly aren't here."
+
+"Then why check?"
+
+"Houses are." Next shutter. "You got a car?"
+
+"Yes."
+
+"Keep gas in it. The bridge shuts when the wind hits forty-five, and 12 goes under at the S-curves if you look at it wrong." A discharge instruction, in that low voice. "Probably won't matter."
+
+"You keep saying probably."
+
+"Storm's nine hundred miles off." He glances back at you over his shoulder and holds it. "I keep saying it."
+
+He works the shutters along the deck, latch by latch. You lean in the doorway and watch his hands, which is not something you meant to do. Inside, he checks the ice maker shut-off, because the owner wants every one off before a storm. He opens the left refrigerator. A lime gone hard. Mustard. The right one: nothing, lit up anyway.
 
 He closes it gently. Then he turns and looks at you, and the kitchen gets smaller.
 
@@ -99,13 +161,19 @@ The phone buzzes. He reaches past you for it. He's close enough that you smell c
 
 You don't have the number. He watches you not have it.
 
-He goes down to the truck and comes back with a carton of eggs, a stick of butter in its paper, and a cast-iron pan with a handle worn smooth from somebody's grip. Probably his.
+He goes down to the truck and comes back with a paper sack from the Shoal Market, LONNIE on it in grease pencil, and a cast-iron pan with a handle worn smooth from somebody's grip. Probably his. Eggs and a stick of butter come out of the sack. Vienna sausages, Goody's powders and a quart of buttermilk stay in it.
 
 "Those are somebody's groceries."
 
 "Lonnie's. He'll live." He looks at the rental's nonstick pans over the stove like they insulted his mother. "Those are trash."
 
-He doesn't ask if you're hungry. Butter in the pan, low. Two eggs cracked one-handed, a pinch of salt from his fingertips. His shoulders move under the canvas when he works the spatula. The kitchen fills with a smell you'd forgotten belonged to mornings, and something under your sternum loosens and then won't settle.
+He doesn't ask if you're hungry. Butter in the pan, low. Two eggs cracked one-handed, a pinch of salt from his fingertips. His shoulders move under the canvas when he works the spatula.
+
+"What kind of doctor?" he asks the pan.
+
+"Emergency."
+
+He nods once, like that accounts for the refrigerators, and you find you want him to turn around. The kitchen fills with a smell you'd forgotten belonged to mornings, and something under your sternum loosens and then won't settle.
 
 His pocket buzzes against his hip.
 
@@ -120,6 +188,10 @@ Three minutes and some. He slides the plate across the island. Close enough to r
 "It's Monday."
 
 "Then you've got a while to get used to it."
+
+"And if I call the police?"
+
+"On what?" He's wiping the pan out with a paper towel, and he looks at you while he does it. "Dare County sends one deputy down here in October. That's Tommy. He's my cousin." He sets it on the back burner, off. "He'll tell you to eat."
 
 The eggs are steaming. Down the beach the man in waders reels in empty again. Your phone is against Hollis Tillett's hip, buzzing, and he hasn't once looked at it.`,
   choices: [

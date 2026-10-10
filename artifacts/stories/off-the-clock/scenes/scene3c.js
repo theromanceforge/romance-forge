@@ -18,7 +18,13 @@ You put the phone face-down and go out on the deck in the wind and stand there u
 
 Fifty-two unread.
 
-Thursday the mail comes at two. You didn't know the Sandpiper had a mailbox until you saw the carrier's jeep stop at the post by the road. Inside it, a grocery circular, a postcard for a church oyster roast, and a padded envelope addressed to you, care of the Sandpiper, Pelican Shoal, in Priya's handwriting. You'd know her handwriting anywhere. You've cosigned three hundred of her notes.
+Thursday morning there's one text from Priya, sent at 8:02.
+
+Priya: I mailed you something. you can throw it out. I just couldn't be the one holding it
+
+You read it four times and can't make it mean anything you'd want it to.
+
+The mail comes at two. You didn't know the Sandpiper had a mailbox until you saw the carrier's jeep stop at the post by the road. Inside it, a grocery circular, a flyer that says PELICAN SHOAL VFD FISH FRY / PROCEEDS TO THE NEW PUMPER, and a padded envelope addressed to you, care of the Sandpiper, Pelican Shoal, in Priya's handwriting. You'd know her handwriting anywhere. You've cosigned three hundred of her notes.
 
 Inside the envelope there's a sticky note, and under the sticky note there's a white envelope with your name on it in blue ink, in a hand you don't know.
 
@@ -87,11 +93,19 @@ That's the question they're allowed to answer. It isn't the one that keeps you a
 
 The standard has no line for forty-one seconds with your hand not moving and Priya saying your name. It doesn't say what would have happened if your hand had moved on the first second. Nobody can say. You've known it for five weeks, and you've been waiting for somebody official to say it anyway.
 
+The standard says you place the scalpel, make the cut, get the tube in. You did two of those, eventually, through somebody else's hands.
+
 You go out on the deck in the wind and stand there until your ears ache.
 
 Fifty-two unread.
 
-Thursday the mail comes at two. A grocery circular, a postcard for a church oyster roast, and a padded envelope addressed to you, care of the Sandpiper, Pelican Shoal, in Priya's handwriting. You've cosigned three hundred of her notes. You'd know it anywhere.
+Thursday morning there's one text from Priya, sent at 8:02.
+
+Priya: I mailed you something. you can throw it out. I just couldn't be the one holding it
+
+You read it four times. It doesn't get any better.
+
+The mail comes at two. You didn't know the Sandpiper had a mailbox until the carrier's jeep stopped at the post by the road. A grocery circular, a flyer that says PELICAN SHOAL VFD FISH FRY / PROCEEDS TO THE NEW PUMPER, and a padded envelope addressed to you, care of the Sandpiper, Pelican Shoal, in Priya's handwriting. You've cosigned three hundred of her notes. You'd know it anywhere.
 
 Inside, a sticky note, and under it a white envelope with your name in blue ink in a hand you don't know.
 
@@ -122,6 +136,8 @@ HR 130s, you can feel it in your throat. Resp rate up. Both hands tingling, whic
 You sit down on the kitchen floor because standing has stopped. Cold tile. The refrigerator hum against your spine.
 
 Count. Four in. You get two, and the air stops halfway down like it hit a wall.
+
+Pt alert, oriented. Unable to complete a sentence. You're reading your own chart and you can't finish a sentence in it.
 
 Count anything. Grout lines. Seven to the cabinet. You count again and get eight. The letter is on the tile beside your hand. I want to know if anybody.
 
