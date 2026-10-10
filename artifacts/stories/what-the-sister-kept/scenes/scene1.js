@@ -54,7 +54,11 @@ Water Street. The same building, maybe the same room. She could already feel the
 
 "Then bring your hand."
 
-He looked at her through the gap long enough that she heard the horn again, far out. Then he slid the bag inside his coat, beside the folded paper, and set his palm flat on the doorframe above the chain and leaned in, not much. Enough. Close, the fog stopped hiding him. He smelled of rain and cold coffee and the inside of a car he had probably slept in. His eyes were dark and bloodshot and entirely steady, and they went to her mouth and stayed a second past any question he had for it, then came back up as if he'd caught himself there and saw no reason to apologize for it.
+He looked at her through the gap for a long moment. Then he slid the bag inside his coat, beside the folded paper.
+
+Far out, the horn sounded again.
+
+He set his palm flat on the doorframe above the chain and leaned in, not much. Enough. Close, the fog stopped hiding him. He smelled of rain and cold coffee and the inside of a car he had probably slept in. His eyes were dark and bloodshot and entirely steady, and they went to her mouth and stayed a second past any question he had for it, then came back up as if he'd caught himself there and saw no reason to apologize.
 
 "You were eighteen when you gave that statement," he said quietly. "You're twenty-five now. You've had seven years to decide what was essential. I'd like to hear what you decided somewhere I can write it down."
 
@@ -119,11 +123,11 @@ Water Street. The hard chair again. The clock. The small clean lie she had told 
 
 "Let me take the charm upstairs," she said. "Five minutes. There's a bracelet."
 
-"It's on the inventory." He didn't lower the bag. "It doesn't leave my hand."
-
-She didn't answer that. He slid the bag inside his coat, beside the folded paper, and his hand came back up empty. He hooked one finger through the chain on his side of the door, not pulling, only holding, and the brass that had been cold for ten minutes went warm between them. She felt the warmth travel the links into her own fingers, into the soft skin between them, up the inside of her wrist where her pulse was going hard enough for him to count it if he'd had his thumb there. He didn't. He kept his finger exactly where it was and let her feel how little it would take.
+"It's on the inventory." He didn't lower the bag. "It doesn't leave my hand." She didn't answer that, and he slid the bag inside his coat, beside the folded paper.
 
 "Will," he said. "Akers is for complaints."
+
+His hand came back up empty. He hooked one finger through the chain on his side of the door, not pulling, only holding, and the brass that had been cold for ten minutes went warm between them. She felt the warmth travel the links into her own fingers, into the soft skin between them, up the inside of her wrist where her pulse was going hard enough for him to count it if he'd had his thumb there. He didn't. He kept his finger exactly where it was and let her feel how little it would take.
 
 His coat buzzed. A phone, against the folded paper. He didn't reach for it.
 
@@ -131,11 +135,11 @@ His coat buzzed. A phone, against the folded paper. He didn't reach for it.
 
 "That's her. She'll call again in about two minutes." He took his finger out of the chain, and the cold came back into the brass at once. "When she does, I'd very much like to be telling her I'm on my way in with you."
 
-He drew the bag out of his coat and held it up to the gap again, the way he'd started.
+[player_name] hadn't let go of the chain. She hadn't let him in.
 
 Rain started on the warehouse glass across the street. The horn called again, lower, nearer the shore, and went into her breastbone like the first one had.
 
-The brass was cooling where his finger had been. She hadn't let go of it. She hadn't let him in.
+He drew the bag out of his coat and held it up to the gap again, the way he'd started.
 
 Four inches from her face the anchor turned in its bag, catching the streetlight and letting it go, and in his pocket the phone was gathering itself to ring.`,
   choices: [

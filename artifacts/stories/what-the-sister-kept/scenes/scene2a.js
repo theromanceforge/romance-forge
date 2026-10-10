@@ -36,7 +36,7 @@ Will turned a page in the notebook. A carnival vendor who thought he'd seen Renn
 
 She went on, carefully. The crowd at the pier entrance. Renny peeling off toward the music in a borrowed hoodie, the missing charm joked about and forgotten. Calling her name. The fog horn. The grey coming up over the water. She didn't put Owen in the pier sentence. The omission sat at the table like a third person, and Will's pen stopped exactly where a better liar would have kept writing.
 
-"You're editing," he said. Not an accusation. Recognition. "I can hear the cut. Kids in hallways learn to edit fast, don't they—"
+"You're editing," he said, without accusation. "I can hear the cut. Kids in hallways learn to edit fast, don't they—"
 
 The joke died behind his teeth. Something closed in his face, quick and complete, and for a second he looked at the wall as if it had said something to him.
 
@@ -123,7 +123,7 @@ Under the table his knee touched hers. Not an accident. He left it there. So did
 
 He didn't answer right away. His knee stayed where it was. His eyes went to the clock and came back to her mouth.
 
-"Walk out with eighteen minutes on her clock and she writes uncooperative before we hit the parking lot," he said. "By noon somebody who doesn't knock has this file." The corner of his mouth went up, without much humor. "And I'd go. That's the part I don't trust."
+"Walk out with eighteen minutes on her clock and she writes uncooperative before we hit the parking lot," he said. "By noon somebody who doesn't knock has this file." His mouth twisted, not quite a smile. "And I'd go. That's the part I don't trust."
 
 She set the cup down. Her hands were empty and warm and an inch from his on the table, and she didn't close the inch.
 
@@ -131,7 +131,7 @@ Heels in the corridor. Unhurried. Ellison, who had never been late to a room in 
 
 Seventeen minutes, and the heels getting closer.`,
   choices: [
-    { id: "scene3a", text: "Stay and go on tape before Ellison walks in, and let the record have what you kept", textHot: "Stay under his eyes and the red light, and say it on tape before Ellison's heels arrive" },
-    { id: "scene3b", text: "Walk out on Ellison's clock and take him to the pier, whatever she writes about you", textHot: "Take him out into the fog, close enough to touch, and let Ellison write you down as trouble" }
+    { id: "scene3a", text: "Stay and go on tape with what you kept, before Ellison walks in", textHot: "Stay under his eyes and say it on tape before Ellison's heels arrive" },
+    { id: "scene3b", text: "Walk out on Ellison's clock and take Will to the pier", textHot: "Take him into the fog, close enough to touch, and let Ellison write you up" }
   ]
 };

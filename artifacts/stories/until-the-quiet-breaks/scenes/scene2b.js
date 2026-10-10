@@ -55,7 +55,7 @@ Soft footsteps sounded in the kitchen. Clara did not appear in the doorway, but 
 
 "I'm not here to absolve you," [player_name] said. "You opened a door and then stood behind it. Whatever I do next, you don't call the diner to warn him into another careful face."
 
-Henry inclined his head. The mantel clock struck a shallow hour, and wet boxwood breathed through the door he had not fully closed. "Then go on," he said. "I've taken enough of your choosing already."`,
+Henry inclined his head. The mantel clock struck a shallow hour, and wet boxwood breathed through the door he had not fully closed. "Then go on," he said. "I've made enough of your decisions."`,
   textHot: `Willow Lane hit [player_name]'s body before it hit her mind: wet boxwood, woodsmoke, rain needling the open collar of her coat. John Shaw's name pulsed low between her thighs like a bruise she pressed when she needed to feel alive.
 
 The Shaw house sat back from the road, eaves heavy, windows holding a low amber that expected company without admitting it. She climbed the steps with Henry's letter damp against her breastbone. Rain had soaked through coat to blouse, and the fabric clung to her breasts and the line of her waist. She was absurdly aware of her own skin, even here, about to open a wound. Somerton still smelled like the man she had nearly fucked behind a diner fifteen winters ago and never stopped wanting.
@@ -68,13 +68,13 @@ Henry stood in the frame as if he had been listening since the envelope left his
 
 A mantel clock ticked. The fire had been fed recently enough to speak of nerves. Among the frames stood a photograph of John at twenty, elbows on the diner counter, grin half-hidden. Even young, even framed, he made her chest ache.
 
-She knew the man he had become only in her imagination, on nights when loneliness made her reckless with her own hands. Fingers slick between her legs. His work-rough palms, his scarred thumb, his cock pushing into her until the cover story broke. She always woke ashamed and still wanting. The wanting had followed her up Willow Lane like a second suitcase.
-
-Beside the photo hung a charcoal sketch of the diner. Papers sat stacked under a glass paperweight like evidence tidied into innocence. A ledger corner. A pencil date.
+She knew the man he had become only in her imagination, on nights when loneliness made her reckless with her own hands. Fingers slick between her legs. His work-rough palms, his scarred thumb, his cock pushing into her until the cover story broke. She always woke ashamed and still wanting. The wanting had followed her up Willow Lane like a second suitcase. Under the wool her skin felt too awake: damp blouse, wet seams, a pulse that had nothing to do with Henry.
 
 "Sit if you like," Henry said. "I've rehearsed this long enough to know rehearsal doesn't help."
 
-[player_name] stayed standing. She kept her coat on, as armor and as a way to hide how her body leaned toward Market Street. Under the wool her skin felt too awake: damp blouse, wet seams, a pulse that had nothing to do with Henry.
+[player_name] stayed standing and kept her coat on, as armor.
+
+Beside John's photograph hung a charcoal sketch of the diner. Papers sat stacked under a glass paperweight like evidence tidied into innocence. A ledger corner. A pencil date.
 
 "Your letter didn't say the thing," she said. "Weather. The diner. Clara's sketches. A silence large enough to walk into. I walked. Now say what you meant."
 
@@ -86,13 +86,13 @@ He rubbed his thumb along the glass. "I wrote you because the quiet is breaking 
 
 The fire popped. "His father died in that winter accident," Henry said. "What I asked you to carry was a cleaner shape of the mess underneath. Debts higher than this house would admit. A promise I made to keep the diner and the family solvent, and failed. Money owed to people who didn't wait politely. A road, ice, and a father who shouldn't have been driving with that weight on him."
 
+A chair scraped in the kitchen. Henry lowered his voice. "She'll come in if we pretend she can't hear. She's earned that. Without her, I might have kept rehearsing until I died of carefulness."
+
 His gaze flicked to her and away. "You saw enough. I told you silence would protect John, and you left. We told him you wanted a bigger life. It was almost true. It was also a kindness that hardened into a lie."
 
 Bitter and aroused in the same breath, she thought: I wanted John. His mouth, his future, the heat of him. I wanted to fuck him honest and stay. You called that ambition so my cunt and my conscience would leave town together.
 
-A chair scraped in the kitchen. Henry lowered his voice. "She'll come in if we pretend she can't hear. She's earned that. Without her, I might have kept rehearsing until I died of carefulness."
-
-He turned back. "John is at the diner. He doesn't know for certain that I mailed the letter, though he suspects. He's always suspected something didn't fit."
+He went on. "John is at the diner. He doesn't know for certain that I mailed the letter, though he suspects. He's always suspected something didn't fit."
 
 At John's name, heat licked through her again. She pictured walking through the blue door soaked and furious. Him locking it. His hands under her wet clothes before any uncle finished narrating. Him saying fuck Henry's careful face, and then fucking her until the secret had to share the room with pleasure.
 
@@ -102,21 +102,19 @@ Her body was already halfway to the diner. She had come to Willow first because 
 
 Henry's hand hovered near her sleeve without touching, the same hovering gesture from the night he asked her to leave for John's sake and called it love. She flinched, not from attraction but from recognition. He had redirected her hunger into exile. He had stolen the night she might have stayed, might have woken in a bed above Market Street instead of a life practiced into hollowness.
 
-"Some silences are kinder broken," he said. "I'm learning that late. Clara won't forgive a half-measure. Nor should you."
+"Some silences are kinder broken," he said. "I'm learning that late."
 
-He touched the frame of John's photograph. "He looks like his father when he's angry. He looks like me when he's kind. I told myself I was sparing him. What I spared him was the chance to forgive us properly." He glanced toward the kitchen. "Clara sketched that night before she found the papers. Rain. A car. Your silhouette on the station steps. John waiting. Me standing between."
+"Clara won't forgive a half-measure," Henry said. "Nor should you." He touched the frame of John's photograph. "He looks like his father when he's angry. He looks like me when he's kind. I told myself I was sparing him. What I spared him was the chance to forgive us properly." He glanced toward the kitchen. "Clara sketched that night before she found the papers. Rain. A car. Your silhouette on the station steps. John waiting. Me standing between." Soft footsteps answered from there. Clara didn't appear, but her presence pressed the air like a held breath.
 
 The house creaked the way old houses confess, slowly, in the joints. Toward town, a faint square of amber might have been the diner window.
 
-She looked at the papers under the glass. A name from that winter. A charcoal study of hands open as if dropping something too heavy. She thought of John's hands specifically: the scar, the flour dust, the way they had trembled once against her ribs.
+She looked at the papers under the glass. A name from that winter. A charcoal study of hands open as if dropping something too heavy.
 
 "You asked me to leave so he wouldn't have to see the whole of it," she said. "I did. I practiced being the girl who wanted more until the practice became a life. Now the papers have made practicing impossible. So have you, by writing."
 
-What she had wanted was him, naked of story, fucking her through the fear instead of sending her away with a kinder lie.
+She thought of John's hands: the scar, the flour dust, the way they had trembled once against her ribs. What she had wanted was him, naked of story, fucking her through the fear instead of sending her away with a kinder lie.
 
 Henry's smile was tired and a little proud. "Stay, and I won't tidy. Tell John I'm done rehearsing, if you get there first."
-
-Soft footsteps sounded in the kitchen. Clara didn't appear, but her presence pressed the air like a held breath.
 
 "I'm not here to absolve you," [player_name] said. "Whatever I do next, you don't call the diner to warn him into another careful face. John—" she let his name land with the heat it carried "—deserves my mouth telling him the truth before you smooth it over again."
 
@@ -124,7 +122,7 @@ My mouth. She didn't correct it. Henry's eyes flickered. He understood more than
 
 He inclined his head. Wet boxwood breathed through the door he had not fully closed. Under her coat, her body still leaned toward Market Street, toward coffee and scarred hands and a man she had come back wet and thirty-five and done pretending for.
 
-"Then go on," Henry said. "I've taken enough of your choosing already."`,
+"Then go on," Henry said. "I've made enough of your decisions."`,
   choices: [
     { id: "scene3c", text: "Press Henry for the whole truth now", textHot: "Press Henry for every ugly line now — before John's pull makes your body soft" },
     { id: "scene3d", text: "Leave for the diner — hear John's side before Henry finishes", textHot: "Leave for the diner — go to John soaked and wanting before Henry softens the truth" }

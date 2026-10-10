@@ -92,7 +92,7 @@ Ten seconds in Somerton, and the town already had its hands on her story.
 
 "Henry writes kind." Mae's eyes dropped to the coat pocket. "Thick, it was."
 
-The envelope lay over her ribs, warm from three hours against her body on the train. Henry had never once written come home. He'd written about the weather turning early. About the blue door at the diner sticking in the damp. About Clara drawing in the margins of the old schoolbooks again. At the bottom of the third page he had written I thought you should know, and stopped, and left a silence large enough to walk into. She had walked.
+The envelope lay over her ribs, warm from three hours in her inside pocket. Henry had never once written come home. He'd written about the weather turning early. About the blue door at the diner sticking in the damp. About Clara drawing in the margins of the old schoolbooks again. At the bottom of the third page he had written I thought you should know, and stopped, and left a silence large enough to walk into. She had walked.
 
 "We all thought the city had you for good," Mae said. "Bigger life, Henry always said." She held the phrase in her mouth like a stamp she was saving for later. "Was it?"
 
@@ -132,7 +132,7 @@ Rubber boots on wet boards. The sack bumping her hip. Across the square to the p
 
 The station clock clicked to 4:11.
 
-[player_name] lifted her suitcase. The handle was cold and slick through her glove. Down the hill the shape came back to the diner window and stood there with its back to the weather, and every nerve along her spine turned toward it the way a plant turns toward a lamp. Up the hill, Henry's lights burned steady, holding the truth she'd come for.
+[player_name] lifted her suitcase. The handle was cold and slick through her glove. Down the hill the shape came back to the diner window and stood there with its back to the weather, and every nerve along her spine turned toward it. Up the hill, Henry's lights burned steady, holding the truth she'd come for.
 
 Nineteen minutes until Mae said her name across that counter and John's face did whatever it was going to do without her there to see it.
 

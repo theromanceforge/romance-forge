@@ -18,7 +18,7 @@ Will stood in the doorway a full three seconds before entering, as if this thres
 
 "Your statement said she left the pier with friends," he said. "The friends we found said she peeled off alone toward the water. Somebody is wrong, or somebody is kind. Kindness gets people killed in my experience—or at least gets them missing." The charm in his voice turned briefly ugly, then smoothed. "I'm not accusing you of murder. I'm accusing the night of having more rooms than your paperwork showed."
 
-She sat on the edge of Renny's bed. The mattress sighed. Rain found the window in soft ticks, and somewhere downstairs a pipe knocked; Harborwick buildings always sounded like they were thinking. [player_name] looked at the bracelet, then at the bagged charm that might match and might not. Hope braided with dread so tightly she couldn't tell which strand was cutting her palm.
+She sat on the edge of Renny's bed. The mattress sighed. Rain found the window in soft ticks, and somewhere downstairs a pipe knocked; Harborwick buildings always sounded like they were thinking. [player_name] looked at the bracelet, then at the bagged charm that might match and might not. She couldn't tell which answer she was afraid of.
 
 "I searched until dawn," she said. "Fog horn. Empty pier. Owen told me she'd run off—said she'd gotten into something with friends, money trouble he didn't want on a police report because it would follow her. I was eighteen. I wanted to believe the version that kept her alive and kept the family from detonating on a sidewalk."
 
@@ -42,7 +42,7 @@ Will waited with his notebook open. He smelled like rain and precinct coffee and
 
 "Ellison wants a status note by morning. Right now it says a carnival vendor thinks he saw your sister arguing near the fry booth, and pier security has a gap between 11:40 and 12:15 that nobody ever explained. I'd rather it said a familial witness amended the festival timeline regarding Owen Vale." His voice hardened. "Those remains are still unidentified. That charm might be hers. I won't stand in this room and call your sister dead to make a captain's spreadsheet prettier. I also won't let a maybe go soft while somebody who was on that pier sleeps easy."
 
-[player_name] stood. The room felt smaller with both of them in it. She thought of Renny's looping DO NOT, of Owen's voice in the fog, of Will's scarred eyebrow and the partner-shaped flinch he wouldn't explain. What she wanted was to send him after the vendor and that hole in the security log, anywhere but Owen, and buy a few more hours while Cho's lab argued with bone. Hope still fit in her lungs. She wasn't ready to learn what Owen's name would do to it.
+[player_name] stood. The room felt smaller with both of them in it. She thought of Renny's looping DO NOT, of Owen's voice in the fog, of Will's scarred eyebrow and the partner-shaped flinch he wouldn't explain. What she wanted was to send him after the vendor and that hole in the security log, anywhere but Owen, and buy a few more hours while Cho's lab argued with bone. Not knowing still left her room to breathe. She wasn't ready to learn what Owen's name would do to that.
 
 Rain thickened on the glass. Across the street a warehouse window reflected their lamp like a second, colder room. Will stayed by the desk, between her and the door, and came no closer.
 
@@ -73,7 +73,7 @@ He circled once and stopped at the photo of the two sisters on the pier, wind an
 
 "You enjoy this."
 
-"I enjoy finishing." He turned, coat open, tired eyes bright. "I don't enjoy sisters vanishing while families smooth the night over. Different appetites. Same badge." His knuckles flexed against the notebook. "I had another life before cold cases. Folders I don't open when I need to be soft. Sealed." He started to say partner and flinched from the word as if it had teeth. "Today I need what you saw and never wrote. Pier. Owen. The detail that still lives under your tongue."
+"I enjoy finishing." He turned, coat open, tired eyes bright. "I don't enjoy sisters vanishing while families smooth the night over. Different instincts. Same badge." His knuckles flexed against the notebook. "I had another life before cold cases. Folders I don't open when I need to be soft. Sealed." He started to say partner and flinched from the word as if it had teeth. "Today I need what you saw and never wrote. Pier. Owen. The detail that still lives under your tongue."
 
 The lamp buzzed. Owen's name sat under her tongue like a live wire. What she wanted was to push Will toward festival witnesses and buy a few hours before the family architecture collapsed.
 

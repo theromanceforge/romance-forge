@@ -19,7 +19,7 @@ She could have made a joke about the blue door. She could have asked for coffee 
 
 Three locals in a back booth pretended not to listen and failed. John ignored them with the grace of long practice. He wiped a clean circle on the laminate, then poured her coffee without asking how she took it. Black, the way she had taken it at twenty, when she was trying to look older than her fear.
 
-[player_name] wrapped her fingers around the mug. Heat climbed her wrists. Steam rose between them like a small, temporary wall. She dried her face and tasted rain and coffee and the old ache of almost.
+[player_name] wrapped her fingers around the mug. Heat climbed her wrists. Steam rose between them like a small, temporary wall. She dried her face and tasted rain and burnt coffee.
 
 "Clara found papers," he went on, leaning in so the booth could not harvest every word. "In the desk Henry swore was empty. Sketches in the margins, charcoal pressed hard enough to ghost the next page. Underneath, names, dates, a winter I only half remember. Receipts. A letter draft that never got sent. Henry went pale when she laid them out on this counter one night after close. Two days later he said he had mailed something. He wouldn't say to whom. I knew."
 
@@ -45,17 +45,17 @@ A truck hissed past, throwing water against the curb. John's gaze flicked to the
 
 He scrubbed at laminate that was already clean. "Clara doesn't let anyone keep a story that neat. She went looking for drawing paper in Henry's desk and refused to put the wrong kind back. She's the reason you're standing here. She's also the reason I'm terrified. Once the quiet breaks, I don't know what version of us survives the noise."
 
-[player_name] thought of Henry's hand on her shoulder fifteen winters ago. Of the debt she had been asked not to name. Of the accident that took John's father and left Somerton a kinder story. She had carried that silence so long she had half believed she wanted a bigger life. Standing here, coffee warming her palms, she felt the lie loosen like a stitch giving way.
+[player_name] thought of Henry's hand on her shoulder fifteen winters ago, and the debt she had been asked not to name, and the accident that took John's father and left Somerton a kinder story. She had carried that silence so long she had half believed she wanted a bigger life. Standing here, coffee warming her palms, she felt the lie loosen like a stitch giving way.
 
 "I didn't come to take the diner out of your hands," she said. "I came because the quiet broke on Henry's page, and I couldn't pretend I hadn't heard it. I left believing I was protecting you. I'm not sure anymore who the silence protected."
 
-John nodded once. Something in his face eased and tightened at the same time, relief braided with the dread of finally getting what he had asked for. He plated stew for the feed-store cap without looking away from her for more than a breath. When he leaned in again, it was just far enough that only she could hear.
+John nodded once. Something in his face eased and tightened at the same time. He plated stew for the feed-store cap without looking away from her for more than a breath. When he leaned in again, it was just far enough that only she could hear.
 
 "Just don't vanish between the bell and the rain," he said. "That's all I'm asking. I've practiced losing you. I'm done rehearsing it."
 
-His thumb brushed the mug's rim, a near-touch that sent heat up her arm that had nothing to do with coffee. "Give me till the booths empty. I'll feed this room, and then I'll give you what I have. What Clara found. What I remember of that winter. What I've been afraid to ask Henry out loud."
+His thumb brushed the mug's rim, a near-touch that sent heat up her arm that had nothing to do with coffee. "Give me till the booths empty. I'll feed this room, and then I'll give you what I have. What the papers say. What I remember of that winter. What I've been afraid to ask Henry out loud."
 
-Clara's voice rose again, closer, as if she might step out with soup and charcoal still under her nails. The blue door stuck and gave for another customer. Up the hill, Henry had another hour to put his careful face back on, and [player_name] wanted him in a chair before he managed it, with John beside her, watching. John waited, grey eyes steady, his hand resting on the counter an inch from hers, and the cracked stool beside her sat empty as an invitation.`,
+The bell over the door went for another customer. Up the hill, Henry had another hour to put his careful face back on, and [player_name] wanted him in a chair before he managed it, with John beside her, watching. John waited, grey eyes steady, his hand resting on the counter an inch from hers, and the cracked stool beside her sat empty as an invitation.`,
   textHot: `The blue door stuck under [player_name]'s shoulder the way it always had. The stick went straight through wet wool into the soft place between her legs, as if Somerton had waited fifteen years to put its hand there again.
 
 She shoved. The brass knob was warm from other palms. Fryer oil rose before the bell even cried, and rain crawled the backs of her thighs. She stepped into coffee steam and the tick of the pie case with her nipples already tight, from the cold and from something older. John Shaw was somewhere in this room, and her cunt remembered him before her mouth did.
@@ -76,25 +76,27 @@ Three locals in a back booth pretended not to listen. John wiped a clean circle 
 
 She dried her face and tasted rain and coffee and the old ache, sharpened now into something she could name. Not as a metaphor. As a fact her body had been keeping like a secret ledger.
 
-"Clara found papers," he said, leaning in so the booth couldn't harvest every word. Close enough that she felt his breath on her temple. "In the desk Henry swore was empty. Sketches in the margins, charcoal pressed hard enough to ghost the next page. Underneath, names, dates, a winter I only half remember. Receipts. A letter draft that never got sent. Two days after she laid them out on this counter, Henry said he'd mailed something. He wouldn't say to whom. I knew."
+Behind her the bell went again. Wet coats shook out in the vestibule, and the cook called an order through the pass.
 
-"What does Clara think she found?"
+"Clara found papers," he said, leaning in so the booth couldn't harvest every word. "In the desk Henry swore was empty. Sketches in the margins, charcoal pressed hard enough to ghost the next page. Underneath, names, dates, a winter I only half remember. Receipts. A letter draft that never got sent. Two days after she laid them out on this counter, Henry said he'd mailed something. He wouldn't say to whom. I knew."
 
-Her voice came out steadier than her body. She was aware of every inch of him: his forearms, his open collar, the way his hips settled against the counter as if he needed something solid between them.
+"What does Clara think she found?" Her voice came out steadier than she felt.
 
-"Enough to ask why you left." John's mouth tightened. "Enough to ask why everyone told me you wanted a bigger life, when the night I remember doesn't match. I remember you crying on the station steps. Henry's hand on your shoulder. You saying sorry like someone who wasn't chasing a city." His voice dropped. "And I remember wanting to pull you into the ticket office and keep you with my mouth if my words wouldn't do it."
+"Enough to ask why you left." John's mouth tightened. "Enough to ask why everyone told me you wanted a bigger life, when the night I remember doesn't match. I remember you crying on the station steps. Henry's hand on your shoulder. You saying sorry like someone who wasn't chasing a city."
 
-He exhaled like the admission cost him. "Then you were gone. I stayed. I ran this place. I kept this place alive after our mother stopped being someone we could reach. I didn't spend fifteen years hating you. I spent them trying to make the pieces fit."
+He exhaled. "Then you were gone. I stayed. I ran this place. I kept this place alive after my mother stopped being someone anyone could reach. I didn't spend fifteen years hating you. I spent them trying to make the pieces fit."
 
-Another drop, raw. "And some nights trying not to remember how you felt against me. How wet you were. How close I came to fucking you against that brick and calling it forever."
+She was aware of every inch of him: his forearms, his open collar, the way his hips settled against the counter as if he needed something solid between them.
 
-Rain hammered the glass into a smear of headlights. Wet coats shook out in the vestibule. The cook called through the pass. A man in a feed-store cap claimed the cracked stool two seats down and nodded at John without looking at her. [player_name] felt exposed anyway: rain-damp, aching, sitting in the room where she had once mapped his mouth and left before they ever came.
+His voice dropped, raw. "I remember wanting to pull you into the ticket office and keep you with my mouth if my words wouldn't do it. Some nights I tried not to remember how you felt against me. How wet you were. How close I came to fucking you against that brick and calling it forever."
+
+Rain hammered the glass into a smear of headlights. A man in a feed-store cap claimed the cracked stool two seats down and nodded at John without looking at her. [player_name] felt exposed anyway: rain-damp, aching, sitting in the room where she had once mapped his mouth and left before they ever came.
 
 She watched his shoulders roll as he plated, the flex of his back under cotton. She thought of locking the blue door after close and peeling that shirt off him. Of his cock in her hand. Of saying stay and meaning in me.
 
 "Stay," he said when he came back, voice rough. "Through the rush. We talk when the booths empty, really talk, without ears in every corner." He glanced toward the climb to Willow, and his jaw set. "I'm tired of getting the truth secondhand. I want yours before anybody else's." His gaze held hers a moment too long. "And I want you where I can still reach you after. I'm done pretending I only want answers."
 
-Through the pass, someone called that the soup was ready. John didn't turn.
+Somebody at the window booth called for a refill. John didn't turn.
 
 Under the counter his knuckles brushed the wood near her knee, a near-miss that made her breath catch and her cunt clench around nothing. She wanted him to close the distance. She wanted him to wait until the room emptied and then not wait at all.
 
@@ -102,9 +104,11 @@ A truck hissed past on Market Street. "People here still tell the story Henry ga
 
 He scrubbed at laminate already clean. "Clara doesn't let anyone keep a story that neat. She's why you're standing here. She's why I'm terrified. Once the quiet breaks, I don't know what version of us survives the noise."
 
+[player_name] thought of Henry's hand on her shoulder fifteen winters ago, and the debt she had been asked not to name, and the accident that took John's father and left Somerton a kinder story.
+
 He swallowed. Color climbed his jaw. "I do know I've spent too many nights imagining you back in this room. Not as a ghost. As a woman I could put on this counter after lockup. Having you here and not touching you is a particular kind of hell."
 
-[player_name] thought of Henry's hand on her shoulder fifteen winters ago. Of the debt she had been asked not to name. Of the accident that took John's father and left Somerton a kinder story. Thighs pressed together, wet under wool, she felt the lie loosen like a stitch giving way. Want rushed into the gap.
+Thighs pressed together, wet under wool, she felt the lie loosen like a stitch giving way. Want rushed into the gap.
 
 "I didn't come to take the diner out of your hands," she said. "I came because the quiet broke on Henry's page, and I couldn't pretend I hadn't heard it. I left believing I was protecting you. I'm not sure anymore who the silence protected."
 
@@ -116,11 +120,11 @@ John nodded once. He plated stew for the feed-store cap without looking away fro
 
 His thumb brushed the mug's rim, then, deliberately, the side of her hand. The slow stroke sent heat straight between her legs. "Stay, and I'll feed this room and then give you what I have. What the papers say. What I remember of that winter. And if the booths empty and you're still looking at me like that, I'm not promising to keep my hands to myself. I might lock the door and put you on your back on this laminate and finally learn what fifteen years of almost tastes like."
 
-A flicker of grey-eyed heat. "I want you. I want the truth. I want both in the same night if you'll let me."
+A flicker of grey-eyed heat. "I want you, and I want the truth. Both, the same night, if you'll let me."
 
-Clara's voice rose again, closer. The blue door stuck and gave for another customer. Up the hill Henry had another hour to smooth his face into kindness, and she wanted him in a chair before he managed it, with John beside her. John waited, eyes dark, his hand an inch from hers on the counter. The cracked stool sat empty beside her, and her body was already leaning toward him.`,
+The bell went for another customer. Up the hill Henry had another hour to smooth his face into kindness, and she wanted him in a chair before he managed it, with John beside her. John waited, eyes dark, his hand an inch from hers on the counter. The cracked stool sat empty beside her, and her body was already leaning toward him.`,
   choices: [
-    { id: "scene3a", text: "Stay through the dinner rush — talk with John alone", textHot: "Stay through the rush — talk alone, then let him put his hands where the wanting lives" },
+    { id: "scene3a", text: "Stay through the dinner rush — talk with John alone", textHot: "Stay through the rush — talk alone, then let him lock the door" },
     { id: "scene3b", text: "Ask John to walk you to Willow — face Henry together", textHot: "Walk to Willow with John — face Henry before hunger finishes what the counter started" }
   ]
 };
