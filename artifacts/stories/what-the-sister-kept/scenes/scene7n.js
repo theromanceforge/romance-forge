@@ -6,7 +6,9 @@ export default {
 
 The review room on the third floor of Harborwick PD smelled like burnt coffee upgraded to bitterness and carpet glue that had given up in 1998. Fluorescents hummed. A recorder sat center-table like a small black judge. Lieutenant Rhee had brought a second chair for Captain Ellison, whose distrust had condensed into a blazer and a folder thick enough to bruise. Will sat with his spine too straight, scar pale, late smile nowhere. His knuckles flexed once on his knee and then were forced open, as if open hands could prove innocence.
 
-[player_name] sat beside him. Family contact. Lead detective. Repeated off-procedure proximity. A cold-case revival that tasted like unfinished kissing even when nobody said the word. Renny's absence pressed under [player_name]'s ribs. Seven years. Festival fog. Cho's remains still waiting upriver. A silver charm still only like.
+[player_name] sat beside him. Family contact. Lead detective. Repeated off-procedure proximity. A cold-case revival that tasted like unfinished kissing even when nobody said the word.
+
+Renny's absence pressed under [player_name]'s ribs. Seven years. Festival fog. Cho's remains still waiting upriver. A silver charm still only like.
 
 "Detective Akers," Rhee began, mild and level. "This is a formal inquiry into whether your relationship with [player_name], sister of the missing girl and family contact on your revival, has compromised method, judgment or the integrity of the investigation. Separately, we note vendor material about badge-adjacent numbers spat by the missing teenager, and your decision to walk that scrap into Internal while maintaining close personal contact with the sister who delivered it." She didn't smile. "Nina Solis isn't the subject of today's hearing. That file remains sealed. We're asking whether today's methods rhyme with old smoke. That's association, not accusation. Yet."
 

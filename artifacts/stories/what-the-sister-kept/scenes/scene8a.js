@@ -6,7 +6,9 @@ export default {
 
 The scar through his left eyebrow. Eyes bloodshot and sharp. His charm was filed down to a public edge; he watched the press pack gathering at the bottom of the steps like a second interrogation room with worse lighting. Captain Mara Ellison had wanted a sealed drip. She wasn't getting one. The journal was going into daylight: Warehouse C, midnight trucks that didn't match any shipping board, clerk initials M.H., Owen Vale's late nights in a teenager's looping script. Harborwick was about to learn that Renny had been looking at the city's throat while the official story still pretended she'd run.
 
-"Last chance to walk it back," Will said quietly, his mouth near her ear, not quite touching. "Once your sister's handwriting hits those mics, Ellison can't soft-pedal the clerk. Owen's name stops being a family whisper. The press will invent a corpse before Cho finishes speaking. Don't let them. You name the chain. You don't name bone." [player_name] had bitten her cheek. Dr. Lila Cho's unidentified remains upriver still waited in careful language: an age range that could fit, a charm that could match the missing bracelet piece still upstairs in Renny's room, lab ID pending.
+"Last chance to walk it back," Will said quietly, his mouth near her ear, not quite touching. "Once your sister's handwriting hits those mics, Ellison can't soft-pedal the clerk. Owen's name stops being a family whisper. The press will invent a corpse before Cho finishes speaking. Don't let them. You name the chain. You don't name bone."
+
+[player_name] had bitten her cheek. Dr. Lila Cho's unidentified remains upriver still waited in careful language: an age range that could fit, a charm that could match the missing bracelet piece still upstairs in Renny's room, lab ID pending.
 
 The remains weren't Renny until science said so. Rumor was already sharpening its knives. Renny, a teenager when she vanished seven years ago, had written ask [player_name] about the pier night in purple leather. And [player_name] had kept Owen off the official statement for seven years of cowardice dressed up as protection. Daylight was the opposite of that.
 
@@ -65,7 +67,7 @@ Ellison appeared in the glass doors, tablet under her arm, mouth a line. "Akers.
 
 [player_name] stepped to the mics and read the chain into Harborwick's weather: Warehouse C, clerk M.H., Owen's late nights, the pier night finally outdoors. "I'm not naming unidentified remains as hers," she said, voice ruined and holding. "Lab pending."
 
-Questions surged: Owen, the clerk, whether the detective was sleeping with the witness. "Charm probability isn't an ID," Will said. "Ask Cho." Behind the journal, his free hand found the inside of her wrist and squeezed once.
+Questions surged: Owen, the clerk, whether the detective was sleeping with the witness. "Probability isn't an ID," Will said. "Ask Cho." Behind the journal, his free hand found the inside of her wrist and squeezed once.
 
 "Why withhold the pier night for seven years?"
 
@@ -83,7 +85,7 @@ The foghorn rolled, low enough to feel in her bones. Will angled his body to blo
 
 The press pack reshuffled for better angles, and Will used the shuffle as cover. He moved her half a step behind a concrete pillar where one lens lost her throat. His thigh found hers through wet denim. His mouth went to her jaw, not her lips, and his knuckles slid under her coat to the damp small of her back until she bit a sound into the leather.
 
-"Listen to me," he said, his voice stripped of briefing grammar. "I watched a precinct choose metrics over a kid in a hallway. I won't watch you choose a headline because dread wants a shortcut. I won't watch a trial turn you into exhibit A while I sit there sworn and useless. You pick the door. I pick how I hold you after."
+"Listen to me," he said, his voice stripped of briefing grammar. "I watched a precinct choose metrics over the people in a hallway. I won't watch you choose a headline because dread wants a shortcut. I won't watch a trial turn you into exhibit A while I sit there sworn and useless. You pick the door. I pick how I hold you after."
 
 Rain slicked his scar. She wanted to put her tongue on it.
 

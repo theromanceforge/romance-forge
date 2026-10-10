@@ -49,7 +49,7 @@ Will waited with the patience of a man who had sat out worse rooms. He offered n
 
 Room B smelled like burnt coffee and wet wool. Fluorescent hum nested under her ribs. Will sat across from her, notebook open, his working steel somehow making her pulse jump anyway. Stupid. Traitorous.
 
-"You asked for this on record," he said, soft enough to feel like fingers on the inside of her wrist. "Raw. Once the red light owns a syllable, it owns the house."
+"You asked for this on record," he said, soft. "Raw. Once the red light owns a syllable, it owns the house."
 
 She made herself stop looking at his hands and look at the microphone. "I saw Owen Vale near the festival pier the night Renny vanished," she said. "Not across town. A jacketed shoulder with him, office muscle, a silhouette that made Renny go quiet. I accepted his friends-and-debt lullaby because I was eighteen and scared and loyal to the wrong quiet. I never put him at the scene. That omission is mine."
 

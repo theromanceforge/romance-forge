@@ -16,7 +16,7 @@ John leaned on the railing beside her, coat open, his scarred thumb tapping a sl
 
 "If I cancel and try staying without promises, I'm giving up the ticket as a security blanket. I stay because I'm choosing the day. Not because I swore an oath that makes leaving look like betraying a fairy tale. Either way, Henry's weather doesn't write my itinerary."
 
-John drank, then passed her the cup and watched her mouth on the rim as if it mattered. "I raised Clara beside fryer light," he said. "I know the difference between a promise that cages and a promise that feeds. Forever can be a cage with nice curtains. A date can be a door that doesn't pretend to be a wall."
+John drank, then passed her the cup and watched her mouth on the rim as if it mattered. "I kept promises beside fryer light," he said. "I know the difference between a promise that cages and a promise that feeds. Forever can be a cage with nice curtains. A date can be a door that doesn't pretend to be a wall."
 
 "Canceling can be courage, or another quiet cover. It depends whether you cancel to stay, or to avoid saying when you'll run. I'll stand with either. I won't love you less for a circled Tuesday or an open calendar. Just choose while the hiss is loud enough to keep us honest."
 

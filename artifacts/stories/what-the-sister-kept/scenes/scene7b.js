@@ -8,7 +8,9 @@ Will stood in the kitchen doorway with rain still darkening his hair, shirt clin
 
 "You kept one thing," Will said quietly. Not accusation yet. Inventory. "I felt it when you closed the box. A soft edge on full cooperation. I said I'd understand. Understanding isn't the same as pretending I can't see the shape under that hoodie."
 
-[player_name]'s throat worked. Renny had been a teenager when she vanished, seven years of absence folded into vanilla ghost, a silver gap and this envelope she'd sworn was mercy. Attraction hummed, unwanted: Will's cracked knuckles pale against the doorframe, the tired set of his shoulders, the way he watched her. She wanted his steadiness and hated that she wanted it while the letter warmed her hip.
+[player_name]'s throat worked. Renny had been a teenager when she vanished, seven years of absence folded into vanilla ghost, a silver gap and this envelope she'd sworn was mercy.
+
+Attraction hummed, unwanted: Will's cracked knuckles pale against the doorframe, the tired set of his shoulders, the way he watched her. She wanted his steadiness and hated that she wanted it while the letter warmed her hip.
 
 "Only if," [player_name] said. Her voice held. Barely. "Renny wrote only if. I don't know if the if has happened. If Cho confirms. If Owen burns. If the chain Renny named in the journal has already—" She stopped. She wouldn't invent a corpse because paper was dramatic. Will had taught her that refusal like a sacrament. "I told myself it was one scrap that isn't evidence yet. That was half a lie. I was afraid of what she kept for me."
 

@@ -63,7 +63,7 @@ Rain thickened. Will picked up the badge and held it without pinning it on. His 
 
 He guided her hand along him once more, then set both palms on either side of the badge, his covering hers, his pulse jumping. "Quiet means the bargain. Raid means the radios. Either way, I leave this kitchen changed. Say it, [player_name]. The quiet deal, or hospital or chase when the raid writes the next sentence in static."
 
-The radiator knocked. Renny's hoodie waited. Will waited without softening, unfinished second kiss still the sharpest hook while break-open cooled into a vow she could taste on her own lip beside his thumb and hope and dread still shared the same pulse.
+The radiator knocked. Will waited without softening, unfinished second kiss still the sharpest hook while break-open cooled into a vow she could taste on her own lip beside his thumb and hope and dread still shared the same pulse.
 
 Ellison's memo would come. The raid call would come. The clerk would still need aiming. None of that undid what they'd just chosen. [player_name] leaned into Will's scar one more time and felt the choice land like a second tip, spent on truth instead of fear, while rain tapped the glass.
 

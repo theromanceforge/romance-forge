@@ -18,7 +18,9 @@ Will found her by the piling where the fog was thickest, away from the loudest s
 
 [player_name] touched the white knuckle at his side. His pulse jumped once under her fingers. Will turned his hand and laced their fingers hard enough to hurt a little, claim and apology, a soft net in public that Internal would photograph if it were watching. Maybe it was. Harborwick leaked.
 
-"Two ways," Will murmured, nodding past the posters toward the open pier and then toward the city lights inland. "Propose truth at the pier anniversary. Not marriage, not a ring, not a tidy ending. Truth: what you kept, what I won't dump yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize." His thumb brushed her knuckles. "Or name the chain in public instead: Renny's journal geography, the smuggling throat, the clerk-shaped shadows, the harbor's mid-level rot, loud enough that the anniversary becomes an indictment and I become the detective standing beside the sister who blew the windows out on purpose."
+"Two ways," Will murmured, nodding past the posters toward the open pier and then toward the city lights inland. "Propose truth at the pier anniversary. Not marriage, not a ring, not a tidy ending. Truth: what you kept, what I won't dump yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize." His thumb brushed her knuckles.
+
+"Or name the chain in public instead: Renny's journal geography, the smuggling throat, the clerk-shaped shadows, the harbor's mid-level rot, loud enough that the anniversary becomes an indictment and I become the detective standing beside the sister who blew the windows out on purpose."
 
 [player_name] tasted fried sugar. She thought of Renny's hoodie folded in a drawer. Of a locked box and cream envelopes and a red door east. Of Will's cracked knuckles and the raid noise he dreamed. "Proposing truth means choosing us as the first audience."
 
@@ -30,7 +32,7 @@ Festival speakers crackled through a ballad that had been popular the year Renny
 
 "Then I ask you to put Owen in a sentence between us before you put him on a press page," Will said softly. "And I ask myself to give you more of my old partner than hints when the case earns it. Not tonight, not some sealed-file striptease for anniversary romance, but a promise that my ash won't stay private forever while I'm demanding your pier night." His smile came late, crooked and fond. "If you name the chain in public instead, we walk to the steps or the mics or the flyer wall and you read what Renny pointed at into the city's mouth. I stand with you. I can't control the match. I can hold your hand while it burns."
 
-Rain thickened into mist that turned the lanterns into bruises. A foghorn spoke across the water. [player_name] looked at Renny's poster, at Will's mouth, at the boards under her boots. Was tonight a memorial, a confession booth, or the start of a louder war?
+Rain thickened into mist that turned the lanterns into bruises. A foghorn spoke across the water. [player_name] looked at Renny's poster, at the boards under her boots. Was tonight a memorial, a confession booth, or the start of a louder war?
 
 "Cho won't name the remains because we kissed under lanterns," Will added. "What changes is whether dawn finds us having told each other the truth on these planks, or having told Harborwick about the chain while the festival still smelled like sugar and grief."
 
@@ -61,7 +63,7 @@ The cold came back first. Then the ballad from the speakers, the one that had be
 
 Will cupped her jaw with cracked knuckles. "Truth means I ask for Owen between us before the press. And I promise more about my old partner when the case earns it. The chain means we burn the match together. Cho won't name the remains because of anything we do on these boards."
 
-[player_name] tasted salt and herself and unfinished justice. Warehouse silhouettes lived behind her eyelids even here. Renny's hoodie waited in a drawer. The red door waited in rumor. Will's pulse hammered under her palm where she still touched his wrist. Trust under lanterns. Owen unnamed. Remains unconfirmed. Her pulse answered low and shameless; Will's nearness made the unfinished want feel like a third warrant neither of them could ignore.
+[player_name] tasted salt and herself and unfinished justice. Warehouse silhouettes lived behind her eyelids even here. The red door waited in rumor. Will's pulse hammered under her palm where she still touched his wrist. Trust under lanterns. Owen unnamed. Remains unconfirmed. Her pulse answered low and shameless; Will's nearness made the unfinished want feel like a third warrant neither of them could ignore.
 
 "Truth between us on these planks," he said, "or you name the chain loud enough to turn sugar into reckoning." She had to feed him honesty or volume before the festival noise swallowed the rest.`,
   choices: [

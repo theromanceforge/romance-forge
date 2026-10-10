@@ -89,7 +89,7 @@ When the windows cleared a little, the warehouses came back: long dark buildings
 
 "If I go alone and find something with Owen's name on it—"
 
-"You bring it to me before you tip him," Will said, quiet now. "Or I'll know." His jaw worked. "A sealed raid taught me what early pushes cost. A kid caught chaos in a hallway and I kept a badge. I dream raid noise when soft fails. If you go alone, you scream, you run, you pin-drop. Don't make me dream you."
+"You bring it to me before you tip him," Will said, quiet now. "Or I'll know." His jaw worked. "A sealed raid taught me what early pushes cost. A partner took the fall and I kept a badge. I dream raid noise when soft fails. If you go alone, you scream, you run, you pin-drop. Don't make me dream you."
 
 She kissed the scar at his eyebrow. "And if I raid-plan?"
 

@@ -55,7 +55,7 @@ His questions became friction. Festival fog. When Owen claimed she ran, before o
 
 "Ellison's on the floor." He glanced toward the door without fully turning his back. For half a second his eyes went somewhere else: a raid hallway, a kid who shouldn't have been there, a name like Solis almost shaping his mouth before he killed it. Then the detective was back, sealed as any IA folder. "Clearance language, remains unidentified, charm like Renny's. Or a witness who obstructed. Your call how close to confession we get before that door opens."
 
-He hovered a hand near the recorder's red light without pressing it, offering her the last inch like a kiss with teeth under it.
+He hovered a hand near the recorder's red light without pressing it, offering her the last inch like a dare with teeth under it.
 
 "I won't hate you for protecting someone," Will said, voice low enough to fuck without touching. "I might hate digging it out while Ellison watches through glass. Lean toward confession with me now and we still own this. Call a lawyer mid-interview, shut the drip, and I do it hard. Hard includes how I look at you after. Only one of those leaves us something to put honesty into later. Mouth, hands, whatever you'll let me use when the fluorescents quit."
 

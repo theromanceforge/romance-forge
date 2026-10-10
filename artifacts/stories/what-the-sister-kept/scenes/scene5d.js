@@ -42,7 +42,9 @@ Will's cracked notebook held the ferry-slip X and Owen's name and a question mar
 
 [player_name] nodded once, not yet choosing. Counsel's peppermint still ghosted the air like a permission she had revoked. Standing here without a pad felt like standing without a coat in March wind: exposed, awake, oddly clearer.
 
-The clock ticked too loud, same as always. [player_name] thought of the locked box under Renny's bed, of the unless that had arrived without confirmation. Leaving either door would hurt; staying undecided hurt worse. Will didn't rush her. Rushing was Ellison's tool. His was attention, the kind that felt like fingers at the nape. Shading now wouldn't restore the old climate. It would only teach Will what kind of coward love could make.`,
+The clock ticked too loud, same as always. [player_name] thought of the locked box under Renny's bed, of the unless that had arrived without confirmation. Leaving either door would hurt; staying undecided hurt worse.
+
+Will didn't rush her. Rushing was Ellison's tool. His was attention, the kind that felt like fingers at the nape. Shading now wouldn't restore the old climate. It would only teach Will what kind of coward love could make.`,
   textHot: `"You're dismissed," [player_name] said, and the words felt like pulling a zipper down her own spine. Exposure as decision.
 
 Ms. Patel blinked, peppermint paused. "I advise against—"

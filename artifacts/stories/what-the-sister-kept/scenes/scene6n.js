@@ -28,7 +28,9 @@ Will hesitated, loyalty and protocol at war in his mouth, then stood. His hand b
 
 "Off-record preference," Rhee said, softer. "Is Akers compromising the hunt for your sister because he wants you? Or are you protecting him because you want him? Both answers come with paperwork."
 
-[player_name] thought of Renny's hoodie folded in a drawer. Of bones upriver that might not be hers. Of Will's cracked knuckles and the way he flinched when someone said partner. "He's the only detective treating the remains as a maybe instead of a closed grief," she said. "Wanting him doesn't make that false. Protecting him might. I'm trying not to confuse the two."
+[player_name] thought of Renny's hoodie folded in a drawer. Of bones upriver that might not be hers. Of Will's cracked knuckles and the way he flinched when someone said partner.
+
+"He's the only detective treating the remains as a maybe instead of a closed grief," she said. "Wanting him doesn't make that false. Protecting him might. I'm trying not to confuse the two."
 
 Rhee's mouth twitched, almost human. "Try harder before Ellison stops asking politely." She nodded at the door. Will returned on cue, his smile attempted and failing.
 
@@ -63,7 +65,7 @@ Lieutenant Rhee's smile had no heat in it, only folder weight and a recorder's r
 
 "Shadow briefing," Rhee said. "No charges yet. Inquiry posture. A vendor scrap about badge-adjacent numbers spat by a missing teen, and repeated off-procedure contact between the lead detective and the sister." Her eyes cut. "The sealed file stays sealed today. We're asking whether methods rhyme with old smoke."
 
-"The remains are unnamed. The charm is probable. Half-heard isn't a loop," Will said, soft, precise. "I walked the scrap in. Burn me first."
+"The remains are unnamed. Half-heard isn't a loop," Will said, soft, precise. "I walked the scrap in. Burn me first."
 
 Rhee sent him to the hall anyway. The glass door stayed half open. Rhee asked whether he'd gone soft for her or she for him. [player_name] answered as honestly as fluorescent light allowed: he treated the remains as a maybe; wanting him didn't make that false; protecting him might. Rhee's mouth twitched and she made a note.
 

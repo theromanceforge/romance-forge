@@ -45,7 +45,7 @@ The corridor clock hummed. Hale's cuffs clicked once. Hope argued that Renny mig
 
 Will stood pinning Hale with his attention, like a warrant with a pulse. Attraction was a stupid animal after a catch. It came anyway. Soap and salt. Cracked knuckles. His restraint was its own stroke.
 
-"Not the lullaby," Will said. "The living fact. Who needed Renny silent the night she pointed east?"
+"Not the lullaby," Will said. "The living fact. Who needed her silent the night she pointed east?"
 
 Hale laughed thinly. "You want a mid-level throat while Cho still says pending."
 

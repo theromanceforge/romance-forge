@@ -38,7 +38,7 @@ Later, under the noise, Will told her what Ellison's warning had stirred up. Fiv
 
 A reporter shouted Renny's name like a verdict. [player_name] closed her hand around the USB. Will shifted half a degree closer, blocking one more lens without touching her.
 
-Nothing was settled, and all of it still bit. Charm upstairs still only like. Solis ash stirred under IA shadow without dumping every sealed page. Attraction and grief shared the canopy.
+Nothing was settled, and all of it still bit. Solis ash stirred under IA shadow without dumping every sealed page. Attraction and grief shared the canopy.
 
 "You blew it open," Will murmured. "Now you decide. Is this a sister's reckoning you lead, or an open secret we endure together? Pick the ending the storm gets to keep, before Ellison drafts it for you."`,
   textHot: `Harborwick's press storm took the pier district like weather with microphones, and the air between [player_name] and Will was already too warm for floodlights. Rain silvered Warehouse C's chain-link. [player_name] clutched the USB to her ribs hard enough to feel her heartbeat. Will stood at her shoulder, close enough that soap and salt filled every breath. His eyes dragged over her mouth before he forced them to the pack, as if professionalism were a restraint he kept on for her sake.
@@ -53,9 +53,9 @@ Ellison appeared at the edge of the canopy. "Circus."
 
 "Honest," Will said. When Ellison almost named Nina Solis, his jaw flexed, and his hand stayed on [player_name]'s back like a brand. Broken men shouldn't be this hot. "She releases. I corroborate. Cho's pending stays pending."
 
-[player_name] stepped to the mic edge with Will's heat still ghosting her spine. She blew the chain into Harborwick's weather—Warehouse C marks, truck plates, clerk beyond initials, Owen's late nights, the pier night finally outdoors—and every warehouse mark felt like a stroke behind her navel because Will watched her mouth shape her sister's certainty the way a man watches a body he has not opened yet. "I am not naming unidentified remains as hers," she said, voice ruined and holding. "Lab pending. Hope allowed. Dread honest."
+[player_name] stepped to the mic edge with Will's heat still ghosting her spine. She blew the chain into Harborwick's weather—Warehouse C marks, truck plates, clerk beyond initials, Owen's late nights, the pier night finally outdoors—and every warehouse mark felt like a stroke behind her navel because Will watched her mouth shape every certainty the way a man watches a body he has not opened yet. "I am not naming unidentified remains as hers," she said, voice ruined and holding. "Lab pending. Hope allowed. Dread honest."
 
-The questions surged: Owen, the clerk, whether the detective was sleeping with the witness. "A probable charm isn't an ID," Will said. "Ask Cho." Behind the USB, his free hand found the inside of her wrist and squeezed once. Hunger denied for the cameras.
+The questions surged: Owen, the clerk, whether the detective was sleeping with the witness. "Probable isn't an ID," Will said. "Ask Cho." Behind the USB, his free hand found the inside of her wrist and squeezed once. Hunger denied for the cameras.
 
 A reporter pushed closer. [player_name] tasted copper and Will's nearness, and answered with her thighs pressed together. "I kept quiet for seven years. If I lead her story, I stay in the weather until her name is held without the old lie. If we live with it in the open, we refuse to let the noise invent a funeral while Cho still says pending. Neither one is silence." Will's thumb stroked once behind her wrist bone. She almost made a sound the mics mustn't own.
 

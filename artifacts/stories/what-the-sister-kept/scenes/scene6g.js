@@ -61,7 +61,7 @@ Rain needled the steel. A generator coughed and died somewhere deep in the row.
 
 "If we go in," she said, "we might find a clerk's ghost or an empty room."
 
-"If we reconstruct, we might crack Owen's window without your prints on a latch." His pen tapped the notebook. "Your sister. Your map. Your call."
+"If we reconstruct, we might crack Owen's window without your prints on a latch." His pen tapped the notebook. "Your map. Your call."
 
 They walked back to the lot edge to decide, out of sight of the red door. Will stopped under a dead streetlight and his hand found the small of her back. Not quite professional. Not quite admitted.
 

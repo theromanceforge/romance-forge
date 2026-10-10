@@ -59,7 +59,7 @@ She clenched around nothing when he drew his fingers free and rubbed her with th
 
 He tucked himself away with shaking hands, fastened her jeans and pressed his forehead to hers. Pulse hammering. Rain thickening.
 
-"Reunite at the pier festival," he whispered, voice wrecked, "or circle back to Renny's locked box. You walked. I chase. Ellison won't forgive fog. Decide."
+"Reunite at the pier festival," he whispered, voice wrecked, "or circle back to the locked box. You walked. I chase. Ellison won't forgive fog. Decide."
 
 "Feel what the walk did," Will muttered. "You left and I wanted you more for it. That should scare you. It scares me."
 

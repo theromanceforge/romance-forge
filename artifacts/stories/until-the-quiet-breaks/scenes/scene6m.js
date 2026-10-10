@@ -40,7 +40,7 @@ Clara pulled a sketchbook from her bag and opened it on the coffee table. Margin
 
 "Exactly." Clara's eyes shone with anger, not tears, the Shaw specialty when softness felt like surrender. "So if we prep, we prep for me as a witness, not a mascot with pretty charcoal. And if we search, we search for what Henry always keeps underneath. The letter under the letter. The note he never mailed. The creditor number he pretends he forgot how to dial. Voss doesn't vanish because an uncle writes errands on a notepad."
 
-[player_name] tasted rain and old diner coffee. Desire sat in her body like a second pulse, unfinished and inconvenient, loyal to a man who had asked her not to come. She wanted his hands. She wanted his fury aimed true instead of sideways into burned grill tickets. She wanted, with a hunger that embarrassed her in a room that smelled like childhood, to be the person he came to when the paper finished cutting. Waiting at Willow meant she might not get to be that person tonight.
+[player_name] tasted rain and old diner coffee. Desire sat in her body like a second pulse, unfinished and inconvenient, loyal to a man who had asked her not to come. She wanted his hands. She wanted his fury aimed true instead of sideways into burned grill tickets. She wanted, with a hunger that embarrassed her in a room that smelled like lemon polish, to be the person he came to when the paper finished cutting. Waiting at Willow meant she might not get to be that person tonight.
 
 She walked the hallway as far as Henry's study door and stopped with her palm on the frame. Dark wood. A faint smell of old ink and dust and the lemon oil someone used when guilt needed to look clean. The left drawer stuck—same as always, same as the blue door on Market Street, Shaw craftsmanship: everything that mattered resisted opening. [player_name] did not open it yet. Opening was a choice with a name. She only stood there and let the house press its history into her skin.
 
@@ -77,7 +77,7 @@ Clara watched her with ruthless accuracy. "You look like someone who left a half
 
 "Two roads," [player_name] said, her voice rough. "Search Henry's desk again and get what's underneath before he comes home smelling like errands and lemon oil. Or get you ready for John, for when the letter finishes eating him and he walks up this hill furious."
 
-"Rage prep," Clara said. "Or evidence theft. Both honest. Neither pretty." She opened the sketchbook. Winter road, circled numbers, graphite over a creditor thread. "If we prep, I'm a witness. Not a kid with pretty margins. If we search, we look for the letter under the letter. The one he never mailed."
+"Rage prep," Clara said. "Or evidence theft. Both honest. Neither pretty." She opened the sketchbook. Winter road, circled numbers, graphite over a creditor thread. "If we prep, I'm a witness. Not a doodler with pretty margins. If we search, we look for the letter under the letter. The one he never mailed."
 
 They moved through the house. [player_name] stopped in the hallway outside Henry's study. Dark lamp. The stuck left drawer she remembered from when she was twenty and stupid with love. The smell of old ink and dust. Her palm flattened on the doorframe. She imagined John's thumb on her pulse the way it had been at the diner sink, counting, claiming. Shame tried to arrive. Want arrived first.
 

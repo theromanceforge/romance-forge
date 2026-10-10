@@ -42,7 +42,9 @@ He kissed her again, harder, coffee-bitter, with a sound in his chest that was a
 
 [player_name] felt the unfinished kiss like a live wire between them. Leaves soaked her shoulders. His thigh stayed a careful pressure that made thinking cost more than it should. The mantel clock ticked somewhere behind glass. Freight complained again, farther now. Her pulse hammered where his thumbs still framed her jaw.
 
-A car hissed past at the end of Willow Lane, then was gone. The ordinary sound made the hedge feel more secret, not less. [player_name] thought of Clara's charcoal in the margins of old schoolbooks, drawn over guilt someone had tried to tidy away. She thought of John raising his sister under diner lights while Henry practiced quieter lies in this same woodsmoke. The stolen hour wasn't only desire. It was a refusal to let the house narrate them for one more night.
+A car hissed past at the end of Willow Lane, then was gone. The ordinary sound made the hedge feel more secret, not less. [player_name] thought of Clara's charcoal in the margins of old schoolbooks, drawn over guilt someone had tried to tidy away. She thought of John raising his sister under diner lights while Henry practiced quieter lies in this same woodsmoke.
+
+The stolen hour wasn't only desire. It was a refusal to let the house narrate them for one more night.
 
 "You are shaking," John said, not unkind. His thumbs stroked once along her jaw, then stilled as if kindness itself were dangerous. "Cold or wanting?"
 

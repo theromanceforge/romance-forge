@@ -59,7 +59,7 @@ His forehead dropped to hers. "When my old partner and I—" He stopped. "Raid w
 
 Rain freckled the window. He set her back on her feet, fixed her collar, scar white under the strip light. The screen glowed M and soft and clerk.
 
-[player_name] braced on the lab counter and left her jeans half-honest where his hand had been. Missing charm. Unidentified bones. Clerk throat still glowing in pixels. Press conference, or quiet deal. Neither door would finish what his palm had started under fluorescent patience.
+[player_name] braced on the lab counter and left her jeans half-honest where his hand had been. Unidentified bones. Clerk throat still glowing in pixels. Press conference, or quiet deal. Neither door would finish what his palm had started under fluorescent patience.
 
 "Press means the city hears," he said. "Quiet means the bargain hears. Either way, I leave this lab changed." He cupped her through her jeans once more, exact, tender, stopped, then boxed her in against the counter with the laptop half-closed at her hip. "Press," he said into her throat, "or a quiet deal."`,
   choices: [

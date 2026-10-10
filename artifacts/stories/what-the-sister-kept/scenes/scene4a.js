@@ -69,7 +69,7 @@ She wanted his hands on the truth and on her hips, and the wanting felt like a b
 
 "I was eighteen," she said, voice rough. "I believed him because believing him kept the house standing. Because he made her trouble sound like the kind you hide if you love someone."
 
-"And now the house is ash." Will's thumb rubbed the pen cap, a tell, hunger on a leash that frayed when he looked at her mouth. "Partial remains. An age range that fits too many stories. A charm that could be hers. No hard ID. I'll dig until Harborwick stops lying. Say the part you kept."
+"And now the house is ash." Will's thumb rubbed the pen cap, a tell, hunger on a leash that frayed when he looked at her mouth. "Partial remains. An age range that fits too many stories. No hard ID. I'll dig until Harborwick stops lying. Say the part you kept."
 
 She pressed her thighs harder together and hated how slick she was from nothing but his voice. The kept detail lived under her tongue, sensitive and secret, ready to ruin her if touched wrong.
 

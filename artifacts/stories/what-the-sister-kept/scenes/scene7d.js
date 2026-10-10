@@ -6,7 +6,9 @@ export default {
 
 It had not gone cold.
 
-Will stood at the whiteboard with his notebook open, sleeves rolled, scar catching the ugly light. He walked [player_name] through Warehouse C's midnight window, the clerk's initials M.H., Renny's journal marks, the second-victim pattern Cho had floated without christening anyone's sister. Renny was still not confirmed among the dead. Will treated the ambiguity as sacred. It was one of the reasons attraction kept climbing [player_name]'s throat while she tried to be only a family contact with a kept secret and a pulse.
+Will stood at the whiteboard with his notebook open, sleeves rolled, scar catching the ugly light. He walked [player_name] through Warehouse C's midnight window, the clerk's initials M.H., Renny's journal marks, the second-victim pattern Cho had floated without christening anyone's sister. Renny was still not confirmed among the dead.
+
+Will treated the ambiguity as sacred. It was one of the reasons attraction kept climbing [player_name]'s throat while she tried to be only a family contact with a kept secret and a pulse.
 
 "Ellison wants a flip-or-charge posture on Owen by the end of the week," Will said, marker squeaking. "She also wants distance between me and you that looks like professionalism on paper." His eyes flicked to [player_name]'s mouth, too long, then back to the board. "I'm giving her the board. I'm not giving her the distance. That's already a problem. Say something case-shaped so I remember why we're here."
 

@@ -10,7 +10,9 @@ export default {
 
 Will didn't give her a hallway rhyme. His old partner showed only in the way he cleared every angle before he cuffed. Catalogue over eagerness. Soft lessons from hard history. Even here, with a living clerk breathing diesel and bleach, Dr. Lila Cho's language still ruled the remains upriver: unidentified, pending, consistent with.
 
-The silver charm was still only like. Steel on wrists didn't name bone. Steel only asked what a municipal mouth knew about teenagers who pointed at warehouses. [player_name] stepped out when Will nodded. Attraction pressed stupidly under the pressure: soap and sleeplessness when his coat brushed hers as he angled the clerk toward the folding table.
+The silver charm was still only like. Steel on wrists didn't name bone. Steel only asked what a municipal mouth knew about teenagers who pointed at warehouses.
+
+[player_name] stepped out when Will nodded. Attraction pressed stupidly under the pressure: soap and sleeplessness when his coat brushed hers as he angled the clerk toward the folding table.
 
 "Name," Will said. Notebook out now. Spine cracking.
 

@@ -51,7 +51,7 @@ Will's pen stopped. The morning's cracked notebook spine still hummed in [player
 
 "Not a funeral," Will said. His eyes dragged over her throat, her mouth, the damp place her pulse lived lower down. "Narrow spends Owen as a single-house reckoning. It doesn't invent corpses for clearance. And I'm not only looking at her like a witness while we keep one name."
 
-She shifted in her chair. "If we keep Renny the only name, Owen answers for one night. Hope stays legal. Dread stays armed."
+She shifted in her chair. "If we keep one name, Owen answers for one night. Hope stays legal. Dread stays armed."
 
 "If we keep her only and then go soft," Will said, "Mara calls it cowardice dressed as mercy. I'll dig the single house."
 

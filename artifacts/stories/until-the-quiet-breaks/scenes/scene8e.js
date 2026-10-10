@@ -36,7 +36,7 @@ Clara stood. The photocopies slid. One charcoal circle stared up like an eye. "T
 
 "Back me even if it scares you. Walk downstairs with me and stand in the doorway so Henry can't pretend this is still weather. Or ask me to wait for John. And accept that waiting has edges. I won't hold forever. I won't lie to Mae if she asks me a direct question tomorrow over stamps. Waiting isn't perjury. It's a pause on a sister's clock."
 
-John's hand found [player_name]'s wrist, his thumb on her pulse. "I rebuilt the diner," he said. "I raised Clara beside those lights. I listened for a train that might bring you back. I can hear Henry say the ugly words tonight with you beside me. Or I can take one more day to put my hands flat on the truth first. Don't invent a third road where Clara's courage goes soft because you think I'm too fragile for his confession."
+John's hand found [player_name]'s wrist, his thumb on her pulse. "I rebuilt the diner," he said. "I kept those lights burning. I listened for a train that might bring you back. I can hear Henry say the ugly words tonight with you beside me. Or I can take one more day to put my hands flat on the truth first. Don't invent a third road where Clara's courage goes soft because you think I'm too fragile for his confession."
 
 Outside, the rain thinned to mist. Two streets away, the blue door stuck. Mae's gold lettering fogged and cleared. Voss's shadow owned a corner of every page on the quilt.
 

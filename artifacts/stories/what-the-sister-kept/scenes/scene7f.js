@@ -61,7 +61,7 @@ Will didn't look up. His gaze stayed on [player_name]'s throat. "Say them."
 
 "Hold Renny as the only name," Ellison said. "Starve the chain gossip. Family reckoning only, while Cho's language keeps hope from becoming a funeral headline. Or endgame the warehouse: catch the clerk Renny pointed at before the red door becomes mythology. Neither confirms the bones."
 
-[player_name] thought of Renny's hoodie, bracelet gap, warehouse blood-rust, silver maybes—hope with a throat, dread with teeth—while Will's pen tapped and his knee brushed her thigh on purpose.
+[player_name] thought of Renny's hoodie, bracelet gap, warehouse blood-rust, silver maybes—hope with a throat, dread with teeth—while Will's pen tapped.
 
 "If we hold the name," Will said, steel for Ellison, softer for [player_name], "we manage the press. If we endgame the warehouse, we use the noise as cover and go for the clerk before he shreds what Renny mapped, and you stay at my shoulder."
 

@@ -35,7 +35,7 @@ Will bagged a final photo angle. "Remains unidentified. Charm probability twice 
 [player_name] ran the sequence once more in her own mouth, testing it for funeral words and finding none: rain window, smear, bleach miss, cable cut, cigarette brand, silver on exit, Owen's alibi collapsing, Renny's map confirmed as geography and not as a corpse. Someone had cleaned in a hurry. Someone had dropped silver like a missing tooth trying to come home. Vendors began pretending not to see. Partial meant downtown glass and a stepfather's cracked voice. Wire meant sending that voice back into the clerk's dark with a mic under the shirt that had taught lullabies.`,
   textHot: `Dawn arrived at the warehouse threshold like a reluctant witness. Will rebuilt the last hour in his notebook, and [player_name] felt him rebuild it in her body too, a pulse between her legs she had no business bringing to a smear.
 
-Soft reconstruction. His word. Fog held the pier district. Salt. Rust. Cho still said unidentified. The river charm was still only like. The bay silver was still only like.
+Soft reconstruction. His word. Fog held the pier district. Salt. Rust. Cho still said unidentified.
 
 "Rain after midnight, stopped before three," Will said, pen scratching. "Smear dilution. Cho decides if it's blood. Bleach missed the lip. Camera cable cut neat. Cigarette brand from the clerk kiosk. Not unique. Not proof. Still a sequence. Still enough to lean on Owen without inventing a funeral."
 

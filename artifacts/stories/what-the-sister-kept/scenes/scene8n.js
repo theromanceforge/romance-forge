@@ -14,7 +14,9 @@ Ellison's mouth tightened. "It equals optics. Sister-shaped interviews. Conferen
 
 "You asked for this. Testify. Make it useful. Or carry whatever you say here into Owen Vale's trial when that docket ripens. Family pressure and stepfathers' names have a way of becoming the next room after Internal finishes chewing a detective for wanting a sister."
 
-[player_name] tasted pier salt in memory. Seven years. Festival fog. Renny at sixteen. Remains still waiting in Dr. Lila Cho's patience upriver, and a silver charm still only like. Owen was still unnamed on any official page; her own pier sighting still pressed her tongue while the machine inspected Will for wanting her. The irony was thick enough to choke on.
+[player_name] tasted pier salt in memory. Seven years. Festival fog. Renny at sixteen. Remains still waiting in Dr. Lila Cho's patience upriver, and a silver charm still only like.
+
+Owen was still unnamed on any official page; her own pier sighting still pressed her tongue while the machine inspected Will for wanting her. The irony was thick enough to choke on.
 
 She spoke carefully, the recorder catching every breath. "Detective Akers treated the remains as a maybe when the city wanted a chyron. He kept Dr. Cho's pending sacred. He put me behind the line in the raid instead of using me as a costume badge. Soft nets existed because hard nets make pier people forget. Wanting him doesn't make the maybe false. Protecting him is why I'm in this chair. I'm trying not to confuse the two in a room with a recorder."
 
@@ -85,7 +87,7 @@ Will stood and wiped his mouth with the back of his hand, like a man finishing a
 
 "If you build a future, I'll sit through every proximity footnote smelling like you and answering like a professional," he said, his voice raw. He grazed her jaw with his knuckles.
 
-"Either verb keeps Renny a pointed finger and Cho's bones unnamed. Either verb leaves his old wound sealed tonight. Neither verb lets me pretend I am clean. Pick, [player_name]. The machine is waiting. So is my mouth." His phone buzzed—Ellison demanding posture language. [player_name] fixed her jeans with shaking hands and tasted toner and Will and unfinished justice. The copy room's clock jumped a minute like a small betrayal.
+"Either verb keeps Cho's bones unnamed. Either verb leaves his old wound sealed tonight. Neither verb lets me pretend I am clean. Pick, [player_name]. The machine is waiting. So is my mouth." His phone buzzed—Ellison demanding posture language. [player_name] fixed her jeans with shaking hands and tasted toner and Will and unfinished justice. The copy room's clock jumped a minute like a small betrayal.
 
 His hand found the small of her back, steadying, professional enough to deny if a camera blinked, and steered her toward the elevator that would return them to fluorescent judgment.
 

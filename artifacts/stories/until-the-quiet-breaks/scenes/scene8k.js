@@ -30,7 +30,7 @@ A delivery truck hissed past toward the freight yard. Inside the diner glass, th
 
 [player_name] thought of Clara on Willow with graphite on her fingers. She thought of fifteen years of practiced belief, and how Market Street had helped turn it into something close to civic virtue. Ending the quiet meant feeding the town something true. Surviving it was the hard part.
 
-John turned her gently until her back met the brick and his forehead met hers. Not kissing yet. "I stayed," he murmured. "I raised Clara beside these lights. I listened for a train. Now the train is here and the town is chewing. Do you want to stand in it with me at dawn? Or take my hand to the station and let a week teach Somerton to talk without using our throats? Either way hurts."
+John turned her gently until her back met the brick and his forehead met hers. Not kissing yet. "I stayed," he murmured. "I kept these lights burning. I listened for a train. Now the train is here and the town is chewing. Do you want to stand in it with me at dawn? Or take my hand to the station and let a week teach Somerton to talk without using our throats? Either way hurts."
 
 Rain thickened. Coffee steam drifted. Gold lettering fogged. Voss's shadow owned a corner of every ledger the town would suddenly remember. [player_name]'s pulse argued under John's thumb. Desire and dread shared her blood with the public noise.
 

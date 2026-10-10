@@ -67,7 +67,7 @@ The evidence stake wept ink: UNIDENTIFIED / PENDING ID. Will's notebook sagged, 
 
 "There is no us." A metal lie. Her thighs were slick under rain-cold clothes. "Call Cho. Speaker. Science. Now."
 
-Will catalogued the refusal like a lie he wanted to fuck true. Then a humorless laugh. "Witness declines romance. Demands forensics." He put Cho on speaker under his coat between them, close enough to smell soap and salt, far enough that the refused kiss stayed a bruise on the air.
+Will catalogued the refusal like a lie he wanted to fuck true. Then a humorless laugh. "Witness declines romance. Demands forensics." He put Cho on speaker under his coat between them.
 
 Cho, precise over lab noise: "Preliminary. Partial remains—still no hard ID. Age range keeps hope ugly. Charm consistent with bracelet type, not unique. Soil and debris timing contradict Owen Vale's across-town window. Soft contradiction. Enough to lean. Unidentified. Not named. Not Renny-confirmed."
 

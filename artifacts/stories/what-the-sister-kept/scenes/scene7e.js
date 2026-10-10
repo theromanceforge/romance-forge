@@ -16,7 +16,9 @@ Will's eyes flicked to [player_name]'s mouth and away. "Mara. She corrected the 
 
 "Akers won't save you from an ultimatum," Ellison went on, eyes back on [player_name]. "Owen's lawyers will call grief coercion. The press will call it a sister cracking. Internal will call it a detective who got too close to a family witness and forgot where the badge ends. I call it overdue weather. Harborwick leaks. Your half-truths already have feet. Flip, clean, chargeable, usable against Vale, or wear the charge yourself while I take the case somewhere your mouth can't soften it."
 
-Rain freckled the west glass. A foghorn rolled inland, low enough to feel in the sternum. [player_name] thought of Renny's hoodie still folded in a drawer across town: festival night, vanilla ghost, a bracelet missing one charm. She thought of Owen's butter-porch lies, and the jacketed shoulder she still couldn't give a face without becoming Ellison's favorite kind of liar. Attraction pressed stupidly under the pressure: Will's nearness, soap and salt, unfinished almost-kisses that had no business surviving into a captain's office with a CLEARANCE mug watching.
+Rain freckled the west glass. A foghorn rolled inland, low enough to feel in the sternum. [player_name] thought of Renny's hoodie still folded in a drawer across town: festival night, vanilla ghost, a bracelet missing one charm. She thought of Owen's butter-porch lies, and the jacketed shoulder she still couldn't give a face without becoming Ellison's favorite kind of liar.
+
+Attraction pressed stupidly under the pressure: Will's nearness, soap and salt, unfinished almost-kisses that had no business surviving into a captain's office with a CLEARANCE mug watching.
 
 "If I flip," [player_name] said, voice steady by force, "Owen goes hard. The house blows apart while science still says unidentified. You get clearance. Will gets a stepfather in a room. I get to be the hand that pulled the lever before anyone has earned a hard ID."
 

@@ -45,7 +45,7 @@ He stood. Coat. Notebook. Radio. Hope argued that Hale would be caught before da
 "Pick," he whispered. "The unfinished pier, or the cold stay. I hunt either way. Then I walk."`,
   textHot: `The side door had unlocked itself at the wrong minute, and Marcus Hale had become weather. [player_name] sat in a precinct chair that smelled like fear and vending-machine coffee, and her body still answered Will's last soft check with a pulse she refused to tidy.
 
-Will taped down gauze that wasn't tonight's wound and still felt like consequence. His eyes were already on the pier road east. His knuckles whitened around his notebook's spine. Ellison's radio assigned blame with a unit number. Cho's memo stayed careful: remains unidentified, charm maybe.
+Will taped down gauze that wasn't tonight's wound and still felt like consequence. His eyes were already on the pier road east. His knuckles whitened around his notebook's spine. Ellison's radio assigned blame with a unit number. Cho's memo stayed careful: remains unidentified, ID pending.
 
 "You stay," Will said, his voice sex-rough under the detective flatness. Hard enough that attraction climbed her spine. "I hunt. Hale's vanishing. Owen bought him minutes. I float backup. I lean on warehouses. I walk every fog until steel finds a throat, or an empty pier road finds me instead."
 

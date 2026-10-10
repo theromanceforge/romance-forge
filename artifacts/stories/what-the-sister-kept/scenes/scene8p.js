@@ -38,7 +38,7 @@ The festival speakers crackled through a ballad that had been popular the year R
 
 The smile, when it came, was fond and lopsided. "If you take the hospital dawn instead, we walk inland, and I hold your hand through CT footnotes and Ellison memos. The boards wait with Renny's poster for a dawn that might still come."
 
-Rain thickened into a mist that turned the lanterns into bruises. A foghorn spoke across the water. [player_name] looked at Renny's poster, at Will's mouth, at the boards under her boots. Could she love a badge after the system had failed Renny? Could he love the woman who'd kept the pier secret?
+Rain thickened into a mist that turned the lanterns into bruises. A foghorn spoke across the water. [player_name] looked at Renny's poster, at the boards under her boots. Could she love a badge after the system had failed Renny? Could he love the woman who'd kept the pier secret?
 
 "Cho won't name the remains because we kissed under lanterns," Will added. "What changes is whether dawn finds us having told each other the truth on these planks, or having chosen the hospital while the festival still smelled like sugar and grief." His phone buzzed in his pocket. He ignored it.
 

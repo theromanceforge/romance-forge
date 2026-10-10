@@ -38,7 +38,9 @@ Will paced once, coat dripping a dark coin of rain onto the floor, then stopped 
 
 "So, two ways," Will murmured. "Choose each other: break open the tip, the soft failure, the want, and walk out of here as something Ellison hates and I'll defend. Or take the raid call, shoot or don't shoot, as the pressure test. Warehouse ink, backup, no early push. Let consequence decide whether we survive the entry. Both leave your sister a question mark on a lab tray."
 
-He didn't kiss her. The badge cooled between them. Renny's hoodie waited on the chair like a held breath. Will's cracked knuckles flexed, choosing, for one more hour, to spend the fight on them instead of on Owen.
+He didn't kiss her. The badge cooled between them.
+
+Renny's hoodie waited on the chair like a held breath. Will's cracked knuckles flexed, choosing, for one more hour, to spend the fight on them instead of on Owen.
 
 "Clock," Will said softly. "Choose each other now, or take the raid shoot/don't-shoot call. Either way, obstruction already spoke. Choose the one you can live inside."`,
   textHot: `The obstruction fight didn't start with raised voices. It started with Will setting his badge on [player_name]'s kitchen table hard enough to make the salt shaker jump. The sound went through her like a slap and a caress at once.

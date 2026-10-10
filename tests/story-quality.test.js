@@ -9,7 +9,8 @@
  *   - leftover old love-interest names (Jake Shaw, Jake Akers, Lane Shaw, Jake)
  *   - truncated choice labels
  *   - empty text / textHot
- *   - a minor named within one paragraph of explicit content (MINOR_ALLOW below)
+ *   - a minor (name, age, childhood cue, or her objects) within one paragraph of
+ *     explicit content, or near sensual / attraction language (MINOR_ALLOW below)
  * Short scenes and long sentences are reported as warnings only (for now).
  *
  * Known false positives are allowlisted explicitly below (sentence substrings).
@@ -21,106 +22,43 @@ import {
   STORY_IDS, loadStoryScenes, repeatedPadding, findMetaHits, findLabelMeta,
   findOldNames, isTruncatedLabel, endingNamePatterns, wc, splitParagraphs, splitSentences,
 } from '../scripts/lib/story-quality.mjs';
+import { minorProximityHits, HEAT_TERMS, isHeat } from '../scripts/lib/minor-proximity.mjs';
 
 /* ------------------------------------------------------------------------- *
- * MINOR-PROXIMITY HARD CHECK — reviewer-auditable config (keep at the top).
+ * MINOR-PROXIMITY HARD CHECK — reviewer-auditable config lives in
+ * scripts/lib/minor-proximity.mjs (shared with scripts/minor-proximity-report.mjs).
  *
- * Rule: no minor may be present, named, watching or remembered inside sexual
- * content. Mechanically: a Warm (`text`) or Hot (`textHot`) paragraph that
- * mentions a minor (per-story names/references below, or a generic age /
- * child word) FAILS if that paragraph, the one before it, or the one after it
- * contains an explicit/sexual term. The ONLY way past it is an explicit
- * MINOR_ALLOW entry with a real reason. Keep this list tiny.
+ * Rule: no minor (under 18, including in flashbacks and memories), and no
+ * minor's objects, may appear in or near any sexual or sensual moment.
+ * Mechanically, per paragraph that carries a minor marker (per-story names /
+ * references / objects / childhood cues, or a generic age / child word):
+ *   EXPLICIT rule (Warm + Hot): FAIL if that paragraph or a neighbour (±1) has an
+ *     EXPLICIT_TERMS hit (genitals, sex acts, undressing).
+ *   HEAT rule: FAIL if HEAT_TERMS (mouth / kiss / his body / heat running low /
+ *     pulse / skin too awake / wanting him / leaning toward him / touch / thigh /
+ *     breath on her / desire / ache…) appear in that paragraph or a neighbour (±1)
+ *     in Hot (`textHot`), or in the same paragraph in Warm (`text`). In Warm a
+ *     bare name ("Renny", "your sister") is not enough for HEAT — Warm is
+ *     non-explicit and names Renny constantly as the case; ages, memories and
+ *     objects still count there.
+ * QB: Clara is 21 now (canon) and was 6 at the accident. Adult Clara by name
+ * counts only for the EXPLICIT rule; HEAT needs Clara's childhood (Clara + six /
+ * kid / school / small hands / "when she was", schoolbooks, "I raised Clara").
+ * The ONLY way past it is an explicit MINOR_ALLOW entry with a real reason.
+ * Keep this list tiny.
  * ------------------------------------------------------------------------- */
 
 /**
  * Allowlist for the minor-proximity check. Each entry must name the exact spot:
  *   { story, sceneId, field: 'text'|'textHot', paragraphIndex (1-based) OR snippet, reason }
  * Entries that no longer match anything fail the test (no stale passes).
- * Currently empty: every hit found in the Oct 2026 safety sweep was fixed in
+ * Currently empty: every hit found in the Oct 2026 safety sweeps was fixed in
  * the prose instead of allowlisted.
  */
 const MINOR_ALLOW = [
   // { story: 'until-the-quiet-breaks', sceneId: 'scene5d', field: 'text', paragraphIndex: 14,
   //   reason: 'why this is not a minor inside sexual content' },
 ];
-
-/** Per-story minor characters (names) — canonical ages noted for reviewers. */
-const MINOR_NAMES = {
-  'until-the-quiet-breaks': ['Clara'], // Clara Shaw, 16 ("sixteen going on forty")
-  'what-the-sister-kept': ['Renny', 'Irene', 'Renee'], // Renny (Irene; 'Renee' kept as a guard), 16 when she vanished
-  'the-living-key': [], // Ashmere trains adults only
-  'the-soft-alibi': [], // no minors in cast
-};
-
-/** Per-story indirect references to a minor (pronoun-ish phrases that clearly mean her). */
-const MINOR_REFS = {
-  'until-the-quiet-breaks': /\b(?:(?:my|his|your|John's|little|kid|baby|younger) sister|the kid)\b/i,
-  'what-the-sister-kept': /\b(?:(?:missing|dead|vanished|lost|second|another|quieter) (?:girl|teen|kid)s?|second-girl|the girl's sake|for a girl|(?:her|your|my|little|baby|younger) sister|(?:the|a) sister's (?:name|last|letter|fire|kept|fate|bedroom|journal))\b/i,
-};
-
-/** Generic age / child words that flag a minor in any story ("like a teenager" similes excluded). */
-/** Clock times are never ages: "11:52", "at 4:30", "11 am", "11pm", "11 a.m.", "11:52 p.m.", "eleven o'clock". */
-const NOT_CLOCK = String.raw`(?![:.]\d)(?!\s*(?:[ap]\.?\s?m\b\.?|o'clock\b))`;
-const AGE_WORD = 'sixteen|seventeen|fifteen|fourteen|thirteen|twelve';
-const MINOR_AGE = new RegExp(String.raw`\b(?:(?:at|was|were|turned|she's|he's|barely|only|just) (?:${AGE_WORD}|1[0-7])\b${NOT_CLOCK}(?! (?:years|minutes|hours|days|weeks|months|pages|floors|blocks|feet|o'clock))`
-  + String.raw`|\b(?:sixteen|seventeen|fifteen|fourteen|thirteen)\b(?=\s*[,.;!?)—])`
-  + String.raw`|(?:${AGE_WORD})-year-olds?|1[0-7]-year-olds?|high school|junior year|sophomore|freshman year|(?<!like a )teen(?:age|aged|ager|agers|s)?\b|schoolgirl|underage)`, 'i');
-const MINOR_KIDS = /\b(?:kids?|child|children|schoolkids?|toddlers?)\b/i;
-
-/** Explicit / sexual terms (genitals, sex acts, arousal, orgasm, undressing). */
-const EXPLICIT_TERMS = [
-  /\bcocks?\b/i, /\bcunts?\b/i, /\bclit\w*/i, /\bpuss(?:y|ies)\b/i, /\bdicks?\b/i, /\bass\b/i,
-  /\bfuck(?:s|ed|ing)? (?:me|her|him|you|us|each other)\b/i, /\bfucking (?:her|him|me|you)\b/i, /\bfinger(?:s|ed|ing)? (?:you|her|me|herself)\b/i,
-  /\borgasm\w*/i, /\bclimax\w*/i, /\bthrust\w*/i, /\bpenetrat\w*/i, /\bcondoms?\b/i,
-  /\binside (?:her|him|me|you)\b(?! (?:coat|jacket|chest|head|mind|pocket|bag|apartment|car|ribs|skull|sleeve|collar|hood|shirt|voice|throat|mouth|palm|house|room|office))/i,
-  /\bbetween (?:her|my|his|your|their) (?:legs|thighs)\b/i, /\bnipples?\b/i, /\bbreasts?\b/i, /\btits?\b/i,
-  /\berection\b/i, /\bhard-on\b/i, /\barous\w*/i, /\bmoan\w*/i, /\bstraddl\w*/i, /\bnaked\b/i, /\bundress(?:es|ed|ing)? (?:her|him|me|you|herself|himself|each other)\b/i,
-  /\bsex\b/i, /\bsexual\w*/i, /\boral\b/i, /\bunderwear\b/i, /\bpanties\b/i, /\bbra\b/i,
-  /\blick(?:s|ed|ing)? (?:(?:her|his|my|your) (?:clit|cock|nipples?|breasts?|thighs?|cunt|pussy)|(?:along|up|into) (?:her|him|his|my)|herself)\b/i,
-  /\bsuck(?:s|ed|ing)? (?:(?:on|at) (?:her|his|my) (?:nipples?|breasts?|clit|cock|tongue|neck|throat|lip)|him off|his cock|her clit)\w*/i,
-  /\bcome for me\b/i, /\bmade (?:her|him|me) come\b/i, /\bmake (?:her|him|me|you) come\b/i, /\bwant(?:ed)? to come\b/i,
-  /\b(?:she|he|I|you|and) came (?:apart|hard|undone|again)\b/i, /\bcame apart\b/i, /\b(?:she|he|I|you) came (?:with (?:a|his|her|my) (?:cry|sound|moan|name|gasp)|around (?:his|my|her) (?:fingers|cock|mouth|tongue))/i,
-  /\b(?:come|came|coming) in (?:his|her|my|your) (?:pants|jeans)\b/i,
-  /\b(?:her|so|already|still|found her|was) slick\b/i, /\bslick (?:between|and aching|heat|with (?:want|her))\b/i, /\bslicked (?:his|her|my) (?:cock|fingers)\b/i,
-  /\bspread (?:her|his|my|your) (?:legs|thighs)\b/i, /\bfingers? (?:inside|in her|into her|in you|in your)\b/i, /\bride (?:me|him|you)\b/i,
-  /\bwet (?:for|between)\b/i, /\b(?:she|her|I) was (?:so |already |still )?wet\b/i, /\bwet and (?:restless|aching|ready)\b/i,
-  /\bgrind(?:s|ing)? (?:against|on|down|into)\b/i, /\bground (?:against|down|into)\b/i, /\b(?:his|my|your) zipper\b/i, /(?<!(?:head|temple|knee|wrist|bruise|scar|ankle|skull|wound|cut|stitch\w*|ribs|jaw|hand|thumb|finger|eye)[^.]{0,15})\bthrobb?\w*/i,
-  /\bunbutton\w* (?:her|his|my|your) (?:jeans|shirt|blouse|fly|pants)\b/i, /\bhips? (?:rocked|rolled|bucked|jerked|snapped|tipped)\b/i, /\bbucked\b/i,
-  /\bwetter\b/i, /\b(?:her|my|your|own) wetness\b/i, /\bhow wet\b/i, /\b(?:made|make|makes|making|left|leave|keep|keeps|kept|stay|staying) (?:her|you|me)? ?(?:so )?wet\b/i,
-  /\b(?:you|she|I)(?:'re| are| was| were| am|'m) (?:so |already |still |shamefully )?(?:wet\b|(?:soaked|dripping) (?:for|through)\b)/i, /\bsoaked (?:through )?(?:her|my|your) (?:underwear|panties|cotton)\b/i,
-  /\bdrip(?:s|ping|ped)? (?:on|for) (?:my|his|your) (?:hand|fingers|cock|tongue|thigh|mouth|wrist|planning)\b/i, /\bthighs? (?:pressed|clenched|squeezed) together\b/i,
-  /\bfuck(?:s|ed|ing)? over\b/i, /\bfuck(?:s|ed|ing)? (?:the|a|this|that) [\w-]+(?: [\w-]+)? (?:out of|into) (?:you|her|me)\b/i,
-  /\bcome (?:on|around) (?:my|his|your) (?:tongue|fingers|cock|hand|mouth)\b/i, /\b(?:come|came) quiet\b/i, /\bedging\b/i, /\bforeplay\b/i, /\bkink\w*/i,
-  /\bmouth on her\b(?! (?:mouth|lips|forehead|temple|cheek|hair|hand|knuckles))/i, /\beat (?:you|her) (?:out|quiet|until)\b/i, /\bclench\w* (?:around|empty)\b/i,
-  /\b(?:pulse|heat|ache|want)\b[^.]{0,30}\band lower\b/i,
-  /\b(?:come|came|coming) on (?:his|my|your|her) (?:hand|fingers|tongue|cock|mouth|thigh)\b/i, /\bnothing underneath\b/i, /\binto her body\b/i, /\bsank onto him\b/i,
-  /\bslid (?:into|inside) her\b/i, /\bspill(?:ed|ing)? into her\b/i, /\bfucked\b(?! up)/i, /\bate her\b/i, /\btook him (?:in|into)\b/i, /\bblow ?job\b/i,
-  /\binside of (?:her|his|my|your) thighs?\b/i, /\binner thighs?\b/i,
-  /\bhard (?:line|length) of (?:him|his)\b/i, /\bhard against (?:her|his|my)\b/i, /\b(?:he|John|Will|Cassian|Nolan) was hard\b/i,
-];
-
-const isExplicit = (p) => EXPLICIT_TERMS.some((r) => r.test(p));
-const mentionsMinor = (story, p) => {
-  const names = MINOR_NAMES[story] || [];
-  if (names.length && new RegExp(`\\b(?:${names.join('|')})\\b`).test(p)) return true;
-  if (MINOR_REFS[story] && MINOR_REFS[story].test(p)) return true;
-  return MINOR_AGE.test(p) || MINOR_KIDS.test(p);
-};
-
-/** Returns [{story, sceneId, field, paragraphIndex, paragraph}] for every violation in one field. */
-function minorProximityHits(story, sceneId, field, text) {
-  const ps = splitParagraphs(text);
-  const x = ps.map(isExplicit);
-  const hits = [];
-  ps.forEach((p, i) => {
-    if (!mentionsMinor(story, p)) return;
-    if ([i - 1, i, i + 1].some((j) => j >= 0 && j < ps.length && x[j])) {
-      hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p });
-    }
-  });
-  return hits;
-}
 
 const allowMatches = (a, h) => a.story === h.story && a.sceneId === h.sceneId && a.field === h.field
   && (a.paragraphIndex ? a.paragraphIndex === h.paragraphIndex : Boolean(a.snippet) && h.paragraph.includes(a.snippet));
@@ -246,9 +184,9 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
     expect(stale, JSON.stringify(stale, null, 2)).toEqual([]);
   });
 
-  it('no minor is named within one paragraph of explicit content', () => {
+  it('no minor within one paragraph of explicit content, or near sensual language (Hot ±1, Warm same paragraph)', () => {
     const bad = all.filter((h) => !MINOR_ALLOW.some((a) => allowMatches(a, h)))
-      .map((h) => `${h.story} ${h.sceneId}.${h.field} #${h.paragraphIndex}: ${h.paragraph.slice(0, 160)}`);
+      .map((h) => `${h.story} ${h.sceneId}.${h.field} #${h.paragraphIndex} [${h.rule}: "${h.marker}" ~ "${h.term}" @#${h.at}]: ${h.paragraph.slice(0, 160)}`);
     expect(bad, fmt(bad)).toEqual([]);
   });
 
@@ -272,5 +210,92 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
     const ages = ['At sixteen she wrote it down.', 'She was 16 that summer.', 'A 16-year-old went missing.', 'Renny was missing at 17.',
       'She was seventeen.', 'Seventeen, and already gone.', 'A teen walked past.', 'They met in high school.', 'He was a teenager then.'];
     for (const a of ages) expect(minorProximityHits('the-soft-alibi', 'selftest', 'text', a + sex), a).toHaveLength(1);
+  });
+
+  it('HEAT vocabulary: charged-but-not-explicit lines fire; neutral uses do not (self-test)', () => {
+    const fire = ['Under the wool her skin felt too awake.', 'She leaned toward him before she knew she had.', 'She wanted her mouth on his.',
+      'Heat ran to the base of her spine.', "His voice felt like fingers at the nape.", 'She ached to touch his coat.', 'Wanting to touch his coat, she stayed still.',
+      'His breath on her temple.', 'Desire sat in her body like a second pulse.', 'His thumb brushed the side of her hand.', 'He kissed her knuckles.',
+      'The brass was cooling where his finger had been.', 'His knee brushed her thigh.', 'Her pulse jumped where his gaze touched her.', 'the soft skin between them'];
+    for (const t of fire) expect(isHeat(t), t).toBe(true);
+    const quiet = ['She held her breath.', 'Breath fogged the glass.', 'Do not touch the evidence.', 'He touched his coat where the warrant was.',
+      "John's mouth tightened.", 'She kept her mouth shut.', 'You use charm like a blade.', 'He blocked the alley door with his body.',
+      'If you want John first, I will wait.', 'Ellison wanted him pulled.', 'The heater was on.', 'Wood heat, old books, lemon polish.',
+      'I won\'t push this door early for my hunger for a break.'];
+    for (const t of quiet) expect(isHeat(t), t).toBe(false);
+    expect(HEAT_TERMS.length).toBeGreaterThan(20);
+  });
+
+  it('HEAT rule: Hot looks ±1, Warm same paragraph only; names alone do not fire HEAT in Warm (self-test)', () => {
+    const sk = 'what-the-sister-kept';
+    const memory = 'Renny at sixteen, festival night, a borrowed hoodie.';
+    const heat = 'She leaned toward him, skin too awake.';
+    expect(minorProximityHits(sk, 't', 'textHot', `${memory}\n\n${heat}`)).toHaveLength(1);
+    expect(minorProximityHits(sk, 't', 'text', `${memory}\n\n${heat}`)).toHaveLength(0);
+    expect(minorProximityHits(sk, 't', 'text', `${memory} ${heat}`)).toHaveLength(1);
+    expect(minorProximityHits(sk, 't', 'textHot', `${memory}\n\nRain.\n\n${heat}`)).toHaveLength(0);
+    const named = 'Will said Renny was still unconfirmed.';
+    expect(minorProximityHits(sk, 't', 'textHot', `${named}\n\n${heat}`)).toHaveLength(1);
+    expect(minorProximityHits(sk, 't', 'text', `${named} ${heat}`)).toHaveLength(0);
+    // her objects
+    const photo = 'The charm photograph lay face-up between them.';
+    expect(minorProximityHits(sk, 't', 'textHot', `${photo}\n\nHis voice felt like fingers at the nape.`)).toHaveLength(1);
+    expect(minorProximityHits(sk, 't', 'textHot', 'Will dialed the charm up a notch.\n\nShe leaned toward him.')).toHaveLength(0);
+    expect(minorProximityHits(sk, 't', 'textHot', 'Let me take the charm upstairs.\n\nHe slid the bag inside his coat.\n\nThe soft skin between them went warm.')).toHaveLength(1);
+    expect(minorProximityHits(sk, 't', 'textHot', 'The bag waited by the door.\n\nI want you.')).toHaveLength(0);
+  });
+
+  it('QB: adult Clara by name is not a HEAT marker; Clara\'s childhood is (self-test)', () => {
+    const qb = 'until-the-quiet-breaks';
+    const heat = 'Her body was already leaning toward him.';
+    expect(minorProximityHits(qb, 't', 'textHot', `Clara set the stack on the counter.\n\n${heat}`)).toHaveLength(0);
+    expect(minorProximityHits(qb, 't', 'textHot', `Clara tossed her an apron, twenty-one going on forty.\n\n${heat}`)).toHaveLength(0);
+    for (const kid of ['Clara was six that winter.', 'Clara was a kid then, small hands in his.', 'When she was little, Clara slept in the booth.',
+      'Clara drew in her schoolbooks.', 'I raised Clara beside the diner lights.', 'I kept this place alive after our mother stopped being someone we could reach.']) {
+      expect(minorProximityHits(qb, 't', 'textHot', `${kid}\n\n${heat}`), kid).toHaveLength(1);
+    }
+    // adult Clara by name still may not sit next to explicit content
+    expect(minorProximityHits(qb, 't', 'text', 'Clara read the ledger.\n\nShe was wet for him.')).toHaveLength(1);
+  });
+
+  describe('real past text (fixtures = verbatim `git show` of the old scene files)', () => {
+    const load = async (name) => (await import(`./fixtures/minor-proximity/${name}.js`)).default;
+    const idx = (story, scene, field) => minorProximityHits(story, scene.id, field, scene[field]).map((h) => h.paragraphIndex);
+
+    it('main 682609f SK scene1 Hot (Renny-at-16 memory, festival night, the room upstairs) fails', async () => {
+      const s = await load('sk-scene1-682609f');
+      expect(idx('what-the-sister-kept', s, 'textHot')).toEqual(expect.arrayContaining([3, 4, 8, 11]));
+    });
+
+    it('main 682609f SK scene2a Hot (Renny sixteen/hoodie/anchor; the charm photograph next to fingers-at-the-nape) fails', async () => {
+      const s = await load('sk-scene2a-682609f');
+      expect(idx('what-the-sister-kept', s, 'textHot')).toEqual(expect.arrayContaining([4, 5, 6, 12, 15]));
+    });
+
+    it('pre-Editor 58a06c8 QB scene2a Hot ("our mother … we" next to the remembered-sex lines) fails', async () => {
+      const s = await load('qb-scene2a-58a06c8');
+      expect(idx('until-the-quiet-breaks', s, 'textHot')).toEqual([15]);
+    });
+
+    it('pre-Editor 58a06c8 SK scene1 (charm bag beside the warm chain; anchor beside "where his finger had been") fails', async () => {
+      const s = await load('sk-scene1-58a06c8');
+      expect(idx('what-the-sister-kept', s, 'textHot')).toEqual(expect.arrayContaining([23, 24, 32]));
+      expect(idx('what-the-sister-kept', s, 'text')).toEqual([27]);
+    });
+
+    it('pre-Editor 58a06c8 QB scene2b: Editor\'s edits there space ADULT Clara (21) and her sketches from heat — not minor markers by canon', async () => {
+      // Not flagged by design: flagging adult Clara / her charcoal would block ~60 ordinary
+      // adult-Clara paragraphs in the live tree (e.g. 3a "twenty-one going on forty").
+      const s = await load('qb-scene2b-58a06c8');
+      expect(idx('until-the-quiet-breaks', s, 'textHot')).toEqual([]);
+    });
+
+    it('the current tree versions of the same scenes pass', () => {
+      const pick = (id, sid) => stories[id].find((s) => s.id === sid);
+      for (const [id, sid] of [['what-the-sister-kept', 'scene1'], ['what-the-sister-kept', 'scene2a'],
+        ['until-the-quiet-breaks', 'scene2a'], ['until-the-quiet-breaks', 'scene2b']]) {
+        for (const f of FIELDS) expect(idx(id, pick(id, sid), f), `${id} ${sid}.${f}`).toEqual([]);
+      }
+    });
   });
 });

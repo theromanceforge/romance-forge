@@ -141,7 +141,7 @@ She could feel his cock through denim, thick and insistent against her hip. He d
 
 She looked at the dark glass down the hall. At his mouth. At the evidence bag waiting in his coat for the wire.
 
-Her body wanted one answer. Her sister's map wanted another. She stood in the alcove wet and unfinished, his hand spread on her back, and tried to decide which hurt would keep Renny reachable.`,
+Her body wanted one answer. The case wanted another. She stood in the alcove wet and unfinished, his hand spread on her back, and tried to decide which hurt she could live with.`,
   choices: [
     { id: "scene9e", text: "Clerk caught off the wire", textHot: "Clerk caught off the wire" },
     { id: "scene9a", text: "Carry the wire into full testimony", textHot: "Carry the wire into full testimony" }

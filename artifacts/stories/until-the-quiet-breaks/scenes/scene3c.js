@@ -62,7 +62,7 @@ She tasted metal and old anger and a pity she didn't trust. Under it, shameless,
 
 Desire didn't belong here. It lived anyway, a second fire under the grate. John kept walking through Henry's sentences like a man crossing a diner floor toward her, and her body kept answering yes before her ethics finished the ledger.
 
-"John has lived with a version of that night that never fit," Henry went on. "Your face on the station steps. My hand on your shoulder. He tried to make the pieces fit while he ran the diner and raised Clara. I told myself I was sparing him. What I spared him was the chance to know why the woman he wanted looked at him like a door he wasn't allowed to open." His voice thinned. "He wanted you. God help me, I knew. I sent you away anyway."
+"John has lived with a version of that night that never fit," Henry went on. "Your face on the station steps. My hand on your shoulder. He tried to make the pieces fit while he ran the diner and held the family together. I told myself I was sparing him. What I spared him was the chance to know why the woman he wanted looked at him like a door he wasn't allowed to open." His voice thinned. "He wanted you. God help me, I knew. I sent you away anyway."
 
 Soft footsteps. Clara stood in the kitchen doorway, sketchbook hugged to her chest, charcoal on her knuckle. She didn't apologize for listening. Her gaze flicked over [player_name]'s rain-dark coat and the flush at her throat, reading the room the way she read margins.
 
@@ -84,7 +84,7 @@ His gaze went to Clara, whose chin lifted. "Or doubt every word. You've earned i
 
 Clara stepped fully into the room. Her margins were crowded with the blue door, rain, hands, and more than once John's mouth in profile.
 
-"I know where he tucked the rest," she said. "False panel in the desk. Envelope taped under the bottom drawer. The schoolbook he thought was only mine. If you want the map instead of his speech, I'll give it to you. If you want John first, I'll wait. Another hour won't kill me. It might kill the tidy version. Good." A ghost of a smile. "And he's been wiping the same stretch of counter since dusk. Like a man waiting for a woman, not a rumor."
+"I know where he tucked the rest," she said. "False panel in the desk. Envelope taped under the bottom drawer. The sketchbook he thought was only mine. If you want the map instead of his speech, I'll give it to you. If you want John first, I'll wait. Another hour won't kill me. It might kill the tidy version. Good." A ghost of a smile. "And he's been wiping the same stretch of counter since dusk. Like a man waiting for a woman, not a rumor."
 
 The diner's closing hour beat in [player_name]'s bones like a second clock. She pictured walking into that steam with Henry's confession warm on her tongue and her body already half-undone. Open hands on John's chest, or open hands offering paper. Either way close enough to smell his skin.
 

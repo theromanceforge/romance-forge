@@ -52,7 +52,7 @@ John spread the remaining pages. Bank slips. A faded envelope addressed to an ex
 
 John's hand found the edge of the table, knuckles pale. He didn't touch her face. The not-touching roared louder than contact.
 
-"Justice," he said, tasting the word like burnt coffee. "I want Henry to say the ugly line without softening it. I want Voss's name spoken where Clara can hear it, so she stops drawing ghosts in schoolbook margins. I want you—" He stopped. Restarted. "I want you in the room when it happens. Not as the exile who comes back for sentencing. As the woman who carried the debt's shadow and came back anyway."
+"Justice," he said, tasting the word like burnt coffee. "I want Henry to say the ugly line without softening it. I want Voss's name spoken where Clara can hear it, so she stops drawing ghosts in the margins. I want you—" He stopped. Restarted. "I want you in the room when it happens. Not as the exile who comes back for sentencing. As the woman who carried the debt's shadow and came back anyway."
 
 Her ribs ached with how badly she wanted his mouth, and how completely the papers refused to become an excuse. "Noon is public enough to keep him from inventing another draft," she said. "Asking you what justice looks like first is private enough that Clara's circles don't turn into my crusade alone."
 

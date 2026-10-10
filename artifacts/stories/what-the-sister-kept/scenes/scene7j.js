@@ -81,9 +81,9 @@ His free hand cupped her nape. "Early entries leave ashes. This meet wasn't earl
 
 He zipped her halfway and adjusted her collar over the pack, scar white under the dash light. Rain ran down the windshield. Upriver, Cho's tray still had no name on it.
 
-[player_name] tasted rain on her lip where his mouth had almost been and kept the zipper one tooth short because he had asked without asking. Missing charm. Unidentified bones. Owen free enough to warn someone. Survive the fail, or take the chain public. Neither door would let her pretend thin ice had been soft.
+[player_name] tasted rain on her lip where his mouth had almost been and kept the zipper one tooth short because he had asked without asking. Unidentified bones. Owen free enough to warn someone. Survive the fail, or take the chain public. Neither door would let her pretend thin ice had been soft.
 
-Ellison's unread texts burned in Will's pocket like a second lighter. The silver bracelet gap ached. Will waited without softening, mic pack still warm against [player_name]'s sternum, the unfinished kiss still the sharpest hook in the van while wire-fail cooled into either regroup or a public storm she could already taste on her own lip beside his thumb's ghost.
+Ellison's unread texts burned in Will's pocket like a second lighter. Will waited without softening, mic pack still warm against [player_name]'s sternum, the unfinished kiss still the sharpest hook in the van while wire-fail cooled into either regroup or a public storm she could already taste on her own lip beside his thumb's ghost.
 
 He held the evidence bag open while she peeled the mic pack free with shaking hands. "Survive the fail and regroup," he said, "or take the SIM chain public before Owen finishes warning the clerk."`,
   choices: [

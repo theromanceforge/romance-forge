@@ -49,7 +49,7 @@ Will's jaw flexed. Cracked knuckles whitened on his pen. The wound showing in hi
 
 "I won't tear the jacket off you for a letter," he said. "I also won't pretend I can't tell how much keeping a secret steadies you. Or how much it scares you that I know. You're holding on to the lie as hard as you're holding on to her. That's going to wreck my sleep and my judgment both."
 
-Heat flooded her face. When she said pier, the yellow tape came back: the festival night, the chain-link, the silhouette she'd refused to name for seven years. Will flattened his free hand on the carpet beside her knee, fingers spread, not touching. She leaned toward the warmth of it before she caught herself.
+Heat flooded her face. When she said pier, the yellow tape came back: the chain-link, the silhouette she'd refused to name for seven years. Will flattened his free hand on the carpet beside her knee, fingers spread, not touching. She leaned toward the warmth of it before she caught herself.
 
 "Easy," he murmured, without looking up from the map. The word wasn't easy at all. It was a hand on the back of her neck without the hand, a promise that if she asked, he'd stop being a detective for one breath. She tasted salt where she'd bitten her lip. When she leaned to point at a pencil X, her shoulder brushed his upper arm, and they both went still.
 

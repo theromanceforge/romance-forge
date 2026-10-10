@@ -59,7 +59,7 @@ Henry spoke. Ice, whiskey, Voss, her yes at twenty, the papers. John listened li
 
 She could wait outside and trust him to return. Shake in the rain, keep her hands to herself, believe he could face his uncle without her pulse holding him up. Then let him fuck the reckoning out of both of them against the porch post or the blue door. Or she could interrupt if the silence lasted too long. Knock, walk in wet and angry, and refuse to let two men bury grief in a room that locked her out.
 
-John's chair scraped. He stood. "[player_name] stood apart so I could hate you without using her as a buffer," he told Henry. "I rebuilt a diner around the wound you buried. I raised Clara. I waited for a train. You get to match your mouth to the papers. I'm not asking for a forgiveness script."
+John's chair scraped. He stood. "[player_name] stood apart so I could hate you without using her as a buffer," he told Henry. "I rebuilt a diner around the wound you buried. I kept the lights on. I waited for a train. You get to match your mouth to the papers. I'm not asking for a forgiveness script."
 
 Henry looked toward the porch, toward her. [player_name] did not hide. She let him see the rain on her mouth, the open coat, the way John's claim still lived in how she stood. "If she comes in, I won't hide anything," Henry said. "If she stays out, the porch isn't exile. The quiet's already broken."
 
