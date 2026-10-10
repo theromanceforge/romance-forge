@@ -2,7 +2,7 @@ export default {
   id: "scene2b",
   layer: 2,
   title: "Eggs in the Snow",
-  text: `Gideon took the Winchester off its pegs and went out the back without a word, and [player_name] lifted the bar.
+  text: `Gideon heeled the cellar trap shut, took the Winchester off its pegs and went out the back without a word, and [player_name] lifted the bar.
 
 The man on the step had his fist up for a fourth knock. He lowered it. He wore a sheepskin coat with a deputy's star pinned to the lapel, and his mustache had frozen into two stiff points.
 
@@ -38,7 +38,7 @@ The hens roosted in a lean-to built against the horse barn, under the hay door. 
 
 When she came out, she let her eyes go up once.
 
-The hay door above her stood open a hand's width. Nothing showed in the gap but dark, and then, when the light caught it, a short line of blued steel.
+The hay door above her stood open a crack. Nothing showed in the gap but dark, and then, when the light caught it, a short line of blued steel.
 
 She looked down at her eggs.
 
@@ -70,7 +70,7 @@ She straightened with the broken egg in her palm. Gentry was watching her hands.
 
 "At the barn."
 
-Ashby turned his head and spat in the snow. "There's a word for him in Lodestone. I won't say it in front of a lady." He swung up onto the gray. "You want to keep your door barred, Mrs. Gage. Glass is going."
+Ashby turned his head and spat in the snow. "There's a word for him in Lodestone. I won't say it in front of a lady." He swung up onto the gray. "You want to keep your door barred, Mrs. Gage. Weather's turning."
 
 "I always do."
 
@@ -88,7 +88,7 @@ The hay door swung open above her. Gideon came down the outside ladder one-hande
 
 "I've had practice."
 
-"I watched you take that bill out of his hand. I've seen men under oath do worse." He didn't say it like praise. He said it like a man noting a fact he'd have to account for later. "Gentry knew you."
+"I watched you take that bill out of his hand. I've seen men under oath do worse." It wasn't praise. It sounded like a man entering a figure he would have to answer for later. "Gentry knew you."
 
 "He wasn't sure."
 
@@ -104,10 +104,10 @@ The folded paper was sewn into the lining of her valise, the one thing besides h
 
 "Because a man doesn't pay a thousand dollars for a woman he can buy back for five hundred," Gideon said. "He pays it for something she knows." He kept his eyes on hers. "I'd like to hear it before Kimbrough does."
 
-The dogs lay down in the snow at her feet. Down the lane, the riders were already gone into the dusk, and the light was going after them.`,
-  textHot: `The Remington slid a half inch down her thigh as she went down the step, and [player_name] felt it go, cold metal warming against her, held by nothing but a garter and her nerve.
+The dogs lay down in the snow at her feet. Behind the barn the creek trail ran north under the drifts, and indoors her valise sat where she had left it, its lining sewn shut. Gideon stood beside her with the rifle and let her be the one to speak.`,
+  textHot: `The Remington slid a half inch down her thigh as she lifted the bar, and [player_name] felt it go, cold metal warming against her, held by nothing but a garter and her nerve.
 
-Behind her the back door had closed on Gideon and the Winchester. In front of her stood a deputy with his fist still raised for a fourth knock.
+Behind her the cellar trap was shut and the back door had closed on Gideon and the Winchester. In front of her stood a deputy with his fist still raised for a fourth knock.
 
 "Evening," she said. "Mr. Pruett's at the barn. Coffee's on the stove. I've got hens to see to."
 
@@ -137,9 +137,9 @@ She ducked into the hen lean-to under the hay door. Dark, close, sharp with stra
 
 When she came out she lifted her eyes, only once.
 
-The hay door above her stood open a hand's width. In the gap, when the last light found it, a line of blued steel.
+The hay door above her stood open a crack. In the gap, when the last light found it, a line of blued steel.
 
-She felt it before she reasoned it out. A place between her shoulder blades went warm, as if a palm had settled there. He was up in the dark with the rifle across his knee, and he was watching every inch of her, and the gun on her thigh suddenly felt like a secret the two of them were keeping.
+A place between her shoulder blades went warm before she had reasoned anything out, as if a palm had settled there. He was up in the dark with the rifle across his knee, and he was watching every inch of her, and the gun on her thigh suddenly felt like a secret the two of them were keeping.
 
 The man in the buffalo coat walked his horse over. Close up, he was younger than his coat. Pale eyes.
 
@@ -157,7 +157,7 @@ Her knees wanted to lock. She made them soft.
 
 "Lon forgets to tell folks the other half," Gentry went on. "County pays five hundred, and Bligh don't care which way she comes in. Mr. Stroud put up a thousand of his own. Alive. Not a mark on her. He was particular about that."
 
-Her skin crawled. It went from her scalp down her arms and along her back in one cold wave, and her fingers opened on their own. A frozen egg dropped to the crust and split in two clean halves, the yolk a yellow stone.
+Cold went down her back in one wave, and her fingers opened on their own. A frozen egg dropped to the crust and split in two clean halves, the yolk a yellow stone.
 
 "They freeze in the nest," she said, and bent for it, and felt the derringer bite.
 
@@ -165,7 +165,7 @@ A thousand dollars. Her father's note had been nine. He didn't want her dead. He
 
 Gentry was watching her hands.
 
-Ashby asked where Pruett was, spat in the snow when she said the barn, and mounted the gray. "Keep your door barred, Mrs. Gage. Glass is going."
+Ashby asked where Pruett was, spat in the snow when she said the barn, and mounted the gray. "Keep your door barred, Mrs. Gage. Weather's turning."
 
 "Mr. Kimbrough's at Lodgepole station," Gentry said. "He'll come up this way himself when the weather lets him. I expect I'll be with him." His eyes went to the broken egg. "I like eggs."
 
@@ -181,7 +181,7 @@ Gideon came down the loft ladder one-handed with the Winchester in the other. He
 
 "I've had practice."
 
-"I watched you take that bill out of his hand. I've seen men under oath do worse." His eyes went down once, to where her free hand had come to rest flat against her skirt, over the gun. They stayed there a heartbeat. Then they came back up to her face, and she knew that he knew, and the knowing went through her hot.
+"I watched you take that bill out of his hand. I've seen men under oath do worse." His eyes went down once, to where her free hand had come to rest flat against her skirt, over the gun. They stayed there a heartbeat. Then they came back up to her face. He had found the gun with his eyes, through wool and petticoat, and the heat of that went all the way through her.
 
 "Gentry knew you," he said.
 
@@ -197,7 +197,7 @@ The paper was sewn into the lining of her valise, the one thing besides the gold
 
 "A man doesn't pay a thousand for a woman he can buy back for five hundred," Gideon said. "He pays for what she knows."
 
-He didn't move. He didn't reach. The gun had slid down her thigh again, warm now, warm as skin, and the light was going down the lane after the riders.`,
+He didn't move. He didn't reach. The gun had slid down her thigh again, warm as skin. Indoors the valise held its sewn seam. Beyond the barn the creek trail went north into the dark, and his eyes stayed on her mouth, waiting for it to say something true.`,
   choices: [
     { id: "scene3c", text: "Show Gideon the paper you carried out of Lodestone", textHot: "Take him to your valise and open the lining in front of him" },
     { id: "scene3d", text: "Fill a flour sack and start north on foot before dark", textHot: "Fill a flour sack and walk north with his eyes on your back" }

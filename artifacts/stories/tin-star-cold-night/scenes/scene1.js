@@ -4,7 +4,7 @@ export default {
   title: "Kindling",
   text: `The handbill had her face on it, cut in wood from her wedding portrait, and Gideon Pruett was using it to light the stove.
 
-He squared the match first, shaving the head flat with his pocketknife before he struck it on the lid. The flame took the corner of the paper, ran up through MRS. LYMAN STROUD, stalled on WANTED FOR MURDER, and found her chin.
+He squared the match first, shaving the head flat with his pocketknife before he struck it on the lid. The flame took the corner of the paper, climbed through WANTED FOR MURDER, and found her chin.
 
 He closed two fingers on the fire and pinched it out. Those were the fingertips the cold had taken from him once and given back shiny.
 
@@ -26,7 +26,7 @@ At the gate, one rider leaned from the saddle to work the chain. The dogs had go
 
 "I told her he died."
 
-"He gets a good deal of mail for a dead man."
+"He turns up in a good deal of mail for a dead man."
 
 The riders came up the lane at a lope, with the dogs ragged at their stirrups. Gideon went to the window. He didn't wipe the frost. He breathed a hole in it and put one eye to the hole.
 
@@ -34,7 +34,7 @@ The riders came up the lane at a lope, with the dogs ragged at their stirrups. G
 
 She knew the name Kimbrough. Everybody in Lodestone knew it the way they knew which dog bit.
 
-Hooves crossed the frozen yard, loud as dropped crockery. Saddle leather creaked. A man laughed at something, and boots hit the step outside and stamped, a yard of pine from where she stood.
+Hooves crossed the frozen yard, loud as dropped crockery. Saddle leather creaked. A man laughed at something, and boots hit the step outside and stamped, a yard from where she stood.
 
 Gideon dropped the bar across the door. He checked it, and then he checked it again, as though the first time didn't count.
 
@@ -86,7 +86,7 @@ Outside, a horse blew. Ashby said something to the other man, and the other man 
 
 He held out his hand toward the open trap. Not to take her arm. Only to show her the ladder, the top rung pale where boots had worn the dust off it.
 
-She looked at the black square in the floor, and at the bar across the door, and at the man between them, who had burned her face to light a fire and then put it out with his bare fingers. The basket handle bit into the crook of her arm.
+She looked at the black square in the floor, then at the barred door with a deputy's breath on the other side of it. The basket handle bit into the crook of her arm.
 
 The knock came. Three times, flat-handed, patient, on the other side of an inch of pine.`,
   textHot: `Her face went into the stove headfirst, and Gideon Pruett, who never wasted a match, reached in after it.
@@ -111,15 +111,15 @@ At the gate, a rider leaned out of the saddle to work the chain. Her pulse came 
 
 "I told her my husband died."
 
-"He sends a good deal of mail for a dead man."
+"He turns up in a good deal of mail for a dead man."
 
 The riders came up the lane at a lope. Gideon went to the window, breathed a hole in the frost and put his eye to it. With his back turned she could finally fill her lungs. Her shoulders came down. Her hands came out of the apron, damp.
 
 "Lon Ashby," he said to the glass, and the name went flat in his mouth. "Deputy sheriff. The other's in a buffalo coat. Kimbrough's kind of saddle."
 
-Kimbrough. Her stomach drew tight on the name.
+Kimbrough. In Lodestone people lowered their voices for that name, and she found she had lowered her breathing.
 
-Hooves struck the frozen yard. A man laughed. Boots hit the step and stamped, a yard of pine away, and she felt each stamp come up through the floorboards into the soles of her feet.
+Hooves struck the frozen yard. A man laughed. Boots hit the step and stamped, a yard from her, and she felt each stamp come up through the floorboards into the soles of her feet.
 
 Gideon dropped the bar. He tested it, then tested it again.
 
@@ -131,7 +131,7 @@ He crossed the kitchen in three strides, and the boards flexed under her with ea
 
 "Down," he said.
 
-She stayed where she was. So he came to her instead. Close. Not touching. Close enough that his breath, coffee and woodsmoke, stirred the loose hair at her temple. Her skin knew to the inch how far away he was. A hand's width. Less.
+She stayed where she was. So he came to her instead. Close, not touching, near enough that his breath, coffee and woodsmoke, stirred the loose hair at her temple. Her skin knew to the inch how far away he was. Four inches. Less.
 
 "Mrs. Gage." He said it low, like a name he was keeping for her. "Get under the floor."
 

@@ -84,7 +84,7 @@ Boots went to the door. They stopped there.
 
 The door shut. The bar went down. Out in the yard, the dogs started up again, then trailed off as the horses went down the lane, and the sound of them thinned to nothing on the frozen ground.
 
-She sat with the basket in her lap and did not move. Above her, Gideon kept as still. She thought he might be listening to the lane. She thought he might simply be sitting there with the word Ashby had left on the table.
+She sat with the basket in her lap and did not move. Above her, Gideon kept as still. He might have been listening to the lane. She thought it more likely he was sitting there with the word Ashby had left on the table.
 
 The chair lifted at last. The rug went back. The trap opened, and stove light fell into the cellar in a square, and his face came into it, upside down and unreadable.
 
@@ -98,10 +98,10 @@ He went to the door and checked the bar. Then he checked it again.
 
 Ashby's handbill lay on the table beside the coffee mill, her wooden face looking at the ceiling. Two cups, two plates, a pan of black biscuits. He had lied to a deputy with her under his chair, and he had not asked her one thing, and he was not going to. She could see that in his back.
 
-She owed him for it. She could feel the size of the debt the way she felt the cold still in her skirts.
+She owed him for it. She could feel the size of the debt, and it was not small.
 
-Dust was in her hair. The glass by the door had fallen again. And in her mouth, both at once, were a lantern swinging in the snow and a dead man's name she had never heard until tonight.`,
-  textHot: `The trap came down a hand's width above her face, and she put both palms flat against it before she had decided to.
+Dust was in her hair, and the cellar cold was still in her skirts. She had told no one in three weeks about the lantern in the snow. He had a dead man of his own now, named out loud in his kitchen, and his back to her, and his hand still on the bar.`,
+  textHot: `The trap came down an inch above her face, and she put both palms flat against it before she had decided to.
 
 [player_name] hung on the third rung in the dark. The boards were rough under her hands and still warm from the kitchen. Through them she felt the rag rug slide back into place, felt it settle, and then felt the chair. Its four legs bit down. A man's weight came onto it, square over the trap, square over her hands.
 
@@ -189,9 +189,9 @@ He let go first. Not fast. Exactly.
 
 He went and checked the bar. Then he checked it again, and stood with his palm on the wood, and did not turn around.
 
-Her hand was still warm in the shape of his. Her palms still held the grain of the boards, and the memory of his weight pressed down into them, and of the lie he'd sent through them as easy as breathing. He had not asked her a single thing. He was not going to ask.
+Her hand was still warm in the shape of his. Her palms still held the grain of the boards where his weight had pressed down on them, and the lie he had sent through the wood as level as a plumb line. He had not asked her a single thing.
 
-The glass by the door had fallen again. Grit was in her hair. She owed him a lie now, and the debt sat in her body like heat that had nowhere to go, and in her mouth, both at once, were a lantern in the snow and a dead man's name.`,
+Grit was in her hair. She owed him a lie now, and the debt sat low in her body like heat that had nowhere to go. Across the kitchen his shoulders had not come down since Ashby said the name. Hers would not come down until somebody in this room told the truth first.`,
   choices: [
     { id: "scene3a", text: "Sit him down and tell him what you saw on your wedding night", textHot: "Go to him at the door and tell him what you saw from the landing window" },
     { id: "scene3b", text: "Ask him who Jory Lund was before you give him a word of your own", textHot: "Lay your hand on the bar beside his and ask him who Jory Lund was" }
