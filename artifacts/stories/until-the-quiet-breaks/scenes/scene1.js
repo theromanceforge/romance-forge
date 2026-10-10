@@ -3,50 +3,142 @@ export default {
   layer: 1,
   title: "Somerton Station",
   art: "/art/until-the-quiet-breaks/scene1.png",
-  text: `The train sighed into Somerton as if the town had been holding its breath for fifteen years and had only now remembered how to exhale. Rain silvered the slate roofs. The platform boards were dark with water. The air smelled of wet iron, of coal dust from a freight that never quite left the yard, and of boxwood carried down from Willow Lane on a wind that knew her name.
+  text: `The mail sack came off the four-ten a second before [player_name] did, and it landed at the feet of the one woman in Somerton she had hoped to slip past.
 
-[player_name] stepped down with Henry's letter folded soft in her coat pocket. Three pages of careful handwriting never quite said come home, only I thought you should know. She had read it on the train until the words blurred and the paper took the heat of her palm.
+Mae from the post office straightened with the sack hugged to her chest. Rain ran off the brim of her plastic hood. She looked at the suitcase, then the good wool coat, then the face, and her mouth opened the way it used to over fresh news at her counter.
 
-He wrote of weather. He wrote of the diner's blue door sticking again in the damp. He wrote of Clara sketching in the margins of old schoolbooks, as if the past could be redrawn if one pressed hard enough with charcoal. He did not write the thing that made her buy the ticket. He only left a silence large enough to walk into, and she had walked.
+"[player_name]," Mae said. "Well. Lord."
 
-Fifteen years. She had been twenty the last time these boards took her weight. John had been twenty with rain in his hair, waiting out his shift on the station steps: stubborn chin, grey eyes already practicing the stillness of men who stay. She had loved him in the unfinished way of people who believe they have time.
+"Hello, Mae."
 
-She had left anyway. She had believed silence would protect him from a truth Henry asked her to carry alone. It was a winter truth about debts and an accident and a father's death that Somerton still refused to say aloud.
+"Fifteen years, and you come in on the mail train." Mae hitched the sack higher. "Does John know?"
 
-Somewhere beyond the square, the old Shaw house waited under wet eaves, woodsmoke ghosting from its chimney like a habit. Market Street waited too. There was the diner with the cracked counter stool John never replaced, coffee steam on the windows, fryer oil and pie spice braided into the rain. There was the blue door that stuck in damp weather the way loyalty sticks: awkward, faithful, unwilling to swing easy.
+Behind [player_name], the carriage doors thumped shut. The train pulled out and took its noise with it, and the platform went quiet enough to hear rain on the slate roof of the ticket office. Coal dust. Wet iron. Under both, faint as gossip, the boxwood that grew along Willow Lane.
 
-Henry would be at Willow Lane with his careful eyes and his late courage. John would be at the diner with work-rough hands and questions he had learned not to ask in public. Clara, John's younger sister, restless and sharp-eyed, might be in either place or neither, hunting the paperwork that had finally made Henry pick up a pen.
+"He doesn't," Mae decided. She looked delighted, then a little ashamed of it, which was more than most of Somerton would manage. "So it's Henry's doing. That letter. I franked it myself, a week ago Tuesday. He stood at my window till it went down the slot, like he thought it might climb back out."
 
-[player_name] touched the letter through her coat. The afternoon still belonged to her. She could walk toward the man she had almost been brave enough to love, or toward the uncle who had taught her that some truths were kinder left unnamed. Neither path was soft. Both led through the same rain.
+Ten seconds home, and the town already had the shape of it.
 
-The station clock clicked a minute forward, impatient with her. A porter wheeled a squeaking cart past. Somewhere a dog barked once and thought better of it. Somerton did not look surprised to see her. It looked as if it had been practicing this face for her return: slate-wet, watchful, ready to open whichever door she tried first.
+"It was a kind letter," [player_name] said.
 
-She lifted her suitcase. The quiet around her was not empty. It was waiting to break.`,
-  textHot: `Rain found her mouth first, cool on her lips as the train doors parted, and Somerton rushed in after it. Wet iron. Coal dust. Boxwood from Willow Lane. The low sweet rot of autumn leaves mashed into the platform boards. Fifteen years collapsed into one damp inhale, and her pulse did something undignified against her collar. The town had not forgotten how to touch her. It had simply waited until she stepped down.
+"Henry writes kind." Mae's gaze dropped to the coat pocket, as if she could weigh the envelope through the wool. "Thick, it was."
 
-[player_name] descended with Henry's letter warm against her ribs. Three careful pages never said come home, only I thought you should know. On the train she had pressed the paper flat to her sternum, as if heat alone could decipher what he would not write.
+Three pages. [player_name] kept her hand off the pocket by force. Henry had never once written come home. He'd written that the weather had turned early. He'd written that the blue door at the diner was sticking again in the damp. He'd written that Clara had taken to drawing in the margins of the old schoolbooks, as if that were weather too. At the bottom of the third page he'd written I thought you should know, and then he had stopped, and the silence after it was large enough to walk into. She had read it until the creases went soft. Then she had walked.
 
-Weather. The diner's blue door sticking in the damp. Clara sketching ghosts into the margins of old schoolbooks. Nowhere the real reason her body had bought a ticket before her courage finished arguing. Henry had left a silence shaped like a doorway, and she walked through it with a suitcase and a longing that had never learned manners.
+"We all thought the city had you for good," Mae said. "Henry always said you'd outgrown us. A bigger life, he said." She tasted the phrase the way she'd test the glue on a stamp. "Was it?"
 
-She had been twenty the last time these boards took her weight. John Shaw had been rain in his hair and a stubborn jaw, grey eyes already practicing the stillness of men who stay. He had also been a mouth she almost took in the dark behind the diner, when the fryer was cold and the whole square belonged to them.
+"It was bigger."
 
-She remembered the scrape of brick at her shoulders. The hard circle of his palm at her waist. The way her name left him like something half-swallowed. His shirt collar open under her fingers. The unfinished hunger of two people who believed they had time.
+Mae waited. [player_name] gave her a smile instead, the one she had built for that exact sentence, and Mae, who had sorted Somerton's secrets for thirty years, saw the smile for what it was and let it pass. That was worse than a question.
 
-She left anyway, carrying Henry's winter truth alone: debts, an accident, a father's death Somerton still refused to speak of. Silence had been her clumsy shield for John. Distance had not cooled what her body kept.
+"Mae," she said. "What does John know?"
 
-Beyond the square, the old Shaw house breathed woodsmoke under wet eaves. Market Street waited with more appetite. Coffee steam fogged the diner windows. Fryer oil and pie spice braided into the rain. The cracked counter stool John never replaced. The blue door that stuck the way wanting sticks: awkward, faithful, refusing to swing easy.
+"About you? What Henry told him. What Henry told all of us." Mae shifted the sack to her hip. "Clara, now. Clara's been asking me things at my window that don't come with stamps."
 
-Henry would be at Willow Lane with careful eyes and late courage. John would be at the diner with work-rough hands and a body she had mapped once in stolen minutes. Forearms dusted with flour. The low furnace of him when he leaned close. Coffee and soap and heat under his shirt.
+[player_name] felt that land under her ribs and stay. Henry did not write three pages about weather unless something under the weather had moved.
 
-Clara, restless and sharp-eyed, might be in either place, hunting the paperwork that had finally forced Henry's pen.
+The bigger life had been Henry's line. The true one had a winter road in it, and a debt with a man's name on it, and John's father behind the wheel on a night he should never have been driving. [player_name] had been twenty. Henry had asked her to carry it out of town so John would never have to carry it at all, and she had said yes on the station steps with Henry's hand on her shoulder.
 
-[player_name] touched the letter through her coat and felt the choice settle, not only in her bones but lower, a slow, inconvenient pulse she would not name on a public platform. The afternoon still belonged to her. She could walk toward the man she had almost been brave enough to take to bed and keep. Or toward the uncle who taught her that some truths were kinder unnamed. Neither path was soft. Both led through the same rain, which slicked her throat when she swallowed.
+The steps were ten yards away, black with rain. She didn't look at them long.
 
-The station clock clicked a minute forward. A porter's cart squeaked past. Somewhere a dog barked once and thought better of it. Somerton did not look surprised. It looked practiced, slate-wet and watchful, as if it already knew how her skin would answer John's name before her mouth did.
+From the top of them you could see straight down Market Street. She looked there instead. Past the hardware store, past the bank with the clock that had never once been right, to a square of fogged yellow window at the bottom of the hill and the blue door beside it, its paint gone soft with years.
 
-She lifted her suitcase. Heat gathered under her coat where memory lived. The quiet around her was not empty. It was waiting to break, and she could already feel which way her body leaned.`,
+A shape moved behind the glass. Broad through the shoulders. Unhurried. It lifted something, a coffee pot or nothing, and turned away.
+
+Nobody could tell a man from a coat rack at that distance. She knew that. Her pulse didn't.
+
+"He's there," Mae said, following her look. "He's always there. Opens at six, shuts at nine, and in between there's no finding him anywhere but behind that counter." Her voice came down a notch. "Never did fix that stool."
+
+[player_name] remembered the stool. She remembered John on the far side of the counter at twenty, rain in his hair, stubborn in the jaw, his grey eyes already holding the patience of a man who stays. He had waited, that last night, for her to say something true. She had taken the morning train instead.
+
+Up the hill to her left, Willow Lane climbed into the wet. Boxwood and woodsmoke. The Shaw house sat back from the street up there, and someone had lit its lamps before four o'clock, the way you light a window for a person you've told yourself isn't coming. Henry was behind that light with the rest of the letter, the part he hadn't been brave enough to put on paper.
+
+At the diner, John would pour her coffee before she asked. He would wait until the booths stopped listening, and then he'd ask why she went, quietly, with the cup between them. She had nothing to put in his hands but the bigger life. She had let him live inside that sentence for fifteen years. She was not sure she could say it again to his face.
+
+"I've this lot to sort," Mae said, and patted the sack. "Twenty minutes, if the Hendersons haven't sent off for another catalog. Then I take my coffee at Shaw's. Half past four, every day God sends. John pours it before I'm through the door."
+
+She let that sit in the rain between them.
+
+"I'm not a cruel woman, [player_name]. But I've never been a quiet one, and I won't start for you." She tipped her hood toward Market Street. "I'd get down there before I do."
+
+She went. Rubber boots on wet boards, the sack bumping her hip, across the square to the post office with its green door and its brass bell. The bell rang. The door shut.
+
+The station clock above the ticket window clicked to 4:11.
+
+[player_name] picked up her suitcase. The handle was cold and slick in her glove. Down the hill, the shape behind the diner glass came back and stood at the window, not looking out, a man with his hands busy and his back to the weather. Up the hill, Henry's lamps burned steady, keeping the half of the story she had come for.
+
+Nineteen minutes. She knew exactly what John's face would do when Mae said her name across that counter. She had spent fifteen years not picturing it.
+
+Down Market Street, someone put a shoulder to the blue door. It stuck, the way it always had, and then it gave.`,
+  textHot: `Rain went down the back of [player_name]'s collar the second she stepped off the four-ten, one cold drop sliding the full length of her spine, and the mail sack hit the boards at her feet.
+
+She flinched. The woman who'd caught the sack by its strap straightened under a plastic rain hood and looked at her. Suitcase. Good wool coat. Face.
+
+"[player_name]," said Mae from the post office. "Well. Lord."
+
+"Hello, Mae."
+
+"Fifteen years, and you come in on the mail train." Mae hugged the sack to her chest. "Does John know?"
+
+The name went down her back the way the rain had.
+
+Behind her the carriage doors thumped shut, and the train dragged its noise away up the line. Without it, Somerton was rain on slate and the gargle of the station gutters. Coal dust. Wet iron. Under them, so faint she might have invented it, boxwood off Willow Lane.
+
+"He doesn't," Mae decided, pleased and then ashamed of being pleased. "So it's Henry's doing. That letter. I franked it myself, a week ago Tuesday. He stood at my window till it went down the slot, like he thought it might crawl back out."
+
+Ten seconds in Somerton, and the town already had its hands on her story.
+
+"It was a kind letter," [player_name] said.
+
+"Henry writes kind." Mae's eyes dropped to the coat pocket. "Thick, it was."
+
+The envelope lay over her ribs, warm from three hours against her body on the train. Henry had never once written come home. He'd written about the weather turning early. About the blue door at the diner sticking in the damp. About Clara drawing in the margins of the old schoolbooks again. At the bottom of the third page he had written I thought you should know, and stopped, and left a silence large enough to walk into. She had walked.
+
+"We all thought the city had you for good," Mae said. "Bigger life, Henry always said." She held the phrase in her mouth like a stamp she was saving for later. "Was it?"
+
+"It was bigger."
+
+Mae let that go, which was worse than a question.
+
+"Mae. What does John know?"
+
+"About you? What Henry told him. What Henry told all of us." Mae shifted the sack to her hip. "Clara, now. Clara's been asking me things at my window that don't come with stamps."
+
+Henry did not write three pages about weather unless something under the weather had moved. [player_name] felt it settle in her stomach like cold water.
+
+Bigger life had been Henry's line. The true one had a winter road in it, a debt with a man's name on it, and John's father behind the wheel on a night he never should have been driving. She had been twenty. She'd said yes to Henry on the station steps with his hand on her shoulder, and she had carried the rest out of town in her body like a swallowed stone.
+
+The steps were ten yards off, black with rain. She looked past them, down Market Street, to the bottom of the hill where a fogged yellow window glowed beside a blue door.
+
+A shape moved behind the glass. Broad through the shoulders. Unhurried.
+
+The cold line the rain had drawn down her back went warm.
+
+She told herself nobody could know a body at a hundred yards after fifteen years. Her spine didn't believe her. The last time John Shaw had his hands on her, she had been twenty with her back to the brick behind the diner, the fryer gone cold, the square asleep. His palm flat at the small of her back, pulling her off the wall and into him. His breath shaking against her cheek. Her name coming out of him low and wrecked, like something he'd held in his mouth all winter. Nobody had stopped them but her.
+
+"He's there," Mae said, watching her look. "Always is. Opens at six, shuts at nine, and in between there's no finding him but behind that counter." A softer note. "Never did fix that stool."
+
+[player_name] set her shoulder blades back against wet wool, as if there were brick behind her. There was only rain, and want, old and specific and humiliatingly fast. The width of his hands. The heat that used to come off him at the end of a shift, coffee and fryer smoke and clean sweat. Grey eyes, patient even then, while the rest of him wasn't.
+
+Up the other way, Willow Lane climbed into wet boxwood and woodsmoke, and somebody had lit the Shaw house lamps before four o'clock. Henry was behind that light with the half of the story he hadn't had the nerve to put on paper. Without it she would walk into that diner soaked and starving with nothing to give John but the old lie, and he would look at her across the counter, and she would hand it to him anyway because her body would want to stay.
+
+"I've this lot to sort," Mae said, patting the sack. "Twenty minutes, if the Hendersons haven't sent off for another catalog. Then I take my coffee at Shaw's. Half past four, every day God sends. John pours it before I'm through the door."
+
+She let that hang in the rain.
+
+"I'm not a cruel woman, [player_name]. But I've never been a quiet one, and I won't start for you." She tipped her hood toward Market Street. "I'd get down there before I do."
+
+Rubber boots on wet boards. The sack bumping her hip. Across the square to the post office, its green door, its brass bell. The bell rang. The door shut.
+
+The station clock clicked to 4:11.
+
+[player_name] lifted her suitcase. The handle was cold and slick through her glove. Down the hill the shape came back to the diner window and stood there with its back to the weather, and every nerve along her spine turned toward it the way a plant turns toward a lamp. Up the hill, Henry's lights burned steady, holding the truth she'd come for.
+
+Nineteen minutes until Mae said her name across that counter and John's face did whatever it was going to do without her there to see it.
+
+Rain found her collar again and ran down, cold, all the way. Down Market Street someone put a shoulder to the blue door. It stuck. Then it gave, and her whole back answered as if the shoulder had been hers.`,
   choices: [
-    { id: "scene2a", text: "Find the blue door — seek John at the diner", textHot: "Find the blue door — face John, and whatever still burns" },
-    { id: "scene2b", text: "Walk to Willow Lane — face Henry first", textHot: "Walk to Willow Lane — face Henry before desire makes you reckless" }
+    { id: "scene2a", text: "Get to John before Mae does, with only the old lie to give him", textHot: "Go to John now, rain down your spine, before Mae says your name to him" },
+    { id: "scene2b", text: "Climb to Henry for the truth, and let Mae tell John you're back", textHot: "Make your body wait: take Henry's truth and let Mae reach John first" }
   ]
 };

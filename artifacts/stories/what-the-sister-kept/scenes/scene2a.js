@@ -8,7 +8,7 @@ He didn't offer her the soft chair. He pulled the hard one out for her himself, 
 
 "Captain Ellison cleared thirty minutes," he said, shrugging out of the damp coat. Underneath: a white shirt gone soft at the collar, a shoulder holster dark against his ribs. Overtime looked good on him, the way a storm line looks good. Through the wired glass, Ellison's gaze flicked toward Will and lingered a fraction too long. Not greeting. Appraisal. Will didn't look back. "After that she wants a status note. Cooperate and I keep this conversational. Lawyer up and we get formal fast. Your call stays yours. The file doesn't."
 
-[player_name] sat. The clock above the door jumped a second with a tick that felt personal. She thought of Renny at sixteen: festival fog, pier salt, the bracelet already missing its tiny anchor. She thought of the remains Cho was still turning into numbers across town. Not Renny. Not yet. Not confirmed. The charm in Will's evidence bag could be coincidence wearing her sister's shape.
+[player_name] sat. The clock above the door jumped a second with a tick that felt personal.
 
 Will opened the folder. Photographs first: the pier on festival night, yellow tape in crime-scene shots from a missing-persons unit that had handed the case off like a bad debt. Then Renny's school portrait, grin too wide, hair damp from rain even in the picture. Then the bracelet inventory from seven years ago, one charm listed as absent / silver anchor approx. 1cm. Last, the new evidence photo: the upriver charm beside a ruler, water-stained, hopeful and cruel.
 
@@ -39,13 +39,13 @@ Will set the charm photograph face-up between them. Unidentified. Unconfirmed. A
 The folder's edge dug into [player_name]'s palm. Rain found the high windows. Somewhere in the building a phone rang and rang, and the silence after it stopped had the exact shape of seven years.
 
 Will didn't rush her. The half-smile was gone. What remained was worse and better: a man who looked like he had buried things and dug them up again, offering her the shovel or the tape recorder, and refusing to pretend the choice was gentle.`,
-  textHot: `The precinct hit her body before it hit her mind. Burnt coffee in the sinuses. Floor wax and old smoke. Rain-salt still in her coat from the stoop where Will had looked at her like a door he meant to open carefully and completely. [player_name] followed him through the bullpen with her pulse doing something undignified against her throat. Fluorescents in the conference room hummed against her skin as if the light had a temperature.
+  textHot: `The precinct hit her body before it hit her mind. Burnt coffee in the sinuses. Floor wax and old smoke. Rain-salt still in her coat. [player_name] followed him through the bullpen with her pulse doing something undignified against her throat. Fluorescents in the conference room hummed against her skin as if the light had a temperature.
 
 Will pulled the hard chair out for her. The courtesy felt intimate in a building built to strip intimacy out of people. When he shrugged off the damp coat, the white shirt clung faintly at his shoulders; the holster cut a dark line along his ribs. He set the accordion folder between them, the cracked notebook beside it. His scarred knuckles braced the table near her wrist, and when they nearly brushed her skin the near-touch traveled up her arm like a lit fuse. Sleep-starved, mouth made for saying hard things softly.
 
 Through the wired glass, Captain Ellison's gaze snagged on Will. Not a greeting. A side-eye with teeth. Will didn't return it. "Ellison gave us thirty," he said, low enough to live behind the sternum. "Conversational if you cooperate. Formal if you lawyer. Your call. The file stays hungry either way."
 
-She sat. The clock ticked against her collarbone. Renny rose in her—sixteen, festival, hoodie, bracelet missing its tiny anchor—and with Renny came the other weight: unidentified remains under Cho's care, a charm that might be a sister's and might be a stranger's, hope and dread sharing the same seat in her gut. Will's eyes on her did not help.
+She sat. The clock ticked against her collarbone.
 
 Photographs. Pier. Tape. Renny's grin. The old bracelet inventory. Then the upriver charm beside a ruler, and Will's fingertip on the photo's edge as if steadying something that wanted to cut. "Cho's prelim," he murmured, close enough that coffee and rain and clean soap reached her. "Partial. Age range wide. No dental lock. No DNA yet. I'm asking for familial comparison without promising you a corpse with your sister's name. I need festival night again. Not the statement from when you were eighteen. The one your mouth keeps swallowing."
 

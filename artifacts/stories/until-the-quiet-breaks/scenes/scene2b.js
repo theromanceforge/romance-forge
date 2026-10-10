@@ -56,7 +56,7 @@ Soft footsteps sounded in the kitchen. Clara did not appear in the doorway, but 
 "I'm not here to absolve you," [player_name] said. "You opened a door and then stood behind it. If I stay, you finish. If I go to John, you wait. And you don't call the diner to warn him into another careful face."
 
 Henry inclined his head. The mantel clock struck a shallow hour, and wet boxwood breathed through the door he had not fully closed. "Then go on," he said. "I've taken enough of your choosing already."`,
-  textHot: `Willow Lane hit [player_name]'s body before it hit her mind: wet boxwood, woodsmoke, rain needling the open collar of her coat. Under the weather ran a second weather she had carried from the station. John Shaw's name pulsed low between her thighs like a bruise she pressed when she needed to feel alive.
+  textHot: `Willow Lane hit [player_name]'s body before it hit her mind: wet boxwood, woodsmoke, rain needling the open collar of her coat. John Shaw's name pulsed low between her thighs like a bruise she pressed when she needed to feel alive.
 
 The Shaw house sat back from the road, eaves heavy, windows holding a low amber that expected company without admitting it. She climbed the steps with Henry's letter damp against her breastbone. Rain had soaked through coat to blouse, and the fabric clung to her breasts and the line of her waist. She was absurdly aware of her own skin, even here, about to open a wound. Somerton still smelled like the man she had almost fucked behind a diner fifteen winters ago and never stopped wanting.
 

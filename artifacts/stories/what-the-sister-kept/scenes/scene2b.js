@@ -2,7 +2,7 @@ export default {
   id: "scene2b",
   layer: 2,
   title: "What the Drawer Kept",
-  text: `She didn't take him to the precinct. She kept Will on the stoop long enough for the fog to lick the evidence bag in his hand. Then she stepped back and let the apartment swallow them both: rain-damp coats, burnt-coffee breath, the particular silence of a place arranged around an absence for seven years.
+  text: `She kept Will on the stoop long enough for the fog to lick the evidence bag in his hand. Then she stepped back and let the apartment swallow them both: rain-damp coats, burnt-coffee breath, the particular silence of a place arranged around an absence for seven years.
 
 "Upstairs," [player_name] said. "Her room. If you're going to dig, dig where I actually live with it."
 
@@ -49,7 +49,7 @@ Rain thickened on the glass. Across the street a warehouse window reflected thei
 "Tell me about Owen on the pier," he said quietly, "or tell me to chase witnesses and keep his name off my page tonight. Either way, [player_name], I leave this room with more than I brought. That's the deal when you invite a man like me upstairs: badge, buried files, and a bad habit of hearing the cuts in a story."
 
 The fog horn called from the water. The bracelet in the dish did not move. The bagged charm did not confess. And [player_name] understood that whatever she said next would rearrange the furniture of the next seven years—or the last ones.`,
-  textHot: `She didn't take him to the precinct. She kept Will on the stoop until fog beaded on the evidence bag and on her own mouth. Then she stepped back and let the apartment take them: rain-damp wool, burnt coffee, the heat of a man who had looked at her in a doorway like unfinished business he meant to handle carefully.
+  textHot: `She kept Will on the stoop until fog beaded on the evidence bag and on her own mouth. Then she stepped back and let the apartment take them: rain-damp wool and burnt coffee.
 
 "Upstairs," [player_name] said. "Her room. If you're digging, dig where I live with it."
 
