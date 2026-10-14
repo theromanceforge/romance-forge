@@ -20,7 +20,7 @@ Will found her by the piling where the fog was thickest, away from the loudest s
 
 [player_name] touched the white knuckle at his side. His pulse jumped once under her fingers. Will turned his hand and laced their fingers hard enough to hurt a little, claim and apology, a soft net in public that Internal would photograph if it were watching. Maybe it was. Harborwick leaked.
 
-"Two ways," Will murmured, nodding past the posters toward the open pier and then toward the city lights inland. "Propose truth at the pier anniversary. Not marriage, not a ring, not a tidy ending. Truth: what you kept, what I won't dump yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize." His thumb brushed her knuckles.
+"Two ways," Will murmured, nodding past the posters toward the open pier and then toward the city lights inland. "Propose truth at the pier anniversary. Not marriage, not a ring, not a tidy ending. Truth: what you kept, what I won't dump yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize."
 
 "Or name the chain in public instead: Renny's journal geography, the smuggling throat, the clerk-shaped shadows, the harbor's mid-level rot, loud enough that the anniversary becomes an indictment and I become the detective standing beside the sister who blew the windows out on purpose."
 

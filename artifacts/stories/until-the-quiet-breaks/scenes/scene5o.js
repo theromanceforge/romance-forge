@@ -81,11 +81,11 @@ In the hall, before the knock, John had admitted he wanted her mouth once the sc
 
 Henry flinched, small and human. John's forehead dropped briefly to the back of her head, then lifted. His hand stayed at her back. Hidden by wool. Indecent enough for an uncle who had edited her into exile.
 
-"Christ," John murmured into her hair, almost inaudible. "Decide before I forget he's here and take you into the walk-in."
+"Christ," John murmured, low. "Decide before I lose my temper with him."
 
-The fantasy hit. She rejected it, because heat had to move them forward, not erase what came next. Still she clenched.
+She pushed every other thought away. This wasn't the moment for anything but the door.
 
-John spoke at her ear. "Your call. I can let him past, and we refuse every soft edge with my hand on you. Or Clara speaks first, and I stand beside you while she does. Either way I'm not polite."
+John spoke at her ear. "Your call. I can let him past, and we refuse every soft edge. Or Clara speaks first, and I stand beside you while she does. Either way I'm not polite."
 
 She squeezed his wrist. The rain draft cooled her face. She thought of Clara's charcoal. Henry's letter against her ribs.
 

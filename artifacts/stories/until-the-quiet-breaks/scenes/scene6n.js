@@ -59,7 +59,7 @@ And under the cold, filthy and loyal and wrong-timed, [player_name] kept thinkin
 
 "Read it with your mouth," Clara said, charcoal under her nails. "If you only look, Henry gets to keep it quiet. Say the ugly so it can't crawl home and call itself protection."
 
-[player_name] read. Dates. Debts. The hospital ask. Voss, like a bruise you press to prove it still hurts. Her own younger yes in the margin made her clench with humiliating timing.
+[player_name] read. Dates. Debts. The hospital ask. Voss, like a bruise you press to prove it still hurts. Her own younger yes in the margin made her stomach turn.
 
 Clara watched her face the way she watched a sketch take shape. Ruthless. Tender. Unwilling to look away when the line went wrong. Rain hammered the shed roof.
 

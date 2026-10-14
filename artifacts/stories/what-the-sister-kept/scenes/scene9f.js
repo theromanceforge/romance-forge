@@ -24,7 +24,7 @@ Will's late smile arrived and died in the same breath—weapon and wound. He cro
 
 [player_name] pictured the pier at dawn, Will smelling like fog and unfinished steel, Renny's poster in the wind, a promise that refused to close because closing would invent comfort.
 
-[player_name] pictured the pier at dawn with Will smelling like fog and unfinished steel—bittersweet, Renny's poster weather, a promise that refused to close because closing would invent comfort. She pictured staying in Harborwick without him—apartment inland, hoodie still folded, charm gap aching, case noise without his cracked-knuckle patience—cold as a city that had already failed her sister once. Either path kept science from baptizing bone for the sake of a slip.
+[player_name] pictured the pier at dawn with Will beside her in the fog, a promise that refused to close because closing would invent comfort. She pictured staying in Harborwick without him—apartment inland, hoodie still folded, charm gap aching, case noise without his cracked-knuckle patience—cold as a city that had already failed her sister once. Either path kept science from baptizing bone for the sake of a slip.
 
 "If you take the pier promise," Will said quietly, his knuckles finding her wrist, "I come back when I can, with a cuff or an empty pier road. We stand on the boards where she vanished and say the hard sentences without pretending the hunt finished what seven years started." His thumb traced the bones of her hand. "If you stay in the city cold without me, you keep the city and cut the badge out. I hunt alone. You rebuild alone."
 

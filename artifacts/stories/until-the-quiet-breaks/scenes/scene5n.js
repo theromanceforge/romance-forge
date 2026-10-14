@@ -69,7 +69,7 @@ Her phone lit. Clara: He burned tickets. Locked Henry out. You alive?
 
 Clara: I have the sketches. Come get me when you're ready. Or don't. Just don't do the noble-alone thing until you break.
 
-Noble alone. [player_name] laughed once into the dark, wrecked, and washed her hands in water that never got hot. She slept in scraps. Station steps. The suitcase shove. John's mouth saying he was furious. She woke at three aching again, dream-heat refusing to die just because she had chosen absence.
+Noble alone. [player_name] laughed once into the dark, wrecked, and washed her hands in water that never got hot. She slept in scraps. Station steps. The suitcase shove. John's mouth saying he was furious. She woke at three with her heart pounding and lay there listening to the radiator tick.
 
 On the second almost-sleep she gave up pretending her body would quiet. She stripped the rest of the way and stood at the cold window until her nipples tightened from the chill as much as memory. Then she went back to the bed and fucked herself on her fingers, thinking of John saying Christ like a prayer, grease still on his forearm.
 

@@ -6,7 +6,7 @@ export default {
 
 Blowing it open meant everything: every warehouse mark Renny had scratched, every midnight truck plate, the clerk's initials expanded into a hunt City Hall couldn't soft-pedal, Owen Vale's late nights spoken outdoors. Captain Mara Ellison had wanted a leash. She wasn't getting one.
 
-"Last chance to let Ellison draft the softer version," Will said quietly, his mouth near [player_name]'s ear, not quite touching. "Once the USB hits those feeds, the clerk can't hide behind initials. Owen's name stops being a family whisper. The press will invent a corpse before Cho finishes speaking. Don't let them. You blow the chain open. You don't christen bone."
+"Last chance to let Ellison draft the softer version," Will said quietly, close enough that only she could hear. "Once the USB hits those feeds, the clerk can't hide behind initials. Owen's name stops being a family whisper. The press will invent a corpse before Cho finishes speaking. Don't let them. You blow the chain open. You don't christen bone."
 
 [player_name] tasted pier salt and copper. Dr. Lila Cho's unidentified upriver remains still waited in careful language: age range that could fit; a charm that could match the missing bracelet piece still upstairs; lab ID pending. Hope and dread shared the canopy like co-counsel who refused to leave. Bones were bones until Cho's lab said whose. Rumor sharpened knives in real time. Renny—teenager when she vanished, missing seven years—had written ask [player_name] about the pier night into purple leather. [player_name] had kept Owen off the record. Daylight storm was the opposite of that softness.
 
@@ -14,7 +14,7 @@ Ellison appeared at the edge of the canopy late, her tablet tucked under one arm
 
 "I'm making your city honest," Will answered. His almost-smile died halfway. Ellison's gaze flicked to him, almost naming Nina Solis. His knuckles flexed against his notebook's spine. He didn't flinch for the cameras. "The family contact is ready to release. I corroborate chain of custody. Cho's pending stays pending on every answer. Anyone who asks you to call those remains Renny gets sent to the lab."
 
-[player_name] stepped to the edge of the mics. Rain freckled the USB casing. Attraction was a stupid animal to bring under floodlights, and it came anyway: the sleepless set of Will's shoulders, his dangerous refusal to invent a corpse for a headline.
+[player_name] stepped to the edge of the mics. Rain freckled the USB casing. She looked at Will once, at the sleepless set of his shoulders, at his flat refusal to invent a corpse for a headline, and drew strength from it.
 
 "My sister Renny kept a journal and a map," [player_name] said into the storm. Her voice held. Barely. "She was a teenager when she vanished from a pier-side festival seven years ago. I'm releasing the rest of the chain in public: the Warehouse C marks, the truck plates, the clerk's identity, my stepfather Owen Vale's late nights, and the pier night I kept off the record because I was afraid."
 

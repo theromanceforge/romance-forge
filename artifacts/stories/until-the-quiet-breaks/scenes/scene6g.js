@@ -73,11 +73,11 @@ Smoke, graphite, wet wool. Fury braided with pity braided with the heat of John 
 
 He had crowded her against the porch post in the rain, mouth hungry, thigh pushed between hers. "Your part first," he had whispered. "Before he finds a sentence. And keep my hand on you while you do it, so you don't float away into penance."
 
-His palm had stayed at her back when Henry opened the door. It stayed there now in the front room, steadying. A secret claim while she stripped the cover aloud.
+His palm had stayed at her back when Henry opened the door. It stayed there now in the front room, steadying her while she stripped the cover aloud.
 
-"I said yes," [player_name] began, her voice steady. "You asked me to carry the winter. Debts. Ice. Voss. Clara as leverage in sentences that made you shake. I loved John. Silence sounded like armor. I said yes. I left on a story about brighter rooms. I enforced the lie with my absence, aching in other cities for a man who thought I wanted maps more than him."
+"I said yes," [player_name] began, her voice steady. "You asked me to carry the winter. Debts. Ice. Voss. Clara as leverage in sentences that made you shake. I loved John. Silence sounded like armor. I said yes. I left on a story about brighter rooms. I enforced the lie with my absence, living in other cities while a man here thought I wanted maps more than him."
 
-Henry flinched at the bluntness. Clara's mouth twitched, not quite a smile. John's breath hit her hair, hot.
+Henry flinched at the bluntness. Clara's mouth twitched, not quite a smile. John stood very still behind her.
 
 "Keep going," he murmured, too low for courtesy.
 
