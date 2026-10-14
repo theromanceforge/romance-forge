@@ -16,7 +16,7 @@ She went down the last rungs by feel. The cellar floor was packed earth and cold
 
 Overhead, the coffee mill began to turn.
 
-She knew that sound. It was the box mill screwed to the wall by the stove, and the hands fought over it in the mornings, over who got to grind and who got the peppermint stick out of the Arbuckles' package. Gideon was grinding beans for two men he did not want in the room. Slow. Even. The crank squeaked on the downstroke, and he did not hurry it once.
+She knew that sound. It was the box mill screwed to the wall by the stove, and the hands fought over it in the mornings, over whose turn it was at the crank. Gideon was grinding beans for two men he did not want in the room. Slow. Even. The crank squeaked on the downstroke, and he did not hurry it once.
 
 "Mail rider says he left a dozen bills on Lodgepole," Ashby said. "You get yours?"
 
