@@ -22,7 +22,7 @@ He hands you one. You hold it. Your hands won't close properly; your fingers are
 
 "Sit," he says, and you sit on a kitchen chair, and he stands behind you and puts the towel over your head.
 
-He dries your hair the way you'd dry a dog that's come out of the sound: thoroughly, without ceremony, rubbing in slow circles with the heels of his hands through the terry cloth. Nobody has touched your head since a hairdresser in Raleigh in the spring, and that wasn't anything like this. You close your eyes. The rain goes over the house like a train. You hear the gutters overflow. Down the hall, behind the back bedroom door, Lonnie's radio says the Wright Memorial Bridge is closing at six and Lonnie says something back to it that you can't make out.
+He dries your hair the way you'd dry a dog that's come out of the sound: thoroughly, without ceremony, rubbing in slow circles with the heels of his hands through the terry cloth. Nobody has touched your head since a hairdresser in Raleigh in the spring, and that wasn't anything like this. You close your eyes. The rain goes over the house like a train. You hear the gutters overflow. Down the hall, behind the back bedroom door, Lonnie's radio says the bridge is closing at six and Lonnie says something back to it that you can't make out.
 
 "Bridge," Hollis says, above you.
 
@@ -134,6 +134,6 @@ The next band's coming; you can hear it on the sound. In the gap the house is so
 Down the hall the closet door has drifted open an inch on its own in the shifting house, and in the dark gap the grey stripe of reflective tape on a tan sleeve is catching the kitchen light.`,
   choices: [
     { id: "scene7b", text: "Fall asleep against him while he finishes your hair", textHot: "Fall asleep against him while he finishes your hair" },
-    { id: "scene7c", text: "Ask about the turnout coat before you lose your nerve", textHot: "Ask about the turnout coat before you lose your nerve" }
+    { id: "scene7c", text: "Ask about the fire coat in his closet before you lose your nerve", textHot: "Ask about the fire coat in his closet before you lose your nerve" }
   ]
 };

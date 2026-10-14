@@ -12,7 +12,7 @@ You're at his kitchen table with a deck of cards you aren't playing, and the ref
 
 "Stove's gas." You hear a match. A blue ring blooms in the dark, and then his face over it, lit from below. "I was going to cook at six. Then Lonnie needed his radio fixed, and the bridge closed, and you know how the afternoon went."
 
-You do. Since three the bands have been coming through one after another, each one a wall of rain you can hear arriving across the sound like applause, then gone, then the next. At six the radio said the bridge was closed. At seven Lonnie said goodnight, took his VHF and a glass of water, and shut the back bedroom door, and you haven't heard a word from behind it since, only the radio going low.
+You do. Since three the bands have been coming through one after another, each one a wall of rain you can hear arriving across the sound like applause, then gone, then the next. At six the radio said the bridge was closed. At seven Lonnie said goodnight, took his boat radio and a glass of water, and shut the back bedroom door, and you haven't heard a word from behind it since, only the radio going low.
 
 Hollis lights a hurricane lantern from the back of the pantry, an old brass one with a glass chimney, and sets it in the middle of the table. The light it makes is small and warm and smells of kerosene. Everything outside its circle disappears.
 
@@ -66,7 +66,7 @@ After, he washes the plates in water heated on the stove, because the well pump'
 
 He sets the last plate in the rack. He turns his head.
 
-You're very close. The lantern's lighting half his face, the stubble, the line at the corner of his eye. He's looking at you the way he looks at the barometer, as if something's about to change and he wants to see it happen.
+You're very close. The lantern's lighting half his face, the stubble, the line at the corner of his eye. He's looking at you the way he looks at the barometer.
 
 "I'm going to kiss you," he says. "If that's all right."
 
@@ -82,7 +82,7 @@ He blinks.
 
 "I've had stronger kisses from my grandmother," you say. "At funerals."
 
-He stares at you. Then something breaks open in his face and he laughs, really laughs, out loud, a short rough sound you've never heard from him, and he puts a hand over his eyes.
+He stares at you. Then he laughs, really laughs, out loud, a short rough sound you've never heard from him, and he puts a hand over his eyes.
 
 "I was being careful," he says, behind the hand.
 
@@ -107,7 +107,7 @@ The refrigerator stops mid-hum, the lamp over the sink goes out, and the house d
 
 A match. A blue ring of gas blooms, and his face over it, lit from below.
 
-Since three the bands have come through one after another, each a wall of rain you hear arriving across the sound like applause. At six the radio said the bridge was closed. At seven Lonnie took his VHF and a glass of water and shut the back bedroom door, and you haven't heard a word from behind it since, only the radio going low.
+Since three the bands have come through one after another, each a wall of rain you hear arriving across the sound like applause. At six the radio said the bridge was closed. At seven Lonnie took his boat radio and a glass of water and shut the back bedroom door, and you haven't heard a word from behind it since, only the radio going low.
 
 Hollis lights a brass hurricane lantern and sets it in the middle of the table. Everything outside its little circle of light disappears. It's only the two of you in it.
 
@@ -123,7 +123,7 @@ He scrambles eggs soft in his cast-iron pan, butter and cheese, toast in the sam
 
 That stops him. He looks at you for a long second in the lantern light, and then he gets a plate and sits, close, because the circle of light is small.
 
-He eats fast, the way people do between calls. You watch him, openly, his mouth, his throat when he swallows, the way his hand holds the fork. He feels you watching. He slows down. His ears go red.
+He eats fast, the way people do between calls. You watch him, openly, his mouth, his throat when he swallows, the way his hand holds the fork. He feels you watching. He slows down and doesn't look up from the plate.
 
 "Now you know how it feels," he says, low.
 
@@ -171,7 +171,7 @@ He takes his hand down. He isn't laughing now.
 
 "More than that last one," you say. "Less than you think."
 
-He steps in. One hand comes up, slow, and stops by your jaw, asking, and you turn your face into it, and his palm is warm and rough along your cheek. He kisses you again, longer, still slow, his mouth asking at yours until you open it, and he makes a sound low in his throat that you feel in your knees. You put your hand flat on his chest. His heart is going hard under it.
+He steps in. One hand comes up, slow, and stops by your jaw, asking, and you turn your face into it, and his palm is warm and rough along your cheek. He kisses you again, longer, still slow, his mouth asking at yours until you open it, and he makes a low sound you didn't know he had. You put your hand flat on his chest. His heart is going hard under it.
 
 "That," you say against his mouth, when you can. "That's what I like."
 
@@ -183,7 +183,7 @@ He breaks it. He keeps his forehead against yours.
 
 "Do it again."
 
-"Tomorrow." He's breathing like he's run. "Tomorrow night's the real wind. I want you slept first. I want to do this when you've slept and I've got some sense."
+"Tomorrow." His voice isn't steady. "Tomorrow night's the real wind. I want you slept first. I want to do this when you've slept and I've got some sense."
 
 He steps back. You're still holding the dish towel, and it's folded in thirds, the way he folds them, and the corner of it is crushed in your fist where you held on through the whole thing.`,
   choices: [

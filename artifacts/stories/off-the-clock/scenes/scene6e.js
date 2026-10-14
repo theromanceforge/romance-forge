@@ -48,7 +48,7 @@ You make grilled cheese in his cast-iron pan while the power's still on. You mak
 
 "Eat," you say. "You get your barometer back at seven."
 
-He eats. He eats both halves, and the pickle you put next to them, and when he's done he sits there in the chair with his hands flat on the table looking stunned, the way people look after the first meal they've had in a while.
+He eats. He eats both halves, and the pickle you put next to them, and when he's done he sits there in the chair with his hands flat on the table looking stunned.
 
 "That was good," he says.
 
@@ -179,7 +179,7 @@ He turns back, caught. "It moved."
 
 He breathes out, almost a laugh. He drops the list on the table. Then he takes your face in both hands and kisses you like the barometer can do whatever it wants, and you feel him stop listening for anything but you. He backs you one step into the counter and stops there, asking with his whole body, and you pull him the rest of the way.
 
-"You put your hand on my stomach," he says against your mouth, "and I forgot my own name."
+"You put your hand on my stomach," he says against your mouth, "and I forgot what I was saying."
 
 "Good to know."
 

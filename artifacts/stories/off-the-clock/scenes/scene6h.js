@@ -58,7 +58,7 @@ It's not quite eleven. You don't say anything. He goes past you to the stairs, c
 
 He goes up. You hear him cross the landing. You hear his door close, not hard, just closed, and then the bedsprings, and then nothing but the wind, which is getting up again, hitting the sound side of the house in long shoves.
 
-You stand in the hall a long time. You pick the wooden hanger up off the closet floor where it landed and hold it, because it's something to hold.
+You stand in the hall a long time. You pick the wooden hanger up off the closet floor where it landed and hold it.
 
 Families say a thing like that at the nurses' station, one sentence and no more, and then go back into the room. You learned a long time ago not to chase the second sentence. You learned to stand where they can find you when they're ready to say it.
 

@@ -4,7 +4,7 @@ export default {
   title: "Weather Radio",
   text: `The voice on the weather radio was put together by a computer out of somebody's recorded vowels.
 
-It's a box the size of a paperback on top of Hollis's refrigerator, white plastic gone the color of weak tea, with a red light that blinks when there's an alert. Tonight the light is on all the time. The voice reads the same bulletin every six minutes in a flat electronic drawl that puts the stress on all the wrong words: HURRICANE WARNING remains IN EFFECT for... the NORTHERN Outer Banks... from DUCK to CAPE Hatteras... Hurricane Celeste... located ONE hundred SIXTY miles south-southeast of Cape HATTERAS... moving north-northeast at... ELEVEN miles per hour.
+It's a box the size of a paperback on top of Hollis's refrigerator, white plastic gone the color of weak tea, with a red light that blinks when there's an alert. Tonight the light is on all the time. The voice reads the same bulletin every six minutes in a flat electronic drawl that puts the stress on all the wrong words: HURRICANE WARNING remains IN EFFECT from CAPE Lookout... to DUCK... Hurricane Celeste... located THREE hundred SIXTY miles south of Cape HATTERAS... moving NORTH at... ELEVEN miles per hour.
 
 By seven o'clock you can say it along with him.
 
@@ -18,7 +18,7 @@ The last two days have had things said in them. Some of them were yours. You've 
 
 "I need to hear if it changes."
 
-"It won't change for six minutes."
+"It won't change for an hour. It just says it again."
 
 He looks up at the box. He gets up and turns the volume knob a quarter turn and sits back down. The voice gets smaller, which is worse, because now you're listening for it.
 
@@ -46,7 +46,7 @@ He doesn't pull away. He doesn't say anything.
 
 He puts one hand on the back of your neck, under your hair, warm and heavy, and holds it there. With the other he finds one of your fists in his shirt and covers it. And then he just slows down. He gets slower and slower against your mouth until you have to follow him, until you're barely moving, until it's just his mouth on yours and his hand on your neck and your fist loosening one finger at a time in the cotton.
 
-When he lets go you're breathing as though you've run.
+When he lets go you're out of breath.
 
 He doesn't say a word about it. He looks at you, at your mouth, and touches his own lip with his thumb where your teeth caught it, and there's a little blood. He looks at it and then back at you, and the corner of his mouth goes up.
 
@@ -58,7 +58,7 @@ He doesn't say a word about it. He looks at you, at your mouth, and touches his 
 
 He does laugh then, a short surprised breath through his nose. "I've had CPR," he says. "That wasn't it."
 
-The weather radio comes round again on top of the refrigerator. One hundred FIFTY miles. North-northeast at ELEVEN. Behind the back bedroom door Lonnie's comes in a few seconds later, the same words.
+The weather radio comes round again on top of the refrigerator. THREE hundred FIFTY miles. NORTH at ELEVEN. Behind the back bedroom door Lonnie's comes in a few seconds later, the same words.
 
 "It got closer," you say.
 
@@ -69,7 +69,7 @@ Another band comes in off the sound. This one's louder. It comes up the marsh wi
 He lets go of you. He sits down at the table again, in front of the tide chart and the pencil. He puts both hands flat on his knees, under the table edge where he thinks you can't see them, and you can see them anyway, and they are shaking.`,
   textHot: `The voice on the weather radio was put together by a computer out of somebody's recorded vowels.
 
-It's a box the size of a paperback on top of Hollis's refrigerator, white plastic gone tea-colored, the red alert light on solid. Every six minutes the voice reads the same bulletin, stressing all the wrong words: HURRICANE WARNING remains IN EFFECT for the NORTHERN Outer Banks... Hurricane Celeste... ONE hundred SIXTY miles south-southeast of Cape HATTERAS... moving north-northeast at ELEVEN miles per hour.
+It's a box the size of a paperback on top of Hollis's refrigerator, white plastic gone tea-colored, the red alert light on solid. Every six minutes the voice reads the same bulletin, stressing all the wrong words: HURRICANE WARNING remains IN EFFECT from CAPE Lookout to DUCK... Hurricane Celeste... THREE hundred SIXTY miles south of Cape HATTERAS... moving NORTH at ELEVEN miles per hour.
 
 By seven you can say it along with him.
 
@@ -85,7 +85,7 @@ He doesn't look up from the chart.
 
 "I need to hear if it changes."
 
-"It won't change for six minutes."
+"It won't change for an hour. It just says it again."
 
 He looks at the box, then at you, a long look, the first one all day that isn't careful. He gets up and turns it a quarter turn. The voice gets smaller, which is worse.
 
@@ -133,13 +133,13 @@ He thinks about it. He actually thinks, holding you, and then answers like it's 
 
 He does. Shorter. Softer. Then he puts his cheek against your temple and stays there.
 
-"Not past this tonight," he says. "Not with the wind. Not with him behind that door."
+"Not past this tonight," he says. "Not with Lonnie behind that door."
 
 "I wasn't asking."
 
 "You were a little," he says, and you laugh into his collar.
 
-The radio comes round. One hundred FIFTY miles. North-northeast at ELEVEN. Lonnie's echoes it.
+The radio comes round. THREE hundred FIFTY miles. NORTH at ELEVEN. Lonnie's echoes it.
 
 Another band comes off the sound, louder, a deep steady roar with crackling in it, and the house leans and takes it. You feel him go still against you. You watch his face, inches from yours, go somewhere you can't follow.
 

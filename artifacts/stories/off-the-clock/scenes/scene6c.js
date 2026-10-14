@@ -32,7 +32,7 @@ The wind leans on the house. The candle flames lie down sideways and stand back 
 
 You drink your tea. It's too hot and you drink it anyway. You're standing closer to him than you were a minute ago and you don't remember moving.
 
-"There's things about him and me," Hollis whispers, "that you ought to hear from me. Not from him, and not from anybody at the Food Lion. Whatever you've already heard."
+"There's things about him and me," Hollis whispers, "that you ought to hear from me. Not from him, and not from anybody at the Shoal Market. Whatever you've already heard."
 
 "Okay."
 
@@ -40,7 +40,7 @@ You drink your tea. It's too hot and you drink it anyway. You're standing closer
 
 "Okay," you say again.
 
-He looks at you in the candlelight. He's tired; you can see it in the skin under his eyes. He's been up since five. He's carried plywood, and cinder blocks, and Lonnie's radio, and the tide gauge, and you, more or less, up three flights of his own stairs in a wind like a wall.
+He looks at you in the candlelight. He's tired; you can see it in the skin under his eyes. He's been up since five. He's carried plywood and cinder blocks and Lonnie's radio, and you, more or less, up three flights of his own stairs in a wind like a wall.
 
 You set your mug down next to his. Neither of you says anything about it. He reaches out, slowly, and puts his hand along your jaw, the first time he's touched you all day without handing you something first, and he leans down, and you come up on your toes, and his mouth finds yours.
 
@@ -99,7 +99,7 @@ You've been doing that all day. Passing the drill, the flashlight, a plate, ever
 
 "Okay."
 
-He's tired; you can see it under his eyes. He's been up since five. He's carried plywood and cinder blocks and the tide gauge and a generator can, and you, more or less, up his own stairs in a wind like a wall.
+He's tired; you can see it under his eyes. He's been up since five. He's carried plywood and cinder blocks and a can of generator gas, and you, more or less, up his own stairs in a wind like a wall.
 
 You set your mug down next to his on the stove top. You're closer than you were a minute ago.
 
@@ -135,7 +135,7 @@ He straightens up. The laugh is still all over his face, and then under it somet
 
 "I do. Dry your hand first."
 
-He dries it on his jeans, watching you. Then he steps in and puts you against the counter, slow, giving you all the time in the world to say otherwise, and you don't. He kisses you with his back to the hall, between you and that door. It's deeper this time. You feel him still smiling against your mouth for a second, and then not smiling at all, his hand sliding into your hair, his other hand flat on the counter an inch from your hip, not touching you there.
+He dries it on his jeans, watching you. Then he steps in and puts you against the counter, slow, giving you time to say otherwise, and you don't. He kisses you with his back to the hall, between you and that door. It's deeper this time. You feel him still smiling against your mouth for a second, and then not smiling at all, his hand sliding into your hair, his other hand flat on the counter an inch from your hip, not touching you there.
 
 "Here," you whisper, and take that hand and put it on your waist.
 
