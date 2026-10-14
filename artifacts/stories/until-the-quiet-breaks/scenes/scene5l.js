@@ -93,7 +93,7 @@ John stepped behind [player_name] to look over her shoulder instead of beside he
 
 "Doubt was cleaner than comfort." Her voice frayed when he rolled his hips once, small and filthy and honest. "I needed the map in your light before Henry tidied it back into innocence."
 
-His hands braced the counter on either side of her, caging. "I'm going to study every margin. You're going to stay in my arms while I do it. Or you're going to put unforgiveness in my mouth before I go soft. My cock doesn't get a vote. It's voting anyway."
+His hands braced the counter on either side of her, caging. "I'm going to study every page. You're going to stay in my arms while I do it. Or you're going to put unforgiveness in my mouth before I go soft. My cock doesn't get a vote. It's voting anyway."
 
 He turned pages with one hand. The other slid under her coat and cupped her breast over her shirt, his thumb stroking her nipple to a hard peak. Want as a way to concentrate. Filth as a stay against vanishing. [player_name] tipped her head back onto his shoulder and let him. When he pinched lightly she moaned, and he took the sound as proof she hadn't turned into paper.
 
@@ -115,7 +115,7 @@ He could have fucked her with his fingers against the counter and made the choic
 
 He turned her enough to see her face without taking his hand away. The fluorescent light made no one pretty. It made them true. His grey eyes were nearly black, his mouth swollen from almosts he hadn't granted.
 
-"I closed early," he said. "Climbed a hill in the rain. Watched you choose graphite over my door and followed anyway." His fingers curled, still not thrusting, a cradle of heat around her. "I can forgive that if you sit these margins with me like you mean to stay in the blast. And I won't forgive Henry tonight if you ask me not to. Not while you're wet on my knuckles and his handwriting is still trying to climb down Willow in the rain."
+"I closed early," he said. "Climbed a hill in the rain. Watched you choose graphite over my door and followed anyway." His fingers curled, still not thrusting, a cradle of heat around her. "I can forgive that if you sit these pages with me like you mean to stay in the blast. And I won't forgive Henry tonight if you ask me not to. Not while you're wet on my knuckles and his handwriting is still trying to climb down Willow in the rain."
 
 [player_name] dragged his mouth to hers for one hard second, tongue and teeth and coffee, then broke it, leaving them both gasping.
 

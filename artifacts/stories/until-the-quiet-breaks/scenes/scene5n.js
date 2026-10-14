@@ -32,7 +32,7 @@ She could go back with Clara and the sketches. The drawings weren't decoration. 
 
 Bringing them meant arriving together. It meant John would look at paper before he looked at her mouth. It meant the night apart would say: I left to gather what you need, not to vanish.
 
-Or she could go back alone. No margins between their bodies. The rest of the confession, the creditor's shadow, the exact shape of Henry's hospital promise, spoken in his closed diner with wet hair and no witness. Spoken while wanting him openly, with her hands on him. He might hear desire as manipulation. She didn't think it was. She thought it was the last honest currency she had after fifteen years of counterfeit ambition.
+Or she could go back alone. The rest of the confession, the creditor's shadow, the exact shape of Henry's hospital promise, spoken in his closed diner with wet hair and no witness. Spoken while wanting him openly, with her hands on him. He might hear desire as manipulation. She didn't think it was. She thought it was the last honest currency she had after fifteen years of counterfeit ambition.
 
 A delivery truck growled somewhere toward Market Street. [player_name] laced her boots with fingers that remembered his pulse-count on her wrist. She thought of John upstairs, if he was upstairs, staring at the freight yard the way he had stared at her: careful, unwilling to miss a corner, already braced for the total.
 
@@ -77,7 +77,7 @@ She came harder the second time, thighs shaking, her free hand fisted in the bla
 
 At five the sky bruised toward dawn. The choice arrived in her body before it arrived in language.
 
-She could go back with the sketches. Walk in shoulder to shoulder with proof, charcoal margins as a peace offering, the papers between them like a chaperone so she wouldn't drop to her knees the second his eyes found her mouth.
+She could go back with the sketches. Walk in shoulder to shoulder with proof, the papers between them like a chaperone so she wouldn't drop to her knees the second his eyes found her mouth.
 
 Or she could go back alone. No buffer. Her body and her confession together, the rest of the winter spoken while his cock was in her hand or her mouth or buried where she was already sore from wanting. It might look like distraction. It might be the only honest sentence left: I lied to save you, and I still want you to fuck me while you decide whether that's forgivable.
 
