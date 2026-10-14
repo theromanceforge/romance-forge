@@ -25,18 +25,66 @@ On the anniversary week of the festival she walked the pier alone with Renny's h
 At night she folded the hoodie and set it on a chair. The bracelet's gap winked. Harborwick remembered everything except how to make staying soft. [player_name] stayed cold on purpose: present in the city that had taken her sister, untied from the detective who had taught her daylight, unfinished and upright in the fog. Love had been real. Real was not the same as sustainable under an open manhunt and a heart that still flinched when sirens sounded like warrants. She kept the truth. She did not keep the man.
 
 By winter's first hard fog she had a routine: work, a walk on the pier on Sundays, memorial committee emails answered late. Will's name appeared in the paper once (the clerk still at large, the detective seeking tips), and [player_name] read it, felt the bruise pulse, and set the paper down. Staying cold wasn't hatred. It was refusing to let unfinished justice reopen a door her judgment had closed. Harborwick kept them both. It didn't get to insist they keep each other.`,
-  textHot: `Staying cold didn't mean [player_name]'s body forgot Will. It meant she refused to let remembering become a door.
+  textHot: `[player_name] stayed in Harborwick, and she didn't stay with Will.
 
-Harborwick nights still made her restless. Her thighs shifted under the sheets. Orphaned want ached in her when the foghorns rolled and her mind supplied his cracked knuckles, his scar, the voice that had said her name like evidence and prayer. Afterward she cried without drama and washed her hands like closing a file. She didn't text him the way her pulse wanted to.
+She kept the narrow apartment near the warehouses, close enough to hear the foghorns when the wind came off the water. Dr. Cho's report had settled the question that had eaten seven years of her life. Her sister had a name again, a stone, a date. The clerk had slipped the warrant and left the city chewing on rumor. Will was still hunting him. [player_name] had stopped waiting for Will to come home from it, because she had decided he wasn't going to come home to her.
 
-She didn't call. He didn't knock again after the conversation on the landing. Once, in a fluorescent drugstore aisle, they reached for the same bottle of aspirin and froze. Heat punched low in her belly, stupid and alive. Will's mouth parted. His old charm almost rose. She saw his throat work. He stepped back first.
+He came to her landing once, in October, with rain on his shoulders and his notebook a square shape in his coat pocket.
 
-"Take care," he said.
+"Ellison needs a supplemental statement," he said. Professional. They had both agreed to professional.
 
-"You too," she answered, her pulse loud between her legs, her face schooled cold. Her nipples had tightened under her shirt. She hated that her body voted for reunion while her mouth voted for distance. She left the aspirin, bought nothing, and walked home through the pier fog with her underwear damp from the almost and her choice intact.
+"I'll send it through the victim advocate," she said. "Not through your kitchen. Not through your bed."
 
-Another night she dreamed of him taking her against warehouse brick, hard, apologetic, impossible, and woke furious at her own body for scripting the soft ending her judgment had rejected. She showered cold. She didn't dial.
+He took that without flinching. "Understood." He stood there a second longer. "For what it's worth, I'm sorry the clerk walked. You deserved a cleaner end to it."
 
-That was as close as she let it get: almost, denied, unfinished. [player_name] told her own body the truth. She still wanted Will, and wanting wasn't a warrant to go back. Staying cold meant keeping the city and releasing the detective, the heat acknowledged like a sealed page she refused to open for comfort. And Harborwick's fog, for once, agreed to be only weather.`,
+"I got Harborwick," she said. "I'm keeping it. I'm just not keeping you. That's not revenge."
+
+"I know it isn't." He nodded once and went down the stairs. The stairwell smelled like wet brick after he left.
+
+The weeks after that stacked up like damp paper. She took a job doing inventory at a marine supply warehouse on Pell Street. Numbers stayed numbers there. Nobody asked about the case. She bought a secondhand table and two chairs and painted the kitchen a yellow she regretted and didn't repaint. She learned which bakery had the good rye. She signed what the memorial fund needed and went home.
+
+Nights were harder.
+
+The first time it happened she was lying in bed at one in the morning, listening to the foghorn, and her mind handed her Will without asking. His cracked knuckles on her hip. The scar through his eyebrow close to her face. The rough, low way he said her name when he was trying not to say anything else.
+
+She was a grown woman, twenty-five, alone in her own bed, and she wanted him so much it made her angry.
+
+She lay there for a while with her jaw tight. Then she slid her hand under the waistband of her sleep shorts and stopped pretending she didn't want to.
+
+She was already wet. She touched herself slowly at first, two fingers circling, her other hand fisted in the sheet. She let herself picture it: his mouth on her neck, his weight pressing her into the mattress, his voice in her ear telling her to look at him. Her hips lifted. She pushed two fingers inside herself and pressed the heel of her hand hard where she needed it, and the pressure built and built until she came with her face turned into the pillow so the neighbors wouldn't hear.
+
+She lay there afterward with her heart pounding and her thighs trembling.
+
+Then she cried a little, without much drama, the way you'd cry at a sad song in the car. She got up and washed her hands and drank a glass of water standing at the sink in the dark. She didn't pick up her phone. She went back to bed.
+
+It happened again in November, and again after that. She stopped being ashamed of it. Wanting someone wasn't the same as going back to him. Her body could keep a memory without her signing anything.
+
+In December she ran into him by accident.
+
+It was a Tuesday night at the Rite Aid on Harbor Avenue, under the bad fluorescent lights in the cold-medicine aisle. She reached for a box of aspirin, and so did he, and their hands stopped an inch apart.
+
+Heat hit her low in the belly, stupid and immediate. Will looked at her. His mouth opened a little. For a second she watched him decide whether to say something real.
+
+He stepped back first.
+
+"Take care of yourself," he said.
+
+"You too."
+
+He picked a different brand and went to the register. She stood in the aisle with her face calm and her pulse loud between her legs. Her nipples had gone tight under her shirt. Her body was voting for him, loudly, in public, and she let it vote and didn't count the ballots. She put the aspirin back, bought nothing, and walked home through the fog with her underwear damp and her decision still standing.
+
+That night she dreamed of him. In the dream he had her against the brick wall behind the warehouse, his hands under her thighs, lifting her, sinking into her slow and deep while he said he was sorry, sorry, sorry into her hair. She came in the dream and woke up still pulsing, furious, twisted in her sheets.
+
+She got up and took a cold shower and stood under it until she stopped shaking.
+
+Then she dried off, put on wool socks, and made coffee at four in the morning because she wasn't going back to sleep.
+
+She sat at the yellow kitchen table and wrote him a text. I still think about you. She looked at it for a long time. She deleted it one letter at a time.
+
+Outside the window, a freighter's lights moved slowly out past the breakwater. The foghorn went.
+
+She still wanted Will. She probably always would, a little. But wanting wasn't a reason to go back to a man whose work came first every time. She had a job she didn't hate, a kitchen she'd painted badly, and a city she had decided to keep on her own terms.
+
+When the sun came up she rinsed her mug, put on her coat, and went to work. The fog over the harbor, for once, was only weather.`,
   choices: []
 };
