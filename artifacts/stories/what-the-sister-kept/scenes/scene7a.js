@@ -14,7 +14,7 @@ Will stood at the window with his notebook closed against his thigh, shirt wrink
 
 The sentence landed like a hand on [player_name]'s sternum. She'd kept Owen off the official statement. Renny had known. Renny had written the secret into purple leather as if sisters could be subpoenaed by ink.
 
-Will didn't look away. He sat opposite her, close enough that soap and salt filled the space between their knees, and finally opened the notebook. His pen scratched. Rain freckled the glass. A foghorn rolled inland, low and lonely, vibrating in the table legs. Attraction was a stupid animal to bring into a kitchen full of smuggling notes, and it came anyway: the tired set of his shoulders, the way he watched her mouth shape the words, his refusal to christen upriver bone with a sister's name because Cho hadn't.
+Will didn't look away. He sat opposite her and finally opened the notebook. His pen scratched. Rain freckled the glass. A foghorn rolled inland, low and lonely, vibrating in the table legs.
 
 "A smuggling chain," Will said, translating without stripping the girl out of it. "Evidence tampering. A mid-level official. Owen's desperation as grease. Renny wasn't running from drugs, the way Owen sold it. She was looking at Harborwick's throat." His knuckles went pale against the notebook spine. "Ellison will want this on record before lunch. The USB imaged. The map photographed under seal. She'll also want to know whether you're ready to stop being the soft place Owen hides behind."
 
@@ -59,9 +59,9 @@ She made a sound, small and helpless, and his hand spread on her thigh, still no
 
 He sat back, and it cost him. A foghorn moaned somewhere downriver. Pier salt leaked through the window.
 
-"Two ways," he said softly. "Make the journal public: walk the smuggling chain into daylight, with my notebook as witness. Or bargain it privately with Ellison: my badge as cushion, her seal as leash, a controlled drip in a room that smells like politics and burnt coffee." His thumb found her pulse at the wrist, counting. "Public means the city watches while Cho still says pending. Private means Ellison keeps a leash that might choke it. Either way, Owen stops being a whisper. Choose."
+"Two ways," he said softly. "Make the journal public: walk the smuggling chain into daylight, with my notebook as witness. Or bargain it privately with Ellison: my badge as cushion, her seal as leash, a controlled drip in a room that smells like politics and burnt coffee." "Public means the city watches while Cho still says pending. Private means Ellison keeps a leash that might choke it. Either way, Owen stops being a whisper. Choose."
 
-Daylight would make the chain a headline. Ellison's seal would make it a weapon they could still aim. [player_name] had to speak before his mouth forgot the badge.`,
+Daylight would make the chain a headline. Ellison's seal would make it a weapon they could still aim. [player_name] had to speak before the hour decided for her.`,
   choices: [
     { id: "scene8a", text: "Make the journal public — name the chain", textHot: "Make the journal public — name the chain" },
     { id: "scene8b", text: "Bargain the journal privately with Ellison", textHot: "Bargain the journal privately with Ellison" }

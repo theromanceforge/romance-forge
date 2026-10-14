@@ -14,7 +14,7 @@ He pointed at the second pattern's ugly cousins: the warehouse east of the old f
 
 "Not a funeral," Will said, eyes on [player_name] first, then on Ellison. "Not Renny named. Cho hasn't printed a sister on bone. The charm is probability twice over if we count river silt. Widening fishes for living links. You want ambitious. I want accurate. Those aren't the same word." [player_name] had bitten her cheek raw through Owen's statement.
 
-Flipping had blown the house apart. Owen's lawyers were already calling grief coercion. The press already smelled a sister cracking. Internal was already cataloguing a detective who stood too close to a family witness. Attraction pressed stupidly under all of it: Will's soap-and-salt nearness when he leaned to mark the board, almost-kisses from rain nights that had no business surviving into a war room with a second victim drawn in dry-erase.
+Flipping had blown the house apart. Owen's lawyers were already calling grief coercion. The press already smelled a family cracking. Internal was already cataloguing a detective who stood too close to a family witness.
 
 "If we widen," [player_name] said, steady by force, "Renny stops being the only blade. She becomes the tip of a chain. Other silenced teenagers come into the room as a pattern, without becoming named corpses on a schedule Ellison likes. Owen spends as a door. The clerk becomes a pulse we can catch. Cho still gets to speak first on bone."
 

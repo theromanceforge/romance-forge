@@ -109,7 +109,7 @@ Clara came up and stopped at the threshold. She looked at the two papers on the 
 
 "Pick before Henry comes home from errands smelling of invented innocence," Clara said. "Your phone battery's fine. Your spine is the question."
 
-"I have spine," [player_name] said. She leaned over the brother-letter until lemon oil and ink filled her breath. The stuck drawer hung open like a dare. Her body still ached for John, and she let it, and looked down at the fold.`,
+"I have spine," [player_name] said. She leaned over the brother-letter until lemon oil and ink filled her breath. The stuck drawer hung open like a dare. She looked down at the fold.`,
   choices: [
     { id: "scene8n", text: "Open the false panel — claim the letter he never mailed", textHot: "Open the false panel wet-fingered — steal the unsent whole" },
     { id: "scene8o", text: "Close the drawer — live with the wound already named", textHot: "Close the drawer aching — known wound enough, John still owed" }

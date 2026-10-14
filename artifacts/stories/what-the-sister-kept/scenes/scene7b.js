@@ -39,11 +39,11 @@ The letter trembled in Will's hands, or her vision did. Pier salt leaked through
 Fog pressed the glass. [player_name] looked at Renny's handwriting until the initials blurred, then at Will's scar, at the man who'd asked permission before he took what she couldn't give. Ellison's leverage meant spending the letter like currency in a precinct that had failed Renny once. Reading it in bed meant trusting Will with grief and want in the same breath, while a second-victim pattern opened like a wound that wasn't yet a name.
 
 The desk lamp threw yellow across cream paper until Renny's loops looked carved. Ellison would turn the letter into leverage before breakfast if [player_name] handed it up. Reading it aloud would put the only if into Will's ears first. Chain-link rattled in the alley. Will waited without reaching for the page again. [player_name] had to choose which room heard it first: a captain's office, or a bed.`,
-  textHot: `Rain needled Harborwick's warehouse glass after midnight, and the air between [player_name] and Will was already too warm for an apartment full of emptied locks. The coffee table held journal copies, the imaged USB, the pier map: everything except the cream envelope zipped into the pocket of her own old hoodie. Will stood in the kitchen doorway, hair rain-dark, shirt clinging, notebook closed against his thigh.
+  textHot: `Rain needled Harborwick's warehouse glass after midnight, and the air between [player_name] and Will was already too warm for an apartment full of emptied locks. The cream envelope was still zipped into the pocket of her old hoodie. Will stood in the kitchen doorway, hair rain-dark, shirt clinging, notebook closed against his thigh.
 
 Want had no manners. The case had teeth.
 
-"You kept one thing," Will said, voice low enough to stroke. Grey-green eyes tracked the pocket all evening. Brutal charm banked—velvet over a blade—but his allergy to lies made her nipples tighten under her blouse as if honesty were a mouth. "I felt it when you closed the box. Soft edge. I said I would understand. Understanding is not pretending I cannot see the shape in that pocket."
+"You kept one thing," Will said, voice low enough to stroke. Grey-green eyes tracked the pocket all evening. His allergy to lies made her nipples tighten under her blouse as if honesty were a mouth. "I felt it when you closed the box. Soft edge. I said I would understand. Understanding is not pretending I cannot see the shape in that pocket."
 
 [player_name] sat on the couch. Will crossed the room and sat on the edge of the coffee table, knees bracketing hers, soap and salt filling the space between them. When Ellison had almost said Nina Solis, he'd touched his ribs. He did it again now without noticing.
 

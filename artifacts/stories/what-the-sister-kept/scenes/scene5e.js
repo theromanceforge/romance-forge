@@ -30,9 +30,9 @@ Will's phone buzzed in his coat. Once. Twice. He ignored it, mouth traveling to 
 
 "Don't," [player_name] whispered, not sure if she meant the phone or the stopping.
 
-Will froze, his lips at her pulse. Restraint again, the wound showing in how carefully he held still. "Cho," he said against her skin. "Timing notes. Owen's window. She won't say a name. She'll say unidentified and lean. If I answer, this—" his hand spanned her waist under the coat "—becomes a footnote. If I don't, Ellison gets to call this personal, and the sealed past gets to rhyme with another night I wanted something more than the warrant."
+Will froze, his lips at her pulse. Restraint again, the wound showing in how carefully he held still. "Cho," he said against her skin. "Timing notes. Owen's window. If I answer, this—" his hand spanned her waist under the coat "—becomes a footnote. If I don't, Ellison gets to call this personal, and the sealed past gets to rhyme with another night I wanted something more than the warrant."
 
-Will drew back just enough to see her. Water ran off his scarred brow. His cracked notebook dug into her hip where it lived in his coat. "Owen is becoming an answer with edges. I'm a badge with a past who just put his mouth on a family member at a charm-find site. Choose before I stop being able to."
+Will drew back just enough to see her. Water ran off his scarred brow. His cracked notebook dug into her hip where it lived in his coat. "Owen is becoming an answer with edges. I'm a badge with a past who just put his mouth on a family member at a crime scene. Choose before I stop being able to."
 
 A gull screamed over the channel and vanished into fog. Seven years of kept detail pressed up behind [player_name]'s teeth: Owen near this pier with someone who shouldn't have been there, the friends story swallowed, the statement wiped clean of him. Kissing Will didn't erase the kept night. It only made the cost of keeping it louder.
 

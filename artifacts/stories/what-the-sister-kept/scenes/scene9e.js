@@ -43,9 +43,9 @@ The corridor clock hummed. Hale's cuffs clicked once. Hope argued that Renny mig
 "Clock," Will said softly. "Speak Renny's fate honestly together, or carry the naming into the sister's reckoning. Either way, Hale spoke. Either way, his name comes into daylight. Pick."`,
   textHot: `The interview room smelled like burnt precinct coffee and wet wool and the filthy patience of a clock that had watched [player_name] get wet for William Akers under worse lights than these. Ellison watched through glass. [player_name]'s cunt throbbed stupidly anyway because Will's scar nick was pale under fluorescents and his brutal charm was locked to inventory and she had been unfinished since the wire, the warehouse, the rain.
 
-Will stood pinning Hale with his attention, like a warrant with a pulse. Attraction was a stupid animal after a catch. It came anyway. Soap and salt. Cracked knuckles. His restraint was its own stroke.
+Will stood pinning Hale with his attention, like a warrant with a pulse.
 
-"Not the lullaby," Will said. "The living fact. Who needed her silent the night she pointed east?"
+"Not the lullaby," Will said. "The living fact. Who needed Renny silent the night she pointed east?"
 
 Hale laughed thinly. "You want a mid-level throat while Cho still says pending."
 
@@ -59,9 +59,13 @@ The room did not become a funeral. Will's pen stopped. She tasted copper. Killer
 
 "Alive enough to charge," Will said quietly, for her. His hand found the small of her back, professional to Ellison's glass and filthy to her nervous system. "Hale gets charged. Owen corroborates. You stand where the chain has a name at the top. And after this briefing I put you against a locked-room wall and finish what tonight started, until you come quietly enough for the corridor clocks."
 
-Ellison came in, soft and final, with charging language, an org chart, and Hale's desk code in daylight. "Akers will live with the catch. He's lived with worse," she said. "Internal will call proximity. Cho won't rush an identification. Decide: speak the fate honestly together, or carry the naming into the sister's reckoning."
+Ellison came in, soft and final, with charging language, an org chart, and Hale's desk code in daylight.
 
-Will steered [player_name] half a step, so Hale couldn't read her face. His mouth was near her ear. His breath on it made her clench, empty and furious. "Together means daylight partners who won't let the press invent a corpse before Cho speaks. And I take the leftover adrenaline out of you with my palm over your mouth, so Internal never learns how justice sounds when it comes."
+"Akers will live with the catch. He's lived with worse," she said. "Internal will call proximity. Cho won't rush an identification. Decide: speak the fate honestly together, or carry the naming into the sister's reckoning."
+
+Will steered [player_name] half a step, so Hale couldn't read her face.
+
+His mouth was near her ear. His breath on it made her clench, empty and furious. "Together means daylight partners who won't let the press invent a corpse before Cho speaks. And I take the leftover adrenaline out of you with my palm over your mouth, so Internal never learns how justice sounds when it comes."
 
 His knuckles brushed her wrist, then slid once under the hem of her shirt onto her bare ribs, because being alive was also sex and he refused to tidy it. Ellison's tablet lit the glass. Hale stared at the bolted steel. [player_name] pictured Will's fingers in her against cold interview-room tile after the warrants walked. She pictured microphones, and then a supply closet, and his mouth on her until her vision went white. She was soaked just picturing it.
 

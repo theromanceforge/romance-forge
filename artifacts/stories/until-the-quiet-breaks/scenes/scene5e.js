@@ -133,7 +133,9 @@ Rain hissed in the chimney. Henry's knuckles whitened. His mouth opened on the e
 
 John bent to her ear. "Now," he breathed. "Before he softens it. Whatever you pick, I'm taking you home after."
 
-Clara's pencil tapped once against the cover. Henry's half-spoken name hung in the air like a page no one had turned. [player_name] sat furious and brave in her chair, John shaking behind her, the clock stabbing seconds into her ribs. The truth Henry owed stayed unfinished on his tongue. She had to move before either one went soft again.`,
+Henry's half-spoken name hung in the air like a page no one had turned. [player_name] sat furious and brave in her chair, John shaking behind her, the clock stabbing seconds into her ribs.
+
+Clara's pencil tapped once against the cover. The truth Henry owed stayed unfinished on his tongue. She had to move before either man went soft again.`,
   choices: [
     { id: "scene6g", text: "Strip your cover first — confess before Henry finds his next sentence", textHot: "Strip your cover first — confess while his hand is still on your pulse" },
     { id: "scene6h", text: "Weaponize Market Street — threaten the regulars with the whole truth", textHot: "Weaponize Market Street — threaten the regulars, then let John take you apart" }

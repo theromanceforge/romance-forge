@@ -55,7 +55,7 @@ John's hand stayed on her wrist. Henry waited. Clara waited. Rain sheeted Willow
 [player_name] drew a breath that tasted of wet boxwood and old coins and woodsmoke. The red light blinked. The mantel clock held steady.`,
   textHot: `Henry's living room on Willow Lane smelled of woodsmoke and confession. The heat had followed [player_name] all the way up the hill from the diner's cracked counter, where John's mouth kept starting sentences her body still wanted finished.
 
-She stood near the mantel with her phone face-up on the glass weight, the red recording light blinking like a second pulse. Henry's voice was already trapped. John stood close behind her, coat open, his chest to her back. His hand rested at her hip over her sweater, steady and warm. Wet boxwood pressed the glass. Rain needled the slate. Clara's footsteps moved upstairs.
+She stood near the mantel with her phone face-up on the glass weight, the red recording light blinking like a second pulse. Henry's voice was already trapped. John stood close behind her, coat open, his chest to her back. His hand rested at her hip over her sweater, steady and warm. Wet boxwood pressed the glass. Rain needled the slate.
 
 "Say it again," John said, loud enough for Henry. "For the recording. The ice. The whiskey you called tea. Voss. Her yes at twenty. Ambition as the cover. My grief as a season you tidied away."
 

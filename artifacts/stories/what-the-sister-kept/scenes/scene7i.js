@@ -22,7 +22,7 @@ Owen's eyes flickered, caught, then masked. The public defender stirred; Owen wa
 
 "M works City Hall-adjacent," Owen said at last, quieter, calculating. "Not a hero. Not a comic-book monster. A clerk who moves paper for people who move crates. Soft meant the net, your detective's patience. Call if soft meant warn the chain if Akers got close without steel. I burned a phone because panic is a lighter. I rinsed what I could because ritual feels like control. None of that puts your sister on Cho's table. If those bones are Renny, naming a clerk won't resurrect her. If they aren't, you'll have ruined what's left of us for a maybe."
 
-[player_name]'s mouth tasted of bleach. Attraction to the man behind the glass flickered anyway, the heat of being believed in a booth while a stepfather finally spoke a partial truth into a mic taped to her collarbone. Wanting him after the system failed her family once was its own contradiction. The wire was how trust hunted.
+[player_name]'s mouth tasted of bleach. A stepfather was finally speaking a partial truth into a mic taped to her collarbone. The wire was how trust hunted.
 
 "Say the clerk's name," she pressed. "Full. On this line. For the recorder and for Renny's map with the pencil Xs."
 

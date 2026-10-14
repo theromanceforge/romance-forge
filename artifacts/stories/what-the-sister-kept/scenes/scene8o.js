@@ -34,7 +34,9 @@ A foghorn spoke. A phone buzzed through a pillow: Ellison, Rhee, unknown. Will i
 
 "If you choose the storm again," he said, "you're choosing volume as mercy's cousin. Loud enough that Internal can't quietly bury a detective for closeness without looking like they buried a missing girl's last scrap." His late smile arrived, wrong and fond. "Either way Cho's bones stay unnamed. And the press already dug toward Owen once, so private is a thinner wall than this paint."
 
-His notebook lay open on the scarred table, pages dry for once. [player_name] looked at the folded flyer, at Will's mouth, at the deadbolt.
+His notebook lay open on the scarred table, pages dry for once. [player_name] looked at Renny's folded flyer.
+
+The deadbolt held. Rain ticked.
 
 He almost kissed her then. He stopped a breath away, because the room needed a word more than a mouth. Instead he filled a chipped mug with water that tasted like pipes and handed it to her without looking away.
 

@@ -66,11 +66,15 @@ Between tickets John leaned in until his breath warmed the shell of her ear. A s
 
 Coffee. Mint from the register drawer. His chest nearly touching her shoulder. She nodded, because if she spoke she might ask him to lock the fucking door now. She carried plates to the back booth on legs that remembered how to walk while her body negotiated something else entirely.
 
-The hours thinned. John wiped the laminate in slow circles that looked like a man learning a woman's hip by proxy, and she watched his hands and ached. When the last couple drifted into the rain, he locked the blue door and flipped the sign to CLOSED. Fluorescent hum. Rain on glass. The heat she had banked since tying the apron had nowhere polite left to go.
+The hours thinned. John wiped the laminate in slow circles that looked like a man learning a woman's hip by proxy, and she watched his hands and ached.
+
+When the last couple drifted into the rain, he locked the blue door and flipped the sign to CLOSED. Fluorescent hum. Rain on glass.
 
 Clara retreated upstairs with her sketchbook. "I'm not asleep," she called. "I'm drawing. Same thing."
 
-John poured burnt-strong coffee and set it in front of [player_name], handle toward her hand. He came around and sat on the cracked stool beside her. Their knees touched. Neither moved. She felt the solid heat of his thigh through denim, and he knew she felt it.
+John poured burnt-strong coffee and set it in front of [player_name], handle toward her hand.
+
+The heat she had banked since tying the apron had nowhere polite left to go. He came around and sat on the cracked stool beside her. Their knees touched. Neither moved. She felt the solid heat of his thigh through denim, and he knew she felt it.
 
 "I used to invent reasons you left that made me the fool instead of the abandoned," he said, voice rough with more than anger. "Easier than wondering if Henry asked you to disappear. Easier than wondering if I was too small a life. On bad days I remembered your face on the station steps. And God help me, I remembered how you used to look at my mouth when you thought I wasn't watching. I still get hard remembering it. Sitting here doesn't make that cleaner."
 

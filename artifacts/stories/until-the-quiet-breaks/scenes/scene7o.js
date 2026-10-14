@@ -73,7 +73,9 @@ The mantel clock struck. Clara waited. The front door held its tongue.`,
 
 [player_name] had chosen to prepare Clara instead of searching Henry's desk again.
 
-The choice did nothing to quiet her body. Preparing meant saying John's name, and saying his name meant imagining him: rain on his coat, fury in his jaw, his hands. She kept that heat folded away behind her ribs, where it belonged in this room. Rain needled the windows. The mantel clock ticked. The house smelled of lemon-oil guilt trying to pass as cedar.
+Rain needled the windows. The mantel clock ticked. The house smelled of lemon-oil guilt trying to pass as cedar.
+
+The choice did nothing to quiet her body. Preparing meant saying John's name, and saying his name meant imagining him: rain on his coat, fury in his jaw, his hands. She kept that heat folded away behind her ribs, where it belonged in this room.
 
 "He won't arrive soft," [player_name] said.
 
@@ -111,7 +113,7 @@ Clara hugged the sketchbook harder. "Pick. I'm full of tea and out of patience w
 
 They stood. The porch boards creaked under them. Woodsmoke thickened. Wet boxwood scraped the glass. [player_name] tasted copper and cedar and refused to settle for an easy answer on principle.
 
-Later there would be John, somewhere with a locked door. Whichever promise she made now would be in that room with them too. She held the thought a moment longer and then put it away. Clara deserved her whole attention.
+Later there would be John. Whichever promise she made now would be in that room with them too. She held the thought a moment longer and then put it away. Clara deserved her whole attention.
 
 "Clock," Clara said.
 

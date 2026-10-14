@@ -67,11 +67,11 @@ The evidence stake wept ink: UNIDENTIFIED / PENDING ID. Will's notebook sagged, 
 
 "There is no us." A metal lie. Her thighs were slick under rain-cold clothes. "Call Cho. Speaker. Science. Now."
 
-Will catalogued the refusal like a lie he wanted to fuck true. Then a humorless laugh. "Witness declines romance. Demands forensics." He put Cho on speaker under his coat between them.
+Will catalogued the refusal like a lie he meant to break. Then a humorless laugh. "Witness declines romance. Demands forensics." He put Cho on speaker under his coat between them.
 
 Cho, precise over lab noise: "Preliminary. Partial remains—still no hard ID. Age range keeps hope ugly. Charm consistent with bracelet type, not unique. Soil and debris timing contradict Owen Vale's across-town window. Soft contradiction. Enough to lean. Unidentified. Not named. Not Renny-confirmed."
 
-Will made her hear it twice. The call died. Owen's story cracked under [player_name]'s feet while her body still hummed for the man she'd refused. Owen at this pier with someone wrong; the friends story swallowed; the statement scrubbed. Cho's crack met seven years of silence.
+Will made her hear it twice. The call died. Owen's story cracked under [player_name]'s feet. Owen at this pier with someone wrong; the friends story swallowed; the statement scrubbed. Cho's crack met seven years of silence.
 
 Will lowered the phone. Water on scarred brow. Hand near ribs—Solis muscle memory. "No kiss. No comfort. Crack with Owen's name. Ellison will want hard. I can do hard. I can do careful. Refusing my mouth does not untangle you from what happens next—or from how badly I still want you while we do it."
 
@@ -81,7 +81,7 @@ Will lowered the phone. Water on scarred brow. Hand near ribs—Solis muscle mem
 
 "Or with you at his door," she said. "Badge and all. Remains unidentified. Cho's crack in our hands."
 
-Foghorn. Chain-link. Notebook closed on wet ink. "Refusal noted. Demand met. Choose the confrontation—Owen is a timing problem, and you are still the sister who kept him off the page."
+Foghorn. Chain-link. Notebook closed on wet ink. "Refusal noted. Demand met. Choose the confrontation—Owen is a timing problem, and you are still the one who kept him off the page."
 
 She wiped rain from her face and still felt wrecked, the refused kiss burning on her cheekbone like a brand, her cunt aching around the ghost of a thigh that hadn't pushed between hers.
 

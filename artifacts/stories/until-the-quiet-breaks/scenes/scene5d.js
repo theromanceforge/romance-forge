@@ -51,7 +51,7 @@ John's arms tightened once as she stirred. He didn't kiss her. He had saved that
 [player_name] sat up inside the circle of his arms, the blanket slipping. The letter looked smaller in daylight and somehow more dangerous. Up on Willow, Henry was awake behind his paperweights with the rest of the winter still in him. And here was John, grey eyes steady in the new pale, a Shaw who had been raised on the same quiet, waiting to hear what she would ask of him.`,
   textHot: `The rain didn't ask permission to keep them. It simply went on, slate singing, Market Street drowned, until asking John to hold her through it felt like the only honest weather left. And holding, [player_name] knew, wouldn't stay innocent. Not after a night of knees touching, hands on thighs, and "not yet" spoken like a vow with heat under it.
 
-She had demanded truth before closeness. She still meant the dawn half. Clara was already at Mae's, two doors from the post office, dry and out of earshot. The blue door was locked. Henry's letter lay between cold mugs.
+She had demanded truth before closeness. She still meant the dawn half. They had the diner to themselves. The blue door was locked. Henry's letter lay between cold mugs.
 
 [player_name] turned her hand in John's and said the other true thing with her pulse already loud.
 

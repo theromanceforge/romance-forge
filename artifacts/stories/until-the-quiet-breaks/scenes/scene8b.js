@@ -83,7 +83,7 @@ Henry's voice cracked. "Burning looks like another cover—"
 
 "You don't get to name her cover," John said, not looking at him. Looking at [player_name]. "You get to watch her choose what your hand costs."
 
-[player_name] tasted copper and wet boxwood and ink. Rain sheeted Willow Lane. Her body still hummed, a private weather she kept to herself in this kitchen. Clara waited. The pad waited under [player_name]'s palm like a second pulse.
+[player_name] tasted copper and wet boxwood and ink. Rain sheeted Willow Lane. Clara waited. The pad waited under [player_name]'s palm like a second pulse.
 
 "Say it before the ink skins over," John said. "I rebuilt the diner around a wound. I can survive a seal. I can survive ash. What I can't survive is another Shaw silence dressed as strategy."
 

@@ -82,13 +82,15 @@ Henry inclined his head. For a flicker he looked almost human: the girl he sent 
 
 His gaze went to Clara, whose chin lifted. "Or doubt every word. You've earned it. Clara will show you the rest. The glove-box pages. The ones I still flinch from naming. The drafts I kept off the glass, because even late courage has dark corners."
 
-Clara stepped fully into the room. Her margins were crowded with the blue door, rain, hands, and more than once John's mouth in profile.
+Clara stepped fully into the room. Her margins were crowded with the blue door, rain, and hands.
 
 "I know where he tucked the rest," she said. "False panel in the desk. Envelope taped under the bottom drawer. The sketchbook he thought was only mine. If you want the map instead of his speech, I'll give it to you. If you want John first, I'll wait. Another hour won't kill me. It might kill the tidy version. Good." A ghost of a smile. "And he's been wiping the same stretch of counter since dusk. Like a man waiting for a woman, not a rumor."
 
-The diner's closing hour beat in [player_name]'s bones like a second clock. She pictured walking into that steam with Henry's confession warm on her tongue and her body already half-undone. Open hands on John's chest, or open hands offering paper. Either way, within reach of him.
+Henry waited. Clara waited. The taped envelope waited under a drawer an arm's length away.
 
-Henry waited. Clara waited. The taped envelope waited under a drawer an arm's length away. Her heart had already voted for John, and her mind was still weighing the dark corners of the house.`,
+The diner's closing hour beat in [player_name]'s bones like a second clock.
+
+She pictured walking into that steam with Henry's confession warm on her tongue and her body already half-undone. Open hands on John's chest, or open hands offering paper, and him within reach of both. Her heart had already voted for John, and her mind was still weighing the dark corners of the house.`,
   choices: [
     { id: "scene4e", text: "Believe Henry enough to go find John with open hands", textHot: "Believe him — find John with open hands and unfinished wanting" },
     { id: "scene4f", text: "Doubt him — search the house with Clara's sketches as a map", textHot: "Doubt him — hunt the house with Clara's map before you go to John" }

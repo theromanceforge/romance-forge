@@ -10,7 +10,7 @@ Market Street hummed faintly through the floorboards. The CLOSED sign hung crook
 
 [player_name] set her coat on the chair with the cracked vinyl seat. Her pulse still carried the boxwood. Wet leaves, Henry's distant glass, the stolen heat of John's hands under her sweater while the house watched. Coffee steam drifted from a pot he had started the moment they climbed the stairs, because empty hands invited trembling.
 
-"It means I'm tired of almost," she said. Copper and rain on her tongue. "It means the boxwood wasn't enough air. It means I want a locked door and your voice and whatever truth survives when we stop performing for wet hedges and an uncle's silhouette. Clara can wait with her keys for one night if the night is honest. Henry can keep his woodsmoke until morning. I'm here."
+"It means I'm tired of almost," she said. Copper and rain on her tongue. "It means the boxwood wasn't enough air. It means I want a locked door and your voice and whatever truth survives when we stop performing for wet hedges and an uncle's silhouette. The keys can wait for one night if the night is honest. Henry can keep his woodsmoke until morning. I'm here."
 
 John crossed the floorboards and stopped close, flannel against her rain-damp shirt. "Honest has shapes," he said carefully. "You can make this night a claim. Say you're not leaving this time, and put it in my mouth like a vow I can hold when noon gets ugly. Or you can make it a question. Ask if I can love the woman who lied, and let me answer with whatever wreckage is true. Both keep me here. Both cost."
 

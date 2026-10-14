@@ -4,7 +4,7 @@ export default {
   title: "Every Circled Line",
   text: `Clara's blue circles looked like bruises on the paper.
 
-[player_name] sat in the back booth with John's thigh hard against hers and the stack spread between the abandoned coffee mugs like a body laid out for viewing. Rain kept up its patient argument with the awning. The CLOSED sign faced the glass. Charcoal dust from Clara's margins still ghosted the laminate, evidence that a girl with restless honesty had done half the autopsy before the adults arrived to pretend they were brave.
+[player_name] sat in the back booth with John's shoulder against hers and the stack spread between the abandoned coffee mugs like a body laid out for viewing. Rain kept up its patient argument with the awning. The CLOSED sign faced the glass. Charcoal dust from Clara's margins still ghosted the laminate, evidence that a girl with restless honesty had done half the autopsy before the adults arrived to pretend they were brave.
 
 John turned pages the way he turned grill tickets, corner to corner, refusing to miss a line that might burn him later. His burn scar whitened each time he gripped a sheet. His grey eyes didn't soften. The almost from earlier still lived at the edge of his mouth, but paper had claimed the hour.
 

@@ -53,7 +53,9 @@ It wasn't only accusation. It was hurt. It was invitation.
 He had stopped at the gate, though. He did not come up the path. "I'm not setting foot in his house tonight," he said. "Bring those pages down to the diner, and I'll read every one of them with you in my own light. Or take that key to the shed first and bring me the ledger after. Just know what each one costs." He looked past her at the dark house. "If you come with me now, he gets a night alone with that shed. If you go to the shed, he gets a night alone with these sketches. And I wait at the blue door not knowing what you found."
 
 The charcoal sat on [player_name]'s skin like a vow. John stood at the gate in the rain with his hand half-lifted toward the sketchbook. He had already half turned toward Market Street. Behind her, in Henry's dark kitchen, the shed key hung on its hook by the back door.`,
-  textHot: `Doubt was a clean tool, and [player_name] took it up without apology in Henry's front room. Her body still hummed with John's absence like a bruise she meant to press. Wood heat failed to soften what Henry had half-confessed. Lemon oil rose from the desk like a habit that had outlived mercy.
+  textHot: `Doubt was a clean tool, and [player_name] took it up without apology in Henry's front room. Her body still hummed with John's absence like a bruise she meant to press.
+
+Wood heat failed to soften what Henry had half-confessed. Lemon oil rose from the desk like a habit that had outlived mercy.
 
 "Show me," [player_name] told Clara.
 

@@ -71,9 +71,11 @@ John's forehead stayed against hers. His breath shook. Clara was twenty feet awa
 
 "Outside," she said, breath fogging. "Not the diner yet. Here. We decide what this family says next before Market Street decides for us."
 
-He made a sound that was half agreement, half groan, and steered her into the boxwood corridor along the house. Leaves slapped damp against her sleeve.
-
 Clara hesitated in the doorway. [player_name] tipped her chin: stay, watch him. Clara nodded and shut the door behind her, leaving only a seam of lemon-warm light under it.
+
+Boxwood. Rain. Leaves slapped her sleeve.
+
+John made a sound that was half agreement, half groan, and steered her into the boxwood corridor along the house.
 
 Alone enough. Not alone forever.
 

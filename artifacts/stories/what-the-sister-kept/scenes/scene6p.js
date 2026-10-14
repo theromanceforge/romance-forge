@@ -6,7 +6,7 @@ export default {
 
 Fog took [player_name] like a second skin. Pier boards wet under her boots. Chain-link rattled somewhere in the dark. Foghorns groaned across the water, as if the city were clearing its throat to say her sister's name and then thought better of it. She'd left the trailer lean, or the precinct politics, or both. She'd left the shape of Will's late smile when it went from charm to instrument. The leaving tasted like necessary mercy and a cowardice she refused to name yet.
 
-Renny had been sixteen. Festival lights. A bracelet missing one charm. The remains still waited on Cho's patience upriver, the silver charm in evidence still only like Renny's missing piece. Walking away from Will's hardness didn't retire the hunt. It moved the pressure onto her spine and his pride.
+Renny had been sixteen. Festival lights. A bracelet missing one charm. The remains still waited on Cho's patience upriver, the silver charm in evidence still only like Renny's missing piece. Walking away from Will didn't retire the hunt. It moved the pressure onto her spine and his pride.
 
 He found her at the edge of the pier lot, where sodium light smeared the rain into gold bruises. Dark stubble, wet. Scar catching the streetlight. His knuckles flexed once at his sides, as if he were arguing with the urge to grab. He didn't grab. He matched her pace when she started walking again, notebook a dark rectangle in his jacket.
 

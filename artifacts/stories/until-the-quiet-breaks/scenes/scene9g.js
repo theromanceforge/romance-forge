@@ -2,7 +2,7 @@ export default {
   id: "scene9g",
   layer: 9,
   title: "Forgive or Exile",
-  text: `The Shaw parlor on Willow Lane held its breath like a room that knew it was about to become a courtroom. [player_name] sat on the worn sofa beside John Shaw, their thighs touching. Henry waited in the armchair beneath the mantel clock. Clara stood by the window with charcoal-stained fingers and a face that refused to soften for anyone's comfort.
+  text: `The Shaw parlor on Willow Lane held its breath like a room that knew it was about to become a courtroom. [player_name] sat on the worn sofa beside John Shaw, shoulder to shoulder. Henry waited in the armchair beneath the mantel clock. Clara stood by the window with charcoal-stained fingers and a face that refused to soften for anyone's comfort.
 
 Rain ticked the slate roof. Wet boxwood scraped the siding in the wind. Woodsmoke from the morning fire still lived in the curtains. On the low table, under the glass weight, lay the last of the papers. Exile language, half-finished. Mercy language, half-dared. Voss's numbers crossed through in Clara's angry graphite.
 
@@ -57,7 +57,7 @@ Henry listened without interrupting. When Clara finished, he nodded once. "If yo
 John lifted their joined hands to his chest, slowly. Public enough for Clara, private enough to hurt. "Then we stop delaying. Grace with work, or exile with a named wound. Either way we're together if we choose like adults. Either way I'll be here when the ink dries."
 
 The papers waited. The quiet that had kept Somerton intact was too cracked now to mend with manners. Clara held out the pen. The mantel clock listened like a judge that had finally learned their names.`,
-  textHot: `The Shaw parlor on Willow Lane held its breath like a room that knew it was about to become a courtroom. [player_name] sat on the worn sofa beside John Shaw, their thighs touching. Henry waited in the armchair beneath the mantel clock. Clara stood by the window with charcoal-stained fingers and a face that refused to soften for anyone's comfort.
+  textHot: `The Shaw parlor on Willow Lane held its breath like a room that knew it was about to become a courtroom. [player_name] sat on the worn sofa beside John Shaw, shoulder to shoulder. Henry waited in the armchair beneath the mantel clock. Clara stood by the window with charcoal-stained fingers and a face that refused to soften for anyone's comfort.
 
 Rain ticked the slate roof. Wet boxwood scraped the siding in the wind. Woodsmoke from the morning fire still lived in the curtains. On the low table, under the glass weight, lay the last of the papers. Exile language, half-finished. Mercy language, half-dared. Voss's numbers crossed through in Clara's angry graphite.
 

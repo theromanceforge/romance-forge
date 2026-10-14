@@ -38,13 +38,13 @@ Rain hit the glass harder. Will shifted closer, his knees almost bracketing hers
 
 "I've buried things," he said, flat enough to cut. "I'm allergic to watching you bury this now that it has a voice. That isn't the same as saying you owe the city every vowel tomorrow morning. You owe Renny the honesty you just spoke. You owe yourself a decision about whether I'm part of the dawn that comes after."
 
-She thought of Ellison's tablet light, of Warehouse C and clerk M.H., of Owen's too-calm mornings, of a teenager who'd researched cold-case detectives while she still had breath. The letter's only if had happened: something had gone wrong, Owen was still explaining, and [player_name] had finally stopped explaining with him.
+[player_name] set the letter face-up on the nightstand. She thought of Ellison's tablet light, of Warehouse C and clerk M.H., of Owen's too-calm mornings, of a teenager who'd researched cold-case detectives while she still had breath. The letter's only if had happened: something had gone wrong, Owen was still explaining, and [player_name] had finally stopped explaining with him.
 
-"I can love you in a hospital hallway," Will added, softer, almost wrecked. "I can respect you if you walk the pier and choose a bus out of Harborwick. I can't do both kinds of careful in the same breath while your sister's handwriting is still warm from your mouth. Pick the dawn. I'll walk it."
+"I can love you in a hospital hallway," Will added, softer, almost wrecked. "I can respect you if you walk the pier and choose a bus out of Harborwick. I can't do both kinds of careful in the same breath. Choose the dawn. I'll walk it."
 
-The radiator knocked again. Fog pressed the glass. [player_name] set the letter face-up on the pillow between them, evidence and grief and invitation. Reading it aloud hadn't ended the kept secret. It had opened the next door.
+The radiator knocked again. Fog pressed the glass. Reading it aloud hadn't ended the kept secret. It had opened the next door.
 
-Will's mouth was an inch from hers, unfinished. The page's only if had become now. "I'll walk either," he said, forehead nearly touching hers. "I won't walk a third, where we pretend reading this aloud finished the wanting." [player_name] traced the inked loops once more with a fingertip that shook.`,
+Will's mouth was an inch from hers, unfinished. "I'll walk either," he said, forehead nearly touching hers. "I won't walk a third, where we pretend reading this aloud finished the wanting." [player_name]'s hand shook on the blanket.`,
   textHot: `Rain needled the warehouse glass after midnight, and the air between [player_name] and Will was already too warm. The cream letter lay open on the pillow between them, the loops facing up. The desk lamp threw yellow across Will's scar, his unbuttoned throat, the hard line of restraint in his eyes.
 
 His badge was on the dresser, his notebook on the floor. Will lay facing her, knees bracketing hers under the sheet, soap and salt in every breath.

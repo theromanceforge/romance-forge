@@ -12,7 +12,7 @@ Will's pen scratched once and stopped. The notebook spine cracked. When Ellison 
 
 "Not a funeral," he said. "Not Renny named. Cho hasn't printed a sister on bone. Keeping her the only name spends Owen as a single-house reckoning: the festival night, the pier silhouette, the omission you smoothed over for seven years, the lullaby that turned into a costume. It doesn't spend Harborwick's other silences. It doesn't pretend a second pattern is a second corpse. Accurate can be narrow. Ambitious isn't a moral synonym."
 
-[player_name] had bitten her cheek raw through Owen's statement. Flipping had blown the house apart: lawyers calling grief coercion, the press smelling a sister cracking, Internal cataloguing a detective too close to a family witness. Attraction pressed under it anyway. Will's soap and salt when he leaned to cross the board. Almost-kisses from rain nights that had no business surviving into this room.
+[player_name] had bitten her cheek raw through Owen's statement. Flipping had blown the house apart: lawyers calling grief coercion, the press smelling a family cracking, Internal cataloguing a detective too close to a family witness.
 
 "If we keep Renny the only name," [player_name] said, steady by force, "Owen answers for one night that still has no hard ID. The house cuts open or cuts clean without turning Cho's whisper into a parade. Hope stays legal because the bones stay unnamed. Dread stays armed, because one night was enough to vanish a teenager and teach a family how to soften every noun."
 
