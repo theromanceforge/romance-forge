@@ -93,7 +93,7 @@ He didn't. He stared at the printout until UNIDENTIFIED seemed to pulse on the p
 
 "That isn't how hope works," she said. "That's how cover works."
 
-Owen's eyes lifted, wet and angry and afraid. "You want to corner me with forensics that won't even say her name. Fine. Corner. But once you bring a badge through my door, the story stops being ours. Akers won't care about hope. He'll care about clearance, and whatever ghost rides him when captains say partner."
+Owen's eyes lifted, wet and angry and afraid. "You want to corner me with forensics that won't even say a name. Fine. Corner. But once you bring a badge through my door, the story stops being ours. Akers won't care about hope. He'll care about clearance, and whatever ghost rides him when captains say partner."
 
 He knew too much, or pretended to. She could call Will up the walk right now and turn this kitchen into an interview room that smelled like sex and warrants. Or she could finish the corner alone and keep the badge off the porch until Owen's voice broke without an audience. She stood there soaked for a man she'd sent to wait.
 
@@ -101,7 +101,7 @@ Rain thickened. The printout curled from damp. Will's presence half a block away
 
 "Last chance to tell me without him," she said, voice rough. "Then I decide whether alone was mercy or stupidity."
 
-She walked once around the table, a slow orbit that made Owen track her like prey pretending to be a parent. Rain ticked the windows. "Renny was a teenager. I was barely more than that when I kept you off the page. I'm not that girl now. Cho isn't rumor. Your window is a problem. Solve it with words, or I solve it with a detective who already wants to lean."
+She walked once around the table, a slow orbit that made Owen track her like prey pretending to be a parent. Rain ticked the windows. "I was eighteen when I kept you off the page. I'm not that girl now. Cho isn't rumor. Your window is a problem. Solve it with words, or I solve it with a detective who already wants to lean."
 
 "You think Akers is safety," Owen said. "He's appetite with a badge. Men like that ruin rooms. I've heard about his last partner. Harborwick talks."
 

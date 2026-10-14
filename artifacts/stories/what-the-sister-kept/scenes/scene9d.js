@@ -24,11 +24,11 @@ Will's jaw flexed. "Understood," he said. The word cost him.
 
 The side stair smelled like rain on concrete and floor wax. Will stopped one landing down, his eyes on [player_name]'s mouth, a man who'd run out of logistics and into want.
 
-"A quiet reseal means parts stay buried, and the bittersweet cost lives in our bed," he said. "A soft rebuild means the sealed page heals slowly, and we refuse to let incompleteness become another pier-night silence. Cho's pending stays intact either way. And either way I want you in a way the seal can't make decent."
+"A quiet reseal means parts stay buried, and the bittersweet cost lives in our bed," he said. "A soft rebuild means the sealed page heals slowly, and we refuse to let incompleteness become another pier-night silence. And either way I want you in a way the seal can't make decent."
 
 [player_name] stared at the rain-needled stairwell glass, toward the upriver stretch where unidentified remains waited without a name, toward Renny's room where a charm that was only like still winked in a drawer that smelled like absence. Grief would have to wait for paperwork. Choosing quiet resealed meant bittersweet cost as climate—parts reburied, city quieter, love asked to endure what daylight did not get. Choosing soft rebuild meant healing around the sealed page without calling the seal a second kept secret that failed a sister—Will and her in Harborwick weather that admitted incompleteness as honesty rather than protection theater.
 
-He stopped her with a hand near her wrist, not on it. "Listen to the difference. Seven years ago you kept Owen off the record to protect a house. Tonight you sealed collateral to keep bones from becoming theater, and to keep IA from eating the case alive. Same stationery smell. Different choice, if you hold on to the difference."
+He stopped her with a hand near her wrist, not on it. "Listen to the difference. Seven years ago you kept Owen off the record to protect a house. Tonight you sealed collateral to keep IA from eating the case alive. Same stationery smell. Different choice, if you hold on to the difference."
 
 "Solis stays partly sealed in my chest unless a judge opens it," he went on. "I told you more tonight than I've told anyone. I didn't dump the whole hallway in your lap."
 
@@ -39,13 +39,13 @@ Rain needled the stairwell glass harder. Somewhere a precinct radio crackled Owe
 
 Sealing parts of the file meant collateral stayed collateral. IA shadows banked. Owen bargained into supervised quiet. The chain intact, without the full circus. [player_name] clenched when Will's gaze caught hers across the office. His charm was banked quieter than it had been under the floodlights, and his attention shot straight between her legs before either of them pretended this was only stationery.
 
-"You know the choice," Ellison said. "A quiet reseal: the parts that cost too much go back under. Or a soft rebuild around the sealed page: love that admits it's incomplete. Either way, Cho's remains stay pending. A charm isn't an ID. No invented funerals for metrics. The seal is collateral and politics. It isn't the old lie."
+"You know the choice," Ellison said. "A quiet reseal: the parts that cost too much go back under. Or a soft rebuild around the sealed page: love that admits it's incomplete. No invented funerals for metrics. The seal is collateral and politics. It isn't the old lie."
 
-Will's knuckles flexed on the sill. Ellison almost named Nina Solis outright. Will's jaw worked, and his eyes stayed on [player_name] as if he were counting her pulse through cloth. It was unfair how good the wreckage looked on him. "I hate this deal," he said, his voice rough enough that she felt it low. "I'm still signing the parts that keep bones out of headline theater before science speaks. She chooses which quiet ending. I stay for both." His eyes didn't leave her. "And I'm hard from watching you sit in incomplete daylight like it was a kind of undressing."
+Will's knuckles flexed on the sill. Ellison almost named Nina Solis outright. Will's jaw worked, and his eyes stayed on [player_name] as if he were counting her pulse through cloth. It was unfair how good the wreckage looked on him. "I hate this deal," he said, his voice rough enough that she felt it low. "I'm still signing. She chooses which quiet ending. I stay for both." His eyes didn't leave her. "And I'm hard from watching you sit in incomplete daylight like it was a kind of undressing."
 
 Owen's lesser-count language glowed on the tablet. They signed. When Will handed her the pen, his knuckles brushed hers, and the contact went straight through her. Ellison stacked the sealed tabs. "Side stair. Don't fuck in my hallway. Solis stays sealed unless a judge says otherwise."
 
-Will's jaw flexed. "Understood." The word cost him, and somehow it made [player_name] wetter: competence and self-hatred braided into a heat that grief refused to cancel.
+Will's jaw flexed. "Understood." The word cost him, and somehow it made [player_name] wetter: competence and self-hatred braided into heat.
 
 On the side stair, rain hit the concrete and a foghorn sounded inland. Will stopped one landing down, and the air between them went wet. "A quiet reseal means the bittersweet cost lives in our bed," he murmured against her ear.
 
@@ -65,7 +65,7 @@ Heal softly around the sealed page and I will spend it teaching your body that i
 
 "If I reseal," she whispered, "I'll need you to take the bittersweet out of my mouth until I stop tasting copper."
 
-"You'll have me." His laugh was wrecked. "Against the first door that locks. If you rebuild, you'll have me slower: my mouth between your legs in a room that still smells like rain, teaching you that healing can be filthy." He slid two fingers under her waistband, stroked once along her clit without entering, and pulled back like a man who still heard Ellison's warning. "Either way I stay. Either way, Cho says pending."
+"You'll have me." His laugh was wrecked. "Against the first door that locks. If you rebuild, you'll have me slower: my mouth between your legs in a room that still smells like rain, teaching you that healing can be filthy." He slid two fingers under her waistband, stroked once along her clit without entering, and pulled back like a man who still heard Ellison's warning. "Either way I stay."
 
 Solis ash stirred deeper without dumping every sealed hallway page. [player_name]'s nipples peaked against her blouse where Will's gaze caught—noticed, banked, promised. Choosing quiet resealed meant bittersweet reburial as bed-climate, want spent as antidote to the cost, Will's body refusing to let sealed become another seven-year cowardice. Choosing soft rebuild meant healing around incompleteness, Will's mouth teaching her sealed could be honesty's indoor twin, love that itched and still stayed.
 

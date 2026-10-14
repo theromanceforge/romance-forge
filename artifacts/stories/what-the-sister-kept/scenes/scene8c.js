@@ -22,11 +22,11 @@ Will went very still. His name, written years before he knocked on [player_name]
 
 The last lines were smaller, tighter: plate numbers, a dock latch, a fear that sounded older than sixteen. Tell [player_name] I knew she saw Owen on the pier night. Tell her keeping it was love and also a mistake. Tell her silence is worse. The page shook in her hands. She finished on a breath that sounded like a sob trying to wear adult grammar. Will didn't reach for the notebook.
 
-He reached for her wrist and held her pulse the way he held chain of custody: careful, claiming, not courtroom yet. "You did it," he murmured. "Her voice is in the room. Ellison doesn't own it yet. The press doesn't. I don't. You spoke it. That matters more than any seal." A foghorn rolled inland from the pier district, low and lonely, and she felt it through the bedframe.
+He reached for her wrist and held her pulse the way he held chain of custody: careful, claiming, not courtroom yet. "You did it," he murmured. "Ellison doesn't own it yet. The press doesn't. I don't. You spoke it. That matters more than any seal." A foghorn rolled inland from the pier district, low and lonely, and she felt it through the bedframe.
 
-Chain-link rattled in the alley wind. Inside, the lamp hummed. Will had watched her mouth shape Renny's words without stealing them. The bed smelled like rain and burnt coffee and a secret finally spoken aloud.
+Chain-link rattled in the alley wind. Inside, the lamp hummed. Will had listened without stealing a word. The bed smelled like rain and burnt coffee and a secret finally spoken aloud.
 
-Will didn't let go of her wrist. [player_name] folded the page along its old crease and set it face-up on the nightstand, next to the cold coffee.
+[player_name] folded the page along its old crease, slid it into the envelope, and carried it out to the kitchen drawer. When she came back, Will was still there.
 
 "Here's what I want," Will said. He said it plainly, so she'd know exactly where he stood. "At six, I drive that letter to the precinct and log it myself, with you standing next to me. Then I sit with you in the hospital family room when Cho calls with her answer, whatever it is. And a year from now I'm still in this city, and so are you." He paused. "That's me asking you to stay."
 

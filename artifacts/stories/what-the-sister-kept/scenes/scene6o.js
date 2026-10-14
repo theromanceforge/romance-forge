@@ -8,7 +8,7 @@ Captain Mara Ellison's office was glass and judgment. Rain streaked the window b
 
 "Detective Akers used a civilian to soften a reluctant vendor," Ellison said without preamble. "Then he brought that civilian into planning rooms and off-procedure proximity that Internal has already sniffed. Explain why I shouldn't pull him off the cold-case revival and hand your sister's file to someone who doesn't look at you like a liability with a pulse."
 
-Will opened his mouth. [player_name] spoke first. "Because he's the only detective treating the upriver remains as unidentified instead of a closed grief," she said carefully. "Dr. Cho hasn't named them. The charm is still only like Renny's missing piece. Will hasn't invented a funeral to clear your calendar. That's method, not romance. Even if romance is also true."
+Will opened his mouth. [player_name] spoke first. "Because he's the only detective treating the upriver remains as unidentified instead of a closed grief," she said carefully. "Dr. Cho hasn't named them. Will hasn't invented a funeral to clear your calendar. That's method, not romance. Even if romance is also true."
 
 Ellison's gaze flicked between them. Distrust lived there like a permanent fixture. "Romance is exactly the word Internal used. Soft nets. Sister-shaped interviews. Conference rooms after hours." She tapped a folder thick enough to bruise. "Nina Solis isn't on today's agenda. Sealed stays sealed. But ash has a smell, Akers, and you reek of old smoke when you get sharp around this woman. I want clearance language. I want a detective who can still take an order. And I want a family witness who understands that shielding a badge can look like obstruction if she isn't careful."
 
@@ -32,7 +32,7 @@ They left Ellison's glass for the bullpen. Detectives glanced and glanced away. 
 
 "Thank me by not becoming the push that makes witnesses go blank. Thank me by keeping Cho's pending sacred. Thank me by remembering Renny is still a pointed finger and unidentified bones, not a clearance metric."
 
-"Done," Will said. "Also not done. Shielding me bought rope, and rope has two ends. One end is the machine: memos, briefings, me smiling captains into patience while you sit in chairs looking soft enough to keep Internal bored. The other end is volume: cameras, the sister's story, Renny's festival night loud enough that Internal can't quietly bury closeness without looking like they buried a missing girl." He stopped on the landing. "You can speak to the cameras for me, your voice as the shield instead of your chair. Or you can meet me at the pier anniversary: crowds under sodium light and fog, Renny's night said out loud in public. What we keep interrupting waits for somewhere warm afterward, away from the boards, without giving Ellison a press clipping yet."
+"Done," Will said. "Also not done. Shielding me bought rope, and rope has two ends. One end is the machine: memos, briefings, me smiling captains into patience while you sit in chairs looking soft enough to keep Internal bored. The other end is volume: cameras, the sister's story, the festival night loud enough that Internal can't quietly bury closeness without looking like they buried a witness." He stopped on the landing. "You can speak to the cameras for me, your voice as the shield instead of your chair. Or you can meet me at the pier anniversary: crowds under sodium light and fog, the festival night said out loud in public. What we keep interrupting waits for somewhere warm afterward, away from the boards, without giving Ellison a press clipping yet."
 
 [player_name] almost touched the white knuckle at his side. Then did. She felt his heartbeat stumble under her touch. Will didn't pull away.
 
@@ -40,7 +40,7 @@ They left Ellison's glass for the bullpen. Detectives glanced and glanced away. 
 
 [player_name] thought of Renny's hoodie folded in a drawer. Of Marta's red-door scrap in Will's cracked notebook: badge? 2xxx / 5xxx, east cold storage, generator noise. Of Ellison's forty-eight hours ticking like a bomb with manners. "If I speak to cameras, I'm choosing volume over control."
 
-"If you meet me at the pier," Will answered, "you're choosing the boards and my hand in a crowd that remembers the posters. Wanting each other in public without lighting the match yet." He dragged both hands through his wet hair. "You shielded me. Now the shield chooses: stay soft in the open air of an anniversary, or go loud enough to scare Internal into blinking."
+"If you meet me at the pier," Will answered, "you're choosing the boards and my hand in a crowd. Wanting each other in public without lighting the match yet." He dragged both hands through his wet hair. "You shielded me. Now the shield chooses: stay soft in the open air of an anniversary, or go loud enough to scare Internal into blinking."
 
 Rain thickened on the stairwell glass. Another foghorn spoke across Harborwick. His phone buzzed once, Ellison's night desk confirming the forty-eight. He ignored it and watched [player_name] instead.
 

@@ -12,7 +12,7 @@ export default {
 
 "I was trying to keep him from burning everything," she said. Incomplete. True enough to taste like copper. "Hard takes teach men to destroy maps. You said that. Soft—"
 
-"Soft was the costume I put on because you asked." Will stepped inside. The door clicked. He didn't touch her yet. The almost was worse. "Soft was currency I earned in ashes. Nina Solis paid for the last time I went hard without thinking. Raid, hallway, a kid who shouldn't have been there, sealed file, an official fall that wasn't mine on paper. That's all you get, and it's enough for you to understand that when I agree to watch instead of cuff, I'm spending something that still bleeds. Your tip spent it for you. That's obstruction. Not a metaphor. Not a family feeling. A crime with a name Ellison loves to write beside Vale."
+"Soft was the costume I put on because you asked." Will stepped inside. The door clicked. He didn't touch her yet. The almost was worse. "Soft was currency I earned in ashes. Nina Solis paid for the last time I went hard without thinking. Raid, hallway, sealed file, an official fall that wasn't mine on paper. That's all you get, and it's enough for you to understand that when I agree to watch instead of cuff, I'm spending something that still bleeds. Your tip spent it for you. That's obstruction. Not a metaphor. Not a family feeling. A crime with a name Ellison loves to write beside Vale."
 
 [player_name] pressed her back to the wall beside the mail slot and felt the damp cold through the plaster.
 

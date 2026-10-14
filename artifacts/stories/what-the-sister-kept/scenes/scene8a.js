@@ -44,13 +44,13 @@ Will's jaw flexed. He didn't say hallway. His shoulders said it anyway. "She cho
 
 The trial path meant walking Renny's certainty into a courtroom that might destroy what was left of her family in fluorescent grammar. The press meant handing Harborwick every warehouse mark before Ellison could leash the story, and accepting that rumor might bury hope under a headline before Cho's lab found its voice. The microphones kept listening.
 
-Chain-link rattled. A reporter shouted Renny's name like a verdict. [player_name] closed the journal against her chest and felt Will shift half a degree closer, blocking one more lens from her throat without touching her. Want, banked for a room without mics. Grief still holy enough that she wouldn't let it near the river, even in the privacy of her own pulse.
+Chain-link rattled. [player_name] closed the journal against her chest and felt Will shift half a degree closer, blocking one more lens from her throat without touching her.
 
 "You did it," Will murmured under the noise. "The chain's in daylight. Now the city decides whether daylight is justice or a slaughterhouse with better lighting. You get the next move before Ellison takes it. Trial or press. Either way I walk it. Either way Cho's pending stays the only honest word about those remains."
 
 [player_name] looked past the mics toward the pier district where a festival had once swallowed her sister, toward the stretch upriver where bone waited without a name. The journal's last open page fluttered: She saw him. She knows she saw him.
 
-"The trial puts Owen under oath with Renny's loops as the spine," Will murmured. "The press hands Harborwick every plate number before Ellison can leash the narrative. I walk either. I won't invent a corpse because daylight is dramatic." His knuckles hovered a breath from her wrist, near enough to feel the heat, far enough that the cameras couldn't invent a romance angle without lying.`,
+"The trial puts Owen under oath with the timeline as the spine," Will murmured. "The press hands Harborwick every plate number before Ellison can leash the narrative. I walk either. I won't invent a corpse because daylight is dramatic." His knuckles hovered a breath from her wrist, near enough to feel the heat, far enough that the cameras couldn't invent a romance angle without lying.`,
   textHot: `Rain silvered the precinct steps. Six microphones were taped to a folding podium, and behind them a dozen reporters stood under umbrellas, waiting. [player_name] held Renny's purple journal in its clear evidence sleeve, the seal still signed with her name and Will's.
 
 Will stood at her shoulder. Close enough that she could smell soap and wet wool. Not close enough for the cameras to call it anything.

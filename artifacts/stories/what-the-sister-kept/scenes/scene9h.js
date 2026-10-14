@@ -8,7 +8,7 @@ export default {
 
 "Answer the boards," Will said quietly. It wasn't soft as comfort. It was soft as honesty without jewelry. "Leave Harborwick free, and I respect it. Pack the kept detail in a suitcase and walk into cities that don't know Warehouse C by smell. I stay with the case as far as the badge requires. I don't chase your freedom into a second obstruction. Or stay in the fog. The unfinished anniversary promise. Hard sentences on these planks, what you kept and what I won't spill yet, while Renny's poster watches like a third judge."
 
-[player_name] tasted copper and salt. Leaving tasted like survival, and also like the old cover-up with prettier luggage. Staying tasted like loyalty, and also like drowning on purpose in a city that had already failed her sister once. His knuckles brushed hers.
+[player_name] tasted copper and salt. Leaving tasted like survival, and also like the old cover-up with prettier luggage. Staying tasted like loyalty, and also like drowning on purpose in a city that had already failed her sister once.
 
 "If I leave," she said carefully, "I'm choosing air over us."
 
@@ -53,7 +53,7 @@ Nina Solis stayed sealed: a hint, a flinch, Ellison's side-eye from the lot. Not
 
 He walked her deeper into the boathouse, behind the stacked fenders, dropped to a crouch despite Ellison's caution, despite Solis ash humming under everything, and yanked her jeans down far enough to put his mouth on her—tongue flat, then pointed, sucking her clit with warrant precision. She clapped a hand over her mouth. Whitened knuckles braced her thighs. "Leave free and I do this as goodbye that respects the door," he growled against wet heat. "Stay bittersweet and I do this after every hard sentence you give me—foghorns as cover, my tongue writing a better story than any memo about proximity." He slid two fingers into her while he licked; she came shaking, vision white. Will stood, wiped his mouth like a statement, pressed his forehead to hers. Cock strained, unfinished, deliberate denial. "Solis sealed. What does not stay unfinished is the choice—leave or stay—before soft gets more expensive."
 
-[player_name] tasted herself on the air between them. "I kept a lie. You kept a sealed hallway. Everybody keeps something," she said. She put his palm back between her thighs, claiming him. "If I leave, I take a freedom you respect, and I still soak for the goodbye. If I stay, I hold this unfinished, and you repay me until bittersweet tastes like sweat. I'm not inventing purity. I'm not inventing a funeral."
+[player_name] tasted herself on the air between them. "I kept a lie. You kept a sealed hallway. Everybody keeps something," she said. She put his palm back between her thighs, claiming him. "If I leave, I take a freedom you respect, and I still soak for the goodbye. If I stay, I hold this unfinished, and you repay me until bittersweet tastes like sweat. I'm not inventing purity."
 
 Will cursed softly, curled his fingers once, and stopped, exact and cruel and tender as a threat. He withdrew to paint her lower lip. "Not yet. Not until you pick."
 

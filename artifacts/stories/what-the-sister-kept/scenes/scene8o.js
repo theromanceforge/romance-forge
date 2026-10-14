@@ -4,7 +4,7 @@ export default {
   title: "Hiding From the Storm",
   text: `The safehouse smelled like old paint and takeout ginger. Two people had chosen each other's throats over Harborwick's microphones, and this was where it had brought them. The blinds were taped. The phones lay facedown. A muted television looped City Hall steps and [player_name]'s mouth refusing to perform grief, or Will's scar caught mid-refusal to apologize, depending on which leak had won the hour. Rain streaked the only window that still showed a slice of pier fog.
 
-Will stood with his back to the door. His knuckles flexed once on the deadbolt he'd already checked twice. His late smile had banked into something almost domestic, and therefore dangerous. [player_name] sat on the edge of a bed that wasn't theirs, Renny's flyer still folded in her coat pocket.
+Will stood with his back to the door. His knuckles flexed once on the deadbolt he'd already checked twice. His late smile had banked into something almost domestic, and therefore dangerous. [player_name] sat on the edge of a bed that wasn't theirs.
 
 "You lit a match, or Internal leaked one," Will said quietly. "Either way, the volume arrived. Ellison is drafting uncontrolled familial publicity. Rhee is drafting witness-driven narrative interference. And the old raid is getting sniffed harder, because flashbulbs wake sealed drawers. Even when the seal holds."
 
@@ -14,7 +14,7 @@ He didn't say more about the hallway. "I told you I couldn't control the match. 
 
 "If we stay hidden," she said carefully, "I'm choosing us over the narrative. For a night or three."
 
-"If we step back into the storm," Will answered, "you're choosing the narrative as a weapon again. Steps, mics, Renny's flyer looking back at every badge that prefers a quiet burial." He stepped closer, all heat and rain-damp wool.
+"If we step back into the storm," Will answered, "you're choosing the narrative as a weapon again. Steps, mics, Renny's flyer looking back at every badge that prefers a quiet burial."
 
 "So. Pier dawn: we walk the boards when the flashbulbs thin and decide whether this city gets to keep us after it shouted us into a room like this. Leave Harborwick, or stay. Or we step back into the storm now. Blow the windows wider on purpose. Name what we can without putting Renny among the dead. Force Ellison and Rhee to hunt in daylight instead of chewing me quietly for closeness."
 
@@ -50,7 +50,7 @@ Thought of Will's flinch when someone said partner in the bullpen, and how it ha
 
 A floorboard creaked above them. A neighbor, not a raid. They both froze anyway. Will's hand found her hip, steadying. The creak didn't come again. The refrigerator hummed. The ginger cooled in its carton.
 
-"I won't let a safehouse invent a name," Will said, "or a muted chyron invent a funeral. Remains stay unnamed. The file stays open." He watched her drink the last of the water like it was evidence. "Pier dawn or the storm. Either way I want to finish the kiss we keep parking behind warrants, reviews, flashbulbs, and now tape."
+He watched her drink the last of the water like it was evidence. "Pier dawn or the storm. Either way I want to finish the kiss we keep parking behind warrants, reviews, flashbulbs, and now tape."
 
 Outside, Harborwick shouted. Inside, the quiet held for one more hour.
 
@@ -79,13 +79,13 @@ He walked her to the bed and kicked the takeout carton aside. He laid her on her
 
 Two fingers joined his tongue. She came again, harder, her vision white at the edges. He wiped his mouth like a finished statement and pressed his forehead to hers, still hard. A deliberate denial.
 
-"Choose," Will whispered. He rolled his hips once against her, so she felt exactly how unfinished he was. "Either way, Cho's bones stay unnamed and the Solis file stays sealed tonight."
+"Choose," Will whispered. He rolled his hips once against her, so she felt exactly how unfinished he was. "Either way, the Solis file stays sealed tonight."
 
 He turned her carefully onto her stomach at the edge of the bed and drew her hips back. He rubbed the thick head of his cock through her folds without entering, teasing and punishing them both while rain ticked the taped glass.
 
 "If you choose pier dawn, I'll spend the hours until the fog thins making leave-or-stay taste like how many times I can make you come," he said, his voice raw. "If you step back into the storm, I'll dress you myself. I'll walk you into the microphones smelling like sex and ginger, and repay every sentence you give the city with my tongue in the first locked room we find." One shallow inch. Then out. Cruel discipline.
 
-Later he lifted her onto the chipped kitchenette counter, her jeans shoved to her knees, and his fingers came back, two, then three, slow and filthy, while the ginger cooled and the muted television flashed faces neither of them would accept as funerals.
+Later he lifted her onto the chipped kitchenette counter, her jeans shoved to her knees, and his fingers came back, two, then three, slow and filthy, while the ginger cooled and the muted television flickered.
 
 "I want the hiding to last," Will said against her throat. "Wanting that makes me selfish. Offering you the storm anyway makes me slightly less." He freed himself again and slid through her without entering while she gasped into his shoulder.
 

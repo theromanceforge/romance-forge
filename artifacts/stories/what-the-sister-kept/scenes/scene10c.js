@@ -12,7 +12,7 @@ Will stood with her in the wet, his collar dark, his scar catching what light th
 
 Will's knuckles flexed once, then went still. He didn't turn on the charm to bargain. "Then go free," he said, his voice steady as cooling coffee. "I respect it. I hate it. Those can share a throat. You don't owe Harborwick forever because the file finally got honest. And you don't owe me forever because we learned how to trust under fluorescent light."
 
-Rain needled the river. A foghorn rolled, low and lonely. [player_name] stepped close enough to smell soap and salt. Will's wound was still sealed in places. Solis was still a name he flinched around. The love was still real. "If I stay, I'll build a shrine out of grief and call it home," she admitted. "If I leave, I carry Renny without letting the pier own my mornings. You taught me daylight. Daylight includes the right to get on a train."
+Rain needled the river. A foghorn rolled, low and lonely. Will's wound was still sealed in places. Solis was still a name he flinched around. The love was still real. "If I stay, I'll build a shrine out of grief and call it home," she admitted. "If I leave, I carry Renny without letting the pier own my mornings. You taught me daylight. Daylight includes the right to get on a train."
 
 His eyes held hers without pleading. "I'll keep the case clean behind you. No press ambush I can stop. No message from Owen I can intercept. When you want the memorial date, you call. When you don't want my voice, you don't. Respect isn't a performance, [player_name]. It's me not turning your freedom into another interrogation."
 
@@ -31,7 +31,7 @@ At the station the departure board flickered. Will took her hand, squeezed once,
 She boarded and found a window seat. The train pulled out. Harborwick's fog thinned until the pier was only a rumor of water and rust. Will stayed on the platform until distance made him a dark shape whose scar she could no longer see. The city that had kept her sister's absence for seven years let her leave free: Renny's name spoken, Will's respect intact, no new lie required to make the leaving look like love.
 
 She didn't cry theatrically. She watched the industrial edges give way to flatter light, and felt Renny's name travel with her like a ticket stub she'd never throw away. When a stranger asked if she was all right, she said yes, and meant: all right enough to leave without lying.`,
-  textHot: `Leaving shouldn't have made [player_name] wet, and it did. Grief and want braided into a last Harborwick night she refused to pretend was casual.
+  textHot: `Leaving shouldn't have made [player_name] wet, and it did. It was a last Harborwick night she refused to pretend was casual.
 
 William Akers's apartment smelled like rain and endings. She had already said the pier speech; the bag waited by the door. Will shut the door and looked at her with mid-thirties hunger scraped raw by respect. "Tell me to stop and I stop," he said. "Tell me you want a goodbye that isn't only words."
 

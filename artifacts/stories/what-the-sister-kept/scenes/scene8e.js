@@ -42,16 +42,16 @@ Ellison wanted those hands in a courtroom calendar. Will wanted them in gloves a
 
 Ellison didn't smile. She rarely did when Will filed her ambition down into accuracy. "Then fish. Subpoenas go out. Teams lean on the auction warehouse and the desk next to City Hall. She rides the flip as a cooperating witness, not a tourist. Akers keeps his hands professional. If proximity becomes a sealed complaint, I'll use it. Widening doesn't buy either of you a romance discount."
 
-Proximity was already a sealed complaint waiting for ink. [player_name] knew it in the heat that had survived rain and red lights and ultimatums into a room that smelled like dry-erase and dread. She also knew Renny's absence still occupied the third chair, refusing to become a convenience for ambitious clearance or for a sister who wanted Will's hands more than she'd admit.
+Proximity was already a sealed complaint waiting for ink. [player_name] knew it in the heat that had survived rain and red lights and ultimatums into a room that smelled like dry-erase and dread.
 
 Ellison's phone glowed partner across the room and Will's jaw flexed once. Old bruise, no speech. The second-victim file lay open like a throat that had learned a second name without naming Renny's.
 
-"Widen into full trial testimony, and every other girl's mark becomes a vertebra under oath," Will said, pen still. "Name Renny's killer when the clerk is caught, and keep the lens narrow enough that hope still has a corridor upriver. I won't invent funerals to make a pattern prettier. I won't shrink a pattern to make your grief tidier." Outside, pier fog argued with itself. He watched her mouth the way he watched evidence that might burn him.`,
+"Widen into full trial testimony, and every other girl's mark becomes a vertebra under oath," Will said, pen still. "Name Renny's killer when the clerk is caught, and keep the lens narrow enough that hope still has a corridor upriver. I won't invent funerals to make a pattern prettier. I won't shrink a pattern to make your grief tidier." Outside, pier fog argued with itself.`,
   textHot: `Widening tasted like burnt precinct coffee and a second pulse between [player_name]'s legs that she had no business bringing to a war room. Her cunt clenched while Will drew lines on a whiteboard.
 
 Ellison's west glass held pier fog. The CLEARANCE mug sat empty like a joke with teeth. Owen Vale had flipped hard. [player_name] was still wet from the ultimatum room, where Will's boot had found her shoe under the table and Ellison had smelled proximity like a complaint waiting to happen.
 
-Will stood at the board, cracked notebook open, his working steel somehow making the air warmer and filthier at the same time. Cho's language still ruled: unidentified, pending.
+Will stood at the board, cracked notebook open, his working steel somehow making the air warmer and filthier at the same time.
 
 "You flipped him," Ellison said. Soft. Final. "Vale's on a plate. Widening spends him as a door. I want the chain. Clerk, mid-level, lullaby teachers. Ambitious clearance photographs better than one unfinished pier."
 
@@ -77,7 +77,7 @@ Afterward, a locked conference room. He'd shove her skirt up and fuck the leftov
 
 She pictured the clerk catch instead: warehouse steel, Will's shoulder as a wall, and after, in the van, her cunt throbbing against his thigh. Either fantasy made her wetter.
 
-"Decide how wide the daylight runs," Ellison said, quieter, almost human and therefore worse. "Trial or catch-and-name. I can smell Akers on you from across the room. Don't make me smell him on a sealed complaint while Cho's tray still says pending."
+"Decide how wide the daylight runs," Ellison said, quieter, almost human and therefore worse. "Trial or catch-and-name. I can smell Akers on you from across the room. Don't make me smell him on a sealed complaint."
 
 Will's boot found her shoe again under the table edge, an unfinished fuck translated into leather. [player_name] pressed her thighs together against a spasm that made her vision narrow.
 

@@ -18,7 +18,7 @@ She had chosen the stage. Quiet deals had been offered and refused. Ellison stoo
 
 "Rumor will try," Will had said. He didn't offer comfort. "We ride the press conference open, keep the hunt loud and name the chain under lights. Or we turn the press heat into a trial as fast as warrants allow, and stop letting cameras be the only courtroom. Both leave Cho's tray contested tonight."
 
-Now he walked the press through red doors and pencil Xs without naming a corpse. [player_name] watched his shoulders under charcoal that still held alley rain. She spoke when he nodded. The pier night. Owen. A stranger wrong on the pier. A clerk's desk that never slept after midnight. Renny, sixteen and pointing.
+Now he walked the press through red doors and pencil Xs without naming a corpse. She spoke when he nodded. The pier night. Owen. A stranger wrong on the pier. A clerk's desk that never slept after midnight. Renny, sixteen and pointing.
 
 "If those bones upriver are Renny," a reporter shouted, "why won't you say so?"
 
@@ -45,21 +45,21 @@ She looked at him until he looked back. "If we ride it open, I stand beside you 
 His expression shifted, slowly, toward respect. He bent toward her mouth and stopped short, deliberately.
 
 "Ride it open," he said, low, "or walk every timestamp into a courtroom before Ellison can soften the story. Either way, she stays a pointed finger, not a headline corpse. Choose before the flashbulbs do."`,
-  textHot: `The SIM chain glowed on a borrowed press-room monitor like a municipal throat clearing itself. [player_name]'s body answered with a pulse she refused to call pure. Behind the podium skirt, where the cameras couldn't fully see, Will's thigh pressed hers. City Hall steps. Rain. Burnt coffee. Shutters clicking.
+  textHot: `The SIM chain glowed on a borrowed press-room monitor like a municipal throat clearing itself. [player_name]'s body answered with a pulse she refused to call pure. Behind the podium skirt, where the cameras couldn't fully see, Will's thigh pressed hers. City Hall steps. Rain. Burnt coffee. Shutters clicking. A reporter from the Harborwick Ledger shouted a question about budget hearings. Someone's umbrella snapped inside out in the wind, and a city clerk hurried past with a stack of damp folders pressed to her chest.
 
 The soft net was gone. The quiet deal was refused. The press was chosen. Will stood with the scar pale under the grey sky, notebook open, patient in a way that wasn't celibate. Ellison stood two steps back, texts glowing unread in her pocket.
 
-"Clerk," Will said, his voice low enough to drag along [player_name]'s spine even under the shutters. "A desk that moves permits for crates. Owen reached him when soft got close. The language treats a teenager's pointing finger like a problem to manage."
+"Clerk," Will said, even under the shutters. "A desk that moves permits for crates. Owen reached him when soft got close."
 
-"Enough for public lean. Enough for Ellison to stop sanding soft. Not a baptism of Cho's bones. Charm stays maybe. I will not let a chyron print Renny on silt while you soak for the dig." [player_name] tasted rain and copper and want. Mid-twenties.
+"Enough for public lean. Enough for Ellison to stop sanding soft." [player_name] tasted rain and copper and want. Mid-twenties.
 
-"Will rumor bury her before Cho finishes?"
+"Will rumor get there first?"
 
 "Rumor will try." He didn't soften it. Then, lower: "Ride the press conference open and keep the hunt loud, and after the storm I'll put you against a blind wall and finish what my fingers started, with my mouth. Turn the heat into a trial, fold the shutters into warrants, and I'll take you apart in a locked room when the docket cools."
 
-On the steps he walked the press through red doors and pencil Xs without naming a corpse. She spoke when he nodded. The pier night. Owen. Soft grammar on a nano-SIM. A clerk's desk after midnight.
+On the steps he walked the press through red doors and pencil Xs without naming a corpse. She spoke when he nodded. Owen. Soft grammar on a nano-SIM. A clerk's desk after midnight.
 
-"Because Cho hasn't earned a name," Will said to the first shouted question, flat and fierce, and [player_name] steadied at the refusal. "Printing a name on silt for a chyron is how cities make false funerals. Next question that doesn't ask me to bury a maybe."
+"No," Will said to the first shouted question, flat and fierce, and [player_name] steadied at the refusal. "Next question that doesn't ask me to bury a maybe."
 
 After the storm, the elevator again. Will boxed her into the corner the cameras couldn't follow, hips and heat, and slid his hand under her skirt where the podium had hidden what she wanted. Two fingers found her shamelessly slick.
 
@@ -83,7 +83,7 @@ He pressed her palm to his cock, thick and hot through his trousers, and rolled 
 
 "I kept a lie," she said. "Owen kept a clerk. You've got a hallway you won't open. The press keeps hunger. Everybody keeps something."
 
-"Ride it open, and I stand on every step with you, and you finish me after the storm," she went on. "Trial, and I hate the cameras all the way into the courthouse and still say it all for the record. I'm asking which hurt leaves her reachable while you can still smell me on your hand."
+"Ride it open, and I stand on every step with you, and you finish me after the storm," she went on. "Trial, and I hate the cameras all the way into the courthouse and still say it all for the record. I'm asking which hurt I can live with while you can still smell me on your hand."
 
 Will's breath left him like a wound. "That's the only question worth asking in this corridor."
 

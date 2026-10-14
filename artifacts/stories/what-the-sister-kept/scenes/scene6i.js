@@ -32,7 +32,7 @@ In the back of the unit Owen sat angled away from the cage mesh. Will closed the
 
 Will's hand found the small of her back once, brief, wool and rain, then fell away as if Ellison were watching from the hedges.
 
-[player_name] felt the almost like a hook under her ribs. Wanting a badge after the system failed Renny once was its own contradiction.
+[player_name] felt the almost like a hook under her ribs. Wanting a badge was its own contradiction.
 
 They rode separately: Owen in the unit, Will and [player_name] in his unmarked with the heater ticking. Harborwick slid past. Will drove like a man counting exits. A hallway joke almost rose, kids in hallways, and died mid-breath.
 

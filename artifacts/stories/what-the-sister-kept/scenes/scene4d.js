@@ -8,7 +8,7 @@ export default {
 
 Will stopped. The charm shuttered, and the wound showed: a man used to being allowed nearer than was wise. Ellison's outbound mutter, Not another Solis, still clung to the hour like smoke. His ribs had answered that name without his mouth. [player_name] used the hint as bracing. She hadn't come to the charm-find site to become another softness that cost him, or her, or Renny.
 
-"I am not here for your mouth," she said. Clear. Cruel if she had to be. "I am here for Cho. For the unidentified remains. For timing, age range, anything that is not rumor wearing my sister's bracelet gap like a verdict."
+"I am not here for your mouth," she said. Clear. Cruel if she had to be. "I am here for Cho. For the unidentified remains. For timing, age range, anything that is not rumor wearing a verdict."
 
 Rain ticked the faded evidence stake: UNIDENTIFIED / PENDING ID. The silver charm in the lab photos was only like Renny's missing piece. Will's cracked notebook sagged in his hand, the pier sketch bleeding at the edges from damp.
 
@@ -28,7 +28,7 @@ The call ended. Rain filled the silence. [player_name] felt the crack in Owen's 
 
 Will lowered the phone. Water ran off his scarred brow. "You got your ME update. No kiss. No comfort. Just a crack with Owen's name on it." His hand hovered near his ribs again—Solis muscle memory when cases turned from paper to people. "Ellison will want him brought in hard. I can do hard. I can also do careful. What I cannot do is pretend you refusing me makes you less tangled in what happens next."
 
-[player_name] looked at the black water where festival lights had once lived. Renny laughing. Owen's silhouette in memory near the rail. The kept night climbing her throat without Will's mouth as excuse.
+[player_name] looked at the black water where festival lights had once lived. Owen's silhouette in memory near the rail. The kept night climbing her throat without Will's mouth as excuse.
 
 "I have to face him," she said.
 
@@ -40,9 +40,9 @@ Foghorn low across the channel. Will closed the notebook on wet pier ink. "Your 
 
 She wiped rain from her lashes and tasted salt that might have been the channel or might have been seven years. "If I go alone, he might talk. He always talked softer when there was no badge to perform for."
 
-"If I bring you, he bolts or lawyers up or plays wounded stepfather. I know his faces. I helped him invent half of them the night Renny vanished." Will stepped back half a pace, giving the refusal its physical space even while his eyes stayed hungry.
+"If I bring you, he bolts or lawyers up or plays wounded stepfather. I know his faces. I helped him invent half of them the night Renny vanished." Will stepped back half a pace, giving the refusal its physical space even while his eyes stayed on her.
 
-"Cho bought you a crack, not a conviction," he said. "Use it like someone who understands unidentified still means Renny could walk out of a bus station tomorrow, or never walk anywhere again. I'll follow your lead to his door, or I'll wait in the car with my hands empty of you. But I won't pretend this pier ended clean just because you walked away from it."
+"Cho bought you a crack, not a conviction," he said. "Use it like someone who understands unidentified still means Renny could walk out of a bus station tomorrow, or never walk anywhere again. I'll follow your lead to his door, or I'll wait in the car. But I won't pretend this pier ended clean just because you walked away from it."
 
 A warehouse door slammed inland, and the sound ran along the water like festival music ending mid-song. [player_name] squared her shoulders against pier wind and against Will's gravity. Owen Vale was no longer only a kept silhouette; Cho had made him a timing problem with soft edges that still cut. She had refused Will's mouth. She couldn't refuse the night she'd kept.
 

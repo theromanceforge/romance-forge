@@ -2,7 +2,7 @@ export default {
   id: "scene9g",
   layer: 9,
   title: "Hospital Dawn",
-  text: `Dawn arrived like soft language: antiseptic, machine beeps, rain freckling the hospital window while Harborwick fog tried to erase the pier road.
+  text: `Dawn arrived like soft language: antiseptic, machine beeps, rain freckling the hospital window while Harborwick fog tried to erase the pier road. A nurse wheeled a cart past the doorway, humming under her breath. Down the hall, a vending machine dropped a can with a hollow clank, and the elevator chimed twice.
 
 Will sat on the edge of a bed that wasn't quite his. The gauze at his temple was neat enough for Ellison's footnotes and still ugly enough to remember the pipe, the red door, and the shoot/don't-shoot second that still lived in [player_name]'s ribs like thunder. His notebook lay open on the tray table to a timeline that still refused to print Renny on bone. His eyes found her in the chair. She'd chosen the hospital dawn over the chase, and now she was tasting what that cost while the trail cooled.
 
@@ -16,15 +16,15 @@ Could she love a badge after the system failed Renny? Could he love the woman wh
 
 "If dawn is a future," she said carefully, "I need to know which kind. Together in truth: the case closed enough for daylight, Renny's fate spoken honestly as contested science. Or a soft rebuild with one sealed page still healing. Solis. Your hallway. My pier night. The pages we haven't opened."
 
-Will's late smile arrived, wrong and fond, learning bedside manners. His knuckles found her wrist, pulse to pulse. "Together in truth means we walk out of this room into warrants and statements and Cho's careful mouth, and we don't let the press invent a corpse before science earns a name. We speak Renny honestly: missing until proven otherwise, hope legal, dread honest. Partnership in daylight."
+Will's late smile arrived, wrong and fond, learning bedside manners. His knuckles found her wrist, pulse to pulse. "Together in truth means we walk out of this room into warrants and statements and Cho's careful mouth, and we don't let the press invent a corpse before science earns a name. We speak honestly. Partnership in daylight."
 
-His thumb brushed her knuckles. "A soft rebuild means we keep one page healing on purpose. My IA drawer, or a detail you're not ready to put on a stand yet. And we love anyway, under machines and footnotes. That isn't cowardice. It's temperature. The bones stay unnamed until Cho says otherwise. And either way I want to take you somewhere softer than a hospital chair after Ellison's ink dries."
+His thumb brushed her knuckles. "A soft rebuild means we keep one page healing on purpose. My IA drawer, or a detail you're not ready to put on a stand yet. And we love anyway, under machines and footnotes. That isn't cowardice. It's temperature. And either way I want to take you somewhere softer than a hospital chair after Ellison's ink dries."
 
 Nina Solis stayed sealed, in the way dawn allowed. It showed in Ellison's side-eye when his methods got sharp, and in Will's flinch at the word partner, still visible under jokes that died mid-breath. He didn't unpack the raid. He didn't strip the sealed file for bedside comfort.
 
 [player_name] tasted copper where she'd bitten her cheek in the night. She thought of Owen Vale's lies, of Warehouse C, of the clerk, of Renny's pointed finger still living in east-dock geography. Hospital dawn didn't finish the mystery. It only spent the hours. What came next was still hers.
 
-"Ellison will ask if this is just proximity with better lighting," Will murmured, his eyes on the wet parking lot. "You sitting through my CT isn't theater. I didn't ask for dawn because we'd buried your sister. I asked because lightly wounded is still a man who wants your hand while machines beep his name."
+"Ellison will ask if this is just proximity with better lighting," Will murmured, his eyes on the wet parking lot. "You sitting through my CT isn't theater. I asked for dawn because lightly wounded is still a man who wants your hand while machines beep his name."
 
 Rain thickened. A foghorn spoke from far enough away that the pier felt like a rumor. "If we choose together in truth," Will said, "I'll still be angry at every footnote. At Owen, at the trail we let cool, at myself for wanting bedside quiet while the fog ate a clerk's shoes. Anger doesn't cancel us. If we choose the rebuild, I'll still want your mouth when the beeps calm. Want doesn't cancel the sealed page. Hold both with me."
 
@@ -32,7 +32,7 @@ Rain thickened. A foghorn spoke from far enough away that the pier felt like a r
 
 His pen stopped. Respect broke over his face like light through fog. He nearly kissed her and chose, visibly, to wait.
 
-"If we walk out together in truth," he added, almost gently, "I'll give you more of Solis than hints when the case earns it. Not a sealed-file striptease for bedside romance. A promise that my ash won't stay private forever while I demand your honesty about the pier night. The rebuild keeps that page healing longer, on purpose. Both are love. Both cost. Neither baptizes bone."
+"If we walk out together in truth," he added, almost gently, "I'll give you more of Solis than hints when the case earns it. Not a sealed-file striptease for bedside romance. A promise that my ash won't stay private forever while I demand your honesty about the pier night. The rebuild keeps that page healing longer, on purpose. Both are love. Both cost."
 
 Neither of them said anything for a while. The monitor counted. Rain worked at the window.
 
@@ -53,9 +53,9 @@ Want pressed under the quiet: soap and salt under the gauze, the unfinished heat
 
 Will's late smile arrived, wrong and fond. His knuckles found her wrist. Then, with a nurse choosing not to see in the hall, he drew her palm under the edge of the gown, over the hammer of his heart, and lower, for one stolen second, against the thick line of his cock. Adrenaline hard. Pain hard. Want hard.
 
-"Together in truth means we walk out in daylight as partners who won't let the press invent a corpse before Cho speaks," he said. "And after the first statement I take you, carefully, in a supply closet that smells like antiseptic, my palm over your mouth, my temple throbbing while I make you come for surviving the shot with me." He rolled her palm once.
+"Together in truth means we walk out in daylight as partners," he said. "And after the first statement I take you, carefully, in a supply closet that smells like antiseptic, my palm over your mouth, my temple throbbing while I make you come for surviving the shot with me." He rolled her palm once.
 
-"A soft rebuild means we keep one sealed page healing. The Solis drawer, or a detail you're not ready to put on a stand. And I go down on you quietly after every soft beep until the rebuild tastes like sweat, and you clench around my tongue for every footnote Ellison invents. Either way the bones stay unnamed, and I stay aching."
+"A soft rebuild means we keep one sealed page healing. The Solis drawer, or a detail you're not ready to put on a stand. And I go down on you quietly after every soft beep until the rebuild tastes like sweat, and you clench around my tongue for every footnote Ellison invents. Either way I stay aching."
 
 Nina Solis stayed sealed: a hint, a flinch at partner, the charm he wore like armor. Not a striptease for bedside comfort.
 
@@ -65,7 +65,7 @@ When the corridor cleared, he pulled her into the blind corner of the bay. The g
 
 "Together in truth at dawn," he muttered, "and I finish what the pipe started, until you shake quietly enough for the monitors. A soft rebuild from hospital light, and I keep you aching through every soft-language question, because unfinished is how your body tells the truth your mouth is still learning."
 
-"I kept a lie. You kept a door sealed. Everybody keeps something," she said, and clenched around his fingers. "Together, and I speak the contested fate with you, and you take the leftover soft out of me after. The rebuild, and I love with one page sealed and still soak for your mouth under the footnotes. I'm not inventing purity. I'm not burying anyone early. I'm asking which one we can live with."
+"I kept a lie. You kept a door sealed. Everybody keeps something," she said, and clenched around his fingers. "Together, and I speak with you, and you take the leftover soft out of me after. The rebuild, and I love with one page sealed and still soak for your mouth under the footnotes. I'm not inventing purity. I'm asking which one we can live with."
 
 Will stopped, exact and cruel and tender as a threat, and withdrew to paint her lower lip. "Not yet. Not until you pick."
 
@@ -79,7 +79,7 @@ He braced both hands on the shelf beside her head and rolled his hips once again
 
 Rain thickened. Will paced once more—counting exits, counting what soft cost when it returned as antiseptic—and then put both hands on either side of her head against the closet shelf so she was caged in heat and dawn-clock without being trapped. "If you choose together in truth, I will still be angry at every cooled trail hour and still walk daylight smelling like your decision," he said, voice raw. "Anger does not cancel the braid. If you choose soft rebuild, I will still want your mouth when sealed pages itch—want does not cancel healing time. I need both sentences without comfort while your thighs are still wet from my mouth and Ellison is still inventing proximity as policy and Solis ash is still a tooth I will not dump in your lap for free."
 
-His cracked knuckles brushed her jaw. Fog horns spoke faintly. [player_name] pictured walking out into warrants with his taste still on her tongue—daylight honesty as jewelry. She pictured rebuilding with one page sealed—hospital soft as first room—while hope kept its impossible job beside dread. Either picture kept science careful.
+His cracked knuckles brushed her jaw. Fog horns spoke faintly. [player_name] pictured walking out into warrants with his taste still on her tongue—daylight honesty as jewelry. She pictured rebuilding with one page sealed—hospital soft as first room—while hope kept its impossible job beside dread.
 
 "Pick," Will whispered, his late smile cutting wrong. "Together in truth, or the soft rebuild. I'm still tasting you. Nobody's written that down. Keep it that way until you choose."`,
   choices: [

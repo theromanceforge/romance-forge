@@ -81,7 +81,7 @@ She rinsed the bowl and dried it and put it away in the cupboard. He swept the b
 
 The radiator ticked. Rain ran down the front window. After a while she leaned her head back against the cushions and looked at him.
 
-"I don't want to only taste ash tonight," she said.
+"I don't want to be alone tonight," she said.
 
 "Then tell me what you want."
 

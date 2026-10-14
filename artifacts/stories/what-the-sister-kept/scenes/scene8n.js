@@ -34,7 +34,7 @@ A foghorn spoke faintly from the harbor beyond the brick. Down the hall a printe
 
 Silence stretched. Rhee resumed like a woman who'd heard loyalty before and priced it. "For the record: the sister's statement supports Detective Akers's conduct as hunting without clearance theater. Proximity is admitted. Compromise is denied. Soft nets are framed as witness preservation rather than romance. Solis remains association smoke." She clicked her pen.
 
-Ellison leaned forward. "Choose carefully. A future after this keeps him lead under rope and you in his mornings. A trial makes your loyalty a weapon against the man who raised pressure in your house, and it'll dig toward everything you've kept off paper. I prefer the machine's quiet rebuild. The missing-person posters prefer the noise. You two prefer each other. Decide which gets the next hour."
+Ellison leaned forward. "Choose carefully. A future after this keeps him lead under rope and you in his mornings. A trial makes your loyalty a weapon against the man who raised pressure in your house, and it'll dig toward everything you've kept off paper. I prefer the machine's quiet rebuild. You two prefer each other. Decide which gets the next hour."
 
 [player_name] almost touched the white knuckle on his knee. She didn't. Rhee's eyes were cameras with pensions.
 
@@ -55,7 +55,7 @@ The recorder's red light made every breath look like evidence. [player_name] dre
 
 Proximity. Closeness. Soft nets. his old wound sealed— pressure only. [player_name]'s pulse lived in her throat and lower. Her thighs pressed. Jeans already a quiet crime from the elevator ride where Will had said hearing like a filthy word dressed as procedure. She was scared and hopeful at once. Her statement still didn't name Owen. Rhee brought up Will's old case as a mark against him, and Will answered calmly that being close to her didn't mean he'd hidden anything.
 
-Ellison catalogued stairwells and parking garages like a woman who could read arousal through memos. [player_name] testified: the maybe was sacred; the soft nets were witness preservation; the shoot/don't-shoot had held; wanting him didn't make the maybe false. Rhee priced the loyalty and laid out the choice like a dare: build a future after IA, or carry the IA stand into Owen's trial. Then Rhee and Ellison stepped out for three manufactured minutes. Coffee neither of them needed. A test dressed as courtesy.
+Ellison catalogued stairwells and parking garages like a woman who could read arousal through memos. [player_name] testified: the soft nets were witness preservation; the shoot/don't-shoot had held. Rhee priced the loyalty and laid out the choice like a dare: build a future after IA, or carry the IA stand into Owen's trial. Then Rhee and Ellison stepped out for three manufactured minutes. Coffee neither of them needed. A test dressed as courtesy.
 
 The door snicked shut. Will had [player_name] against the filing cabinet before the latch settled, his hand on her hip, his mouth at her ear, his thigh pushing between hers until she gasped.
 
@@ -87,7 +87,7 @@ Will stood and wiped his mouth with the back of his hand, like a man finishing a
 
 "If you build a future, I'll sit through every proximity footnote smelling like you and answering like a professional," he said, his voice raw. He grazed her jaw with his knuckles.
 
-"Either verb keeps Cho's bones unnamed. Either verb leaves his old wound sealed tonight. Neither verb lets me pretend I am clean. Pick, [player_name]. The machine is waiting. So is my mouth." His phone buzzed—Ellison demanding posture language. [player_name] fixed her jeans with shaking hands and tasted toner and Will and unfinished justice. The copy room's clock jumped a minute like a small betrayal.
+"Either verb leaves his old wound sealed tonight. Neither verb lets me pretend I am clean. Pick, [player_name]. The machine is waiting. So is my mouth." His phone buzzed—Ellison demanding posture language. [player_name] fixed her jeans with shaking hands and tasted toner and Will and unfinished justice. The copy room's clock jumped a minute like a small betrayal.
 
 His hand found the small of her back, steadying, professional enough to deny if a camera blinked, and steered her toward the elevator that would return them to fluorescent judgment.
 

@@ -10,7 +10,7 @@ Harborwick had hung the same cheap lanterns. The same funnel-cake smoke. The sam
 
 Will found her by the piling where the fog was thickest, away from the loudest speakers. Dark stubble, wet. Scar catching the lantern light. His knuckles flexed once at his sides, as if arguing with the urge to grab. He didn't grab. He stopped close enough that she felt his heat through the damp. His late smile came and went, replaced by something more honest.
 
-"You came," Will said, voice low under the music. "I chased the warehouse scrap and your fog and Ellison's distrust and Internal's ash-smell, and somehow the chase ends on the boards where everything failed her first." His eyes held hers, tired, hungry, dangerous. "Anniversary is a cruel word. It pretends time is a circle that comforts. Time is a knife that learned our names. Renny is still missing in the only way that matters until Cho or a confession says otherwise.
+"You came," Will said, voice low under the music. "I chased the warehouse scrap and your fog and Ellison's distrust and Internal's ash-smell, and somehow the chase ends on these boards." His eyes held hers, tired, hungry, dangerous. "Anniversary is a cruel word. It pretends time is a circle that comforts. Time is a knife that learned our names.
 
 "I'm still a detective with a sealed drawer humming. You're still the woman who kept something. And I still want you, in a crowd that thinks this is a memorial instead of an unfinished kiss."
 
@@ -20,7 +20,7 @@ Will found her by the piling where the fog was thickest, away from the loudest s
 
 [player_name] touched the white knuckle at his side. His pulse jumped once under her fingers. Will turned his hand and laced their fingers hard enough to hurt a little, claim and apology, a soft net in public that Internal would photograph if it were watching. Maybe it was. Harborwick leaked.
 
-"Two ways," Will murmured, nodding past the posters toward the open pier and then toward the city lights inland. "Propose truth at the pier anniversary. Not marriage, not a ring, not a tidy ending. Truth: what you kept, what I won't dump yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize."
+"Two ways," Will murmured, nodding toward the open pier and then toward the city lights inland. "Propose truth at the pier anniversary. Not marriage, not a ring, not a tidy ending. Truth: what you kept, what I won't dump yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize."
 
 "Or name the chain in public instead: Renny's journal geography, the smuggling throat, the clerk-shaped shadows, the harbor's mid-level rot, loud enough that the anniversary becomes an indictment and I become the detective standing beside the sister who blew the windows out on purpose."
 
@@ -32,11 +32,11 @@ Festival speakers crackled through a ballad that had been popular the year Renny
 
 [player_name] leaned into his shoulder despite the cruiser. "If we propose truth here—"
 
-"Then I ask you to put Owen in a sentence between us before you put him on a press page," Will said softly. "And I ask myself to give you more of my old partner than hints when the case earns it. Not tonight, not some sealed-file striptease for anniversary romance, but a promise that my ash won't stay private forever while I'm demanding your pier night." His smile came late, crooked and fond. "If you name the chain in public instead, we walk to the steps or the mics or the flyer wall and you read what Renny pointed at into the city's mouth. I stand with you. I can't control the match. I can hold your hand while it burns."
+"Then I ask you to put Owen in a sentence between us before you put him on a press page," Will said softly. "And I ask myself to give you more of my old partner than hints when the case earns it. Not tonight, not some sealed-file striptease for anniversary romance, but a promise that my ash won't stay private forever while I'm demanding your pier night." His smile came late, crooked and fond. "If you name the chain in public instead, we walk to the steps or the mics or the flyer wall and you read the chain into the city's mouth. I stand with you. I can't control the match. I can hold your hand while it burns."
 
 Rain thickened into mist that turned the lanterns into bruises. A foghorn spoke across the water. [player_name] looked at Renny's poster, at the boards under her boots. Was tonight a memorial, a confession booth, or the start of a louder war?
 
-"Cho won't name the remains because we kissed under lanterns," Will added. "What changes is whether dawn finds us having told each other the truth on these planks, or having told Harborwick about the chain while the festival still smelled like sugar and grief."
+"Cho won't name anything because of tonight," Will added. "What changes is whether dawn finds us having told each other the truth on these planks, or having told Harborwick about the chain while the festival still smelled like sugar and grief."
 
 His phone buzzed in his pocket: precinct, Ellison, unknown numbers, the machine that hated soft reunions. He ignored it. He watched [player_name] instead, the chase over for one night, turned into a choice that would start the next one.
 
@@ -73,7 +73,7 @@ For a while they just sat. Her hands were cold. He reached over, took one of the
 
 "I'm sorry I walked out," she said.
 
-"I'm sorry I gave you a reason." He turned her hand over and looked at her palm, red from the cold chain-link. "I pushed too hard at Ellison's table. I made it sound like your family was just a file. That's on me."
+"I'm sorry I gave you a reason." He turned her hand over and looked at her palm, red from the cold chain-link. "I pushed too hard at Ellison's table. I made it sound like you were just a file. That's on me."
 
 She looked at him. He was a grown man in his mid-thirties, with rain in his hair and a week of no sleep in his face, and she was twenty-five and done running from him. She leaned across the console and kissed him.
 

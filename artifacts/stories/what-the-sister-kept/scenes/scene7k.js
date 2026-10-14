@@ -24,7 +24,7 @@ A gown tech nodded from the doorway and left them alone with the glow. Will walk
 
 Will nodded once. "Ellison wants this bagged and briefed. She distrusts family witnesses. She distrusts me when results leave fingerprints on more than evidence bags. So, two ways. Hold a press conference: blow the SIM chain into daylight, name the clerk under lights, take the storm. Or cut a quiet SIM-chain deal: bargain sealed pages and supervised truth for a map that might still lead to Renny's fate, without feeding the city a false funeral. Press keeps the hunt loud. A quiet deal keeps it alive in rooms without cameras."
 
-He didn't touch her mouth. Solvent stung [player_name]'s eyes. Behind him the screen glowed with partial truths: M, soft, clerk, timestamps that refused to resurrect a girl and refused to bury her.
+He didn't touch her mouth. Solvent stung [player_name]'s eyes. Behind him the screen glowed with partial truths: M, soft, clerk, timestamps that proved nothing yet.
 
 Rain smeared the window gray. A foghorn rolled inland. [player_name] thought of Owen's clean hands, the alley flare, the silver bracelet's gap like a missing tooth on a dresser across town. The SIM dish sat empty under the strip light now, its contents imaged, the chain living in pixels.
 
@@ -41,7 +41,7 @@ He almost kissed her then, and stopped a breath short on purpose, scar white und
 
 Strip light. Solvent. Burnt coffee. Ellison's unread texts sat in his pocket like a second lighter.
 
-"The clerk," Will said, voice low enough to drag along her spine. "A desk that moves permits for crates. Owen reached him when soft got close, in language that treats a teenager's pointing finger like a problem to manage. Enough for a warrant lean. Enough for the press if we decide quiet protects the wrong throats. Enough for a quiet deal if we trade sealed pages for a map. Not an ID. I won't let a text string print Renny on silt."
+"The clerk," Will said, voice low. "A desk that moves permits for crates. Owen reached him when soft got close, in language that treats a teenager's pointing finger like a problem to manage. Enough for a warrant lean. Enough for the press if we decide quiet protects the wrong throats. Enough for a quiet deal if we trade sealed pages for a map. Not an ID. I won't let a text string print Renny on silt."
 
 "Will Ellison let us go public?"
 
@@ -55,7 +55,7 @@ He kissed her slowly, then not slowly, and lifted her onto the counter edge. She
 
 She guided his hand lower. He cupped her through her jeans, one firm press, then another, and she rocked against his palm until her breath broke. He stopped her hip with exact control. "Not yet. Not on Cho's counter. Not until you pick."
 
-His forehead dropped to hers. "When my old partner and I—" He stopped. "Raid weather. A hallway. A kid who shouldn't have been there. I wear charm so nobody asks. You ask anyway."
+His forehead dropped to hers. "When my old partner and I—" He stopped. "Raid weather. A hallway. I wear charm so nobody asks. You ask anyway."
 
 Rain freckled the window. He set her back on her feet, fixed her collar, scar white under the strip light. The screen glowed M and soft and clerk.
 

@@ -27,7 +27,7 @@ In the third week a local advocacy group asked her to help draft harbor-watch po
 Harborwick wouldn't become kind. Kindness wasn't the point. The reckoning had become a practice, not a single press conference: her mouth leading, his badge available, Renny's story no longer hostage to family fear or department optics. The ending was public, unfinished in the way justice always is, and it was held between them without her surrendering the story to anyone else's badge.`,
   textHot: `By the time the apartment door shut, her body was done being professional. Will barely got his coat off before she pushed him against the wall and kissed him hard, her thigh slotting between his, already slick from hours of speaking the truth with his eyes on her mouth. "You stood back," she panted. "You let me lead. That shouldn't turn me on this much, and it does. Fuck, Will, I'm soaked from my own reckoning."
 
-His laugh was velvet-blade and wrecked. "Sister's reckoning got you wet. Catalogued." He spun her, hiked her skirt, dragged underwear aside, and pushed two fingers into her from behind while she braced on the door. Slick sounds filled the entry. "Say her name if you need to. Say mine when you come. Both belong in this room."
+His laugh was velvet-blade and wrecked. "The reckoning got you wet. Catalogued." He spun her, hiked her skirt, dragged underwear aside, and pushed two fingers into her from behind while she braced on the door. Slick sounds filled the entry. "Say mine when you come."
 
 Will freed his cock and sank into her in one thick thrust, taking her through the aftershocks until she was babbling yes and harder and don't you dare make this about comforting me; I want to be taken like a woman who just told the truth.
 
@@ -43,6 +43,6 @@ A night after the community board talk, still ringing with other people's gratit
 
 Afterward [player_name] said, "I lead the story. You lead me to bed when the story is heavy." Will kissed her wrist. "Deal. Public in daylight. Private for us." Heat and reckoning shared the apartment without apology, and Harborwick—still unkind—could not take that geometry away.
 
-Sunday morning she woke him with her mouth again, lazy and proprietary, and when he pulled her up to sink into her from below she whispered into his scar, "Sister's reckoning. Lover's hours. Both true." Will thrust up slow and deep until she came quiet around him, then followed, holding her through it like the public story and the private body were finally allowed to share a calendar without one erasing the other.`,
+Sunday morning she woke him with her mouth again, lazy and proprietary, and when he pulled her up to sink into her from below she whispered into his scar, "Public reckoning. Lover's hours. Both true." Will thrust up slow and deep until she came quiet around him, then followed, holding her through it like the public story and the private body were finally allowed to share a calendar without one erasing the other.`,
   choices: []
 };

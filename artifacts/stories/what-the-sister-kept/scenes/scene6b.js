@@ -28,7 +28,7 @@ Will photographed the pier map with its pencil Xs. He bagged the USB in an evide
 
 [player_name] pressed her palm over the hoodie pocket. Renny's bracelet winked on the desk. Outside, chain-link rattled in the alley wind. Holding hope open hurt. Closing it early would hurt worse. Keeping the letter was a third hurt: private, sharp, maybe necessary, maybe cowardice wearing sisterhood's perfume.
 
-Will's phone buzzed once against his thigh, and he silenced it without looking, eyes still on her hand over the pocket. "Two ways from here," he said softly. He didn't touch her. The not-touching felt louder than a hand on her wrist would have.
+Will's phone buzzed once against his thigh, and he silenced it without looking, eyes still on her hand over the pocket. "Two ways from here," he said softly. He didn't touch her.
 
 "You let me find the letter anyway. Leave it where my catalogue will catch it before dawn, and let the detective in me do what the man in me is trying not to rush. Or we take what we already opened, journal, map, USB, and spread the case on the floor at dawn, mapping warehouses and clerk initials and Owen's cracks while the letter stays with you until Cho's next call forces the envelope open. One path spends the last scrap tonight. The other spends the night building the chain around a silence I can feel and have agreed, for now, not to tear out of your pocket."
 

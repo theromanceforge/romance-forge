@@ -12,7 +12,7 @@ He was sleepless, his charm filed down to bargaining grammar for a captain who d
 
 Renny, a teenager when she vanished, missing seven years, still wasn't confirmed among the dead. This bargain wasn't a burial. It was a knife with a sheath.
 
-"Because rumor is faster than science," [player_name] said, her voice holding. "If we dump every page into the press before Cho speaks, Harborwick will invent a corpse and call it justice. Renny's handwriting names a chain. It doesn't name those remains. I want the chain hunted. I don't want my sister's maybe turned into a headline funeral." Will's eyes found her mouth, then Ellison's tablet.
+"Because rumor is faster than science," [player_name] said, her voice holding. "If we dump every page into the press before Cho speaks, Harborwick will invent a corpse and call it justice. Renny's handwriting names a chain. It doesn't name those remains. I want the chain hunted. I don't want my sister's maybe turned into a headline funeral."
 
 Partnership before procedure. "Controlled drip," he said. Soft. Professional. The softness cost him. "Journal and letter under seal. USB imaged, map photographed, a clerk package built for a room with teeth, not a livestream. Owen gets pressure without a public slaughter that paints [player_name] as the girl who killed her own family for cameras. Cho's pending stays the only honest word about those bones until the lab says more. I won't lie to you about how we got here. I won't invent a corpse to make your clearance numbers prettier, either."
 
@@ -34,7 +34,7 @@ Chain-link rattled faintly in the alley wind below. Inside, the evidence sleeve 
 
 "Two doors," he said softly, to her now, not to Ellison. "Testify with a mercy deal: Owen under oath with a narrow flip door, seals on the ugliest pages until Cho speaks, my badge as cushion and Ellison's leash as the price. Or seal parts of the file quietly: Renny's worst lines kept from the city's mouth, the hunt continuing through side channels, you and I living with what we buried on purpose."
 
-"Either way, what you kept gets spent as leverage, not silence. Either way, I stay in this office until you choose." [player_name]'s palms were damp against her knees. Want was banked for a room that wasn't this one. Grief was still holy enough that she wouldn't let it near the river, even with Will close enough to make her aware of her own pulse.
+"Either way, what you kept gets spent as leverage, not silence. Either way, I stay in this office until you choose." [player_name]'s palms were damp against her knees. Want was banked for a room that wasn't this one.
 
 "Decide before my patience becomes a memo," Ellison said. Not unkind. Not kind. Captain weather. "Mercy deal or quiet seal. Both keep the circus outside my glass. Neither makes the IA shadow disappear. Akers—if she chooses seal, you will not leak to your favorite reporter because your feelings got loud. If she chooses mercy, you will prep her like a partner, not like a man who wants to be forgiven in public for a hallway he still will not name."
 
@@ -43,7 +43,7 @@ Will's mouth twitched, almost a joke about captains and confessions, and then di
 Rain kept needling the glass. [player_name] looked from Ellison's flat mouth to Will's scar to the evidence sleeve holding what Renny had kept for the living. The journal sat between them like a third party who already knew silence was a language Harborwick spoke too fluently.`,
   textHot: `Captain Mara Ellison's office smelled like burnt precinct coffee and sealed paper. The air between [player_name] and Will was already too warm for a bargain that was supposed to be only politics.
 
-Rain needled the high window. A foghorn rolled inland. [player_name] sat in the chair Will had angled toward her, a small rebellion. Her thighs pressed together under the desk line, because want had no manners and Ellison's tablet was already lit with Cho's careful pending.
+Rain needled the high window. A foghorn rolled inland. [player_name] sat in the chair Will had angled toward her, a small rebellion. Her thighs pressed together under the desk line, because want had no manners.
 
 Will's cracked knuckles had brushed her wrist in the hallway on the way up, and she'd soaked through her underwear on the stairs. Now he stood rather than sat, sleeves rolled, scar catching the ugly light. His eyes dragged over her mouth before he forced them to Ellison.
 
@@ -51,7 +51,7 @@ When Ellison's gaze flicked toward IA ghosts, Will's jaw flexed. The sealed past
 
 "Private," Ellison said. "The chain under seal instead of a circus. Tell me why I spend capital on a witness who withheld a pier night and a detective whose closeness is already IA-shaped."
 
-"Because rumor invents corpses," [player_name] said, voice ruined and holding. "The handwriting names a chain, not those remains. I want the hunt. I don't want a headline funeral."
+"Because rumor invents corpses," [player_name] said, voice ruined and holding. "I want the hunt. I don't want a headline funeral."
 
 Her nipples tightened against her blouse as Will's eyes flicked to her throat, noticed, banked. Wet heat gathered. Fabric clung to her clit like a filthy secret Ellison's metrics mustn't catalogue.
 
@@ -61,7 +61,7 @@ Ellison set the tablet down and waited.
 
 "Controlled drip," Will said, low. He shifted half a step closer to her chair. "Seals. A clerk package for a room with teeth. Owen pressured without a slaughter that paints her as the girl who killed her family for cameras. I won't pretend I'm not—" his knuckles whitened on the notebook "—compromised by how she shakes when she tells the truth."
 
-Ellison's eyes sharpened. "Two shapes. A mercy deal: she testifies, Owen gets a narrow flip door, seals hold on the ugliest pages until Cho clears or denies, the precinct looks measured. Or a quiet seal: parts stay dark, the hunt goes sideways, she lives with pages that never see a jury."
+Ellison's eyes sharpened. "Two shapes. A mercy deal: she testifies, Owen gets a narrow flip door, seals hold on the ugliest pages until the lab rules, the precinct looks measured. Or a quiet seal: parts stay dark, the hunt goes sideways, she lives with pages that never see a jury."
 
 Will's hand found the back of [player_name]'s chair, his fingers grazing her shoulder blade through cloth. A claim. Not yet sex, and already a stroke.
 

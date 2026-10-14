@@ -24,7 +24,7 @@ Will's notebook lay open on the table. The scar at his eyebrow was pale under th
 
 "That," Will said, his eyes on her instead of Ellison, "is why the choice hurts."
 
-Under the table, where Ellison couldn't see, his knuckle brushed hers. She wanted his steadiness and hated wanting it while Renny's fate was still silt and rumor, and sealed paper waited on the table.
+Under the table, where Ellison couldn't see, his knuckle brushed hers. She wanted his steadiness and hated wanting it while sealed paper waited on the table.
 
 Ellison slid a draft across. Black lines where names had been. Soft grammar surviving in the stubs. A clause about supervised contact with Owen Vale that made [player_name]'s mouth taste of dryer sheets and bleach.
 
@@ -72,10 +72,6 @@ The room changed. The air got heavier. Will didn't move for a long moment. Then 
 "Come here," he said.
 
 He led her into the copy alcove at the back of the annex. Toner and warm plastic. A shelf of paper reams. No window. He turned her so her back met the shelf.
-
-"If we seal too much," she whispered, "who remembers her laugh?"
-
-"You do." His hand cupped her face. "That's why this hurts."
 
 He didn't kiss her mouth. He kissed her jaw. The pulse under her ear. The corner of her lips, so close she could taste coffee on his breath.
 
@@ -135,7 +131,7 @@ Or fold it into mercy. Carry partial protection onto a stand. Speak enough to ke
 
 Neither brought Renny home. Neither named her. Both would hurt.
 
-Rain tapped the glass. Ellison waited. Will's hand came to rest on the back of her chair, close enough that his knuckle brushed her shoulder.
+Rain tapped the glass. Ellison waited. Will's hand came to rest on the back of her chair.
 
 She looked at the half-closed lid and tried to decide which darkness she could live inside.`,
   choices: [

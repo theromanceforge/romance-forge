@@ -38,12 +38,12 @@ Owen's lawyers would call the narrow a sister's private war dressed as cooperati
 
 Will had learned it the hard way. Push early and people bleed. Narrow late and people still bleed, but the blood stays named by science instead of by hunger.
 
-"Single blade means single sleep," he added, quieter, almost gentle and therefore more dangerous. "You'll dream about Renny either way. Mercy or full fire changes the dream's teeth, not who's in it. I'll be there if you let me. Notebook shut, badge on the dresser. That's not a proposal. That's a temperature."
+"Single blade means single sleep," he added, quieter, almost gentle and therefore more dangerous. "You'll dream either way. Mercy or full fire changes the dream's teeth, not who's in it. I'll be there if you let me. Notebook shut, badge on the dresser. That's not a proposal. That's a temperature."
 
 The narrow file stayed narrow on purpose: Renny's name underlined twice, the other marks only margin ghosts Ellison hated. Will's pen didn't move. His eyes did. "Mercy with Renny central means you bargain without letting the city rinse her into a statistic," he said. "Testifying fully means you spend every plate and late night, even if the lens stays sister-shaped. I won't widen for clearance theater. And I won't pretend narrow is cowardice, when narrow is how hope keeps a corridor."`,
   textHot: `Ellison's west glass held pier fog. Owen Vale had flipped hard. [player_name] was still damp from the ultimatum room, where Will's boot had found her shoe and a captain had smelled proximity like a complaint.
 
-Remains still unidentified, pending. Seen, not spent. The narrow scope somehow made the heat worse.
+Seen, not spent. The narrow scope somehow made the heat worse.
 
 "One name," Ellison said. Soft. Final. Displeased. "Vale burns for your pier night. No chain parade. No second funeral promised. Photograph carefully."
 
@@ -75,7 +75,7 @@ When Ellison turned for a call, Will's hand found the inside of [player_name]'s 
 
 "Partner," Ellison said into the phone, wrong on purpose, and his flinch traveled through his thumb into [player_name]'s pulse. She bit her lip to stay quiet. She wanted her mouth on that bruise.
 
-"Decide whether Vale gets a mercy leash or a clean burn," Ellison said, turning back. "I can smell Akers on your pulse from here. Don't make me smell him on a sealed complaint while Cho's tray still says pending."
+"Decide whether Vale gets a mercy leash or a clean burn," Ellison said, turning back. "I can smell Akers on your pulse from here. Don't make me smell him on a sealed complaint."
 
 [player_name] laughed once, broken, furious with a body that answered Will's nearness like a vow. Under the table she opened her thighs a fraction, shameless and precise, and watched Will's jaw flex as if he'd felt the air change.
 

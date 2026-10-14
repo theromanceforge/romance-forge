@@ -45,9 +45,9 @@ He didn't touch her mouth. Solvent stung [player_name]'s eyes. Will's notebook s
 
 Back-lab strip light. Solvent. Burnt coffee. A nano-SIM from Owen Vale's sink trap lay in a sterile dish, pulled from kitchen grease the fire had failed to reach. Will's scar was pale under the light.
 
-"Sink trap," he said, voice low enough to drag along her spine. "The ash in the alley was theater. What he rinsed was insurance. Cho's tech pulled a chip from the grease. Partly intact. Contacts maybe. We image. We don't invent your sister's funeral out of after-midnight texts."
+"Sink trap," he said, voice low enough to drag along her spine. "The ash in the alley was theater. What he rinsed was insurance. Cho's tech pulled a chip from the grease. Partly intact. Contacts maybe. We image. We don't invent a funeral out of after-midnight texts."
 
-[player_name] tasted solvent and want. "Will the messages name her?"
+[player_name] tasted solvent. "Will the messages name anyone?"
 
 "They'll name whoever he reached while I watched his porch light." Imaging spat fragments onto the screen: timestamps, partial numbers, call M if soft, a clerk's directory stub. The gown tech nodded and left. The lab door clicked shut.
 
@@ -55,7 +55,7 @@ Will stepped behind her, chest to her back, mouth near her ear, gun oil and soap
 
 "Don't go back to the dish."
 
-His palm slid under her sweater onto bare ribs, thumb stroking the underside of her breast until her nipple peaked against his knuckles. Then lower. He opened her jeans and slid two fingers in slowly. She clenched; he groaned like confession and pleasure were one sound. "There. Wet for a detective with phone ash on his gloves. Grief and want can share a body. Don't tidy it."
+His palm slid under her sweater onto bare ribs, thumb stroking the underside of her breast until her nipple peaked against his knuckles. Then lower. He opened her jeans and slid two fingers in slowly. She clenched; he groaned like confession and pleasure were one sound. "There. Wet for a detective with phone ash on his gloves."
 
 He boxed her gently against the counter edge with his hips, the thick line of his cock pressing through denim. "Walk me through his rinse," he murmured, mouth on her jaw. "You know how he cleans a story."
 

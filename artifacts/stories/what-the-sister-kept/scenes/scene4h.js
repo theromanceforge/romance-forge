@@ -34,13 +34,13 @@ Will's voice dropped further, almost kind. "I'm not Ellison. I'm not a clearance
 
 Marta crushed the cigarette out harder than ash required. "You lean on me, detective, and I forget even the fog. That is not a bluff. Pier people know how to go blank."
 
-Will's smile showed teeth. "Blank is a skill. So is memory under pressure. I've used both. I prefer the version where nobody's lease burns and a missing girl's last argument still has edges." He angled his body to include [player_name], hand finding the small of her back under her coat: claiming, steadying, threatening comfort. "She's family here. She asked me not to start with family throats. She asked for witnesses. You're the witness. Don't make a liar of her kindness."
+Will's smile showed teeth. "Blank is a skill. So is memory under pressure. I've used both. I prefer the version where nobody's lease burns." He angled his body to include [player_name], hand finding the small of her back under her coat: claiming, steadying, threatening comfort. "She's family here. She asked me not to start with family throats. She asked for witnesses. You're the witness. Don't make a liar of her kindness."
 
 The appeal was skill and manipulation braided. [player_name] hated how well it worked on her own spine. She hated more that she wanted his hand to stay. A detective who could beg and threaten in the same breath, who made loyalty feel like standing too close to a heat lamp.
 
 "Let me talk to her," [player_name] said quietly. "Without the badge voice."
 
-Will's thumb stroked once at her back. "That's the shield option. You play good cop. I step outside and look like weather. Or—" his eyes flicked to the door "—you walk out with me now, and we both lose face and scrap. I won't pretend I won't be angry. Anger makes me less charming. You've been warned in every hallway since I showed up with a warrant and a maybe-charm."
+Will's thumb stroked once at her back. "That's the shield option. You play good cop. I step outside and look like weather. Or—" his eyes flicked to the door "—you walk out with me now, and we both lose face and scrap. I won't pretend I won't be angry. Anger makes me less charming. You've been warned in every hallway since I showed up with a warrant and a maybe."
 
 Rain thickened. The truck was gone; its ghost remained in Marta's shoulders. [player_name] looked at Renny's flyer smile on the counter, grainy and young, forever unconfirmed among the partials Cho still called unidentified.
 
@@ -79,7 +79,7 @@ She could barely stand. Sugar and rain and his soap-and-salt filled her mouth. "
 
 The fryer hissed. The curtain stirred. Will stepped back just enough that air rushed cold into the places he had owned. "I'll be hard either way," he said. "I won't be nice either way. You get hints of why. You get this choice. You don't get a clean man."
 
-Marta pushed back through the curtain and folded her arms like a locked file. Renny's grainy flyer still lay on the counter between them all.
+Marta pushed back through the curtain and folded her arms like a locked file.
 
 Will moved toward the door without waiting, then paused with his hand on the latch and glanced back over his shoulder with that late smile. "If you shield, stay close enough that I can feel you choosing me softer. If you walk, walk like you mean to be caught. I've always preferred chasing to paperwork."
 

@@ -51,7 +51,7 @@ Room B smelled like burnt coffee and wet wool. Fluorescent hum nested under her 
 
 "You asked for this on record," he said, soft. "Raw. Once the red light owns a syllable, it owns the house."
 
-She made herself stop looking at his hands and look at the microphone. "I saw Owen Vale near the festival pier the night Renny vanished," she said. "Not across town. A jacketed shoulder with him, office muscle, a silhouette that made Renny go quiet. I accepted his friends-and-debt lullaby because I was eighteen and scared and loyal to the wrong quiet. I never put him at the scene. That omission is mine."
+She looked at the microphone. "I saw Owen Vale near the festival pier the night Renny vanished," she said. "Not across town. A jacketed shoulder with him, office muscle, a silhouette that made Renny go quiet. I accepted his friends-and-debt lullaby because I was eighteen and scared and loyal to the wrong quiet. I never put him at the scene. That omission is mine."
 
 Will's pen scratched. "Name the companion if you can."
 

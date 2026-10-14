@@ -24,7 +24,7 @@ Rain began again, fine as needlepoint on a roof deeper in the row. A generator c
 
 "If I take the partial," [player_name] said, voice steady by force, "Owen cracks in a room. We spend the hour as a blade across glass. Hope stays legal because Cho hasn't spoken. If I wire him, we spend the hour as bait, Owen as an instrument against the clerk, and I live with using the man who taught me the lullaby as a microphone."
 
-"Either way you stay close enough," Will said, " that I can watch whether grief makes you careful or reckless. Ellison will prefer the wire if she smells clearance ambition. Internal will prefer the partial if they smell me too close to a family witness. I prefer the truth that doesn't bury hope under a tip-sheet funeral. Your sister's map built this hour. Your call spends it."
+"Either way," Will said, "Ellison will prefer the wire if she smells clearance ambition. Internal will prefer the partial if they smell me too close to a family witness. I prefer the truth that doesn't bury hope under a tip-sheet funeral. Your sister's map built this hour. Your call spends it."
 
 The fog thinned and thickened. [player_name] thought of Marta's warehouse geography, of red doors and cold-storage rows, of jacketed shoulders she still couldn't give a face. Here the sequence was still theirs.
 

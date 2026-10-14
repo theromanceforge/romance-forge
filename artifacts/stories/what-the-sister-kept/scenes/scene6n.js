@@ -50,7 +50,7 @@ Could she trust a badge after the system failed Renny? Could he trust a woman wh
 
 "If I stand for you," [player_name] said, "I am saying the machine still deserves a chance to hunt without becoming theater."
 
-"If you go public," Will answered, "you're saying the machine already failed once and volume is the only mercy left." He stepped closer despite Rhee's eyes, close enough that [player_name] felt his heat. "Both true. Both useless as comfort. Renny spat numbers. Marta remembered. We brought the scrap into the light. Now the light wants an answer."
+"If you go public," Will answered, "you're saying the machine already failed once and volume is the only mercy left." He stepped closer despite Rhee's eyes, close enough that [player_name] felt his heat. "Both true. Both useless as comfort. Marta remembered. We brought the scrap into the light. Now the light wants an answer."
 
 Rain streaked the precinct glass. Down the hall Ellison's office door shut with a sound like a gavel practicing. The remains stayed unnamed. The kept secret pressed. Will waited, the sealed file humming under a charm he couldn't afford right now.
 

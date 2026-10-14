@@ -115,7 +115,7 @@ Will read the text and set the phone down. "Ellison. She wants the box on her de
 
 "I've seen what it does to a case." He looked at her across the bare table. "I've also seen what a sealed drawer does to a family. I'm not pretending I've got clean hands on this."
 
-She looked out the window at the car with the box in its trunk, rain sheeting off the roof. Her mouth still tasted like him. Noon was four hours away.`,
+She looked out the window at the car with the box in its trunk, rain sheeting off the roof. Noon was four hours away.`,
   choices: [
     { id: "scene8a", text: "Make the journal public — name the chain", textHot: "Make the journal public — name the chain" },
     { id: "scene8b", text: "Bargain the journal privately with Ellison", textHot: "Bargain the journal privately with Ellison" }

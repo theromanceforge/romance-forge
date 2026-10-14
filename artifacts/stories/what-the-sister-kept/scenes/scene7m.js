@@ -36,11 +36,11 @@ Will pushed up on one knee, blood dark at his temple, lip split, smile attempted
 
 Want lived under the dread even here: a man who could hold a shoot/don't-shoot line and still look at her mouth like evidence he refused to bag. She wanted to kiss the blood off his lip in front of backup. She didn't. "If I stay at the hospital—"
 
-"Then you choose the body over the machine for one night," Will said. "You sit while they count my pupils and I pretend I don't need your hand. You let the hearing wait and risk looking like romance over procedure." His cracked knuckles found her wrist, pulse to pulse. "If you testify at the hearing, you walk into the recorders smelling like fish-rot and my blood and tell them Akers still hunts clean enough: the shot held, no early push, backup present, witness behind the line. You feed the machine a sister's loyalty while I lie on a gurney wishing I could control the match."
+"Then you choose the body over the machine for one night," Will said. "You sit while they count my pupils and I pretend I don't need your hand. You let the hearing wait and risk looking like romance over procedure." His cracked knuckles found her wrist, pulse to pulse. "If you testify at the hearing, you walk into the recorders smelling like fish-rot and my blood and tell them Akers still hunts clean enough: the shot held, no early push, backup present, witness behind the line. You feed the machine your loyalty while I lie on a gurney wishing I could control the match."
 
 A radio crackled: the second suspect lost in dock fog. The crates yielded nothing that named Renny. Shipping codes. A clerk's jacket left behind. A silver glint of something that might have been a charm fragment and might have been trash. Owen stayed off every official page, [player_name]'s pier sighting still pressing her tongue while Will bled for a door her sister had pointed at seven years ago.
 
-"Cho won't rush an ID because I got cracked," Will murmured, almost gentle. "Remains stay unnamed. Your sister stays missing until science or a confession says otherwise. What changes is whether dawn finds you in a hospital chair listening to machines beep my name, or under review lights answering whether closeness made me soft before a pipe made me honest." He wiped blood from his eyebrow with the back of his hand and smeared it worse. "I won't pretend I don't want you at the bedside. That's me being selfish. Offering the hearing anyway makes me slightly less. Slightly."
+"Cho won't rush an ID because I got cracked," Will murmured, almost gentle. "Remains stay unnamed. What changes is whether dawn finds you in a hospital chair listening to machines beep my name, or under review lights answering whether closeness made me soft before a pipe made me honest." He wiped blood from his eyebrow with the back of his hand and smeared it worse. "I won't pretend I don't want you at the bedside. That's me being selfish. Offering the hearing anyway makes me slightly less. Slightly."
 
 [player_name] laughed once, broken, rain and oil in her hair. "You use charm like a briefing even when you're leaking."
 
@@ -52,7 +52,7 @@ A radio crackled: the second suspect lost in dock fog. The crates yielded nothin
 
 Dock fog took the ambulance light and made it look like a second moon. Will sat on the bumper with gauze at his temple, lip split, still trying to run the scene. Behind them the zip-tied man swore. The clerk-shaped shadow was gone. [player_name] felt the shot's unfinished thunder in her ribs.
 
-"Stay with me at the hospital," Will said quietly, "or testify for me at the hearing. Both keep the pointed finger alive. Either way I want to finish the kiss we keep parking behind warrants, and now behind gauze."`,
+"Stay with me at the hospital," Will said quietly, "or testify for me at the hearing. Either way I want to finish the kiss we keep parking behind warrants, and now behind gauze."`,
   textHot: `Raid air smelled like fish-rot and generator oil, and like the filthy unfinished want that danger always woke in [player_name] when Will put his body between her and the dark.
 
 Entry A. Dock side. The borrowed vest was too tight across her chest, her nipples peaked from cold and adrenaline. Will's voice in her earpiece felt like fingers. "[player_name], six," he murmured. She felt the word in her cunt, a ridiculous and true answer to procedural dread.
@@ -101,7 +101,7 @@ He walked her out past the zip-tied, swearing man, into dock fog where an ambula
 
 "Hospital means my fingers back in this exact slick while machines beep," he said. "Hearing means you save my badge with sentences, and I repay you with my tongue until your testimony voice breaks on my name."
 
-He pressed his forehead to hers, careful of the gauze. The bones upriver still waited for a name. "Stay with me at the hospital," Will whispered, "or testify for me at the hearing. Choose before Ellison invents our posture for us."`,
+He pressed his forehead to hers, careful of the gauze. "Stay with me at the hospital," Will whispered, "or testify for me at the hearing. Choose before Ellison invents our posture for us."`,
   choices: [
     { id: "scene8m", text: "Stay with Will at the hospital", textHot: "Stay with Will at the hospital" },
     { id: "scene8n", text: "Testify for Will at the IA hearing", textHot: "Testify for Will at the IA hearing" }

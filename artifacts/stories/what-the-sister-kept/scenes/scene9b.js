@@ -18,7 +18,7 @@ The testimony in the smaller hearing room wasn't the full-blade circus. It was q
 
 At the recess they found a courthouse stairwell that smelled like rain on concrete. A foghorn rolled in through a cracked window. Will stood one step below her, so their eyes were level.
 
-"Mercy has teeth," he said quietly. "Ellison gets political cover. Owen gets a shred of supervised life. You get to decide whether the sealed page heals or festers. And I get to decide whether I can love a woman who chose costly forgiveness without confusing it with the silence that failed Renny once." His knuckles brushed the rail near her hand, not quite touching.
+"Mercy has teeth," he said quietly. "Ellison gets political cover. Owen gets a shred of supervised life. You get to decide whether the sealed page heals or festers. And I get to decide whether I can love a woman who chose costly forgiveness without confusing it with the old silence." His knuckles brushed the rail near her hand, not quite touching.
 
 "Solis took a fall I ordered into being. I kept a badge. I know what sealed pages cost. If you choose to rebuild with one page still healing, I'll hold the itch with you and not pretend the daylight was total. If you lean into costly forgiveness, Owen supervised and answering, I'll stand in that weather too. I won't pretend it doesn't hurt. And I won't invent a corpse to make the hurt cleaner."
 
@@ -30,7 +30,7 @@ Back in the hearing room, Owen named the clerk under the deal's supervised light
 
 Ellison met them again in the glass room with signature tabs and political relief. "A soft rebuild leaves one page itching, on purpose," she said. "Costly forgiveness keeps Owen answering under lights he can't turn off. Both are quieter than full blade. Both still name the chain. And Akers's IA shadow doesn't vanish because you chose mercy. Solis-shaped questions will still smell closeness."
 
-Will's knuckles brushed [player_name]'s sleeve as they left. "I watched Solis take a fall I built," he said. "Mercy deals rhyme if you listen wrong. Listen right: this seal is about sentencing and collateral. It's not a second pier-night silence. Renny stays a pointed finger until Cho earns a harder word."
+Will's knuckles brushed [player_name]'s sleeve as they left. "I watched Solis take a fall I built," he said. "Mercy deals rhyme if you listen wrong. Listen right: this seal is about sentencing and collateral. It's not a second pier-night silence."
 
 He watched her the way a man watches a fuse he helped light and then agreed to bank. "When Cho speaks, if Cho ever speaks, you don't owe Owen a softer science. You owe Renny honesty. So pick the ending this deal gets to keep. The soft rebuild, or the costly forgiveness that keeps Owen in the story. Either way, I stay."
 
@@ -45,7 +45,7 @@ Ellison set the deal sheet on the table and waited until the room was only paper
 
 Pens moved. Signatures waited. The clock filled the silence while Owen's counsel read the terms twice.
 
-Will's knuckles flexed. Ellison almost named Nina Solis. Will's jaw worked, and his eyes stayed on [player_name] as if he were counting her pulse through cloth. No man this wrecked had a right to look that good. "Cho's remains stay pending," he said, his voice rough enough that she felt it low. "Mercy doesn't christen bone."
+Will's knuckles flexed. Ellison almost named Nina Solis. Will's jaw worked, and his eyes stayed on [player_name] as if he were counting her pulse through cloth. No man this wrecked had a right to look that good.
 
 Owen came under escort, porch-butter calm cracked. He named the clerk and the trucks and asked for a sentence he could survive. Hope and dread still shared [player_name]'s pulse.
 
@@ -61,15 +61,15 @@ She pressed into his hand for one filthy second and felt him groan, low enough t
 
 His mouth found the hinge of her jaw, then the place under her ear that made her knees threaten the concrete, then her lips. The kiss went deep enough that mercy left her head and only want remained. His thigh slotted between hers. She rode the pressure once, and he cursed softly into her mouth like a man praying with worse vocabulary.
 
-"I've watched captains seal pages to save metrics," he said, his forehead to hers, hard against her hip. "I've watched myself seal a hallway to save a badge. You're not them, if you choose with your eyes open. You're the woman who said Warehouse C under oath and still refused to christen bone. That honesty is what I want. Not the deal. You."
+"I've watched captains seal pages to save metrics," he said, his forehead to hers, hard against her hip. "I've watched myself seal a hallway to save a badge. You're not them, if you choose with your eyes open. You're the woman who said Warehouse C under oath. That honesty is what I want. Not the deal. You."
 
 His free hand cupped her breast through her blouse, his thumb circling until she whimpered. The other stayed at her lower back, holding her on his thigh. "If IA smells us, let them smell honesty," he said roughly. She rocked again, ruined. He denied her the edge on purpose, easing his thigh back an inch, and smiled, wrecked. "The ending first. The orgasm after. Choose."
 
 "If I choose the rebuild," she whispered, "I'll need you to touch the sealed page like a bruise we both agreed to keep."
 
-"You'll have me." His laugh was velvet and wreckage. "My mouth on the pulse in your throat every time you remember saying Warehouse C. And if you take costly forgiveness, you'll have me against this wall the second the last escort clears, skirt up, my hand cataloguing how wet honesty made you." He slid two fingers under her waistband, found her soaked, stroked once along her clit without entering, and pulled back like a man who still heard bailiffs. "Either way I stay. Either way, Cho says pending."
+"You'll have me." His laugh was velvet and wreckage. "My mouth on the pulse in your throat every time you remember saying Warehouse C. And if you take costly forgiveness, you'll have me against this wall the second the last escort clears, skirt up, my hand cataloguing how wet honesty made you." He slid two fingers under her waistband, found her soaked, stroked once along her clit without entering, and pulled back like a man who still heard bailiffs. "Either way I stay."
 
-Remains still unnamed. Solis ash stirred deeper without dumping every sealed hallway page. [player_name]'s nipples peaked against her blouse where Will's gaze caught—noticed, banked, promised. Choosing soft rebuild meant love around incompleteness, Will's body teaching her that sealed did not have to mean silent cowardice, want spent in rain-dark sheets after supervised truth. Choosing costly forgiveness meant Owen kept in the story under lights, family not severed, and a detective who would hold her through the watching without asking her to confuse redemption-ish for absolution.
+Solis ash stirred deeper without dumping every sealed hallway page. [player_name]'s nipples peaked against her blouse where Will's gaze caught—noticed, banked, promised. Choosing soft rebuild meant love around incompleteness, Will's body teaching her that sealed did not have to mean silent cowardice, want spent in rain-dark sheets after supervised truth. Choosing costly forgiveness meant Owen kept in the story under lights, family not severed, and a detective who would hold her through the watching without asking her to confuse redemption-ish for absolution.
 
 "Choose," Will said against her temple, hard against her hip, denying them both. "Before I kiss you where Ellison's tablet can see. The rebuild, or costly forgiveness."
 

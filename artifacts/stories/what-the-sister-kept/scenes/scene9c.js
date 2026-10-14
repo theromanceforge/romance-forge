@@ -38,7 +38,7 @@ Later, under the noise, Will told her what Ellison's warning had stirred up. Fiv
 
 A reporter shouted Renny's name like a verdict. [player_name] closed her hand around the USB. Will shifted half a degree closer, blocking one more lens without touching her.
 
-Nothing was settled, and all of it still bit. Solis ash stirred under IA shadow without dumping every sealed page. Attraction and grief shared the canopy.
+Nothing was settled, and all of it still bit. Solis ash stirred under IA shadow without dumping every sealed page.
 
 "You blew it open," Will murmured. "Now you decide. Is this a sister's reckoning you lead, or an open secret we endure together? Pick the ending the storm gets to keep, before Ellison drafts it for you."`,
   textHot: `The press set up outside Warehouse C in the rain. Floodlights on stands. A dozen cameras under a canvas canopy somebody had borrowed from a church. Chain-link behind them, rusted orange, with the warehouse doors chained shut.

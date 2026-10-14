@@ -26,7 +26,7 @@ A door slammed somewhere down the corridor. The night shift turning over. Will d
 
 "Softer net," he murmured, testing the phrase the way he tested alibis. "I put eyes on him. You stay available. You don't tip him. You don't call home with a weather report dressed as concern. If he reaches for a phone, a bag, a pier key, we tighten. If he reaches for nothing, we still have your statement naming him at the scene, and Ellison will use it like a hammer."
 
-His free hand lifted, almost touched her jaw, and stopped a breath short. "You named him in a hallway that records nothing. Tomorrow you may have to name him where the red light blinks. Are you ready for that? Or are you buying time for a man who stood on a pier while a girl became a cold case?"
+His free hand lifted, almost touched her jaw, and stopped a breath short. "You named him in a hallway that records nothing. Tomorrow you may have to name him where the red light blinks. Are you ready for that? Or are you buying time for a man who stood on a pier that night?"
 
 [player_name]'s voice roughened. "I am buying time for evidence. For Cho's lab. For the chance that the upriver bones are not my sister—and the chance that they are, and Owen knows which chance is true." She held his gaze. "Soft net. Please, Will. I will stay available. I will not tip him. Just—do not let the first move be the kind that teaches him we are already at war."
 
@@ -49,13 +49,13 @@ Will's gaze flicked to her mouth again—habit, hunger, interrogation technique 
 Rain needled the high windows. Somewhere upriver, the remains waited on Cho's schedule. Somewhere across Harborwick, Owen Vale slept or didn't, unaware that the stepdaughter who'd protected him had finally spoken, and that Will had agreed, for now, to hunt him with patience.`,
   textHot: `The precinct's second-floor hallway smelled like burnt coffee and wet wool. [player_name] stood with her back to the plaster while Owen Vale's name left her mouth, and Will's body answered before his badge did: stillness first, then that late smile that landed like a hand on her without touching.
 
-"Owen Vale," Will repeated, soft and level. Eyes gone nearly black under the fluorescents, badge half-hidden under his jacket. Whitened knuckle on his right hand. Scar nick at the eyebrow. "Your stepfather. Pier night. You kept him off the page for seven years while this city learned to say cold case like a lullaby. And you're telling me now because a charm might be your sister's and your conscience finally stopped agreeing that silence was love."
+"Owen Vale," Will repeated, soft and level. Eyes gone nearly black under the fluorescents, badge half-hidden under his jacket. Whitened knuckle on his right hand. Scar nick at the eyebrow. "Your stepfather. Pier night. You kept him off the page for seven years while this city learned to say cold case like a lullaby. And you're telling me now because a charm turned up in evidence and your conscience finally stopped agreeing that silence was love."
 
 She held his gaze. "The remains are unidentified. Cho hasn't—"
 
 "I know what Cho hasn't." He stepped in. One hand braced beside her head, forearm a cage that was also an invitation. "Ellison wants him hard. Recorded. Clearance by Friday if she can get it. I can do hard. I used to prefer it: kick the door, watch the ashes, call the smoke justice. Someone taught me ashes make poor evidence. A raid that still answers to Nina Solis when the whiskey is honest."
 
-Heat punched low in her belly. She hated that grief could share a body with this. She didn't step away. His other hand settled at her waist under her coat, thumb finding the soft give above her hipbone like he was checking for weapons and finding want instead. "So you may ask me for a softer net," he said, close, burnt coffee on his breath, "and I may say yes. Hearing you beg makes my cock thick against my zipper while we discuss your family's ruin."
+Heat punched low in her belly. She didn't step away. His other hand settled at her waist under her coat, thumb finding the soft give above her hipbone like he was checking for weapons and finding want instead. "So you may ask me for a softer net," he said, close, burnt coffee on his breath, "and I may say yes. Hearing you beg makes my cock thick against my zipper while we discuss your family's ruin."
 
 He rolled his hips once against her, shameless, precise, and she felt him, hard already, brutal honesty in denim. The fluorescent tubes hummed like a voyeur with a time card. [player_name]'s palms flattened on cold plaster. "Softer net," she managed. "Surveillance. Quiet pressure. If you take him loud he burns what he still has. Please, Will. Let him think he can breathe while you watch what he reaches for."
 
@@ -77,7 +77,7 @@ He pressed once more, firm, claiming, and held there while she shook. "Don't tid
 
 His phone buzzed against her hip where their bodies met. Ellison, or the desk, or the first thread of the net pulling taut. Will didn't answer it. He dragged his thumb across her lower lip until she opened, then put that thumb in her mouth just long enough for her to taste salt and the almost of his skin. He withdrew it slowly and stepped back, just far enough that the hallway air felt like punishment.
 
-A door slammed down the corridor. Night shift. [player_name] straightened her sweater with shaking hands and found her voice again. "If soft finds nothing, you still have me. On record when you need it. I'm not asking you to bury him. I'm asking you not to scatter him before Cho finishes with bones that might not even be Renny's."
+A door slammed down the corridor. Night shift. [player_name] straightened her sweater with shaking hands and found her voice again. "If soft finds nothing, you still have me. On record when you need it. I'm not asking you to bury him. I'm asking you not to scatter him before Cho finishes with the bones."
 
 "Cho's timing is a knife we don't hold. Ellison's calendar is another. Your soft net sits between them like a woman trying to catch both blades barehanded." The late smile returned. "I've always liked dangerous women. That's not a compliment. That's a warning that sounds like one."
 

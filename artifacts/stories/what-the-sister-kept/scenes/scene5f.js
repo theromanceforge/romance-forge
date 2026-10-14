@@ -49,13 +49,13 @@ She thought of Owen's kitchen light inland, of bleach and old arguments, of the 
 Will flipped his notebook open under the coat. "I can note the lean without moving on Owen tonight. That's hope. We sit with unidentified, we breathe, we don't become the headline Ellison fears. Or I call for a unit and we start asking where he really was. That's the chase. You don't get a third option where this is easy."
 
 Rain needled the black planks. Will waited, the old wound smoking under his silence. Renny's name stayed off the lab tray. The choice hurt either way, which was how [player_name] knew Cho had told the truth.`,
-  textHot: `Will answered on the fourth ring with the phone under his coat and [player_name] close enough that his withheld kiss still hummed through her like a second ringtone.
+  textHot: `Will answered on the fourth ring with the phone under his coat and [player_name] close enough that his withheld kiss still hummed through her like a second ringtone. Outside, the harbor wind rattled a loose gutter, and a streetlight buzzed on and off above the empty bus shelter.
 
 "Akers. Preliminary timing. Alone?"
 
 His eyes flicked to her, the scar wet, the charm locked down because she'd chosen science over his mouth. The almost lived between them anyway, heat lightning unstruck. "Witness present," he said. "Language she can use."
 
-Cho, precise over lab noise: "Partial remains upriver, unidentified. I'll say it twice. No hard ID. Charm consistent with the bracelet type, not unique. Probability, not proof. Not named. Not confirmed. A question with silt on it."
+Cho, precise over lab noise: "Partial remains upriver, unidentified. I'll say it twice. No hard ID. Probability, not proof. Not named. Not confirmed. A question with silt on it."
 
 [player_name]'s hands went numb on the rail. Every bit of heat in her went cold and quiet. Hope lifted. Dread didn't lie down. Unidentified. She mouthed it like a prayer with teeth.
 
@@ -69,13 +69,13 @@ The call died. Rain. Foghorns. Will lowered the phone and looked at her like the
 
 She tasted salt. Seven years of kept detail climbed her throat: Owen at this pier with someone wrong, the friends story swallowed, the statement wiped clean. Cho's soft contradiction pressed the bruise of her silence. The bones unnamed. The alibi not.
 
-Black water. Festival ghosts. Renny laughing. Charm gap. Will's notebook sagging damp. Nina haunting his ribs. "Ellison will want clearance."
+Black water. Festival ghosts. Will's notebook sagging damp. Nina haunting his ribs. "Ellison will want clearance."
 
 "If you sit with hope, you give him time to hear Ellison's inbox and invent better lies." Respect, edged with unspent hunger. "Soft surveillance. Hard pull. Or I stand here smelling like the almost you killed. Your call. I'm allergic to lies and employed by a captain who thinks my feelings get people hurt."
 
 She looked out at the black water and the festival ghosts on it, and for a while she couldn't look at him at all. "Ellison will want clearance."
 
-"Ellison always wants clearance. She also wants me not to turn you into a personal disaster. Too late. Cho made Owen another. The remains still aren't Renny on paper. Cruel mercy. Take it or spend it."
+"Ellison always wants clearance. She also wants me not to turn you into a personal disaster. Too late. Cho made Owen another. The remains still aren't named on paper. Cruel mercy. Take it or spend it."
 
 A warehouse door slammed inland. [player_name] turned from the water, and found him closer than she expected.
 
@@ -87,7 +87,7 @@ Her nipples were tight under the wet shirt, and not from the cold. She pressed h
 
 A flatbed rumbled past, headlights cutting Will's scar white. She used it to breathe and failed. She catalogued what she had instead: a soft contradiction, a cracked alibi, a detective whose jeans were still a problem. She was the woman who had wiped Owen from a statement and now had to decide whether to write him back.
 
-"If it isn't her," she said, voice rough, "and I help you break him anyway, what am I?"
+"If I help you break him," she said, voice rough, "and he's only a liar, what am I?"
 
 "A woman in rain with a detective who wants her badly, a captain who wants clearance, and an ME who won't let her lie with a name." Will's charm flickered, then died into honesty. "Owen earned a lean. He hasn't earned a funeral. Different receipts. I can hold both. Question is whether you can."
 

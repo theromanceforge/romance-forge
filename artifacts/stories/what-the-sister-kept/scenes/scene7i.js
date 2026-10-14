@@ -6,7 +6,7 @@ export default {
 
 Owen Vale sat on the other side of the glass with county cuffs dull against his wrists and a public defender's folder already open like a shield. His calm had cracked into something smaller and meaner. [player_name] sat opposite him with a thin mic taped under her collar, where Will had pressed it with a care that felt almost like a kiss and almost like a cuff. The soft net was dead. The hard cuff had happened. Tonight was visit-and-wire: sit across from a stepfather in custody and let him talk toward a city clerk while Ellison's listening van pretended to be weather two floors up.
 
-Will stood behind the one-way glass. [player_name] couldn't see him. She could feel him, the way she could feel Renny's absence filling the booth like a fourth person who'd never learned to leave. Upriver, Cho's remains still waited without Renny's name, and none of that science stopped Owen's mouth from opening like a weapon aimed at family.
+Will stood behind the one-way glass. [player_name] couldn't see him. She could feel him anyway. Upriver, Cho's remains still waited without Renny's name, and none of that science stopped Owen's mouth from opening like a weapon aimed at family.
 
 "You wired yourself to visit me," Owen said. Not a question. He flicked a look at the glass, then at her throat where tape might show if a man knew where to hunt. "Your detective taught you that trick. Or Ellison did. Either way, breakfast is over."
 

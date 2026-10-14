@@ -20,7 +20,7 @@ Attraction flickered anyway, the heat of being seen while obstruction still wore
 
 "Ellison wants proximity language in a memo," Will went on. "If we break up, professionally and the rest of it, I brief her alone with a hole shaped like your empty chair and a tip I can call panic instead of partnership. If we break open, we walk upstairs together and tell her the leak and the soft net and the ash dig in one ugly paragraph. And we keep choosing each other while Cho's bones stay unnamed and a warehouse raid waits for warrant ink. Breaking up protects optics. Breaking open protects the only trust we have left."
 
-[player_name] stepped closer despite herself. Dryer-sheet ghost from Owen's house still lived in her memory; here the air smelled like Will's wet wool and precinct bitterness and the peach-plastic perfume faint in Renny's hoodie. "If we break up, do you stop hunting with me?"
+[player_name] stepped closer despite herself. Dryer-sheet ghost from Owen's house still lived in her memory; here the air smelled like Will's wet wool and precinct bitterness. "If we break up, do you stop hunting with me?"
 
 "I stop fucking my judgment with your mouth in stairwells," Will said, blunt, honest without porn diction. "I do not stop the case. The case does not get abandoned because romance failed a stress test. Soft nets and sink traps and clerk ghosts still get dug. You become a familial contact with a lawyer and a distance I will hate and honor. Break-up is not surrender of the file. It is surrender of this—" he gestured at the narrow space between their bodies, at the unfinished kiss hanging like a hook "—before Ellison weaponizes it."
 
@@ -38,7 +38,7 @@ Breaking up would feel like putting Renny back in a drawer with the hoodie: prot
 
 Will paced once, coat dripping a dark coin of rain onto the floor, then stopped with his back to the window so the fog framed him. "If we choose each other now, I'll still be angry in the elevator after. Anger doesn't cancel us. If we take the raid call first, I'll still want you when the radios go quiet. Want doesn't cancel consequence. I need you to hear both without softening either."
 
-"So, two ways," Will murmured. "Choose each other: break open the tip, the soft failure, the want, and walk out of here as something Ellison hates and I'll defend. Or take the raid call, shoot or don't shoot, as the pressure test. Warehouse ink, backup, no early push. Let consequence decide whether we survive the entry. Both leave your sister a question mark on a lab tray."
+"So, two ways," Will murmured. "Choose each other: break open the tip, the soft failure, the want, and walk out of here as something Ellison hates and I'll defend. Or take the raid call, shoot or don't shoot, as the pressure test. Warehouse ink, backup, no early push. Let consequence decide whether we survive the entry."
 
 He didn't kiss her. The badge cooled between them.
 
@@ -59,11 +59,11 @@ Rain. Foghorns. The soft net had burned. Phone ash was bagged. Ellison's briefin
 
 His hand opened her jeans and slid into her panties, where she was shamelessly slick from the fight. Two fingers pushed in slowly; she clenched; he groaned like anger and pleasure were one sound. He curled his fingers, thumb on her clit, forehead to hers, the kiss denied on purpose.
 
-"Break up," he said, "and I brief Ellison alone with a hole shaped like your empty chair. I stop the stairwells. I don't stop the case. Break open, and the tip stays on the table between us. I stay angry and still choose you. You stop inventing purity and false funerals. And when the raid call comes, we take it as people who already decided the war includes us."
+"Break up," he said, "and I brief Ellison alone with a hole shaped like your empty chair. I stop the stairwells. I don't stop the case. Break open, and the tip stays on the table between us. I stay angry and still choose you. You stop inventing purity. And when the raid call comes, we take it as people who already decided the war includes us."
 
 She rocked on his hand. He stopped her hip with exact control. "Having you open on my wrist is the only thing tonight that feels honest. Ellison calling that a liability doesn't make it less true."
 
-He withdrew to paint her lower lip, then pressed her palm to his cock through his jeans and rolled once into her fist. "Feel what the fight does to me. Grief and want can share a body. Don't tidy it."
+He withdrew to paint her lower lip, then pressed her palm to his cock through his jeans and rolled once into her fist. "Feel what the fight does to me. Don't tidy it."
 
 Will paced once, coat dripping, then boxed her against the counter again, mouth on her jaw. "If we choose each other now, I'll still be angry in the elevator after, and I'll put you against a blind wall and finish this with my mouth. If we take the raid call first, I'll keep you aching through the briefing. Anger doesn't cancel us. Want doesn't cancel the entry."
 

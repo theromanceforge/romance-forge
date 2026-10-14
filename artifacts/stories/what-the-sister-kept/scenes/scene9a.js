@@ -26,7 +26,7 @@ The recess smelled like burnt vending-machine coffee. Will found her in a narrow
 
 "You didn't soften him," he said quietly. It wasn't praise, exactly. It was recognition. "Ellison wanted soft edges for the politics. You gave the chain teeth. Owen's counsel will try to sell you as a scorned stepdaughter with a badge in her bed. You've already answered that. What's left is what kind of ending you want when the jury comes back, and what you want from me when the cameras leave."
 
-[player_name] tasted rain and the kiss they couldn't finish in this building. "Cho still says pending."
+[player_name] tasted rain. "Cho still says pending."
 
 "Cho still says pending," Will agreed. "A probable charm isn't an ID. I won't let anyone christen bone for a verdict's convenience. Not the press, not Ellison's metrics, not my own hunger for a clean page."
 
@@ -34,7 +34,7 @@ He almost said Solis then, almost opened the hallway all the way, and stopped. T
 
 He held her eyes. "Your sister's case rhymes. That's why I won't invent a corpse for you. It's also why I won't ask you to show Owen a mercy that's really cowardice with better lighting."
 
-Ellison's heels clicked past the anteroom door, a warning without entering. Down the hall, Owen's attorney laughed too loudly. Will shifted half a degree closer, blocking nothing a camera could see. Want hummed under the oath weather. Grief was still holy enough that she wouldn't let the river into it.
+Ellison's heels clicked past the anteroom door, a warning without entering. Down the hall, Owen's attorney laughed too loudly. Will shifted half a degree closer, blocking nothing a camera could see. Want hummed under the oath weather.
 
 "When this lands," Will murmured, "you choose before Ellison picks the headline for you. Close the case in daylight with me. Together in truth, Renny's fate spoken as honestly as Cho finally allows, Owen under the weight of what he did. Or cut the family clean. Bury Owen in justice so deep the porch-light calm never gets a second draft, even if the cut leaves you bleeding where a last name used to live."
 

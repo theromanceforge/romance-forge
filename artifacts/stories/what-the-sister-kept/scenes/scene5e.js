@@ -20,7 +20,7 @@ Will broke for air but didn't go far. His eyes had gone dark under the dying lam
 
 His hand went to his ribs, the way it did whenever anybody said the word partner. She'd watched him do it in Ellison's office. She'd watched him do it in the car. She didn't know the whole story. She knew there was a raid five years ago, and a hallway, and a file he kept sealed.
 
-"I'm not a clean man," he said, his forehead against hers. Rain dripped off both of them. "I push too early. I've protected the wrong people at the wrong time. There was a kid in a hallway once—" He stopped. He always stopped there. "You shouldn't trust somebody who still won't open his own file."
+"I'm not a clean man," he said, his forehead against hers. Rain dripped off both of them. "I push too early. I've protected the wrong people at the wrong time. You shouldn't trust somebody who still won't open his own file."
 
 "I don't trust you," [player_name] said. "I want you. That's not the same thing."
 

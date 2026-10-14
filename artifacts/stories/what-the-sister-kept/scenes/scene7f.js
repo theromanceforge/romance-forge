@@ -4,7 +4,7 @@ export default {
   title: "The Recording Leaks",
   text: `The copy left Harborwick Precinct the way fog left the pier—without asking permission, already halfway to weather.
 
-[player_name] learned first from Will's face, not from a headline. He stood in the stairwell between Records and the lot, notebook shut so hard the spine complained, eyes flat with a fury that still somehow made the air warmer. Rain freckled the high glass. Burnt coffee drifted up from the bullpen. A foghorn rolled inland like a rumor with lungs. Renny's absence stood between them as if it had always been the third person on every recording.
+[player_name] learned first from Will's face, not from a headline. He stood in the stairwell between Records and the lot, notebook shut so hard the spine complained, eyes flat with a fury that still somehow made the air warmer. Rain freckled the high glass. Burnt coffee drifted up from the bullpen. A foghorn rolled inland like a rumor with lungs.
 
 "Someone walked your raw admission," Will said. Soft. Not gentle. Soft was the sharper knife. "Not the whole file. Enough syllables. Owen Vale at the festival pier. A jacketed companion. The omission admitted. Timing leaning on Cho's pending language without naming Renny among the dead. A tip line already lit. A Harborwick tip-sheet site drafting a headline that uses sister and stepfather and cold case in the same breath. Ellison is upstairs turning purple. Internal is inventing hobbies for me. The press isn't waiting for science."
 
@@ -57,13 +57,13 @@ Salt air leaked through the stairwell door. The leak had stolen the pier night. 
 
 Ellison appeared at the landing like judgment in a blazer. "The recording is walking. You won't hide in stairwells and call it strategy. Two moves before the tip-sheet finishes your sentence."
 
-Will didn't look up. His gaze stayed on [player_name]'s throat. "Say them."
+Will didn't look up. "Say them."
 
 "Hold Renny as the only name," Ellison said. "Starve the chain gossip. Family reckoning only, while Cho's language keeps hope from becoming a funeral headline. Or endgame the warehouse: catch the clerk Renny pointed at before the red door becomes mythology. Neither confirms the bones."
 
 [player_name] thought of Renny's hoodie, bracelet gap, warehouse blood-rust, silver maybes—hope with a throat, dread with teeth—while Will's pen tapped.
 
-"If we hold the name," Will said, steel for Ellison, softer for [player_name], "we manage the press. If we endgame the warehouse, we use the noise as cover and go for the clerk before he shreds what Renny mapped, and you stay at my shoulder."
+"If we hold the name," Will said, steel for Ellison, softer for [player_name], "we manage the press. If we endgame the warehouse, we use the noise as cover and go for the clerk before he shreds what's left, and you stay at my shoulder."
 
 "Internal will ask if you leaked it," Ellison added, eyes on Will. "Don't gift them a hallway rhyme by going cowboy."
 
@@ -71,7 +71,7 @@ Will didn't look up. His gaze stayed on [player_name]'s throat. "Say them."
 
 Then, lower, for [player_name] alone: "Choose fast. Watching you survive your own mouth in public undid me. Hold the name, and I walk you through the press like a shield, and later, if you want it, I take you somewhere with a lock. Endgame the warehouse, and I put you behind me at the red door, and after, we let the adrenaline go where it wants."
 
-"If I hold Renny as the only name, I ride the leak as her sister," she said. "If I endgame the warehouse, I spend it as cover and catch the clerk she pointed at."
+"If I hold the one name, I ride the leak as family," she said. "If I endgame the warehouse, I spend it as cover and catch the clerk."
 
 "Both move," Will said. "Neither bottles the red light. Choose the weather you can live inside."
 

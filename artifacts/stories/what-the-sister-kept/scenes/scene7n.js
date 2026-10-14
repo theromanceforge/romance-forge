@@ -28,9 +28,9 @@ Silence stretched. The clock hummed. Foghorns spoke faintly from the harbor. [pl
 
 Rhee started the recorder again. "Ms. [player_name]. For the record: are you prepared to give a formal statement supporting Detective Akers's conduct and proximity boundaries, or do you decline in favor of an outside posture that Internal will read as flight?"
 
-Ellison leaned forward. "Choose carefully. Testimony keeps him lead, on a rope. Hiding may save his sleep and cost his badge. I prefer the machine. Missing-person posters prefer the noise. You two just want each other."
+Ellison leaned forward. "Choose carefully. Testimony keeps him lead, on a rope. Hiding may save his sleep and cost his badge. I prefer the machine. You two just want each other."
 
-[player_name] almost touched the white knuckle on his knee. She didn't, because Rhee's eyes were cameras with pensions. Could she trust a badge after the system failed Renny? Could he trust a woman who'd kept a stepfather off paper?
+[player_name] almost touched the white knuckle on his knee. She didn't, because Rhee's eyes were cameras with pensions. Could she trust a badge after the system failed? Could he trust a woman who'd kept a stepfather off paper?
 
 "If I testify," [player_name] said, "I'm saying the machine still deserves a chance to hunt without becoming theater, and that Will's closeness didn't invent the red door or the charm's maybe."
 

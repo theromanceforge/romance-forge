@@ -8,7 +8,7 @@ She refused the theater before Marta's face could finish shuttering. Rain ticked
 
 "Scrap or silence," Will had said, soft enough to lick, hard enough to bruise a lease. "Silence gets phone calls."
 
-[player_name] looked at Renny's grainy flyer smile on the counter, at Marta's locked shoulders, at the man she wanted too much to watch become the thing that made pier people go blank. "No," she said. Not loud. Final. "Not like this. I asked for witnesses. I didn't ask you to teach a funnel-cake stall what your lessons feel like."
+[player_name] looked at Marta's locked shoulders, at the man she wanted too much to watch become the thing that made pier people go blank. "No," she said. Not loud. Final. "Not like this. I asked for witnesses. I didn't ask you to teach a funnel-cake stall what your lessons feel like."
 
 Will's eyes narrowed without losing the smile. Nina's name, which Marta had dropped minutes before, still hung in the air. "Walking out means we lose the paragraph," he said. "It means I chase you instead of her. I warned you anger makes me less charming."
 
@@ -26,7 +26,7 @@ They reached his car. He didn't open the door. He stood in the rain with her, no
 
 [player_name] tasted salt. "Disappearing isn't abandoning Renny."
 
-"It's abandoning me as the soft partner," Will said, not unkind, not gentle. "It may be wisdom. It may be fear wearing wisdom's coat. Meeting me at the anniversary means choosing the boards where she vanished, and my hand in a crowd that remembers posters. Disappearing means choosing a silence that might protect you from badges and from wanting a man with ash under his shield." He stepped closer. Rain stitched the space between their mouths. "I won't pretend I don't want the anniversary. Wanting that makes me selfish. Offering the fog anyway makes me slightly less. Slightly."
+"It's abandoning me as the soft partner," Will said, not unkind, not gentle. "It may be wisdom. It may be fear wearing wisdom's coat. Meeting me at the anniversary means choosing the boards again, and my hand in a crowd. Disappearing means choosing a silence that might protect you from badges and from wanting a man with ash under his shield." He stepped closer. Rain stitched the space between their mouths. "I won't pretend I don't want the anniversary. Wanting that makes me selfish. Offering the fog anyway makes me slightly less. Slightly."
 
 She almost laughed. Almost cried. Owen waited as a ghost she still fed with silence, and walking out of a hard lean had been another kind of soft that cost a paragraph.
 
@@ -36,7 +36,7 @@ Will's late smile returned, brutal and tired. He opened the passenger door, then
 
 "Cho won't name the remains to soothe this fight," he added quietly. "Owen stays your private weather until you put him on a page. Walking out didn't erase any of that. It only erased my lean for tonight." He touched her elbow, light, asking. "If you disappear, I'll still pull cold files at three a.m. I'll still hate how much your absence feels like another missing person on my board. If you meet me at the anniversary, I'll still be angry about the lean you stopped, and I'll still put my hand on your back in a crowd like I have a right I haven't earned."
 
-A bus hissed somewhere inland. [player_name] thought of the anniversary the way Harborwick always staged it: cheap lights, funnel-cake smoke, missing-person posters volunteers still taped to poles as if paper could bring back the gone. Meeting Will there would mean standing in Renny's last public geography with want and grief sharing a coat. Disappearing would mean denying him that stage, and denying herself the dangerous comfort of his hand in a crowd.
+A bus hissed somewhere inland. [player_name] thought of the anniversary the way Harborwick always staged it: cheap lights, funnel-cake smoke, missing-person posters volunteers still taped to poles as if paper could bring back the gone. Meeting Will there would mean standing in Renny's last public geography. Disappearing would mean denying him that stage.
 
 "If I meet you," she said, "I am not forgiving the lean. I am scheduling the argument where she vanished."
 
@@ -79,9 +79,9 @@ She kissed him like a fight. "You use the chase like a love language."
 
 She touched the scar at his eyebrow, soft. "If I meet you at the anniversary—"
 
-"Then I spend the weeks until then chasing warehouse doors and badge ghosts without crushing cake stalls," Will said. "And when the posters go up again, I find you in the crowd and put my hand on your back like a claim. Later, somewhere with a door, I finish this." His eyes burned. "If you disappear, I still chase the case. I also chase you. And when I catch you, I won't be gentle about the miles you made me walk."
+"Then I spend the weeks until then chasing warehouse doors and badge ghosts without crushing cake stalls," Will said. "And when the anniversary comes, I find you in the crowd and put my hand on your back like a claim. Later, somewhere with a door, I finish this." His eyes burned. "If you disappear, I still chase the case. I also chase you. And when I catch you, I won't be gentle about the miles you made me walk."
 
-She shivered. The rain had cooled her skin, and with it came the rest: Marta's fear, the flyer on the counter, Cho's lab.
+She shivered. The rain had cooled her skin, and with it came the rest: Marta's fear, Cho's lab.
 
 "Cho won't name anything for our drama," he said, reading her face. "Owen stays your quiet unless fog or anniversary digs him up. Ellison prefers you gone. I prefer you on the boards with me. Preferring isn't ordering. Ordering is what I did in a hallway once. I'm trying, badly, not to order you."
 

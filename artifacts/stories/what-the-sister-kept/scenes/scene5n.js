@@ -30,7 +30,7 @@ Rain thickened. [player_name] thought of Renny at sixteen, bracelet flashing, sp
 
 "What would the sealed past tell you to do?" she asked quietly.
 
-Will's laugh was short and without humor. "Nina would tell me to stop using her name as a Ouija board in a parked car with a woman I want too much to think cleanly." He rubbed a hand over his face. "She'd also tell me half-heard numbers get people killed when amateurs play IA. And that burying badge rumors for a detective's comfort is how missing girls stay posters." He met her eyes. "Both true. Both useless. You decide."
+Will's laugh was short and without humor. "Nina would tell me to stop using her name as a Ouija board in a parked car with a woman I want too much to think cleanly." He rubbed a hand over his face. "She'd also tell me half-heard numbers get people killed when amateurs play IA. And that burying badge rumors for a detective's comfort is how cases stay cold." He met her eyes. "Both true. Both useless. You decide."
 
 He started the engine, then killed it again, restless. He flipped to a blank page and wrote badge? 2xxx / 5xxx — Marta / generator and underlined it once, hard enough to score the paper. "If we feed IA, I walk it in myself. I won't let you carry that alone. Ellison will smell romance and obstruction and old ash. She won't be wrong about the ash." His voice dropped. "If we bury it, I'm not asking for absolution. I'm asking for time to run the warehouse scrap and Cho's drip without Internal tearing my methods into a sideshow. Time isn't innocence. It's strategy wearing guilt's coat."
 
@@ -61,7 +61,7 @@ In the car he didn't start the engine. He stared at the wipers, jaw working. "Ni
 
 "I'm telling you the weather." He tore a page from the notebook, wrote badge? 2xxx / 5xxx, folded it and pressed it into her hand. "Your call. I won't decide for you. I decided for Nina once."
 
-She held the page. Rain sheeted the glass. For a long minute neither of them spoke, and the silence slowly changed from grief to something closer and warmer.
+She held the page. Rain sheeted the glass. For a long minute neither of them spoke, and the silence slowly changed into something closer and warmer.
 
 "I'm terrified of hallways," Will said at last, low, "and I want you so badly I can't think. Both at once. Tell me to drive."
 

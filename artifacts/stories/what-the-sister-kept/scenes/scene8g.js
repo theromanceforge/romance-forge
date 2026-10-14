@@ -28,7 +28,7 @@ Ellison's voice clipped through the radio: status, no cowboy, no family ricochet
 
 "The killer gets named when his mouth earns it," [player_name] said. "If he slips, if a phone call or a mid-level title opens a door we can't see, you hunt and I wait with Renny's hoodie still folded across town and a bracelet gap that still refuses confirmation."
 
-"Either one hurts the people who needed her quiet," Will said. "And either keeps you close enough that I can watch whether grief makes you careful or reckless. I pushed early once and people bled. I'm done pushing early to feel fast. But I'm not done holding what this bay gave us. Your sister's map led here. Your call."
+"Either one hurts the people who needed her quiet," Will said. "I pushed early once and people bled. I'm done pushing early to feel fast. But I'm not done holding what this bay gave us. Your sister's map led here. Your call."
 
 The clerk laughed once, thin, scared under the municipal calm. "You talk like the bones are still a maybe. Good. Maybes make deals. I know who needed quiet. I know who stood near a pier with a stepfather who taught lullabies. I know a mid-level throat that moves paper into crates. I won't paint your sister on Cho's table for free. Pending is my leash as much as yours."
 
@@ -51,9 +51,9 @@ Sodium light leaked through the corrugated gaps. The clerk's wrists shone. The w
 
 Pre-dawn fog held the warehouse in a soft fist. Salt. Rust. Chain-link. She stayed behind the frost latch where Will had put her, flashlight dark, thighs tight, pulse hammering. He cleared angles like a man who still flinched at hallways, and cuffed without theater.
 
-"Hands where I can count them," Will said. Final. The clerk's hands rose. Zip ties whispered. "Name. Desk code. Who taught you to shred warm. Who needed a teenager quiet during festival week."
+"Hands where I can count them," Will said. Final. The clerk's hands rose. Zip ties whispered. "Name. Desk code. Who taught you to shred warm. Who needed someone quiet during festival week."
 
-"Cho hasn't counted Renny among the dead. The charm is probability. No invented funerals. Living questions only." The clerk wanted a lawyer and a deal. Rain needled the roof. [player_name] stepped out on Will's nod. His gaze dropped to her for half a second, then went back to the clerk's hands.
+"Cho hasn't counted Renny among the dead. The charm is probability. No invented funerals. Living questions only." The clerk wanted a lawyer and a deal. Rain needled the roof. [player_name] stepped out on Will's nod.
 
 "Two ways," Will said quietly, for her, while Ellison's radio crackled. "Hold him: clean lean, work him until a name can stand as a living fact. Or watch him slip, and I hunt while you wait."
 
@@ -75,7 +75,7 @@ She almost moaned. Almost ruined the bay.
 
 "You're dripping on my endgame," Will said, not quite joking. "Hold steel until a name walks, or watch him slip and wait for me with your thighs wet. Speak."
 
-She pictured the slip: fog swallowing the clerk, Will hunting, her waiting in a precinct chair with a lab label that still said pending. Then a reunion fuck that tasted like rain and relief. She pictured the hold instead, and his fingers in her against frost-latch cold until she shook quiet. Either picture made her wetter.
+She pictured the slip: fog swallowing the clerk, Will hunting, her waiting in a precinct chair. Then a reunion fuck that tasted like rain and relief. She pictured the hold instead, and his fingers in her against frost-latch cold until she shook quiet. Either picture made her wetter.
 
 "Partner is a word that gets people killed," Will said under his breath, for her, not for the badge. "Either way I come back smelling like rain and want. Either way your body answers before your oath does."
 

@@ -2,7 +2,7 @@ export default {
   id: "scene7l",
   layer: 7,
   title: "The Kitchen Vow",
-  text: `They chose each other mid-war in [player_name]'s kitchen while Harborwick rain needled the glass and Renny's old hoodie waited on a chair like a third party who refused to leave the vow.
+  text: `They chose each other mid-war in [player_name]'s kitchen while Harborwick rain needled the glass.
 
 Will's badge stayed on the table where the obstruction fight had left it, cheap metal cooling between a dare and a promise. Nothing soft had survived the fire. The tip had spoken. Phone ash lived in a unit bag. Sink-trap ghosts threaded toward a clerk. Ellison's briefing clock was still eating hours across the city. None of that stopped Will from stepping into [player_name]'s space until wet wool and precinct bitterness filled her lungs, his eyes counting her like an interview-room clock that had finally stopped lying about what it wanted.
 
@@ -16,7 +16,7 @@ Attraction wasn't a flicker anymore. It was the room's weather. She touched the 
 
 "The raid call is still coming," Will said quietly. "Having you here is the part I didn't plan for. We can take a quiet deal if the SIM leverage buys sealed pages and a map. Or we can ride the raid aftermath, hospital or chase if blood and radios decide the hour, and prove this holds under fish-rot air. Either way Renny stays a question mark tonight, and we're still choosing each other while the war is on."
 
-[player_name] stepped closer until the peach-plastic perfume faint in Renny's hoodie mixed with Will's wet coat. A foghorn groaned across the channel. Chain-link rattled in the dark. Somewhere upriver Cho's careful language still said pending. Rumor had already tried to bury Renny. Neither quiet deal nor raid aftermath would help rumor. Only science and courage and a detective who refused false funerals.
+[player_name] went to the window. A foghorn groaned across the channel. Chain-link rattled in the dark. Somewhere upriver Cho's careful language still said pending. Rumor had already tried to bury Renny. Neither quiet deal nor raid aftermath would help rumor. Only science and courage and a detective who refused false funerals.
 
 "I tipped Owen," [player_name] said. Her voice shook. Held. "I hid a pier silhouette for seven years. I'm not clean. I'm also not done. If we break open, I walk upstairs with you later and tell Ellison the ugly paragraph. If the quiet deal comes, I hate the sealed pages and still sign what keeps a map breathing. If the raid goes sideways and you end up bleeding, I'll have to choose hospital or chase. I need you to know I'm choosing you before that comes, not after."
 
@@ -51,7 +51,7 @@ Will pinned the badge back on at last, metal finding wool with a sound small eno
 
 They didn't get a whole night. War didn't hand out whole nights. They took the kitchen. Will pushed her jeans down far enough; she hooked a leg around his hip, and he pushed into her slow and exact, thick and hot, his forehead against hers, kissing her between thrusts. "Mid-war," he muttered against her mouth. "Not absolution. Trust under reconstruction, while I fuck you through the tip weather and you take it like a woman who stopped pretending alone was bravery."
 
-She came quietly, shaking, wrecked, still grieving and still wanting, clenching around him while he held himself back. He pulled out before he finished and painted her lower lip with his thumb, the taste of both of them. "Not all of it," he said. "Not yet. The promise first. Then the rest."
+She came quietly, shaking, wrecked, still wanting, clenching around him while he held himself back. He pulled out before he finished and painted her lower lip with his thumb, the taste of both of them. "Not all of it," he said. "Not yet. The promise first. Then the rest."
 
 He pressed her palm to his cock, slick and still hard, and rolled once into her fist. "Feel what breaking open does to me. Soft's dead. The hunt's alive. I don't pretend a tip made you pure, and you don't pretend a badge on the table made me celibate."
 

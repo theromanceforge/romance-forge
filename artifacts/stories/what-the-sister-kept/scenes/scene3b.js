@@ -18,7 +18,7 @@ A kid in a soaked hoodie cut through a gap in the chain-link, fourteen, maybe fi
 
 Will's smile came back wrong and charming, weapon first, wound second. "Old building muscle. Ignore it." He didn't finish the name. He offered the pier again instead, with weaponized patience. "Owen Vale's statement puts him across town that night. Your old statement agrees by omission: clever, loyal, corrosive. The pier disagrees with both, if your eyes were telling a truth you never wrote down. I didn't bring you here to trap you. Traps work better in rooms with clocks. Out here, the water does half my job."
 
-Rain thickened into sheets that silvered the rail. Will stepped closer, close enough that his coat brushed her sleeve, and want arrived braided with fear. She wanted the man who could break her family with one accurate sentence. Renny's absence pressed the fog like a third body that refused to resolve into either corpse or reunion.
+Rain thickened into sheets that silvered the rail. Will stepped closer, close enough that his coat brushed her sleeve, and want arrived braided with fear. She wanted the man who could break her family with one accurate sentence.
 
 He walked her to the stretch of water that construction chatter had loosely linked to the upriver find. Not a proven dump site. Not a grave labeled sister. Debris paths. Currents. Maybes drawn in rain. "Cho will call when timing and age range tighten," Will said, tapping the rail with that pale-lined thumb. "Until then we don't bury Renny under a probability, and we don't pretend the charm in that bag is junk. You left the precinct with me instead of waiting for Ellison's stamp. That means you still want truth more than clearance. Good."
 
@@ -38,12 +38,12 @@ A freighter horn layered under the foghorn, deeper, farther. Harborwick stacked 
 
 "Cho's phone stays on," he added. "If you would rather hold forensics than my hand, say so before I mistake your breathing for an answer."
 
-Will waited in the pier rain with his hand still hovering, notebook forgotten against his ribs, explicitly not safe. Heat or science. His mouth or the ME's call, or the remains that still refused to wear Renny's name. The rail under her palm was cold enough to hurt. Will didn't drop his hand. He didn't take the inch, either. He left it where she could reach.`,
+Will waited in the pier rain with his hand still hovering, notebook forgotten against his ribs, explicitly not safe. Heat or science. His mouth or the ME's call, or the remains that still refused to wear a name. The rail under her palm was cold enough to hurt. Will didn't drop his hand. He didn't take the inch, either. He left it where she could reach.`,
   textHot: `Rain found [player_name]'s skin before manners could intervene: cold rivulets under her collar, salt on her tongue, boardwalk slick beneath her boots. Then Will's heat found everything manners couldn't save. He walked half a step ahead in a coat gone black at the shoulders, with a half-smile that knew how to cut and how to make the cut feel like being chosen. Festival ghosts on empty string-light brackets. Funnel-cake stand shuttered. Chain-link rattling like loose teeth. The foghorn was low enough to vibrate through her belly.
 
-They'd left the precinct before Ellison could stamp anything. Upriver remains still unidentified. Charm still only like. Will stopped in the old carnival throat and turned that soft voice on her, soft as a mouth at the ear, soft as a threat wearing patience.
+They'd left the precinct before Ellison could stamp anything. Upriver remains still unidentified. Will stopped in the old carnival throat and turned that soft voice on her, soft as a mouth at the ear, soft as a threat wearing patience.
 
-"Walk it with me. Not for the report. For the night you keep replaying when the horn wrecks your sleep. Show me where she stood. Show me where you stopped looking." Rain beaded on his lashes.
+"Walk it with me. Not for the report. For the night you keep replaying when the horn wrecks your sleep. Show me where you stopped looking." Rain beaded on his lashes.
 
 She pointed: the stand, the rail, the warehouse cut. Her voice held. Her body sold her out, nipples tight from cold and from the way his gaze dragged down her throat when she swallowed. He tracked her hands, her mouth, the rain disappearing into the V of her shirt. She wanted, traitorously, to know what that pale line near his thumb would feel like drawn along her lower lip while the case waited.
 
@@ -53,7 +53,7 @@ A gap in the chain-link rattled and they both turned. Nobody was there, only win
 
 "Old building muscle. Ignore it." No bedtime story. Only the pier and his body angling closer until rain-on-skin and male heat filled her head. "Owen's statement puts him across town. Yours agrees by omission. The pier disagrees, if your eyes told a truth you never wrote. Say it out here where the water can hear. Or keep withholding and let me want you anyway. That's a filthier interrogation than anything Ellison greenlights."
 
-His coat brushed her arm. Accidental, only if she lied to herself. Heat spiked down her spine and pooled low and slick, a wanting that had nothing to do with grief and refused to be shamed by it.
+His coat brushed her arm. Accidental, only if she lied to herself. Heat spiked down her spine and pooled low and slick, a wanting that refused to be shamed.
 
 He showed her the stretch of water loosely tied to the upriver find: currents, debris, maybes. "Cho calls when timing tightens. Until then we don't bury anyone under probability." He turned back to her and his voice dropped to the pitch that lived behind her navel. "Truth on a pier looks like this. Wet, unfinished. Close enough to kiss, if you're reckless enough to put your mouth on a man who won't tell you his worst night."
 

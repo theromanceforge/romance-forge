@@ -65,7 +65,7 @@ His hand brushed the small of her back, heat through wet cloth, not professional
 
 "You sure?" he asked, low, rough under the detective flat.
 
-"I'm sure I can't do this without you. I'm not sure what we do when he opens." She made herself step away from his hand and set her face for her stepfather's door. Cho's report was folded in her fist: unidentified, timing lean, charm maybe.
+"I'm sure I can't do this without you. I'm not sure what we do when he opens." She made herself step away from his hand and set her face for her stepfather's door. Cho's report was folded in her fist: unidentified, timing lean.
 
 "Soft net or hard cuffs," Will said. "Ellison prefers hard. My ribs prefer soft." The Solis flinch passed through it. Trying, on him, looked like hunger on a leash.
 
@@ -75,7 +75,7 @@ Owen opened. Denial loading. His eyes found the badge, her face and Cho's paper,
 
 Will raised his cracked notebook, courtesy and threat. "Conversation on your linoleum, or downtown with Ellison smelling clearance. She asked me up these steps. That's the only reason I'm not reading you something harder."
 
-Owen laughed, thin. "She kept family off your pages seven years. Now she burns the house for silt without Renny's name. For a man who looks at her like he owns the grief."
+Owen laughed, thin. "She kept family off your pages seven years. Now she burns the house for silt without a name. For a man who looks at her like he owns the grief."
 
 "Unidentified," Will said, wound-sharp. "I won't print a sister on bone. I'll ask where you were when the debris calls you a liar. I'll ask who stood with you on the pier, because she finally stopped hiding that silhouette."
 

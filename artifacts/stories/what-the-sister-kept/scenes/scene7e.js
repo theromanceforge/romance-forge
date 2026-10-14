@@ -10,7 +10,7 @@ Her office held the west-window fog like a held breath. Burnt coffee steamed fro
 
 [player_name] pressed her tongue to the raw spot where she'd bitten her cheek. Renny's absence occupied the third chair as if the room had grown a ghost with opinions. Cho's language still ruled the upriver remains: unidentified, pending, consistent with an age range ugly with hope, a silver charm that could match the bracelet gap and still refused baptism. Flipping on Owen wouldn't christen bone. It would only stop protecting the living man who'd taught her the friends-and-debt lullaby on the night Renny pointed at warehouses.
 
-Will's eyes flicked to [player_name]'s mouth and away. "Mara. She corrected the record. Cho hasn't confirmed Renny among the dead. The charm is probability, not a funeral. You don't get to baptize a maybe with a charging memo because clearance season is hungry and families make convenient villains."
+Will's eyes flicked to [player_name]'s mouth and away. "Mara. She corrected the record. Cho hasn't confirmed anyone among the dead. That's probability, not a funeral. You don't get to baptize a maybe with a charging memo because clearance season is hungry and families make convenient villains."
 
 "Partner," Ellison said, and the word landed wrong on purpose. Will's flinch was small and old: ribs, a sealed file, a hallway [player_name] wasn't allowed into yet. He didn't unpack it. Ellison didn't offer to. [player_name] felt the hint like a bruise she wasn't permitted to touch.
 
@@ -30,7 +30,7 @@ Ellison's mouth thinned. She set a second file beside the tablet, thin, provisio
 
 [player_name]'s palms left damp prints on the desk edge. Trust was on fire between a captain who distrusted family witnesses on principle, a detective with a raid wound under his charm, and a sister who'd kept a silhouette off the record for seven years because loyalty had tasted like protection until it tasted like burial. The warehouse east of the old fish auction lived in her head now: red door, cold-storage row, generator noise, maybes waiting for science. Here the ultimatum was simpler and uglier. Flip or be charged. Then choose how wide the blast ran.
 
-Will stepped half a pace nearer, not touching. "I'll dig either way," he said. "I won't let Mara bury hope under a charging memo, or turn dread into certainty because a second pattern rhymes with a charm that's still only like. Your call, after the flip: widen the case into the whisper, or keep Renny the only name and make Owen answer for one night. Either one moves."
+"I'll dig either way," he said. "I won't let Mara bury hope under a charging memo, or turn dread into certainty because a second pattern rhymes with a charm that's still only like. Your call, after the flip: widen the case into the whisper, or keep Renny the only name and make Owen answer for one night. Either one moves."
 
 Ellison slid the tablet closer until the draft memo glowed against [player_name]'s reflection in the glass. "Decide. Vale on a plate, or your name on a sheet. Then tell me whether this office spends the next forty-eight hours fishing a chain or finishing one family's pier." Her gaze cut to Will's ribs and away. "Akers survives either way. He's lived with worse. Don't make me wear your stalling as my clearance failure."
 
@@ -73,7 +73,7 @@ Ellison's laugh was dry as burnt coffee. "Akers always invents temperatures and 
 
 She slid the tablet closer. The obstruction language glowed against [player_name]'s reflection. Remains unnamed. Owen's costume dying on a schedule.
 
-"Vale on a plate," Ellison said, quieter, almost human and therefore worse, "or your name on a sheet. And whether your sister stays a single blade or becomes the tip of a chain. Akers, keep your hands professional while she chooses."
+"Vale on a plate," Ellison said, quieter, almost human and therefore worse, "or your name on a sheet. And whether this stays a single blade or becomes the tip of a chain. Akers, keep your hands professional while she chooses."
 
 Will kept his hands professional. It was worse than if he hadn't. [player_name] shifted, and his eyes followed the motion like a man reading a waveform he wasn't supposed to want.
 

@@ -16,7 +16,7 @@ A murmur moved the crowd. Will's jaw worked. Something behind his eyes flinched.
 
 Questions detonated. Charm probability. Warehouse raid rumors. Owen's name floated from a tabloid mouth like a fishhook. [player_name] didn't put Owen on the steps. Her pier sighting still pressed her tongue, and public storms didn't respect kept silences. She sidestepped without lying. "Family pressure exists. It doesn't get to retire the hunt. Neither does Internal weather aimed at the detective who kept Cho's pending sacred instead of inventing a name for your chyron."
 
-Will stepped into frame then. He didn't grab the mic. He just stood close enough that the cameras had to include the scar and the cracked notebook spine in his jacket pocket. "Dr. Cho's science isn't a press conference," he said, soft and precise. "The remains stay unnamed until they don't. I'll answer Internal on method. I won't apologize for refusing to clear a sister for a calendar." His eyes flicked to [player_name] once, hungry, grateful, terrified, and the look was going to live on the internet forever.
+Will stepped into frame then. He didn't grab the mic. He just stood close enough that the cameras had to include the scar and the cracked notebook spine in his jacket pocket. "Dr. Cho's science isn't a press conference," he said, soft and precise. "The remains stay unnamed until they don't. I'll answer Internal on method. I won't apologize for refusing to clear a sister for a calendar." His eyes flicked to [player_name] once, grateful, terrified, and the look was going to live on the internet forever.
 
 Ellison's people ended it with practiced shepherding. The crowd fractured into live shots and cigarette smoke and rain. [player_name]'s hands shook harder once the mics turned away. Will didn't touch her on the steps. He walked her into a side corridor that smelled like floor wax and old arguments, then into a service stairwell where flashbulbs became rumor instead of light.
 
@@ -24,7 +24,7 @@ Ellison's people ended it with practiced shepherding. The crowd fractured into l
 
 [player_name] leaned into the stair rail. "If I made it worse—"
 
-"You made it loud," Will corrected. "Loud isn't always worse. Loud is a different cost." He stepped closer, heat and rain-damp wool. "Here's what the volume bought us. Hide together through the storm: a hotel, my apartment with the blinds taped, the two of us answering the city's invention by being real in a room without windows. Or meet me at the pier anniversary: festival ghosts in posters and crowds, Renny's night under sodium light and fog, a place to propose truth instead of marriage. What we keep. What we put on paper. What we refuse to let Harborwick write for us."
+"You made it loud," Will corrected. "Loud isn't always worse. Loud is a different cost." He stayed where he was. "Here's what the volume bought us. Hide together through the storm: a hotel, my apartment with the blinds taped, the two of us answering the city's invention by being real in a room without windows. Or meet me at the pier anniversary: festival ghosts in posters and crowds, Renny's night under sodium light and fog, a place to propose truth instead of marriage. What we keep. What we put on paper. What we refuse to let Harborwick write for us."
 
 [player_name] almost laughed. Almost cried. "Hiding means we let the storm spend itself while we spend ourselves on each other."
 
@@ -39,7 +39,7 @@ Rain thickened on the stairwell glass. Outside, a van replayed [player_name]'s s
 City Hall's garage mouth held harbor fog like a held breath. She'd gone public without inventing a funeral for Renny, and bought Will a pocket of oxygen. Now love had to choose how to survive the cost she'd called down on purpose.`,
   textHot: `She went public to protect Will, and the flashbulbs went through [player_name] like rain.
 
-City Hall steps. Microphones. A foghorn. The flyer shook once in her hands, then steadied. She called Internal pressure what it was: punishing the detective who kept Cho's pending sacred. Will stepped into frame and refused to apologize for hope. Owen's name fishhooked from a tabloid mouth; she didn't put him on the steps.
+City Hall steps. Microphones. A foghorn. Her statement shook once in her hands, then steadied. She called Internal pressure what it was: punishing the detective who kept Cho's pending sacred. Will stepped into frame and refused to apologize for hope. Owen's name fishhooked from a tabloid mouth; she didn't put him on the steps.
 
 They escaped into a service stairwell that smelled like floor wax. When the door shut, Will stopped with his hands flat on the wall on either side of her. "You lit the match," he said, voice rough. "You built me a firebreak. I want to thank you in a way that isn't a word. Say no if you don't want that here."
 
@@ -51,7 +51,7 @@ He worked her jeans open and slid two fingers into her; she gasped; he kissed th
 
 She rocked on his hand, forehead to his. He freed his cock enough to drag the head through her folds without entering, hot and blunt, painting her clit until she jerked. She came on the head of his cock and his thumb, quiet, shaking, fist in his collar, while a foghorn groaned outside. He eased back without chasing his own finish, tucked himself away with shaking hands, fastened her jeans, and pressed his forehead to hers.
 
-"Ellison's drafting," he said when his breath came back. "Rhee's drafting. Volume wakes sealed drawers. Cho won't name the remains because you went public. Owen's privacy clock just got shorter. I won't bait your secret out of a hide or a proposal."
+"Ellison's drafting," he said when his breath came back. "Rhee's drafting. Volume wakes sealed drawers. Owen's privacy clock just got shorter. I won't bait your secret out of a hide or a proposal."
 
 He walked her down to a garage level where the press vans couldn't easily follow and stopped against a concrete pillar. She put her hand on his cock through his pants, and he caught her wrist and kissed her palm like a man filing a softer evidence bag.
 

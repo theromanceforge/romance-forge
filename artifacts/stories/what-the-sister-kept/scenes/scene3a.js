@@ -26,7 +26,7 @@ The last question landed like a palm flat on a bruise she had spent seven years 
 
 She hadn't put Owen at the scene in the official statement. Will hadn't accused her of the omission, not yet, but the half-smile said he already smelled its shape. He leaned back, chair complaining, and steepled his fingers in a parody of patience. Behind him, the one-way glass held Ellison's possible attention like a held breath. He didn't fully turn his back to the door when he glanced that way. Old habit, the stance of a man who'd survived places where doors meant more than exits. Something like a partner-flinch crossed his face and vanished. Sealed history, not for this tape.
 
-"Ellison's on the floor," he murmured. "I can hear her heels when the hall goes quiet. She'll want clearance language. Remains unidentified. Charm like Renny's. Case revived, family cooperative, no hard ID to bury a sister under." His eyes returned to [player_name], darker, hungrier in a way that was not only professional. "Or she'll want a witness who obstructed her own sister's file. Your call how close to confession we get before that door opens."
+"Ellison's on the floor," he murmured. "I can hear her heels when the hall goes quiet. She'll want clearance language. Remains unidentified. Charm like Renny's. Case revived, family cooperative, no hard ID to bury a sister under." His eyes returned to [player_name], darker. "Or she'll want a witness who obstructed her own sister's file. Your call how close to confession we get before that door opens."
 
 Rain thickened on the high glass. The recorder sat between them, still dark, a dare with a red light waiting. Renny's absence felt like a third person in the room. Not a corpse, not a confirmed name on Cho's table: just a girl who'd walked into festival fog and never walked out. The upriver remains could be her. They could be someone else's missing child wearing a charm that wanted to be an anchor. Will refused both extremes. He lived in the middle and invited her there with him.
 
@@ -53,7 +53,7 @@ Coffee trembled in her paper cup. Will opened the cold file with hands that had 
 
 His questions became friction. Festival fog. When Owen claimed she ran, before or after [player_name] saw him near the pier. Each careful answer cost her something.
 
-"Ellison's on the floor." He glanced toward the door without fully turning his back. For half a second his eyes went somewhere else: a raid hallway, a kid who shouldn't have been there, a name like Solis almost shaping his mouth before he killed it. Then the detective was back, sealed as any IA folder. "Clearance language, remains unidentified, charm like Renny's. Or a witness who obstructed. Your call how close to confession we get before that door opens."
+"Ellison's on the floor." He glanced toward the door without fully turning his back. For half a second his eyes went somewhere else: a raid hallway, a name like Solis almost shaping his mouth before he killed it. Then the detective was back, sealed as any IA folder. "Clearance language, remains unidentified, nothing confirmed. Or a witness who obstructed. Your call how close to confession we get before that door opens."
 
 He hovered a hand near the recorder's red light without pressing it, offering her the last inch like a dare with teeth under it.
 

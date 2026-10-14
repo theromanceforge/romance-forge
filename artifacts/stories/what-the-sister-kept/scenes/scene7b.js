@@ -4,7 +4,7 @@ export default {
   title: "The Letter Found",
   text: `Rain needled Harborwick's warehouse glass after midnight, a thin metallic hiss that made [player_name]'s apartment feel smaller than grief. The lockbox sat emptied on the coffee table. The journal was photocopied under Will's careful seal, the USB imaged, the pier map photographed. Everything was there except the cream envelope she'd slid into the front pocket of Renny's old hoodie three hours ago and told herself was still protection. For [player_name] — only if. The cotton held the letter against her hip like a second pulse. Precinct coffee had gone cold on the counter. Will's notebook lay open beside the map copies, pen uncapped, waiting for a truth she'd promised in full and then edited.
 
-Will stood in the kitchen doorway with rain still darkening his hair, shirt clinging where the damp had found him. His eyes had tracked the pocket all evening without naming the theft. His allergy to lies made the air taste sharp. Ellison expected the journal packet by morning. Cho's remains still waited in careful language: an age range that could fit Renny, a charm that could match the bracelet's missing piece, lab ID pending. No lab had named the bones, and she wasn't going to. The letter might not care about science.
+Will stood in the kitchen doorway with rain still darkening his hair. His eyes had tracked the pocket all evening without naming the theft. His allergy to lies made the air taste sharp. Ellison expected the journal packet by morning. Cho's remains still waited in careful language: an age range that could fit Renny, a charm that could match the bracelet's missing piece, lab ID pending. No lab had named the bones, and she wasn't going to. The letter might not care about science.
 
 "You kept one thing," Will said quietly. Not accusation yet. Inventory. "I felt it when you closed the box. A soft edge on full cooperation. I said I'd understand. Understanding isn't the same as pretending I can't see the shape under that hoodie."
 
@@ -14,7 +14,7 @@ Attraction hummed, unwanted: Will's cracked knuckles pale against the doorframe,
 
 "Only if," [player_name] said. Her voice held. Barely. "Renny wrote only if. I don't know if the if has happened. If Cho confirms. If Owen burns. If the chain Renny named in the journal has already—" She stopped. She wouldn't invent a corpse because paper was dramatic. Will had taught her that refusal like a sacrament. "I told myself it was one scrap that isn't evidence yet. That was half a lie. I was afraid of what she kept for me."
 
-Will crossed the room. A foghorn rolled inland from the pier district, low, lonely, vibrating in the floorboards. He didn't grab the pocket. He sat on the edge of the coffee table, knees bracketing hers where she perched on the couch, close enough that soap and salt filled the space between them. He didn't explain the old flinch now. A partner's fall, a sealed IA file, a hallway he wouldn't narrate while a missing girl's letter still had a chance to stay private.
+Will crossed the room. A foghorn rolled inland from the pier district, low, lonely, vibrating in the floorboards. He didn't grab the pocket. He sat on the edge of the coffee table, knees bracketing hers where she perched on the couch, close enough that soap and salt filled the space between them. He didn't explain the old flinch now. A partner's fall, a sealed IA file, a hallway he wouldn't narrate.
 
 "You're scared of what she wrote," he said. "I would be too." His mouth twitched, then stilled. "I'm going to ask you to take it out. If you won't, I'm going to ask whether I have permission to find it anyway, because Ellison's morning will include questions about whether full cooperation had a soft edge, and I won't lie to her about a letter I can see from here. Permission is the difference between partnership and the kind of search I do with a warrant."
 
@@ -109,7 +109,7 @@ He stopped before she broke. On purpose. She could feel how much it cost him, th
 
 She lay back, panting, her body still humming. He rested his forehead on her knee. For a while they stayed like that. The radiator knocked downstairs. She pulled her jeans back up and he handed her his shirt instead of her own, and she put it on.
 
-He sat on the floor with his back against the couch. She sat behind him with her hands in his hair, and they listened to the foghorn come in off the river.
+He sat on the floor with his back against the couch. She sat on the cushion behind him, and they listened to the foghorn come in off the river.
 
 "I'll take it to Ellison," he said eventually. "That's what I want. Sealed, in her office, before anybody outside that room hears the word clerk. It protects the case. It protects you."
 
@@ -117,7 +117,7 @@ He sat on the floor with his back against the couch. She sat behind him with her
 
 "I know."
 
-"I want to read it first. Out loud. To you. In my bed, not her office." She tightened her fingers in his hair. "She wrote it to me."
+"I want to read it first. Out loud. To you. In my bed, not her office." "She wrote it to me."
 
 Will didn't answer right away. Out in the hall, his jacket hung on its hook with the sleeve zipped inside. Rain ran down the glass. He tipped his head back against her knee and looked up at her, and she could see him losing the argument and hating that he was losing it.`,
   choices: [

@@ -18,17 +18,17 @@ Will flinched, barely, but it was real. "That landed," he admitted. "Walking out
 
 They reached the chain-link that bordered a cold-storage row Marta had pointed toward without quite swearing. Generator hum lived somewhere beyond rust and rain. A red door waited in rumor—fourteen or forty-one, scrape unresolved. Will stopped. [player_name] stopped. Rain stitched the space between their mouths like unfinished sentences.
 
-"Ellison will ask why the interview ended, or why the briefing chair went empty," Will said. "I'll say the sister left. She'll hear liability. She won't be wrong about the want." His gaze held hers, tired, hungry, dangerous. "So, two ways, now that the walk is real. Reunite with me at the pier festival: anniversary ghosts, posters, crowds, Renny's night returning in public, where I can finish what we keep interrupting without crushing another witness. Or circle back to Renny's locked box: her room, her hoodie, the metal she trusted under a bed. Open what she kept while I chase the warehouse scrap without you as shield or target."
+"Ellison will ask why the interview ended, or why the briefing chair went empty," Will said. "I'll say the sister left. She'll hear liability." His gaze held hers, tired, hungry, dangerous. "So, two ways, now that the walk is real. Reunite with me at the pier festival: anniversary ghosts, posters, crowds, the festival returning in public, without crushing another witness. Or circle back to Renny's locked box: her room, her hoodie, the metal she trusted under a bed. Open what she kept while I chase the warehouse scrap without you as shield or target."
 
 [player_name] almost laughed. Almost cried. Trust under interrogation lights had become trust under rain. "Reuniting at the festival means choosing the place she vanished."
 
-"Circling to the box means choosing the place she left you instructions," Will answered. "Either way the case moves, and I end up chasing something: your body in a crowd, or the geography alone while you dig through purple leather and cream envelopes." He wiped rain from his face. "Cho won't name the remains because you walked into fog. Owen stays your secret until you write him down. Walking didn't free you from the secret. It only freed you from watching me become weather you couldn't love."
+"Circling to the box means choosing the place she left you instructions," Will answered. "Either way the case moves, and I end up chasing something: you in a crowd, or the geography alone while you dig through purple leather and cream envelopes." He wiped rain from his face. "Cho won't name the remains because you walked into fog. Owen stays your secret until you write him down. Walking didn't free you from the secret. It only freed you from watching me become weather you couldn't love."
 
 [player_name] thought of Renny's hoodie folded in a drawer. Of festival music lying about safety seven years ago. Of the pier sighting she still hadn't put on paper, Owen near the water with someone who wasn't supposed to be there, and how walking hadn't made that truth lighter. Ellison's distrust lived somewhere behind the rain like a weather system with a badge.
 
 "If I reunite at the pier festival—" she started.
 
-"Then I meet you under sodium light and posters like a man who can still be soft in public," Will said. "Hand on your back. Eyes on the crowd. Eyes on you, like a man who came to mourn with you." His voice dropped. "If you circle back to the locked box, I give you the key-hour, alone or with me, your call, and I take the warehouse lead while you decide what the paper does to hope. Either way, I chase. Either way, you walked first."
+"Then I meet you under sodium light like a man who can still be soft in public," Will said. "Hand on your back. Eyes on the crowd. Eyes on you, like a man who came to mourn with you." His voice dropped. "If you circle back to the locked box, I give you the key-hour, alone or with me, your call, and I take the warehouse lead while you decide what the paper does to hope. Either way, I chase. Either way, you walked first."
 
 Rain thickened. Another foghorn spoke across Harborwick. Will stepped closer without touching. "I won't pretend I don't want the festival reunion. Call that selfish; it is. Offering the box anyway makes me slightly less. Slightly."
 
@@ -53,25 +53,27 @@ He boxed her against the fence, mouth at her ear, thigh pushing between hers unt
 
 "If I reunite—"
 
-"The crowd," Will snarled, pumping slow, filthy, precise. "My hand on your back like we're partners in daylight—and after I put you against the car and fuck the walk out of you until fog knows your moan, until you feel how hard I get for a woman who fled my lean and still soaks my hand." He freed his cock enough to smear the head through her folds without entering—hot, blunt, cruel, painting her clit until she jerked. "Or circle back to the box while I take the warehouse alone and come back smelling like fish-rot and unfinished want. After, I fuck you in my bed if you ask."
+"The crowd," Will snarled, pumping slow, filthy, precise. "My hand on your back like we're partners in daylight—and after I put you against the car and fuck the walk out of you until fog knows your moan, until you feel how hard I get for a woman who fled my lean and still soaks my hand." He freed his cock enough to smear the head through her folds without entering—hot, blunt, cruel, painting her clit until she jerked. "Or take the other road while I take the warehouse alone and come back smelling like fish-rot and unfinished want."
 
-She clenched around nothing when he drew his fingers free and rubbed her with the wet head of his cock instead, shallow, maddening, never fully inside. "Walking didn't free your secret," Will muttered against her mouth. "Public storms dig. Locked boxes dig quieter."
+She clenched around nothing when he drew his fingers free and rubbed her with the wet head of his cock instead, shallow, maddening, never fully inside. "Walking didn't free your secret," Will muttered against her mouth. "Public storms dig. Quiet digs too."
 
 He tucked himself away with shaking hands, fastened her jeans and pressed his forehead to hers. Pulse hammering. Rain thickening.
 
-"Reunite at the pier festival," he whispered, voice wrecked, "or circle back to the locked box. You walked. I chase. Ellison won't forgive fog. Decide."
+"Reunite at the pier festival," he whispered, voice wrecked, "or take the other road. You walked. I chase. Ellison won't forgive fog. Decide."
 
 "Feel what the walk did," Will muttered. "You left and I wanted you more for it. That should scare you. It scares me."
 
-She stroked him, slow, feeling thick heat jump against her palm. "The crowd means I meet you under sodium light and then take you somewhere the crowd cannot see until you come with my name in your teeth. The box means you dig through the past while I chase fourteen-or-forty-one alone—and when I find you after, I put you on the hood in this fog and finish what the fence started." "Both leave you shaking. Both move the case. Both leave me chasing case and woman until one of us breaks open."
+She stroked him, slow, feeling thick heat jump against her palm. "The crowd means I meet you under sodium light and then take you somewhere the crowd cannot see until you come with my name in your teeth. The other road means I chase fourteen-or-forty-one alone—and when I find you after, I put you on the hood in this fog and finish what the fence started." "Both leave you shaking. Both move the case. Both leave me chasing case and woman until one of us breaks open."
 
 She whimpered. He kissed her hard enough to bruise, then pulled back and cupped her jaw with cracked knuckles. The fog came back between them, and so did the case.
 
 "I kept a badge by letting a partner take a fall I should've shared," he said. "You kept Owen off paper. We're both fluent in expensive quiet. Walking doesn't make either of us clean. It makes us honest about what quiet costs." The red door still waited in rumor.
 
-He lifted her onto the hood of the unmarked, metal cold through wet jeans, and stood between her knees with his mouth at her throat. "If you meet me in public, I'll be soft in the crowd and filthy in the first alley we find. If you circle to the box, I'll leave you the key-hour and come back for you after. Either way, I chase." His hand cupped her through denim, one firm press, and she arched.
+He lifted her onto the hood of the unmarked, metal cold through wet jeans, and stood between her knees with his mouth at her throat. "If you meet me in public, I'll be soft in the crowd and filthy in the first alley we find. If you take the other road, I'll come back for you after. Either way, I chase." His hand cupped her through denim, one firm press, and she arched.
 
-"Pick," Will said. "Festival or box. You walked first. Now decide where the walking leads, before the fog decides for us."`,
+"Pick," Will said. "You walked first. Now decide where the walking leads, before the fog decides for us."
+
+He stepped back and let the cold come in between them. The other road was the locked box, still waiting under a bed across town.`,
   choices: [
     { id: "scene7p", text: "Reunite at the pier festival", textHot: "Reunite at the pier festival" },
     { id: "scene7a", text: "Circle back to Renny's locked box", textHot: "Circle back to Renny's locked box" }

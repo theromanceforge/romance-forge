@@ -41,9 +41,9 @@ The interview-room clock hummed. Ellison waited with an empty mug. [player_name]
 
 Will stood with his notebook open, his working steel somehow making the air warmer and filthier at the same time. [player_name] sat where he'd put her, too aware of him to be comfortable and too angry at Owen to care.
 
-"Dates," Will said. "Companions. Who taught the lullaby. Who needed a teenager quiet."
+"Dates," Will said. "Companions. Who taught the lullaby. Who needed the pier quiet."
 
-"Cho hasn't confirmed Renny among the dead. The charm is probability. No invented funerals. Living questions only." Owen gave a partial: near the pier, the friends-and-debt story he'd smoothed over for years, a clerk-shaped municipal mouth, a mid-level title moving paper into crates. No body in a river, he said. No death he'd watched. He wanted a deal.
+Owen gave a partial: near the pier, the friends-and-debt story he'd smoothed over for years, a clerk-shaped municipal mouth, a mid-level title moving paper into crates. No body in a river, he said. No death he'd watched. He wanted a deal.
 
 [player_name] shifted. Damp fabric clung, and Will's gaze flicked to the motion like a man reading a waveform he wasn't supposed to want under Ellison's glass.
 
@@ -59,7 +59,7 @@ Will stepped half a pace nearer, soap and salt, until his heat licked the air an
 
 "I dig either way," he said. "I won't bury hope under a lullaby-shaped deal, and I won't let Mara turn dread into certainty because a stepfather cracked on cue. I'll also remind your cunt what honesty feels like afterward, if you survive this booth without coming from the partial alone."
 
-Ellison entered soft and final, draft mercy language and clerk desk codes in a thinner file. Her gaze cut to Will's ribs, then to the flush climbing [player_name]'s throat. "Akers invents temperatures and hard-ons and calls it strategy. Catch leash or mercy leash. Neither one names Cho's tray. And nobody fucks the case closed in my suite. I mention it because your witness is dripping on my timeline again."
+Ellison entered soft and final, draft mercy language and clerk desk codes in a thinner file. Her gaze cut to Will's ribs, then to the flush climbing [player_name]'s throat. "Akers invents temperatures and hard-ons and calls it strategy. Catch leash or mercy leash. And nobody fucks the case closed in my suite. I mention it because your witness is dripping on my timeline again."
 
 When Ellison turned to murmur at the glass, Will's hand found the inside of [player_name]'s wrist under the table, his thumb on her pulse like a wire check and a claim.
 

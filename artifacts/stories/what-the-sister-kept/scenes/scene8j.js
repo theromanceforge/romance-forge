@@ -133,7 +133,7 @@ She thought of Renny under festival lights, pointing east. Of Owen's phone at hi
 
 "I know," she said.
 
-"Both keep her reachable." His thumb traced her lower lip. "Neither puts her name on bone before Cho earns it."
+"Both keep the case moving," he said. "Neither one invents a funeral."
 
 Rain ran down the windshield in silver threads. Her jeans were open. Her body ached for the finish he'd denied her. Somewhere across the city, a clerk was running.
 

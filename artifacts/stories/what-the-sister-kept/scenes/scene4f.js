@@ -34,7 +34,7 @@ She said nothing useful. He parked two blocks from Owen's street—not close eno
 
 "True and complete are different animals." Will's hand found the back of her neck—warm, claiming, not quite gentle—and his thumb stroked once at her hairline as if soothing a skittish witness. "I can run the soft net anyway. I can watch him. I can pretend your stairwell was plumbing. Or I can ask you outright what you said on that call and watch your face while you decide whether to obstruct a homicide detective who is already half in love with the sound of your lying."
 
-The word love landed like a dare. He did not take it back. Fog horn somewhere low. Yellow tape lived in her memory from old pier searches. The charm in evidence was still only like Renny's—probability, not proof. Nobody spoke for a mile.
+The word love landed like a dare. He did not take it back. Fog horn somewhere low. Nobody spoke for a mile.
 
 Will released her neck slowly. "I am going to set the watch. You are going to sit with what you did. If Owen starts burning things tonight, I will know the tip found him. If he sleeps like an innocent man, maybe your bathroom story holds. Either way, [player_name], you should understand something about me before morning: I was not always the patient one. Soft is a costume I put on because ashes taught me. Underneath, I still like catching people in the act. Including you."
 

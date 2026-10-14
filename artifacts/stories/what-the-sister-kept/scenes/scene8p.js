@@ -22,9 +22,9 @@ A kid ran past shouting partner at a parent in a silly costume. Will flinched, s
 
 [player_name] touched the white knuckle at his side. His pulse jumped under her fingers. He turned his hand and laced their fingers hard enough to hurt a little, claim and apology at once, in public, where Internal would photograph it if they were watching. Maybe they were. Harborwick leaked.
 
-Will nodded past the posters toward the open pier, then toward the city inland, where hospital windows glowed soft and dishonest. "Two dawns. Answer the pier truth-proposal. Not marriage. Not a ring. Not a tidy ending. Truth: what you kept, what I won't spill yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize. And dawn finds us still on these planks, deciding to leave or stay, with honesty as the only jewelry."
+Will nodded toward the open pier, then toward the city inland, where hospital windows glowed soft and dishonest. "Two dawns. Answer the pier truth-proposal. Not marriage. Not a ring. Not a tidy ending. Truth: what you kept, what I won't spill yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize. And dawn finds us still on these planks, deciding to leave or stay, with honesty as the only jewelry."
 
-He ran his thumb along her knuckles. "Or take the hospital-dawn future instead—walk inland from festival sugar into a quieter life together under hospital light and Ellison footnotes, build a morning that smells like antiseptic and coffee instead of fried dough, let the boards wait while we choose each other's throat in a quieter tense." [player_name] tasted fried sugar and copper. Thought of Renny's hoodie folded in a drawer. Thought of a locked box and cream envelopes and a red door east.
+He ran his thumb along her knuckles. "Or take the hospital-dawn future instead—walk inland from festival sugar into a quieter life together under hospital light and Ellison footnotes, build a morning that smells like antiseptic and coffee instead of fried dough, let the boards wait while we choose each other's throat in a quieter tense." [player_name] tasted fried sugar and copper. Thought of a red door east.
 
 She thought of Will's knuckles, and of the hallway he still wouldn't open. "Proposing truth means choosing us as the first audience," she said.
 
@@ -38,11 +38,11 @@ The festival speakers crackled through a ballad that had been popular the year R
 
 "Then I ask you to put Owen in a sentence between us before you put him on a press page," Will said softly. "And I ask myself to give you more of my sealed history than hints when the case earns it. Not tonight. Not a sealed-file striptease for anniversary romance. A promise that my ash won't stay private forever while I demand your pier night. Teeth on both sides."
 
-The smile, when it came, was fond and lopsided. "If you take the hospital dawn instead, we walk inland, and I hold your hand through CT footnotes and Ellison memos. The boards wait with Renny's poster for a dawn that might still come."
+The smile, when it came, was fond and lopsided. "If you take the hospital dawn instead, we walk inland, and I hold your hand through CT footnotes and Ellison memos. The boards wait for a dawn that might still come."
 
 Rain thickened into a mist that turned the lanterns into bruises. A foghorn spoke across the water. [player_name] looked at Renny's poster, at the boards under her boots. Could she love a badge after the system had failed Renny? Could he love the woman who'd kept the pier secret?
 
-"Cho won't name the remains because we kissed under lanterns," Will added. "What changes is whether dawn finds us having told each other the truth on these planks, or having chosen the hospital while the festival still smelled like sugar and grief." His phone buzzed in his pocket. He ignored it.
+"Cho won't name anything because of tonight," Will added. "What changes is whether dawn finds us having told each other the truth on these planks, or having chosen the hospital while the festival still smelled like sugar and grief." His phone buzzed in his pocket. He ignored it.
 
 A vendor's generator coughed near the lot. [player_name] thought of red doors and half-heard badge numbers, and Will's notebook riding in his jacket like a small black altar. Festival sugar couldn't sweeten what remained unnamed.
 

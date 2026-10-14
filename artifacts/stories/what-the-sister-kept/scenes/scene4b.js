@@ -22,7 +22,7 @@ Something flickered in his eyes: hurt, respect, calculation. Ellison's look had 
 
 "Counsel means delay," he said. "Delay means someone else gets to the vendor first. Delay means Owen hears the rumor about the charm before Cho finishes the science. You think a lawyer protects Renny? Or protects the house you already admitted is ash?"
 
-"I think a lawyer keeps you from charming a confession out of me that Ellison will use to freeze me out of my own sister's file." It came out sharper than she intended. Attraction still lived under the words, traitorous, unwanted in this exact second. Even angry he was magnetic. A man who could make you want to trust him while he inventoried your throat for lies.
+"I think a lawyer keeps you from charming a confession out of me that Ellison will use to freeze me out of this file." It came out sharper than she intended. Attraction still lived under the words, traitorous, unwanted in this exact second. Even angry he was magnetic. A man who could make you want to trust him while he inventoried your throat for lies.
 
 Will stood and walked to the high window. Below, pier fog clung to chain-link and rust. "I've sat across from people who lawyered up because they were guilty," he said to the weather. "And people who lawyered up because they were finally smart. I haven't decided which one you are. That should scare you more than Ellison. The last time a case got this close to my ribs, a woman named Nina Solis paid for my certainty. I'm not offering you that story tonight."
 
@@ -75,7 +75,7 @@ He closed the notebook. Soft. Final. "I asked for the night you kept. Not a perf
 
 His eyes flickered: hurt, respect, filthy calculation. A man who could make you sweat while he decided whether you were a witness or a problem.
 
-"Counsel means delay," he said, stepping closer to the table until she smelled soap and salt. "Delay means Owen hears the charm rumor before Cho finishes the science. Are you protecting your sister, or the ash of a house you already admitted is gone?"
+"Counsel means delay," he said, stepping closer to the table until she smelled soap and salt. "Delay means Owen hears the charm rumor before Cho finishes the science. Are you protecting the truth, or the ash of a house you already admitted is gone?"
 
 "Protecting myself from you," she snapped, and hated how true it landed. "You almost had it. The pier. What I saw. You were going to take it with nothing but that voice, and I was going to let you, because some part of me trusts you faster than my brain should."
 

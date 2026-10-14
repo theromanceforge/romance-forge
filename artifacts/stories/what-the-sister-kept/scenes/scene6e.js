@@ -26,7 +26,7 @@ Will shifted. The notebook spine cracked under his thumbâ€”overuse music. "Maraâ
 
 Rain ran sideways across the west glass. A foghorn rolled inland. [player_name] thought of Renny's hoodie still folded in a drawer and the bracelet missing one charm. The bones remained unnamed. Owen remained a silhouette she had protected until protecting him tasted like burying the living.
 
-Will stepped half a pace nearer, not touching. "You can flip," he said quietly, more for her than for Ellison. "Give Mara Owen clean. Ugly daylight. Or you brace for the leak and we manage what the recording does before it manages us. Both move. Neither names Renny among the dead until Cho earns the right."
+Will stepped half a pace nearer, not touching. "You can flip," he said quietly, more for her than for Ellison. "Give Mara Owen clean. Ugly daylight. Or you brace for the leak and we manage what the recording does before it manages us. Both move. Neither names anyone among the dead until Cho earns the right."
 
 Ellison's tablet glowed like a dare. "Akers specials always think they can manage leaks," she said. "Management is how sealed files get born. Flip, or brace. The stalling ends in this room either way."
 

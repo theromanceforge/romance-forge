@@ -42,7 +42,7 @@ Captain Mara Ellison filled the frame in a charcoal blazer, tablet tucked under 
 
 Will did not jump. He closed the notebook slowly, as if the unfinished sentence on [player_name]'s tongue were evidence he refused to abandon to fluorescent interruption. "Captain. We're mid-thread."
 
-"You're mid-something," Ellison corrected, flat. "Family witness. Charm still unconfirmed. Remains unidentified. Cho's timeline is not a press release. And you're leaning across that table like this is a date with a file number. I will not have another Akers special turning a cold case into a career wound. Not after Nina Solis. Outside."
+"You're mid-something," Ellison corrected, flat. "Family witness. Remains unidentified. Cho's timeline is not a press release. And you're leaning across that table like this is a date with a file number. I will not have another Akers special turning a cold case into a career wound. Not after Nina Solis. Outside."
 
 The fluorescent hum thickened. The almost-confession froze halfway up [player_name]'s throat, sharp as glass. Will stood. For a second his eyes held hers: apology, hunger, a private vow that Ellison hadn't killed the hour, only moved it. Then his charm shuttered into professional blankness so fast it was frightening. His hand briefly touched his ribs, as if an older raid remembered itself at Ellison's tone. Nina Solis wasn't a name he spoke. It lived in the room anyway.
 
@@ -59,15 +59,15 @@ He was not clean. Dark hair weather-rough, a scar through his left eyebrow like 
 
 "Walk me through the night again," Will said, soft enough to feel like fingers on the inside of her wrist. "Not the statement you signed scared. The part you still taste when rain hits warehouse glass."
 
-She kept her hands flat so they wouldn't shake, or reach for him. The empty chair beside her held seven years. Somewhere across town, Cho was still taking her time with the remains.
+She kept her hands flat so they wouldn't shake, or reach for him. Somewhere across town, Cho was still taking her time with the remains.
 
-"I told you. Owen said she ran off with friends."
+"I told you what Owen said. It's on record."
 
 Will's pen stayed still. His eyes moved, sleep-starved, hungry in a way that wasn't only professional. "You flinch when I say Owen. That's a door, [player_name]." He leaned in. The table narrowed. She caught soap and salt on his skin, and something sharper underneath, as if he'd scrubbed smoke or a worse year off himself and it never quite took. He offered attention like a hand between her thighs: precise, devastating, almost kind. She was already wet from the almost.
 
 She wanted his hands on the truth and on her hips, and the wanting felt like a betrayal she couldn't afford.
 
-"I was eighteen," she said, voice rough. "I believed him because believing him kept the house standing. Because he made her trouble sound like the kind you hide if you love someone."
+"I was eighteen," she said, voice rough. "I believed him because believing him kept the house standing. Because he made the trouble sound like the kind you hide if you love someone."
 
 "And now the house is ash." Will's thumb rubbed the pen cap, a tell, hunger on a leash that frayed when he looked at her mouth. "Partial remains. An age range that fits too many stories. No hard ID. I'll dig until Harborwick stops lying. Say the part you kept."
 
@@ -77,7 +77,7 @@ She pressed her thighs harder together and hated how slick she was from nothing 
 
 "Say it," he murmured. Invitation. Command. Filthy patience. His gaze dropped once to her throat, to the pulse there, then back up as if he could already taste the confession. "Whatever you saw. I can work with ugly. I cannot work with your mouth shutting when I need it open."
 
-She drew a breath that tasted of coffee and rain and him. "The night Renny vanished, I saw—"
+She drew a breath that tasted of coffee and rain and him. "That night, on the pier, I saw—"
 
 The door slammed open.
 

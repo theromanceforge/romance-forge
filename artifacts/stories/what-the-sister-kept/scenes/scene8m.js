@@ -30,7 +30,7 @@ Captain Mara Ellison's name already lived in someone's phone two blocks away. Li
 
 Rain ticked on the bay doors. A foghorn spoke across Harborwick. Somewhere a radio crackled: the second suspect was still lost in the dock fog. The warehouse crates had given up shipping codes and a clerk's abandoned jacket, and nothing that named Renny. Will's notebook lay open on the gurney rail, damp pages showing the red door and Marta's ink.
 
-"[player_name]," Will said, and her name in his mouth felt like a hand on her spine. "Two ways the pipe bought us. The hospital dawn: bedside, CT, us answering Ellison's footnotes with actual presence while the clerk's trail cools. Or the chase: you wait here while I go east into the fog with a stitched temple and a method that still refuses to find Renny in a head cut. It hurts either way."
+"[player_name]," Will said, and her name in his mouth felt like a hand on her spine. "Two ways the pipe bought us. The hospital dawn: bedside, CT, us answering Ellison's footnotes with actual presence while the clerk's trail cools. Or the chase: you wait here while I go east into the fog with a stitched temple and a method that still refuses shortcuts. It hurts either way."
 
 She almost laughed. Almost cried. The trust she'd built under interrogation lights now sat under gauze. Ellison's distrust had become a hospital problem and a chase problem at once.
 

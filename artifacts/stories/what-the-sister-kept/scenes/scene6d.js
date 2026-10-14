@@ -2,13 +2,13 @@ export default {
   id: "scene6d",
   layer: 6,
   title: "Case Only",
-  text: `Off-record didn't mean soft. It meant Will's badge stayed in his pocket while the case claimed every inch of [player_name]'s living-room floor. It meant the air between them had a temperature Ellison's fluorescents never measured. Rain ticked the rusted chain-link in the alley. Reheated precinct coffee steamed from two mismatched mugs. Will's cracked notebook lay open beside photocopied pier maps and Cho's pending language: unidentified, age range consistent with, charm probability. Never Renny.
+  text: `Off-record didn't mean soft. It meant Will's badge stayed in his pocket while the case claimed every inch of [player_name]'s living-room floor. It meant the air between them had a temperature Ellison's fluorescents never measured. Rain ticked the rusted chain-link in the alley. Reheated precinct coffee steamed from two mismatched mugs. Will's cracked notebook lay open beside photocopied pier maps and Cho's pending language: unidentified, age range consistent with, charm probability. Never a name.
 
 Will knelt opposite her with his sleeves rolled, sleeplessness carved into the set of his mouth. The charm was banked so low it was almost gone. Downstairs in the damp vestibule she had told him tonight was case only. He had nodded once. He hadn't pretended the nod cost him nothing. His eyes tracked the papers and, when he thought she wasn't looking, the line of her throat.
 
 "Ellison thinks off-record is a euphemism for stalling," Will said. "We prove her wrong by building something she can't dismiss. Warehouses Renny marked. Clerk initials. Owen Vale's late nights against the alibi he bleached into family dinners. A timeline that keeps the upriver remains unnamed until science earns the right to say a name."
 
-[player_name] smoothed a crease that wouldn't stay smooth. The kept detail about Owen near the festival pier had finally begun to spend itself. It had led here: an apartment floor, a detective without his badge on the table, a woman who had invited him up for the map and refused him for everything else. Refusal wasn't cruelty. It was sequencing. Grief first. Want later, if later survived the morning.
+[player_name] smoothed a crease that wouldn't stay smooth. The kept detail about Owen near the festival pier had finally begun to spend itself. It had led here: an apartment floor, a detective without his badge on the table, a woman who had invited him up for the map and refused him for everything else. Refusal wasn't cruelty. It was sequencing. The case first. Want later, if later survived the morning.
 
 "Case only," she said again, quieter, because his gaze had drifted to her mouth. "I mean it, Will. If we start—" She stopped. If we start, I won't stop. If we start, Ellison will smell it on you. "The map. The chain. That's the night."
 

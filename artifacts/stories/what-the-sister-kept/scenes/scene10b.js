@@ -2,9 +2,9 @@ export default {
   id: "scene10b",
   layer: 10,
   title: "Soft Rebuild",
-  text: `The soft rebuild didn't arrive as a parade. It arrived as a Tuesday that smelled like pier salt and kettle steam, with one page still sealed and healing anyway.
+  text: `The soft rebuild didn't arrive as a parade. It arrived as a Tuesday that smelled like pier salt and kettle steam, with one page still sealed and healing anyway. Gulls argued over the ferry rail. A delivery van idled outside the bakery on Front Street, and somebody's radio played a weather report about clearing skies by noon.
 
-[player_name] woke in William Akers's bed to rain ticking warehouse glass and the knowledge that Renny's case was mostly closed—clerk charged, Owen's testimony locked into a mercy deal Ellison had swallowed like bitter medicine, Cho's confirmation spoken in a room that still echoed. Renny was named among the dead. The bracelet's gap still lived on [player_name]'s wrist. What remained unfinished was not the sister's fate. It was a sealed page in Will's past: the IA file with Nina Solis's name, the hallway, the teenager who caught chaos Will had ordered into being. Ellison had agreed, quietly, that opening it now would fracture the prosecution calendar and feed a press already drunk on Harborwick scandal. Will had not fought hard enough to reopen it. [player_name] had not demanded he bleed for spectacle.
+[player_name] woke in William Akers's bed to rain ticking warehouse glass and the knowledge that Renny's case was mostly closed—clerk charged, Owen's testimony locked into a mercy deal Ellison had swallowed like bitter medicine, Cho's confirmation spoken in a room that still echoed. Renny was named among the dead. What remained unfinished was not the sister's fate. It was a sealed page in Will's past: the IA file with Nina Solis's name, the hallway, the chaos Will had ordered into being. Ellison had agreed, quietly, that opening it now would fracture the prosecution calendar and feed a press already drunk on Harborwick scandal. Will had not fought hard enough to reopen it. [player_name] had not demanded he bleed for spectacle.
 
 Love with one sealed page still healing. That was the shape of them.
 
@@ -24,7 +24,7 @@ Evening brought takeout and Will's cracked notebook left deliberately closed on 
 
 "Especially then." His eyes held hers. "If I waited to be clean before I loved you, I'd die alone with a badge and a joke that cuts. You stayed after you obstructed. I stay while I'm still a man who ordered a hallway wrong. That's the rebuild. Not a fairy tale. A practice."
 
-They stood at the window, watching rain rewrite the river. Will's arms circled her. Renny's name lived in the room without needing a press conference to justify it. The sealed IA file lived in a drawer downtown like a bruise under clothing: acknowledged, not displayed, not forgotten. [player_name] rested her head on his shoulder and felt want settle into something steadier than crisis.
+They stood at the window, watching rain rewrite the river. Will's arms circled her. The sealed IA file lived in a drawer downtown like a bruise under clothing: acknowledged, not displayed, not forgotten. [player_name] rested her head on his shoulder and felt want settle into something steadier than crisis.
 
 "I'm not leaving Harborwick," she said. "Not tonight. Not for a cleaner story. Soft is enough, if soft is honest about what still hurts."
 
@@ -55,7 +55,7 @@ She did, shaking, clenching, with a wet cry into his throat that was trust as mu
 
 Later, in the shower, he fingered her to a second climax against the tile, slow and filthy and careful, two fingers crooking while his thumb circled her clit and the water sheeted over their shoulders. Healing could be this, he murmured: steam, his mouth on her neck, her thigh over his hip, no warrant, no Ellison clock, two bodies practicing repair.
 
-The afternoon was ordinary: a grocery list, a call to Cho about memorial timing, Will's notebook left shut on purpose. Then he caught her at the kitchen counter, and [player_name] came hard enough to knock a spoon to the floor. Will laughed into her spine and came after, cursing fondly, staying inside her until he softened.
+The afternoon was ordinary: a grocery list, Will's notebook left shut on purpose. Then he caught her at the kitchen counter, and [player_name] came hard enough to knock a spoon to the floor. Will laughed into her spine and came after, cursing fondly, staying inside her until he softened.
 
 Before sleep he laid her out and went down on her slowly, tongue flat and patient, filthy praise muffled against her, until she pulled his hair near the scar and came a fourth time with her heels on his back. He crawled up and slid into her, lazy and deep, for one last quiet round, their faces close.
 
@@ -69,6 +69,6 @@ Two mornings later the soft rebuild earned another kind of daylight: Will came h
 
 He knelt, lifted the cotton hem, and put his mouth on her bare cunt while she braced on the glass—foghorn weather outside, his tongue inside, sealed page downtown irrelevant while she soaked his chin and came with her palm squeaking on the pane. Then he stood, turned her, and fucked her from behind with the sweatshirt still on, one hand cupping her breast under soft fabric, the other rubbing her clit until she shattered again and he followed with a groan bitten into her shoulder. They slid to the floor laughing and shaking. "Healing," he muttered, "is going to kill me."
 
-"Good death," she said, wiping his mouth with her thumb and tasting herself. Rebuilding meant this too: making love through the bruise without waiting for the file to open, loud enough to drown Harborwick's gossip, and then making tea like ordinary people who'd survived a murder case and still wanted each other in the morning.`,
+"Good death," she said, wiping his mouth with her thumb and tasting herself. Rebuilding meant this too: making love through the bruise without waiting for the file to open, loud enough to drown Harborwick's gossip, and then making tea like ordinary people who still wanted each other in the morning.`,
   choices: []
 };
