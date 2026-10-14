@@ -52,7 +52,7 @@ He looked at the floor between his boots for a while. When he spoke, he spoke to
 
 "So does every man in Lodestone who owes him money and wants him to see it."
 
-That brought his eyes up. Something in them eased by a hair, as though she had passed a test she hadn't known she was sitting.
+That brought his eyes up. Something in them eased by a hair.
 
 "What then?"
 
@@ -76,11 +76,11 @@ He said it the same plain way he'd lied to Ashby, and she had no way to tell the
 
 "Then you know more than the county does," she said.
 
-"I know Hob counted two plates on my table, and he didn't believe a word about them. He'll be back with Kimbrough." He reached past her and tapped the barometer by the door with one finger. The needle had slid again since supper. "Day after tomorrow, Ashby said. It won't wait that long. Neither will Kimbrough."
+"I know Hob counted two plates on my table, and he didn't believe a word about them. He'll be back with Kimbrough." He reached past her and tapped the barometer by the door with one finger. The needle had slid again since supper. "I said day after tomorrow. The glass won't wait that long. Neither will Kimbrough."
 
 "What do you mean to do?"
 
-"Keep you off that lane." He said it like a man setting down a load he meant to carry a long way. "Nobody takes you down it. Not Kimbrough, not the county, not a deputy with a handbill in his coat."
+"Keep you off that lane." He said it like a man picking up a load he meant to carry a long way. "Nobody takes you down it. Not Kimbrough, not the county, not a deputy with a handbill in his coat."
 
 "Why?"
 
@@ -92,11 +92,11 @@ She sat down then, on the bench by the table, because her knees had decided it f
 
 "Saying it to you isn't enough," she said. "There's a telegraph at Lodgepole. There's a judge in Helena. Lyman talked about him at supper. He said the man couldn't be bought, and he said it like a complaint."
 
-"Kimbrough is sleeping at Lodgepole tonight. Twelve miles from here, in the section house, with his boots by the stove. That wire goes out from the room next to his."
+"Kimbrough is sleeping at Lodgepole tonight. Twelve miles from here, in the railroad section house, with his boots by the stove. That wire goes out from the room next to his."
 
 "Then we go before he wakes."
 
-"We'd meet him on the road at first light." Gideon took his coat off the peg. "There's a line camp nine miles up the creek, under the hoodoos. One room. Wood stacked. Nobody rides up there in January. The snow shuts that coulee in a day, and once it's shut, it's shut for them too."
+"We'd meet him on the road at first light." Gideon took his coat off the peg. "There's a line camp nine miles up the creek, under the sandstone rocks. One room. Wood stacked. Nobody rides up there in January. The creek runs up a narrow coulee, and the snow shuts it in a day, and once it's shut, it's shut for them too."
 
 "And for us."
 
@@ -108,7 +108,7 @@ She sat down then, on the bench by the table, because her knees had decided it f
 
 He didn't argue past that. He shrugged into the coat and pulled his gloves on and stood by the door with his hand on the bar, waiting for her. Outside, a cottonwood along the creek split in the cold with a crack like a rifle, and they both turned their heads toward it.
 
-The glass was still falling. Kimbrough was asleep twelve miles south, and the judge was a hundred and fifty miles west. Her coat was on the peg beside his, and the horses were in the barn, and he was waiting for her to say which way she meant to ride.`,
+The glass was still falling. Kimbrough was asleep twelve miles south, and the judge was a hundred and fifty miles west. Her coat was on the peg beside his, and the horses were in the barn, and the bar stayed down under his hand until she said which way.`,
   textHot: `[player_name] crossed the kitchen and put her hand flat on the door beside his, and the cold in the pine went straight up her arm.
 
 Gideon didn't move. His hand stayed on the bar. Hers stayed on the wood a hand's width from it, and she could feel the door breathe winter through its seams against her palm.
@@ -147,7 +147,7 @@ Gideon spoke to the wood. "May I?"
 
 She didn't know what he was asking. She said yes before she found out.
 
-He turned at last. He did not take her by the arms. He laid one hand flat between her shoulder blades, through her shirtwaist, and left it there, warm and heavy and still, the whole width of his palm.
+He turned at last. He did not take her by the arms. He laid one hand flat low on her back, just above her waist, through her shirtwaist, and left it there, warm and heavy and still, the whole width of his palm.
 
 It was the first time he had touched her on purpose.
 
@@ -161,7 +161,7 @@ Her lungs let go. The breath went out of her long and ragged, and the next one c
 
 "I count everything."
 
-His thumb moved once, a short line along her spine, and stopped. She felt that small stroke all the way down to the small of her back.
+His thumb moved once, a short line along her spine, and stopped. She felt that small stroke all the way up to her nape.
 
 "Fur collar," he said. "Lyman Stroud has a coat like that."
 
@@ -177,27 +177,27 @@ It was not all of it. The study, the safe, the gold sewn heavy in her hem. She f
 
 She turned around. He was a foot away, and his face was nothing she could read, but his hand had stopped in the air between them as if it hadn't been told it was done.
 
-"Hob counted the plates," he said. "He'll be back with Kimbrough." "The glass won't give them two days. It won't give us two days."
+"Hob counted the plates," he said. "He'll be back with Kimbrough." He tapped the barometer by the door with one knuckle. "The glass won't give them two days. It won't give us two days either."
 
 "Then I'll say it to somebody who can do something." Her voice had come back, rough. "There's a telegraph at Lodgepole. There's a judge in Helena. Lyman said at supper the man couldn't be bought. He said it like a complaint."
 
-"Kimbrough's sleeping at Lodgepole tonight. In the section house, with his boots by the stove. That key sits in the next room."
+"Kimbrough's sleeping at Lodgepole tonight. In the railroad section house, with his boots by the stove. The telegraph key sits in the next room."
 
 "We'd go before light."
 
-"We'd meet him coming up the road at light." His eyes went over her face, to the dust in her hair, and his hand came up and stopped short of it. "There's a line camp nine miles up the creek. One room under the rocks. The snow shuts that coulee in a day. When it's shut, nobody gets in."
+"We'd meet him coming up the road at light." His eyes went over her face, to the dust in her hair, and his hand came up and stopped short of it. "There's a line camp nine miles up the creek. One room under the rocks. The creek runs up a narrow coulee, and the snow shuts it in a day. When it's shut, nobody gets in."
 
 "Nobody gets out."
 
 "Nobody gets out."
 
-She felt what that meant before she thought it. One room. Him in it. Her body answered with a slow heat low under her ribs that had nothing to do with fear, and she let him see her face while it happened, because she was done lying for the night.
+She felt what that meant before she thought it. One room. Him in it. Something low under her ribs went slow and warm, and it wasn't fear, and she let him see her face while it happened, because she was done lying for the night.
 
 "I won't let anybody take you down that lane," he said. "That much I can promise you."
 
 A cottonwood split down by the creek with a crack like a rifle, and she flinched. His hand found her back again before she'd finished flinching, and stayed there.
 
-The glass was still falling. Her coat hung on the peg beside his. Her back was warm in the exact shape of his hand, and the rest of her was waiting for him to put it there again.`,
+The glass was still falling. Her coat hung on the peg beside his. Her back still held the shape of his hand. The rest of her had gone cold enough to notice.`,
   choices: [
     { id: "scene4a", text: "Ride with him to Lodgepole station and wire the judge in Helena", textHot: "Ride south at his side before light and send the judge in Helena a wire" },
     { id: "scene4b", text: "Ride up the creek with him before the snow shuts the coulee", textHot: "Ride up the creek with his hand at your back and let the snow shut the coulee behind you" }

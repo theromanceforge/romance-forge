@@ -38,7 +38,7 @@ He put the coat around her. It was warm inside from him, and it weighed as much 
 
 "The ranch," she said.
 
-"The ranch is where Kimbrough rides first. And it's four miles back with the wind in our faces." He looked up the creek. The sky over the hoodoos had gone the color of a skillet, and the first snow was coming sideways, small and dry. "There's a line camp five miles up. Stove and wood. We'll be there before your skirts freeze through."
+"The ranch is where Kimbrough rides first. And it's four miles back with the wind in our faces." He looked up the creek. The sky over the rock spires up the creek had gone low and yellow-gray, and the first snow was coming sideways, small and dry. "There's a line camp five miles up. Stove and wood. We'll be there before your skirts freeze through."
 
 They froze through anyway. He put her up in front of him and rode with one arm around her inside the coat. She remembered the rocks going by gray. She remembered his voice asking her the names of things to keep her talking, the name of her father's store, the street it was on, and answering. She did not remember getting down.
 
@@ -70,8 +70,8 @@ She held the robe shut at her collarbone. Snow ticked on the glass, and the wind
 
 "Lodestone has one bank."
 
-He waited. He didn't come closer to the bunk. The stove glowed, and her feet burned back to life inside his shirt, and the man she had married sat in her mouth like a stone, his whole name, heavy as the gold in her hem.`,
-  textHot: `The crust gave under her left foot, and then the ice under the crust, and [player_name] went into Lodgepole Creek to the waist, and the cold hit her like a fist.
+He waited. He didn't come closer to the bunk. The stove glowed, and her feet burned back to life inside his shirt, and the man she had married sat in her mouth like a stone, his whole name.`,
+  textHot: `The crust gave under her left foot, and then the ice under the crust, and [player_name] went into Lodgepole Creek to the waist.
 
 Every part of her body shouted at once. Her lungs emptied. Her skin went from cold to burning to nothing in the space of a breath. The current found her skirts and dragged at them, and her legs vanished. She knew they were there only because they were being pulled.
 
@@ -93,7 +93,7 @@ She kicked legs she couldn't find. The rope hauled. Ice gouged her chest through
 
 Then she was in the snow under the willows and he was on his knees beside her, and his arm went under her back and sat her up.
 
-His hand spread between her shoulder blades and held her upright. She felt it through her soaked coat, the only warm thing in the world.
+His hand spread between her shoulder blades and held her upright. She felt it through her soaked coat, warmer than anything left in her.
 
 "Look at me."
 
@@ -119,7 +119,7 @@ Her skirts hung steaming from the stove rail now. She was in her shift under the
 
 The shaking stopped at last. Her body came back to her a piece at a time: her hands, her knees, her feet stinging under the robe. Then the heat of the stove on her face. Then her own skin, warm all over under the hide, nothing between it and the fur but a thin shift.
 
-She knew exactly where she was then. She was clear. She was warm. And she was aware of him in the room in a way the cold had not let her be.
+Then she was aware of him in the room, the way the cold hadn't let her be.
 
 He came to the bunk with a dry flour sack from the shelf. "Your hair," he said. "May I?"
 
@@ -141,7 +141,7 @@ The wind came up around the logs. Snow ticked on the window. The woodpile outsid
 
 "Lodestone has one bank."
 
-His hand didn't move. It didn't press her. It only stayed, and her back leaned into it a little without asking her first, and her husband's name sat on her tongue, waiting.`,
+His hand didn't move. It didn't press her. It only stayed, and her back leaned into it a little without asking her first, and her husband's name sat on her tongue.`,
   choices: [
     { id: "scene4g", text: "Say your husband's whole name out loud to him", textHot: "Turn under his hand and say your husband's name with your face an inch from his" },
     { id: "scene4h", text: "Tell him you married a banker and leave it there", textHot: "Lean back into his hand and give him nothing but the word banker" }
