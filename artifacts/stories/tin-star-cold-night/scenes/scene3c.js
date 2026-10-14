@@ -72,15 +72,15 @@ She sat down on the bench. The lamp hissed.
 
 "Then I'll put it in the stove."
 
-"And burn the only paper in Montana with that preacher's name on it." He tapped the bottom line once. "If Doak was nobody's minister here, that's something. A stranger preacher in Lodestone for one night sleeps at Signe Lund's, by the depot. She keeps a register. Everybody signs it. He'd have written down where he came from."
+"And burn the only paper in Montana with that preacher's name on it." He tapped the bottom line once. "If Doak was nobody's minister here, that's something. A stranger preacher in Lodestone for one night sleeps at Signe Lund's boardinghouse, by the depot. She keeps a register. Everybody signs it. He'd have written down where he came from."
 
-He said the name Lund as if it cost him a coin, and she saw his jaw work after.
+He said the woman's name as if it cost him a coin, and she saw his jaw work after.
 
 "So it ties me to him, and it might cut me loose," she said.
 
 "Both. Same sheet of paper."
 
-Outside, the dogs had settled. The sky had gone dark over the barn and the glass by the door was still sliding. Up at the house, the widow's lamp burned in the kitchen.
+Outside, the dogs had settled. The sky had gone dark over the barn and the barometer by the door was still sliding. Up at the house, the widow's lamp burned in the kitchen.
 
 "Kimbrough will come tomorrow," Gideon said. "He'll take you, if he can. And whatever's on you, he takes with you." He nodded toward the house. "The widow keeps a flour barrel in her pantry you could hide a calf in. Push this down to the bottom. Nobody digs in flour."
 
@@ -92,7 +92,7 @@ Outside, the dogs had settled. The sky had gone dark over the barn and the glass
 
 "That's what worries me."
 
-He didn't reach for it. He stood on his side of the lamp, and she sat on hers, and the paper lay between them with its blank line and its old loose hand. She could feel the vines of the border under her palm. The lamp oil was low. Kimbrough was coming. Her needle case was in the valise, and the widow's pantry was across the yard, and Gideon was waiting to see which way she carried it.`,
+He didn't reach for it. He stood on his side of the lamp, and she sat on hers, and the paper lay between them with its blank line and its old loose hand. She could feel the vines of the border under her palm. The lamp oil was low. Kimbrough was coming. Her needle case was in the valise, and the widow's pantry was across the yard, and Gideon kept his hands on his own side of the lamp.`,
   textHot: `[player_name] knelt by the valise and held out her hand without looking up, and Gideon put his open pocketknife in it, handle first, still warm from his pocket.
 
 That warmth went into her palm and stayed there. She set the point to the first stitch.
@@ -147,9 +147,9 @@ She felt that land in her stomach, low and cold. Her hand went flat on the table
 
 "Then I'll burn it."
 
-"And burn the only paper with that preacher's name on it." He tapped the bottom line. "A stranger preacher in Lodestone for one night sleeps at Signe Lund's. She keeps a register. He'd have signed it, and written where he came from."
+"And burn the only paper with that preacher's name on it." He tapped the bottom line. "A stranger preacher in Lodestone for one night sleeps at Signe Lund's boardinghouse. She keeps a register. He'd have signed it, and written where he came from."
 
-The name Lund cost him. She saw it go through his shoulders.
+The name cost him. She saw it go through his shoulders.
 
 "So it binds me," she said, "and it might cut me loose."
 
@@ -157,7 +157,7 @@ The name Lund cost him. She saw it go through his shoulders.
 
 She looked at the paper. It had a husband in it. She looked at Gideon's hand beside hers on the table, the two shiny fingertips, the knuckles cracked from cold. Her little finger moved without her, and touched his.
 
-He didn't move away. He turned his hand, slow, so the backs of his fingers lay along the side of hers. That was all. Her whole arm lit with it, shoulder to wrist, and the paper under the lamp went small and far off.
+He didn't move away. He turned his hand, slow, so the backs of his fingers lay along the side of hers. That was all. Her whole arm went warm with it, shoulder to wrist, and the paper under the lamp went small and far off.
 
 "Kimbrough comes tomorrow," he said, low. "Whatever's on you, he takes with you. The widow's flour barrel. Push it to the bottom. Nobody digs in flour."
 
@@ -167,11 +167,11 @@ He didn't move away. He turned his hand, slow, so the backs of his fingers lay a
 
 "Then it's in her pantry and not with me." She heard her own voice go rough. She took her hand back from his, and the cold went into the place where it had been. She laid her palm flat over her ribs, over her bodice, over the stays under it. "Here. Against my skin. Nobody gets it without getting me."
 
-His eyes went to her hand, and to what was under it, and stayed there a long moment. She felt the look through wool, through cotton, through whalebone, warm as a palm.
+His eyes went to her hand, and to what was under it, and stayed there a long moment. She felt the look through wool and cotton and whalebone.
 
 "That's what worries me," he said.
 
-The lamp hissed. It was low on oil. Kimbrough was coming in the morning. Her needle case lay in the open valise, and her stays were laced tight under her hand, and the paper with her husband on it sat on the table, waiting for her to pick it up and decide where on earth it would live.`,
+The lamp hissed. It was low on oil. Kimbrough was coming in the morning. Her needle case lay in the open valise, and her stays were laced tight under her hand, and the paper with her husband on it lay on the table between her hand and his.`,
   choices: [
     { id: "scene4e", text: "Sew the certificate into the lining of your corset", textHot: "Unlace your stays by the widow's lamp and sew the paper in against your ribs" },
     { id: "scene4f", text: "Bury the certificate in the widow's flour barrel", textHot: "Push the paper down into the widow's flour barrel and walk out with his hand on your arm" }

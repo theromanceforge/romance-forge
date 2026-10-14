@@ -16,7 +16,7 @@ Gideon's hand came off the bar. He didn't turn around. He reached up and took th
 
 He set the lantern on the table. He sat. She sat across from him, with Ashby's handbill between them, her own face turned up to the ceiling, and he slid it off the table onto the bench without looking at it.
 
-"Jory had a homestead claim on the creek below town," he said. "Good water. Good hay bottom. Lyman Stroud wanted it. In August of '84, Stroud's foreman swore Jory had been putting his iron on Stroud calves."
+"Jory had a homestead claim on the creek below town," he said. "Good water. Good hay bottom. Lyman Stroud wanted it. In August of '84, Stroud's foreman swore Jory had been putting his own brand on Stroud calves."
 
 "Had he?"
 
@@ -24,7 +24,7 @@ He set the lantern on the table. He sat. She sat across from him, with Ashby's h
 
 "On two hides."
 
-"There were men riding that summer. Stockmen's men. They'd been hanging rustlers from cottonwoods all along the Musselshell, and nobody was asking for names. I told myself a cell was the safest place in the county for Jory Lund." He said it flatly, like a figure he had added up many times and always got the same answer. "I was wrong about that."
+"There were men riding that summer. Stockmen's men. They'd been hanging cattle thieves from cottonwoods up and down the Musselshell River, and nobody was asking for names. I told myself a cell was the safest place in the county for Jory Lund." He didn't dress it up. "I was wrong about that."
 
 The stove ticked. She waited.
 
@@ -34,7 +34,7 @@ The stove ticked. She waited.
 
 He didn't answer. He didn't say the word. He looked at the lantern as if it had spoken instead of her.
 
-"A week after," he said, "a draft turned up. Two hundred dollars, drawn on the Stockmen's Bank. Stroud's bank. Made out to me. The cashier swore on a Bible that I came to his window and cashed it. The council took my star."
+"A week after," he said, "a bank draft turned up. A check for two hundred dollars, drawn on the Stockmen's Bank. Stroud's bank. Made out to me. The cashier swore on a Bible that I came to his window and cashed it. The council took my star."
 
 "Did you?"
 
@@ -44,7 +44,7 @@ He didn't answer. He didn't say the word. He looked at the lantern as if it had 
 
 "No." His eyes came up. "That's the whole of it. A man in a cell, a fire, a bridge, a piece of paper with my name on it. And a town that knows what it knows."
 
-She looked at him a long moment. His face didn't ask her for anything. It didn't ask her to believe him. That, more than any word he'd said, made her want to.
+She looked at him a long moment. His face didn't ask her for anything. It didn't ask her to believe him. That made her want to.
 
 "Whose word do I have for it?" she said.
 
@@ -58,13 +58,13 @@ They sat up. Neither of them said they were sitting up. He fed the stove twice, 
 
 She went to the door with him and looked out.
 
-It had begun. Fine, dry, slanting, out of a sky the color of an old skillet. The far end of the lane was gone. The ridge across the lane was still there, a long gray back in the half light. On the ridge, against the sky, sat two horses with men on them.
+It had begun. Fine, dry, slanting, out of a sky the color of wet slate. The far end of the lane was gone. The ridge across the lane was still there, a long gray back in the half light. On the ridge, against the sky, sat two horses with men on them.
 
 They weren't coming down. They weren't going away.
 
 "Kimbrough's?" she said.
 
-"Kimbrough doesn't sit. He'd have come down." Gideon shut the door and barred it, and checked it, and checked it again. "Those are somebody's eyes. They'll be at Lodgepole by noon telling what they saw."
+"Kimbrough doesn't sit. He'd have come down." Gideon shut the door and barred it. "Those are somebody's eyes. They'll be at Lodgepole by noon telling what they saw."
 
 "What did they see?"
 
@@ -74,7 +74,7 @@ They weren't coming down. They weren't going away.
 
 "You're not staying here to be looked at."
 
-He took his Winchester down from the pegs over the bunk and worked the lever once to see the chamber, and set it against the wall. Then he looked at her. Not at her face. Lower.
+He took his Winchester down from the pegs over the bunk, eased the lever open an inch to see brass in the chamber, and set it against the wall. Then he looked at her. Not at her face. Lower.
 
 "Now you," he said.
 
@@ -113,7 +113,7 @@ The bar was cold, oak gone hard as iron in the winter. His hand on it was warm. 
 
 She pressed her finger against his, a little. He breathed out through his nose, long.
 
-"Jory had a claim on the creek below town," he said, to the door. "Good water. Stroud wanted it. In August of '84, Stroud's foreman swore Jory had put his iron on Stroud calves. I looked at two hides. Bad brands. Anybody's bad brands. I arrested him."
+"Jory had a claim on the creek below town," he said, to the door. "Good water. Stroud wanted it. In August of '84, Stroud's foreman swore Jory had put his own brand on Stroud calves. I looked at two hides. Bad brands. Anybody's bad brands. I arrested him."
 
 "Why?"
 
@@ -129,7 +129,7 @@ She moved her hand. She laid her fingers over the backs of his, over the two shi
 
 His skin was hot. Hers was cold. She felt the heat come up into her palm and spread, and she felt him let her.
 
-"A week after," he said, and his voice had gone lower, rougher, "a draft turned up on the Stockmen's Bank. Two hundred dollars. My name on it. The cashier swore I cashed it at his window. The council took my star."
+"A week after," he said, and his voice had gone lower, rougher, "a bank draft turned up on the Stockmen's Bank. A check for two hundred dollars. My name on it. The cashier swore I cashed it at his window. The council took my star."
 
 "Did you?"
 
@@ -157,13 +157,13 @@ Neither of them slept. She ground coffee neither of them drank and felt him acro
 
 She went to the door beside him.
 
-It had begun. Fine, dry, slanting snow out of a sky like an old skillet. On the ridge across the lane, against the gray, two riders sat their horses and looked down.
+It had begun. Fine, dry, slanting snow out of a low slate sky. On the ridge across the lane, against the gray, two riders sat their horses and looked down.
 
-Her stomach dropped. Her thighs tightened on their own, and she felt the Remington press into the inside of her right leg, hard and close.
+Her mouth went dry. Her thighs tightened on their own, and she felt the Remington press into the inside of her right leg, hard and close.
 
-"Somebody's eyes," Gideon said. "They'll be at Lodgepole by noon." He barred the door, checked it, checked it again. "We go up the creek now. There's a line camp nine miles up."
+"Somebody's eyes," Gideon said. "They'll be at Lodgepole by noon." He barred the door. "We go up the creek now. There's a line camp nine miles up."
 
-He took the Winchester down and worked the lever once. Then he turned and looked at her. Not at her face. Down. At her skirt, at her right knee, at the place her hand had gone to without her telling it.
+He took the Winchester down and eased the lever open an inch to look at the chamber. Then he turned and looked at her. Not at her face. Down. At her skirt, at her right knee, at the place her hand had gone to without her telling it.
 
 His look sat there on her thigh like a palm. Heat went up from it, slow and thorough, and she felt every inch of the gun under her stocking as though he'd laid his hand over it.
 
@@ -177,7 +177,7 @@ His look sat there on her thigh like a palm. Heat went up from it, slow and thor
 
 "If that's what it takes."
 
-The snow ticked on the glass. Out on the ridge the riders turned and were gone. Her hand lay on her skirt over the derringer, and the derringer was warm now, warm from her, and her fingers still remembered the backs of his. He waited with his hands open at his sides.`,
+The snow ticked on the glass. Out on the ridge the riders turned and were gone. Her hand lay on her skirt over the derringer, and the derringer was warm now, warm from her, and her fingers still remembered the backs of his. The Winchester leaned against the wall where he had left it, out of his reach.`,
   choices: [
     { id: "scene4c", text: "Take the derringer out of your stocking and put it in his hand", textHot: "Lift your hem, draw the derringer from your stocking, and lay it warm in his palm" },
     { id: "scene4d", text: "Keep the derringer and make him walk ahead of you up the coulee", textHot: "Keep the gun against your thigh and make him walk ahead where you can see his back" }
