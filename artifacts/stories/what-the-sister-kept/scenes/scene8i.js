@@ -67,7 +67,7 @@ He had not kissed her. He had looked at her mouth instead, long enough to count.
 
 Now Owen leaned toward the glass. "You came with Akers's mouth on your pulse," he said. "Or you came alone and the glass is lying."
 
-"Cho hasn't named the remains," [player_name] said. Her voice held. Barely. "I'm here because of a clerk. Talk about M. Talk about *call M if soft*."
+"Cho hasn't named anyone," [player_name] said. Her voice held. Barely. "I'm here because of a clerk. Talk about M. Talk about *call M if soft*."
 
 Owen's smile slipped. Steel whispered on the table.
 

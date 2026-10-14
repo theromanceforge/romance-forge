@@ -16,7 +16,7 @@ Will's jaw worked. The flinch at the old name was small and real. "Cho's remains
 
 Ellison's mouth tightened. "It equals optics that make my precinct look soft. Soft nets. Sister-shaped interviews. Conference rooms. Stairwells. Parking garages." Her gaze flicked to [player_name]. "You've shielded him. You've walked. You've planned. You've been useful and combustible. Today you decide whether that usefulness includes testimony under review, or whether you take your protection public and blow my windows out."
 
-The memory of pier salt stung [player_name]'s tongue. Owen was still unnamed on any official page, her pier sighting still pressing her tongue while the machine inspected Will for wanting her. "He treats the remains as a maybe," she said carefully. "That's why I'm here. Wanting him doesn't make the maybe false. Protecting him might. I'm trying not to confuse the two in a room with a recorder."
+The memory of pier salt stung [player_name]'s tongue. Owen was still unnamed on any official page, her pier sighting still pressing her tongue while the machine inspected Will for wanting her. "He treats Cho's findings as a maybe," she said carefully. "That's why I'm here. Wanting him doesn't make the maybe false. Protecting him might. I'm trying not to confuse the two in a room with a recorder."
 
 Rhee made a note. "Trying isn't a posture. Posture is what I leave with." She clicked the recorder to pause, a courtesy that wasn't. "The choice for the sister, stated plainly. Testify for Detective Akers in this review: method, proximity, shoot/don't-shoot where the raid applies, whether badge ghosts should widen into a dig that will brush the sealed file by association. Or hide together through the public storm that starts the minute this inquiry leaks, and it will leak, because Harborwick leaks like a pier piling. Cameras, the sister's story, volume loud enough that Internal can't quietly bury a detective for closeness."
 
@@ -45,7 +45,7 @@ Will lowered his voice so only [player_name] heard. "IA isn't soft. Public isn't
 
 Fluorescents hummed. A recorder sat center-table. Lieutenant Rhee was mild and level. Ellison's folder was thick enough to bruise. Will sat too straight, scar pale, knuckles forced open on his knee.
 
-Rhee named the inquiry: a compromised relationship, the badge-ghost scrap, methods rhyming with old smoke. Will answered with science as his shield: remains unnamed, charm probable, closeness not stalling. Ellison listed stairwells and parking garages. [player_name] spoke carefully about maybes and want and protection. Rhee paused the recorder and laid out the choice: testify for Akers in review, or hide together through the public storm that would follow, because Harborwick leaked like a pier piling.
+Rhee named the inquiry: a compromised relationship, the badge-ghost scrap, methods rhyming with old smoke. Will answered with science as his shield: nothing named, closeness not stalling. Ellison listed stairwells and parking garages. [player_name] spoke carefully about maybes and want and protection. Rhee paused the recorder and laid out the choice: testify for Akers in review, or hide together through the public storm that would follow, because Harborwick leaked like a pier piling.
 
 Rhee called a ten-minute recess. In the hallway, Will steered [player_name] into an empty copy room that smelled of toner and shut the door behind them. "I want the loyalty of your testimony," he said, voice wrecked. "Call me a bastard for it. And I want you. Right now. Tell me no and we walk back up."
 
@@ -59,7 +59,7 @@ He stood, wiped his mouth with the back of his hand like a man finishing a state
 
 She fixed her jeans with shaking hands. The copy room's clock jumped a minute like a small betrayal. His phone buzzed: Ellison wanting posture language.
 
-Upstairs, the folder and the recorder waited. Upriver, the remains were still unnamed. His old partner's file stayed sealed. Owen stayed her weather until she chose a page.
+Upstairs, the folder and the recorder waited. His old partner's file stayed sealed. Owen stayed her weather until she chose a page.
 
 "Testify for me," he whispered, his hand at the small of her back as he steered her toward the elevator, "or hide with me through the public storm. Last chance to breathe before the recorder owns the air."
 

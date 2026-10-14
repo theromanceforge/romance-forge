@@ -59,7 +59,7 @@ He was not clean. Dark hair weather-rough, a scar through his left eyebrow like 
 
 "Walk me through the night again," Will said, soft enough to feel like fingers on the inside of her wrist. "Not the statement you signed scared. The part you still taste when rain hits warehouse glass."
 
-She kept her hands flat so they wouldn't shake, or reach for him. Somewhere across town, Cho was still taking her time with the remains.
+She kept her hands flat on the table so they wouldn't shake.
 
 "I told you what Owen said. It's on record."
 

@@ -39,7 +39,7 @@ When Will's headlights finally brushed the chain-link, [player_name] didn't run 
 Will's notebook drank the grid. His eyes flicked from the red door to her mouth to the fog beyond the chain-link. "Both are real," he said. "Neither one christens bone. Pick before dawn finishes arriving and Harborwick's vendors start remembering what they pretend not to see."`,
   textHot: `Will took soft surveillance the way [player_name] took wanting him: professionally denied, already halfway to something that could ruin a clearance memo.
 
-He stayed on Owen, butter-porch glow in the distance, notebook on the dash, the Solis bruise humming under his ribs when he said soft like it cost him. Fog. Salt. Rust. Dawn undecided. Cho's unidentified still ruled the upriver remains.
+He stayed on Owen, butter-porch glow in the distance, notebook on the dash, the Solis bruise humming under his ribs when he said soft like it cost him. Fog. Salt. Rust. Dawn undecided.
 
 Red door blistered where the map promised. [player_name] did not kick. Mid-twenties, flashlight shaking, not a raid story, not his ex-partner, not the hallway Will refused to unpack. Cold-storage hummed. Camera cable cut neat. At the pried bay she found blood-rust first—old-penny smear, rain-diluted—and the smell hit her hard. Not a funeral. A maybe. Then silver under the weatherstrip winked—similar, not unique, not proof—and bagging it in a sandwich bag made her pulse hammer in her throat. Honest. Grief making her hands shake.
 

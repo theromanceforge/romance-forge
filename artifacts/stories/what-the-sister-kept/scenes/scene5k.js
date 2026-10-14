@@ -77,7 +77,7 @@ She rocked on his hand, wrecked. When she cried out, he covered her mouth with h
 
 He zipped her halfway, pressed her palm once to his cock through his jeans, shameless, then stepped back enough that the stairwell air felt like punishment. "My sealed past would call me compromised. It wouldn't be wrong. Compromised is how I stay human after ashes."
 
-She leaned on the plaster and let her breathing slow. Footsteps crossed the floor above. Rain needled the glass. When she could think again, the case was waiting: Owen moving through a warned morning, Cho's lab still holding remains with no name.
+She leaned on the plaster and let her breathing slow. Footsteps crossed the floor above. Rain needled the glass. When she could think again, the case was waiting: Owen moving through a warned morning, Cho's lab still silent.
 
 "Say the dig," Will said, voice frayed but working now. "Warehouse lead before Ellison turns patience into a hammer, or the badge-number rumor that keeps crawling out of pier bars. Both move the case. Both keep you close enough to watch. I'll walk either path. I'll still want my mouth on you later, and I'll still be angry. The spiral ends when you move."
 

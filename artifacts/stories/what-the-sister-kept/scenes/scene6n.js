@@ -32,7 +32,7 @@ Will hesitated, loyalty and protocol at war in his mouth, then stood. His hand b
 
 [player_name] thought of Renny's hoodie folded in a drawer. Of bones upriver that might not be hers. Of Will's cracked knuckles and the way he flinched when someone said partner.
 
-"He's the only detective treating the remains as a maybe instead of a closed grief," she said. "Wanting him doesn't make that false. Protecting him might. I'm trying not to confuse the two."
+"He's the only detective treating Cho's findings as a maybe instead of a closed grief," she said. "Wanting him doesn't make that false. Protecting him might. I'm trying not to confuse the two."
 
 Rhee's mouth twitched, almost human. "Try harder before Ellison stops asking politely." She nodded at the door. Will returned on cue, his smile attempted and failing.
 
@@ -69,9 +69,9 @@ Lieutenant Rhee's smile had no heat in it, only folder weight and a recorder's r
 
 "Shadow briefing," Rhee said. "No charges yet. Inquiry posture. A vendor scrap about badge-adjacent numbers spat by a missing teen, and repeated off-procedure contact between the lead detective and the sister." Her eyes cut. "The sealed file stays sealed today. We're asking whether methods rhyme with old smoke."
 
-"The remains are unnamed. Half-heard isn't a loop," Will said, soft, precise. "I walked the scrap in. Burn me first."
+"Nothing is named yet. Half-heard isn't a loop," Will said, soft, precise. "I walked the scrap in. Burn me first."
 
-Rhee sent him to the hall anyway. The glass door stayed half open. Rhee asked whether he'd gone soft for her or she for him. [player_name] answered as honestly as fluorescent light allowed: he treated the remains as a maybe; wanting him didn't make that false; protecting him might. Rhee's mouth twitched and she made a note.
+Rhee sent him to the hall anyway. The glass door stayed half open. Rhee asked whether he'd gone soft for her or she for him. [player_name] answered as honestly as fluorescent light allowed: he treated Cho's findings as a maybe; wanting him didn't make that false; protecting him might. Rhee's mouth twitched and she made a note.
 
 Will returned. Rhee laid it out. "Stand for Akers under formal IA review: method, proximity, whether badge ghosts widen into a dig that brushes the sealed file. Or go public to protect him, loud enough that Internal can't bury closeness without burying the evidence." Recorder off. "Review or storm. Decide."
 

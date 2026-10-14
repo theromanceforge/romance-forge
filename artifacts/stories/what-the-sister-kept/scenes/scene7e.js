@@ -71,7 +71,7 @@ Ellison's laugh was dry as burnt coffee. "Akers always invents temperatures and 
 
 "You're dripping on my ultimatum," Ellison said, not quite joking. "I can smell Akers on your pulse from here. Don't make me smell him on a sealed complaint."
 
-She slid the tablet closer. The obstruction language glowed against [player_name]'s reflection. Remains unnamed. Owen's costume dying on a schedule.
+She slid the tablet closer. The obstruction language glowed against [player_name]'s reflection. Owen's costume dying on a schedule.
 
 "Vale on a plate," Ellison said, quieter, almost human and therefore worse, "or your name on a sheet. And whether this stays a single blade or becomes the tip of a chain. Akers, keep your hands professional while she chooses."
 

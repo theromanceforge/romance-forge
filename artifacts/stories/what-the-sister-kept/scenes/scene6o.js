@@ -49,7 +49,7 @@ Rain thickened on the stairwell glass. Another foghorn spoke across Harborwick. 
 
 Will stood at a parade rest that fooled no one, scar pale, late smile banked, knuckles flexing behind his back. [player_name] sat in the family chair and felt his look from before the door closed still on her skin.
 
-Ellison wanted him pulled. Soft nets. Sister-shaped interviews. Internal sniffing. [player_name] spoke first. "He treats Cho's remains as a maybe, not a funeral. Pulling him is clearance theater." Will's jaw flexed. Ellison gave forty-eight hours of rope, no civilian-led interviews without her stamp, Internal still circling. They escaped into the stairwell before [player_name]'s knees failed.
+Ellison wanted him pulled. Soft nets. Sister-shaped interviews. Internal sniffing. [player_name] spoke first. "He treats Cho's findings as a maybe, not a funeral. Pulling him is clearance theater." Will's jaw flexed. Ellison gave forty-eight hours of rope, no civilian-led interviews without her stamp, Internal still circling. They escaped into the stairwell before [player_name]'s knees failed.
 
 Will pressed her against the rain-dark glass the second the landing emptied, then stopped an inch from her mouth. "You lied pretty," he said. "You saved my badge for two days. I want you so badly I can't think. Tell me if that's not what you want here."
 

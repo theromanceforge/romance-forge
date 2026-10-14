@@ -32,7 +32,7 @@ His eyes had gone nearly black. He was refusing to use the late smile, because c
 
 "If I shield you," [player_name] said carefully, "I'm still the woman who tipped him."
 
-"Yes." The almost-touch became a touch: two fingers under her chin, tipping her face up under the entry's weak bulb. Precise. Not gentle. "You're also the woman who named Owen. Who asked for soft. Who won't demand a false funeral from remains nobody's confirmed. Shielding me from Ellison isn't absolution. It's triage. It keeps the file in my hands instead of hers. Walking out isn't freedom. It's forcing me to split into hunter and whatever this is—" he gestured between them "—while a harbor shadow and your stepfather both get room to breathe."
+"Yes." The almost-touch became a touch: two fingers under her chin, tipping her face up under the entry's weak bulb. Precise. Not gentle. "You're also the woman who named Owen. Who asked for soft. Who won't demand a false funeral before the lab speaks. Shielding me from Ellison isn't absolution. It's triage. It keeps the file in my hands instead of hers. Walking out isn't freedom. It's forcing me to split into hunter and whatever this is—" he gestured between them "—while a harbor shadow and your stepfather both get room to breathe."
 
 Will released her chin and stepped back. "I won't let you bury hope under fallout because you need punishment for a stairwell call. Choose whether you stand in the light with me against Ellison's hammer, or whether you walk and make me chase both."
 

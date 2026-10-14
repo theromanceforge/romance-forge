@@ -40,7 +40,7 @@ Will's knuckles brushed the back of her hand once. Heat, calluses, a pulse the c
 
 "Two doors from my office by end of day," she said, soft enough for only them. "Testify fully at trial—you put Owen and the chain under oath with no soft edges, and my precinct rides the political weather. Or you blow the rest open in the press yourselves—USB, map, every plate number Renny scratched—before someone else leaks a worse version. Choose carefully. Akers's closeness to you is already an IA-shaped shadow. Public heroes make pretty targets."
 
-Will's jaw flexed. He didn't say hallway. His shoulders said it anyway. "She chooses," he said. "I stay. That's the whole of my politics today." The foghorn rolled inland, low enough to feel in the bones. [player_name] felt the almost of a kiss they couldn't finish on precinct steps while cameras ate their profiles.
+Will's jaw flexed. He didn't say hallway. His shoulders said it anyway. "She chooses," he said. "I stay. That's the whole of my politics today." The foghorn rolled inland, low enough to feel in her chest. [player_name] felt the almost of a kiss they couldn't finish on precinct steps while cameras ate their profiles.
 
 The trial path meant walking Renny's certainty into a courtroom that might destroy what was left of her family in fluorescent grammar. The press meant handing Harborwick every warehouse mark before Ellison could leash the story, and accepting that rumor might bury hope under a headline before Cho's lab found its voice. The microphones kept listening.
 

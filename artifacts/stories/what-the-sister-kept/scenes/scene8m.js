@@ -36,7 +36,7 @@ She almost laughed. Almost cried. The trust she'd built under interrogation ligh
 
 "If I choose dawn," [player_name] said carefully, "I'm choosing the body over the trail, for the hours that matter most."
 
-"If you choose the chase," Will answered, "you're choosing the trail over the body, while still refusing to leave the bay. Waiting is loyalty's quieter twin. And I put a light wound into the dock fog like an idiot with a badge." He almost smiled, then winced. "Either way, I still want to finish the kiss we keep parking behind warrants, and now behind antiseptic."
+"If you choose the chase," Will answered, "you're choosing the trail over my bedside, while still refusing to leave the bay. Waiting is loyalty's quieter twin. And I put a light wound into the dock fog like an idiot with a badge." He almost smiled, then winced. "Either way, I still want to finish the kiss we keep parking behind warrants, and now behind antiseptic."
 
 The medic cleared her throat with professional patience. "Detective. CT slot in twelve. You can argue romance in the corridor after I get pictures of your brain."
 

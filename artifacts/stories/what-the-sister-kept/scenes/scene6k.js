@@ -18,7 +18,7 @@ Captain Ellison had already texted twice. Will showed [player_name] neither mess
 
 "They'll name whoever he reached while my unit watched his porch light perform innocence." Will finally met her eyes, tired, hungry for a break that wouldn't eat them. "City clerk initials showed up once in Renny's shorthand on a pier map. If this SIM uses the same alphabet, we get a thread. If it's something else, smuggling or debt or a shadow Ellison already smells, we get a different knife. I won't let a text string name those bones."
 
-Attraction hummed, unwanted, under the dread: his competence, his refusal to christen remains, the way his cracked knuckle brushed hers when they both reached to steady the tray. She wanted his steadiness and hated that she wanted it while the remains stayed silt and rumor.
+Attraction hummed, unwanted, under the dread: his competence, his refusal to guess, the way his cracked knuckle brushed hers when they both reached to steady the tray. She wanted his steadiness and hated that she wanted it.
 
 A tech in a gown nodded from the doorway. Imaging spat progress onto a screen: fragmented timestamps, partial numbers. One string had survived grease better than fire: call M if soft. A contact stub resolved, after Will's quiet swear, toward a Harborwick municipal directory entry, half-redacted by politics and half by damage. Clerk. Not a name that wore Renny's laugh. A bureaucracy that might have swallowed a kid's pointing finger.
 

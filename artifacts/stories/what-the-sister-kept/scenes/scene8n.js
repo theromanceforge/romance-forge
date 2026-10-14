@@ -18,7 +18,7 @@ Ellison's mouth tightened. "It equals optics. Sister-shaped interviews. Conferen
 
 Owen was still unnamed on any official page; her own pier sighting still pressed her tongue while the machine inspected Will for wanting her. The irony was thick enough to choke on.
 
-She spoke carefully, the recorder catching every breath. "Detective Akers treated the remains as a maybe when the city wanted a chyron. He kept Dr. Cho's pending sacred. He put me behind the line in the raid instead of using me as a costume badge. Soft nets existed because hard nets make pier people forget. Wanting him doesn't make the maybe false. Protecting him is why I'm in this chair. I'm trying not to confuse the two in a room with a recorder."
+She spoke carefully, the recorder catching every breath. "Detective Akers treated Cho's findings as a maybe when the city wanted a chyron. He kept Dr. Cho's pending sacred. He put me behind the line in the raid instead of using me as a costume badge. Soft nets existed because hard nets make pier people forget. Wanting him doesn't make the maybe false. Protecting him is why I'm in this chair. I'm trying not to confuse the two in a room with a recorder."
 
 Rhee made a note. "Trying isn't a posture. Posture is what I leave with. Continue. Method. Proximity. Whether warehouse geography should widen into a dig that brushes the Solis seal by association, if not by evidence."
 

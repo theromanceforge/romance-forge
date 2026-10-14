@@ -14,7 +14,7 @@ Rain ticked the faded evidence stake: UNIDENTIFIED / PENDING ID. The silver char
 
 "You think I brought you here to kiss the case better?" His voice went flat, then soft—weapon finding a new angle. "I brought you because festival memory lives in bodies better than in statements. Because Owen's alibi still smells wrong. Because you almost told me under fluorescents what you will not tell me in the rain if I let this become about us."
 
-"There is no us." The lie tasted like metal. Attraction sat under it anyway, her pulse stupid for a detective who wasn't safe, who carried a raid under his badge. "Call Cho. Put her on speaker. I want the ME update on the remains as unidentified. Not as a name, not as closure theater. Science. Now."
+"There is no us." The lie tasted like metal. "Call Cho. Put her on speaker. I want the ME update on the remains as unidentified. Not as a name, not as closure theater. Science. Now."
 
 Will stared at her for a long wet second, cataloguing the refusal the way he catalogued lies. Then he laughed once, humorless, and the charm came back wrong-side out: respect edged with hunger he didn't get to spend. "Copy that. Witness declines romance. Demands forensics." He thumbed Cho and put her on speaker, sheltering the phone under his coat between them. Close enough that [player_name] still smelled soap and salt. Far enough that the refused kiss stayed refused.
 
@@ -61,7 +61,7 @@ He stopped. The charm shuttered, and the wound showed: a man used to being allow
 
 "I'm here for Cho," she said. "For the remains. Timing. Age range. Anything that isn't rumor wearing a verdict."
 
-The evidence stake wept ink: UNIDENTIFIED / PENDING ID. Will's notebook sagged, damp. Attraction sat under her refusal like a second pulse, dangerous and furious at being benched.
+The evidence stake wept ink: UNIDENTIFIED / PENDING ID. Will's notebook sagged, damp. She kept her eyes on the stake and her arms folded.
 
 "You think I brought you here to kiss the case better?" Flat, then soft, the weapon reinvented. Rain on his mouth. "I brought you because memory lives in bodies. Because Owen smells wrong. Because you almost came apart telling me under fluorescents, and if I let this become about my cock and your mouth, you'll hide again."
 

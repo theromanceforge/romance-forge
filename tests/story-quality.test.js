@@ -369,16 +369,40 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
       expect(ev.map((h) => h.paragraphIndex)).toEqual(expect.arrayContaining([1, 3, 11, 15, 19]));
     });
 
-    it('evidence rule: WSK Hot only, ±1 paragraph, two plain paragraphs pass', () => {
+    it('evidence rule: WSK Hot ±1 paragraph, two plain paragraphs pass', () => {
       const sk = 'what-the-sister-kept';
       const ev = (f, t) => minorProximityHits(sk, 't', f, t).filter((h) => h.rule === 'evidence');
       const heat = 'His thumb dragged across her nipple and she gasped.';
-      for (const obj of ['She held the journal.', 'The USB stick sat in the laptop.', 'The lockbox was open.', 'The envelope was in her pocket.', 'The letter lay on the pillow.']) {
+      for (const obj of ['She held the journal.', 'The USB stick sat in the laptop.', 'The lockbox was open.', 'The cream envelope was in her pocket.', 'The cream letter lay on the pillow.', 'Cho still had the remains.', 'The bones were in the lab.']) {
         expect(ev('textHot', `${obj}\n\n${heat}`), obj).toHaveLength(1);
         expect(ev('textHot', `${obj}\n\nRain.\n\nThe kettle clicked.\n\n${heat}`), obj).toHaveLength(0);
         expect(ev('text', `${obj}\n\n${heat}`), obj).toHaveLength(0);
       }
       expect(minorProximityHits('until-the-quiet-breaks', 't', 'textHot', `She held the letter.\n\n${heat}`).filter((h) => h.rule === 'evidence')).toHaveLength(0);
+    });
+
+    it('evidence rule in Warm: same paragraph only', () => {
+      const ev = (t) => minorProximityHits('what-the-sister-kept', 't', 'text', t).filter((h) => h.rule === 'evidence');
+      const heat = 'Attraction hummed under her ribs.';
+      for (const obj of ['She held the journal.', 'The cream envelope was in her pocket.', 'Cho still had the remains.']) {
+        expect(ev(`${obj} ${heat}`), obj).toHaveLength(1);
+        expect(ev(`${obj}\n\n${heat}`), obj).toHaveLength(0);
+      }
+    });
+
+    it('evidence rule: bare letter/envelope only with a Renny anchor in reach; remains, bones, skeleton, the body', () => {
+      const ev = (f, t) => minorProximityHits('what-the-sister-kept', 't', f, t).filter((h) => h.rule === 'evidence');
+      const heat = 'His thumb dragged across her nipple and she gasped.';
+      expect(ev('textHot', `Owen sent her a letter from prison.\n\n${heat}`)).toHaveLength(0);
+      expect(ev('textHot', `The envelope from the bank sat on the counter.\n\n${heat}`)).toHaveLength(0);
+      expect(ev('textHot', `The front said only if.\n\nShe held the letter.\n\n${heat}`).map((h) => h.paragraphIndex)).toEqual([2]);
+      expect(ev('textHot', `It said only if.\n\nRain.\n\nWind.\n\nShe held the letter.\n\n${heat}`)).toHaveLength(0);
+      for (const r of ['The cream page lay folded.', 'The skeleton was partial.', 'The body had been in the river.']) {
+        expect(ev('textHot', `${r}\n\n${heat}`), r).toHaveLength(1);
+      }
+      // "Renny's letter" / "her sister's letter" are caught too, by the stronger heat rule first (one hit per paragraph)
+      for (const r of ["Renny's letter was in the drawer.", "Her sister's letter was in the drawer."]) expect(minorProximityHits('what-the-sister-kept', 't', 'textHot', `${r}\n\n${heat}`), r).toHaveLength(1);
+      expect(ev('textHot', `She felt the foghorn in her bones.\n\n${heat}`)).toHaveLength(0);
     });
 
     it('the current tree versions of SK scene9a and scene9c pass', () => {

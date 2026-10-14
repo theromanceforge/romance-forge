@@ -14,7 +14,7 @@ Owen Vale was out: released on conditions Captain Ellison hated, bail pressure d
 
 His hand found the small of her back, heat through her coat, then fell away as if the pier cameras were Ellison's eyes. "Or, if the talk dies and the SIM chain is cleaner than his mouth, we take the municipal messages to a press conference and stop pretending quiet nets can hold a clerk who moves paper for crates. Surviving keeps you breathing. Going to the press keeps the city from swallowing another maybe."
 
-Attraction hummed, unwanted: his competence, his refusal to make an early entry, the way his cracked knuckle brushed hers when he checked the mic pack one last time. She wanted his steadiness and hated that she wanted it while the remains stayed silt and rumor.
+Attraction hummed, unwanted: his competence, his refusal to make an early entry, the way his cracked knuckle brushed hers when he checked the mic pack one last time. She wanted his steadiness and hated that she wanted it.
 
 Owen waited under a warehouse eave where festival fog still lived in [player_name]'s memory: funnel-cake sugar, Renny pointing east, a stranger on the pier, seven years of silence. Dryer-sheet scent cut through salt and rust. He looked thinner without cuffs. Thin ice looked like a man who thought release meant winning.
 
@@ -83,7 +83,7 @@ His free hand cupped her nape. "Early entries leave ashes. This meet wasn't earl
 
 He zipped her halfway and adjusted her collar over the pack, scar white under the dash light. Rain ran down the windshield. Upriver, Cho's tray still had no name on it.
 
-[player_name] tasted rain on her lip where his mouth had almost been and kept the zipper one tooth short because he had asked without asking. Unidentified bones. Owen free enough to warn someone. Survive the fail, or take the chain public. Neither door would let her pretend thin ice had been soft.
+[player_name] tasted rain on her lip where his mouth had almost been and kept the zipper one tooth short because he had asked without asking. Owen free enough to warn someone. Survive the fail, or take the chain public. Neither door would let her pretend thin ice had been soft.
 
 Ellison's unread texts burned in Will's pocket like a second lighter. Will waited without softening, mic pack still warm against [player_name]'s sternum, the unfinished kiss still the sharpest hook in the van while wire-fail cooled into either regroup or a public storm she could already taste on her own lip beside his thumb's ghost.
 

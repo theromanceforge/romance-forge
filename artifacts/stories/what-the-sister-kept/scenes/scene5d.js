@@ -32,7 +32,7 @@ Rain thickened on the high glass. A foghorn rolled inland. [player_name] tasted 
 
 He circled the end of the table without touching her, close enough that the heat of him changed the air. Somewhere a printer spat reprints. Somewhere Owen waited with a lighter and a conscience that only woke when cornered. Will's silence asked better questions than Ellison's tablets.
 
-"I won't pretend this is gentle," he added. "Clean means Ellison gets a statement she can hang a warrant on. Shade means I keep digging with a limp. Either way Cho's bones stay unnamed tonight. Either way I look at you like a man who shouldn't want a witness this much and wants her anyway. Decide before her heels decide our schedule for us."
+"I won't pretend this is gentle," he added. "Clean means Ellison gets a statement she can hang a warrant on. Shade means I keep digging with a limp. Either way Cho's lab stays quiet tonight. Either way I look at you like a man who shouldn't want a witness this much and wants her anyway. Decide before her heels decide our schedule for us."
 
 Ellison's heels clicked somewhere down the corridor, approaching or passing. Time compressed. [player_name]'s kept night stood fully upright in the room for the first time in seven years: trembling, adult, irreversible.
 

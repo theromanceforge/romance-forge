@@ -6,7 +6,7 @@ export default {
 
 Family had blown apart on a butter-colored porch, and no cell had kept him. Now the hunt lived outside any clean cage. [player_name] stood under a warehouse eave where festival fog still lived in her memory. Will's unmarked car idled two blocks out. Rain needled the chain-link silver. Foghorns complained across the channel.
 
-Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that pending science stopped Owen's eyes from sharpening on the tiny bulge at her sternum, where wet fabric had wrinkled the tape.
+Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that pending science stopped Owen's eyes from sharpening on the tiny bulge at her sternum, where damp fabric had wrinkled the tape.
 
 "Mic," Owen said softly. Almost gentle. Almost proud of catching her. "There it is. Akers's mouth on your pulse. Ellison's van in the rain. You got made, sweetheart. Not by a chain. By the stepfather who taught you how to clean a story and can still see the scrub marks."
 

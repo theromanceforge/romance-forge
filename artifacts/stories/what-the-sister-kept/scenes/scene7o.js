@@ -34,7 +34,7 @@ Rain thickened on the stairwell glass. Outside, a van replayed [player_name]'s s
 
 "If we hide," [player_name] said carefully, "I am choosing us over the narrative for a night or three."
 
-"If we meet at the pier," Will said, "you're choosing the boards and a vow that isn't a vow. Truth as the only ring I know how to offer a woman who just bought my badge with her mouth in front of strangers." His voice dropped. "Cho won't name the remains because you went public. What changes is whether dawn finds us taped behind blinds or standing on anniversary planks proposing honesty like a dare."
+"If we meet at the pier," Will said, "you're choosing the boards and a vow that isn't a vow. Truth as the only ring I know how to offer a woman who just bought my badge with her mouth in front of strangers." His voice dropped. "Cho won't move faster because you went public. What changes is whether dawn finds us taped behind blinds or standing on anniversary planks proposing honesty like a dare."
 
 City Hall's garage mouth held harbor fog like a held breath. She'd gone public without inventing a funeral for Renny, and bought Will a pocket of oxygen. Now love had to choose how to survive the cost she'd called down on purpose.`,
   textHot: `She went public to protect Will, and the flashbulbs went through [player_name] like rain.

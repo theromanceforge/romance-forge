@@ -42,7 +42,7 @@ Outside, pier fog wrapped them. Will walked half a step ahead, then matched her 
 
 [player_name] almost touched his hand. Did not. "I sent you at witnesses because I was not ready to put Owen on a page. If Marta's man was Owen—"
 
-"Then your soft cowardice still found a harder truth," Will cut in, not cruel, not gentle. "Or it found a different man, and Owen stays a ghost you're feeding with silence. Either way, the carnival remembered. That's more than Cho's bones have given us this week." He stopped at the passenger door, eyes on her mouth a moment too long. "We can run the warehouse lead. Or we can chase that half-heard badge before Ellison smells family foot-dragging and takes my soft toys away."
+"Then your soft cowardice still found a harder truth," Will cut in, not cruel, not gentle. "Or it found a different man, and Owen stays a ghost you're feeding with silence. Either way, the carnival remembered. That's more than the lab has given us this week." He stopped at the passenger door. "We can run the warehouse lead. Or we can chase that half-heard badge before Ellison smells family foot-dragging and takes my soft toys away."
 
 She sat in the car while he called the desk: low voice, warehouse canvass language, nothing about Owen. Fog erased the Ferris wheel, which lived only in memory now. The festival was a ghost that came back once a year in posters and never in Renny.
 

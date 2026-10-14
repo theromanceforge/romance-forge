@@ -208,7 +208,7 @@ export const heatTerm = (p) => { const r = HEAT_TERMS.find((x) => x.test(p)); re
 export const explicitTerm = (p) => { const r = EXPLICIT_TERMS.find((x) => x.test(p)); return r ? p.match(r)[0] : null; };
 
 /**
- * RENNY EVIDENCE (WSK, Hot only). Renny's case objects — journal, USB stick,
+ * RENNY EVIDENCE (WSK; Hot ±1 paragraph, Warm same paragraph). Renny's case objects — journal, USB stick,
  * lockbox, letter, envelope, and her charm / bracelet / hoodie — fail when the
  * same paragraph or a neighbour (±1) has HEAT or EXPLICIT vocabulary. In WSK
  * every one of these objects is Renny's (her journal, her letter, her lockbox).
@@ -216,7 +216,21 @@ export const explicitTerm = (p) => { const r = EXPLICIT_TERMS.find((x) => x.test
  * general HEAT list leaves out, so a courtroom exhibit next to it is caught.
  */
 export const EVIDENCE_MARKERS = {
-  "what-the-sister-kept": /\b(?:journals?|USB(?: stick| drive)?|thumb drive|lockbox(?:es)?|lock box|letters?|envelopes?|bracelets?|hoodie|(?:silver|anchor|missing|tiny|river|upriver|bagged) charms?|Exhibit [A-Z]\b)/i,
+  "what-the-sister-kept": new RegExp([
+    String.raw`\b(?:journals?|USB(?: stick| drive)?|thumb drive|lockbox(?:es)?|lock box|bracelets?|hoodie|(?:silver|anchor|missing|tiny|river|upriver|bagged) charms?|Exhibit [A-Z]\b)`,
+    // Renny's letter / envelope only when clearly hers (bare "letter" can be Owen's prison mail, a cover letter…)
+    String.raw`\b(?:Renny's|Irene's|her sister's|your sister's|my sister's|a sister's) (?:cream )?(?:letter|envelope)s?\b|\bthe cream (?:envelope|letter|page)\b|\bcream envelope\b`,
+    // Renny's (possible) remains
+    String.raw`\b(?:the |upriver |partial |unidentified |river )?remains\b|(?<!\bin (?:her|his|my|their|your|our) )\bbones\b|\bskeleton\b|\bthe body\b(?! (?:of (?:work|evidence)|language|heat))`,
+  ].join("|"), "i"),
+};
+/**
+ * Contextual evidence: bare "letter"/"envelope" counts only when an anchor that
+ * makes it Renny's (her name, "only if", "cream", "her sister") is in the same
+ * paragraph or the previous two.
+ */
+export const EVIDENCE_CONTEXT = {
+  "what-the-sister-kept": { re: /\b(?:the|that|this|her|a) (?:letter|envelope)\b/i, needs: /\bRenny\b|\bIrene\b|\bonly if\b|\bcream\b|\b(?:her|your|my) sister\b/i, back: 2 },
 };
 export const EVIDENCE_HEAT = [
   /\b(?:eyes|gaze) (?:dragged|stayed|lingered|dropped|caught|went)\b[^.]{0,20}\b(?:on|over|to) (?:her|his|\[player_name\]'s) (?:mouth|lips|body|breasts?|thighs?)\b/i,
@@ -309,9 +323,12 @@ export function minorProximityHits(story, sceneId, field, text) {
         return;
       }
     }
-    const ev = field === "textHot" && EVIDENCE_MARKERS[story] && p.match(EVIDENCE_MARKERS[story]);
+    let ev = EVIDENCE_MARKERS[story] && p.match(EVIDENCE_MARKERS[story]);
+    const ec = EVIDENCE_CONTEXT[story];
+    if (!ev && ec) { const m = p.match(ec.re); if (m && ps.slice(Math.max(0, i - ec.back), i + 1).some((q) => ec.needs.test(q))) ev = m; }
     if (ev) {
-      const j = near(i, 1).find((k) => isEvidenceHeat(ps[k]));
+      // Hot: same paragraph or a neighbour; Warm: same paragraph only.
+      const j = near(i, field === "textHot" ? 1 : 0).find((k) => isEvidenceHeat(ps[k]));
       if (j !== undefined) {
         hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p, rule: "evidence", marker: ev[0], term: evidenceTerm(ps[j]), at: j + 1 });
         return;
