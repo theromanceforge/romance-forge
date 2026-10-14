@@ -41,43 +41,73 @@ The radiator knocked again. Rain hit the glass harder, then eased off. Somewhere
 She was tired in her bones, and wide awake everywhere else. Will was a grown man in his mid-thirties lying an arm's length from her in her own bed, and she could feel the heat coming off him through the sheet.
 
 He shifted closer. His hand moved from her wrist to her hip under the blanket and rested there, warm and heavy. His mouth was an inch from hers. "Tell me in the morning," he said. "Tonight, just stay where I can feel you." [player_name]'s hand shook on the blanket.`,
-  textHot: `Rain needled the warehouse glass after midnight, and the air between [player_name] and Will was already too warm. The cream letter lay open on the pillow between them, the loops facing up. The desk lamp threw yellow across Will's scar, his unbuttoned throat, the hard line of restraint in his eyes.
+  textHot: `Rain needled the bedroom window after midnight. Will had brought the desk lamp in from the hallway and set it on the dresser, and it threw a yellow circle across the foot of the bed.
 
-His badge was on the dresser, his notebook on the floor. Will lay facing her, knees bracketing hers under the sheet, soap and salt in every breath.
+[player_name] sat cross-legged on top of the covers, still dressed. Will sat on the edge of the mattress with his boots off and his badge on the dresser beside the lamp. Between them lay the clear evidence sleeve he'd taken out of his jacket pocket in the hall. The seal was cut. The cream envelope inside had her name on the front in her sister's looping hand, and two words under it: only if.
 
-"Read it," he said, voice low. "Aloud. In your voice. I need to hear where you break so I know where to put my hands. Steadying only, until the page is done."
+"Read it," Will said. "Out loud. I've already seen it. You haven't heard it yet."
 
-She picked up the page with shaking hands. His knuckles brushed her wrist, and the contact steadied her.
+She slid the page out. Her hands shook, and she let them.
 
-She read. If you are reading this, something went wrong and Owen is still explaining. Warehouse C. Clerk M.H. Foghorn cover. I saw him move a girl once. Not me. Someone quieter. Badges can be wrong, but silence is worse. Every sentence landed in her chest, and Will watched her face like a man keeping vigil, one hand flat on her back, asking for nothing.
+"If you are reading this, something went wrong and Owen is still explaining." Her voice cracked on Owen. She kept going. "Warehouse C. A clerk, M.H. Crates moved at night under the foghorn. I saw him move a girl once. Not me. Someone quieter. If I disappear, don't let him tell you I ran. Ask William Akers if he still works Harborwick."
 
-"A second victim," he said when she paused. "Not an ID. Keep reading. I'm right here until her last line." She kept reading, her voice ruined. Tell [player_name] I knew she saw Owen on the pier night. Tell her keeping it was love and also a mistake. Tell her silence is worse.
+She stopped and looked at him. He nodded at the page. Go on.
 
-She finished on a sound that was almost a sob. Will took the letter gently and set it face-up on the nightstand beside the burnt coffee, away from them, sacred and separate. Then he cupped her face in both hands and held her there without kissing her.
+"Badges can be wrong, but silence is worse." The last lines were smaller and pressed hard into the paper. "Tell [player_name] I knew she saw Owen on the pier night. Tell her keeping it was love and also a mistake."
 
-For a long time they just breathed. The foghorn rolled from the river. Her pulse slowed. His thumbs moved once along her cheekbones.
+She put the page down on her knee. She didn't cry. She'd thought she would.
 
-"The page is done," he whispered. "It stays over there. If you want me tonight, tell me. If you want me to just hold you, that's what I'll do."
+"A second girl," Will said quietly. "Maybe. It's not an ID on the remains upriver. Cho still hasn't named them. We don't stack those together." He waited. "You okay?"
 
-"I want you," she said. "I want something in this room that's alive."
+"No," she said. "But I read it."
 
-His mouth found hers, careful and then not careful, his tongue answering the honesty she'd just spoken. One hand slid under her shirt to her breast, his thumb stroking the nipple until she whimpered into his teeth. He rolled her under him, hips settling between her thighs, and she felt him hard through his clothes. He ground once, slow and deliberate, then stopped, shaking.
+"You read it."
 
-"Two doors from this bed," he said against her mouth. "The hospital dawn: we walk the evidence into the living case and face Cho's pending side by side, and I'm in every fluorescent morning with you. Or the pier dawn: we take this to the water and you decide whether to leave or stay. Wanting you isn't the vote. Remember that."
+He held out the sleeve. She slid the page back into the envelope and the envelope into the sleeve, and he pressed what was left of the seal flat and wrote the time beside it. Then she got up, carried it down the hall to the kitchen, and put it in the drawer by the stove where she kept the spare keys. She shut the drawer. She stood there a second with her hand flat on it.
 
-He kissed the corner of her mouth, then her throat, then the place between her breasts over her hammering heart. "Ellison can smell closeness later. I will not invent forever because my cock is against your cunt. I will invent a verb with you. Say it." Rain freckled the glass harder.
+She drank a glass of water at the sink. The kitchen was dark except for the clock on the microwave. 1:14. Downstairs, the radiator knocked twice and went quiet.
 
-She pushed his shirt off his shoulders. He tugged her underwear down, slow, watching her face for a no that didn't come. His fingers found her wet and he groaned, low. He slid two inside her and curled them, thumb circling her clit, his mouth on her throat. She rocked up into his hand. He took his time, until her breath came in broken pieces and her nails were in his back.
+When she came back, Will had turned off the desk lamp and left the small one by the bed on. He was sitting against the headboard with his shirt unbuttoned, and he looked tired all the way down.
+
+"Come here," he said.
+
+She climbed onto the bed and into his lap. He was a grown man in his mid-thirties with a scar through one eyebrow and rain still drying in his hair, and she was twenty-five and wide awake and done waiting. She kissed him first.
+
+He kissed her back slowly, like they had all night. His hands went under her shirt and spread over her back. Then one came around to her breast, and his thumb circled her nipple through her bra until she whimpered into his mouth. Heat ran straight down through her and settled heavy between her legs.
+
+He rolled her under him. His hips settled between her thighs, and she felt how hard he was through his jeans. He ground against her once, slow, and stopped, breathing hard.
+
+"Tell me what you want," he said.
+
+"You. Something in this room that's alive."
+
+She pushed his shirt off his shoulders. He pulled her shirt over her head and unhooked her bra and put his mouth on her breast, and she arched up off the mattress. He tugged her jeans down, then her underwear, slow, watching her face. His fingers found her wet and he groaned, low.
+
+He slid two fingers inside her and curled them. His thumb circled her clit. She rocked up into his hand, and he kept the same slow pace until her breath came in broken pieces and her nails dug into his back.
 
 "Let go," he murmured. "I've got you."
 
-She came on his fingers with her face in his neck, a shudder that went on longer than she expected. Will held her through it, kissing her temple, his own body tight with what he wasn't taking.
+She came on his fingers with her face pressed into his shoulder, a long shudder that went on longer than she expected. He held her through it. He kissed her temple. His own body was tight with what he wasn't taking.
 
-When she reached for his belt, he caught her hand and kissed her knuckles. "Not yet. Choose first. Then I'll be inside you, slow, like a vow, or once like a goodbye that might not be one."
+When she reached for his belt, he caught her hand and kissed her knuckles. "Not yet," he said. "Not with your head still half somewhere else. When I'm inside you, I want all of you here."
 
-She lay against him while the shaking eased. The rain kept on. The letter waited on the nightstand. Cho's lab hadn't called. Owen was still a name on a page.
+She lay against his chest while the shaking eased. The rain kept on. Somewhere out on the river a foghorn sounded, long and low.
 
-"Pick the dawn," Will said softly. "I'll walk it either way."`,
+He pulled the blanket over both of them. She listened to his heart slow down under her ear. For a long time they didn't talk, and it was fine.
+
+Outside, a delivery truck ground up the hill in low gear and its headlights slid across the ceiling and were gone. She got up and found his T-shirt on the floor and pulled it on and got back under the blanket.
+
+"I'm logging that letter at six," Will said finally. "I want you next to me when I do. Then I want to be in the hospital family room with you when Cho calls, whatever she says. And I want to still be in this city a year from now, with you in it." He paused. "That's me asking you to stay."
+
+She looked at the window. Fog had come in off the water. Two miles that way was the end of the pier.
+
+"I want to go to the water first," she said. "At sunrise. Before you log anything. I want to stand out there with what I know now and see if I can breathe." She swallowed. "And if I can't, I don't know if I'm staying."
+
+He was quiet a long time. His hand moved slowly up and down her back.
+
+"I'll drive you there if that's what you need," he said. "I'll hate every block." He kissed the top of her head. "I've watched people leave this city to save themselves. I just don't want to be what you leave behind."
+
+The radiator knocked again. The clock on the dresser said 1:52. She didn't answer him yet, and he didn't ask her to.`,
   choices: [
     { id: "scene9g", text: "Choose a hospital-dawn future with Will", textHot: "Choose a hospital-dawn future with Will" },
     { id: "scene9h", text: "Decide at pier dawn — leave or stay", textHot: "Decide at pier dawn — leave or stay" }

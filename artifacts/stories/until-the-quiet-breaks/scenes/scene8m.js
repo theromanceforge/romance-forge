@@ -47,37 +47,67 @@ He poured three mugs without asking. Clara's first, then [player_name]'s, then h
 Clara tapped the closed sketchbook once. "Real is good. Soft isn't. Pick."
 
 The rain kept on against the slate. The blue door would stick either way.`,
-  textHot: `The diner's blue door stuck, and [player_name] shoved it with her hip. John's hand was already at her back, rain-wet, and fragile hope arrived in her body before it arrived in the room. Coffee steam. The CLOSED sign. Only the pie-case lamps lit. The cracked counter stool leaned its half-degree left. The fryer slept. Clara sat at the counter with charcoal under her nails and her sketchbook closed, which was its own kind of permission and its own kind of knife.
+  textHot: `The diner's blue door stuck, and [player_name] shoved it with her hip. John came in behind her, shaking rain off his coat. The CLOSED sign hung crooked in the glass. Only the pie-case lamps were on. The cracked counter stool leaned its half-degree left, the way it had since before they were old enough to drive.
 
-John kicked the door shut behind them. "You swore to Clara you wouldn't abandon us," he said. "She believed you. That buys us a quiet reopening. Family only. Eggs, this stool, my hands on the grill. Or we skip the plates and walk to the station in the rain, and you tell me in front of the timetable whether the vow survives the platform hiss. Soft would be pretending paid paper means you've stopped packing exits."
+Clara sat at the far end of the counter with charcoal under her nails and her sketchbook shut. She looked up when they came in.
 
-[player_name] felt the word exits in her chest. Willow woodsmoke, the ledger closing, John so near. "Fragile hope is a dangerous dish," she said. "If we reopen for the family, I sit on that cracked stool and let you feed me while Clara watches us not leave. If we go to the station, I want your hand in mine the whole walk, and no speeches. Only the hiss, and the question of whether I'm staying because I swore it or because I can't stop loving the man who stayed."
+"You swore," she said to [player_name]. Not a question.
 
-Clara spun on the stool, eyes bright. "I didn't ask for a parade," she said. "I asked not to be abandoned mid-sentence. The reopening is proof. The station is proof that smells like the night she left. Pick one. I won't sketch you inventing a third road where nobody eats and nobody decides."
+"I swore."
 
-John bent his head to [player_name]'s ear, his voice for her alone. "Reopen, and I cook shaking. Then, once Clara's gone home to Willow, I take you upstairs and make fragile hope mean something your body agrees with. Station, and I walk you through the rain until the platform forces a sentence out of you. Then the same promise, wherever we end up."
+"Okay." Clara nodded once, like she was filing it. "Then I want to see it. Not a speech. I want Sunday morning in here with the sign still turned to closed. Eggs. Coffee. Henry in a booth if he's brave enough to show up. Just us, eating like a family that didn't lie to itself for fifteen years."
 
-Outside, rain sheeted. Freight complained. Voss's shadow had thinned. Henry's absence sat in the room like a third booth. [player_name] leaned back into John's warmth for one breath, then straightened, because Clara deserved a vow spoken with a clear head.
+John hung his coat on the hook by the register. "I can do eggs."
 
-"If we reopen," [player_name] said, gripping the counter edge, "we don't soften the night into manners. You stay angry and present while we practice plates. If we go to the station, we don't waste the hiss on Henry's weather. You make me say stay or go out loud."
+"I know you can do eggs." Clara slid off the stool. "I'm going home. I've got charcoal on everything, and Henry's going to sit up waiting for me and pretend he isn't." She pulled on her jacket and stopped in front of [player_name]. "Sunday," she said. "I'll be in the corner booth at eight."
 
-"Either way," John promised. His thumb found her wrist. "I won't love you less."
+She went out into the rain. The blue door stuck behind her and then banged shut. Through the window [player_name] watched her cross Market Street under the streetlight, hood up, and turn the corner toward Willow Lane.
 
-Clara cleared her throat. "Coffee's dying. Spine is the question."
+John flipped the deadbolt. He wiped down a counter that was already clean and set two mugs by the coffee maker and didn't fill them. Rain drummed on the awning. The fryer was cold. The whole street was dark except for the bakery sign two doors down.
 
-[player_name] planted both palms on the Formica. A vow made over plates would bind her to booth light and Clara's morning questions, and to John above the diner when the lights went out. A vow made on the platform would bind her to saying the date, or the refusal, where tickets are sold.
+[player_name] took off her wet coat and hung it next to his. She sat on the cracked stool, and it tipped the way it always did, and she put a hand on the counter to steady herself.
 
-John poured coffee one-handed. Clara's mug first. "Hope isn't a parade," he said. "If we reopen, I feed you both first. If we go to the station, I keep your hand in mine so the platform can't pretend this is only philosophy. Choose. Stop letting your heart and your courage argue in two different languages."
+John came around the counter and stood in front of her. He was thirty-five, broad through the shoulders, with flour still on one sleeve from the morning. She was thirty-five too, and fifteen years too late, and she didn't care anymore.
 
-[player_name] laughed once, wrecked, fogging the CLOSED sign. "The reopening means belonging, with an audience of one sister and a stool that leans. The station means testing the stay where leaving used to live. Both hurt in useful ways."
+He braced his hands on the counter, one at each of her hips. She leaned in and kissed him.
 
-Clara tapped the sketchbook. "Pick before I sketch you mid-hesitation with little devil horns."
+He kissed her back slowly, then deeper, his mouth warm and tasting of coffee. The stool tipped and he caught her by the hips and held her there. His hands slid up under her sweater, rough from the grill, and spread across her bare back. She shivered.
 
-John's hand settled warm at [player_name]'s waist. "I rebuilt this diner around a wound," he said. "I can survive a quiet reopening, shaking. I can survive platform rain. What I can't survive is you inventing a third road because you think I'm too fragile for joy and tickets in the same hour."
+"Cold?" he said against her mouth.
 
-Rain thickened until Market Street became a wet mirror. The ledger was closed enough to let wanting mean a future instead of an escape. [player_name] tasted copper and coffee. She had come too far to let celebration or the station go soft just because fear asked politely.
+"No."
 
-Booth shadows. Pie-case glow. The cracked stool. The platform hiss waiting a mile away. Wanting John was not the question. The question was which choice got to own the night before Henry's weather tried to cover it again.`,
+His thumbs moved around to her ribs and then higher, and brushed the undersides of her breasts through her bra. Her nipples went hard. Heat poured down through her belly, and she pressed her knees against his hips and pulled him closer. He was hard against her through his jeans. She rocked into him once, and he groaned and pressed his forehead to hers.
+
+"Upstairs," he said. "I want you upstairs. In a bed. With the door shut."
+
+"Then take me upstairs."
+
+He kissed her one more time, hard, and then stepped back. His breathing was ragged. Her whole body hummed.
+
+They didn't move toward the stairs yet. The rain kept on. A car went by outside, slow, its headlights sweeping across the booths and away. John picked up the coffee pot, looked at it, and put it down again.
+
+[player_name] smoothed her sweater down and let her pulse settle. The mugs sat empty by the coffee maker.
+
+"Sunday," John said. "I'll do it. Eggs, the good bacon, the stool. Henry in a booth if he comes." He leaned on the counter across from her. "That's what I want. You at this counter on a Sunday with the sign turned to closed, and everybody who matters in the room. That's how I know you're staying. Not a vow. Breakfast."
+
+"I want to go to the station first," she said.
+
+He went still.
+
+"Not to leave," she said quickly. "To stand there. On the platform. I left from that platform fifteen years ago, and I've been scared of it ever since. If I'm going to stay, I want to stand there and hear the trains and not get on one. Then I'll come back and eat your eggs."
+
+"You swore to Clara."
+
+"I know. I'm keeping it. I just want to keep it standing up, where it scares me." She nodded at the faded train schedule taped beside the register, the one his father had put up years ago and nobody had ever taken down. "The 11:40 still runs. I checked. I want to stand there while it pulls in, and let the doors open, and let them close again with me still on the platform. Then I'll know. Then you'll know too."
+
+John looked at her a long time. He didn't argue. His jaw worked.
+
+"I rebuilt this place around the night you left," he said finally. "I'm not scared of a platform. I'm scared of you on one." He reached across the counter and took her hand. "But I'm not going to stop you."
+
+The stool leaned under her. The rain thickened until Market Street was one long wet mirror. John held her hand on the cold Formica and waited.
+
+[player_name] looked at the stairs, and then at the dark window toward the station, and didn't let go.`,
   choices: [
     { id: "scene9g", text: "Throw a quiet diner reopen for the family only", textHot: "Throw a quiet reopen — then take him upstairs once Clara has gone home" },
     { id: "scene9h", text: "Skip celebration — go to the station and decide", textHot: "Skip celebration — station hiss with his hand still on you" }

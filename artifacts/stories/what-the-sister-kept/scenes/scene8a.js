@@ -51,53 +51,83 @@ Chain-link rattled. A reporter shouted Renny's name like a verdict. [player_name
 [player_name] looked past the mics toward the pier district where a festival had once swallowed her sister, toward the stretch upriver where bone waited without a name. The journal's last open page fluttered: She saw him. She knows she saw him.
 
 "The trial puts Owen under oath with Renny's loops as the spine," Will murmured. "The press hands Harborwick every plate number before Ellison can leash the narrative. I walk either. I won't invent a corpse because daylight is dramatic." His knuckles hovered a breath from her wrist, near enough to feel the heat, far enough that the cameras couldn't invent a romance angle without lying.`,
-  textHot: `Rain silvered the precinct steps, and the air between [player_name] and Will was already too warm for a public that wanted blood and copy. Pier salt on the wind. Foghorns beyond the warehouses. She held Renny's cracked purple journal against her ribs hard enough to feel her heartbeat in the leather. Will stood at her shoulder close enough that soap and salt filled every breath.
+  textHot: `Rain silvered the precinct steps. Six microphones were taped to a folding podium, and behind them a dozen reporters stood under umbrellas, waiting. [player_name] held Renny's purple journal in its clear evidence sleeve, the seal still signed with her name and Will's.
 
-Pier salt rode the wind. Will's scar caught the wet light, and the cameras got his face banked for them, velvet over a blade.
+Will stood at her shoulder. Close enough that she could smell soap and wet wool. Not close enough for the cameras to call it anything.
 
-Then his thigh almost brushed hers when he shifted. The almost shot straight between [player_name]'s legs before either of them pretended this was only about Warehouse C.
+"Last chance to walk it back," he said quietly.
 
-"Last chance to walk it back," Will murmured against her ear, his breath hot enough to stroke. "Once the handwriting hits those mics, Owen stops being a whisper. The press will invent a corpse. Don't let them. Name the chain." His cracked knuckles ghosted the small of her back, a claim the lenses mustn't catalogue. "And try not to look like you want me to fuck the shaking out of you on these steps. I can feel it from here."
+"No."
 
-[player_name]'s cunt clenched around nothing. Shame and hunger and grief were breathing the same air.
+"Then read it plain. Don't explain it. Don't guess at anything. Just say what she wrote."
 
-Ellison appeared in the glass doors, tablet under her arm, mouth a line. "Akers. Circus."
+Captain Ellison stood at the top of the steps with her tablet under her arm and her mouth in a flat line. She'd lost the argument at noon. She didn't look like she'd forgiven anybody for it.
 
-"Honest," Will said. When Ellison's gaze flicked toward the hallway he never opened, his jaw flexed and his hand stayed on [player_name]'s back like a brand. Damaged men shouldn't be this hot. She wanted to lick the damage off his throat between soundbites.
+[player_name] stepped to the microphones. Her hands were cold. She held the sleeve up so the cameras could see the handwriting through the plastic, and she read.
 
-[player_name] stepped to the mics and read the chain into Harborwick's weather: Warehouse C, clerk M.H., Owen's late nights, the pier night finally outdoors. "I'm not naming unidentified remains as hers," she said, voice ruined and holding. "Lab pending."
+Warehouse C. Midnight trucks. M.H. beside Owen's late nights. If something happens to me, ask [player_name] about the pier night. She saw him.
 
-Questions surged: Owen, the clerk, whether the detective was sleeping with the witness. "Probability isn't an ID," Will said. "Ask Cho." Behind the journal, his free hand found the inside of her wrist and squeezed once.
+She lowered the sleeve. "My sister wrote that seven years ago," she said. "M.H. is a city clerk. Owen Vale is my stepfather. I saw Owen on the pier the night she disappeared, and I never put it in my statement. I'm putting it on the record now."
 
-"Why withhold the pier night for seven years?"
+The questions came all at once. Was the body upriver Renny's? Was Owen in custody? Who was the clerk?
 
-"Because I was afraid," [player_name] said. "Because Owen sold me a softer lie. Because Renny wrote that I knew, and she was right, and I'm done letting her be right alone."
+"The remains upriver have not been identified," Will said, leaning into the microphones. "The medical examiner hasn't named anyone. Nobody standing here is going to guess for you."
 
-Ellison stepped close after the first wave, burnt coffee cutting the pier salt. "Two doors by end of day," she said, soft, for them only. "Testify fully at trial: Owen and the chain under oath, no soft edges. Or blow the rest open in the press yourselves before someone leaks worse. Akers's closeness is already IA-shaped. Public heroes make pretty targets."
+"Why did you wait seven years?" a woman in a red raincoat called.
 
-Will's mouth almost touched [player_name]'s temple. "She chooses. I stay." Lower, for her only: "I'm hard from watching you tell a city the truth it doesn't deserve, and I'm choosing to keep my cock out of the vote. Pick the trial and I'll sit behind you in a courtroom wanting my mouth on your throat every time you say Warehouse C."
+"Because I was afraid," [player_name] said. "Because Owen told me a softer story, and I let him. That's on me."
 
-[player_name] pressed her thighs together harder. Slick fabric dragged against her clit like a secret the rain mustn't catalogue. She gripped the edge of the table until her knuckles ached, and Will's cracked knuckles covered hers: heat, calluses, partnership that was also a claim.
+Ellison stepped in after ten minutes and ended it. "That's all for today." She held out her hand, and [player_name] gave her the journal. Ellison passed it to a uniformed officer, a young man with a property clipboard, who signed for it and carried it through the glass doors toward the evidence room. [player_name] watched until the doors swung shut behind him.
 
-The foghorn rolled, low enough to feel in her bones. Will angled his body to block one more lens from her throat, his thigh brushing hers deliberately now. "Trial or press storm," he whispered. "I'll still want you after. Tell me before I forget these are precinct steps and remember I can smell how ready you are under this rain."
+The reporters packed up slowly. A van pulled away from the curb. Somebody folded the podium and carried it inside under one arm, cables dragging.
 
-[player_name]'s pulse hammered in her wrist under his thumb and lower, unused and honest. Choosing full-testify meant oath and fluorescent ruin and Will's eyes on her mouth through every warehouse mark while her body throbbed through every sentence. Choosing the press blowout meant handing the city the USB and the map while want cooled into a bruise she would press later—bed, rain-dark sheets, a detective who would not invent mercy that was really cowardice, only the kind of careful fucking that came after truth had already been spoken outdoors.
+Ellison stayed on the top step. "Garage," she said to Will. "Ten minutes. Then my office, both of you." She went in without waiting for an answer.
 
-The press pack reshuffled for better angles, and Will used the shuffle as cover. He moved her half a step behind a concrete pillar where one lens lost her throat. His thigh found hers through wet denim. His mouth went to her jaw, not her lips, and his knuckles slid under her coat to the damp small of her back until she bit a sound into the leather.
+Will walked [player_name] around the side of the building, down the ramp into the parking garage, where the rain was only a sound. His car was at the end of the second row, under a flickering light. He opened the passenger door for her and then got in on the driver's side and shut his door. For a second they just sat there. The engine ticked. Water ran off the ramp in a thin stream.
 
-"Listen to me," he said, his voice stripped of briefing grammar. "I watched a precinct choose metrics over the people in a hallway. I won't watch you choose a headline because dread wants a shortcut. I won't watch a trial turn you into exhibit A while I sit there sworn and useless. You pick the door. I pick how I hold you after."
+"You did it," Will said.
 
-Rain slicked his scar. She wanted to put her tongue on it.
+"I did it."
 
-"If I take the trial," she whispered, "I'll need you in the hallway outside every recess."
+She turned to him, and he was already turning to her. He took her face in his hand and kissed her, slow first, then hard. She grabbed the front of his coat and pulled him across the console. He was a grown man in his mid-thirties and he kissed her like he'd been holding it in for every one of those ten minutes on the steps. She was twenty-five and shaking, and not from the cold anymore.
 
-"You'll have me. In the hallway. In the car. In whatever room still smells like rain when you're done saying Warehouse C under oath," Will said. "Blow the press open, and you'll have me against a wall with your skirt around your hips the second the last live shot dies."
+His hand slid inside her open coat and spread across her ribs through her damp shirt. His thumb dragged up across her nipple, and it went tight under the fabric, and she gasped into his mouth. Heat poured down through her belly. She was wet already. She pressed her thighs together and it didn't help.
 
-His thumb found her pulse at her wrist and counted it like he was timing an orgasm he refused to give her on precinct concrete. "Trial, and I take you apart in a locked room after the first deposition until you come quiet enough for foghorns. Press, and I keep you aching through every shutter."
+"I wanted to do this on the steps," he said against her jaw. "In front of all of them."
 
-Then he stepped back. Rain. Mics. Ellison's tablet chiming. The cold came between them like a third witness.
+"I know. I could feel it."
 
-"Choose," he said. "Trial or press. Before I kiss you where they can see."`,
+His hand moved down. He pressed the heel of it between her legs through her jeans, firm, and rocked once, and her hips came up off the seat to meet it. She bit her lip to keep quiet. He did it again, slower, and watched her face while he did it.
+
+"Will."
+
+"Ten minutes," he said, his voice rough. "Ellison said ten." He pressed his forehead to hers and took his hand away, and she felt the loss of it everywhere. "When this is done, I'm taking you home and I'm not stopping."
+
+She nodded. She couldn't talk yet.
+
+They sat back in their own seats. She fixed her coat. He wiped the fog off the inside of the windshield with his sleeve. The light overhead flickered and caught and flickered again.
+
+Somebody's car alarm chirped on the level above. A door slammed. Footsteps echoed down the ramp and faded.
+
+Will's phone buzzed. He read it. "She's waiting."
+
+Ellison's office smelled like burnt coffee. She didn't offer them chairs. She stood behind her desk with the tablet face-down.
+
+"The district attorney called while you were on the steps," Ellison said. "She wants you as her main witness against Owen and the clerk. Under oath, start to finish, the pier night included. No more press. You talk to reporters again before trial, and the defense uses every word to say you're performing." She looked at [player_name]. "I want you on that stand. That's my advice, and I don't give it often."
+
+[player_name] thought about the woman in the red raincoat. About how fast the questions had come, and how many people had been listening.
+
+"The clerk is still out there," she said. "Nobody's arrested him. If I go quiet now and wait months for a trial, he has months to make everything disappear. Today was the first time in seven years anybody heard her."
+
+"Today was a start," Ellison said. "A courtroom is how it ends."
+
+Will stood by the door with his arms folded. He didn't speak. [player_name] could feel him not speaking, the same way she'd felt his hand in the garage.
+
+"What do you think?" she asked him.
+
+"I think she's right about the defense," Will said. "And I think you're right about the clerk." He met her eyes. "I'm not going to pick it for you."
+
+Ellison's desk phone started to ring. She didn't answer it. She just looked at [player_name] and waited.`,
   choices: [
     { id: "scene9a", text: "Take the full-testify trial path", textHot: "Take the full-testify trial path" },
     { id: "scene9c", text: "Blow it open in the press", textHot: "Blow it open in the press" }

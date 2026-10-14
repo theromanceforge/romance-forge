@@ -41,39 +41,79 @@ On Clara's rug she had chosen honesty's blade over a promise to stay. Now the bl
 John shifted closer until their shoulders shared the weather. "I'm not asking you to marry the town," he said. "I'm asking you not to ghost it. A date isn't a punishment. Canceling isn't a trophy. Both can be love if they stop hiding. Both can be cruelty if they pretend to be weather. My hands are steady enough for either. My heart is tired of seasons with the edges filed off."
 
 [player_name] nodded, her throat tight, the phone bright in her hand. She wanted him in a way that made the ticket feel like skin she was deciding whether to keep or shed. Rain needled harder. She held the phone like evidence and John's wrist like a vow that had learned to hurt usefully.`,
-  textHot: `The station timetable glowed a weak yellow through the rain. [player_name]'s body did not care that ticket decisions were supposed to be celibate philosophy. She stood under the platform overhang with a return half-bought on her phone. John stood close behind her, his chest to her back, his coat open around them both. He was already hard from the walk, and from watching her refuse forever while she still ached for him. Platform hiss. Wet iron. Slate roofs shining.
+  textHot: `The station timetable glowed weak yellow through the rain. The platform was empty except for the two of them and a vending machine humming under the overhang. Somewhere down the yard a freight car clanked and settled.
 
-John's hand slid under the front of her sweater. His palm spanned her ribs. His thumb brushed the underside of her breast through her bra until she bit her lip to keep the sound off the empty platform. "You swore honesty, not forever," he said into her hair. "That lands here."
+[player_name] stood with her phone in her hand. On the screen was a return ticket to the city, two weeks out, filled in and not paid for. Her thumb sat beside the purchase button.
 
-"Book the return and tell me the date. Plain, circled, no fog. So I can fuck you through the days before and not invent rumors about when you leave. Or cancel the ticket and try staying without promises. No forever speech. No cage. I'll still take you against this railing if you ask. Canceling paper doesn't cancel what your body already decided about coming home."
+John stood behind her, close, his coat open around both of them against the wind. She could feel the warmth of his chest through her sweater.
 
-[player_name]'s nipples peaked hard. Her jeans seam was rude. She pushed back against him, thick and insistent, and made herself look at the glowing screen. "Forever was the softest lie I almost told on Willow Lane," she said, wrecked and steady. "If I book it and tell you the date, I'm refusing to haunt you in secret. You get a day. You get to stay angry and hard and mine inside a clock. If I cancel and stay without promises, I'm giving up the ticket as a security blanket. I stay day by day, and my fear gets to speak without becoming an exit."
+"You told Clara you'd be honest," he said. "Not that you'd stay forever. Just honest."
 
-John laughed once against her neck, an open-mouthed kiss the rain almost covered. His other hand slid past her waistband and found cotton ruined. He pressed two fingers against her clit through the fabric, not to finish her. "Book it," he rasped, "and say the date while I keep you shaking, so the timetable hears you refuse to hide. Cancel it, and staying without promises means mornings where I cook you eggs and fuck the fear out of you when it dresses up as permanence. And you say so out loud instead of buying a seat."
+"That's what I told her."
 
-Freight complained. Rain sheeted the tracks. Wet boxwood clung to her coat. Henry was far away. The blue door stuck in memory.
+"So be honest with me. Is that ticket a way out?"
 
-"If I book it," she breathed, gripping the railing, the phone bright in the rainlight, "you don't soften the days before into manners. You stay filthy and exact. If I cancel, you don't sneak forever back in through the back door. You help me practice staying without sedatives. And you put yourself where my honesty can feel you when I say I'm scared."
+"I don't know yet," she said. "That's the honest answer."
 
-"Either way," John promised. He drew his hand back and caught her wrist, his thumb on her pulse. He still pressed hard against her. "I won't love you less. I'll only need to be inside you after. In the shadow of this railing, upstairs at the diner, on the Willow porch. Watching you refuse forever while you're wet for me is going to live in my body longer than any cover Henry ever told."
+He laughed once, low, against her hair. "Okay."
 
-She took stock of herself like evidence. Aching nipples, ruined cotton, a mouth tasting copper and coffee and iron. A booked date would bind her to a circled leaving, spoken in his hearing. Canceling would bind her to open days without fairy-tale anesthesia. She wanted his hands either way.
+His arms came around her from behind. One hand flattened on her stomach under her sweater, warm and rough, and her muscles jumped under it. The other stayed loose at her hip. He kissed the side of her neck, just below her ear, and she leaned back into him without meaning to.
 
-John rolled his hips once, helplessly, then held still. His breath fogged the timetable glass. "I rebuilt the diner around a wound," he murmured. "I can survive a date. I can survive an open calendar. What I can't survive is you inventing a softer platform because you think I'm too fragile for honesty in the same hour as wanting."
+He was thirty-five, broad and solid, a man who'd spent fifteen years behind a grill on Market Street. She was thirty-five and standing on the same platform she'd left from, and her body didn't care about any of that. It cared about his hand.
 
-"I'm picking," she said. She tipped her head back onto his shoulder. Rain on her face. Heat at her back. The ticket glowing like a dare.
+His palm slid higher, over her ribs. His thumb brushed the underside of her breast through her bra, and she bit her lip to keep the sound in. Her nipples went tight. Heat ran down through her belly and pooled low, heavy, and she pressed back against him and felt how hard he was through his jeans.
 
-"If the date is two weeks," she whispered, rocking once against him, "you get thirteen nights to ruin me for leaving, and one morning to watch me board or not. If I cancel, you get mornings where I say I'm scared and you sit me on the cracked stool and feed me, and take me upstairs until fear learns it can speak without buying a seat. Inventing a third fog while freight argues with the yard is how Henry taught ice to become weather. I'm done being his student."
+"Somebody could come," she said.
 
-John eased her forward until her hips met the wet railing, his coat still shielding her from the empty platform. His fingers slid back under the cotton and circled once, in time with the choice. "Then speak," he growled. "Book the date, or cancel and stay without promises. I can mark a calendar. I can burn a ticket stub. I can't watch you turn this into maybe while you soak my hand and call it careful."
+"Nobody comes out here at ten at night." His hand moved down, slow, over her stomach, and slid under the waistband of her jeans. He stopped there. "Tell me to stop."
 
-[player_name] laughed into the rain, wrecked. The phone bright. The vow bright. The wanting bright.
+"Don't stop."
 
-Rain thickened until the station became one wet mirror. She saw herself in the glass: John's mouth at her throat, her phone glowing, her body arguing strategy against his hand. "A date isn't a punishment," she said. "Canceling isn't a trophy. Both can be love if they stop hiding. Teach me with your hands either way. Just don't let me ghost this town again wearing perfume."
+His fingers moved lower and found her through her underwear, and she was wet already. He pressed, slow, and circled once, and her knees went weak. She grabbed the cold railing in front of her with her free hand. He kept the same slow pressure, circling, and she rocked into it, breathing hard, her face turned into the rain.
 
-John's thumb stroked her pulse once more. "Then answer before the freight answers for you. My hands are ready. The only undecided mouth on this platform is yours."
+She was close. She could feel it building, tight and bright. He felt it too, and slowed down instead of speeding up, and she made a sound of pure frustration.
 
-She tasted iron and coffee and John, and refused to let the timetable choose for her.`,
+"Not here," he said against her ear, rough. "Not the first time. I want to see your face."
+
+He took his hand back. She stood against the railing, shaking, and let him hold her while her breathing came down. Her body ached. She was angry about it and grateful for it at the same time.
+
+The vending machine hummed. Rain ran off the edge of the overhang in a thin silver curtain. Down the yard, a signal light changed from red to green, and nothing moved.
+
+She fixed her sweater and turned around to face him. He looked wrecked. He looked like he was trying very hard not to.
+
+"Cancel it," John said. He nodded at her phone. "That's what I want. Not because I need a promise. I don't. I heard you tell Clara you wouldn't make one, and I'm glad you didn't. I just don't want a date sitting on your phone like a fire exit. Stay with no ticket and no promise, and we'll figure it out a day at a time."
+
+"And if I get scared?"
+
+"Then you tell me you're scared. At the counter. In bed. Wherever. You don't buy a seat."
+
+She looked down at the screen. Two weeks. A Thursday. The 11:40 train.
+
+"I want to book it," she said.
+
+He didn't move.
+
+"Not to leave. I don't know if I'll get on it. But if I cancel it tonight, I'm doing it because you're standing here with your hand still warm and I want you so much I can't think. That's not honest. That's just easy." She held up the phone. "If I book it and tell you the date, you know exactly what you're looking at. Thursday, two weeks. You get to watch me decide. Nothing hidden. No secret train."
+
+"Two weeks of me wondering."
+
+"Two weeks of me telling you the truth every day about whether I'm getting on it."
+
+John looked at her for a long time. Rain dripped off the overhang between them. His hands were in his coat pockets now, like he didn't trust them.
+
+"I stood right here the morning you left," he said. "Fifteen years ago. I got here four minutes after the train pulled out. I sat on that bench until the stationmaster asked if I was all right." He nodded at the bench by the vending machine, its green paint peeling. "I don't want to do that again. I don't want to find out from a timetable."
+
+"You won't," she said. "You'll be standing next to me."
+
+"I don't like it," he said finally.
+
+"I know."
+
+"I'm not going to talk you out of it." He breathed out. "Henry spent fifteen years making decisions for everybody in that house. I'm not doing that to you."
+
+Far off, a horn sounded from the freight yard, long and low. The timetable flickered and steadied. Thursday's 11:40 sat in the second column, the same train she'd taken the first time.
+
+[player_name] looked at her thumb on the screen, and then at John, standing in the rain with his coat open, waiting.`,
   choices: [
     { id: "scene9h", text: "Book a return ticket and tell him the date", textHot: "Book the return — say the date while he keeps you shaking" },
     { id: "scene9c", text: "Cancel the ticket — try staying without promises", textHot: "Cancel the ticket — stay uncaged, still wet for open days" }
