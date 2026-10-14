@@ -39,33 +39,87 @@ The letter trembled in Will's hands, or her vision did. Pier salt leaked through
 Fog pressed the glass. [player_name] looked at Renny's handwriting until the initials blurred, then at Will's scar, at the man who'd asked permission before he took what she couldn't give. Ellison's leverage meant spending the letter like currency in a precinct that had failed Renny once. Reading it in bed meant trusting Will with grief and want in the same breath, while a second-victim pattern opened like a wound that wasn't yet a name.
 
 The desk lamp threw yellow across cream paper until Renny's loops looked carved. Ellison would turn the letter into leverage before breakfast if [player_name] handed it up. Reading it aloud would put the only if into Will's ears first. Chain-link rattled in the alley. Will waited without reaching for the page again. [player_name] had to choose which room heard it first: a captain's office, or a bed.`,
-  textHot: `Rain needled Harborwick's warehouse glass after midnight, and the air between [player_name] and Will was already too warm for an apartment full of emptied locks. The cream envelope was still zipped into the pocket of her old hoodie. Will stood in the kitchen doorway, hair rain-dark, shirt clinging, notebook closed against his thigh.
+  textHot: `Rain needled the windows after midnight. The lockbox sat empty on [player_name]'s coffee table. The journal was photographed, the USB stick copied, the pier map laid out in Will's neat stack of copies. Everything was there except the cream envelope zipped into the front pocket of her old hoodie.
 
-Want had no manners. The case had teeth.
+Will stood in the kitchen doorway with his hair still wet from the walk up. His shirt clung where the rain had found him. He'd been watching that pocket all evening and hadn't said a word about it.
 
-"You kept one thing," Will said, voice low enough to stroke. Grey-green eyes tracked the pocket all evening. His allergy to lies made her nipples tighten under her blouse as if honesty were a mouth. "I felt it when you closed the box. Soft edge. I said I would understand. Understanding is not pretending I cannot see the shape in that pocket."
+"You kept one thing," he said finally. Quiet. Not an accusation yet. "I saw you do it when you closed the box. I told you I'd understand. Understanding isn't the same as pretending I can't see it."
 
-[player_name] sat on the couch. Will crossed the room and sat on the edge of the coffee table, knees bracketing hers, soap and salt filling the space between them. When Ellison had almost said Nina Solis, he'd touched his ribs. He did it again now without noticing.
+She sat on the couch with her hands between her knees. "It says only if. On the front. I don't know if the if has happened."
 
-"Find it," she whispered, ruined already. "Find it anyway. I cannot hand it to you. I can let you take what I am too wet and too cowardly to give."
+"Then let's find out together."
 
-Will's eyes closed—wrecked—then opened. He reached slowly, telegraphing, and slid his hand into the hoodie pocket against her hip. The envelope whispered free.
+He crossed the room and sat on the edge of the coffee table, facing her. Close. Soap and rain. He didn't reach for the pocket.
 
-"Cho has no hard ID," he murmured. "This doesn't make those remains Renny. We read carefully." He waited for her nod, then opened the letter.
+"I'm going to ask you to take it out," he said. "If you can't, I'm going to ask permission to take it myself. Ellison is going to ask me tomorrow if you held anything back, and I won't lie to her."
 
-The letter named the chain in plainer language: Warehouse C, clerk M.H., Owen's lies, and the second girl Renny had seen moved. Ask William Akers if he still works Harborwick. Will went still. "A second-victim pattern," he said finally, soft. "Not an ID. Don't let dread push you into christening bone." He set the page down on the map copies as if paper could bruise. "Ellison will want this as leverage. Or you read it aloud to me somewhere that isn't an interrogation table, and I just listen until the page is finished. The letter deserves a full hearing and nothing else."
+"Find it," she said. Her voice came out thin. "I can't hand it to you. I can let you take it."
 
-Fog pressed the glass. Pier salt leaked in. The letter lay face-up on the table, and for a long minute neither of them touched it or each other.
+He reached slowly, so she could see every inch of it coming, and slid two fingers into the pocket. The envelope came free with a small dry whisper. He held it up between them.
 
-Then he cupped her face with both hands, calluses, cracked knuckles, heat, and held her there without kissing her, forehead to forehead, breath shared. "I found you keeping," he whispered. "You found me asking. That's the closest thing to trust either of us has earned tonight."
+"Cho still has no ID on the remains," he said. "Whatever this says, it doesn't make them your sister. Okay?"
 
-The want came back up through the grief, and she let it. Her thighs parted a fraction; his knee slid into the space like it belonged there. She gripped his wrists and felt his pulse hammer under her fingers. The hard line in his trousers was visible, denied, mutual.
+She nodded. He opened it.
 
-"If I read it in bed," she managed, "I'll want you inside me before the last sentence. If I take it to Ellison, I'll want your hand on my back in that office like a claim I haven't earned."
+He read it once, silently, his lips not moving. She watched his face instead of the page. Halfway down, he went very still.
 
-"Both true," Will said. "Neither is the choice. The choice is which room hears the conditional truth first. I can be professional under Ellison's seal. I can be careful in a bed. I can't be both kinds of careful at once while you look at me like that." He kissed the corner of her mouth, not full, a brand of restraint. His hand spanned her waist under her shirt, heat, not yet claiming, and stopped short on purpose. "I'll still want you after either. Want isn't the vote."
+"Tell me," she said.
 
-"Ellison before dawn," he murmured, "or you read every line to me in a bed that already knows your smell." Rain on glass. The letter waited.`,
+"Warehouse C. A clerk, initials M.H. Crates moved at night under the foghorn. Owen paid to look away." He kept his voice flat, a man reading a report. "She says she saw the clerk move a girl once. Another girl, not her. And she says if anything happens to her, somebody should ask for me by name." He looked up. "She wrote my name, [player_name]. Seven years ago."
+
+"That's a second victim," Will said. "Possibly. It's not an ID on anybody. We don't stack them together." He folded the page back along its old crease. "You haven't read it. You should read it yourself, in your own time. Not with me translating it like a cop."
+
+He took a clear evidence sleeve from his jacket, slid the envelope inside, and pressed the seal shut. He wrote the time across the strip, 12:51 a.m., and signed it, then held out the pen. She signed under him.
+
+Then he stood, walked out to the front hall, and zipped the sleeve into the inside pocket of his jacket where it hung on the hook by the door. She heard the zipper. She heard him test it.
+
+She stood too. She pulled the hoodie off over her head, walked it down the hall, and put it on the closet shelf. She shut the closet door and leaned on it a second, in a plain white T-shirt, her arms cold.
+
+Back in the living room, Will had turned off the desk lamp and switched on the one by the couch, softer. He was at the kitchen sink washing his hands. She filled two glasses with water from the tap beside him and drank half of hers standing up.
+
+"Ellison's in at seven," he said, drying his hands on a dish towel. "I'll call her at six-thirty. That gives you five hours to sleep." He set the towel down. "You're not going to sleep."
+
+"No," she said.
+
+She was twenty-five and wide awake, and he was a grown man in his mid-thirties with rain still in his collar, and they were done pretending.
+
+"Come here," he said.
+
+She went. He cupped her face in both hands, rough calluses, warm palms, and held her there without kissing her. Forehead to forehead. She felt his breath on her mouth. She felt her own pulse come up hard.
+
+Then he kissed her. Slow at first. Then not slow. She opened her mouth for him and gripped his wrists and felt his pulse hammering under her fingers. He walked her backward to the couch and sat her down and knelt on the rug between her knees.
+
+"Tell me if this is wrong," he said.
+
+"It's not."
+
+His hands slid under her T-shirt and spread over her ribs, then higher. His thumbs found her nipples through her bra and circled, and her back arched off the cushions. Heat ran straight down through her belly and settled between her legs, heavy and wet. She pulled at his shirt until he tugged it over his head. His chest was warm and scarred low on one side.
+
+He kissed the inside of her knee through her jeans. Then higher. Then he unbuttoned them and she lifted her hips to help, and he pressed his open mouth to her through her underwear, and she made a sound she had never made in this apartment.
+
+"Will."
+
+"I know."
+
+He pressed the heel of his hand against her and rocked it, slow, and she ground up into it without any shame left. Her thighs shook. She wound her fingers into his wet hair and held on. The pressure built low and tight until she could hear nothing but her own breathing and the rain.
+
+He stopped before she broke. On purpose. She could feel how much it cost him, the tremor in his arms, the hard line of him pressed against her calf.
+
+"Not on this couch," he said, rough. "Not the first time. Not in a rush before a six-thirty phone call."
+
+She lay back, panting, her body still humming. He rested his forehead on her knee. For a while they stayed like that. The radiator knocked downstairs. She pulled her jeans back up and he handed her his shirt instead of her own, and she put it on.
+
+He sat on the floor with his back against the couch. She sat behind him with her hands in his hair, and they listened to the foghorn come in off the river.
+
+"I'll take it to Ellison," he said eventually. "That's what I want. Sealed, in her office, before anybody outside that room hears the word clerk. It protects the case. It protects you."
+
+"I haven't read it," she said.
+
+"I know."
+
+"I want to read it first. Out loud. To you. In my bed, not her office." She tightened her fingers in his hair. "She wrote it to me."
+
+Will didn't answer right away. Out in the hall, his jacket hung on its hook with the sleeve zipped inside. Rain ran down the glass. He tipped his head back against her knee and looked up at her, and she could see him losing the argument and hating that he was losing it.`,
   choices: [
     { id: "scene8b", text: "Use the letter as leverage with Ellison", textHot: "Use the letter as leverage with Ellison" },
     { id: "scene8c", text: "Read the letter aloud to Will in bed", textHot: "Read the letter aloud to Will in bed" }

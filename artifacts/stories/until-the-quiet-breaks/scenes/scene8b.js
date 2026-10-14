@@ -51,59 +51,83 @@ Clara came into the kitchen and set her charcoal-stained hands on the table edge
 John's thumb stroked once at her pulse. "Choose while the ink can still smear. Smeared truth is still truer than silence."
 
 [player_name] drew a breath that tasted of wet boxwood and old coins and woodsmoke. The pad waited under her coat. The kitchen light held steady.`,
-  textHot: `Henry's kitchen table on Willow Lane smelled of woodsmoke and ink. The heat had ridden in [player_name]'s body all the way from the refused microphone to this pad. John was still unfinished against her nerves, like a held kiss with a crowbar in it.
+  textHot: `The match tin was still in [player_name]'s hand when John turned her around against the diner's steel prep counter. The pilot light hissed orange behind him. The napkin with the creditor's number on it was folded in her back pocket, and she could feel it there, a small hard square against the steel.
 
-She stood behind Henry's chair with John close at her back, his coat open, his chest to her spine. His hand rested at her hip under the hem of her sweater, warm and possessive. Wet boxwood pressed the glass. Rain needled the slate. The pad filled slowly.
+"You kept it," John said.
 
-"Write it plain," John said, loud enough for Henry. "Ice. The whiskey you called tea. Voss. Her yes at twenty. Ambition as the cover. Sign it."
+"I kept it."
 
-Henry wrote. His eyes flicked once to John's hand at [player_name]'s hip and away. When he slid the pad across, John read it with [player_name] still pressed against him. His jaw was tight. He set the paper down like a live wire.
+He kissed her anyway. Hard, the way he'd been wanting to since she walked back into his diner. His hands went to her hips and lifted her onto the counter, and the cold of the steel went straight through her jeans. She wrapped her legs around him. He was thirty-five and broad and warm, and she was thirty-five and done pretending she hadn't thought about this every night she'd been gone.
 
-"He wrote it," John said against her ear. "A knife without a battery. Notarize it at the county, with a seal and a clerk and Mae smelling smoke by morning. Or burn it after I've read it, and let the ash go down the diner sink. Either way you don't leave here with a prettier lie."
+His mouth moved down along her jaw. His hand slid under her sweater and his thumb circled her nipple through the lace, slow, and she arched into it with a gasp. Heat flooded down through her. She was wet already, and she rocked against him without meaning to, and he groaned into her hair.
 
-[player_name] ached from the walk and the danger and the unfinished heat of forcing truth into ink. John's thumb stroked the bare skin above her waistband. "We refused the mic," she told Henry, steadier than her pulse. "Ink doesn't unsay itself as easily as a deleted file. John has read every line. Now I choose. Notarize your statement at the county office, or burn it after this reading so Market Street gets no receipt."
+"Upstairs," she said.
 
-John bent his head, his voice for her alone. "County stamp, and I'll drive you through the rain with this paper under your coat, watch the seal hit, and have you in the truck before we're back on Willow. Burn it, and I'll read it aloud once more at the cracked counter, put fire in the sink, and take you upstairs while the ash washes down."
+"After." He pressed his forehead to hers, breathing hard. "After he writes it. I want to come back here with it done."
 
-Footsteps on the stairs. John's hand slid from her hip to her wrist.
+She slid off the counter. Her legs were unsteady. He steadied her with a hand on her elbow and then let go.
 
-Clara appeared with graphite on her fingers and a look that missed nothing. "He wrote it. If it gets notarized, I ride. If it burns, I watch. Decide. Not weather."
+They locked the blue door behind them and drove up the hill without talking. The wipers slapped. She kept her hand on the dash and watched the wet slate roofs go by, and let her pulse slow down on its own.
 
-[player_name] gripped the table edge. "I'm deciding whether Henry's handwriting becomes a stamped instrument or ash," she said. "Notarize it, or burn it after John reads it. No paper trail if we burn. A full trail if we stamp."
+Henry was at his kitchen table on Willow Lane with a cup of tea gone cold and a crossword he wasn't doing. He looked up when they came in and didn't bother asking why.
 
-"Either way," John said. "I won't love you less." The rest stayed in the press of his thumb at her pulse, a promise for later and a locked door.
+[player_name] took the napkin out of her pocket and unfolded it on the table in front of him. A phone number in blue ballpoint, the ink bled a little from the damp. Voss's number. The man Henry had owed money to fifteen years ago.
 
-A freight horn complained. Coffee drifted from John's thermos. Wet boxwood scratched the sash. Henry's hands lay empty.
+"He's still answering it," she said. "I called this afternoon and hung up when he picked up."
 
-"If I notarize," [player_name] said, "you stay angry and present through the clerk's window. If I burn it, you don't soften the match. You help me put fire in the sink where the cover story learned to sound polite."
+Henry went white.
 
-"County seal or diner ash," John said. "Both muddy. Both honest."
+"I'm not going to call him back," she said. "Not tonight. But I'm keeping this until you write it down. Everything. In your own hand, with your name at the bottom."
 
-Henry's voice cracked. "Burning looks like another cover—"
+John took a yellow legal pad from the drawer by the phone, where it had lived for thirty years, and set it in front of his uncle with a pen on top. Then he stepped back against the counter and folded his arms.
 
-"You don't get to name her cover," John said, not looking at him. Looking at [player_name]. "You get to watch her choose what your hand costs."
+Henry picked up the pen. He held it a long time.
 
-[player_name] tasted copper and wet boxwood and ink. Rain sheeted Willow Lane. Clara waited. The pad waited under [player_name]'s palm like a second pulse.
+"No microphones," he said.
 
-"Say it before the ink skins over," John said. "I rebuilt the diner around a wound. I can survive a seal. I can survive ash. What I can't survive is another Shaw silence dressed as strategy."
+"No microphones," [player_name] said. "Just ink."
 
-She laughed once, wrecked. "Notarizing isn't cruelty for sport. Burning isn't covering it up. Both hurt."
+He wrote. It took twenty minutes. The pen scratched. Rain ticked on the slate. The mantel clock in the front room ticked louder. Once he stopped and pressed the heel of his hand to his eyes, and nobody said anything, and after a while he went on.
 
-Clara's eyes moved from the pad to Henry and back. "I ride for the seal or I watch the ash," she repeated. "Uncle doesn't get to tell either story."
+When he was done he signed it, dated it, and slid the pad across the table without looking up.
 
-[player_name] faced the pad. "Ash isn't a cover if John has already read every line into his bones," she told the room. "A county seal isn't cruelty if it stops tomorrow's weather. Say the cost once more, Henry, while I still have your ink in my hand."
+John read it standing. [player_name] watched his face. She watched him reach the part about the pond and the drinking and stop, and read that paragraph again, and then go on. She watched him reach the part with her name in it, the part where Henry had asked a twenty-year-old girl to leave town and she had said yes, and his eyes came up to hers over the page for one second and went back down.
 
-Henry's voice roughened. "Ice. Debt. Voss. Your yes. My ask. Ambition as costume. I wrote it. Stamp it or burn it. Just stop looking at me like the pen can unsay the years."
+He set the pad on the table. His hand was flat on it, as if it might blow away.
 
-"Choose," John said. "Before the ink skins. County seal, or ash down the drain."
+"It's all there," he said. His voice was rough.
 
-Freight complained. The mantel clock in the other room ticked as if it wanted a vote and would not get one.
+Footsteps on the back stairs. Clara came into the kitchen with charcoal on her fingers and stopped when she saw the pad.
 
-"Notarizing means the clerk sees my face and yours and Clara's when Henry's hand becomes permanent," [player_name] said. "Burning means the diner sink takes the receipt after you've already kept every line. Either way, I'm done inventing weather."
+"He wrote it?"
 
-John's laugh was low. "Then feed one hunger before the ink finishes pretending it's a grocery list."
+"He wrote it," [player_name] said.
 
-[player_name] drew a breath that tasted of rain and old coins and woodsmoke and the man beside her. Later there would be the truck cab or the flat upstairs, and his hands, and no one watching. The kitchen light held steady.`,
+Clara came around the table and read it over John's arm. She didn't say anything for a long time. When she straightened up her face was blotchy, and she wiped it with the back of her wrist and left a gray smudge.
+
+"Now what," she said.
+
+"Now it goes to the county office in the morning," [player_name] said. "Notarized. Stamped. A copy in the courthouse where nobody can lose it."
+
+"No," John said.
+
+They both looked at him.
+
+"I've read it." He put his hand back on the pad. "I know what it says. Every line. Clara knows. You know. If it goes to the county, whoever's at the clerk's window reads it before the stamp's dry, and by noon it's at every table in my diner. I don't want my father's last day served up with the eggs." He looked at [player_name]. "I want to put it in the sink at the diner and burn it, and know it's ours. That's what I want."
+
+"Burning it looks like another cover-up," Henry said quietly.
+
+"You don't get a vote," John said, without looking at him.
+
+[player_name] looked at the pad under John's hand. She thought about fifteen years of a story nobody could check. She thought about how easily a thing with no paper could turn back into a rumor, and then into a lie, and then into the truth everybody in town just knew.
+
+"I want it stamped," she said. "I want it somewhere it can't be tidied away. Not by Henry. Not by me, ten years from now, when I start telling myself it wasn't that bad."
+
+John's jaw tightened. He didn't move his hand.
+
+Clara stood between them with her arms crossed, looking from one to the other, saying nothing.
+
+The rain picked up. The napkin with Voss's number still lay on the table beside the pad. [player_name] reached over and folded it in half, and in half again, and held it in her fist, and waited for John to lift his hand.`,
   choices: [
     { id: "scene9a", text: "Notarize Henry's statement at the county office", textHot: "Notarize it wet in the rain — seal then take him in the truck" },
     { id: "scene9e", text: "Burn the statement after John reads it — no paper trail", textHot: "Burn it after he reads — ash in the sink, then upstairs" }

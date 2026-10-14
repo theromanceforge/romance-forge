@@ -53,47 +53,79 @@ John's hand stayed on her wrist. Henry waited. Clara waited. Rain sheeted Willow
 "Choose," John said. Coffee on his breath even here. "I'll stand with either one. I won't decide it for you later."
 
 [player_name] drew a breath that tasted of wet boxwood and old coins and woodsmoke. The red light blinked. The mantel clock held steady.`,
-  textHot: `Henry's living room on Willow Lane smelled of woodsmoke and confession. The heat had followed [player_name] all the way up the hill from the diner's cracked counter, where John's mouth kept starting sentences her body still wanted finished.
+  textHot: `John parked the truck at the bottom of Henry's drive and killed the engine. Rain drummed on the cab roof. Up the hill, one lamp burned in the front room on Willow Lane.
 
-She stood near the mantel with her phone face-up on the glass weight, the red recording light blinking like a second pulse. Henry's voice was already trapped. John stood close behind her, coat open, his chest to her back. His hand rested at her hip over her sweater, steady and warm. Wet boxwood pressed the glass. Rain needled the slate.
+They stayed in the truck. The fire from the diner had come up the hill with them. [player_name] could still feel the apron string wound around her knuckle, the way he'd leaned in when she pulled.
 
-"Say it again," John said, loud enough for Henry. "For the recording. The ice. The whiskey you called tea. Voss. Her yes at twenty. Ambition as the cover. My grief as a season you tidied away."
+"Before we go in," John said.
 
-Henry's throat worked. His eyes flicked to John's hand at [player_name]'s hip and away. "Your father went through the ice because I drank. Voss circled. I asked [player_name] to leave. She said yes. The cover held until Clara found papers. I'm saying this into her phone because she asked me to stop turning winter into weather."
+He didn't finish. He reached across the bench seat, took her face in one hand, and kissed her.
 
-[player_name] still felt the unfinished answers from the counter. John's thumb stayed at her hip, slow and steady. "I recorded you," she told Henry, steadier than her pulse. "Not for a museum. For a blade that doesn't forget. Now I choose. Release it to John and Clara only, and let the family keep it. Or hold it as insurance and make you say it live, with the file sealed in case you invent weather tomorrow."
+It wasn't gentle. It was the kiss he'd been holding since the counter, hard and hungry, his mouth opening hers. She grabbed his collar and dragged him closer. The gearshift dug into her knee and she didn't care. He was thirty-five, she was thirty-five, and fifteen years of not touching him came up through her all at once.
 
-John bent his head to her ear. "Release it to us," he murmured, too low for Henry, "and I'll play it once for family and lock it. Hold it and speak live, and I'll stand next to you while he does. Either way, the truth leaves this room tonight."
+His hand slid under her sweater and spread across her stomach, warm and rough from the grill. Her muscles jumped under his palm. He moved it higher and his thumb brushed the underside of her breast through her bra, and her breath caught. Heat poured down through her belly and pooled between her legs. She shifted on the seat, pressing her thighs together, and he felt it and made a low sound against her mouth.
 
-Footsteps on the stairs. John's hand left her hip and found her wrist instead. Clara appeared in the doorway with graphite on her fingers and a look that missed nothing. "Is that still on?" she asked. "Live or file. Not weather. And Uncle, stop looking at the floor like it'll answer for you."
+"After," he said, breathing hard, forehead to hers. "I want all of you after. Not in a truck in his driveway."
 
-Henry flinched. [player_name] gripped the mantel edge. "I'm deciding whether the confession goes into your hands as family property tonight," she told the room, "or stays sealed while we make Henry say it again without a red light to hide behind."
+"After," she said. Her whole body ached at the word.
 
-John's thumb pressed her pulse. "Choose," he said quietly. "Release the file to us, or hold it and speak live. Either way you leave this room with the truth. Standing here inventing a third option is the only cowardice left on Willow."
+He took his hand back slowly, and it cost him. She could see it in his jaw. They sat there a minute with the windows fogged, letting their breathing come down. The rain eased to a patter.
 
-A neighbor's wind chime clattered and went still. The cracked stool leaned across town. Wet boxwood scratched the porch rail. Henry's hands stayed empty.
+They got out and walked up the drive. Wet boxwood brushed her coat. The front door stuck, the way every door in this town seemed to, and John put his shoulder to it.
 
-"If I release it," she said, "you don't soften the walk to the blue door. You stay angry and present while we decide what Mae hears. If I hold it and speak live, you help me put every raw sentence into this air before Henry invents a quieter morning. And the file stays locked insurance, not a museum."
+Henry was in his armchair by the cold fireplace with a glass of something brown he hadn't touched. He looked older than he had at noon. He didn't stand up.
 
-"Either way," John promised. "I won't love you less." He did not say the rest aloud. He did not need to. She could feel it in the way he stood, close and patient, holding himself back for later and somewhere private.
+"You came back," he said.
 
-Clara folded her arms, a charcoal smudge on her wrist like a signature. "Decide. Now. I found the papers. I get an audience or a copy before the clock finishes being cruel."
+"We came for the rest of it," [player_name] said. She took out her phone, opened the voice recorder, and set it face-up on the glass paperweight on the mantel. She pressed the red button. The timer started at zero. "From the start. Out loud."
 
-Henry's voice cracked. "Insurance is fear—"
+Henry looked at the phone. Then at John. "John—"
 
-"You don't get to name her fear," John said, not looking at him. Looking at [player_name]. "You get to sit with the red light and wait."
+"Talk to the phone," John said. He stood at her shoulder, close but not touching her. "I've heard enough of you talking to me."
 
-[player_name] tasted copper and wet boxwood and coffee. Rain sheeted Willow Lane. Henry's name trembled in the woodsmoke. John's hand stayed on her wrist, warm and marked, refusing to steer, refusing to leave.
+Henry set the glass down. His hands were shaking. "Fifteen years ago, in January, your father and I went out on the pond. I'd been drinking since lunch. I told him the ice was fine. It wasn't." He stopped. Started again. "I owed money to a man named Voss. A lot of it. Gambling. When your father died, Voss came around, and I was afraid if anybody looked at that night too closely, they'd find the debt, and the drinking, and the rest of it would come apart."
 
-"I rebuilt that diner around a wound," John said. "I can survive a file in Clara's hands. I can survive hearing it live without a spare key. What I can't survive is watching you choose something softer because you think I'm too fragile for the truth. Don't invent a road where nobody gets muddy."
+"And me?" [player_name] said.
 
-[player_name] laughed once, wrecked. She covered John's hand with hers and faced Henry and Clara. "Releasing it to family isn't covering it up," she said. "It's choosing who hears first. Holding it and speaking live isn't cruelty for sport. It's refusing another decade of practiced belief, with my mouth instead of my pocket. Both hurt."
+"I asked you to leave town." Henry didn't look at her. "You were twenty. I told you it would protect John. I told everybody you'd gone off for a bigger life. You said yes, and I let the whole town believe it."
 
-The recording timer climbed. Clara's eyes did not leave the phone. Henry's hands stayed empty. John's thumb stroked once at [player_name]'s pulse.
+The timer read four minutes and twelve seconds.
 
-He leaned close, the red light painting a thin line across her knuckles. "I waited fifteen years for a train that might bring you back," he said. "I can wait two more minutes for you. Not for another Shaw silence dressed as strategy."
+John's hands had closed into fists at his sides. He didn't move toward his uncle. He just stood there and breathed.
 
-Later there would be a locked door, his hands, and no audience. [player_name] drew a breath that tasted of rain and old coins and woodsmoke and the man beside her. The mantel clock held steady.`,
+Footsteps on the stairs. Clara came down slowly, in socks, with charcoal on her fingers. She stopped on the bottom step and looked at the phone on the mantel.
+
+"Is that recording?" she asked.
+
+"Yes," [player_name] said.
+
+"Good." Clara came into the room and stood by the window with her arms folded. "Then I want a copy. Tonight. John and me, nobody else. I found those papers in a box in the attic, and I've spent a month wondering if I was crazy. I'm not doing that again. I want it in my hand where nobody can tidy it away."
+
+Henry flinched.
+
+John shook his head. "No copies yet," he said. He kept his eyes on [player_name], not his sister. "Hold onto it. Lock it somewhere. Then make him sit at the kitchen table tomorrow with all of us and say every word again with no phone on the table. If the recording's out there, he'll treat it like he's done. Like it's said and finished. I want him to keep having to say it."
+
+"That's cruel," Henry said quietly.
+
+"It's honest," John said. "You can sit with it."
+
+[player_name] looked at the phone. The red dot kept blinking. Clara's face was set and pale, and [player_name] knew that look. It was the look of someone who'd been lied to by every adult she trusted and wanted one thing she could hold.
+
+John wanted the hard way. He wanted his uncle on the hook every morning. [player_name] understood it. Part of her wanted it too.
+
+But Clara was right there, twenty-one years old and done waiting, holding out her hand for the truth like it was owed to her. It was owed to her.
+
+"I hear you," [player_name] said to John.
+
+"But," he said.
+
+"But she's the one who found it."
+
+John looked at his sister for a long moment. His jaw worked. He didn't argue, and he didn't agree. He looked back at [player_name] like he was trusting her with the one thing he'd never trusted anyone with.
+
+The timer read six minutes and three seconds. Rain needled the slate roof. The mantel clock ticked over Henry's bowed head.
+
+[player_name] picked up the phone. Her thumb hovered over the red button.`,
   choices: [
     { id: "scene9a", text: "Release the recording to John and Clara only", textHot: "Release the file to kin — then let him take you shaking" },
     { id: "scene9b", text: "Hold the recording as insurance — speak live instead", textHot: "Hold insurance — speak live wet, spare key sealed" }

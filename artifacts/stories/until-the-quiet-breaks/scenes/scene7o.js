@@ -69,57 +69,93 @@ Wet boxwood scraped the window in a gust. Woodsmoke thickened near the ceiling. 
 [player_name] drew a breath that tasted of cedar and rain and old coins. Some women offered their sisters blankets. She was offering a knife.
 
 The mantel clock struck. Clara waited. The front door held its tongue.`,
-  textHot: `Willow Lane's front room held woodsmoke like a held breath. Clara sat on the rug with her sketchbook open, as if charcoal could armor a throat.
+  textHot: `Willow Lane's front room smelled of woodsmoke and lemon oil. Clara sat cross-legged on the rug with her sketchbook open on her knees, drawing the same hard circle over and over in charcoal.
 
-[player_name] had chosen to prepare Clara instead of searching Henry's desk again.
+Rain ticked on the windows. The mantel clock ticked louder. Henry was out on one of his errands, and nobody believed it was an errand.
 
-Rain needled the windows. The mantel clock ticked. The house smelled of lemon-oil guilt trying to pass as cedar.
+[player_name] stood by the cold fireplace with her coat still on. Her body hadn't caught up with the plan. Every time she thought about John reading that letter on Market Street, she felt him: the set of his jaw, his wet coat, his hands. She pushed it down. This hour was for Clara.
 
-The choice did nothing to quiet her body. Preparing meant saying John's name, and saying his name meant imagining him: rain on his coat, fury in his jaw, his hands. She kept that heat folded away behind her ribs, where it belonged in this room.
+"He won't come in soft," [player_name] said.
 
-"He won't arrive soft," [player_name] said.
+"I know how my brother comes in." Clara didn't look up. "He's been angry about this for fifteen years and didn't know it. Now he knows."
 
-Clara sketched a hard circle. "Soft is Uncle's drug. John arrives like a man who rebuilt a diner around a wound and then found out the foundation was a lie."
+"He might aim it at Henry. He might aim it at me. He might aim some of it at you, for digging the papers out."
 
-"When he walks in, he may aim his rage at Henry, at me, or at you for hunting the papers. You're not a child in the blast seat. You're a witness. Speak so you don't become furniture. Hold still so you don't become a shield. Own the hunt."
+"Let him." Clara turned a page. "I'm twenty-one. I found them, I read them, and I'm not sorry. I'm not going to sit in the corner while you two decide what I'm allowed to know."
 
-Clara looked up, her eyes bright with Shaw anger. "And you? Going to stand in the truth first, or just make up with him in the hallway and hope I don't notice?"
+"Good," [player_name] said. "Then don't. When he starts yelling, say what you found. Say it plainly. Don't let him turn you into the kid sister he has to protect."
 
-"Truth first," [player_name] said. "Whatever John and I do after is ours, and it happens somewhere else. I won't use you as an excuse to go gentle. Gentle drowned this family."
+Clara finally looked up. Her eyes were the same dark grey as John's. "Fine. Now you."
 
-Clara closed the sketchbook on one finger. "Promises, then. The real prep. Your shoulders said two shapes before your mouth caught up."
+"Me what?"
 
-[player_name] paced around the cracked floorboard, her coat hem damp. "I can promise I won't abandon this family again. I'll stay. No ticket, no ambition costume, no silence dressed as protection. Forever, even knowing forever was Henry's sedative. Or I can promise only honesty. No smoothing things over, no vanishing, no invented errands. And no promise of permanence I might break if loving John and surviving Somerton pull in different directions."
+"You left once." Clara set the charcoal down. "You left, and nobody told me why, and I was told for years you wanted a bigger life. So before he walks through that door, I want something from you." She said it flat, like an order at the diner counter. "Promise me you're staying. Not for a week. For good."
 
-"Staying versus honesty," Clara said. "Loyalty theater versus accuracy. John will ask for forever with his eyes while his mouth asks for space. Don't make me the reason you lie beautifully."
+The clock ticked. Wet boxwood scraped the glass.
 
-[player_name] crouched so they were eye level, close enough to smell graphite and tea and the rain still in both their hair. "If I swear I won't abandon you, you hold me to the table when fear buys tickets. If I swear only honesty, you hold me to my word when fear offers forever as the softer gift. Either cut lands on you. So which one do you want me to stay for when he comes up this hill?"
+[player_name] wanted to say yes. She could feel how easy it would be. It was the warm answer, the one that would make Clara's shoulders come down.
 
-Clara's throat worked. Young. Ancient. "I want the promise you can keep. I also want not to wake up alone in this museum again. Those wants fight. Your job isn't to make them pretty. Your job is to pick a spine and hand it to me before the door opens."
+"I'll promise to tell you the truth," she said instead. "Every time. Even when it's bad. Even if the truth is that I'm scared and looking at train times."
 
-[player_name]'s laugh broke. "I left at twenty thinking quiet would protect him. It protected a cover. I won't use you to invent a prettier quiet. Whatever I swear, I swear it knowing exactly how much I love him. If I pretend I don't, the promise turns into Henry."
+"That's not what I asked for."
 
-"Good," Clara whispered. "Say it before tires hit the gravel. Before Uncle's errands end. Before John's rage makes us both reach for soft words because soft feels like shelter. Shelter starved us."
+"I know."
 
-[player_name] stood again. "When he reaches for me," she said bluntly, "or when he doesn't, it doesn't mean I forgot the papers. And you don't have to be in the room for it."
+"Henry said forever all the time," Clara said. "Forever, always, nothing to worry about. Every word of it was a lie. So I get why you don't want to say it." She picked the charcoal back up and pressed it so hard it snapped. "I still want you to say it."
 
-Clara grimaced, then nodded. "Thank you for not making it poetry. Poetry is how Market Street digests scandal. I prefer nouns."
+Headlights swung across the front window. Gravel cracked under tires. Both of them went still.
 
-[player_name] stopped close enough to touch Clara's sleeve and did not. A promise to stay would mean going to John later with family sworn around them like a second ring. A promise of honesty would mean going to him, or not, without using permanence to hide her fear. Only one refused to echo Henry.
+"That's his truck," Clara said. She stood, tucking the sketchbook under her arm. "I'm going to make tea in the kitchen. I'm not watching whatever happens in that hallway. Call me when he's done shouting at the walls."
 
-"I can already feel him in the doorway," she admitted. "Rain on him. The letter still cutting his mouth from the inside. If I promise to stay, I promise to meet that doorway again and again. If I promise honesty, I promise to tell him when staying becomes a costume. Which one do you want in the room before he arrives?"
+She went down the back hall. [player_name] heard the kitchen door swing shut and, a moment later, water running into the kettle.
 
-Clara hugged the sketchbook harder. "Pick. I'm full of tea and out of patience with uncles. Urgency is a gift. Spend it."
+Out front, the truck door slammed. Boots on the porch steps, fast. The blue light of the porch bulb went dark as a shape crossed it. The front door stuck the way it always did, and then it banged open hard enough to rattle the coat hooks.
 
-They stood. The porch boards creaked under them. Woodsmoke thickened. Wet boxwood scraped the glass. [player_name] tasted copper and cedar and refused to settle for an easy answer on principle.
+John came in wet. Rain dripped off his hair and the shoulders of his canvas coat. He was thirty-five, the same as she was, and he looked like he'd aged five years on the drive up the hill. The letter was folded in his fist.
 
-Later there would be John. Whichever promise she made now would be in that room with them too. She held the thought a moment longer and then put it away. Clara deserved her whole attention.
+"Where is he," John said.
 
-"Clock," Clara said.
+"Out."
 
-"I hear it." The mantel clock struck. The front door held its tongue. Clara's charcoal-dark eyes did not blink, and [player_name] did not blink back.
+"Of course he is." He threw the letter on the hall table. His chest was heaving. "Fifteen years. You let me think you just left. You let me hate you for wanting a bigger life."
 
-"I'm picking," she said. The words felt like stepping onto ice that might hold.`,
+"I know."
+
+"Don't say you know." He came at her. Not to hurt. He stopped a foot away, close enough that she could smell rain and fryer oil and him. "Say something else."
+
+She grabbed his coat and pulled his mouth down to hers.
+
+He made a sound against her lips, rough and furious, and kissed her back hard. He walked her backward until the wallpaper was at her shoulders. His hands were cold and shaking. One of them went to her face. The other went straight under her sweater and spread across the bare small of her back, and she gasped into his mouth at the cold of it.
+
+Heat came up through her like a struck match. Her nipples went tight against her bra. She pushed her hips off the wall into his, and he was hard, and he groaned and pinned her there with his whole body. Fifteen years of wanting this, and her body remembered every second of it.
+
+"I'm still angry," he said against her mouth.
+
+"Be angry."
+
+His mouth moved down along her jaw. His thumb dragged across the underside of her breast, slow, and she arched into it. Her knees went loose. She was wet already, aching, rocking against his thigh where he'd pushed it between hers. She dug her fingers into his shoulders through the wet canvas and held on.
+
+He stopped. Breathing hard, forehead pressed to hers, his hand still flat on her ribs.
+
+"Not here," he said. "Not in his house. Not like this, with me this angry. I want to be able to look at you after."
+
+She nodded. She couldn't talk yet. He stepped back and she slid down the wall an inch before her legs caught her.
+
+For a minute they just stood in the hall and breathed. The rain kept on. The coat hooks had stopped rattling. John picked up the letter from the hall table, smoothed it flat with his palm, and put it in his coat pocket. He pushed his wet hair back with both hands.
+
+[player_name] straightened her sweater. Her face was hot. Her pulse was still too fast, and she let it slow on its own.
+
+In the kitchen, the kettle started to whistle and then cut off.
+
+Clara appeared in the doorway at the end of the hall with three mugs hooked on her fingers. She took one look at their faces, raised an eyebrow, and didn't say a word about it. "Tea," she said. "Then shouting."
+
+John took a mug. "Clara."
+
+"I found the papers," Clara said. "I'm not sorry. You can yell at me after." She turned to [player_name] and held out the last mug, and didn't let go of it when [player_name] took hold. "And you were about to promise me something before he got here."
+
+John looked at [player_name]. So did Clara. The clock in the front room struck the half hour.
+
+[player_name] held the warm mug in both hands and opened her mouth.`,
   choices: [
     { id: "scene8m", text: "Swear stay — refuse abandon, family as vow", textHot: "Swear stay — no ticket, keep aching inside the vow" },
     { id: "scene8o", text: "Swear honesty only — refuse forever's sedative", textHot: "Swear honesty only — no forever, still wet for truth" }

@@ -4,13 +4,13 @@ export default {
   title: "Read Aloud",
   text: `Rain needled the warehouse glass after midnight, a thin metallic hiss that made [player_name]'s bedroom feel smaller than grief and larger than any interrogation room Will had ever walked her through. The cream envelope lay open on the pillow between them, Renny's looping script facing up: For [player_name] — only if. The desk lamp Will had dragged in from the hallway threw a yellow circle that made the paper look carved.
 
-Precinct coffee cooled on the nightstand in a chipped mug. Will's notebook sat closed on the floor beside his boots, as if even paper knew this room wasn't for timestamps yet. He lay on his side facing her, shirt unbuttoned at the throat, the scar through his left eyebrow catching the lamp. His eyes were bloodshot and careful. His charm was banked so low it was almost tenderness.
+Precinct coffee cooled on the nightstand in a chipped mug. Will's notebook sat closed on the floor beside his boots, as if even paper knew this room wasn't for timestamps yet. He lay on his side facing her, shirt unbuttoned at the collar, the scar through his left eyebrow catching the lamp. His eyes were bloodshot and careful. His charm was banked so low it was close to tenderness.
 
-When Captain Ellison had almost named his old partner two nights ago, Will had touched his ribs like a man checking a bruise that never yellowed. He didn't explain now. His badge was on the dresser. He was here as a man who'd asked permission before he found what [player_name] kept, and as a detective who wouldn't invent a corpse because cream paper was dramatic.
+When Captain Ellison had nearly named his old partner two nights ago, Will had touched his ribs like a man checking a bruise that never yellowed. He didn't explain now. His badge was on the dresser. He was here as a man who'd asked permission before he found what [player_name] kept, and as a detective who wouldn't invent a corpse because cream paper was dramatic.
 
-"Read it," Will said quietly. Not a command. "Aloud. In your voice. I already saw the words when I found the envelope. I need to hear where your throat catches, so I know which sentences are evidence and which are grief wearing evidence's clothes." [player_name]'s throat worked. Renny had been a teenager when she vanished. Seven years of absence folded into a vanilla ghost, a silver charm bracelet missing one piece upstairs, and this letter, dated three days before the pier festival.
+"Read it," Will said quietly. Not a command. "Aloud. In your voice. I already saw the words when I found the envelope. I need to hear where your voice catches, so I know which sentences are evidence and which are grief wearing evidence's clothes." [player_name] swallowed. Renny had been a teenager when she vanished. Seven years of absence folded into a vanilla ghost, a silver charm bracelet missing one piece upstairs, and this letter, dated three days before the pier festival.
 
-Dr. Lila Cho's remains upriver still waited in careful language: an age range that could fit; a charm that could match; lab ID pending. Pending meant pending, whatever the bones looked like. The letter might not care about science.
+Dr. Lila Cho's remains upriver still waited in careful language: an age range that could fit; a charm that could match; lab ID pending. Pending was pending, whatever the bones looked like. The letter might not care about science.
 
 Attraction hummed under the lamp heat anyway: Will's knuckles pale against the pillowcase, the tired set of his mouth, the badge on the dresser.
 
@@ -20,31 +20,27 @@ Will went very still. His name, written years before he knocked on [player_name]
 
 "A second victim," he said finally, soft. "Renny thought she saw another girl moved. That isn't an ID on our remains. That's a sister hunting a chain while she still had breath. We don't collapse them. Cho still says pending. Keep reading if there's more. Stop if you need my hand instead of my notebook." [player_name] kept reading.
 
-The last lines were smaller, tighter: plate numbers, a dock latch, a fear that sounded older than sixteen. Tell [player_name] I knew she saw Owen on the pier night. Tell her keeping it was love and also a mistake. Tell her silence is worse. The page trembled. Or her hands did. She finished on a breath that sounded like a sob trying to wear adult grammar. Will didn't reach for the notebook.
+The last lines were smaller, tighter: plate numbers, a dock latch, a fear that sounded older than sixteen. Tell [player_name] I knew she saw Owen on the pier night. Tell her keeping it was love and also a mistake. Tell her silence is worse. The page shook in her hands. She finished on a breath that sounded like a sob trying to wear adult grammar. Will didn't reach for the notebook.
 
 He reached for her wrist and held her pulse the way he held chain of custody: careful, claiming, not courtroom yet. "You did it," he murmured. "Her voice is in the room. Ellison doesn't own it yet. The press doesn't. I don't. You spoke it. That matters more than any seal." A foghorn rolled inland from the pier district, low and lonely, and she felt it through the bedframe.
 
 Chain-link rattled in the alley wind. Inside, the lamp hummed. Will had watched her mouth shape Renny's words without stealing them. The bed smelled like rain and burnt coffee and a secret finally spoken aloud.
 
-"Two doors from this bed," Will said, voice low. His thumb stroked once across her pulse and stopped—inventory, not seduction, though the line between them had thinned to weather.
+Will didn't let go of her wrist. [player_name] folded the page along its old crease and set it face-up on the nightstand, next to the cold coffee.
 
-"A hospital-dawn future: we walk this letter into the case as living truth, stay in Harborwick's fluorescent weather together, and face Cho's answer side by side, whether it names Renny or spares her. We build something that isn't only the investigation. Or a pier-dawn choice: we take what we know to the water where she vanished, and you decide whether leaving this city is the only way hope survives, or whether staying means learning to breathe pier salt without choking."
+"Here's what I want," Will said. He said it plainly, so she'd know exactly where he stood. "At six, I drive that letter to the precinct and log it myself, with you standing next to me. Then I sit with you in the hospital family room when Cho calls with her answer, whatever it is. And a year from now I'm still in this city, and so are you." He paused. "That's me asking you to stay."
 
-He didn't smile. "Either way, the letter isn't a pocket secret anymore. Either way, I heard your sister name me before I'd earned it. I won't pretend that doesn't wreck me. I won't pretend it makes those remains hers." [player_name] stared at Renny's handwriting until the initials blurred, then at Will's scar, at the silence in his shoulders, at the badge on the dresser catching yellow light like a second, uglier charm.
+[player_name] looked at the window. The fog had come in thick off the water. Two miles that way was the end of the pier, where the festival stage had stood seven years ago.
 
-A hospital dawn meant betting that love and the case could share fluorescent mornings without one devouring the other. Will wounded or whole, Cho calling, Owen's name still a live wire. A pier dawn meant standing where the festival fog had swallowed a sister and deciding whether Harborwick was a city to leave or one to keep watching.
+"I want to go to the water first," she said. "Before the precinct. Before anybody logs anything. I want to stand out there at sunrise with what I know now and find out if I can still breathe there." Her voice hardened. "And if I can't, I don't know if I'm staying."
 
-Rain hit the glass harder. Will shifted closer, his knees almost bracketing hers under the sheet, soap and salt in the space between breaths. He didn't take the letter from her hands.
+Will was quiet for a long time. "I'll drive you to the pier if that's what you want," he said finally. "I'll hate every block of it." He looked at the ceiling. "I've watched people leave this city to save themselves. It worked for some of them. I just don't want to be what you leave behind."
 
-"I've buried things," he said, flat enough to cut. "I'm allergic to watching you bury this now that it has a voice. That isn't the same as saying you owe the city every vowel tomorrow morning. You owe Renny the honesty you just spoke. You owe yourself a decision about whether I'm part of the dawn that comes after."
+The radiator knocked again. Rain hit the glass harder, then eased off. Somewhere below, a car door shut and an engine turned over and pulled away down the wet street.
 
-[player_name] set the letter face-up on the nightstand. She thought of Ellison's tablet light, of Warehouse C and clerk M.H., of Owen's too-calm mornings, of a teenager who'd researched cold-case detectives while she still had breath. The letter's only if had happened: something had gone wrong, Owen was still explaining, and [player_name] had finally stopped explaining with him.
+She was tired in her bones, and wide awake everywhere else. Will was a grown man in his mid-thirties lying an arm's length from her in her own bed, and she could feel the heat coming off him through the sheet.
 
-"I can love you in a hospital hallway," Will added, softer, almost wrecked. "I can respect you if you walk the pier and choose a bus out of Harborwick. I can't do both kinds of careful in the same breath. Choose the dawn. I'll walk it."
-
-The radiator knocked again. Fog pressed the glass. Reading it aloud hadn't ended the kept secret. It had opened the next door.
-
-Will's mouth was an inch from hers, unfinished. "I'll walk either," he said, forehead nearly touching hers. "I won't walk a third, where we pretend reading this aloud finished the wanting." [player_name]'s hand shook on the blanket.`,
+He shifted closer. His hand moved from her wrist to her hip under the blanket and rested there, warm and heavy. His mouth was an inch from hers. "Tell me in the morning," he said. "Tonight, just stay where I can feel you." [player_name]'s hand shook on the blanket.`,
   textHot: `Rain needled the warehouse glass after midnight, and the air between [player_name] and Will was already too warm. The cream letter lay open on the pillow between them, the loops facing up. The desk lamp threw yellow across Will's scar, his unbuttoned throat, the hard line of restraint in his eyes.
 
 His badge was on the dresser, his notebook on the floor. Will lay facing her, knees bracketing hers under the sheet, soap and salt in every breath.

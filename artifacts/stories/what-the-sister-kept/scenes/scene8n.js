@@ -63,7 +63,7 @@ The door snicked shut. Will had [player_name] against the filing cabinet before 
 
 "Build a future, and I walk you out of this room smelling like you, lying only about how hard I got when you defended me. Then I take you in the first empty office after, like gratitude with teeth, my palm over your mouth." He pushed his hand into her jeans, under cotton. She was soaked. Two fingers slid into her without preamble.
 
-"[player_name]—Jesus—they'll come back—" "Then come quiet," Will murmured, pumping slow, filthy, precise, thumb on her clit in tight circles that made her knees buckle. "Hope and dread do not get a review pass. Your kept secret presses—trial volume does not respect fed silences; future soft buys rebuild and costs the sharper justice." He curled his fingers until her hips jerked.
+"[player_name]—Jesus—they'll come back—" "Then come quiet," Will murmured, pumping slow, filthy, precise, thumb on her clit in tight circles that made her knees buckle. "Nobody in that room gets to grade this part. Whatever you tell them when they come back, I'll stand behind it." He curled his fingers until her hips jerked.
 
 A third finger stretched her. She bit his shoulder through his shirt to stay silent for the hall. "Pick while you clench around the detective Internal wanted to muzzle for loving a witness," he breathed. He kissed her hard enough to bruise, then eased his fingers out, painted her lower lip once, and sucked his own knuckles clean as footsteps came back.
 

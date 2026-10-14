@@ -2,47 +2,65 @@ export default {
   id: "scene5e",
   layer: 5,
   title: "The Unfinished Kiss",
-  text: `The rain didn't ask permission. It sheeted Harborwick's pier into black glass and pushed [player_name] the last inch into Will's mouth, as if the weather itself had grown tired of almost.
+  text: `The rain didn't ask permission. It sheeted the pier into black glass and pushed [player_name] the last inch into Will's mouth.
 
-His lips were cold and then not. Coffee and salt. The scar through his eyebrow brushed her forehead when he angled down, his coat dark with water, the charm collapsing into something rawer than a smile. A foghorn called from across the channel. Chain-link shivered. Somewhere inland a warehouse door slammed like a gavel.
+His lips were cold and then they weren't. Coffee and salt. The scar through his eyebrow brushed her forehead when he bent his head, his coat heavy with water. A foghorn called from across the channel. The chain-link fence shivered in the wind. Somewhere inland a warehouse door slammed.
 
-Will made a sound against her mouth that wasn't a joke. His hand found the back of her neck, careful as evidence handling, then not careful at all. The kiss deepened past procedure. The crime-scene tape lived only in memory between them, but [player_name] felt the line anyway: witness and badge, on the same soaked boards.
+Will made a low sound against her mouth that wasn't a joke. His hand found the back of her neck, careful at first, the way he handled evidence. Then not careful at all. The yellow crime-scene tape had come down two days ago, but she could still see where it had hung, a strip of torn plastic snagged on a bolt beside them. Witness and detective, on the same soaked boards.
 
-"Fuck," Will breathed against her lips, the velvet scraped down to gravel. "Ellison is going to—"
+"Hell," Will breathed against her lips. "Ellison is going to—"
 
-"Don't say her name," [player_name] said, and kissed him again to shut the captain out of the rain.
+"Don't say her name," [player_name] said, and kissed him again.
 
-He laughed once into her mouth—dangerous, almost tender—and walked her back until the ferry-slip rail pressed her spine. Rain ran into her collar. His thigh slotted against hers through wet denim and coat. Attraction had been a second weather all night; now it was a front moving through, no warning siren. She fisted his lapels and held on as if the pier might decide they were debris.
+He laughed once into her mouth, short and rough, and walked her back until the ferry rail pressed into her spine. Rain ran down inside her collar. His thigh pressed against hers through wet denim. She grabbed the front of his coat with both fists and held on.
 
-Will broke for air and didn't go far. His eyes had gone dark under the failing lamp. "Tell me this isn't you buying my silence with your mouth."
+Will broke for air but didn't go far. His eyes had gone dark under the dying lamp. "Tell me this isn't you buying my silence."
 
-"It isn't." Her voice shook. "It's me being tired of silence. Including yours."
+"It isn't." Her voice shook. "I'm tired of silence. Including yours."
 
-His hand flexed near his ribs, the Solis flinch, and she felt the raid rise between them without his naming it. Partner. Hallway. A sealed file. Ellison's mutter still smoked the hour: Not another sealed past. Will's charm had always been armor over that night. Kissing him felt like putting a hand on the armor and finding heat underneath, and a crack.
+His hand went to his ribs, the way it did whenever anybody said the word partner. She'd watched him do it in Ellison's office. She'd watched him do it in the car. She didn't know the whole story. She knew there was a raid five years ago, and a hallway, and a file he kept sealed.
 
-"I'm not clean," he said, forehead to hers, rain stitching their lashes together. "I push entries early. I protect the wrong people at the wrong time. Hallways—" The joke died mid-breath, the way it always did when he got too near the bone. He swallowed. "You shouldn't trust a man who still won't open his own file."
+"I'm not a clean man," he said, his forehead against hers. Rain dripped off both of them. "I push too early. I've protected the wrong people at the wrong time. There was a kid in a hallway once—" He stopped. He always stopped there. "You shouldn't trust somebody who still won't open his own file."
 
-"I don't trust you," [player_name] said. Honest as salt. "I want you. Those are different crimes."
+"I don't trust you," [player_name] said. "I want you. That's not the same thing."
 
-Something in his face broke open and shut. He kissed her like the distinction mattered: slow, thorough, the kind of kiss that mapped a witness statement and then burned it. His thumb stroked the hinge of her jaw. She opened for him.
+Something in his face opened and then shut again. He kissed her slowly this time, thoroughly, like he had all night. His thumb traced the line of her jaw. She opened her mouth for him and felt the warmth of him all the way down to her wet sneakers.
 
-Will's phone buzzed in his coat. Once. Twice. He ignored it, mouth traveling to the corner of hers, then the rain-wet place under her ear that made her knees threaten mutiny. The buzz turned insistent. Dr. Lila Cho's timing lived in that vibration: science that could crack Owen Vale's alibi. The kiss and the ME's ringtone shared one unbearable second.
+His phone buzzed in his coat pocket. Once. Twice.
 
-"Don't," [player_name] whispered, not sure if she meant the phone or the stopping.
+He ignored it. His mouth moved to the corner of hers, then to the rain-cold skin under her ear, and her knees went loose. The buzzing kept on. She could feel it against her hip through two layers of soaked fabric.
 
-Will froze, his lips at her pulse. Restraint again, the wound showing in how carefully he held still. "Cho," he said against her skin. "Timing notes. Owen's window. If I answer, this—" his hand spanned her waist under the coat "—becomes a footnote. If I don't, Ellison gets to call this personal, and the sealed past gets to rhyme with another night I wanted something more than the warrant."
+"Don't," she whispered.
 
-Will drew back just enough to see her. Water ran off his scarred brow. His cracked notebook dug into her hip where it lived in his coat. "Owen is becoming an answer with edges. I'm a badge with a past who just put his mouth on a family member at a crime scene. Choose before I stop being able to."
+Will went still, his lips at her pulse. He pulled the phone out and turned the screen so she could see it. Cho, it said. Dr. Lila Cho, the medical examiner, calling at ten at night.
 
-A gull screamed over the channel and vanished into fog. Seven years of kept detail pressed up behind [player_name]'s teeth: Owen near this pier with someone who shouldn't have been there, the friends story swallowed, the statement wiped clean of him. Kissing Will didn't erase the kept night. It only made the cost of keeping it louder.
+"She said she'd call when the timing came back," Will said. "On the remains. When they went into the water." He kept his voice level. "If the window doesn't match Owen's story, his alibi's done."
 
-"If we finish this," Will said, voice rough, "I'm going to want more than rain. I'm going to want you in a room with a door. I'm going to want the truth you still haven't said, and I'm not noble enough to pretend otherwise." His thumb brushed her lower lip. "If we break for Cho, I stay a detective who almost ruined a walkthrough for a feeling. Ellison already thinks I'm one mistake away from a desk. Help me know which man you're choosing."
+"Let it ring."
 
-The lamp above them flickered, then held. Water drummed the rail. The phone glowed blue between their bodies like a third rail.
+"Two more rings and it goes to voicemail. She won't call twice. She'll email it to Ellison first thing, and Ellison will read it before I do."
 
-She could finish the kiss despite the tape: take his mouth until science waited and Ellison's warnings smoked themselves out. Or she could break away, answer Cho, and chase the timing hole in Owen's night while Will's want stayed unfinished.
+"How do you know she won't call twice?"
 
-Will did not pocket the phone. He held the almost and the ringtone in the same soaked hands, waiting on her mouth to choose which hunger died first.`,
+"Because she never has. Six years I've worked with her. She calls once, she leaves no message, and she writes it all down for whoever reads it first." He looked at the screen like it might bite him.
+
+The phone kept buzzing between them, the screen lighting the rain blue.
+
+[player_name] looked past his shoulder at the dark end of the pier. Owen had told the police he was home by nine that night. She had signed a statement that agreed with him, and she had known when she signed it that it wasn't true. Seven years later, his story still stood because she had let it. If Cho's numbers knocked it down, the next question would come to her, in a room with a recorder, and she would have to answer it.
+
+"Answer it," Will said quietly. "That's what I want. I want you to know that before you decide anything." His thumb brushed her lower lip. "Because if we keep going, I won't stop at the pier. I'll want a room with a door. I'll want the truth you haven't told me yet, and I'm not noble enough to pretend I won't ask for it."
+
+"And if you answer?"
+
+"Then I'm a cop who kissed a witness at a scene and then went back to work like it was nothing. Ellison already thinks I'm one mistake from a desk." He smiled without any humor in it. "Answering's still the right thing. I know that. I just don't like it."
+
+She didn't want the right thing. She wanted his mouth back. She wanted ten more minutes of not being anybody's witness, of rain and heat and his coat in her fists. Her body was very clear about that.
+
+The phone buzzed again. The lamp over them flickered and held. Water drummed on the rail. Down the pier a tarp snapped loose from a stack of pallets and slapped the boards, over and over, until the wind pinned it flat.
+
+Will didn't put the phone away. He held it in one hand and kept the other on her waist, under the open coat, warm through her wet shirt. He was waiting for her, and he wasn't going to make it easy by deciding for her.
+
+[player_name] looked at the blue screen. Then at his mouth. One more buzz and Cho would hang up.`,
   textHot: `The rain didn't ask permission. It sheeted the pier into black glass and shoved [player_name] the last inch into Will's mouth, and her body clenched like the weather had found a switch between her legs.
 
 His lips were cold, then hot. Coffee, salt, gun oil under soap. His scarred brow brushed her forehead, coat soaked, the charm cracking into a groan she felt low. Foghorns answered. Chain-link shivered. His thigh drove between hers and she rocked on it once, shameless, heat pooling low and mean.
