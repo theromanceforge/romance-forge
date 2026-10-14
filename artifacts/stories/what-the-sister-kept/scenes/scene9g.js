@@ -2,7 +2,7 @@ export default {
   id: "scene9g",
   layer: 9,
   title: "Hospital Dawn",
-  text: `Dawn arrived like soft language: antiseptic, machine beeps, rain freckling the hospital window while Harborwick fog tried to erase the pier road. A nurse wheeled a cart past the doorway, humming under her breath. Down the hall, a vending machine dropped a can with a hollow clank, and the elevator chimed twice.
+  text: `Dawn arrived like soft language: antiseptic, machine beeps, rain freckling the hospital window while Harborwick fog tried to erase the pier road.
 
 Will sat on the edge of a bed that wasn't quite his. The gauze at his temple was neat enough for Ellison's footnotes and still ugly enough to remember the pipe, the red door, and the shoot/don't-shoot second that still lived in [player_name]'s ribs like thunder. His notebook lay open on the tray table to a timeline that still refused to print Renny on bone. His eyes found her in the chair. She'd chosen the hospital dawn over the chase, and now she was tasting what that cost while the trail cooled.
 

@@ -89,7 +89,7 @@ John's hand found her elbow as she pushed inside, steadying, as if he needed her
 
 "If I say it," Henry said, "you'll do something irreversible."
 
-"You already did," John said from the threshold, dripping. His body angled toward [player_name] even while he spoke to his uncle. "Say the name."
+"You already did," John said from the threshold, dripping. He kept his eyes on his uncle. "Say the name."
 
 "I circled a V three times," Clara said. "Don't make me invent him."
 

@@ -89,7 +89,7 @@ Heat flooded her face and lower. Will had nearly pulled the truth free while her
 
 "With a lawyer," she said, voice rough, "I drip what is safe. Controlled. On the record without hanging myself for your captain."
 
-"Or," Will murmured, velvet returning wrong-side out, "you dismiss counsel when she walks in. You sit back down. You give me the pier sighting raw. Those remains are still unidentified, and hope is still alive in this room."
+"Or," Will murmured, velvet returning wrong-side out, "you dismiss counsel when she walks in. You sit back down. You give me the pier sighting raw."
 
 He leaned on the table, close, and dropped his voice. "And I'm done letting you get wet on my voice while you hide behind a retainer. Solis taught me what happens when I get certain too fast. I still want your truth like a hand down my jeans."
 

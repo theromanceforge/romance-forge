@@ -69,7 +69,7 @@ She wanted his hands on the truth and on her hips, and the wanting felt like a b
 
 "I was eighteen," she said, voice rough. "I believed him because believing him kept the house standing. Because he made the trouble sound like the kind you hide if you love someone."
 
-"And now the house is ash." Will's thumb rubbed the pen cap, a tell, hunger on a leash that frayed when he looked at her mouth. "Partial remains. An age range that fits too many stories. No hard ID. I'll dig until Harborwick stops lying. Say the part you kept."
+"And now the house is ash." Will's thumb rubbed the pen cap, a tell, hunger on a leash that frayed when he looked at her mouth. "I'll dig until Harborwick stops lying. Say the part you kept."
 
 She pressed her thighs harder together and hated how slick she was from nothing but his voice. The kept detail lived under her tongue, sensitive and secret, ready to ruin her if touched wrong.
 
@@ -87,7 +87,7 @@ Captain Mara Ellison filled the frame: charcoal blazer, tablet, policy for a fac
 
 Will closed the notebook slowly. [player_name]'s unfinished sentence hung between them, sharp as unfinished sex. He stood, and for a second the air between their bodies felt physical. She could imagine his mouth on hers, his hand under the table where her thighs were slick, his cock hard from the same tension that made her confession climb. "Captain. Mid-thread."
 
-"You're mid-something," Ellison said. "Family witness. Remains unidentified. You're leaning like this is a date with a case number. I will not have another Akers special. Not after Nina Solis. Outside."
+"You're mid-something," Ellison said. "Family witness. You're leaning like this is a date with a case number. I will not have another Akers special. Not after Nina Solis. Outside."
 
 Will's eyes held hers: apology, filthy promise, a vow that Ellison had only interrupted, not ended. Then the charm shuttered into blank professionalism so fast it was frightening. Interest still showed in the set of his shoulders, in the way he didn't adjust his jacket quite fast enough. His palm went to his ribs when Ellison said special, as if the Solis raid still lived under the bone. He didn't explain.
 

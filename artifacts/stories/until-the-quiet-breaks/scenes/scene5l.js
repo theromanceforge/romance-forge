@@ -69,7 +69,7 @@ A cup clinked from the dish pit, deliberate. "Uncle will call the landline," Cla
 John's thumb hovered over the winter-road page, not quite turning it. His other hand left the counter edge and found [player_name]'s wrist. Pulse check. Claim. A question wearing touch's coat.
 
 The pie case ticked. The urn clicked off. The fluorescent light didn't flatter anyone. Somewhere up the hill Henry's porch light still burned, and John's grey eyes stayed on hers, waiting to learn whether she would sit down beside him or ask him to hold on to his anger a little longer.`,
-  textHot: `They didn't go to the shed, and [player_name]'s body hated the choice even while her mind held it. The shed meant oilcloth and answers. Market Street meant John's mouth under hard light, and the sketches as an excuse to get his hands close. She took the excuse. Charcoal on her sleeve. Rain in her lashes. Her body already interested in a man who was still allowed to be furious at her.
+  textHot: `They didn't go to the shed, and [player_name]'s body hated the choice even while her mind held it. The shed meant oilcloth and answers. Market Street meant John's mouth under hard light, and the sketches as an excuse to get his hands close. She took the excuse. Rain in her lashes. Her body already interested in a man who was still allowed to be furious at her.
 
 "He'll reclaim them if we linger," she said. "The sketches leave with us. Now."
 
@@ -95,7 +95,7 @@ John stepped behind [player_name] to look over her shoulder instead of beside he
 
 His hands braced the counter on either side of her, caging. "I'm going to study every margin. You're going to stay in my arms while I do it. Or you're going to put unforgiveness in my mouth before I go soft. My cock doesn't get a vote. It's voting anyway."
 
-He turned pages with one hand. The other slid under her coat and cupped her breast over her shirt, his thumb stroking her nipple to a hard peak while his eyes tracked the charcoal. Want as a way to concentrate. Filth as a stay against vanishing. [player_name] tipped her head back onto his shoulder and let him. When he pinched lightly she moaned, and he took the sound as proof she hadn't turned into paper.
+He turned pages with one hand. The other slid under her coat and cupped her breast over her shirt, his thumb stroking her nipple to a hard peak. Want as a way to concentrate. Filth as a stay against vanishing. [player_name] tipped her head back onto his shoulder and let him. When he pinched lightly she moaned, and he took the sound as proof she hadn't turned into paper.
 
 "This one," he murmured, tapping the station pillar, still rolling her nipple between finger and thumb. "I was watching you leave and calling it weather. Fuck him for that. Fuck me for swallowing it."
 
@@ -105,11 +105,11 @@ His cock pressed harder against her. "I can feel mercy trying to sneak in, becau
 
 "If I sit," she said, stroking him once through the cloth, "you study. You ask. You don't use my body to mute what's on these pages." She squeezed. "If I ask you not to forgive him, you stay angry and you stay hard for me in the same breath. Unforgiveness isn't celibacy. I won't be the prize that smooths away your rage."
 
-"Christ." He didn't push inside. He held her there, cupping, possessive, while his other hand turned a sketch of Henry as a door.
+"Christ." He didn't push inside. He held her there, cupping, possessive, while his other hand turned a page.
 
 "Either way, this sketchbook stays on my counter tonight," he said. "Either way, Henry doesn't get these pages back. And either way I'm going to want to fuck you over this laminate when we're done, and I'm not softening that forecast."
 
-He stroked her clit once, slow and devastating, then stopped. His mouth hovered at her jaw, the kiss denied. The sketches stared up under the hard light. Her body throbbed around his still fingers. His cock throbbed against her palm where she still held him through the cloth.
+He stroked her clit once, slow and devastating, then stopped. His mouth hovered at her jaw, the kiss denied. Her body throbbed around his still fingers. His cock throbbed against her palm where she still held him through the cloth.
 
 He could have fucked her with his fingers against the counter and made the choice afterward. She could have dropped to her knees and taken him in her mouth until the rage turned quieter. Both would have been delicious. Both would have been Henry's kind of mercy, bodies used to smooth the edges. John held the edge instead, cruel and reverent.
 
@@ -119,7 +119,7 @@ He turned her enough to see her face without taking his hand away. The fluoresce
 
 [player_name] dragged his mouth to hers for one hard second, tongue and teeth and coffee, then broke it, leaving them both gasping.
 
-"That isn't forgiveness," she said. "That's me refusing to let the sketches be the only thing between us that gets touched." She squeezed him through the denim until his hips jerked. "Sitting means your hand stays and your questions come raw. Unforgiveness means you say the vow out loud before your cock talks you into mercy. I won't be the easy comfort after fifteen years of quiet."
+"That isn't forgiveness," she said. "That's me refusing to let paper be the only thing between us that gets touched." She squeezed him through the denim until his hips jerked. "Sitting means your hand stays and your questions come raw. Unforgiveness means you say the vow out loud before your cock talks you into mercy. I won't be the easy comfort after fifteen years of quiet."
 
 John's forehead knocked hers. "Dangerous woman."
 
@@ -127,7 +127,7 @@ A freight horn moaned in the distance. His thumb found her clit again and rubbed
 
 "Now," he whispered. "Before the phone rings and Henry decides this for us."
 
-She was shaking. So was he. The winter road stared up between their braced arms. Charcoal dust on his thumb, her slick on his fingers, and her mouth open on a word she hadn't decided on yet.`,
+She was shaking. So was he. Her slick on his fingers, and her mouth open on a word she hadn't decided on yet.`,
   choices: [
     { id: "scene6o", text: "Sit the margins with him — weather every ugly line", textHot: "Sit the margins — his hand in your clothes, every ugly line answered" },
     { id: "scene6p", text: "Make him swear unforgiveness before tenderness softens him", textHot: "Make him swear unforgiveness while he is still hard for you" }

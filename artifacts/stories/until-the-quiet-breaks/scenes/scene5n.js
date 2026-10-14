@@ -93,7 +93,7 @@ If she brought the sketches, tonight would be about them and nothing else.
 
 If she came alone, there would be a door she could lock behind them. Alone meant upstairs. It meant her confession broken by moans, his cock finally where her fingers had only imitated. It meant justice postponed by an hour that might save them or damn them into another pretty silence.
 
-Dawn laid a thin blade over the station roof. Up the hill, the charcoal and papers waited, enough to end a cover story. Ahead, John waited with anger softening into hunger and a body that had already told her the truth under fluorescent light.
+Dawn laid a thin blade over the station roof. Up the hill, the papers waited, enough to end a cover story. Ahead, John waited with anger softening into hunger and a body that had already told her the truth under fluorescent light.
 
 She stopped under the diner awning's drip and pressed two fingers hard against the seam of her jeans. One stolen pressure in the grey dawn, just to take the edge off enough to speak when she went in. It didn't. It made her bite her lip and swear. John would know. He always knew when she was performing composure. He would smell rain and soap and shame and decide whether to be gentle or exact.
 

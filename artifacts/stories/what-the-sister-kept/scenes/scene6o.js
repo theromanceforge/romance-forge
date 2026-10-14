@@ -71,7 +71,7 @@ He walked her down one more flight before the bullpen cameras could invent a sto
 
 She stroked him slowly. He groaned and slid his hand back into her jeans, two fingers moving in time with nothing but want. "The pier means crowds and my hand on your back," he said. "And after, fog thick enough to hide us."
 
-Then he eased his hand free and painted her lower lip once before sucking his knuckles clean. The garage hummed. Upriver, the remains stayed unnamed. Ellison's forty-eight was already eating itself.
+Then he eased his hand free and painted her lower lip once before sucking his knuckles clean. The garage hummed. Ellison's forty-eight was already eating itself.
 
 His phone buzzed—Ellison's forty-eight confirmed. He ignored it. He watched her mouth. "Pick," Will said. "I am still hard enough to mean both. Cameras or pier. Hurt to leave either. Good."
 

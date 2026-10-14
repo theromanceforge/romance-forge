@@ -10,7 +10,7 @@ Rain needled the glass. The room smelled of coffee and wet wool and the long nig
 
 "Say it again," he said. Not kind. Necessary. "Say you want me not to forgive him yet. Or say why surviving isn't an apology. I need the sentence sharp enough to cut through Henry when he shows up with errands and weather reports."
 
-[player_name] didn't look away. "I'm asking you not to forgive Henry yet. Forgiveness given early becomes another cover story. It lets him tidy the ledger into love before the charcoal finishes speaking. It lets the town keep its quiet. It lets us pretend wanting each other is the same as healing the wound."
+[player_name] didn't look away. "I'm asking you not to forgive Henry yet. Forgiveness given early becomes another cover story. It lets him tidy the ledger into love before the papers finish speaking. It lets the town keep its quiet. It lets us pretend wanting each other is the same as healing the wound."
 
 She took a breath. "And I won't apologize for surviving that winter the only way a twenty-year-old knew how. I'll apologize for the silence that hardened after. I won't kneel for the fact that I lived."
 

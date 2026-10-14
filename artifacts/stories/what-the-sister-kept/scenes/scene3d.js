@@ -45,7 +45,7 @@ Will's hand settled nearer the vendor's white-knuckled grip on the change tray. 
 The choice was how hard Will got to lean—and whether she stopped him in time.`,
   textHot: `Harborwick's festival strip hit [player_name]'s body before it hit her manners: sticky heat under her shirt, neon pulse against her eyelids, burnt sugar on her tongue like a kiss she hadn't asked for. Funnel-cake smoke greased the air. A generator coughed diesel into the river fog. She felt Will before she saw him fully: that smile, his coat open enough that rain-damp wool and male heat reached her when he passed close, scarred knuckles flexing.
 
-She had chosen witnesses first. Owen stayed off the page, off the notebook, off Ellison's clearance hunger, for one more night. Cho's remains still had no name.
+She had chosen witnesses first. Owen stayed off the page, off the notebook, off Ellison's clearance hunger, for one more night.
 
 The carnival vendor had already rehearsed his denial. Booth lights stuttered across Will's jaw as he leaned in, voice low enough to feel, pleasant enough to make people forget how hard those scarred hands could get. Grease shone on the change tray.
 

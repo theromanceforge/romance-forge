@@ -49,11 +49,13 @@ She thought of Owen's kitchen light inland, of bleach and old arguments, of the 
 Will flipped his notebook open under the coat. "I can note the lean without moving on Owen tonight. That's hope. We sit with unidentified, we breathe, we don't become the headline Ellison fears. Or I call for a unit and we start asking where he really was. That's the chase. You don't get a third option where this is easy."
 
 Rain needled the black planks. Will waited, the old wound smoking under his silence. Renny's name stayed off the lab tray. The choice hurt either way, which was how [player_name] knew Cho had told the truth.`,
-  textHot: `Will answered on the fourth ring with the phone under his coat and [player_name] close enough that his withheld kiss still hummed through her like a second ringtone. Outside, the harbor wind rattled a loose gutter, and a streetlight buzzed on and off above the empty bus shelter.
+  textHot: `Will answered on the fourth ring with the phone under his coat and [player_name] close enough that his withheld kiss still hummed through her like a second ringtone.
 
 "Akers. Preliminary timing. Alone?"
 
 His eyes flicked to her, the scar wet, the charm locked down because she'd chosen science over his mouth. The almost lived between them anyway, heat lightning unstruck. "Witness present," he said. "Language she can use."
+
+Down the block a loose gutter banged in the harbor wind. Will turned the speaker down.
 
 Cho, precise over lab noise: "Partial remains upriver, unidentified. I'll say it twice. No hard ID. Probability, not proof. Not named. Not confirmed. A question with silt on it."
 

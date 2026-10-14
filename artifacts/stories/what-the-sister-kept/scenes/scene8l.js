@@ -111,7 +111,7 @@ She did. Far down the hall.
 
 He drew his hand out. His fingers shone. He painted her lower lip, slow, then stepped back half a foot and fixed her jeans with careful hands. His cock strained against his fly. He didn't touch it.
 
-"When a raid goes sideways," he said, very quietly, "people rinse what they can. Partners take weather. I won't do that to you. I won't rush a name onto bone to make a deal look clean."
+"When a raid goes sideways," he said, very quietly, "people rinse what they can. Partners take weather. I won't do that to you. I won't rush anything to make a deal look clean."
 
 She touched his wrist. Felt his pulse racing under her fingers. Felt how much he wanted her and how hard he was holding it.
 

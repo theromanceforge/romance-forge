@@ -99,7 +99,7 @@ She squeezed him once through the cloth, felt him buck, and let go, because fini
 
 John pressed his mouth to her knuckles, then opened her hand and put his tongue to the center of her palm. Wet. Unfinished. "I'm done pretending protection is the only way I get to love you," he said. "If it's me first, I'm going to finger you while you confess, so your body knows the truth isn't another suitcase. If it's Willow first, I walk beside you furious and proud."
 
-She thought of the charcoal on the mantel, the red circle, the sentences still owed up the hill. And of how easy it would be to drop to her knees on the mat and take him into her mouth until the surname blurred. Escape dressed as intimacy. She refused the blur even while her cunt clenched for it.
+She thought of the red circle, the sentences still owed up the hill. And of how easy it would be to drop to her knees on the mat and take him into her mouth until the surname blurred. Escape dressed as intimacy. She refused the blur even while her cunt clenched for it.
 
 "If I choose Willow first," she said, squeezing his hip, mean with restraint, "you walk with me, quiet. You don't hide at the grill."
 

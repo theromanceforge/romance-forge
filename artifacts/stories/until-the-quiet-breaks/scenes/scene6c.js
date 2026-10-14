@@ -42,7 +42,7 @@ She almost smiled. "You always were blunter than Henry's drafts."
 
 "Henry softens. I burn tickets." He braced his hands on the counter beside her hips, caging, not trapping, and the nearness sent heat up her spine that had nothing polite left in it. "I've wanted you since you walked through that sticking door smelling like station rain. I've been angry since you told me. Both are true. You asked what I want. I want you to choose which truth gets the first shift."
 
-Silence roared under the cooling hood. [player_name] thought of the charcoal, of the papers waiting, of Voss's exchange number like an eye that had learned patience. She thought of John's flat upstairs. A narrow bed. A window over slate roofs. The life he had built while she practiced maps.
+Silence roared under the cooling hood. [player_name] thought of the papers waiting, of Voss's exchange number like an eye that had learned patience. She thought of John's flat upstairs. A narrow bed. A window over slate roofs. The life he had built while she practiced maps.
 
 "If I choose heat," she said slowly, "you swear the morning gets the papers. No more hours bought with skin."
 

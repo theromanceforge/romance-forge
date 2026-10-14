@@ -83,7 +83,7 @@ Rain freckled the precinct glass. His free hand cupped her nape, thumb stroking 
 
 He zipped her halfway and adjusted her collar over the mic with cuff-tenderness, scar white under the fluorescents. Down the hall, Owen was being walked back to holding.
 
-[player_name] left the zipper where Will had set it—one tooth short—and met his eyes in the van's bad light. Unidentified bones. Owen in holding. Catch the clerk clean, or walk back into risk with her pulse still wired to honesty. Neither door would finish the kiss he was banking like evidence. Her pulse answered low and shameless; Will's nearness made the unfinished want feel like a third warrant neither of them could ignore.`,
+[player_name] left the zipper where Will had set it—one tooth short—and met his eyes in the van's bad light. Owen in holding. Catch the clerk clean, or walk back into risk with her pulse still wired to honesty. Neither door would finish the kiss he was banking like evidence. Her pulse answered low and shameless; Will's nearness made the unfinished want feel like a third warrant neither of them could ignore.`,
   choices: [
     { id: "scene8i", text: "Let the wire catch the clerk", textHot: "Let the wire catch the clerk" },
     { id: "scene8j", text: "Risk being made on the wire", textHot: "Risk being made on the wire" }

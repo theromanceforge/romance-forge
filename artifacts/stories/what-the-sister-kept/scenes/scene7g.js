@@ -45,7 +45,7 @@ Pre-dawn fog soft-fisted the warehouse. Salt. Rust. Chain-link. She stayed at hi
 
 In the narrow bay his coat brushed her breast. Her nipples peaked, and her clit throbbed once like a traitor with a badge kink.
 
-"Clear left," Will murmured, the old flinch under the words. Cold storage breathed machine-low. Condensation. A bleach ghost. Diesel. Entry didn't christen bone. Entry made [player_name] wet with adrenaline and proximity.
+"Clear left," Will murmured, the old flinch under the words. Cold storage breathed machine-low. Condensation. A bleach ghost. Diesel. Entry made [player_name] wet with adrenaline and proximity.
 
 When he moved her behind him at a metal-on-metal sound, his hand on her coat was brief and professional. It shot straight to her pussy anyway: claim, shield, an unfinished fuck translated into fabric.
 

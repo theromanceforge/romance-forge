@@ -45,7 +45,7 @@ She looked at him until he looked back. "If we ride it open, I stand beside you 
 His expression shifted, slowly, toward respect. He bent toward her mouth and stopped short, deliberately.
 
 "Ride it open," he said, low, "or walk every timestamp into a courtroom before Ellison can soften the story. Either way, she stays a pointed finger, not a headline corpse. Choose before the flashbulbs do."`,
-  textHot: `The SIM chain glowed on a borrowed press-room monitor like a municipal throat clearing itself. [player_name]'s body answered with a pulse she refused to call pure. Behind the podium skirt, where the cameras couldn't fully see, Will's thigh pressed hers. City Hall steps. Rain. Burnt coffee. Shutters clicking. A reporter from the Harborwick Ledger shouted a question about budget hearings. Someone's umbrella snapped inside out in the wind, and a city clerk hurried past with a stack of damp folders pressed to her chest.
+  textHot: `The SIM chain glowed on a borrowed press-room monitor like a municipal throat clearing itself. [player_name]'s body answered with a pulse she refused to call pure. Behind the podium skirt, where the cameras couldn't fully see, Will's thigh pressed hers. City Hall steps. Rain. Burnt coffee. Shutters clicking.
 
 The soft net was gone. The quiet deal was refused. The press was chosen. Will stood with the scar pale under the grey sky, notebook open, patient in a way that wasn't celibate. Ellison stood two steps back, texts glowing unread in her pocket.
 

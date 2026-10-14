@@ -37,7 +37,7 @@ Ellison's cruiser didn't move. Inland, the warrants and footnotes and Owen's law
 "Clock," Will said softly. "Go, and I won't hold it against you. Or stay in the fog with me. Either way the boards remember her. Your call."`,
   textHot: `Dawn on Harborwick Pier arrived like unfinished weather: foghorns, salt, rusted chain-link, a string of dead lanterns along the rail.
 
-Will stood mid-thirties, scar nick pale under grey morning, cracked notebook drinking mist, charm banked for honesty that was not a ring. Ellison's cruiser idled without lights at the lot edge. They said the hard part out loud on the boards, where anyone could hear it: leave, or stay. Then Will tipped his head toward the commercial wharf and the harbor unit's boathouse at the end of it, and they walked there without touching.
+Will stood, scar nick pale under grey morning, cracked notebook drinking mist, charm banked for honesty that was not a ring. Ellison's cruiser idled without lights at the lot edge. They said the hard part out loud on the boards, where anyone could hear it: leave, or stay. Then Will tipped his head toward the commercial wharf and the harbor unit's boathouse at the end of it, and they walked there without touching.
 
 Inside, the boathouse was diesel and wet rope and one work light. Attraction pressed stupidly: soap-and-salt, unfinished almost-kisses from rain and hospital and back stairwells, the hard line of his cock under wool he did not apologize for while offering her a door.
 

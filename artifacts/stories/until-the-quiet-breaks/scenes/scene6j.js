@@ -77,7 +77,7 @@ Clara snorted. "Uncle discovers honesty like it is a new spice. Note the date." 
 His pulse showed at his throat. Henry's keys chimed once more in his fist, and [player_name] reached out and closed her hand over the cold metal without yet knowing whether she meant to take them or hold them still.`,
   textHot: `Voss's name still hung in the kitchen like smoke in [player_name]'s lungs, and her body had not stopped answering John since the naming.
 
-Henry's truck keys chimed in the cracked dish. the charcoal book lay open, a number circled raw. Rain needled the slate. John stood dripping on the Willow linoleum with his grey eyes on [player_name]'s mouth. There was heat under his stillness that had nothing to do with ledgers. It had everything to do with the way her pulse had jumped when the creditor's surname landed.
+Henry's truck keys chimed in the cracked dish. Rain needled the slate. John stood dripping on the Willow linoleum with his grey eyes on [player_name]'s mouth. There was heat under his stillness that had nothing to do with ledgers. It had everything to do with the way her pulse had jumped when the creditor's surname landed.
 
 "Daylight numbers," Henry said. "Ride with me. We pay. We close what Voss still pretends is open."
 
@@ -129,7 +129,7 @@ Henry rubbed his face, missing or refusing the undercurrent. "Voss's people atte
 
 "Then spend it," he said, wrecked and clear. "Pay with Henry and kill the ghost numbers, then bring the shake home to my cock. Or refuse his money, expose the debt, and let me fuck the adrenaline out of you after the ruin lands. Before Henry starts the engine without a witness. Before I drop to my knees in this kitchen and taste how wet justice made you."
 
-His pulse showed at his throat. Hers answered. Keys waited. Charcoal waited. Voss waited in columns that had owned too many years.
+His pulse showed at his throat. Hers answered. Keys waited. Voss waited in columns that had owned too many years.
 
 She tasted copper and want. Henry's keys chimed. John's squeeze still burned on her hip, a bruise inventing itself under cloth. The aftermath would collect in skin either way: truck vinyl and closed accounts, or noon ruin and adrenaline fucked raw above Market Street. The only gentle option left was lying, and lying had already eaten fifteen years.
 

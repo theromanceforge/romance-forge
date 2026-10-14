@@ -32,7 +32,7 @@ The question hung with the rain.
 
 [player_name] smelled coffee and his skin and the faint lemon polish from Willow still clinging to her coat. She could still taste the kiss they had held back in the hall.
 
-"If we make it a vow," she said carefully, "we claim each other inside the night we rebuilt. We say what fifteen years tried to unsay, before strategy gets its hands on us. If we make it a plan, we use this locked hour to decide how the cover story dies. Who speaks. Who hears. What the charcoal forces into daylight. Both are love. They spend courage differently."
+"If we make it a vow," she said carefully, "we claim each other inside the night we rebuilt. We say what fifteen years tried to unsay, before strategy gets its hands on us. If we make it a plan, we use this locked hour to decide how the cover story dies. Who speaks. Who hears. What the papers force into daylight. Both are love. They spend courage differently."
 
 John's thumb stroked her knuckles. "A vow without a plan might become another pretty silence. A plan without a vow might become a war room where we forget we have mouths." His eyes went to her mouth and held. "I'm greedy. I want both. The night's only long enough to lead with one."
 
@@ -73,7 +73,7 @@ The kiss wasn't polite. Coffee-bitter. Wet from the rain still on her lip. His t
 
 John groaned as if she had hurt him usefully. He dragged her to the front booth anyway, cracked vinyl sighing under them, and kept her half in his lap while they spoke the last scraps with their mouths close enough to share breath.
 
-The walk home alone. Forced belief. Measuring women against a ghost. the charcoal. Henry's request in the front room. Loving and leaving as one motion. The letter's blade. Each sentence ended with a kiss stolen between clauses. Each kiss ended with his hand higher on her thigh. Each inch made the next sentence shakier.
+The walk home alone. Forced belief. Measuring women against a ghost. Henry's request in the front room. Loving and leaving as one motion. The letter's blade. Each sentence ended with a kiss stolen between clauses. Each kiss ended with his hand higher on her thigh. Each inch made the next sentence shakier.
 
 "I can survive tomorrow if tonight stays ours," he murmured, his thumb rubbing the inseam where the denim was already warm from her. "A vow, or a plan that kills the cover. I want both. The night only fits one first. And while you decide, I'm going to put my fingers where your pulse is loudest."
 

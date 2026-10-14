@@ -65,7 +65,7 @@ Henry's eyes flicked from John to [player_name].
 
 John's breath warmed her ear: agreement, hunger, warning. His fingers dug once into her waist, a private yes.
 
-"I'm out of swallowable stories," Henry said. "I used you. I used a sentence the town could swallow. The charcoal and my cowardice share a deadline."
+"I'm out of swallowable stories," Henry said. "I used you. I used a sentence the town could swallow. Those drawings and my cowardice share a deadline."
 
 "Then wait while we decide who talks," John said. Shameless. Accidental, then not. "You've had fifteen years."
 

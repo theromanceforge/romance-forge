@@ -43,7 +43,7 @@ John nodded once. Rain sheeted harder. Freight complained. The cracked stool lis
 The charcoal circles marked every margin. [player_name] held the next page between finger and thumb. Reading everything meant finishing before Henry could invent another cup of tea. Stopping midway meant some words would cost him breath. Both were loyalty. Neither was manners.
 
 The vow from dawn still lived in her mouth. John's scarred thumb stayed on her pulse. The papers stared up at them both.`,
-  textHot: `The papers lay on the quilt like a third body. Photocopies from the folder. Charcoal circles staring up. Voss's lines crawling through Henry's weather. [player_name] was already wet from the vow and the grey light, and from John standing at the foot of the bed, half-hard from watching her lay the truth on cotton.
+  textHot: `The papers lay on the quilt like a third body. Photocopies from the folder. Voss's lines crawling through Henry's weather. [player_name] was already wet from the vow and the grey light, and from John standing at the foot of the bed, half-hard from watching her lay the truth on cotton.
 
 She sat cross-legged in his shirt with the pages fanned across the mattress. Rain ticked the slate. Downstairs, the blue door stuck in a draft that smelled of coffee and the unfinished heat of dawn. John's scarred thumb came out of his pocket and settled on her ankle, as if a pulse could outrank toner. The secret was face-up. She ached. Her nipples peaked against the stolen cotton whenever his gaze moved from the ledger to her mouth.
 
@@ -53,7 +53,7 @@ She sat cross-legged in his shirt with the pages fanned across the mattress. Rai
 
 John climbed onto the bed without minding the pages. His knees bracketed her hips. His cock pressed a thick line against her stomach through denim, and his hand slid under the shirt to span her ribs. "Keep going," he said into her hair. "Read the whole burn while I'm hard against you. Or stop when the ink becomes his to speak, and I'll still fuck the decision into you after. Delaying his mouth doesn't delay what you decided when you laid the ledger on my quilt."
 
-She sorted stacks with shaking hands. Voss and amounts. Henry's drafts about the girl who wanted more. Charcoal storms over "ice as accident." John's palm found her breast, his thumb brushing her nipple until she bit her lip.
+She sorted stacks with shaking hands. Voss and amounts. Henry's drafts about the girl who wanted more. John's palm found her breast, his thumb brushing her nipple until she bit her lip.
 
 "If I read aloud until nothing is left unsaid," [player_name] breathed, "you stay angry and hard and mine while Henry learns this quilt finished his weather. If I stop midway, you help me drag his mouth into the kitchen before Mae's trays chew us. Both hurt."
 

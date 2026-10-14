@@ -45,7 +45,7 @@ The door was almost open. Will watched her like a man who already knew which way
 
 She sat. Under those lights, confession felt like undressing one button at a time. Will set the recorder between them and left it dark on purpose. His soft voice did more damage than shouting. It lived low enough to feel against the inside of her wrist, against the seam of her jeans, against the place where want was already gathering.
 
-"Formal interview." He said it like a filthy promise wrapped in procedure. His gaze dropped to her mouth, her throat, the rise of her breath against her shirt, then climbed again as if he'd already mapped where she'd come apart if he asked the right way. "Ellison wants a stamp before the press names those bones. Cho won't rush. Me?" A pause that stroked. "I want the page you tore out. We put it on record gentle, or Ellison walks in and gentle dies screaming."
+"Formal interview." He said it like a filthy promise wrapped in procedure. His gaze dropped to her mouth, her throat, the rise of her breath against her shirt, then climbed again as if he'd already mapped where she'd come apart if he asked the right way. "Ellison wants a stamp. Me?" A pause that stroked. "I want the page you tore out. We put it on record gentle, or Ellison walks in and gentle dies screaming."
 
 Coffee trembled in her paper cup. Will opened the cold file with hands that had known worse rooms than this: mismatched knuckles, a pale line near his thumb he didn't bother to hide. When she stared, he let her look. Let the looking become heat.
 

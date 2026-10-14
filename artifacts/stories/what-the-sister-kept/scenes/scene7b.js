@@ -81,7 +81,7 @@ Back in the living room, Will had turned off the desk lamp and switched on the o
 
 "No," she said.
 
-She was twenty-five and wide awake, and he was a grown man in his mid-thirties with rain still in his collar, and they were done pretending.
+Rain still sat in his collar. They were done pretending.
 
 "Come here," he said.
 
@@ -117,7 +117,7 @@ He sat on the floor with his back against the couch. She sat on the cushion behi
 
 "I know."
 
-"I want to read it first. Out loud. To you. In my bed, not her office." "She wrote it to me."
+"I want to read it first. Out loud. To you. In my bed, not her office. She wrote it to me."
 
 Will didn't answer right away. Out in the hall, his jacket hung on its hook with the sleeve zipped inside. Rain ran down the glass. He tipped his head back against her knee and looked up at her, and she could see him losing the argument and hating that he was losing it.`,
   choices: [

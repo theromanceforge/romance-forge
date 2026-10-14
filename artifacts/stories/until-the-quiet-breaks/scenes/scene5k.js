@@ -87,7 +87,7 @@ The back door closed. Rain drummed on the shed roof, and for the first time sinc
 
 John exhaled like a man coming up from under water. His cock nudged the small of her back through wet jeans, hard from adrenaline and proximity, and the honesty of it punched a soft sound out of her.
 
-"Don't dress that up," he muttered at her ear. "I'm furious, and I'm hard, and both are about you standing in my family's lie with charcoal on your fingers. I'm done ranking them like a gentleman."
+"Don't dress that up," he muttered at her ear. "I'm furious, and I'm hard, and both are about you standing in my family's lie. I'm done ranking them like a gentleman."
 
 He reached around her to touch the ledger spine. His arm caged her. She felt him thicken fully against her ass and had to lock her knees.
 

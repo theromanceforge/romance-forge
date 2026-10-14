@@ -41,7 +41,7 @@ A freighter horn layered under the foghorn, deeper, farther. Harborwick stacked 
 Will waited in the pier rain with his hand still hovering, notebook forgotten against his ribs, explicitly not safe. Heat or science. His mouth or the ME's call, or the remains that still refused to wear a name. The rail under her palm was cold enough to hurt. Will didn't drop his hand. He didn't take the inch, either. He left it where she could reach.`,
   textHot: `Rain found [player_name]'s skin before manners could intervene: cold rivulets under her collar, salt on her tongue, boardwalk slick beneath her boots. Then Will's heat found everything manners couldn't save. He walked half a step ahead in a coat gone black at the shoulders, with a half-smile that knew how to cut and how to make the cut feel like being chosen. Festival ghosts on empty string-light brackets. Funnel-cake stand shuttered. Chain-link rattling like loose teeth. The foghorn was low enough to vibrate through her belly.
 
-They'd left the precinct before Ellison could stamp anything. Upriver remains still unidentified. Will stopped in the old carnival throat and turned that soft voice on her, soft as a mouth at the ear, soft as a threat wearing patience.
+They'd left the precinct before Ellison could stamp anything. Will stopped in the old carnival throat and turned that soft voice on her, soft as a mouth at the ear, soft as a threat wearing patience.
 
 "Walk it with me. Not for the report. For the night you keep replaying when the horn wrecks your sleep. Show me where you stopped looking." Rain beaded on his lashes.
 
@@ -59,7 +59,7 @@ He showed her the stretch of water loosely tied to the upriver find: currents, d
 
 The almost arrived as frank bodily honesty: Will turning into her, rain bright on his mouth, hand rising to her jaw and stopping short. The last inch was a filthy question written in heat. Part of her wanted Cho's science shoved between their bodies before want wrote a confession on her tongue.
 
-"We finish this walk clean," Will murmured, sharing breath, forehead nearly tipping to hers, "or we let the rain do something stupid before Cho's call turns this back into bone timelines. I'm not soft, [player_name]. Charm was an exit wound long before it was a badge trick." His jaw tightened, then he pushed through on want instead of history. "I'm hard in this rain looking at you, and you're staring at my mouth like ten seconds of stupid might unknot seven years of silence. Let it happen. Or break it and ask me for Cho's update. Put forensics between us before we make a mess the file can't hold."
+"We finish this walk clean," Will murmured, sharing breath, forehead nearly tipping to hers, "or we let the rain do something stupid before Cho's call turns this back into lab work. I'm not soft, [player_name]. Charm was an exit wound long before it was a badge trick." His jaw tightened, then he pushed through on want instead of history. "I'm hard in this rain looking at you, and you're staring at my mouth like ten seconds of stupid might unknot seven years of silence. Let it happen. Or break it and ask me for Cho's update. Put forensics between us before we make a mess the file can't hold."
 
 Chain-link slapped. The foghorn called. Will didn't fill the silence with procedure. He let rain sheet between them until her jeans clung and her shirt mapped every shiver, until standing still became a kind of exposure. When Owen's name left her mouth without a map pin, his pupils blew wide, hunger and sorrow sharing a face she wanted to taste and flee.
 

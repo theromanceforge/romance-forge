@@ -61,7 +61,7 @@ Will's mouth had been a breath from hers, crime-scene tape between them. She had
 
 She stopped on the bottom step without Will at her shoulder, on purpose. Alone meant no badge staging the doorway, and no scarred detective turning Owen's threshold into an interrogation she could hide inside.
 
-Will waited in the car half a block down, furious about the agreed distance, notebook on the dash. I push early and people bleed, he'd said before she walked away. She used the memory as bracing, and hated that it made her nipples tighten under her rain-cold blouse. She hadn't come here to become another softness that cost him. She had come for Owen.
+Will waited in the car half a block down, furious about the agreed distance, notebook on the dash. I push early and people bleed, he'd said before she walked away. She used the memory as bracing. She hadn't come here to become another softness that cost him. She had come for Owen.
 
 The partial ME report sat in her coat pocket: unidentified remains, a timing lean against Owen's across-town window. The bones were a question with silt on them. Owen's alibi was becoming an answer with edges.
 
