@@ -43,7 +43,7 @@ Forgiveness in John's hearing meant letting mercy exist without pretending the l
 The joined hands were the only soft thing in the room that was not a lie. John's hand stayed.`,
   textHot: `Henry's kitchen on Willow Lane smelled of woodsmoke and whiskey-tea. A confession had been forced to sit at a table while [player_name] held John's hand so hard it hurt.
 
-She stood hip to hip with John, his scarred thumb locked over her knuckles, his coat open enough that she felt his heat through her sweater. Every unfinished night between them hummed under her skin. Rain ticked the slate. Wet boxwood pressed the glass. The folder sat on the counter. Henry sat small, with a shaking mug and a mouth finally out of softer mornings.
+She stood hip to hip with John, his scarred thumb locked over her knuckles. Rain ticked the slate. Wet boxwood pressed the glass. The folder sat on the counter. Henry sat small, with a shaking mug and a mouth finally out of softer mornings.
 
 "You want the winter," Henry said. "John's father went through the ice. I drank. Voss circled. I asked [player_name] to leave. She said yes. Ambition as the cover. Grief as a season. Clara found the papers. I'm done hiding it."
 
@@ -53,7 +53,7 @@ John's grip tightened. His pulse slammed against [player_name]'s palm. "Keep tal
 
 Henry's eyes flicked to their joined hands and away. "I don't deserve forgiveness," he said. "I'm asking to be seen without weather."
 
-Clara's footsteps stopped on the stair. Listening. John leaned close, his voice for her alone. "Forgive him in my hearing, and I'll still be yours after we leave. Mercy doesn't make me soft. Refuse him, and I'll take that refusal home with you, because honesty has always undone me more than absolution."
+John leaned close, his voice for her alone. "Forgive him in my hearing, and I'll still be yours after we leave. Mercy doesn't make me soft. Refuse him, and I'll stand in that refusal with you."
 
 [player_name] gripped John's hand and the counter edge. "If I forgive you in his hearing," she told Henry, her voice rough, "I'm letting mercy sit beside the ledger without erasing it. If I refuse and keep holding him, I'm putting grace behind consequence. Not cruelty for sport. Loyalty to the ice, to Clara's charcoal, and to the years your quiet stole."
 
@@ -73,7 +73,7 @@ She laughed once, wrecked. She covered John's knuckles with her other hand and f
 
 Henry set the mug down, a ceramic click like punctuation. "Then decide before the clock invents another hour of weather. This table doesn't care how either of you feels. It cares what leaves your mouth, and in which order."
 
-Freight complained again. Clara shifted on the stair. [player_name] thought of tickets and platforms, and of every unfinished night that had braided wanting to courage. Forgiving Henry meant letting mercy exist while John stood beside her, still angry. Refusing meant buying consequence a corridor, and walking it with John into the rain.
+Freight complained again. Clara shifted on the stair. [player_name] thought of tickets and platforms. Forgiving Henry meant letting mercy exist while John stood beside her, still angry. Refusing meant buying consequence a corridor, and walking it with John into the rain.
 
 Forgiveness would not erase Voss or Clara's charcoal. Refusal would not rule out grace later. It would only refuse to let mercy arrive dressed as weather. John's scarred hand was the only soft thing in the room that was not a lie, and even that was a vow with teeth.
 

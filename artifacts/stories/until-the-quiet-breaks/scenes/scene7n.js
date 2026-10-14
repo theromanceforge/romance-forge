@@ -52,14 +52,14 @@ Sending the files out meant rehearsing that answer for a stranger. Keeping them 
 
 Clara held out her hand. Not for the phone. For solidarity, brief and bone-true. [player_name] took it. Then Clara let go and tipped her chin at the screen.
 
-"Pick before the battery dies. Pick before Henry's truck turns onto Willow smelling like errands. Pick before John arrives and makes your hands shake for reasons that have nothing to do with flash afterimages."
+"Pick before the battery dies. Pick before Henry's truck turns onto Willow smelling like errands. Pick before John arrives."
 
 [player_name] looked at Voss's name caught in light. She looked at her own old yes implied in every payment that had required a girl's departure to look like ambition. She looked at Clara's arrow in the margin.
 
 Rain needled the tin. The ledger waited under Clara's palm. The phone sat warm and dangerous in [player_name]'s hand.
 
 She drew a breath that tasted of rust and rain. Copies could be love, if love meant refusing to let one man hold the only match.`,
-  textHot: `The shed bulb flickered and held. [player_name]'s body treated every camera flash like a secret she was keeping from John on purpose.
+  textHot: `The shed bulb flickered and held. [player_name] steadied the phone.
 
 She braced the ledger on the oilcloth crate. Clara stood close enough that charcoal grit striped her sleeve. Rain hammered the tin. Wet boxwood pressed the warped door. Phone unlocked. Hands steady. She had chosen to photograph. What remained was who got the copies when the roll filled: a lawyer outside Somerton, or Clara and John only.
 
@@ -73,13 +73,15 @@ Clara's mouth twitched. Almost a smile. Not soft. "Then do it with teeth."
 
 "Charger's in the kitchen drawer," Clara said. "Don't stop. I'll be two minutes." She pulled her hood up and ducked out into the rain. The warped door banged behind her.
 
+Rain drummed the tin. The bulb swung once and settled.
+
 Alone, [player_name] let out a breath she had been holding since the diner. The want hadn't gone anywhere. It had only been waiting for the door to close.
 
 She pictured John's face when he saw Voss in pixel clarity, and kept shooting.
 
 She photographed a page that mentioned "platform" in a margin Henry had tried to erase with pressure instead of ink. The paper was scarred lighter where the apology had been scraped away. The flash made the scar glow. The want did not derail the archive. It funded it.
 
-Then she made herself still. Thinking of John in a shed full of Voss felt like letting Henry narrate her body too. She was going to stay sharp. Sharp was the point.
+Then she made herself still. She was going to stay sharp. Sharp was the point.
 
 The door banged again. Clara came in shaking rain off her hood and handed over the charger. [player_name] plugged in and finished the last pages with steady hands. Freight horn. Ordinary Somerton. Inside: rope smell, oil, rain-cold, the ledger's ugly math.
 
@@ -96,6 +98,8 @@ Clara nodded once. "Then pick the ugly tool."
 "If I upload, you help me find the name. Someone who never drank Henry's free coffee. If I hand these only to you and John, you don't soften it when you put the phone in his hand. You say Voss. You say winter. You say I left because Uncle bought quiet with my yes."
 
 "I don't soften," Clara said. "I sketch. It's the opposite."
+
+The bulb hummed. The charger light blinked green.
 
 When [player_name] pictured uploading, she saw herself walking into John's heat empty-handed and explaining why a stranger held their winter. When she pictured keeping the files in the family, she saw herself pressing the warm phone into his palm while he backed her into the blue door and made her say every sum. Both pictures left her shaking. She kept the tremor visible. Hiding it was Henry's move.
 

@@ -49,7 +49,7 @@ She stood on the rain-dark mat with John close behind her. His coat was open, hi
 
 John didn't step back. His cock pressed against [player_name]'s ass through denim whenever he breathed. "She came to tell you what Henry turned into weather," he said to Mae. "Ice. Whiskey called tea. Voss. Her yes at twenty. Ambition as cover. My grief as a season. Now she decides whether you let it travel today, or hold it forty-eight hours while we finish with the family."
 
-[player_name] still ached from the awning. Mae's gaze flicked to John's arm and back, with only a raised brow that said she had sorted worse heat with the mail.
+Mae's gaze flicked to John's arm and back, with only a raised brow that said she had sorted worse heat with the mail.
 
 "I'm telling you the truth," [player_name] said, steadier than she felt. "John's father went through the ice. Henry drank. Voss circled. Henry asked me to leave, and I said yes. Clara found the papers. If I own the gossip, you stamp this into circulation and the eggs go cold by noon. If I ask you to hold it, you pause, while we put Clara and John inside the story before the pie case turns us into sport."
 

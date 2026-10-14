@@ -46,16 +46,16 @@ Clara's eyes shone. "Then choose. Before his truck returns smelling like invente
 
 The pages fluttered in a draft from the warped door. Face-up. Impossible to tidy back into innocence. [player_name]'s pulse hammered. Her mouth still wanted John's. Her hands held the winter.
 
-Outside, the rain turned Willow's gravel to paste. Inside, the coiled hose dripped condensation onto a crate stamped with a year that still belonged to the dead. [player_name] wiped her palms on her jeans and felt the charcoal dust from Clara's earlier grip. Evidence as intimacy. Grit as a vow.
+Outside, the rain turned Willow's gravel to paste. Inside, the coiled hose dripped condensation onto a crate stamped with a year that still belonged to the dead. [player_name] wiped her palms on her jeans and felt the charcoal dust from Clara's earlier grip. Evidence as weight. Grit as a vow.
 
 "He taught me to count tickets," Clara said softly, almost to the bulb. "John. When I was little. Said numbers don't lie unless a person teaches them how. Henry taught these numbers how. I drew over them until the teaching showed." She closed her eyes once and opened them harder. "Photographing is still counting. Confronting is stopping the lesson mid-sentence. I can live with either. Just stop looking at the door like John might appear and make it easy."
 
 [player_name] didn't look at the door. She looked at Clara. At Voss's name. At her own old yes in the margin. Then she reached for the phone on the crate and the ledger beside it at the same time, and her hands stopped an inch from both.`,
-  textHot: `The ledger smelled like oilcloth and rain, and [player_name]'s body refused to treat evidence like a celibacy assignment.
+  textHot: `The ledger smelled like oilcloth and rain, and [player_name] was not ready for any of it.
 
 She knelt with Clara on the shed's warped floorboards, knees aching, jeans damp at the hems. The bare bulb swung. The rubber band had snapped. The pages lay open between them like a dare.
 
-And under the cold, filthy and loyal and wrong-timed, [player_name] kept thinking about John. His hands. His mouth. Somewhere outside this oilcloth winter, angry, without her.
+And under the cold, [player_name] kept thinking about John. Somewhere outside this oilcloth winter, angry, without her.
 
 "Read it with your mouth," Clara said, charcoal under her nails. "If you only look, Henry gets to keep it quiet. Say the ugly so it can't crawl home and call itself protection."
 
@@ -91,7 +91,7 @@ The shed air tasted like rust and old rope. She rolled her shoulders and let the
 
 "It won't be simple," Clara said. "Simple died with the cover story."
 
-[player_name] ached around absence. Her hands were steady now, the way hands get steady when the cliff edge becomes familiar. She lifted the phone, thumb hovering over the shutter, and her other hand slid across the oilcloth until her fingertips rested on the ledger's spine.`,
+[player_name] breathed out. Her hands were steady now, the way hands get steady when the cliff edge becomes familiar. She lifted the phone, thumb hovering over the shutter, and her other hand slid across the oilcloth until her fingertips rested on the ledger's spine.`,
   choices: [
     { id: "scene7n", text: "Photograph every page — lock insurance in light", textHot: "Photograph every page — shaking, aching, no merciful skips" },
     { id: "scene7a", text: "Carry the original — force Henry's face into winter", textHot: "Carry the original — then take the ash to John's hands" }

@@ -71,7 +71,7 @@ He waited, too close. His eyes stayed bright with anger that had begun, dangerou
 "Before I stop being able to tell anger from wanting you," he said, his voice rough. "Before Henry's third knock invents morning early. Before I put my mouth on yours and forget which apology we were negotiating."
 
 His pulse showed at his throat. Hers answered. Not forgiveness yet, not exile. Only a man waiting to learn whether her next sentence would kneel or stand, and a woman whose body already leaned toward both.`,
-  textHot: `The blue door stayed locked, and the lock did nothing for the heat under [player_name]'s skin.
+  textHot: `The blue door stayed locked.
 
 Henry's knock had faded into the rain. Clara had fled to Willow with charcoal under her nails and a sister's accurate mercy, after reading the page he had slid under the door: shed, oilcloth, key on the hook.
 
@@ -111,7 +111,7 @@ He groaned and kissed her once, hard, coffee-bitter, teeth scraping. Then he tor
 
 "It was," John said bluntly. "For me it was. Your mouth saying yes to that platform while your pulse hammered under my fingers. Don't tidy that."
 
-He rolled his hips once against her knee, helpless and filthy, and held still. "Clara says Henry's waiting at Willow with a glass and a verdict face. Tomorrow he'll knock again. Tonight I only have this counter and you and a body that won't stop asking for yours."
+He rolled his hips once against her knee, helpless and filthy, and held still. "Henry's waiting at Willow with a glass and a verdict face. Tomorrow he'll knock again. Tonight I only have this counter and you and a body that won't stop asking for yours."
 
 Rain sheeted the awning. She could have opened her knees and ended the negotiation. The knowledge sat bright and dangerous behind her teeth.
 

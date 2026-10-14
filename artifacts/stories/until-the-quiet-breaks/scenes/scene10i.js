@@ -12,7 +12,7 @@ Clara had cried, and then agreed with a charcoal X on a manila folder, which was
 
 "I need you to say what we're buying," she whispered.
 
-"Time," John answered. "An easier road for Clara. A diner that doesn't become a crime scene in the gossip overnight. You in my bed without the porches narrating our sheets. And knowing we chose this with our eyes open. Not Henry's forever. Our temporary, renewable only if it doesn't start to rot."
+"Time," John answered. "An easier road for the family. A diner that doesn't become a crime scene in the gossip overnight. You in my bed without the porches narrating our sheets. And knowing we chose this with our eyes open. Not Henry's forever. Our temporary, renewable only if it doesn't start to rot."
 
 She turned into him. His coat still smelled of coffee and the fryer from closing the blue door hours ago. Rain, woodsmoke, the memory of cold glass, his hands warm at her waist. There was no triumph in it.
 

@@ -26,13 +26,13 @@ John told her what he hadn't finished. The walk home alone after her train. The 
 
 Piece by piece, the shared memory thickened into something that could bear weight. Ugly, missing teeth, fiercely theirs.
 
-John's forehead rested against hers across the narrow booth. His breath warmed her lip. "I can survive tomorrow if tonight stays ours," he murmured. "Henry can have the door at dawn. Clara can have the papers on the table. Right now I want to know what we're making out of this. A vow? Or a plan that ends the cover story before it eats another year?"
+John's forehead rested against hers across the narrow booth. His breath warmed her lip. "I can survive tomorrow if tonight stays ours," he murmured. "Henry can have the door at dawn. The papers can wait for the table. Right now I want to know what we're making out of this. A vow? Or a plan that ends the cover story before it eats another year?"
 
 The question hung with the rain.
 
 [player_name] smelled coffee and his skin and the faint lemon polish from Willow still clinging to her coat. She could still taste the kiss they had held back in the hall.
 
-"If we make it a vow," she said carefully, "we claim each other inside the night we rebuilt. We say what fifteen years tried to unsay, before strategy gets its hands on us. If we make it a plan, we use this locked hour to decide how the cover story dies. Who speaks. Who hears. What Clara's charcoal forces into daylight. Both are love. They spend courage differently."
+"If we make it a vow," she said carefully, "we claim each other inside the night we rebuilt. We say what fifteen years tried to unsay, before strategy gets its hands on us. If we make it a plan, we use this locked hour to decide how the cover story dies. Who speaks. Who hears. What the charcoal forces into daylight. Both are love. They spend courage differently."
 
 John's thumb stroked her knuckles. "A vow without a plan might become another pretty silence. A plan without a vow might become a war room where we forget we have mouths." His eyes went to her mouth and held. "I'm greedy. I want both. The night's only long enough to lead with one."
 
@@ -57,11 +57,11 @@ Under the table their knees stayed locked like a second deadbolt. John traced id
 "I need your answer in a body that stays," he whispered. "Not a speech that could board a train."
 
 His forehead stayed against hers. Rain sheeted. The pie case ticked once in the dark like a yes from the furniture. [player_name] almost smiled and almost cried and did neither cleanly. The words were already rising in her, a promise or a plan, and his mouth was a breath away, waiting to find out which one she would give him first.`,
-  textHot: `Clara bolted the blue door on [player_name]'s nod, and the sound went through [player_name]'s body like a starter pistol.
+  textHot: `Clara bolted the blue door on [player_name]'s nod.
 
 Henry's third knock hit locked wood. Startled. Then quiet. Rain silvered his retreat. Clara squeezed [player_name]'s wrist, muttered about ambition costumes, and fled into wet Market Street toward Willow.
 
-That left the closed diner to steam and rain and the heat the hall had banked when the knock came.
+That left the closed diner to steam and rain.
 
 John turned the deadbolt a second time. Then he had her against it, his mouth on hers, before the shared memory could become only talk again.
 

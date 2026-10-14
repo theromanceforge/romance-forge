@@ -16,7 +16,7 @@ Rain still needled the slate roofs. The blue door still stuck. John still put hi
 
 His jaw flexed. His gold eyes held hers. "Both. I'm not Henry. I'm not pretending the sealed page is mercy dressed as love. I'm admitting we chose a soft rebuild instead of a burning one. If that makes me a coward some mornings, at least I'm a coward who tells you so."
 
-She crossed to him. Wet boxwood clung to her coat from the walk up Willow Lane. Woodsmoke ghosted from his shirt. Fifteen years ago, silence had been a decision she made alone to protect him. Now silence was partial, named, shared. A joint architecture. It still scared her. It also let her sleep with his arm across her waist, without waking in a panic that full daylight might crush Clara before Clara was ready.
+She crossed to him. Wet boxwood clung to her coat from the walk up Willow Lane. Woodsmoke ghosted from his shirt. Fifteen years ago, silence had been a decision she made alone to protect him. Now silence was partial, named, shared. A joint architecture. It still scared her. It also let her sleep with his arm across her waist, without waking in a panic about full daylight.
 
 Clara, for her part, had negotiated terms like a young woman who had found the papers and refused to be a child in the aftermath. "One page," she had said at the kitchen table, charcoal black under her nails. "One. And you both tell me when it comes out. No more adults deciding I can't handle ink."
 
@@ -39,7 +39,7 @@ John's laugh was low and broken and fond. "Sounds like a vow for cowards who are
 "Sounds like a soft rebuild." She kissed the corner of his mouth. Outside, the slate roofs shone. Below, the diner waited. Upstairs at Willow, the drawer stayed shut. And [player_name] woke next to John Shaw in a life that held. Imperfect, rain-scented, true enough to keep choosing.`,
   textHot: `The sealed page stayed face-down in the upstairs drawer at Willow Lane. [player_name] learned what it meant to love John Shaw with one careful silence still locked. Want loud. Truth partial. Their bodies refusing to wait for perfect daylight.
 
-The terms had been settled at the kitchen table at Willow. One page sealed, everything else spoken, and no more adults deciding Clara couldn't handle ink. Henry got short grace. The town got a thinner quiet.
+The terms had been settled at the kitchen table at Willow. One page sealed, everything else spoken, and no more adults deciding who couldn't handle ink. Henry got short grace. The town got a thinner quiet.
 
 That night, John got [player_name] in his bed above the diner. Rain needled the slate. The blue door was locked downstairs. The drawer was a ghost they could both name.
 

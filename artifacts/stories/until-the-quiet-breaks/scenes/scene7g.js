@@ -24,7 +24,7 @@ Voss's shadow still owned a corner of the ledger even while desire owned the air
 
 John's mouth tilted, wrecked and almost smiling. "Then don't triage me like a patient. Put every syllable in my ear the way he put it in yours. The breakfast praise. The maturity insult. The whiskey that was never tea. Or soften only the parts that would destroy me. Your judgment, not Henry's leftover mercy. And I'll decide later whether the missing edges feel like love or like another platform goodbye."
 
-She turned from the rain, close enough to smell coffee and clean work-sweat. "If I soften nothing," [player_name] said, "you'll hate him in high resolution. You may hate me for the clarity. If I soften the worst of it, you'll hate the blur when you find it. And you will find it. Clara's papers don't blur. Voss doesn't blur. Your body already knows when a story has missing teeth."
+She turned from the rain, close enough to smell coffee and clean work-sweat. "If I soften nothing," [player_name] said, "you'll hate him in high resolution. You may hate me for the clarity. If I soften the worst of it, you'll hate the blur when you find it. And you will find it. The papers don't blur. Voss doesn't blur. Your body already knows when a story has missing teeth."
 
 "I can survive hate," John said. "I rebuilt fluorescent lights around it. What I cannot survive is you deciding my throat's capacity in private while kissing me like we are finished with secrets." His eyes flicked to her mouth and held. "Relay. Full temperature or curated. Then we deal with the burn. Not before. Not with a softer hour invented because your hands are shaking."
 

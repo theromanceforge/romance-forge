@@ -67,7 +67,7 @@ They sat in the back booth with the lights half-dimmed. Their knees touched unde
 
 He told her the night as he had lived it.
 
-Her suitcase on the station boards. Her coat too thin for the cold. Henry's hand on the handle like a blessing and a shove. He had stood in the rain after the train left and practiced believing it, because belief kept the diner open and Clara fed. Then the years of almost-fitting. Nights when missing her was a physical ache he worked off at the grill and still woke hard and angry, rehearsing a reunion that never came.
+Her suitcase on the station boards. Her coat too thin for the cold. Henry's hand on the handle like a blessing and a shove. He had stood in the rain after the train left and practiced believing it, because belief kept the diner open. Then the years of almost-fitting. Nights when missing her was a physical ache he worked off at the grill and still woke hard and angry, rehearsing a reunion that never came.
 
 When he finished, she told him the night as she had been instructed to leave it.
 
@@ -87,7 +87,7 @@ John almost smiled. "You staying upstairs?"
 
 She locked the back, pulled on her coat, and went out toward Mae's porch light. The diner narrowed again to rain and half-light. Two people choosing not to look away, and choosing, still, to wait.
 
-John checked the back bolt and slid into the booth. His knee found hers again. "I'm still angry. I'm still glad. Those can sit in the same booth overnight." He nodded at her coat on the hook by the pass. "The letter. Read it aloud. So I hear Henry's careful voice in this room and decide what I ask him tomorrow with my own ears."
+John checked the back bolt and slid into the booth. "I'm still angry. I'm still glad. Those can sit in the same booth overnight." He nodded at her coat on the hook by the pass. "The letter. Read it aloud. So I hear Henry's careful voice in this room and decide what I ask him tomorrow with my own ears."
 
 She read. Weather. The blue door sticking. the margins. The silence large enough to walk into. When a line landed hard, his hand slid under the table and gripped her thigh above the knee. Hard enough to bruise. Not climbing higher. Anchoring, as if her body were the only true thing in the paragraph.
 

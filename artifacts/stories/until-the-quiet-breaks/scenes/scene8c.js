@@ -8,7 +8,7 @@ export default {
 
 John leaned against the counter, rubbing his scarred thumb, his eyes on her mouth. "I love you," he said, plain as the cracked stool downstairs. "That's not the terms. The terms are what love costs if we try it here."
 
-"You accept a life rebuilt in Somerton on my terms. Diner mornings. Willow Sundays. Clara's honesty at the table. Henry's consequences handled inside the family before Mae's slots. You not buying another ticket the first time it hurts. Or you accept love but refuse to erase your years away. Keep the rooms you built and the name you earned out there, and the right to leave a back door in the wall even while you sleep in my bed. Neither is easy. I won't pretend they're the same hunger."
+"You accept a life rebuilt in Somerton on my terms. Diner mornings. Willow Sundays. Straight answers at the table. Henry's consequences handled inside the family before Mae's slots. You not buying another ticket the first time it hurts. Or you accept love but refuse to erase your years away. Keep the rooms you built and the name you earned out there, and the right to leave a back door in the wall even while you sleep in my bed. Neither is easy. I won't pretend they're the same hunger."
 
 Rain needled the window over the alley. [player_name] tasted copper and coffee. The choice was not whether she wanted him. She did, aching and adult. It was whether wanting him meant surrendering the story of who she had become since twenty.
 
@@ -22,7 +22,7 @@ John nodded once, as if he had expected the blade. "I know. I stayed. I rebuilt.
 
 John crossed to her, not touching yet. "I'm not asking you to become small. I'm asking whether the center of the map is this street, or whether the map stays folded in your coat. Either way we face Henry and Clara and the town together. But one way, you keep the right to say this town is a chapter, not the book. I'll stand with either."
 
-His thumb found her wrist. The heat between their mouths stayed unfinished. Their bodies remembered what silence had tried to smooth away. "Clara will ask which version of home you're offering her," John said. "Henry will try to turn either version into weather. Mae will smell the difference by Thursday. Choose while the fryer is cold and the door still sticks."
+His thumb found her wrist. The heat between their mouths stayed unfinished. Their bodies remembered what silence had tried to smooth away. "The family will ask which version of home you're offering her," John said. "Henry will try to turn either version into weather. Mae will smell the difference by Thursday. Choose while the fryer is cold and the door still sticks."
 
 [player_name] thought of the hiss of the station platform and fifteen years of brighter rooms. Of papers under glass, Voss's ugly name, Clara's restless honesty. Love had always been the easy secret. Trust was the hard part.
 
@@ -44,7 +44,7 @@ John's mouth tilted. "I open. You can hate the fryer and still be here when it s
 
 "Then mornings include the chance that you have a ticket date in your phone, and I don't get to call it betrayal unless you use it as a threat. I love the woman who left to survive. I'm asking whether she'll let this street be the center or just one star in the map."
 
-[player_name] paced the small flat once. Bed, window, counter, the place where rain made the alley look like a station platform. "Clara deserves a sentence that isn't weather," she said. "Henry deserves consequences that aren't only our pillow talk. You deserve a lover who doesn't vanish into your wound. And I deserve a map that still has my years on it, even if I stay. Whatever I choose has to hold all of that."
+[player_name] paced the small flat once. Bed, window, counter, the place where rain made the alley look like a station platform. "Willow deserves a sentence that isn't weather," she said. "Henry deserves consequences that aren't only our pillow talk. You deserve a lover who doesn't vanish into your wound. And I deserve a map that still has my years on it, even if I stay. Whatever I choose has to hold all of that."
 
 John caught her wrist again as she passed. "It can. Take the rebuild on my terms and we hold it from inside the diner's light. Take love without erasing anything and we hold it with your history unedited. Either way, the quiet ends tonight in this kitchenette. Choose the ending you can live with when the fryer starts tomorrow."
 

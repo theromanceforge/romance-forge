@@ -62,13 +62,13 @@ She tasted metal and old anger and a pity she didn't trust. Under it, shameless,
 
 Desire didn't belong here. It lived anyway, a second fire under the grate. John kept walking through Henry's sentences like a man crossing a diner floor toward her, and her body kept answering yes before her ethics finished the ledger.
 
-"John has lived with a version of that night that never fit," Henry went on. "Your face on the station steps. My hand on your shoulder. He tried to make the pieces fit while he ran the diner and held the family together. I told myself I was sparing him. What I spared him was the chance to know why the woman he wanted looked at him like a door he wasn't allowed to open." His voice thinned. "He loved you. God help me, I knew. I sent you away anyway."
+"John has lived with a version of that night that never fit," Henry went on. "Your face on the station steps. My hand on your shoulder. He tried to make the pieces fit while he ran the diner and held the family together. I told myself I was sparing him. What I spared him was the chance to know why the woman he waited for looked at him like a door he wasn't allowed to open." His voice thinned. "He loved you. God help me, I knew. I sent you away anyway."
 
-Soft footsteps. Clara stood in the kitchen doorway, sketchbook hugged to her chest, charcoal on her knuckle. She didn't apologize for listening. Her gaze flicked over [player_name]'s rain-dark coat and the flush at her throat, reading the room the way she read margins.
+Soft footsteps. Clara stood in the kitchen doorway, sketchbook hugged to her chest, charcoal on her knuckle. She didn't apologize for listening.
 
 "I found the ledger pages," Clara said. "I found the note where he practiced what to tell John. Ambition drafts. Crossed-out almost-truths. Dates in my schoolbook margins, where I sketched without knowing I was mapping a wound. I didn't find you. He did that with a stamp."
 
-She lifted the sketchbook. "I drew the gap before the papers named it. Rain. A car. Your silhouette on the station steps. John waiting, looking at you the way he still looks when he thinks nobody's watching. Henry standing between. Charcoal doesn't lie as easily as uncles."
+She lifted the sketchbook. "I drew the gap before the papers named it. Rain. A car. Your silhouette on the station steps. John waiting. Henry standing between. Charcoal doesn't lie as easily as uncles."
 
 Henry's mouth twitched. "She forced my hand. The letter was late courage. This—" the papers, the cold tea "—is late courage out of euphemism."
 
@@ -78,7 +78,7 @@ Henry's mouth twitched. "She forced my hand. The letter was late courage. This�
 
 She held his eyes. "What I am sure of is that I left a man I wanted, and the wanting didn't die politely because you called it ambition. My body never got the cover story. It still votes for him. It's voting now."
 
-Henry inclined his head. For a flicker he looked almost human: the girl he sent away had grown into a woman who still chose his nephew with her whole body. "Then take what you will. Carry it to John as proof I finally spoke. He's at the diner. He suspects. He always has. Go with open hands and let him decide whether my voice belongs in the room. Open hands, [player_name], aren't empty hands."
+Henry inclined his head. For a flicker he looked almost human. "Then take what you will. Carry it to John as proof I finally spoke. He's at the diner. He suspects. He always has. Go with open hands and let him decide whether my voice belongs in the room. Open hands, [player_name], aren't empty hands."
 
 His gaze went to Clara, whose chin lifted. "Or doubt every word. You've earned it. Clara will show you the rest. The glove-box pages. The ones I still flinch from naming. The drafts I kept off the glass, because even late courage has dark corners."
 

@@ -43,9 +43,9 @@ He stood and came closer. She smelled coffee and rain on his shirt and the fryer
 
 "We can have this before the papers and the uncle and the rest," he said, his voice dropped low, the one he used when the booths were empty and the truth had nowhere else to hide. "Or we can do this clean. Truth first, whatever follows after. I won't hate either answer. I'll feel both."
 
-His grey eyes held hers, practiced at weather, still capable of breaking. "Clara found enough to crack Henry open. Henry wrote enough to bring you home. What happens next is ours. If you want every ugly line before I touch you, I'll give you what I have, even if my hands shake doing it."
+His grey eyes held hers, practiced at weather, still capable of breaking. "The papers cracked Henry open. Henry wrote enough to bring you home. What happens next is ours. If you want every ugly line before I touch you, I'll give you what I have, even if my hands shake doing it."
 
-The apron was still tied at her ribs. The coffee cooled between them. Upstairs, Clara's pencil rasped across paper. His hand still hovered, close enough that she could feel its warmth along her jaw, and the last inch was hers to close or to keep.`,
+The apron was still tied at her ribs. The coffee cooled between them. His hand still hovered, close enough that she could feel its warmth along her jaw, and the last inch was hers to close or to keep.`,
   textHot: `Heat hit [player_name] first. The pass breathed on the back of her neck, coffee steam dampened her lashes, and the fryer's hymn hummed up through her shoes into places that had no business waking on Market Street. Coats shook rain onto the mat. Voices stacked. John moved through the rush like a man married to competence. Every time his hands returned to the counter edge where her mug cooled, something low and shameless in her clenched, as if those hands had already found her.
 
 She stayed.
@@ -56,11 +56,13 @@ Clara tossed her an apron, charcoal smudging the hem. "If you're here, you're us
 
 She slid plates. She refilled coffee. When she rose from the cracked stool between tickets, John's eyes went to the empty wood, then her face, then, hungrier, to the cinch of the apron at her waist. Gratitude. Fear. A hard almost, held behind a counter and fifteen years of practice.
 
-Passing him toward the pie case, she brushed close enough to catch the burn scar at the base of his thumb. Neither of them said accident. The rush allowed only hips nearly touching at the pass and the smell of his skin under coffee and fryer oil.
+Passing him toward the pie case, she caught sight of the burn scar at the base of his thumb. Neither of them said accident. The rush allowed only motion.
 
 Clara passed with a pie. "Henry's letter smelled like fear," she murmured. "Good."
 
 Later, bowls stacked on her forearms, she added, "He stayed for me. Don't make that the only reason you stay for him."
+
+The bell went. Two more wet coats, a ticket for stew, a ticket for pie.
 
 Between tickets John leaned in until his breath warmed the shell of her ear. A shiver ran down her spine into wet heat the apron couldn't hide. "You don't have to earn the right to stand here by feeding strangers," he said. "But thank you."
 
@@ -84,7 +86,7 @@ She didn't name every debt. She watched him take the shape of Henry's ask the wa
 
 "I'm angry," John said. At the kindness. At himself for swallowing it. At the tidy sentence he had lived inside while his body kept wanting the woman it said was gone. "And I'm glad you're standing in my diner anyway. Glad isn't ready. Ready would mean I could look at your mouth without wanting to put you on this counter and find out if you still get wet when I say your name."
 
-Thunder rolled over Market Street. The pie-case glass trembled. Upstairs, a chair scraped, and John's gaze flicked to the stairwell and back.
+Thunder rolled over Market Street. The pie-case glass trembled. Somewhere a shutter knocked, and John's gaze flicked to the window and back.
 
 He stood and came closer: coffee, rain, clean male heat. He lifted a hand toward her cheek and stopped, leaving her the last inch. She felt the warmth as if he had already claimed her. She wanted that palm on her face, her throat, her waist. She wanted it under the apron, fingers slick with what the rush had built.
 

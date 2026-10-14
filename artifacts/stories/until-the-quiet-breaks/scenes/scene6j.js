@@ -44,7 +44,7 @@ John moved then—around the table, close enough that [player_name] smelled coff
 
 [player_name]'s pulse hammered. Outside, wet boxwood dripped. Inside, the cracked dish held keys like a verdict. She remembered the diner's blue door, how it stuck, how John had rebuilt a life around fryer hymns while she practiced brighter rooms. She remembered Voss's name landing in this kitchen like a stone through ice.
 
-Henry waited with the keys. Clara waited with the book. John waited with a hunger that wasn't only about justice. Something unfinished sat in his eyes that payment wouldn't resolve and exposure would only complicate.
+Henry waited with the keys. Clara waited with the book. John waited. Something unfinished sat in his eyes that payment wouldn't resolve and exposure would only complicate.
 
 "If we close the ledger," [player_name] said, testing the words, "we don't get to pretend the cover story never happened. We only get to stop feeding it. If we refuse, we carry the ugliest page to noon. We let Henry confess where phones and Market Street ears can finish what charcoal started."
 
@@ -85,6 +85,8 @@ Clara snorted from the doorway, charcoal under her nails. "Ghosts don't shrink. 
 
 Her steps climbed the stairs. A door shut overhead.
 
+Henry turned the dish a quarter turn on the table. The clock ticked.
+
 [player_name]'s thighs pressed together under the table's edge without permission. Spill and naming and John's nearness had left her wet through negotiations that should have been only paper. She hated the honesty of it. She did not tidy it.
 
 John noticed. Of course he noticed. His gaze dropped once to her throat, her hands, the place where her shirt clung damp at the small of her back. Then it came back, like a man forcing himself back to justice.
@@ -105,7 +107,7 @@ Henry's keys chimed again. "Choose, [player_name]. Pay and close the ghost forev
 
 "Good," John murmured. "I want you wet for justice. I want you wet for me. Those invoices can share a bloodstream tonight." His fingers slid from her hip to the join of thigh, a secret pressure that made her cunt clench around nothing. "If you pay, I will be waiting above the blue door with the lock thrown and my belt undone. If you expose, I will be waiting with the same lock and less patience. Either road ends with my mouth on you. The middle is what you are spending now."
 
-Henry cleared his throat like a man who had heard enough heat to understand he was losing the room's center. "The truck is cold. Voss's people do not care about your diner flat. They care about numbers. Decide."
+Henry cleared his throat. "The truck is cold. Voss's people do not care about your diner flat. They care about numbers. Decide."
 
 "Decide before I decide for you with a text," Clara called down the stairwell.
 

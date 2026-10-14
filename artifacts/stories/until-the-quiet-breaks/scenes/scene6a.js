@@ -68,7 +68,9 @@ His gaze dropped to her mouth, then forced itself back to her eyes. "I might nam
 
 Heat climbed her throat. "Then say the scary thing if we go that way. Don't soften it for me the way he softened winter."
 
-John's pulse showed at his throat. Hers answered. He gathered the pages into a stack that still looked like a body, Clara's circles facing up, Voss's name not yet swallowed by anyone's mercy.
+John's pulse showed at his throat. Hers answered.
+
+He gathered the pages into a stack that still looked like a body, Clara's circles facing up, Voss's name not yet swallowed by anyone's mercy.
 
 "The quiet already broke," he said. "These lines finished the breaking. What happens at noon, or what happens if noon waits on my definition of justice, is the part that still has teeth."
 
@@ -105,7 +107,7 @@ He did. His mouth on her pulse, sucking hard enough to mark while she tried to n
 
 "I want Henry at noon with nothing softened and copies that can't vanish into a glove box," he said. "Or I want you to ask me what justice looks like while I can still feel how wet you are through these jeans. Because if justice includes keeping you in my hands through the town noise, I need to say that before I come in my pants like I'm twenty again over a ledger."
 
-She kept going. Bank slips. The faded envelope. the charcoal of the station steps, Henry drawn as a door. The furious margin note about love meaning lying prettier. She read it while John worked the button of her jeans open just enough to slide two fingertips inside. Not entering her. Just pressing against soaked cotton until she whimpered a circled date into his mouth.
+She kept going. Bank slips. The faded envelope. She read them while John worked the button of her jeans open just enough to slide two fingertips inside. Not entering her. Just pressing against soaked cotton until she whimpered a circled date into his mouth.
 
 "Fuck," he breathed. "You're dripping on family history. Do you understand how insane that is? I still want to put you on this table and take you until the pie case ticks and Voss is just a name we fucked through."
 

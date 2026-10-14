@@ -28,7 +28,7 @@ She walked farther into the boxwood dark, shoes soft on slick mulch. John matche
 
 John stopped where the hedge met the fence. One work-rough hand lifted as if to touch her face and waited in the air between them.
 
-"Tell me what you need from me tonight," he said. "I can be the nephew who schedules a council and makes Clara bring every circled page. I can also be the man who spent fifteen years listening for a train and is done pretending patience is the same as wanting."
+"Tell me what you need from me tonight," he said. "I can be the nephew who schedules a council and brings every circled page. I can also be the man who spent fifteen years listening for a train and is done pretending patience is the same as wanting."
 
 [player_name] stepped into the almost of his hand. His palm cupped her cheek, warm against rain-cold skin, his thumb at the edge of her mouth. Not a kiss yet. A question with heat in it. She closed her eyes and smelled boxwood and him: coffee, rain, the faint metal of the burn scar when his cuff brushed her jaw.
 
@@ -40,7 +40,9 @@ John stopped where the hedge met the fence. One work-rough hand lifted as if to 
 
 She opened her eyes. Mist silvered his lashes. Desire lived under the dread, unfinished and adult. The way he had spoken for her in the front room had unbound something in her that still wanted his hands.
 
-A branch dripped cold onto her collar. She shivered, and John's other hand found her waist, steadying, not claiming harder than she allowed. From the house, Clara laughed once, surprised and strained, then went quiet. The sound tightened [player_name]'s throat. The girl who had forced paper into the open deserved not to be blindsided by whatever they chose next.
+A branch dripped cold onto her collar. She shivered, and John's other hand found her waist, steadying, not claiming harder than she allowed.
+
+From the house, Clara laughed once, surprised and strained, then went quiet. The sound tightened [player_name]'s throat. The girl who had forced paper into the open deserved not to be blindsided by whatever they chose next.
 
 "If we plan the council," [player_name] said, testing the shape of it, "we do it tonight. Call her out here. Three of us under this hedge if we have to. The order of speaking. What Henry doesn't get to soft-pedal. What you need written down so you stop guessing at your own life."
 
@@ -52,7 +54,7 @@ Rain thickened into a soft sheet. Somewhere a freight muttered in the yard the w
 
 "Whatever I choose," she said, "you don't get to disappear into the diner and call it giving me space. You stay in the consequences with me."
 
-"I'm not disappearing," John said. "I rebuilt a life out of not disappearing. I'm asking which consequence we walk into first. The one with Clara's pages on a table, or the one where I finally stop treating your mouth like a courtroom."
+"I'm not disappearing," John said. "I rebuilt a life out of not disappearing. I'm asking which consequence we walk into first. The one with the pages on a table, or the one where I finally stop treating your mouth like a courtroom."
 
 She thought of Clara's margins, blue circles and one red, and how a council could turn them into sentences John wouldn't have to invent alone. She also thought of fifteen years of almosts stacked like unpaid tabs. Station platform. Diner nights. Letters never sent. An honest hour wouldn't erase the ledger. It might remind them what they were fighting the quiet for.
 
@@ -66,7 +68,7 @@ Boxwood dripped onto her wrist. His thumb rested beside her lip and didn't cross
 
 The porch seam brightened. Footsteps. A hesitant knock from the inside, the sound of a man who had remembered he could still interrupt. Clara's voice, muffled: "They're still out there—"
 
-John's forehead stayed against hers. His breath shook. Clara was twenty feet away, ready to be called. [player_name] had seconds before the door opened.`,
+John's forehead stayed against hers. His breath shook. [player_name] had seconds before the door opened.`,
   textHot: `Mist wet [player_name]'s mouth before John did. Willow Lane was black underfoot, the porch light a pale coin on the boards. The second they cleared Henry's door, John's hand slid from her cuff to the small of her back, fingers splayed, warm through her coat, as if he needed proof she was still solid after the yes.
 
 "Outside," she said, breath fogging. "Not the diner yet. Here. We decide what this family says next before Market Street decides for us."

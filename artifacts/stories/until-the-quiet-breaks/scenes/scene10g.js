@@ -53,6 +53,8 @@ Clara pushed the annotated page across the laminate. "A record, not a spectacle.
 
 Henry left into the rain toward wet boxwood and woodsmoke. The diner felt larger and colder. Clara hugged them both, charcoal dust transferring like a seal, and went out after him.
 
+The fryer ticked as it cooled. Rain ran in the gutter along Market Street.
+
 John locked the blue door behind her. Then he pulled [player_name] against it in one motion, his mouth open on hers. Grief and want collided so hard her knees dipped.
 
 "I feel cut open," he muttered into her throat. "And I'm still hard for you like the day didn't happen. Tell me that's not broken."

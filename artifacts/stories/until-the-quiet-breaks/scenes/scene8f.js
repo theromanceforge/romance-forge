@@ -18,11 +18,11 @@ John's eyes opened before his mouth did. His scarred thumb stroked her ribs. "Yo
 
 John went still, like a man who had listened for a train for fifteen years and finally heard brakes. His hand flattened on her sternum, her pulse under his palm. "Say it again," he murmured. "Not because I doubt it. Because the town practiced a cleaner grief than the one we earned, and I need your mouth to outrank the practice."
 
-"I love you," she repeated. Outside, the rain on the slate answered. "John Shaw. The diner. The blue door that sticks. The boy who stayed. The man who raised Clara beside those lights. I'm not leaving this time behind a cover. I'm here with a vow that still has unfinished rooms attached. I need you to hear the vow first, so the ledger doesn't get to say what we are."
+"I love you," she repeated. Outside, the rain on the slate answered. "John Shaw. The diner. The blue door that sticks. The boy who stayed. I'm not leaving this time behind a cover. I'm here with a vow that still has unfinished rooms attached. I need you to hear the vow first, so the ledger doesn't get to say what we are."
 
 He kissed her. Slow, coffee-bitter, unfinished. Then he rested his forehead against hers. Woodsmoke clung to their coats on the chair. Voss's name sat under [player_name]'s tongue like a coin she might still need to spend in this bed.
 
-"Then the morning splits," John said. "Finish what remains this morning, in your own words. Ice, whiskey, Voss, Henry's ask, your yes, ambition as the cover — what of that isn't already living in this room. Not the outline. The room. While the vow is still warm on both our mouths. Or keep the rest one more day. Give us twenty-four hours of loving without the ledger between us. And accept that the pause has edges. Clara's clock and Mae's trays won't wait forever. Each is loyalty. Each costs."
+"Then the morning splits," John said. "Finish what remains this morning, in your own words. Ice, whiskey, Voss, Henry's ask, your yes, ambition as the cover — what of that isn't already living in this room. Not the outline. The room. While the vow is still warm on both our mouths. Or keep the rest one more day. Give us twenty-four hours of loving without the ledger between us. And accept that the pause has edges. Mae's trays won't wait forever. Each is loyalty. Each costs."
 
 [player_name] thought of fifteen years of practiced belief in the girl who wanted more. Love spoken aloud could become another quiet cover if what remained stayed buried under tenderness. She thought of John under diner lights, rebuilding a life around a wound Henry had arranged into weather.
 
@@ -32,7 +32,7 @@ John's thumb stroked her pulse at the throat.
 
 "This morning means we walk into Willow, or Clara's room, or Henry's kitchen with love already spoken and what ugly words still need saying right behind it. No corridor where I get to pretend the vow erased the winter."
 
-"One more day means I hold you through a full turn of Market Street light while what remains waits in your coat. I'll take that day if you offer it. But I won't pretend it's mercy forever. Clara found papers. Henry's letter cracked what was left. My body knows you're here. My name still needs what truth we haven't finished."
+"One more day means I hold you through a full turn of Market Street light while what remains waits in your coat. I'll take that day if you offer it. But I won't pretend it's mercy forever. The papers are out. Henry's letter cracked what was left. My body knows you're here. My name still needs what truth we haven't finished."
 
 Outside, early rain sheeted Market Street. The blue door stuck in the draft. Soon John would light the burners and coffee steam would rise. Market Street lay empty and shining.
 

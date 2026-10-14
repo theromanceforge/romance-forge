@@ -28,7 +28,7 @@ Clara's eyes flicked to [player_name]. Young, furious, tender. "I'm taking John 
 
 Rain sheeted harder against Willow Lane. Downstairs, Henry coughed once, an old man's sound that tried to be ordinary and failed. [player_name] could smell the diner on John's coat, fryer oil and coffee and the life he had rebuilt around a wound. It hurt to watch a sister claim the stage you once abandoned.
 
-"If you back her," John murmured to [player_name] alone, his breath warm at her temple, "Clara's timing becomes the family's. Kitchen tonight. No pause for my courage to catch up. If you ask her to wait for my sake, you're asking for hours or a day so I can stand inside the story before Henry starts rearranging his face. That time might save me. Or it might spare Henry one more quiet morning. I can survive either. What I can't survive is you pretending this is about manners."
+"If you back her," John murmured to [player_name] alone, "Clara's timing becomes the family's. Kitchen tonight. No pause for my courage to catch up. If you ask her to wait for my sake, you're asking for hours or a day so I can stand inside the story before Henry starts rearranging his face. That time might save me. Or it might spare Henry one more quiet morning. I can survive either. What I can't survive is you pretending this is about manners."
 
 [player_name] watched Clara's hands. Steady, graphite-stained, the hands that had found papers under a glass weight and refused to tidy them away. "Backing you scares me," [player_name] said. "Not because you're wrong. Because once Henry speaks in that kitchen with you holding the pages, there's no going back. Asking you to wait for John isn't protecting Henry. It's letting John breathe before it lands."
 
@@ -50,22 +50,22 @@ Outside, the rain thinned to mist. Two streets away, the blue door stuck. Mae's 
 
 John stroked once at [player_name]'s pulse. Woodsmoke thickened. Wet boxwood tapped the glass in the wind. Clara waited with charcoal under her nails and a stage already built in her mouth.
 
-Freight complained again, a long metallic sound that made the radiator tick seem small. [player_name] thought of Clara at six, asleep above the diner lights while Henry turned grief into tea. Backing her meant walking into the kitchen with the folder and letting the mantel clock hear ice without weather. Waiting meant buying John one corridor of breath, and Clara's clock would not pretend mercy forever.
+Freight complained again, a long metallic sound that made the radiator tick seem small. [player_name] thought of Henry turning grief into tea. Backing her meant walking into the kitchen with the folder and letting the mantel clock hear ice without weather. Waiting meant buying John one corridor of breath, and Clara's clock would not pretend mercy forever.
 
 John's thumb stayed on her pulse. Clara's folder waited. The doorway refused to become a softer room.`,
-  textHot: `Clara's room on Willow Lane smelled of charcoal dust and wet wool. A confession that had ridden in [player_name]'s body through every unfinished night with John was about to leave a younger sister's mouth, into a kitchen that still believed in tea.
+  textHot: `Clara's room on Willow Lane smelled of charcoal dust and wet wool. A confession [player_name] had carried for fifteen years was about to leave a younger sister's mouth, into a kitchen that still believed in tea.
 
-[player_name] stood in the doorway with John close behind her, his coat open, his hand resting at her waist. The climb and the danger had left them both wound tight. Rain ticked the slate. Woodsmoke climbed. Clara looked up from the photocopies fanned across her quilt. Graphite under her nails. Eyes that missed nothing.
+[player_name] stood in the doorway with John close behind her, his coat open. Rain ticked the slate. Woodsmoke climbed. Clara looked up from the photocopies fanned across her quilt. Graphite under her nails. Eyes that missed nothing.
 
 "I'm not asking permission," Clara said. "I'm telling you who hears first. Kitchen tonight. John, Henry, pages on the table. No Mae yet, no lawyer's courier yet. Family, with nothing hidden. You brought me copies. Now you choose whether you back me or ask me to wait for John's sake."
 
-John did not step back. "She means the kitchen," he said. "Ice. The whiskey he called tea. Voss. Your yes at twenty. Clara wants Henry to say it while she holds the pages." His thumb pressed once at [player_name]'s waist, a private signal. Whatever she chose, he would still want her after, somewhere with a locked door.
+John did not step back. "She means the kitchen," he said. "Ice. The whiskey he called tea. Voss. Your yes at twenty. Clara wants Henry to say it while she holds the pages."
 
-[player_name] felt the want sitting low and constant under her ribs and set it aside. This room was Clara's. "I hear you," she said. "I can back your choice. The kitchen at full volume, full cost, nothing hidden. Or I can ask you to wait for John. Give him a breath before Henry's face rearranges. Loyalty, not a cover."
+[player_name] set everything else aside. This room was Clara's. "I hear you," she said. "I can back your choice. The kitchen at full volume, full cost, nothing hidden. Or I can ask you to wait for John. Give him a breath before Henry's face rearranges. Loyalty, not a cover."
 
 Clara stood. The photocopies slid. One charcoal circle stared up like an eye. "Waiting is a pause on my clock," she said. "I won't hold forever. I won't lie to Mae tomorrow if she asks me straight. Decide."
 
-John bent his head to [player_name]'s ear, his voice for her alone. "Back her, and walk into that kitchen knowing I'm right behind you until Henry's voice breaks. Or ask her to wait, and I'll still take you upstairs after we put the pages away. Your loyalty to my courage doesn't make me soft."
+John bent his head to [player_name]'s ear, his voice for her alone. "Back her, and walk into that kitchen knowing I'm right behind you until Henry's voice breaks. Or ask her to wait, and I'll still be beside you after we put the pages away. Your loyalty to my courage doesn't make me soft."
 
 [player_name] gripped the doorframe. "I'm deciding whether Henry hears us tonight while the fear is honest," she told Clara, "or whether John gets one corridor of breath before the mantel clock learns the whole burn. Back you, scared. Doorway, body, pages. Or wait for him. Timed, with edges. Nothing hidden."
 
@@ -87,7 +87,7 @@ Clara hugged the folder to her chest. "Now," she said. "Boots get muddy either d
 
 Clara shifted the folder once, a paper whisper like punctuation. "Then decide before Henry invents another cup of tea. My quilt doesn't care about anyone's feelings. It cares what leaves this room, in which order."
 
-The radiator ticked as it cooled. [player_name] thought of the station platform and the sticking blue door. Backing Clara meant walking downstairs with John close behind her and the folder between them like a third pulse. Waiting meant buying him a corridor before the clock ran down. Later, whichever she chose, there would be a locked door and his hands.
+The radiator ticked as it cooled. [player_name] thought of the station platform and the sticking blue door. Backing Clara meant walking downstairs with John close behind her and the folder between them like a third pulse. Waiting meant buying him a corridor before the clock ran down.
 
 Rain on the slate kept time. Clara's folder waited. John's thumb stayed on her pulse. [player_name] drew a breath that tasted of rain and graphite and opened her mouth to choose.`,
   choices: [

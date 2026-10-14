@@ -51,13 +51,13 @@ John stepped back just enough to give her space, his fingers still linked with h
 Commit without erasing. Or commit to trying, with a back door left open enough to hurt.`,
   textHot: `The flat above the diner held its breath the way bodies do before something that is also a vow. [player_name] sat on John Shaw's bed with her boots still on. Taking them off felt like surrender. Honesty before spectacle. What still sat between them first — even the parts already spoken. Family theater later.
 
-John stood at the window, neon ghosting his profile, coffee steam still clinging to his shirt. Spectacle waited downstairs: Henry's name, Clara's papers, Voss's numbers, gossip at the cracked stool.
+John stood at the window, neon ghosting his profile, coffee steam still clinging to his shirt. Spectacle waited downstairs: Henry's name, the papers, Voss's numbers, gossip at the cracked stool.
 
 "If we do this clean," he said without turning, "we commit without erasing your years away. You don't become a woman who only ever belonged to Somerton. I don't pretend fifteen years didn't carve you. We build anyway."
 
 She watched his shoulders. "And the other door?"
 
-"We commit to trying, and leave a back door to leave by." His voice was gravel. "Not a threat. A mercy. In case honesty isn't enough. In case the spectacle comes and you need an exit that isn't another fifteen-year silence. And in case Clara needs a public story before we've finished the private one."
+"We commit to trying, and leave a back door to leave by." His voice was gravel. "Not a threat. A mercy. In case honesty isn't enough. In case the spectacle comes and you need an exit that isn't another fifteen-year silence."
 
 The words hurt because they were kind. A back door was not silence. It was named uncertainty. She stood and crossed to him. She pressed her front to his back and slid her hands around to the front of his jeans. He jumped under her palm.
 

@@ -69,6 +69,8 @@ Clara. Three words, no punctuation: "theyre already talking." [player_name] show
 
 "She doesn't wake into a chorus alone," he said. "If we face tomorrow, we bring her to the diner before the regulars. Coffee first, truth second. If we leave for a week, we tell her the dates to her face on Willow. Not in a message."
 
+Rain sheeted off the awning. The bakery door banged shut.
+
 [player_name] nodded and put the phone away. When John drew her back against the brick, she went. Under the awning, the rain thickened into a curtain that almost made privacy. He used it. His palm spanned her ribs under her sweater. His thumb brushed the underside of her breast until her knees threatened a buckle Market Street would notice.
 
 "I'm not performing heat for the chorus," [player_name] whispered. "I'm refusing to let my body pretend it can wait politely for dawn." She caught his wrist and held him there. Not stopping him. Steadying herself. "Tomorrow's OPEN sign means I walk in still aching from this. A week away means I take this ache onto a train and let you finish what your fingers started, in a bed that doesn't smell like fryer oil and old cover stories."

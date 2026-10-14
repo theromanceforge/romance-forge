@@ -28,7 +28,7 @@ She walked to the three-compartment sink behind the counter, rain still drying o
 
 Gray light crept along the counter stools. Regulars would start arriving within the hour. Men who still used her leaving as a cautionary tale. Women who had practiced believing the cleaner story. Mae would already be sorting mail two storefronts down, stamps clicking like small verdicts. [player_name] thought of how her hand had trembled when she hung up. Not from fear of Voss. From the sudden lightness of refusing to perform.
 
-John stood and came around the counter. He stopped close enough that his coat brushed hers when he breathed. "I rebuilt this diner around a wound," he said carefully. "I raised Clara beside fluorescent lights. I can survive a burned number. I can survive a kept one. What I can't survive is watching you invent a softer exit because you think my love will shatter on ash or leverage. Don't protect me with my own surname."
+John stood and came around the counter. He stopped close enough that his coat brushed hers when he breathed. "I rebuilt this diner around a wound," he said carefully. "I can survive a burned number. I can survive a kept one. What I can't survive is watching you invent a softer exit because you think my love will shatter on ash or leverage. Don't protect me with my own surname."
 
 [player_name] looked at the napkin. At the sink. At the pilot light. At John's mouth. Fifteen years ago she had left this street believing silence would protect him. Tonight she had found that silence wasn't the only tool. Fire was one. So was a folded scrap of paper that could make Henry's careful sentences catch in his throat.
 

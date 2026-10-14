@@ -45,7 +45,7 @@ Clara stepped one pace into the room, not touching the desk. "Uncle taught us sp
 The second letter waited in [player_name]'s hands. It had already waited fifteen years too long.`,
   textHot: `Henry's study smelled of lemon oil. A secret had ridden in [player_name]'s body all the way from the stuck drawer to this lamp, and John in the doorway did not make paper feel celibate. Rain needled the glass. Wet boxwood scraped. His coat dripped. He was already wound tight from the walk up Willow and the sight of her holding an envelope with his name in Henry's script, as if she had stolen a piece of his throat.
 
-Clara was downstairs in the kitchen, keeping Henry company over cold tea.
+Downstairs, someone was keeping Henry company over cold tea.
 
 For a few minutes, the study was theirs.
 
@@ -59,7 +59,7 @@ John laughed once into her neck, an open-mouthed kiss that left heat behind, and
 
 "Either way," John promised.
 
-Footsteps sounded on the stairs. John drew his hand back and stepped away, just far enough. [player_name] straightened her sweater. By the time Clara reached the threshold with her sketchbook hugged to her ribs, the letter lay between them on the blotter and the only heat in the room was the kind a sister could not see.
+Footsteps sounded on the stairs. John drew his hand back and stepped away, just far enough. [player_name] straightened her sweater. By the time Clara reached the threshold with her sketchbook hugged to her ribs, the letter lay between them on the blotter.
 
 "I heard the drawer," Clara said. "I heard the seal. I won't leave if you read it. I won't leave if you hand it to him. I'll leave if you both start softening things for my benefit. Decide before I come in and take the letter myself."
 
@@ -77,7 +77,7 @@ Clara cleared her throat. "Spine is the question."
 
 "I'm a witness," Clara said from the doorway. "Not a chaperone. Not soft."
 
-Rain thickened until want and dread shared one pulse. [player_name] kept both. John's heat was still a fact, held in check across the desk. Later there would be a locked door and his hands. For now, the letter was the fact that mattered, and it had already stopped being furniture.
+Rain thickened. [player_name] kept her nerve. For now, the letter was the fact that mattered, and it had already stopped being furniture.
 
 She looked at him over the envelope. Coffee breath, burn scar, eyes that refused easy comfort. Then she drew a breath to answer.`,
   choices: [

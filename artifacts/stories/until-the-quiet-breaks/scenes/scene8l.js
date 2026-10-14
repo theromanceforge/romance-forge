@@ -34,7 +34,7 @@ The lamp threw a warm oval across the rug. Outside, a truck downshifted on Marke
 
 "And if we spend the hours on the papers instead?" she asked.
 
-John's eyes darkened. "Then we finish cutting Henry out. Clean. Legal. No loopholes for Voss to use against Clara or Mae or this place." He exhaled. "I'd want you the whole time I was signing his name away. I'd want you while I was erasing him. That doesn't make the papers less necessary."
+John's eyes darkened. "Then we finish cutting Henry out. Clean. Legal. No loopholes for Voss to use against Mae or this place." He exhaled. "I'd want you the whole time I was signing his name away. I'd want you while I was erasing him. That doesn't make the papers less necessary."
 
 The honesty landed hard. [player_name] reached for his hand. His fingers closed around hers with a steadiness that had nothing to do with the closing checklist. It came from the man who had stayed when staying cost him.
 
@@ -62,13 +62,13 @@ She kissed him then. Slow, deliberate, a kiss that was a promise rather than a q
 
 "Forty-eight," he echoed. "And I intend to feel every one of them."
 
-They stood together and moved to the window. Market Street stretched below in patches of sodium light and shadow. The diner's awning. The alley where Voss's courier had once left a note. The corner where Clara used to wait after school. All of it looked smaller from above, and somehow more precious.
+They stood together and moved to the window. Market Street stretched below in patches of sodium light and shadow. The diner's awning. The alley where Voss's courier had once left a note. All of it looked smaller from above, and somehow more precious.
 
 John's arm settled around her waist. "If we do this, if we stitch the stories, Henry doesn't get to be the loudest name anymore. Neither does Voss. We do."
 
 "And if we finish the exile papers?"
 
-"Then Henry's name becomes a closed file. Clara sleeps easier. Mae's silence buys something permanent instead of just time." He turned his face into her hair. "I'd still want you on every page I sign. Want isn't the enemy of duty. Not tonight."
+"Then Henry's name becomes a closed file. Mae's silence buys something permanent instead of just time." He turned his face into her hair. "I'd still want you on every page I sign. Want isn't the enemy of duty. Not tonight."
 
 The yearning sharpened. [player_name] turned in his arms and rested her cheek against his chest, listening to his heart beneath the cotton. Family secrets had teeth. So did redemption. Standing there, she understood that Mae's window was not a gift of ease. It was a gift of choice under pressure.
 

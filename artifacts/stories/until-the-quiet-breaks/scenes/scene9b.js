@@ -10,7 +10,7 @@ John wiped the same clean stretch of counter twice. The cracked stool leaned its
 
 She set her palm on the laminate. Cool. Familiar. "Your terms are stay. Love you here. Let the town make its noise and refuse to run from it."
 
-"Or stay beside me and keep one page sealed for now." His eyes flicked up, gold and tired and hungry. "Not forever. Not Henry's forever. Just enough that Clara gets an easier time of it while the noise finds its level."
+"Or stay beside me and keep one page sealed for now." His eyes flicked up, gold and tired. "Not forever. Not Henry's forever. Just enough that Clara gets an easier time of it while the noise finds its level."
 
 The distinction mattered. Open noise meant loving him inside everything Somerton already whispered. One sealed page meant presence without total exposure, loyalty with a temporary lock. Either way, she did not board a train tonight. Either way, John's gravity won the geography, even if the secret's shape was still negotiable.
 
@@ -38,7 +38,7 @@ She leaned in until their foreheads nearly touched, the diner steam wrapping the
 
 "Tell me what the noise sounds like on a Tuesday," she whispered.
 
-"Like people who think they know you. Like pity that wants a seat at the counter. Like Clara's friends asking questions she shouldn't have to answer alone." His thumb stroked once at her hip. "Like me needing you in the booth after close, so I remember why I stayed all those years you were gone."
+"Like people who think they know you. Like pity that wants a seat at the counter." His thumb stroked once at her hip. "Like me needing you in the booth after close, so I remember why I stayed all those years you were gone."
 
 She kissed him—quick enough for a diner, deep enough to hurt.
 
@@ -55,7 +55,7 @@ Either way, Somerton on his terms meant she could no longer pretend distance was
 
 "Or stay beside me and keep one page sealed for now," he said. "Not Henry's forever. Voss's ugliest numbers. Or Henry's ugliest sentence. Something we keep until Clara sleeps through a night. You stay. I stay. The town gets most of the truth. We keep one blade sheathed."
 
-Rain streaked the window. A freight shifted and did not leave. She thought of Willow Lane's wet boxwood, Henry's clock, the charcoal panic in the margins. Her years away sat in her chest. John's want sat lower, obvious when she glanced down, honest because he didn't hide it.
+Rain streaked the window. A freight shifted and did not leave. She thought of Willow Lane's wet boxwood, Henry's clock, the charcoal panic in the margins. Her years away sat in her chest.
 
 She set her palm on the laminate, then covered his hand with hers. Her thumb stroked the base of his thumb until his breath caught. "Your terms are stay. Love you here. Let the town make its noise, and still have you after close like their mouths can't touch what we are."
 

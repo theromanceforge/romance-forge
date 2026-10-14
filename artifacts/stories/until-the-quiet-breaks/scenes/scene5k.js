@@ -26,7 +26,7 @@ The hasp stuck. Clara swore once, young and precise, and [player_name] braced th
 
 Clara lifted it like something that might bruise. "Winter accounts. Not the pretty desk summary. This one."
 
-John was at [player_name]'s shoulder, heat through wet denim, his breath unsteady. The cold lip of the tin under her palm. Dread with a clean edge. Tenderness for the girl who had refused to be wallpaper. And the stubborn pull of wanting John's trust even while she handed him evidence that would hurt.
+John was at [player_name]'s shoulder, his breath unsteady. The cold lip of the tin under her palm. Dread with a clean edge. Tenderness for the girl who had refused to be wallpaper. And the stubborn pull of wanting John's trust even while she handed him evidence that would hurt.
 
 They didn't go back to the house. Rain hammered the shed roof hard enough to make speech intimate by force. Clara opened the ledger on the crate beside her sketches.
 
@@ -48,7 +48,7 @@ He tapped the open ledger with two fingers, hard. "Put my hands on the paper. No
 
 The bulb swung on its chain. The ledger lay face-up, numbers staring like eyes that wouldn't blink. [player_name] tasted metal. Her hands itched to reach for him and itched to turn the next page first.
 
-Clara held the flashlight steady between them, a third pulse of yellow. "Sisters-in-evidence first," she said. "We lock what we found before passion or fury edits it. Or him at the crate, no buffer. Both burn. Just don't let Uncle keep being the voice in the hallway."
+Clara held the flashlight steady between them, a third pulse of yellow. "Sisters-in-evidence first," she said. "We lock what we found before fury edits it. Or him at the crate, no buffer. Both burn. Just don't let Uncle keep being the voice in the hallway."
 
 John's fingers brushed [player_name]'s. Charcoal smeared from her skin to his, and neither of them wiped it away. He didn't take her hand fully. He left the touch unfinished, and her pulse jumped in her throat.
 
@@ -67,19 +67,19 @@ Rain thickened until speech had to lean closer. Clara's shoulder pressed [player
 Henry's voice carried faintly from the porch. Her name, then John's, then nothing, as if even he understood that entering the shed would make him the story again. The notebook's rubber band waited to snap. A draft from the warped door lifted the ledger's next page, almost turning it on its own.
 
 "I'm not leaving this crate blank," Clara said. "Someone turns the page. Tell me who."`,
-  textHot: `Rain made the yard a black sheet. The shed key bit [player_name]'s palm, brass cold, string rough, while the rest of her stayed stupidly fixed on John. His wet diner jacket clung to his shoulders. His throat worked. Digging shouldn't have her thinking about his hands. It did. Fear and wanting shared a bloodstream, and she had stopped pretending otherwise somewhere on his climb up the wet hill.
+  textHot: `Rain made the yard a black sheet. The shed key bit [player_name]'s palm, brass cold, string rough. John's wet diner jacket clung to his shoulders. His throat worked.
 
 Clara took the key. "Margins first. Then the tin. He doesn't narrate."
 
 Henry stayed in the study. John followed them through the boxwood into the shed's gasoline-and-rope dark. When Clara pulled the bulb chain, yellow light hit John's face. [player_name] wanted his hands on the evidence first. The night wasn't going to rank anything cleanly.
 
-"Open it," John said, his voice rough. He stood close behind her, and when she braced the tin, his chest brushed her shoulder blades, solid and damp and breathing too fast. She kept her eyes on the tin and didn't step away.
+"Open it," John said, his voice rough. He stood close behind her while she braced the tin.
 
-The tin gave. Paper smell. Oilcloth. Green ledger cloth. Clara set her sketches beside it: John's hands, drawn in charcoal with an accuracy that made [player_name]'s mouth go dry.
+The tin gave. Paper smell. Oilcloth. Green ledger cloth. Clara set her sketches beside it: John's hands, drawn in charcoal.
 
-Clara flipped pages, flashlight steady, focused on numbers because someone had to be. Forty-eight thousand. Twelve more. Voss, erased light. His father's signature on a wrong line. John's forehead dropped to [player_name]'s temple as the grief punched out of him. His hand flattened on her coat at her waist, steadying and shaking.
+Clara flipped pages, flashlight steady, focused on numbers because someone had to be. Forty-eight thousand. Twelve more. Voss, erased light. His father's signature on a wrong line. John's forehead dropped to [player_name]'s temple as the grief punched out of him.
 
-Clara looked up at the two of them, then back at the page with ruthless discretion. "There's a notebook too. Drafts of what he asked her. Her name underlined twice." She handed John the flashlight. "I'm going back to the house to keep Uncle in the study. You two get ten minutes with it. Then I'm back, and we lock what we found. I already dug. I'm not also managing whatever this is."
+Clara looked up, then back at the page. "There's a notebook too. Drafts of what he asked her. Her name underlined twice." She handed John the flashlight. "I'm going back to the house to keep Uncle in the study. You two get ten minutes with it. Then I'm back, and we lock what we found. I already dug."
 
 She stepped out and pulled the warped door shut behind her. Through the dirty window, [player_name] watched the flashlight cross the yard, climb the porch steps, and vanish inside.
 

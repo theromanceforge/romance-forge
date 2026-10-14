@@ -35,6 +35,8 @@ She slept with his arm over her waist and the rain arguing with the slate. Morni
 The town knew. They endured. The want remained. The quiet stayed broken on purpose, and morning kept arriving with John still there.`,
   textHot: `Market Street knew by noon. Clara's paragraph on the community board had named the winter accident, the debt, Henry's cover, [player_name]'s misnamed exit. Somerton was eating it alive.
 
+The lunch rush filled the stools. Orders stacked on the rail. Rain beaded the front window.
+
 Behind the counter, [player_name] felt the knowing like hands on her skin every time John's hip brushed hers. Rain needled the slate. The blue door stuck and surrendered under his shoulder. Coffee steam. The cracked stool, leaning. John flipped eggs as if the town's hunger could not touch what they planned for the dark.
 
 "You don't have to smile," he murmured, low enough that only she heard. His palm claimed the small of her back under her apron for a moment, fingers flexing once in promise. "Just stay in the room. Tonight I'll have you like they already know you're mine, because they do. Open secret. Closed door. My mouth where their gossip can't reach."

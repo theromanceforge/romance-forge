@@ -28,7 +28,7 @@ Henry's mouth twitched. "The girl is a woman. And she is standing in my kitchen 
 
 John laughed once, cracked glass. "Send me to the diner. Christ. As if the blue door hasn't heard enough of my waiting." He stepped fully into the kitchen, close to [player_name], not touching. The not-touching hurt on purpose. "I'm done being the boy who gets the cleaned-up version. Bring me into the refusal. Let me say no to that envelope with my own mouth." His voice dropped. "Or shield me, if you truly think hearing it live will break something we can't rebuild. I'll hate the shield. I might still need it. I'm not proud of that sentence."
 
-Rain thickened. A screen door banged somewhere down the street. Woodsmoke, wet wool, coffee on John's shirt. [player_name] couldn't look away from his pulse, visible at his throat. Clara's charcoal waited. Henry's fear smelled like the winter ask all over again.
+Rain thickened. A screen door banged somewhere down the street. Woodsmoke, wet wool, coffee on John's shirt. [player_name] couldn't look away from his pulse, visible at his throat. Henry's fear smelled like the winter ask all over again.
 
 "If I bring you in," [player_name] said to John, "you hear Henry admit what the money was meant to bury. You hear my part without a translator. You stand in the no with me while your uncle watches his last tidy tool fail. It will not feel like romance. It will feel like surgery."
 
@@ -40,13 +40,13 @@ Clara's eyes flashed. "I call it a pattern."
 
 Henry lifted his hands from the table. "It turns on her, same as fifteen years ago. I asked her once to carry silence. Now she chooses whether you carry presence." He looked older in the woodsmoke. "For what it's worth, and it may be worth nothing, I think he's stronger than the boy I protected. I also think protection is a drug. I'm a poor doctor to ask."
 
-John's hand rose. Hovered near [player_name]'s jaw. Dropped. Unfinished. "Clara found papers. You refused money. Voss has a surname in this room now. The only open question is whether my ears are part of the refusal or the aftermath." His grey eyes held hers. "I want to be in the room. I am also terrified of becoming someone who cannot look at Henry again without wanting to break the mantel clock. Both things are true. Both things are yours to weight tonight."
+John's hand rose. Hovered near [player_name]'s jaw. Dropped. Unfinished. "The papers are found. You refused money. Voss has a surname in this room now. The only open question is whether my ears are part of the refusal or the aftermath." His grey eyes held hers. "I want to be in the room. I am also terrified of becoming someone who cannot look at Henry again without wanting to break the mantel clock. Both things are true. Both things are yours to weight tonight."
 
 [player_name] thought of the diner. The cracked counter stool leaning half a degree left. The CLOSED sign. John wiping laminate while his anger filled the room. She thought of the station platform, and how shielding had once worn love's coat until the coat became a cage.
 
 "Bringing you in means I stop translating," she said softly. "Shielding you means I translate one more time and pray the translation does not become another exile."
 
-Silence roared under the clock's tick. Clara waited on the stairs with restless loyalty. Henry waited with the refused envelope like a man holding a dead tool. John waited too close, rain still in his hair, wanting and dread sharing a bloodstream.
+Silence roared under the clock's tick. Clara waited on the stairs with restless loyalty. Henry waited with the refused envelope like a man holding a dead tool. John waited too close, rain still in his hair, dread in his bloodstream.
 
 Outside, Willow Lane dripped into the gutters. Inside, the glass weight sat askew on papers that had tried to tidy guilt into innocence. Either way would hurt. John's face while Henry spoke. Or John's face later, when she arrived as the messenger again.
 
@@ -63,7 +63,7 @@ John's mouth twitched. "Courier. Author. Shrine-builder. Pin a job title on me l
 Clara descended another step, restless loyalty bright in her face. "Invite him. Or admit you are still practicing exile with better lighting. I will not help you build a kinder lie just because his hands shake." She looked at [player_name]. "I found the papers. I circled until the page nearly tore. I can stand in a room where Henry's face cracks. So can he. Stop measuring our throats like you are still twenty and alone on a platform."
 
 [player_name] flinched because the hit landed clean. The station's hiss lived under every rain sound. She nodded once at Clara, not yet deciding, only admitting the bruise. Then she turned to John, and he was already watching her mouth, as if the answer might arrive there before she knew it.`,
-  textHot: `Henry's money sat on the table like a dare, and [player_name] was wet from refusing it.
+  textHot: `Henry's money sat on the table like a dare, and [player_name] had just refused it.
 
 It wasn't cinema guilt. Just an envelope, thick with dying settlement years, cool under her palm. Rain needled the slate. Woodsmoke filled the kitchen. Clara watched from the stairs with charcoal under her nails. John filled the hall doorway, dripping Market Street weather, flour on his wrist.
 
@@ -76,6 +76,8 @@ Clara came down two steps. "If you shield him, you're wearing Henry's coat in a 
 "Clara." Henry didn't raise his voice. "Upstairs. Ten minutes. The adults need this table."
 
 She glared, but she went. Her steps climbed. Her door didn't quite shut, and her voice carried down the stairwell. "Ten minutes. Then I'm texting Mae."
+
+Henry squared the envelope against the table edge. The clock ticked.
 
 [player_name]'s cunt ached with humiliating timing. Naming Voss, refusing cash, standing this close to John's rain-cold heat—her body had voted filthy while her mouth negotiated ethics. She did not tidy the vote. She let it throb.
 
@@ -117,7 +119,7 @@ He turned her toward the sink for half a second of stolen privacy, Henry looking
 
 "Bring me in, and I stand through the surgery with my cock still interested like a bastard," he whispered. "Shield me, and you walk to Market Street after with the whole ugly shape in your mouth. I'll unlock the blue door, bend you over the counter, and make you recite every seam while I fuck you through it. Stop trying to make mercy look like celibacy. Mercy can be loud. Mercy can leave marks."
 
-She nodded, pulse wild. The mantel clock ticked through their almost like it was billing them by the second.
+She nodded. The mantel clock ticked like it was billing them by the second.
 
 "Five minutes," Clara called down the stairwell.
 

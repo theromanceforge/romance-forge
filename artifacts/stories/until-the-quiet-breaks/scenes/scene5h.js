@@ -18,7 +18,7 @@ John locked the door behind them. The click was a decision.
 
 "Clara," he said. "She's still at Willow. She heard the first syllable. She'll invent the rest by midnight if someone doesn't put a real sentence in her hands."
 
-[player_name] wiped mist from her lashes. Tenderness for the sister who had forced paper into the open. Dread of blindsiding her. And the unfinished heat of John's arm under hers all the way down the hill.
+[player_name] wiped mist from her lashes. Tenderness for the sister who had forced paper into the open. Dread of blindsiding her.
 
 "Or we keep this between us first," she said. "You and me. Locked door. The full story. Then we decide how she hears it. From us, not from Henry practicing soft drafts over cold tea."
 
@@ -28,7 +28,7 @@ John braced both hands on the counter and hung his head. Rain dripped from his h
 
 She stepped close enough to feel his warmth. Not touching yet. "Then let's not pretend either way is kindness. We tell Clara first, so she isn't blindsided when the surname lands. Or we tell only you tonight, behind this lock, and let the two of us carry it before the family does."
 
-He looked up, grey eyes raw. "If we tell Clara first, we walk back up that hill before courage cools. If we tell me first, I'm going to ask questions that sound like accusations and touch you like a man who's done being protected. Can you hold both of those?"
+He looked up, grey eyes raw. "If we go to Willow first, we walk back up that hill before courage cools. If we tell me first, I'm going to ask questions that sound like accusations and touch you like a man who's done being protected. Can you hold both of those?"
 
 "I've been holding both of you for fifteen years," [player_name] said. "The twenty-year-old who needed shelter. The man who rebuilt a diner instead of leaving. I'm asking which one gets the next hour."
 
@@ -50,13 +50,13 @@ John moved behind the counter out of habit and reached for the coffee urn. Cold.
 
 "They'll say I came back to make trouble," she said.
 
-"They'll say whatever Mae stamps into gossip between letters," John answered. "I care what Clara knows before Mae does. I care what I know before I touch you like the war's over when it isn't."
+"They'll say whatever Mae stamps into gossip between letters," John answered. "I care what Willow knows before Mae does. I care what I know before I touch you like the war's over when it isn't."
 
 In Henry's firelight the accusation had been a clean blade. Here it was kitchen-real: sugar grit under her elbow, a calendar still turned to last month. [player_name] thought of the station platform fifteen years ago, the suitcase, Henry's careful face. Telling John alone could become another kind of suitcase if they weren't careful with Clara. But walking back up Willow meant putting a surname into a twenty-one-year-old's charcoal-stained hands.
 
-"I'm not trying to exile your sister from the story," she said. "I'm trying not to turn her into the audience while we use each other to survive the first shock."
+"I'm not trying to exile your sister from the story," she said. "I'm trying not to turn her into the audience while we lean on each other to survive the first shock."
 
-John's mouth twisted. "Using each other. Christ. Say it uglier if you need to. I can take it."
+John's mouth twisted. "Leaning on each other. Christ. Say it uglier if you need to. I can take it."
 
 "Loving each other with bad timing," she amended. "Same danger. Different coat."
 
@@ -68,7 +68,7 @@ He came around the counter and stopped a foot away. Rain still darkened his lash
 
 A soft sound came at the glass. Knuckles, or rain pretending to be knuckles. John's mouth hovered over her knuckles where the unfinished brand still lived, then lifted without completing the kiss.
 
-The door stayed locked. The knock, if it was a knock, didn't repeat. Yet. Her pulse hammered under his thumb, and she had to say a name, Clara's or his, before whoever stood outside decided the night for them.`,
+The door stayed locked. The knock, if it was a knock, didn't repeat. Yet. Her pulse hammered under his thumb, and she had to choose, the hill or him, before whoever stood outside decided the night for them.`,
   textHot: `They left Willow with the unfinished name hot in the doorway and John's hand already under [player_name]'s coat at the small of her back. His fingers splayed on her damp shirt, steering her down the hill as if he needed skin to keep from turning around and breaking Henry's calm.
 
 "You forced him open," John said into the rain. Bruise and praise at once. "He started a name. I walked. Tell me that wasn't cowardice."

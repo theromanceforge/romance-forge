@@ -6,7 +6,7 @@ export default {
 
 [player_name] did not go to the door.
 
-She caught Clara's wrist, felt the pulse jumping under it, and tugged her toward the back booth before the second round of knocks could become a voice. John came with them, his hand still warm from her waist. The stack of papers rode Clara's arm like a second heartbeat.
+She caught Clara's wrist, felt the pulse jumping under it, and tugged her toward the back booth before the second round of knocks could become a voice. John came with them. The stack of papers rode Clara's arm like a second heartbeat.
 
 "Booth," [player_name] said. Not loud. Not for Henry. "All of us. Now."
 
@@ -59,7 +59,7 @@ She caught Clara's wrist and tugged her toward the back booth before the second 
 
 Clara slid in first. John took the outer edge, angled to watch the glass and [player_name]'s face. The booth became a small country with weather made of rain and ink. Henry knocked again. Louder.
 
-John didn't rise. His hand found [player_name]'s under the table and laced their fingers hard enough to say mine, still, even now. "He can wait in the rain he helped invent," he said, voice rough. "Clara. Show us."
+John didn't rise. His hand found [player_name]'s under the table. "He can wait in the rain he helped invent," he said, voice rough. "Clara. Show us."
 
 Clara set the stack between the abandoned mugs. The top page carried [player_name]'s name underlined twice. Beneath it: bank slips, a draft letter, sketches of the station steps. Blue circles bloomed in the margins.
 
@@ -75,9 +75,9 @@ The booth shrank around the ink. John's shoulder pressed hers, a brace. Shame sa
 
 "There's more," Clara whispered, eyes on her brother. "A page I almost didn't bring. The ugliest one. It names what Voss threatened. What Henry traded besides money. Your father's signature on a line that shouldn't exist if the story was clean." She swallowed. "I circled it in red. Red means it scared me. Red means I didn't know how to draw it."
 
-Under the table John's calf hooked hers. He didn't look away from his sister. "Put it on the table. All of it. I'm done learning my life through softened versions, even if the real ones make me want to break something."
+He didn't look away from his sister. "Put it on the table. All of it. I'm done learning my life through softened versions, even if the real ones make me want to break something."
 
-Clara looked at [player_name], asking whether the woman who had practiced silence would flinch now. [player_name] nodded once. The nod cost her. John's eyes darkened as he registered her courage.
+Clara looked at [player_name], asking whether the woman who had practiced silence would flinch now. [player_name] nodded once. The nod cost her.
 
 The red-circled page came out last. Voss in the header like a stain. Terms. A winter date. A signature that made John's breath leave him in a short, broken sound against her shoulder.
 
@@ -93,11 +93,13 @@ His mouth found the hinge of her jaw. Not a kiss. A brand of heat. His hand slid
 
 She cupped his face and traced the tired line beside his mouth. She wanted to pull him in and finish the almost until the booth forgot Henry existed. She also wanted the red circle not to become one more kindness that left him guessing.
 
+Under the lamp outside, Henry shifted his umbrella from one hand to the other.
+
 Clara's footsteps came back down the stairs, deliberate, giving warning. By then John's hands were on the table, on the papers, where they belonged. Clara set a glass of water down and sat.
 
 "Uncle's still under the lamp," she reported. She tapped the red circle. "I can put this page back in the sketchbook and we read the blue ones first. Or we stop pretending any page is optional."
 
-John turned the red page face-down for a heartbeat, then flipped it back up, catching himself. His hand drifted back to her thigh, high enough to be a question, respectful enough to wait.
+John turned the red page face-down for a heartbeat, then flipped it back up, catching himself.
 
 "You made us read it together while I can still taste you," he said, voice wrecked-soft. "That's more honesty than this family has practiced since the accident." His thumb stroked once at her wrist, and her breath caught. "But honesty has degrees. Every circled line, or the one that'll hollow me out. I need to know which kindness you're offering me tonight. The full one that burns, or the one that still thinks I need protecting while I sit here hard and grieving."
 

@@ -16,7 +16,7 @@ Rain needled the slate roof. Woodsmoke from the Shaw chimney braided into the we
 
 "Clara has keys," she murmured when they broke for air. "She will come looking."
 
-"Then she can sketch us as a cautionary margin." John's forehead stayed against hers. Grey eyes bright, wrecked, refusing to look toward the kitchen window. "You came back into this rain for a reason that was not paperwork. Tell me the reason with your mouth still this close. I will listen better if I can feel the words."
+John's forehead stayed against hers. Grey eyes bright, wrecked, refusing to look toward the kitchen window. "You came back into this rain for a reason that was not paperwork. Tell me the reason with your mouth still this close. I will listen better if I can feel the words."
 
 She told him. Not Henry's smoothed version. Hers. The winter. The debt that would later wear Voss's name like a brand. The station platform where silence had sounded like armor and love had worn the coat of leaving. How she had practiced wanting brighter rooms until the practice became a life. How every city after Somerton had smelled wrong in the rain, because none of them carried the fryer under the weather.
 
@@ -28,7 +28,7 @@ John listened with his jaw flexing, close enough that wanting and grief shared a
 
 Rain thickened. The boxwood dripped down her collar in cold rivulets. A light flicked on upstairs, Clara's window, and John glanced once and cursed under his breath. Then he looked back at [player_name] as if the upstairs light were a timer with teeth. Henry's silhouette paused at the glass, then moved away. A temporary mercy that felt like a dare.
 
-"Henry will open that door," John said. "Clara will arrive with keys and charcoal honesty and a sister's accurate timing. We have minutes that pretend to be an hour. Spend them. Tell me what you want from this body of rain and unfinished almosts before the house invents a verdict we cannot refuse."
+"Henry will open that door," John said. "Someone will come down with keys. We have minutes that pretend to be an hour. Spend them. Tell me what you want from this body of rain and unfinished almosts before the house invents a verdict we cannot refuse."
 
 [player_name] thought of the flat above the diner, years of laundry soap and fryer smell. She thought of Clara somewhere with papers and restless loyalty, keys like a fuse in her pocket. She thought of Henry's fear pacing the kitchen like a third person. Leaving either road would hurt in a way she could already feel in her ribs.
 
@@ -36,29 +36,29 @@ Rain thickened. The boxwood dripped down her collar in cold rivulets. A light fl
 
 Her throat worked. "And I know Clara is holding those keys like a fuse. Cutting this short might be the only mercy that keeps her from walking in on Henry alone, with half the truth and all of her courage burning."
 
-John's hands tightened at her waist hard enough to promise bruises she would not mind. "You are choosing between my mouth and my sister's safety and calling it an hour. That is the most Somerton sentence I have ever heard."
+"You are choosing between this hour and my sister's safety and calling it a choice. That is the most Somerton sentence I have ever heard."
 
-"It is also the most us sentence." She tipped her chin up. Rain caught on her lashes. "You raised her beside diner lights. I left believing silence protected you both. If I let want eat the whole night while she waits with keys, I am wearing the old costume in a new cut. If I cut us short and pretend the heat went cold, I am lying with my body the way Henry lies with paper."
+"It is also the most us sentence." She tipped her chin up. Rain caught on her lashes. "I left believing silence protected you both. If I let want eat the whole night while the keys wait, I am wearing the old costume in a new cut. If I cut us short and pretend the heat went cold, I am lying with my body the way Henry lies with paper."
 
 He kissed her again, harder, coffee-bitter, with a sound in his chest that was almost a groan. When he pulled back, his eyes had gone bright with something between fury and devotion.
 
-"Then hear me clear," John said. "If we cut this short for Clara, I'm not pretending the heat went cold.
+"Then hear me clear," John said. "If we cut this short for the keys, I'm not pretending the heat went cold.
 
 "I'll walk into that house wanting you and dreading him, and I'll still choose you in front of Henry's clock. If we let the hour become a night, I'm not pretending the papers vanish. They'll be on the counter at dawn. Either way, I'll taste rain on your mouth when we move."
 
 [player_name] felt the unfinished kiss like a live wire between them. Leaves soaked her shoulders. His thigh stayed a careful pressure that made thinking cost more than it should. The mantel clock ticked somewhere behind glass. Freight complained again, farther now. Her pulse hammered where his thumbs still framed her jaw.
 
-A car hissed past at the end of Willow Lane, then was gone. The ordinary sound made the hedge feel more secret, not less. [player_name] thought of Clara's charcoal in the margins of old schoolbooks, drawn over guilt someone had tried to tidy away. She thought of John raising his sister under diner lights while Henry practiced quieter lies in this same woodsmoke.
+A car hissed past at the end of Willow Lane, then was gone. The ordinary sound made the hedge feel more secret, not less. [player_name] thought of the papers under the glass weight, and of Henry practicing quieter lies in this same woodsmoke.
 
 The stolen hour wasn't only desire. It was a refusal to let the house narrate them for one more night.
 
 "You are shaking," John said, not unkind. His thumbs stroked once along her jaw, then stilled as if kindness itself were dangerous. "Cold or wanting?"
 
-"Both. Don't separate them for me." She caught his wrist and held his palm to her throat so he could feel the hammer there. "Somerton taught us to keep everything in separate rooms. Anger in one. Want in another. Truth in a drawer under a glass weight. I'm done with drawers. If we go to your flat, I'm bringing the whole mess upstairs. If we go in for Clara, I'm walking into that kitchen with the mess still on me."
+"Both. Don't separate them for me." She caught his wrist and held his palm to her throat so he could feel the hammer there. "Somerton taught us to keep everything in separate rooms. Anger in one. Want in another. Truth in a drawer under a glass weight. I'm done with drawers. If we go to your flat, I'm bringing the whole mess upstairs. If we go in now, I'm walking into that kitchen with the mess still on me."
 
-John's eyes shone. "Good. I was afraid you'd try to make the hour pretty. Pretty is how we lost fifteen years." He glanced at the upstairs light again. "She'll come down with keys and questions. My sister doesn't knock when the truth is outside in the wet. Before her feet hit the stairs, I need to know where you want me."
+John's eyes shone. "Good. I was afraid you'd try to make the hour pretty. Pretty is how we lost fifteen years." He glanced at the upstairs light again. "Someone will come down with keys and questions. Before those feet hit the stairs, I need to know where you want me."
 
-His pulse hammered under her palm. Hers answered. Behind the glass, Henry's silhouette came back to the window, and upstairs Clara's light stayed on. [player_name] curled her fingers into John's shirt and held him there, rain running down her neck, wanting the whole night and already hearing the stairs.`,
+His pulse hammered under her palm. Hers answered. Behind the glass, Henry's silhouette came back to the window, and the upstairs light stayed on. [player_name] curled her fingers into John's shirt and held him there, rain running down her neck, wanting the whole night and already hearing the stairs.`,
   textHot: `The wet boxwood took them like a mouth.
 
 Rain-soaked leaves dragged cold along [player_name]'s spine as John backed her into the hedge, and the cold only sharpened the heat between her legs. Henry's silhouette still paced behind the kitchen glass. John didn't slow. He pushed a thigh between hers, pinned her with wet wool and wanting, and kissed her like the cover story could choke on it.

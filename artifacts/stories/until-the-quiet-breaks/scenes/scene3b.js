@@ -42,17 +42,19 @@ His eyes found [player_name]'s. "You've already heard pieces. John has lived wit
 The fire popped. Boxwood dripped onto the porch boards. John glanced at [player_name], fear held like a plate still hot from the pass. His hand hung near hers without taking it, the same last inch he had offered at the counter.
 
 [player_name] tasted rain and woodsmoke and the old metal of an anger she had carried for fifteen years. John was ready to become the man who refused protection. Henry was waiting to be spoken to or spoken for. The clock ticked, Henry's mouth parted on another unfinished sentence, and the first word in the room was still hers to give or to hand away.`,
-  textHot: `[player_name]'s body left the diner before her feet did. The blue door's cold was no reset at all.
+  textHot: `[player_name] left the diner with the bell still ringing behind her.
 
 John left the tickets with Clara and promised to be back before close. Clara's mouth flattened into something older than twenty-one. "Bring her back in one piece," she told him.
 
-Then she looked at [player_name], and the look missed nothing: the hover of John's hand near her waist, the flush high on her cheekbones, the way she couldn't quite stand still. "Bring yourself back able to look at me. Don't let Henry tidy this. I've drawn the untidy one." Her chin jerked toward the rain-freckled glass. "And if you're going to climb that hill like this, keep your hands free for the door. God help me, I can smell the almost on both of you."
+Then she looked at [player_name]. "Bring yourself back able to look at me. Don't let Henry tidy this. I've drawn the untidy one." Her chin jerked toward the rain-freckled glass.
 
-John shrugged a dark jacket over his diner shirt and put his shoulder to the blue door. Cold air rushed in: wet iron, slate. The cold should have cooled what the diner had banked. It didn't. Wet wool only made her more aware of her nipples scraping her blouse, her thighs brushing with every step. She walked half a step behind him so she could watch the line of his throat, and hated herself a little for wanting her mouth there before Henry's porch light ruined the hill.
+John shrugged a dark jacket over his diner shirt and put his shoulder to the blue door. Cold air rushed in: wet iron, slate.
+
+The cold should have cooled what the diner had banked. It didn't. Wet wool only made her more aware of her nipples scraping her blouse, her thighs brushing with every step. She walked half a step behind him so she could watch the line of his throat, and hated herself a little for wanting her mouth there before Henry's porch light ruined the hill.
 
 Rain beaded on John's lashes. She wanted, absurdly, filthily, to lick it off. She wanted the walk to be longer and shorter at once.
 
-He talked in fragments, as if the truth needed warming like coffee left on a burner. The lean years. The empty pie case. Teaching Clara the till and how to spot a lie, the same skill she later turned on family paper. The night Clara came downstairs with charcoal on her hands and pages that dropped Henry onto the cracked stool. When John said [player_name]'s name in the story, his voice roughened.
+He talked in fragments, as if the truth needed warming like coffee left on a burner. The lean years. The empty pie case. The night the papers came downstairs, charcoal-smudged, and dropped Henry onto the cracked stool. When John said [player_name]'s name in the story, his voice roughened.
 
 She talked too. Trains that never smelled like boxwood. Cities that rewarded leaving and punished return. Nights alone when the memory of his hands at twenty was the only heat she allowed herself. The grown man beside her made those memories feel almost chaste, almost insulting to what she wanted now.
 
@@ -72,7 +74,7 @@ The gate latch was cold. Henry's porch light glowed, a pale coin. They climbed t
 
 He raised his hand to knock. Henry opened before the knock finished.
 
-He aged a year in a second. His eyes flicked, uncle-sharp, over John's damp hair, the color in [player_name]'s face, the narrow humming space between their bodies. "John. I—" Then he took in the rain on her coat and the missing suitcase. "You came together."
+He aged a year in a second. His eyes flicked, uncle-sharp, over John's damp hair, the color in [player_name]'s face. "John. I—" Then he took in the rain on her coat and the missing suitcase. "You came together."
 
 "We came for the truth that fits," John said, the rasp still in his voice. "Not the version that kept the diner open and my sleep broken. Not trains and brighter rooms. Clara found papers. You wrote a letter. She's standing here because of both. Finish what you started, Uncle, or we finish it for you."
 

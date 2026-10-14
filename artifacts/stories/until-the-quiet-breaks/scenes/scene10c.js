@@ -24,7 +24,7 @@ She laughed once, low and broken. Freight waited in the yard like an old argumen
 
 "I wanted you," she admitted. "I still do. That's not why I'm boarding."
 
-"I know." John's mouth twitched. "Wanting was never the hard part. Go be unburdened. I'll be here with the fryer and Clara's charcoal and a blue door that sticks. If a train brings you back as a visitor who isn't haunted, I'll make your coffee. If it doesn't, I'll still have respected the freedom I once lost."
+"I know." John's mouth twitched. "Wanting was never the hard part. Go be unburdened. I'll be here with the fryer and the charcoal and a blue door that sticks. If a train brings you back as a visitor who isn't haunted, I'll make your coffee. If it doesn't, I'll still have respected the freedom I once lost."
 
 Before the whistle, she took stock of what she was leaving, without pretending it was small. Clara's restless honesty, finally aimed outward. Henry's unfinished grace. John's hands counting the till as if prayer and inventory were the same religion. She was not erasing those years. She was refusing to let them become a new quiet dressed as forever. The ticket in her pocket felt like daylight she could carry alone.
 

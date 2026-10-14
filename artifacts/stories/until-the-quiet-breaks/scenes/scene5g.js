@@ -78,7 +78,7 @@ Henry's hand twitched toward the paperweight, toward covering something, anythin
 
 "Leave it face-up," [player_name] said.
 
-He froze. The number sat unspoken in Clara's book. The truck keys waited somewhere in a kitchen dish. John dripped on the floor, watching her mouth. Voss had been born into the room a minute ago and already demanded a next move, and every eye in the house was on [player_name], waiting to see which cost she would make Henry pay.`,
+He froze. The number sat unspoken in Clara's book. The truck keys waited somewhere in a kitchen dish. John dripped on the floor, watching her. Voss had been born into the room a minute ago and already demanded a next move, and every eye in the house was on [player_name], waiting to see which cost she would make Henry pay.`,
   textHot: `The half-name leaked through the door with the heat, and [player_name] felt it in her teeth. She turned before John finished saying tomorrow, coat swinging, rain needling her mouth.
 
 "No," she said. "We don't come back for it. We take it now."
@@ -95,13 +95,13 @@ John's hand found her elbow as she pushed inside, steadying, as if he needed her
 
 "Voss," Henry said.
 
-The word hit [player_name] like a hand on bare skin. She sucked in a breath. John's fingers convulsed on her hip hard enough to bruise. She leaned into the hurt, because it kept her here.
+The word hit [player_name] like cold rain. She sucked in a breath. John's fingers tightened on her elbow.
 
 "Thomas Voss." Henry frayed. "Not a bank. Your father signed when pride outran interest. The ice took him. I made promises at a bedside. Voss collected in threats, then paper, then silence. He threatened the diner. Clara's guardianship. Your name in county talk." His eyes went to [player_name]. "And her. As leverage, because she stood close enough to carry the weight. I paid. I arranged. I put a suitcase on a platform and called it mercy."
 
 John stepped in. Water on clean boards. No apology. "Is he still collecting?"
 
-"Shadows collect," Henry said. "Numbers that still answer. A balance I've been bleeding toward in quiet installments. Clara's pages say doing it alone wasn't love."
+"Shadows collect," Henry said. "Numbers that still answer. A balance I've been bleeding toward in quiet installments. The pages say doing it alone wasn't love."
 
 John moved in behind her, chest to her shoulder blades, rain-cold jacket against her spine. He cursed under his breath.
 
@@ -113,7 +113,7 @@ She reached back and gripped his thigh, high, warning and claim at once, and fel
 
 Clara slammed the sketchbook down. The paperweight trembled. "Don't buy anything with us as the change."
 
-John's hand tightened on [player_name]'s shoulder, then let go as if the contact burned. "He's offering a road trip to guilt's ATM," he said low. "Or his mouth telling me the rest without a receipt. You forced the name. You decide. I'll follow either way."
+John's hand tightened on [player_name]'s shoulder, then let go. "He's offering a road trip to guilt's ATM," he said low. "Or his mouth telling me the rest without a receipt. You forced the name. You decide. I'll follow either way."
 
 "This isn't distraction. It's me refusing to let this surname make you leverage again. After this, I'm putting my hands on you somewhere this house can't reach. If I don't, I'll break something that isn't furniture."
 
@@ -123,7 +123,7 @@ Henry's lips parted on more explanation.
 
 Firelight threw a pale oval onto Henry's cheek. [player_name] walked to the side table and set the letter face-up beside the cold tea. John followed and stopped at her shoulder.
 
-"You wrote around him," she said to Henry, her voice steady while her body wasn't. "Clara drew over him. John lived under him without a noun. I'm done with shadows that only have a first letter."
+"You wrote around him," she said to Henry, her voice steady. "Clara drew over him. John lived under him without a noun. I'm done with shadows that only have a first letter."
 
 "Voss kept a room above the old feed store," Henry said. "Then a P.O. box. Then calls to a diner phone. I have the last number. Eleven months quiet. The installments say otherwise."
 
@@ -135,7 +135,7 @@ Firelight threw a pale oval onto Henry's cheek. [player_name] walked to the side
 
 Clara flipped to a page of blue circles. "Page seventeen. The exchange is on the back of a receipt." She looked at [player_name]. "You called the name out of him. You say who touches the number first."
 
-John's murmur was only for her, low and shaking. "Say settle, and I get in his truck like a civil nephew and keep my hands to myself till it's done. Say refuse, and I stand right here while he talks until there's nothing left to soften. Then I take you home, and we outlast Voss together."
+John's murmur was only for her, low and shaking. "Say settle, and I get in his truck like a civil nephew. Say refuse, and I stand right here while he talks until there's nothing left to soften. Either way, we outlast Voss together."
 
 "I can drive at first light," Henry offered. "A closing. You beside me."
 
@@ -143,7 +143,7 @@ John's murmur was only for her, low and shaking. "Say settle, and I get in his t
 
 John's mouth twitched against her temple. "She has you boxed. Good. God, I love your spine."
 
-She thought of the glove box, Clara's bobby-pinned slips, morning gossip inventing ambition out of a suitcase. Naming Voss had changed the weather. It hadn't changed how badly she wanted to turn in his arms somewhere locked and remind them both they weren't leverage.
+She thought of the glove box, morning gossip inventing ambition out of a suitcase. Naming Voss had changed the weather. It hadn't changed how badly she wanted to turn in his arms somewhere locked and remind them both they weren't leverage.
 
 "I need you to understand," Henry tried. "Settling isn't erasing. Speaking isn't settling."
 
@@ -153,13 +153,17 @@ Henry's hand twitched toward the paperweight.
 
 "Leave it face-up," [player_name] said.
 
-Henry went white. Clara bent over her charcoal, pencil hovering. [player_name] turned her head and caught John's mouth for half a second, a promise, then broke it, because finishing would have been escape.
+Henry went white. Clara bent over her charcoal, pencil hovering.
+
+The fire settled in the grate.
+
+[player_name] turned her head and caught John's mouth for half a second, a promise, then broke it, because finishing would have been escape.
 
 "After," she whispered. "Whichever road. You don't get to disappear into useful rage."
 
 "I'll get mean or I'll get on my knees for you. Depends which way you go."
 
-The number waited in Clara's book. The truck keys waited in a dish. Her mouth still burned where his had been, and the mantel clock stabbed another second into her ribs. She had to speak before Henry found a softer noun for Voss.`,
+The number waited in the sketchbook. The truck keys waited in a dish. Her mouth still burned where his had been, and the mantel clock stabbed another second into her ribs. She had to speak before Henry found a softer noun for Voss.`,
   choices: [
     { id: "scene6j", text: "Ride with Henry — settle Voss's ghost debt in daylight numbers", textHot: "Ride with Henry — settle Voss's ghost debt, then spend the shake on John" },
     { id: "scene6k", text: "Refuse his money — force the raw truth into John's ears only", textHot: "Refuse his money — force the raw truth into John's ears, then into his mouth" }

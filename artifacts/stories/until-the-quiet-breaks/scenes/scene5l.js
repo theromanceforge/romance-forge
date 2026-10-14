@@ -18,7 +18,7 @@ Henry stepped onto the porch as they moved, smaller than his confession, his voi
 
 [player_name] didn't look over her shoulder. Looking back was how exile learned to call itself mercy.
 
-Rain needled their faces on the walk down. Charcoal dust rubbed from the sketchbook's edges onto [player_name]'s sleeve. John's boots matched their pace without touching anyone. She felt guilty about the shed key left hanging unused, glad that John would meet the drawings in his own weather, and hungry in a way she refused to name while Clara walked between them like a living margin.
+Rain needled their faces on the walk down. Charcoal dust rubbed from the sketchbook's edges onto [player_name]'s sleeve. John's boots matched their pace without touching anyone. She felt guilty about the shed key left hanging unused, glad that John would meet the drawings in his own weather.
 
 Market Street received them with fryer ghosts and lampshine on black puddles. The blue door stuck. John put his shoulder to it with the ease of long habit. Inside, chairs sat half-flipped from the interrupted close. The coffee urn ticked down. The cracked stool leaned its half-degree as if it had been waiting for evidence. John locked the bolt and checked it twice.
 
@@ -28,7 +28,7 @@ Clara spread the sketches across laminate still faintly tacky with cleaner. The 
 
 John didn't speak for a long time. His burn scar caught the light as he turned pages with the care he used on fragile crusts. [player_name] smelled coffee burnt to honesty in the urn's last inch. Shame sat metallic on her tongue. Under it ran the animal relief of having brought this to his door after all. Late, charcoal-handed, but his.
 
-"You drew me watching an ending I wasn't told about," John said finally, tapping the station pillar where a younger him hid in graphite. Not accusation alone. Recognition. He looked at [player_name]. "And you chose this before you chose my mouth, my coffee, my open hands. Tell me why, straight."
+"You drew me watching an ending I wasn't told about," John said finally, tapping the station pillar where a younger him hid in graphite. Not accusation alone. Recognition. He looked at [player_name]. "And you chose this before you chose my coffee, my open hands. Tell me why, straight."
 
 "Because doubt was cleaner than comfort," she answered, palms visible on the counter edge. "Henry talked enough to crack the quiet and not enough to fill it. Clara's margins were the only map that didn't care about his feelings. I needed it in your light before he could tidy the drawings back into innocence."
 
@@ -75,7 +75,7 @@ The pie case ticked. The urn clicked off. The fluorescent light didn't flatter a
 
 Clara hugged the book. John's eyes flashed. "Then no editing on the way down. What she drew, I see under my lights."
 
-Henry called from the porch. They didn't turn. The walk downhill was rain and breath and John's shoulder brushing [player_name]'s once, electric, then again, not by accident. Clara walked ahead with the evidence.
+Henry called from the porch. They didn't turn. The walk downhill was rain and breath. Clara walked ahead with the evidence.
 
 The blue door stuck. John shouldered it open and locked them in like a man sealing a crime scene he intended to survive. Chairs half-flipped. Urn ticking. Pie case dark. He didn't offer coffee.
 
@@ -103,7 +103,7 @@ His cock pressed harder against her. "I can feel mercy trying to sneak in, becau
 
 [player_name] reached back and gripped him through his jeans, hard and straining, and he cursed into her throat.
 
-"If I sit," she said, stroking him once through the cloth, "you study. You ask. You don't use my body to mute what Clara drew." She squeezed. "If I ask you not to forgive him, you stay angry and you stay hard for me in the same breath. Unforgiveness isn't celibacy. I won't be the prize that smooths away your rage."
+"If I sit," she said, stroking him once through the cloth, "you study. You ask. You don't use my body to mute what's on these pages." She squeezed. "If I ask you not to forgive him, you stay angry and you stay hard for me in the same breath. Unforgiveness isn't celibacy. I won't be the prize that smooths away your rage."
 
 "Christ." He didn't push inside. He held her there, cupping, possessive, while his other hand turned a sketch of Henry as a door.
 

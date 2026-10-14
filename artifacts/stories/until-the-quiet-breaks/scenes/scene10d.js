@@ -32,7 +32,7 @@ He left her on the platform. She stayed until the hiss faded. Somerton did not b
 
 Weeks stacked up. Autumn deepened. She learned which hour let her buy bread without passing the blue door. She learned which hour to choose the door on purpose, just to prove she could stand in the steam without asking for his key.
 
-Clara sketched her once from across the library annex: present, untied, unfinished. She left the page without comment. [player_name] kept it. John kept his distance like a vow with teeth. The want never fully cooled. The cold never fully thawed. That tension was where she had chosen to live.`,
+Clara sketched her once from across the library annex: present, untied, unfinished. She left the page without comment. [player_name] kept it. John kept his distance like a vow with teeth. The cold never fully thawed. That tension was where she had chosen to live.`,
   textHot: `[player_name] stayed in Somerton and did not stay with John Shaw.
 
 She rented a narrow room above the dry goods shop two streets off Market Street. It was close enough to hear the fryer if the wind was wrong, and far enough that the blue door's rhythm no longer ran her mornings. "I'm not staying in your bed," she had told him over a mug of coffee. "I'm here because the lie is done, and I refuse to let leaving be the only way I prove I'm free."

@@ -24,7 +24,7 @@ He remembered the color of the station lamp: yellow, insect-flecked, unkind. He 
 
 She told him, carefully, about the weight of Henry's request without naming every ugly noun. She had been asked to carry a cleaner shape than the winter deserved. Loving him and leaving him had been one motion. Silence had been sold to her as protection and had become a life. She watched his face for fracture and found fierce concentration instead, the look he wore balancing the till after a bad night.
 
-Clara passed the hall mouth once with a bus tub, glanced at their nearness, and kept walking. Register drawer, rain, fan, cutlery on a plate: the diner's ordinary sounds braided around the rebuilt night.
+Clara passed the hall mouth once with a bus tub and kept walking. Register drawer, rain, fan, cutlery on a plate: the diner's ordinary sounds braided around the rebuilt night.
 
 Then Clara's laugh cut off mid-note in the front room.
 
@@ -63,23 +63,27 @@ She told him, carefully, about the weight of Henry's request without every ugly 
 
 In the front room, Clara's laugh pealed and then cut off mid-note.
 
-A knock sounded on the blue door. Firm, familiar, not a customer's rattle. John lifted his head. Through the porthole: rain, and a familiar umbrella. Henry. Or Henry's patience, arriving to tidy what they had just made filthy and true.
+A knock sounded on the blue door. Firm, familiar, not a customer's rattle. John lifted his head. Through the porthole: rain, and a familiar umbrella. Henry. Or Henry's patience, arriving to tidy what they had just made.
 
 The letter in [player_name]'s pocket felt like a third pulse. He jumped in her fist, and she squeezed once in answer, refusing to let the knock steal the rebuild.
 
 "We can pretend we didn't hear," John said. His hand closed over hers around him and stilled her stroke without taking her away. "Or we open up and make him stand in what we just made. Or we lock it and finish this first." His breath was ragged. "I'm still hard. The knock doesn't get to decide for us unless we let it."
 
-Another knock. John tucked himself away with visible effort, buttoned enough for dignity, and kept his hands on her waist like a vow. A moment later Clara appeared in the hall mouth, menus hugged to her chest, eyes wide.
+Another knock. John tucked himself away with visible effort and buttoned enough for dignity.
+
+Rain hammered the roof. The fan roared on over the dish pit.
+
+A moment later Clara appeared in the hall mouth, menus hugged to her chest, eyes wide.
 
 "It's him," she whispered. "Do I flip the sign and pretend we're closed for weather? Or do I unlock and let the quiet finish breaking on the threshold?"
 
 John didn't answer his sister. He waited on [player_name].
 
-"If we open," [player_name] said quietly, "he doesn't get to tidy what we just made. He stands in it. He hears your version before he offers his. And this stays unfinished between us, as proof." Her voice dropped. "If we lock it, we finish rebuilding first. With mouths. The night ours before his weather gets in."
+"If we open," [player_name] said quietly, "he doesn't get to tidy what we just made. He stands in it. He hears your version before he offers his. If we lock it, we finish rebuilding first. The night ours before his weather gets in."
 
 Clara exhaled hard and went toward the front, her hand hovering over the lock.
 
-John turned [player_name] toward him in the hall's shadow for one last private second and dragged his thumb across her lower lip, a promise still owed. "I waited fifteen years for a train that might bring you back," he whispered. "I can wait two more minutes for your answer. But not for another Shaw silence dressed as strategy."
+John turned [player_name] toward him in the hall's shadow for one last private second. "I waited fifteen years for a train that might bring you back," he whispered. "I can wait two more minutes for your answer. But not for another Shaw silence dressed as strategy."
 
 Rain intensified on the roof. The knock still echoed in the frame of the blue door, and out front, Clara's hand waited on the lock.`,
   choices: [

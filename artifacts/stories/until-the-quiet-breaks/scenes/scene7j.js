@@ -26,7 +26,7 @@ Somewhere a church bell counted the hour. [player_name] thought of Clara waking 
 
 John's hand covered hers on his chest, his thumb at the pulse that jumped in her wrist. "I chose you," he said again, rough enough to hurt. "That sentence survives spectacle, and it survives delay. What it doesn't survive is delay without a shape. Set the week yourself, like a woman who came back on purpose. Or put the calendar in my hands and admit you're afraid enough to let me hold the match. Both keep me here."
 
-The flat was small enough that honesty had nowhere to hide. A single bed. A chair with a cracked vinyl seat. Clara's early charcoal sketches pinned above the dresser: Somerton roofs, a blue door, a man's hands around a coffee pot. Proof that the girl downstairs had been watching long before the papers surfaced. [player_name] touched one sketch with a fingertip and felt the grit of old charcoal like a warning.
+The flat was small enough that honesty had nowhere to hide. A single bed. A chair with a cracked vinyl seat. Charcoal sketches pinned above the dresser: Somerton roofs, a blue door, a man's hands around a coffee pot. [player_name] touched one sketch with a fingertip and felt the grit of old charcoal like a warning.
 
 "I left at twenty believing silence was love," she said. "I came back because Henry's letter refused to say come home, and somehow that was worse. If I schedule the telling, I'm trying to become someone who doesn't vanish when the wound opens. If I hand you the schedule, I'm admitting I still don't trust my own mouth not to soften the edges when I see your face break."
 

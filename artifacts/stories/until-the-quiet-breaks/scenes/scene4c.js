@@ -57,7 +57,7 @@ Henry aged a year seeing them together. Lemon polish. Old books. The copper edge
 
 "John," Henry began. "I—"
 
-"She didn't leave because Somerton was small," John said. His voice carried the diner, level and public, and under it ran the rasp of a man who had chosen this fight over everything else on the walk. "She left because you asked her to become a cleaner story than the winter deserved. Clara found the margins. I found the gap in my own memory. Now you'll say the thing without softening it."
+"She didn't leave because Somerton was small," John said. His voice carried the diner, level and public, and under it ran the rasp of a man who had chosen this fight over everything else on the walk. "She left because you asked her to become a cleaner story than the winter deserved. I found the gap in my own memory. Now you'll say the thing without softening it."
 
 His jaw set. "You'll say it while she stands here with my heat still on her skin, so you understand she isn't a footnote I borrowed for leverage. She's the woman I intend to take home after you stop lying."
 
@@ -65,7 +65,7 @@ The room absorbed the indictment like heat sinking into slate. [player_name] let
 
 Henry sank into the chair by the mantel. His hands shook once and stilled. Clara hovered in the kitchen arch with her sketchbook closed, eyes bright with fierce relief.
 
-John kept going, not cruel and not soft. The diner's lean years. The nights he had invented reasons for [player_name]'s leaving that made him the fool instead of the abandoned. Foolishness hurt less than wondering whether his uncle had arranged an exit and called it love. It hurt less than waking with her name in his mouth and nowhere honest to put it. Henry's false-bottomed desk. The winter as he half-remembered it, handed to him like a plate he was expected to finish without asking what was underneath.
+John kept going, not cruel and not soft. The diner's lean years. The nights he had invented reasons for [player_name]'s leaving that made him the fool instead of the abandoned. Foolishness hurt less than wondering whether his uncle had arranged an exit and called it love. Henry's false-bottomed desk. The winter as he half-remembered it, handed to him like a plate he was expected to finish without asking what was underneath.
 
 "You told me she wanted a bigger life," John said. "You told the town until even I half believed it. I'm here because I won't take the rest secondhand. Say what you asked her. Say why. Say it where she can hear you admit the cost, and where I can keep wanting her without your lie under the wanting."
 

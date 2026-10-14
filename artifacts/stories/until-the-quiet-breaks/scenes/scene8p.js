@@ -24,7 +24,7 @@ Clara's silhouette filled the back doorway of the house, her sketchbook hugged u
 
 [player_name] raised a hand to show she had heard. Rain needled harder. She thought of fifteen years of practiced belief. Of Henry arranging her exit into ambition. Of John raising Clara beside diner lights, and a winter accident that never fit. Wreckage was not failure. It was what honesty looked like before someone decided to clean or flee.
 
-"If we go back inside and start cleaning," she told John, close enough that the steam of their breath mixed, "I want nothing smoothed over. I want the glass weight off the papers. I want the shed photographed before anyone invents a tidier story about the lock. I want your knuckles washed in the kitchen while Clara asks hard questions and you answer without looking to Henry for permission he hasn't earned."
+"If we go back inside and start cleaning," she told John, close enough that the steam of their breath mixed, "I want nothing smoothed over. I want the glass weight off the papers. I want the shed photographed before anyone invents a tidier story about the lock. I want your knuckles washed in the kitchen while the hard questions come and you answer without looking to Henry for permission he hasn't earned."
 
 "If we walk to the station with the ending undecided, I want no secret ticket in my coat. I want your hand. I want the hiss. I want the right to decide after the wreckage instead of during it. And I want you to stop me if deciding starts to look like the old exit in new rain."
 
@@ -34,7 +34,7 @@ Far off, a train worked its way out of town. On Market Street, the fryer slept u
 
 "Go back inside and start cleaning," [player_name] said. "Or walk to the station in the rain with the ending undecided. Both hurt. Standing here inventing prettier mud is how Somerton learned to call ice weather, and I'm done being weather's good student."
 
-John set the crowbar against the siding. Not discarded. Paused. He cupped her rain-cold face in his scraped hands. "Then choose," he said. "My sister is watching. The lock is broken. The quiet is already wrecked. The only easy comfort left would be a lie, and lies are what got us the crowbar in the first place."
+John set the crowbar against the siding. Not discarded. Paused. He cupped her rain-cold face in his scraped hands. "Then choose," he said. "The lock is broken. The quiet is already wrecked. The only easy comfort left would be a lie, and lies are what got us the crowbar in the first place."
 
 [player_name] leaned into his palms. She drew a breath that tasted of rain and old coins and solvent. Willow Lane leaned in at the boxwood. The shed door hung crooked, like a mouth mid-sentence.
 
@@ -44,10 +44,10 @@ Clara stepped one pace into the rain without leaving the porch boards. "Uncle wi
 
 John nodded, rain running off his jaw. "Useful broken is the only kind of Shaw I want left in this yard. Choose before the oil rainbows dry into something that looks like a cover."
 
-His forehead touched hers. Water ran between them. "I rebuilt a diner around a wound," he whispered. "I can rebuild what this shed means without pretending the lock was never forced. I can also stand on a platform and not demand you marry the town tonight. What I can't do is watch the wreckage become another Shaw silence because we were too polite to choose while Clara's still brave enough to watch."
+His forehead touched hers. Water ran between them. "I rebuilt a diner around a wound," he whispered. "I can rebuild what this shed means without pretending the lock was never forced. I can also stand on a platform and not demand you marry the town tonight. What I can't do is watch the wreckage become another Shaw silence because we were too polite to choose."
 
 [player_name] nodded, her throat tight, her boots deep in honest mud. Rain kept writing. The quiet of Somerton had broken wrong, and usefully, and it leaned closer to hear her.`,
-  textHot: `Rain sheeted the Shaw shed yard until oil rainbows swam in the mud. [player_name] stood dripping beside John and the wreck of the lock he had almost smashed. Crowbar, crooked door, cold rope, solvent. He was breathing hard, rage and wanting braided so tight they seemed to share one pulse. Wet boxwood watched. Woodsmoke thinned.
+  textHot: `Rain sheeted the Shaw shed yard until oil rainbows swam in the mud. [player_name] stood dripping beside John and the wreck of the lock he had almost smashed. Crowbar, crooked door, cold rope, solvent. He was breathing hard. Wet boxwood watched. Woodsmoke thinned.
 
 Clara's silhouette filled the back doorway of the house, her sketchbook hugged under a sweater. Her charcoal-dark eyes took in the crowbar, the lock, two adults dripping like survivors. "If you come inside, I'll help sort," she called. "If you walk to the station, I won't chase you with a forever speech. What I won't do is watch you rehearse this into another pose for my benefit. Uncle taught us poses. I'm done modeling."
 

@@ -67,7 +67,7 @@ Clara's footsteps stopped at the study threshold. "John will come up this hill e
 [player_name] looked at the brother-letter's unfinished paragraph. She looked at the false-panel fold. She looked at her own hands, steady and already ink-smudged. The desk lamp hummed. The stuck drawer waited.
 
 Henry's unsent ink sat half-alive on the blotter. John's absence sat heavier. [player_name] drew a breath that tasted of rain and old coins and the lemon-oil lie of clean surfaces.`,
-  textHot: `Henry's study smelled of lemon oil and old ink. [player_name]'s body did not care that searching a dead man's quiet was supposed to be celibate work.
+  textHot: `Henry's study smelled of lemon oil and old ink. [player_name] had come back to search it properly.
 
 Clara had gone down to the front porch to watch the lane for Henry's truck. "Shout if you find anything," she had said. "I'll shout if he turns in." Her footsteps faded down the stairs. The front door clicked.
 

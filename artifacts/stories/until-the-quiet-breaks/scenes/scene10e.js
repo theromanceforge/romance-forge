@@ -10,7 +10,7 @@ The blue door was locked. Rain needled the slate outside. The cracked stool lean
 
 "From now on, the Shaw name in Somerton gets told the way I draw it. Lines visible. No pretty smudge over the break."
 
-Want and pride braided under [player_name]'s sternum. John's eyes found hers across the counter. Gold, wrecked, proud, afraid. Trust was still the heart of it. Only now the story had a younger narrator.
+Pride braided under [player_name]'s sternum. John's eyes found hers across the counter. Gold, wrecked, proud, afraid. Trust was still the heart of it. Only now the story had a younger narrator.
 
 "We stand behind her," [player_name] said aloud, for Henry and John and the rain-wet town beyond the glass. "Not in front. Behind. She found the crack. She gets to name what grows in it."
 
@@ -26,7 +26,7 @@ John walked [player_name] through the rain to the flat above the diner. Her hand
 
 "You okay being second to my sister's stage?" he asked quietly on the stairs.
 
-"I'm okay being family on her terms." She squeezed his fingers. Rain ticked the stairwell window. "Wanting you was never the hard part. Letting a girl with charcoal rewrite the adults was. We did it. Let Somerton learn the Shaw story from the person who found the papers, not the people who buried them."
+"I'm okay being family on her terms." She squeezed his fingers. Rain ticked the stairwell window. "Letting a girl with charcoal rewrite the adults was. We did it. Let Somerton learn the Shaw story from the person who found the papers, not the people who buried them."
 
 He kissed her forehead, then her mouth, slow and grateful. She slept with his arm across her waist and the taste of diner coffee and reckoning on her tongue.
 
@@ -46,6 +46,8 @@ Henry's mouth opened. Clara lifted a blackened hand. "You speak last, if you spe
 "I'm with Clara," John said. "The diner opens tomorrow in her daylight. My sister sets the terms."
 
 Clara hugged [player_name] hard enough to leave charcoal on her coat. "Sisters," she muttered. "Even if the paperwork never says it." Then she gathered her sketches and walked Henry home to Willow Lane through the rain, the papers left face-up under the register.
+
+The fryer ticked as it cooled. Rain ran loud in the gutter along Market Street.
 
 The diner went quiet. John locked the blue door behind them and took [player_name] upstairs. Pride and terror and relief had all built up in him, and they needed somewhere to go.
 
@@ -69,7 +71,7 @@ Before sleep took them, he kissed down her stomach again, lazy and reverent. She
 
 She slept sore and claimed.
 
-Morning found his arm across her waist.
+Morning came gray with rain.
 
 Downstairs, the blue door was sticking, and Clara was already waiting at the end booth with her list. Somerton woke to a story no quiet could revise.`,
   choices: []

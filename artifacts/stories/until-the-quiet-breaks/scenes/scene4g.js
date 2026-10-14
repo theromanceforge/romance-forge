@@ -73,7 +73,7 @@ He leaned back in before the hour claimed him, steam framing him, eyes wrecked. 
 
 He nodded once, sharp. The crack widened without splitting. "An hour. Maybe less. Don't be gone. If you leave, leave a mark I can find with my mouth later."
 
-Out front, the rush had thinned to a few wet coats. John didn't look at her every second. He looked at her enough. When the blue door stuck for a late customer, his shoulder took the stick the way it always had, and now she knew what else that shoulder wanted to hold.
+Out front, the rush had thinned to a few wet coats. John didn't look at her every second. He looked at her enough. When the blue door stuck for a late customer, his shoulder took the stick the way it always had.
 
 Clara slid onto the stool beside her for thirty seconds. "You told him." Not a question. "Good. Ugly-good. He's cooking like a man who needs the grill to be louder than his head. Stay if you can weather it. Or come get the rest of the proof from Willow first. Either way I'm drawing the crack so nobody gets to pretend it didn't happen." Then she took her sketchbook and went out the back into the rain, headed up the hill to Willow.
 

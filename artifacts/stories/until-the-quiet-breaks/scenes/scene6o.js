@@ -18,7 +18,7 @@ John laughed once—cracked glass. He picked up a rusted padlock from the workbe
 
 He paced the narrow aisle. Coil hose. Crates. The notebook open like a mouth. [player_name] did not crowd him; she also did not leave the radius where his anger could see she was still present. Presence had become their ugly sacrament. Outside, a freight horn complained. Inside, his pulse showed at his throat.
 
-"Clara drew over this until the guilt showed," he said. "You carried a yes that made you an exit wound. Henry wrote weather reports over ice. And I built a shrine to brighter rooms." He stopped in front of her. Close. The not-touching loud. "If I smash the lock and tear the crate and put my boot through the shelf where he kept his oilcloth secrets, will you stay in the wreckage with me? Or will you flinch and call it maturity?"
+"Somebody drew over this until the guilt showed," he said. "You carried a yes that made you an exit wound. Henry wrote weather reports over ice. And I built a shrine to brighter rooms." He stopped in front of her. Close. The not-touching loud. "If I smash the lock and tear the crate and put my boot through the shelf where he kept his oilcloth secrets, will you stay in the wreckage with me? Or will you flinch and call it maturity?"
 
 "I will stay," [player_name] said. "That is not the same as cheering. Staying can mean holding your wrists when the break turns into a habit that eats the evidence we still need. Staying can also mean handing you the crowbar."
 
@@ -48,7 +48,7 @@ Beyond Willow, the town kept sending ordinary signals. A freight horn. A gutter 
 
 "That help has two shapes," [player_name] said. "The crowbar. Or my hands on your wrists."
 
-He reached for her, stopped, and reached for the padlock instead, closing his fist around the cold metal until his knuckles paled. [player_name] felt her pulse in her mouth. Rain needled the roof. Woodsmoke seeped through the warped siding from the house where Clara waited with her sketches.
+He reached for her, stopped, and reached for the padlock instead, closing his fist around the cold metal until his knuckles paled. [player_name] felt her pulse in her mouth. Rain needled the roof. Woodsmoke seeped through the warped siding from the house.
 
 "Before I can't tell anger from wanting you," John whispered.
 

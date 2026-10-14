@@ -4,7 +4,7 @@ export default {
   title: "Old Exchange",
   text: `The landline by the pie case looked older than the lie.
 
-[player_name] stood in the closed diner with first light bruising the glass. John's pulse still answered hers from the booth where Voss's name had finally been spoken aloud. Rain had thinned to a patient hiss on the slate roofs. John had restarted the coffee because empty hands invited trembling. Clara's charcoal circles lay upstairs in the flat like a second conscience with smudged fingers. And the exchange number lived on the edge of a receipt and in [player_name]'s mouth, digits shaped like a bruise that had never been allowed to yellow.
+[player_name] stood in the closed diner with first light bruising the glass. Voss's name had finally been spoken aloud in the booth. Rain had thinned to a patient hiss on the slate roofs. John had restarted the coffee because empty hands invited trembling. Clara's charcoal circles lay upstairs in the flat like a second conscience with smudged fingers. And the exchange number lived on the edge of a receipt and in [player_name]'s mouth, digits shaped like a bruise that had never been allowed to yellow.
 
 John wiped nothing. Flour still ghosted his wrist from a night that had refused sleep. He watched her reach for the receiver the way a man watches a fuse get lit, wanting the burn and fearing for the house in the same breath.
 
@@ -52,7 +52,7 @@ Rain came harder against the glass. Upstairs, a floorboard creaked once, soft as
 
 Her pulse hammered where his mouth nearly touched her skin. First light widened across laminate scarred by years of elbows and grief. Up on Willow, woodsmoke would already be inventing Henry's morning.
 
-She could speak the Shaws' refusal into a stranger's ledger and accept whatever ears still owned Voss's shadow. Or she could cut the cord and keep the reckoning where it could still be touched: Henry's kitchen, Clara's margins, John's mouth, the blue door.
+She could speak the Shaws' refusal into a stranger's ledger and accept whatever ears still owned Voss's shadow. Or she could cut the cord and keep the reckoning where it could still be touched: Henry's kitchen, the margins, John's mouth, the blue door.
 
 Somewhere down Market Street a car door slammed. The cord trembled with her wrist. John's thumb stroked once at her spine. The voice waited on the line, breathing its bored, patient breath, and [player_name] drew in air that tasted like rain and old coins and opened her mouth.`,
   textHot: `The landline by the pie case looked older than the lie, and [player_name]'s hands still smelled of John.
@@ -63,7 +63,7 @@ John stood behind her when she lifted the receiver, chest to her back, already h
 
 "You don't have to," he said into her hair. At the same time his hand slid under her sweater, palm flat on her stomach, contradicting every soft off-ramp with skin.
 
-"I do." The cord against her wrist. Digits punched with a click like teeth. Tone. Tone. Another tone. A bored voice asked for a reference, as if dawn were paperwork. She gave the fragment Clara had circled and the winter year that had taken his father.
+"I do." The cord against her wrist. Digits punched with a click like teeth. Tone. Tone. Another tone. A bored voice asked for a reference, as if dawn were paperwork. She gave the old account fragment and the winter year that had taken his father.
 
 John's fingers dipped lower while the line went quiet. They teased the waistband of her jeans, then the cotton underneath, already betraying her. Damp. Humiliating. Honest.
 

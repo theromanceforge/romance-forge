@@ -4,7 +4,7 @@ export default {
   title: "Night Above the Diner",
   text: `The hour in the boxwood had grown teeth and become a night. [player_name] stood in John's flat above the diner with rain still drying in her hair and Willow Lane's woodsmoke still in her coat, like a witness she had smuggled upstairs.
 
-Market Street hummed faintly through the floorboards. The CLOSED sign hung crooked downstairs. Fryer oil ticked toward cold. The blue door stuck the way it always stuck, as if Somerton required a shove before it would admit anyone honest. Mae's post office lamp threw a gold rectangle onto the wet walk two storefronts away. In the narrow room, with Clara's early sketches pinned above the dresser and a bed that smelled of clean sheets and coffee, John locked the door. The click sounded like a choice finishing its sentence.
+Market Street hummed faintly through the floorboards. The CLOSED sign hung crooked downstairs. Fryer oil ticked toward cold. The blue door stuck the way it always stuck, as if Somerton required a shove before it would admit anyone honest. Mae's post office lamp threw a gold rectangle onto the wet walk two storefronts away. In the narrow room, with charcoal sketches pinned above the dresser and a bed that smelled of clean sheets and coffee, John locked the door. The click sounded like a choice finishing its sentence.
 
 "You grew the hour," he said. Grey eyes bright. Burn scar white where his thumb worried the key. "You could have cut it for the keys. You came up here instead. I need to know what that means before I put my mouth on you and forget how to ask."
 
@@ -34,7 +34,7 @@ She stepped into him. The unfinished almost of his mouth met hers—coffee, rain
 
 Outside, Mae's gold light held steady. The quiet of Somerton leaned on the glass, as if curious whether this particular upstairs would become a home or a nicer almost.
 
-John's thumb stroked once at her wrist. The bed waited. The sketches watched. [player_name] drew a breath that tasted of rain and old coins and coffee.
+John's thumb stroked once at her wrist. The bed waited. [player_name] drew a breath that tasted of rain and old coins and coffee.
 
 The choice sat bright between their mouths. The night refused to land soft.
 
@@ -44,7 +44,7 @@ John stepped back only far enough to let her breathe. Rain sheeted the window. S
 
 "I watched you rebuild a life through other people's letters and Mae's gossip," she said. "I told myself staying away was protection. Up here that tastes like ash. If I say I'm not leaving, I need you to hear the cost in it. The ticket torn. The brighter rooms abandoned. Standing in noon light when Henry's story finally catches fire. If I ask whether you can love the woman who lied, I'm not fishing for comfort. I'm asking whether tenderness survives the inventory of what I did."
 
-John's mouth tilted, wrecked and almost smiling. He drank from his mug, grimaced at the heat, and set it down. "Tenderness survived fluorescent lights and a sister who asked why your name made the kitchen go quiet. It survived me burning my hand on a fryer basket the year after you left, and learning to plate eggs one-handed while Clara did homework on the cracked stool. What it may not survive is another night of almosts dressed as romance. So stop dressing. I'll meet either one with my whole name."
+John's mouth tilted, wrecked and almost smiling. He drank from his mug, grimaced at the heat, and set it down. "Tenderness survived fluorescent lights and a kitchen that went quiet at your name. It survived me burning my hand on a fryer basket the year after you left, and learning to plate eggs one-handed. What it may not survive is another night of almosts dressed as romance. So stop dressing. I'll meet either one with my whole name."
 
 [player_name] walked to the window. Mae's gold lettering fogged and cleared. The freight yard complained. She pressed her forehead to the cool glass and felt John come up behind her. Not crowding. Present.
 

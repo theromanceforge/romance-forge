@@ -79,7 +79,7 @@ Stand behind Clara as she rewrote the family aloud. Or ask Clara to let Henry sp
 
 John did not choose for her. Clara did not soften. The papers stayed face-up. Outside, wet boxwood scraped glass.
 
-John bent close, low enough that only she could hear. "Whatever you choose, tonight ends behind a locked door, just us." It was not a bribe. It was survival. The want he had started in the hall still lived under her skin, waiting for later.`,
+John bent close, low enough that only she could hear. "Whatever you choose, I'm with you after." It was not a bribe. It was survival.`,
   choices: [
     { id: "scene10e", text: "Stand behind Clara as she rewrites the family aloud", textHot: "Stand behind Clara — rewrite the family aloud with her" },
     { id: "scene10f", text: "Ask Clara to let Henry speak last for redemption", textHot: "Ask Clara to let Henry speak last — give redemption a throat" }

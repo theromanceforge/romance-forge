@@ -10,7 +10,7 @@ Rain needled the glass. The room smelled of coffee and wet wool and the long nig
 
 "Say it again," he said. Not kind. Necessary. "Say you want me not to forgive him yet. Or say why surviving isn't an apology. I need the sentence sharp enough to cut through Henry when he shows up with errands and weather reports."
 
-[player_name] didn't look away. "I'm asking you not to forgive Henry yet. Forgiveness given early becomes another cover story. It lets him tidy the ledger into love before Clara's charcoal finishes speaking. It lets the town keep its quiet. It lets us pretend wanting each other is the same as healing the wound."
+[player_name] didn't look away. "I'm asking you not to forgive Henry yet. Forgiveness given early becomes another cover story. It lets him tidy the ledger into love before the charcoal finishes speaking. It lets the town keep its quiet. It lets us pretend wanting each other is the same as healing the wound."
 
 She took a breath. "And I won't apologize for surviving that winter the only way a twenty-year-old knew how. I'll apologize for the silence that hardened after. I won't kneel for the fact that I lived."
 
@@ -77,7 +77,7 @@ He held her there, a finger's width from the edge, and didn't let her fall. His 
 
 His grey eyes burned. His belt stayed buckled, for now, like a held breath. She reached for the buckle and stopped with her fingers on cold metal. Not yet. Not until it meant what she chose.
 
-Outside, a car alarm whooped twice and quit, the town going on without permission. She thought of Clara's sketches, Henry's glass weight, Voss's number like a bruise that still changed color when pressed. Kindness had drowned Shaws before. They were trying something uglier and more accurate.
+Outside, a car alarm whooped twice and quit, the town going on without permission. She thought of Henry's glass weight, Voss's number like a bruise that still changed color when pressed. Kindness had drowned Shaws before. They were trying something uglier and more accurate.
 
 His burn scar flashed white where his fist stayed closed at her hip. He hadn't opened that hand all night. He wasn't going to open it for her either, unless she asked.
 

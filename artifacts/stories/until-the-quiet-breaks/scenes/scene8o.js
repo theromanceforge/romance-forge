@@ -20,7 +20,7 @@ John drank, then passed her the cup and watched her mouth on the rim as if it ma
 
 "Canceling can be courage, or another quiet cover. It depends whether you cancel to stay, or to avoid saying when you'll run. I'll stand with either. I won't love you less for a circled Tuesday or an open calendar. Just choose while the hiss is loud enough to keep us honest."
 
-A signal bell clanged at the crossing. Rain sheeted the tracks. [player_name] thought of the papers under the glass weight on Willow, of Clara's charcoal, of Henry's letter: I thought you should know. She thought of John's unfinished almost from fifteen years ago. It had lived in diner light while she practiced wanting more in cities that never learned his coffee. Honesty without forever was not coldness. It was refusing to drug a sister with a permanence she had not earned the right to swear.
+A signal bell clanged at the crossing. Rain sheeted the tracks. [player_name] thought of the papers under the glass weight on Willow, of Henry's letter: I thought you should know. She thought of John's unfinished almost from fifteen years ago. It had lived in diner light while she practiced wanting more in cities that never learned his coffee. Honesty without forever was not coldness. It was refusing to drug a sister with a permanence she had not earned the right to swear.
 
 "If I book it," she said, "I want the date spoken in your hearing and Clara's. No soft fade into maybe.
 
@@ -45,7 +45,7 @@ John shifted closer until their shoulders shared the weather. "I'm not asking yo
 
 [player_name] stood with her phone in her hand. On the screen was a return ticket to the city, two weeks out, filled in and not paid for. Her thumb sat beside the purchase button.
 
-John stood behind her, close, his coat open around both of them against the wind. She could feel the warmth of his chest through her sweater.
+John stood behind her, close, his coat open around both of them against the wind.
 
 "You told Clara you'd be honest," he said. "Not that you'd stay forever. Just honest."
 

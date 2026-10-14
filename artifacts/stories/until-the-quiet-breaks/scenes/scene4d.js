@@ -65,7 +65,7 @@ She drew Henry's letter and held it up like a summons. The paper trembled once. 
 
 "You wrote I thought you should know," she said. Her voice filled the front room without shouting. "So know this. I'm done being the exit wound. Tell John, here, now, why you put my suitcase on that platform. Tell him what his father died owing, and what you promised, and how you failed. Tell him I left because you asked a girl to disappear for John's sake and called it mercy." Her chin lifted.
 
-The room absorbed the words the way old plaster absorbs smoke. From the kitchen arch, Clara's pencil began to whisper. Henry's face crumpled, then arranged itself into late courage.
+The room absorbed the words the way old plaster absorbs smoke. Henry's face crumpled, then arranged itself into late courage.
 
 John went very still. Not overruled. Present, and choosing, still, to want her while she did it. She saw him thicken against his jeans when her voice went hard.
 
@@ -81,13 +81,13 @@ When Henry reached the part where he put his hand on her suitcase like a blessin
 
 "I did," Henry said. The two words landed heavier than everything before them. "I told myself I was sparing you. What I spared you was the chance to forgive us properly. And the right to want her without a lie under the wanting."
 
-Rain sheeted harder. [player_name] pressed her thumb to the letter's crease until the shaking stopped. Names remained unspoken. A glove box remained closed. But the shape of the kindness had been named, and John's attention came back to her like heat seeking skin, like a man who needed somewhere to put the storm she had opened.
+Rain sheeted harder. [player_name] pressed her thumb to the letter's crease until the shaking stopped. Names remained unspoken. A glove box remained closed. But the shape of the kindness had been named where John could watch his uncle's mouth form it.
 
 Clara stepped into the doorway, sketchbook hugged to her ribs. "I found the ledger pages," she said. "I found the note where he practiced what to tell you. Don't anyone pretend this confession came from nowhere. It came because the quiet got tired of itself, and because she came back."
 
 Henry looked at her, proud and wrecked. "I wrote around the wound. She's cutting into it. That's fairer than my handwriting ever was."
 
-[player_name] lowered the letter but didn't pocket it. She met John's gaze. He was really looking, as if measuring comfort against space, and as if memorizing her mouth after she had used it as a blade.
+[player_name] lowered the letter but didn't pocket it. She met John's gaze. He was really looking, as if measuring comfort against space.
 
 "I needed to say it," she told him quietly. "Not because you couldn't. Because I've lived too long inside speeches written for someone else's sake." Her voice dropped for him alone. "I didn't come back only to indict him. The indictment just had to go first."
 
@@ -97,9 +97,9 @@ Henry didn't argue. He sat as if the chair had finally admitted his weight.
 
 Clara set her sketchbook on the table, open to a fresh page. "I'm staying," she said. "Someone should watch him not tidy. I've gotten good at margins. Tonight I want the center."
 
-John offered [player_name] his arm without demanding she take it. When she did, the contact was brief lightning: rain-cold sleeve, warm forearm, the scar she could feel through cloth. He drew her a fraction closer than politeness required.
+John offered [player_name] his arm without demanding she take it. When she did, she felt rain-cold sleeve, warm forearm, the scar she could feel through cloth.
 
-"Thank you," he said, low, "for not letting him narrate you into a footnote again. And for saying you still want me with his letter in your hand. That nearly put me on my knees in front of the man who taught me to kneel for silence."
+"Thank you," he said, low, "for not letting him narrate you into a footnote again."
 
 They moved toward the door. On the porch, [player_name] paused. Through the gap came Henry's voice again, lower, rawer, beginning a name John had never heard. A creditor from that winter. The syllable made Clara's pencil stop mid-stroke.
 

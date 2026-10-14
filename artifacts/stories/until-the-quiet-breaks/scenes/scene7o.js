@@ -20,7 +20,7 @@ Clara's pencil paused. "So what is the prep? Duck and cover? Or speak?"
 
 Clara finally looked up. Her eyes shone with anger, not tears. A Shaw specialty. "And you? Where do you stand when my brother walks in angry enough to break the quiet with his bare hands?"
 
-[player_name] tasted copper and rain. She wanted John's fury and his need to put the letter somewhere that was not only paper. She also wanted Clara unbroken. "I stand where the truth is. Not where comfort is. If that puts me in his path, fine."
+[player_name] tasted copper and rain. She wanted Clara unbroken. "I stand where the truth is. Not where comfort is. If that puts me in his path, fine."
 
 Clara snorted. "Pathwork. Cute. Try again without brochure language."
 
@@ -42,7 +42,7 @@ Clara closed the sketchbook on her finger, marking a page like a dare. "John wil
 
 She tipped her chin. "If you promise not to abandon us, I'll hold you to the kitchen table when fear tells you to buy another ticket. If you promise only honesty, I'll hold you to your word when fear tells you forever is the kinder gift. Either way I'm not a mascot. Either way I get cut. Pick which cut you're willing to stay for."
 
-[player_name] stood and paced around the cracked floorboard near the rug. John used to warn people about it when they were younger. Her body leaned toward the door without permission. Preparing Clara asked her to vouch for her own reliability while she was still damp from the rain and still carrying Voss's shadow and Henry's letter.
+[player_name] stood and paced around the cracked floorboard near the rug. Her body leaned toward the door without permission. Preparing Clara asked her to vouch for her own reliability while she was still damp from the rain and still carrying Voss's shadow and Henry's letter.
 
 She stopped at the mantel and touched the clock glass. Cool. Slightly dusty. "If I swear I won't abandon you, family outranks my talent for flight. If I swear only honesty, truth outranks comfort. Even the comfort of promising I'll always be on Willow Lane when you wake."
 
@@ -73,7 +73,7 @@ The mantel clock struck. Clara waited. The front door held its tongue.`,
 
 Rain ticked on the windows. The mantel clock ticked louder. Henry was out on one of his errands, and nobody believed it was an errand.
 
-[player_name] stood by the cold fireplace with her coat still on. Her body hadn't caught up with the plan. Every time she thought about John reading that letter on Market Street, she felt him: the set of his jaw, his wet coat, his hands. She pushed it down. This hour was for Clara.
+[player_name] stood by the cold fireplace with her coat still on. Her body hadn't caught up with the plan. Every time she thought about John reading that letter on Market Street, she felt him: the set of his jaw, his wet coat, his hands. She pushed it down.
 
 "He won't come in soft," [player_name] said.
 

@@ -10,7 +10,7 @@ She had chosen this order on purpose. Answers first, touch only after. Fifteen y
 
 "Start where the cover started," John said. Not soft. Not cruel. Work-voice, the same one he used when a delivery invoice lied about weight. "Not the romance of leaving. The mechanics. Henry. The winter. The debt. Your yes. I want the parts that make my father's death stop sounding like weather."
 
-[player_name] tasted copper and burnt roast, and the particular courage of telling a man she still wanted that the story of his wound had her fingerprints on it. Woodsmoke. Clara's charcoal circles. Papers under a glass weight. Voss's name waited like a coin under the tongue.
+[player_name] tasted copper and burnt roast, and the particular courage of telling a man she still wanted that the story of his wound had her fingerprints on it. Woodsmoke. Papers under a glass weight. Voss's name waited like a coin under the tongue.
 
 "Your father went through the ice because the road was iced, and because Henry had been drinking what he called tea," she said, her voice steady enough to hurt. "There was a creditor already circling. Voss, even then, though the town preferred not to stamp that name on anything public. Henry needed a quieter story than whiskey and debt and a nephew who might ask why the ledger smelled like fear."
 

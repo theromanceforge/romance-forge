@@ -8,7 +8,7 @@ John threw the CLOSED sign without asking anyone who still believed the diner be
 
 Tonight the spill was a story told on purpose.
 
-[player_name] sat in the back booth, the vinyl sighing under a different weight than lunch tickets. John sat across from her first, then beside her, then close enough that their knees touched. He didn't reach for the easy escape of wiping laminate. He had locked the door for this. Not Henry's careful letter. Not Clara's margins alone. [player_name]'s full indictment, poured into him while Somerton dripped outside without getting a vote.
+[player_name] sat in the back booth, the vinyl sighing under a different weight than lunch tickets. John sat across from her first, then beside her, then close enough that their knees touched. He didn't reach for the easy escape of wiping laminate. He had locked the door for this. Not Henry's careful letter. [player_name]'s full indictment, poured into him while Somerton dripped outside without getting a vote.
 
 "From the beginning," John said. Voice low. "Not the costume. Not the brighter-rooms version Mae could gossip into kindness. The winter. The ask. The platform. Voss if that is the surname the ghost wears. Your part. Henry's. Mine as the boy who clapped for a lie. Do not spare me. Sparing is how we got the shrine."
 
@@ -26,7 +26,7 @@ He laughed—cracked, fond, furious. "Clara circled lines until the paper tore. 
 
 His knee pressed hers. "When you finish—when the last seam is spoken—what do we do with the air after?"
 
-[player_name] tasted burnt coffee and copper. She thought of Clara. Charcoal in the margins of old schoolbooks. A sister who had found the crack and deserved not to be blindsided by a locked-door monopoly on truth. She thought of Henry on Willow Lane with his mantel clock and his woodsmoke. A letter that said only I thought you should know. A man running out of silence, owed a confrontation before dawn gave him time to invent something new.
+[player_name] tasted burnt coffee and copper. She thought of Clara. A sister who had found the crack and deserved not to be blindsided by a locked-door monopoly on truth. She thought of Henry on Willow Lane with his mantel clock and his woodsmoke. A letter that said only I thought you should know. A man running out of silence, owed a confrontation before dawn gave him time to invent something new.
 
 "We could invite her in," [player_name] said carefully. "When I finish. Unlock. Let Clara hear the same shape so she is not the last Shaw reading secondhand. She found the papers. She earned the room."
 

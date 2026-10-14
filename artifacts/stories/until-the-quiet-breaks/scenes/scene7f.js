@@ -59,13 +59,13 @@ Henry looked at their joined silhouette and flinched as if wanting were another 
 
 "Raw," John said over [player_name]'s shoulder, his voice low enough that her nipples peaked against lace. His burn scar whitened where his other hand gripped the doorframe. "Father. Ice. Debt. Her leaving. Talk until I stop wanting to put my fist through your clock."
 
-Henry talked. Ice. Whiskey called tea. Voss circling. A twenty-year-old girl asked to leave so ambition could wear the exit. A nephew raised on weather instead of theft. [player_name] listened with John's heat at her spine and an ache between her legs. Not because confession was erotic. Because truth in this kitchen had always been braided to the body that said yes, and the body that had come back refused to go celibate for shame.
+Henry talked. Ice. Whiskey called tea. Voss circling. A twenty-year-old girl asked to leave so ambition could wear the exit. A nephew handed weather instead of theft. [player_name] listened with John's heat at her spine and an ache between her legs. Not because confession was erotic. Because truth in this kitchen had always been braided to the body that said yes, and the body that had come back refused to go celibate for shame.
 
 John's thumb stroked the skin above her jeans in small metronomes timed to Henry's syllables. It kept her present. It kept the hearing from floating away from her.
 
 "I told him you wanted more than Somerton," Henry said, his voice cracking on the script. "I smoothed every edge."
 
-John's laugh wrecked against [player_name]'s hair. He nosed the side of her neck, open mouth, heat with teeth, while his eyes stayed on Henry. "You raised me on a lie and called it stewardship. You let me rebuild a diner around a wound you designed."
+John's laugh wrecked against [player_name]'s hair. He nosed the side of her neck, open mouth, heat with teeth, while his eyes stayed on Henry. "You fed me a lie and called it stewardship. You let me rebuild a diner around a wound you designed."
 
 His hand slid fully under her sweater then, his palm spanning her ribs, his thumb brushing the underside of her breast through the bra. She bit her lip to keep the sound in. "I needed this in stereo," he murmured into her hair. "His voice. My hand on you. Nothing relayed."
 
@@ -73,7 +73,7 @@ His hand slid fully under her sweater then, his palm spanning her ribs, his thum
 
 Henry said it all. The shadow in the ledger. The letter as a cracking cover. Youth shaped as ambition, grief shaped as weather. Henry kept his eyes on the grate. John slid his hand past her waistband at the front, below the edge of the counter, the heel of his palm pressing her through cotton already damp.
 
-"John—" Not a stop. A calibration aimed at upstairs sleepers and kitchen acoustics.
+"John—" Not a stop. A calibration aimed at kitchen acoustics.
 
 "He can look at the grate," John rasped into her ear. "I'm done pretending grief is polite." His fingers slipped under cotton and found her slick. Humiliating. Honest. He didn't stroke. He held her there, two fingers resting, pressure without motion, a vow that the confession had a body and the body was theirs. "You have the truth," he told Henry, while [player_name]'s pulse hammered around his stillness. "What happens next isn't your arrangement."
 

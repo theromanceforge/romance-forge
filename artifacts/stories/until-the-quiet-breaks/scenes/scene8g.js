@@ -6,7 +6,7 @@ export default {
 
 [player_name] sat cross-legged on John's bed above the diner. Grey late-morning light came through the curtain. Downstairs the blue door stuck in a draft that smelled of rain and coffee grounds. John stood at the foot of the mattress, his scarred thumb hooked in his jeans pocket, watching the pages the way a man watched a freight that might jump the rails.
 
-At dawn Clara had put the copies in [player_name]'s hands and said, soft as a blade, "Put them between you, if you're done hiding." So [player_name] had. The secret was no longer only in her throat. It was face-up on cotton that still smelled of sleep and the vow.
+At dawn Clara had put the copies in [player_name]'s hands and said, soft as a blade, "Put them between you, if you're done hiding." So [player_name] had. The secret was no longer only in her throat. It was face-up on the quilt.
 
 "Read them," John said. Not unkind. Not soft. "Or stop when the pages turn into Henry's alone. Either way, the quiet doesn't climb back into this quilt like furniture."
 
@@ -18,7 +18,7 @@ She picked up the first page. Henry's handwriting tried to tidy guilt into innoc
 
 John did not sit. He listened like a man holding a diner together with both hands. Rain needled the glass. "Keep going," he said. "Or tell me which pages are his to speak and which are ours to finish. I can hear every line. I can also watch you stop when the paper turns into something my uncle should have to say in person."
 
-[player_name] sorted the stack. Some pages were pure ledger. Voss, amounts, threats polished into polite demands. Some were Henry's notes to himself, drafts of the story he had sold Market Street. The girl who wanted more. The accident that was only winter. The nephew who needed a cleaner grief than whiskey and debt. Some were Clara's sketches in the margins of old schoolbooks, drawn over silence until the drawings became evidence.
+[player_name] sorted the stack. Some pages were pure ledger. Voss, amounts, threats polished into polite demands. Some were Henry's notes to himself, drafts of the story he had sold Market Street. The girl who wanted more. The accident that was only winter. The nephew who needed a cleaner grief than whiskey and debt.
 
 "If I read them aloud until nothing is left unsaid," [player_name] said carefully, "I'm asking this bed to hold the whole burn. Ice, tea, Voss, my yes, ambition as the cover. Without leaving Henry a single softer page to tell later. If I stop midway, because some pages are Henry's alone to confess, I'm making his mouth part of the reckoning. Some words should cost him breath in a kitchen, not just toner on a quilt."
 
@@ -40,7 +40,7 @@ She lifted another page. Henry's draft described the ice as an accident and [pla
 
 John nodded once. Rain sheeted harder. Freight complained. The cracked stool listened.
 
-Clara's charcoal circles watched from every margin, eyes that had already chosen honesty. [player_name] held the next page between finger and thumb. Reading everything meant finishing before Henry could invent another cup of tea. Stopping midway meant some words would cost him breath. Both were loyalty. Neither was manners.
+The charcoal circles marked every margin. [player_name] held the next page between finger and thumb. Reading everything meant finishing before Henry could invent another cup of tea. Stopping midway meant some words would cost him breath. Both were loyalty. Neither was manners.
 
 The vow from dawn still lived in her mouth. John's scarred thumb stayed on her pulse. The papers stared up at them both.`,
   textHot: `The papers lay on the quilt like a third body. Photocopies from the folder. Charcoal circles staring up. Voss's lines crawling through Henry's weather. [player_name] was already wet from the vow and the grey light, and from John standing at the foot of the bed, half-hard from watching her lay the truth on cotton.

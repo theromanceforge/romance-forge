@@ -44,7 +44,7 @@ Clara pulled a sketchbook from her bag and opened it on the coffee table. Margin
 
 She walked the hallway as far as Henry's study door and stopped with her palm on the frame. Dark wood. A faint smell of old ink and dust and the lemon oil someone used when guilt needed to look clean. The left drawer stuck—same as always, same as the blue door on Market Street, Shaw craftsmanship: everything that mattered resisted opening. [player_name] did not open it yet. Opening was a choice with a name. She only stood there and let the house press its history into her skin.
 
-Behind her, Clara's voice softened by a degree that was not mercy so much as precision. "John loves you in the ugly way. The way that makes rage and wanting share a bloodstream. When he gets here—if he gets here—do not go gentle just because this house smells like the years before the cover story. Gentle is how we got fifteen winters of almost. Gentle is Henry's favorite tool."
+Behind her, Clara's voice softened by a degree that was not mercy so much as precision. "John loves you in the ugly way. The way that makes rage and grief share a bloodstream. When he gets here—if he gets here—do not go gentle just because this house smells like the years before the cover story. Gentle is how we got fifteen winters of almost. Gentle is Henry's favorite tool."
 
 [player_name] almost smiled. Almost hurt more. "You sound like him."
 
@@ -57,7 +57,7 @@ The mantel clock struck a thin half hour that vibrated in [player_name]'s teeth.
 "Before the quiet pretends it still works," Clara said, her voice low. "Before I decide for both of us and resent you for making me."
 
 [player_name] looked back down the hallway at the stuck left drawer, then at Clara's hands, and felt her own fingers curl as if they already knew which one they wanted to hold.`,
-  textHot: `Willow Lane smelled like wet boxwood and woodsmoke, and [player_name]'s body did not care that waiting was supposed to be virtuous.
+  textHot: `Willow Lane smelled like wet boxwood and woodsmoke, and [player_name] did not care that waiting was supposed to be virtuous.
 
 Rain still clung to her jeans from Market Street. She stood in the Shaw front room with Clara's sketchbook on the coffee table and Henry's absence loud as a slammed drawer.
 
@@ -73,7 +73,7 @@ Waiting hurt as much as anything in her chest. That was the indecent truth. She 
 
 Clara watched her with ruthless accuracy. "You look like someone who left something unfinished on a counter and then pretended space was mercy."
 
-[player_name] laughed once—cracked glass. A flush climbed her throat, one she could not hide. "Fair. Brutally fair."
+[player_name] laughed once—cracked glass. "Fair. Brutally fair."
 
 "Two roads," [player_name] said, her voice rough. "Search Henry's desk again and get what's underneath before he comes home smelling like errands and lemon oil. Or get you ready for John, for when the letter finishes eating him and he walks up this hill furious."
 

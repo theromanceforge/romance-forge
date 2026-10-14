@@ -8,7 +8,7 @@ Rain needled the slate roof. Clara leaned in the doorway, charcoal still under h
 
 "I don't get the old chair," Henry said. His voice was scraped raw. "I don't get to narrate. I get to stay if I tell the truth every time someone asks. I wash dishes at the diner when John says the sink needs a body. That's the smaller place. I'm asking for it. I'm not demanding it."
 
-John's jaw flexed. Coffee still clung faintly to his coat from the early run to open the blue door. "You earn the salt. You don't inherit the story." His thumb stroked once against [player_name]'s spine, private and steadying. "She carried your cover for fifteen years. Clara grew up inside it. I stayed and listened for a train that might never come. Redemption isn't an easy comfort. It's work with witnesses."
+John's jaw flexed. Coffee still clung faintly to his coat from the early run to open the blue door. "You earn the salt. You don't inherit the story." He let that sit. "She carried your cover for fifteen years. Clara grew up inside it. I stayed and listened for a train that might never come. Redemption isn't an easy comfort. It's work with witnesses."
 
 [player_name] looked at Henry. He had arranged a winter's worth of fiction after the accident involving John's father. He had cast her exit as ambition while the debt, a failed promise, and Voss's neat cruelty were tidied into something the porches could swallow. She had left believing silence protected John. She had come home because Henry's letter cracked that silence. Now forgiveness was being built in daylight, and it hurt in a clean way.
 
@@ -22,7 +22,7 @@ John exhaled like a man setting down a weight he had carried since he was twenty
 
 Want moved through [player_name] like heat under rain. She stepped into John's space until their foreheads touched. Woodsmoke braided with the ghost of the fryer on his collar.
 
-"I want the life," she whispered. "Not the pretty version. The one where we argue about inventory and Henry burns the toast and Clara sketches us looking ridiculous. Where the town still whispers sometimes, but the whisper can't own us, because we already said the hard parts out loud in this room."
+"I want the life," she whispered. "Not the pretty version. The one where we argue about inventory and Henry burns the toast and somebody sketches us looking ridiculous. Where the town still whispers sometimes, but the whisper can't own us, because we already said the hard parts out loud in this room."
 
 John kissed her then, slow and deliberate, a vow with ordinary salt in it. Not a performance for Henry. When he pulled back, his mouth stayed close enough that she felt the words before she heard them.
 
@@ -78,6 +78,8 @@ Henry nodded, tears standing. "I wrote you out of the uglier facts because I lov
 "We reopen Willow for Sundays," John said. "Thinner quiet. The diner stays ours. Henry gets a plate and a chore list. No keys."
 
 They made the grace concrete with ink and chores. Henry signed the list on John's order pad. Clara photographed it and stayed inside to file it.
+
+The gate latch was cold and beaded with rain. A gutter ran over somewhere behind the house.
 
 [player_name] walked the wet boxwood path in the rain with John behind her. Halfway to the gate, out of sight of the windows, he pressed her against the fence.
 

@@ -60,7 +60,9 @@ He kissed her, slow and deliberate, unfinished only in the way living things sta
 
 "Monday's done," he murmured. "Tomorrow we open again. And the day after. And the day after that. No insurance. Just us."
 
-[player_name] slept that night with John's arm across her waist and Market Street's distant sounds like a lullaby that finally knew her name. She woke to coffee and rainlight, and to Clara knocking with fresh charcoal on her hands and a grin that said the family story had room for joy now, not only reckoning.
+[player_name] slept that night with John's arm across her waist and Market Street's distant sounds like a lullaby that finally knew her name.
+
+She woke to coffee and rainlight. Downstairs, Clara was knocking with fresh charcoal on her hands and a grin that said the family story had room for joy now, not only reckoning.
 
 They went down together. The blue door stuck. John shouldered it. [player_name] laughed, the first easy laugh Market Street had heard from her in fifteen years, and stepped into the diner's steam.
 
@@ -71,7 +73,7 @@ The cracked stool leaned. The papers rested under the register without glass. Cl
 
 They had told Clara at Willow Lane, with charcoal on her fingers and wet boxwood pressing the windows. They had told Henry, who did not get to tidy the confession into innocence. They had stopped correcting the town. Gossip arrived before noon, carrying Voss's name and the winter accident and the cover that had cast her as selfish flight.
 
-By the time John locked the diner after the lunch rush, [player_name]'s mouth tasted of coffee and public consequence. John looked at her as if daylight had not ruined wanting. It had sharpened it.
+By the time John locked the diner after the lunch rush, [player_name]'s mouth tasted of coffee and public consequence.
 
 "Upstairs," he said, voice scraped raw. "Now."
 
@@ -117,9 +119,9 @@ After, he cleaned her with a slow care that hurt worse than the rest. A washclot
 
 "It is." His fingers traced the inside of her thigh. "Not tidy. Not bloodless. You and me and whatever this town does with what it knows. And me holding you whenever the knowing gets too loud."
 
-Night settled over Market Street. They slept tangled.
+Night settled over Market Street. They slept.
 
-In the morning, Clara knocked downstairs, sketchbook under her arm. They dressed and went down together. The blue door waited to stick. John shouldered it, a mark just visible above his collar. [player_name] laughed, low and fond, and stepped into the diner's steam as if into a future that had waited for the truth to make room.
+In the morning, Clara knocked downstairs, sketchbook under her arm. They dressed and went down together. The blue door waited to stick. John shouldered it. [player_name] laughed, low and fond, and stepped into the diner's steam as if into a future that had waited for the truth to make room.
 
 Somerton watched. Somerton talked. John poured coffee. The cracked stool leaned. The papers rested under the register without glass. They stayed, they told the truth, and they kept choosing each other in a light the quiet could no longer steal.`,
   choices: []

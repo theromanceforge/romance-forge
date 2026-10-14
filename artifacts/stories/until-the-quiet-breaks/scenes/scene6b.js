@@ -115,7 +115,7 @@ Rain sheeted. [player_name] rolled into his hand, chasing, hating how much the t
 
 He kissed the corner of her mouth, unfinished. He peeled the page from her breast, cool air replacing it, and tucked it into her fingers, closing them around the fold. His hand left her jeans with one last deliberate stroke that left her clenched and empty.
 
-"Strip the center in this booth while I can put my mouth on the woman and not only the invoice," he said. "Or walk it to Willow and accept that her eyes get it before mine. Decide before I bury myself in you with that paper still unread and teach us both the wrong lesson about mercy."
+"Strip the center in this booth while I can put my mouth on the woman and not only the invoice," he said. "Or walk it to Willow and accept that other eyes get it before mine. Decide before I bury myself in you with that paper still unread and teach us both the wrong lesson about mercy."
 
 The CLOSED sign faced the street like a dare. [player_name] could have opened her coat and ended the negotiation. The knowledge sat bright behind her teeth beside the taste of his kiss. Instead she held the fold and let her body tell the truth her protection kept trying to edit. Nipples tight where the paper had branded her. Jeans damp. Thighs unsteady.
 
@@ -129,7 +129,7 @@ He paced a tight line between the booth and the pie case, adjusting himself once
 
 "Every time you protect me, my body hears abandon," he said. "Every time you hide a page, I get hard and furious in the same breath, because the shrine I built was also a bed I never got to share with the real you. Taking it up the hill first might save us from a bad swing. Showing me anyway might finally let me stop fucking a ghost in my head when the woman is standing here soaked and scared."
 
-"If I show you," [player_name] said, her voice rough, "you read it with your hands off me long enough to hear the words. Or with your hands on me, and we admit the invoice and the want are one negotiation. If I go to Clara, I walk through the rain with this page under my coat, and you don't follow until she speaks."
+"If I show you," [player_name] said, her voice rough, "you read it with your hands off me long enough to hear the words. Or with your hands on me, and we admit the invoice and the want are one negotiation. If I go up the hill, I walk through the rain with this page under my coat, and you don't follow until I come back."
 
 John came back and stopped close. Rainlight silvered the glass behind him.
 

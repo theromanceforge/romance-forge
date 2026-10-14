@@ -71,13 +71,15 @@ Coat half up, then down. John's fingers had already found her hip in the doorway
 
 John shut the porch door. The click went through her teeth. Clara held the archway with her sketchbook and didn't draw.
 
+Henry didn't look up. The clock ticked.
+
 [player_name] took the straight-backed chair opposite Henry. John planted himself behind her, both hands on the chair back, thumbs brushing the tops of her shoulders as if he couldn't help the contact. Heat poured off him. She smelled rain in his hair and, under it, the grill: salt, oil, honest work. Her stomach pulled tight with a want that had no polite place between ledger edges and a cold cup of tea.
 
 "You said yes," she told Henry. She kept her knees together, because John's knee had found the side of her chair and pressed, a line of heat from calf to thigh. "You said you wouldn't call me ambition again. Names. Numbers. The glove box. We're not walking out so you can practice breathing alone."
 
 Henry's throat clicked. "John asked me to sit with the word. I'm sitting."
 
-"Sitting isn't speaking," John said. His voice roughened against the top of her head. She felt the words in her scalp. One thumb stroked along the seam of her shoulder, then stilled. "You owe the rest of the sentence, Uncle. The part after yes."
+"Sitting isn't speaking," John said. "You owe the rest of the sentence, Uncle. The part after yes."
 
 "He started a name on the porch and stopped," Clara said. "I erased the syllable because I was scared. Don't make me guess again."
 
@@ -97,7 +99,7 @@ John's fingers dug into the chair hard enough that she felt the frame shift agai
 
 "Protecting looked like a suitcase on a platform," [player_name] said, with teeth in it. "It looked like me rehearsing a bigger life until my mouth believed it. I want the unprotected version. Tonight."
 
-Clara set the sketchbook by the cold tea. "I have the ledger photocopy. Dates that skip. The name comes out of paper if it doesn't come out of your mouth. Choose which hurts John less."
+Clara set the sketchbook by the cold tea. "I have the ledger photocopy. Dates that skip. The name comes out of paper if it doesn't come out of your mouth. Choose which hurts John less." Then, softer, to [player_name]: "He breaks either way. Decide what you put in his hands."
 
 Henry looked at [player_name] the way the letter had without ink. "You carried what I asked. Exit wound. Shield. That doesn't give me the right to keep the rest for my comfort." He swallowed. "The silence is mine. I built it. I'm breaking. Give me the next breath. Please."
 
@@ -107,19 +109,17 @@ John leaned down. His mouth brushed the hinge of her jaw. Not quite a kiss. Heat
 
 "Your call," he murmured, only for her. "I already used my loud. I can use it again. Or I stand here and make sure he watches your mouth while you decide."
 
-His hand settled on her shoulder, quiet because Clara was six feet away and Henry was breaking in a chair. "Either way, I'm taking you out of this room after. Not as a reward. As a fact. I'm done pretending truth cancels this."
+His hand settled on her shoulder. "Either way, I'm taking you out of this room after. Not as a reward. As a fact. I'm done pretending truth cancels this."
 
 His other hand stayed on the chair, knuckles white. Restraint shook in him. She wanted to ruin it. She wanted Henry to finish breaking first.
 
-She tipped her head a fraction into his hand. Shame and hunger braided. She tasted woodsmoke and the salt of her own bitten lip.
-
-"He breaks either way," Clara whispered, almost kind. "Decide what you put in his hands."
+She tasted woodsmoke and the salt of her own bitten lip.
 
 John shifted behind her. He cursed under his breath, almost laughing at himself.
 
 "Ignore that," he muttered into her hair. "Or don't. I'm not a saint in your uncle's living room. I can stand here anyway."
 
-Her laugh came out broken and quiet. She reached back blindly and squeezed his wrist, felt the jump of his pulse, and let go before Clara could turn the gesture into a question. She pressed her palm flat to her own knee to stop the shake.
+Her laugh came out broken and quiet. She reached back blindly and squeezed his wrist, felt the jump of his pulse, and let go. She pressed her palm flat to her own knee to stop the shake.
 
 Henry watched them with the exhausted clarity of a man who finally understood he was no longer the author of the room. "I can leave you two the house," he offered, wretchedly practical. "If that's what—"
 
@@ -133,7 +133,7 @@ Rain hissed in the chimney. Henry's knuckles whitened. His mouth opened on the e
 
 John bent to her ear. "Now," he breathed. "Before he softens it. Whatever you pick, I'm taking you home after."
 
-Henry's half-spoken name hung in the air like a page no one had turned. [player_name] sat furious and brave in her chair, John shaking behind her, the clock stabbing seconds into her ribs.
+Henry's half-spoken name hung in the air like a page no one had turned. [player_name] sat furious and brave in her chair, the clock stabbing seconds into her ribs.
 
 Clara's pencil tapped once against the cover. The truth Henry owed stayed unfinished on his tongue. She had to move before either man went soft again.`,
   choices: [

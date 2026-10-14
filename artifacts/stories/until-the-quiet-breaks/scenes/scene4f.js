@@ -67,7 +67,7 @@ Henry stood in the study doorway as they passed, smaller than his confession. "I
 
 The study was the throat of the house: one rain-streaked window, shelves of ledgers, a blotter stained with old ink. Sketches spilled across the desk from the false bottom. The station platform. A suitcase inked too dark. A younger John half-hidden behind a pillar, watching an ending he hadn't been told was an ending.
 
-[player_name] traced it with one finger and left a charcoal smudge on her own skin like a vow. Heat lived oddly under the graphite. Not Henry's. John's. The memory of his hands, the unfinished almost of every Market Street night. Looking at his drawn face made her chest ache, even here.
+[player_name] traced it with one finger and left a charcoal smudge on her own skin like a vow. Looking at his drawn face made her chest ache, even here.
 
 "He edited the night," Clara whispered. "These are what I rebuilt from the feeling before I found the desk. Your face. His. Uncle Henry standing between like a door that stuck on purpose."
 
@@ -75,7 +75,7 @@ Henry's shadow filled the doorway without entering. "The glove box is in the she
 
 [player_name] turned pages. A study of open hands dropping something too heavy. A margin note in Clara's restless script: ask her if the speech sounded like her mouth. Another: John's eyes when he thinks no one is looking. Still searching the station.
 
-Evidence wasn't supposed to be intimate. Evidence that named how John had wanted her for fifteen years was.
+Evidence wasn't supposed to hurt like this. It did. Outside, the gutter overflowed onto the boxwood, and the mantel clock kept its slow, patient count.
 
 Down on Market Street the diner would be closing. John would be flipping chairs, listening for a step that might be hers. She lifted her charcoal-smudged fingertip so Clara and Henry could both see it.
 
@@ -89,7 +89,7 @@ Henry stepped aside when they came back into the hall. "The shed key is on the h
 
 [player_name] thought of cities that rewarded leaving. Of practicing ambition until it became a life. Of lying awake in those cities with John's unfinished face behind her eyelids until that became the only honesty she had left.
 
-"He's been walking through your shame without knowing the street names for fifteen years," she told Henry without looking at him. "Mud is honest. So is wanting him while I hold your evidence. Don't tidy that either."
+"He's been walking through your shame without knowing the street names for fifteen years," she told Henry without looking at him. "Mud is honest. Don't tidy that."
 
 On the porch, the boxwood released its wet perfume. Charcoal marked both their hands now.
 
@@ -97,9 +97,9 @@ They hadn't gone ten steps when Clara stopped. A figure was climbing the hill th
 
 "John," Clara breathed.
 
-He saw them. The sketchbook. The charcoal on [player_name]'s hand. Water ran from his hair, and his grey eyes went bright and hard and hungry.
+He saw them. The sketchbook. The charcoal on [player_name]'s hand. Water ran from his hair, and his grey eyes went bright and hard.
 
-"Clara called the landline from the kitchen," he said when he was close enough. "Said you were digging. I closed early." His gaze went from the sketchbook to [player_name]'s mouth, to the smear on her fingertip, then back to her eyes, helpless. "Are you bringing me proof? Or something I'll have to get out of my system before I can read?"
+"Clara called the landline from the kitchen," he said when he was close enough. "Said you were digging. I closed early." His gaze went from the sketchbook to the smear on her fingertip, then back to her eyes. "Are you bringing me proof?"
 
 It wasn't only accusation. It was hurt. It was invitation.
 

@@ -55,7 +55,7 @@ She sat. Their fingers touched on the mug's handle and didn't pretend it was an 
 Henry's letter was still in her coat pocket, three pages folded soft against her ribs. His words were in there, careful and complete, the only version John could read without her voice in the way. And John's mouth was an arm's length away, his grey eyes on hers, waiting to see which she would give him first.`,
   textHot: `Rain made Market Street into a black mirror. [player_name] walked it with open hands and an ache still low in her from Henry's front room. Not from touch. From the denial of it, from standing wet for John while the confession did the work mouths wanted to do.
 
-Boxwood and woodsmoke still clung to her coat. Tell him the sketches were the only language this house would let me use.
+Boxwood and woodsmoke still clung to her coat.
 
 She put her shoulder to the blue door. It stuck, then yielded. The bell cried thin and true.
 
@@ -84,12 +84,6 @@ She said that last part aloud. John stopped wiping and set the towel down like a
 "I'm angry," he said, locking the front and checking the bolt twice. "At him. At the shape of mercy. At myself for swallowing a cleaner story because it kept the fryer on."
 
 He came back to her, lifted one of her hands, and pressed her palm flat against the front of his jeans so she could feel how hard he was. Thick. Hot. Unmistakable. "And I'm this, for you, while I'm angry. Both are true. You get to know both."
-
-Outside, Clara's bicycle bell chimed once in the dark. John's head tipped toward the sound. "She checks. She always checks."
-
-"She's better at honesty than either of you," [player_name] said.
-
-"Than all three of us," John said.
 
 He guided both her palms up under his shirt onto bare warm skin: ribs, the hard plane of his stomach, the trail of hair disappearing into his waistband. He shuddered. "Touch me like that while we talk. Keep the hands open. If you vanish into politeness, I'll know the old kindness is back."
 

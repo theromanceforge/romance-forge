@@ -38,7 +38,7 @@ John kissed her once, slow and deliberate, a promise rather than a question. The
 
 She nodded. Her throat burned. Family secrets had teeth. So did freedom. Coming home had never been the same as finishing the story. Finishing might look like rails, or like John's hand in hers under the overhang.
 
-A station lamp buzzed overhead and threw John's face into honest planes. Tired, wanting, brave. She could still smell the fryer faintly on his cuff. She held on to the details so she would not lie to herself later. Rain on slate. The platform hiss. Willow woodsmoke faint in her hair from the morning. Clara's absence, a kind of respect. The ticket was not a prop. John was not a consolation prize. Somerton did not get to narrate this for them.
+A station lamp buzzed overhead and threw John's face into honest planes. Tired, wanting, brave. She could still smell the fryer faintly on his cuff. She held on to the details so she would not lie to herself later. Rain on slate. The platform hiss. Willow woodsmoke faint in her hair from the morning. The ticket was not a prop. John was not a consolation prize. Somerton did not get to narrate this for them.
 
 "If this is a clean goodbye," she said carefully, "I need you to know I'm not leaving to protect you. I'm leaving free. If this is unfinished, I need you to know I'm not staying as penance. I'm staying as a promise, with the edges still open."
 
@@ -50,7 +50,7 @@ The conductor's call grew nearer. Freight shifted in the yard. Wet concrete shon
 
 A porter rattled a cart past. Somewhere behind them, a couple argued quietly about umbrellas. Ordinary station noise tried to make the night small. Leaving free meant trusting he would not chase the lie back onto her shoulders. Pulling him into bittersweet weather meant trusting she would not use his love as a gentler cage. Both trusts were adult. Both asked something irreversible.
 
-John waited without crowding her ticket hand. Rain beaded on his lashes. He was the man who stayed, who rebuilt, who raised Clara beside diner lights, who never stopped listening for a train. [player_name] loved him enough to board. She loved him enough not to. The light down the track brightened, and the rain kept stitching the rails.`,
+John waited without crowding her ticket hand. Rain beaded on his lashes. He was the man who stayed, who rebuilt, who never stopped listening for a train. [player_name] loved him enough to board. She loved him enough not to. The light down the track brightened, and the rain kept stitching the rails.`,
   textHot: `The station platform was empty except for the two of them and a vending machine humming under the overhang. Rain ran off the edge of the roof in a thin silver sheet. Down the yard, freight cars clanked and settled. The board above the ticket window said the 11:40 was on time.
 
 [player_name] stood with a ticket in her coat pocket. She could feel the stiff corner of it through the lining. She'd bought it at the window at ten-fifty, while John stood back by the door with his hands in his pockets and didn't say a word. The clerk had asked if she wanted a return, and she'd said no before she could think, and John hadn't even blinked. John stood close behind her, his coat open around them both against the wind.

@@ -4,7 +4,7 @@ export default {
   title: "Insurance and Kin",
   text: `The glass weight on Henry's mantel had been moved twice since midnight. [player_name] still felt the ghost of its cold edge in her palm. Willow Lane smelled of wet boxwood and the last of the woodsmoke in the grate. Outside, rain needled the slate roof in a rhythm Somerton knew by heart. Inside, the papers that had started everything lay between her and John Shaw like a third person who would not leave the room.
 
-John stood with his back to the clock. He had not taken off his jacket. Diner coffee clung to the wool even here. The cracked stool's lean seemed to live in his posture, a half-degree of readiness that never quite rested. Clara's charcoal smudges marked the margins of the top sheet: a girl's hand trying to draw honesty over a man's lies.
+John stood with his back to the clock. He had not taken off his jacket. Diner coffee clung to the wool even here. The cracked stool's lean seemed to live in his posture, a half-degree of readiness that never quite rested. Clara's charcoal smudges marked the margins of the top sheet: a sister's hand trying to draw honesty over a man's lies.
 
 "Insurance," John said, and the word tasted wrong in the quiet. "That's what Henry called it. A sealed archive. Kin keeping kin safe by keeping mouths shut."
 
@@ -68,14 +68,14 @@ John tipped her chin up. "Full disclosure. A life in daylight. Or a sealed famil
 
 She nodded. The kiss still lived on her lips.
 
-Clara's charcoal stared from the margin like a witness. Outside, a car hissed past on wet asphalt and faded, leaving only the clock and the man whose gravity had pulled her home.
+The charcoal in the margin stayed where it was. Outside, a car hissed past on wet asphalt and faded, leaving only the clock and the man whose gravity had pulled her home.
 
 The mantel clock ticked.
 
 John did not look away. He stepped back just enough to give her room, his fingers still laced with hers. The Willow Lane night pressed against the glass like a held breath.`,
   textHot: `The glass weight on Henry's mantel had been moved twice since midnight. [player_name] still felt its cold edge like a bruise in her palm. Willow Lane smelled of wet boxwood and stubborn woodsmoke. Rain needled the slate. The papers between her and John Shaw were not abstract. They lay on the table like a body, and John looked at them the way he looked at her when he wanted something and refused to pretend otherwise.
 
-He had not taken off his jacket. Coffee and night clung to the wool. Clara's charcoal marked the top sheet. John's voice came low and scraped.
+He had not taken off his jacket. Coffee and night clung to the wool. Charcoal marked the top sheet. John's voice came low and scraped.
 
 "Insurance. Henry's word. A sealed archive. Kin keeping mouths shut so nobody has to feel the ugly parts."
 

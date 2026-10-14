@@ -30,7 +30,7 @@ John's forehead tipped to hers. The kiss hung unfinished. The crowbar was cold b
 
 "I'm not," she whispered. "I'm offering to stay through the wreckage, or to pull you into living. Both hurt. Both keep me here. Standing under this bulb inventing third options is the only cowardice left in the shed."
 
-His free hand found her waist, his fingers spanning her ribs as if counting whether she was real. The crowbar stayed in the other hand. Outside, rain needled harder. [player_name] thought of Henry's glass weight, of the cover that had cast her as ambition, of Voss as a bruise that still changed color when pressed. She thought of John raising Clara under fluorescent lights and calling it maturity when it was partly exile. She thought of her own ticket home.
+His free hand found her waist, his fingers spanning her ribs as if counting whether she was real. The crowbar stayed in the other hand. Outside, rain needled harder. [player_name] thought of Henry's glass weight, of the cover that had cast her as ambition, of Voss as a bruise that still changed color when pressed. She thought of her own ticket home.
 
 "Say it," John murmured against her mouth, still not kissing her. "Let me break the lock and stay with me in whatever falls out. Or pull me into the rain and make living the louder thing. Before I can't tell anger from wanting you anymore."
 

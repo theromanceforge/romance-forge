@@ -46,15 +46,15 @@ The road shone black. Somerton seemed unsurprised to see her coming back down th
 
 The blue door stuck. She put her shoulder to it, and it gave the way a body gives when it has been waiting. Inside, the dinner rush was alive: wet coats, stacked voices, the fryer's hymn through the pass. And John, sleeves rolled, shoulders broad, the burn scar catching the light. He looked like the one hunger history couldn't tidy. Looking at him soaked her. Instant. Undignified. Earned.
 
-He looked up mid-order, saw her face, and handed the plate off without glancing at the customer. Relief, dread, and under them, unmistakable across a crowded room, a banked and adult want. Her mouth went dry.
+He looked up mid-order, saw her face, and handed the plate off without glancing at the customer. Relief and dread moved behind his grey eyes.
 
 "Clara," he called, steady for the room and not steady at all for her. "You have the floor."
 
 Clara took the ticket spike like a sword. "Don't vanish between the bell and the rain," she murmured as [player_name] passed. "He practiced losing you. He's done rehearsing." Then, dry as chalk: "Also, he's been staring at that door like it owes him something. Go before I start drawing it."
 
-John steered [player_name] through the swing door into the narrow back hall by the dish pit. Steam and soap closed around them. The fan roared. The hall was too narrow for politeness. When he turned, there was no room left between them. Her back found the shelf. The air went tight and hot.
+John steered [player_name] through the swing door into the narrow back hall by the dish pit. Steam and soap closed around them. The fan roared. The hall was too narrow for politeness.
 
-He braced a hand on the shelf above her shoulder, close and careful. It shook once. Coffee, fryer oil, register mint, and her woodsmoke braided on his skin. She wanted her mouth on the burn scar. She wanted mint and salt and grill-heat. She kept her hands at her sides by theatrical will. Her cunt pulsed once, hard, when his hips stayed close enough that the heat of him bled through damp wool.
+When he turned, there was no room left between them. Her back found the shelf. The air went tight and hot. He braced a hand on the shelf above her shoulder, close and careful. It shook once. Coffee, fryer oil, register mint, and her woodsmoke braided on his skin. She wanted her mouth on the burn scar. She wanted mint and salt and grill-heat. She kept her hands at her sides by theatrical will. Her cunt pulsed once, hard, when his hips stayed close enough that the heat of him bled through damp wool.
 
 "You saw him," John said. Not an accusation. A weather report. His eyes dropped to her mouth and away, as if the glance were a confession. She saw the truth anyway. He was hard, or close, and furious at himself for it, and done hiding it from her.
 

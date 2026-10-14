@@ -10,7 +10,7 @@ export default {
 
 John's breath left him in a sound that was almost a laugh, almost a prayer. "Truth at first light," he said, sealing it. "No softening. No Henry's careful weather. The whole cover story, or as much as either of us owns, when the windows go pale." He stood and drew her up with him. "Until then, I hold you. Properly. As the woman who made honesty the price of my mouth and is still choosing to stay in the storm."
 
-He killed the front fluorescents until only the kitchen pass and the pie case glowed. Rain became the loudest thing in the room. He pulled Clara's blankets into a nest on the long bench of the back booth, sat, and opened his arms with a simplicity that undid her more than any speech.
+He killed the front fluorescents until only the kitchen pass and the pie case glowed. Rain became the loudest thing in the room. He pulled the blankets into a nest on the long bench of the back booth, sat, and opened his arms with a simplicity that undid her more than any speech.
 
 She went into them.
 

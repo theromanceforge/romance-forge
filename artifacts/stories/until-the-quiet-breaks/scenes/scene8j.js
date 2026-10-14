@@ -30,7 +30,7 @@ John's thumb found her wrist. "If you give me the raw version, I won't love you 
 
 Outside, a delivery truck hissed toward the freight yard. [player_name] thought of the night she left. Ambition invented, John not told the uglier facts, Henry too still on the platform. Destroying John had felt like repeating Henry's crime. So she had softened the story anyway, and maybe repeated it with better intentions.
 
-"The raw version includes how afraid I still am," she admitted. "Afraid the full temperature makes you look at me and see the girl who said yes, not the woman who came back. Afraid Clara's arrows point at my leaving as much as at Henry's drinking. Afraid Voss's shadow makes our bed into evidence. Mercy wasn't only for you. It was also for the part of me that still wants to be kissable after the truth."
+"The raw version includes how afraid I still am," she admitted. "Afraid the full temperature makes you look at me and see the girl who said yes, not the woman who came back. Afraid the arrows point at my leaving as much as at Henry's drinking. Afraid Voss's shadow makes our bed into evidence. Mercy wasn't only for you. It was also for the part of me that still wants to be kissable after the truth."
 
 John laughed once. Wrecked, fond, sharp. "You're kissable with blood in the story," he said. "You were kissable at twenty with rain in your hair. You're kissable now with an editor's pencil shaking in your fist. Don't confuse my want with fragility. I flipped eggs through fifteen years of almost. I can hear a payment schedule without turning to ice."
 

@@ -14,7 +14,7 @@ It was boots wet on purpose. Departure and devotion sharing a timetable. An unfi
 
 John kissed her once, slow and deliberate, a vow with open edges. Then he pulled back just enough to give her air. Want echoed through the cold. Market Street's cracked stool and Willow Lane's woodsmoke still ghosted her hair from the morning. The platform refused neat morals.
 
-"I can live inside unfinished," he said. "I've been living inside unfinished since you first left. The difference is that now you're narrating it with me instead of for me." His thumb brushed rain from her cheekbone. "We ride as far as the next honest stop. We come back when the diner needs us. Clara knows. Henry can sit with whatever truth he can stand. We don't owe Somerton a single pretty ending on a porch."
+"I can live inside unfinished," he said. "I've been living inside unfinished since you first left. The difference is that now you're narrating it with me instead of for me." His thumb brushed rain from her cheekbone. "We ride as far as the next honest stop. We come back when the diner needs us. The family knows. Henry can sit with whatever truth he can stand. We don't owe Somerton a single pretty ending on a porch."
 
 A porter rattled past. Ordinary station noise tried to make the night small. [player_name] refused to let it. Departure and devotion in the same rain. John Shaw's gravity and her own spine, agreeing without costumes.
 
@@ -32,7 +32,7 @@ On the return platform two days later, in the rain again, John laced his fingers
 
 "Same unfinished," she said.
 
-On the Friday shift, Clara left two mugs at the cracked stool and a charcoal note: "Unfinished looks good on you." John read it, smiled that same smile, and brushed [player_name]'s knuckles under the counter. The blue door stuck open on a town that did not get to own their timetable. Want lived in the steam between them. The back door intact. Devotion still traveling. Rain still possible on any platform they chose next.
+On the Friday shift, Clara left two mugs at the cracked stool and a charcoal note: "Unfinished looks good on you." John read it, smiled that same smile, and brushed [player_name]'s knuckles under the counter. The blue door stuck open on a town that did not get to own their timetable. The back door intact. Devotion still traveling. Rain still possible on any platform they chose next.
 
 The quiet had broken into something that could travel.`,
   textHot: `The station platform hissed like a mouth against [player_name]'s ear. Rain needled the slate. Freight breathed. The board flickered a delay, like fate with a filthy sense of humor. John Shaw stood close at her back, and when the wind pushed him closer she felt him hard through his jeans. The ticket was in her coat. She did not board alone.

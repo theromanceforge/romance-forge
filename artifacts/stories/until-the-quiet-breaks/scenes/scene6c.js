@@ -12,7 +12,7 @@ The bolt held. Fryer oil ticked toward cold. Upstairs, above the diner, a flat w
 
 [player_name] tasted rain on her lip and the ghost of an unfinished kiss. The cracked stool leaned its half-degree between them like a referee. She stepped closer until the air went thin.
 
-"What do you want from me tonight, John?" Soft. Clear. No costume. "Not Henry's weather report. Not Clara's margins. You. Tonight."
+"What do you want from me tonight, John?" Soft. Clear. No costume. "Not Henry's weather report. Not the papers. You. Tonight."
 
 He exhaled like he'd been punched kindly. "I want two impossible things in the same body. I want to take you upstairs and forget there's a creditor named Voss and a letter and a winter until morning makes us honest again. And I want every answer first. Your yes. Henry's request. The debt's shape. Spoken while I keep my hands off you, so I know the wanting isn't a bribe I'm using to swallow lies."
 
@@ -22,7 +22,7 @@ Rain needled the awning. Her pulse hammered. She wanted his mouth. She wanted no
 
 "If we choose heat," she said, "we're not erasing the papers. We're postponing them until light. If we choose answers, I talk until my voice frays, and you don't get to kiss me quiet halfway through."
 
-"Correct." His gaze dropped to her throat, her hands, the place where her coat hung open, then came back. "Clara texted that Henry's at Willow with the mantel clock. He'll keep. Voss will keep. What won't keep is me pretending I can stand here polite while you look like that and the CLOSED sign gives us permission we haven't earned."
+"Correct." His gaze dropped to her throat, her hands, the place where her coat hung open, then came back. "Henry's at Willow with the mantel clock. He'll keep. Voss will keep. What won't keep is me pretending I can stand here polite while you look like that and the CLOSED sign gives us permission we haven't earned."
 
 She walked to the cracked stool and sat with her boots hooked on the rung, because standing made her lean, and leaning turned negotiation into surrender. "Tell me what heat without answers looks like. Not poetry. Logistics. I've practiced brighter rooms. I need Somerton plain."
 
@@ -42,7 +42,7 @@ She almost smiled. "You always were blunter than Henry's drafts."
 
 "Henry softens. I burn tickets." He braced his hands on the counter beside her hips, caging, not trapping, and the nearness sent heat up her spine that had nothing polite left in it. "I've wanted you since you walked through that sticking door smelling like station rain. I've been angry since you told me. Both are true. You asked what I want. I want you to choose which truth gets the first shift."
 
-Silence roared under the cooling hood. [player_name] thought of Clara's charcoal, of the papers waiting, of Voss's exchange number like an eye that had learned patience. She thought of John's flat upstairs. A narrow bed. A window over slate roofs. The life he had built while she practiced maps.
+Silence roared under the cooling hood. [player_name] thought of the charcoal, of the papers waiting, of Voss's exchange number like an eye that had learned patience. She thought of John's flat upstairs. A narrow bed. A window over slate roofs. The life he had built while she practiced maps.
 
 "If I choose heat," she said slowly, "you swear the morning gets the papers. No more hours bought with skin."
 
@@ -54,7 +54,7 @@ Silence roared under the cooling hood. [player_name] thought of Clara's charcoal
 
 Her body leaned toward both vows at once. The almost from earlier still lived on her mouth like a brand.
 
-"Clara left us the diner like a room with weather in it," John murmured. "Henry's inventing verdict faces at Willow. The quiet already cracked. Either the next hours tie your body to mine before the rest of the secret lands, or the secret lands cold and our hands meet only after. I won't pretend I don't have a preference. I also won't choose for you."
+"We have the diner like a room with weather in it," John murmured. "Henry's inventing verdict faces at Willow. The quiet already cracked. Either the next hours tie your body to mine before the rest of the secret lands, or the secret lands cold and our hands meet only after. I won't pretend I don't have a preference. I also won't choose for you."
 
 [player_name] set her palm on his chest and felt his heart hammer. She didn't slide it higher or lower. "Preference, then. Say it without making it an order."
 
@@ -68,7 +68,7 @@ John nodded once. The burn scar on his thumb whitened as he gripped the counter.
 
 His thumb stroked once over the back of her hand on his chest, small and devastating. "Either way, I'm still yours to ruin. Either way, you don't get to leave the question hanging and pretend you didn't hear what I want."
 
-His pulse beat under her palm. Hers answered. On the counter somewhere, Henry's letter and Clara's circles waited like teeth under a cloth.
+His pulse beat under her palm. Hers answered. On the counter somewhere, Henry's letter and the circled pages waited like teeth under a cloth.
 
 "Decide before Henry invents dawn," John said, his voice wrecked with restraint. "Before I stop being able to tell preference from fear. Before I put my mouth on yours and accidentally choose for both of us."
 

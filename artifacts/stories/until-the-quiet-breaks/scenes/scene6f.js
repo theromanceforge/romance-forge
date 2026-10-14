@@ -30,7 +30,7 @@ He braced both hands on the counter beside her hips, caging without trapping. Th
 
 "A public claim means heat without hiding," she said carefully. "It means kissing you where Market Street can invent gossip that happens to be true. It means we stop rehearsing vanishing. Keeping the secret longer means I accept your choice and still protect the Shaw name from the full weather until we pick the hour. Together. Not with Henry holding the microphone."
 
-John's forehead nearly touched hers. The habit of a careful man, breaking. "Both leave a mark," he murmured. "One marks us in the open. One marks us in the delay. I won't pretend delay is free. Every day we hold the ugliest page back is a day Clara sketches around a hole and Henry practices another careful sentence. But a public claim without a plan is a spectacle that could eat what we just started rebuilding."
+John's forehead nearly touched hers. The habit of a careful man, breaking. "Both leave a mark," he murmured. "One marks us in the open. One marks us in the delay. I won't pretend delay is free. Every day we hold the ugliest page back is a day the sketches circle a hole and Henry practices another careful sentence. But a public claim without a plan is a spectacle that could eat what we just started rebuilding."
 
 She lifted her hand to his jaw, finally touching, and felt him lean into it like a man starved for contact that wasn't apology theater.
 
@@ -42,13 +42,13 @@ The fluorescent lights hummed. Something in her chest that had been clenched sin
 
 John kissed her then. Not unfinished, not a tease. Full and claiming and coffee-bitter, his mouth open, his hand sliding to the nape of her neck as if he could keep her from becoming a train whistle again by touch alone. She kissed back like a woman who had practiced absence and was done practicing. When they broke, his breath shook against her lip.
 
-"Now the hard part," he said. "We walk out that sticking door with my hand in yours while Mae unlocks the post office and the regulars invent tomorrow's gospel. Or we keep the claim between us until Clara and Henry and Voss's shadow are handled, without turning our wanting into the town's entertainment."
+"Now the hard part," he said. "We walk out that sticking door with my hand in yours while Mae unlocks the post office and the regulars invent tomorrow's gospel. Or we keep the claim between us until Willow and Voss's shadow are handled, without turning our wanting into the town's entertainment."
 
 His thumb stroked her pulse. "I won't choose that for you. I already spent my choosing on your name."
 
 Clara texted once while they stood there. Three words, like charcoal: Is he okay.
 
-John typed back with one thumb, his other hand still at [player_name]'s waist: Choosing. Tell Henry to wait.
+John typed back with one thumb: Choosing. Tell Henry to wait.
 
 No apology to the uncle. No softening for the sister. Only a boundary drawn in cheap diner light. [player_name] watched him send it and understood that choosing her had already begun to cost the family its favorite anesthetic.
 
