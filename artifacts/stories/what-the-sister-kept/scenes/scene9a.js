@@ -51,43 +51,87 @@ Afterward, rain thickened against the anteroom window. Will offered her water in
 A bailiff called for the parties to return. Downriver, a foghorn answered, lonely and low.
 
 "You put him under the lights without inventing a corpse," Will said, almost a vow. "Now choose what kind of ending the lights get to keep. Daylight with me, or the cut that buries Owen so clean the city can't pretend the pier night was weather."`,
-  textHot: `Harborwick Courthouse smelled like wet wool and floor wax, and the air was already too warm for fluorescent justice. Rain needled the tall windows. She sat in the hard witness chair, the journal logged as Exhibit C. Will sat in the gallery two rows back in charcoal, the scar through his left eyebrow pale. His eyes dragged over her mouth before he forced them to Owen Vale at the defense table, as if professionalism were a restraint he was choosing to keep on for her sake.
+  textHot: `Harborwick Courthouse smelled like wet wool and floor wax. Rain ran down the tall windows. [player_name] sat in the witness chair with her hands folded so nobody could see them shake.
 
-Owen wore remorse like a suit that didn't fit. Today meant full testimony. No soft edges. Warehouse C. The clerk, M.H. The pier night, under oath.
+Owen Vale sat at the defense table in a grey suit that didn't fit him. He didn't look at her. His lawyer looked at her enough for both of them.
 
-Captain Mara Ellison sat aisle-end like weather in a blazer. Dr. Lila Cho's unidentified upriver remains still waited unnamed on the side table: lab pending, hope and dread sharing [player_name]'s pulse.
+The prosecutor held up a clear evidence bag with a purple journal inside. "Exhibit C," she said. "Do you recognize it?"
 
-She was sworn in. Palm on a Bible. Name. Relationship. "Yes," she said, when the prosecutor asked about Owen near the pier. The word scraped her throat. "With someone who wasn't supposed to be there. I kept him off my statement. The journal names the chain, and I'm naming it under oath. I am not naming the unidentified remains as hers. Identification is pending."
+"It's my sister's journal."
 
-Will's knuckles flexed on his notebook. Defense counsel's gaze flicked toward him, almost naming Nina Solis, almost naming the sealed IA file. Will's jaw worked, but his eyes stayed on [player_name]'s mouth, as if her sentences were something he was learning through cloth. Broken men shouldn't be this hot. He wore broken like a cologne she wanted to lick off his throat between objections.
+"Read the marked entry for the jury, please."
 
-Cross-examination tried to make her a whore with a badge. Will didn't stand. He let her own it, while [player_name] felt wet fabric drag against her every time she said Warehouse C. "Detective Akers asked for the truth," she said. "Attraction doesn't invent the chain." When Will shifted, his free hand pressed once against his own thigh, hard enough that she knew he was hard and choosing not to show it. The line of his restraint was its own stroke.
+[player_name] read it. Warehouse C. Midnight trucks. M.H. beside Owen's late nights. If something happens to me, ask [player_name] about the pier night. She saw him.
 
-At the recess he found her in a narrow anteroom with an ugly humming clock. He closed the door with his shoulder. The space filled with soap and salt. "You didn't soften him," he murmured, his mouth near her ear. "Ellison wanted soft edges. You gave teeth. Now the question is what ending you want, and how you want me to take the shaking out of you when the cameras leave."
+The prosecutor took the bag back and laid it on the clerk's table beside the other exhibits. "Did you see the defendant on the pier that night?"
 
-Her body clenched. Shame, hunger and grief breathed the same air. "Cho still says pending."
+"Yes," [player_name] said. "He was with a man who had no reason to be there. I left him out of my statement. I told myself it was to protect my family. It wasn't. It was to protect me."
 
-"Cho still says pending." His knuckles ghosted the small of her back, then lower, cupping her ass through the skirt, a claim the bailiff mustn't catalogue. "I won't christen bone for a verdict. That's the only honest weather in this building. And I'm hard from watching you strip truths under oath like you were stripping for me."
+"And the remains found upriver this year?"
 
-He almost said Solis, and then he did, his voice stripped bare. "Five years ago I pushed an entry early. Nina Solis took the fall. I kept the badge and the silence. That's why I won't invent a corpse, and why I won't ask you to show Owen a mercy that's really cowardice." His thigh pressed hers. "I can feel how ready you are. Courthouse carpet isn't where I spend that. Choose the ending first."
+"They haven't been identified. I'm not going to guess."
 
-Ellison's heels clicked past. A foghorn rolled, low enough to feel in her bones. Will angled her into the anteroom's deeper shadow. "Listen," he said, in a voice like wrecked velvet. "Close the case in daylight with me, Owen under the weight, and afterward my mouth on the pulse in your throat every time you remember saying Warehouse C. Or cut the family clean, Owen buried in justice so deep the porch never gets a second draft, and I take you against the first door that locks and make you come so hard the cut can't eat the part of you that still wants to be held. Either way I stay."
+Cross-examination took an hour. Owen's lawyer asked why she'd waited seven years. He asked whether she was sleeping with the detective on the case. He asked it twice, in two different ways, and the judge told him to move on.
 
-[player_name] pressed her thighs together. A whimper almost escaped. Will's thumb found the inside of her wrist and counted, as if timing an orgasm he refused to give her on courthouse linoleum. "If I take daylight," she whispered, "I'll need you in every hallway outside every recess."
+"Detective Akers asked me for the truth," she said. "That's what I'm giving you."
 
-"You'll have me." His laugh was half blade, half wreck. "Not in the courtroom. In the hallway. In the car. In whatever room still smells like rain when you're done putting Owen under the lights. If you cut clean, you'll have me with your skirt around your hips the second the last camera dies." He slid his hand under her waistband for one filthy second. Two fingers found her soaked. He didn't enter, only catalogued, and pulled back like a man who still remembered bailiffs. "Ellison can put IA on my badge. She can't put IA on how wet you are. That's mine to spend once you choose."
+Will sat in the gallery, two rows back, in a charcoal suit. He didn't move during any of it. She could see his hand flat on his knee, pressing down, the way he did when he wanted to stand up and wouldn't let himself.
 
-Solis ash stirred into almost-full confession and still not every sealed page. [player_name]'s nipples peaked against her blouse where Will's gaze caught them—noticed, banked, promised. Choosing daylight-together meant shared weather and Will's eyes on her mouth through every warehouse mark while her body throbbed through every sentence. Choosing the clean cut meant Owen finished as justice, family severed, and a detective who would hold her through the emptiness without asking her to soften the blade.
+At the recess, the bailiff led the jury out. [player_name] stepped down from the stand, past the clerk's table where the journal lay in its bag with the other exhibits, and out the side door into the hallway. She didn't look back at it.
 
-"Choose," Will said against her temple, hard against her hip through charcoal wool, denying them both. "Before I kiss you where the bailiff can see. Daylight with me, or Owen buried clean. Want isn't the verdict. The verdict is which fire finishes what you started when you stopped protecting him."
+The hallway was long and bright and smelled like burnt coffee from a machine by the elevators. Lawyers stood in clumps, talking on phones. She walked to the end, past the restrooms, to a narrow witness room with a table, two plastic chairs and a clock that hummed.
 
-After the second round she came back to the anteroom shaking. Not from Owen's stare: from Will's eyes on her mouth through every Warehouse C. He shut the door with his shoulder again, pressed her against the clock wall, and kissed her once, hard and brief, all tongue and salt. Then he broke it.
+She drank a cup of water from the cooler. Then another. Her hands stopped shaking around the second cup.
 
-"You say the chain like you're coming on the word," he rasped against her lips. "I felt it from the gallery. I've been hard through every sentence, and I'm not sorry. Daylight, and I spend the night teaching you what shared weather feels like while the verdict's still drying. The clean cut, and I take you through the emptiness until the cut can't pretend you're alone in it."
+The door opened and Will came in and shut it behind him with his shoulder.
 
-His hand slid up her thigh under the skirt and stopped short. His palm was hot on soaked cotton. His thumb circled once where she was already ruined. She bit his shoulder through the wool to keep the sound in. He pulled his hand back glistening and licked his thumb like evidence he refused to log. "That's the sample," he said. "The full catalog waits on your choice."
+"You didn't soften it," he said. "Not once."
 
-The bailiff called the parties back. Will stepped away with visible effort, and left her aching beside a badge that smelled like salt and burnt coffee. Daylight together, or the clean cut. The lights were waiting.`,
+"I wanted to."
+
+"I know. I watched you not do it." He crossed the little room in two steps. "I've been sitting on my hands for an hour."
+
+She was twenty-five and wrung out, and he was a grown man in his mid-thirties with his tie loosened, and she reached for him first. She took his lapels in her fists and kissed him.
+
+He made a low sound and kissed her back, hard. He walked her backward until the wall was at her shoulders. His hand spread on the small of her back and pulled her in against him, and she felt how hard he was through the wool of his trousers. Heat ran straight down through her and settled heavy between her legs.
+
+"You're shaking again," he said against her mouth.
+
+"Not from him."
+
+His hand slid down over her hip and under the hem of her skirt, up the back of her thigh. Her breath caught. His palm was warm on her skin. He stopped there, his fingers spread, and she pressed into his hand, and he groaned into her hair.
+
+"Not here," he said. His voice was rough. "There's a bailiff fifty feet away. When I touch you properly, I want a door that locks and all night."
+
+"Then get me out of here by five."
+
+He laughed, low, and pressed his forehead to hers. He took his hand back. She felt the loss of it all down her leg.
+
+They stood like that for a minute. The clock hummed. Somebody's heels went by in the hall, quick, and faded.
+
+She straightened her skirt. He fixed his tie in the dark window glass. She poured a third cup of water and handed it to him, and he drank it in one go.
+
+"After the verdict," Will said. He sat on the edge of the table. "Whatever it is. We stay in Harborwick and finish this in the open. Owen's case, the clerk, Cho's answer when it comes. You and me, in daylight, no more hiding any of it. That's what I want."
+
+"You want me to keep Owen in my life."
+
+"I want you to keep the truth in your life. Owen comes with it. He'll have appeals. He'll write to you from prison. He'll ask for visits. Some days you'll want to go." He shrugged. "That's daylight. It's messy."
+
+[player_name] looked at the clock. Eleven minutes left of recess.
+
+"I want to cut him off," she said. "All of it. Let the court bury him and never answer one letter. Never sit at another family dinner where somebody asks if I've talked to him. I've carried him for seven years. I want to put him down."
+
+"That's a lot of empty space."
+
+"I know."
+
+Will was quiet. He turned the paper cup in his fingers.
+
+"I'll be there," he said. "Whatever you do. I'm not going to talk you out of it. I just want you to know what I'm hoping for."
+
+The bailiff knocked twice on the door. "Two minutes."
+
+[player_name] looked at Will. He looked back, steady, and waited for her.`,
   choices: [
     { id: "scene10a", text: "Close the case in daylight — together in truth", textHot: "Close the case in daylight — together in truth" },
     { id: "scene10g", text: "Cut the family clean — Owen buried in justice", textHot: "Cut the family clean — Owen buried in justice" }

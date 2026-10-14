@@ -2,106 +2,166 @@ export default {
   id: "scene9g",
   layer: 9,
   title: "Forgive or Exile",
-  text: `The Shaw parlor on Willow Lane held its breath like a room that knew it was about to become a courtroom. [player_name] sat on the worn sofa beside John Shaw, shoulder to shoulder. Henry waited in the armchair beneath the mantel clock. Clara stood by the window with charcoal-stained fingers and a face that refused to soften for anyone's comfort.
+  text: `The sign on the diner's blue door said CLOSED, and for once it was a lie. Inside, every light was on. The coffee urn was hot. Bacon hissed on the grill, and the whole place smelled like it had on Sunday mornings fifteen years ago, before any of this.
 
-Rain ticked the slate roof. Wet boxwood scraped the siding in the wind. Woodsmoke from the morning fire still lived in the curtains. On the low table, under the glass weight, lay the last of the papers. Exile language, half-finished. Mercy language, half-dared. Voss's numbers crossed through in Clara's angry graphite.
+It was a reopening for family only. John had decided that at two in the morning and told [player_name] at six, standing at the grill in a clean apron with his hair still wet from the shower.
 
-The diner on Market Street was closed for the afternoon. Blue door locked, cracked stool empty, coffee urn cold. Some votes could not be taken over the fryer and polite steam.
+"Just us," he'd said. "Henry too, if he comes. We eat. Then we decide what to do with him."
 
-"We're not asking the town," John said. His voice was steady in the way that meant he was holding something jagged behind his teeth. "We're asking each other. Keep Henry at Willow in grace, or cut him out of the diner's future. Forgive with conditions. Or exile, with love still bleeding."
+Now it was eight-thirty. [player_name] sat on the cracked counter stool, the one that leaned left, with a mug of coffee between her hands. Clara sat in the corner booth with her sketchbook closed beside her plate, charcoal under her nails. She was twenty-one and hadn't touched her eggs.
 
-Henry's hands trembled on the arms of the chair. He looked older than the winter that had started all this. Older than the cover story that had cast [player_name] as a woman who left for a bigger life, when she had left to protect the boy who grew into the man beside her. "I won't beg," Henry said. "I will accept. Those aren't the same."
+Henry came in at eight-forty. The blue door stuck, and he had to shove it twice. He stood on the mat with rain on his coat and looked around at the lit room like a man who'd walked into the wrong house.
 
-Clara didn't look at him. "Accepting isn't the same as earning. Earning would have started fifteen years ago when you wrote quiet over a wound and called it love."
+"Sit down, Henry," John said from the grill. Not warm. Not cold. "There's a plate."
 
-John's fingers found [player_name]'s and laced tight. The whole return lived in that grip. Adult trust, and the question of whether tenderness could survive the secret that had made her leave. Rain on slate. The clock's stubborn tick. Faint diner grease on John's cuffs from the morning shift. Charcoal dust on Clara's sleeve.
+Henry sat at the end of the counter, two stools down from [player_name]. John set eggs and toast in front of him. Henry looked at the plate and didn't touch it. His hands stayed in his lap, and the toast went cold in front of him.
 
-"If we keep him in grace," John said, "it's a smaller honest place. Forgiveness with work attached. Willow reopens around a thinner quiet. The diner doesn't erase him from the family, even if it takes away his ownership of the story. He earns the salt. He doesn't inherit the narrative."
+They ate. Mostly. The rain ticked on the front window. Somebody walked past on Market Street, saw the lights, read the sign, and kept walking.
 
-"And if we vote to cut him out of the diner's future?" [player_name] asked.
+When the plates were cleared, John took off his apron and came around the counter. He pulled a chair up to the end of the counter so he was facing all of them.
 
-John's jaw flexed. "Then we choose costly justice. The wound named. The papers finished. No easy chair behind the counter. He can live. Hell, I want him to live. But not inside the business Clara and I rebuilt while he wrote quiet over the truth."
+"Here's where we are," he said. "Henry signed the statement. The town knows most of it now. The papers are done. What's left is him." He looked at his uncle. "Whether you stay part of this family the way you were. Whether you have a key to this place. Whether you sit at this counter on Sundays."
 
-Henry flinched. Clara did not. [player_name] watched both reactions and understood why this hurt. Every choice here led somewhere different, and John's gravity was still the center of the map.
+Henry folded his hands. "I won't beg," he said. "I'll take whatever you decide."
 
-John turned on the sofa to face her fully. "I need your vote beside mine. Not behind it. Not softened. If we keep him in grace, I need to know you're not swallowing another costume for my family's sake. If we cut him out, I need to know you're not asking me to become cruel just to look healed."
+"That's not the same as earning it," Clara said from the booth. She didn't look up.
 
-"You're not cruel," she said.
+John looked at [player_name]. "I'll tell you what I think," he said. "I think he's out. Not out of our lives. He's my father's brother. He kept this diner open the winter after the funeral, when I couldn't stand behind the grill. I want him to live a long life. But out of the diner. No key. No stool. No Sunday breakfast where he sits there and we all pretend it's normal. He wrote a lie over my father's death and over you, and he ran this town's story for fifteen years. I want one place in Somerton he doesn't get to sit in."
 
-"I could learn," he answered, honest enough to sting. "Exile taught carefully still teaches something sharp. Grace taught carelessly teaches another lie with better lighting."
+Henry's jaw moved. He didn't argue.
 
-They talked it through the way people do when love is also logistics. Clara listed what grace would require. Henry's accounting to the family. Restitution language around Voss. No more correcting porches with fiction. A written apology [player_name] could keep without asking permission to feel wronged.
+[player_name] turned her mug in a slow circle on the counter.
 
-John listed what exile would require. Finished papers. Keys returned. His name off the diner's informal inheritance. A boundary Clara wouldn't have to redraw every Sunday supper when the woodsmoke made everyone sentimental.
+"I want him to stay," she said.
 
-[player_name] walked to the window. Willow Lane looked rain-dark and ordinary. It was the kind of street that pretended it had never hosted a winter accident, or a letter that said only "I thought you should know." She thought of the station platform's hiss. Of fifteen years believing silence was protection. Of Market Street's blue door sticking under John's hand, whichever way they voted.
+John didn't move.
 
-John came up behind her. Not touching yet. Close enough that she felt his heat through her sweater. "Say what you're afraid of," he murmured.
+"Not like before. With conditions. He tells the truth to anybody who asks, every time. He pays back what he can on the Voss debt. He writes me an apology I get to keep, and he doesn't get to ask me if I've forgiven him yet. And he comes here on Sundays and sits on a stool and eats your eggs and looks at all of us, every week." She looked at Henry. "I think that's harder for him than staying away. I think staying away is easy."
 
-"That grace becomes another lie with better lighting," she said. "That exile becomes a punishment that makes you smaller every time you lock the blue door without him. That either way, I find out I came home only to break what I meant to heal."
+"It's not easy," Henry said quietly.
 
-"Both are possible," John said. "That's why the vote has to hurt. So we remember we chose."
+"I know it isn't. I did it for fifteen years."
 
-Clara set a clean sheet of paper on the glass weight. Two lines were already written in her blocky hand: KEEP IN GRACE. CUT FROM DINER. "You both sign one," she said. "I won't sign for you. Henry doesn't get a pen. Mae doesn't get a vote. The porches don't get a preview."
+That landed. Henry looked down at his hands.
 
-Henry closed his eyes. The mantel clock struck. Rain thickened on the slate until it sounded like applause for a play no one wanted to watch. [player_name] turned from the window into John's chest and rested there for one held breath.
+John rubbed his face. "If he's here every Sunday, I have to look at him every Sunday."
 
-"I love you," John said into her hair. "In grace and in exile. Tell me which future we can wake up inside without resenting the sheets."
+"I know."
 
-They sat again and went through one more round, because grace without details was just another gentle fiction. Clara read aloud the lines she wanted Henry to sign if they kept him. The winter accident's true shape. The fact that [player_name]'s exit had been rewritten into ambition. The fact that Voss's debt had been managed with other people's silence as collateral. John added diner terms: no keys, no informal ownership talk, no correcting customers who heard the open version wrong.
+"That's a lot to ask."
 
-Henry listened without interrupting. When Clara finished, he nodded once. "If you keep me, I'll sign. If you cut me out, I'll still sign whatever truth you need for the papers. I'm done pretending the quiet was kindness."
+"I know that too."
 
-[player_name] watched John's face through that sentence. Love and anger lived in the same muscle of his jaw. She reached for his hand again. "Whatever we vote," she said, "Market Street will smell it on us by morning. Coffee steam won't hide it. The blue door won't stick hard enough to keep gossip out. I just need the vote to be ours. Not Henry's fear. Not the town's appetite."
+Clara opened her sketchbook. She tore out a clean page and wrote two lines on it in blocky letters. She brought it over and set it on the counter between John and [player_name], and set a pen on top.
 
-John lifted their joined hands to his chest, slowly. Public enough for Clara, private enough to hurt. "Then we stop delaying. Grace with work, or exile with a named wound. Either way we're together if we choose like adults. Either way I'll be here when the ink dries."
+"Sign one," she said. "Both of you. The same one. I'm not signing for you, and Henry doesn't get a pen."
 
-The papers waited. The quiet that had kept Somerton intact was too cracked now to mend with manners. Clara held out the pen. The mantel clock listened like a judge that had finally learned their names.`,
-  textHot: `The Shaw parlor on Willow Lane held its breath like a room that knew it was about to become a courtroom. [player_name] sat on the worn sofa beside John Shaw, shoulder to shoulder. Henry waited in the armchair beneath the mantel clock. Clara stood by the window with charcoal-stained fingers and a face that refused to soften for anyone's comfort.
+[player_name] looked at the page. KEEP HIM, WITH TERMS. CUT HIM FROM THE DINER.
 
-Rain ticked the slate roof. Wet boxwood scraped the siding in the wind. Woodsmoke from the morning fire still lived in the curtains. On the low table, under the glass weight, lay the last of the papers. Exile language, half-finished. Mercy language, half-dared. Voss's numbers crossed through in Clara's angry graphite.
+"What do you want?" she asked Clara.
 
-The diner on Market Street was closed for the afternoon. Blue door locked, cracked stool empty, coffee urn cold. Some votes could not be taken over the fryer and polite steam.
+Clara shook her head. "I found the papers. I don't have to pick this too." She went back to the booth.
 
-"We're not asking the town," John said. His voice was steady in the way that meant he was holding something jagged behind his teeth. "We're asking each other. Keep Henry at Willow in grace, or cut him out of the diner's future. Forgive with conditions. Or exile, with love still bleeding."
+John looked at the page a long time. He looked at his uncle, at the end of the counter, with his untouched toast. Then he looked at [player_name].
 
-Henry's hands trembled on the arms of the chair. He looked older than the winter that had started all this. Older than the cover story that had cast [player_name] as a woman who left for a bigger life, when she had left to protect John, the man beside her. "I won't beg," Henry said. "I will accept. Those aren't the same."
+"I rebuilt this place around the night my father died," he said. "And around you leaving. Every stool, every coat of paint on that door. If he stays, it's his place too, a little. If he goes, it's ours." He paused. "I'm not going to make you sign my side. I want you to know what it costs me, that's all."
 
-"Accepting isn't the same as earning," Clara said, without looking at him. "Earning would have started fifteen years ago, when you wrote quiet over a wound and called it love."
+"I know what it costs."
 
-John's fingers found [player_name]'s and laced tight. The whole return lived in that grip. Adult trust, and the question of whether tenderness could survive the secret that had made her leave. Rain on slate. The clock's stubborn tick. Faint diner grease on John's cuffs from the morning shift.
+"I know you do."
 
-"If we keep him in grace," John said, "it's a smaller honest place. Forgiveness with work attached. Willow reopens around a thinner quiet. The diner doesn't erase him from the family, even if it takes away his ownership of the story. He earns the salt. He doesn't inherit the narrative."
+The rain picked up. The coffee urn clicked and hissed. Out on Market Street the church bell rang nine.
 
-"And if we vote to cut him out of the diner's future?" [player_name] asked.
+[player_name] reached for the pen. John's hand covered hers on the counter, warm, and stayed there. He wasn't stopping her. He was just there.
 
-John's jaw flexed. "Then we choose costly justice. The wound named. The papers finished. No easy chair behind the counter. He can live. Hell, I want him to live. But not inside the business Clara and I rebuilt while he wrote quiet over the truth."
+Henry sat very still at the end of the counter and waited to hear what his family thought he was worth.`,
+  textHot: `The sign on the diner's blue door said CLOSED, and for once it was a lie. At six in the morning the lights were already on, the coffee urn was heating, and John stood at the grill in a clean apron with his hair still wet from the shower.
 
-Henry flinched. Clara did not. [player_name] watched both reactions and understood why this hurt. Every choice here led somewhere different, and John's gravity was still the center of the map.
+"Family only," he said, when [player_name] came down the back stairs from the flat. "Just us. Henry too, if he comes. We eat. Then we decide what to do with him."
 
-John turned on the sofa to face her fully. "I need your vote beside mine. Not behind it. Not softened. If we keep him in grace, I need to know you're not swallowing another costume for my family's sake. If we cut him out, I need to know you're not asking me to become cruel just to look healed."
+"Okay," she said.
 
-"You're not cruel," she said.
+He turned the grill down and came around the counter to her. He was thirty-five and tired and steady, and she was thirty-five and barefoot in his T-shirt, and he put his hands on her hips and lifted her onto the counter.
 
-"I could learn," he answered, honest enough to sting. "Exile taught carefully still teaches something sharp. Grace taught carelessly teaches another lie with better lighting."
+He kissed her slowly. Coffee and toothpaste. His hands slid up under the T-shirt and spread over her bare ribs, warm from the grill, and his thumbs brushed the undersides of her breasts. Her breath caught. Heat ran down through her and settled low. She hooked her heels behind his thighs and pulled him in, and he made a low sound into her mouth.
 
-Clara set a clean sheet of paper on the glass weight. Two lines were already written in her blocky hand: KEEP IN GRACE. CUT FROM DINER. "You both sign one," she said. "I won't sign for you. Henry doesn't get a pen. Mae doesn't get a vote. The porches don't get a preview."
+"Last night wasn't enough," he said against her jaw.
 
-Henry closed his eyes. The mantel clock struck. Rain thickened on the slate until it sounded like applause for a play no one wanted to watch. [player_name] turned from the window into John's chest and rested there for one held breath.
+"No."
 
-"I love you," John said into her hair. "In grace and in exile. Tell me which future we can wake up inside without resenting the sheets."
+He kissed her again, harder. Then the urn clicked loud behind him, and he laughed and rested his forehead on hers.
 
-They sat again and went through one more round, because grace without details was just another gentle fiction. Clara read aloud the lines she wanted Henry to sign if they kept him. The winter accident's true shape. The fact that [player_name]'s exit had been rewritten into ambition. The fact that Voss's debt had been managed with other people's silence as collateral. John added diner terms: no keys, no informal ownership talk, no correcting customers who heard the open version wrong.
+"Two hours," he said. "Then I need clean plates and a clear head."
 
-Clara went to the kitchen for water. In the half minute she was gone, John bent to [player_name]'s ear, his breath hot. "Whatever we sign," he said, "tonight it's you and me upstairs, door locked, and I don't stop until the word we chose lives in your body." His hand pressed once, flat and possessive, on her knee. Then he sat back. When Clara returned, his voice was business again.
+She slid down off the counter. He went back to the grill and cracked a dozen eggs into a steel bowl one-handed. She went upstairs and showered and got dressed and came down again with her hair wet.
 
-Henry listened without interrupting. When Clara finished, he nodded once. "If you keep me, I'll sign. If you cut me out, I'll still sign whatever truth you need for the papers. I'm done pretending the quiet was kindness."
+Now it was eight-thirty. [player_name] sat on the cracked counter stool, the one that leaned left, with a mug of coffee between her hands. Clara sat in the corner booth with her sketchbook closed beside her plate, charcoal under her nails. She was twenty-one and hadn't touched her eggs.
 
-[player_name] watched John's face through that sentence. Love and anger lived in the same muscle of his jaw. She reached for his hand again. "Whatever we vote," she said, "Market Street will smell it on us by morning. Coffee steam won't hide it. The blue door won't stick hard enough to keep gossip out. I just need the vote to be ours. Not Henry's fear. Not the town's appetite."
+Henry came in at eight-forty. The blue door stuck, and he had to shove it twice. He stood on the mat with rain on his coat and looked around at the lit room like a man who'd walked into the wrong house.
 
-John lifted their joined hands to his chest, slowly. Public enough for Clara, private enough to hurt. "Then we stop delaying. Grace with work, or exile with a named wound. Either way we're together if we choose like adults. Either way I'll be here when the ink dries."
+"Sit down, Henry," John said from the grill. Not warm. Not cold. "There's a plate."
 
-The papers waited. The quiet that had kept Somerton intact was too cracked now to mend with manners. Clara held out the pen. The mantel clock listened like a judge that had finally learned their names.`,
+Henry sat at the end of the counter, two stools down from [player_name]. John set eggs and toast in front of him. Henry looked at the plate and didn't touch it. His hands stayed in his lap, and the toast went cold in front of him.
+
+They ate. Mostly. The rain ticked on the front window. Somebody walked past on Market Street, saw the lights, read the sign, and kept walking.
+
+When the plates were cleared, John took off his apron and came around the counter. He pulled a chair up to the end of the counter so he was facing all of them.
+
+"Here's where we are," he said. "Henry signed the statement. The town knows most of it now. The papers are done. What's left is him." He looked at his uncle. "Whether you stay part of this family the way you were. Whether you have a key to this place. Whether you sit at this counter on Sundays."
+
+Henry folded his hands. "I won't beg," he said. "I'll take whatever you decide."
+
+"That's not the same as earning it," Clara said from the booth. She didn't look up.
+
+John looked at [player_name]. "I'll tell you what I think," he said. "I think he's out. Not out of our lives. He's my father's brother. He kept this diner open the winter after the funeral, when I couldn't stand behind the grill. I want him to live a long life. But out of the diner. No key. No stool. No Sunday breakfast where he sits there and we all pretend it's normal. He wrote a lie over my father's death and over you, and he ran this town's story for fifteen years. I want one place in Somerton he doesn't get to sit in."
+
+Henry's jaw moved. He didn't argue.
+
+[player_name] turned her mug in a slow circle on the counter.
+
+"I want him to stay," she said.
+
+John didn't move.
+
+"Not like before. With conditions. He tells the truth to anybody who asks, every time. He pays back what he can on the Voss debt. He writes me an apology I get to keep, and he doesn't get to ask me if I've forgiven him yet. And he comes here on Sundays and sits on a stool and eats your eggs and looks at all of us, every week." She looked at Henry. "I think that's harder for him than staying away. I think staying away is easy."
+
+"It's not easy," Henry said quietly.
+
+"I know it isn't. I did it for fifteen years."
+
+That landed. Henry looked down at his hands.
+
+John rubbed his face. "If he's here every Sunday, I have to look at him every Sunday."
+
+"I know."
+
+"That's a lot to ask."
+
+"I know that too."
+
+Clara opened her sketchbook. She tore out a clean page and wrote two lines on it in blocky letters. She brought it over and set it on the counter between John and [player_name], and set a pen on top.
+
+"Sign one," she said. "Both of you. The same one. I'm not signing for you, and Henry doesn't get a pen."
+
+[player_name] looked at the page. KEEP HIM, WITH TERMS. CUT HIM FROM THE DINER.
+
+"What do you want?" she asked Clara.
+
+Clara shook her head. "I found the papers. I don't have to pick this too." She went back to the booth.
+
+John looked at the page a long time. He looked at his uncle, at the end of the counter, with his untouched toast. Then he looked at [player_name].
+
+"I rebuilt this place around the night my father died," he said. "And around you leaving. Every stool, every coat of paint on that door. If he stays, it's his place too, a little. If he goes, it's ours." He paused. "I'm not going to make you sign my side. I want you to know what it costs me, that's all."
+
+"I know what it costs."
+
+"I know you do."
+
+The rain picked up. The coffee urn clicked and hissed. Out on Market Street the church bell rang nine.
+
+[player_name] reached for the pen. John's hand covered hers on the counter, warm, and stayed there. He wasn't stopping her. He was just there.
+
+Henry sat very still at the end of the counter and waited to hear what his family thought he was worth.`,
   choices: [
     { id: "scene10f", text: "Vote with John to keep Henry at Willow in grace", textHot: "Vote grace — keep Henry, earn the chair, fuck honest after" },
     { id: "scene10g", text: "Vote with John to cut Henry out of the diner's future", textHot: "Vote exile — cut him from the diner, keep the wound named" }

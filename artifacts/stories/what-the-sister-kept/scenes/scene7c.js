@@ -35,35 +35,89 @@ Will's eyes flicked away, then returned to her face with something like respect 
 He leaned across the map. His knee brushed hers, heat, not taken back. "Two ways," he said softly. "Tell me the letter truth in a bed that isn't this floor. Read every line aloud, second girl and all, while Cho's pattern sits in my inbox, and we decide together what becomes evidence. Or burn what would break the focus: Ellison's circus, Owen's last soft story, the part of me that wants every name at once. Keep Renny's case sharp enough to cut one throat at a time. Either way, the pattern exists. Either way, I'm here. I'll stand in the smoke or in the sheets. Pick the room."
 
 Dawn pressed the windows. [player_name]'s palms went damp against the hardwood.`,
-  textHot: `Dawn came thin and metallic over Harborwick. They hadn't slept. Knees on hardwood, precinct coffee burned bitter, Will's notebook bristling with tabs. The cream letter, found, read, not yet spent, lay face-down near [player_name]'s hip.
+  textHot: `Dawn came thin and grey over the harbor. They hadn't slept. [player_name] sat on the hardwood floor of her apartment with her back against the couch, and the case was spread out around her on the boards: the pier map with its pencil Xs, photocopies of journal pages, Will's notebook bristling with yellow tabs.
 
-Will's phone buzzed. Cho. Speaker.
+Will sat cross-legged across from her with a cold mug of coffee. His eyes were red. He hadn't complained once.
 
-"No hard ID," Cho said. "Second victim pattern. Same tool signature. Same sink habit. Do not collapse them into your sister. I will not sign that lie."
+His phone buzzed on the floor between them. He looked at the screen. "Cho," he said, and put it on speaker.
 
-Will said "copy" and "thank you" and hung up, then set the phone down with hands that shook once. When Ellison had almost named Nina Solis, he'd touched his ribs. He touched them now.
+"I have the second set of results," Dr. Cho said. Her voice was flat and careful, the way it always was. "No identification on the remains. I want to be clear about that. But the tool marks match a second case from four years ago. A woman, early twenties, also pulled from the river. Same method. Same dump site. I think you're looking at a pattern."
 
-"A pattern," he repeated quietly. "Not an ID. Your letter already smelled like this. Cho gave it a lab coat." He looked at the map a long moment. Pencil Xs. Warehouse C. A river that had done this more than once.
+"Two victims," Will said.
 
-Then he looked at her, and the room changed temperature. His knee pressed hers, deliberate now. "You're shaking," he said. "Grief. Want. Relief that Cho didn't christen bone. I can feel all of it. Tell me which one you want me to answer."
+"At least two. Not your sister, [player_name]. I'm not saying it's her, and I'm not saying it isn't. I'm saying someone has done this more than once."
 
-She almost said his name like a prayer. "If I read it in bed," she admitted, "I'll want you inside me before the last sentence. If I burn it, I'll want your hands on me in the smoke like absolution I haven't earned."
+"Thank you," Will said. He hung up and set the phone face-down on the map. His hand stayed on it a second, pressing.
 
-"Both true," Will murmured against her temple, lips brushing her hair. His hand found her hip, palm flat, a claim not yet more. The hard line in his trousers was visible, denied, mutual. "I could put you on this floor and make you forget Ellison's name. I won't. Not on Cho's morning. But later has teeth, and I'm already biting it."
+[player_name] got up. Her knees cracked. She went to the hall, where her bag hung on the hook by the door, and took the cream envelope out of the inside pocket, where it had been since they emptied the lockbox. She brought it back and held it out.
 
-The honesty landed between her legs like a stroke. She gripped his wrist and felt his pulse hammer, badge and hunger in time. Cold salt air seeped through the gap in the window.
+"Read it," she said. "I can't yet. But you should."
 
-"Two ways," he said, thumb stroking once at her hipbone. "Tell me the truth in bed, aloud, all of it, and I listen until you're finished. Nothing else. Grief isn't foreplay. Or burn what would break the focus and keep the case sharp while you shake in my arms." His laugh was wrecked. "Choose before I forget I'm a badge."
+He looked at her a long moment. Then he took it and opened it carefully, by the edges, and read it to himself. She watched his face. Halfway down the page, he went still.
 
-The foghorn answered from the river. Will kissed her forehead, not her mouth. She covered his cracked knuckles with her palm at last, heat and calluses, and his breath left him like a man punched soft.
+"She saw the clerk move a girl," he said quietly. "Another girl. Not her. She wrote it down three days before the festival." He folded the page back along its crease. "Cho just gave that a lab report."
 
-"If I burn that line," she asked, "am I protecting hope, or repeating the crime in miniature?"
+"So it's real."
 
-"I've repeated a crime in miniature. I know the taste." He turned his hand under hers and laced their fingers. "My old partner took a fall I ordered into being. I won't choose for you. I'll stand in the smoke or in the sheets."
+"It's real that she saw something. It's not an ID on anybody." He slid the letter back into the envelope and handed it to her. "Don't let anybody collapse those two into one. Including you."
 
-He drew her up off the floor and boxed her gently against the wall beside the map, thigh between hers. She arched into the pressure and he let her, his knuckles brushing the undersides of her breasts through cotton, then stopping. "Sheets or ash," he said, almost gentle, almost filthy. "I'll walk either door. I won't walk a third where we pretend that call didn't land."
+She knelt and gathered the case off the floor: the map, the photocopies, the notebook. She squared them into Will's folder, slid the envelope in on top, and carried the folder to the hall. She put it in the bag, zipped the bag, and hung it on the hook again. Then she went into the kitchen and ran the tap until the water came cold and drank a full glass standing at the sink.
 
-She had to choose before his mouth took the choice from her breath.`,
+The window over the sink was going from grey to pale gold. A garbage truck ground up the street below. She rinsed the glass, set it in the rack, and dried her hands on the towel by the stove.
+
+When she came back, Will was standing in the middle of the bare floor, rubbing his face with both hands.
+
+"You okay?" he asked.
+
+"No."
+
+"Same."
+
+She put her arms around him. He held her hard. She was twenty-five and wrung out from a night with no sleep, and he was a grown man in his mid-thirties who smelled like cold coffee and rain, and for a minute they just stood there. Then she tipped her face up, and he kissed her.
+
+It was slow at first. Then it wasn't. His hand came up into her hair, and the other spread on the small of her back and pulled her against him. She felt how hard he was and pressed closer. Heat ran down through her belly, heavy and low.
+
+He walked her back until her shoulders met the wall beside the window. His thigh pressed between hers. She rocked into it, and her breath came out ragged. His hand slid under her shirt and brushed the undersides of her breasts through cotton, and her nipples went tight.
+
+"I've wanted to do this all night," he said against her jaw.
+
+"I know. I could tell."
+
+He kissed her again, deeper, and she held on to his shoulders. Then he stopped. His forehead dropped to hers. He was breathing hard.
+
+"Not with Cho's voice still in the room," he said. "Not like this. I want you when we're not both running on nothing."
+
+She nodded. She couldn't talk yet. He stepped back, slowly, and she leaned against the wall and let her legs steady.
+
+The garbage truck had moved on. Sunlight came across the empty floor now. Will picked up his mug, looked into it, and set it down again.
+
+"Coffee," she said.
+
+"Please."
+
+She made it. He sat on the couch and watched her through the kitchen doorway, and she let him.
+
+When she brought the mugs back, she sat down beside him and looked at her bag hanging by the door.
+
+"I want to burn it," she said.
+
+Will set his mug down.
+
+"Not the whole thing. Just that line. About the girl. If it gets out before Cho's done, the press will say it's Renny in that river, and Owen's lawyer will say she made things up. It'll eat her. I don't want her to be the girl who saw a murder. I want her to be my sister."
+
+"If you burn it, that's evidence gone," Will said. "Of a second victim. Somebody else's daughter." He didn't raise his voice. "What I want is for you to read it to me out loud. All of it, in your voice, tonight, in bed, with the door shut. Then we decide what goes to Ellison. Together."
+
+"And if I can't read it?"
+
+"Then I'll sit there while you try."
+
+She looked at the bag on the hook. The strap swung a little in the draft from the window.
+
+"I don't know," she said.
+
+"I know you don't." He picked up his mug again and held it in both hands without drinking. "I'm not going to burn it for you, and I'm not going to log it behind your back. I'm just telling you what I hope."
+
+The sun climbed. The bag hung by the door with everything inside it, and the floor between them stayed bare.`,
   choices: [
     { id: "scene8c", text: "Tell Will the letter truth in bed", textHot: "Tell Will the letter truth in bed" },
     { id: "scene8d", text: "Burn the letter — mercy or cowardice", textHot: "Burn the letter — mercy or cowardice" }

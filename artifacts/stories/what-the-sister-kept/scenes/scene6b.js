@@ -37,35 +37,85 @@ Out on the river, the foghorn spoke again. [player_name] looked at Will's scarre
 Will didn't fill the silence with comfort. He sat on his heels with the notebook closed against his thigh, eyes on the hoodie pocket the way a man watches a fuse he has agreed not to light. Yet.
 
 [player_name] realized she'd bitten her cheek bloody. The letter pressed warm against her. Downstairs the radiator knocked. Choosing meant either ending mercy before dawn, cream paper in his hands and Ellison fed, or keeping the scrap while they mapped Renny's Xs on the carpet until the light found them.`,
-  textHot: `The lockbox lid was already open when [player_name] made the small, private decision with Will's eyes on her hands and the cream edge of the letter, as if he could already sense the holdback. Harborwick rain ticked the glass. Burnt precinct coffee cooled on the desk beside the charm bracelet's missing tooth. Fog pressed like a held breath against warehouse weather beyond the block.
+  textHot: `The lockbox was open on the carpet between them. Rain ticked on the bedroom window. A cup of precinct coffee had gone cold on Renny's desk, next to the silver bracelet with one charm missing.
 
-Full coop had bought the hour: Owen Vale named on record, the seven-year omission spent under Captain Mara Ellison's fluorescent honesty, access kept on a leash that could still choke. Dr. Lila Cho still said unidentified, pending, consistent with. Hope and dread shared [player_name]'s body with a third thing she refused to name in this room while she slid the letter into the kangaroo pocket of her own old hoodie and zipped her jacket over it.
+Will knelt across from [player_name] with his notebook open. He had already photographed the journal, the pier map and the USB stick. He was waiting on the last thing in the box.
 
-"Not yet," she said, her voice rough. "Full cooperation on the chain. Not on the page that's only for me until I know if those bones are hers. If it's goodbye, Ellison doesn't get goodbye before Cho speaks. If it's run, Owen doesn't get run through a memo. I'm not cutting that hope so your captain can sleep."
+The cream envelope lay half under the journal. Her name on the front. Only if.
 
-Will's jaw flexed. Cracked knuckles whitened on his pen. The wound showing in his face undid her more than his charm ever had; broken men should not be this easy to trust, and Will wore broken like a coat he'd stopped apologizing for.
+[player_name] picked it up. She looked at it for a long moment. Then, with Will watching her hands, she slid it into the front pocket of her own old hoodie, the one she'd worn over from her apartment, and zipped her jacket up over it.
 
-"I felt that," he said, low enough that it reached her like a touch. "The slide. The pocket. I always feel the holdback. It's how I keep a badge, and it's how I know when to get careful." His gaze dropped to her jacket, to the zipped line over the pocket, and stayed there.
+"Not yet," she said. Her voice came out rough. "You get the chain. The journal, the map, the files. You get all of it. Not this. Not until Cho tells me whether those remains are hers."
 
-"I won't tear the jacket off you for a letter," he said. "I also won't pretend I can't tell how much keeping a secret steadies you. Or how much it scares you that I know. You're holding on to the lie as hard as you're holding on to her. That's going to wreck my sleep and my judgment both."
+Will's pen stopped moving. He didn't look up right away.
 
-Heat flooded her face. When she said pier, the yellow tape came back: the chain-link, the silhouette she'd refused to name for seven years. Will flattened his free hand on the carpet beside her knee, fingers spread, not touching. She leaned toward the warmth of it before she caught herself.
+"Ellison is going to ask me if you held anything back," he said.
 
-"Easy," he murmured, without looking up from the map. The word wasn't easy at all. It was a hand on the back of her neck without the hand, a promise that if she asked, he'd stop being a detective for one breath. She tasted salt where she'd bitten her lip. When she leaned to point at a pencil X, her shoulder brushed his upper arm, and they both went still.
+"I know."
 
-Will exhaled like a man swallowing something he wouldn't say. The notebook spine cracked. She felt the change in the air between their knees before she saw it in his face. Grief and want had no business sharing a pulse in this room, and she was furious that they tried. She wanted his hand over hers on the pocket. She wanted him to look away.
+"And I'm going to have to tell her the truth." Now he looked up. "I saw you do it. I always see it. That's how I've kept my badge this long."
 
-"Ellison will call it stalling if this surfaces wrong," he murmured, close enough that she felt his breath on her cheek. He flexed the notebook spine, a habit, armor. "If I find it later without you offering it, that's obstruction with a pretty face and a detective who went soft for a witness. I'm asking you to sequence. I'm not asking you to be pure. Pure doesn't survive Harborwick. Or the way you look at me when I'm trying to keep this a case."
+"Then tell her."
 
-She pressed her palm over the pocket. Paper crackled. Will watched her hand the way he watched evidence, and what showed in his face was patience and warning at once. His phone buzzed. He silenced it without looking, his attention locked on her hand.
+"I'd rather you did." He set the pen down on the notebook. "I won't take it from you. Not in this room. I'm not going to go through your pockets in your sister's bedroom. But if I find out later what's in that envelope and it matters to the case, and I didn't hear it from you, that's obstruction. For you. And for me, because I watched you do it and said nothing."
 
-"Two doors from the holdback," he said. Still not touching her, which was worse than touching. "You let me find the letter anyway: leave it where I'll catch it before dawn and let the detective strip the mercy, while the man in me tries to stay a detective in this room. Or we take the journal, the map and the USB and spread the case on the floor at dawn: warehouses, clerk initials, Owen's cracks. The letter stays in your pocket until Cho's drip turns only if into now." His mouth twisted. "Neither one is easy. You can see that if you look at me."
+She pressed her palm over the jacket where the envelope was. The paper crackled faintly.
 
-She looked. The strain in his face was no longer almost—visible, denied, reciprocal, a blunt honesty his mouth was still trying to keep professional. A foghorn rolled from the pier and vibrated in her ribs. Charm still only like. Full coop with a soft edge that left her furious with her own heart. Choosing to let him find the letter meant ending mercy before morning—his hand in her pocket, Ellison fed, hope risked, want banked into ice that would still melt if she touched it. Choosing the floor-map dawn meant keeping the scrap in her pocket while they knelt over the Xs until light found them, until science or courage made the envelope into evidence.
+"What do you think is in it?" she asked.
 
-Will waited without touching her, and the not-touching pressed on her harder than a hand. Downstairs the radiator knocked. Each knock tightened her shoulders until a small sound escaped her. He heard it. His lips parted. He still didn't reach, because reaching would dissolve the chain and Cho's pending into something neither of them could take back in this room, and he'd hate the morning for what it made of mercy.
+"I don't know. Something she only wanted you to have. Maybe a goodbye. Maybe a name." He paused. "Maybe the thing you're most afraid of, which is that she knew you saw Owen that night, and she forgave you for not saying."
 
-Her heartbeat lived loud in her throat. Rain rewrote the glass. Vanilla and coffee and him. Letter or floor map. She had to say which before dawn did it for her.`,
+[player_name] looked away from him, at the posters on the wall, at the blue quilt. The room smelled like dust and faint vanilla. She'd thought she was ready to open this box. She hadn't been ready for the envelope.
+
+"That's not fair," she said.
+
+"No," Will agreed. "It's not."
+
+Downstairs the radiator knocked. Outside, a foghorn sounded out on the harbor, low and long.
+
+Will spread the pier map flat on the carpet and weighted the corners with the journal and his phone. He leaned over it and put his finger on the X that was circled twice.
+
+"North pier," he said. "By Warehouse C. That's where she thought the trucks loaded." He traced a line with his finger along the dock. "If we're right about the clerk, there'll be routing forms for every one of these nights. City paperwork. Somebody signed for the trucks to pass."
+
+He flipped the journal open to the page with the dates and ran his finger down them, matching each one to an X on the map. Four nights in August. Two in September. The last one was three days before the festival. He wrote them in a column in his notebook and drew a box around the last date.
+
+"Can you get those?"
+
+"Ellison can. If I bring her enough to get a warrant." He tapped the USB stick. "This might be enough. If it has what I think it has."
+
+[player_name] sat back on her heels. Her knees hurt from the carpet. She looked at the map, at the careful little pencil Xs her sister had made seven years ago, and something in her chest went tight and stayed that way.
+
+"She did all this by herself," she said.
+
+"She did."
+
+"And I was downstairs watching TV."
+
+Will didn't tell her it wasn't her fault. She was grateful for that. He just waited.
+
+"Here's what I'd do," he said finally. "I'd take everything in this box to the station tonight. All of it. The envelope too. I'd let Ellison open it under seal, and I'd be standing next to you when she did. It's cleaner. It protects you." He held her eyes. "That's what the cop in me wants."
+
+"And the rest of you?"
+
+"The rest of me thinks you've been carrying this alone for seven years and you get one more night with it if you need it." He picked up his pen again. "But I'm not going to pretend I didn't see you put it in your pocket."
+
+She looked down at her jacket. At her hands.
+
+"If I keep it tonight," she said, "we work the map. Here. Until morning. We go through every X, every date in the journal, and you write it all down, and in the morning I decide about the envelope."
+
+"And if you don't decide by morning?"
+
+"I will."
+
+Will looked at her for a long time. Rain ran down the window behind him. He didn't say yes. He didn't say no.
+
+"Okay," he said at last. "Then I'll be watching that pocket all night, and I won't say a word about it. You'll know I'm watching."
+
+"I know."
+
+The house was quiet except for the rain. The bracelet sat in its dish on the desk. Her sister's room waited around them, the same as it had for seven years.
+
+[player_name] put her hand flat over the envelope one more time, and felt Will's eyes follow it.`,
   choices: [
     { id: "scene7b", text: "Let Will find the letter anyway", textHot: "Let Will find the letter anyway" },
     { id: "scene7c", text: "Map the case on the floor at dawn", textHot: "Map the case on the floor at dawn" }

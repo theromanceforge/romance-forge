@@ -41,33 +41,77 @@ Rain thickened into mist that turned the lanterns into bruises. A foghorn spoke 
 His phone buzzed in his pocket: precinct, Ellison, unknown numbers, the machine that hated soft reunions. He ignored it. He watched [player_name] instead, the chase over for one night, turned into a choice that would start the next one.
 
 "Propose truth here," Will murmured, almost a plea under the grit, "or name the chain in public instead. The walk is done. The chase found you." Lantern light caught the scar at his thumb.`,
-  textHot: `The pier festival anniversary smelled like fried sugar and wet rope, and Will had found her in the fog.
+  textHot: `The pier festival came back every October, the same as it had for thirty years. Fried dough and wet rope. Strings of paper lanterns swinging over the boards. A cover band on a flatbed truck playing songs everybody's parents knew.
 
-Lanterns. Renny's posters on the chain-link by the carnival lot. Crowds memorial-soft and tourist-loud. Will stopped close enough that she felt his heat. "You came," he said. "I chased everything here. The chase ends with you."
+Seven years ago tonight, Renny had walked into this crowd and not walked out.
 
-He laced their fingers. They walked away from the posters and the speakers, all the way down the boards to where the crowd thinned toward the water, until the festival was a glow behind them and the fog closed the pier off like a room.
+[player_name] stood at the chain-link fence by the carnival lot. Somebody had zip-tied fresh posters to it this year. Renny's face, sixteen, in a school photo. MISSING. HAVE YOU SEEN IRENE? A few people had left flowers at the foot of the fence, and a candle in a jar that kept going out in the wind.
 
-"Two ways," he said there. "Propose truth here, not a ring: what you kept, what I won't dump tonight. Or name the chain in public: the journal geography, the clerk-shaped rot, loud enough to turn the anniversary into an indictment."
+She'd walked out on Will two days ago. She'd told him not to follow her. She'd known he would anyway.
 
-Then he looked at her mouth. "And I want you. Here, in this fog. Tell me if that's wrong tonight."
+"You came," he said behind her.
 
-"It isn't wrong."
+She didn't turn around. "So did you."
 
-He backed her into the shadow of the last piling, a stack of unused carnival crates making a pocket, thigh between hers until she gasped at the pressure. His hand slid under her coat, under her shirt, palm on her bare waist, thumb stroking the underside of her breast until her nipple peaked. He worked her jeans open and slid two fingers into her. She bit his shoulder through wool to stay quiet.
+"I've chased everything in this town for a week. Owen. The clerk. Ellison. You." He came and stood beside her at the fence, close but not touching, his hands in his coat pockets. He looked at the posters for a long time. "She looks like you."
 
-"Propose truth," he murmured, pumping slowly, thumb circling, "and after the sentences, I'll keep you against this piling until honesty sounds like a moan. Name the chain, and after the shouting, I'll take you somewhere the mics can't follow."
+"Everybody says that."
 
-He freed his cock enough to drag the head through her folds without entering, hot and blunt, until she jerked. "I won't take you all the way here," he said against her forehead. "I'll make you choose while you shake."
+"Everybody's right."
 
-She came quietly against the piling, fist in his jacket, biting wool. Will eased back without chasing his own finish, tucked himself away with shaking hands, fastened her jeans and pressed his forehead to hers.
+The band started a slow song. People drifted toward the flatbed. [player_name] put her hand flat on the fence beside her sister's face for a second. Then she took it away.
 
-The cold came back first. Then the ballad from the speakers, the one that had been popular the year Renny vanished. Then the cruiser's idle at the edge of the lot. Then the posters.
+"I can't be here anymore," she said.
 
-Will cupped her jaw with cracked knuckles. "Truth means I ask for Owen between us before the press. And I promise more about my old partner when the case earns it. The chain means we burn the match together. Cho won't name the remains because of anything we do on these boards."
+"Then let's go."
 
-[player_name] tasted salt and herself and unfinished justice. Warehouse silhouettes lived behind her eyelids even here. The red door waited in rumor. Will's pulse hammered under her palm where she still touched his wrist. Trust under lanterns. Owen unnamed. Remains unconfirmed. Her pulse answered low and shameless; Will's nearness made the unfinished want feel like a third warrant neither of them could ignore.
+They walked away from the lot. Past the ticket booth, past the funnel-cake stand, out through the gate onto Dock Street, where the music got smaller with every block. Will's car was parked four streets up, outside a closed hardware store. The fog had come in thick, and the streetlights wore halos.
 
-"Truth between us on these planks," he said, "or you name the chain loud enough to turn sugar into reckoning." She had to feed him honesty or volume before the festival noise swallowed the rest.`,
+He unlocked the car. They got in. He didn't start it. The windows fogged over right away, and the street outside went soft and grey.
+
+For a while they just sat. Her hands were cold. He reached over, took one of them, and held it between both of his on the console until it warmed up.
+
+"I'm sorry I walked out," she said.
+
+"I'm sorry I gave you a reason." He turned her hand over and looked at her palm, red from the cold chain-link. "I pushed too hard at Ellison's table. I made it sound like your family was just a file. That's on me."
+
+She looked at him. He was a grown man in his mid-thirties, with rain in his hair and a week of no sleep in his face, and she was twenty-five and done running from him. She leaned across the console and kissed him.
+
+He kissed her back slowly, like he'd been afraid she wouldn't. Then deeper. His hand came up to her face. Hers went into his coat and found the warm front of his shirt. She pulled him closer and the console dug into her hip and she didn't care.
+
+His hand slid inside her coat, under her sweater, and spread across her bare waist. She shivered. His thumb moved up her ribs and brushed the underside of her breast, and her nipple went tight. Heat ran straight down through her belly and pooled low. She made a small sound against his mouth.
+
+"Tell me if this is wrong," he said.
+
+"It isn't."
+
+He pulled her over the console into his lap, her back against the steering wheel. She was wet and aching, and she rocked down against him, and he was hard under her. He groaned and held her hips and let her move. The car windows were completely white now.
+
+He opened the button of her jeans and slid his hand inside. His fingers found her through her underwear and pressed, slow, and circled, and her head dropped to his shoulder. She held on. He kept the same slow pace until she came against his hand with her face pressed into his collar, shaking, biting her lip to keep quiet.
+
+He held her through it. He kissed her hair.
+
+"I've got you," he said.
+
+She stayed in his lap a long time. Then she climbed back over to her own seat and did up her jeans with clumsy fingers. He wiped a clear patch in the windshield with his sleeve. Outside, a man walked past with a dog, and the dog stopped to sniff the tire, and they both moved on.
+
+Will started the engine for the heater. Warm air came through the vents.
+
+"I want to go back," [player_name] said. "To the end of the pier. Past the lanterns, where it's quiet." She looked at her hands. "I want to tell you everything I kept. Not to the press. Not to Ellison. To you. Everything about that night, out loud, where it happened."
+
+Will was quiet.
+
+"I think we should take it to the steps," he said finally. "The precinct. Tomorrow, in daylight, with cameras. Name the clerk and the chain in public, all of it. Today's the anniversary. Every station in the state is already in town. It's the loudest we'll ever get." He looked at her. "That's what I want. I want this to stop being a secret anybody can bury."
+
+"And what I kept?"
+
+"You'll tell me. I know you will. It doesn't have to be tonight."
+
+She looked out at the fog. Somewhere back the way they'd come, the band was still playing.
+
+"It feels like it has to be tonight," she said.
+
+Will didn't argue. He put the car in gear and waited at the curb with the engine running, his hand on the shift, for her to tell him which way to turn.`,
   choices: [
     { id: "scene8p", text: "Propose truth at the pier anniversary", textHot: "Propose truth at the pier anniversary" },
     { id: "scene8a", text: "Name the chain in public instead", textHot: "Name the chain in public instead" }

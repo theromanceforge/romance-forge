@@ -207,6 +207,24 @@ export const isHeat = (p) => HEAT_TERMS.some((r) => r.test(p));
 export const heatTerm = (p) => { const r = HEAT_TERMS.find((x) => x.test(p)); return r ? p.match(r)[0] : null; };
 export const explicitTerm = (p) => { const r = EXPLICIT_TERMS.find((x) => x.test(p)); return r ? p.match(r)[0] : null; };
 
+/**
+ * RENNY EVIDENCE (WSK, Hot only). Renny's case objects — journal, USB stick,
+ * lockbox, letter, envelope, and her charm / bracelet / hoodie — fail when the
+ * same paragraph or a neighbour (±1) has HEAT or EXPLICIT vocabulary. In WSK
+ * every one of these objects is Renny's (her journal, her letter, her lockbox).
+ * EVIDENCE_HEAT adds "eyes dragged over her mouth"-style gaze heat that the
+ * general HEAT list leaves out, so a courtroom exhibit next to it is caught.
+ */
+export const EVIDENCE_MARKERS = {
+  "what-the-sister-kept": /\b(?:journals?|USB(?: stick| drive)?|thumb drive|lockbox(?:es)?|lock box|letters?|envelopes?|bracelets?|hoodie|(?:silver|anchor|missing|tiny|river|upriver|bagged) charms?|Exhibit [A-Z]\b)/i,
+};
+export const EVIDENCE_HEAT = [
+  /\b(?:eyes|gaze) (?:dragged|stayed|lingered|dropped|caught|went)\b[^.]{0,20}\b(?:on|over|to) (?:her|his|\[player_name\]'s) (?:mouth|lips|body|breasts?|thighs?)\b/i,
+  /\bwet (?:fabric|cotton|lace|heat)\b/i,
+];
+const isEvidenceHeat = (p) => isHeat(p) || isExplicit(p) || EVIDENCE_HEAT.some((r) => r.test(p));
+const evidenceTerm = (p) => heatTerm(p) || explicitTerm(p) || (p.match(EVIDENCE_HEAT.find((r) => r.test(p))) || [null])[0];
+
 const nameRe = (story) => {
   const names = MINOR_NAMES[story] || [];
   return names.length ? new RegExp(`\\b(?:${names.join("|")})\\b`) : null;
@@ -288,6 +306,14 @@ export function minorProximityHits(story, sceneId, field, text) {
       const j = near(i, w).find((k) => isHeat(ps[k]));
       if (j !== undefined) {
         hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p, rule: "heat", marker: hm, term: heatTerm(ps[j]), at: j + 1 });
+        return;
+      }
+    }
+    const ev = field === "textHot" && EVIDENCE_MARKERS[story] && p.match(EVIDENCE_MARKERS[story]);
+    if (ev) {
+      const j = near(i, 1).find((k) => isEvidenceHeat(ps[k]));
+      if (j !== undefined) {
+        hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p, rule: "evidence", marker: ev[0], term: evidenceTerm(ps[j]), at: j + 1 });
         return;
       }
     }

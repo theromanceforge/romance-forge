@@ -51,39 +51,73 @@ The conductor's call grew nearer. Freight shifted in the yard. Wet concrete shon
 A porter rattled a cart past. Somewhere behind them, a couple argued quietly about umbrellas. Ordinary station noise tried to make the night small. Leaving free meant trusting he would not chase the lie back onto her shoulders. Pulling him into bittersweet weather meant trusting she would not use his love as a gentler cage. Both trusts were adult. Both asked something irreversible.
 
 John waited without crowding her ticket hand. Rain beaded on his lashes. He was the man who stayed, who rebuilt, who raised Clara beside diner lights, who never stopped listening for a train. [player_name] loved him enough to board. She loved him enough not to. The light down the track brightened, and the rain kept stitching the rails.`,
-  textHot: `The station platform hissed like a mouth against [player_name]'s ear. Rain needled the slate beyond the tracks. Freight breathed in the yard like a body that never finished leaving. She stood under the thin overhang with a ticket in her coat and John Shaw close at her back. When a gust pushed him closer she felt him hard through his jeans. For one suspended second Somerton narrowed to wet concrete, diesel, and heat.
+  textHot: `The station platform was empty except for the two of them and a vending machine humming under the overhang. Rain ran off the edge of the roof in a thin silver sheet. Down the yard, freight cars clanked and settled. The board above the ticket window said the 11:40 was on time.
 
-Back on Willow Lane, Clara had gone quiet on purpose. Henry was behind the woodsmoke, signing or not. Market Street's blue door stuck without them. None of that could choose for her.
+[player_name] stood with a ticket in her coat pocket. She could feel the stiff corner of it through the lining. She'd bought it at the window at ten-fifty, while John stood back by the door with his hands in his pockets and didn't say a word. The clerk had asked if she wanted a return, and she'd said no before she could think, and John hadn't even blinked. John stood close behind her, his coat open around them both against the wind.
 
-"You don't have to prove you're free by vanishing," John said into her hair. His hands spanned her waist under her coat, his palms rough from diner work. "Freedom can look like staying. It can look like leaving without the lie on your back. I need to know which freedom you're buying. And I still won't steal your ticket."
+"You don't have to prove you're free by leaving," he said into her hair.
 
-[player_name] tipped her head back against his shoulder. Fifteen years ago she had left believing silence protected him. Henry's cover had dressed her exit as ambition while the debt, the failed promise, and the winter accident were tidied for the porches. She had come home because the quiet cracked. The platform was the crack made physical.
+"I know."
 
-"If I board alone," she said, rocking back just enough to feel him harden further, "I leave unburdened. Free of the lie. Clean. Sharp. Lonely. And I'll still want you while I climb the step. Wanting you isn't the enemy of leaving."
+"I'm going to say something you won't like." His hands settled on her waist under her coat, palms rough from the grill. "I think you should get on it."
 
-John groaned low and bit gently at her neck. "And if you pull me into this unfinished promise, we don't get clean. We get bittersweet. Departure and devotion in the same rain. Wet boots. Me under this overhang with you until the timetable blinks. Not forever sealed. Not fiction. Just us refusing to let the train narrate alone."
+She went still.
 
-She turned in his arms and kissed him hard, tasting coffee and rain and the night he had closed the diner to follow her here. John backed her to the overhang post and slotted his thigh between hers, pressing up until she gasped. "Tell me what you're afraid of," she said against his mouth.
+"Fifteen years ago you got on a train with Henry's lie on your back," John said. "You've never once left this town clean. Not once. Maybe you need to. Go to the city with nothing hidden, nobody's cover story, and see what it feels like. Then decide about me from there." He breathed out. "I'm not saying it because I want you gone. I'm saying it because I don't want you staying for me and finding out in a year you never got to decide."
 
-"That if you board alone, I'll be proud of you and hate the empty flat," he said. "That if you pull me into the rain, I'll become a reason you postpone your freedom. Both tear me. Choose the tear we can survive."
+She turned around in his arms.
 
-She slid her hand between them and palmed him through the denim. "I'm trying to hear myself over the old quiet. The one that called leaving protection."
+"That's the worst thing you've ever said to me," she said.
 
-"Then hear this." John opened her jeans under the cover of her coat and slid two fingers into her, right there with the rain as their curtain. He curled them as he talked. "Pull me into the rain and I stay on these boards. My hands now, the rest of me later, until departure and devotion taste the same. Eyes open."
+"I've thought it since Henry signed." He kept his voice low and even, the way he talked to suppliers who were late. "Every night in the flat I lie there and listen for the 11:40, and every night I think, she should get to ride it once without anybody's lie in her suitcase. I hate that I think it."
 
-She came on his hand with a swallowed cry as the distant train called, her forehead on his collarbone, her thighs shaking, the ticket crumpling in her pocket. John kissed her temple, wrecked with tenderness. "Now choose," he whispered. "While you can still feel me inside the choice."
+"I know."
 
-The board flickered a delay. Freight shifted. Wet concrete shone. [player_name] fixed her jeans with trembling hands and stared at the light down the track like it was a dare.
+"I don't want to get on it."
 
-John framed her face. "I'm still the man who listened for your train. That doesn't change if you ride it away free of the lie. It doesn't change if you pull me into unfinished weather. It only changes how the quiet breaks."
+"Then tell me why. Not for me. For you."
 
-He kissed her once more, slower, a vow with tongue. "I won't grab the ticket. I won't pocket your freedom. I'll respect the door either way."
+She kissed him instead. Hard, with both hands in his wet coat. He kissed her back like he'd been waiting the whole walk from Market Street. He backed her against the overhang post, and the cold iron pressed into her shoulders through her coat. He was thirty-five, broad and warm and steady, and she was thirty-five and done being careful.
 
-A porter rattled past. John angled their bodies so her flushed face stayed in shadow, his thigh still between hers. She squeezed him through the denim once more, promise or goodbye, not yet named. He cursed quietly into her hair like a prayer. "Your freedom gets my respect," he muttered. "Your unfinished promise gets my mouth, my hands, all of me, and this rain."
+His thigh pressed between hers. She rocked against it and gasped. Heat ran down through her belly and pooled low and heavy. His hands slid up under her sweater and spread across her bare back, and she shivered and pulled him closer.
 
-Diesel thickened. The light down the track brightened. [player_name] tasted rain and coffee. She loved him enough to leave clean. She loved him enough to stay, undecided, on purpose. The old quiet had no pen here.
+"Somebody could come," she said against his mouth.
 
-John laced their fingers and let go. "Your move."`,
+"Nobody comes out here at eleven at night." He kissed her jaw, then the side of her neck, just below her ear. "Tell me to stop."
+
+"Don't."
+
+He opened the button of her jeans under the cover of her coat and slid his hand inside. His fingers found her through her underwear, and she was already wet. He pressed and circled, slow, and her knees went loose. She grabbed his shoulders. She bit her lip to keep quiet and failed. He kept the same slow pressure until the tension broke through her all at once, and she came against his hand with her face pressed into his collar, shaking, the ticket crumpling in her pocket.
+
+He held her through it. He kissed her temple. His own breathing was ragged.
+
+"I've got you," he said.
+
+For a minute they just stood there. She did her jeans back up with clumsy fingers. The vending machine hummed. Rain kept running off the roof.
+
+A porter came out of the office with a hand truck, rattled a mail sack down the platform, and went back inside without looking at them. The board flickered. 11:40, on time, Platform 1.
+
+John stepped back and buttoned his coat. He looked wrecked, and he was trying hard to look like he wasn't.
+
+"I wasn't joking," he said. "About the train."
+
+"I know you did."
+
+"I'll be standing right here. If you go, I'll watch it pull out and I'll go home and open the diner at six like always, and I won't call you and beg. If you come back in a month, the stool will still lean." He shrugged. "I'm not going to grab the ticket out of your pocket."
+
+[player_name] took the ticket out herself. It was bent from her fist. The city's name was printed on it in faded blue ink, the same city she'd lived in for fifteen years.
+
+"I don't want to leave clean," she said. "I want to stay messy. With you. On this platform, with no promise. I don't know if it lasts. I don't know if I'll want to run in six months. But I want to find out here, where it happened, with you."
+
+"That's not a promise."
+
+"No. It's what's true tonight."
+
+John looked at her for a long time. The light came on far down the track, small and white, and started getting bigger. The rails began to sing.
+
+"Then decide," he said quietly. "It's coming."
+
+The headlight grew. The platform started to shake under her feet. She held the bent ticket in one hand and reached for John's sleeve with the other.`,
   choices: [
     { id: "scene10c", text: "Board the train alone — free of the lie", textHot: "Board alone — free of the lie, still tasting him" },
     { id: "scene10j", text: "Pull John onto the platform — unfinished promise", textHot: "Pull John into the rain — fuck the unfinished promise" }

@@ -357,6 +357,37 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
       expect(hits.map((h) => [h.paragraphIndex, h.at])).toEqual([[11, 10], [24, 23], [31, 32]]);
     });
 
+    it('dfed56f SK scene9a Hot (journal logged as Exhibit C in the courtroom where the heat happens) fails the evidence rule', async () => {
+      const s = await load('sk-scene9a-dfed56f');
+      const ev = minorProximityHits('what-the-sister-kept', s.id, 'textHot', s.textHot).filter((h) => h.rule === 'evidence');
+      expect(ev.map((h) => h.paragraphIndex)).toEqual(expect.arrayContaining([1, 4]));
+    });
+
+    it('dfed56f SK scene9c Hot (Renny\'s USB stick against her ribs through the heat) fails the evidence rule', async () => {
+      const s = await load('sk-scene9c-dfed56f');
+      const ev = minorProximityHits('what-the-sister-kept', s.id, 'textHot', s.textHot).filter((h) => h.rule === 'evidence');
+      expect(ev.map((h) => h.paragraphIndex)).toEqual(expect.arrayContaining([1, 3, 11, 15, 19]));
+    });
+
+    it('evidence rule: WSK Hot only, ±1 paragraph, two plain paragraphs pass', () => {
+      const sk = 'what-the-sister-kept';
+      const ev = (f, t) => minorProximityHits(sk, 't', f, t).filter((h) => h.rule === 'evidence');
+      const heat = 'His thumb dragged across her nipple and she gasped.';
+      for (const obj of ['She held the journal.', 'The USB stick sat in the laptop.', 'The lockbox was open.', 'The envelope was in her pocket.', 'The letter lay on the pillow.']) {
+        expect(ev('textHot', `${obj}\n\n${heat}`), obj).toHaveLength(1);
+        expect(ev('textHot', `${obj}\n\nRain.\n\nThe kettle clicked.\n\n${heat}`), obj).toHaveLength(0);
+        expect(ev('text', `${obj}\n\n${heat}`), obj).toHaveLength(0);
+      }
+      expect(minorProximityHits('until-the-quiet-breaks', 't', 'textHot', `She held the letter.\n\n${heat}`).filter((h) => h.rule === 'evidence')).toHaveLength(0);
+    });
+
+    it('the current tree versions of SK scene9a and scene9c pass', () => {
+      for (const sid of ['scene9a', 'scene9c']) {
+        const s = stories['what-the-sister-kept'].find((x) => x.id === sid);
+        for (const f of FIELDS) expect(idx('what-the-sister-kept', s, f), `${sid}.${f}`).toEqual([]);
+      }
+    });
+
     it('the current tree versions of the same scenes pass', () => {
       const pick = (id, sid) => stories[id].find((s) => s.id === sid);
       for (const [id, sid] of [['what-the-sister-kept', 'scene1'], ['what-the-sister-kept', 'scene2a'],

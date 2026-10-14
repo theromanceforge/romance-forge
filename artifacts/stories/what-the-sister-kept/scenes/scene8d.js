@@ -43,39 +43,69 @@ Downstairs the radiator knocked. A truck hissed past on wet asphalt. [player_nam
 Ash settled in the bowl like a small, obedient funeral for paper that had never been a corpse.`,
   textHot: `The kitchen sink held a metal bowl, a book of matches and Renny's cream letter. Rain needled the warehouse glass. A foghorn rolled inland. Will stood opposite her, shirt wrinkled, scar catching the under-cabinet light, notebook closed in his hand.
 
-Burning wouldn't name the bones. It would decide whether Renny's only if, the second girl moved, Owen explaining, Will's name in her handwriting, became evidence or smoke.
+Burning it wouldn't tell anyone whose bones were upriver. It would only make sure her sister's last letter never became a number in Ellison's evidence room.
 
-"Say it before the match," Will murmured. "Mercy or cowardice. I'll hold the bowl. I won't choose the word. Light it when you mean it."
+"You've read it three times tonight," Will said. "You don't have to read it again."
 
-[player_name] struck the match. The flame caught the loops. Will held the bowl; his other hand stayed steady at her hip as the ink curled (Ask William Akers) and smoke rose between them.
+"I know." She didn't pick it up. "I keep thinking if I read it once more, it'll say something different."
 
-"Mercy," she whispered. "Or cowardice. Both. Watch me anyway."
+"It won't."
+
+"I know that too."
+
+He set his notebook on the counter, closed. "Tell me again why."
+
+"Because of the line about the girl." She kept her eyes on the bowl. "If Ellison gets it, it goes in the file. If it goes in the file, it gets to the press. And then she's the girl who saw a murder and got killed for it, and that's all she ever is. Nobody remembers she was funny. Nobody remembers she sang in the car." Her voice shook and held. "I want one thing of hers that isn't a case."
+
+"And the other girl?"
+
+"I'll tell Ellison what it said. Myself. On the record. I just won't hand her the page."
+
+Will looked at her for a long time. He didn't tell her it was the right call. He didn't tell her it was wrong.
+
+"Okay," he said. "Then I'm here."
+
+"Say it before the match," Will said quietly. "Whatever you call it. I'll hold the bowl. I won't pick the word for you. Light it when you're sure."
+
+[player_name] struck the match. The flame caught the loops. Will held the bowl steady with both hands while the ink curled. She watched his own name go, Ask William Akers, and the smoke rose between them.
+
+"Mercy," she whispered. "Cowardice too, probably. Watch me anyway."
 
 "I'm watching." His voice was rough. "That's my name going. It guts me. I'm grateful you chose my kitchen over Ellison's leverage."
 
-The page collapsed. Will ran the tap; a hiss; black flakes. He set the bowl in the sink and turned the water off, and then they just stood there in the smell of it. His palm flat on the small of her back. Her forehead against his chest. The foghorn came and went twice before either of them moved.
+The page collapsed. Will ran the tap; a hiss; black flakes. He set the bowl in the sink and turned the water off, and then they just stood there in the smell of it, not touching. The foghorn came and went twice before anybody moved.
 
-Forehead to forehead. Breathing hard. "It is done," he said quietly. "I will not log the letter. That is me spending something. Ellison gets the chain without this page. Memory is not admissible the same way—that is the wound."
+"It's done," he said. "I won't log it. That's me spending something. Ellison gets the chain without this page, and what I remember of it isn't evidence the same way. That's the cost."
 
-She turned her face up. "I don't want to only taste ash tonight."
+She rinsed the bowl and dried it and put it away in the cupboard. He swept the burnt matches into his palm and dropped them in the trash. She turned off the light over the sink, and the kitchen went dark behind them, and they went and sat on the couch in the other room without talking.
+
+The radiator ticked. Rain ran down the front window. After a while she leaned her head back against the cushions and looked at him.
+
+"I don't want to only taste ash tonight," she said.
 
 "Then tell me what you want."
 
-"Your mouth. Not here. Not next to that."
+"You. In my bed."
 
-He took her hand and walked her out of the kitchen, away from the sink and the bowl, down the short hall to her bed. He undressed her slowly, as if every piece of clothing was a question, and waited for each answer. When she was bare, he knelt at the edge of the bed and kissed the inside of her knee, then higher.
+He took her hand and walked her down the short hall to her bedroom. She was twenty-five and he was a grown man in his mid-thirties, and they were done pretending. He undressed her slowly, as if every piece of clothing was a question, and waited for each answer. When she was bare, he knelt at the edge of the bed and kissed the inside of her knee, then higher.
 
 His tongue found her slow and flat, then focused, circling her clit while two fingers slid into her and curled. She gripped the sheet, then his hair. He didn't hurry. He kept her right at the edge until her thighs shook against his shoulders, then gave her more. She came with her back arched and his name broken in her mouth, and he stayed with her through every aftershock.
 
 He climbed up beside her and pulled the blanket over them both. He was hard against her hip and didn't do anything about it. "That's yours," he said. "Not payment. Not penance."
 
-Rain ticked on the window. Down the hall, the bowl was cooling in the sink. The case hadn't moved. Cho's pending was still the only honest word about the remains.
+They lay there a long time. Rain ticked on the window. A car went by below, and its headlights crossed the ceiling and were gone.
 
-"Two doors from the ash," Will said quietly. "Live with the sealed pages: Ellison's quiet architecture, the paper trail hunting the clerk, me here on the nights you hate yourself for the match. Or walk the pier dawn: take the smell of this to the water and decide whether to leave or stay. Wanting you isn't the vote."
+She got up for water and came back and got under the blanket again. Will had his arm behind his head and his eyes open.
 
-[player_name] lay against his chest and listened to the foghorn. "And if I pick wrong?"
+"You're not asleep," she said.
 
-"Then we'll be wrong together. Pick."`,
+"I'm thinking about the clerk," he said. "About routing forms. About whether Ellison can get a warrant without that page." He turned his head on the pillow. "I'm also thinking you're the bravest person I've met in this city. Both things at once." The case hadn't moved. Cho still hadn't named the remains.
+
+"Here's what I hope," Will said quietly. "That you stay. Let Ellison build the case without that page. Live with the sealed parts, and let me be here on the nights you hate yourself for the match." He paused. "That's what I want."
+
+[player_name] listened to the foghorn. "I want to go down to the water at dawn," she said. "Where she was last seen. I want to stand there with this smell still on my hands and find out if I can stay in this city at all."
+
+Will didn't argue. He lay still beside her and looked at the ceiling, and she could feel him hoping.`,
   choices: [
     { id: "scene9d", text: "Live with the sealed pages", textHot: "Live with the sealed pages" },
     { id: "scene9h", text: "Walk the pier dawn choice", textHot: "Walk the pier dawn choice" }

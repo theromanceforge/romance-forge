@@ -37,35 +37,85 @@ His cracked knuckles flexed. "Burning what would break me might mean burning the
 [player_name] turned from the rain. "Renny kept a letter that says silence is worse," she said. "Case-only was a kind of silence. Soft. Professional. Cowardly in a pretty way. I'm done with pretty cowardice." She crossed back to him and stopped close enough that the almost of his nearness lived under her ribs. "If we burn, we keep her name the sharpest knife and accept ash on our hands. If we widen, we let Cho's second victim into the light and accept that hope gets louder, and so does the city. Pick with me. Not for me."
 
 The briefing-room clock hummed like a third witness. Burning what would break him meant protecting a sealed wound he still wouldn't unpack, a mercy that might also be obstruction. Widening meant feeding Ellison a larger map while Renny stayed a question on a lab tray. Will waited with his notebook open. [player_name] had to choose which honesty left the room first: the one that spared him, or the one that named a second silence upriver.`,
-  textHot: `The precinct briefing room smelled like burnt coffee and dry-erase ghosts, and the air between [player_name] and Will was already too warm for case-only fiction. Fluorescents hummed. Will had angled her chair toward the whiteboard, a small rebellion, and every time he wrote M.H. on the board, something low in her clenched.
+  textHot: `The precinct briefing room smelled like burnt coffee and dry-erase marker. The fluorescent lights hummed. It was seven in the evening, and everybody else had gone home.
 
-Case-only had been their streak: maps, timestamps, Cho's careful pending, no mouths finished. Want had fermented under the refusal. Will stood with sleeves rolled, scar catching the ugly light, notebook open, his eyes dragging to her mouth too long. The hard line in his trousers was half-hidden by the table and not hidden enough.
+Will stood at the whiteboard with his sleeves rolled up. He'd written the timeline in black: the festival date, the warehouse nights, Cho's two river cases four years apart. In the middle, circled twice in red, he'd written M.H.
 
-"Ellison wants distance that looks like professionalism," he said, marker squeaking. "I'm giving her the board. Not the distance. Say something case-shaped so I remember why we're here instead of why I want you on this table."
+[player_name] sat at the long table with a stack of Cho's lab printouts in front of her. For four days they had worked like this. Maps, timestamps, phone records. Case only. No touching. They'd agreed to it on the floor of her apartment, and they had kept it.
 
-"Cho's pattern means the clerk isn't optional," she said. Then she stood and closed half the distance. Soap, salt, rain on the high window. "And I can't do case-only for another hour while you write M.H. like it isn't also the shape of your mouth when you're trying not to look at me."
+She was tired of keeping it.
 
-Will set the marker down as if it might bruise. "There it is." Recognition, wrecked. "Want returns mid-briefing. I've been acting like a man who can live on maps. I can't. Not with your pulse doing that thing in your throat I want to put my tongue on." He didn't touch her yet. "Ellison could walk in. That's a timer. If you want this to stop at talk, say so."
+"Ellison wants distance," Will said, capping the marker. "She wants it to look professional. I'm giving her the board."
 
-"Then stop talking."
+"You're giving her the board," [player_name] said. "You're not giving her the distance."
 
-His hand found her hip, palm flat, and heat shot straight between her legs. She covered his hand and pressed it harder and felt him hard against her when she shifted closer. His thumb stroked once at her hipbone below the table's sightline.
+He turned around. He looked at her for a long moment.
 
-"I refused you on the floor map," she whispered. "I'm not refusing the want anymore."
+"No," he said. "I'm not."
 
-His forehead touched hers, not a kiss, a brand of restraint. "Two ways," he said against her mouth without taking it. "Burn what would break me, the letter's sharpest edge, Ellison's circus fuel. Or widen to the second victim: Cho's packet, pattern notes, the clerk in daylight. Either way, case-only is dead." He squeezed her hip and let go by force of will, eyes ruined. "I could put you on this table and make you forget Ellison's name. I won't. Not under these lights. Later has teeth. I'm already biting it."
+"Then stop pretending you are."
 
-Hallway footsteps paused, turned away. She paced to the high window, rain needling the glass, and felt his eyes on her throat, her back, the place between her shoulder blades.
+She stood up. She came around the table. He didn't move away. She was twenty-five, and he was a grown man in his mid-thirties, and they had spent four days in rooms like this not saying it.
 
-"When I ran warrant work with a partner I won't name under these lights," Will said from the board, voice rough, "I learned what rushing costs. I wear charm over that night. I'm telling you this much because touching you without context would be another lie." She pressed her thighs together and hated how much his honesty did to her. "Burning might leave ash that makes Ellison smell me in your file. Widening might aim the circus at the clerk instead. I can survive either. I can't survive another hour pretending your mouth is only for case facts."
+"Ellison could walk in," he said quietly.
 
-She crossed back and stopped close enough that his hard-on brushed her hip through cloth, not taken back. "Case-only was pretty cowardice. I'm done. If we burn, ash on our hands and your fingers in my hair after. If we widen, your mouth on my throat in the stairwell, because we won't make it to a bed."
+"She's at a budget meeting at City Hall until nine. You told me so at five."
 
-"With you," he said against her lips without taking them. His hand found the inside of her knee under the table once, promise, not payment, and withdrew before the hallway could catch them. Her nipples tightened under the blouse she'd buttoned for professionalism.
+He laughed once, low, and it went out of him like air. "I did."
 
-Out the window, the pier roofs hunched in fog. Upriver, the remains were still unnamed. The whiteboard's Warehouse C sketch looked like a bruise drawn in blue.
+He crossed the last step and put his hand on her hip. Flat, warm. She felt it all the way through her. She put her hand over his and pressed it harder, and stepped into him, and felt how hard he was through his trousers.
 
-"Burn the thing that would crack me," Will said low, "or widen the board until Cho's whisper has company. Choose before Ellison's luck runs out."`,
+He kissed her. Not careful. Four days of not, all at once. His other hand slid up into her hair. She opened her mouth for him and pulled him in by his belt. He backed her against the edge of the table, and it pressed into the backs of her thighs, and she sat on it and wrapped her legs around him.
+
+Heat poured down through her. His mouth moved along her jaw, to the side of her neck, under her ear. His hand slid up under her blouse and spread across her ribs, rough and warm. His thumb dragged across her nipple through lace, and she gasped and arched into it.
+
+"I could put you on this table," he said against her skin.
+
+"I'm on the table."
+
+"I noticed." He kissed her again, slower. "I'm not doing it under these lights. Not here. Not the first time with you, in a room with a camera in the corner."
+
+She looked up. There was a camera in the corner. Its red light was on.
+
+"Oh," she said.
+
+"Yeah." He pressed his forehead to hers, breathing hard, and laughed again, rough. "It's a hallway camera. It doesn't cover this end. But still."
+
+He took his hand back. He stepped away, slowly. She sat on the edge of the table and let her breathing come down.
+
+Down the hall, a vacuum cleaner started up. Somebody from the night crew pushed a cart past the open door and didn't look in.
+
+Will picked up the marker, put it down, and picked it up again. [player_name] straightened her blouse and went back around the table to her chair. The printouts were where she'd left them.
+
+"Okay," Will said. He turned back to the board. "Case."
+
+"Case."
+
+He tapped the two river cases. "Ellison wants to widen it. Both victims, one investigation, out loud. Tell the press there's a second woman, four years ago, same method. It puts pressure on the clerk. It makes him nervous. Nervous people make mistakes." He looked at her. "I agree with her. That's what I want."
+
+[player_name] looked at the red circle around M.H. Under it, in Will's small square handwriting, was the second woman's case number and the date she'd been pulled from the river. Twenty-two years old. A waitress from the south side. Nobody had ever been charged.
+
+"If we widen it," she said, "the letter comes out."
+
+"It might."
+
+"The line about the girl she saw moved. The press will say Renny saw a murder and then got killed for it. They'll write it as a story. She'll be the girl who saw something, and that's all anybody will ever know about her."
+
+"That might be true," Will said.
+
+"I want to burn that line first," she said. "Before we widen anything. The letter's in my kitchen drawer. I want to go home tonight and burn that one sentence in the sink and keep the rest. She wrote it for me."
+
+Will didn't answer right away. He looked at the board, at the two dates four years apart.
+
+"That sentence is a witness statement," he said quietly. "About a second victim. Somebody's daughter, who never got a name in the paper. If you burn it, she loses the only person who saw it happen."
+
+"I know."
+
+"I'm not going to stop you. I'm not going to tell Ellison." He set the marker in the tray. "I'm telling you what it costs. That's all."
+
+The vacuum cleaner shut off down the hall. The fluorescent lights hummed. Rain had started on the high window, needling the glass.
+
+[player_name] gathered Cho's printouts into a neat stack and held them against her chest, and looked at Will, and then at the door.`,
   choices: [
     { id: "scene8d", text: "Burn what would break him", textHot: "Burn what would break him" },
     { id: "scene8e", text: "Widen the case to a second victim", textHot: "Widen the case to a second victim" }

@@ -41,51 +41,81 @@ A reporter shouted Renny's name like a verdict. [player_name] closed her hand ar
 Nothing was settled, and all of it still bit. Solis ash stirred under IA shadow without dumping every sealed page. Attraction and grief shared the canopy.
 
 "You blew it open," Will murmured. "Now you decide. Is this a sister's reckoning you lead, or an open secret we endure together? Pick the ending the storm gets to keep, before Ellison drafts it for you."`,
-  textHot: `Harborwick's press storm took the pier district like weather with microphones, and the air between [player_name] and Will was already too warm for floodlights. Rain silvered Warehouse C's chain-link. [player_name] clutched the USB to her ribs hard enough to feel her heartbeat. Will stood at her shoulder, close enough that soap and salt filled every breath. His eyes dragged over her mouth before he forced them to the pack, as if professionalism were a restraint he kept on for her sake.
+  textHot: `The press set up outside Warehouse C in the rain. Floodlights on stands. A dozen cameras under a canvas canopy somebody had borrowed from a church. Chain-link behind them, rusted orange, with the warehouse doors chained shut.
 
-His charm was banked for the cameras, velvet over blade. But his thigh almost brushed hers when he shifted, and the almost shot straight between her legs before either of them pretended this was only about plates and clerks.
+[player_name] stood at a folding table with a laptop on it. The USB stick from the lockbox was plugged into the side. Will stood at her shoulder in his wet coat, close but not touching.
 
-"Last chance to let Ellison draft the softer version," Will murmured against her ear. "Once the USB hits those feeds, the clerk can't hide. Owen stops being a whisper. The press will invent a corpse. Don't let them." His knuckles ghosted the small of her back, a claim the lenses mustn't catalogue. "And try not to look like you want me to take the shaking out of you under this canopy. I can feel it from here."
+"Last chance to let Ellison write the softer version," he said quietly.
 
-[player_name]'s cunt ached, empty. Shame and hunger and grief fucked the same oxygen.
+"No."
 
-Ellison appeared at the edge of the canopy. "Circus."
+"Then show them. Don't explain. Let the files talk."
 
-"Honest," Will said. When Ellison almost named Nina Solis, his jaw flexed, and his hand stayed on [player_name]'s back like a brand. Broken men shouldn't be this hot. "She releases. I corroborate. Cho's pending stays pending."
+She turned the laptop toward the cameras. On the screen: scanned shipping logs from Warehouse C, truck plates, dates. A city routing form with a signature at the bottom. Marcus Hale, licensing desk.
 
-[player_name] stepped to the mic edge with Will's heat still ghosting her spine, and he watched her mouth the way a man watches a body he has not opened yet.
+"My sister saved these seven years ago," she said. "The man who signed them is a city clerk. My stepfather, Owen Vale, was paid to move the trucks. I saw Owen on the pier the night she disappeared, and I kept it out of my statement. I'm done keeping it."
 
-She blew the chain into Harborwick's weather: Warehouse C marks, truck plates, the clerk beyond initials, Owen's late nights, the pier night finally outdoors.
+The questions came hard. Was Hale under arrest? Were the remains upriver Renny's? Was the detective beside her sleeping with her?
 
-"I am not naming unidentified remains as hers," she said, voice ruined and holding. "Lab pending."
+"The remains haven't been identified," Will said into the microphones. "The medical examiner hasn't named anyone. Don't do it for her."
 
-"Probable isn't an ID," Will said. "Ask Cho."
+Captain Ellison came down the steps of the precinct van at the edge of the lot and ended it after fifteen minutes. "Enough." She pulled the USB stick out of the laptop herself, dropped it into an evidence envelope, and sealed it. A tech from the crime lab signed for it, put it in a locked case, and drove away in a white van. [player_name] watched the taillights until they turned the corner.
 
-The questions surged: Owen, the clerk, whether the detective was sleeping with the witness. Behind the USB, his free hand found the inside of her wrist and squeezed once. Hunger denied for the cameras.
+The crews packed up. Somebody pulled the floodlight plugs, and the lot went dark except for one sodium lamp over the gate. Ellison stood by her car and told Will she wanted them both at the precinct by nine in the morning, and then she left too.
 
-A reporter pushed closer. [player_name] tasted copper and Will's nearness, and answered with her thighs pressed together. "I kept quiet for seven years. If I lead her story, I stay in the weather until her name is held without the old lie. If we live with it in the open, we refuse to let the noise invent a funeral while Cho still says pending. Neither one is silence." Will's thumb stroked once behind her wrist bone. She almost made a sound the mics mustn't own.
+The canopy stayed up, sagging in the rain. The folding table was empty now. [player_name] closed the laptop and put it in her bag and stood there with her hands in her coat pockets, listening to water run off the canvas.
 
-After the first wave, Ellison stepped close. "You blew the leash," she said, for them alone. "His IA shadow deepens. Solis-shaped questions come back. Public heroes make pretty targets."
+Will came back from walking Ellison to her car. He stood in front of her under the canopy.
 
-Will's mouth almost touched [player_name]'s temple. "She chooses. I stay." His voice dropped. "I'm hard from watching you strip truths for a city that doesn't deserve your voice, and I'm choosing, right now, to keep that out of the live shot. Endure this with me, and I'll hold you upright while Harborwick eats every mark. Afterward I'll take you somewhere without lenses and finish what these floodlights can't."
+"You did it," he said.
 
-She pressed her thighs harder. A whimper almost escaped. She gripped the USB until the plastic creaked, and felt Will's knuckles cover hers.
+"Did I?"
 
-A camera flash stuttered at the canopy's edge. Will turned his body into a shield and used the turn to drag his knuckles once, deliberately, down the front of her rain-dark skirt, where she was soaked. Her breath broke. He spoke into her hair. "If you lead the reckoning, I watch you lead and go home hard enough to hurt. If we endure the open secret, I hold you through the scream and then spend it into you until the noise is just bedding." The almost-kiss hovered and died for politics. Somehow the denied kiss was hotter than contact.
+"Yes." He took her face in both hands. "You did it."
 
-A foghorn rolled, low enough to feel in her bones. Will angled himself to block one more lens. His thigh brushed hers deliberately now. "Choose," he whispered. "The public reckoning you lead, or the open secret we endure. I'll want you after either one. Tell me before I forget these are floodlights and remember I can smell how ready you are under this rain."
+She was twenty-five and soaked through and shaking, and he was a grown man in his mid-thirties with rain running off his hair, and she pulled him down and kissed him.
 
-[player_name]'s pulse hammered in her wrist under his thumb and lower, unused and honest. Solis ash stirred under IA without dumping every sealed hallway page. Choosing to lead meant a public reckoning, Will present and hard, her body throbbing through every outdoor sentence. Choosing open-secret endurance meant city noise as shared bed-climate, want cooled into a bruise she would press later—wall, rain-dark sheets, a detective who would wait for her.
+He kissed her back hungrily. He walked her back against one of the canopy poles, and the cold metal pressed her spine. His hands slid inside her open coat and spread over her ribs through her wet blouse. His thumb dragged across her nipple and it went tight, and she gasped into his mouth. Heat ran down through her, heavy and low.
 
-She pressed the USB to her chest and felt her nipples peak against the plastic. Will's gaze caught it: noticed, banked, promised. "If I lead," she whispered, "I'll need you in every green room."
+"I wanted to do this in front of all of them," he said against her jaw.
 
-"You'll have me," Will said. "Not on the live shot. In the hallway. In the car. In whatever room still smells like rain when you're done. If you endure with me, you'll have me against a wall with your skirt around your hips the second the last feed dies." His laugh was wrecked. "Ellison can put IA on my badge. She can't put IA on how wet you are."
+"I know. I could tell."
 
-He used a reshuffle of cameras as cover and pressed her into the canopy's deeper shadow. It was still public enough for Ellison's politics, and private enough for his thigh to slot between hers and grind once, his cock hard against her through charcoal wool. "Lead the reckoning," he breathed against her mouth, not quite kissing her, "and I'll go down on you in every green room until your public spine tastes like my name. Endure the secret, and I'll take you through the city's scream until the noise is a metronome for how many times I can make you come."
+His thigh pressed between hers. She rocked against it without meaning to, and he groaned and held her hips and let her. The rain drummed on the canvas over their heads. She was wet and aching and she didn't care where they were.
 
-She rocked on his thigh once, ruined. He groaned like restraint was a wound. "I ordered a hallway once," he said, and the old ash stirred in his voice. "I won't order your ending. Choose. Please."
+He stopped. Breathing hard, his forehead against hers.
 
-The please cracked the armor. [player_name] nodded once. Will's thumb found her pulse again and counted, as if timing an orgasm he refused to give her on wet concrete. "Before I kiss you where they can see," he said, "and make Ellison's shadow into a headline we didn't earn."`,
+"Not in a parking lot," he said. "Not after tonight. I want a bed and a locked door and the whole night with you."
+
+"Then take me home."
+
+"I will." He didn't let go of her yet. "Give me a minute."
+
+They stood there while their breathing came down. The sodium lamp buzzed over the gate. A gull walked across the wet asphalt, looked at them, and walked away.
+
+She fixed her coat. He picked up the laptop bag and slung it over his shoulder. They walked to his car without talking.
+
+He didn't start the engine. He sat with his hands on the wheel.
+
+"Tomorrow's going to be worse," he said. "Every station in the state will want you. Talk shows. Podcasts. They'll want you on camera every day until there's a trial." He looked at her. "I don't want you to do it. Let the files do the talking. Let the DA do her job. You and me, we stay out of the cameras and live with everybody knowing, and we get through it. Quietly. Together."
+
+"I want to lead it," [player_name] said.
+
+He didn't answer.
+
+"She was my sister. For seven years everybody else told her story. Owen. The police. People in this town who said she ran off. I want to be the one telling it now." She looked out at the dark warehouse. "Even if it's ugly. Even if they come after you for it."
+
+"They will come after me for it."
+
+"I know."
+
+Will was quiet a long time. Rain ran down the windshield. He reached over and took her hand off her knee and held it.
+
+"I ordered a raid once," he said. "I made the call for everybody in that hallway, and a kid got hurt. I'm not making calls for anybody else ever again." He squeezed her hand. "I'm telling you what I hope. That's all."
+
+She looked at their hands. She looked at the warehouse doors, chained, under the one buzzing lamp.
+
+He turned the key, and the engine came on, and the wipers swept the glass clear.`,
   choices: [
     { id: "scene10e", text: "Lead Renny's public story — sister's reckoning", textHot: "Lead Renny's public story — sister's reckoning" },
     { id: "scene10h", text: "Endure the open secret with Will", textHot: "Endure the open secret with Will" }

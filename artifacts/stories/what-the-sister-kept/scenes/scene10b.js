@@ -10,7 +10,7 @@ Love with one sealed page still healing. That was the shape of them.
 
 "Coffee's burnt," Will said from the kitchenette. His voice was rough with sleep, and the scar caught the grey light. His charm had softened into domestic apology. "I can walk for better. Or we can drink this and pretend we're competent."
 
-"Burnt is fine." [player_name] pulled Renny's old hoodie around her shoulders—not evidence, not costume, just cotton that remembered a sister. Mid-twenties grief had learned to sit beside want without choking. "I don't need perfect mornings. I need ones where you don't flinch when I say Solis."
+"Burnt is fine." [player_name] pulled Renny's old hoodie around her shoulders—not evidence, not costume, just cotton that remembered a sister. Grief had learned to sit at the table with them without taking over the room. "I don't need perfect mornings. I need ones where you don't flinch when I say Solis."
 
 Will's knuckles whitened on the mug. Then loosened. Progress measured in millimeters. "I flinch. I'm not cured. The file stays sealed for now. Ellison's leash, my cowardice, maybe both. I'm not asking you to call cowardice wisdom. I'm asking you to stay while I learn how to open a drawer without turning it into another raid."
 
@@ -30,7 +30,7 @@ They stood at the window, watching rain rewrite the river. Will's arms circled h
 
 "Good." Will kissed her temple. "Because I don't know how to do daylight without you in it. Even the cloudy kind. Even the kind with one page still healing."
 
-Night deepened. They went to bed without solving everything. Trust under low light. Hands finding familiar places. The case mostly closed. The sister spoken. Harborwick kept its fog. William Akers kept his scar and his sealed silence and his willingness to be known around it. [player_name] kept Renny's hoodie and the bracelet's gap and a man who did not require her purity to stay. Soft rebuild. One sealed page. Healing measured not in spectacle but in burnt coffee shared without flinching.
+The case was mostly closed. Her sister had been spoken about out loud, at a kitchen table, like a person. Harborwick kept its fog. William Akers kept his scar and his sealed silence and his willingness to be known around it. [player_name] kept Renny's hoodie and the bracelet's gap and a man who did not require her purity to stay. Soft rebuild. One sealed page. Healing measured not in spectacle but in burnt coffee shared without flinching.
 
 Midweek, they walked the pier without cameras. [player_name] told Will about Renny's terrible taste in pop songs. Will told her one careful sentence about Solis (partner, fall, sealed file, hallway) and then stopped when his voice scraped. She didn't push. Rebuilding meant knowing when a sealed page needed air and when it needed time.
 
@@ -65,9 +65,9 @@ That night they lay tangled, sore, soft. "One sealed page," she whispered.
 
 She stayed. Harborwick rain wrote on the window. Love rebuilt itself around what they couldn't open yet, and around what they opened every time she took him into her body without tasting betrayal. Soft didn't mean chaste. Soft meant honest heat, with room for a bruise to yellow at its own pace.
 
-Two mornings later the soft rebuild earned another kind of daylight: Will came home from a short Ellison briefing with rain in his hair and hunger that had nothing to do with burnt coffee. He found [player_name] at the window in his old precinct hoodie and nothing underneath; the discovery made his breath leave like a confession. "Hoodie stays," he said, voice ruined. "Everything else is mine for the next hour."
+Two mornings later the soft rebuild earned another kind of daylight: Will came home from a short Ellison briefing with rain in his hair and hunger that had nothing to do with burnt coffee. He found [player_name] at the window in his old police-academy sweatshirt and nothing underneath; the discovery made his breath leave like a confession. "Sweatshirt stays," he said, voice ruined. "Everything else is mine for the next hour."
 
-He knelt, lifted the cotton hem, and put his mouth on her bare cunt while she braced on the glass—foghorn weather outside, his tongue inside, sealed page downtown irrelevant while she soaked his chin and came with her palm squeaking on the pane. Then he stood, turned her, and fucked her from behind with the hoodie still on, one hand cupping her breast under soft fabric, the other rubbing her clit until she shattered again and he followed with a groan bitten into her shoulder. They slid to the floor laughing and shaking. "Healing," he muttered, "is going to kill me."
+He knelt, lifted the cotton hem, and put his mouth on her bare cunt while she braced on the glass—foghorn weather outside, his tongue inside, sealed page downtown irrelevant while she soaked his chin and came with her palm squeaking on the pane. Then he stood, turned her, and fucked her from behind with the sweatshirt still on, one hand cupping her breast under soft fabric, the other rubbing her clit until she shattered again and he followed with a groan bitten into her shoulder. They slid to the floor laughing and shaking. "Healing," he muttered, "is going to kill me."
 
 "Good death," she said, wiping his mouth with her thumb and tasting herself. Rebuilding meant this too: making love through the bruise without waiting for the file to open, loud enough to drown Harborwick's gossip, and then making tea like ordinary people who'd survived a murder case and still wanted each other in the morning.`,
   choices: []

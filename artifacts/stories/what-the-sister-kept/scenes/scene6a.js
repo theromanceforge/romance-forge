@@ -45,43 +45,79 @@ She thought of Owen Vale's too-calm morning voice seven years ago, of Ellison's 
 Outside, a truck hissed past on wet asphalt. Choosing the journal fully meant handing Renny's investigation to the badge. Choosing the hidden letter meant keeping one warm secret while the case map bloomed around a silence Will would eventually find anyway.
 
 The key cooled in her fist. The foghorn answered from the river. Whatever [player_name] did next would either open her sister's kept truth under partnership light, or teach a cold-case detective that some locks still belonged to family, even when family had already failed the girl who trusted a black box under a bed.`,
-  textHot: `Harborwick's foghorn rolled inland, low and lonely, and [player_name] felt it in her ribs like a second heartbeat. Will's hand covered hers on the knob for a second. Heat, calluses, cracked knuckles. For a second it steadied her more than the lock did.
+  textHot: `The foghorn rolled in off the harbor, low and long, and [player_name] felt it in her ribs. Her hand was on the doorknob of the room upstairs. She hadn't opened this door in a long time.
 
-Inside: hoodie folded like a prayer. Charm bracelet missing one piece. Lockbox under the bed. Will shut the door with his heel and the click sounded too loud for a room that had waited seven years. Mid-thirties, rain-dark hair, scar through his left eyebrow, charcoal shirt clinging where Harborwick damp had found him.
+Will stood a step behind her on the landing. He didn't touch her. He didn't tell her to hurry.
 
-"Ellison gets the pier night," he said, voice low. Full cooperation had bought this hour: Owen named, the omission spent, Captain Mara Ellison's reluctant seal on their access. "This we open together. We decide what becomes evidence and what becomes something she uses on your grief for clearance numbers."
+She opened it.
 
-[player_name] knelt. Renny, a teenager then and missing seven years, was still unnamed among Dr. Lila Cho's remains upriver. A charm that could match. Lab pending. Will knelt opposite her. When Ellison had almost said Nina Solis, he'd touched his ribs, and the flinch still lived in his shoulders.
+Renny's room was the way it had been left seven years ago. A single bed with a blue quilt. Band posters curling at the corners. A grey hoodie folded on the dresser. A silver bracelet in a dish beside it, one charm missing. The air smelled like dust and, very faintly, vanilla.
 
-She slid her hand into the hoodie's pocket. Vanilla ghost, river wind, key warm from years of cowardice. Will watched her fingers the way he watched a witness's hands, careful and patient. "Afraid of what she kept," [player_name] admitted, and her voice came out rough, as if she hadn't used it in years.
+Will came in and shut the door quietly behind them. He stood with his hands at his sides and looked around the room the way she'd seen him look at a scene: slowly, touching nothing.
 
-"Afraid she was trying to tell you." His knee brushed hers. Deliberate. Steadying. [player_name] felt grateful, and ashamed of how much she needed it, in a room that smelled like absence. "Open it. I am right here. I will not let the box become a second burial."
+"Ellison gets the pier night," he said. "She already has it. This part we do together, and we decide what goes in an evidence bag and what stays your sister's."
 
-The key turned. The lid gave. A journal. A pier map with pencil Xs. A USB stick in tape. A cream envelope: For [player_name] — only if.
+[player_name] knelt by the bed and pulled the lockbox out from under it. Grey metal, dented on one corner. Renny had kept it there. Nobody had opened it in seven years, because [player_name] had kept the key and told herself that was the same as keeping her sister safe.
 
-Will didn't grab. "Cho has no hard ID," he murmured. "This doesn't make those bones Renny. It makes her a girl who was looking at Harborwick's throat. We read. We don't invent a corpse because paper is dramatic." He held out his hands, knuckles pale. "And if you need my hands steady while you do it." [player_name] put the journal into his palms, so their fingers had to tangle.
+The key was in the pocket of the hoodie. She got up, took the hoodie off the dresser, slid her hand into the front pocket, and found it. Small and cold. She put the hoodie back exactly as it had been folded.
 
-They read. Her voice broke on the warehouses, on Owen's late nights, on a clerk's initials. His pen scratched. His jaw flexed. When his gaze lifted, it caught the flush at her throat, and whatever he felt, he put it away. Not here. Not in this room.
+Will knelt on the other side of the box, across from her. "Cho still has no ID on the remains," he said. "Whatever's in there, it doesn't make them hers. It makes her a girl who was writing things down. We read. We don't guess."
 
-"Ellison will want the USB tonight," he said, close enough that his coffee breath warmed her cheek. "Journal on record. Map photographed. That letter—" his eyes found the cream edge still half-buried "—stays face-down until you say. Full cooperation doesn't mean I steal the last private page. It means I ask whether private is protection, or just another way you leave yourself alone with what she knew."
+"Okay."
 
-[player_name] stared at the handwriting until it blurred. Will sat back on his heels and gave her room to breathe. His hand settled over hers on the journal, heavy and warm.
+"Are you afraid of what's in it?"
 
-"Two doors," he said softly. His thumb pressed the inside of her wrist once, steadying. "We open the journal all the way—every mark, every initial, the smuggling chain—and we take it to Ellison with her seal and my notebook and whatever courage you have left. Or you keep that letter hidden still—slide it into your pocket—and we pretend full cooperation has a soft edge. I will feel the lie. I always feel the lie. It will make me angry and careful with you in ways I should not catalogue. But I will also understand why you need one scrap that is not yet evidence—and why you're shaking from more than grief."
+"I'm afraid she was trying to tell me something," [player_name] said, "and I didn't listen."
 
-She almost said his name like a prayer and swallowed it. He smelled like rain that had failed to wash a worse year off his skin. When he leaned to photograph the map with his phone for a controlled copy Ellison could not yet demand, his shoulder pressed [player_name]'s, solid and warm, and she had to breathe through her nose to keep her voice from breaking.
+"Then let's listen now."
 
-"Steady," he murmured, not looking at her face, which somehow made it kinder—care aimed at her while his eyes stayed on evidence. His free hand found the small of her back, palm flat, holding her upright over the open box as if she might tip into it and drown. The touch burned through her blouse. She wanted to lean into it. She wanted to stand alone. She stayed trembling under it while the phone camera clicked and the Xs became pixels that could become a warrant.
+The key turned. The lid came up stiff, with a small dry squeal.
 
-"You are shaking," Will said. Not accusation. Inventory. The detective in him catalogued; the man in him sounded wrecked by what the catalogue included. "Grief. Fear. Maybe something else I am not going to name in this room. I am choosing—right now—to keep my mind on the case and my hands where you can see them. Do not mistake that for not caring. This is her room, and Cho still says pending. Whatever else is between us can wait for somewhere that isn't hers. Later is a word with teeth, [player_name], and I am going to keep it."
+A purple journal. A pier map folded in quarters with pencil Xs on it. A USB stick wrapped in masking tape. And a cream envelope with her name on the front in Renny's looping hand, and two words underneath: only if.
 
-The honesty landed harder than a touch would have. She felt undone by nearness and truth alone. Will's hand left her back as if leaving cost him. He sat back and kept his distance like a promise. [player_name] forced her eyes from the envelope to his scar, the wound he wore as armor, the silence he still wouldn't open. The two pulls weren't opposites tonight. They were the same fever in different clothes.
+Will didn't reach for anything. He waited.
 
-Fog pressed the glass. Pier salt leaked through the cracked window. The lockbox yawned. Something in her still refused to grieve. Remains still unnamed. Charm still only like.
+She picked up the journal first and opened it on her knees. Renny's handwriting filled the pages, slanted and fast. Most of it was ordinary. Homework. A song lyric. A boy at school she thought was stupid. Then, two-thirds of the way through, the entries changed.
 
-Choosing the journal fully meant handing the investigation to the badge. Choosing the hidden letter meant keeping one secret in her pocket while his eyes tracked it.
+She read them out loud. Warehouse C. Midnight trucks. M.H. beside Owen's late nights. If something happens to me, ask [player_name] about the pier night. She saw him.
 
-The key cooled in her fist. The foghorn groaned again. Will didn't touch her again. Not over the map. The choice hung between the cream envelope and the badge like a fuse neither of them could stop watching.`,
+Her voice cracked on the last line. She kept going to the bottom of the page.
+
+Will wrote in his notebook without looking up. When she stopped, he stopped.
+
+"That's a smuggling run," he said. "Somebody moving goods through Warehouse C at night. M.H. is somebody at the city who signed off. Owen got paid to look away. She worked that out by herself, at sixteen, and wrote it down." He shook his head slowly. "She was braver than most cops I know."
+
+[player_name] put the journal down on the quilt. She unfolded the map. The Xs were all along the north pier, by the warehouses. One was circled twice.
+
+"Ellison will want all of it tonight," Will said. "The journal, the map, the USB stick. I'll photograph everything here, before it leaves the room, so we have our own copies." He nodded at the envelope. "That one stays face-down until you say. Full cooperation doesn't mean I take the last private thing she left you. I'm asking if keeping it private protects anybody. That's all."
+
+He took out his phone and photographed the map, then the journal pages, one by one, the flash popping white against the posters. [player_name] sat back on her heels and watched him work. He was careful with every page. He turned them by the corners.
+
+She looked at the envelope. Her name. Only if.
+
+She didn't know what was inside. She had a feeling she knew who it was about.
+
+"You're shaking," Will said quietly.
+
+"I know."
+
+"That's all right. This is her room." He put the phone down. "Whatever's between you and me can wait for somewhere that isn't hers. I'm going to keep my hands on the case in here. Don't mistake that for not caring."
+
+She nodded. It helped, somehow, to hear him say it plainly.
+
+Fog pressed against the window. The old radiator under it ticked. Downstairs, the kitchen clock chimed the half hour.
+
+"If we open the whole box to Ellison," Will said, "I know where that goes. It goes on record, all of it, and the clerk gets a name, and the envelope gets a number like everything else." He looked at her across the lockbox. "That's what I'd do. I'm a cop. I want all of it."
+
+[player_name] picked up the envelope. It was light. One page, maybe two.
+
+"And if I keep this one back?"
+
+"Then I'll know." He didn't look away. "I always know. It'll make me angry, and I'll still understand it. I'm not going to search your pockets in your sister's room."
+
+She held the envelope against her knee. The cream paper had gone soft at the corners from years in the box.
+
+The foghorn sounded again, farther out. Will waited, his notebook closed on his knee, and didn't say another word.`,
   choices: [
     { id: "scene7a", text: "Open the journal with Will", textHot: "Open the journal with Will" },
     { id: "scene7b", text: "Keep one letter hidden still", textHot: "Keep one letter hidden still" }
