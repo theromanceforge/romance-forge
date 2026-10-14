@@ -78,7 +78,7 @@ His face doesn't change. He turns it so you can see the little grey screen.
 
 DARE CO EM: MANDATORY EVAC NON-RESIDENTS EFF 0800 SAT. VFD ALL HANDS STANDBY.
 
-"I'm not VFD anymore," he says. "They never took me off the list."
+"I'm not with the fire company anymore," he says. "They never took me off the list."
 
 He clips it back on his belt. He looks at you.
 
@@ -183,7 +183,7 @@ For the first time since you've known him, he unclips it and reads it. He turns 
 
 DARE CO EM: MANDATORY EVAC NON-RESIDENTS EFF 0800 SAT. VFD ALL HANDS STANDBY.
 
-"I'm not VFD anymore. They never took me off the list." He clips it back. "I want you at my house. It's a roof."
+"I'm not with the fire company anymore. They never took me off the list." He clips it back. "I want you at my house. It's a roof."
 
 "It's a little bit fixing."
 

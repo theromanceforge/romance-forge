@@ -38,7 +38,7 @@ You wait for it. It's not your fault. You did everything you could. Anybody woul
 
 He doesn't say it.
 
-He looks at you for a long time. His face stays exactly as it was, attentive and plain, and you find you can stand it.
+He looks at you for a long time. He doesn't arrange his face into anything, and you find you can stand it.
 
 "What did your hand feel like?" he asks.
 
@@ -62,7 +62,7 @@ You eat it. Your hands are shaking a little on the spoon, and he doesn't comment
 
 He drives you home at nine-thirty. In the truck he turns the radio off before it can say anything.
 
-Thursday nothing is different and everything is. The rules. The walk. He walks a half step closer on the sand than he did yesterday. When a dog off its leash comes barreling down the beach at you, he puts himself between you and it without breaking stride. Then he looks embarrassed about it, because the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins.
+Thursday is the rules again. The walk. He walks a half step closer on the sand than he did yesterday. When a dog off its leash comes barreling down the beach at you, he puts himself between you and it without breaking stride. Then he looks embarrassed about it, because the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins.
 
 Neither of you mentions the number. You think about it while he's frying fish. You think about it on the dune walkover at the beach access, sitting in the cold. Eleven minutes. Long enough to do almost anything. Long enough for almost anything to happen.
 
@@ -105,7 +105,7 @@ You wait for it. It's not your fault. Anybody would have. You've had it from thr
 
 He doesn't say it.
 
-He looks at you a long time. His face stays steady and close and entirely on you, and being looked at like that makes your skin feel too thin.
+He looks at you a long time. His face stays steady and close and entirely on you, and you have to hold the edge of the counter.
 
 "What did your hand feel like?" he asks.
 
@@ -129,7 +129,7 @@ You eat. Your hands shake on the spoon. He stays at the stove until you're done,
 
 He drives you home at nine-thirty. In the truck he turns the radio off before it can say anything, and the dark cab is very small, and you're aware of every inch of the seat between you.
 
-Thursday nothing is different and everything is. On the walk he's a half step closer than yesterday. When a dog comes barreling down the beach he puts himself between you and it without breaking stride, his arm out across in front of you, close enough that you feel the warmth of it and not the arm. Then the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins, and Hollis steps away and looks at the ocean, and his ears have gone red.
+Thursday is the rules again. On the walk he's a half step closer than yesterday. When a dog comes barreling down the beach he puts himself between you and it without breaking stride, his arm out across in front of you, close enough that you feel the warmth of it and not the arm. Then the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins, and Hollis steps away and looks at the ocean, and his ears have gone red.
 
 Neither of you mentions the number. You think about it while he fries fish, watching his forearms. You think about it at night with the lamps off, which is new; you used to think about Bay Three. Eleven minutes. Long enough for almost anything to happen.
 

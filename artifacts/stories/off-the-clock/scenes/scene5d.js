@@ -80,7 +80,7 @@ He goes down the stairs, and you lock the door, and you stand against it.
 
 Saturday he's there at nine. His house is the way you remember it from Wednesday, tall and silver on its pilings, the barometer in the hall at thirty point oh. The spare room upstairs is small and white with a quilt on the bed and a window over the sound. You can see a low gray house two lots down with a sagging screened porch and a boat on a lift.
 
-At three that afternoon an old blue truck pulls into Hollis's yard and Lonnie gets out of it with a VHF radio, a paper sack of canned goods and a pillow in a flowered case under one arm.
+At three that afternoon an old blue truck pulls into Hollis's yard and Lonnie gets out of it with his boat radio, a paper sack of canned goods and a pillow in a flowered case under one arm.
 
 "Didn't nobody make me," he says, before Hollis can open his mouth. "I shoveled marsh mud out of my kitchen for a month after Isabel. I'm too old to do it twice." He looks up at you on the porch. "Doc. You're in the good room. Hollis puts me in the back."
 
@@ -109,7 +109,7 @@ He's holding the onion. He looks at it, then at the table, which has four chairs
 
 "Says a doctor." You take the onion out of his hand by the root end, careful, and his fingers open around it without touching yours. "I'll chop. You do the part you're good at."
 
-You chop it badly, too big. He looks at the pieces. You say, "I'm an emergency physician, not a surgeon," and he says, "I can tell," and laughs, one breath out through his nose, and you feel it go down your spine.
+You chop it badly, too big. He looks at the pieces. You say, "I'm an emergency physician, not a surgeon," and he says, "I can tell," and laughs, one breath out through his nose, and you want to hear it again.
 
 He calls it perloo. Rice and shrimp and andouille and onion and tomatoes, all in one heavy pot. Sausage browned, onion in the fat, rice toasted until it smells like bread. The kitchen gets warm. The windows fog at the corners. You set two plates and fold the paper towels in half because the rental doesn't have napkins.
 
@@ -163,7 +163,7 @@ You lock it and stand against it with your heart going so hard you can hear it.
 
 Saturday he's there at nine. His house is the way you remember from Wednesday, tall and silver, the barometer at thirty point oh. The spare room upstairs is small and white, a window over the sound, and two lots down a low gray house with a sagging screened porch and a boat on a lift.
 
-At three an old blue truck pulls into the yard and Lonnie gets out with a VHF, a sack of canned goods, and a pillow in a flowered case.
+At three an old blue truck pulls into the yard and Lonnie gets out with his boat radio, a sack of canned goods, and a pillow in a flowered case.
 
 "Didn't nobody make me," he says, before Hollis can open his mouth. "I shoveled marsh mud out of my kitchen for a month after Isabel. I'm too old to do it twice. Doc. You're in the good room. Hollis puts me in the back."
 

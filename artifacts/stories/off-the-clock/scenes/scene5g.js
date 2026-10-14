@@ -64,7 +64,7 @@ You take the coat off. You hold it out. He takes it by the collar, and for a mom
 
 "Office has a hot plate. You'll eat what's on it."
 
-Saturday at eight there are eggs on the office hot plate and the NOAA radio on the desk, and at eight-oh-five the radio honks its long tone and says it in the robot voice: mandatory evacuation for all visitors to Dare County, effective immediately. Voluntary evacuation for residents.
+Saturday at eight there are eggs on the office hot plate and the weather radio on the desk, and at eight-oh-five it honks its long tone and says it in the robot voice: mandatory evacuation for all visitors to Dare County, effective immediately. Voluntary evacuation for residents.
 
 Hollis puts the spatula down.
 
@@ -74,7 +74,7 @@ Hollis puts the spatula down.
 
 "Then you're at my place." He doesn't look up from the eggs. "Spare room. Generator. I'll bring the truck at two."
 
-Lonnie comes up the porch steps at eight-twenty with his VHF and a paper sack and sits down in his rocker like it's any morning.
+Lonnie comes up the porch steps at eight-twenty with his boat radio and a paper sack and sits down in his rocker like it's any morning.
 
 "Lonnie," Hollis says through the screen door.
 
@@ -108,7 +108,7 @@ You go out to him. He's very still.
 
 You look at the light two lots down.
 
-Lonnie is sixty-seven and has made up his mind, and Hollis can't force him any more than he could force you. And you know what stubborn costs. You've watched it walk out of your department against advice with a blood pressure of two hundred and ten.`,
+Lonnie is sixty-seven and has made up his mind. A week ago you made up yours, and nobody carried you anywhere. You've also watched a man walk out of your department against advice with a blood pressure of two hundred and ten, and you know how that one ended.`,
   textHot: `You walk the mile in his coat.
 
 The road is empty. Every second house has plywood screwed over the windows with the owner's name spray-painted across it, in case the house ends up somewhere else. MIDGETT. O'NEAL. GO AWAY CELESTE. A man on a ladder at the Methodist church is taking the letters off the sign one at a time and dropping them in a bucket. The wind's northeast and smells like a wet dog.
@@ -165,7 +165,7 @@ He breathes out through his nose, hard, and lets go of the coat, and steps back 
 
 "Keep it," he says, rough. "Breakfast's at eight. Here. Office has a hot plate."
 
-Saturday at eight there are eggs on the office hot plate, and at eight-oh-five the NOAA radio on the desk honks its long tone: mandatory evacuation for all visitors to Dare County, effective immediately.
+Saturday at eight there are eggs on the office hot plate, and at eight-oh-five the weather radio on the desk honks its long tone: mandatory evacuation for all visitors to Dare County, effective immediately.
 
 "You're not going," he says.
 
@@ -173,7 +173,7 @@ Saturday at eight there are eggs on the office hot plate, and at eight-oh-five t
 
 "Then you're at my place. Spare room. Generator. I'll bring the truck at two."
 
-Lonnie comes up the steps at eight-twenty with his VHF and sits in his rocker like it's any morning.
+Lonnie comes up the steps at eight-twenty with his boat radio and sits in his rocker like it's any morning.
 
 "Lonnie," Hollis says through the screen.
 
@@ -203,7 +203,7 @@ You go out. You stand next to him, close enough to feel the heat off his arm thr
 
 "I could go get him," he says. "Pick him up and put him in the truck."
 
-You look at the light. Hollis can't force Lonnie any more than he could force you. And you know what stubborn costs. You've watched it walk out of your department with a blood pressure of two hundred and ten.`,
+You look at the light. Lonnie's made up his mind, the way you made up yours. You've also watched a man walk out of your department with a blood pressure of two hundred and ten, and you know how that one ended.`,
   choices: [
     { id: "scene6n", text: "Tell Hollis he can't force Lonnie any more than he could force you", textHot: "Tell Hollis he can't force Lonnie any more than he could force you" },
     { id: "scene6h", text: "Help him make Lonnie come. You know what stubborn costs", textHot: "Help him make Lonnie come. You know what stubborn costs" }

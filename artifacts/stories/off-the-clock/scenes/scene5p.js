@@ -4,7 +4,7 @@ export default {
   title: "You Go First",
   text: `You sit down on the floor of his hall with your back against the closet door.
 
-You can't feel the turnout coat through it. You think you can anyway: the weight of it on its own hanger at the back, the stiff dark cuffs. He's still standing by the barometer with the dish towel. He doesn't tell you to move.
+You can't feel his old fire coat through it. You think you can anyway: the weight of it on its own hanger at the back, the stiff dark cuffs. He's still standing by the barometer with the dish towel. He doesn't tell you to move.
 
 "His name was Curtis Mabry," you say.
 
@@ -12,7 +12,7 @@ Hollis stays where he is for a second. Then he puts the towel over his shoulder 
 
 "He was forty-six," you say. "He roofed houses. He had a sister. He came off a motorcycle on Capital Boulevard at one-thirty on a Tuesday morning and hit a light pole face-first."
 
-You tell it the way you'd present it. It's the only way you know how to get it out in order. Forty-six-year-old male, unhelmeted, high-speed motorcycle versus fixed object. Arrived by EMS, collared and boarded, GCS six. Massive midface trauma. Airway full of blood. Two attempts at intubation, no view. Anesthesia stuck in the OR. Bag-mask, no seal. Sats in the seventies and falling.
+You tell it the way you'd present it. It's the only way you know how to get it out in order. Forty-six-year-old male, unhelmeted, high-speed motorcycle versus fixed object. Arrived by ambulance, neck collar, backboard, not responding. Face crushed. Airway full of blood. Two tries at a breathing tube, couldn't see the cords. Anesthesia stuck in the OR. Couldn't get a mask to seal. Oxygen in the seventies and falling.
 
 "And then you cut," you say. "That's the rule. Can't intubate, can't oxygenate, you cut. There's a membrane in the front of the neck, between two cartilages, and you go through it and put a tube in. I teach it. I've done it four times on real people. I could find that membrane in the dark."
 
@@ -36,7 +36,7 @@ Hollis sits across from you with his forearms on his knees, his flannel cuffs bu
 
 Nobody's ever asked you that.
 
-"She went into the staff bathroom and threw up," you say. "And then she came out and washed her face and finished the shift. Eleven more hours. She did a lumbar puncture at five a.m. on a two-hundred-pound man and got it on the first stick."
+"She went into the staff bathroom and threw up," you say. "And then she came out and washed her face and finished the shift. Eleven more hours. She did a spinal tap at five a.m. on a two-hundred-pound man and got it on the first stick."
 
 "You talk to her?"
 
@@ -82,10 +82,10 @@ Lonnie opens the door long enough to say, "Doc," and "Don't let him make you wor
 
 All afternoon the sky lowers. By five it's gone the color of a bruise over the mainland, and the sound has turned dark and choppy, whitecaps marching up toward the house in rows. At six the first real gust comes.
 
-You're on the screened porch. You hear it before you feel it, a long rising hiss across the marsh, and then the marsh grass in front of the house lies down flat all at once, the whole field of it, silver side up, and the screen in front of you bellies in toward your face and holds, humming, and behind you, in the kitchen doorway, Hollis stops in the middle of a sentence and doesn't finish it.`,
+You're on the screened porch. You hear it before you feel it, a long rising hiss across the marsh, and then the marsh grass in front of the house lies down flat all at once, the whole field of it, silver side up, and the screen in front of you bellies in toward your face and holds, humming, and behind you, in the kitchen doorway, Hollis stops in the middle of a sentence and doesn't finish it, and doesn't come one step closer.`,
   textHot: `You sit down on the floor of his hall with your back against the closet door.
 
-You can't feel the turnout coat through it. You think you can anyway: the weight of it at the back, the stiff dark cuffs. He's by the barometer with the dish towel. He doesn't tell you to move.
+You can't feel his old fire coat through it. You think you can anyway: the weight of it at the back, the stiff dark cuffs. He's by the barometer with the dish towel. He doesn't tell you to move.
 
 "His name was Curtis Mabry," you say.
 
@@ -95,7 +95,7 @@ Neither of you straightens a leg.
 
 "Forty-six. He roofed houses. He had a sister. He came off a motorcycle on Capital Boulevard at one-thirty on a Tuesday morning and hit a light pole face-first."
 
-You tell it the way you'd present it. It's the only way it comes out in order. Unhelmeted, high-speed, motorcycle versus fixed object. Collared, boarded, GCS six. Midface in pieces. Airway full of blood. Two attempts, no view. Anesthesia stuck in the OR. Bag-mask, no seal. Sats in the seventies and falling.
+You tell it the way you'd present it. It's the only way it comes out in order. Unhelmeted, high-speed, motorcycle versus fixed object. Collared, boarded, not responding. Face in pieces. Airway full of blood. Two tries at a tube, no view. Anesthesia stuck in the OR. No mask seal. Oxygen in the seventies and falling.
 
 "And then you cut. Can't intubate, can't oxygenate, you cut. There's a membrane in the front of the neck. I teach it. I've done it four times on real people. I could find that membrane in the dark."
 

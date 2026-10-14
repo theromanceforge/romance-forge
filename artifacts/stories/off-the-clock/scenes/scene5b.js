@@ -54,11 +54,11 @@ He comes up the stairs and stops on the landing, and he looks like he didn't sle
 
 "No."
 
-"The Sandpiper's glass on sticks. When it comes it'll come right through that wall."
+"That whole wall's glass. When it comes it'll come right through it."
 
 "I know."
 
-"So you've got two choices, and one of them's a bridge." He folds his arms. "You can hate me from my spare room."
+"Then hate me from my spare room." He folds his arms.
 
 "I don't hate you."
 
@@ -98,13 +98,13 @@ His jaw works. "You were right about the station," he says. "You didn't have to 
 
 "That's how I say things."
 
-"I've noticed."
+"I've noticed." He leans in the doorframe like he's about to take the one step into the room, close enough that you can see the sawdust in his eyebrow. He doesn't take it.
 
 Neither of you moves. Downstairs a door opens and Lonnie yells up the stairs, "Hollis, where's your good knife," and Hollis closes his eyes for a second.
 
 "Drawer by the stove," he calls down, not taking his eyes off you.
 
-Then he goes. You stand in the little white room with the card and the phone. You were wrong to push the way you did. You were right about what you pushed on. You're going to sleep in his house anyway.`,
+Then he goes. You stand in the little white room with the card and the phone. You read the card again. TOOK IT OUT EARLY. He was angry when he wrote it, and he did it anyway.`,
   textHot: `"That man waved at you with his whole arm," you say.
 
 Hollis is unpacking the bag. Shrimp in a sweating plastic sack. Grits. A lemon. He sets the lemon down.
@@ -159,7 +159,7 @@ He stops on the landing. He looks like he didn't sleep either. There's a cut on 
 
 "No."
 
-"The Sandpiper's glass on sticks. So you've got two choices, and one of them's a bridge." He folds his arms. "You can hate me from my spare room."
+"That whole wall's glass. You can hate me from my spare room." He folds his arms.
 
 "I don't hate you."
 
@@ -207,7 +207,7 @@ Downstairs a door bangs and Lonnie yells, "Hollis, where's your good knife," and
 
 "Drawer by the stove," he calls down, rough, not moving. His hand is still up by your face. He takes it back slowly, like it's heavy.
 
-Then he goes. You stand in the little white room with the card in your fist. You were wrong to push the way you did. You were right about what you pushed on. And his hand was an inch from your face.`,
+Then he goes. You stand in the little white room with the card in your fist. You read it again. TOOK IT OUT EARLY. He was angry when he wrote it. His hand was an inch from your face, and he took it back.`,
   choices: [
     { id: "scene6e", text: "Go with him, and tell him you were wrong to push", textHot: "Go down after him and tell him you were wrong to push" },
     { id: "scene6k", text: "Go with him and keep every argument packed", textHot: "Stay in his house and keep every argument packed" }

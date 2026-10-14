@@ -60,7 +60,7 @@ At the door he says, "Lock it tonight."
 
 "Nothing on this island is locked."
 
-"Lock it anyway."
+"Lock it anyway." He stands in the doorway a second longer than the sentence needs. His eyes go to your hand on the knob, the one he held, and stay there, and he doesn't reach for it. Then he goes down the stairs.
 
 Friday the hurricane watch goes up at eleven. You hear it on your own phone, a long tone, and you read it standing at the counter and put the phone in a drawer. At noon there's a plate on the step with a card under the rim, block capitals pressed hard.
 
@@ -82,11 +82,11 @@ The truck comes at seven-thirty. He gets out and sees the orange card in your ha
 
 "Who's Ricky?"
 
-"Fire chief. Gene Midgett's boy." He looks at the card, at the ballpoint line at the bottom. "He shouldn't have written that."
+"Fire chief. Gene Midgett's son." He looks at the card, at the ballpoint line at the bottom. "He shouldn't have written that."
 
 "Is it true?"
 
-"I'd like it to be," he says. "I'd like you at my house. I've got a room with a door, and the house has stood since 1962, and I'd sleep."
+"I'd like it to be," he says. "I'd like you at my house. I've got a room with a door, and the house has been through worse than this, and I'd sleep."
 
 You've never been to his house. It's on the sound side, three miles down, tall and silver-shingled on its pilings. You don't go in. He drives past it, two lots farther, and pulls into a sandy yard in front of a low gray house patched in three colors of siding, with a dock out back and a boat on a lift.
 
@@ -179,7 +179,7 @@ The sky is pale brass, high and hazy. There are no pelicans. For a week a line o
 
 The truck comes at seven-thirty. He sees the orange card in your hand.
 
-"Ricky. Fire chief. Gene Midgett's boy." His ears go red. "He shouldn't have written that."
+"Ricky. Fire chief. Gene Midgett's son." His ears go red. "He shouldn't have written that."
 
 "Is it true?"
 

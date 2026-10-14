@@ -53,7 +53,7 @@ You look at the phone on the sill. The screen goes dark on its own while you're 
 
 "Okay," you say.
 
-"Okay." He hands you the drill. "Hold the bottom corner."
+"Okay." He holds the drill out by its body so you can take the grip, and for a second both your hands are on it, a finger's width apart, and neither of you moves. Then you take it. "Hold the bottom corner," he says.
 
 You do the rest of the windows together. He measures and cuts on sawhorses under the house, and you hold the corners, and he drives the screws, and the house goes dark a room at a time. The bedroom. The bathroom with the frosted glass. The long wall in the living room that looks straight at the ocean, three sheets end to end, until the only light in the house is what comes in at the edges and the bare bulb over the stove. At six he packs the drill into its case.
 

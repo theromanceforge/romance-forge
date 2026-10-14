@@ -33,7 +33,7 @@ You don't know.
 
 You were looking at his neck.
 
-Your head starts the note anyway, to help. Pt unresponsive on arrival. GCS 6. You shove it back down. That isn't the question. That's the only kind of question you've ever known how to answer.
+Your head starts the note anyway, to help. Pt unresponsive on arrival. You shove it back down. Donna didn't ask what his chart said. A chart is the only kind of answer you've ever known how to give.
 
 At some point you get up off the floor. You eat four bites of what's on the plate, which is chicken and pastry and still a little warm in the middle, and you put the rest in the refrigerator next to the slaw from Tuesday. You don't call 4471. You look at it on the magnet for a long time.
 
@@ -108,7 +108,7 @@ You don't know.
 
 You were looking at his neck.
 
-Your head starts the note, to help. Pt unresponsive on arrival. GCS 6. You shove it down. That isn't the question.
+Your head starts the note, to help. Pt unresponsive on arrival. You shove it down. She didn't ask what his chart said.
 
 You eat four bites of chicken and pastry, still warm in the middle, standing at the counter. You don't call 4471. You look at the number on the magnet for a long time, and you think about his voice saying it, and what it would sound like at eleven at night on the other end of a line.
 

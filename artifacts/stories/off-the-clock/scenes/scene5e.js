@@ -74,7 +74,7 @@ You put the phone back in his pocket.
 
 "I'm not going," you say.
 
-"I know you're not." He lays the tape measure on the rail. "I'm not leaving you in a glass house on sticks. You'll come to my place."
+"I know you're not." He lays the tape measure on the rail. "I'm not leaving you in all that glass. You'll come to my place."
 
 He doesn't ask. You find you don't mind.
 
@@ -88,7 +88,7 @@ Hollis goes down to him. He's gone forty minutes. You watch from the window, whi
 
 He comes back alone.
 
-"Won't come," he says. He's standing in your doorway with his hands at his sides. "Says he's ridden out every storm since Ginger and he's not going to start running at sixty-seven. Says if I'm worried about him I can worry from here."
+"Won't come," he says. He's standing in your doorway with his hands at his sides. "Says he's ridden out every storm since Hurricane Ginger and he's not going to start running at sixty-seven. Says if I'm worried about him I can worry from here."
 
 "Are you?"
 
@@ -117,7 +117,7 @@ He comes awake all at once, eyes open and one foot already on the floor. He look
 
 "Breakfast," you say.
 
-He sits up. The quilt falls to his waist. His hair is flat on one side and wild on the other, his jaw dark with a day's stubble, his voice rough from sleep, and something in your stomach turns over hard.
+He sits up. The quilt falls to his waist. His hair is flat on one side and wild on the other, his jaw dark with a day's stubble, his voice rough from sleep, and you have to look at the plate instead.
 
 "You cooked."
 
@@ -163,7 +163,7 @@ You put it back in his pocket, and your hand stays in there a second, against th
 
 "I'm not going," you say.
 
-"I know you're not. I'm not leaving you in a glass house on sticks. You'll come to my place."
+"I know you're not. I'm not leaving you in all that glass. You'll come to my place."
 
 He doesn't ask. You find you don't mind at all.
 
@@ -177,11 +177,11 @@ Hollis goes down to him. He's gone forty minutes. You watch Hollis at the bottom
 
 He comes back alone and stands in your doorway.
 
-"Won't come. Says he's ridden out every storm since Ginger and he's not starting to run at sixty-seven."
+"Won't come. Says he's ridden out every storm since Hurricane Ginger and he's not starting to run at sixty-seven."
 
 "Are you worried?"
 
-"I've been worried about Lonnie since I was nine."
+"I've been worried about Lonnie my whole life."
 
 He's filling the doorway, and the room is small, and you're sitting on the bed he's going to make you sleep in. Out the window, the boat on the lift rocks with the swell.
 

@@ -54,7 +54,7 @@ You don't sleep.
 
 Saturday at eight the truck pulls in under the house.
 
-He comes up the stairs. He hasn't shaved. He stands on the landing with his hands in his coat pockets and looks at you in the doorway.
+He comes up the stairs. He hasn't shaved. He stands on the landing with his hands in his coat pockets and looks at you in the doorway. He's one step down, close enough that you could put a hand flat on his coat, and he watches you not do it.
 
 "I'm still angry," he says.
 
@@ -78,7 +78,7 @@ He doesn't drive to his house. He drives two lots past it, to the low patched ho
 
 "I'm going to get him," he says. "He can be mad at me too."
 
-Lonnie is on the porch in his rocker with his VHF on the rail beside him, turned up loud. Hollis goes up the steps. You get out and stand by the truck.
+Lonnie is on the porch in his rocker with his boat radio on the rail beside him, turned up loud. Hollis goes up the steps. You get out and stand by the truck.
 
 "Lonnie."
 
@@ -92,7 +92,7 @@ Hollis doesn't answer that.
 
 "Good," Lonnie says. "Somebody had to, and it wasn't ever going to be me to your face." He rocks. "I'm still not going."
 
-On the rail, the VHF clicks, and a flat, careful voice comes out of it, a Coast Guard radioman reading off a card.
+On the rail, the radio clicks, and a flat, careful voice comes out of it, a Coast Guard radioman reading off a card.
 
 Sécurité, sécurité, sécurité. All stations, this is United States Coast Guard Sector North Carolina. A hurricane warning is in effect from Cape Lookout to Duck. Dare County has ordered the mandatory evacuation of all visitors. Mariners are advised to seek safe harbor immediately.
 
@@ -101,7 +101,7 @@ Hollis stands at the top of the steps with his back to you. Lonnie rocks. Neithe
 
 It's two lots from Lonnie's yard to his, a rutted track between the wax myrtles with a puddle in the low spot. He's carrying the drill case. You're carrying nothing. Behind you Lonnie's window is a blank square of fresh plywood.
 
-Your hands are still warm from holding it. Your mouth still remembers the inch his shoulder passed by it.
+Your hands still smell like the plywood you held for him. On the last sheet his shoulder passed an inch from your mouth, and you're still thinking about it.
 
 "He told me about the fish house," you say.
 
@@ -161,7 +161,7 @@ He drives past his own house, two lots on, to the low patched house with the boa
 
 "I'm going to get him," he says, to the windshield. "He can be mad at me too. Stay by the truck."
 
-Lonnie is in his rocker on the porch with the VHF on the rail, turned up loud.
+Lonnie is in his rocker on the porch with his boat radio on the rail, turned up loud.
 
 "Lonnie."
 
@@ -175,7 +175,7 @@ Hollis doesn't answer.
 
 "Good. Somebody had to, and it wasn't ever going to be me to your face." Lonnie rocks. "I'm still not going."
 
-On the rail, the VHF clicks, and a flat, careful voice comes out of it, a Coast Guard radioman reading off a card.
+On the rail, the radio clicks, and a flat, careful voice comes out of it, a Coast Guard radioman reading off a card.
 
 Sécurité, sécurité, sécurité. All stations, this is United States Coast Guard Sector North Carolina. A hurricane warning is in effect from Cape Lookout to Duck. Dare County has ordered the mandatory evacuation of all visitors. Mariners are advised to seek safe harbor immediately.
 

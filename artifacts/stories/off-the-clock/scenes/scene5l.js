@@ -60,15 +60,15 @@ The radio noise goes down. "Doc. What's wrong?"
 
 "Nothing's wrong." You stand at the boarded window, which shows you nothing but plywood grain. "I want you to ride out the storm at Hollis's house."
 
-A long quiet. You can hear his VHF in the background, a man's voice reading wave heights off Diamond Shoals.
+A long quiet. You can hear his boat radio in the background, a man's voice reading wave heights off Diamond Shoals.
 
 "He put you up to this?"
 
 "He doesn't know I'm calling."
 
-"Huh," Lonnie says. Another long quiet. "I've told that boy no every storm for six years."
+"Huh," Lonnie says. Another long quiet. "I've told Hollis no every storm for six years."
 
-"I'm not that boy."
+"I'm not Hollis."
 
 "No," Lonnie says, and you hear him almost laugh. "No, you sure ain't. Well." A sigh, very long. "Can't say no to Doc."
 
@@ -84,9 +84,9 @@ You don't say anything.
 
 "You've got two windows left."
 
-"I've got two windows left," he agrees.
+"I've got two windows left," he agrees. He doesn't move off the landing. He's one step down, which puts his face level with yours and closer than it's been all day.
 
-Your duffel is packed by the door, and in its side pocket, zipped in, the phone with Drafts (1) on it. You pick the drill up off the rail. The battery's charged; you can tell by the weight.`,
+Your duffel is packed by the door, and in its side pocket, zipped in, the phone with Drafts (1) on it. You pick the drill up off the rail. He swapped in a fresh battery while you were inside.`,
   textHot: `He holds out his hand for a screw, and you set one in it without touching him, and that's how the afternoon goes.
 
 Nobody talks. He measures with a yellow tape and a carpenter's pencil from behind his ear and calls numbers to himself, forty-one and a quarter, thirty-six even, and goes down to the sawhorses under the house and cuts. The saw screams. Sawdust blows off sideways in the wind. He carries each sheet up on his shoulder. You hold the bottom corner. He drives the screws. A room goes dim.
@@ -131,15 +131,15 @@ It rings eight times. Then radio noise, and a voice says, "Gaskins," like it's b
 
 "Lonnie. It's Doc. I want you to ride out the storm at Hollis's house."
 
-A long quiet. His VHF in the background, a man reading wave heights off Diamond Shoals.
+A long quiet. His boat radio in the background, a man reading wave heights off Diamond Shoals.
 
 "He put you up to this?"
 
 "He doesn't know I'm calling."
 
-"I've told that boy no every storm for six years."
+"I've told Hollis no every storm for six years."
 
-"I'm not that boy."
+"I'm not Hollis."
 
 "No," Lonnie says, almost laughing. "You sure ain't. Well. Can't say no to Doc."
 
@@ -157,7 +157,7 @@ You don't say anything.
 
 "Two windows," he agrees. He doesn't move off the landing. He's one step down, and that puts his mouth level with yours, and he's looking at it.
 
-Your duffel is packed by the door, and zipped into its side pocket, the phone with Drafts (1). The drill's on the rail between you, charged and heavy, and he's waiting to see which of you picks it up.`,
+Your duffel is packed by the door, and zipped into its side pocket, the phone with Drafts (1). The drill's on the rail between you, fresh battery on it, and he's waiting to see which of you picks it up.`,
   choices: [
     { id: "scene6b", text: "Work beside him until the last window's done", textHot: "Work beside him until the last window's done" },
     { id: "scene6h", text: "Go to his house with the letter in your bag", textHot: "Go to his house with the letter in your bag" }

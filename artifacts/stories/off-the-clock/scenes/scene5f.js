@@ -4,7 +4,7 @@ export default {
   title: "Who Sat Up With Him",
   text: `You pick the thermos lid up off the boards and sit down on the far end of the swing.
 
-It tips. He's heavier than you are by a lot, and the old chains creak, and the swing tilts toward him on its hooks, and his eyes come open at once, the way people's do who've been woken by calls for years. One sock foot hits the boards. The swing stops.
+It tips. He's heavier than you are by a lot, and the old chains creak, and the swing tilts toward him on its hooks, and his eyes come open at once. One sock foot hits the boards. The swing stops.
 
 "Morning," you say.
 
@@ -48,7 +48,7 @@ Friday the hurricane watch goes up at eleven. You see it on the Shoal Market's l
 
 "Yes."
 
-"Hollis is over at Lonnie's porch right now hollering," she says, with satisfaction. "He'll holler at you next. That boy'd nail plywood over the whole island if they let him."
+"Hollis is over at Lonnie's porch right now hollering," she says, with satisfaction. "He'll holler at you next. That man'd nail plywood over the whole island if they let him."
 
 He doesn't holler at you. He comes Saturday at nine, after the order's been on the radio since seven, and stands on the landing.
 
@@ -56,7 +56,7 @@ He doesn't holler at you. He comes Saturday at nine, after the order's been on t
 
 "Is that a request?"
 
-"No." He waits. "I've got a spare room. Generator. The house has stood since 1962. Pack, please."
+"No." He waits. "I've got a spare room. Generator's up off the ground. Pack, please."
 
 You pack. It takes eight minutes.
 
@@ -68,7 +68,7 @@ And in the kitchen, at the table, with a can of Sun Drop and a deck of cards lai
 
 "What are you doing here?"
 
-"Ricky Midgett called me at six this morning." Lonnie puts a red seven on a black eight. "Gene's boy. Fire chief now. Said if I made his boys come get me in the wind, he'd put my name in the Coastland Times. So for once I listened." He looks past you at Hollis in the doorway. "Don't look at me like that. I'm here, ain't I?"
+"Ricky Midgett called me at six this morning." Lonnie puts a red seven on a black eight. "Gene's son. Fire chief now. Said if I made his crew come get me in the wind, he'd put my name in the paper. So for once I listened." He looks past you at Hollis in the doorway. "Don't look at me like that. I'm here, ain't I?"
 
 "You're here," Hollis says.
 
@@ -86,7 +86,7 @@ You stop. "What?"
 
 Lonnie nods slowly. He doesn't look up from the cards.
 
-"Six years ago," he says. "After the fire. I sat in a kitchen chair in that hall up there for eight nights, outside his door. He'd lie there and not sleep and I'd sit there and not sleep, and in the morning I'd go home and he'd go to work." He turns a card. "He'll tell you nobody. He don't remember it, or he does and he can't stand that it was me."
+"Six years ago," he says. "After the fire. I sat in a kitchen chair in that hall up there for a week, outside his door. He'd lie there and not sleep and I'd sit there and not sleep, and in the morning I'd go home and he'd go to work." He turns a card. "He'll tell you nobody. He don't remember it, or he does and he can't stand that it was me."
 
 Upstairs you hear Hollis set the duffel down, and the floorboards, and the window in the spare room going up and down once, sticking.
 
@@ -98,11 +98,11 @@ Lonnie gathers the cards up and squares them against the table. His hands are br
 
 He goes down the hall. The door to the back bedroom closes. You hear him turn the radio on in there, low, the weather.
 
-Hollis comes back down the stairs. He stops in the kitchen doorway and looks at you, and then at the empty chair where Lonnie was, and his face closes up.
+Hollis comes back down the stairs. He stops in the kitchen doorway, so close in the narrow frame that when you turn your shoulder is an inch from his chest, and looks at you, and then at the empty chair where Lonnie was, and his face closes up.
 
 "What did he say?"
 
-Eight nights. A kitchen chair in the hall. It's right behind your teeth. Your duffel is at the foot of the stairs, where he set it down to come and look at you.`,
+A week of nights. A kitchen chair in the hall. It's right behind your teeth. Your duffel is at the foot of the stairs, where he set it down to come and look at you.`,
   textHot: `You pick the thermos lid up off the boards and sit down on the far end of the swing.
 
 It tips. He's a lot heavier than you, and the chains creak, and the swing tilts you toward him on its hooks, and his eyes come open at once, one sock foot hitting the boards. The swing stops. You've slid most of the way down it. Your hip stops an inch from his knees.
@@ -155,9 +155,9 @@ Then the swing creaks, and he takes a breath and stands up in one motion, and th
 
 Friday the hurricane watch goes up at eleven. You see it on the Shoal Market's little television behind the register while Mrs. Basnight rings up your bread and water.
 
-The cone on the screen has swung like a door, its white center line running straight up the island.
+The cone on the screen has swung west, its white center line running straight up the island.
 
-"You're the doctor up at the Sandpiper," Mrs. Basnight says. "You'll want a gallon of water. Two." She puts them on the counter without asking. "Hollis is over at Lonnie's porch right now hollering. That boy'd nail plywood over the whole island if they let him. He'll holler at you next."
+"You're the doctor up at the Sandpiper," Mrs. Basnight says. "You'll want a gallon of water. Two." She puts them on the counter without asking. "Hollis is over at Lonnie's porch right now hollering. That man'd nail plywood over the whole island if they let him. He'll holler at you next."
 
 He doesn't holler. He comes Saturday at nine, after the order's been on the radio since seven.
 
@@ -165,7 +165,7 @@ He doesn't holler. He comes Saturday at nine, after the order's been on the radi
 
 "Is that a request?"
 
-"No." He waits. "Spare room. Generator. The house has stood since 1962. Please."
+"No." He waits. "Spare room. Generator's up off the ground. Please."
 
 You pack with him standing in the bedroom doorway, not looking at the bed.
 
@@ -177,7 +177,7 @@ And at the kitchen table with a can of Sun Drop and a game of solitaire, Lonnie.
 
 "What are you doing here?"
 
-"Ricky Midgett called me at six. Gene's boy, fire chief now. Said if I made his boys come get me in the wind, he'd put my name in the Coastland Times. So for once I listened." He looks past you at Hollis. "Back bedroom. Door shuts. I know the drill."
+"Ricky Midgett called me at six. Gene's son, fire chief now. Said if I made his crew come get me in the wind, he'd put my name in the paper. So for once I listened." He looks past you at Hollis. "Back bedroom. Door shuts. I know the drill."
 
 Hollis takes your duffel upstairs. Lonnie puts three cards on the bottom of the deck, which is cheating, and looks at you over his glasses.
 
@@ -185,7 +185,7 @@ Hollis takes your duffel upstairs. Lonnie puts three cards on the bottom of the 
 
 "Yes."
 
-He lays down a card. "Six years ago, after the fire, I sat in a kitchen chair in that hall up there eight nights outside his door. He'll tell you nobody. He don't remember, or he does and can't stand that it was me."
+He lays down a card. "Six years ago, after the fire, I sat in a kitchen chair in that hall up there a week of nights outside his door. He'll tell you nobody. He don't remember, or he does and can't stand that it was me."
 
 "Why couldn't he stand it?"
 
@@ -199,7 +199,7 @@ Hollis comes down and stops in the kitchen doorway and looks at the empty chair,
 
 "What did he say?"
 
-Eight nights in a kitchen chair. It's right behind your teeth. Your duffel is at the foot of the stairs, and he's waiting in the doorway with his face shut, and the back of your neck is still hot.`,
+A week in a kitchen chair. It's right behind your teeth. Your duffel is at the foot of the stairs, and he's waiting in the doorway with his face shut, and the back of your neck is still hot.`,
   choices: [
     { id: "scene6e", text: "Tell him somebody's sitting up with him tonight", textHot: "Tell him somebody's sitting up with him tonight" },
     { id: "scene6k", text: "Let the question go and pack for his spare room", textHot: "Let the question go and carry your things up to his spare room" }

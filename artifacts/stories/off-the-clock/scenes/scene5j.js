@@ -14,7 +14,7 @@ The stove clock says 7:24. The plate on the counter has stopped steaming. Down o
 
 "From Lonnie," he says. "After a man didn't make it."
 
-He says it to his knees. Plain. Seven words. Then he stops, and you can see him stop, the way you'd watch somebody set a heavy box down carefully on a shelf and step back from it.
+He says it to his knees. Plain. Eight words. Then he stops, and you can see him stop, the way you'd watch somebody set a heavy box down carefully on a shelf and step back from it.
 
 You wait. Nothing else comes. You know the shape of that silence. You've stood in a family room with it.
 
@@ -75,7 +75,7 @@ His house is tall and silver-shingled on its pilings, cedar gone the color of dr
 
 "It's a ankle. You seen one."
 
-You look anyway. It's purple along the outside and swollen over the bone like half a lemon. You press along the back edge of the outer ankle bone with your thumb, and the tip of it, and the base of the long bone on the outside of the foot, the way the rule says to, and he hisses once but not on the bone. You have him stand and take four steps to the dresser and back, and he does, swearing at every one.
+You look anyway. It's purple along the outside and swollen over the bone like half a lemon. You press along the back edge of both ankle bones with your thumb, and their tips, and the base of the long bone on the outside of the foot, the way the rule says to, and he hisses once but not on the bone. You have him stand and take four steps to the dresser and back, and he does, swearing at every one.
 
 "Sprain," you say. "Not broken. Ice, elevation. Stay off it."
 
@@ -102,7 +102,7 @@ The stove clock says 7:24. The plate on the counter has stopped steaming.
 
 "From Lonnie," he says. "After a man didn't make it."
 
-He says it to his knees. Seven words. Then he stops, the way you'd set a heavy box on a shelf and step back from it.
+He says it to his knees. Eight words. Then he stops, the way you'd set a heavy box on a shelf and step back from it.
 
 You know that silence. You've stood in a family room with it.
 
@@ -157,7 +157,7 @@ His house is tall and silver on its pilings. A brass barometer in the hall. Sea 
 
 "Let me see it."
 
-It's purple along the outside and swollen like half a lemon. You press along the back edge of the ankle bone, the tip, the base of the outer foot bone, and he hisses but not on the bone. Four steps to the dresser and back, swearing at each.
+It's purple along the outside and swollen like half a lemon. You press along the back edge of both ankle bones, the tips, the base of the outer foot bone, and he hisses but not on the bone. Four steps to the dresser and back, swearing at each.
 
 "Sprain. Ice, elevation. Stay off it."
 

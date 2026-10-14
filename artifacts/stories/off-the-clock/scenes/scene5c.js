@@ -50,7 +50,7 @@ Your hand comes down.
 
 "I know," you say. "I wasn't."
 
-"I know you weren't." He opens the door. The wind comes in and lifts the papers on the counter. "Lock this. I'll come in the morning."
+"I know you weren't." He opens the door. The wind comes in and lifts the papers on the counter. "Lock this. I'll come in the morning. You're riding this out at my place."
 
 Saturday morning Tommy comes down the beach road in the county cruiser at seven-fifteen with the loudspeaker going.
 
@@ -96,7 +96,7 @@ Hollis looks back down the road at the gray house.
 
 He doesn't explain it. His mouth has gone thin.
 
-Lonnie's sixty-seven years old and has the right to choose his own storm. You know exactly what it feels like to be managed when you didn't ask for it.
+Lonnie's sixty-seven, and it's his house. A week ago you'd have said nobody gets to manage you either.
 
 Hollis is standing in front of you with his keys in his fist, about to walk back down that road and try again, and his knuckles are white around them.`,
   textHot: `"What's eleven minutes?"
@@ -147,9 +147,9 @@ Your hand stays there one second longer. Then it comes down.
 
 "I know. I wasn't."
 
-"I know you weren't." He turns his head, not all the way, so you can see the side of his face, and his eyes close for a moment. "That's why."
+"I know you weren't." He turns his head, not all the way, so you can see the side of his face, and his eyes close for a moment.
 
-He opens the door. The wind lifts the papers on the counter. "Lock this. I'll come in the morning."
+He opens the door. The wind lifts the papers on the counter. "Lock this. I'll come in the morning. You're riding this out at my place."
 
 You lock it and stand with your forehead against the door, and through the wood you hear him on the landing, not going down yet.
 
@@ -189,7 +189,7 @@ You meet him at the bottom of his stairs.
 
 He doesn't explain it. His mouth has gone thin.
 
-Lonnie's sixty-seven and has the right to choose his own storm. You know what being managed feels like.
+Lonnie's sixty-seven, and it's his house. A week ago you'd have said nobody gets to manage you either.
 
 Hollis is standing in front of you with his keys in his fist and that look on his face, a foot away, about to walk back down that road and try again, and you want to put your hand flat on his chest and stop him.`,
   choices: [

@@ -30,7 +30,7 @@ You stand at his elbow and watch him not stir it. It's very hard. Your hand keep
 
 You eat at the island with the radio low. The muddle is red and peppery and falls apart on the spoon, the fish soft, the egg yolks just set, and you have two bowls, and he watches you have the second one and then looks at the radio like it said something interesting.
 
-The radio doesn't say anything interesting until he's drying the pot. Then it says the eleven o'clock advisory is in early, and he turns it up.
+The radio doesn't say anything interesting until he's drying the pot. Then it reads out a new advisory, and he turns it up.
 
 Hurricane Celeste, eighty-five miles per hour. A hurricane warning is now in effect from Cape Lookout to Duck. Dare County has issued a mandatory evacuation order for all visitors, effective at eight a.m. Saturday. A voluntary evacuation is in effect for residents.
 
@@ -82,7 +82,7 @@ His house is on the sound side, three miles down, the way you remember it from W
 
 "Did he say that?"
 
-"He said it at seven this morning, on the phone, and then he hung up on me." Hollis looks out the window over your shoulder. You can feel exactly how close he's standing. "He never leaves. He didn't leave for Isabel. He mucked out four feet of sound water from that house and said he'd do it again."
+"He said it at seven this morning, on the phone, and then he hung up on me." Hollis looks out the window over your shoulder, close enough that his breath moves your hair. You don't turn around. If you turn around, his mouth will be right there. "He never leaves. He didn't leave for Isabel. He mucked out four feet of sound water from that house and said he'd do it again."
 
 "Do you want to make him?"
 
@@ -94,7 +94,7 @@ He goes downstairs. You hear him on the landline, the old wall phone in the kitc
 
 You stand at the window. Lonnie's out on his porch now, a small figure in a cap, doing something to the boat lift with a wrench. He looks up at Hollis's house. You're almost sure he waves.
 
-It's Lonnie's house. Lonnie's life. A man of sixty-seven who's ridden out every storm since he was a boy has a right to decide where he'll be when this one comes.
+It's Lonnie's house. Lonnie's life. A man of sixty-seven who's ridden out every storm for sixty years has a right to decide where he'll be when this one comes.
 
 Two lots down, in a house that took four feet of water once already, the porch roof sags in the middle. Downstairs, Hollis hasn't taken his hand off the phone.`,
   textHot: `You don't ask.
@@ -127,7 +127,7 @@ You turn your head. He's right there. His mouth is about four inches from yours,
 
 You eat at the island with the radio low. The muddle is red and peppery and falls apart on the spoon, the yolks just set. You have two bowls. He watches you have the second, and when you catch him at it he doesn't look away.
 
-The eleven o'clock advisory comes in early while he's drying the pot.
+A new advisory comes over the radio while he's drying the pot.
 
 Hurricane Celeste, eighty-five miles per hour. A hurricane warning is now in effect from Cape Lookout to Duck. Dare County has issued a mandatory evacuation order for all visitors, effective at eight a.m. Saturday. A voluntary evacuation is in effect for residents.
 
@@ -183,7 +183,7 @@ He's on the kitchen wall phone, dialing a number he doesn't have to look up, say
 
 Out the window, Lonnie's on his porch with a wrench at the boat lift. He looks up at Hollis's house. You're almost sure he waves.
 
-It's Lonnie's house and Lonnie's life. A man of sixty-seven who's ridden out every storm since he was a boy has a right to decide where he'll be for this one.
+It's Lonnie's house and Lonnie's life. A man of sixty-seven who's ridden out every storm for sixty years has a right to decide where he'll be for this one.
 
 Two lots down, in a house that took four feet of water once already, the porch roof sags in the middle. Downstairs, Hollis hasn't taken his hand off the phone.`,
   choices: [

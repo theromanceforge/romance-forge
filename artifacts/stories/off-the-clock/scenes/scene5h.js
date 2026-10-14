@@ -20,7 +20,7 @@ VISITORS ORDERED OFF AT 8. BRIDGE WILL BE A PARKING LOT BY 9.
 
 You look at your watch. Eight-oh-two.
 
-Your phone goes off on the kitchen counter. You can hear it through the door, the long broken honk of the emergency alert, and then a second later the radio in the kitchen joins it, the NOAA robot voice saying it in its flat even tone. Mandatory evacuation for all visitors. If you are not a resident of Dare County you are ordered to leave.
+Your phone goes off on the kitchen counter. You can hear it through the door, the long broken honk of the emergency alert, and then a second later the radio in the kitchen joins it, the weather radio's robot voice saying it in its flat even tone. Mandatory evacuation for all visitors. If you are not a resident of Dare County you are ordered to leave.
 
 You eat the eggs.
 
@@ -48,13 +48,13 @@ He doesn't knock. He stands on the landing in a flannel shirt buttoned to the cu
 
 You look at him.
 
-"The Sandpiper's glass on sticks," he says. "When it comes it'll come straight through that wall. You're at my house. Spare room. Generator. Pack."
+"The Sandpiper's all windows," he says. "When it comes it'll come straight through that wall. You're at my house. Spare room. Generator. Pack."
 
 He's not asking. He's not going to argue, either; you can see that. He's going to stand there on the landing in his shirt until you do it.
 
 "Lonnie's in the truck," he says.
 
-You look past him. The truck's under the house with the engine running, and through the windshield there's Lonnie, in the middle of the bench seat, in his cap, with a VHF radio in his lap and a paper sack of canned goods at his feet. He lifts two fingers off the radio at you.
+You look past him. The truck's under the house with the engine running, and through the windshield there's Lonnie, in the middle of the bench seat, in his cap, with his boat radio in his lap and a paper sack of canned goods at his feet. He lifts two fingers off the radio at you.
 
 "How did you get Lonnie in a truck?"
 
@@ -89,7 +89,7 @@ ALL OF IT. —H.
 
 And under that, smaller: VISITORS ORDERED OFF AT 8. BRIDGE WILL BE A PARKING LOT BY 9.
 
-Your phone goes off on the counter, the long broken honk of the emergency alert, and the NOAA radio joins it in its flat voice. Mandatory evacuation for all visitors.
+Your phone goes off on the counter, the long broken honk of the emergency alert, and the weather radio joins it in its flat voice. Mandatory evacuation for all visitors.
 
 You eat the eggs.
 
@@ -113,13 +113,13 @@ He doesn't knock. He stands on the landing in a flannel shirt in the wind, butto
 
 "Pack," he says.
 
-"The Sandpiper's glass on sticks. You're at my house. Spare room. Generator. Pack."
+"The Sandpiper's all windows. You're at my house. Spare room. Generator. Pack."
 
 He's going to stand there in his shirt until you do.
 
 "Lonnie's in the truck."
 
-He is, in the middle of the bench seat in his cap, a VHF in his lap. He lifts two fingers off the radio at you, looks from you to Hollis and back, and then turns very pointedly to study the VHF.
+He is, in the middle of the bench seat in his cap, his boat radio in his lap. He lifts two fingers off the radio at you, looks from you to Hollis and back, and then turns very pointedly to study the radio.
 
 "How did you get Lonnie in a truck?"
 

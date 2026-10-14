@@ -12,7 +12,7 @@ He knows. You can tell he knows by how carefully he doesn't ask. He loads the dr
 
 "Chicken necks."
 
-"Menhaden," Hollis says. "Chicken necks is what tourists use." He gets in the truck.
+"Menhaden," Hollis says. "Little oily baitfish. Chicken necks is what tourists use." He gets in the truck.
 
 He drives you back up the island with the radio on low, the weather, the same voice saying Celeste and Cape Lookout and the Virginia line. At the light by the Shoal Market he looks over at you.
 
@@ -72,9 +72,9 @@ You've never been inside his house. You stood two lots down from it yesterday on
 
 It's tall, up on its pilings, the cedar shakes gone the color of driftwood. Inside it's small and plain and very clean. A brass barometer in the hall. A jar of sea glass on the kitchen sill, green and brown and one piece of cobalt. The room upstairs is under the eaves, and the window does look at the sound, at the water gone grey and choppy and the far shore of the mainland gone to a pencil line.
 
-He spends the afternoon on his own windows. You carry screws. He doesn't ask again.
+He spends the afternoon on his own windows. You carry screws. He doesn't ask again. Once, coming down the ladder, he stops on the second rung with his face just above yours and waits for you to step back, and you take a second longer than you need to.
 
-At dusk headlights come down the sand road from the south, and an old blue truck pulls into Hollis's yard, and Lonnie gets out of it with a VHF radio under one arm and a paper sack in the other.
+At dusk headlights come down the sand road from the south, and an old blue truck pulls into Hollis's yard, and Lonnie gets out of it with his boat radio under one arm and a paper sack in the other.
 
 "Generator's shot," he says, before either of you can say anything. "Pull cord come off in my hand. I ain't sitting in the dark for a hurricane at my age." He holds up the sack. "Brought sweet potatoes. Hollis, you got butter?"
 
@@ -88,7 +88,7 @@ He comes up the steps one at a time. At the top he stops and looks at you, a sho
 
 "Lonnie."
 
-He goes in past you both and down the hall to the back bedroom, and puts the VHF on the dresser and turns it on, and shuts the door.
+He goes in past you both and down the hall to the back bedroom, and puts the radio on the dresser and turns it on, and shuts the door.
 
 Hollis is standing in the kitchen doorway with the sack of sweet potatoes in his hands. He sets it on the counter. He looks at the closed door at the end of the hall, and then at you, and he's still looking at you, measuring where the weight is, when the barometer in the hall ticks down one more mark.`,
   textHot: `You keep it.
@@ -101,7 +101,7 @@ He knows. You can tell by how carefully he doesn't ask. He slams the tailgate an
 
 "Chicken necks."
 
-"Menhaden. Chicken necks is what tourists use."
+"Menhaden. Little oily baitfish. Chicken necks is what tourists use."
 
 At the light by the Shoal Market he looks over at you.
 
@@ -138,7 +138,7 @@ The bell rings over the door.
 
 "Morning, Hollis. She's not going."
 
-"I know she's not." He looks at you, and keeps looking, in front of Mrs. Basnight and the man in waders and God. "I want you at my house. Room upstairs with a door that locks. I'd like you there before noon."
+"I know she's not." He looks at you, and keeps looking, in front of Mrs. Basnight and God. "I want you at my house. Room upstairs with a door that locks. I'd like you there before noon."
 
 Mrs. Basnight puts her glasses back on to watch.
 
@@ -156,7 +156,7 @@ He's quiet a long time. Then he nods, once, and the light shakes a little in his
 
 "Then keep it," he says. "I'd rather have you keep it than tell it wrong."
 
-Headlights sweep across the pantry shelves. An old blue truck pulls into the yard, and Lonnie gets out with a VHF under one arm and a paper sack.
+Headlights sweep across the pantry shelves. An old blue truck pulls into the yard, and Lonnie gets out with his boat radio under one arm and a paper sack.
 
 "Generator's shot. Pull cord come off in my hand. I ain't sitting in the dark for a hurricane at my age." He holds up the sack. "Sweet potatoes. Hollis, you got butter?"
 
@@ -170,7 +170,7 @@ At the top of the steps Lonnie stops and looks at you, short, and then at Hollis
 
 "Lonnie."
 
-He goes down the hall to the back bedroom and shuts the door. The VHF comes on behind it.
+He goes down the hall to the back bedroom and shuts the door. His radio comes on behind it.
 
 Hollis sets the sack of sweet potatoes on the counter. He doesn't turn on the kitchen light. He stands by the counter in the near-dark with the flashlight still on in his hand, pointed at the floor between your feet and his, a bright circle on the boards that neither of you steps into.`,
   choices: [
