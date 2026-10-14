@@ -148,6 +148,12 @@ Convergence into L6 (32→16). The cabin cluster (6a–6h) cross-merges; the pap
 
 L5→L6 map: 5a→6a/6b, 5b→6c/6d, 5c→6e/6f, 5d→6g/6h, 5e→6c/6g, 5f→6a/6f, 5g→6e/6h, 5h→6b/6d, 5i/5j→6i/6j, 5k/5l→6k/6l, 5m/5n→6m/6n, 5o/5p→6o/6p. Every L6 scene has exactly two parents.
 
+**L4→L5 continuity locks (Chief, approved Oct 14, 2026):**
+- **5n face:** she never saw his face in the snow. She describes Abner Coyle from an earlier sighting: lamplight at the kitchen door during the wedding supper (set up in 4g).
+- **5l Delphine knows:** Delphine caught her at the flour barrel in 4f and offered the two-lamps signal, so she knows the certificate is there. This replaces Gideon's 3c line that she doesn't know.
+- **5k/5l start:** on the ridge two miles above the O-Bar, at dawn. 5k's snowshoe trip down is two miles.
+- **Kimbrough timing:** he reaches the O-Bar at first light on Jan 9 (his black horse is in the yard in 4f). Every later layer keeps this.
+
 ## Layer 6
 
 *(Day two of the storm. Kisses are allowed; no sex.)*
