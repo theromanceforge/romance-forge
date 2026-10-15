@@ -47,45 +47,79 @@ Ellison would call this authorized if the paperwork held, and cowboy if a family
 Sodium light leaked through the corrugated gaps. The clerk's wrists shone. The warm shredder still ticked somewhere in the dark like a mechanical conscience. Hope argued that Renny had walked out of rooms like this. Dread answered that someone hadn't wanted her to.
 
 "Hold the clerk, and we work him while the steel is fresh and Renny's map stays geography, not a corpse," Will said, notebook spine cracking. "Watch him slip, and you choose vigil over certainty, and I spend dawn chewing restraint two blocks away. Both leave Cho's tray unnamed." He let the silence sit, unpadded. [player_name] drew a breath that tasted like rust and soap and unfinished trust.`,
-  textHot: `The clerk had a face after all: municipal-small eyes, a kiosk cigarette stuck to his lip. [player_name] felt the catch in her cunt as much as in her shoulders, Will's bulk turning steel into wet heat she had no business bringing to a crime scene.
+  textHot: `The clerk had a face after all.
 
-Pre-dawn fog held the warehouse in a soft fist. Salt. Rust. Chain-link. She stayed behind the frost latch where Will had put her, flashlight dark, thighs tight, pulse hammering. He cleared angles like a man who still flinched at hallways, and cuffed without theater.
+It was a small face, municipal and tired around the eyes, with a kiosk cigarette stuck to his lower lip like he'd forgotten it was there. He was kneeling on the concrete beside a shredder that still ticked as it cooled, both hands up, a strip of half-fed paper hanging out of the machine's mouth.
 
-"Hands where I can count them," Will said. Final. The clerk's hands rose. Zip ties whispered. "Name. Desk code. Who taught you to shred warm. Who needed someone quiet during festival week."
+Will had come through the frost-latched door low and fast and quiet. No kicking, nothing cinematic. Just his flashlight in the man's eyes and his voice saying, "Hands. Now. Where I can count them," and the hands going up.
 
-"Cho hasn't counted Renny among the dead. The charm is probability. No invented funerals. Living questions only." The clerk wanted a lawyer and a deal. Rain needled the roof. [player_name] stepped out on Will's nod.
+[player_name] stayed where he'd put her, behind the latch, her own light dark, her pulse hammering in her ears. She watched him clear the corners of the little back room one by one, the old flinch in his shoulders every time he turned toward a doorway. Then he zip-tied the clerk's wrists and stood back.
 
-"Two ways," Will said quietly, for her, while Ellison's radio crackled. "Hold him: clean lean, work him until a name can stand as a living fact. Or watch him slip, and I hunt while you wait."
+"Name," Will said.
 
-The bay smelled like a bleach ghost and unfinished fucking. "Hold him," he went on, lower, "and after the brief I put you against corrugated steel and finish what the breach started with my mouth, until you come quiet enough for perimeter flashlights. Let him slip, and I hunt with my cock hard in every fog I chase."
+The clerk said nothing.
 
-Heat flooded her face. Ellison's voice clipped through the radio. Will answered in shorthand, clerk cuffed, no hard ID, without saying [player_name]'s name. The radio went quiet. His boot found her shoe behind the clerk's sightline, and she bit her tongue on a sound that would have become evidence.
+"Desk code, then. Who taught you to shred warm. Who needed somebody quiet during festival week seven years ago." Will crouched to the man's eye level. "Take your time. I've got all night, and you don't."
 
-"If we hold him," she said, voice rough, "we spend the catch on a name with teeth. If he slips, you hunt and I wait with my body still remembering your coat—" She stopped, too late. Will's mouth twitched like he could smell her.
+"Lawyer," the clerk said.
 
-"I pushed early once and people bled," Will murmured. "This catch isn't early. It's earned steel. Your call. Either way I'm going to fuck the leftover adrenaline out of you somewhere Ellison's channel can't reach."
+"Sure." Will didn't move. "You'll get one. Before you do, you should know the ink on that strip hanging out of your machine is going to Dr. Cho's lab, and Cho doesn't guess."
 
-The clerk laughed thin. He knew who'd needed quiet. He knew pier-side stepfathers and mid-level throats. Pending was a leash.
+The clerk's eyes went to the shredder and back.
 
-When the perimeter flashlight painted the red door, Will's hand found the small of her back, professional to any other badge, filthy to her nervous system. He steered her half a step so the clerk couldn't read her face.
+Will nodded to [player_name]. She stepped out from behind the latch. The clerk looked at her, then looked again, longer, and something moved in his face, recognition maybe, or just fear.
 
-"Hold the clerk, or watch the slip and let me hunt," he whispered at her ear. His breath hit the shell of it until her pussy clenched empty and furious. "I dig either way. I also don't pretend I can smell you from here and stay only a detective."
+"You've got the sister's eyes," he said, very quietly.
 
-She almost moaned. Almost ruined the bay.
+[player_name] went cold all over. Will's hand came up between them, flat, without touching either of them.
 
-"You're dripping on my endgame," Will said, not quite joking. "Hold steel until a name walks, or watch him slip and wait for me with your thighs wet. Speak."
+"You don't talk to her," he said. "You talk to me."
 
-She pictured the slip: fog swallowing the clerk, Will hunting, her waiting in a precinct chair. Then a reunion fuck that tasted like rain and relief. She pictured the hold instead, and his fingers in her against frost-latch cold until she shook quiet. Either picture made her wetter.
+The clerk looked at the floor.
 
-"Partner is a word that gets people killed," Will said under his breath, for her, not for the badge. "Either way I come back smelling like rain and want. Either way your body answers before your oath does."
+Will stood, keyed his radio, and gave Ellison shorthand. "Back room. One male detained. Shredder warm. Paper recovered. No ID yet." He didn't say [player_name]'s name. Ellison's voice came back clipped, asking for an estimate on perimeter. Six minutes.
 
-Will cleared the last angle, then crowded her for one stolen second. His gloved hand settled at her waist, and his ungloved thumb stroked the damp heat through her jeans until she nearly made a sound the warehouse would own.
+Will turned the radio down and stepped back to where [player_name] stood, his body between her and the clerk's line of sight.
 
-"Hold, and I finish you against this latch once the name lands," he whispered, "quiet enough for foghorns, filthy enough that steel still sings in your cunt. Hunt, and I leave you aching through the vigil, my mouth promised to the first locked room we earn."
+For a moment neither of them spoke. Water dripped somewhere in the dark of the main bay. The shredder ticked and went still. Outside, a foghorn rolled across the water low enough to feel in her ribs.
 
-Then he stepped away. The air between them went cold and correct. The clerk watched his fate arrive in cuff clicks.
+"You okay?" he asked, low.
 
-Sodium light leaked through the corrugated gaps and caught the scar at his eyebrow. "Clock," Will murmured. "The perimeter fills in minutes. Hold the clerk, or watch him slip and let me hunt."`,
+"No," she said. "Yes. I don't know."
+
+"That's fair."
+
+The adrenaline was still in her, all of it, with nowhere to go. She was twenty-five and shaking, and he was thirty-six and standing close enough to touch, and the air between them had gone hot in a way it had no business being in a crime scene.
+
+His gloved hand settled at her waist where the clerk couldn't see. His other hand, bare, found the seam of her jeans and pressed, slow, his thumb moving once through the heat there. She bit the inside of her cheek so she wouldn't make a sound.
+
+"I pushed early once and people bled," he murmured at her ear. "This isn't early. This is earned. And when it's over, I'm putting you somewhere with a lock and finishing what this night started."
+
+She pressed into his hand, once, shameless. He held there a second longer than he should have.
+
+Then he took his hand back and stepped away, and the air went cold and correct again. He was a detective. She was a family witness. The clerk was kneeling ten feet away watching the floor.
+
+She leaned against the frost-latched door until her breathing came back. Will checked the zip ties again. He photographed the shredder from three angles and bagged the paper strip. A truck went by somewhere outside on the dock road, headlights sliding across the high corrugated gaps, and was gone.
+
+When the perimeter flashlights finally showed at the far end of the bay, Will came back to her side.
+
+"Here's the problem," he said quietly, for her. "We hold him, right now, we've got him. Cuffed in a room with a warm shredder. We take him downtown and work him until a name stands up as a fact. It's clean. It's slow. He lawyers up in an hour and maybe gives us something in a month."
+
+"And if we don't hold him?"
+
+Will glanced at the clerk. "There's a side door off this room. Ellison's perimeter isn't on it yet. If he walked out of here, if we let him think he'd slipped us, he'd go straight to whoever he answers to. Tonight. Before dawn." His jaw tightened. "I'd hunt him. You'd wait in a precinct chair and hate me for it. And if I lost him in the fog, I'd lose the only living link we've got."
+
+"That's a big if."
+
+"It's the biggest one I've got." He looked at her steadily. "I'm not going to tell you which. He's your sister's question, not mine."
+
+The clerk laughed, thin, from the floor. He knew more than he'd said. Everybody in the room could feel it.
+
+The perimeter lights got closer, bobbing down the bay. Sodium light leaked through the gaps in the wall and caught the scar at Will's eyebrow.
+
+"The perimeter fills in two minutes," he said. "After that, the side door isn't an option anymore."
+
+[player_name] looked at the man on the floor. Then at the narrow side door in the corner, rusted, unguarded. Then at Will, waiting beside her with his radio in his hand and his thumb on the key.`,
   choices: [
     { id: "scene9e", text: "Hold the clerk — killer named", textHot: "Hold the clerk — killer named" },
     { id: "scene9f", text: "Watch the clerk slip — Will hunts", textHot: "Watch the clerk slip — Will hunts" }

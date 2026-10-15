@@ -53,23 +53,25 @@ Fog thickened until the cold-storage row became a rumor with loading docks. [pla
 She drew a breath that tasted like salt and unfinished truth. The red door waited with its scraped number like a mouth that had been waiting seven years for someone brave enough, or foolish enough, to ask it what Renny had known.`,
   textHot: `Marta named the warehouse after all.
 
-Not in the trailer. After. They hadn't made it out of the lot yet when the aluminum door banged open behind them and Marta stood in the fryer glow with a rag twisted in both hands, rain on her cheeks, eyes cutting toward the black water.
+Not in the trailer. After. They were already on the pier road, wipers on low, when Will's phone buzzed in the cup holder with a number he didn't know. He put it on speaker without taking his eyes off the fog.
 
-"Cold-storage row," she said. Her voice was scraped raw. "East of the old fish auction. Red door. Number half scraped off. Fourteen or forty-one, I never got close." She twisted the rag tighter. "She pointed that way, that night. Said the warehouse knew. Take the edges of that and leave my lease alone."
+"It's me," Marta said. Her voice was scraped raw, and there was wind behind it, like she'd stepped outside the trailer to make the call. "You left your card on my counter. Cold-storage row. East of the old fish auction. Red door. Number half scraped off. Fourteen or forty-one, I never got close." A pause. "She pointed that way, that night. Said the warehouse knew. Take the edges of that and leave my lease alone."
 
-Will's notebook was already open. No charm in it now. "Thank you," he said, and his voice said he was sincere. Marta nodded once, hard, and the trailer door slapped shut, and the fog took the pier.
+"Thank you," Will said, and his voice said he was sincere. The line was already dead.
 
-[player_name] stood in the rain with her sister's pointing finger burning behind her eyes. East. A red door. Seven years of nothing, and now a direction.
+[player_name] sat with her sister's pointing finger burning behind her eyes. East. A red door. Seven years of nothing, and now a direction.
 
-Will closed the notebook. "The remains upriver are still unidentified," he said quietly. "A direction isn't a funeral. Write it on a red door and let science earn the rest." He touched her elbow, once. "Come on. You're shaking."
+Will set the phone face down. "The remains upriver are still unidentified," he said quietly. "A direction isn't a funeral. Write it on a red door and let science earn the rest." He glanced over. "You're shaking."
 
-He walked her to the car. The engine took a minute to warm. She sat with her hands between her knees and watched the trailer's light disappear into the fog, and waited for her breathing to come back.
+"I'm fine."
 
-Will didn't talk. He pulled out of the lot and drove slowly down the pier road with the wipers on low. The radio stayed off. Past the bait shops, past the shuttered ice house, the road bent east, and the long dark shapes of the cold-storage buildings began to come up out of the mist on the right.
+"You're shaking," he said again, gentler, and turned the heater up.
+
+He didn't talk after that. The radio stayed off. Past the bait shops, past the shuttered ice house, the road bent east, and the long dark shapes of the cold-storage buildings began to come up out of the mist on the right.
 
 She stopped shaking somewhere around the ice house. What came in its place was worse, or better. She was twenty-five, wide awake at midnight, and sitting a foot from a thirty-six-year-old man who'd been careful with her for weeks. She felt him notice.
 
-His hand left the gearshift and settled on her thigh. High. His thumb moved along the inside seam of her jeans, slow, in time with the wipers, and she shifted against the seat with a sound she hated for how honest it was.
+His hand left the gearshift and settled on her thigh again. High. His thumb moved along the inside seam of her jeans, slow, in time with the wipers, and she shifted against the seat with a sound she hated for how honest it was.
 
 "Tell me to put both hands on the wheel," he murmured, "and I will."
 
