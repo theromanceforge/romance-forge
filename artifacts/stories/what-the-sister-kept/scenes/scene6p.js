@@ -28,7 +28,7 @@ They reached the chain-link that bordered a cold-storage row Marta had pointed t
 
 "And if I go to the box instead—" she started.
 
-"Then I give you the key-hour, alone or with me, and I take the warehouse lead while you decide what the paper does to hope," Will said. "But I want you under sodium light, with me soft in public for once. Hand on your back. Eyes on the crowd. Eyes on you, like a man who came to mourn with you." His voice dropped. "You walked first. I'm still chasing."
+"Then I give you the key-hour, alone or with me, and I take the warehouse lead while you sit with what the paper does to hope," Will said. "But I want you under sodium light, with me soft in public for once. Hand on your back. Eyes on the crowd. Eyes on you, like a man who came to mourn with you." His voice dropped. "You walked first. I'm still chasing."
 
 Rain thickened. Another foghorn spoke across Harborwick. Will stepped closer without touching. "Call it selfish; it is. I want the lanterns and you under them, and I'm not going to dress that up as duty."
 

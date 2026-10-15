@@ -48,7 +48,7 @@ The phone kept buzzing between them, the screen lighting the rain blue.
 
 [player_name] looked past his shoulder at the dark end of the pier. Owen had told the police he was home by nine that night. She had signed a statement that agreed with him, and she had known when she signed it that it wasn't true. Seven years later, his story still stood because she had let it. If Cho's numbers knocked it down, the next question would come to her, in a room with a recorder, and she would have to answer it.
 
-"Answer it," Will said quietly. "That's what I want. I want you to know that before you decide anything." His thumb brushed her lower lip. "Because if we keep going, I won't stop at the pier. I'll want a room with a door. I'll want the truth you haven't told me yet, and I'm not noble enough to pretend I won't ask for it."
+"Answer it," Will said quietly. "That's what I want. I want you to know that before anything else happens." His thumb brushed her lower lip. "Because if we keep going, I won't stop at the pier. I'll want a room with a door. I'll want the truth you haven't told me yet, and I'm not noble enough to pretend I won't ask for it."
 
 "And if you answer?"
 
@@ -93,7 +93,7 @@ Will froze with his mouth on her pulse, cock pressed to her hip, hand still cupp
 
 Rain sheeted. He eased his hand away and braced it on the rail instead, and the cold air between them let the case back in.
 
-He drew back enough to see her. Water on the scar. Notebook digging her hip. "Cho's got timing that could put Owen on that pier. Decide before I stop being able to be a detective about it."
+He drew back enough to see her. Water on the scar. Notebook digging her hip. "Cho's got timing that could put Owen on that pier. Call her back before I stop being able to be a detective about it."
 
 A gull screamed. [player_name]'s body answered Will instead: pulse at her wrists, rain making her clothes a second skin.
 

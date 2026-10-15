@@ -70,7 +70,7 @@ Mae's lamp still glowed faintly down Market Street through the rain-smeared glas
 
 "Then give it a shape that isn't Henry's," John answered. "An hour of silence is just the old coat again."
 
-His voice roughened. "Decide before I reach into your coat myself and call the reaching love. Before I stop being able to tell wanting you from wanting the truth against your ribs."
+His voice roughened. "Read it to me here, before I reach into your coat myself and call the reaching love. Before I stop being able to tell wanting you from wanting the truth against your ribs."
 
 The fluorescent lights flickered once. In the dish pit, a faucet dripped into steel. [player_name] pressed the pocket flat and felt the paper's corners bite. His hand hovered an inch from hers, open, and the whole diner seemed to wait on whether she would put the page in it or button her coat and walk out into the rain toward Clara.`,
   textHot: `The ugliest page lived in [player_name]'s coat pocket like contraband against her breast. Every breath rubbed paper over a nipple already tight from watching John choke on the first stack.
@@ -115,7 +115,7 @@ Rain sheeted. [player_name] rolled into his hand, chasing, hating how much the t
 
 He kissed the corner of her mouth and stopped there. He peeled the page from her breast, cool air replacing it, and tucked it into her fingers, closing them around the fold. His hand left her jeans with one last deliberate stroke that left her clenched and empty.
 
-"Strip the center in this booth while I can put my mouth on the woman and not only the invoice," he said. "Walk it to Willow and other eyes get it before mine, and I hate that. Decide before I bury myself in you with that paper still unread and teach us both the wrong lesson about mercy."
+"Strip the center in this booth while I can put my mouth on the woman and not only the invoice," he said. "Walk it to Willow and other eyes get it before mine, and I hate that. Unfold it on this table before I bury myself in you with that paper still unread and teach us both the wrong lesson about mercy."
 
 The CLOSED sign faced the street like a dare. [player_name] could have opened her coat and ended the negotiation. The knowledge sat bright behind her teeth beside the taste of his kiss. Instead she held the fold and let her body tell the truth her protection kept trying to edit. Nipples tight where the paper had branded her. Jeans damp. Thighs unsteady.
 

@@ -48,7 +48,7 @@ Behind her, Clara's voice softened by a degree that was not mercy so much as pre
 
 [player_name] nearly smiled. It hurt more than it should have. "You sound like him."
 
-"I was raised on his diner lights and that cracked stool. Of course I sound like him." Clara tipped her chin toward the study, then toward the sketches. "The clock is loud. The rain is louder. Decide before Henry invents an errand that brings him home early with a speech. Decide before John's truck turns onto Willow and we're still standing here like women who came to dust the mantel."
+"I was raised on his diner lights and that cracked stool. Of course I sound like him." Clara tipped her chin toward the study, then toward the sketches. "The clock is loud. The rain is louder. Open the desk before Henry invents an errand that brings him home early with a speech. If John's truck turns onto Willow and we're still standing here like women who came to dust the mantel, I'll scream."
 
 The mantel clock struck a thin half hour that vibrated in [player_name]'s teeth. Wet boxwood pressed the windows. Her body leaned toward Market Street without permission. Toward a cracked counter stool, a mouth that hadn't finished its question, a man wiping laminate while anger made him beautiful and dangerous. Her mind stayed here, in the woodsmoke, with a wait that could still change who held the story when morning came.
 

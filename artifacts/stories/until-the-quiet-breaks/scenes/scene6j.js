@@ -107,9 +107,9 @@ Henry's keys chimed again. "Come with me, [player_name]. Pay and close the ghost
 
 "Good," John murmured. "I want you wet for justice. I want you wet for me. Those invoices can share a bloodstream tonight." His fingers slid from her hip to the join of thigh, a secret pressure that made her cunt clench around nothing. "I will be waiting above the blue door with the lock thrown and my belt undone, whatever you hand Henry. Less patience if it's noon. My mouth ends up on you regardless. The middle is what you are spending now."
 
-Henry coughed once. "The truck is cold. Voss's people do not care about your diner flat. They care about numbers. Decide."
+Henry coughed once. "The truck is cold. Voss's people do not care about your diner flat. They care about numbers. Let me pay it and be done."
 
-"Decide before I decide for you with a text," Clara called down the stairwell.
+"Don't you let him buy his way out," Clara called down the stairwell.
 
 Rain sheeted the glass. The mantel clock ticked on. The choice was cash or exposure. Under both lived the knowledge that going gentle would kill them.
 

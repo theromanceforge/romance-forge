@@ -36,7 +36,7 @@ A gull screamed over the channel and vanished into fog. [player_name] thought of
 
 "Owen wasn't across town," she nearly said. She bit it back, because Cho's phone was still vibrating, and because saying it here, with Will's mouth an inch away, would braid confession to desire so tight she might never unknot them. He watched the struggle on her face with the patience of a man who'd paid for certainty once.
 
-"You don't have to love me to trust me," Will said, low. Rain freckled his scar. "You don't even have to like what I am. I'm a badge with a past and a smile that makes captains nervous. I'm also the only person in Harborwick currently refusing to print a name on unidentified bone for a headline. That has to count for something while you decide whether my mouth is a threat or a door."
+"You don't have to love me to trust me," Will said, low. Rain freckled his scar. "You don't even have to like what I am. I'm a badge with a past and a smile that makes captains nervous. I'm also the only person in Harborwick currently refusing to print a name on unidentified bone for a headline. That has to count for something while you size up my mouth as a threat or a door."
 
 The phone's glow painted both their faces blue. [player_name] felt Harborwick's damp breath on her neck. Every reckless part of her leaned into the inch between them and one minute where the case could wait. The part of her that had kept the pier night for seven years leaned toward the phone, toward science and Owen's timeline, lips cold. Will didn't pocket the phone. He held it like evidence and like temptation, waiting for her mouth to decide.`,
   textHot: `[player_name] didn't step back.

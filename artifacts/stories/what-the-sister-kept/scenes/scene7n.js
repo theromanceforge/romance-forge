@@ -14,7 +14,7 @@ Renny's absence pressed under [player_name]'s ribs. Seven years. Festival fog. C
 
 Will's jaw worked. The flinch at the old name was small and real. "Cho's remains are still unidentified," he said, soft and precise. "The charm is probable, not a funeral. A half-heard four-digit ghost isn't a closed loop. Closeness to a witness who held back detail doesn't equal stalling. It equals a detective who refused to invent grief for clearance."
 
-Ellison's mouth tightened. "It equals optics that make my precinct look soft. Soft nets. Sister-shaped interviews. Conference rooms. Stairwells. Parking garages." Her gaze flicked to [player_name]. "You've shielded him. You've walked. You've planned. You've been useful and combustible. Today you decide whether that usefulness includes testimony under review, or whether you take your protection public and blow my windows out."
+Ellison's mouth tightened. "It equals optics that make my precinct look soft. Soft nets. Sister-shaped interviews. Conference rooms. Stairwells. Parking garages." Her gaze flicked to [player_name]. "You've shielded him. You've walked. You've planned. You've been useful and combustible. Today I want that usefulness under oath, in a review room, not out in public blowing my windows out."
 
 The memory of pier salt stung [player_name]'s tongue. Owen was still unnamed on any official page, her pier sighting still pressing her tongue while the machine inspected Will for wanting her. "He treats Cho's findings as a maybe," she said carefully. "That's why I'm here. Wanting him doesn't make the maybe false. Protecting him might. I'm trying not to confuse the two in a room with a recorder."
 

@@ -95,7 +95,7 @@ He stepped back. His hand drifted toward his ribs, the old check, and stopped ha
 
 "What happens now?"
 
-"Now you decide what to do with it." He leaned on the car roof. "I'd go see Owen. If Cho leans on that charm, he's in holding by noon. You sit across from him in a visiting booth with a mic taped under your collar and watch what he says when he knows what you found. I'd be behind the glass the whole time."
+"Now we use it." He leaned on the car roof. "I'd go see Owen. If Cho leans on that charm, he's in holding by noon. You sit across from him in a visiting booth with a mic taped under your collar and watch what he says when he knows what you found. I'd be behind the glass the whole time."
 
 "You don't want to stay out here and rebuild it?"
 

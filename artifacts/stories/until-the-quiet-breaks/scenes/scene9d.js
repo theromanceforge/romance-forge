@@ -16,7 +16,7 @@ Nobody said anything for a moment. The question sat on the table like a third pl
 
 [player_name] tasted woodsmoke and old guilt. Fifteen years ago she'd left Somerton to keep John from uglier facts. Henry had arranged the story. Clara had grown up inside the consequences without anybody handing her the script. Now Clara was writing it.
 
-"If I stand behind you," [player_name] said carefully, "I don't get to soften your sentences for John's sake. I don't get to make Henry sound gentler than his own papers. I stand there. You talk. The family hears what you decide it hears."
+"If I stand behind you," [player_name] said carefully, "I don't get to soften your sentences for John's sake. I don't get to make Henry sound gentler than his own papers. I stand there. You talk. The family hears it in your words, not mine."
 
 Clara's eyes flicked to John and back. "Can you do that? Both of you?"
 
@@ -101,7 +101,7 @@ She was twenty-one, John's younger sister, the one who'd found the papers in the
 
 [player_name] sat down across from her. She thought about fifteen years ago, leaving Somerton to keep John away from uglier facts. Henry had arranged the covers. Clara had grown up inside the consequences without anybody handing her the script. Now she was writing it herself.
 
-"If I stand behind you," [player_name] said, "I don't get to soften what you say for John's sake. I don't get to make Henry sound gentler than his own papers. I stand there. You talk. The family hears what you decide."
+"If I stand behind you," [player_name] said, "I don't get to soften what you say for John's sake. I don't get to make Henry sound gentler than his own papers. I stand there. You talk. Every word they hear is yours."
 
 Clara looked at her brother. "Can you do that?"
 

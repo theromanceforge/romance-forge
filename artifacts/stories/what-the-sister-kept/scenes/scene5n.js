@@ -30,7 +30,7 @@ Rain thickened. [player_name] thought of Renny at sixteen, bracelet flashing, sp
 
 "What would the sealed past tell you to do?" she asked quietly.
 
-Will's laugh was short and without humor. "Nina would tell me to stop using her name as a Ouija board in a parked car with a woman I want too much to think cleanly." He rubbed a hand over his face. "She'd also tell me half-heard numbers get people killed when amateurs play IA. And that burying badge rumors for a detective's comfort is how cases stay cold." He met her eyes. "Both true. Both useless. You decide."
+Will's laugh was short and without humor. "Nina would tell me to stop using her name as a Ouija board in a parked car with a woman I want too much to think cleanly." He rubbed a hand over his face. "She'd also tell me half-heard numbers get people killed when amateurs play IA. And that burying badge rumors for a detective's comfort is how cases stay cold." He met her eyes. "Nina would win that argument. I'd put it in a memo."
 
 He started the engine, then killed it again, restless. He flipped to a blank page and wrote badge? 2xxx / 5xxx — Marta / generator and underlined it once, hard enough to score the paper. "Feed IA and I walk it in myself. I won't let you carry that alone. Ellison will smell romance and obstruction and old ash. She won't be wrong about the ash." His voice dropped. "What I'm hoping for isn't absolution. It's time to run the warehouse scrap and Cho's drip without Internal tearing my methods into a sideshow. Time isn't innocence. It's strategy wearing guilt's coat."
 
@@ -42,7 +42,7 @@ He started the engine, then killed it again, restless. He flipped to a blank pag
 
 A Harbor Authority truck crawled past two streets over. Will tracked it, eyes narrowing, then forced his attention back to the notebook.
 
-"Digits starting with two might be harbor-adjacent units," he said, thinking aloud. "Five would be downtown rotations. And if it was never a number, only the word badge chewed by a generator, we're arguing theology in the rain." He tore the scored page out, folded it once and held it between two fingers. "Physical scrap. You decide whether it becomes a memo or ash, even if you can see which I'd rather. I won't decide for you. I decided for Nina once. The hallway still echoes."
+"Digits starting with two might be harbor-adjacent units," he said, thinking aloud. "Five would be downtown rotations. And if it was never a number, only the word badge chewed by a generator, we're arguing theology in the rain." He tore the scored page out, folded it once and held it between two fingers. "Physical scrap. I'd hand it to IA by noon, and I can see you'd rather feed it to a lighter. I won't take it out of your hands. I decided for Nina once. The hallway still echoes."
 
 [player_name] took the folded page. It weighed nothing and everything.
 

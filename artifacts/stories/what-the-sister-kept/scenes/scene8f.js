@@ -26,7 +26,7 @@ Will stepped half a pace nearer. Not touching. Close enough that she could feel 
 
 "I'll dig the single house," he said quietly, for her. "Owen. The pier. Your omission corrected into something usable. I won't invent a second funeral because Mara's mug is empty. Take the mercy deal. Keep Renny central and let him keep talking." He saw her jaw set. "You want the full fire, no softener. I know."
 
-Ellison's mouth thinned. "Akers will survive what you decide. He's lived with worse." Her gaze cut to his ribs and away. "Don't make me wear your hesitation as my clearance failure after you already chose narrow. Mercy leash or clean burn. The city will call both justice if you photograph the sister carefully. Internal will call both proximity if you keep standing that close, Akers."
+Ellison's mouth thinned. "Akers has a thick hide." Her gaze cut to his ribs and away. "Don't make me wear your hesitation as my clearance failure after you already chose narrow. The city will call a mercy deal justice if you photograph the sister carefully. Internal will call it proximity if you keep standing that close, Akers."
 
 Outside, pier fog argued with itself. Will watched her mouth the way he watched evidence that might burn him. Owen Vale's costume was dead. The living question was whether a sister's flip got spent as mercy or as full fire.
 
@@ -38,7 +38,7 @@ Owen's lawyers would call the narrow a sister's private war dressed as cooperati
 
 Will had learned it the hard way. Push early and people bleed. Narrow late and people still bleed, but the blood stays named by science instead of by hunger.
 
-"Single blade means single sleep," he added, quieter, gentle in the way that made him more dangerous. "You'll dream regardless. What you decide changes the dream's teeth, not who's in it. I'll be there if you let me. Notebook shut, badge on the dresser. That's not a proposal. That's a temperature."
+"Single blade means single sleep," he added, quieter, gentle in the way that made him more dangerous. "You'll dream regardless. The deal changes the dream's teeth, not who's in it. I'll be there if you let me. Notebook shut, badge on the dresser. That's not a proposal. That's a temperature."
 
 The narrow file stayed narrow on purpose: Renny's name underlined twice, the other marks only margin ghosts Ellison hated. Will's pen didn't move. His eyes did. "Mercy with Renny central lets you bargain without the city rinsing her into a statistic," he said. "That's why I'm asking for it. Full testimony spends every plate and late night, even with the lens kept sister-shaped. I won't widen for clearance theater. And I won't pretend narrow is cowardice, when narrow is how hope keeps a corridor."`,
   textHot: `Ellison's west window held pier fog like a held breath. Rain ticked the glass. Owen Vale had flipped an hour ago in the interview room downstairs, hard and ugly, and now his statement sat on Ellison's desk in a gray folder with a yellow tab.

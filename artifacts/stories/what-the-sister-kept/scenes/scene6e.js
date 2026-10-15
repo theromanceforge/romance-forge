@@ -34,9 +34,9 @@ Ellison's tablet glowed like a dare. "Akers specials always think they can manag
 
 "If I flip," [player_name] said, "Owen goes hard. Renny's fate still open. Hope still arguing with dread. You get clearance. Will gets a stepfather in a room. I get the house blown apart while science still says unidentified."
 
-"Bracing is a gamble that the recording stays inside this building," Ellison answered. I wouldn't take that bet. Someone already asked Records for a copy of your last session. I denied it. Denials have half-lives."
+"Bracing is a gamble that the recording stays inside this building," Ellison answered. "I wouldn't take that bet. Someone already asked Records for a copy of your last session. I denied it. Denials have half-lives."
 
-Will's pen tapped once. When had he opened the notebook? "I can pull the warehouse lead while you decide. Red door. Cold-storage row. Better than sitting in this office watching Mara turn your drip into a flood." He didn't look up. "Your mouth. Your sister. I'm not deciding this one."
+Will's pen tapped once. When had he opened the notebook? "I can pull the warehouse lead in the meantime. Red door. Cold-storage row. Better than sitting in this office watching Mara turn your drip into a flood." He didn't look up. "Your mouth. Your sister. I'm not deciding this one."
 
 [player_name] looked at the CLEARANCE mug and the fog and the scar at Will's eyebrow catching the office light. Seven years of practiced silence trembled. Renny had trusted her with an unless. Now unless was wearing Ellison's blazer and speaking in ultimatums.
 
@@ -93,7 +93,7 @@ The words went down her spine and pooled hot between her legs. She dug her nails
 
 "That's not helping," she whispered.
 
-"I know." His voice was wrecked. "I'm telling you anyway. So you know it isn't the reason for anything you decide."
+"I know." His voice was wrecked. "I'm telling you anyway. So you know it isn't the reason for anything you do next."
 
 Footsteps came back down the hall. Will straightened and stepped a precise inch farther away. [player_name] made herself look at the CLEARANCE mug as Ellison pushed the door open and came in and sat.
 

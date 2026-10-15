@@ -32,7 +32,7 @@ Her hand kept drifting toward the door anyway. If the silence lasted too long, s
 
 John turned his head toward the glass as if he felt her thinking. His eyes found hers through the rain and the lamp glare. He did not beckon. He did not wave her off. He only looked, asking without words whether she trusted him enough to stay out, or loved him enough to break the door's quiet.
 
-Henry's mug clicked against the table. "Whatever she does out there," he said carefully, "I won't smooth it over, and I won't call the porch exile. The quiet is already broken, John. You decide who stands inside the break with you. Not me. Not anymore."
+Henry's mug clicked against the table. "Whatever she does out there," he said carefully, "I won't smooth it over, and I won't call the porch exile. The quiet is already broken, John. Let her stand inside the break with you. Not me. Not anymore."
 
 Rain thickened. Voss's name stayed unspoken, a flat metal taste she couldn't swallow. Trust waited in the shape of a porch post and a closed kitchen door.
 

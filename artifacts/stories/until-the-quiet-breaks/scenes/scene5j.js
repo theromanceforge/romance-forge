@@ -40,7 +40,7 @@ John set the pages down carefully, as if glass might be involved. He didn't look
 
 "Why put it down now instead of an hour ago?"
 
-"Because an hour ago I was still deciding whether love meant translating him for you." She stepped closer until the counter's edge pressed her hip. "I decided translation is another cover story. You get his words. Then you get mine. Then you decide what the Shaw name does with both."
+"Because an hour ago I was still deciding whether love meant translating him for you." She stepped closer until the counter's edge pressed her hip. "I decided translation is another cover story. You get his words. Then you get mine. Then the Shaw name has to carry both, and I want you standing there when it does."
 
 John laughed once, no humor in it, only release under pressure. Rainlight and fluorescent light met on his face and made the early silver at his temples look like weather.
 

@@ -67,7 +67,7 @@ The calendar's red circle watched them like an eye that had learned to keep time
 
 Clara's charcoal sketches littered the table beside the glass weight. Faces. Ledgers. Voss's neat cruelty. Henry's cramped promises. Rain ticked the slate. The mantel clock ticked harder.
 
-Clara herself stood in the doorway, her fingers black with charcoal. "He's listening," she said quietly, nodding toward the parlor. "He always listens when he pretends not to. I found enough to ask questions he can't dodge. I didn't find enough to tell you how to love him after. That's your work." She pulled on her coat. "I'm going to the diner to open with Mae. Decide like adults."
+Clara herself stood in the doorway, her fingers black with charcoal. "He's listening," she said quietly, nodding toward the parlor. "He always listens when he pretends not to. I found enough to ask questions he can't dodge. I didn't find enough to tell you how to love him after. That's your work." She pulled on her coat. "I'm going to the diner to open with Mae. End it this week. Like adults."
 
 The front door shut behind her. Her footsteps faded down the wet lane.
 

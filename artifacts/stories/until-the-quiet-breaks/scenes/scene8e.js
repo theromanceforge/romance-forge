@@ -75,7 +75,7 @@ Clara watched her. "But."
 
 Clara stood up so fast the photocopies slid. One charcoal circle ended up face-up near [player_name]'s knee, staring.
 
-"Waiting is a pause on my clock," Clara said. "I'll give a pause. I won't give forever. And I won't lie to Mae tomorrow if she asks me straight. So whatever you decide, decide it like it costs something."
+"Waiting is a pause on my clock," Clara said. "I'll give a pause. I won't give forever. And I won't lie to Mae tomorrow if she asks me straight. So if you ask me to wait, ask like it costs something."
 
 John came a step into the room. He crouched and gathered the slid pages into a rough stack and handed them back to his sister without looking at what was on them. Then he stayed down there, on one knee, at eye level with [player_name] on the end of the bed.
 

@@ -34,7 +34,7 @@ She set her mug down. "I've signed deals I still dream about," she said. "I'd ra
 
 Owen's cuffs clicked once against the table. "I gave you enough to lean on," he said, his eyes on [player_name], not Will. "The clerk's first name. A desk code. A mid-level title that shouldn't know festival weeks. Give me mercy and I keep talking until the leash runs out of names." He tipped his head toward Will. "Akers wants a chase. Chases end in one name. Deals end in five."
 
-Will closed the notebook without looking away from her face. "Decide before the tip-sheets decide for us," he said. "I've said where I stand. Science stays patient regardless. And I want your mouth after the cuffs, for reasons that aren't clearance."
+Will closed the notebook without looking away from her face. "Use what Owen gave us to box the clerk before the tip-sheets get it," he said. "That's where I stand. Science stays patient regardless. And I want your mouth after the cuffs, for reasons that aren't clearance."
 
 The interview-room clock hummed. Ellison waited with an empty mug. [player_name] drew a breath that tasted like rust and soap. Whatever she chose would spend a cracked confession without spending Renny early.`,
   textHot: `Owen's partial confession came out at ten past eight in the morning, in a downtown interview room that smelled like cold coffee and floor wax.

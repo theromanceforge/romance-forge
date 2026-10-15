@@ -38,7 +38,7 @@ Right drawer: envelopes, stamps Mae would have recognized by gum and year, a rec
 
 She set both pages on the blotter, the brother-letter and the false-panel sheet. She looked at them the way Clara looked at sketches. Inventory first, feeling second, verdict last. Rain sheeted harder. The stuck drawer hung open. Beyond Willow, a freight horn complained toward the yard while she stood in lemon-oil air and wondered whether curiosity was courage or another kind of theft.
 
-Clara's voice floated from the hallway, not entering yet. "If you find something that changes the shape of what we already know, say it out loud before you decide to be noble about silence. Noble silence is how we got here."
+Clara's voice floated from the hallway, not entering yet. "If you find something that changes the shape of what we already know, say it out loud before you talk yourself into noble silence. Noble silence is how we got here."
 
 "I know," [player_name] said. Her voice sounded like the desk lamp, narrow and bright and a little cruel. "I'm starting to think digging past the wound I already know is me playing investigator, so I don't have to feel how much I want John's hands while I do it."
 
@@ -107,7 +107,7 @@ Clara came up and stopped at the threshold. She looked at the two papers on the 
 
 "I know," [player_name] said.
 
-"Decide before Henry comes home from errands smelling of invented innocence," Clara said. "Your phone battery's fine. Your spine is the question."
+"Do it before Henry comes home from errands smelling of invented innocence," Clara said. "Your phone battery's fine. Your spine is the question."
 
 "I have spine," [player_name] said. She leaned over the brother-letter until lemon oil and ink filled her breath. The stuck drawer hung open like a dare. She looked down at the fold.`,
   choices: [

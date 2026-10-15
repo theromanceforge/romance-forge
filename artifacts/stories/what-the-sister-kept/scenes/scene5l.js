@@ -81,7 +81,7 @@ His hand slid under her sweater onto bare ribs, then up, thumb finding a nipple 
 
 Two fingers pushed in slow. She clenched around him. He worked her with stakeout patience turned filthy, forehead to hers, eyes nearly black, thumb circling her clit until she rocked on his hand.
 
-She pressed her palm to the thick line of him through his jeans, and he rolled once into her fist, then held her at the edge, exact and cruel. "Not yet," he said. He painted her lower lip with her own slick, then slid those fingers into her mouth. "Not until you decide what you are this morning."
+She pressed her palm to the thick line of him through his jeans, and he rolled once into her fist, then held her at the edge, exact and cruel. "Not yet," he said. He painted her lower lip with her own slick, then slid those fingers into her mouth. "Not until you tell me whose side you're on this morning."
 
 He withdrew, zipped her halfway, and left her shaking and shining against the wall. She breathed until the plaster stopped tilting. When he spoke again, he was a detective.
 

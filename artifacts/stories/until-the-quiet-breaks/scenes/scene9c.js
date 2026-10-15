@@ -109,7 +109,7 @@ She could leave the room. She wasn't going to leave the decision to anybody else
 
 John came and stood beside her at the window. He laced his fingers through hers and didn't pull. Steady, hungry, afraid, present.
 
-"Take your time," he said. "I mean it. I'll be here whatever you decide."
+"Take your time," he said. "I mean it. I'll be here when you're ready."
 
 She looked at the duffel bag. She looked at him. Below them, the rain kept washing Market Street clean.`,
   choices: [

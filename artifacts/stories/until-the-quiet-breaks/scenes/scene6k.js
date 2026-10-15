@@ -6,7 +6,7 @@ export default {
 
 Not a full briefcase of cinema guilt—Somerton did not do cinema. An envelope. Thick enough to mean years. Thin enough to mean the settlement account had been dying by inches while [player_name] practiced brighter rooms in cities that never knew fryer hymns. Rain needled the slate roof. The mantel clock ticked. Wet boxwood pressed the glass. Clara's charcoal sketches watched from the counter like restless jurors.
 
-"Refuse it," Henry had said earlier, reading her face before she spoke. Now he stood with his palms flat on the table, keys abandoned in the cracked dish. He watched [player_name] as if she were still twenty and capable of carrying a winter again. "You want truth spoken to John more than you want my numbers. Fine. Truth has a cost too. Decide who pays it with their ears."
+"Refuse it," Henry had said earlier, reading her face before she spoke. Now he stood with his palms flat on the table, keys abandoned in the cracked dish. He watched [player_name] as if she were still twenty and capable of carrying a winter again. "You want truth spoken to John more than you want my numbers. Fine. Truth has a cost too. I'd keep it in your mouth and out of his ears."
 
 John filled the doorway to the hall, dripping Market Street rain from the diner's blue door onto Shaw linoleum. Grey eyes hard. Flour still ghosted one wrist. The cracked-counter life clung to him: coffee steam memory, fryer ghost, a man who had raised Clara on stubbornness and light. He looked at the envelope. He looked at [player_name]. He didn't reach for the envelope or for her.
 
@@ -50,7 +50,7 @@ Silence roared under the clock's tick. Clara waited on the stairs with restless 
 
 Outside, Willow Lane dripped into the gutters. Inside, the glass weight sat askew on papers that had tried to tidy guilt into innocence. It would hurt whatever she did: John's face while Henry spoke, or John's face later, when she arrived as the messenger again.
 
-"Bring me in," John said, his voice rough. "Let me stand in the no while Henry's money dies on the table. Don't carry it alone to Market Street and hand it to me after like takeout. Decide before Clara sketches a verdict. Before I forget which mercy we were arguing about."
+"Bring me in," John said, his voice rough. "Let me stand in the no while Henry's money dies on the table. Don't carry it alone to Market Street and hand it to me after like takeout. Let me in before Clara sketches a verdict, before I forget which mercy we were arguing about."
 
 His pulse hammered. Hers answered. The envelope stayed closed. The truth did not.
 
@@ -67,7 +67,7 @@ Clara descended another step, restless loyalty bright in her face. "Invite him. 
 
 It wasn't cinema guilt. Just an envelope, thick with dying settlement years, cool under her palm. Rain needled the slate. Woodsmoke filled the kitchen. Clara watched from the stairs with charcoal under her nails. John filled the hall doorway, dripping Market Street weather, flour on his wrist.
 
-"Refuse it," Henry said. "You want truth spoken to John more than numbers. Fine. Decide who pays with their ears."
+"Refuse it," Henry said. "You want truth spoken to John more than numbers. Fine. Spare the boy's ears, at least."
 
 "I already heard pieces," John said. "Debts. Ice. Your yes on a platform. If there's more, I want it without a receipt."
 

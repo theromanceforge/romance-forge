@@ -40,7 +40,7 @@ John leaned close, his voice for her alone. "Our night. His arrival. I'd let him
 
 [player_name] squeezed his wrist behind her back, out of Henry's sight. She tasted rain on her lip from the draft. Henry's letter sat in her pocket, still not read in full between them, still a third heartbeat.
 
-"Decide," Clara whispered, fierce. "My hands are full of menus, and I'm done being furniture in this family's quiet."
+"Let me go first," Clara whispered, fierce. "My hands are full of menus, and I'm done being furniture in this family's quiet."
 
 Henry didn't step forward. He didn't step back. He waited with the patience of debt and the fear of a man who had written I thought you should know and was about to learn what knowing cost.
 
@@ -101,7 +101,7 @@ She thought about Willow Lane, the kitchen table, Henry in his own house with no
 
 Part of her wanted to look Henry in the eye in his own kitchen and take every soft edge away from him. Part of her wanted to step back and let Clara have the floor, because Clara had earned it, and nobody had ever given her anything first.
 
-"Decide," Clara said quietly. "I'm done being furniture."
+"Let me speak," Clara said quietly. "I'm done being furniture."
 
 Henry waited on the mat. The blue door stood half open behind him, letting in the cold.`,
   choices: [

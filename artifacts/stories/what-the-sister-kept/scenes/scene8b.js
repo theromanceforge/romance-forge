@@ -36,7 +36,7 @@ Chain-link rattled faintly in the alley wind below. Inside, the evidence sleeve 
 
 "Whatever you do, what you kept gets spent as leverage, not silence. I stay in this office until you've said it." [player_name]'s palms were damp against her knees. Want was banked for a room that wasn't this one.
 
-"Decide before my patience becomes a memo," Ellison said. Not unkind. Not kind. Captain weather. "The IA shadow stays regardless. Akers, whatever she says, you will not leak to your favorite reporter because your feelings got loud, and you will prep her like a partner, not like a man who wants to be forgiven in public for a hallway he still will not name."
+"Take the mercy deal before my patience becomes a memo," Ellison said. Not unkind. Not kind. Captain weather. "The IA shadow stays regardless. Akers, whatever she says, you will not leak to your favorite reporter because your feelings got loud, and you will prep her like a partner, not like a man who wants to be forgiven in public for a hallway he still will not name."
 
 Will's mouth twitched around a joke about captains and confessions, then let it go. "Copy," he said. He looked at [player_name]. "Your sister wrote a chain so someone would hunt it. Hunting doesn't need a parade. It needs a decision you can still respect when Cho finally calls. Take the bargain you can wake up beside."
 
@@ -87,7 +87,7 @@ Ellison's shoulders shifted at the glass. The rain kept on.
 
 "Ellison is turning. Tell me. Whatever it is, I walk it with my mouth shut and my hands honest afterward." [player_name] pressed her thighs together around the ghost of his palm and nodded, ruined, hopeful, dread-bitten. The foghorn rolled again. When Ellison turned for the call she had been pretending not to take, Will's hand found the inside of [player_name]'s wrist under the table edge—thumb on her pulse like a wire check and a claim.
 
-Ellison turned back. Captain weather, not blind. "Decide before my patience becomes a memo. Akers, whatever she says, you don't leak because your feelings got loud, and you prep her like a partner, not like a man begging forgiveness for a hallway he won't name."
+Ellison turned back. Captain weather, not blind. "Sign the deal while I'm still patient. Akers, whatever she says, you don't leak because your feelings got loud, and you prep her like a partner, not like a man begging forgiveness for a hallway he won't name."
 
 "Copy." Will straightened. His hand left her chair, and the cold came back into the space it had held. "Take the bargain you can wake up beside," he said to [player_name]. "Even if it isn't mine."`,
   choices: [

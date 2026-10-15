@@ -51,7 +51,7 @@ She set the mug down. She didn't kiss him. She lifted her eyes to his and drew t
 
 John opened before she knocked. Grey eyes bright. Shirt open. His cock already a thick line against denim, because waiting had never been celibate in this flat. He pulled her in by the coat and shut the door with his hip. He didn't kiss her. Terms first, even here.
 
-"You went alone," he said into her hair, his hands spanning her waist under wet wool. "You made him speak where I couldn't watch. Now you decide how much poison my ear gets in your voice. With my hands on you. I'm not doing this like a news report across a polite table."
+"You went alone," he said into her hair, his hands spanning her waist under wet wool. "You made him speak where I couldn't watch. Now give me all of it, every drop of poison, in your voice. With my hands on you. I'm not doing this like a news report across a polite table."
 
 [player_name] pushed at his chest, enough to see his face, not enough to lose his heat. Rain sheeted the window. Coffee steamed on the hot plate. "He confessed," she said, her voice steadier than her thighs. "Ice. Whiskey tea. Voss. My yes. The ambition script. Your grief as weather. I have the whole ugly thing. I could put every breakfast lie in your ear while you feel my pulse. I'd rather triage, even knowing you may hate the blur later when you taste the missing teeth."
 

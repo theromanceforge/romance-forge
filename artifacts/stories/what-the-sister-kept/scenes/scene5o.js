@@ -36,11 +36,11 @@ They walked toward the car through chain-link rattle and foghorn intervals. [pla
 
 "Go public to protect the hunt," Will said, then his mouth twisted. "And me. I'm vain enough to hear it that way. Standing between me and politics keeps us inside the machine: memos, briefings, me smiling Ellison into one more day of rope. Going public blows the machine's windows out. Louder justice. Less control." He leaned an arm on the roof, closing space without touching her. "The shield worked today. Tomorrow the shield has to decide whether it's private loyalty or public storm."
 
-"A partner took a fall that should have been shared," he said quietly, for her alone. "Sealed file. If Ellison comes for me over you, the ash gets stirred. Standing between me and politics might mean lying pretty in a captain's office, and I'm still asking you to. A microphone would light a match I can't put out. I'll pretend, badly, that I don't want you closer while you decide."
+"A partner took a fall that should have been shared," he said quietly, for her alone. "Sealed file. If Ellison comes for me over you, the ash gets stirred. Standing between me and politics might mean lying pretty in a captain's office, and I'm still asking you to. A microphone would light a match I can't put out. I'll pretend, badly, that I don't want you closer while you think it over."
 
 His hand found the small of her back under her coat, steadying, claiming, professional enough to deny later. [player_name] leaned into the touch despite herself. The trailer behind them still smelled like sugar and fear. Ahead, the precinct fluorescents waited with Ellison's side-eye.
 
-Will opened the passenger door with a mock courtesy that didn't reach his eyes. "Ellison texts in twenty if I don't check in. Decide before her name lights my phone."
+Will opened the passenger door with a mock courtesy that didn't reach his eyes. "Ellison texts in twenty if I don't check in. Get in before her name lights my phone, and we'll face her together."
 
 [player_name] slid into the seat, pulse hammering. Outside, he rounded the hood like weather settling on a roof. In the car he didn't start the engine at once. He sat with both hands on the wheel as if steering through a briefing that hadn't begun.
 

@@ -44,7 +44,7 @@ Clara set her sketchbook down hard enough to make the paperweight tremble. "Don'
 
 The fire popped. [player_name] tasted woodsmoke and the metallic brightness of Voss finally sitting in the air where ambition used to be.
 
-John's voice went quiet and dangerous. "He's offering a road trip to guilt's ATM." He looked at her. "I want his mouth telling me the rest without a receipt to hide behind. [player_name], you forced the name. You decide what we do with it. I won't follow the softer option where we sleep and pretend the surname didn't just walk in."
+John's voice went quiet and dangerous. "He's offering a road trip to guilt's ATM." He looked at her. "I want his mouth telling me the rest without a receipt to hide behind. [player_name], you forced the name, and I want it used tonight. I can see you'd sooner sleep on it. I won't pretend the surname didn't just walk in."
 
 Henry's lips parted again, on more explanation.
 
@@ -113,7 +113,7 @@ She reached back and gripped his thigh, high, warning and claim at once, and fel
 
 Clara slammed the sketchbook down. The paperweight trembled. "Don't buy anything with us as the change."
 
-John's hand tightened on [player_name]'s shoulder, then let go. "He's offering a road trip to guilt's ATM," he said low. "I'd take his mouth telling me the rest without a receipt. You forced the name. You decide. I'm with you whatever you say."
+John's hand tightened on [player_name]'s shoulder, then let go. "He's offering a road trip to guilt's ATM," he said low. "I'd take his mouth telling me the rest without a receipt. You forced the name, so make him finish. I know you're itching to send him home first."
 
 "This isn't distraction. It's me refusing to let this surname make you leverage again. After this, I'm putting my hands on you somewhere this house can't reach. If I don't, I'll break something that isn't furniture."
 

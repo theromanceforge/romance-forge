@@ -107,7 +107,7 @@ A car hissed past at the end of Willow. The ordinary sound made [player_name] cl
 
 John kissed her like agreement and threat braided together. His cock twitched against her hip when she squeezed him through denim, once, possessive.
 
-"Decide," he rasped. "Before the stairs creak. Before I forget the house and drop to my knees in these wet leaves and finish what my hand started."
+"Stay," he rasped. "Let the hour run long. Before the stairs creak. Before I forget the house and drop to my knees in these wet leaves and finish what my hand started."
 
 Rain hammered. The boxwood held them. His fingers still shone faintly when he lifted them between their bodies, and [player_name] caught his wrist and drew them to her own mouth, eyes on his, while somewhere inside a step creaked on the stairs.`,
   choices: [

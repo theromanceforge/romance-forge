@@ -73,7 +73,7 @@ He cursed and kissed her hard, coffee-bitter, all teeth, then pulled back as if 
 
 [player_name] slid her palms up his chest and felt his heart hammer. Then down to his belt. She paused there. She moved to his wrists instead and held them loosely, a preview of the hold.
 
-"I'm aching whatever you do," she said. "Decide it with me. Don't use my body as a delay."
+"I'm aching whatever you do," she said. "I'd rather you lived than smashed. Don't use my body as a delay."
 
 Rain hammered the tin. The bulb swung. John's pulse jumped under her fingers. He looked at the padlock, at her mouth, at the Voss line, and the wanting won the argument for one long second. He dragged her wrist down and pressed her palm flat over his zipper. Hard. Hot through denim. She squeezed, and his head dropped back with a sound like something tearing.
 

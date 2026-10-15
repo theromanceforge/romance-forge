@@ -65,7 +65,7 @@ She laughed once, wrecked. Coffee on his breath. Clean sweat. The diner still cl
 
 John's forehead tipped to hers. "Both sound like fucking when you say them. Only one leaves a chest in pieces."
 
-[player_name] slid her hand between them and palmed him through denim. He groaned like a man stabbed sweetly. "I'll keep my hand right here while you decide whether justice needs splinters or hips."
+[player_name] slid her hand between them and palmed him through denim. He groaned like a man stabbed sweetly. "I'll keep my hand right here until you'd rather have hips than splinters."
 
 "Christ." He thrust into her palm once and froze, breathing like a man on a cliff edge. Rain hammered the tin. She stroked him slowly through the cloth while he held the crowbar up like a vow he had not sworn yet. "I need your answer before I invent it alone and resent your silence."
 

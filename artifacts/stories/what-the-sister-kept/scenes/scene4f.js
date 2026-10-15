@@ -32,7 +32,7 @@ She said nothing useful. He parked two blocks from Owen's street—not close eno
 
 [player_name] looked at Owen's distant porch light through wet glass. Renny's absence sat between them heavier than the badge. "I asked you for soft because I want the truth intact," she said carefully. Incomplete. A half-confession beside a whole sin. "That is still true."
 
-"True and complete are different animals." Will's hand found the back of her neck—warm, claiming, not quite gentle—and his thumb stroked once at her hairline as if soothing a skittish witness. "I can run the soft net anyway. I can watch him. I can pretend your stairwell was plumbing." His thumb stilled. "What I want is to ask you outright what you said on that call and watch your face while you decide whether to obstruct a homicide detective who is already half in love with the sound of your lying."
+"True and complete are different animals." Will's hand found the back of her neck—warm, claiming, not quite gentle—and his thumb stroked once at her hairline as if soothing a skittish witness. "I can run the soft net anyway. I can watch him. I can pretend your stairwell was plumbing." His thumb stilled. "What I want is to ask you outright what you said on that call and watch your face while you weigh whether to obstruct a homicide detective who is already half in love with the sound of your lying."
 
 The word love landed like a dare. He did not take it back. Fog horn somewhere low. Nobody spoke for a mile.
 

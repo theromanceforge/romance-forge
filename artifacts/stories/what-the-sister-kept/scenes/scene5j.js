@@ -46,7 +46,7 @@ His mouth hovered an inch from hers. The kept secret pressed her ribs: pier nigh
 
 He released her chin and sat back. The camera sat on the dash like a small black judgment. Outside, fog erased the river line. Inside, Will wanted the confession; she could feel it in how still he'd gone. What rose on [player_name]'s tongue instead was denial, and the deeper dig that came with it.
 
-Will reached for the camera and checked the frames of the burn once more. The screen painted both their faces in evidence-blue. "Forensics can love ash," he said. "I need to know if they should love your name beside it. Morning's coming whether we're ready or not. Decide before I start the car and take us somewhere that isn't a bridge and isn't yet a precinct."`,
+Will reached for the camera and checked the frames of the burn once more. The screen painted both their faces in evidence-blue. "Forensics can love ash," he said. "I need to know if they should love your name beside it. Morning's coming whether we're ready or not. Tell me what you did before I start the car and take us somewhere that isn't a bridge and isn't yet a precinct."`,
   textHot: `The soft net tore with plastic and a lighter. Two nights after the precinct hallway, [player_name] was sitting in Will's passenger seat on the stakeout he'd agreed to, two blocks from Owen's porch, when Owen Vale walked out his side door and fed his phone to fire.
 
 Two blocks. Drizzle. Porch light lying. Will's camera clicking. Heater ticking. Foghorn. Harborwick doing what Harborwick did: remember everything except the official story.

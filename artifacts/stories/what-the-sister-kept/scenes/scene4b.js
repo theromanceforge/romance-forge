@@ -54,7 +54,7 @@ Will picked up his notebook. The cracked spine whispered. "Charm doesn't work on
 
 Patel stepped back into the hall to take a call. The clock hummed. Burnt coffee cooled in the cup [player_name] hadn't touched. Will stood with his notebook closed for once, as if closing it could close what she'd opened by asking for counsel.
 
-"You get the retainer," he said finally, quieter. "You get the drip. You don't get to pretend I'll stop wanting the pier night whole. And I won't stop watching how carefully you decide which pages stay torn."
+"You get the retainer," he said finally, quieter. "You get the drip. You don't get to pretend I'll stop wanting the pier night whole. And I won't stop watching how carefully you keep certain pages torn."
 
 She could still taste the confession she'd nearly made: Owen near the pier, a stranger who didn't belong, seven years of edited quiet. Patel would smooth that into careful statements. Will would hear every careful edit as a fresh wound. [player_name] crossed her ankles under the table. Whatever she gave him next, Will would still be looking at her like a man who collected torn pages with the same terrible patience.`,
   textHot: `The interview room still smelled like burnt coffee and the leftover heat of a confession nearly made when [player_name] said the words that punched the want out of the air—and somehow made it meaner.

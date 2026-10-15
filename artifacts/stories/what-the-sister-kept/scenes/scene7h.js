@@ -30,7 +30,7 @@ The fog thinned and thickened. [player_name] thought of Marta's warehouse geogra
 
 Will bagged a final photo angle. "Remains unidentified. Charm probability twice over, river and bay, and still not a funeral. Owen's costume has hours left. The clerk has a shredder schedule somewhere else. I'll dig wherever this goes. I won't let you trade hope for the comfort of a named tragedy."
 
-"Decide before Ellison's inbox grows teeth," he said. He didn't touch her. The not-touching felt louder than a hand on her waist. "Take Owen's partial confession, or wire him against the clerk."
+"Bank Owen's partial before Ellison's inbox grows teeth," he said. He didn't touch her. The not-touching felt louder than a hand on her waist. "I can see you'd rather wire him against the clerk. I'd rather have his words on paper today."
 
 [player_name] ran the sequence once more in her own mouth, testing it for funeral words and finding none: rain window, smear, bleach miss, cable cut, cigarette brand, silver on exit, Owen's alibi collapsing, Renny's map confirmed as geography and not as a corpse. Someone had cleaned in a hurry. Someone had dropped silver like a missing tooth trying to come home. Vendors began pretending not to see. Will's partial put her in downtown glass with a stepfather's cracked voice. Her wire sent that voice back into the clerk's dark with a mic under the shirt that had taught lullabies.`,
   textHot: `Dawn came up gray over the warehouse east of the old fish auction, and Will sat on an overturned crate just inside the bay door with his notebook on his knee, rebuilding the last hour of a night seven years gone.

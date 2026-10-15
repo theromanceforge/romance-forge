@@ -22,7 +22,7 @@ When the plates were cleared, John took off his apron and came around the counte
 
 "Here's where we are," he said. "Henry signed the statement. The town knows most of it now. The papers are done. What's left is him." He looked at his uncle. "Whether you stay part of this family the way you were. Whether you have a key to this place. Whether you sit at this counter on Sundays."
 
-Henry folded his hands. "I won't beg," he said. "I'll take whatever you decide."
+Henry folded his hands. "I won't beg," he said. "I've done enough asking in this house."
 
 "That's not the same as earning it," Clara said from the booth. She didn't look up.
 
@@ -109,7 +109,7 @@ When the plates were cleared, John took off his apron and came around the counte
 
 "Here's where we are," he said. "Henry signed the statement. The town knows most of it now. The papers are done. What's left is him." He looked at his uncle. "Whether you stay part of this family the way you were. Whether you have a key to this place. Whether you sit at this counter on Sundays."
 
-Henry folded his hands. "I won't beg," he said. "I'll take whatever you decide."
+Henry folded his hands. "I won't beg," he said. "I've done enough asking in this house."
 
 "That's not the same as earning it," Clara said from the booth. She didn't look up.
 

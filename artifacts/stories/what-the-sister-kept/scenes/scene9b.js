@@ -53,7 +53,7 @@ She testified more quietly than full blade would have allowed, and somehow it wa
 
 At the recess they found a stairwell. Rain on concrete. A foghorn inland. Will stood one step below her, so their mouths lined up. "Mercy has teeth," he murmured against her ear.
 
-"Ellison gets cover. Owen gets a shred. You decide whether the sealed page heals or festers. And I decide whether I can take the shaking out of a woman who chose costly forgiveness." His knuckles ghosted her hip, then cupped her ass through the skirt.
+"Ellison gets cover. Owen gets a shred. The sealed page stays sealed a while longer. And I'm going to find out whether I can take the shaking out of a woman who chose costly forgiveness." His knuckles ghosted her hip, then cupped her ass through the skirt.
 
 "Solis took a fall I ordered. I kept the badge. I know sealed pages. I want the soft rebuild. I want to hold the itch with you in bed without pretending the daylight was total. If you go the costly way, I stand in that weather too, with my mouth on you until you stop tasting copper. I'm hard from watching you strip truths for a softer docket, and I'm keeping that out of Ellison's paperwork."
 

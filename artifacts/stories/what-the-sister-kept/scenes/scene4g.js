@@ -48,7 +48,7 @@ She sat in the car while he called the desk: low voice, warehouse canvass langua
 
 "If the man was a badge," [player_name] said, "then the system that failed her might have been standing on the boards with her."
 
-"Then we hunt carefully," Will answered, starting the engine. "Carefully is not the same as kindly. I can be charming at a warehouse door. I can be worse if charm fails. You should know which man you brought to a funnel-cake trailer before you decide whether warehouse or badge number is the next hunger you want to feed."
+"Then we hunt carefully," Will answered, starting the engine. "Carefully is not the same as kindly. I can be charming at a warehouse door. I can be worse if charm fails. You should know which man you brought to a funnel-cake trailer. Me, I'd hit the warehouse while the lead is still warm."
 
 They sat with the engine ticking heat into fogged glass. Will flipped the notebook, underlined warehouse once, badge? once, and tapped the pen against his knee like a countdown. [player_name] watched his mouth, the scar nick, the patience that lived in him like a second badge. Wanting him felt disloyal and necessary in the same breath.
 

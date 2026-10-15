@@ -71,7 +71,7 @@ A freighter horn rolled under the foghorn. The sound vibrated through the rail i
 
 She imagined saying yes to the inch. His mouth crashing into hers, teeth and rain, his thigh pressing hers open against the rail while the foghorn covered the broken sound she'd make into his coat. His hand finally leaving the hover to cup her through wet denim, pressure filthy and precise. The imagining left her dripping, furious, alive. Will's eyes said he could smell the decision forming.
 
-"Last breath before you decide," he whispered, lips nearly at hers. "I want the kiss. I'll give you Cho if you ask. I'll feel it in my cock whatever you say. Fair warning from a man who knows how badly soft voices lie, and how badly you want this one to be true for one reckless minute on a cold rail."
+"Last breath before you answer me," he whispered, lips nearly at hers. "I want the kiss. I'll give you Cho if you ask. I'll feel it in my cock whatever you say. Fair warning from a man who knows how badly soft voices lie, and how badly you want this one to be true for one reckless minute on a cold rail."
 
 Wet wood, cold rail, shameless ache. His mouth on one side, the slow drip of the ME's patience on the other, and the rain made no promises at all.`,
   choices: [

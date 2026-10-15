@@ -70,7 +70,7 @@ His thumb stroked once over the back of her hand on his chest, small and devasta
 
 His pulse beat under her palm. Hers answered. On the counter somewhere, Henry's letter and the circled pages waited like teeth under a cloth.
 
-"Decide before Henry invents dawn," John said, his voice wrecked with restraint. "Before I stop being able to tell preference from fear. Before I put my mouth on yours and settle it for both of us by accident."
+"Come upstairs before Henry invents dawn," John said, his voice wrecked with restraint. "I know you want the winter told first, line by line. I'm asking anyway, before I put my mouth on yours and settle it for both of us by accident."
 
 The kiss hung between them, held off. The back stairs were ten steps away in the dark. The fluorescent lights hummed a hymn older than their fight, and [player_name] kept her hand on his heart while it decided for her which way she was leaning.`,
   textHot: `The diner was empty except for the two of them. The kiss was still wet on [player_name]'s mouth, and she was shaking. Henry's letter lay open on the counter, his cramped hand facing up. John read the first line, I thought you should know, and no further. She crossed the diner and turned the lock.
@@ -113,7 +113,7 @@ Rain sheeted. Upstairs, the empty bed waited. On the counter, Henry's letter wai
 
 "You could make me come right here," she said, blunt. "One more minute of your hand. You know it."
 
-"I know it." His smile was all teeth and restraint. "I'm not going to. You decide while you're still aching. And wherever you land, I'll make sure the ache was worth it."
+"I know it." His smile was all teeth and restraint. "I'm not going to. I'll just keep asking for upstairs while you're still aching. And wherever you land, I'll make sure the ache was worth it."
 
 She cursed softly and pressed her forehead to his collarbone. Coffee, soap, rain, and the frank animal smell of a man who had stayed hard through a moral conversation.
 
@@ -127,7 +127,7 @@ The faucet dripped in the dish pit. Her nipples ached against lace where he had 
 
 He stepped back half a pace, then closed it again, as if his body refused the gap. She watched him adjust himself through his jeans with a blunt honesty that made her mouth water. No elegant speeches. Just a man in a closed diner asking her to schedule truth against fucking like both were shifts on a ticket wheel.
 
-"If you need answers, I'll jerk off in the dish pit like a desperate man to survive your voice," he said. "God knows I'd rather you needed heat. Decide before Henry invents dawn. Before I lose the difference and take you on this laminate while the CLOSED sign watches."
+"If you need answers, I'll jerk off in the dish pit like a desperate man to survive your voice," he said. "God knows I'd rather you needed heat. Let me take you upstairs before Henry invents dawn, before I lose the difference and take you on this laminate while the CLOSED sign watches."
 
 She slid onto the stool, then off it again, the mats damp underfoot. She stepped back inside the cage of his arms and set both hands on his belt. Not opening it. Only owning the option.
 

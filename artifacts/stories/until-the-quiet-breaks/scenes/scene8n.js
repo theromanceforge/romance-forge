@@ -32,7 +32,7 @@ Outside, traffic hissed along the street far below. Wet boxwood scraped harder. 
 
 She turned the envelope so John could see his own name in Henry's script. The ink had bled slightly where rain had once reached the desk—old weather, old hesitation. "Henry wrote to you and then chose silence again," she said. "That choice cost you years of a story that never fit. Reading it now costs whatever the page contains. Handing it to you costs me the fantasy that I can control the landing. I am done with fantasies that smell like lemon oil."
 
-John's hand finally rose. Not snatching. He offered his palm beside hers, close enough that heat crossed between them without claiming. "I've told you what I want," he murmured. "Raw, in your voice. If you hand it over instead, you live with whatever I do with the seal. Decide while the lamp is still on us, not after we've both gone to bed pretending to sleep."
+John's hand finally rose. Not snatching. He offered his palm beside hers, close enough that heat crossed between them without claiming. "I've told you what I want," he murmured. "Raw, in your voice. If you hand it over instead, you live with whatever I do with the seal. Read it to me while the lamp is still on us, not after we've both gone to bed pretending to sleep."
 
 Clara's charcoal-dark gaze did not blink. [player_name] refused to blink back. Fragile hope might still be waiting in a diner with a blue door that stuck. The platform hiss might still be waiting to test a vow. But first this page. First the cost.
 

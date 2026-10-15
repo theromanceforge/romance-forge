@@ -38,7 +38,7 @@ Will's flinch was small and old and then gone. "We're not cowboying. We're choos
 
 "It matters more than a press line," Will said. "Nothing we say puts the red light back. The point of no return already walked out of Records in someone else's pocket. I just don't want the clerk walking out behind it."
 
-Ellison came down one step, then another, until the three of them shared the same damp air. "Decide before the tip-sheet hits at noon. Akers digs no matter what. I manage the fallout. Your sister's night doesn't get to be half-told gossip."
+Ellison came down one step, then another, until the three of them shared the same damp air. "Give me Renny alone before the tip-sheet hits at noon. Akers digs no matter what. I manage the fallout. Your sister's night doesn't get to be half-told gossip."
 
 A vendor truck idled beyond the lot fence, diesel coughing like a nervous witness. [player_name] remembered Marta's half-heard warehouse geography, Renny's teenage Xs, Owen's late nights that never matched his bleach-clean story. Holding Renny as the only name wasn't smallness. It was refusing to let Harborwick turn one missing girl into a content farm. Endgaming the warehouse wasn't abandonment. It was using the leak's noise as a door while a clerk still had paper to burn.
 
@@ -115,7 +115,7 @@ He kissed her hard, once. All the anger went out of him and into her mouth, and 
 
 Then he eased away an inch, breathing wrong.
 
-"Later," he said. "Somewhere with a lock. Whatever you decide."
+"Later," he said. "Somewhere with a lock, once this is settled."
 
 "Promise me."
 

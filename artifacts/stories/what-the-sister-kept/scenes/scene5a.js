@@ -30,7 +30,7 @@ She thought of Will's knee under the interview table, accidental, devastating. A
 
 "Full cooperation is me putting Owen at the pier," [player_name] said. The words tasted like cutting a rope and finding it was also a noose. "Admitting I saw him with someone who shouldn't have been there. Admitting I lied by omission, because I was eighteen and scared and he made Renny's trouble sound like the kind you hide if you love her. Drugs, debt. The soft crimes families bury so the hard ones never get a hearing."
 
-Ellison's tablet woke under her palm, screen casting a cold light up her face. "Then say it on record. Tonight. Before Cho's next drip. Before Owen hears the charm rumor and burns whatever still links him to that festival. Before you decide again that protection is the same as love."
+Ellison's tablet woke under her palm, screen casting a cold light up her face. "Then say it on record. Tonight. Before Cho's next drip. Before Owen hears the charm rumor and burns whatever still links him to that festival. Before you tell yourself again that protection is the same as love."
 
 Will stepped half a pace closer to [player_name]. Not touching, not quite professional distance anymore. "Or," he said softly, velvet returning because Ellison was watching the door more than his mouth, "you lean into me on this. You give the truth to the case through me. We open whatever Renny left locked, any box or letter or scrap she trusted you with that you're still sitting on. We do it controlled. We don't let Ellison's clock turn your confession into a press release. I'll walk you through the ugly. I've walked uglier."
 

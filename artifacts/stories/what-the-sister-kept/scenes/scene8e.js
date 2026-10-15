@@ -32,7 +32,7 @@ Will stepped half a pace nearer. Not touching. Close enough that his sleeplessne
 
 Ellison slid a second tablet closer: draft subpoenas, clerk desk codes from Owen's statement, a mid-level title that turned [player_name]'s stomach without becoming a press release yet.
 
-"Decide how wide the daylight runs. A jury will want a body, and I can live with that. Akers wants a warehouse and a holding cell until a living man says who quieted whom. He can carry whatever you hand him. He's lived with worse." She glanced at Will's ribs and didn't linger.
+"Put it in front of a jury. They'll want a body, and I can live with that. Akers wants a warehouse and a holding cell until a living man says who quieted whom. He can carry whatever you hand him." She glanced at Will's ribs and didn't linger.
 
 Marta the vendor's warehouse geography was on the whiteboard now in Will's spare handwriting: red door, cold-storage row, generator carcass, the bay where Renny had pointed. Owen's statement had given desk codes and a first name that sounded municipal and small, until you remembered what small hands could move when crates needed quiet teenagers.
 

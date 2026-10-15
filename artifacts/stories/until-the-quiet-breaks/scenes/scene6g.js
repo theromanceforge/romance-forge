@@ -89,7 +89,7 @@ John let out a breath behind her. His hand pressed once, flat, between her shoul
 
 The fire popped.
 
-Clara tapped her pencil on the sketchbook cover. "He's going to break," she said to [player_name]. "Decide what you put in his hands."
+Clara tapped her pencil on the sketchbook cover. "He's going to break," she said to [player_name]. "Don't hand him absolution just because he cried first."
 
 Henry's voice scraped. "I was trying to protect—"
 
@@ -119,7 +119,7 @@ Henry looked at it a long time. His eyes shone.
 
 The rain kept on outside. Wet boxwood dripped from the eaves. Somewhere in the kitchen a tap was running slowly, the way it always had, because nobody had fixed the washer in years.
 
-"You'll get one word from me," [player_name] told Henry. "Forgiveness asked, or restitution demanded. After that, you get whatever daylight we decide on. You don't get to read anything about how I feel for John as proof I've already pardoned you."
+"You'll get one word from me," [player_name] told Henry. "I'm not telling you in advance what it is. After that, you get whatever daylight we decide on. You don't get to read anything about how I feel for John as proof I've already pardoned you."
 
 Henry nodded slowly. He didn't argue.
 

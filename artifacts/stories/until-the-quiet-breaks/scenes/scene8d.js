@@ -46,7 +46,7 @@ John's eyes tracked the rain off the awning. "Agreed. So us first comes with a c
 
 Coffee steam drifted past. [player_name] tasted copper. She had said yes for fear once. Now she was learning to negotiate for breath.
 
-John shifted so the shared coat covered more of her from the sideways rain. A practical tenderness that didn't soften anything he'd said. "Whatever you decide, we tell Clara before noon tomorrow," he said. "No more sending her upstairs. That's nonnegotiable on my side. The rest is yours to aim."
+John shifted so the shared coat covered more of her from the sideways rain. A practical tenderness that didn't soften anything he'd said. "However this lands, we tell Clara before noon tomorrow," he said. "No more sending her upstairs. That's nonnegotiable on my side. The rest is yours to aim."
 
 [player_name] nodded, rain cold on her cheek, her pulse loud under his thumb. Willow's woodsmoke. Market Street coffee. The years, the wound, the wanting. All of it under one overhang.
 

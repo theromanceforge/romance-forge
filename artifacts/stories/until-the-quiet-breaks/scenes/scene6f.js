@@ -109,7 +109,7 @@ His cock nudged her bare stomach, still hard, still waiting. He didn't let her p
 
 John groaned and rolled his hips until he notched against her entrance, and held there. Not pushing in. Not retreating.
 
-"Feel that?" he said. "That's me not stealing it from you. I still want witnesses. Decide before I forget restraint and carry you up the stairs for both of us."
+"Feel that?" he said. "That's me not stealing it from you. I still want witnesses. Let me say it in front of the town before I forget restraint and carry you up the stairs for both of us."
 
 Rain needled the glass. His forehead dropped to hers. She could have tipped her hips and ended the negotiation. The knowledge sat bright and dangerous. Instead she held still and let it hurt on purpose.
 

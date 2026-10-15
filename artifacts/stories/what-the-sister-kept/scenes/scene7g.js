@@ -34,7 +34,7 @@ A radio crackled on Will's hip: Ellison's channel, clipped, asking for status. W
 
 Footsteps, distant, then nearer. Not yet a face. Will angled the light off, then on, signaling. His body blocked [player_name]'s without drama.
 
-"Decide before the footsteps decide for us," Will whispered. "I'll dig wherever you point me. I won't let you bury hope under a frost-latch, or turn dread into certainty because a ledger rhymed with a pier night."
+"Let's take the clerk before those footsteps reach the door," Will whispered. "I'll dig wherever you point me. I won't let you bury hope under a frost-latch, or turn dread into certainty because a ledger rhymed with a pier night."
 
 Ellison would call this authorized if the paperwork held and cowboy if a family witness caught a ricochet. Owen's lawyers would call it contamination theater. Cho would call the blood-rust a chain-of-custody question with a sister too close to the smear. The silver display tray winked under the dust. [player_name] didn't touch it. Will bagged it.
 

@@ -75,7 +75,7 @@ John groaned as if she had hurt him usefully. He dragged her to the front booth 
 
 The walk home alone. Forced belief. Measuring women against a ghost. Henry's request in the front room. Loving and leaving as one motion. The letter's blade. Each sentence ended with a kiss stolen between clauses. Each kiss ended with his hand higher on her thigh. Each inch made the next sentence shakier.
 
-"I can survive tomorrow if tonight stays ours," he murmured, his thumb rubbing the inseam where the denim was already warm from her. "A vow, or a plan that kills the cover. I want both. The night only fits one first. And while you decide, I'm going to put my fingers where your pulse is loudest."
+"I can survive tomorrow if tonight stays ours," he murmured, his thumb rubbing the inseam where the denim was already warm from her. "You want the vow first. I keep reaching for the plan, because plans are how I stay standing. And while you talk me out of it, I'm going to put my fingers where your pulse is loudest."
 
 He popped her button. Zipper. His hand slid into her jeans over her underwear and found her soaked.
 
@@ -95,7 +95,7 @@ He eased out only long enough to shove her jeans farther down one thigh, then pu
 
 "Upstairs," she gasped. "After. I want you to fuck me through the decision, not instead of it."
 
-"After you decide," John agreed, and curled his fingers until she saw white. "I'll take the plan if that's what you say: we name who burns the cover and how, and I fuck it into your memory so you can't board a train and call logistics lonely again." His voice broke lower. "But God, I want to say I love you before logistics and take you on that sentence."
+"After you've talked me down," John agreed, and curled his fingers until she saw white. "My way, we name who burns the cover and how, and I fuck it into your memory so you can't board a train and call logistics lonely again." His voice broke lower. "But God, I want to say I love you before logistics and take you on that sentence."
 
 His thumb worked her clit in filthy counterpoint. "Both get my cock. Only one goes first. Say it while you can still talk."
 
@@ -109,7 +109,7 @@ He pulled his fingers free, glistening, and painted her lower lip once, an obsce
 
 "That's what locking him out bought," John said. "Not safety. Honesty wet enough to drown manners."
 
-He freed his cock from his jeans, thick and flushed, and set her bare palm on him. "Stroke me while you decide. Feel what the rebuilt night did to me. What your spill and your lock and your mouth saying scraps did. Then tell me which, before I come in your hand and forget what justice was for."
+He freed his cock from his jeans, thick and flushed, and set her bare palm on him. "Stroke me while you make your case. Feel what the rebuilt night did to me. What your spill and your lock and your mouth saying scraps did. Then say it, before I come in your hand and forget what justice was for."
 
 She stroked him slowly, thumb sweeping the head, watching his jaw go tight. She ached empty around the ghost of his fingers. She wanted him inside her. The flat upstairs, the narrow bed, the freight-yard window fogging while he fucked her through whatever sentence she chose. Not the reverse. Not again.
 

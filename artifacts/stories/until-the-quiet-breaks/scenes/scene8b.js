@@ -16,7 +16,7 @@ When Henry stopped, the pad looked ordinary—grocery grief in blue ink. He slid
 
 "He wrote it," John said to [player_name], his voice low. "That's a knife without a battery. Notarize it and Henry's hand becomes a public instrument. That's what I want. A file, a stamp, a clerk who remembers faces. Mae will smell it by morning even if nobody mails a copy, and I don't care."
 
-"I know what you're thinking. Burn it after I read it, I keep the truth, the receipt disappears, Market Street gets nothing to chew. It's a kind thought. It's also exactly how Henry would have done it." He held her eyes. "Decide while the ink is still drying and he can still hear the cost of his own handwriting."
+"I know what you're thinking. Burn it after I read it, I keep the truth, the receipt disappears, Market Street gets nothing to chew. It's a kind thought. It's also exactly how Henry would have done it." He held her eyes. "Let's get it stamped at the county office before Henry starts revising it in his head."
 
 [player_name] picked up the pad. Woodsmoke in wool. Rain on slate. Ink sharp as coins. She was afraid of turning a family's wound into a county record, and just as afraid of destroying the only receipt that might protect John later. The county office was an hour's wet drive. The diner sink was waiting.
 
@@ -40,7 +40,7 @@ Henry started to speak. John shook his head once. [player_name] held the pad aga
 
 "Whatever happens to it," she said, "Henry doesn't get to hold the pen or the match again. He stays here with the empty mug and the woodsmoke."
 
-"Say it," John said. His eyes were the color of rain on diner glass. He still wanted her, and he refused to apologize for it, or to let it soften what he'd asked for. "I'll walk into whatever you decide. I won't throw it back at you later."
+"Say it," John said. His eyes were the color of rain on diner glass. He still wanted her, and he refused to apologize for it, or to let it soften what he'd asked for. "I've said I want it notarized. If you say burn, I'll still walk in beside you, and I won't throw it back at you later."
 
 Clara came into the kitchen and set her charcoal-stained hands on the table edge without touching the pad. "I circled Voss in the margins before anyone would say his name aloud," she said. "I'm not waiting upstairs for a report this time. I'm done being the girl who finds cracks and then gets sent away."
 
@@ -48,7 +48,7 @@ Clara came into the kitchen and set her charcoal-stained hands on the table edge
 
 "Mae will smell it regardless," [player_name] said. "Henry wrote winter plain. John read it. Clara claims witness. What's left is what happens to this pad, and I'm the one holding it."
 
-John's thumb stroked once at her pulse. "Decide while the ink can still smear. Smeared truth is still truer than silence."
+John's thumb stroked once at her pulse. "Get it to the clerk while the ink can still smear. Smeared truth is still truer than silence."
 
 [player_name] breathed in boxwood and woodsmoke and held it. The pad waited under her coat. The kitchen light held steady.`,
   textHot: `The match tin was still in [player_name]'s hand when John turned her around against the diner's steel prep counter. The pilot light hissed orange behind him. The napkin with the creditor's number on it was folded in her back pocket, and she could feel it there, a small hard square against the steel.

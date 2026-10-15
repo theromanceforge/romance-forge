@@ -54,7 +54,7 @@ Henry's hand tightened on the doorframe. "I did what I did to keep this family s
 
 Woodsmoke curled. Rain found a harder rhythm on the slate roof. Wanting John had never waited politely, and it didn't now. It had simply followed them here, to a porch and a creditor's number and an old man in a cardigan running out of silence.
 
-"If he confesses in front of you," she said to John, louder, for Henry to hear, "you stay. You hear the ugly line in his mouth. You don't leave me alone with his weather. If he confesses to me alone, you trust me to bring it back without kindness, and afterward you decide whether trusting me is still something you can afford."
+"If he confesses in front of you," she said to John, louder, for Henry to hear, "you stay. You hear the ugly line in his mouth. You don't leave me alone with his weather. If he confesses to me alone, you trust me to bring it back without kindness, and afterward you tell me to my face whether you still trust me."
 
 John's laugh cracked once. "Afford. As if love were a ledger. Fitting, given Voss."
 
@@ -81,7 +81,7 @@ Whatever Henry had said tonight, and wherever he had said it, it had been the sm
 
 "We wake him," she said, her voice rough. "With the number. No kindness."
 
-"I want to be in there, and I won't be polite," John said. "You want to go in alone and pour it into me afterward with your mouth so nothing gets softened. I know. Then I stand in the boxwood, hard and furious, counting minutes. Decide knowing my cock's still in this conversation, because you left me aching to chase paper."
+"I want to be in there, and I won't be polite," John said. "You want to go in alone and pour it into me afterward with your mouth so nothing gets softened. I know. Then I stand in the boxwood, hard and furious, counting minutes. Take me in with you. My cock's still in this conversation, because you left me aching to chase paper."
 
 "Jesus, John."
 
@@ -113,7 +113,7 @@ Rain sheeted off the eaves. The mantel clock ticked inside. Henry's hand whitene
 
 "Fuck," John breathed against her temple, approving and wrecked. "Yes."
 
-Henry's eyes shone. "I'll speak. Decide who listens first. Please."
+Henry's eyes shone. "I'll speak. I'd rather John heard it from my mouth than yours. Please."
 
 The please tried to soften everything. [player_name] didn't let it. She turned in John's grip enough to feel his cock brush her hip through wet jeans, proof and threat and promise, and kept her eyes on Henry.
 

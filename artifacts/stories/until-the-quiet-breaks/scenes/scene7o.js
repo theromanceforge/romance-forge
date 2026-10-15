@@ -46,7 +46,7 @@ She tipped her chin. "I'd rather you promise honesty. I'll hold you to it when f
 
 She stopped at the mantel and touched the clock glass. Cool. Slightly dusty. "Swearing I won't abandon you puts family over my talent for flight," she said. "That's what I want to give you. Honesty puts truth over comfort, I know. Even the comfort of promising I'll always be on Willow Lane when you wake."
 
-Clara rose, the sketchbook hugged to her chest like a second ribcage. "He's going to smell like coffee and heartbreak. He's going to look at you like you're the only thing in the room, and at me like I'm evidence. I can survive that. I need to know whether you're promising to stay in the room, or promising not to decorate it with soft lies while you decide."
+Clara rose, the sketchbook hugged to her chest like a second ribcage. "He's going to smell like coffee and heartbreak. He's going to look at you like you're the only thing in the room, and at me like I'm evidence. I can survive that. I need to know whether you're promising to stay in the room, or just promising not to decorate it with soft lies."
 
 The question was not polite. Good. Polite had drowned Shaws before. [player_name] heard truck tires in her imagination that were not yet real. She heard the blue door stick in memory. Her pulse kept its own count. Any answer that didn't hurt was just a delay.
 

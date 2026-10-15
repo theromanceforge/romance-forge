@@ -107,7 +107,7 @@ The fire popped. A page under the paperweight lifted like a held breath. The cra
 
 John leaned down. His mouth brushed the hinge of her jaw. Not quite a kiss. Heat and stubble and the promise of teeth. She shivered hard enough that the chair creaked.
 
-"You do this part," he murmured, only for her. "I already used my loud. I'll stand here and make sure he watches your mouth while you decide."
+"You do this part," he murmured, only for her. "I already used my loud. I'll stand here and make sure he watches your mouth the whole time you talk."
 
 His hand settled on her shoulder. "Whatever you say first, I'm taking you out of this room after. Not as a reward. As a fact. I'm done pretending truth cancels this."
 

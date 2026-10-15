@@ -38,7 +38,7 @@ Ellison's heels clicked past the anteroom door, a warning without entering. Down
 
 "When this lands," Will murmured, "decide before Ellison writes the headline for you. I want us to close it in daylight together. Renny's fate spoken as honestly as Cho finally allows, Owen under the weight of what he did, and you and me still standing in the same room after." He watched her face. "You're thinking about cutting the family clean. Burying Owen in justice so deep the porch-light calm never gets a second draft. I can see it. I'd hate what it costs you, bleeding where a last name used to live."
 
-"Whatever you decide, I walk it with you," he said. "I stay."
+"Wherever this lands, I walk it with you," he said. "I stay."
 
 [player_name] stared at the anteroom's ugly clock, at Will's cracked knuckles, at the memory of a festival pier that had eaten a sister and a charm upstairs that was still only like. Hope still had a pulse. Dread still had teeth. Testifying in full had put Owen under oath with the journal as spine. The verdict weather was coming. Will's daylight would walk Renny's certainty into a shared life that might still refuse to christen bone until science spoke, and might still ask her to hold his Solis ash without making it her job to absolve him. The cut pulled at her harder: family severed at the root, Owen's name finished as justice rather than forgiveness, and a love that had to survive the emptiness where porch lights used to mean safety.
 

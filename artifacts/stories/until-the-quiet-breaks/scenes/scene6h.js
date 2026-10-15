@@ -36,7 +36,7 @@ John's hand slid from her elbow to her wrist, his thumb finding the place where 
 
 "If I walk in there," she said, "I'm not performing penance for Mae. I'm refusing to let Henry be the only audience for a truth that damaged a whole town's memory of what that winter cost. She looked at him. "You want a family fracture instead of civic theater. I need you to want it for reasons that aren't fear of cold eggs."
 
-"I want whatever keeps you from leaving again with a prettier lie in your suitcase," John said, rough enough that her ribs answered. "I've said where I lean. I won't love you less for leaning the other way. I only ask that you decide while I can still feel your pulse under my thumb. Not later, in the shower, where I'd rewrite it into romance."
+"I want whatever keeps you from leaving again with a prettier lie in your suitcase," John said, rough enough that her ribs answered. "I've said where I lean. I won't love you less for leaning the other way. I only ask you to say it while I can still feel your pulse under my thumb. Not later, in the shower, where I'd rewrite it into romance."
 
 Outside the awning, a delivery truck hissed toward the freight yard. Mae's silhouette paused at the glass as if she had felt eyes on the lettering. John's thumb stroked once at [player_name]'s pulse. Henry's name sat half-spoken in her mouth, a syllable she could still swallow or carry across the street into Mae's waiting stamps.
 

@@ -18,7 +18,7 @@ The mantel clock ticked. Clara's charcoal sketches waited upstairs in the margin
 
 John crossed the room in three steps that smelled of coffee and clean sweat under the woodsmoke. He did not touch [player_name]. He stood close enough that her coat brushed his. "You recorded him," he said quietly. "That's a knife with a battery."
 
-"Give it to me and Clara. We become the keepers. Family first, town later." He watched her face. "You want to hold it and make him speak live, people in a room over a file that can outlive all of us. I see that. I still want the copy. I only ask that you decide while Henry can still hear the cost of his own voice."
+"Give it to me and Clara. We become the keepers. Family first, town later." He watched her face. "You want to hold it and make him speak live, people in a room over a file that can outlive all of us. I see that. I still want the copy. Give it to us while Henry can still hear the cost of his own voice."
 
 [player_name] watched the phone's timer climb. Wet boxwood through the sash. Woodsmoke in wool. The glass weight cold under her fingertips. Fury and tenderness braided together, along with the fear of becoming the woman who weaponized a confession she had forced into being.
 

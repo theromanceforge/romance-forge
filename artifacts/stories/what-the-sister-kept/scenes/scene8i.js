@@ -54,7 +54,7 @@ She looked at Will until he looked back. "I'll stand beside you at Hale's door i
 
 Will's pen stopped against his notebook. Respect moved through his face like weather changing. "That's the only question worth asking in this alcove." He leaned in and then didn't, his mouth doing something unhappy.
 
-"I still say tonight," he said. "Hale's name is breathing. Decide before the fog does."`,
+"I still say tonight," he said. "Hale's name is breathing. Let's spring the wire before the fog rolls in."`,
   textHot: `The wire pack sat against [player_name]'s sternum like a second heartbeat. Tape pulled at her skin every time she breathed. Under it, her pulse ran fast and low.
 
 Visitation smelled like bleach and dryer sheets. Rain freckled the slit of window. Owen Vale sat behind the glass with steel on his wrists and a smile that had already started to crack.

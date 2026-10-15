@@ -40,7 +40,7 @@ Someone had shredded in a hurry, though. Someone had smoked the wrong brand besi
 
 Minutes left before the bay filled with other badges and other hungers for clearance photographs. [player_name] flexed cold fingers in Will's spare glove and felt seven years press upward. Surveillance, raw admissions and warehouse breaches had all poured into this catch. Endgame wasn't emptying every pocket. It was standing over a cuffed municipal pulse and deciding.
 
-"Decide before the perimeter decides for us," Will whispered. "Hold the clerk until his mouth earns a name, or watch the slip and let me hunt while you keep hope intact. I won't let you bury hope under a cuff, or turn dread into certainty because a routing stamp rhymed with a pier night." The warehouse hummed its low animal note. Chain-link rattled.
+"Let the clerk walk," Will whispered. "Let me hunt him past the slip while you keep hope intact. I know you want him cuffed here and talking. I don't trust a cornered man to tell the truth about a pier night." The warehouse hummed its low animal note. Chain-link rattled.
 
 Ellison would call this authorized if the paperwork held, and cowboy if a family witness stood too close to a ricochet. Owen's lawyers would call it contamination theater. Cho would call the blood-rust a chain-of-custody question with a sister too near the smear. The silver display tray missing teeth still winked under dust like a cousin of Renny's bracelet gap. [player_name] didn't touch it.
 

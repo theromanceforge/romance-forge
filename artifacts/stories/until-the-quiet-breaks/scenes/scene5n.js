@@ -79,7 +79,7 @@ At five the sky bruised toward dawn. The answer arrived in her body before it ar
 
 The sensible part of her said go back with the sketches. Walk in shoulder to shoulder with proof, the papers between them like a chaperone so she wouldn't drop to her knees the second his eyes found her mouth.
 
-Her body wanted to go back alone. No buffer. Her body and her confession together, the rest of the winter spoken while his cock was in her hand or her mouth or buried where she was already sore from wanting. It might look like distraction. It might be the only honest sentence left: I lied to save you, and I still want you to fuck me while you decide whether that's forgivable.
+Her body wanted to go back alone. No buffer. Her body and her confession together, the rest of the winter spoken while his cock was in her hand or her mouth or buried where she was already sore from wanting. It might look like distraction. It might be the only honest sentence left: I lied to save you, and I still want you to fuck me while you work out whether that's forgivable.
 
 She dressed in yesterday's damp clothes, underwear kicked into a corner. Her shirt clung to her back. Bra lace scraped nipples still sensitive from how hard they had peaked under his thumb. Henry's letter sat in her coat pocket like a third pulse. She stepped into the alley rain tasting copper and shameless resolve.
 

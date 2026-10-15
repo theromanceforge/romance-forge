@@ -42,7 +42,7 @@ Clara stepped one pace into the rain without leaving the porch boards. "Uncle wi
 
 [player_name] squeezed John's scraped hand. "Then we stop giving Henry first rights to the vocabulary. Inside, we name it all. Crowbar, lock, the near-smash, living, papers, debt, ice, whiskey, Voss. No lemon oil. At the station, if we end up there, we name breath, hiss, undecided. Not abandoning. No forever speech. No ambition perfume."
 
-John nodded, rain running off his jaw. "Useful broken is the only kind of Shaw I want left in this yard. Decide before the oil rainbows dry into something that looks like a cover."
+John nodded, rain running off his jaw. "Useful broken is the only kind of Shaw I want left in this yard. Come back in with me before the oil rainbows dry into something that looks like a cover."
 
 His forehead touched hers. Water ran between them. "I rebuilt a diner around a wound," he whispered. "I can rebuild what this shed means without pretending the lock was never forced. I'd still rather stand on a platform with you first and not demand you marry the town tonight. What I can't do is watch the wreckage become another Shaw silence because we were too polite to decide."
 

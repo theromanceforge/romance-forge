@@ -32,7 +32,7 @@ Will's laugh was low, the sound of a man who had learned ashes the expensive way
 
 "I won't," she said.
 
-Will finally glanced at her. Then, finally, he smiled. "Good. Because if soft breaks, if he burns a phone, if he runs, I'll know my unit got spotted or someone sang. I'm allergic to singing that isn't on the record." His hand found the gear shift, then her knee above it: warm, claiming, a detective's punctuation. "You sit with me. You watch. And if your body starts asking for something that isn't surveillance, you tell me with words, not with a pulse I have to decode like a leak."
+Will finally glanced at her, and then he smiled. "Good. Because if soft breaks, if he burns a phone, if he runs, I'll know my unit got spotted or someone sang. I'm allergic to singing that isn't on the record." His hand found the gear shift, then her knee above it: warm, claiming, a detective's punctuation. "You sit with me. You watch. And if your body starts asking for something that isn't surveillance, you tell me with words, not with a pulse I have to decode like a leak."
 
 Heat climbed her cheeks. She didn't move his hand. She didn't invite it higher.
 
