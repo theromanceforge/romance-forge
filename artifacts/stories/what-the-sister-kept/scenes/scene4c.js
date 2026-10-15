@@ -18,27 +18,27 @@ She wanted to step into his coat and shove him at the same time. His charm wasn'
 
 He stepped closer. Rain beaded on his lashes. "I am not asking you to declare the remains hers. Cho will do that or she won't. I am asking what you saw when the lights were still up and Renny was still a person with a pulse you could argue with."
 
-[player_name]'s breath smoked. The almost-confession rose: Owen near the pier with someone who shouldn't have been there; the friends story swallowed; the statement scrubbed. She'd nearly given it under fluorescents. Here, with salt and rust and foghorn punctuation, it felt heavier and more possible.
+[player_name]'s breath smoked. The confession she'd nearly given rose: Owen near the pier with someone who shouldn't have been there; the friends story swallowed; the statement scrubbed. She'd nearly given it under fluorescents. Here, with salt and rust and foghorn punctuation, it felt heavier and more possible.
 
 Will's hand rose as if to brush rain from her cheek and stopped short of her skin, hovering in the charged inch where want and procedure fought. The wound showed in how carefully he didn't take what the hour offered. "Ellison thinks bringing you here is me chasing a feeling. She's half right. Feelings got people hurt on a raid that still wakes me up. I'm trying not to be that man tonight. Help me."
 
-The rain thickened. His mouth was close enough that [player_name] tasted coffee and rain and the metallic edge of almost. The crime-scene tape lived only in memory, but the line between them was real: witness and detective, a kiss that would finish nothing and start too much.
+The rain thickened. His mouth was close enough that [player_name] tasted coffee and rain and the metallic edge of the inch between them. The crime-scene tape lived only in memory, but the line between them was real: witness and detective, a kiss that would finish nothing and start too much.
 
-A phone buzzed in Will's coat. Once. Twice. He ignored it. His forehead nearly tipped to hers. "Tell me to stop," he murmured. "Or don't."
+A phone buzzed in Will's coat. Once. Twice. He ignored it. His forehead nearly tipped to hers. "Tell me to stop," he murmured. "I'm hoping you won't."
 
 The buzz became insistent. He swore softly, the charm cracking into something rawer, and dragged the phone out. Dr. Lila Cho's name lit the wet screen. ME. Timing. The kind of call that could break an alibi.
 
-Will held the phone between them like a third rail. Rain ran off the evidence stake. [player_name]'s pulse hammered in her throat and her mouth, where his almost-kiss still hovered. She could finish what the rain had started, past every tape the case had ever hung. Or she could take Cho's call and chase the timing that might crack Owen.
+Will held the phone between them like a third rail. Rain ran off the evidence stake. [player_name]'s pulse hammered in her neck and her mouth, where the kiss still hovered unclaimed. She wanted to finish what the rain had started, past every tape the case had ever hung. The phone in his hand wanted her to take Cho's call and chase the timing that might crack Owen.
 
-"If I kiss you," he said, still ignoring Cho's vibrating name, "Ellison gets another reason to call this personal. If I don't, I still want to. That's the problem with me. I want things that leave marks." His free hand flexed near his ribs again, involuntary. [player_name] understood then that his charm wasn't confidence alone. It was scar tissue performing as invitation.
+"Kissing you hands Ellison another reason to call this personal," he said, still ignoring Cho's vibrating name. "Not kissing you doesn't stop me wanting to. That's the problem with me. I want things that leave marks." His free hand flexed near his ribs again, involuntary. [player_name] understood then that his charm wasn't confidence alone. It was scar tissue performing as invitation.
 
 A gull screamed over the channel and vanished into fog. [player_name] thought of the bracelet Renny had worn every day that last year, charms for birthdays, for a bad joke, for the pier festival itself, and the empty link that had bothered her even before the vanishing, a gap like a missing tooth in a smile everyone pretended was whole. Cho knew metallurgy and probability and the difference between consistent with and is. Will was asking her to stand inside probability and still tell a human truth.
 
-"Owen wasn't across town," she almost said. She bit it back, because Cho's phone was still vibrating, and because saying it here, with Will's mouth an inch away, would braid confession to desire so tight she might never unknot them. He watched the struggle on her face with the patience of a man who'd paid for certainty once.
+"Owen wasn't across town," she nearly said. She bit it back, because Cho's phone was still vibrating, and because saying it here, with Will's mouth an inch away, would braid confession to desire so tight she might never unknot them. He watched the struggle on her face with the patience of a man who'd paid for certainty once.
 
 "You don't have to love me to trust me," Will said, low. Rain freckled his scar. "You don't even have to like what I am. I'm a badge with a past and a smile that makes captains nervous. I'm also the only person in Harborwick currently refusing to print a name on unidentified bone for a headline. That has to count for something while you decide whether my mouth is a threat or a door."
 
-The phone's glow painted both their throats blue. [player_name] felt Harborwick's damp breath on her neck and saw two futures wearing the same soaked coat. In one, she finished the kiss and let the case wait one reckless minute. In the other, she answered science and let Owen's timeline take the hit while her lips stayed cold. Will didn't pocket the phone. He held it like evidence and like temptation, waiting for her mouth to choose.`,
+The phone's glow painted both their faces blue. [player_name] felt Harborwick's damp breath on her neck. Every reckless part of her leaned into the inch between them and one minute where the case could wait. The part of her that had kept the pier night for seven years leaned toward the phone, toward science and Owen's timeline, lips cold. Will didn't pocket the phone. He held it like evidence and like temptation, waiting for her mouth to decide.`,
   textHot: `[player_name] didn't step back.
 
 That was all it took. She stood at the cold rail with the rain coming down and didn't move away from the inch Will had left her, and he felt her not moving the way she'd seen him feel a lie in an interview room: all at once, in his whole body.
@@ -103,7 +103,7 @@ He pulled the phone out with his free hand and held it between them, the screen 
 
 "I know."
 
-"I'm also not going to pretend this doesn't." His thumb on her jaw moved, slow, once. "Your call, [player_name]. I've buried enough certainty for one career. I'm not burying this unless you tell me to."
+"I'm also not going to pretend this doesn't." His thumb on her jaw moved, slow, once. "It's yours to say, [player_name]. I've buried enough certainty for one career. I'm not burying this unless you tell me to."
 
 She pressed her thighs together once, deliberately, and felt how ready she was. Slick, furious, rain-cold skin over heat with his name on it. Her lips tingled where his breath had been. The kiss hadn't happened, and it was the loudest thing on the pier.
 

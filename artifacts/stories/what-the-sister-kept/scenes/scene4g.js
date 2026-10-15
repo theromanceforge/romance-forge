@@ -14,15 +14,15 @@ Will didn't smile at first. When he did, it arrived late and sharp, like a lamp 
 
 "Describe the man," Will said, voice warm enough to pass for kindness. "Height. Voice. Anything he called her. Anything she called him. Take your time, Marta. Time is the only free thing I offer."
 
-Marta's eyes flicked to [player_name], then back. "Sister?" At [player_name]'s nod she softened a fraction. "He stood like someone used to being obeyed. Not pier muscle—office muscle. Renny said something about a warehouse. Or he did. The generator was loud. I sold funnel cakes; I wasn't wired for testimony. But she was scared under the anger. I remember scared better than faces."
+Marta's eyes flicked to [player_name], then back. "Sister?" At [player_name]'s nod she softened a fraction. "He stood like someone used to being obeyed. Not pier muscle—office muscle. Renny said something about a warehouse, or he did. The generator was loud. I sold funnel cakes; I wasn't wired for testimony. But she was scared under the anger. I remember scared better than faces."
 
 Will wrote. The pen paused once, a tiny tell, when warehouse entered the air. [player_name] watched his mouth tighten and then smooth into that smile again, the one Ellison reportedly hated.
 
 "Warehouse," Will repeated softly. "Harbor side or inland? Near the old cold-storage rows?"
 
-Marta shrugged. "Words got chewed by the generator. Could've been badge, too—she spat something like you people at him. Or I invented that after the posters went up. Memory's a liar with good intentions."
+Marta shrugged. "Words got chewed by the generator. Could've been badge, too—she spat something like you people at him. Unless I invented that after the posters went up. Memory's a liar with good intentions."
 
-[player_name] tasted fried sugar and salt and the edge of almost-progress. She had hidden Owen to chase this, and the chase was paying in fragments. Will leaned an elbow on the counter, charm dialed to intimate without being oily, and [player_name] felt the dangerous pull of watching him work. His gentleness was a tool selected from a kit that also held harder instruments.
+[player_name] tasted fried sugar and salt and the edge of near-progress. She had hidden Owen to chase this, and the chase was paying in fragments. Will leaned an elbow on the counter, charm dialed to intimate without being oily, and [player_name] felt the dangerous pull of watching him work. His gentleness was a tool selected from a kit that also held harder instruments.
 
 "Anything else," Will murmured. "A number on a sleeve. A tattoo. A car. Renny's bracelet missing a charm already that night—or still whole?"
 
@@ -36,13 +36,13 @@ Will's face didn't close. It sharpened. "Harborwick loves a story," he said ligh
 
 Marta snorted, not unkind. "Fair. Girl deserved better than posters." She looked at [player_name]. "You look like her around the eyes when you're about to cry and won't. Don't let him polish what I said into something prettier for a captain. Warehouse. Clean jacket. Scared under angry. That's the shape."
 
-[player_name] nodded, throat tight. "I won't."
+[player_name] nodded, jaw tight. "I won't."
 
 Outside, pier fog wrapped them. Will walked half a step ahead, then matched her pace, rain beading on his shoulders. "She clocked the Solis rumor," he said without looking over. "Bullpens leak. Bars leak. I don't owe a funnel-cake trailer my ledger. I owe Renny a warehouse that still has walls."
 
-[player_name] almost touched his hand. Did not. "I sent you at witnesses because I was not ready to put Owen on a page. If Marta's man was Owen—"
+[player_name] nearly touched his hand. Did not. "I sent you at witnesses because I was not ready to put Owen on a page. If Marta's man was Owen—"
 
-"Then your soft cowardice still found a harder truth," Will cut in, not cruel, not gentle. "Or it found a different man, and Owen stays a ghost you're feeding with silence. Either way, the carnival remembered. That's more than the lab has given us this week." He stopped at the passenger door. "We can run the warehouse lead. Or we can chase that half-heard badge before Ellison smells family foot-dragging and takes my soft toys away."
+"Then your soft cowardice still found a harder truth," Will cut in, not cruel, not gentle. "Maybe it found a different man, and Owen stays a ghost you're feeding with silence. The carnival remembered, whatever it found. That's more than the lab has given us this week." He stopped at the passenger door. "I want that half-heard badge before Ellison smells family foot-dragging and takes my soft toys away. I know you want the warehouse."
 
 She sat in the car while he called the desk: low voice, warehouse canvass language, nothing about Owen. Fog erased the Ferris wheel, which lived only in memory now. The festival was a ghost that came back once a year in posters and never in Renny.
 
@@ -52,15 +52,15 @@ She sat in the car while he called the desk: low voice, warehouse canvass langua
 
 They sat with the engine ticking heat into fogged glass. Will flipped the notebook, underlined warehouse once, badge? once, and tapped the pen against his knee like a countdown. [player_name] watched his mouth, the scar nick, the patience that lived in him like a second badge. Wanting him felt disloyal and necessary in the same breath.
 
-"If we go warehouse," she said, "we might walk into the place Renny died knowing—or the place that proves she ran."
+"The warehouse might be the place Renny died knowing," she said, "or the place that proves she ran."
 
-"If we go badge," Will answered, "we might walk into Internal Affairs weather that eats soft nets for breakfast." He turned his head. Late smile. Wound showing. "I've survived worse breakfasts. You get the map Marta drew in fryer smoke. Choose which line we darken first."
+"The badge might walk us into Internal Affairs weather that eats soft nets for breakfast," Will answered. He turned his head. Late smile. Wound showing. "I've survived worse breakfasts. You get the map Marta drew in fryer smoke. I still want my line darkened first."
 
 Pier salt crept through the vents. [player_name] closed her eyes and saw Renny's bracelet flashing beside a generator's roar, pretty and already gapped where the tiny anchor should have hung, the missing charm that might one day sit in an evidence bag. When she opened her eyes, Will was watching her as if her decision were another kind of confession.
 
-"I'll hate leaving either," she whispered.
+"I'll hate leaving the other one cold," she whispered.
 
-"Good," Will said. "Means both matter. Means you're still in this case with your skin. Pick anyway."`,
+"Good," Will said. "Then they both matter, and you're still in this case with your skin." He opened her door and waited.`,
   textHot: `"Go," [player_name] said. "Lean on her. I won't catch your wrist."
 
 Will's eyes flicked over her face once, checking whether she'd hold to it. Then the late smile came on like a porch light, and he walked back to the trailer.
@@ -123,7 +123,7 @@ She got close fast. He felt it. He held her right there, at the edge, his finger
 
 "You bastard."
 
-"Yes." He drew his hand out slowly and wiped his fingers on his own thigh, his breathing as wrecked as hers. "Solis taught me what happens when you rush a door. You're teaching me what happens when I leave a woman shaking on purpose. Neither one's comfortable."
+"Yes." He drew his hand out slowly and wiped his fingers on his own thigh, his breathing as wrecked as hers. "Solis taught me what happens when you rush a door. You're teaching me what happens when I leave a woman shaking on purpose. None of it's comfortable."
 
 She fumbled her jeans closed. Her hands weren't working right. He caught her wrist, kissed the pulse there, and guided her palm to the hard line of him under the wool, just for a second, so she understood what holding back was costing him too. Then he let her go.
 

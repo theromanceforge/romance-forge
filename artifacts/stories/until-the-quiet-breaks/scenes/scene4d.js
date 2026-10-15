@@ -12,7 +12,7 @@ She drew Henry's letter from her coat pocket, three pages softened by train heat
 
 The room absorbed the words the way old plaster absorbs smoke. From the kitchen arch, Clara's pencil began to whisper across a page. Henry's face crumpled, then arranged itself into the courage he should have used fifteen winters earlier.
 
-John went very still. Not overruled. Present, like a man watching the story of his life pried open by someone else's hands and choosing, breath by breath, not to flinch.
+John went very still. Not overruled. Present, like a man watching the story of his life pried open by someone else's hands and deciding, breath by breath, not to flinch.
 
 Henry spoke.
 
@@ -22,7 +22,7 @@ Then he spoke of the night he sat a twenty-year-old [player_name] down in this r
 
 He had coached her on the station speech. Wanting more. Brighter rooms. A map that didn't end at Market Street. It was almost true; she had been bright and restless and worthy of trains. It was also a lie with a purpose. That purpose, he admitted, staring at the letter in her hand as if it might burn, had hardened into the story Somerton still told.
 
-When Henry reached the part where he had put his hand on her suitcase like a blessing and a shove, John made a sound low in his throat, wounded and awake. The diner owner's calm cracked along a true fault.
+When Henry reached the part where he had put his hand on her suitcase like a blessing and a shove, John made a sound low in his chest, wounded and awake. The diner owner's calm cracked along a true fault.
 
 "You used her," John said. Not a question.
 
@@ -36,7 +36,7 @@ Henry looked at her, proud and wrecked, then at John, then at [player_name]. "I 
 
 [player_name] lowered the letter but didn't pocket it. She met John's gaze and found him really looking, as if measuring whether she wanted comfort or the dignity of standing unheld after speaking.
 
-"I needed to say it," she told him quietly. "Not because you couldn't. Because I've lived too long inside speeches written for someone else's sake. Including the one he wrote for me at the station. Including every city that rewarded leaving until I almost forgot the smell of boxwood."
+"I needed to say it," she told him quietly. "Not because you couldn't. Because I've lived too long inside speeches written for someone else's sake. Including the one he wrote for me at the station. Including every city that rewarded leaving until I nearly forgot the smell of boxwood."
 
 John nodded once. "You used her," he repeated to his uncle, colder now that the first shock had somewhere to go. "And you used me as the reason. You made my survival the excuse for her exile. Tomorrow you open every drawer. Tonight I'm taking her out of this house before you start softening it again out of habit."
 
@@ -44,13 +44,13 @@ Henry didn't argue. He sat as if the chair had finally admitted his weight. The 
 
 Clara set her sketchbook on the table, open to a fresh page and a quick study of three figures: upright, seated, listening. "I'm staying," she said. "Someone should watch him not tidy. I've gotten good at margins. Tonight I want the center."
 
-John almost smiled at his sister. Then he offered [player_name] his arm without demanding she take it. "Thank you," he said, voice rough, "for not letting him narrate you into a footnote again. For making him say it where I could see his face."
+John nearly smiled at his sister. Then he offered [player_name] his arm without demanding she take it. "Thank you," he said, voice rough, "for not letting him narrate you into a footnote again. For making him say it where I could see his face."
 
 [player_name] took his arm. Rain-cold sleeve, warm forearm beneath, the burn scar she could feel even through cloth. They moved toward the door.
 
 On the porch, she paused. Through the gap in the door came Henry's voice again, lower and rawer. He was beginning a name John had never heard, a creditor from that winter. The syllable made Clara's pencil stop mid-stroke.
 
-John heard it too. His whole body went taut beside her. His eyes cut back toward the warmth and the unfinished word.
+John heard it too. His whole body went taut beside her. His eyes cut back toward the warmth and the word Henry hadn't finished.
 
 "Tomorrow," he said, as if reminding himself. "We come back for that name. If we stay for it now, I'll break something that isn't mine to break, and he'll get to be the calm one again."
 
@@ -61,21 +61,21 @@ Wet boxwood pressed its perfume through the door Henry hadn't fully closed. Unde
 
 [player_name] did not wait for John's cue.
 
-She drew Henry's letter and held it up like a summons. The paper trembled once. She made her hand steady. Desire didn't leave because justice had entered. It sharpened. She felt John's attention on her mouth as she spoke, on the line of her throat, on the way indignation made her stand taller until her coat fell open and her sweater clung.
+She drew Henry's letter and held it up like a summons. The paper trembled once. She made her hand steady. Desire didn't leave because justice had entered. It sharpened. She felt John's attention on her mouth as she spoke, on the line of her neck, on the way indignation made her stand taller until her coat fell open and her sweater clung.
 
 "You wrote I thought you should know," she said. Her voice filled the front room without shouting. "So know this. I'm done being the exit wound. Tell John, here, now, why you put my suitcase on that platform. Tell him what his father died owing, and what you promised, and how you failed. Tell him I left because you asked a girl to disappear for John's sake and called it mercy." Her chin lifted.
 
 The room absorbed the words the way old plaster absorbs smoke. Henry's face crumpled, then arranged itself into late courage.
 
-John went very still. Not overruled. Present, and choosing, still, to want her while she did it. She saw him thicken against his jeans when her voice went hard.
+John went very still. Not overruled. Present, and wanting her still while she did it. She saw him thicken against his jeans when her voice went hard.
 
 Henry spoke.
 
 Money John's father had hidden behind jokes and overtime until the jokes ran out. A winter road black with ice. A car that shouldn't have been on it. A hospital-bedside promise broken before the snow melted. People who didn't wait politely for debts.
 
-Then the night he sat a twenty-year-old [player_name] down in this room and asked her to become absence. The station speech he had coached her on: wanting more, brighter rooms. Almost true. Also a lie with a purpose that had hardened, and that left her faking pleasure in brighter rooms with John's unfinished face behind her eyelids.
+Then the night he sat a twenty-year-old [player_name] down in this room and asked her to become absence. The station speech he had coached her on: wanting more, brighter rooms. Almost true. Also a lie with a purpose that had hardened, and that left her faking pleasure in brighter rooms with John's twenty-year-old face, the one she'd left, behind her eyelids.
 
-When Henry reached the part where he put his hand on her suitcase like a blessing and a shove, John made a sound low in his throat, wounded and awake. [player_name] felt it in her own body like a touch. She wanted, absurdly and exactly, to put her palm on his chest and feel the rage and the wanting beat together.
+When Henry reached the part where he put his hand on her suitcase like a blessing and a shove, John made a sound low in his chest, wounded and awake. [player_name] felt it in her own body like a touch. She wanted, absurdly and exactly, to put her palm on his chest and feel the rage and the wanting beat together.
 
 "You used her," John said. Not a question. "You used her mouth. You used her leaving. You used the way I looked at her even then, like she was the only soft thing I meant to keep, and you turned it into your excuse. You made my survival the reason I never got to have her honestly."
 
@@ -103,7 +103,7 @@ John offered [player_name] his arm without demanding she take it. When she did, 
 
 They moved toward the door. On the porch, [player_name] paused. Through the gap came Henry's voice again, lower, rawer, beginning a name John had never heard. A creditor from that winter. The syllable made Clara's pencil stop mid-stroke.
 
-John went taut beside her as he turned back toward the warmth and the unfinished word.
+John went taut beside her as he turned back toward the warmth and the word Henry hadn't finished.
 
 "Tomorrow," he said, as if reminding himself. His free hand found the small of her back, fingers dipping just under her waistband to touch bare skin. "We come back for that name. If we stay for it now, I'll break something that isn't mine to break, and he gets to be the calm one again. And I don't get to take you somewhere the rain covers the sounds I want to hear you make."
 

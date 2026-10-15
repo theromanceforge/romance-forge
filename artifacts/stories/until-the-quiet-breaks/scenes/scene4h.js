@@ -4,7 +4,7 @@ export default {
   title: "Shared Memory",
   text: `The back hall by the dish pit still held steam and soap and the roar of the kitchen fan. [player_name] set Henry's hints aside like hot pans: present, dangerous, not to be handled barehanded yet. Through the swing door, Clara's laugh pealed, then softened into the ordinary work of keeping the diner fed. John braced one hand on the shelf above [player_name]'s shoulder, close and careful. The shake from earlier hadn't entirely gone. His grey eyes waited.
 
-"Don't tell me his version yet," [player_name] said. Soft. Clear. "Tell me yours. The night I left. What you saw. What you decided it meant. We build from what you lived, not from what he wants us to swallow. Shielding you from his ledger isn't lying. It's choosing our memory before his speech."
+"Don't tell me his version yet," [player_name] said. Soft. Clear. "Tell me yours. The night I left. What you saw. What you decided it meant. We build from what you lived, not from what he wants us to swallow. Shielding you from his ledger isn't lying. It's putting our memory before his speech."
 
 John's shoulders loosened, as if someone had taken a tray he had been holding too long. He spoke slowly, fishing memory out of grease and years, offering each piece like a plate still hot.
 
@@ -32,7 +32,7 @@ A knock sounded on the blue door. Firm, familiar, not a customer's rattle. John 
 
 The letter in [player_name]'s pocket felt like a third pulse. The shared memory still stood between them, fragile and fiercely theirs. Henry's arrival threatened to write over it with his careful voice before it had even cooled.
 
-"We can pretend we didn't hear," John said. His hand found hers, the burn scar a small ridge against her skin. "Or we open up and make him stand in the memory we just finished without him. Your call. Our night. His knock."
+"I want to open it," John said. His hand found hers, the burn scar a small ridge against her skin. "Make him stand in the memory we just finished without him." He felt her fingers tighten, her whole body leaning toward the lock and the steam and a night still theirs. "Our night. His knock. I won't open it without you."
 
 Another knock. Clara appeared in the hall mouth, menus hugged to her chest, eyes wide. "It's him," she whispered. "Do I flip the sign and kill the lights, or do I let the quiet finish breaking on our linoleum?"
 
@@ -40,7 +40,7 @@ John didn't answer his sister. He waited on [player_name].
 
 He turned her toward him in the hall's shadow, away from the porthole. "Whatever happens, we already have this," he whispered. "Station. Coat. Speech. Train. Tears. Ours." His eyes flicked to her mouth and away, disciplined. "I'm glad you asked for my scraps first. It feels like being trusted with my own life."
 
-The knock came a third time, sharper. The rebuilt night hovered in the steam between them, still warm, still unfinished. Out front, Clara waited with her hand hovering over the lock.`,
+The knock came a third time, sharper. The rebuilt night hovered in the steam between them, still warm, still being built. Out front, Clara waited with her hand hovering over the lock.`,
   textHot: `[player_name] set Henry's hints aside like hot plates and put her hands on John Shaw's chest. The back hall by the dish pit held steam, soap, the roar of the fan. Her palms were open and insistent, steering the night away from his uncle's weather and toward the memory their bodies had been trying to rebuild for fifteen years.
 
 "Don't tell me his version yet," she said. Soft. Clear. Rough with want. "Tell me yours. The night I left. What you saw. What you decided it meant. Say it with your mouth close. I want your memory before his ledger, and I want your body remembering me while you talk."
@@ -51,7 +51,7 @@ John's shoulders loosened. His grey eyes darkened. He caught her hips and backed
 
 Her coat, too thin for the cold. The station boards dark with rain. Henry's hand on the suitcase like a blessing and a shove. She had smelled like cold air and the soap from Willow's bathroom and something sweet he had never named. The station lamp, yellow, insect-flecked, unkind. She had cried without sound. He had stood in the rain after the train left and practiced belief until his hands hurt from not breaking things. And from not putting them on himself with her name in his teeth until he hated the invention.
 
-His thigh pressed between hers, and she rocked once, shamelessly, letting the memory live between her legs as much as in her ears. When she added to the picture, she added only what filled the gaps. The weight of the ask. The way her yes had felt like swallowing glass. How she had still wanted his mouth while she became absence. The cities where she touched herself imagining this hallway, this steam, this almost finished.
+His thigh pressed between hers, and she rocked once, shamelessly, letting the memory live between her legs as much as in her ears. When she added to the picture, she added only what filled the gaps. The weight of the ask. The way her yes had felt like swallowing glass. How she had still wanted his mouth while she became absence. The cities where she touched herself imagining this hallway, this steam, all of it finished.
 
 Piece by piece they rebuilt the night until it stood between them, ugly and shared, missing teeth, finally belonging to both of them. His hands slid under her sweater onto bare ribs. She popped the button of his jeans and wrapped her fingers around him through his briefs. Already thick. Already wet at the tip. She stroked once, slowly, and he shuddered and kept talking through it, like a man who understood that confession and sex could share a sentence.
 
@@ -63,11 +63,11 @@ She told him, carefully, about the weight of Henry's request without every ugly 
 
 In the front room, Clara's laugh pealed and then cut off mid-note.
 
-A knock sounded on the blue door. Firm, familiar, not a customer's rattle. John lifted his head. Through the porthole: rain, and a familiar umbrella. Henry. Or Henry's patience, arriving to tidy what they had just made.
+A knock sounded on the blue door. Firm, familiar, not a customer's rattle. John lifted his head. Through the porthole: rain, and a familiar umbrella. Henry, or Henry's patience, arriving to tidy what they had just made.
 
 The letter in [player_name]'s pocket felt like a third pulse. He jumped in her fist, and she squeezed once in answer, refusing to let the knock steal the rebuild.
 
-"We can pretend we didn't hear," John said. His hand closed over hers around him and stilled her stroke without taking her away. "Or we open up and make him stand in what we just made. Or we lock it and finish this first." His breath was ragged. "I'm still hard. The knock doesn't get to decide for us unless we let it."
+"I want to make him stand in what we just made," John said. His hand closed over hers around him and stilled her stroke without taking her away. "God help me, part of me wants to lock it and finish this first." His breath was ragged. "I'm still hard. The knock doesn't get to decide for us unless we let it."
 
 Another knock. John tucked himself away with visible effort and buttoned enough for dignity.
 
@@ -75,11 +75,11 @@ Rain hammered the roof. The fan roared on over the dish pit.
 
 A moment later Clara appeared in the hall mouth, menus hugged to her chest, eyes wide.
 
-"It's him," she whispered. "Do I flip the sign and pretend we're closed for weather? Or do I unlock and let the quiet finish breaking on the threshold?"
+"It's him," she whispered. "I want to flip the sign and pretend we're closed for weather. And I know you want to unlock it and let the quiet finish breaking on the threshold."
 
 John didn't answer his sister. He waited on [player_name].
 
-"If we open," [player_name] said quietly, "he doesn't get to tidy what we just made. He stands in it. He hears your version before he offers his. If we lock it, we finish rebuilding first. The night ours before his weather gets in."
+"If we open," [player_name] said quietly, "he doesn't get to tidy what we just made. He stands in it. He hears your version before he offers his." She said it like an argument against herself, because what she wanted was the lock: rebuilding first, the night theirs before his weather got in.
 
 Clara exhaled hard and went toward the front, her hand hovering over the lock.
 

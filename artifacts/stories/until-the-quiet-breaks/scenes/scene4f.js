@@ -12,7 +12,7 @@ Henry stood in the doorway of the narrow study as they passed, smaller than his 
 
 "Understanding isn't the assignment," [player_name] said. "Evidence is."
 
-The study was the throat of the house: one rain-streaked window, shelves of ledgers and novels, a blotter stained with old ink. When Clara opened the false bottom Henry had sworn was empty, sketches spilled across the desk. The diner in rain. John's hands on the coffee urn, tendons drawn with loving accuracy. The station platform with a suitcase inked too dark. A winter road, and a figure bent beside a car in the posture of someone already too late. In the margins: dates, initials. A line in Henry's hand, clipped and pasted into a notebook. If she stays, he learns the whole of it.
+The study was the narrow heart of the house: one rain-streaked window, shelves of ledgers and novels, a blotter stained with old ink. When Clara opened the false bottom Henry had sworn was empty, sketches spilled across the desk. The diner in rain. John's hands on the coffee urn, tendons drawn with loving accuracy. The station platform with a suitcase inked too dark. A winter road, and a figure bent beside a car in the posture of someone already too late. In the margins: dates, initials. A line in Henry's hand, clipped and pasted into a notebook. If she stays, he learns the whole of it.
 
 [player_name] traced the station sketch with one finger. In the corner Clara had drawn a younger John half-hidden behind a pillar, watching the end of a story he hadn't been told. The charcoal smeared onto [player_name]'s skin like a brand.
 
@@ -26,11 +26,11 @@ Rain thickened on the window. Down on Market Street the diner would be closing, 
 
 She spread three sketches side by side under the lamp. In the first, John's hands were sure on the urn. In the second, the same hands hung empty at his sides on the station platform. In the third, Henry's older, careful hands hovered near a suitcase, as if blessing and pushing were the same motion. Clara had drawn the grammar of the secret before she had the nouns.
 
-"I used to think I was inventing drama," Clara said from the windowsill, her boots leaving wet prints on the old wood. "Then I found the ledger and realized I'd been underdrawing. The night was worse than my margins. Better too, in one way. It meant you didn't leave him for being small. It meant this house made you leave so he could stay small enough to survive."
+"I used to think I was inventing drama," Clara said from the windowsill, her boots leaving wet prints on the old wood. "Then I found the ledger and realized I'd been underdrawing. The night was worse than my margins. Better too, in one way. So you didn't leave him for being small. This house made you leave so he could stay small enough to survive."
 
 [player_name] flinched at the accuracy. Evidence was its own kind of intimacy: colder than a kiss, more binding than a soft arrival at the blue door.
 
-Henry cleared his throat from the threshold. "There's a second notebook in the glove box with the rest. Clara's map is good. It isn't complete. The shed key is on the hook by the back door." He hesitated. "If you open it without John, you'll have to say the names twice. If you wait for him, you only destroy me once. I'm trying to learn which kindness is real."
+Henry spoke from the threshold. "There's a second notebook in the glove box with the rest. Clara's map is good. It isn't complete. The shed key is on the hook by the back door." He hesitated. "I'd rather you waited for John. Then you only destroy me once, instead of saying the names twice. I'm trying to learn which kindness is real."
 
 "He's been walking through your shame without knowing the street names for fifteen years," [player_name] said.
 
@@ -50,7 +50,7 @@ He looked up and saw them. The sketchbook under Clara's arm. The charcoal on [pl
 
 It wasn't only accusation. It was hurt. It was invitation.
 
-He had stopped at the gate, though. He did not come up the path. "I'm not setting foot in his house tonight," he said. "Bring those pages down to the diner, and I'll read every one of them with you in my own light. Or take that key to the shed first and bring me the ledger after. Just know what each one costs." He looked past her at the dark house. "If you come with me now, he gets a night alone with that shed. If you go to the shed, he gets a night alone with these sketches. And I wait at the blue door not knowing what you found."
+He had stopped at the gate, though. He did not come up the path. "I'm not setting foot in his house tonight," he said. "Bring those pages down to the diner, and I'll read every one of them with you in my own light." He looked past her at the dark house, then at the key in her hand. "I know you want the shed first. I know you want the ledger in your hands before you trust any of it. But then he gets a night alone with these sketches, and I wait at the blue door not knowing what you found."
 
 The charcoal sat on [player_name]'s skin like a vow. John stood at the gate in the rain with his hand half-lifted toward the sketchbook. He had already half turned toward Market Street. Behind her, in Henry's dark kitchen, the shed key hung on its hook by the back door.`,
   textHot: `Doubt was a clean tool, and [player_name] took it up without apology in Henry's front room. Her body still hummed with John's absence like a bruise she meant to press.
@@ -65,7 +65,7 @@ Henry stood in the study doorway as they passed, smaller than his confession. "I
 
 "Understanding isn't the assignment," [player_name] said. "Evidence is. John gets the rest in a language that isn't weather. What I want from him can wait. His name on the truth can't."
 
-The study was the throat of the house: one rain-streaked window, shelves of ledgers, a blotter stained with old ink. Sketches spilled across the desk from the false bottom. The station platform. A suitcase inked too dark. A younger John half-hidden behind a pillar, watching an ending he hadn't been told was an ending.
+The study was the narrow heart of the house: one rain-streaked window, shelves of ledgers, a blotter stained with old ink. Sketches spilled across the desk from the false bottom. The station platform. A suitcase inked too dark. A younger John half-hidden behind a pillar, watching an ending he hadn't been told was an ending.
 
 [player_name] traced it with one finger and left a charcoal smudge on her own skin like a vow. Looking at his drawn face made her chest ache, even here.
 
@@ -87,7 +87,7 @@ Henry stepped aside when they came back into the hall. "The shed key is on the h
 
 "I used to think I was inventing drama," Clara said, perched on the arm of a chair. "Then I found the ledger and realized the drama was the tidy version. The real story was messier."
 
-[player_name] thought of cities that rewarded leaving. Of practicing ambition until it became a life. Of lying awake in those cities with John's unfinished face behind her eyelids until that became the only honesty she had left.
+[player_name] thought of cities that rewarded leaving. Of practicing ambition until it became a life. Of lying awake in those cities with John's young face behind her eyelids until that became the only honesty she had left.
 
 "He's been walking through your shame without knowing the street names for fifteen years," she told Henry without looking at him. "Mud is honest. Don't tidy that."
 
@@ -105,9 +105,9 @@ It wasn't only accusation. It was hurt. It was invitation.
 
 She stepped toward him, and charcoal from her fingertip left a smear on his jaw. Clara looked pointedly at the shed path.
 
-"Proof first," Clara muttered. "Or proof in your hands. Just decide before Uncle invents a softer key."
+"Proof first," Clara muttered. "Proof in your hands, before Uncle invents a softer key."
 
-John stayed at the gate, rain running off his jacket. "I'm not setting foot in his house tonight," he said, low. "Bring the sketches down to the diner, and I'll read every page with you in my own light. Or take that key to the shed first and bring me the ledger after." His jaw set. "If you come with me, he gets a night alone with that shed. If you go to the shed, he gets a night alone with these sketches, and I wait at the blue door not knowing what you found."
+John stayed at the gate, rain running off his jacket. "I'm not setting foot in his house tonight," he said, low. "Bring the sketches down to the diner, and I'll read every page with you in my own light." His jaw set when he saw the key in her hand. "I know. You want the shed first, the ledger before anything, Clara's margins turned into proof you can hold up to his face. Then he gets a night alone with these sketches, and I wait at the blue door not knowing what you found."
 
 The charcoal sat on her skin like a vow. Behind them, the shed waited under oilcloth. Ahead of her, John had already half turned toward Market Street.`,
   choices: [

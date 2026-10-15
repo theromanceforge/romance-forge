@@ -2,7 +2,7 @@ export default {
   id: "scene4d",
   layer: 4,
   title: "Unidentified",
-  text: `The pier rain didn't romanticize itself for [player_name]. It was cold Harborwick water, salt, rust, foghorn complaints, and Will standing too close under a failing lamp: scar through his eyebrow, coat black with weather, mouth shaped like an almost she refused to finish.
+  text: `The pier rain didn't romanticize itself for [player_name]. It was cold Harborwick water, salt, rust, foghorn complaints, and Will standing too close under a failing lamp: scar through his eyebrow, coat black with weather, mouth shaped like a question she refused to answer.
 
 "Don't," she said, when his hand rose toward her cheek.
 
@@ -22,38 +22,38 @@ Dr. Lila Cho answered on the third ring, voice precise over lab vent noise. "Ake
 
 Will's jaw flexed. "Say again for the witness."
 
-"Unidentified," Cho repeated, deliberate, as if she knew hope needed the word spoken aloud. "Not named. Not Renny-confirmed. And Owen's timeline has a crack. Don't romanticize either fact."
+"Unidentified," Cho repeated, deliberate, as if she knew hope needed the word spoken aloud. "Not named. Not Renny-confirmed. And Owen's timeline has a crack. Don't romanticize those facts."
 
 The call ended. Rain filled the silence. [player_name] felt the crack in Owen's story open under her feet like a plank giving way. Seven years of kept detail pressed up against Cho's soft contradiction. The remains stayed unnamed. The stepfather's alibi didn't.
 
 Will lowered the phone. Water ran off his scarred brow. "You got your ME update. No kiss. No comfort. Just a crack with Owen's name on it." His hand hovered near his ribs again—Solis muscle memory when cases turned from paper to people. "Ellison will want him brought in hard. I can do hard. I can also do careful. What I cannot do is pretend you refusing me makes you less tangled in what happens next."
 
-[player_name] looked at the black water where festival lights had once lived. Owen's silhouette in memory near the rail. The kept night climbing her throat without Will's mouth as excuse.
+[player_name] looked at the black water where festival lights had once lived. Owen's silhouette in memory near the rail. The kept night climbing toward her mouth without Will's mouth as excuse.
 
 "I have to face him," she said.
 
 "Alone?" Will's charm went entirely wound. "That is how people get hurt. I have the scar tissue to prove it—and a name I am not putting in your mouth tonight."
 
-"Or with you at his door," she said. "Badge and all. The two of us walking up the steps while the remains stay unidentified and Cho's crack becomes a question he has to answer."
+"You'd want to be at his door with me," she said. "Badge and all. The two of us walking up the steps while the remains stay unidentified and Cho's crack becomes a question he has to answer."
 
-Foghorn low across the channel. Will closed the notebook on wet pier ink. "Your refusal is noted. Your demand is met. Now choose the shape of the confrontation. Owen Vale just became a timing problem, and you're still the sister who kept him off the original page."
+Foghorn low across the channel. Will closed the notebook on wet pier ink. "Your refusal is noted. Your demand is met. And yes, I want to be at that door. Owen Vale just became a timing problem, and you're still the sister who kept him off the original page."
 
-She wiped rain from her lashes and tasted salt that might have been the channel or might have been seven years. "If I go alone, he might talk. He always talked softer when there was no badge to perform for."
+She wiped rain from her lashes and tasted salt that might have been the channel or might have been seven years. "Alone, he might talk. He always talked softer when there was no badge to perform for."
 
-"If I bring you, he bolts or lawyers up or plays wounded stepfather. I know his faces. I helped him invent half of them the night Renny vanished." Will stepped back half a pace, giving the refusal its physical space even while his eyes stayed on her.
+"With you there, he bolts or lawyers up or plays wounded stepfather. I know his faces. I helped him invent half of them the night Renny vanished." Will stepped back half a pace, giving the refusal its physical space even while his eyes stayed on her.
 
-"Cho bought you a crack, not a conviction," he said. "Use it like someone who understands unidentified still means Renny could walk out of a bus station tomorrow, or never walk anywhere again. I'll follow your lead to his door, or I'll wait in the car. But I won't pretend this pier ended clean just because you walked away from it."
+"Cho bought you a crack, not a conviction," he said. "Use it like someone who understands unidentified still means Renny could walk out of a bus station tomorrow, or never walk anywhere again. I'd rather be on that porch. If you make me wait in the car, I'll wait. But I won't pretend this pier ended clean just because you walked away from it."
 
 A warehouse door slammed inland, and the sound ran along the water like festival music ending mid-song. [player_name] squared her shoulders against pier wind and against Will's gravity. Owen Vale was no longer only a kept silhouette; Cho had made him a timing problem with soft edges that still cut. She had refused Will's mouth. She couldn't refuse the night she'd kept.
 
-They left the ferry slip without touching. Will matched her pace inland along the chain-link, notebook tucked away. A distant radio played something too cheerful for unidentified bone. [player_name] kept her arms folded so she wouldn't reach for him out of residual almost.
+They left the ferry slip without touching. Will matched her pace inland along the chain-link, notebook tucked away. A distant radio played something too cheerful for unidentified bone. [player_name] kept her arms folded so she wouldn't reach for him out of leftover want.
 
 "Solis," she said once, testing the teeth of the hint. "Ellison used the name like a leash."
 
 Will's stride hitched half a fraction. "Ellison uses a lot of names like leashes. That one isn't yours to wear. Not tonight." He didn't look at her. The refusal of the story was clean; the cost showed at his jaw. "You want Owen. With me or without me. That's the only choice I'm offering, now that you've shut the other one."
 
 She nodded, tired already of being brave. Cho's contradiction walked with them like a third person. Soil timing. Debris window. Owen across town, maybe not. If she went alone, she might catch him without a performance. If she brought Will, the badge would turn the porch into a stage and the truth into lines. Neither path was painless. That was how she knew they were real.`,
-  textHot: `The pier rain didn't romanticize itself. It was cold Harborwick water sliding down [player_name]'s spine while heat still pooled low, because Will stood too close: scarred brow, coat black with weather, his voice half-hard even when she shut the almost-kiss down.
+  textHot: `The pier rain didn't romanticize itself. It was cold Harborwick water sliding down [player_name]'s spine while heat still pooled low, because Will stood too close: scarred brow, coat black with weather, his voice half-hard even when she shut the kiss down.
 
 "Don't," she said, when his hand rose toward her cheek.
 
@@ -79,17 +79,17 @@ Will lowered the phone. Water on scarred brow. Hand near ribs—Solis muscle mem
 
 "Alone?" His charm went entirely wound. "That's how people get hurt. I have the scar tissue, and a name I won't put in your mouth tonight."
 
-"Or with you at his door," she said. "Badge and all. Remains unidentified. Cho's crack in our hands."
+"You'd want to be at his door with me," she said. "Badge and all. Remains unidentified. Cho's crack in our hands."
 
-Foghorn. Chain-link. Notebook closed on wet ink. "Refusal noted. Demand met. Choose the confrontation—Owen is a timing problem, and you are still the one who kept him off the page."
+Foghorn. Chain-link. Notebook closed on wet ink. "Refusal noted. Demand met. I want to be at that door—Owen is a timing problem, and you are still the one who kept him off the page."
 
 She wiped rain from her face and still felt wrecked, the refused kiss burning on her cheekbone like a brand, her cunt aching around the ghost of a thigh that hadn't pushed between hers.
 
-"If I go alone, he might talk," she said. "No badge to perform for."
+"Alone, he might talk," she said. "No badge to perform for."
 
 Will's laugh was raw. "And no witness I want under me standing in the blast radius. Solis taught me about blast radii. I'm trying to be teachable while my cock still remembers how close we got." He stepped back, giving the refusal its space, eyes filthy with unused want.
 
-"Cho bought you a crack, not a conviction. Use it. I will follow you to Owen's door or wait in the car with my ribs full of old raids and my hands smelling like rain instead of you. But do not pretend this pier ended clean because you would not let me finish that kiss."
+"Cho bought you a crack, not a conviction. Use it. I'd rather follow you to Owen's door. I'll wait in the car if you make me, with my ribs full of old raids and my hands smelling like rain instead of you. But do not pretend this pier ended clean because you would not let me finish that kiss."
 
 They left the ferry slip without touching, which somehow made [player_name]'s body louder: every non-contact a stroke she wasn't getting. Will matched her pace, phone warm from Cho. His coat brushed hers once, by an accident that felt like intent. She folded her arms to keep from grabbing his belt and reversing her own refusal in an alley between warehouses.
 
@@ -97,17 +97,17 @@ Walking inland didn't cool her. Every step rubbed wet cloth against wetter heat 
 
 "Solis," she tested, wanting teeth.
 
-His stride hitched. "Not your name to wear. Not while I'm still hard from you saying don't." He stared inland. "Owen. With me or without. My mouth is closed until you reopen it on purpose."
+His stride hitched. "Not your name to wear. Not while I'm still hard from you saying don't." He stared inland. "Owen. You know where I want to be. My mouth is closed until you reopen it on purpose."
 
-At the head of the pier road she stopped. Will left a careful foot of rain between them that felt like unfinished foreplay. "If I take you," she said, "you follow my lead. No charm turning the first minute sideways."
+At the head of the pier road she stopped. Will left a careful foot of rain between them that felt like foreplay with the lights off. "You come, you follow my lead," she said. " No charm turning the first minute sideways."
 
-He tipped his head, eyes dark. "If you take me, I'm a detective on a timing crack, not a mouth trying to finish what you buried. Lead. I'll wait in the wet dark with my worst habits, or I'll stand at Owen's door and let the heat you refused share the porch air."
+He tipped his head, eyes dark. "I come, I'm a detective on a timing crack, not a mouth trying to finish what you buried. Lead. Make me wait in the wet dark with my worst habits if you have to. I'd rather stand at Owen's door and let the heat you refused share the porch air."
 
-She hated how accurate he was. Cho's crack sat in her pocket like a second phone. The kept sighting sat under her tongue. Alone, she could use softness as a tool. With Will, she could use fear. Either tool would cost.
+She hated how accurate he was. Cho's crack sat in her pocket like a second phone. The kept sighting sat under her tongue. Alone, she could use softness as a tool. Will would bring fear, and he wanted to bring it. Both would cost.
 
-At a break in the chain-link Will faced her, pupils still wide. "Say it out loud," he said softly. "Alone, you walk to Owen's porch with Cho's timing and seven years of kept detail and no badge to hide behind when he turns cruel. With me, you bring the dangerous man Ellison leashes with Solis's name. I won't charm you into either. I already tried charm on that pier. Now choose the door."
+At a break in the chain-link Will faced her, pupils still wide. "Say it out loud," he said softly. "Alone, you walk to Owen's porch with Cho's timing and seven years of kept detail and no badge to hide behind when he turns cruel. I don't want that. I want to be the dangerous man on the step behind you, even with Ellison leashing me with Solis's name. I won't charm you into it. I already tried charm on that pier. Tell me which door."
 
-Her pulse hammered. She could still feel the ghost of his almost-touch on her cheek. Owen's lights waited inland, pretending domestic calm.`,
+Her pulse hammered. She could still feel the ghost of his near-touch on her cheek. Owen's lights waited inland, pretending domestic calm.`,
   choices: [
     { id: "scene5g", text: "Confront Owen alone — keep Will and the badge off his porch", textHot: "Confront Owen alone — keep Will's badge and unfinished hunger off his porch" },
     { id: "scene5h", text: "Bring Will to Owen's door — carry dread and hope together", textHot: "Bring Will to Owen's door — dread, hope, and his unfinished want on the same steps" }

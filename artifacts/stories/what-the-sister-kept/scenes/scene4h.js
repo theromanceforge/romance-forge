@@ -14,27 +14,27 @@ Will's late smile arrived on cue, patient, the weapon half of him gleaming under
 
 [player_name] felt the lead slip like wet rope. She had steered Will here instead of naming Owen, and now the witness was folding. Rain ticked the roof. The fried-dough smell turned cloying. Somewhere upriver, the remains waited; the charm in evidence was still only like Renny's.
 
-Will leaned both forearms on the counter, closing distance without raising volume. "I can come back with paperwork that makes your lease itch," he said, still smiling. "Or you can finish the sentence you started before the truck taught you manners. I am very good at returning. Ask anyone who has tried to clam up on me after a useful first paragraph."
+Will leaned both forearms on the counter, closing distance without raising volume. "I can come back with paperwork that makes your lease itch," he said, still smiling. "I'd rather you finished the sentence you started before the truck taught you manners. I am very good at returning. Ask anyone who has tried to clam up on me after a useful first paragraph."
 
 Marta's mouth flattened. "That smile. My cousin said a detective smiled like that after a raid went to teeth. Solis. You want to lean, lean somewhere else."
 
-The name landed. Nina Solis: bullpen rumor, Will's wound wearing charm for a face. His expression didn't break. It narrowed. "Harborwick loves campfire stories," he murmured. "I love unfinished ones about missing girls. Renny. Sixteen going on stubborn. Charm bracelet. Arguing by a generator. You don't get to take that back because authority paint drove past."
+The name landed. Nina Solis: bullpen rumor, Will's wound wearing charm for a face. His expression didn't break. It narrowed. "Harborwick loves campfire stories," he murmured. "I love the ones that never got an ending, about missing girls. Renny. Sixteen going on stubborn. Charm bracelet. Arguing by a generator. You don't get to take that back because authority paint drove past."
 
 [player_name] touched Will's sleeve—light, warning, plea. "Will. Soft."
 
-He didn't look at her yet. "Soft is how we got seven quiet years and bones without a name." Then he glanced over, and the wound showed under the charm for a second: raid debt, ashes, a lesson that had made him dangerous in a different way. "You brought me to witnesses. Witnesses sometimes need weight. I can lean harder. Or you can walk her out of my reach and we lose the paragraph. Your call decides whether I become the bad cop in this trailer, or you become the shield that keeps me from it."
+He didn't look at her yet. "Soft is how we got seven quiet years and bones without a name." Then he glanced over, and the wound showed under the charm for a second: raid debt, ashes, a lesson that had made him dangerous in a different way. "You brought me to witnesses. Witnesses sometimes need weight. I'm going to lean harder. I know you want to walk her out of my reach, and if you do, we lose the paragraph. I'd take you as my shield before I'd take that."
 
 Marta watched them like people deciding her weather. "I got nothing else," she insisted, weaker.
 
 Will opened the notebook anyway, pen poised. "Height of the man. One more detail. A word Renny used. A direction she pointed. Give me scrap and I leave without leaning. Give me silence and I start making phone calls that do not care about funnel cakes."
 
-The aluminum walls seemed to shrink. Fog horns groaned. [player_name]'s pulse hammered. She could step between them and become the soft voice, the family-shaped reason Marta might reopen. Or she could refuse the theater, walk out, and force Will to chase her instead of crushing a scared vendor for a half-memory.
+The aluminum walls seemed to shrink. Fog horns groaned. [player_name]'s pulse hammered. Will wanted her between them: the soft voice, the family-shaped reason Marta might reopen. Everything in [player_name] wanted to refuse the theater instead, walk out, and force Will to chase her rather than crush a scared vendor for a half-memory.
 
 Will's voice dropped further, almost kind. "I'm not Ellison. I'm not a clearance calendar. I'm the man who still dreams about a raid every time a soft net fails. Nina Solis is a story you don't get to hold. Renny is a sister you do."
 
 Marta crushed the cigarette out harder than ash required. "You lean on me, detective, and I forget even the fog. That is not a bluff. Pier people know how to go blank."
 
-Will's smile showed teeth. "Blank is a skill. So is memory under pressure. I've used both. I prefer the version where nobody's lease burns." He angled his body to include [player_name], hand finding the small of her back under her coat: claiming, steadying, threatening comfort. "She's family here. She asked me not to start with family throats. She asked for witnesses. You're the witness. Don't make a liar of her kindness."
+Will's smile showed teeth. "Blank is a skill. So is memory under pressure. I've used both. I prefer the version where nobody's lease burns." He angled his body to include [player_name], hand finding the small of her back under her coat: claiming, steadying, threatening comfort. "She's family here. She asked me not to start with family doors. She asked for witnesses. You're the witness. Don't make a liar of her kindness."
 
 The appeal was skill and manipulation braided. [player_name] hated how well it worked on her own spine. She hated more that she wanted his hand to stay. A detective who could beg and threaten in the same breath, who made loyalty feel like standing too close to a heat lamp.
 
@@ -44,9 +44,9 @@ Will's thumb stroked once at her back. "That's the shield option. You play good 
 
 Rain thickened. The truck was gone; its ghost remained in Marta's shoulders. [player_name] looked at Renny's flyer smile on the counter, grainy and young, forever unconfirmed among the partials Cho still called unidentified.
 
-"Choose," Will murmured, close enough that only she heard the grit under the polish. "Shield or walk. Only one keeps me from teaching Marta how hard soft can get."
+"Stand with me," Will murmured, close enough that only she heard the grit under the polish. "You're the only thing that keeps me from teaching Marta how hard soft can get."
 
-Outside, pier fog pressed the trailer windows. Inside: fryer oil and fear and a notebook open to a half-written line. [player_name] drew a breath that tasted like sugar and consequence. Shield meant owning his brutality by tempering it. Walking meant owning her fear by leaving a witness unfinished. The notebook spine cracked when he shifted. His late smile waited.`,
+Outside, pier fog pressed the trailer windows. Inside: fryer oil and fear and a notebook open to a half-written line. [player_name] drew a breath that tasted like sugar and consequence. Staying would mean owning his brutality by tempering it. She kept looking at the door anyway, and at the witness she'd be leaving half-heard. The notebook spine cracked when he shifted. His late smile waited.`,
   textHot: `[player_name] caught Will's wrist before he reached the counter.
 
 She didn't squeeze. She just held on, her cold fingers around the warm bone of it, and felt him go still under her hand. Marta saw it from the doorway. Her cigarette stopped halfway to her mouth.

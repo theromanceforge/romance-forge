@@ -24,7 +24,7 @@ Will's mouth tilted. He stepped into her space without touching, pier salt and b
 
 They drove through fog that smelled like the harbor. Will talked procedure in a voice that could have sold absolution: cars, mirrors, timelines, Ellison's distrust of family witnesses. [player_name] watched the wipers and tasted betrayal. He laughed once at his own dark joke about patience being a kinder knife, and the sound made her want him and fear him in the same breath. Harborwick only whispered about his past. Doors kicked in before the badge. Nina Solis in bullpen corners, a raid gone wrong. Will never offered the story. The smile did.
 
-"You can still walk the soft path with me," Will said at a red light, eyes on the road, profile cut sharp. "Or you can keep whatever you just did in that stairwell and hope I am too charmed by your mouth to notice the leak. I notice leaks, [player_name]. It is the only religion I kept."
+"I'd still like to walk the soft road with you," Will said at a red light, eyes on the road, profile cut sharp. "But you want to keep whatever you just did in that stairwell and hope I am too charmed by your mouth to notice the leak. I notice leaks, [player_name]. It is the only religion I kept."
 
 She said nothing useful. He parked two blocks from Owen's street—not close enough to announce, close enough to begin. Rain needled the hood. Will turned in the seat, notebook spine cracked on the dash, and studied her with that late smile that arrived too sharp to be comfort.
 
@@ -32,11 +32,11 @@ She said nothing useful. He parked two blocks from Owen's street—not close eno
 
 [player_name] looked at Owen's distant porch light through wet glass. Renny's absence sat between them heavier than the badge. "I asked you for soft because I want the truth intact," she said carefully. Incomplete. A half-confession beside a whole sin. "That is still true."
 
-"True and complete are different animals." Will's hand found the back of her neck—warm, claiming, not quite gentle—and his thumb stroked once at her hairline as if soothing a skittish witness. "I can run the soft net anyway. I can watch him. I can pretend your stairwell was plumbing. Or I can ask you outright what you said on that call and watch your face while you decide whether to obstruct a homicide detective who is already half in love with the sound of your lying."
+"True and complete are different animals." Will's hand found the back of her neck—warm, claiming, not quite gentle—and his thumb stroked once at her hairline as if soothing a skittish witness. "I can run the soft net anyway. I can watch him. I can pretend your stairwell was plumbing." His thumb stilled. "What I want is to ask you outright what you said on that call and watch your face while you decide whether to obstruct a homicide detective who is already half in love with the sound of your lying."
 
 The word love landed like a dare. He did not take it back. Fog horn somewhere low. Nobody spoke for a mile.
 
-Will released her neck slowly. "I am going to set the watch. You are going to sit with what you did. If Owen starts burning things tonight, I will know the tip found him. If he sleeps like an innocent man, maybe your bathroom story holds. Either way, [player_name], you should understand something about me before morning: I was not always the patient one. Soft is a costume I put on because ashes taught me. Underneath, I still like catching people in the act. Including you."
+Will released her neck slowly. "I am going to set the watch. You are going to sit with what you did. If Owen starts burning things tonight, I will know the tip found him. If he sleeps like an innocent man, maybe your bathroom story holds. Whatever it is, [player_name], you should understand something about me before morning: I was not always the patient one. Soft is a costume I put on because ashes taught me. Underneath, I still like catching people in the act. Including you."
 
 He got out into the rain. She stayed in the passenger seat with her phone heavy as a verdict and his touch still ghosting her nape. Across the wet street, Owen's porch light burned steady, for now. The soft net hadn't been cast yet. The leak had.
 
@@ -48,13 +48,13 @@ When he slid back in, he smelled like rain and the city's iron edge. "Unit's spi
 
 "And if the noise is me?" she asked.
 
-"Then I decide whether I'm more detective than whatever this is." He gestured between them: heat, mistrust, every unfinished hallway near-touch since he'd arrived at her door with a warrant and a charm. "I keep secrets too, [player_name]. Darker than stairwell phone calls. You don't get them yet. You tipped someone tonight or you didn't. My soft net will tell me which. Your face is already telling me. The only open question is whether you confess before Owen's porch light teaches me the hard way."
+"Then I decide whether I'm more detective than whatever this is." He gestured between them: heat, mistrust, every interrupted hallway near-touch since he'd arrived at her door with a warrant and a charm. "I keep secrets too, [player_name]. Darker than stairwell phone calls. You don't get them yet. You tipped someone tonight or you didn't. My soft net will tell me which. Your face is already telling me. The only open question is whether you confess before Owen's porch light teaches me the hard way."
 
 He started the engine without asking if she wanted to leave. Harborwick slid past: warehouses, pier fog, a bar sign buzzing pink into the wet. Will drove with one hand, the other resting near the gear shift, close enough that her knee could have found it. She didn't let it. Not yet. Guilt made wanting sharper.
 
 "Take me home," she said.
 
-"I am," Will answered. "Then I work. Then morning comes, and soft either holds or becomes a story we tell about how fast family burns evidence when given a head start." His late smile flashed in the dash light. "Sleep if you can. If you dream of me, at least dream the part where I catch you. I'm told it's flattering."`,
+"I am," Will answered. "Then I work. Then morning comes, and soft holds or becomes a story we tell about how fast family burns evidence when given a head start." His late smile flashed in the dash light. "Sleep if you can. If you dream of me, at least dream the part where I catch you. I'm told it's flattering."`,
   textHot: `The tip left her hands before courage could renegotiate, and [player_name]'s body knew the sin before her mouth finished it—thighs tight, stomach dropped, cunt already aching with the particular heat of doing something Will would want to punish and kiss in the same breath.
 
 She stood in the stairwell with rain freckling the narrow window and Owen Vale's number ringing. Will waited three floors down in the lobby, soft net still an open offer after she'd named Owen in a hallway that smelled like burnt coffee. She had asked for patience. Then she chose family.
@@ -73,23 +73,23 @@ She reached the lobby. Will looked up, eyes hunting, scar nick at the eyebrow, w
 
 "Bathroom," [player_name] lied.
 
-Will stepped into her space until her back found mailboxes and his thigh found the seam of hers. He did not kiss her. He breathed her. "Bathroom. Your pulse is doing something pornographic for soap and water." His hand settled at her hip, thumb stroking the bone, then sliding under her shirt to bare skin as if the lobby were private and the tip were already a third person between them. "Car. Soft net briefing. Or another stairwell minute to finish what you started while I decide whether I am jealous of a phone call."
+Will stepped into her space until her back found mailboxes and his thigh found the seam of hers. He did not kiss her. He breathed her. "Bathroom. Your pulse is doing something pornographic for soap and water." His hand settled at her hip, thumb stroking the bone, then sliding under her shirt to bare skin as if the lobby were private and the tip were already a third person between them. "Car. Soft net briefing. Now, before I drag you back into that stairwell to finish what you started while I decide whether I am jealous of a phone call."
 
 They drove through harbor fog. Will talked procedure in a voice that could have talked her out of her jeans, while his free hand rested high on her thigh, not asking, claiming heat through denim. She was wet from guilt and from him. He laughed at a dark joke about patience being a kinder knife, and the sound went straight to her clit.
 
 "You can walk soft with me," he said at a red light, "or keep whatever you did in that stairwell and hope I'm too hard for you to notice the leak. I notice leaks. It's the only religion I kept from the life before this badge."
 
-He parked two blocks from Owen's street. Rain needled the hood. Will turned, notebook on the dash, and put his hand on the back of her neck, thumb at her hairline, pulling her into the almost-kiss that was becoming their grammar. "Tell me you did not tip him. Tell me, and make me believe it with your mouth open."
+He parked two blocks from Owen's street. Rain needled the hood. Will turned, notebook on the dash, and put his hand on the back of her neck, thumb at her hairline, pulling her into the near-kiss that was becoming their grammar. "Tell me you did not tip him. Tell me, and make me believe it with your mouth open."
 
 She looked at Owen's porch light. "I asked for soft because I want the truth intact. That is still true."
 
-"True and complete are different animals." He kissed the corner of her mouth the way he had in the precinct, denial as technique, then lower, open-mouthed at her jaw, while his other hand cupped her through her jeans and felt how soaked the seam already was. "I can run the soft net anyway and fuck the guilt out of you afterward. Or I can ask what you said on that call and watch you obstruct me with your cunt still clenching." He guided her palm down onto his cock: thick, strained, honest. "Want makes me generous. Generosity gets people hurt."
+"True and complete are different animals." He kissed the corner of her mouth the way he had in the precinct, denial as technique, then lower, open-mouthed at her jaw, while his other hand cupped her through her jeans and felt how soaked the seam already was. "I can run the soft net anyway and fuck the guilt out of you afterward. What I want is to ask what you said on that call and watch you obstruct me with your cunt still clenching." He guided her palm down onto his cock: thick, strained, honest. "Want makes me generous. Generosity gets people hurt."
 
 He got out into the rain to set the watch. She stayed shaking, her hand smelling like him, her phone heavy as a verdict. When he came back wetter, eyes brighter, he leaned across the console and kissed her fully at last, deep and punishing, then broke it with a bite to her lower lip.
 
-"Unit's spinning up. Soft, as promised," he murmured against her mouth. "You look like a woman who already regrets something. Good. If Owen burns something tonight, I'll know your tip found him. If he sleeps, maybe your bathroom story holds. Either way, morning decides whether guilt stays private or I confront you about obstruction with my hand back between your legs."
+"Unit's spinning up. Soft, as promised," he murmured against her mouth. "You look like a woman who already regrets something. Good. If Owen burns something tonight, I'll know your tip found him. If he sleeps, maybe your bathroom story holds. Whatever happens, morning decides whether guilt stays private or I confront you about obstruction with my hand back between your legs."
 
-He drove. Harborwick slid past in pink bar light and warehouse black. She almost told him everything before her street. Almost. The tip sat in her throat like a second kiss she refused to give.
+He drove. Harborwick slid past in pink bar light and warehouse black. She nearly told him everything before her street. Nearly. The tip sat on her tongue like a second kiss she refused to give.
 
 At her curb he didn't walk her to the door like a gentleman. He walked her like a man escorting evidence. In the narrow entry, out of the rain, he pressed her to the wall beside the mail slot and put his thigh between hers until she rode it once, helpless, guilt making her shameless.
 
@@ -101,7 +101,7 @@ At her curb he didn't walk her to the door like a gentleman. He walked her like 
 
 "I didn't mean—"
 
-"You meant family." His fingers kept their slow, filthy rhythm. "Family is how soft nets become funerals. I've seen it. I've been it. Sit in the guilt if you want. Let it soak you. Or brace for me to call the tip what it is, obstruction wrapped in a stepdaughter's panic, and still put my mouth on you after. I'm not clean enough to pretend wanting you stops when you lie."
+"You meant family." His fingers kept their slow, filthy rhythm. "Family is how soft nets become funerals. I've seen it. I've been it. Sit in the guilt if you want. Let it soak you. I'd rather you braced for me to call the tip what it is, obstruction wrapped in a stepdaughter's panic, and still put my mouth on you after. I'm not clean enough to pretend wanting you stops when you lie."
 
 She came close without coming, the edge held by his fingers stopping exactly when her breath broke. He withdrew his hand slowly, glistening, and painted her lower lip with her own wetness. "Not yet. Not until morning tells me whether Owen slept or burned."
 
