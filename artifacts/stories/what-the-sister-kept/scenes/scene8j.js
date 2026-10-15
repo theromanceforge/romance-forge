@@ -49,9 +49,13 @@ She held Will's gaze until he met it. "If I wait while you hunt, I'll hate every
 Something like respect crossed his face and stayed. He almost kissed her, then stopped a breath short, on purpose. The van smelled like wet wool and failed quiet.
 
 "Clock," Will said softly. "Wait while I hunt, or blow the failed wire into the press. Owen already saw the tape. He already reached. Pick before Hale gets another mile."`,
-  textHot: `Rain needled [player_name]'s scalp. The wire pack clung to her sternum under wet fabric. She stood beneath the warehouse eave where festival fog still lived in her memory, and she watched Owen's eyes drop to her chest.
+  textHot: `The wire went live at 11:52. The tech in Ellison's van said "Rolling" in [player_name]'s earpiece, and Will said nothing at all, which was worse.
 
-"There it is," he said softly. Almost proud. "Mic."
+Owen had picked the meet himself: the old Warehouse C eave at the end of the pier lot, under the same sodium lamp the festival crews used to smoke beneath. He was already there when she walked up, collar turned against the weather, hands in his pockets.
+
+Rain needled [player_name]'s scalp. The wire pack clung to her sternum under wet fabric. She stood beneath the warehouse eave where festival fog still lived in her memory, and she watched Owen's eyes drop to her chest.
+
+"There it is," he said softly. Nearly proud. "Mic."
 
 Her stomach fell. The tape had wrinkled in the rain. A small bump. Enough.
 
@@ -93,7 +97,7 @@ She climbed across the console into his lap. His hands went under her wet shirt,
 
 "I told you to walk because if I'd said anything else I'd have come out of this van with my gun drawn."
 
-His mouth moved along her jaw. Hot. Open. He stopped short of her lips. He always stopped there. She made a frustrated sound, and he almost smiled.
+His mouth moved along her jaw. Hot. Open. He stopped short of her lips. He always stopped there. She made a frustrated sound, and the corner of his mouth moved.
 
 His hand slid down between them and opened her jeans. His fingers pushed under cotton and found her soaked. He swore under his breath.
 
@@ -123,21 +127,21 @@ Her body hummed, empty and furious. His cock was hard beneath her. He didn't tou
 
 The radio crackled. Nothing useful. Just static and someone else's night.
 
-"Two ways," Will said. "You wait. Somewhere safe, inland, reachable. I hunt the escape. Warehouses. City Hall after midnight. Hale's coffee habits. I chase him while he still thinks the failed wire bought him time."
+"Here's where we are," Will said. "You could wait. Somewhere safe, inland, reachable. I hunt the escape. Warehouses. City Hall after midnight. Hale's coffee habits. I chase him while he still thinks the failed wire bought him time."
 
-"Or?"
+"And the loud version."
 
-"Or we blow it open. Take the failed wire to the press. Daylight before City Hall rinses the paper. Rumor will try to bury your sister before Cho finishes. I'll stand on the steps with you anyway."
+"We blow it open. Take the failed wire to the press. Daylight before City Hall rinses the paper. Rumor will try to bury your sister before Cho finishes. I'll stand on the steps with you anyway."
 
 She thought of Renny under festival lights, pointing east. Of Owen's phone at his ear. Of the blank line where Hale's full reach should have been.
 
 "I know," she said.
 
-"Both keep the case moving," he said. "Neither one invents a funeral."
+"Both keep the case moving," he said. "Nothing either of us does tonight invents a funeral."
 
 Rain ran down the windshield in silver threads. Her jeans were open. Her body ached for the finish he'd denied her. Somewhere across the city, a clerk was running.
 
-She sat in his lap with his heartbeat under her palm and tried to choose.`,
+She sat in his lap with his heartbeat under her palm and tried to decide which way she could stand to watch him go.`,
   choices: [
     { id: "scene9f", text: "Wait while Will hunts the escape", textHot: "Wait while Will hunts the escape" },
     { id: "scene9c", text: "Blow the failed wire into the press", textHot: "Blow the failed wire into the press" }

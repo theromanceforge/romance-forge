@@ -61,7 +61,7 @@ Ellison's phone rang. She looked at it, swore under her breath, and stood. "DA's
 
 The room went quiet.
 
-Will didn't move. He didn't need to. [player_name] could feel his attention on her the way she could feel the radiator, steady heat against one side of her body. She'd slept three hours. She'd spent most of the night aware of exactly how far his hand had been from hers on her living-room floor, and now there was a captain's desk between them and the bullpen and she was still aware of it.
+Will didn't move. He didn't need to. [player_name] could feel his attention on her the way she could feel the radiator, steady heat against one side of her body. She'd slept three hours. She'd spent most of the night aware of exactly how far his hand had been from hers, and now there was a captain's desk between them and the bullpen and she was still aware of it.
 
 Under the desk his boot found her shoe and pressed.
 

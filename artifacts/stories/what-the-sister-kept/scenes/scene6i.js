@@ -73,13 +73,13 @@ Owen spat near her shoe. "She sells breakfast for a detective's smile."
 
 "Careful," Will said. He guided Owen down the steps. The unit door shut like a small funeral. Then he turned to her on the wet curb, knuckles white on the notebook, rain in his hair.
 
-"You watched," he said. "Ellison will ask if family tried to stop the cuff. You let steel finish. That's triage. It keeps the file in my hands." His palm found the small of her back, heat through wet cloth, and stayed a breath longer than professional.
+"You watched," he said. "Ellison will ask if family tried to stop the cuff. You let steel finish. That's triage. It keeps the file in my hands." His palm found her lower back, heat through wet cloth, and stayed a breath longer than professional.
 
 "I'm coming to the precinct," she said.
 
 "Holding cells smell like bleach and bad decisions." He leaned to her ear, wool and soap and gun oil. "And after, I'll still want you. Budget for that honesty."
 
-They rode in the unmarked with the heater ticking. [player_name] watched his throat work and wanted to put her mouth there. His hand found her knee at a red light, squeezed, slid an inch under her hem before he pulled it back like Ellison sat in the back seat.
+They rode in the unmarked with the heater ticking. [player_name] watched his jaw work in the dash light and wanted to put her mouth on it. His hand found her knee at a red light, squeezed, slid an inch under her hem before he pulled it back like Ellison sat in the back seat.
 
 "Not here," he muttered. "Not yet. Porch adrenaline isn't consent, and steel isn't foreplay, whatever your pulse says."
 
@@ -89,23 +89,39 @@ Precinct fluorescents. Owen into processing. Will's signing hand shook once, rai
 
 Ellison eyed [player_name]. "Seven years off the statement. Tonight you watch him bagged. Which version of you goes in the file?"
 
-"The one who'll sit across from him," [player_name] said, "or wear whatever this case asks while hope still works."
+"The one who doesn't flinch," [player_name] said. "Whatever this case asks next."
 
 Ellison left them burnt coffee and wet wool. In the empty corridor, the heat that had ridden in with them came back. Will looked at her, and she nodded once.
 
 He stepped into her space until his thigh slotted between hers against the corridor wall, breath on her mouth, the kiss denied on purpose. His hand slid under her sweater onto bare ribs, then up, his thumb finding a nipple already peaked.
 
-"Two ways," he murmured, voice frayed. "Sit across from him cuffed, then let me take you apart after, in a room that locks. Or we float thin ice: release on conditions Ellison hates, a wire while he's still out talking to his contact, and I keep my hands on you between briefings." He opened her jeans a tooth and slid two fingers into her panties where she was slick, groaning low. "Tell me to stop."
+"Tell me to stop," he murmured, voice frayed.
 
 "Don't."
 
-He curled his fingers, thumb on her clit, forehead to hers. A holding door clanged somewhere and she flinched; his free hand cupped the back of her neck, thumb stroking her hairline. He moved in a slow, filthy rhythm, then stopped, exact, cruel, and withdrew to paint her lower lip. "Not yet. Not until you pick."
+He opened her jeans a tooth at a time and slid two fingers into her panties, where she was already slick, and groaned low against her cheek. He curled his fingers, thumb on her clit, forehead to hers. A holding door clanged somewhere down the hall and she flinched; his free hand cupped the back of her neck, his thumb stroking her hairline until she settled. He moved in a slow, filthy rhythm, then stopped, exact and cruel, and drew his hand out to paint her lower lip.
 
-She pressed her palm to his cock through his jeans, and he rolled once into her fist. "Feel what tonight does to me," he said. "Old raids taught me early entries leave ashes. Your porch wasn't early. Soft ran its road. What comes next is where I stay human or become Ellison's fear."
+"Not yet," he said.
 
-He didn't kiss her center. He zipped her halfway and adjusted her collar with a cuff-tenderness, scar white under the fluorescents.
+She pressed her palm to the hard line of him through his jeans, and he rolled once into her fist and shut his eyes. "Feel what tonight does to me," he said. "Old raids taught me early entries leave ashes. Your porch wasn't early. Soft ran its course. What comes next is where I stay human."
 
-Will stepped close enough that she felt his heat through the corridor's cheap paint smell. "Visit the cage—or wire the thin ice," he murmured. "Pick the verb while I can still smell you on my hand under Ellison's nose." His thumb found the zipper she had yanked wrong after the porch and eased it one tooth higher—not closed, claimed—then left it short on purpose. [player_name] held his gaze with her pulse hammering between her legs. Owen in holding. William Akers with badge honest, charm scraped raw, cock still arguing against patience behind his fly. Sit across from Owen cuffed. Or wear a wire while he was still out.`,
+He zipped her halfway and adjusted her collar with a tenderness that felt like a cuff, scar white under the fluorescents. Then he stepped back to the far wall of the corridor and leaned there, breathing.
+
+Down the hall a vending machine dropped a can. Somebody laughed in the bullpen. The fluorescent tube above them flickered and steadied.
+
+When he spoke again, he'd put the detective back on.
+
+"Owen gets arraigned in the morning," he said. "Before that, somebody can sit across from him in an interview room while he's cuffed and scared and hasn't talked to a lawyer long enough to stop being scared. That's tonight. That's you, if you want it. He taught you to keep quiet. He might break when you're the one asking."
+
+"And the wire."
+
+"The wire is Ellison's least favorite idea, which is why I like it." He rubbed his scar. "Release on conditions. He walks out tomorrow thinking he got lucky, and he calls whoever was on that pier with him. You'd be wearing the mic. It gets the man we don't have yet. It also puts you on thin ice next to somebody who already made one person disappear."
+
+[player_name] looked at the holding-area door at the end of the corridor. Somewhere behind it Owen was sitting on a steel bench in his porch slippers.
+
+"I'll still want you after," Will said quietly. "Whatever you say. I'll still be standing right here."
+
+She held his gaze with her pulse hammering and her zipper one tooth short of closed, and started to answer.`,
   choices: [
     { id: "scene7i", text: "Sit across from Owen cuffed", textHot: "Sit across from Owen cuffed — then let Will take you apart" },
     { id: "scene7j", text: "Wear a wire while he's still out", textHot: "Wear a wire on thin ice — heat between briefings" }
