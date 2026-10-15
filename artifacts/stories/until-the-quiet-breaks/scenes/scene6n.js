@@ -53,45 +53,79 @@ Outside, the rain turned Willow's gravel to paste. Inside, the coiled hose dripp
 [player_name] didn't look at the door. She looked at Clara. At Voss's name. At her own old yes in the margin. Then she reached for the phone on the crate and the ledger beside it at the same time, and her hands stopped an inch from both.`,
   textHot: `The ledger smelled like oilcloth and rain, and [player_name] was not ready for any of it.
 
-She knelt with Clara on the shed's warped floorboards, knees aching, jeans damp at the hems. The bare bulb swung. The rubber band had snapped. The pages lay open between them like a dare.
+She knelt with Clara on the shed's warped floorboards, knees aching, jeans damp at the hems. The bare bulb swung on its chain. The rubber band around the notebook had snapped when Clara pulled it out of the tin, and the pages lay open between them on a feed sack.
 
-And under the cold, [player_name] kept thinking about John. Somewhere outside this oilcloth winter, angry, without her.
+Under the cold, [player_name] kept thinking about John. Down the hill somewhere, angry, waiting to be told.
 
-"Read it with your mouth," Clara said, charcoal under her nails. "If you only look, Henry gets to keep it quiet. Say the ugly so it can't crawl home and call itself protection."
+"Read it out loud," Clara said. Charcoal was packed under her nails. "If you only look, Henry gets to keep it quiet. Say the ugly parts so they can't crawl back to the house and call themselves protection."
 
-[player_name] read. Dates. Debts. The hospital ask. Voss, like a bruise you press to prove it still hurts. Her own younger yes in the margin made her stomach turn.
+[player_name] read.
 
-Clara watched her face the way she watched a sketch take shape. Ruthless. Tender. Unwilling to look away when the line went wrong. Rain hammered the shed roof.
+Dates first, in Henry's square hand. Amounts. A column of payments to an account number with the surname Voss written beside it, three times, then never again. A line about the hospital, and what the hospital had asked for that winter, and what Henry had given in exchange. Then, on the page after, an entry dated the week she'd left Somerton at twenty: She agreed. Train Thurs. Story: a job in the city.
 
-"He'll say he protected us," Clara said when [player_name] finished the worst page. "He'll say Voss would have taken the diner and the house. I'm done nodding. The question is what we do with the original while it's still ours."
+Her own younger yes, reduced to four words in a margin. Her stomach turned.
 
-"Two roads," [player_name] said. "Photograph every page, insurance Henry can't burn. Or walk the original into his kitchen and confront him while the ink is still cold."
+Clara watched her face the way she watched a sketch take shape. Ruthless and tender. Unwilling to look away when a line went wrong. Rain hammered the tin roof.
 
-She stood. She paced the aisle between the crates and felt every step as friction. If she confronted Henry, she would go to John after with the smell of this shed still on her skin. She would ask him to take her apart for leaving him out.
+"He'll say he protected us," Clara said when [player_name] finished the worst page. "He'll say Voss would have taken the diner and the house. He'll say it in that voice. I'm done nodding at that voice."
 
-"I am afraid photographing is cowardice with a camera roll," she said. "I am afraid confronting is theater that burns the house. I am afraid John will see either choice as another woman scripting his life. And I am still going to choose, because waiting for a fearless hour and a clean conscience is how Henry wins another decade."
+"I know."
 
-Clara rose, fierce in the bulb's swing. "Then choose. Before his truck comes back smelling like invented errands. Before the bulb dies. Before waiting for perfect courage turns into another cover story with better lighting."
+"So what do we do with it?" Clara laid her palm flat on the open page. "The original. While it's still ours."
 
-The pages fluttered. Face-up. She could copy every wound for safekeeping while soaked and shaking. Or she could carry the original into Henry's kitchen, make him look, then go find John, the ledger's cold ink still on her hands.
+[player_name] got to her feet. Her knees cracked. She walked the narrow aisle between the crates, past a rusted push mower and a coil of yellow rope and a shelf of paint cans with the lids rusted shut, and turned around at the end.
 
-She tasted rain on her lip. Her palm pressed flat to the ledger as if she could pin the winter in place. Photographing meant twenty minutes bent over these pages while John waited downhill. Confronting meant walking into Henry's woodsmoke with proof and coming out shaking.
+"I could photograph every page," she said. "Right now. Every page, every margin. Send copies to you, to me, somewhere Henry can't reach. Then nobody can burn it."
 
-"Both are honest," Clara said, as if she had heard the shape of it if not the words. She nudged the phone toward [player_name] with one charcoal finger, then nudged the ledger toward the door with her boot. "I found the crack. You decide whether we document it or shove it in his face while Market Street still thinks the Shaw quiet holds."
+"That's insurance."
 
-"Now," Clara whispered. "Before courage cools. Before Henry invents morning. Before I photograph it myself and resent you for making me the adult."
+"Insurance," she agreed. She came back down the aisle. "The other thing I could do is walk this into his kitchen tonight. Put it on the table in front of him while the ink's still cold and make him look at it with us standing there."
 
-Oilcloth filled her nose. She framed the first page with her phone light and didn't press yet. The not-pressing made her hands shake worse.
+"That's a fight."
 
-"You're stalling," Clara said, not unkind. "Either start the photos or pick up the book and walk."
+"Probably a loud one."
 
-Wind slammed the siding. The bulb flickered. [player_name] pictured walking into Henry's kitchen with the original. She pictured the camera roll instead, cold and careful, and John's fury at being archived out of the first look. Only one could be spent now.
+Clara sat back on her heels. "Which one scares you?"
 
-The shed air tasted like rust and old rope. She rolled her shoulders and let the cold keep her honest. Clara waited. The ledger waited. Rain wrote impatient sentences on the tin roof.
+"Both." [player_name] laughed, short, without much in it. "I'm afraid photographing is cowardice with a camera roll. I'm afraid confronting him is theater that burns the house down. And I'm afraid John sees whichever I do as one more woman scripting his life without asking him."
+
+"He might."
+
+"I know he might."
+
+The bulb flickered. Outside, wind shoved the boxwood against the warped door and let it go.
+
+"I'm still going to decide," [player_name] said. "Tonight. Because waiting for a fearless hour is how Henry got fifteen years."
+
+Clara stood too. In the swinging light she looked older than twenty-one and younger at the same time. "Then decide," she said. "Before his truck comes back from whatever errand he invented. Before this bulb dies. I'm serious about the bulb. It's been dying since I was in high school."
+
+[player_name] took her phone out of her coat. She thumbed the flashlight on and held it over the first page. The light was white and harsh and made Henry's handwriting look like evidence, which it was. She framed the page and didn't press the shutter.
+
+Her hand was shaking. Not pressing made it worse.
+
+"You're stalling," Clara said, not unkind.
+
+"I'm aware."
+
+"It's fine. I'd stall too." Clara crouched and nudged the phone a little closer to the ledger with one charcoal-black finger. Then she stood and nudged the shed door open an inch with the toe of her boot. Wet air came in. Through the gap, the house glowed yellow across the yard, the kitchen window lit, a shape moving behind the curtain. "There's the camera. There's the kitchen. I found the crack. You get to say whether we document it or shove it in his face."
+
+"Why me?"
+
+"Because it's your four words in that margin." Clara's voice softened. "Not mine. I just found them."
+
+[player_name] looked down at the line again. She agreed. Train Thurs.
+
+She thought about the platform. The thin coat. The speech she'd memorized and never said to John. Fifteen years of people in Somerton believing she'd left because she wanted something bigger than a diner and a boy behind the counter.
 
 "It won't be simple," Clara said. "Simple died with the cover story."
 
-[player_name] breathed out. Her hands were steady now, the way hands get steady when the cliff edge becomes familiar. She lifted the phone, thumb hovering over the shutter, and her other hand slid across the oilcloth until her fingertips rested on the ledger's spine.`,
+[player_name] breathed out. The cold had gotten into her hands, and with it, finally, some steadiness. She knelt back down on the feed sack. She held the phone over the first page, thumb hovering above the shutter, and with her other hand reached across the oilcloth until her fingertips rested on the ledger's cracked spine.
+
+Clara waited by the door, one hand on the latch, the yellow kitchen light behind her.
+
+Down at the house, a door banged, and a man's voice called Clara's name once across the wet yard, Henry's voice, careful even at a shout. Clara didn't answer. She didn't take her hand off the latch. She only looked at [player_name] and lifted her eyebrows, the way she used to when she was waiting for somebody to go first.
+
+Rain wrote another hard sentence on the tin roof.`,
   choices: [
     { id: "scene7n", text: "Photograph every page — lock insurance in light", textHot: "Photograph every page — shaking, aching, no merciful skips" },
     { id: "scene7a", text: "Carry the original — force Henry's face into winter", textHot: "Carry the original — then take the ash to John's hands" }

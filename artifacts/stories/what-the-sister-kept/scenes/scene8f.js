@@ -41,51 +41,73 @@ Will had learned it the hard way. Push early and people bleed. Narrow late and p
 "Single blade means single sleep," he added, quieter, almost gentle and therefore more dangerous. "You'll dream either way. Mercy or full fire changes the dream's teeth, not who's in it. I'll be there if you let me. Notebook shut, badge on the dresser. That's not a proposal. That's a temperature."
 
 The narrow file stayed narrow on purpose: Renny's name underlined twice, the other marks only margin ghosts Ellison hated. Will's pen didn't move. His eyes did. "Mercy with Renny central means you bargain without letting the city rinse her into a statistic," he said. "Testifying fully means you spend every plate and late night, even if the lens stays sister-shaped. I won't widen for clearance theater. And I won't pretend narrow is cowardice, when narrow is how hope keeps a corridor."`,
-  textHot: `Ellison's west glass held pier fog. Owen Vale had flipped hard. [player_name] was still damp from the ultimatum room, where Will's boot had found her shoe and a captain had smelled proximity like a complaint.
+  textHot: `Ellison's west window held pier fog like a held breath. Rain ticked the glass. Owen Vale had flipped an hour ago in the interview room downstairs, hard and ugly, and now his statement sat on Ellison's desk in a gray folder with a yellow tab.
 
-Seen, not spent. The narrow scope somehow made the heat worse.
+[player_name] sat in the chair across from the desk. Will stood by the filing cabinet to her left, close enough that she could feel the heat of him without looking. The CLEARANCE mug steamed between Ellison's hands.
 
-"One name," Ellison said. Soft. Final. Displeased. "Vale burns for your pier night. No chain parade. No second funeral promised. Photograph carefully."
+"One name," Ellison said. Soft. Final. Not pleased. "Vale answers for the pier night. Nobody else, not on this file. No chain parade. No second body promised to the Ledger. Photograph carefully."
 
-Ellison let the order sit. Rain ticked the glass. For a long moment the room was only paper and the hum of the lights.
+She let it sit. The clock in the hallway hummed. For a long moment the room was only paper and the buzz of the overhead lights.
 
-Will's pen stopped. The morning's cracked notebook spine still hummed in [player_name]'s cunt like overuse. When Ellison said partner, his flinch tightened her nipples under her blouse until the cotton scraped.
+"You're narrowing it," Will said.
 
-"Not a funeral," Will said. His eyes dragged over her throat, her mouth, the damp place her pulse lived lower down. "Narrow spends Owen as a single-house reckoning. It doesn't invent corpses for clearance. And I'm not only looking at her like a witness while we keep one name."
+"I'm keeping it alive." Ellison set the mug down. "The clerk desk codes go in a separate folder. The second pattern stays crossed out, not forgotten. I'm not handing a defense attorney a conspiracy theory so he can make the whole thing look like a cop's grudge." Her eyes cut to Will's ribs, to the old file everyone in the building knew about. "Especially your grudge."
 
-She shifted in her chair. "If we keep one name, Owen answers for one night. Hope stays legal. Dread stays armed."
+Will's jaw tightened. He didn't argue.
 
-"If we keep her only and then go soft," Will said, "Mara calls it cowardice dressed as mercy. I'll dig the single house."
+"Here's where we are," Ellison said, and turned the folder toward [player_name]. "The DA will offer Vale a deal. Lesser counts, sentencing mercy, in exchange for full testimony against the chain later. You'd be in the room for it. The family's voice stays central. It's quieter. It gets you a man who has to show up and keep talking for years."
 
-"I'll put you against a wall after the brief," he added, for her, "if you survive this narrow without coming from the pressure alone."
+"And the other thing?"
 
-Ellison's laugh was dry as burnt coffee. "Akers dresses up temperatures and hard-ons as strategy. Nobody fucks the case closed in my war room. I mention it because your witness is dripping on my timeline again."
+"You testify. All of it. Open court, every softened word undone. Vale gets the deepest cut the law allows, and you get to say everything out loud under oath with the cameras outside." Ellison shrugged. "Cleaner. Louder. It costs you more. People like to think the loud version is braver. Sometimes it is."
 
-Rain freckled the glass. A foghorn rolled into [player_name]'s ribs and lower.
+Her phone rang. She looked at it, swore under her breath, and turned her chair toward the window to answer.
 
-"Mercy path," Will murmured at her ear, low enough that Ellison caught words and missed filth, "means bargain weather and your mouth still telling the truth while I sit hard in a gallery. Then I take you apart in a locked room after the deal ink dries."
+Under the edge of the desk, Will's hand found the inside of [player_name]'s wrist.
 
-"Full testimony means a daylight burn," he went on. "Every softened noun undone. Afterward I eat you quiet until you clench around my tongue for every sentence you gave without a softener."
+His thumb settled on her pulse, light, like a wire check. She went still. Her pulse jumped under his thumb, and he felt it, and his breath changed.
 
-She pictured it: his cock buried in her in a stairwell that smelled like toner while she shook from adrenaline and orgasm. Either picture made her clench.
+She was twenty-five and hadn't slept, and he was thirty-six and had held himself professional for the whole interview downstairs while Owen cracked. Now, with Ellison's back turned, the professional came off his face like a coat.
 
-When Ellison turned for a call, Will's hand found the inside of [player_name]'s wrist under the table, his thumb on her pulse like a wire check and a claim.
+"You flipped him," he said, barely above a whisper. "You held the room. I've never wanted anybody the way I wanted you in that chair."
 
-"You flipped him. You narrowed. Now choose the spend," he whispered. "Mercy leash or clean burn. Choose with your cunt telling the truth your mouth is still learning." She almost moaned. His thumb stroked once, filthy-soft, and she dripped further into cotton already ruined by the morning.
+Her face went hot. Heat went lower, too, fast and shameless, and she pressed her thighs together under the desk. He saw it. His knee moved against hers, firm, and stayed.
 
-"Partner," Ellison said into the phone, wrong on purpose, and his flinch traveled through his thumb into [player_name]'s pulse. She bit her lip to stay quiet. She wanted her mouth on that bruise.
+His fingers slid from her wrist to her thigh and pressed along the inside seam of her jeans, once, slow, until her breath caught in the quiet office. She bit her lip so she wouldn't make a sound.
 
-"Decide whether Vale gets a mercy leash or a clean burn," Ellison said, turning back. "I can smell Akers on your pulse from here. Don't make me smell him on a sealed complaint."
+"After this," he breathed. "Somewhere with a lock. I'm going to take you apart for every sentence you gave today."
 
-[player_name] laughed once, broken, furious with a body that answered Will's nearness like a vow. Under the table she opened her thighs a fraction, shameless and precise, and watched Will's jaw flex as if he'd felt the air change.
+She opened her knees a fraction under the desk, deliberate. His jaw flexed. His hand pressed once more, harder, and then he took it back and folded his arms like nothing had happened, and his face went professional again. Only his eyes were wrong.
 
-His knee pressed hers hard enough to bruise. His fingers found the seam of her jeans and rubbed once, filthy punctuation, until her breath hitched.
+Ellison hung up and turned around.
 
-"Mercy or burn," he breathed. "I dig either. I fuck the leftover either. Say it." Copper and want filled her mouth. One detective and a sealed hallway. She nodded once before she could speak, body ahead of grammar, and Ellison's CLEARANCE mug ticked residual heat into the space between them like a joke that had learned patience.
+She looked at them both for a second longer than was comfortable.
 
-Will let go of her wrist. The room cooled by a degree. Clerk desk codes waited in Ellison's later folder. The second pattern stayed crossed out, not forgotten.
+"I can smell Akers on your pulse from here," she said dryly. "Don't make me smell him on a sealed complaint. Nobody closes a case in my office that way."
 
-"Mercy with Renny central," Will said, louder, for the room, "or testify fully anyway. Narrow lens, loud mouth. Pick." Outside, pier fog argued with itself.`,
+"No, Captain," Will said.
+
+[player_name] laughed once, shaky, and covered it with a cough. Ellison didn't smile, but something at the corner of her mouth gave a little.
+
+The rain picked up against the glass. Down the hall, someone dropped a box of files and swore. A phone rang and rang at an empty desk and finally stopped. Ellison picked up the folder and squared its edges against the blotter and set it down again, and nobody said anything for a while.
+
+[player_name] thought about the interview room downstairs. Owen's hands on the steel table. The way he'd said her sister's name, finally, without softening it.
+
+"If I take the deal," she said slowly, "Owen keeps talking. For years. Renny stays at the center of it, and I'm in every room where he has to say what he did."
+
+"Yes," Ellison said.
+
+"And if I testify, I say it once. Everything. And it's over."
+
+"It's never over," Ellison said. "But it's on the record."
+
+Will unfolded his arms. "Mercy with Renny at the center," he said, quietly, for the room. "The full testimony is still on the table too. Narrow lens, loud mouth. I'll be there for whichever one you pick. I'm not going to talk you out of it."
+
+Ellison slid the folder across the desk to [player_name] and leaned back with her mug.
+
+"Take your time," she said. "You've got until the DA calls. Which is about ten minutes."
+
+Outside, the fog moved against the glass and couldn't make up its mind. [player_name] put her hand flat on the gray folder and felt Will waiting beside her, steady, not touching her now at all.`,
   choices: [
     { id: "scene9b", text: "Mercy deal with Renny still central", textHot: "Mercy deal with Renny still central" },
     { id: "scene9a", text: "Testify fully anyway", textHot: "Testify fully anyway" }
