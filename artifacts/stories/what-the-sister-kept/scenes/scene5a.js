@@ -55,13 +55,13 @@ Ellison set her tablet down like a verdict. "Access is not a right. Everything y
 
 [player_name] felt naked under the sentence. Will's cracked notebook pressed his thigh. When Ellison said everything, his gaze dragged over [player_name]'s mouth like a thumb, and her body answered before her brain did, a low, treacherous pulse of want she hated and couldn't shut off.
 
-"Define everything," she managed. She hated how rough her voice sounded, as if he had already been kissing her throat.
+"Define everything," she managed. She hated how rough her voice sounded, as if he had already been kissing her neck.
 
-Ellison listed Owen's timeline, the pier sighting, the omission at eighteen. She almost said a name, Nina Solis, and stopped. The pause bruised the room.
+Ellison listed Owen's timeline, the pier sighting, the omission at eighteen. She started to say a name, Nina Solis, and stopped. The pause bruised the room.
 
 The flinch at Will's jaw made [player_name]'s nipples tighten under her blouse. Damaged men shouldn't be this hot. Will wore his damage like cologne she wanted to lick off his pulse point.
 
-Rain freckled the glass. She still tasted the almost-confession from downstairs: Owen at the pier with someone wrong, the lie that kept the house standing, seven years of sleeping on a secret.
+Rain freckled the glass. She still tasted the half-confession from downstairs: Owen at the pier with someone wrong, the lie that kept the house standing, seven years of sleeping on a secret.
 
 The timing was filthy. Want flooded her anyway. Her thighs pressed hard together, and her clit throbbed once when Will stepped half a pace nearer. Soap and salt filled her nose until she had to part her lips to breathe him without looking like she was breathing him.
 
@@ -69,37 +69,37 @@ The timing was filthy. Want flooded her anyway. Her thighs pressed hard together
 
 "You stay under my rules," Ellison said. "Akers primary. You do not date the case."
 
-Will's mouth twitched at that, an almost-joke about dating and case numbers, and it died under Ellison's look. "Cutting her freezes the pier night," he said. "Cho has no hard ID. Quiet helps whoever wanted that night silent."
+Will's mouth twitched at that, the start of a joke about dating and case numbers, and it died under Ellison's look. "Cutting her freezes the pier night," he said. "Cho has no hard ID. Quiet helps whoever wanted that night silent."
 
 "Don't lecture me on quiet, Akers. You know what hallway chaos costs." The sealed past again: a partner, a fall, a file. Will took it. The wound showed in the set of his shoulders.
 
 "Full cooperation means I put Owen at the pier," [player_name] said. Saying it felt like release edged with ruin. "Means I admit the omission. Means I stop protecting ash because ash still looks like family if you squint."
 
-Ellison's tablet woke, cold light under her chin. "On record. Tonight. Before Cho drips. Before Owen burns the link."
+Ellison's tablet woke, cold light under her chin. Behind her, through the west glass, a ferry slid out of the fog and back into it, running lights blurred to smudges. Somewhere down the hall a printer started and stopped. Nobody in the room moved. "On record. Tonight. Before Cho drips. Before Owen burns the link."
 
 Will closed the half-pace. Not touching. Worse than touching. Heat off his chest warmed the front of her blouse.
 
 She could map where his mouth would land if Ellison vanished. The corner of her lips first, then deeper, then the confession pulled out of her with tongue and teeth while his hand found the damp between her thighs.
 
-"Or lean into me," he murmured, velvet for her, steel for the room. "Give the truth through me. Controlled. I'll walk you through the ugly."
+"You could lean into me," he murmured, velvet for her, steel for the room. "Give the truth through me. Controlled. I'll walk you through the ugly."
 
-His eyes dropped to her throat, to the frantic pulse there, then lower for a fraction of a second. It felt like fingers sliding under her waistband. [player_name]'s cunt clenched around nothing. She bit the inside of her cheek.
+His eyes dropped to her neck, to the frantic pulse there, then lower for a fraction of a second. It felt like fingers sliding under her waistband. [player_name]'s cunt clenched around nothing. She bit the inside of her cheek.
 
 "Akers—" Ellison said.
 
-"She has a choice," Will said, and his smile flashed. "Theater for the captain, or partnership for a case that's still alive. Don't choke it for metrics, Mara."
+"She gets a say," Will said, and his smile flashed. "This can be theater for the captain. It can also be a partnership for a case that's still alive. Don't strangle it for metrics, Mara."
 
-Ellison's jaw flexed. Rain thickened. "Sixty seconds. Lean into Akers and open everything, or hold the line and lose the file. Tick."
+Ellison's jaw flexed. Rain thickened. "Sixty seconds," she said. "Lean on Akers and open everything. Hold the line and you lose the file. Tick."
 
 The office hummed. [player_name]'s body hummed louder. Her lips parted and her nipples ached against cotton. She was slick and clenched while Will watched her like he already knew how she'd sound opening for him, mouth and seven-year lock alike.
 
-Holding the line meant walking out with access bleeding and her thighs still slick for a man Ellison called a liability.
+Holding the line would be walking out with access bleeding and her thighs still slick for a man Ellison called a liability.
 
 She shifted, and wet fabric kissed her clit. A small, humiliating jolt of pleasure flickered up her spine in a captain's office. Ellison waited like a fuse. Will waited like a man who'd either catch her or ruin her if she fell forward.
 
-She could still feel the ghost of his knee from the interview room, a brand on the inside of her thigh. If she held the line, she'd walk into the rain with desire unfinished. Later she'd press her own fingers to the memory of his voice saying lean into me, like it was case strategy and the filthiest thing anyone had ever asked of her in a room with a clock.
+She could still feel the ghost of his knee from the interview room, a brand on the inside of her thigh. If she held the line, she'd walk into the rain with desire still burning. Later she'd press her own fingers to the memory of his voice saying lean into me, like it was case strategy and the filthiest thing anyone had ever asked of her in a room with a clock.
 
-The foghorn sounded. She almost said his name out loud, just to feel it shape her mouth. Ellison's clock ticked toward sixty.`,
+The foghorn sounded. She nearly said his name out loud, just to feel it shape her mouth. Ellison's clock ticked toward sixty.`,
   choices: [
     { id: "scene6a", text: "Lean into Will and the truth", textHot: "Lean into Will and the truth" },
     { id: "scene6b", text: "Hold the line — protect family first", textHot: "Hold the line — protect family first" }

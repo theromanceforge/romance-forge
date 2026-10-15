@@ -47,7 +47,7 @@ The almost of his mouth hovered an inch from hers. The kept secret pressed her r
 He released her chin and sat back. The camera sat on the dash like a small black judgment. Outside, fog erased the river line. Inside, [player_name] held two futures on her tongue: confession as surrender, denial as a deeper dig.
 
 Will reached for the camera and checked the frames of the burn once more. The screen painted both their faces in evidence-blue. "Forensics can love ash," he said. "I need to know if they should love your name beside it. Morning's coming whether we're ready or not. Decide before I start the car and take us somewhere that isn't a bridge and isn't yet a precinct."`,
-  textHot: `The soft net tore with plastic and a lighter. [player_name] was still in Will's passenger seat when Owen Vale fed his phone to fire, the stakeout heat still on her skin from his hand.
+  textHot: `The soft net tore with plastic and a lighter. Two nights after the precinct hallway, [player_name] was sitting in Will's passenger seat on the stakeout he'd agreed to, two blocks from Owen's porch, when Owen Vale walked out his side door and fed his phone to fire.
 
 Two blocks. Drizzle. Porch light lying. Will's camera clicking. Heater ticking. Foghorn. Harborwick doing what Harborwick did: remember everything except the official story.
 
@@ -61,13 +61,13 @@ She stayed. Watched plastic warp. Watched Owen kick the bin and go back inside. 
 
 Will started the engine without answering and drove them off the block, under a bridge where the rain became a roar and privacy was cheap. Killed the motor. Turned. "Any channel. Any weather report. Any panic that reached Owen before my unit. If you helped him light that match, I need the ledger entry before Ellison writes obstruction next to your family name. If you didn't, someone else sings in this city."
 
-"I didn't," she said. "Someone else did. Or Owen felt the air change on his own."
+"I didn't," she said. "Someone else did. Maybe Owen felt the air change on his own."
 
 "Nina Solis," he said, and the wound leaked through the charm, "taught me what happens when I push early and call the smoke justice. Soft was my costume. Owen burned it." He stared at the rain for a long moment. When he looked back at her, the anger had changed into something hungrier. "And I'm sitting here wanting you anyway. That's the part Ellison would hang me for."
 
 "Then want me," she said. "I'm not going anywhere."
 
-He popped her seatbelt like a cuff in reverse and pulled her halfway across the console until her knees hit vinyl. His mouth found the hinge of her jaw, open, teeth a threat, never the center. "Tell me to stop."
+He popped her seatbelt like a cuff in reverse and pulled her halfway across the console until her knees hit vinyl. His mouth found the edge of her jaw, open, teeth a threat, never the center. "Tell me to stop."
 
 "Don't stop."
 
@@ -75,7 +75,7 @@ His hand opened her jeans with detective efficiency and slid into her panties wh
 
 He added a third finger and she cried out soft against his teeth. Her hand found his cock through his jeans, thick and hot, and he pressed her palm there and let her feel what this did to him. She stroked him through the denim; he thrust into her fist once, controlled violence, his fingers moving in the same rhythm, until she trembled on the edge. Then he stopped, exact, cruel, tender as a threat.
 
-"Not yet," Will said, withdrawing glistening fingers to paint her lower lip. "Not until you pick. I won't let you bury this under my cock without choosing first."
+"Not yet," Will said, withdrawing glistening fingers to paint her lower lip. "Not until you tell me the truth. I won't let you bury this under my cock first."
 
 [player_name] wiped her mouth with the back of her hand and only spread the shine. Will watched the gesture like evidence.
 
@@ -83,15 +83,17 @@ He added a third finger and she cried out soft against his teeth. Her hand found
 
 She stroked him again through his jeans, and he hissed. Her thumb found the wet spot through the denim, and his head dropped back against the seat.
 
-"I keep secrets too," Will said, voice fraying. "Darker than any call you may or may not have made. You get hints. Hallway. Ashes. You don't get the sealed pages while Owen's bin still smokes. You get this: I'll dig with you either way. I'll be angry either way. I'll put my mouth on you either way, if you ask with the same courage you used to name him."
+"I keep secrets too," Will said, voice fraying. "Darker than any call you may or may not have made. You get hints. Hallway. Ashes. You don't get the sealed pages while Owen's bin still smokes. You get this: I'll dig with you whatever you tell me. I'll be angry whatever you tell me. And I'll put my mouth on you, if you ask with the same courage you used to name him."
 
 He caught her wrist before either of them could finish, kissed her knuckles, then her pulse, then the fingers that had been inside her, tasting them while she watched.
 
-"Choose," he said against her skin. "Confess the tip to me, or deny the leak and dig deeper. The bridge ends. Morning doesn't care that you're open and shaking."
+"Tell me," he said against her skin. "If you tipped him, say so. If you didn't, look me in the eye and say that instead, and we dig. The bridge ends. Morning doesn't care that you're open and shaking."
 
 Will tucked himself in without finishing, a deliberate denial that made her whimper, and started the engine with her jeans still half-open. Bridge lights strobed the wet hood. He drove one-handed; the other rested on her bare lower belly under her sweater, possessive, not comforting.
 
-The rain thinned as they cleared the bridge, and the case came back into the car with it. "Ash forensics," he said, voice rough. "Sink traps. Warehouse leads. Badge numbers half-heard in pier bars. That's the dig if you deny. If you confess, I still dig, but with your obstruction on the table between us. Either way you leave this bridge changed. Pick."`,
+The rain thinned as they cleared the bridge, and the case came back into the car with it. "Ash forensics," he said, voice rough. "Sink traps. Warehouse leads. Badge numbers half-heard in pier bars. That's the dig if you deny. If you confess, I still dig, but with your obstruction on the table between us." He stopped at a red light and looked at her. "You leave this bridge changed whatever you say. So do I."
+
+The light went green. He didn't move the car. Behind them nobody honked; the street was empty, wet, lit orange. She could still taste herself on her lip.`,
   choices: [
     { id: "scene6j", text: "Confess the tip to Will", textHot: "Confess the tip to Will" },
     { id: "scene6k", text: "Deny the leak — dig deeper", textHot: "Deny the leak — dig deeper" }
