@@ -2,51 +2,75 @@ export default {
   id: "scene6p",
   layer: 6,
   title: "Not Yet Forgive",
-  text: `Not yet.
+  text: `The diner was closed. The CLOSED sign faced Market Street, the pie case ticked as it cooled, and the urn had clicked off an hour ago. Rain ran down the front glass in long silver threads.
 
-The words sat between [player_name] and John like a third person who smelled of rain and refused to leave. She had asked him for them. Now John Shaw stood grey-eyed and shaking, holding a vow against mercy like a man holding a fence in a storm.
+[player_name] stood by the counter. John stood by the register, grey-eyed and shaking a little, with his right hand closed into a fist at his side. She'd asked him for something just now, and he'd heard it, and he hadn't answered yet.
 
-Rain needled the glass. The room smelled of coffee and wet wool and the long night behind them. [player_name] tasted copper and old yeses. John's burn scar went white around a fist that wouldn't open.
+"Say it again," he said. Not kind. Necessary. "I need it sharp enough to cut through Henry when he shows up tomorrow with his errands and his weather reports."
 
-"Say it again," he said. Not kind. Necessary. "Say you want me not to forgive him yet. Or say why surviving isn't an apology. I need the sentence sharp enough to cut through Henry when he shows up with errands and weather reports."
+She didn't look away. "I'm asking you not to forgive him yet."
 
-[player_name] didn't look away. "I'm asking you not to forgive Henry yet. Forgiveness given early becomes another cover story. It lets him tidy the ledger into love before the papers finish speaking. It lets the town keep its quiet. It lets us pretend wanting each other is the same as healing the wound."
+"Why?"
 
-She took a breath. "And I won't apologize for surviving that winter the only way a twenty-year-old knew how. I'll apologize for the silence that hardened after. I won't kneel for the fact that I lived."
+"Because forgiveness given early turns into another cover story." She put her hand flat on the counter. "It lets him tidy the ledger into love before the papers have finished saying what they say. It lets the town keep its quiet. And it lets us pretend that wanting each other is the same thing as the wound being healed."
 
-John paced, three steps and back, the floor complaining under him. "Unforgiveness as loyalty," he said slowly. "That's a hell of a religion."
+John's burn scar went white around his knuckles.
 
-"It's scaffolding," [player_name] said. "Not a temple. Stand in it with me long enough for the truth to get daylight. Or, if you can't, leave room for mercy later without giving him today. Those aren't the same. Both hurt."
+"And I won't apologize for surviving that winter," she went on, quieter. "Not the way a twenty-year-old managed it. I'll apologize for the silence after. Fifteen years of it. That part's mine. But I'm not going to kneel because I lived."
 
-He stopped close enough that she smelled fryer oil and rain and the clean sweat of a man who had been angry for hours. Desire flared. She wanted his hands. She wanted the vow to hold even when his mouth found hers. Especially then.
+He paced. Three steps toward the booths and three steps back, the old floor complaining under his boots.
 
-"Clara will ask where I stand," John said. "Henry will ask for grace like it is a utility included with the house. Voss does not ask; Voss collects. And you ask me to keep my fist closed around not-yet."
+"Unforgiveness as loyalty," he said finally. "That's a hell of a religion."
 
-His gaze dropped to her mouth. "I can do that. I can also feel how badly I want to open my hands on your skin and call that mercy by mistake."
+"It isn't a religion. It's scaffolding." She watched him turn. "Something to stand in until the truth gets some daylight on it. It doesn't have to be forever."
 
-"Then don't mistake it," she said. "Touch me as a man who hasn't forgiven him. Not as a man using my body to practice absolution."
+"How long, then?"
+
+"I don't know. Long enough that when he asks for grace, it's because he's earned a conversation, not because he's tired of being uncomfortable."
+
+John stopped across the counter from her. Close enough that she could smell fryer oil and rain and the clean sweat of a man who'd been angry for hours. She wanted his hands. She wanted whatever they decided tonight to still hold when his mouth found hers, which she thought it might, soon.
+
+"Clara's going to ask me where I stand," he said. "Henry's going to ask for grace like it's a utility that comes with the house. Voss doesn't ask. Voss collects." He looked down at his own fist on the counter. "And you're asking me to keep this shut around not-yet."
+
+"Yes."
+
+"I can do that." His gaze dropped to her mouth and came back up. "I can also feel how badly I want to open my hand on you and call that mercy by mistake."
+
+"Then don't mistake it," she said. "If you touch me tonight, touch me as a man who hasn't forgiven him. Not as somebody practicing absolution on me."
 
 He laughed, short and raw. "You make it sound simple."
 
-"It isn't," [player_name] said. "Standing in it means we walk into Willow and the diner and Clara's questions as people who won't smooth anything over. Leaving room means we refuse to hate forever, without handing Henry a comfort he hasn't earned."
+"It isn't simple."
 
-Silence pressed in under the rain. [player_name] thought of Henry's mantel clock. Of Clara's sketches in the margins. Of the station platform fifteen years ago, when yes had sounded like armor. She thought of Market Street gossip waiting to be born.
+He came around the end of the counter. She didn't move. He stopped in front of her, not touching, and they stood like that while the rain kept on at the glass.
 
-John's forehead nearly touched hers. Stopped. The unfinished contact burned hotter than a granted kiss.
+"I keep hearing the hard version of what you're asking," he said. "I stand right next to you, spine straight, in front of Willow and the diner and Clara and everybody on this street. No early grace. Nothing smoothed over. Whatever Henry wants, he doesn't get it from me this month."
 
-"Stand with me in it," he said. "Public spine, private heat, no early grace for my uncle. Or ask me to leave room. Keep the fist closed today, and admit the hand might open when daylight finishes its work. I won't pretend those feel the same under my feet."
+"Is there a softer version?"
 
-His pulse showed at his throat. Hers answered.
+"I keep the fist closed today. But I admit, out loud, that it might open someday. When the daylight's done its work." He looked at her steadily. "I won't pretend those feel the same under my feet. The first is a wall. The second is a door I promise to keep shut for now."
 
-Outside, a car crept past with its wipers slapping. "Before I forgive him by accident with my mouth on yours," John murmured. "Before kindness drowns us the Shaw way. Before I stop telling anger from love and call the confusion healing."
+She thought about Henry's mantel clock ticking in the house on Willow Lane. Clara's charcoal in the margins of every page. The station platform fifteen years ago, when yes had sounded like armor and turned out to be the opposite. Market Street gossip, already being born in kitchens all over town.
 
-She lifted her chin. Kindness had drowned Shaws before. They were trying something uglier and more accurate. She thought of Voss's number, a bruise that still changed color when pressed, and of Clara asking where they stood.
+"Both of those hurt," she said.
 
-John's silence had edges. She didn't smooth them for comfort or for speed.
+"Yeah." He breathed out. "Both of them hurt."
 
-His burn scar flashed white. Her pulse answered in her throat and lower. She kept her eyes open through the wanting, because closed eyes were how costumes became lives.
+Outside, a car crept by on Market Street with its wipers slapping. Its headlights slid across the ceiling, over the pie case, over John's face, and were gone.
 
-[player_name] reached up and wrapped her hand around his closed fist. She didn't try to open it. She only held on, and felt his knuckles tighten under her palm as he waited for her to speak.`,
+"Before I forgive him by accident with my mouth on yours," he murmured, "tell me which one. Before kindness drowns us the Shaw way. We've been drowning in kindness in this family since before I was born."
+
+She lifted her chin. Kindness had drowned Shaws before. They were trying something uglier and more accurate.
+
+He leaned in. His forehead came within an inch of hers and stopped there, deliberate, and she felt the heat of him across that inch more than she'd ever felt a kiss.
+
+His fist was still closed at his side. She looked down at it, and then reached out and wrapped her hand around it. She didn't try to open his fingers. She only held on, and felt his knuckles tighten under her palm.
+
+"I'm here," she said.
+
+"I know you are." His voice was rough. "That's why I can wait."
+
+The rain kept time on the glass. The pie case ticked. John stood there with her hand around his fist, steady, and waited for her to tell him which way they were going to stand.`,
   textHot: `Not yet.
 
 John said it back to her like a filthy prayer, his mouth close enough that [player_name] felt the words on her lip. Her body answered before her conscience could tidy anything.

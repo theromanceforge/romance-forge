@@ -51,53 +51,65 @@ Fog thickened until the cold-storage row became a rumor with loading docks. [pla
 "Raid-plan, or alone," Will murmured. "The warehouse is listening. I need to know which door you're willing to hurt for."
 
 She drew a breath that tasted like salt and unfinished truth. The red door waited with its scraped number like a mouth that had been waiting seven years for someone brave enough, or foolish enough, to ask it what Renny had known.`,
-  textHot: `Marta named the warehouse, and Will went still beside [player_name], the late smile banked while geography became hunger for the break.
+  textHot: `Marta named the warehouse after all.
 
-"Cold-storage row. East of the old fish auction. Red door, number half scraped. Fourteen or forty-one. She said the warehouse knows. Clean jacket on her wrist." Marta twisted the rag, eyes hard. "Take the edges. Leave my lease alone."
+Not in the trailer. After. They hadn't made it out of the lot yet when the aluminum door banged open behind them and Marta stood in the fryer glow with a rag twisted in both hands, rain on her cheeks, eyes cutting toward the black water.
 
-Will's notebook opened like a mouth. No charm theater, just appetite. "Thank you," he said, and meant it. Then the trailer door slapped shut and fog took the pier.
+"Cold-storage row," she said. Her voice was scraped raw. "East of the old fish auction. Red door. Number half scraped off. Fourteen or forty-one, I never got close." She twisted the rag tighter. "She pointed that way, that night. Said the warehouse knew. Take the edges of that and leave my lease alone."
 
-[player_name] stood with Renny's pointing finger burning behind her eyes. East. A red door. Seven years of nothing, and now a direction.
+Will's notebook was already open. No charm in it now. "Thank you," he said, and his voice said he was sincere. Marta nodded once, hard, and the trailer door slapped shut, and the fog took the pier.
 
-Will closed the notebook. "The remains are still unidentified. Charm probability isn't a funeral. Write Renny on a red door until science earns the rest." He touched her elbow, once, and steered her toward the car. "Come on. You're shaking."
+[player_name] stood in the rain with her sister's pointing finger burning behind her eyes. East. A red door. Seven years of nothing, and now a direction.
 
-The engine took a minute to warm. She sat with her hands between her knees and watched the fog swallow the trailer until her breathing came back.
+Will closed the notebook. "The remains upriver are still unidentified," he said quietly. "A direction isn't a funeral. Write it on a red door and let science earn the rest." He touched her elbow, once. "Come on. You're shaking."
 
-They drove into warehouse fog. Halfway down the pier road the shaking turned into something else, and he felt it. His hand left the gearshift and settled on her thigh, high enough to cheat, thumb stroking the inner seam until she shifted against the seat with a sound she hated for how honest it was.
+He walked her to the car. The engine took a minute to warm. She sat with her hands between her knees and watched the trailer's light disappear into the fog, and waited for her breathing to come back.
 
-"Raid-plan before dawn," he said, voice rough. "Warrants, backup, Ellison sold if I smile right. Or you walk that red door alone first and text me a pin while I sit here furious."
+Will didn't talk. He pulled out of the lot and drove slowly down the pier road with the wipers on low. The radio stayed off. Past the bait shops, past the shuttered ice house, the road bent east, and the long dark shapes of the cold-storage buildings began to come up out of the mist on the right.
 
-His thumb pressed the damp seam of her jeans. Heat bloomed. Rain freckled the windshield. "Will—"
+She stopped shaking somewhere around the ice house. What came in its place was worse, or better. She was twenty-five, wide awake at midnight, and sitting a foot from a thirty-six-year-old man who'd been careful with her for weeks. She felt him notice.
+
+His hand left the gearshift and settled on her thigh. High. His thumb moved along the inside seam of her jeans, slow, in time with the wipers, and she shifted against the seat with a sound she hated for how honest it was.
 
 "Tell me to put both hands on the wheel," he murmured, "and I will."
 
 "Don't."
 
-He parked two blocks short of the cold-storage row, killed the lights, and pulled her across the console into a kiss that tasted like pier salt and something long overdue. He opened her jeans and slid his hand inside, fingers finding her slick, pushing in slow. She rocked on him, forehead to his, rain hammering the roof. Sodium light painted his scar gold.
+He pulled over two blocks short of the cold-storage row, killed the lights, and pulled her across the console into a kiss that tasted like pier salt and something long overdue. He opened her jeans and slid his hand inside, and she was slick, and he pushed two fingers into her slowly. She rocked against him with her forehead pressed to his. Rain hammered the roof. Sodium light from a far streetlamp painted his scar gold.
 
-Her palm found the hard ridge of his cock through his fly and pressed, and he groaned into her mouth. He curled his fingers until her hips jerked, then eased almost out, cruel, and pushed back in deep enough that she bit his shoulder through his shirt.
+She found the hard ridge of him through his fly and pressed, and he groaned into her mouth. He curled his fingers until her hips jerked, then eased back, cruel, and pushed in deep again until she bit his shoulder through his shirt.
 
 "You use charm like a blade," she panted.
 
-"It works on vendors. It works on you." He kissed her harder, teeth and tenderness. "I'm not letting you come yet. I want you clear-headed when you choose."
+"It works on vendors." He kissed her harder. "It works on you. I'm not letting you come yet. I want you clear-headed for what comes next."
 
 "That's cruel."
 
-"That's careful." He withdrew slowly and fastened her jeans with a mock courtesy that made her want to bite him, then rested his forehead on hers while both of them breathed like runners.
+"That's careful." He drew his hand back slowly and fastened her jeans with a mock courtesy that made her want to bite him. Then he rested his forehead on hers while they both breathed like runners.
 
-When the windows cleared a little, the warehouses came back: long dark buildings, loading docks, a chain-link gate with a decorative padlock. The case was waiting where they had left it.
+The windows had fogged solid. He cracked his an inch, and cold air came in, and the glass began to clear from the top down.
 
-"If I go alone and find something with Owen's name on it—"
+Neither of them said anything for a minute. A truck rolled by on the cross street with its high beams on. The wipers sat still. Somewhere out on the water a buoy bell rang, faint, and rang again.
 
-"You bring it to me before you tip him," Will said, quiet now. "Or I'll know." His jaw worked. "A sealed raid taught me what early pushes cost. A partner took the fall and I kept a badge. I dream raid noise when soft fails. If you go alone, you scream, you run, you pin-drop. Don't make me dream you."
+When the windshield cleared, the warehouses came back. Long dark buildings, loading docks, a chain-link gate with a padlock hanging off it. A single bulb burned over one door at the far end of the row. From here she couldn't tell what color it was.
 
-She kissed the scar at his eyebrow. "And if I raid-plan?"
+"So," Will said. His voice had gone back to work. "This is where it gets real."
 
-"Then I call the night desk. I sell east cold-storage without selling Owen. I keep Ellison's politics an hour away from your throat. And after the package is drafted, I take you somewhere with a door and finish what I just started." He opened the glove box and set a small flashlight on the dash between them like a dare. "If you go alone, you take that. Light and a pin drop and the knowledge that I'm two blocks away chewing my own restraint."
+"Tell me."
 
-The foghorn blew. Behind the rain, the red door waited with its scraped number like a mouth that had been hungry for seven years.
+"I can call the night desk right now," he said. "Get a raid package started before dawn. Warrants, backup, a medic, Ellison sold on it if I smile right. I sell her east cold-storage without selling Owen, because we don't have Owen yet. It takes hours. It's slow. It's safe. And afterward, when the package is drafted, I take you somewhere with a door and finish what I just started."
 
-"Raid-plan, or alone," Will whispered. "Say it when you can speak. Either way, you don't get a tidy man. You get a red door and a detective who wants you too much to pretend otherwise."`,
+"And if I don't want to wait for paperwork?"
+
+His jaw worked. "Then you walk down there alone first, and look, and don't touch, and I sit in this car two blocks away chewing my own restraint." He opened the glove box and set a small flashlight on the dash between them. "If you go, you take that. You keep your phone in your hand. You text me a pin every five minutes. If you see anything with a name on it, you bring it to me before you tell another soul."
+
+"You'd let me?"
+
+"I don't let you do anything." He looked at the dark row. "A raid I pushed early taught me what that costs. A partner took the fall and I kept the badge. I still hear it some nights. If you go alone, you scream, you run, you pin-drop. Don't make me dream about you."
+
+She leaned over and kissed the scar at his eyebrow.
+
+The bulb at the end of the row flickered and held. The flashlight sat on the dash between them, and Will sat with both hands on the wheel now, waiting, and didn't pretend he wanted only one answer.`,
   choices: [
     { id: "scene6m", text: "Raid-plan with Will before dawn", textHot: "Raid-plan with Will before dawn" },
     { id: "scene6n", text: "Go to the warehouse alone first", textHot: "Go to the warehouse alone first" }
