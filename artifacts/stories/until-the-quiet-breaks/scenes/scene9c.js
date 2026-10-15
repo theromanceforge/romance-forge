@@ -49,45 +49,69 @@ She took in the room the way people take in exits. Window, hall, John's mouth, w
 John stepped back just enough to give her space, his fingers still linked with hers, Market Street lights catching in his eyes. Steady, hungry, afraid, present.
 
 Commit without erasing. Or commit to trying, with a back door left open enough to hurt.`,
-  textHot: `The flat above the diner held its breath the way bodies do before something that is also a vow. [player_name] sat on John Shaw's bed with her boots still on. Taking them off felt like surrender. Honesty before spectacle. What still sat between them first — even the parts already spoken. Family theater later.
+  textHot: `Whatever had been said tonight, on the platform, under the overhang, in the kitchenette with the coffee going cold, it had brought them both up the narrow stairs to the flat above the diner. The door was shut. The blue door downstairs was locked. Market Street hummed through the floorboards.
 
-John stood at the window, neon ghosting his profile, coffee steam still clinging to his shirt. Spectacle waited downstairs: Henry's name, the papers, Voss's numbers, gossip at the cracked stool.
+[player_name] sat on the edge of John Shaw's bed with her boots still on. Taking them off felt like a promise she wasn't ready to make yet.
 
-"If we do this clean," he said without turning, "we commit without erasing your years away. You don't become a woman who only ever belonged to Somerton. I don't pretend fifteen years didn't carve you. We build anyway."
+John stood at the window with his back to her, neon from the pharmacy sign ghosting his profile. Coffee steam still clung to his shirt. Downstairs, everything else waited for daylight: Henry's name, the papers, Voss's numbers, the gossip at the cracked stool.
 
-She watched his shoulders. "And the other door?"
+"If we do this clean," he said without turning, "we commit without erasing your years away. You don't turn into somebody who only ever belonged to Somerton. I don't pretend fifteen years didn't carve you. We build anyway."
 
-"We commit to trying, and leave a back door to leave by." His voice was gravel. "Not a threat. A mercy. In case honesty isn't enough. In case the spectacle comes and you need an exit that isn't another fifteen-year silence."
+She watched his shoulders. "And if it isn't clean?"
 
-The words hurt because they were kind. A back door was not silence. It was named uncertainty. She stood and crossed to him. She pressed her front to his back and slid her hands around to the front of his jeans. He jumped under her palm.
+"Then we commit to trying, and we leave a back door." His voice was gravel. "Not a threat. A mercy. In case honesty isn't enough some season. In case it all goes sideways and you need a way out that isn't another fifteen years of nobody saying anything."
 
-"Say what you're afraid of while I touch you."
+It hurt because it was kind. A back door wasn't silence. It was uncertainty with a name on it.
 
-John exhaled hard. "That you'll stay for duty and leave for air. That I'll ask you to erase the woman who survived without me." She popped his button and dragged his zipper down. She wrapped her fingers around him, thick and hot. He groaned. "That I want you so much I'll accept a back door just to keep you in this room tonight."
+She stood up and crossed the room to him. She pressed her front to his back and slid her arms around his waist, and then lower, to the front of his jeans. He jumped under her palm.
 
-She stroked him slowly. "My years away aren't a debt you collect. They're why I can stand here and not lie."
+"Tell me what you're afraid of," she said. "While I touch you."
 
-He turned and hauled her sweater up. He mouthed her breast through her bra, then pulled the cups down and sucked her nipple until she gasped. "One path is commit without erasing them. Full stop. Us. Somerton. Daylight. No back door."
+He exhaled hard. "That you'll stay out of duty and leave for air. That I'll ask you to erase the woman who survived without me." She opened his button and drew his zipper down and wrapped her hand around him. He was thick and hot, and he groaned. "That I want you so much I'd take a back door just to keep you in this room tonight."
 
-His hand slid into her jeans, into her underwear, two fingers finding her soaked. "The other is trying. Love you in this bed, and keep a bag in the closet you can take without stealing away at midnight. Admit we might fail. I'm not proud of how badly I want even the temporary version of you."
+She stroked him slowly. "My years away aren't a debt you get to collect. They're why I can stand here and not lie to you."
 
-She kissed him deep, stroking him in time with his fingers moving inside her. When she broke for air, she said, "If I commit without erasing my years, you don't rewrite me into the girl who left. You get the woman who came back. On her back, on her knees, staying."
+He turned around and pulled her sweater up over her head. He put his mouth on her breast through her bra, and then pulled the cup down and sucked her nipple until she gasped and grabbed his hair.
 
-"Good." He stripped her jeans down, shoved his own lower, and sat on the edge of the bed, pulling her to straddle him. "I want her. I've always wanted her." She sank onto him in one long, burning slide that punched sound out of them both. "I've been feeding ghosts. Take the living man."
+"Committing without erasing," he said against her skin. "That means all of it. Us. Somerton. Daylight. No back door."
 
-She rode him hard, boots still on. Rain needled the window. Below, someone tried the locked blue door. John thrust up to meet her, his hands bruising her hips, his mouth on her throat. "Tonight we decide whether our honesty is a locked vow, or a tried vow with an exit," he said. "Both are brave. Both can break us."
+His hand slid into her jeans, under her underwear, and two fingers found her soaked. She made a sound against his shoulder.
 
-He rubbed her clit while she rode, relentless. She came shaking, crying out into his shoulder. He followed with a groan, holding her through it as if the vow and the door were inside the same pulse.
+"Trying means I love you in this bed," he went on, low, his fingers moving, "and there's a bag in the closet you can take without sneaking out at midnight. We admit we might fail. I'm not proud of how badly I want even the temporary version of you."
 
-After, sweat cooling, he kissed her swollen mouth with a tenderness that hurt. "Choose. Commit without erasing, or commit to trying with a back door left open. Either way the quiet is already breaking."
+She kissed him, deep, her hand stroking him in time with his fingers. When she broke for air she said, "If I stay without erasing my years, you don't get to rewrite me into the woman who left at twenty. You get the one who came back."
 
-He eased out. The empty ache was honest. He steadied her and left her boots on, like a question. The imagined back door stood in the hall. The locked vow lay in the wrecked sheets.
+"Good." He pushed her jeans down, shoved his own lower, and sat on the edge of the bed, pulling her to straddle him. "I want her. I've always wanted her."
 
-She took in the room the way people take in exits. Window, hall, John's mouth, what truth still waited unfinished between them. She could leave the room. She would not leave the choice.
+She sank onto him in one long, burning slide that knocked the breath out of them both.
 
-John stepped back just enough to give her space, fingers linked with hers, Market Street lights in his eyes. Steady, hungry, afraid, present.
+"I've been living with a ghost," he said against her neck. "Take the living man."
 
-Commit without erasing. Or commit to trying, with a back door left open enough to hurt.`,
+She rode him hard, her boots still on. Rain needled the window. Down on the street, someone tried the locked blue door, rattled it twice, and went away. John thrust up to meet her, his hands tight on her hips, his mouth on her shoulder.
+
+"Tonight we decide what kind of vow this is," he said, breathing hard. "And whether it locks."
+
+"Both are brave," she gasped.
+
+"Both can break us."
+
+He got his thumb on her clit while she moved, relentless, and she came shaking, crying out into his shoulder. He followed with a groan, holding her through it, his forehead pressed to her collarbone.
+
+For a long time they stayed like that on the edge of the bed, breathing. The sweat cooled on her back. The pharmacy sign across the street buzzed and flickered and steadied. Somewhere down the block a car door shut, and an engine started, and faded.
+
+Eventually he lifted her off him, gently, and steadied her on her feet. He didn't take her boots off. He left them on, like a question.
+
+She pulled her sweater back on and stood by the window where he'd been standing. Market Street was empty, wet, shining under the lamps. The diner's sign was dark. The cracked stool would be leaning in the dark down there, the way it always did.
+
+She looked around the room the way people look for exits. The window. The hall. The closet door, half open, with a duffel bag on the floor inside it that she'd carried up the stairs and never unpacked. John's face.
+
+She could leave the room. She wasn't going to leave the decision to anybody else.
+
+John came and stood beside her at the window. He laced his fingers through hers and didn't pull. Steady, hungry, afraid, present.
+
+"Take your time," he said. "I mean it. I'll be here whatever you decide."
+
+She looked at the duffel bag. She looked at him. Below them, the rain kept washing Market Street clean.`,
   choices: [
     { id: "scene10a", text: "Commit to John without erasing your years away", textHot: "Commit to John — keep your years and take him anyway" },
     { id: "scene10j", text: "Commit to trying — leave a soft door to leave", textHot: "Commit to trying — leave a soft door and still want him" }

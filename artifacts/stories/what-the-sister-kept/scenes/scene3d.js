@@ -43,45 +43,77 @@ The vendor's gaze darted: exit, Will, her, flyer, exit. His hand twitched toward
 Will's hand settled nearer the vendor's white-knuckled grip on the change tray. Too close. Too sure. The calliope hit a sour note and recovered. Fog thickened where the pier began.
 
 The choice was how hard Will got to lean—and whether she stopped him in time.`,
-  textHot: `Harborwick's festival strip hit [player_name]'s body before it hit her manners: sticky heat under her shirt, neon pulse against her eyelids, burnt sugar on her tongue like a kiss she hadn't asked for. Funnel-cake smoke greased the air. A generator coughed diesel into the river fog. She felt Will before she saw him fully: that smile, his coat open enough that rain-damp wool and male heat reached her when he passed close, scarred knuckles flexing.
+  textHot: `The pier strip at night smelled like burnt sugar and diesel. Rain had let up to a fine mist that hung in the neon. A generator coughed somewhere behind the rides, and the old calliope on the carousel played the same four bars over and over.
 
-She had chosen witnesses first. Owen stayed off the page, off the notebook, off Ellison's clearance hunger, for one more night.
+[player_name] had chosen witnesses first. Owen stayed off the page tonight, off Will's notebook, out of Ellison's reach, for one more night.
 
-The carnival vendor had already rehearsed his denial. Booth lights stuttered across Will's jaw as he leaned in, voice low enough to feel, pleasant enough to make people forget how hard those scarred hands could get. Grease shone on the change tray.
+The woman they'd come for worked a funnel-cake trailer at the end of the strip, the kind of seasonal stall that followed Harborwick's festivals around like a rumor with a cash box. Marta. Early fifties, a cigarette voice, reading glasses pushed up into gray hair. She'd seen them coming from forty feet away and had her denial ready before Will reached the counter.
 
-"Irene," Will said, laying a grainy flyer on the sticky counter like a tip and a wound. "Kids called her Renny. Festival night. What did you see that never made a tip sheet?"
+Will laid a grainy flyer on the sticky aluminum like a tip.
 
-"Lots of kids. Lots of nights. I sell dough. I don't sell missing persons."
+"Irene," he said. "Everybody called her Renny. Festival night, seven years back. What did you see that never made it onto a tip sheet?"
 
-Will's half-smile arrived on schedule, easy and practiced. "I'm not asking you to sell her," he said softly. Soft was worse. "A shout that wasn't part of the show. A man near the Ferris generator. A girl arguing. Memory sticks to grease and fear."
+"Lots of kids. Lots of nights." Marta tapped ash into a soda can. "I sell dough. I don't sell missing persons."
 
-She watched the vendor's throat work. She kept Owen's name out of her mouth entirely. Missing posters curled on lampposts. Claim the upriver bones too early and she buried hope; ignore them and Ellison wrote the ending.
+Will's half-smile arrived right on schedule. "I'm not asking you to sell her," he said softly. Soft was worse. "A shout that wasn't part of the show. A man by the Ferris generator. Memory sticks to grease and fear."
 
-When the dunk-tank barker's bell clanged, Will's smile flickered, a hallway flinch he refused to name. He blinked it away. Detective again. Dangerous in neon.
+[player_name] stepped out of the shadow beside the trailer so Marta could see her. Not a badge. Just the sister.
 
-"Eleven-forty to twelve-fifteen. Pier security gap. Van idling. An argument that wasn't fireworks. I can be polite at your booth, or curious about your books."
+"Please," she said. "She was sixteen. If you saw her arguing with somebody near the rides, I need that more than I need a polite no. I've been living in a maybe for seven years."
 
-The vendor's eyes flicked toward the midway exit. Will dialed the charm up: shoulder closer, voice velvet with a promise underneath. [player_name] could let him press until the denial cracked. Or she could catch his wrist before the lean turned into a shove and the vendor bolted into the fairway dark with every soft lead.
+Marta's eyes went to her, then to the flyer, then to the midway exit, then back. Somewhere a security radio crackled and went quiet.
 
-"I don't know about any argument," the vendor said, too fast.
+"Eleven-forty to twelve-fifteen," Will said. "There's a gap in pier security that night. A van idling by the generator. An argument that wasn't fireworks. I can be polite at your counter, Marta. I can also be curious about your books."
 
-"Then say something different now," Will murmured, louder than the calliope. "Remains upriver, still unidentified. Somebody on this strip saw a night paperwork smoothed over. Remember. Or run."
+"I don't know about any argument," Marta said, too fast.
 
-She stepped half out of the shadow so the vendor could see her: not a badge, just the sister. "Please," she said. "She was sixteen. If you saw her argue near the rides, a van, a shout that didn't belong, I need that more than a polite denial. I'm trying to live in that maybe."
+The dunk-tank bell clanged down the strip. Will's smile flickered, just for a second, some old flinch he never named. Then it was back.
 
-He let her plea sit beside the flyer. The vendor's gaze darted: exit, Will, her, flyer, exit. A security radio crackled.
+He touched [player_name]'s elbow and drew her a few steps away from the counter, into the dark seam between the trailer and a stack of plastic crates, to give Marta room to sweat.
 
-Will drew her a step back from the counter, into the dark seam between the booth and a stack of crates, giving the vendor room to sweat. Out here it was only crate shadow and generator hum.
+Out here there was only crate shadow and the generator's hum. The calliope went around again. A man ran past the end of the gap with a balloon on a string and was gone.
 
-His coat sleeve brushed her forearm. "You asked me to chase witnesses," he said, quiet enough to be intimacy, and it was. His hip nearly brushed hers; she felt how hard the chase had made him and bit her tongue. His fingers found the small of her back under her coat, claiming, steadying, a brand that shot heat between her legs. "This is what chasing looks like when the witness prefers dough to truth. I can keep smiling until he talks. Or you can put a hand on me and haul the smile back before he decides the exit is safer than my manners."
+[player_name] leaned against the crates and let out a breath. Her hands were cold. She put them in her coat pockets.
 
-His thumb stroked once above her waistband like a promise he'd collect later with his mouth. Want lived in her, open and ugly, earned by seven years of silence. "Easy," she breathed, not sure if she meant him or herself. Will's eyes flicked to her mouth.
+"She's going to run," [player_name] said.
 
-Then he let go and stepped back into the booth light, and the vendor shifted half an inch toward the exit. Will shifted with him, predator-smooth, charm still velvet, body language saying I'll be polite until politeness fails.
+"She's going to think about running." Will stood close, his back to the trailer. "There's a difference."
 
-Owen stayed hidden. The remains stayed unnamed. Harborwick was listening whether it wanted to or not. The only question was how hard Will got to lean, and whether she'd stop him in time.
+His coat sleeve brushed her forearm. She was twenty-five and wound tight from the whole night, and he was thirty-six and smelled like rain-damp wool, and she felt him notice her the same moment she noticed him. His hand found her lower back under her coat, warm through her shirt, steadying. It went through her like a current. She felt how wound up the chase had him, and bit her tongue.
 
-Will waited. The vendor shook.`,
+"Easy," she breathed. She wasn't sure if she meant him or herself.
+
+His thumb stroked once above her waistband, slow, a promise. His eyes dropped to her mouth and stayed there a second too long.
+
+Then he took his hand back.
+
+"Later," he said, very low. "Not here."
+
+She nodded. Her face was hot. The generator kept humming. Neither of them moved for a second.
+
+Then the trailer's screen door creaked, and they both looked. Marta was standing in the doorway with her arms crossed, staring past them at the exit. She hadn't left. Not yet.
+
+Will turned back to [player_name], all business again, his voice pitched for her alone.
+
+"Here's where we are," he said. "She knows something. She's scared of somebody, and it isn't me yet. I can go back to that counter and keep leaning. Charm first, then the books, then whatever else I've got. Sometimes that cracks people. Sometimes that's the only thing that does."
+
+"And sometimes it makes them bolt."
+
+"Sometimes." He didn't pretend. "If I press and she bolts into the fairway, she's gone, and every soft lead she's sitting on goes with her. I know that."
+
+"So what's the alternative?"
+
+"You." He looked at her. "You catch my wrist before I get ugly. You tell me to back off, right in front of her, so she sees somebody on our side who doesn't push. Then maybe she talks to you instead. Maybe she doesn't talk at all." He shrugged. "Slower. Softer. Could be nothing."
+
+[player_name] looked past him at Marta in the doorway. The woman had lit another cigarette. Her hand was shaking.
+
+"You'd let me stop you?"
+
+"I'd hate it," Will said. "I'd let you."
+
+Down the strip the calliope started over. The mist thickened under the neon, and the lights of the Ferris wheel went soft and blurred at the edges. Somewhere behind them the generator coughed and caught.
+
+Will waited, hands loose at his sides. Marta waited in her doorway. [player_name] stood between the crates and the trailer with her cold hands in her pockets and felt the whole night tilt, a few inches, toward whatever she said next.`,
   choices: [
     { id: "scene4g", text: "Press the carnival vendor until he talks", textHot: "Pin him with Will's charm until the denial breaks and he talks" },
     { id: "scene4h", text: "Stop Will from leaning too hard — vendor will bolt", textHot: "Catch Will's wrist before the lean turns ugly — if the vendor bolts, you lose him" }
