@@ -71,7 +71,7 @@ Rain needled the alley glass. [player_name] gripped the counter. "Whatever I giv
 
 She laughed once, wrecked. "You always made staying sound like a dare you wanted to win with your mouth."
 
-"With my mouth, my hands, my cock. Yes." He drew his fingers out and sucked them once without apology, his eyes on hers. "Nothing you say makes me love you less. I'll only need to be inside you after. Counter, bed, against the window if the alley stays empty."
+"With my mouth, my hands, my cock. Yes." He drew his fingers out and sucked them once without apology, his eyes on hers. "Whatever you answer, I won't love you any less tonight. Counter, bed, the window if the alley stays empty."
 
 John turned her to face him and lifted her onto the counter edge. He stepped between her knees without opening her jeans again. Only pressure, thick and deliberate, while the blue door stuck below like punctuation.
 

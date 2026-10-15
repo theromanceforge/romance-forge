@@ -8,13 +8,13 @@ Rain needled the window on Willow Lane. Wet boxwood scraped the glass like a res
 
 John filled the doorway without knocking, his coat dripping, his scarred thumb braced on the jamb. Coffee still clung to his breath from the diner. Clara's charcoal circles watched from the margins on the blotter. Voss's name was a bruise fading into ledger arithmetic. The cost of closing that arithmetic lay in [player_name]'s palms now. An unsent letter that might be an apology, a confession, or another softer knife.
 
-"You found it," John said. Not a question. His eyes tracked the envelope like a man watching weather that had already ruined a harvest. "Henry's second mouth. The one he kept behind wood when the first got tired of lying. You can read it to me. Aloud, here, no mercy, no pause for my face to arrange itself."
+"You found it," John said. Not a question. His eyes tracked the envelope like a man watching weather that had already ruined a harvest. "Henry's second mouth. The one he kept behind wood when the first got tired of lying. Read it to me. Aloud, here, no mercy, no pause for my face to arrange itself. That's what I want."
 
-"Or you can put it in my hands and let me choose. Open it tonight, burn it unopened, or sit with it until morning teaches me what courage looks like. Soft would be sliding it back under the panel and pretending the wound we already know is enough."
+"I can see you'd rather put it in my hands and let me decide what happens to the seal." He shook his head once. "I'd rather hear it in your voice. Soft would be sliding it back under the panel and pretending the wound we already know is enough."
 
 [player_name] tasted copper and lemon oil and rain. The cracked wax seal under her thumb. Ink faded at the folds. The stuck drawer still hanging open like a dare. Tenderness braided with dread. She wanted him close, even while she delivered a blow that might rearrange his father's winter again. And she was furious at Henry for writing the truth only when no one could answer it.
 
-"I asked what he sacrificed to pay," she said. "This may be the receipt. Or the part of it he could only stand to write when he knew you'd never see it. If I read it to you, I'm refusing to let him stay the only editor of your grief. If I give you the choice, I'm refusing to be one more Shaw deciding which truths you're strong enough to hold. Neither lets me play savior with your uncle's ink."
+"I asked what he sacrificed to pay," she said. "This may be the receipt, or the part of it he could only stand to write when he knew you'd never see it. Reading it to you would stop him being the only editor of your grief. I know." She held the envelope flat. "But I don't want to be one more Shaw deciding which truths you're strong enough to hold. I want the seal in your hands, not mine."
 
 John stepped into the room. The desk lamp hummed. Rain wrote long sentences on the glass. He did not reach for the letter yet. "For fifteen years I rebuilt a diner around a wound that never fit the story," he said, low. "Ice that was weather. Ambition that was your exit. Tea that was whiskey. Voss circling while Market Street practiced polite grief."
 
@@ -24,23 +24,23 @@ Clara appeared at the threshold, her sketchbook hugged to her ribs. "I heard the
 
 [player_name] looked at John's hands. Fryer burns, diner labor, the thumb that had found her pulse under Mae's lamp and under hardware awnings and in the rain. She thought of Henry's other letter, the one that had brought her home. Not come home. Only I thought you should know. She thought of a debt closed with a sacrifice still half-mapped. The second letter weighed more than paper.
 
-"If I read it aloud," she said, "I want you close enough that I can stop if your breath breaks. And angry enough to tell me not to stop, if stopping turns into another cover. If I give you the choice, I want no performance of bravery. You can leave it sealed. You can open it in this light. You can take it to the diner and read it over coffee that doesn't care about Henry's handwriting. Letting you choose isn't softness. Softness is me deciding your courage for you because I love you too much to risk your quiet."
+"If I read it aloud," she said, "I want you close enough that I can stop if your breath breaks, and angry enough to tell me not to stop. But I'd rather give it to you. Whatever you do with it, I want no performance of bravery. Handing it over isn't softness. Softness is me deciding your courage for you because I love you too much to risk your quiet."
 
-John laughed once, wrecked and fond and sharp. "Love me enough to risk the quiet," he said. "That's the only useful tenderness left in this house. Read it to me, and I'll hold the desk while the sentences land. Or put it in my hands and let me choose. If I choose not to read it tonight, don't decide my refusal means I'm fragile. It might mean I'm pacing the burn."
+John laughed once, wrecked and fond and sharp. "Love me enough to risk the quiet," he said. "That's the only useful tenderness left in this house. I still want you to read it, and I'll hold the desk while the sentences land." He exhaled. "And if you hand it over and I don't open it tonight, don't decide my refusal means I'm fragile. It might mean I'm pacing the burn."
 
-Outside, traffic hissed along the street far below. Wet boxwood scraped harder. [player_name] took in the study like evidence. The lemon-oil lie of clean surfaces. The false panel, dark as a throat. John's dripping coat. Clara's restless honesty. Henry somewhere in the house with an empty mug, practicing not speaking.
+Outside, traffic hissed along the street far below. Wet boxwood scraped harder. [player_name] took in the study like evidence. The lemon-oil lie of clean surfaces. The false panel, dark as a mouth. John's dripping coat. Clara's restless honesty. Henry somewhere in the house with an empty mug, practicing not speaking.
 
-She turned the envelope so John could see his own name in Henry's script. The ink had bled slightly where rain had once reached the desk—old weather, old hesitation. "Henry wrote to you and then chose silence again," she said. "That choice cost you years of a story that never fit. Reading it now costs whatever the page contains. Giving you the choice costs me the fantasy that I can control the landing. I am done with fantasies that smell like lemon oil."
+She turned the envelope so John could see his own name in Henry's script. The ink had bled slightly where rain had once reached the desk—old weather, old hesitation. "Henry wrote to you and then chose silence again," she said. "That choice cost you years of a story that never fit. Reading it now costs whatever the page contains. Handing it to you costs me the fantasy that I can control the landing. I am done with fantasies that smell like lemon oil."
 
-John's hand finally rose. Not snatching. He offered his palm beside hers, close enough that heat crossed between them without claiming. "Then choose," he murmured. "Read it to me, raw. Or give me the choice and live with whatever I do with the seal. I won't love you less either way. Just choose while the lamp is still on us, not later in the shower."
+John's hand finally rose. Not snatching. He offered his palm beside hers, close enough that heat crossed between them without claiming. "I've told you what I want," he murmured. "Raw, in your voice. If you hand it over instead, you live with whatever I do with the seal. Decide while the lamp is still on us, not after we've both gone to bed pretending to sleep."
 
 Clara's charcoal-dark gaze did not blink. [player_name] refused to blink back. Fragile hope might still be waiting in a diner with a blue door that stuck. The platform hiss might still be waiting to test a vow. But first this page. First the cost.
 
 John paced once to the window and back, rainlight striping his coat. "If the page says he paid Voss with money that should have been Clara's, or with a version of my father that made me easier to manage, I need that sentence in the air or in my fist on my own timeline. You reading it is loyalty that won't cut me off from the facts. You handing it to me is loyalty that won't cut me off from my own spine. Henry wrote and hid. That's the pattern. Breaking it is the point."
 
-[player_name] nodded, her throat tight. "I left at twenty thinking silence protected you. This letter is what silence grows when it has a desk and lemon oil and years. I won't use it against you. I also won't bury it to spare a face I love. Sparing faces is how Somerton learned to call ice weather."
+[player_name] nodded, her jaw tight. "I left at twenty thinking silence protected you. This letter is what silence grows when it has a desk and lemon oil and years. I won't use it against you. I also won't bury it to spare a face I love. Sparing faces is how Somerton learned to call ice weather."
 
-Clara stepped one pace into the room, not touching the desk. "Uncle taught us sparing. I'm done being a good student of it. Read it or hand it over. I'm a witness either way."
+Clara stepped one pace into the room, not touching the desk. "Uncle taught us sparing. I'm done being a good student of it. Whatever you do with that envelope, I'm watching."
 
 The second letter waited in [player_name]'s hands. It had already waited fifteen years too long.`,
   textHot: `Henry's study smelled of lemon oil and old paper. The envelope had come out of the false panel behind the stuck drawer with a whisper of dust, and [player_name] had been holding it ever since, standing under the green desk lamp with her heart going too fast.
@@ -99,11 +99,11 @@ John looked at the letter in [player_name]'s hand. His knuckles were white on th
 
 "If I read it to you," she said, "I'm not cutting you off from the facts. You get every sentence in my voice, right now, with Clara standing there, and you don't get to wonder later what I skipped."
 
-"And the other way."
+"That's what I want," John said. "Read it."
 
-"If I hand it to you, I'm not cutting you off from your own spine. You open it. You burn it. You put it in your coat and carry it around for a year. It's yours." She swallowed. "Henry wrote and hid. Breaking that is the point. I just don't know which way breaks it cleaner."
+"I know." She swallowed. "But I keep wanting to hand it to you instead. You open it, you burn it, you carry it in your coat for a year. It's yours. Henry wrote and hid. Breaking that is the point. I just don't know what breaks it cleaner."
 
-John's mouth twisted. "Neither do I."
+John's mouth twisted. "I do. I might be wrong."
 
 "I left thinking silence protected you," she said. "This is what silence grows when you leave it in a wall. I won't use it against you. I won't bury it."
 
@@ -114,6 +114,6 @@ Rain thickened on the glass. The desk lamp hummed. Downstairs, a spoon chimed ag
 [player_name] looked at John over the envelope. Coffee on his breath. Burn scar across his thumb. Eyes that refused easy comfort. She drew a breath to answer.`,
   choices: [
     { id: "scene9a", text: "Read Henry's unsent letter to John", textHot: "Read the unsent letter aloud — keep him hard through every sentence" },
-    { id: "scene9e", text: "Give John the choice to read or not", textHot: "Give him the seal — let him choose before he takes you on the desk" }
+    { id: "scene9e", text: "Put the sealed letter in John's hands", textHot: "Give him the seal — let him decide before he takes you on the desk" }
   ]
 };

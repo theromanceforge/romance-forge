@@ -20,7 +20,7 @@ The kitchen light was soft. A single lamp burned in the living room. John set hi
 
 "Forty-eight hours before Mae's silence runs out." He scrubbed a hand through his hair. "Before Voss starts calling in favors louder than he already has. Before Henry's name hits every porch from here to the river." He looked at her then, properly. "Before Clara has to hear strangers tell her story wrong."
 
-[player_name]'s chest tightened. Clara. John's sister, the one whose quiet had been bought and sold in pieces by men who thought paper mattered more than people. Henry's exile papers still sat unfinished downstairs in the office drawer. The legal spine of cutting him out, of making his absence permanent and clean. Voss's numbers lived in the same folder. Debt and blood. Always debt and blood.
+[player_name]'s chest tightened. Clara. John's sister, the one whose quiet had been bought and sold in pieces by men who thought paper mattered more than people. Henry's exile papers still sat half-drafted downstairs in the office drawer. The legal spine of cutting him out, of making his absence permanent and clean. Voss's numbers lived in the same folder. Debt and blood. Always debt and blood.
 
 John sat beside her. Not touching yet. Close enough that their knees nearly brushed.
 
@@ -52,9 +52,9 @@ He laughed once, soft and rough. "Good. Because I am. Terrified of the gossip hi
 
 "We say out loud every piece we've been holding separately." His voice roughened. "I tell you what Henry whispered to me the night he left the first time. You tell me what you saw in Clara's face when Mae asked you to wait. We put the diner ledger next to your life and stop acting like they're different books." He paused. "And then we choose each other in this room like the choice is already binding. No audience. No witnesses except the clock."
 
-Her throat burned. "And the papers?"
+Her eyes stung. "And the papers?"
 
-"The papers can wait until morning if we marry the stories tonight. Or they can take the night, if we decide redemption means finishing the cut first." His free hand rose to her jaw, gentle. "Either way, I don't leave this flat without knowing you're still in the story with me when Mae's forty-eight hours are gone."
+"The papers can wait until morning if we marry the stories tonight. That's what I want." His free hand rose to her jaw, gentle. "I know you're thinking redemption means finishing the cut first. Whatever we do with tonight, I don't leave this flat without knowing you're still in the story with me when Mae's forty-eight hours are gone."
 
 She kissed him then. Slow, deliberate, a kiss that was a promise rather than a question. He answered with the same patience, his mouth warm, his hand steady at her nape. When she drew back, the lamplight caught the gold at the edges of his eyes.
 
@@ -76,7 +76,7 @@ The yearning sharpened. [player_name] turned in his arms and rested her cheek ag
 
 "So do I." His hand stroked slow circles at her back. "That's why tonight has to hurt a little. So we remember we chose."
 
-They stayed like that until the street below quieted further. Until the lamp felt like the only honest light left in town. Until the next step clarified into two paths that both led through him, and both asked something irreversible of her.
+They stayed like that until the street below quieted further. Until the lamp felt like the only honest light left in town. Until what came next sharpened into something that ran through him and asked something irreversible of her.
 
 John tipped her chin up. "Mae held the gossip for us. We don't repay that by being cowards with each other."
 
@@ -86,17 +86,17 @@ John tipped her chin up. "Mae held the gossip for us. We don't repay that by bei
 
 She kissed him again, longer this time, and let the hunger rise without rushing it. Heat under the skin. Bodies that already knew each other's outlines. The soft sound he made when her fingers curled into his shirt. When the kiss broke, they were both breathing harder, and the flat felt smaller in the best way.
 
-"Whatever we pick," he said, "we pick it with our eyes open. Private vows, or exile papers with you in the room while I cut Henry out. No half measures. No pretending the clock isn't real."
+"Whatever we do," he said, "we do it with our eyes open. I'm asking for private vows. If you want the exile papers instead, you're in the room while I cut Henry out. No half measures. No pretending the clock isn't real."
 
-[player_name] nodded. Forty-eight hours. Two doors. One man whose story she was already inside, whether she spoke the vow or signed the cut.
+[player_name] nodded. Forty-eight hours. One man whose story she was already inside, vow or no vow.
 
-John stepped back just enough to give her room to choose. Their hands stayed linked. The Market Street night pressed against the glass like a held breath.
+John stepped back just enough to give her room to answer. Their hands stayed linked. The Market Street night pressed against the glass like a held breath.
 
 The quiet had not broken yet.
 
 But it would.
 
-Before it did, she had to decide how to spend the hours that remained. Marry their stories in private before the clock ran out. Or finish Henry's exile papers, wanting John through every line she struck.`,
+Before it did, she had to decide how to spend the hours that remained. John wanted their stories married in private before the clock ran out. Her mind kept drifting to the office drawer, to Henry's exile papers and the satisfaction of striking every line with John beside her.`,
   textHot: `The diner's neon had died twenty minutes ago, and Market Street kept breathing like a body that refused to sleep. Mae's forty-eight hours sat between [player_name] and John, hot as a hand on the back of her neck. Hold the gossip. Hold the truth. Use the window before the quiet shattered.
 
 John locked the front door hard enough that the glass shivered. The CLOSED sign faced the street. [player_name] watched his shoulders drop once the town was shut out. She watched the way his jeans sat on his hips as he wiped a clean counter just to keep his hands busy. Closing choreography. Delay. Both of them hearing the same clock.
@@ -113,7 +113,7 @@ She climbed the stairs to the flat first. He followed with the key. When the ups
 
 "Forty-eight hours before Mae's silence dies." He dragged a hand through his hair, then planted both palms on the table as if bracing. "Before Voss calls louder. Before Henry's name hits every porch. Before strangers butcher the family's story."
 
-Henry's exile papers still sat unfinished in the office drawer downstairs, legal teeth to cut him out clean. Voss's numbers lived in the same folder. Debt and blood, always.
+Henry's exile papers still sat half-drafted in the office drawer downstairs, legal teeth to cut him out clean. Voss's numbers lived in the same folder. Debt and blood, always.
 
 John crossed to her. This time he touched her, his hands framing her waist, his thumbs pressing into the soft give above her hipbones. "I keep thinking about marrying the stories. Yours. Mine. The diner. What Henry did. What we swallowed." His mouth was close enough that she felt the words. "If we stitch them together in private first, the town can't rip them apart so easily when the clock runs out."
 
@@ -143,9 +143,9 @@ He laughed once, rough, and kissed her like he was starving. Mouth open. Tongue 
 
 "I tell you what Henry whispered the night he left. You tell me what you saw when Mae asked you to wait. We put the ledger next to your life and stop acting like they're different books." He curled his fingers. "And we choose each other in this room until it binds. No audience. Just the clock and my cock in you."
 
-Her throat burned. Her hips rolled onto his hand. "And the papers?"
+Her breath caught. Her hips rolled onto his hand. "And the papers?"
 
-"Morning, if we marry the stories tonight. Or they take the night if redemption means finishing the cut first." His free hand gripped her jaw, gentle and filthy at once. "Either way I don't leave this flat without fucking you through the choice—and knowing you're still in the story when Mae's hours are gone."
+"Morning, if we marry the stories tonight. That's my vote." His free hand gripped her jaw, gentle and filthy at once. "You're thinking the papers should take the night. I don't leave this flat without fucking you through the answer, and knowing you're still in the story when Mae's hours are gone."
 
 She kissed him hard, teeth and tongue, while he worked her open on his fingers. When she broke for air, he walked her backward to the couch, pulled her jeans and underwear down her thighs, and dropped to his knees as if worship and hunger were the same religion. His mouth found her without preamble. Tongue flat, then pointed, licking into her while his hands held her hips still. She tangled her fingers in his hair and rode his face. The wet sounds were filthy in the quiet flat. Market Street was a distant heartbeat under the pleasure.
 
@@ -177,23 +177,23 @@ After, still joined, sweat cooling, he stroked her hair back from her face. "Mae
 
 "I'm not going to be a coward." Her voice was wrecked. "Even if my legs don't work yet."
 
-A ghost of a smile against her throat. "That's why I'm scared and still inside you."
+A ghost of a smile against her collarbone. "That's why I'm scared and still inside you."
 
 She kissed him slowly, the hunger banked but not gone. When he finally eased out, the empty ache was its own kind of honesty. He cleaned her with a towel from the kitchen, with a tenderness that made her chest hurt worse than the fucking had.
 
 At the window afterward, Market Street stretched below in sodium light and shadow. The diner's awning. The alley where Voss's courier had once left a note. John's arm was around her waist, his bare chest warm at her back, his jeans low on his hips.
 
-"Whatever we pick," he said into her hair, "we pick it with our eyes open. Private vows, and another round until our stories are one. Or exile papers with you in the room while I cut Henry out, wanting you the whole time. No half measures. No pretending the clock isn't real."
+"Whatever we do," he said into her hair, "we do it with our eyes open. I want private vows and another round until our stories are one. If it's the exile papers, I cut Henry out with you in the room, wanting you the whole time. No half measures. No pretending the clock isn't real."
 
-[player_name] nodded. Forty-eight hours. Two doors. One man whose body and whose story she was already inside, whether she spoke the vow or signed the cut.
+[player_name] nodded. Forty-eight hours. One man whose body and whose story she was already inside, vow or no vow.
 
-John stepped back just enough to give her room to choose, his fingers still laced with hers. The Market Street night pressed against the glass like a held breath. The smell of sex and coffee hung thick in the flat.
+John stepped back just enough to give her room to answer, his fingers still laced with hers. The Market Street night pressed against the glass like a held breath. The smell of sex and coffee hung thick in the flat.
 
 The quiet had not broken yet.
 
 But it would.
 
-Before it did, she had to decide how to spend the hours that remained. Lock the door, and fuck and confess until their stories were one. Or spend them on the exile papers, wanting John while she cut Henry out.`,
+Before it did, she had to decide how to spend the hours that remained. John wanted the door locked, the two of them fucking and confessing until their stories were one. She kept thinking about the exile papers, and how good it would feel to cut Henry out with John wanting her across the desk.`,
   choices: [
     { id: "scene9c", text: "Marry your stories in private before the clock runs", textHot: "Lock the door — fuck and confess until your stories are one" },
     { id: "scene9g", text: "Spend the hours finishing Henry's exile papers", textHot: "Spend the hours on exile papers — want John while you cut Henry out" }

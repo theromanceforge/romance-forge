@@ -14,7 +14,7 @@ Through the glass, John's burn scar caught the lamplight as he set both palms fl
 
 Henry's hands trembled once around an empty mug. Rain sheeted the slate roof. "Your father went through the ice," Henry said. Even from the porch, [player_name] could see what the sentence still cost him. "I had been drinking. Voss was already circling the debt. I asked her to leave so the town could invent a cleaner grief. She said yes. I turned the rest into a season. Clara found what I couldn't bury. That's the truth, without my softer mornings."
 
-John did not flinch. He listened the way he listened to fryer oil, measuring the heat, deciding when to pull the basket. [player_name] pressed her forehead to the cold porch post and let the wet boxwood scrape her sleeve. She could knock and walk back in, a third witness who refused to be edited out. Or she could wait in the rain and trust him to come back with whatever honesty left of the Shaw name.
+John did not flinch. He listened the way he listened to fryer oil, measuring the heat, deciding when to pull the basket. [player_name] pressed her forehead to the cold porch post and let the wet boxwood scrape her sleeve. John had asked her to wait in the rain and trust him to come back with whatever honesty was left of the Shaw name. Every nerve she had wanted to knock and walk back in, a third witness who refused to be edited out.
 
 Upstairs, Clara's charcoal lived in the margins. Somewhere a board creaked. Clara might be awake, listening through the floorboards the way [player_name] listened through glass. If Mae had already passed it on, Market Street's gossip would arrive by noon whether this kitchen finished or not. Everything narrowed to one porch and one closed door.
 
@@ -24,19 +24,19 @@ His voice broke, then steadied, like a man resetting a grill flame. "And you get
 
 Henry looked toward the porch, toward [player_name], then away. "I understand she stood apart so you could hate me without her body in between," he said. "That's love wearing a colder coat than the one I taught this house. I don't ask her to come in. I ask you whether you need to be alone to finish hearing me, or whether you need a witness who already paid fifteen years for my arrangement."
 
-[player_name]'s pulse argued in her throat. Wet boxwood. The mantel clock's unkind tick. The cold of a porch that had watched Shaw men leave for the ice and never quite come back the same. Tenderness braided with fury, and with the fear that distance could become abandonment if she mistook respect for retreat.
+[player_name]'s pulse kicked hard under her collarbone. Wet boxwood. The mantel clock's unkind tick. The cold of a porch that had watched Shaw men leave for the ice and never quite come back the same. Tenderness braided with fury, and with the fear that distance could become abandonment if she mistook respect for retreat.
 
-She could wait outside and trust him to return. Hands empty, story owned, no rescue dressed as romance. Waiting meant believing John could carry his uncle's truth without her pulse holding him up.
+Waiting outside was what he'd asked for. Hands empty, story owned, no rescue dressed as romance. It meant believing John could carry his uncle's truth without her pulse holding him up.
 
-Or she could interrupt if the silence lasted too long. Knock, enter, refuse to let solitude become another Shaw cover, where men buried grief in rooms women weren't allowed to finish. Interrupting risked the solitude he needed. But she would not let Henry's unfinished sentences invent a softer ending while she practiced patience on wet wood.
+Her hand kept drifting toward the door anyway. If the silence lasted too long, she wanted to knock, enter, and refuse to let solitude become another Shaw cover, where men buried grief in rooms women weren't allowed to finish. It risked the solitude he needed. But she would not let Henry's half-said sentences invent a softer ending while she practiced patience on wet wood.
 
 John turned his head toward the glass as if he felt her thinking. His eyes found hers through the rain and the lamp glare. He did not beckon. He did not wave her off. He only looked, asking without words whether she trusted him enough to stay out, or loved him enough to break the door's quiet.
 
-Henry's mug clicked against the table. "If she comes in," he said carefully, "I won't smooth anything over. If she stays out, I won't pretend the porch is exile. Either way, John, the quiet is already broken. The only question left is who gets to stand inside the break with you."
+Henry's mug clicked against the table. "Whatever she does out there," he said carefully, "I won't smooth it over, and I won't call the porch exile. The quiet is already broken, John. You decide who stands inside the break with you. Not me. Not anymore."
 
 Rain thickened. Voss's name sat under [player_name]'s tongue like a coin. Trust waited in the shape of a porch post and a closed kitchen door.
 
-[player_name] wiped rain from her mouth with the back of her hand. She thought of the night she left. Henry too still on the station platform. John not yet told the uglier facts. Ambition invented like a civic virtue. And now she had come back with Henry's letter in her pocket and John's want unfinished in her blood.
+[player_name] wiped rain from her mouth with the back of her hand. She thought of the night she left. Henry too still on the station platform. John not yet told the uglier facts. Ambition invented like a civic virtue. And now she had come back with Henry's letter in her pocket and John's want still humming in her blood.
 
 Inside, John sat back down. Not surrender—endurance. He planted his scarred thumb on the table edge and said, "Keep talking. The ice. The debt. The yes you asked of her. Every softer morning you stole from Clara's questions. I will decide when I need the door opened. Not you."
 
@@ -47,9 +47,9 @@ Henry nodded once, wrecked and somehow lighter. The mantel clock ticked. The sil
 Freight complained. Boxwood scraped. Henry's voice resumed, low. John's shoulders held.
 
 The porch post held steady under her palm. [player_name] drew a breath that tasted of rain and woodsmoke and old coins. She had left once to protect a boy. Now she was learning how to stay without making his reckoning prettier than it was.`,
-  textHot: `Willow Lane held its breath. [player_name]'s body held a different kind of waiting, low in her belly. John had closed the kitchen door without looking back and left her on the wet-boxwood porch, rain needling her throat and his last kiss still hot on her mouth.
+  textHot: `Willow Lane held its breath. [player_name]'s body held a different kind of waiting, low in her belly. John had closed the kitchen door without looking back and left her on the wet-boxwood porch, rain needling her collar and his last kiss still hot on her mouth.
 
-He had kissed her hard before he went in. Not romance. A claim. Tongue and teeth, and his cock pressed against her hip through denim, to remind her that standing apart was not the same as going cold. "Stay out unless the silence goes wrong," he had rasped against her lips. "If I need you, I'll open the door. If I take too long, you decide whether staying out is respect or another Shaw lie. Either way, when I come out, I'm going to need to be inside you before the rain stops."
+He had kissed her hard before he went in. Not romance. A claim. Tongue and teeth, and his cock pressed against her hip through denim, to remind her that standing apart was not the same as going cold. "Stay out here," he had rasped against her lips. "Let me do this one alone. I'll open the door when I'm done." His forehead had pressed hers. "And when I come out, I'm going to need to be inside you before the rain stops."
 
 She tasted him, and copper and rain. Through the glass, Henry sat at the table with an empty mug, his shoulders smaller than she remembered. John took his father's chair, palms flat, burn scar white. Woodsmoke. The mantel clock. [player_name] pressed her thighs together under her coat. The want from the walk and the shed and that kiss had nowhere polite to go, and politeness had never saved this family.
 
@@ -57,7 +57,7 @@ She tasted him, and copper and rain. Through the glass, Henry sat at the table w
 
 Henry spoke. Ice, whiskey, Voss, her yes at twenty, the papers. John listened like a man measuring fryer heat. [player_name]'s nipples peaked against wet lace, from the cold and from the memory of his cock against her hip.
 
-She could wait outside and trust him to return. Shake in the rain, keep her hands to herself, believe he could face his uncle without her pulse holding him up. Then let him fuck the reckoning out of both of them against the porch post or the blue door. Or she could interrupt if the silence lasted too long. Knock, walk in wet and angry, and refuse to let two men bury grief in a room that locked her out.
+He wanted her out here. Shaking in the rain, hands to herself, believing he could face his uncle without her pulse holding him up, and afterward letting him fuck the reckoning out of both of them against the porch post or the blue door. Her body kept arguing for the door instead: knock if the silence lasted too long, walk in wet and angry, and refuse to let two men bury grief in a room that locked her out.
 
 John's chair scraped. He stood. "[player_name] stood apart so I could hate you without using her as a buffer," he told Henry. "I rebuilt a diner around the wound you buried. I kept the lights on. I waited for a train. You get to match your mouth to the papers. I'm not asking for a forgiveness script."
 
@@ -77,11 +77,11 @@ John's shoulders held. Henry's voice resumed, low. Rain thickened on the slate. 
 
 John's voice dropped further. Something about Voss, about payments, about the mornings Henry had practiced weather. [player_name] pressed her palm flat to the cold glass until the lamplight outlined her fingers. She could still taste the kiss. Desire was not a distraction from the reckoning. It was proof she had come home in a body, not as a ghost Henry could turn into ambition again.
 
-"If the silence goes wrong," she whispered to the glass, knowing he couldn't hear, "I won't call patience a virtue. I'll knock. I'll bring my wet coat and my unfinished want back into that kitchen and refuse to let another generation of men finish grief without the woman who paid for their cover."
+"If the silence goes wrong," she whispered to the glass, knowing he couldn't hear, "I won't call patience a virtue. I'll knock. I'll bring my wet coat and my want back into that kitchen and refuse to let another generation of men finish grief without the woman who paid for their cover."
 
 Rain answered. Boxwood scraped her wrist. Inside, Henry's shoulders shook once. Not quite a sob. Not quite surrender. John did not reach for him. Endurance, not comfort. The kind of love that let ugliness breathe.
 
-[player_name] rested her forehead against the glass and let the ache stay unfinished. She kept her hands on the railing and her boots planted. The choice stayed bright behind her teeth, where copper lived beside John's name.
+[player_name] rested her forehead against the glass and let the ache sit where it was. She kept her hands on the railing and her boots planted. The decision stayed bright behind her teeth, where copper lived beside John's name.
 
 Freight complained longer this time, a whole train arguing with the yard. Two streets away, the blue door stuck. Mae's slots sharpened somewhere in the dark. All of it narrowed to this door, her pulse, and the man who had told her he would need her before the rain stopped.
 

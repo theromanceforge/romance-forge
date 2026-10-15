@@ -16,15 +16,15 @@ John's grip tightened. Not steering. Present. A vow made of bone. "Keep talking,
 
 Henry's eyes found [player_name]'s and then John's and then their joined hands as if the joining were the real accusation. "I loved my brother," Henry said. "I loved you. I loved the diner you would rebuild before you knew you would rebuild it. I thought silence was protection. Silence became furniture. Furniture became a house that could not say your father's name without lying. I am sorry in the only language I have left, which is not enough and is still the truth."
 
-Clara's footsteps sounded on the stair, then stopped. Listening. John did not look away from Henry. His thumb stroked once across [player_name]'s knuckles. "She gets to choose," John told his uncle. "She can forgive you in my hearing. Speak grace over this table while she's still holding my hand and Clara's still on the stair. Or she can refuse, and keep holding my hand. Loyalty to the wound without letting you off easy. Either way she stays in this kitchen. Neither lets us pretend the quiet was weather."
+Clara's footsteps sounded on the stair, then stopped. Listening. John did not look away from Henry. His thumb stroked once across [player_name]'s knuckles. "She gets to decide," John told his uncle. "I'll tell you what I want, since nobody in this family ever says it out loud. I want her to refuse you. Keep holding my hand, stay loyal to the wound, and let you sit in it." His jaw worked. "I know she wants to try grace. She stays in this kitchen whatever she says. None of it lets us pretend the quiet was weather."
 
 [player_name] thought of fifteen years of practiced belief in the girl who wanted more. Forgiveness spoken aloud could become another quiet cover if it came before the cost had finished landing. She thought of John rebuilding a life around a wound Henry had arranged into a season. The question was whether grace belonged in the same breath as the story.
 
-"If I forgive you in John's hearing," [player_name] said carefully, "I'm not asking the kitchen to be kind for your sake. I'm asking it to let mercy sit beside the ledger without erasing the ledger. If I refuse and keep holding John's hand, I'm not being cruel for sport. I'm putting grace behind consequence. Loyalty to John's wound, Clara's proof, and the years your quiet stole from my mouth. Both hurt."
+"Forgiving you in John's hearing wouldn't be asking the kitchen to be kind for your sake," [player_name] said carefully. "It would let mercy sit beside the ledger without erasing the ledger." She felt John's fingers tighten. "I know refusing isn't cruelty. It's loyalty to John's wound, Clara's proof, and the years your quiet stole from my mouth. I still want to try grace."
 
 Henry's mug clicked against the wood. Rain sheeted harder against Willow Lane. Woodsmoke thickened until [player_name] could taste ash beside the copper. The mantel clock ticked into the quiet. On the stair, Clara held her breath.
 
-John shifted closer, his coat brushing [player_name]'s, his hand still locked in hers. "I can hear you forgive him," he murmured, for her alone. Then louder, for the table: "I can hear you refuse. What I can't hear is you inventing manners while my father's ice is still in this man's mouth. Hold my hand either way. That part isn't the choice. The choice is whether grace lands tonight, or refusal stays honest until this house learns what its furniture cost."
+John shifted closer, his coat brushing [player_name]'s, his hand still locked in hers. "I'd rather you refused him," he murmured, for her alone. Then louder, for the table: "But I can hear you forgive him. What I can't hear is you inventing manners while my father's ice is still in this man's mouth. My hand stays in yours no matter what. That part was never in question."
 
 Henry looked at their joined hands again. "I do not deserve her forgiveness," he said. "I may not deserve yours. I am still asking to be seen without weather. That is not the same as asking to be spared."
 
@@ -32,13 +32,13 @@ Henry looked at their joined hands again. "I do not deserve her forgiveness," he
 
 "Your brother deserved better than ice and tea," she told Henry. "John deserved better than a cleaner grief than the one he earned. Clara deserved better than finding proof drawn over silence. I deserved better than ambition as a cover."
 
-John's scar pressed her knuckles. "Then stop explaining and choose," he said. Almost gentle, which in Henry's kitchen was sharper than shouting. "Forgive Henry while the mantel clock listens and Clara hears from the stair and my hand stays in yours. Or refuse, and walk away from grace without walking away from me. Either way the woodsmoke stays. Either way Voss's name stays under the glass weight. Either way I'm yours in this kitchen."
+John's scar pressed her knuckles. "You're still talking around it," he said, gentle in a way that, in Henry's kitchen, landed like a slap. "Clara's on the stair. The mantel clock is listening. Voss's name stays under the glass weight. I'm yours in this kitchen. Say what you're going to say."
 
 Outside, rain needled the slate. Inside, the tea steamed. Clara's folder waited. Henry waited with an empty apology and a full confession. John waited with his hand locked in hers.
 
 The mantel clock ticked once, hard. Clara's foot shifted on the stair. [player_name] thought of John raising Clara beside the diner lights. Of a winter accident arranged into weather, a creditor named Voss, and a yes given at twenty that had protected a boy by making a girl disappear.
 
-Forgiveness in John's hearing meant letting mercy exist without pretending the ledger had vanished. Refusing while holding on meant keeping grace behind the wound until the house learned the cost in daylight. Forgiveness would not erase Voss, or Clara's charcoal, or the years ambition wore as a costume. Refusal would not rule out grace later. It would only refuse to let mercy arrive dressed as weather.
+Forgiveness in John's hearing would let mercy exist without pretending the ledger had vanished. It would not erase Voss, or Clara's charcoal, or the years ambition wore as a costume. John wanted grace kept behind the wound until the house learned the cost in daylight, and she understood why. She just didn't want mercy to wait so long it arrived dressed as weather.
 
 The joined hands were the only soft thing in the room that was not a lie. John's hand stayed.`,
   textHot: `Henry's kitchen on Willow Lane smelled of woodsmoke and the whiskey he called tea. The confession had finally been made to sit down at a table, and [player_name] was holding John's hand so hard it hurt.
@@ -65,7 +65,7 @@ Henry's eyes went to their joined hands and away. "I don't deserve forgiveness,"
 
 John leaned down close to her ear. His voice was only for her.
 
-"Whatever you say to him," he said, "I'm still yours when we walk out of here. If you forgive him in front of me, it doesn't make me soft. If you don't, I'll stand right there in it with you."
+"Whatever you say to him," he said, "I'm still yours when we walk out of here. I'd rather you didn't forgive him tonight. If you do, it doesn't make me soft, and I'll stand right there in it with you."
 
 "You'd be angry."
 
@@ -77,17 +77,17 @@ John leaned down close to her ear. His voice was only for her.
 
 Henry nodded.
 
-"And if I don't," she went on, "it isn't cruelty for the sake of it. It's putting grace behind consequence. Making you live in it a while longer. For the ice, and for Clara, and for the years you made everybody keep quiet."
+"John would rather I didn't," she went on. "That isn't cruelty for the sake of it. It's putting grace behind consequence. Making you live in it a while longer. For the ice, and for Clara, and for the years you made everybody keep quiet."
 
-Henry nodded again, smaller. "Both are fair," he said. "I know that."
+Henry nodded again, smaller. "He's earned that," he said. "So have you."
 
 Wind threw rain against the window. Two streets away, she thought, the cracked stool was leaning in the dark diner, and the blue door was stuck the way it always stuck in this weather.
 
-John spoke to the table, not to Henry. "I rebuilt a whole diner around a wound." Then softer, into her hair: "I can survive you being kind to him in front of me. What I can't survive is you making up some gentler answer because you think I'm too fragile to hear mercy and refusal in the same hour. Forgive him loud. Refuse him honestly. Just don't invent a third thing where nobody gets muddy."
+John spoke to the table, not to Henry. "I rebuilt a whole diner around a wound." Then softer, into her hair: "I can survive you being kind to him in front of me. What I can't survive is you making up some gentler answer because you think I'm too fragile to hear mercy and refusal in the same hour. Whatever comes out of your mouth, let it be the true thing."
 
-She laughed once, wrecked. She covered John's knuckles with her other hand.
+Her breath hitched on something that wasn't quite a laugh. She covered John's knuckles with her other hand.
 
-"Refusing wouldn't be covering it up," she said to Henry. "It'd be picking the order. And forgiving you wouldn't be letting you off. It'd be refusing another ten years where mercy never shows up because the quiet ate it." She shook her head. "They both hurt."
+"Refusing wouldn't be covering it up," she said to Henry. "I know that. But forgiving you wouldn't be letting you off, either. It would refuse another ten years where mercy never shows up because the quiet ate it." She shook her head. "I don't want the quiet to eat this too."
 
 Henry set his mug down. The ceramic clicked on the wood.
 
@@ -97,7 +97,7 @@ Somewhere out past the boxwood, a freight train sounded in the yard, long and lo
 
 [player_name] thought of the platform. Of the ticket. Of the train she'd taken, and the one she hadn't taken since. Forgiving Henry would mean letting mercy into this kitchen while John stood beside her, still furious. Refusing would mean walking out into the rain with John and leaving Henry alone at this table with what he'd done.
 
-Neither one erased Voss. Neither one closed the door on grace forever.
+Nothing she said tonight would erase Voss, or shut the door on grace for good.
 
 John lifted their joined hands and pressed his mouth to her knuckles, briefly, a promise for later. His hand was the only soft thing in the room that wasn't a lie, and even that was a vow with teeth.
 

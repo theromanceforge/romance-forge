@@ -4,43 +4,43 @@ export default {
   title: "Honesty Not Forever",
   text: `The station timetable glowed a weak yellow through the rain. [player_name] stood under the platform overhang with a return ticket half-bought on her phone and John's silence heavier than freight. Somerton Station smelled of wet iron and oil, and of exits that had once been disguised as ambition. Platform hiss rose whenever a distant engine argued with the yard.
 
-She had promised Clara honesty. Not forever. The known wound was already named. Nothing new had crawled out of Henry's desk to save them from choosing like adults.
+She had promised Clara honesty. Not forever. The known wound was already named. Nothing new had crawled out of Henry's desk to save them from deciding like adults.
 
 John leaned on the railing beside her, coat open, his scarred thumb tapping a slow rhythm against the metal. Coffee steam rose from a paper cup he had carried from the diner. "You told my sister you wouldn't sell her forever like a sedative," he said. Not accusing. Taking inventory. "You told her honesty. That lands here."
 
-"You can book the return ticket and tell me the date. Plain, on a calendar, no fog. So I know when the leaving is scheduled and can love you inside a clock instead of a rumor. Or you can cancel it and try staying without promises. No forever speech. No ring-shaped lies. Just days stacked up until they become a life, or don't. Soft would be pocketing the phone and calling indecision mercy."
+"Cancel it. Try staying without promises. No forever speech. No ring-shaped lies. Just days stacked up until they become a life, or don't." His jaw worked. "I know you want to book the return and hand me a date to love you around, plain on a calendar, a clock instead of a rumor. I'd rather not have a clock. Soft would be pocketing the phone and calling indecision mercy."
 
 [player_name] tasted copper and rain and the coffee he had carried through the weather for her. Wet iron under her palm. Freight complaining. Want sharp enough to cut, and the fear of becoming the girl who left again with a prettier reason.
 
-"Forever was the softest lie I almost told her," [player_name] said. "Honesty means I name the fear when it dresses itself up as permanence. If I book a return and tell you the date, I'm refusing to haunt this platform in secret. You get a day circled. Clara gets a sister who didn't vanish mid-sentence. And you get to decide what to do with a woman who admits she might still need distance."
+"Forever was the softest lie I nearly told her," [player_name] said. "Honesty means I name the fear when it dresses itself up as permanence. A booked return and a date in your hand is me refusing to haunt this platform in secret. You get a day circled. Clara gets a sister who didn't vanish mid-sentence. And you get to decide what to do with a woman who admits she might still need distance."
 
-"If I cancel and try staying without promises, I'm giving up the ticket as a security blanket. I stay because I'm choosing the day. Not because I swore an oath that makes leaving look like betraying a fairy tale. Either way, Henry's weather doesn't write my itinerary."
+"I know canceling would take the ticket away as a security blanket. That you want me staying because I wanted the day, not because an oath made leaving look like betraying a fairy tale. I just don't trust myself without a date yet. Henry's weather doesn't write my itinerary, whatever I do."
 
 John drank, then passed her the cup and watched her mouth on the rim as if it mattered. "I kept promises beside fryer light," he said. "I know the difference between a promise that cages and a promise that feeds. Forever can be a cage with nice curtains. A date can be a door that doesn't pretend to be a wall."
 
-"Canceling can be courage, or another quiet cover. It depends whether you cancel to stay, or to avoid saying when you'll run. I'll stand with either. I won't love you less for a circled Tuesday or an open calendar. Just choose while the hiss is loud enough to keep us honest."
+"A date can be courage. It can also be a countdown." He looked down the empty track. "I want the open calendar. I won't love you less for a circled Tuesday. Just tell me while the hiss is loud enough to keep us honest."
 
-A signal bell clanged at the crossing. Rain sheeted the tracks. [player_name] thought of the papers under the glass weight on Willow, of Henry's letter: I thought you should know. She thought of John's unfinished almost from fifteen years ago. It had lived in diner light while she practiced wanting more in cities that never learned his coffee. Honesty without forever was not coldness. It was refusing to drug a sister with a permanence she had not earned the right to swear.
+A signal bell clanged at the crossing. Rain sheeted the tracks. [player_name] thought of the papers under the glass weight on Willow, of Henry's letter: I thought you should know. She thought of whatever had nearly happened between her and John fifteen years ago. It had lived in diner light while she practiced wanting more in cities that never learned his coffee. Honesty without forever was not coldness. It was refusing to drug a sister with a permanence she had not earned the right to swear.
 
 "If I book it," she said, "I want the date spoken in your hearing and Clara's. No soft fade into maybe.
 
-"I want you angry if you need to be angry, and still touching my wrist if anger isn't the only true thing. If I cancel, I want no victory parade. Staying without promises means mornings when I can say I'm scared without that sentence turning into a ticket. Your hands and my fear learning the same kitchen."
+"I want you angry if you need to be angry, and still touching my wrist if anger isn't the only true thing. And if I ever cancel, I want no victory parade. Staying without promises would mean mornings when I can say I'm scared without that sentence turning into a ticket. Your hands and my fear learning the same kitchen."
 
-John's hand found her wrist under the wet sleeve, his thumb on her pulse. "Either way I'm here tonight," he murmured. "Booking and a date means I mark a calendar like a man who refuses rumor. Canceling means I cook breakfast like a man who refuses fairy tales. What I can't do is watch you rehearse both futures on this platform until a train arrives and chooses for you."
+John's hand found her wrist under the wet sleeve, his thumb on her pulse. "I'm here tonight regardless," he murmured. "Give me a date and I'll mark a calendar like a man who refuses rumor. I'd rather cook breakfast like a man who refuses fairy tales. What I can't do is watch you rehearse this on the platform until a train arrives and decides for you."
 
 [player_name] laughed once, wrecked and fond. Rain needled the timetable glass. Yellow glow. Wet iron. John's cup. The half-finished purchase screen on her phone. The place she had stood at twenty while Henry held a script too still.
 
 "Clara asked for honesty, not a cage," she said. "Booking a return and telling you the date is honesty that admits distance might still be medicine. Canceling and trying to stay without promises is honesty that admits forever talk can be another Shaw silence wearing perfume. Soft is pocketing the phone and calling my fear weather."
 
-John's thumb stroked once. "Then stop explaining and choose," he said. Almost gentle, which from John was sharper than shouting. "The hiss isn't going to get quieter for your courage. Clara will ask which sentence you brought home. I'll ask whether I'm loving a date or an open day. Both questions deserve an answer."
+John's thumb stroked once. "You're explaining again," he said, low enough to sting. "The hiss isn't going to get quieter for your courage. Clara will ask which sentence you brought home. I'll ask whether I'm loving a date or an open day. Answer one of us."
 
 Freight lights moved in the yard like slow thoughts. [player_name] looked at her phone, at John's mouth, at the tracks that had carried her out and the rain that had carried her back.
 
 On Clara's rug she had chosen honesty's blade over a promise to stay. Now the blade needed a ticket decision to finish cutting.
 
-John shifted closer until their shoulders shared the weather. "I'm not asking you to marry the town," he said. "I'm asking you not to ghost it. A date isn't a punishment. Canceling isn't a trophy. Both can be love if they stop hiding. Both can be cruelty if they pretend to be weather. My hands are steady enough for either. My heart is tired of seasons with the edges filed off."
+John shifted closer until their shoulders shared the weather. "I'm not asking you to marry the town," he said. "I'm asking you not to ghost it. A date isn't a punishment. Canceling isn't a trophy. Anything can be love if it stops hiding, and cruelty if it pretends to be weather. My hands are steady. My heart is tired of seasons with the edges filed off."
 
-[player_name] nodded, her throat tight, the phone bright in her hand. She wanted him in a way that made the ticket feel like skin she was deciding whether to keep or shed. Rain needled harder. She held the phone like evidence and John's wrist like a vow that had learned to hurt usefully.`,
+[player_name] nodded, her eyes stinging, the phone bright in her hand. She wanted him in a way that made the ticket feel like skin she was deciding whether to keep or shed. Rain needled harder. She held the phone like evidence and John's wrist like a vow that had learned to hurt usefully.`,
   textHot: `The station timetable glowed weak yellow through the rain. The platform was empty except for the two of them and a vending machine humming under the overhang. Somewhere down the yard a freight car clanked and settled.
 
 [player_name] stood with her phone in her hand. On the screen was a return ticket to the city, two weeks out, filled in and not paid for. Her thumb sat beside the purchase button.
@@ -93,7 +93,7 @@ She looked down at the screen. Two weeks. A Thursday. The 11:40 train.
 
 He didn't move.
 
-"Not to leave. I don't know if I'll get on it. But if I cancel it tonight, I'm doing it because you're standing here with your hand still warm and I want you so much I can't think. That's not honest. That's just easy." She held up the phone. "If I book it and tell you the date, you know exactly what you're looking at. Thursday, two weeks. You get to watch me decide. Nothing hidden. No secret train."
+"Not to leave. I don't know if I'll get on it. But canceling it tonight would only be because you're standing here with your hand still warm and I want you so much I can't think. That's not honest. That's just easy." She held up the phone. "I want to book it and tell you the date. Then you know exactly what you're looking at. Thursday, two weeks. You get to watch me decide. Nothing hidden. No secret train."
 
 "Two weeks of me wondering."
 

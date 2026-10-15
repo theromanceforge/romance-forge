@@ -97,7 +97,7 @@ He withdrew his hand slowly. The rain almost covered the wet sound. He caught he
 
 "And when hope cracks," she said, her voice rough, "you stay present. You don't pretend the cover never happened just because you're finally where you've wanted to be since the platform. You don't protect him with silence. You help me hold the inventory."
 
-"Deal," John promised. He rolled his hips once, helplessly, then locked still. "I won't love you less. I'll only need to be inside you after. The stamp is dry. You aren't. Say it before I put my mouth on you right here, where Mae could look up from her counter."
+"Deal," John promised. He rolled his hips once, helplessly, then locked still. "Whatever you say, I want you after. The stamp is dry. You aren't. Say it before I put my mouth on you right here, where Mae could look up from her counter."
 
 A delivery truck hissed past. Coffee steam ghosted from the dark diner. The cracked stool leaned. Freight complained.
 
