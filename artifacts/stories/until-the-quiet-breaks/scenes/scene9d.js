@@ -93,7 +93,7 @@ Clara Shaw had cleared the dining table like a stage. The papers lay in the midd
 
 She was twenty-one, John's younger sister, the one who'd found the papers in the first place. She looked up when they came in. She didn't smile.
 
-"I'm done letting the adults whisper over my head," she said. Not cruel. Exact. "I found these. I drew on them because drawing was the only way I could stand to look at them. Now I'm going to talk. Out loud. With an audience I pick."
+"I'm done letting people whisper over my head," she said. Not cruel. Exact. "I found these. I drew on them because drawing was the only way I could stand to look at them. Now I'm going to talk. Out loud. With an audience I pick."
 
 "Audience meaning who?" John asked.
 

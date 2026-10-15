@@ -26,9 +26,9 @@ She set her palm on his chest over his heart. "My years away aren't a debt you c
 
 "I know." His hand covered hers. "That's why I'll offer it plain: commit without erasing them. Full stop. Us. Somerton. Daylight when it comes. No back door pretending it isn't a crack."
 
-"And trying?"
+"And if I need to try first?"
 
-"Trying means I love you in this bed and still keep a bag packed in the hall closet. One you can take without stealing away at midnight. Trying means we refuse spectacle until we've told each other the ugly parts. And we admit we might fail after that." His thumb stroked her wrist. "I'm not proud of how badly I want even the temporary version of you."
+"Then I love you in this bed and keep a bag packed in the hall closet. One you can take without stealing away at midnight. We refuse spectacle until we've told each other the ugly parts, and we admit we might fail after that." His thumb stroked her wrist. "I'd hate that closet. I'm not proud of how badly I want even the temporary version of you."
 
 The rule had brought them here. No family meeting first. No Henry confession as theater. No Clara forced to host adults who hadn't finished being honest with each other — even if parts of the winter already lived in this room. Just [player_name] and John Shaw in a flat that had held his mother's recipes and his father's silences, deciding what kind of vow could survive the noise gathering on Market Street.
 
@@ -40,7 +40,7 @@ She kissed him slowly. Not softly. Deliberately. Forever without erasure. Trying
 
 Rain needled the window. Below, someone tried the blue door and found it locked. The sound traveled up the stairs like a reminder that spectacle always knocked eventually. [player_name] thought of Henry's letter, "I thought you should know," and of how knowing had never been the same as deciding.
 
-John's voice dropped. "Spectacle will come. Clara's stage. Henry's mouth. Voss's polite knife. Tonight we decide what our honesty is: a locked vow, a tried vow with an exit. Both are brave. Both can break us differently."
+John's voice dropped. "Spectacle will come. Clara's stage. Henry's mouth. Voss's polite knife. Tonight we decide what our honesty is. I want it locked. You might need a door in it. Nobody in this room is a coward for that."
 
 She nodded, her eyes burning. The imagined back door stood in the hall like a third person. The locked vow stood by the bed like a fourth. Outside, Somerton breathed its wet-slate breath and waited for them to become a story it could tell wrong or right.
 
@@ -77,7 +77,7 @@ He turned around and pulled her sweater up over her head. He put his mouth on he
 
 His hand slid into her jeans, under her underwear, and two fingers found her soaked. She made a sound against his shoulder.
 
-"Trying means I love you in this bed," he went on, low, his fingers moving, "and there's a bag in the closet you can take without sneaking out at midnight. We admit we might fail. I'm not proud of how badly I want even the temporary version of you."
+"And if you need to try first, I love you in this bed anyway," he went on, low, his fingers moving, "and there's a bag in the closet you can take without sneaking out at midnight. We admit we might fail. I'm not proud of how badly I want even the temporary version of you."
 
 She kissed him, deep, her hand stroking him in time with his fingers. When she broke for air she said, "If I stay without erasing my years, you don't get to rewrite me into the woman who left at twenty. You get the one who came back."
 
@@ -91,9 +91,9 @@ She rode him hard, her boots still on. Rain needled the window. Down on the stre
 
 "Tonight we decide what kind of vow this is," he said, breathing hard. "And whether it locks."
 
-"Both are brave," she gasped.
+"You want it locked," she gasped.
 
-"Both can break us."
+"I want it locked. I'll take a door if that's what keeps you."
 
 He got his thumb on her clit while she moved, relentless, and she came shaking, crying out into his shoulder. He followed with a groan, holding her through it, his forehead pressed to her collarbone.
 
@@ -114,6 +114,6 @@ John came and stood beside her at the window. He laced his fingers through hers 
 She looked at the duffel bag. She looked at him. Below them, the rain kept washing Market Street clean.`,
   choices: [
     { id: "scene10a", text: "Commit to John without erasing your years away", textHot: "Commit to John — keep your years and take him anyway" },
-    { id: "scene10j", text: "Commit to trying — leave a soft door to leave", textHot: "Commit to trying — leave a soft door and still want him" }
+    { id: "scene10j", text: "Commit to trying, with a soft door left open", textHot: "Commit to trying — leave a soft door and still want him" }
   ]
 };

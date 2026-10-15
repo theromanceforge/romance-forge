@@ -42,11 +42,11 @@ Rain beat a slow tattoo on the annex window. [player_name] thought of Owen's cle
 
 "When my partner and I—" Will stopped. The armor slid; something old showed and went back under. "When a raid goes sideways, people rinse what they can. I lived inside one of those rinses. I won't unload it on this table tonight. I'm only telling you why I won't rush an ID for Ellison's inbox while this chain still has names left to give up."
 
-He stopped with his back to the window, so the fog framed him like a second interrogation light. "I'd sign it," he said. "I'll be angry when the ink dries. At Owen, at the clerk, at myself for floating soft until ash became the only map quiet enough. And if you take it to a stand instead, I'll still want your mouth when the stand cools. I need you to hear that."
+He stopped with his back to the window, so the fog framed him like a second interrogation light. "I'd sign it," he said. "I'll be angry when the ink dries. Mostly at myself, for every soft hour I spent before ash was the only trail left. And if you take it to a stand instead, I'll still want your mouth when the stand cools. I need you to hear that."
 
 Ellison rapped one knuckle on the table like a gavel. Will didn't look away from [player_name].
 
-"Renny kept a map," [player_name] said quietly. "I kept a lie. Owen kept a clerk on speed dial. You keep a sealed hallway. Ellison keeps an inbox. Everybody keeps something." She looked at Will until he looked back, then at Ellison until the captain looked back too. "I want whatever leaves my sister findable."
+"Renny kept a map," [player_name] said quietly. "I kept a lie. Owen kept a clerk on speed dial. You keep a sealed hallway. Ellison keeps an inbox. Every one of us is sitting on something." She looked at Will until he looked back, then at Ellison until the captain looked back too. "I want whatever leaves my sister findable."
 
 Will's pen stopped. Respect settled into the lines around his eyes. He closed the draft halfway, the ink dimming, the chain still alive underneath.
 

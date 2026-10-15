@@ -26,7 +26,7 @@ Now he walked the press through red doors and pencil Xs without naming a corpse.
 
 [player_name]'s blood went loud with gratitude and want. Standing beside him under the shutters felt like another kind of intimacy. Ellison's jaw tightened further. Somewhere in City Hall, a licensing desk went dark.
 
-After the storm of questions, they rode an elevator that smelled like wet wool and gun oil. Will boxed her gently into the corner the cameras couldn't follow, the scar white under the fluorescents, and stopped a breath short of her mouth on purpose.
+After the storm of questions, they rode an elevator that smelled like wet wool and gun oil. Will boxed her gently into the corner the cameras couldn't follow, the scar white under the fluorescents, and kept his mouth an inch from hers, deliberately.
 
 "You didn't invent a funeral," he said. "That's the first part. The second is yours. I say we ride it open. Keep feeding daylight, refuse sealed pages, let the city choke on paper until the clerk has nowhere left to hide." He watched her. "You want a courtroom. Shutters into warrants, Owen and the desk in a room with rules instead of chyrons."
 
@@ -36,7 +36,7 @@ The doors opened on a corridor that still smelled like rain. "Ellison will say y
 
 "When my partner and I—" He stopped. The armor slid. The old wound flashed and went under. "Raids go sideways and people scrub whatever they touched. Partners take the weather. I'm not dumping that file on your press storm. I'm telling you why I won't rush an ID for Ellison's inbox while this chain still has links we can grab."
 
-His eyes found hers. "I'll be angry in every elevator after, whatever we do. At Owen, at the clerk, at myself for floating soft until ash was the only map loud enough. And I'll want your mouth when the docket cools. One doesn't cancel the other."
+His eyes found hers. "I'll be angry in every elevator after, whatever we do. At Owen. At the clerk. At the part of me that kept things gentle until only ash was loud enough to follow. And I'll want your mouth when the docket cools. One doesn't cancel the other."
 
 [player_name] thought of the festival fog, Renny pointing east, and of the SIM ghosts finishing sentences the soft nets had tried to drown. "Renny left a map," she said under her breath. "I left a lie in its place. Owen had a clerk a phone call away. You have a hallway you won't unseal. The press has its hunger. Everybody's holding on to something. I want the keeping that still protects a living hope."
 
@@ -103,7 +103,7 @@ The doors opened on an empty hallway lined with framed photographs of former may
 
 [player_name] leaned in the corner with her pulse still going and her lip still tasting of herself, and looked at him: scar, rain-damp collar, hands that weren't quite steady either.
 
-"I kept a lie," she said. "Owen kept a clerk. You keep a hallway you won't open. Everybody keeps something."
+"I kept a lie," she said. "Owen kept a clerk. You keep a hallway you won't open. None of us came in here with clean pockets."
 
 "That's the only true thing anyone said all morning."
 

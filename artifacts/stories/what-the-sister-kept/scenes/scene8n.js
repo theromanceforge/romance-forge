@@ -83,7 +83,7 @@ She pressed her forearm to her mouth to muffle the sound. He knelt, drew her jea
 
 "A future, and I do this after every rebuild hour," he said against her, his voice vibrating through her. "Trial, and I do this between prep sessions, blinds taped, news muted, my tongue writing a better story than any leak about proximity." He slid two fingers back into her while he licked, in time with the fluorescent flicker, and she came again, harder, shaking, her vision white at the edges.
 
-Will stood and wiped his mouth with the back of his hand, like a man finishing a statement, and pressed his forehead to hers. He was still hard and kept it to himself, on purpose. "The Solis file stays sealed. Your Owen weather stays yours until you open a page or a docket yourself. What I need is your answer, before Rhee's ten minutes run out." He kissed her once more, tasting of her.
+Will stood, dragged the back of his hand across his mouth, and pressed his forehead to hers. He was still hard and kept it to himself, on purpose. "The Solis file stays sealed. Your Owen weather stays yours until you open a page or a docket yourself. What I need is your answer, before Rhee's ten minutes run out." He kissed her once more, tasting of her.
 
 "If you build a future, I'll sit through every proximity footnote smelling like you and answering like a professional," he said, his voice raw. He grazed her jaw with his knuckles.
 

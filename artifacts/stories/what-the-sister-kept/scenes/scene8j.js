@@ -26,7 +26,7 @@ The van door opened on Will's face, the scar white, his eyes nearly black. He pu
 
 "What if Hale walks?" Her voice held. Barely.
 
-"Then I hunt," Will said. He didn't offer comfort; comfort was a lie he refused. "Warehouses. City Hall after midnight. Coffee habits. Ellison would rather have a messy story than a dead witness. You don't end up as somebody's clearance rate. Renny doesn't get a false funeral because a wire went loud and a stepfather still knows how to dial." His knuckles whitened on the wheel.
+"Then I hunt," Will said. He didn't soften it. "Warehouses. City Hall after midnight. Coffee habits. Ellison would rather have a messy story than a dead witness. You don't end up as somebody's clearance rate. Renny doesn't get a false funeral because a wire went loud and a stepfather still knows how to dial." His knuckles whitened on the wheel.
 
 "I know you're thinking of taking the failure public," he went on. "The failed wire becomes daylight. The press eats municipal paper before it can rinse. Rumor will try to bury your sister before Cho finishes. I'd hate it. I'd stand on the steps with you anyway."
 

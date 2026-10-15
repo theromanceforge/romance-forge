@@ -107,7 +107,7 @@ For a minute she just stood in the shadow of the pass-through with her pulse in 
 
 John picked up the rag again and wiped the counter he'd already wiped.
 
-"I'm not going to pick for you," he said, without looking up. "Daylight for all of it, one page in a drawer. I can live with whichever. I just can't live with you leaving again."
+"I'd rather you put all of it in daylight," he said, without looking up. "I know you want one page left in a drawer. I can live with that if I have to. I just can't live with you leaving again."
 
 "I'm not leaving."
 

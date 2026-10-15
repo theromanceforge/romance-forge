@@ -30,7 +30,7 @@ She thought of Will's knuckles, and of the hallway he still wouldn't open. "Prop
 
 "And the hospital makes a rebuild the first room," Will said. "The case moves on wherever we sleep. Nothing names the bones before science does." He wiped rain from his face with his free hand. "I want the truth between us first, on these boards. That's selfish, and I'd still ask it twice."
 
-The festival speakers crackled through a ballad that had been popular the year Renny vanished. Someone laughed too loudly near a funnel-cake stall like the one Marta had once worked. A Harborwick PD cruiser idled at the edge of the lot without lights: Ellison's caution wearing a unit number. Will noticed and didn't turn his head.
+The festival speakers crackled through a ballad that had been popular the year Renny vanished. Someone laughed too loudly near a funnel-cake stall like the one Marta had once worked. A Harborwick PD cruiser idled at the edge of the lot without lights: Ellison keeping an eye on them by proxy. Will noticed and didn't turn his head.
 
 "We're seen," he said. "Good. It means tonight is on the record whether we want it or not. Whatever dawn we get will be public enough to cost."
 
@@ -63,15 +63,15 @@ The boathouse door shut out the noise. Inside it was diesel, wet rope and a sing
 
 "I won't take you all the way against a workbench," he said. "Think about it while you drip on a detective who offered truth instead of a ring." She came quietly against the bench, shaking, her fist in his jacket, biting his shoulder through the wool. Will eased back without chasing his own finish.
 
-He tucked himself away with shaking hands, fastened her jeans with mock courtesy, and pressed his forehead to hers. Then he backed her against the stacked fenders. Despite Ellison's caution, he crouched, drew her jeans down far enough, and put his mouth on her, tongue flat, then pointed, sucking her clit with warrant precision.
+He tucked himself away with shaking hands, fastened her jeans with mock courtesy, and pressed his forehead to hers. Then he backed her against the stacked fenders. Despite Ellison's caution, he crouched, drew her jeans down far enough, and put his mouth on her, slow at first and then greedy, working her clit until her knees shook.
 
 She smothered a cry against her palm. His knuckles braced her thighs open. "Give me truth and I do this after every hard sentence you hand me on these boards," he said against her. "I'd do it in a supply closet too, behind blinds, my tongue writing a better story than any memo. I just wouldn't like the reason."
 
-He slid two fingers back into her while he licked, in time with the rain on the roof. She came again, harder, shaking, her vision white at the edges. Will stood and wiped his mouth with the back of his hand, like a man finishing a statement. He was still hard. A deliberate denial.
+He slid two fingers back into her while he licked, in time with the rain on the roof. She came again, harder, shaking, her vision white at the edges. Will got to his feet and wiped his mouth slowly, watching her the whole time. He was still hard. A deliberate denial.
 
 "Tell me before the shift changes and soft gets expensive," he whispered, his voice wrecked. His late smile cut wrong.
 
-"I dream raid noise when soft fails. I want the boards and the vow, and some coward part of me wants the gauze too, with my cock aching and my notebook drinking mist in my jacket. Answer before Ellison invents our posture for us." He braced both hands on the wall beside her head and rolled his hips once against hers—slow, deliberate, a promise with a pulse—so she felt exactly how hard he still was.
+"I dream raid noise when soft fails. I want the boards and the vow, and some coward part of me wants the gauze too, with my cock aching and my notebook drinking mist in my jacket. Answer before Ellison invents our posture for us." He braced both hands on the wall beside her head and rolled his hips once against hers, slow and deliberate, so she felt exactly how hard he still was.
 
 "If you answer the truth-proposal, I'll stand through every hard sentence smelling like you, answering like a man who offered honesty instead of a ring," he said, his voice raw. His knuckles traced her jawline. Rain ticked on the tin roof.
 

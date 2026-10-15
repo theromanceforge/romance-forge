@@ -6,11 +6,11 @@ export default {
 
 Dr. Lila Cho's latest memo sat in Will's notebook. The remains were unidentified. The charm probability was higher. The age range was ugly with hope. Science was still careful.
 
-Will stood with the scar at his eyebrow pale under the fluorescents. His attention pinned Hale like a warrant that had finally found a throat. [player_name] stood beside him. She'd kept a pier silhouette off her statement for seven years, and she was done sanding nouns for other people's safety.
+Will stood with the scar at his eyebrow pale under the fluorescents. His attention pinned Hale like a warrant that had finally found an address. [player_name] stood beside him. She'd kept a pier silhouette off her statement for seven years, and she was done sanding nouns for other people's safety.
 
 "Name who silenced the girl," Will said. Not softly. "Not the lullaby. Not the maybe. The living fact. Who needed Renny quiet the night she pointed east at Warehouse C?"
 
-Hale's laugh was thin. "You want a mid-level throat on a recording while Cho still says pending. Cute."
+Hale's laugh was thin. "You want a mid-level name on a recording while Cho still says pending. Cute."
 
 Ellison's voice came through the intercom, soft and final. "Akers. Clean lean. Gloves. No Solis theater. The city wants a name that holds in daylight."
 
@@ -22,32 +22,32 @@ The room didn't become a funeral. Will's pen stopped against the notebook's spin
 
 "Alive enough to charge," Will said quietly, for her. "Hale becomes a murder charge before the municipal paper gets rinsed. Owen's partial statement becomes corroboration. You don't get to put Renny in the upriver silt because a clerk finally spoke. You get to stand in a room where the chain has a name at the top."
 
-Ellison came in without ceremony. She set a thin file beside Hale's cuffs: draft charging language, a Port Authority org chart, Hale's desk code scraped into daylight. Her gaze cut to Will's ribs and away. Nina Solis, unspoken. "Internal will call proximity if you keep standing that close to the family contact," she said. "Cho won't rush an identification because you earned a killer's name. Decide how to spend the naming. Speak Renny's fate honestly together, in daylight, without early funerals. Or carry the naming into a sister's reckoning: a public story, her voice leading, the city learning what a kept detail cost."
+Ellison came in without ceremony. She set a thin file beside Hale's cuffs: draft charging language, a Port Authority org chart, Hale's desk code scraped into daylight. Her gaze cut to Will's ribs and away. Nina Solis, unspoken. "Internal will call proximity if you keep standing that close to the family contact," she said. "Cho won't rush an identification because you earned a killer's name. Decide how to spend the naming. My advice: speak Renny's fate honestly, the two of you, in daylight, without early funerals. A sister's reckoning with her voice out front is louder than this department can protect, and the city learns what a kept detail cost whether you like it or not."
 
 [player_name] looked at Will until he looked back. Could he love the woman who'd obstructed her own sister's case? Could she trust a badge after the system had failed Renny once?
 
-"If we speak it together," Will murmured, his late smile wrong, "we walk out in daylight as partners who won't let the press invent a corpse before Cho finishes. Renny's fate spoken honestly: contested science, plus a living killer named. I stay compromised in ways Solis would recognize. And I stay anyway."
+"I want us to speak it together," Will murmured, his late smile wrong. "We walk out in daylight as partners who won't let the press invent a corpse before Cho finishes. Renny's fate spoken honestly: contested science, plus a living killer named. I stay compromised in ways Solis would recognize. And I stay anyway."
 
-His knuckles brushed her wrist behind the notebook, then fell away, as if Ellison's glass were a second recorder. "If you carry it into a sister's reckoning, you lead the public story. Microphones. Rain. I stand beside you or behind you, as the city requires. Either way spends Hale's mouth and leaves Cho careful. And either way I want to take you somewhere soft after bleach and burnt coffee and a name that finally stuck."
+His knuckles brushed her wrist behind the notebook, then fell away, as if Ellison's glass were a second recorder. "I know you're thinking of the other thing. Leading the public story yourself. Microphones. Rain. If that's where you go, I stand beside you or behind you, as the city requires. Hale's mouth is spent and Cho stays careful regardless. And whatever you say, I want to take you somewhere soft after bleach and burnt coffee and a name that finally stuck."
 
-Hale stared at the bolted table as if routing stamps might still save him. They would not. Outside, Harborwick fog pressed the precinct glass. Fog horns spoke from the pier where a teenager had pointed east seven years ago. Renny's old hoodie still folded in a drawer inland. A silver charm bracelet missing one charm ached like a tooth in [player_name]'s memory. The upriver remains stayed a maybe. Marcus Hale became a charge with a face.
+Hale stared at the bolted table as if routing stamps might still save him. They would not. Outside, Harborwick fog pressed the precinct glass. Fog horns spoke from the pier where a teenager had pointed east seven years ago. The bracelet with its one empty link sat in [player_name]'s memory like a splinter. The upriver remains stayed a maybe. Marcus Hale became a charge with a face.
 
-"Renny drew the map," [player_name] said, steady now. "I sat on a lie. Owen had his clerk a phone call away. Hale kept permits and kept quiet by force. You had a hallway you couldn't unseal. Cho's still holding bones with no name. Everybody keeps something. The question is which keeping still protects a living hope, and which only protects the people who silenced a teenager for pointing."
+"Renny drew the map," [player_name] said, steady now. "I sat on a lie. Owen had his clerk a phone call away. Hale kept permits and kept quiet by force. You had a hallway you couldn't unseal. Cho's still holding bones with no name. Nobody in this building is empty-handed. The question is which keeping still protects a living hope, and which only protects the people who silenced a teenager for pointing." She drew a breath. "I want to be the one who says it out loud."
 
-Will's pen stopped. Respect showed in him the way a tide turns, all at once. He leaned in for a kiss and held himself a breath away.
+Will's pen stopped. Respect showed in him the way a tide turns, all at once. He didn't reach for her. His hand closed hard on the notebook instead.
 
 Ellison's tablet painted the glass from below like a second, uglier dawn. On another floor, charging papers for Marcus Hale were already growing feet. Owen's lawyers would call grief coercion. Internal would catalogue a detective who stood too close.
 
 The corridor clock hummed. Hale's cuffs clicked once. Hope argued that Renny might still walk out of a room like this. Dread answered that Marcus Hale hadn't wanted her to.
 
-"Clock," Will said softly. "Speak Renny's fate honestly together, or carry the naming into the sister's reckoning. Either way, Hale spoke. Either way, his name comes into daylight. Pick."`,
-  textHot: `The interview room smelled like burnt precinct coffee and wet wool and the filthy patience of a clock that had watched [player_name] get wet for William Akers under worse lights than these. Ellison watched through glass. [player_name]'s cunt throbbed stupidly anyway because Will's scar nick was pale under fluorescents and his charm was locked to inventory and she had been unfinished since the wire, the warehouse, the rain.
+"We're out of room," Will said softly. "Hale spoke. His name comes into daylight no matter who carries it. I've told you what I want. Now tell me."`,
+  textHot: `The interview room smelled like burnt precinct coffee and wet wool and the filthy patience of a clock that had watched [player_name] get wet for William Akers under worse lights than these. Ellison watched through glass. [player_name]'s cunt throbbed stupidly anyway because Will's scar nick was pale under fluorescents and his charm was locked to inventory and she had been strung tight since the wire, the warehouse, the rain.
 
 Will stood pinning Hale with his attention, like a warrant with a pulse.
 
 "Not the lullaby," Will said. "The living fact. Who needed Renny silent the night she pointed east?"
 
-Hale laughed thinly. "You want a mid-level throat while Cho still says pending."
+Hale laughed thinly. "You want a mid-level name while Cho still says pending."
 
 Ellison's voice came through the intercom, soft and final. "Clean lean. No Solis theater. The sister stays a question mark until science earns otherwise."
 
@@ -61,39 +61,39 @@ Will's pen stopped. She tasted copper. Ellison's chair creaked behind the glass.
 
 Ellison came in, soft and final, with charging language, an org chart, and Hale's desk code in daylight.
 
-"Akers will live with the catch. He's lived with worse," she said. "Internal will call proximity. Cho won't rush an identification. Decide: speak the fate honestly together, or carry the naming into the sister's reckoning."
+"Akers will live with the catch. He's lived with worse," she said. "Internal will call proximity. Cho won't rush an identification. Speak the fate honestly, the two of you. That's my advice. A sister's reckoning on the steps is noise I can't protect."
 
 Will steered [player_name] half a step, so Hale couldn't read her face.
 
-His mouth was near her ear. His breath on it made her clench, empty and furious. "Together means daylight partners. And I take the leftover adrenaline out of you with my palm over your mouth, so Internal never learns how justice sounds when it comes."
+His mouth was near her ear. His breath on it made her clench, empty and furious. "I want us together on this. Daylight partners. And I take the leftover adrenaline out of you with my palm over your mouth, so Internal never learns how justice sounds when it comes."
 
 His knuckles brushed her wrist, then slid once under the hem of her shirt onto her bare ribs, because being alive was also sex and he refused to tidy it. Ellison's tablet lit the glass. Hale stared at the bolted steel. [player_name] pictured Will's fingers in her against cold interview-room tile after the warrants walked. She pictured microphones, and then a supply closet, and his mouth on her until her vision went white. She was soaked just picturing it.
 
-"If we speak it together," Will murmured, the scar at his eyebrow white, hard under the wool and unapologetic about it, "we tell it as honesty. Hale charged. I stay compromised in ways Solis would recognize, and I stay anyway." His thumb found her pulse. "If you carry the naming into the reckoning, you become the throat that won't sand. I stand beside you or behind you, as the city requires. And after the steps, I repay you until your public voice breaks on my name in private."
+"Together," Will murmured, the scar at his eyebrow white, hard under the wool and unapologetic about it, "we tell it as honesty. Hale charged. I stay compromised in ways Solis would recognize, and I stay anyway." His thumb found her pulse. "I know you want the reckoning. Your voice out front, refusing to sand. If that's it, I stand beside you or behind you, as the city requires. And after the steps, I repay you until your public voice breaks on my name in private."
 
-Hale's cuffs clicked. [player_name] almost laughed, almost cried, soaked and furious with a body that answered Will's nearness like a vow.
+Hale's cuffs clicked. [player_name] made a sound that wasn't a laugh or a sob, soaked and furious with a body that answered Will's nearness like a vow.
 
-"I sat on a lie. Owen had his clerk. Hale kept permits and kept quiet by force. You had your sealed hallway. Everybody keeps something." She pressed his palm flat to her stomach under the shirt—claiming, demanding, conjugating with her body—then lower for one filthy stolen second over denim heat so he felt exactly how unfinished catch weather left her. "Together—I speak with you and you finish me after the brief. Reckoning—I hate every camera and still soak for the record if it keeps the map breathing. I am not inventing purity. I am asking which way you want me while you can still feel me through jeans."
+"I sat on a lie. Owen had his clerk. Hale kept permits and kept quiet by force. You had your sealed hallway. All of us held something back." She pressed his palm flat to her stomach under the shirt—claiming, demanding, conjugating with her body—then lower for one filthy stolen second over denim heat so he felt exactly how wound up the catch had left her. "I want the reckoning. I'll hate every camera and still soak for the record if it keeps the map breathing. I am not inventing purity. I'm telling you what I want while you can still feel me through jeans."
 
-Will's pen stopped. Respect showed in him the way a tide turns, all at once. He almost kissed her, and stopped a breath short on purpose. Then, with Ellison's back half-turned over the charging draft, he slid his hand into her jeans, under cotton, for three precise strokes. "Not yet," he said. "Not until you pick."
+Will's pen stopped. Respect showed in him the way a tide turns, all at once. He bent toward her mouth and didn't take it. Then, with Ellison's back half-turned over the charging draft, he slid his hand into her jeans, under cotton, for three precise strokes. "Not yet," he said. "Not until you say it for real."
 
 On another floor, charging papers for Marcus Hale were growing feet. Owen's lawyers would scream coercion. Internal would catalogue proximity. Nina Solis stayed sealed.
 
-He drew her against the file cabinet out of Hale's sightline for one last stolen breath and put her hand on his cock through his pants, so she could feel the unfinished claim. "Together means your mouth on my throat after the naming, and my fingers back in you while the corridor clocks hum. The reckoning means you save the soft for after the steps, and I repay you with my tongue." His thumb brushed her lower lip.
+He drew her against the file cabinet out of Hale's sightline for one last stolen breath and put her hand on his cock through his pants, so she could feel what he wasn't spending yet. "Stand with me in this and I get your mouth on my neck after the naming, and my fingers back in you while the corridor clocks hum." His thumb brushed her lower lip.
 
-[player_name] stood between burnt coffee and named steel, wet jeans—and the choice sitting between them like unfinished fucking: together in truth, or a public reckoning on steps with Will's method still on her tongue.
+[player_name] stood between burnt coffee and named steel in wet jeans, Will's method still on her tongue, his daylight pulling at her from one side and the courthouse steps from the other.
 
-Before Ellison fully turned back, Will walked [player_name] into the alcove off the interview corridor and shut the door with his heel. He crouched and drew her jeans down far enough to put his mouth on her, tongue flat, then pointed, sucking her clit with warrant precision. She jammed her knuckles against her lips.
+Before Ellison fully turned back, Will walked [player_name] into the alcove off the interview corridor and shut the door with his heel. He crouched and drew her jeans down far enough to put his mouth on her, licking one long stripe up the center of her before he closed his lips over her clit. She jammed her knuckles against her lips.
 
-His knuckles braced her thighs open against the cold tile. "Together means I do this after every honest sentence we speak," he said against her, his voice vibrating through her. "The reckoning means I do this after every mic, my tongue writing a better story than any chyron."
+His knuckles braced her thighs open against the cold tile. "I'd do this after every honest sentence we speak together," he said against her, his voice vibrating through her. "I'd do it after every mic too, if you drag me there. My tongue writing a better story than any chyron."
 
-He slid two fingers into her while he licked, in time with the corridor clock, and she came shaking, her vision white at the edges. Will stood, wiped his mouth like a man finishing a statement, and pressed his forehead to hers.
+He slid two fingers into her while he licked, in time with the corridor clock, and she came shaking, her vision white at the edges. Will rose, mouth wet, and rested his forehead against hers without a word.
 
-Ellison's voice murmured through the wall, asking for posture. Will didn't answer it. "Solis stays sealed. Hale stays named. The only thing still unfinished is your choice."
+Ellison's voice murmured through the wall, asking for posture. Will didn't answer it. "Solis stays sealed. Hale stays named. The only thing still open is what you say next."
 
-"Pick," Will whispered, late smile cutting wrong. "Daylight partnership without a funeral—or public story with your throat leading. I am still tasting you. That is not in any memo yet. Keep it that way until you choose which ending gets our next hour—truth spoken honestly together, or the reckoning carried into public weather."`,
+"Tell me," Will whispered, late smile cutting wrong. "I'm still tasting you. That isn't in any memo yet. Keep it that way until you say which ending gets our next hour. You know which one I'm hoping for."`,
   choices: [
     { id: "scene10a", text: "Speak Renny's fate honestly together", textHot: "Speak Renny's fate honestly together" },
-    { id: "scene10e", text: "Carry the naming into sister's reckoning", textHot: "Carry the naming into sister's reckoning" }
+    { id: "scene10e", text: "Carry Hale's naming into your sister's public reckoning", textHot: "Carry Hale's naming into your sister's public reckoning" }
   ]
 };

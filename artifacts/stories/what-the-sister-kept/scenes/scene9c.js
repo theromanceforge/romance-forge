@@ -4,7 +4,7 @@ export default {
   title: "Blown Open",
   text: `Harborwick's press storm didn't wait for courthouse manners. It took the pier district like weather with microphones. Rain silvered Warehouse C's chain-link. [player_name] stood under a borrowed canopy with copies of Renny's journal and the USB plate lists. Will stood at her shoulder, his charcoal jacket dark with rain, his eyes bloodshot and sharp. He watched the pack as if it were an interrogation room with worse lighting and no Miranda.
 
-Blowing it open meant everything: every warehouse mark Renny had scratched, every midnight truck plate, the clerk's initials expanded into a hunt City Hall couldn't soft-pedal, Owen Vale's late nights spoken outdoors. Captain Mara Ellison had wanted a leash. She wasn't getting one.
+Blowing it open put everything outdoors: every warehouse mark Renny had scratched, every midnight truck plate, the clerk's initials expanded into a hunt City Hall couldn't soft-pedal, Owen Vale's late nights spoken outdoors. Captain Mara Ellison had wanted a leash. She wasn't getting one.
 
 "Last chance to let Ellison draft the softer version," Will said quietly, close enough that only she could hear. "Once the USB hits those feeds, the clerk can't hide behind initials. Owen's name stops being a family whisper. The press will invent a corpse before Cho finishes speaking. Don't let them. You blow the chain open. You don't christen bone."
 
@@ -12,7 +12,7 @@ Blowing it open meant everything: every warehouse mark Renny had scratched, ever
 
 Ellison appeared at the edge of the canopy late, her tablet tucked under one arm. She looked at [player_name] first, then at the USB, then at the pack, like a woman calculating how much blood a precinct could lose before the evening news. "Akers," she said, pitched for the canopy and not yet for the mics. "You're making my city a circus with better rain."
 
-"I'm making your city honest," Will answered. His almost-smile died halfway. Ellison's gaze flicked to him, almost naming Nina Solis. His knuckles flexed against his notebook's spine. He didn't flinch for the cameras. "The family contact is ready to release. I corroborate chain of custody. Cho's pending stays pending on every answer. Anyone who asks you to call those remains Renny gets sent to the lab."
+"I'm making your city honest," Will answered. His smile didn't make it. Ellison's gaze flicked to him with Nina Solis somewhere behind it. His knuckles flexed against his notebook's spine. He didn't flinch for the cameras. "The family contact is ready to release. I corroborate chain of custody. Cho's pending stays pending on every answer. Anyone who asks you to call those remains Renny gets sent to the lab."
 
 [player_name] stepped to the edge of the mics. Rain freckled the USB casing. She looked at Will once, at the sleepless set of his shoulders, at his flat refusal to invent a corpse for a headline, and drew strength from it.
 
@@ -22,25 +22,25 @@ Ellison appeared at the edge of the canopy late, her tablet tucked under one arm
 
 Will's notebook opened at her elbow: a witness, not a puppeteer. He read chain-of-custody timestamps in a voice that made paperwork sound like a vow. The questions surged. Owen's whereabouts. The clerk's full name. Whether Will was sleeping with the witness. Whether the charm meant Renny was dead. Will shut the last one down with a look that could have stopped a truck. "A probable charm isn't an ID," he said. "Ask Cho. Ask science. Don't ask grief to do your job."
 
-A reporter near the front pushed closer. "If you're blowing it open, are you leading Renny's story from now on? Or hiding behind the detective while the city eats the noise?"
+A reporter near the front pushed closer. "Are you leading Renny's story from now on? Because from here it looks like you're hiding behind the detective while the city eats the noise."
 
 The question landed like a hand on her sternum. Will went still beside her. He didn't intervene, didn't steal the answer.
 
-"I kept quiet for seven years," [player_name] said, and the honesty scraped. "I'm done letting Renny be right alone about what I saw. If I lead her story, I stay in the weather (press, hearings, the clerk hunt) until her name is held without the old lie. If Detective Akers and I live with it in the open, we refuse to let the noise invent a funeral or erase hope while Cho still says pending. Neither one is silence."
+"I kept quiet for seven years," [player_name] said, and the honesty scraped. "I'm done letting Renny be right alone about what I saw. I want to lead her story. I'll stay in the weather (press, hearings, the clerk hunt) until her name is held without the old lie. Nobody gets to invent a funeral or erase hope while Dr. Cho still says pending. That isn't silence."
 
-As the first wave broke, Ellison angled in, close enough that her burnt coffee cut the pier salt. "You blew the leash," she said, for them alone. "Now the city owns the narrative. Two doors matter: you lead Renny's reckoning yourself, sister as public spine, or you endure the open secret with Akers while Harborwick screams. His IA shadow deepens either way. Solis-shaped questions come back the second someone smells a detective going soft for a witness under floodlights. Public heroes make pretty targets."
+As the first wave broke, Ellison angled in, close enough that her burnt coffee cut the pier salt. "You blew the leash," she said, for them alone. "Now the city owns the narrative. If you want to be the public spine of your sister's reckoning, be ready for what Harborwick does to Akers while it screams. His IA shadow deepens whatever you do. Solis-shaped questions come back the second someone smells a detective going soft for a witness under floodlights. Public heroes make pretty targets."
 
-Will's jaw flexed. "She chooses," he said. "I stay. That's the whole of my politics under these lights."
+Will's jaw flexed. "She decides how loud," he said. "I stay. That's the whole of my politics under these lights."
 
 The second wave of questions tried to collapse hope into a headline funeral. Will sent every corpse-hunt to Cho. [player_name] released the plate list into outstretched phones and felt Renny's teenage certainty go fully outdoors. The last copy of the USB went into a trusted reporter's case, with chain-of-custody notes Will had initialed.
 
-Later, under the noise, Will told her what Ellison's warning had stirred up. Five years ago a teenager in the wrong hallway had been caught in chaos he'd ordered. Nina Solis took the fall. He kept the badge. That rhyme was why he wouldn't invent a corpse for drama, he said, and why he'd stand in whichever ending she chose.
+Later, under the noise, Will told her what Ellison's warning had stirred up. Five years ago a teenager in the wrong hallway had been caught in chaos he'd ordered. Nina Solis took the fall. He kept the badge. That rhyme was why he wouldn't invent a corpse for drama, he said, and why, though he'd rather they weather it quietly side by side, he'd stand wherever she ended up.
 
 A reporter shouted Renny's name like a verdict. [player_name] closed her hand around the USB. Will shifted half a degree closer, blocking one more lens without touching her.
 
 Nothing was settled, and all of it still bit. Solis ash stirred under IA shadow without dumping every sealed page.
 
-"You blew it open," Will murmured. "Now you decide. Is this a sister's reckoning you lead, or an open secret we endure together? Pick the ending the storm gets to keep, before Ellison drafts it for you."`,
+"You blew it open," Will murmured. "I'd rather we live with it together, an open secret we carry side by side, than watch you haul Renny's reckoning out front alone. But she's your sister. Say what the storm gets to keep, before Ellison drafts it for you."`,
   textHot: `The press set up outside Warehouse C in the rain. Floodlights on stands. A dozen cameras under a canvas canopy somebody had borrowed from a church. Chain-link behind them, rusted orange, with the warehouse doors chained shut.
 
 [player_name] stood at a folding table with a laptop on it. The USB stick from the lockbox was plugged into the side. Will stood at her shoulder in his wet coat, close but not touching.
@@ -117,7 +117,7 @@ She looked at their hands. She looked at the warehouse doors, chained, under the
 
 He turned the key, and the engine came on, and the wipers swept the glass clear.`,
   choices: [
-    { id: "scene10e", text: "Lead Renny's public story — sister's reckoning", textHot: "Lead Renny's public story — sister's reckoning" },
+    { id: "scene10e", text: "Lead Renny's public reckoning yourself", textHot: "Lead Renny's public reckoning yourself" },
     { id: "scene10h", text: "Endure the open secret with Will", textHot: "Endure the open secret with Will" }
   ]
 };

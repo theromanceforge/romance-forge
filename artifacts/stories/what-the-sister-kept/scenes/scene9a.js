@@ -6,7 +6,7 @@ export default {
 
 Will sat in the gallery two rows back, in charcoal, still as a closed notebook, his eyes on her mouth as if her next sentence were a fuse he'd already agreed to hold.
 
-Owen Vale sat at the defense table in a suit that tried to look like remorse and mostly looked like money. For seven years she'd kept him off her official statement. Admitting she'd seen him near the pier the night Renny vanished would have blown what was left of the house apart. Testifying fully meant no soft edges. It meant Warehouse C, the clerk's initials, M.H., the midnight trucks, and the pier night, spoken under oath without mercy.
+Owen Vale sat at the defense table in a suit that tried to look like remorse and mostly looked like money. For seven years she'd kept him off her official statement. Admitting she'd seen him near the pier the night Renny vanished would have blown what was left of the house apart. Testifying fully left no soft edges: Warehouse C, the clerk's initials, M.H., the midnight trucks, and the pier night, spoken under oath without mercy.
 
 Captain Mara Ellison occupied the aisle end of the prosecution row like a weather system in a blazer. She had wanted a sealed drip once. She had gotten a docket instead. Dr. Lila Cho's unidentified upriver remains still waited in careful language on a side table of exhibits nobody was allowed to baptize: age range that could fit; a charm that could match the missing bracelet piece still upstairs in Renny's room; lab ID pending. Hope and dread shared the gallery like co-counsel who refused to leave. The remains were not Renny until science said so. Rumor had already tried to invent a funeral for ratings. Will shut rumor down every time a reporter found him in the hallway—pending was still the only honest word.
 
@@ -16,7 +16,7 @@ The bailiff swore [player_name] in. Her palm rested on a Bible that smelled like
 
 "Yes," [player_name] said. The word scraped. "With someone who wasn't supposed to be there. Afterward I accepted his story that Renny had run off with friends. I kept him off my statement. Renny's journal names the smuggling and evidence-tampering chain, and I'm naming it under oath now. Warehouse C. The clerk, M.H. Owen's late nights." She held the prosecutor's eyes. "I'm not naming the unidentified remains as my sister's. Identification is pending. Hope is still allowed."
 
-In the gallery, Will's knuckles flexed against his notebook's spine. The defense attorney's gaze flicked toward the aisle, almost naming a sealed IA file, almost saying Nina Solis the way lawyers say warnings. Will didn't flinch for the gallery. The old raid hummed under his badge anyway: a partner's fall, a hallway, a silence that rhymed too closely with a sister kept quiet.
+In the gallery, Will's knuckles flexed against his notebook's spine. The defense attorney's gaze flicked toward the aisle, close to naming a sealed IA file, close to saying Nina Solis the way lawyers say warnings. Will didn't flinch for the gallery. The old raid hummed under his badge anyway: a partner's fall, a hallway, a silence that rhymed too closely with a sister kept quiet.
 
 Cross-examination tried to make her a liar who slept with the detective. Will's jaw flexed. He didn't stand. He let her own the answer.
 
@@ -30,27 +30,27 @@ The recess smelled like burnt vending-machine coffee. Will found her in a narrow
 
 "Cho still says pending," Will agreed. "A probable charm isn't an ID. I won't let anyone christen bone for a verdict's convenience. Not the press, not Ellison's metrics, not my own hunger for a clean page."
 
-He almost said Solis then, almost opened the hallway all the way, and stopped. Then he went on, his voice stripped of briefing grammar. "Five years ago I ordered an entry early to protect a CI. A teenager in the wrong hallway caught a bullet. It wasn't from my gun. It was still from the chaos I chose. Nina Solis took the official fall. I kept a badge and a silence."
+He hesitated at the edge of the name, the way he had for weeks. Then he went on, his voice stripped of briefing grammar. "Five years ago I ordered an entry early to protect a CI. A teenager in the wrong hallway caught a bullet. It wasn't from my gun. It was still from the chaos I chose. Nina Solis took the official fall. I kept a badge and a silence."
 
-He held her eyes. "Your sister's case rhymes. That's why I won't invent a corpse for you. It's also why I won't ask you to show Owen a mercy that's really cowardice with better lighting."
+He held her eyes. "Your sister's case rhymes. That's why I won't invent a corpse for you. It's also why I won't ask you to show Owen a mercy that's really cowardice in a pressed suit."
 
 Ellison's heels clicked past the anteroom door, a warning without entering. Down the hall, Owen's attorney laughed too loudly. Will shifted half a degree closer, blocking nothing a camera could see. Want hummed under the oath weather.
 
-"When this lands," Will murmured, "you choose before Ellison picks the headline for you. Close the case in daylight with me. Together in truth, Renny's fate spoken as honestly as Cho finally allows, Owen under the weight of what he did. Or cut the family clean. Bury Owen in justice so deep the porch-light calm never gets a second draft, even if the cut leaves you bleeding where a last name used to live."
+"When this lands," Will murmured, "decide before Ellison writes the headline for you. I want us to close it in daylight together. Renny's fate spoken as honestly as Cho finally allows, Owen under the weight of what he did, and you and me still standing in the same room after." He watched her face. "You're thinking about cutting the family clean. Burying Owen in justice so deep the porch-light calm never gets a second draft. I can see it. I'd hate what it costs you, bleeding where a last name used to live."
 
-"Either way, I walk it," he said. "Either way, I stay."
+"Whatever you decide, I walk it with you," he said. "I stay."
 
-[player_name] stared at the anteroom's ugly clock, at Will's cracked knuckles, at the memory of a festival pier that had eaten a sister and a charm upstairs that was still only like. Hope still had a throat. Dread still had teeth. Full testify had put Owen under oath with the journal as spine. The verdict weather was coming. Choosing daylight-together meant walking Renny's certainty into a shared life that might still refuse to christen bone until science spoke—and might still ask her to hold Will's Solis ash without making it her job to absolve him. Choosing the clean cut meant family severed at the root, Owen's name finished as justice rather than forgiveness, and a love that had to survive the emptiness where porch lights used to mean safety.
+[player_name] stared at the anteroom's ugly clock, at Will's cracked knuckles, at the memory of a festival pier that had eaten a sister and a charm upstairs that was still only like. Hope still had a pulse. Dread still had teeth. Testifying in full had put Owen under oath with the journal as spine. The verdict weather was coming. Will's daylight would walk Renny's certainty into a shared life that might still refuse to christen bone until science spoke, and might still ask her to hold his Solis ash without making it her job to absolve him. The cut pulled at her harder: family severed at the root, Owen's name finished as justice rather than forgiveness, and a love that had to survive the emptiness where porch lights used to mean safety.
 
 The prosecutor's second round tried to map Owen's money onto festival-night geography. [player_name] answered without looking at the defense table: Warehouse C invoices that didn't match the shipping boards, late-night texts Renny had copied in purple loops, the pier sighting spoken again. A juror flinched at Renny's age. Another wrote something that looked like a prayer.
 
 Afterward, rain thickened against the anteroom window. Will offered her water in a paper cup. Their fingers touched on the rim.
 
-"When Cho calls," he said, low, "you don't owe the jury a softer science or a harder one for Owen's sake. You owe Renny the sentence you can live with after the lights dim. I've carried a sealed hallway for five years. I know what clean costs. I know what shared daylight costs."
+"When Cho calls," he said, low, "you don't owe the jury a softer science or a harder one for Owen's sake. You owe Renny the sentence you can live with after the lights dim. I've carried a sealed hallway for five years. I know what clean costs. I'd still rather pay for daylight with you."
 
 A bailiff called for the parties to return. Downriver, a foghorn answered, lonely and low.
 
-"You put him under the lights without inventing a corpse," Will said, almost a vow. "Now choose what kind of ending the lights get to keep. Daylight with me, or the cut that buries Owen so clean the city can't pretend the pier night was weather."`,
+"You put him under the lights without inventing a corpse," Will said, and it sounded like a vow. "Now decide what the lights get to keep. You know where I'm standing. If it's the cut, bury him so clean the city can't pretend the pier night was weather."`,
   textHot: `Harborwick Courthouse smelled like wet wool and floor wax. Rain ran down the tall windows. [player_name] sat in the witness chair with her hands folded so nobody could see them shake.
 
 Owen Vale sat at the defense table in a grey suit that didn't fit him. He didn't look at her. His lawyer looked at her enough for both of them.

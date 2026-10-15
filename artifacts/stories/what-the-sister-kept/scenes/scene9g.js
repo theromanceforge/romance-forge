@@ -54,7 +54,7 @@ The television in the corner switched to the morning news. A reporter stood on t
 
 [player_name] thought of Renny's map, the one nobody had read in time. She thought of the lie she'd told and everyone had believed. She thought of Cho's careful voice saying *none of that is a match*, and how hope could live a long time on a sentence like that.
 
-"Everybody keeps something," she said quietly. "Renny kept a map. I kept a lie. You kept a hallway. Ellison keeps footnotes. Cho keeps a tray without a name. I'm trying to work out which keeping still protects someone and which only protects us from the light."
+"We all hid something," she said quietly. "Renny kept a map. I kept a lie. You kept a hallway. Ellison keeps footnotes. Cho keeps a tray without a name. I'm trying to work out which keeping still protects someone and which only protects us from the light."
 
 He was quiet. Then: "I'll still want daylight. I'll push for it. I'll stand in the precinct at nine whether you come or not, and I'll hope you come. But if you tell me you need to go home and sleep and start slow, I'll drive you there and sit on your stairs until you wake up. I'm not walking away over the speed."
 
@@ -129,7 +129,7 @@ The sky over the river had gone fully pale. Harborwick lay under it, wet and ord
 
 [player_name] put her hand over his on the gearshift and held it there, and told him which way to turn out of the garage.`,
   choices: [
-    { id: "scene10a", text: "Choose together in truth at dawn", textHot: "Choose together in truth at dawn" },
-    { id: "scene10b", text: "Soft rebuild from hospital light", textHot: "Soft rebuild from hospital light" }
+    { id: "scene10a", text: "Meet the dawn together, in truth", textHot: "Meet the dawn together, in truth" },
+    { id: "scene10b", text: "Rebuild softly from the hospital light", textHot: "Rebuild softly from the hospital light" }
   ]
 };
