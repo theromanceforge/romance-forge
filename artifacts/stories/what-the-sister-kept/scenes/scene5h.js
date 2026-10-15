@@ -28,7 +28,7 @@ The kept secret hit the porch air and stayed. [player_name] felt it leave her li
 
 Owen's hand whitened on the doorframe. "You do not have enough for cuffs."
 
-"Not yet," Will agreed. "I have enough for a soft net. Surveillance. Phone work. The kind of patience that makes captains nervous and stepfathers sloppy. Or—" his gaze flicked to [player_name], asking "—she says the word and I escalate. Ellison would thank her. My sealed file would rhyme with another night I pushed early." He swallowed whatever came next. "Your call, [player_name]. Soft or hard. I'm the badge. You're the reason I'm on this porch instead of in a raid van."
+"Not yet," Will agreed. "I have enough for a soft net. Surveillance. Phone work. The kind of patience that makes captains nervous and stepfathers sloppy." His gaze flicked to [player_name]. "I'd rather escalate. Ellison would thank you. My sealed file would rhyme with another night I pushed early." He swallowed whatever came next. "Say it and I move, [player_name]. I'm the badge. You're the reason I'm on this porch instead of in a raid van."
 
 [player_name] looked at Owen, the bleach smell, the too-clean hands, and at Will, the old wound smoking under the hour. Soft surveillance would buy time: for hope to breathe, for Owen to destroy a phone or find a lawyer, for Will to stay near her without the clang of cuffs. Hard cuffs would spend the lean now. Ellison fed, family detonated, Renny still unnamed while her stepfather sat on a precinct bench.
 
@@ -38,17 +38,17 @@ Will's charm went entirely wound. "Careful."
 
 "Don't," [player_name] said to both of them. To Owen: "My body isn't your alibi." To Will, quieter: "And your past isn't my leash. Your ghost is yours. Renny is mine. Cho gave us a crack. I need to know if we watch it widen or kick the door the rest of the way."
 
-Will nodded once, respecting the line even while his eyes said he wanted Owen on the boards. His cracked knuckles flexed on the notebook spine. "Soft net means I don't cuff him tonight. I park. I listen. I let him think the lean is smaller than it is. Hard means I call for a unit and we end the porch theater. You brought me here. You finish it."
+Will nodded once, respecting the line even while his eyes said he wanted Owen on the boards. His cracked knuckles flexed on the notebook spine. "A soft net, I don't cuff him tonight. I park. I listen. I let him think the lean is smaller than it is." His jaw said what he'd prefer. "I'd still rather call a unit and end the porch theater. You brought me here. You finish it."
 
 The porch light buzzed, haloed in damp. Captain Mara Ellison would want hard. Will's ribs wanted soft. Owen wanted time. Renny, wherever she was, wanted truth, and truth didn't always arrive in cuffs.
 
 Will shifted so his coat blocked the rain from her printout hand. The brush of wool was almost comfort. "I won't pretend I don't want him downtown," he murmured for her ear only. "I also won't pretend I forgot what pushing early costs. You kept a secret seven years. I've kept one five. Different crimes. Same shape. Help me not become the man Ellison already fears."
 
-Owen watched their nearness with ugly understanding. "Soft means you haunt me. Hard means you own the narrative by morning. Either way she loses the version of me that made breakfast. That what you want, kid?"
+Owen watched their nearness with ugly understanding. "So you haunt me, or you own the narrative by morning. She loses the version of me that made breakfast whatever you do. That what you want, kid?"
 
 "I want my sister's name to stay off bone until science earns it," [player_name] said. "I want your pier-someone in a statement. I want Will to leave this porch without another rhyme for his file if soft can still work. And I want him to cuff you if soft is just you buying bleach and time." Her voice shook and held. "Soft surveillance, or cuffs now. Those are the only doors left."
 
-A car passed slow on the wet street, possible unit, possible nobody, and Will's posture changed by a fraction, raid memory living in muscle. [player_name] saw the old wound in that fraction without knowing the hallway, and loved him a little for trying to choose soft when hard would feed every captain who'd ever side-eyed him.
+A car passed slow on the wet street, possible unit, possible nobody, and Will's posture changed by a fraction, raid memory living in muscle. [player_name] saw the old wound in that fraction without knowing the hallway, and loved him a little for trying to go soft when hard would feed every captain who'd ever side-eyed him.
 
 "Decide," Will said, not unkind. "The rain isn't getting warmer. Neither is Ellison's inbox."
 
@@ -89,9 +89,9 @@ The kept secret hit the porch air. [player_name] felt it leave her like heat. Ow
 
 "Don't." [player_name] said it to both of them. To Owen: "My body isn't your alibi." To Will, quieter: "Your past isn't my leash. Cho gave us a crack. We watch it widen. If it doesn't, we kick."
 
-Will nodded, eyes saying he wanted Owen on the boards. "Soft means no cuffs tonight. I park. I listen. He thinks the lean is small. Hard means a unit, and the porch theater's over. You brought me. You finish it."
+Will nodded, eyes saying he wanted Owen on the boards. "I can do soft. No cuffs tonight. I park, I listen, he thinks the lean is small." His knuckles whitened. "What I want is a unit and the porch theater over. You brought me. You finish it."
 
-"Soft means you haunt me," Owen said. "Hard means you own the morning. She loses the version of me that made breakfast whatever she says."
+"Haunt me or own the morning," Owen said. "She loses the version of me that made breakfast whatever she says."
 
 "I want your pier-someone in a statement," [player_name] said. "I want Will to leave without another rhyme for his file if soft works, and I want him to cuff you if soft is just bleach and stalling."
 

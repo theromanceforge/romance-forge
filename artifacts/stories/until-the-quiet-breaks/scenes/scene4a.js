@@ -142,6 +142,6 @@ John didn't look away from [player_name]. "Then the night ends with a knock. Wha
 The papers waited on the counter like a second pulse. Henry's shadow lengthened toward the door. [player_name] tasted coffee and John and herself on his mouth, her body still humming, his hand still hot at her waist, the stack close enough to touch.`,
   choices: [
     { id: "scene5a", text: "Pull Clara into the booth — read the papers with John present", textHot: "Pull Clara into the booth — read the papers while John's hands still know you" },
-    { id: "scene5b", text: "Kiss him once more — then face the papers alone with Clara", textHot: "Kiss him once more, deep and unfinished — then face the papers alone with Clara" }
+    { id: "scene5b", text: "Kiss him once more — then face the papers alone with Clara", textHot: "Kiss him once more, deep and slow — then sit down with the papers" }
   ]
 };

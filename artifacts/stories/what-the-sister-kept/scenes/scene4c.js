@@ -114,6 +114,6 @@ A gull screamed somewhere out over the water. The evidence stake down the boards
 The phone buzzed a fifth time in his hand. [player_name] let out a shaking breath that fogged between their mouths, and felt the whole night wait on what she did next.`,
   choices: [
     { id: "scene5e", text: "Close the rain gap — kiss him past the crime-scene tape", textHot: "Close the rain gap — kiss him filthy past every tape the case hung" },
-    { id: "scene5f", text: "Take Cho's call — chase the ME timing that cracks Owen", textHot: "Take Cho's call — chase ME timing while your mouths stay unfinished and aching" }
+    { id: "scene5f", text: "Take Cho's call — chase the ME timing that cracks Owen", textHot: "Take Cho's call — chase the ME timing with your mouth still aching for his" }
   ]
 };

@@ -6,7 +6,7 @@ export default {
 
 [player_name] was still in Will's passenger seat when Owen Vale fed a phone to fire in the alley beside his row house, Harborwick drizzle making a weak argument against the flare. Two blocks of wet asphalt. Porch light still performing innocence. Will's camera kept clicking, turning a stepfather's panic into timestamped frames while the heater ticked.
 
-"Stay," Will had said when the burn started. Then, quieter, the hunter under the costume: "Or don't. But if you run to him, you're no longer a witness. You're a participant."
+"Stay," Will had said when the burn started. Then, quieter, the hunter under the costume: "I can't hold you here. But if you run to him, you're no longer a witness. You're a participant."
 
 She stayed. She watched the glow die into ash and warped circuitry. She watched Owen kick the bin lid shut with a violence that didn't match a man who slept easy, and wipe his hands on his jeans as if fire left fingerprints the way guilt did. Then he went back inside. Curtain. Dark. Porch light steady again.
 
@@ -24,9 +24,9 @@ Will's laugh was private and unkind. "That's the first thing people say when sof
 
 Captain Mara Ellison's distrust rode the dash like weather. [player_name] thought of Owen's silhouette on the pier with someone who wasn't supposed to be there. The kept detail was finally named, and it still hadn't been enough to keep a phone from fire.
 
-Will parked under a bridge where the rain got louder and privacy got cheaper. Killed the engine. Turned in the seat. The almost of him filled the cabin: pier salt, burnt coffee, rain, the heat of a man who had spent his hardest-earned restraint on Owen and watched it burn anyway.
+Will parked under a bridge where the rain got louder and privacy got cheaper. Killed the engine. Turned in the seat. The nearness of him filled the cabin: pier salt, burnt coffee, rain, the heat of a man who had spent his hardest-earned restraint on Owen and watched it burn anyway.
 
-"Tell me the truth about the tip," Will said, very soft. "Not the hallway promise. The thing under it. Did you warn him? Any channel, any concern dressed as weather, any panic that reached him before my unit rolled? If you did, I need it on my side of the ledger before Ellison puts it on hers. If you didn't, I need to know who else sings in Harborwick when I go quiet."
+"Tell me the truth about the tip," Will said, very soft. "Not the hallway promise. The thing under it. Did you warn him? Any channel, any concern dressed as weather, any panic that reached him before my unit rolled? Anything you did, I need on my side of the ledger before Ellison puts it on hers. I'd rather hear it from you in this car than from her in that office. Because somebody sang in Harborwick when I went quiet."
 
 His voice caught on what came next. "I've been the reason soft failed before. A raid pushed early. A partner who took the fall. You don't get the whole hallway tonight. You get the part where I recognize ash when I smell it, and I smell it on your stepfather's alley and maybe on your hands."
 
@@ -36,15 +36,15 @@ His voice caught on what came next. "I've been the reason soft failed before. A 
 
 Rain hammered the bridge overhead. Will didn't release her chin. The late smile was gone. What remained was tenderness that felt like a threat.
 
-"Ellison will ask how soft failed," he said. "I can tell her Owen spooked. I can tell her the unit got made. I can't tell her I sat in a car with the sister who named him and didn't ask whether her loyalty made a phone call." His thumb stroked once along her jaw, apology and interrogation braided. "So I'm asking now. I won't pretend I don't want you either way. I won't pretend wanting you makes obstruction cute."
+"Ellison will ask how soft failed," he said. "I can tell her Owen spooked. I can tell her the unit got made. I can't tell her I sat in a car with the sister who named him and didn't ask whether her loyalty made a phone call." His thumb stroked once along her jaw, apology and interrogation braided. "So I'm asking now. I won't pretend I'd stop wanting you over this. I won't pretend wanting you makes obstruction cute."
 
-The almost of his mouth hovered an inch from hers. The kept secret pressed her ribs: pier night, Owen, the stranger, seven years of protection that had become a different kind of harm.
+His mouth hovered an inch from hers. The kept secret pressed her ribs: pier night, Owen, the stranger, seven years of protection that had become a different kind of harm.
 
 "If I confess something I did not do," she whispered, "I give you a clean villain and a dirty conscience."
 
-"If you deny something you did," Will answered, "you give me a woman I can't trust with a file that already failed once." He almost kissed her. Stopped. Breath shared. "That's the bargain. Soft is dead. The next hunt starts with whether you show me your own hand."
+"And denying something you did," Will answered, "gives me a woman I can't trust with a file that already failed once." He almost kissed her. Stopped. Breath shared. "That's the bargain. Soft is dead. The next hunt starts with whether you show me your own hand."
 
-He released her chin and sat back. The camera sat on the dash like a small black judgment. Outside, fog erased the river line. Inside, [player_name] held two futures on her tongue: confession as surrender, denial as a deeper dig.
+He released her chin and sat back. The camera sat on the dash like a small black judgment. Outside, fog erased the river line. Inside, Will wanted the confession; she could feel it in how still he'd gone. What rose on [player_name]'s tongue instead was denial, and the deeper dig that came with it.
 
 Will reached for the camera and checked the frames of the burn once more. The screen painted both their faces in evidence-blue. "Forensics can love ash," he said. "I need to know if they should love your name beside it. Morning's coming whether we're ready or not. Decide before I start the car and take us somewhere that isn't a bridge and isn't yet a precinct."`,
   textHot: `The soft net tore with plastic and a lighter. Two nights after the precinct hallway, [player_name] was sitting in Will's passenger seat on the stakeout he'd agreed to, two blocks from Owen's porch, when Owen Vale walked out his side door and fed his phone to fire.
@@ -59,7 +59,7 @@ She stayed. Watched plastic warp. Watched Owen kick the bin and go back inside. 
 
 "I didn't call him," [player_name] said, pulse loud.
 
-Will started the engine without answering and drove them off the block, under a bridge where the rain became a roar and privacy was cheap. Killed the motor. Turned. "Any channel. Any weather report. Any panic that reached Owen before my unit. If you helped him light that match, I need the ledger entry before Ellison writes obstruction next to your family name. If you didn't, someone else sings in this city."
+Will started the engine without answering and drove them off the block, under a bridge where the rain became a roar and privacy was cheap. Killed the motor. Turned. "Any channel. Any weather report. Any panic that reached Owen before my unit. If you helped him light that match, I want the ledger entry now, before Ellison writes obstruction next to your family name. Otherwise somebody else sings in this city, and I have to find them."
 
 "I didn't," she said. "Someone else did. Maybe Owen felt the air change on his own."
 
@@ -87,11 +87,11 @@ She stroked him again through his jeans, and he hissed. Her thumb found the wet 
 
 He caught her wrist before either of them could finish, kissed her knuckles, then her pulse, then the fingers that had been inside her, tasting them while she watched.
 
-"Tell me," he said against her skin. "If you tipped him, say so. If you didn't, look me in the eye and say that instead, and we dig. The bridge ends. Morning doesn't care that you're open and shaking."
+"Tell me," he said against her skin. "I'd rather have a tip I can carry than a denial I have to test. But look me in the eye whatever you say, and we dig. The bridge ends. Morning doesn't care that you're open and shaking."
 
 Will tucked himself in without finishing, a deliberate denial that made her whimper, and started the engine with her jeans still half-open. Bridge lights strobed the wet hood. He drove one-handed; the other rested on her bare lower belly under her sweater, possessive, not comforting.
 
-The rain thinned as they cleared the bridge, and the case came back into the car with it. "Ash forensics," he said, voice rough. "Sink traps. Warehouse leads. Badge numbers half-heard in pier bars. That's the dig if you deny. If you confess, I still dig, but with your obstruction on the table between us." He stopped at a red light and looked at her. "You leave this bridge changed whatever you say. So do I."
+The rain thinned as they cleared the bridge, and the case came back into the car with it. "Ash forensics," he said, voice rough. "Sink traps. Warehouse leads. Badge numbers half-heard in pier bars. That's the dig if you deny it, and I can feel you leaning that way. Confess and I still dig, with your obstruction on the table between us, which is the version I'd trust." He stopped at a red light and looked at her. "You leave this bridge changed whatever you say. So do I."
 
 The light went green. He didn't move the car. Behind them nobody honked; the street was empty, wet, lit orange. She could still taste herself on her lip.`,
   choices: [

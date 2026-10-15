@@ -6,7 +6,7 @@ export default {
 
 "Akers. Preliminary timing notes. Are you alone?"
 
-Will's eyes flicked to [player_name]. Water beaded the scar through his eyebrow; the charm was shuttered into working mode. The almost of his mouth still lived in the air between them like heat lightning that had refused to strike. He hadn't kissed her. She had chosen science. "Witness is present," he said. "Family. Put it in language she can use."
+Will's eyes flicked to [player_name]. Water beaded the scar through his eyebrow; the charm was shuttered into working mode. The almost of his mouth still lived in the air between them like heat lightning that had refused to strike. He hadn't kissed her. She had gone with science. "Witness is present," he said. "Family. Put it in language she can use."
 
 Cho didn't sigh, but the lab vent behind her sounded like one. "Partial remains upriver remain unidentified. I'll say that twice, because rumor is faster than science and I'm tired of headlines wearing other people's grief. No hard ID. Age range still broad. Charm metallurgy consistent with the bracelet type in your file, silver alloy, similar tooling marks, but not unique to it. Probability, not proof. Don't let anyone tell the family it's Renny. Not named. Not confirmed. A question with silt on it."
 
@@ -22,11 +22,11 @@ The call ended. Rain filled the silence. Foghorns answered across the channel. C
 
 "You got what you asked for," he said. Flat, then soft. "No comfort. A crack with Owen's name on it. Remains still a question. Charm still a maybe. How do you want to spend the crack?"
 
-[player_name] tasted salt that might have been the channel. Seven years of kept detail climbed her throat: Owen near this pier with someone who shouldn't have been there, the friends story accepted because the alternative would have blown the family apart, the statement wiped clean of him. Cho's soft contradiction pressed that silence like a thumb on a bruise. The bones stayed unnamed. The alibi didn't.
+[player_name] tasted salt that might have been the channel. Seven years of kept detail pressed upward: Owen near this pier with someone who shouldn't have been there, the friends story accepted because the alternative would have blown the family apart, the statement wiped clean of him. Cho's soft contradiction pressed that silence like a thumb on a bruise. The bones stayed unnamed. The alibi didn't.
 
 "If I chase the timing," she said, "I make Owen a target before we know whether the upriver dead are my sister."
 
-"If you sit with hope," Will answered, "you give him time to hear Ellison's inbox ping and invent a better story." Respect, edged with a hunger he hadn't been allowed to spend. "I can run soft surveillance. I can pull him in hard. I can also stand here and watch you decide while my coat still smells like the almost you shut down. Your call. I'm allergic to being lied to, and I work for a captain who thinks my feelings get people hurt."
+"If you sit with hope," Will answered, "you give him time to hear Ellison's inbox ping and invent a better story." Respect, edged with a hunger he hadn't been allowed to spend. "I'd pull him in hard. I can stand here and wait while my coat still smells like the kiss you shut down, but I'd rather be moving. I'm allergic to being lied to, and I work for a captain who thinks my feelings get people hurt."
 
 She looked at the black water where festival lights had once stuttered. Renny laughing. Owen's silhouette near the rail. The silver gap on the bracelet like a withheld sentence. Will's notebook sagged in his coat pocket, the pier sketch bleeding from damp.
 
@@ -34,26 +34,26 @@ She looked at the black water where festival lights had once stuttered. Renny la
 
 "Ellison always wants clearance." Will wiped rain from his brow. "She also wants me not to turn family witnesses into personal disasters. You already are one. Cho just made Owen another. The remains still aren't Renny on paper. That's the only mercy I can offer you tonight, and it's a cruel one."
 
-A warehouse door slammed inland. [player_name] squared her shoulders against the wind and against Will's gravity. She could chase the timing hole in Owen's night: lean on Cho, push the window until it broke, risk hope on a lead. Or she could sit with the hope that the remains weren't Renny and refuse to spend her sister's maybe-life on a rush to cuff a man who might only be a liar.
+A warehouse door slammed inland. [player_name] squared her shoulders against the wind and against Will's gravity. Will's gravity pointed at the timing hole in Owen's night: lean on Cho, push the window until it broke, risk hope on a lead. What she wanted was to sit with the hope that the remains weren't Renny, and refuse to spend her sister's maybe-life on a rush to cuff a man who might only be a liar.
 
-"Kids in hallways," Will said suddenly, and the joke died exactly where it always did. He grimaced. "Ignore that. Occupational haunting. Point is, I pushed early once. People bled. I won't push Owen's door early unless you tell me the lean is worth it." His hand hovered near her elbow and didn't land. "Chase the hole with me. Or hold the hope and make me wait. Neither one's free. That's how you know they're real."
+"Kids in hallways," Will said suddenly, and the joke died exactly where it always did. He grimaced. "Ignore that. Occupational haunting. Point is, I pushed early once. People bled. I won't push Owen's door early unless you tell me the lean is worth it." His hand hovered near her elbow and didn't land. "Chase the hole with me." He saw her face and gentled. "I know you'd rather hold the hope and make me wait. That isn't free either. Nothing tonight is."
 
 A flatbed rumbled past on the access road, headlights cutting Will's scar into a brief white line. [player_name] used the interruption to breathe. She catalogued what Cho had given her the way she used to catalogue Renny's excuses for being late: careful, loving, suspicious. Unidentified. Soft contradiction. Charm maybe. Three facts that refused to become a story until someone forced them.
 
 "If the remains are not her," [player_name] said quietly, "and I help you break Owen anyway, what am I? A daughter of convenience? A witness who needed a villain so the waiting would end?"
 
-"You're a woman standing in rain with a detective who wants you, a captain who wants clearance, and a medical examiner who won't let you lie to yourself with a name." Will's mouth twitched, almost the old smile, then not. "Villains are earned. Owen earned a lean. He hasn't earned a funeral. Those are different receipts. I can hold both if you can."
+"You're a woman standing in rain with a detective who wants you, a captain who wants clearance, and a medical examiner who won't let you lie to yourself with a name." Will's mouth twitched, nearly the old smile, then not. "Villains are earned. Owen earned a lean. He hasn't earned a funeral. Those are different receipts. I can hold both if you can."
 
 She thought of Owen's kitchen light inland, of bleach and old arguments, of the way he'd said Renny ran off with friends with his hands too clean and his eyes too careful. Cho's timing didn't name the silhouette beside him. It only cracked the across-town lie. The rest was still hers to spend or keep.
 
-Will flipped his notebook open under the coat. "I can note the lean without moving on Owen tonight. That's hope. We sit with unidentified, we breathe, we don't become the headline Ellison fears. Or I call for a unit and we start asking where he really was. That's the chase. You don't get a third option where this is easy."
+Will flipped his notebook open under the coat. "I can note the lean without moving on Owen tonight, if that's what you need. We sit with unidentified, we breathe, we don't become the headline Ellison fears." His pen hovered. "I'd rather call for a unit and start asking where he really was. You don't get a version where this is easy."
 
-Rain needled the black planks. Will waited, the old wound smoking under his silence. Renny's name stayed off the lab tray. The choice hurt either way, which was how [player_name] knew Cho had told the truth.`,
+Rain needled the black planks. Will waited, the old wound smoking under his silence. Renny's name stayed off the lab tray. Every answer hurt, which was how [player_name] knew Cho had told the truth.`,
   textHot: `Will answered on the fourth ring with the phone under his coat and [player_name] close enough that his withheld kiss still hummed through her like a second ringtone.
 
 "Akers. Preliminary timing. Alone?"
 
-His eyes flicked to her, the scar wet, the charm locked down because she'd chosen science over his mouth. The almost lived between them anyway, heat lightning unstruck. "Witness present," he said. "Language she can use."
+His eyes flicked to her, the scar wet, the charm locked down because she'd put science ahead of his mouth. The almost lived between them anyway, heat lightning unstruck. "Witness present," he said. "Language she can use."
 
 Down the block a loose gutter banged in the harbor wind. Will turned the speaker down.
 
@@ -69,11 +69,11 @@ Will's jaw flexed. Hand to ribs, the Solis flinch, Ellison's Not another sealed 
 
 The call died. Rain. Foghorns. Will lowered the phone and looked at her like the ME had redrawn her face. "You got what you asked for. No comfort. A crack with Owen's name. Charm still a maybe. How do you want to spend it?"
 
-She tasted salt. Seven years of kept detail climbed her throat: Owen at this pier with someone wrong, the friends story swallowed, the statement wiped clean. Cho's soft contradiction pressed the bruise of her silence. The bones unnamed. The alibi not.
+She tasted salt. Seven years of kept detail climbed behind her teeth: Owen at this pier with someone wrong, the friends story swallowed, the statement wiped clean. Cho's soft contradiction pressed the bruise of her silence. The bones unnamed. The alibi not.
 
 Black water. Festival ghosts. Will's notebook sagging damp. Nina haunting his ribs. "Ellison will want clearance."
 
-"If you sit with hope, you give him time to hear Ellison's inbox and invent better lies." Respect, edged with unspent hunger. "Soft surveillance. Hard pull. Or I stand here smelling like the almost you killed. Your call. I'm allergic to lies and employed by a captain who thinks my feelings get people hurt."
+"If you sit with hope, you give him time to hear Ellison's inbox and invent better lies." Respect, edged with unspent hunger. "I want the hard pull. I can stand here smelling like the kiss you killed, but I'd rather be moving. I'm allergic to lies and employed by a captain who thinks my feelings get people hurt."
 
 She looked out at the black water and the festival ghosts on it, and for a while she couldn't look at him at all. "Ellison will want clearance."
 
@@ -81,9 +81,9 @@ She looked out at the black water and the festival ghosts on it, and for a while
 
 A warehouse door slammed inland. [player_name] turned from the water, and found him closer than she expected.
 
-He grimaced, still watching her. "Occupational haunting. I pushed early once. People bled. I won't push Owen early unless you tell me the lean is worth it." His hand hovered at her elbow, then brushed, barely, the wet fabric over her waist. Not quite professional. She sucked in a breath. The heat she'd shut down on the pier came back all at once. He pulled back like he'd been burned. "Chase the hole with me. Or hold the hope and make me wait with a hard-on and a conscience. Neither one's free."
+He grimaced, still watching her. "Occupational haunting. I pushed early once. People bled. I won't push Owen early unless you tell me the lean is worth it." His hand hovered at her elbow, then brushed, barely, the wet fabric over her waist. Not quite professional. She sucked in a breath. The heat she'd shut down on the pier came back all at once. He pulled back like he'd been burned. "Chase the hole with me." His voice dropped. "I know you want to hold the hope. Then I wait with a hard-on and a conscience, and that isn't free."
 
-"You shut me down and then stood close enough that I can smell your shampoo," Will said, low, sex-rough under detective flat. "That isn't fair play. Neither is asking me to be patient while my body hasn't gotten the memo that we're professionals on a pier. Decide. I'll do either. I won't do calm."
+"You shut me down and then stood close enough that I can smell your shampoo," Will said, low, sex-rough under detective flat. "That isn't fair play. Neither is asking me to be patient while my body hasn't gotten the memo that we're professionals on a pier. Decide. I'll follow you. I won't do calm."
 
 Her nipples were tight under the wet shirt, and not from the cold. She pressed her thighs together once and felt how ready she still was for a man offering forensics instead of fingers. She wanted to put her mouth on the flinch at his ribs, on the jaw he kept clenching. "Not here," she said, and didn't move away.
 
@@ -93,7 +93,7 @@ A flatbed rumbled past, headlights cutting Will's scar white. She used it to bre
 
 "A woman in rain with a detective who wants her badly, a captain who wants clearance, and an ME who won't let her lie with a name." Will's charm flickered, then died into honesty. "Owen earned a lean. He hasn't earned a funeral. Different receipts. I can hold both. Question is whether you can."
 
-She thought of Owen's kitchen light, bleach, friends, hands too clean, and the silhouette she'd never stated. Cho had cracked the alibi, not the silhouette. Will's notebook opened under the coat. "Hope means: note the lean, don't move tonight, don't become Ellison's headline. Chase means: call a unit, ask where he was when the debris says he lied. No easy third. And [player_name]—" his gaze dropped to her mouth, shameless "—either way, I'm going to smell like wanting you through the whole damn thing. Budget for that."
+She thought of Owen's kitchen light, bleach, friends, hands too clean, and the silhouette she'd never stated. Cho had cracked the alibi, not the silhouette. Will's notebook opened under the coat. "I'd call a unit and ask where he was when the debris says he lied. You want to note the lean and not move tonight, keep us out of Ellison's headline. I hear it. And [player_name]—" his gaze dropped to her mouth, shameless "—whatever we do, I'm going to smell like wanting you through the whole damn thing. Budget for that."
 
 Rain needled the planks. Will waited with rain in his lashes and want in his silence, and Cho's lean burning in both their pockets.`,
   choices: [

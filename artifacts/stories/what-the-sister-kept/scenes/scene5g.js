@@ -4,7 +4,7 @@ export default {
   title: "Owen's Kitchen",
   text: `Owen Vale's porch light was the color of old butter. It made Harborwick's damp look domestic, which was a lie [player_name] had been swallowing for seven years.
 
-She stood on the bottom step without Will at her shoulder. That had been the point of choosing alone: no badge on the boards, no detective turning the doorway into a stage. Will was in the car half a block down. It was the agreed distance, and he was unhappy about it, notebook on the dash, the Solis flinch living in how he'd said I push early and people bleed before she walked away. [player_name] used that as bracing. She hadn't come here to become another softness that cost him. She had come for Owen.
+She stood on the bottom step without Will at her shoulder. That had been the point of coming alone: no badge on the boards, no detective turning the doorway into a stage. Will was in the car half a block down. It was the agreed distance, and he was unhappy about it, notebook on the dash, the Solis flinch living in how he'd said I push early and people bleed before she walked away. [player_name] used that as bracing. She hadn't come here to become another softness that cost him. She had come for Owen.
 
 The partial ME report lived in her coat pocket as a printed email Will had forwarded before she left the pier: unidentified remains, a timing lean against Owen's across-town window, a charm consistent but not unique. Cho's language refused Renny's name. [player_name] clung to that refusal like a rail. The bones were a question with silt on them. Owen's alibi was becoming an answer with edges.
 
@@ -18,7 +18,7 @@ Owen's face did a familiar shuffle: hurt, confusion, fatherly patience. "Unident
 
 "I'm going to ask where you really were." Her voice held. She was tired of being brave for other people's comfort. "Because I saw you near the pier that night with someone who wasn't supposed to be there. I let you tell me Renny ran off with friends, and I kept that silhouette out of every official page for seven years. Cho just made my silence expensive."
 
-Silence pooled. A fridge hummed. Outside, rain ticked the porch. Will's car was a dark shape down the block, waiting like a second option she hadn't spent yet. Owen's throat worked. "You don't know what you saw."
+Silence pooled. A fridge hummed. Outside, rain ticked the porch. Will's car was a dark shape down the block, waiting like a card she hadn't played yet. Owen's jaw worked. "You don't know what you saw."
 
 "I know what I kept." [player_name] set Cho's printout on the kitchen table face-up. UNIDENTIFIED. PENDING ID. Timing notes highlighted in Will's ugly pen. "Hope says it isn't her. Fear says it might be. Neither lets you keep the across-town story without answering me. Alone. No detective in the room yet. That's a courtesy you may not deserve."
 
@@ -38,28 +38,28 @@ The sentence cracked something. "That isn't how hope works," [player_name] said.
 
 Owen's eyes lifted—wet, angry, afraid. "You want to corner me with forensics that will not even say her name. Fine. Corner. But once you bring a badge through my door, the story stops being ours. Akers will not care about hope. He will care about clearance and whatever ghost rides him when captains say partner."
 
-He knew too much, or pretended to; Harborwick gossip moved. [player_name] heard Will in the description anyway: the old wound, the allergy to lies built on a careful silence of his own. She could call him up the walk right now and turn this kitchen into an interview room. Or she could finish the corner alone and keep the badge off Owen's porch until his voice broke without an audience.
+He knew too much, or pretended to; Harborwick gossip moved. [player_name] heard Will in the description anyway: the old wound, the allergy to lies built on a careful silence of his own. Everything Will had taught her in the last few days said call him up the walk right now and turn this kitchen into an interview room. She wanted to finish the corner alone and keep the badge off Owen's porch until his voice broke without an audience.
 
-Rain thickened. The printout curled at one corner from the damp she'd carried in. Cho's lean was a knife. Owen's silence was a throat waiting for it.
+Rain thickened. The printout curled at one corner from the damp she'd carried in. Cho's lean was a knife. Owen's silence was the soft place waiting for it.
 
 "Last chance to tell me without him," she said. "Then I decide whether alone was mercy or stupidity."
 
-She walked once around the kitchen table, a slow orbit that made Owen track her like prey pretending to be a parent. The porch light leaked through the curtain edge and striped Cho's printout. Bringing Will inside would mean admitting she couldn't finish this alone. Leaving him outside meant trusting her own interrogation skills against the man who had taught her how to lie to police.
+She walked once around the kitchen table, a slow orbit that made Owen track her like prey pretending to be a parent. The porch light leaked through the curtain edge and striped Cho's printout. Bringing Will inside would be admitting she couldn't finish this alone, and she refused to admit that yet. Keeping him outside was trusting her own interrogation skills against the man who had taught her how to lie to police.
 
 "Renny was a teenager," [player_name] said. "I was barely more than that when I kept you off the page. I'm not that girl now. Cho isn't rumor. The remains aren't a verdict. Your window is a problem. Solve it with words, or I solve it with a detective who already wants to lean."
 
 Owen wiped his hands on a dish towel that had been Renny's favorite color once—faded teal, soft from years. The detail hurt more than his silence. "You think Akers is safety. He is appetite with a badge. Men like that ruin rooms. I have heard about his last partner. Harborwick talks."
 
-"Then Harborwick should talk about you." She stopped across the table. "Alone means you still get to choose the tone. Badge means the tone chooses you. I'm offering the first for one more minute. After that I walk to his car and bring Will through your door with Cho's lean in his hand. Do you understand the math?"
+"Then Harborwick should talk about you." She stopped across the table. "Right now, with only me, you still set the tone. Once the badge walks in, the tone sets you. I'm offering the first for one more minute. After that I walk to his car and bring Will through your door with Cho's lean in his hand. Do you understand the math?"
 
 Owen nodded once, small. Fear looked honest on him for the first time in years. Fear wasn't confession, but it was a start. The choice was simple and unbearable: corner Owen alone until the pier-someone came out of his mouth, or open the night and let the badge climb the butter-light steps.
 
 She set her phone on the printout, screen up, Will's name glowing. "Clock starts now."`,
   textHot: `Owen Vale's porch light was the color of old butter. [player_name] felt the lie of it in her cunt before she felt it in her chest: domestic glow poured over Harborwick damp while her body still hummed from the pier.
 
-Will's mouth had been a breath from hers, crime-scene tape between them. She had chosen the ME's call over his tongue. The refusal lived between her legs like an unfinished orgasm. Pulse, heat, wet cotton, and every step up the walk a reminder.
+Will's mouth had been a breath from hers, crime-scene tape between them. She had taken the ME's call over his tongue. The refusal lived between her legs like an orgasm cut off at the root. Pulse, heat, wet cotton, and every step up the walk a reminder.
 
-She stopped on the bottom step without Will at her shoulder, on purpose. Alone meant no badge staging the doorway, and no scarred detective turning Owen's threshold into an interrogation she could hide inside.
+She stopped on the bottom step without Will at her shoulder, on purpose. Coming alone kept the badge from staging the doorway, and kept a scarred detective from turning Owen's threshold into an interrogation she could hide inside.
 
 Will waited in the car half a block down, furious about the agreed distance, notebook on the dash. I push early and people bleed, he'd said before she walked away. She used the memory as bracing. She hadn't come here to become another softness that cost him. She had come for Owen.
 
@@ -75,7 +75,7 @@ Owen's face did its familiar shuffle: hurt, confusion, fatherly patience. "Unide
 
 "I'm going to ask where you really were. Because I saw you near the pier that night with someone who wasn't supposed to be there. I let you tell me Renny ran off with friends, and I kept that silhouette off every page for seven years. Cho just made my silence expensive."
 
-Silence pooled. A fridge hummed. Owen's throat worked. "You don't know what you saw."
+Silence pooled. A fridge hummed. Owen's mouth tightened. "You don't know what you saw."
 
 "I know what I kept," she said. She set Cho's printout on the table face-up. UNIDENTIFIED. PENDING ID. "That paper doesn't let you keep the across-town story without answering me. Alone. No detective in the room yet. That's a courtesy you may not deserve."
 
@@ -95,7 +95,7 @@ He didn't. He stared at the printout until UNIDENTIFIED seemed to pulse on the p
 
 Owen's eyes lifted, wet and angry and afraid. "You want to corner me with forensics that won't even say a name. Fine. Corner. But once you bring a badge through my door, the story stops being ours. Akers won't care about hope. He'll care about clearance, and whatever ghost rides him when captains say partner."
 
-He knew too much, or pretended to. She could call Will up the walk right now and turn this kitchen into an interview room that smelled like sex and warrants. Or she could finish the corner alone and keep the badge off the porch until Owen's voice broke without an audience. She stood there soaked for a man she'd sent to wait.
+He knew too much, or pretended to. The wet ache in her said call Will up the walk right now and turn this kitchen into an interview room that smelled like sex and warrants. The rest of her wanted the corner finished alone, the badge kept off the porch until Owen's voice broke without an audience. She stood there soaked for a man she'd sent to wait.
 
 Rain thickened. The printout curled from damp. Will's presence half a block away was a third rail humming through the butter light straight into her clit.
 
@@ -105,13 +105,13 @@ She walked once around the table, a slow orbit that made Owen track her like pre
 
 "You think Akers is safety," Owen said. "He's appetite with a badge. Men like that ruin rooms. I've heard about his last partner. Harborwick talks."
 
-"Then Harborwick should talk about you." She stopped across the table. "Alone means you still choose the tone. Badge means the tone chooses you. I'm offering the first for one more minute. After that I walk to his car and bring him through your door with Cho's lean in his hand. Do you understand the math?"
+"Then Harborwick should talk about you." She stopped across the table. "Right now it's only me, and you still get a say in the tone. When the badge walks in, you don't. I'm offering the first for one more minute. After that I walk to his car and bring him through your door with Cho's lean in his hand. Do you understand the math?"
 
 Owen nodded once, small. Fear looked honest on him for the first time in years. Fear wasn't confession, but it was a start.
 
 She thought of Will in the car, his hands on the wheel, the hands she'd sent away. She wanted them on her once this was done, wanted him to finish what the pier started. Appetite with a badge. Owen wasn't wrong about that part. The want sat in her cunt like evidence, sharp and adult and entirely hers, and she let it steady her instead of shake her.
 
-She set her phone on the printout, screen up, Will's name glowing. "Clock starts now." She had to choose before Owen invented another soft story: corner him alone, or let the badge climb the butter-light steps.`,
+She set her phone on the printout, screen up, Will's name glowing. "Clock starts now." She wanted him cornered alone before he invented another soft story, and the phone kept glowing, Will's name asking to climb the butter-light steps.`,
   choices: [
     { id: "scene6g", text: "Corner Owen alone", textHot: "Corner Owen alone" },
     { id: "scene6h", text: "Bring Will to Owen's door", textHot: "Bring Will to Owen's door" }

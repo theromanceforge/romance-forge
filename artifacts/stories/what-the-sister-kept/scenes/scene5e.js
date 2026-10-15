@@ -81,21 +81,21 @@ His hand spasmed near his side, the Solis flinch, and the raid rose between them
 
 "Christ." He kissed her like the distinction was fuel, tongue deep, hand shoving under her shirt to her bare waist. She opened.
 
-She ground against his thigh until friction sparked behind her navel. Will's free hand braced the rail beside her hip. His mouth dragged to her throat. Teeth. Not hard enough to mark for Ellison's eyes, hard enough that she whimpered and went slicker under rain-cold fabric. "You feel like a bad decision with a pulse," he muttered into her skin. "I collect those. Ask my sealed file."
+She ground against his thigh until friction sparked behind her navel. Will's free hand braced the rail beside her hip. His mouth dragged down the side of her neck. Teeth. Not hard enough to mark for Ellison's eyes, hard enough that she whimpered and went slicker under rain-cold fabric. "You feel like a bad decision with a pulse," he muttered into her skin. "I collect those. Ask my sealed file."
 
-"Then collect this." She guided his hand lower, over the button of her jeans, not inside, permission as threat, and watched his pupils blow. Only hunger now, and the old wound making him careful even while hard. He pressed the heel of his palm against her through denim and she jerked, mouth open on a sound the foghorn almost covered.
+"Then collect this." She guided his hand lower, over the button of her jeans, not inside, permission as threat, and watched his pupils blow. Only hunger now, and the old wound making him careful even while hard. He pressed the heel of his palm against her through denim and she jerked, mouth open on a sound the foghorn nearly covered.
 
 His phone buzzed. Cho. He ignored it, palm working a slow filthy circle while his mouth returned to hers. The buzz turned insistent.
 
 "Do not," she whispered—phone or stopping, both.
 
-Will froze with his mouth on her pulse, cock pressed to her hip, hand still cupped between her legs. Restraint, the wound showing. "Cho. Timing. Owen's window. If I answer, this—" he pressed once, filthy punctuation "—becomes a footnote. If I don't, Ellison calls it personal and the sealed past rhymes with another night I wanted more than the warrant."
+Will froze with his mouth on her pulse, cock pressed to her hip, hand still cupped between her legs. Restraint, the wound showing. "Cho. Timing. Owen's window. I should answer. This—" he pressed once, filthy punctuation "—becomes a footnote the second I do, and I don't want it to. Let it ring and Ellison calls it personal and the sealed past rhymes with another night I wanted more than the warrant."
 
 Rain sheeted. He eased his hand away and braced it on the rail instead, and the cold air between them let the case back in.
 
-He drew back enough to see her. Water on the scar. Notebook digging her hip. "Cho's got timing that could put Owen on that pier. Choose before I stop being able to be a detective about it."
+He drew back enough to see her. Water on the scar. Notebook digging her hip. "Cho's got timing that could put Owen on that pier. Decide before I stop being able to be a detective about it."
 
-A gull screamed. [player_name]'s body answered Will instead: pulse in her throat, rain making her clothes a second skin.
+A gull screamed. [player_name]'s body answered Will instead: pulse at her wrists, rain making her clothes a second skin.
 
 "If we finish," Will said, forehead to hers, "I'm going to need a door. A bed. Your truth after you come, not instead of it. I'm not noble. Help me know which ruin you want."
 
@@ -103,9 +103,9 @@ She caught his wrist and brought his hand back, rolled her hips once against his
 
 "The sealed past doesn't get a vote." His voice went wrecked. "It gets a sealed file and a flinch and every night I wake up counting exits. You get my hand and my mouth and the part of me that knows kissing a witness in the rain is how captains build desks for men like me." He kissed her again, then stopped with their lips still brushing. "Last chance. Finish this past the tape, or I answer Cho and we both pretend I'm not still hard while she talks timing."
 
-[player_name] felt the choice in her body and her chest at once: finish the rain's unfinished business, or break for science and let Owen's timeline take the hit while she stayed furious and open. Will's thumb stroked once more through denim, promise or threat, and waited.
+[player_name] felt it in her body and her chest at once. Her body wanted the rain's business finished. Her chest kept hearing the phone, Cho's science and Owen's timeline taking the hit while she stayed furious and open. Will's thumb stroked once more through denim, promise or threat, and waited.
 
-Will didn't pocket the phone. He held the almost and the ringtone and her heat in the same soaked hands, waiting on her mouth to choose which hunger got spent first. The kiss hung unfinished mid-sentence, the way the case hung mid-name.`,
+Will didn't pocket the phone. He held the near-kiss and the ringtone and her heat in the same soaked hands, waiting on her mouth to say which hunger got spent first. The kiss hung mid-sentence, the way the case hung mid-name.`,
   choices: [
     { id: "scene6e", text: "Finish the kiss despite the tape", textHot: "Finish the kiss despite the tape" },
     { id: "scene6f", text: "Break away — call Cho instead", textHot: "Break away — call Cho instead" }

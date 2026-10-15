@@ -12,11 +12,11 @@ Will had texted at dawn: Soft holding. Curtain quiet. You sleep?
 
 She had not slept. She had sat with what she did.
 
-The unidentified remains still waited upriver on Dr. Lila Cho's schedule: a charm like Renny's, no hard ID. She had tipped Owen to protect a map she wasn't even sure he still held. Or to protect the family fiction. Or to protect herself from watching Will take hard what she had begged soft. The motives stacked. None of them smelled clean.
+The unidentified remains still waited upriver on Dr. Lila Cho's schedule: a charm like Renny's, no hard ID. She had tipped Owen to protect a map she wasn't even sure he still held. Maybe to protect the family fiction. Maybe herself, from watching Will take hard what she had begged soft. The motives stacked. None of them smelled clean.
 
 By nine she was in the precinct lobby, burnt-coffee air and wet wool tracked across linoleum, telling herself she had come for an update, not absolution. Will met her near the corkboard of quiet faces. Dark stubble, the scar at the eyebrow, notebook under his arm, badge visible today like a warning. His eyes did inventory on her sleeplessness.
 
-"You look like a woman who lost an argument with her conscience," Will said lightly. The lightness was the danger. "Soft net held overnight. Owen didn't burn anything I could see. He slept like a man who either has nothing to fear or everything already handled. Funny coincidence. Stairwells don't usually rearrange a suspect's evening. Phone calls do."
+"You look like a woman who lost an argument with her conscience," Will said lightly. The lightness was the danger. "Soft net held overnight. Owen didn't burn anything I could see. He slept like a man who has nothing to fear or has everything already handled. Funny coincidence. Stairwells don't usually rearrange a suspect's evening. Phone calls do."
 
 [player_name]'s stomach turned. "You said soft was holding."
 
@@ -24,7 +24,7 @@ By nine she was in the precinct lobby, burnt-coffee air and wet wool tracked acr
 
 Captain Mara Ellison's name landed like a weather front. "What do you want from me?"
 
-"Honesty before the office," Will said. "Or a performance good enough to survive it. Want makes me stupid in useful ways. Don't count on useful forever." He offered coffee in a paper cup that tasted like the building's bitterness. Their fingers touched on the sleeve. Heat. "Walk with me. Not Interview Two. The stairwell by Records. Ironic, I know. I want your pulse without a red light."
+"Honesty before the office," Will said. "Failing that, a performance good enough to survive it. Want makes me stupid in useful ways. Don't count on useful forever." He offered coffee in a paper cup that tasted like the building's bitterness. Their fingers touched on the sleeve. Heat. "Walk with me. Not Interview Two. The stairwell by Records. Ironic, I know. I want your pulse without a red light."
 
 They climbed. Rain freckled the narrow wired glass. Will braced a shoulder on the wall and watched her, the late smile held in reserve. When she said nothing useful, he filled the silence the way he filled interview rooms.
 
@@ -32,25 +32,25 @@ They climbed. Rain freckled the narrow wired glass. Will braced a shoulder on th
 
 [player_name] pressed her palm to cold plaster. Seven years of keeping Owen off the page. One stairwell minute of putting him back on a private line. "If I say yes, you become my enemy."
 
-"If you say yes, I become the detective who knows how you love," Will said softly. "That's worse and better. If you say nothing, I dig anyway: warehouse leads from the pier district, badge-number rumors that keep surfacing in places Ellison hates, Cho's timing against Owen's alibi. Guilt spirals aren't strategy. They're weather. I can stand in weather with you. I can't pretend I don't feel the barometer drop every time you look at your phone like it might confess for you."
+"Yes makes me the detective who knows how you love," Will said softly. "That's worse and better. And I dig regardless: warehouse leads from the pier district, badge-number rumors that keep surfacing in places Ellison hates, Cho's timing against Owen's alibi. Guilt spirals aren't strategy. They're weather. I can stand in weather with you. I can't pretend I don't feel the barometer drop every time you look at your phone like it might confess for you."
 
 A door slammed below. Voices. Will didn't move. Want sat beside guilt like a traitor. She wanted his mouth. She wanted the tip undone.
 
-"Ellison's briefing," Will said. "I can walk in and sell soft as patience. Or I can walk in smelling your panic and have her smell it too. Help me choose which Will she gets." His hand rose, almost touched her jaw, stopped a breath short. "You tipped him. I'm not asking if anymore. I'm asking what we do with it."
+"Ellison's briefing," Will said. "I want to walk in and sell soft as patience. I can't do that smelling your panic; she'll smell it too. Help me be the Will who sells it." His hand rose toward her jaw and stopped a breath short. "You tipped him. I'm not asking if anymore. I'm asking what we do with it."
 
 [player_name]'s voice roughened. "Then ask me for a direction, not a trial."
 
-Will's mouth tilted, late, sharp, almost kind. "Follow the warehouse lead with me before Ellison turns soft into a clearance hammer. Or follow the badge-number rumor that keeps crawling out of pier bars, the kind of thread that makes captains nervous and stepfathers burn phones. Both digs move the case. Both keep you close enough that I can watch whether guilt makes you useful or dangerous. And I won't let you baptize dread into certainty because you need punishment."
+Will's mouth tilted, late, sharp, close to kind. "Follow the warehouse lead with me before Ellison turns soft into a clearance hammer. That's where I'd put us." He watched her eyes slide anyway toward the other thread, the badge-number rumor that kept crawling out of pier bars, the kind that made captains nervous and stepfathers burn phones. "I know that one's pulling at you. It moves the case too. Whatever we chase keeps you close enough that I can watch whether guilt makes you useful or dangerous. And I won't let you baptize dread into certainty because you need punishment."
 
-He finally touched her, two fingers under her chin, the same grammar as the hallway. "Choose before eleven. Guilt gets a body in this stairwell or it gets a strategy. I prefer strategy."
+He finally touched her, two fingers under her chin, the same grammar as the hallway. "Tell me before eleven. Guilt gets a body in this stairwell or it gets a strategy. I prefer strategy."
 
 Rain needled the glass. Somewhere Owen moved through a morning he had been warned to order. Somewhere Cho's lab held remains that weren't a sister until science said so.
 
 She thought of the festival lights in Renny's hair at sixteen, of the silver bracelet's missing charm, of the stranger whose face she'd never put on any page. The tip had been a smaller knife with the same handle as the old lie: family first, file second.
 
-"If the warehouse is real," she said carefully, "it means Renny walked into something bigger than a runaway story. If the badge number is real, it means the system that failed her once might have helped fail her."
+"The warehouse would be Renny walking into something bigger than a runaway story," she said carefully. "But the badge number—" She stopped, then made herself finish. "That one's the system that failed her once maybe helping fail her. I can't stop thinking about it."
 
-"Both can be true," Will said. "Both can be bait. Guilt spirals make people grab shiny threads. I grab with you. I don't grab for you while you drown privately and call it penance." He released her chin and stepped back half a pace that felt like punishment. "If you follow the warehouse, we go before dawn tomorrow, with Ellison's blessing or without it. If you follow the badge rumor, we walk into politics that can end my career and your access in the same memo. Neither path is safe. Both beat sitting in guilt while Owen finishes ordering his house."
+"Could be true. Could be bait," Will said. Guilt spirals make people grab shiny threads. I grab with you. I don't grab for you while you drown privately and call it penance." He released her chin and stepped back half a pace that felt like punishment. "Warehouse, we go before dawn tomorrow, with Ellison's blessing or without it. That one I can protect you in. The badge rumor walks us into politics that can end my career and your access in the same memo. I'll still go if you ask. Anything beats sitting in guilt while Owen finishes ordering his house."
 
 [player_name] exhaled. Somewhere far off, the foghorn answered, as if the harbor itself were tired of secrets. She chose to carry the guilt instead of drowning in it. The next dig wouldn't undo the tip, but it might finally make the tip mean something other than betrayal.`,
   textHot: `Guilt arrived like a second heartbeat [player_name] couldn't silence.
@@ -123,9 +123,9 @@ When she could think again, the case was waiting. Owen moving through a warned m
 
 "The badge-number rumor that keeps crawling out of pier bars. Four digits, half heard, maybe nothing." He tapped the page. "We go softer. Bars, off-duty mouths, an old harbor unit roster. A mid-level shadow that makes my sealed file itch. Slower. But if it's real, it's the thing nobody upstairs wants found."
 
-"Both move the case."
+"That one pulls at me."
 
-"Both keep you close enough that I can watch you." He looked at her. "I'll still be angry. I'll still want my mouth on you later. I'll walk whichever one you pick."
+"Whatever we chase keeps you close enough that I can watch you." He looked at her. "I'll still be angry. I'll still want my mouth on you later. I'd take the warehouse, but I'll walk where you go."
 
 "I'm not drowning," she said. "I'm deciding."
 

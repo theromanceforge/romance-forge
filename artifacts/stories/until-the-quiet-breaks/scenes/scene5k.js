@@ -38,9 +38,9 @@ John made a sound as if punched under the ribs. His hand found the crate edge ha
 
 Clara's flashlight shook once and steadied. She flipped to a page marked with her own charcoal thumbprint. "There's more in the notebook. Drafts of what he asked you. Your name underlined twice. Receipts that don't match the desk copies."
 
-She looked at [player_name], then at her brother. "We can open the rest right here, just us, before Uncle invents a softer tour from the porch. Or we stop pretending secondhand truth is kindness. Either way, we read like a family that finally stopped lying for him, not like thieves."
+She looked at [player_name], then at her brother. "I want to open the rest right here, just us, before Uncle invents a softer tour from the porch." Her eyes flicked to John and back. "I know he wants it in his own hands. Whatever happens, we read like a family that finally stopped lying for him, not like thieves."
 
-John finally looked at [player_name]. The yellow bulb made the early silver at his temples look like weather. Want lived beside the fury in his face, neither soft nor polite. The unfinished question from the hill still hung between them. Now a harder one sat on top of it.
+John finally looked at [player_name]. The yellow bulb made the early silver at his temples look like weather. Want lived beside the fury in his face, neither soft nor polite. The open question from the hill still hung between them. Now a harder one sat on top of it.
 
 "You chose digging over my counter," he said quietly. "Fine. Digging got us this tin. Don't suddenly go careful because I'm breathing the same dust."
 
@@ -48,9 +48,9 @@ He tapped the open ledger with two fingers, hard. "Put my hands on the paper. No
 
 The bulb swung on its chain. The ledger lay face-up, numbers staring like eyes that wouldn't blink. [player_name] tasted metal. Her hands itched to reach for him and itched to turn the next page first.
 
-Clara held the flashlight steady between them, a third pulse of yellow. "Sisters-in-evidence first," she said. "We lock what we found before fury edits it. Or him at the crate, no buffer. Both burn. Just don't let Uncle keep being the voice in the hallway."
+Clara held the flashlight steady between them, a third pulse of yellow. "Sisters-in-evidence first," she said. "We lock what we found before fury edits it. Him at the crate with no buffer would burn worse. Just don't let Uncle keep being the voice in the hallway."
 
-John's fingers brushed [player_name]'s. Charcoal smeared from her skin to his, and neither of them wiped it away. He didn't take her hand fully. He left the touch unfinished, and her pulse jumped in her throat.
+John's fingers brushed [player_name]'s. Charcoal smeared from her skin to his, and neither of them wiped it away. He didn't take her hand fully. He left the touch at that, and her pulse jumped under her jaw.
 
 Clara turned another page and tapped a column with a charcoal-stained nail. "See the skip? March to May, nothing between but a blank line and a smudge. The desk copies fill that gap with kind language. This one leaves the hole honest." She glanced at [player_name]. "That's why the margins matter. I was drawing the holes before I had nouns for them."
 
@@ -60,14 +60,14 @@ Clara turned another page and tapped a column with a charcoal-stained nail. "See
 
 "Enough to know he shadows you. Not enough to knock tonight." [player_name] kept her eyes on the page. "Clara has receipts upstairs. Henry has whatever he still calls taxes. This ledger is the spine. The notebook is the nerve."
 
-John laughed once, without humor. "Then stop hovering on the spine. Open the nerve. Or hand it to me and stop deciding how much shock I can swallow in one breath."
+John laughed once, without humor. "Then stop hovering on the spine. Hand it to me. Stop deciding how much shock I can swallow in one breath."
 
 Rain thickened until speech had to lean closer. Clara's shoulder pressed [player_name]'s. The shed had become a small country with weather made of oil and graphite and the ruthlessness of a sister who loved too hard to keep lying.
 
 Henry's voice carried faintly from the porch. Her name, then John's, then nothing, as if even he understood that entering the shed would make him the story again. The notebook's rubber band waited to snap. A draft from the warped door lifted the ledger's next page, almost turning it on its own.
 
 "I'm not leaving this crate blank," Clara said. "Someone turns the page. Tell me who."`,
-  textHot: `Rain made the yard a black sheet. The shed key bit [player_name]'s palm, brass cold, string rough. John's wet diner jacket clung to his shoulders. His throat worked.
+  textHot: `Rain made the yard a black sheet. The shed key bit [player_name]'s palm, brass cold, string rough. John's wet diner jacket clung to his shoulders. His jaw worked.
 
 Clara took the key. "Margins first. Then the tin. He doesn't narrate."
 
@@ -113,15 +113,15 @@ John turned a page. Numbers. Skips. Voss. His hand stayed where it was like a vo
 
 [player_name] reached behind herself and gripped him through his jeans, hard and straining, and squeezed once until he cursed into her hair. "Then don't pretend your cock is an accident in this shed. Own it the way you want to own the pages."
 
-She let go and left him aching. A fair trade for the unfinished stroke between her legs.
+She let go and left him aching. A fair trade for the stroke he'd withheld between her legs.
 
-Outside, Henry called once from the porch, thin and far. John's fingers twitched on her clit without granting the stroke, fury translated into almost-pleasure. [player_name] bit her lip hard enough to taste copper. She could push his hand deeper and take what her body screamed for. She could step away and open the shed door, and let the flashlight be the only heat in the shed.
+Outside, Henry called once from the porch, thin and far. John's fingers twitched on her clit without granting the stroke, fury translated into almost-pleasure. [player_name] bit her lip hard enough to taste copper. Her body screamed to push his hand deeper and take it. The part of her that had come for proof wanted to step away, open the shed door, and let the flashlight be the only heat out here.
 
 She could still feel the shape of him in her palm after she let go. He could still feel her flutter against his still fingers when he'd read the line about wanting more. Neither of them moved to finish. Finishing would have been mercy, and mercy was Henry's word. It had no place on this oilcloth.
 
 "I won't come as a punctuation mark on Henry's draft," she managed, though her hips betrayed her with a tiny push into his palm. He denied the rhythm and held her on the edge, using desire as a stay against vanishing. "Ask me while I can still think."
 
-"I'm asking." His teeth scraped her earlobe. "Pull my hand out and we lock the proof before I finish what I started. Or keep me here, fingers on you and on every page, and stop treating me like glass."
+"I'm asking." His teeth scraped her earlobe. "Keep me here, fingers on you and on every page. Stop treating me like glass." He felt her lean toward the door anyway. "Pull my hand out if you have to lock the proof first. I'll hate it."
 
 Up at the house, the porch light blinked twice. Time.
 

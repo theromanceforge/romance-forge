@@ -20,29 +20,29 @@ She made herself finish. "I was eighteen. I loved my sister. I loved the house s
 
 Will's pen moved, then stopped. He looked up, respect and hunger braided so tight they might have been the same rope. "Clean," he said softly. "Christ. Clean and late and exactly what Mara will weaponize if I walk this upstairs without a plan." He rubbed his thumb over the pen cap, the tell. "You just handed me Owen at the scene and your own obstruction by omission. There's no going back from that sentence. You understand that."
 
-"I understand Renny still isn't confirmed among the dead," [player_name] said. "I understand rumor wants to finish Cho's job early. I understand you're not a clean badge. Ellison's face says so every time she almost names Nina Solis and you touch your ribs like the past has a pulse. I don't need your sealed file to know you understand ugly. I need to know if saying this raw means we dig together, or if it means I become the family problem Ellison clears off your desk."
+"I understand Renny still isn't confirmed among the dead," [player_name] said. "I understand rumor wants to finish Cho's job early. I understand you're not a clean badge. Ellison's face says so every time she almost names Nina Solis and you touch your ribs like the past has a pulse. I don't need your sealed file to know you understand ugly. I need to know that saying this raw gets us digging together, and doesn't make me the family problem Ellison clears off your desk."
 
 Will stood. The table between them felt suddenly ceremonial. His smile flickered like a blade wrapped in wanting. "Dig together," he said. "That's the offer. But a raw admission on record is a door that doesn't close. Ellison will smell blood in the water. So will Owen, if a single syllable leaks. You can admit the pier sighting clean, or you can start shading again now that counsel is gone. Soft edges back on the jacketed shoulder, because fear just remembered your name."
 
 Rain thickened on the high glass. A foghorn rolled inland. [player_name] tasted copper where she'd bitten her cheek. Attraction pressed up under the confession like a second confession: the way Will listened with his whole body, the way his scar caught the light when he leaned. Dangerous. Earned. Trust trying to be born in fluorescent honesty.
 
-"I am not shading," she started, then stopped. Was she? The unnamed companion was still unnamed. The locked box under Renny's bed was still unmentioned. Clean was relative. Will saw the hesitation—of course he did—and the charm sharpened into something almost tender and almost cruel.
+"I am not shading," she started, then stopped. Was she? The unnamed companion was still unnamed. The locked box under Renny's bed was still unmentioned. Clean was relative. Will saw the hesitation—of course he did—and the charm sharpened into something close to tender and close to cruel.
 
-"There it is," he murmured. "The leftover soft. You can finish clean, full raw, and we walk into whatever recording Ellison demands. Or you keep shading what you saw: jacket details fogged, Owen's tone softened, the locked scrap Renny left still warm in your keeping while I pretend I didn't notice. One path burns the boats. The other keeps a little fog for family weather. Only one lets me trust your mouth tomorrow."
+"There it is," he murmured. "The leftover soft. Finish clean. Full raw, and we walk into whatever recording Ellison demands." His gaze didn't move. "I know you want to keep a little fog for family weather: jacket details blurred, Owen's tone softened, the locked scrap Renny left still warm in your keeping while I pretend I didn't notice. Do that and I can't trust your mouth tomorrow."
 
 He circled the end of the table without touching her, close enough that the heat of him changed the air. Somewhere a printer spat reprints. Somewhere Owen waited with a lighter and a conscience that only woke when cornered. Will's silence asked better questions than Ellison's tablets.
 
-"I won't pretend this is gentle," he added. "Clean means Ellison gets a statement she can hang a warrant on. Shade means I keep digging with a limp. Either way Cho's lab stays quiet tonight. Either way I look at you like a man who shouldn't want a witness this much and wants her anyway. Decide before her heels decide our schedule for us."
+"I won't pretend this is gentle," he added. "Clean hands Ellison a statement she can hang a warrant on, and that's what I want. Shading leaves me digging with a limp. Cho's lab stays quiet tonight regardless. And I look at you like a man who shouldn't want a witness this much and wants her anyway. Decide before her heels decide our schedule for us."
 
 Ellison's heels clicked somewhere down the corridor, approaching or passing. Time compressed. [player_name]'s kept night stood fully upright in the room for the first time in seven years: trembling, adult, irreversible.
 
 Will's cracked notebook held the ferry-slip X and Owen's name and a question mark. He hadn't written dead. He had written dig. That mattered more than Ellison's schedule.
 
-"If you shade," Will said, still not touching her, "I will still chase Owen. I will still lean on vendors. I will still wait on Cho. What I will not do is pretend your mouth is safe harbor. Shading after a raw start is how sealed files get born—I know that better than I like." The hint landed soft and hard at once: a partner-shaped silence, ribs, Ellison's side-eye. He did not unpack it. "If you go clean, we plan the recording like adults who understand consequences. We do not gift Mara a spectacle. We gift Renny a trail that does not end in rumor."
+"Shade it," Will said, still not touching her, "and I will still chase Owen. I will still lean on vendors. I will still wait on Cho. What I will not do is pretend your mouth is safe harbor. Shading after a raw start is how sealed files get born—I know that better than I like." The hint landed soft and hard at once: a partner-shaped silence, ribs, Ellison's side-eye. He did not unpack it. "I want you clean. We plan the recording like adults who understand consequences. We do not gift Mara a spectacle. We gift Renny a trail that does not end in rumor."
 
-[player_name] nodded once, not yet choosing. Counsel's peppermint still ghosted the air like a permission she had revoked. Standing here without a pad felt like standing without a coat in March wind: exposed, awake, oddly clearer.
+[player_name] nodded once, not yet answering. Counsel's peppermint still ghosted the air like a permission she had revoked. Standing here without a pad felt like standing without a coat in March wind: exposed, awake, oddly clearer.
 
-The clock ticked too loud, same as always. [player_name] thought of the locked box under Renny's bed, of the unless that had arrived without confirmation. Leaving either door would hurt; staying undecided hurt worse.
+The clock ticked too loud, same as always. [player_name] thought of the locked box under Renny's bed, of the unless that had arrived without confirmation. Whatever she said next would cost her. Standing still cost more.
 
 Will didn't rush her. Rushing was Ellison's tool. His was attention, the kind that felt like fingers at the nape. Shading now wouldn't restore the old climate. It would only teach Will what kind of coward love could make.`,
   textHot: `"You're dismissed," [player_name] said, and the words felt like pulling a zipper down her own spine. Exposure as decision.
@@ -73,7 +73,7 @@ Will wrote it down exactly. He didn't look up again until he'd finished, and whe
 
 "Thank you," he said. Just that.
 
-"Rumor wants to finish Cho early," she said. "You're not a clean badge. Ellison nearly names Nina Solis and you touch your ribs like the past has a pulse. I don't need your sealed file. I need to know if raw means we dig together, or I become the problem she clears off your desk."
+"Rumor wants to finish Cho early," she said. "You're not a clean badge. Ellison nearly names Nina Solis and you touch your ribs like the past has a pulse. I don't need your sealed file. I need to know raw means we dig together, and I don't become the problem she clears off your desk."
 
 Will stood, circled the end of the table, and stopped in front of her. Not touching. Close enough that soap and salt and rain filled her mouth before she opened it.
 
@@ -87,7 +87,7 @@ She glanced down before she could stop herself. He was hard. The want was mutual
 
 He lifted a hand toward her jaw and stopped a breath short of touching her. She leaned toward it without meaning to. Her nipples had gone tight under her blouse and she could feel the air on them through the cotton like a hand.
 
-"If you finish it clean," he said quietly, "Mara gets a statement she can hang steel on, and I get to trust your mouth tomorrow. If you start shading again now that counsel's gone, the jacket fogged, Owen softened, I'll still dig. I'll dig with a limp. And I'll learn not to put my hands on you, because shading after a raw start is how sealed files get born."
+"Finish it clean," he said quietly. "Mara gets a statement she can hang steel on, and I get to trust your mouth tomorrow." His jaw worked. "I can see you wanting to shade again now that counsel's gone, the jacket fogged, Owen softened. I'll still dig. I'll dig with a limp. And I'll learn not to put my hands on you, because shading after a raw start is how sealed files get born."
 
 He still didn't close the last inch. She made a small sound that had nothing to do with Owen and everything to do with seven years of silence breaking beside a man who smelled like rain and gun oil.
 

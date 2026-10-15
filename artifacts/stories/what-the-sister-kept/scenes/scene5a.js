@@ -4,11 +4,11 @@ export default {
   title: "The Captain's Terms",
   text: `Captain Mara Ellison's office sat three floors above the interview rooms and smelled like policy ink, rain on wool coats, and coffee reheated until it tasted like punishment. The west window looked toward the pier district, where fog clung to warehouse roofs and the river ran the color of old steel. A framed commendation hung crooked behind her desk. [player_name] stood because Ellison hadn't offered a chair. Will stood because sitting would have looked like surrender.
 
-Ellison set her tablet face-down on the blotter. Mid-fifties, charcoal blazer, sleepless eyes that measured people the way Cho measured bone: for fit, for fracture, for liability. "Access is not a right," she said. "Family witnesses do not get to shop the file. You want updates on the upriver remains, the charm analysis, Cho's timeline—you give me everything you withheld seven years ago. Full cooperation. Or you walk out of Harborwick Precinct tonight and you hear about your sister through rumor like everyone else."
+Ellison set her tablet face-down on the blotter. Mid-fifties, charcoal blazer, sleepless eyes that measured people the way Cho measured bone: for fit, for fracture, for liability. "Access is not a right," she said. "Family witnesses do not get to shop the file. You want updates on the upriver remains, the charm analysis, Cho's timeline—you give me everything you withheld seven years ago. Full cooperation. Anything less and you walk out of Harborwick Precinct tonight and you hear about your sister through rumor like everyone else."
 
 [player_name] felt thin under that sentence. Renny had been a teenager when she vanished from the pier festival. Seven years of absence, folded into a hoodie still waiting in a drawer at home, a bracelet missing one charm, a name that still refused to settle among the dead. The remains were unidentified. An age range that could fit Renny. A charm that could match. Lab ID pending.
 
-Will's cracked notebook stayed closed against his thigh. His charm was banked low now, sheathed for his captain, but the wound underneath showed in the flex of his jaw. When Ellison said full cooperation, his eyes flicked to [player_name] once. Warning, want, a silent promise that he wouldn't let the captain hang her if he could help it. And a harder truth: don't make me choose between you and the badge in a room where the badge owns the walls.
+Will's cracked notebook stayed closed against his thigh. His charm was banked low now, sheathed for his captain, but the wound underneath showed in the flex of his jaw. When Ellison said full cooperation, his eyes flicked to [player_name] once. Warning, want, a silent promise that he wouldn't let the captain hang her if he could help it. And a harder truth: don't put me between you and the badge in a room where the badge owns the walls.
 
 "Define everything," [player_name] said. Her voice held. Barely.
 
@@ -20,15 +20,15 @@ Rain freckled the west glass. Below, a foghorn rolled inland, low and lonely. [p
 
 "You stay as a cooperating witness under my rules," Ellison corrected. "Akers remains primary. You do not date the case. You do not sandbag. You do not protect Owen Vale because he used to carve the Thanksgiving turkey and because family still sounds like a reason when you are scared."
 
-Will's mouth twitched, almost a joke about turkey and knives, and the humor died when Ellison looked at him. "Captain. She's mid-thread. Cutting her freezes the pier night colder than it already is. Cho still has no hard ID. Pressuring a family contact into lawyered silence helps whoever wanted Renny quiet in the first place. Quiet is how this city loses teenagers and then argues about paperwork."
+Will's mouth twitched, the start of a joke about turkey and knives, and the humor died when Ellison looked at him. "Captain. She's mid-thread. Cutting her freezes the pier night colder than it already is. Cho still has no hard ID. Pressuring a family contact into lawyered silence helps whoever wanted Renny quiet in the first place. Quiet is how this city loses teenagers and then argues about paperwork."
 
-"Don't lecture me on quiet, Akers." Ellison's voice went flat as wet asphalt. "You know what quiet costs. You know what hallway chaos costs. You know why I watch how you lean across tables when a witness has a mouth you like listening to." The bruise again: a partner who had taken an official fall while Will kept his badge and a sealed silence. He took it without flinching this time, which somehow looked like flinching anyway. Then he offered [player_name] a look: I'm still here. Choose. And know that choosing me isn't soft.
+"Don't lecture me on quiet, Akers." Ellison's voice went flat as wet asphalt. "You know what quiet costs. You know what hallway chaos costs. You know why I watch how you lean across tables when a witness has a mouth you like listening to." The bruise again: a partner who had taken an official fall while Will kept his badge and a sealed silence. He took it without flinching this time, which somehow looked like flinching anyway. Then he offered [player_name] a look: I'm still here. Lean on me. It won't be soft, and I want it anyway.
 
 [player_name] thought of Renny's empty chair downstairs. Of the silver charm that was close enough to gut hope and not close enough to bury it. Of Owen's bleach-clean alibi, and the way his voice had sounded the morning after the festival, too calm, too practiced.
 
 She thought of Will's knee under the interview table, accidental, devastating. Attraction was a stupid animal to bring into Ellison's office, and it came anyway: the sleep-deprived set of his shoulders, the scar catching light, a man who used charm as armor over something that still bled when named sideways.
 
-"Full cooperation means I put Owen at the pier," [player_name] said. The words tasted like cutting a rope and finding it was also a noose. "It means I admit I saw him with someone who shouldn't have been there. It means I admit I lied by omission, because I was eighteen and scared and he made Renny's trouble sound like the kind you hide if you love her. Drugs, debt. The soft crimes families bury so the hard ones never get a hearing."
+"Full cooperation is me putting Owen at the pier," [player_name] said. The words tasted like cutting a rope and finding it was also a noose. "Admitting I saw him with someone who shouldn't have been there. Admitting I lied by omission, because I was eighteen and scared and he made Renny's trouble sound like the kind you hide if you love her. Drugs, debt. The soft crimes families bury so the hard ones never get a hearing."
 
 Ellison's tablet woke under her palm, screen casting a cold light up her face. "Then say it on record. Tonight. Before Cho's next drip. Before Owen hears the charm rumor and burns whatever still links him to that festival. Before you decide again that protection is the same as love."
 
@@ -38,11 +38,11 @@ Will stepped half a pace closer to [player_name]. Not touching, not quite profes
 
 "She has a choice," Will said, and his smile flashed once, invitation and threat in the same breath. "Cooperate as theater for the captain, or cooperate as partnership for the girl who still isn't confirmed among the dead. Don't choke hope for clearance metrics, Mara. Don't make me watch you bury a maybe because a maybe is easier to file than a sister who might still be breathing somewhere this city refuses to look."
 
-Ellison's jaw tightened at her first name used like a dare. "Partnership isn't a police term in my office." She looked at [player_name] the way a storm looks at a shoreline. "You have sixty seconds. Lean into Akers and the truth, open everything, including whatever Renny hid that you still keep in a drawer, and I keep your access under my seal. Or hold the line, protect the family ash heap one more night, and lose the file. Tick."
+Ellison's jaw tightened at her first name used like a dare. "Partnership isn't a police term in my office." She looked at [player_name] the way a storm looks at a shoreline. "You have sixty seconds. Lean into Akers and the truth, open everything, including whatever Renny hid that you still keep in a drawer, and I keep your access under my seal. Hold the line for the family ash heap one more night and you lose the file. Tick."
 
 The office hummed with fluorescent honesty and human heat. [player_name]'s palms were damp against her thighs. Will watched her like a man who'd already decided she mattered more than was safe for either of them, and who would still dig if she walked. Ellison watched like a fuse waiting for a match.
 
-One path meant trusting Will: the pier night finally spoken where it could become evidence instead of shame, Renny's locked secrets opened under his notebook and Ellison's reluctant seal. The other meant holding the line, family first, one more night of protection that might already be poison, while access bled out of the room and rumor sprinted ahead of science.
+Will's eyes asked her to trust him: the pier night finally spoken where it could become evidence instead of shame, Renny's locked secrets opened under his notebook and Ellison's reluctant seal. Something older pulled against him, the family-first reflex that had kept her mother's house standing, one more night of protection that might already be poison, while access bled out of the room and rumor sprinted ahead of science.
 
 The shelf clock ticked like a second interrogation she hadn't agreed to and couldn't postpone. The kept secret pressed its whole weight into her mouth.`,
   textHot: `Captain Mara Ellison's office smelled like policy ink, reheated coffee and rain on wool. Under that was the low animal thrum of two people who shouldn't want each other this hard under a captain's eye.
@@ -73,7 +73,7 @@ Will's mouth twitched at that, the start of a joke about dating and case numbers
 
 "Don't lecture me on quiet, Akers. You know what hallway chaos costs." The sealed past again: a partner, a fall, a file. Will took it. The wound showed in the set of his shoulders.
 
-"Full cooperation means I put Owen at the pier," [player_name] said. Saying it felt like release edged with ruin. "Means I admit the omission. Means I stop protecting ash because ash still looks like family if you squint."
+"Full cooperation means I put Owen at the pier," [player_name] said. Saying it felt like release edged with ruin. "I admit the omission. I stop protecting ash because ash still looks like family if you squint."
 
 Ellison's tablet woke, cold light under her chin. Behind her, through the west glass, a ferry slid out of the fog and back into it, running lights blurred to smudges. Somewhere down the hall a printer started and stopped. Nobody in the room moved. "On record. Tonight. Before Cho drips. Before Owen burns the link."
 

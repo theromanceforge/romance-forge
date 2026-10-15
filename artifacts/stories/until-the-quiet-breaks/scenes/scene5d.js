@@ -6,15 +6,15 @@ export default {
 
 [player_name] had demanded truth before closeness. She still meant it. But dawn was hours of thunder away. Clara had walked to Mae's spare room before the curb drowned. She left a warning not to soften anything. Henry's letter lay between their mugs like a third presence. [player_name], who had caught his wrist before his palm reached her cheek, turned her hand in his and said the other true thing.
 
-"Hold me through the rain first," she whispered. "Not as forgetting. As surviving until first light. At dawn I'll ask for every unfinished room in the winter story. Tonight I'm asking for your arms before my courage spends itself entirely on paper."
+"Hold me through the rain first," she whispered. "Not as forgetting. As surviving until first light. At dawn I'll ask for every locked room in the winter story. Tonight I'm asking for your arms before my courage spends itself entirely on paper."
 
-John's breath left him in a sound that was almost a laugh, almost a prayer. "Truth at first light," he said, sealing it. "No softening. No Henry's careful weather. The whole cover story, or as much as either of us owns, when the windows go pale." He stood and drew her up with him. "Until then, I hold you. Properly. As the woman who made honesty the price of my mouth and is still choosing to stay in the storm."
+John's breath left him in a sound that was half a laugh, half a prayer. "Truth at first light," he said, sealing it. "No softening. No Henry's careful weather. The whole cover story, as much of it as we own between us, when the windows go pale." He stood and drew her up with him. "Until then, I hold you. Properly. As the woman who made honesty the price of my mouth and is still staying in the storm."
 
 He killed the front fluorescents until only the kitchen pass and the pie case glowed. Rain became the loudest thing in the room. He pulled the blankets into a nest on the long bench of the back booth, sat, and opened his arms with a simplicity that undid her more than any speech.
 
 She went into them.
 
-The solid heat of his chest. Rain-cool cotton. The clean scent of his throat when she tucked her face there. His heartbeat under her ear, steady as a ticket rail. Relief stung. Desire was present and deliberately unfinished. Overnight had stopped being only talk. It had become one body choosing another as shelter while the secret waited like weather on the other side of the glass.
+The solid heat of his chest. Rain-cool cotton. The clean scent of his neck when she tucked her face there. His heartbeat under her ear, steady as a ticket rail. Relief stung. Desire was present and deliberately held back. Overnight had stopped being only talk. It had become one body taking another as shelter while the secret waited like weather on the other side of the glass.
 
 John's hand moved slow circles on her back. Not climbing. Mapping. "Tell me something that isn't the debt," he murmured into her hair. "A kitchen that didn't smell like this one. A morning you almost bought a ticket home and didn't. I'll tell you about the lean years, and the way the blue door sticks every November like it's trying to teach me patience."
 
@@ -38,9 +38,9 @@ He rose once to check the back bolt and pour water that tasted faintly of pipes 
 
 They dozed and woke and traded more fragments. The first special he burned after the funeral. The first apartment she painted a color Somerton didn't own. Clara's charcoal phase that turned every margin into an interrogation.
 
-Desire ran under the talk like a low current, in their synced breathing and in the almost-kiss that hovered whenever she shifted and his mouth was suddenly close. It didn't feel like denial. It felt like two adults shaping a night that could bear morning's weight.
+Desire ran under the talk like a low current, in their synced breathing and in the kiss that hovered unclaimed whenever she shifted and his mouth was suddenly close. It didn't feel like denial. It felt like two adults shaping a night that could bear morning's weight.
 
-At six the landline rang. John let it ring out. It was almost certainly Henry, calling to ask whether anyone had said anything yet. He would already be drafting the softer version for morning. The night in each other's arms had bought them sleep. It had also bought Henry a head start.
+At six the landline rang. John let it ring out. It was surely Henry, calling to ask whether anyone had said anything yet. He would already be drafting the softer version for morning. The night in each other's arms had bought them sleep. It had also bought Henry a head start.
 
 First light came the way Somerton mornings always had: reluctant, wet, honest. The rain thinned to fine silver. Bruised blue became pearl. The radio clicked the ridge warning down to an advisory. Roads might remember how to be roads. Henry would be reachable. The cover story no longer had the night as an excuse.
 
@@ -55,27 +55,27 @@ She had demanded truth before closeness. She still meant the dawn half. They had
 
 [player_name] turned her hand in John's and said the other true thing with her pulse already loud.
 
-"Hold me through the rain first," she whispered. "Bodies now, as much as we choose. Truth at first light. I want your arms. I want your mouth, if you can give it without turning it into a way to dodge the morning. At dawn I'll ask for every unfinished room in the winter story. Tonight I'm asking for you."
+"Hold me through the rain first," she whispered. "Bodies now, as much as we want. Truth at first light. I want your arms. I want your mouth, if you can give it without turning it into a way to dodge the morning. At dawn I'll ask for every shut room in the winter story. Tonight I'm asking for you."
 
 John's breath left him in a groan he didn't bother to hide. His grey eyes went dark. "Truth at first light," he said. "No softening. The whole cover story when the windows pale."
 
 He stood and drew her up, close enough that she felt how hard the waiting had made him. "Until then I hold you. Mouth, hands, whatever you open. As the woman who priced my touch in honesty and is cashing part of the night early."
 
-He killed the front fluorescents until only the kitchen pass and the pie case glowed. Rain became the loudest thing besides their breathing. He made a nest of blankets on the back booth bench, sat, and pulled her into his lap without preamble. She straddled his thighs, blanket around their shoulders, her core pressed to the thick evidence of him through denim. Heat. Rain-cool cotton. The clean scent of his throat. The dizzy press of him right where she ached.
+He killed the front fluorescents until only the kitchen pass and the pie case glowed. Rain became the loudest thing besides their breathing. He made a nest of blankets on the back booth bench, sat, and pulled her into his lap without preamble. She straddled his thighs, blanket around their shoulders, her core pressed to the thick evidence of him through denim. Heat. Rain-cool cotton. The warm scent at his collar. The dizzy press of him right where she ached.
 
 John kissed her then, finally, deep and grateful and filthy with restraint spent. She opened for him. His hands slid under her shirt along bare skin, mapping ribs, the soft underside of her breasts, thumbs brushing her nipples until she gasped into his mouth and rolled her hips. He answered with a broken sound. His grip on her waist held her flush while he thrust up once, clothed and desperate.
 
-"Tell me where," he murmured against her throat, teeth grazing. "Tell me stop if the demand comes back early. Otherwise I'm going to take the soft hour you refused and make it honest another way. Your pleasure in my hands. My name in your mouth. No lies between your legs, even if the ledger waits for dawn."
+"Tell me where," he murmured against her neck, teeth grazing. "Tell me stop if the demand comes back early. Otherwise I'm going to take the soft hour you refused and make it honest another way. Your pleasure in my hands. My name in your mouth. No lies between your legs, even if the ledger waits for dawn."
 
 [player_name] guided his hand to the button of her jeans. He groaned like a prayer. His fingers worked the denim open, slid beneath cotton, and found her already wet from hours of denial. He stroked her with work-rough patience, the burn scar a secret against sensitive skin, until she trembled in his lap and bit his shoulder to stay quiet.
 
 He took her over the edge with his thumb and two careful fingers, his mouth on hers to catch her cry. He held her through the shaking the way the rain held the town. When she slumped against him, wrecked and soft, he kissed her temple and didn't push for more.
 
-"I can wait," he whispered, voice ruined, hips still aching up against her. "Or you can take me out and take what you need. Your call. I've wanted this since you walked through the blue door. I'll still want the truth at first light either way."
+"I can wait," he whispered, voice ruined, hips still aching up against her. "I'd rather not. Take me out and take what you need. I've wanted this since you walked through the blue door. I'll still want the truth at first light, whatever we do tonight."
 
 She chose with her hands. She opened his jeans, wrapped him, stroked until his forehead dropped to her shoulder and he muttered her name like a man losing and finding religion. Then she rose and sank onto him slow. Both of them gasped at the fit. Fifteen years collapsed into heat and rain and vinyl.
 
-They moved together under the blanket, deep and unhurried, then harder when thunder covered the sounds. Her nails dug into his shoulders. His mouth found her breast when he tugged her shirt higher. The booth creaked like an accomplice. She came again with him buried deep. He followed with a groan pressed to her throat, arms locked around her as if dawn might try to steal her and he had decided otherwise.
+They moved together under the blanket, deep and unhurried, then harder when thunder covered the sounds. Her nails dug into his shoulders. His mouth found her breast when he tugged her shirt higher. The booth creaked like an accomplice. She came again with him buried deep. He followed with a groan pressed to her shoulder, arms locked around her as if dawn might try to steal her and he had decided otherwise.
 
 After, they cleaned up with napkins and tenderness and dressed enough for dignity. Then they tangled again under the wool. Small truths returned between kisses: cities without boxwood, lean years, almost-tickets home. His thumb at her jaw. Her leg over his hip. The letter waited on the far side of the booth like a chaperone they had ignored but not erased.
 
@@ -91,11 +91,11 @@ Afterward he cleaned her with a kitchen towel warmed under the tap, so careful i
 
 "I used to stand at the station on nights like this," he murmured. "Listening for you. Mae noticed. So I stopped going and put the wanting into work, and into nights alone above the diner that I won't describe if you'd prefer dignity. Though dignity left this booth about an hour ago."
 
-[player_name] laughed into his throat. "Describe enough. I spent years pretending ambition was the only heat I owned. Henry's letter cracked the quiet. Your mouth finished the job." She bit lightly at his jaw. "At first light I'll still be the woman who demanded truth. I'll also be the woman who took you inside her while the storm trapped us, and called it survival. Both stand."
+[player_name] laughed into his neck. "Describe enough. I spent years pretending ambition was the only heat I owned. Henry's letter cracked the quiet. Your mouth finished the job." She bit lightly at his jaw. "At first light I'll still be the woman who demanded truth. I'll also be the woman who took you inside her while the storm trapped us, and called it survival. Both stand."
 
 "Both stand," John agreed. His fingers traced idle patterns on her skin, stirring sparks without asking for a third round. Yet. "We tear the tape at dawn. If it hurts, we hurt in the same room. Preferably after coffee. Preferably still smelling like each other, so Henry understands the quiet didn't break politely."
 
-At six the landline rang. John let it ring out. It was almost certainly Henry, calling to ask whether anyone had said anything yet. He would already be drafting the softer version for morning. The night in each other's arms had bought them sleep. It had also bought Henry a head start.
+At six the landline rang. John let it ring out. It was surely Henry, calling to ask whether anyone had said anything yet. He would already be drafting the softer version for morning. The night in each other's arms had bought them sleep. It had also bought Henry a head start.
 
 First light arrived reluctant and wet. The rain thinned to silver. Pearl replaced bruise. John kissed her once, slow and daylight-soft, then met her eyes.
 
@@ -104,6 +104,6 @@ First light arrived reluctant and wet. The rain thinned to silver. Pearl replace
 [player_name] sat up within his arms, the blanket slipping off skin that still remembered him. The letter looked smaller and more dangerous in the pearl light. Up on Willow, Henry was waiting with the rest of the winter. And the man under her, the one who had just been inside her, was a Shaw raised on the same quiet. She wanted all of him, body and truth, before the morning found a way to go soft again.`,
   choices: [
     { id: "scene6e", text: "At first light, demand the full cover story", textHot: "At first light, demand the full cover story after a night in his arms" },
-    { id: "scene6f", text: "At first light, ask John to choose you over the Shaw quiet", textHot: "At first light, ask John to choose you over the Shaw quiet — body and truth" }
+    { id: "scene6f", text: "At first light, ask John to put you before the Shaw quiet", textHot: "At first light, ask John to put you before the Shaw quiet — body and truth" }
   ]
 };

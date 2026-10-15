@@ -109,7 +109,7 @@ At a break in the chain-link Will faced her, pupils still wide. "Say it out loud
 
 Her pulse hammered. She could still feel the ghost of his near-touch on her cheek. Owen's lights waited inland, pretending domestic calm.`,
   choices: [
-    { id: "scene5g", text: "Confront Owen alone — keep Will and the badge off his porch", textHot: "Confront Owen alone — keep Will's badge and unfinished hunger off his porch" },
-    { id: "scene5h", text: "Bring Will to Owen's door — carry dread and hope together", textHot: "Bring Will to Owen's door — dread, hope, and his unfinished want on the same steps" }
+    { id: "scene5g", text: "Confront Owen alone — keep Will and the badge off his porch", textHot: "Confront Owen alone — keep Will's badge and his hunger off the porch" },
+    { id: "scene5h", text: "Bring Will to Owen's door — carry dread and hope together", textHot: "Bring Will to Owen's door — dread, hope, and his held-back want on the same steps" }
   ]
 };

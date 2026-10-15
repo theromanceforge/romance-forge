@@ -87,7 +87,7 @@ John turned [player_name] toward him in the hall's shadow for one last private s
 
 Rain intensified on the roof. The knock still echoed in the frame of the blue door, and out front, Clara's hand waited on the lock.`,
   choices: [
-    { id: "scene5o", text: "Open the blue door together — face whoever knocks", textHot: "Open the blue door together — face whoever knocks with desire still unfinished between you" },
+    { id: "scene5o", text: "Open the blue door together — face whoever knocks", textHot: "Open the blue door together — face whoever knocks with desire still humming between you" },
     { id: "scene5p", text: "Lock it — finish rebuilding the night before any uncle enters", textHot: "Lock it — finish rebuilding the night with mouths and memory before any uncle enters" }
   ]
 };

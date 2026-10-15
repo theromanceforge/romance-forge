@@ -18,7 +18,7 @@ Henry looked older without the script. The photograph of boy-John watched from t
 
 "You said yes," [player_name] told Henry. "You said you wouldn't call me ambition again and pretend it was mercy without cost. That isn't the same as saying what the cost was. Names. Numbers. The glove box you still flinch to open. We're not walking to the diner so you can practice breathing alone."
 
-Henry's throat worked. "John asked me to sit with the word. I'm sitting."
+Henry's jaw worked. "John asked me to sit with the word. I'm sitting."
 
 "Sitting isn't speaking," John said from behind her. He had the flat voice of a man who had spent years listening to regulars invent soft versions of hard lives. "You owe the rest of the sentence, Uncle. The part after yes."
 
@@ -30,7 +30,7 @@ The clock ticked. Behind her sternum, fifteen years of practiced disappearance s
 
 "I can wait," [player_name] said. "I waited through cities that never smelled like this. I can wait through your chair and your clock. What I won't do is leave so you can soften the yes overnight into something you can mail."
 
-Henry closed his eyes. When he opened them, his lashes were wet. "There was a man," he began, and stopped. "There is still a man. Or the shadow of one. Debts don't always die when the people who signed them do."
+Henry closed his eyes. When he opened them, his lashes were wet. "There was a man," he began, and stopped. "There is still a man, or the shadow of one. Debts don't always die when the people who signed them do."
 
 John's fingers tightened on the chair back. [player_name] felt it through the wood. "Say the name," John said.
 
@@ -38,7 +38,7 @@ John's fingers tightened on the chair back. [player_name] felt it through the wo
 
 "That's still a story about protecting us," [player_name] said, keeping her tone even. "Protecting looked like a suitcase on a platform last time. It looked like me practicing wanting more until the practice became a life. I'm asking for the unprotected version."
 
-Clara came fully into the room and set her sketchbook beside Henry's cold tea. "Uncle," she said, twenty-one going on forty, "I already found the ledger photocopy. I already circled the dates that skip. The name is going to come out of paper if it doesn't come out of your mouth. Choose which one hurts John less."
+Clara came fully into the room and set her sketchbook beside Henry's cold tea. "Uncle," she said, twenty-one going on forty, "I already found the ledger photocopy. I already circled the dates that skip. The name is going to come out of paper if it doesn't come out of your mouth. I'd rather it came from you. It'll hurt John less."
 
 Henry looked at his niece as if she had grown a second spine while he was busy polishing furniture. Pride and wreckage crossed his face in the same second. Then he looked at [player_name], really looked, the way the letter had without ink: I thought you should know.
 
@@ -48,17 +48,17 @@ The fire popped. A page under the paperweight lifted at one corner. [player_name
 
 The shift didn't arrive as thunder. It arrived as a realization: the question was no longer whether Henry would speak. It was who would speak first into the crack he had finally admitted.
 
-John's hand left the chair and found her shoulder, a brief, warm press that said he was with her and that his patience had a floor. She covered his fingers with hers for one heartbeat and felt the burn scar like a private signature. Desire lived under the dread, unfinished from the walk up the hill. She didn't kiss him here. Not in Henry's furniture. But her body remembered the almost of coffee and rain, and the memory made her steadier.
+John's hand left the chair and found her shoulder, a brief, warm press that said he was with her and that his patience had a floor. She covered his fingers with hers for one heartbeat and felt the burn scar like a private signature. Desire lived under the dread, left simmering from the walk up the hill. She didn't kiss him here. Not in Henry's furniture. But her body remembered the near-kiss of coffee and rain, and the memory made her steadier.
 
-She could put her own part on the table before Henry found his next sentence. The agreement at twenty. The practiced ambition. The nights she had almost written John the truth and torn the pages in motel light. Or she could stop waiting on his mouth and name a different pressure: Market Street, the regulars who still called her the girl who wanted more, the town that had swallowed the cleaner story and would choke on the real one over eggs.
+Her own part wanted out first: the agreement at twenty, the practiced ambition, the nights she had nearly written John the truth and torn the pages in motel light. She wanted it on the table before Henry found his next sentence. A meaner thought kept tugging at her anyway, the one that said stop waiting on his mouth and name a different pressure: Market Street, the regulars who still called her the one who wanted more, the town that had swallowed the cleaner story and would choke on the real one over eggs.
 
-John leaned down, his mouth near her ear. "Your call," he said, for her alone. "I already used my loud. I can use it again. Or I can stand here and not let him look away from you."
+John leaned down, his mouth near her ear. "This one's yours," he said, for her alone. "I already used my loud. I'd rather stand here and not let him look away from you."
 
-"He's going to break either way," Clara whispered, almost kind. "Decide what you put in his hands when he does."
+"He's going to break no matter what," Clara whispered, close to kind. "Put something true in his hands when he does."
 
-Rain found the chimney and hissed. Henry's mouth opened on a name, or a plea. Then his eyes found [player_name]'s and he stopped, as if he could already see her choosing which blade to hand him.
+Rain found the chimney and hissed. Henry's mouth opened on a name, or a plea. Then his eyes found [player_name]'s and he stopped, as if he could already see her deciding which blade to hand him.
 
-Clara's pencil woke with one sharp tap against the sketchbook cover. Henry's unfinished word hung between the paperweight and the grate like paper held over flame. [player_name]'s pulse hammered once, hard, and she drew the breath that would fill the silence before he could.`,
+Clara's pencil woke with one sharp tap against the sketchbook cover. Henry's half-spoken word hung between the paperweight and the grate like paper held over flame. [player_name]'s pulse hammered once, hard, and she drew the breath that would fill the silence before he could.`,
   textHot: `The mantel clock ticked against the inside of [player_name]'s skull like a second pulse. Fire heat licked her shins through her jeans. Wet boxwood pushed green through the door seam, sharp enough to taste. Henry sat with his hands on his knees and his mouth locked on the yes John had shoved into him.
 
 [player_name] felt John behind her before she fully decided to stay. His thigh close to the chair. His breath warm at her crown. The low thrum of a man who had spoken hard and still wanted her under the hardness.
@@ -77,7 +77,7 @@ Henry didn't look up. The clock ticked.
 
 "You said yes," she told Henry. She kept her knees together, because John's knee had found the side of her chair and pressed, a line of heat from calf to thigh. "You said you wouldn't call me ambition again. Names. Numbers. The glove box. We're not walking out so you can practice breathing alone."
 
-Henry's throat clicked. "John asked me to sit with the word. I'm sitting."
+Henry's jaw clicked. "John asked me to sit with the word. I'm sitting."
 
 "Sitting isn't speaking," John said. "You owe the rest of the sentence, Uncle. The part after yes."
 
@@ -89,7 +89,7 @@ She had almost kissed him on the climb up the hill. She could still map where hi
 
 "I can wait," she said to Henry, and felt John's exhale stir her hair. "What I won't do is leave so you can soften the yes overnight into something you can mail."
 
-Henry closed his eyes. His lashes were wet. "There was a man. There is still a man. Or the shadow of one. Debts don't always die when the people who signed them do."
+Henry closed his eyes. His lashes were wet. "There was a man. There is still a man, or the shadow of one. Debts don't always die when the people who signed them do."
 
 John's fingers dug into the chair hard enough that she felt the frame shift against her spine. She bit the inside of her cheek.
 
@@ -99,25 +99,25 @@ John's fingers dug into the chair hard enough that she felt the frame shift agai
 
 "Protecting looked like a suitcase on a platform," [player_name] said, with teeth in it. "It looked like me rehearsing a bigger life until my mouth believed it. I want the unprotected version. Tonight."
 
-Clara set the sketchbook by the cold tea. "I have the ledger photocopy. Dates that skip. The name comes out of paper if it doesn't come out of your mouth. Choose which hurts John less." Then, softer, to [player_name]: "He breaks either way. Decide what you put in his hands."
+Clara set the sketchbook by the cold tea. "I have the ledger photocopy. Dates that skip. The name comes out of paper if it doesn't come out of your mouth. Think about which hurts John less." Then, softer, to [player_name]: "He'll break regardless. Make it something true you hand him."
 
 Henry looked at [player_name] the way the letter had without ink. "You carried what I asked. Exit wound. Shield. That doesn't give me the right to keep the rest for my comfort." He swallowed. "The silence is mine. I built it. I'm breaking. Give me the next breath. Please."
 
-The fire popped. A page under the paperweight lifted like a held breath. The crack in Henry opened, and [player_name] felt the choice land in her body before her ethics. She could confess her own part of the cover with John's hands still on her, the agreement at twenty bared with her pulse under his thumb. Or she could stop waiting on Henry's mouth and threaten Market Street with the whole truth. Mae, the regulars, the gossip that would strip this house faster than any ledger.
+The fire popped. A page under the paperweight lifted like a held breath. The crack in Henry opened, and [player_name] felt the moment land in her body before her ethics. Her body wanted to confess her own part of the cover with John's hands still on her, the agreement at twenty bared with her pulse under his thumb. Her anger wanted something louder: stop waiting on Henry's mouth and threaten Market Street with the whole truth. Mae, the regulars, the gossip that would strip this house faster than any ledger.
 
 John leaned down. His mouth brushed the hinge of her jaw. Not quite a kiss. Heat and stubble and the promise of teeth. She shivered hard enough that the chair creaked.
 
-"Your call," he murmured, only for her. "I already used my loud. I can use it again. Or I stand here and make sure he watches your mouth while you decide."
+"You do this part," he murmured, only for her. "I already used my loud. I'll stand here and make sure he watches your mouth while you decide."
 
-His hand settled on her shoulder. "Either way, I'm taking you out of this room after. Not as a reward. As a fact. I'm done pretending truth cancels this."
+His hand settled on her shoulder. "Whatever you say first, I'm taking you out of this room after. Not as a reward. As a fact. I'm done pretending truth cancels this."
 
 His other hand stayed on the chair, knuckles white. Restraint shook in him. She wanted to ruin it. She wanted Henry to finish breaking first.
 
 She tasted woodsmoke and the salt of her own bitten lip.
 
-John shifted behind her. He cursed under his breath, almost laughing at himself.
+John shifted behind her. He cursed under his breath, half laughing at himself.
 
-"Ignore that," he muttered into her hair. "Or don't. I'm not a saint in your uncle's living room. I can stand here anyway."
+"Ignore that," he muttered into her hair, "or don't. I'm not a saint in your uncle's living room. I can stand here anyway."
 
 Her laugh came out broken and quiet. She reached back blindly and squeezed his wrist, felt the jump of his pulse, and let go. She pressed her palm flat to her own knee to stop the shake.
 
@@ -129,13 +129,13 @@ Henry watched them with the exhausted clarity of a man who finally understood he
 
 She felt John's agreement in the way his chest brushed her shoulder blade, and the small friction made her breath hitch. Henry heard it. Color touched his ears. Good. Let him sit inside the mess he made, including the want he had interrupted for fifteen years.
 
-Rain hissed in the chimney. Henry's knuckles whitened. His mouth opened on the edge of a name, then stopped when he saw her face, as if her choosing were already a verdict he could feel on his skin.
+Rain hissed in the chimney. Henry's knuckles whitened. His mouth opened on the edge of a name, then stopped when he saw her face, as if her decision were already a verdict he could feel on his skin.
 
-John bent to her ear. "Now," he breathed. "Before he softens it. Whatever you pick, I'm taking you home after."
+John bent to her ear. "Now," he breathed. "Before he softens it. Whatever you say, I'm taking you home after."
 
 Henry's half-spoken name hung in the air like a page no one had turned. [player_name] sat furious and brave in her chair, the clock stabbing seconds into her ribs.
 
-Clara's pencil tapped once against the cover. The truth Henry owed stayed unfinished on his tongue. She had to move before either man went soft again.`,
+Clara's pencil tapped once against the cover. The truth Henry owed stayed half-formed on his tongue. She had to move before either man went soft again.`,
   choices: [
     { id: "scene6g", text: "Strip your cover first — confess before Henry finds his next sentence", textHot: "Strip your cover first — confess while his hand is still on your pulse" },
     { id: "scene6h", text: "Weaponize Market Street — threaten the regulars with the whole truth", textHot: "Weaponize Market Street — threaten the regulars, then let John take you apart" }

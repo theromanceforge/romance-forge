@@ -20,7 +20,7 @@ She held his gaze. "I was in the room when Henry said the quiet part. If the sto
 
 John's jaw tightened until the muscle jumped. "Clara found a name," he said, low. "She wouldn't say it until you were real and not a rumor. Voss. Receipts. An exchange number. I told myself I'd wait for morning to ask. Morning's here early."
 
-"Voss," [player_name] repeated. The name tasted like old coins and station cold. "Henry paid what he could from what was left after the funeral. Settled in kindness: that phrase is his handwriting and his religion. Kindness meant my suitcase on the boards and a speech about brighter rooms. Kindness meant you standing in the rain after the train left, practicing belief. Kindness meant I said yes when he asked me to become absence, so the Shaw name wouldn't have to wear ruin in public."
+"Voss," [player_name] repeated. The name tasted like old coins and station cold. "Henry paid what he could from what was left after the funeral. Settled in kindness: that phrase is his handwriting and his religion. Kindness was my suitcase on the boards and a speech about brighter rooms. Kindness was you standing in the rain after the train left, practicing belief. Kindness was me saying yes when he asked me to become absence, so the Shaw name wouldn't have to wear ruin in public."
 
 She swallowed. The blue door shivered in a gust and held. "There was more after the forty-eight. Twelve thousand more, in a ledger Clara has seen and I once glimpsed. Terms that weren't only money. Threats if the truth went wider than Willow's kitchen. Henry kept an exchange number on the back of a receipt like a relic and a weapon. I saw it in his desk the week I left. I memorized it, because I was terrified and stupidly thorough, and because part of me knew I might need to dial a ghost someday. I still know it."
 
@@ -40,7 +40,7 @@ Clara's coat hook by the pass hung empty. She had taken the short walk to Mae's 
 
 John rose, stiff from the long sit, and checked the front latch. He came back and stood at the booth's edge instead of sitting, as if standing made the next step clearer.
 
-"If the ridge warning lifts with first light, we could take the truck slow," he said. "Drive up and wake Henry with the number, in his own hallway, where he can't pretend the diner's weather watered it down." His voice dropped, steady as poured coffee. "Or we use the old phone by the pie case. Call the exchange. See who answers when the Shaws stop running."
+"When the ridge warning lifts at first light, I want to take the truck up slow," he said. "Wake Henry with the number in his own hallway, where he can't pretend the diner's weather watered it down." He saw her eyes go to the old phone by the pie case, and his voice dropped, steady as poured coffee. "I know. You'd rather dial the exchange right now and hear who answers when the Shaws stop running."
 
 He tapped the air where the digits still seemed to hang between them like wire. "Clara said not to soften anything just because the storm made us feel temporary. This is the opposite of temporary. So is the fact that you stayed through the rain to say it."
 
@@ -53,7 +53,7 @@ Dawn was a rumor, bruised blue at the windows. Waiting was ending. So was the sw
 
 She moved the letter aside. Her other hand found his knee. She felt him tense, felt want leap under her fingers, and didn't pretend it wasn't there. Denial had become its own long foreplay, a throb low in her belly.
 
-"The winter debt," she said, voice roughened by sleeplessness and by the mouth she had refused and still wanted on her throat. "Not the town's version. Not Henry's kindness. The one that lived in the glove box and in my leaving. Spoken now, before I let myself take what your hands have been offering all night."
+"The winter debt," she said, voice roughened by sleeplessness and by the mouth she had refused and still wanted on her neck. "Not the town's version. Not Henry's kindness. The one that lived in the glove box and in my leaving. Spoken now, before I let myself take what your hands have been offering all night."
 
 John's grey eyes darkened. She saw the thought of pulling her into his lap cross his face. He didn't. He had learned that waiting was part of the claiming.
 
@@ -63,7 +63,7 @@ John's grey eyes darkened. She saw the thought of pulling her into his lap cross
 
 John's jaw jumped. Under the table his hand covered hers and squeezed, grief and gratitude braided so tight she felt both in her wrist. "I told myself morning. Morning came early because you're brave and I'm done being softened."
 
-"Henry paid what he could," [player_name] said. "Settled in kindness. His phrase. His religion. Kindness meant my suitcase and a speech about wanting more. Kindness meant you believing it in the rain so this diner stayed lit." His thumb stroked her knuckles in a rhythm that wasn't innocent and wasn't hidden. "There was more. Twelve thousand. Terms that weren't only money. Threats. Henry kept an exchange number like a relic and a weapon. I saw it the week I left and memorized it, because I was twenty and terrified and thorough. I still know it."
+"Henry paid what he could," [player_name] said. "Settled in kindness. His phrase. His religion. Kindness was my suitcase and a speech about wanting more. Kindness was you believing it in the rain so this diner stayed lit." His thumb stroked her knuckles in a rhythm that wasn't innocent and wasn't hidden. "There was more. Twelve thousand. Terms that weren't only money. Threats. Henry kept an exchange number like a relic and a weapon. I saw it the week I left and memorized it, because I was twenty and terrified and thorough. I still know it."
 
 She held his eyes. "I'm giving it to you before I give you my mouth. That order is the only way I can walk into wanting you without becoming the lie again."
 
@@ -79,9 +79,9 @@ Rain ticked in the drip pan by the stairs.
 
 John rose, stiff with more than sitting, checked the latch, and came back to stand at the booth's edge. His gaze dropped to her mouth and lifted again.
 
-"If the ridge clears at first light, we take my truck up and wake Henry with the number still hot on our tongues," he said. "In his hallway, where diner weather can't water it down." His voice dropped, intimate as fingers under cotton. "Or we use the phone by the pie case. Call the exchange. See who answers when the Shaws stop running."
+"Soon as the ridge clears, I want my truck pointed up that hill and Henry woken with the number still hot on our tongues," he said. "In his hallway, where diner weather can't water it down." Her glance slid to the phone by the pie case, and his voice dropped, intimate as fingers under cotton. "You want to call tonight. Ring the exchange and make whoever's left answer to a Shaw."
 
-His knuckles brushed her cheek, heat earned by restraint. "And after that, tell me if the truth you just spoke has unlocked the rest of what my body's been offering. Or only the next hour of work before I get to put my mouth where my patience has been living."
+His knuckles brushed her cheek, heat earned by restraint. "And after that, tell me if the truth you just spoke has unlocked the rest of what my body's been offering, or only bought the next hour of work before I get to put my mouth where my patience has been living."
 
 She turned her face and pressed a brief kiss to his knuckles. Not the mouth he wanted. A brand of gratitude and delayed fire that made his breath hitch.
 

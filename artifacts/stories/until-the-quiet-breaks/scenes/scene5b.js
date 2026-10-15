@@ -10,7 +10,7 @@ Rain still sheeted Market Street into a dark river of slate and lamplight. Henry
 
 [player_name] rose onto her toes.
 
-His mouth tasted of the coffee he preferred burnt. She fisted her fingers in his shirt, and he answered with a sound soft enough to undo her. His palm spanned her jaw. His other hand pulled her flush until the counter edge pressed her hip and the years pressed everywhere else. For a handful of heartbeats Somerton fell away. Only the locked blue door, the pie case ticking, and the heat of him choosing her in the thin quiet before it finished breaking.
+His mouth tasted of the coffee he preferred burnt. She fisted her fingers in his shirt, and he answered with a sound soft enough to undo her. His palm spanned her jaw. His other hand pulled her flush until the counter edge pressed her hip and the years pressed everywhere else. For a handful of heartbeats Somerton fell away. Only the locked blue door, the pie case ticking, and the heat of him wanting her plainly in the thin quiet before it finished breaking.
 
 When he drew back, he rested his forehead against hers. His grey eyes were bright with more than desire: trust half-built, anger held in abeyance, gladness sharp as glass.
 
@@ -36,7 +36,7 @@ She tapped the station sketch. "I drew this before I had words. The papers gave 
 
 "There's a red circle," Clara said. She let only the edge of that page show. "I circled everything that didn't fit in blue. Dates that skip. Numbers that won't add. A name that shows up three times and then never again. Red is different. Red names what Voss threatened if the debt went public. What Henry traded besides money. A signature on a line that shouldn't exist if the story about that winter road was clean."
 
-She swallowed. "I can narrate around it, or through it. When you call him over, I can speak first. I've practiced. Or—" her gaze flicked toward John's silhouette "—I go upstairs with headphones and leave you the booth. You ask my brother what he wants from you tonight while the truth sits here cooling. He's going to look at you like tonight was a promise and the papers are the fine print. Both are honest. They aren't the same honesty."
+She swallowed. "I want to narrate it. When you call him over, I speak first. I've practiced." Her gaze flicked toward John's silhouette. "Though I can see you'd rather send me upstairs with headphones and keep the booth, so you can ask my brother what he wants from you tonight while the truth sits here cooling. He's going to look at you like tonight was a promise and the papers are the fine print. Both are honest. They aren't the same honesty."
 
 Outside, Henry's umbrella dipped and lifted. John's shoulders blocked the lamp. The blue door shivered in its frame and held.
 

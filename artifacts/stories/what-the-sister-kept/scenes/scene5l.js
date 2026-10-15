@@ -18,7 +18,7 @@ export default {
 
 "What did he burn?" she whispered.
 
-"Nothing I can prove yet." Will's mouth tilted, not charm, not kindness. "That's the insult. You bought him time and he used it clean. Or clean enough. Unit still watching. But the air changed. He knows we're close. He knows your mouth opened somewhere it shouldn't have." He tapped two fingers against his temple, then pointed at her throat where her pulse lived. "And I know you chose him over the file after you named him to me. That's the fallout. Not ash in a bin. Trust ash. Harder to bag."
+"Nothing I can prove yet." Will's mouth tilted, not charm, not kindness. "That's the insult. You bought him time and he used it clean. Clean enough, anyway. Unit still watching. But the air changed. He knows we're close. He knows your mouth opened somewhere it shouldn't have." He tapped two fingers against his temple, then pointed at the side of her neck where her pulse lived. "And I know you put him over the file after you named him to me. That's the fallout. Not ash in a bin. Trust ash. Harder to bag."
 
 She tasted the tip again: the stairwell, Owen's careful sweetheart, the deleted call log. The motives stacked, map, family, fear, and none of them undid the word obstruction.
 
@@ -26,17 +26,17 @@ Will set the notebook on her narrow entry table, open to a page where he had wri
 
 [player_name]'s voice roughened. "Then what do you want from me in forty minutes?"
 
-"I want the truth on my side of the ledger before hers." Will finally stepped into her space. His hand rose, almost touched her jaw, stopped a breath short. "I want you to understand that wanting you didn't stop when you became a leak. That's my problem. Yours is consequence. You can walk into Ellison's office with me and help me sell a version where the soft net still holds. Shield me from the politics of your tip by owning cooperation so loudly she can't smell the panic. Or you can walk out of this apartment and out of my morning and make me chase both the case and you."
+"I want the truth on my side of the ledger before hers." Will finally stepped into her space. His hand lifted and hung near her jaw without landing. "I want you to understand that wanting you didn't stop when you became a leak. That's my problem. Yours is consequence. Walk into Ellison's office with me and help me sell a version where the soft net still holds. Shield me from the politics of your tip by owning cooperation so loudly she can't smell the panic. That's what I'm asking." He read her face and his mouth went flat. "I can see the door in your eyes. Walk out of this apartment and out of my morning, and you make me chase both the case and you."
 
 His eyes had gone nearly black. He was refusing to use the late smile, because charm would have been mercy and he wasn't offering mercy.
 
 "If I shield you," [player_name] said carefully, "I'm still the woman who tipped him."
 
-"Yes." The almost-touch became a touch: two fingers under her chin, tipping her face up under the entry's weak bulb. Precise. Not gentle. "You're also the woman who named Owen. Who asked for soft. Who won't demand a false funeral before the lab speaks. Shielding me from Ellison isn't absolution. It's triage. It keeps the file in my hands instead of hers. Walking out isn't freedom. It's forcing me to split into hunter and whatever this is—" he gestured between them "—while a harbor shadow and your stepfather both get room to breathe."
+"Yes." The held-back hand finally landed: two fingers under her chin, tipping her face up under the entry's weak bulb. Precise. Not gentle. "You're also the woman who named Owen. Who asked for soft. Who won't demand a false funeral before the lab speaks. Shielding me from Ellison isn't absolution. It's triage. It keeps the file in my hands instead of hers. Walking out isn't freedom. It's forcing me to split into hunter and whatever this is—" he gestured between them "—while a harbor shadow and your stepfather both get room to breathe."
 
-Will released her chin and stepped back. "I won't let you bury hope under fallout because you need punishment for a stairwell call. Choose whether you stand in the light with me against Ellison's hammer, or whether you walk and make me chase both."
+Will released her chin and stepped back. "I won't let you bury hope under fallout because you need punishment for a stairwell call. Stand in the light with me against Ellison's hammer. I'd rather have that than chase you."
 
-He didn't kiss her. The denial hung unfinished.
+He didn't kiss her. The denial hung there, deliberate.
 
 Rain needled the glass. She thought of festival night in fragments while the bulb hummed: funnel-cake sugar, Owen's silhouette, the stranger's wrongness, the statement that had never held his name. The tip had been the same sin in a smaller key.
 
@@ -46,11 +46,11 @@ Will's refusal to kiss her felt like the only honest procedure left in the room.
 
 "I'll have a net with a hole shaped like you." Will picked up the notebook, closed it on compromised, and tucked it inside his coat. "I'll also have Ellison asking why the family witness fled a briefing. Captains love flight. Flight looks like guilt even when guilt is already on the table. Shield me and we control the story for one more hour. Walk and the story controls us."
 
-[player_name] nodded once, not yet choosing. Outside, fog erased the curb the way the system had erased Renny into a cold file for seven years.
+[player_name] nodded once, not yet giving him an answer. Outside, fog erased the curb the way the system had erased Renny into a cold file for seven years.
 
 Inside, Will waited with his badge honest on his belt, a man who had admitted wanting her and still put obstruction first, because that was the only way the wanting might survive.
 
-"Clock," he said softly. "Shield me from Ellison, or walk out and make me chase both. Either way I leave this entry changed. Choose the one you can live with."`,
+"Clock," he said softly. "I'm asking you to stand with me. Walk instead and I'll chase. I leave this entry changed whatever you do. Make it something you can live with."`,
   textHot: `The fallout walked in with Will and a face stripped of the late smile. Before the door had even clicked, he said it in the entry: "You tipped him."
 
 Not a question. Rain on his shoulders. The scar white. A whitened knuckle on the cracked notebook, the badge visible on his belt, the charm locked down into pure hunter.
@@ -91,7 +91,7 @@ He withdrew, zipped her halfway, and left her shaking and shining against the wa
 
 He tucked the notebook into his coat against the cracked spine. "You're also the woman who named Owen. Who asked for soft. That counts. It just doesn't cancel."
 
-"Clock," Will said, voice frayed, adjusting her collar with a tenderness that felt like a cuff. "If you shield me, I sell soft as patience and you as cooperative family while my hand still smells like you under the briefing table. After, in the elevator, I'll still be angry. And I'll put you against the one precinct wall the cameras can't see and finish what my fingers started. If you walk, I brief Ellison alone with a hole in my story shaped like your empty chair. Then I find your stairwell and ask again, with fewer manners."
+"Clock," Will said, voice frayed, adjusting her collar with a tenderness that felt like a cuff. "Shield me. I sell soft as patience and you as cooperative family while my hand still smells like you under the briefing table. After, in the elevator, I'll still be angry, and I'll put you against the one precinct wall the cameras can't see and finish what my fingers started." His thumb stilled on her collar. "And if you walk, I brief Ellison alone with a hole in my story shaped like your empty chair. Then I find your stairwell and ask again, with fewer manners."
 
 [player_name] fixed her zipper a tooth short of closed, his grammar becoming hers, and held his gaze.
 

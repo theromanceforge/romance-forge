@@ -14,7 +14,7 @@ Fryer oil ticked toward cold. The cracked stool leaned in the half-dark. Rain ne
 
 John turned the deadbolt a second time, unnecessary and exact. His grey eyes found her in the dim. He reached for her hand.
 
-"You chose the lock," he said, soft and rough. "Good. I was half a second from choosing it myself and pretending it was only about closing time."
+"You threw the lock," he said, soft and rough. "Good. I was half a second from throwing it myself and pretending it was only about closing time."
 
 "It is about closing time," [player_name] said. "And about not letting his knock narrate a night we finally told in our own scraps." She laced her fingers through his. "We finish this before woodsmoke gets another turn at the microphone."
 
@@ -26,13 +26,13 @@ John told her what he hadn't finished. The walk home alone after her train. The 
 
 Piece by piece, the shared memory thickened into something that could bear weight. Ugly, missing teeth, fiercely theirs.
 
-John's forehead rested against hers across the narrow booth. His breath warmed her lip. "I can survive tomorrow if tonight stays ours," he murmured. "Henry can have the door at dawn. The papers can wait for the table. Right now I want to know what we're making out of this. A vow? Or a plan that ends the cover story before it eats another year?"
+John's forehead rested against hers across the narrow booth. His breath warmed her lip. "I can survive tomorrow if tonight stays ours," he murmured. "Henry can have the door at dawn. The papers can wait for the table. Right now I want a plan that ends the cover story before it eats another year." He hesitated, and she watched another wish move behind his eyes. "Some reckless part of me just wants a vow."
 
 The question hung with the rain.
 
 [player_name] smelled coffee and his skin and the faint lemon polish from Willow still clinging to her coat. She could still taste the kiss they had held back in the hall.
 
-"If we make it a vow," she said carefully, "we claim each other inside the night we rebuilt. We say what fifteen years tried to unsay, before strategy gets its hands on us. If we make it a plan, we use this locked hour to decide how the cover story dies. Who speaks. Who hears. What the papers force into daylight. Both are love. They spend courage differently."
+"A plan, then," she said carefully. "This locked hour deciding how the cover story dies. Who speaks. Who hears. What the papers force into daylight." She turned his hand over in hers. "I'd rather make a vow. Claim each other inside the night we rebuilt. Say what fifteen years tried to unsay, before strategy gets its hands on us. Both are love. They spend courage differently."
 
 John's thumb stroked her knuckles. "A vow without a plan might become another pretty silence. A plan without a vow might become a war room where we forget we have mouths." His eyes went to her mouth and held. "I'm greedy. I want both. The night's only long enough to lead with one."
 
@@ -40,13 +40,13 @@ They sat long enough for the rain to change its mind twice. John remembered the 
 
 John rose once to check the deadbolt with his palm, a restless ritual. When he came back, he slid in closer until her knee hooked over his.
 
-"Clara will be at Willow by now," he said. "She'll tell him we locked him out, or she'll tell him nothing and let the silence teach. Either way, dawn brings him back. Whatever we finish tonight has to be sturdy enough for that."
+"Clara will be at Willow by now," he said. "She'll tell him we locked him out, or she'll say nothing and let the silence teach. Dawn brings him back regardless. Whatever we finish tonight has to be sturdy enough for that."
 
-[player_name] nodded. Sturdy didn't mean softened. It meant true enough to stand when woodsmoke came through the door again. A vow wouldn't erase the creditor's shadow. A plan's cold clarity wouldn't warm a bed by itself.
+[player_name] nodded. Sturdy wasn't softened. It was true enough to stand when woodsmoke came through the door again. A vow wouldn't erase the creditor's shadow. A plan's cold clarity wouldn't warm a bed by itself.
 
 John lifted their joined hands and pressed his mouth to her knuckles. A promise with teeth in it. "Finish it with me," he said. "While the door still holds. If you stall, I'll invent kindness and unlock it for him myself, and I'll hate us for mistaking manners for love again."
 
-Her pulse hammered in the hand he held. His mouth was so close that the kiss they had held back in the hall threatened to finish itself before language could choose.
+Her pulse hammered in the hand he held. His mouth was so close that the kiss they had held back in the hall threatened to finish itself before language caught up.
 
 Outside, Henry was gone from the glass, or far enough that the lamp no longer caught him. The quiet they had locked in wasn't peace. It was pressure.
 
@@ -56,7 +56,7 @@ Under the table their knees stayed locked like a second deadbolt. John traced id
 
 "I need your answer in a body that stays," he whispered. "Not a speech that could board a train."
 
-His forehead stayed against hers. Rain sheeted. The pie case ticked once in the dark like a yes from the furniture. [player_name] almost smiled and almost cried and did neither cleanly. The words were already rising in her, a promise or a plan, and his mouth was a breath away, waiting to find out which one she would give him first.`,
+His forehead stayed against hers. Rain sheeted. The pie case ticked once in the dark like a yes from the furniture. [player_name] half smiled and half cried and did neither cleanly. The words were already rising in her, a promise or a plan, and his mouth was a breath away, waiting to find out which one she would give him first.`,
   textHot: `Clara bolted the blue door on [player_name]'s nod.
 
 Henry's third knock hit locked wood. Startled. Then quiet. Rain silvered his retreat. Clara squeezed [player_name]'s wrist, muttered about ambition costumes, and fled into wet Market Street toward Willow.
@@ -69,7 +69,7 @@ The kiss wasn't polite. Coffee-bitter. Wet from the rain still on her lip. His t
 
 "You chose the lock," John said against her mouth, wrecked. "Good. If we'd opened, I'd have fucked you in that hall with his umbrella still dripping. Now I get to finish the night without an audience."
 
-"Finish the memory first," [player_name] managed, even as her hips rolled into him. "Then finish me. Or we become another cover story. Sex instead of saying."
+"Finish the memory first," [player_name] managed, even as her hips rolled into him. "Then finish me. Otherwise we become another cover story. Sex instead of saying."
 
 John groaned as if she had hurt him usefully. He dragged her to the front booth anyway, cracked vinyl sighing under them, and kept her half in his lap while they spoke the last scraps with their mouths close enough to share breath.
 
@@ -81,9 +81,9 @@ He popped her button. Zipper. His hand slid into her jeans over her underwear an
 
 "Fuck. You locked him out dripping for me."
 
-Two fingers pressed her clit through damp cotton in a slow circle that whitened her vision. She gasped his name into his throat.
+Two fingers pressed her clit through damp cotton in a slow circle that whitened her vision. She gasped his name into his neck.
 
-"If we vow," she panted, "we claim each other raw before strategy. If we plan, we decide how the lie dies, who speaks, who hears. Then you take me upstairs on the decision like a seal." Her hand found him through his jeans and stroked the thick length of him once, proprietary. "Both are love. My cunt isn't a gavel. You still have to know which sentence we lead with."
+"You want a plan," she panted. "How the lie dies, who speaks, who hears. I want the vow first, us claiming each other raw before strategy. Then you take me upstairs on the decision like a seal." Her hand found him through his jeans and stroked the thick length of him once, proprietary. "Both are love. My cunt isn't a gavel. You still have to know which sentence we lead with."
 
 John laughed, broken, and pushed her underwear aside. His fingers slid over her, slick, circling and dipping, not yet inside, teasing the choice itself.
 
@@ -95,7 +95,7 @@ He eased out only long enough to shove her jeans farther down one thigh, then pu
 
 "Upstairs," she gasped. "After. I want you to fuck me through the decision, not instead of it."
 
-"After you choose," John agreed, and curled his fingers until she saw white. "A vow means I say I love you before we invent logistics, and I take you on that sentence. A plan means we name who burns the cover and how, and then I fuck the plan into your memory so you can't board a train and call logistics lonely again."
+"After you decide," John agreed, and curled his fingers until she saw white. "I'll take the plan if that's what you say: we name who burns the cover and how, and I fuck it into your memory so you can't board a train and call logistics lonely again." His voice broke lower. "But God, I want to say I love you before logistics and take you on that sentence."
 
 His thumb worked her clit in filthy counterpoint. "Both get my cock. Only one goes first. Say it while you can still talk."
 
@@ -119,7 +119,7 @@ John's hips jerked into her fist. He caught her wrist, not to stop her, and pres
 
 "Then break it on something I can follow," he said. "While I can still feel you on my fingers and your hand on my cock, and believe neither of us is boarding anything but morning."
 
-He kissed her again, deep and claiming. She tasted herself on his tongue. He kept her trembling on the edge, his cock throbbing in her fist, the deadbolt holding, the stairs to the flat six steps away, and the word she owed him rising in her throat.`,
+He kissed her again, deep and claiming. She tasted herself on his tongue. He kept her trembling on the edge, his cock throbbing in her fist, the deadbolt holding, the stairs to the flat six steps away, and the word she owed him rising on her tongue.`,
   choices: [
     { id: "scene6l", text: "Forge the shared memory into a vow", textHot: "Forge the shared memory into a vow — seal it with your mouths" },
     { id: "scene6j", text: "Forge it into a plan that ends the cover", textHot: "Forge it into a plan that ends the cover — then take what you both want" }

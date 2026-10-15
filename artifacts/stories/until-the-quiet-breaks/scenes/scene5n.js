@@ -4,7 +4,7 @@ export default {
   title: "Night Apart",
   text: `Rain took [player_name] the moment she stepped off Market Street.
 
-Behind her the blue door stuck once and sealed. John hadn't followed. He had stood by the cracked stool, grey eyes bright and hard, and said without raising his voice that if she stayed through the rest of his anger, he might say something neither of them could take back by morning. So she had given him the night. Not a train. Not Willow's woodsmoke yet. The night. Ugly, unfinished, a deliberate absence that wasn't the fifteen-year kind.
+Behind her the blue door stuck once and sealed. John hadn't followed. He had stood by the cracked stool, grey eyes bright and hard, and said without raising his voice that if she stayed through the rest of his anger, he might say something neither of them could take back by morning. So she had given him the night. Not a train. Not Willow's woodsmoke yet. The night. Ugly, raw, a deliberate absence that wasn't the fifteen-year kind.
 
 Somerton hissed under her boots. Slate roofs shed water in silver sheets. The station lights glowed insect-yellow toward the yard, where freight complained without urgency. She walked without a destination until her coat hem was soaked and her hands ached from being fists in her pockets. Henry's letter sat against her ribs like a third heartbeat. John's mouth lived behind her teeth as a taste she refused to name.
 
@@ -22,23 +22,23 @@ Clara: I won't. I have the sketches. Margins don't soften. Come get me when you'
 
 Noble alone. The phrase sat wrong and right at once. She set the phone face-down and listened to the radiator knock like a small mechanical heart. Her body remembered the dish-pit steam. John's fingers on her pulse. The nearness of anger and wanting. The way spilling secrets had felt like a different kind of undressing. She had walked out before that wanting could turn into a softer lie. Now it had nowhere to go but this empty room.
 
-She slept badly. She dreamed the station steps, and Henry's hand on a suitcase that was also a shove. She dreamed John's grey eyes asking whether she was sorry for leaving or only sorry for being found out. She woke at three with her throat raw from a cry she had swallowed in the dream.
+She slept badly. She dreamed the station steps, and Henry's hand on a suitcase that was also a shove. She dreamed John's grey eyes asking whether she was sorry for leaving or only sorry for being found out. She woke at three with her chest sore from a cry she had swallowed in the dream.
 
 At four she washed her face in water that never quite got hot. At five the freight yard grew louder, and the sky thinned to the bruised grey that meant a late-autumn dawn was negotiating with itself.
 
 She replayed the dish-pit hour while the radiator knocked. John bracing the steel sink, water beading on his wrist, the burn scar going white as he gripped metal instead of her. She had given him debts and ice and Henry's request without softening any of it. He had given her an hour of not-kind, then asked for a night, because kindness and cruelty were braiding too tight to touch safely. Walking away had felt like tearing fabric. Staying might have felt like burning it.
 
-She could go back with Clara and the sketches. The drawings weren't decoration. They were maps laid over ledgers, restless honesty in charcoal, the crack Henry could no longer plaster.
+Clara would tell her to go back with the sketches, and with her. The drawings weren't decoration. They were maps laid over ledgers, restless honesty in charcoal, the crack Henry could no longer plaster.
 
-Bringing them meant arriving together. It meant John would look at paper before he looked at her mouth. It meant the night apart would say: I left to gather what you need, not to vanish.
+Clara would ask to be there. Bringing her and the drawings would mean arriving together, John reading paper before he read anyone's face, the night apart saying: I left to gather what you need, not to vanish. It was the sensible version, and [player_name] could feel herself leaning away from it.
 
-Or she could go back alone. The rest of the confession, the creditor's shadow, the exact shape of Henry's hospital promise, spoken in his closed diner with wet hair and no witness. Spoken while wanting him openly, with her hands on him. He might hear desire as manipulation. She didn't think it was. She thought it was the last honest currency she had after fifteen years of counterfeit ambition.
+What she wanted was to go back alone. The rest of the confession, the creditor's shadow, the exact shape of Henry's hospital promise, spoken in his closed diner with wet hair and no witness. Spoken while wanting him openly, with her hands on him. He might hear desire as manipulation. She didn't think it was. She thought it was the last honest currency she had after fifteen years of counterfeit ambition.
 
 A delivery truck growled somewhere toward Market Street. [player_name] laced her boots with fingers that remembered his pulse-count on her wrist. She thought of John upstairs, if he was upstairs, staring at the freight yard the way he had stared at her: careful, unwilling to miss a corner, already braced for the total.
 
 She stepped into the alley rain and tasted copper and resolve.
 
-The night apart had done what nights apart do when love is unfinished and trust is cracked. It had sharpened want and dread until they shared a single edge. John's anger still lived in her sternum like weather she had promised to face later.
+The night apart had done what nights apart do when love is still in pieces and trust is cracked. It had sharpened want and dread until they shared a single edge. John's anger still lived in her sternum like weather she had promised to face later.
 
 Rain needled her scalp where the hood failed. She passed the cracked sidewalk square where, fifteen years ago, she had waited for a bus she never took, because Henry's car was already warm with a suitcase in it. The memory landed without permission. She let it. Dawn was no time for curated history.
 
@@ -57,7 +57,7 @@ So she had given him the night. Boots on wet slate. Coat hem soaking. Her pulse 
 
 She walked until the fryer tick was gone from her hearing and the ache between her legs was not. A short-stay room above the feed store. Narrow bed. Knocking radiator. Window on wet brick. Henry's shed note rode in her coat with the longer letter. Oilcloth. Key on the hook. Proof she had not claimed yet. She locked herself in and sat on the mattress with her thighs pressed together, as if that could undo how wet she still was.
 
-Leaving wasn't vanishing. It was refusing to let sex smooth over the spill before the spill had finished its work. Her body didn't care about the ethics. It clenched around nothing while she peeled her damp jeans down and hissed at the cool air. She lay back on a thin blanket that smelled of someone else's detergent and put her own fingers where John's had been. Not gentle. Chasing the unfinished circle he had started.
+Leaving wasn't vanishing. It was refusing to let sex smooth over the spill before the spill had finished its work. Her body didn't care about the ethics. It clenched around nothing while she peeled her damp jeans down and hissed at the cool air. She lay back on a thin blanket that smelled of someone else's detergent and put her own fingers where John's had been. Not gentle. Chasing the circle he had left off.
 
 She came with his name bitten into her wrist. Shaking. Furious at herself. Still empty.
 
@@ -67,19 +67,19 @@ Her phone lit. Clara: He burned tickets. Locked Henry out. You alive?
 
 [player_name] typed with unsteady fingers: Alive. Night apart. Don't let him soften dawn.
 
-Clara: I have the sketches. Come get me when you're ready. Or don't. Just don't do the noble-alone thing until you break.
+Clara: I have the sketches. Come get me when you're ready. Please. Don't do the noble-alone thing until you break.
 
 Noble alone. [player_name] laughed once into the dark, wrecked. She slept in scraps. Station steps. The suitcase shove. John's mouth saying he was furious. She woke at three with her heart pounding and lay there listening to the radiator tick.
 
 On the second almost-sleep she gave up pretending her body would quiet. She stripped the rest of the way and stood at the cold window until her nipples tightened from the chill as much as memory. Then she went back to the bed and fucked herself on her fingers, thinking of John saying Christ like a prayer, grease still on his forearm.
 
-She came harder the second time, thighs shaking, her free hand fisted in the blanket. And still the hollow stayed. Her own hand could copy pressure. It couldn't copy the way he looked at her while angry and hard and choosing not to take what she would have given.
+She came harder the second time, thighs shaking, her free hand fisted in the blanket. And still the hollow stayed. Her own hand could copy pressure. It couldn't copy the way he looked at her while angry and hard and refusing to take what she would have given.
 
-At five the sky bruised toward dawn. The choice arrived in her body before it arrived in language.
+At five the sky bruised toward dawn. The answer arrived in her body before it arrived in language.
 
-She could go back with the sketches. Walk in shoulder to shoulder with proof, the papers between them like a chaperone so she wouldn't drop to her knees the second his eyes found her mouth.
+The sensible part of her said go back with the sketches. Walk in shoulder to shoulder with proof, the papers between them like a chaperone so she wouldn't drop to her knees the second his eyes found her mouth.
 
-Or she could go back alone. No buffer. Her body and her confession together, the rest of the winter spoken while his cock was in her hand or her mouth or buried where she was already sore from wanting. It might look like distraction. It might be the only honest sentence left: I lied to save you, and I still want you to fuck me while you decide whether that's forgivable.
+Her body wanted to go back alone. No buffer. Her body and her confession together, the rest of the winter spoken while his cock was in her hand or her mouth or buried where she was already sore from wanting. It might look like distraction. It might be the only honest sentence left: I lied to save you, and I still want you to fuck me while you decide whether that's forgivable.
 
 She dressed in yesterday's damp clothes, underwear kicked into a corner. Her shirt clung to her back. Bra lace scraped nipples still sensitive from how hard they had peaked under his thumb. Henry's letter sat in her coat pocket like a third pulse. She stepped into the alley rain tasting copper and shameless resolve.
 
@@ -91,7 +91,7 @@ She wanted that. She also wanted the sketches not to become one more thing postp
 
 If she brought the sketches, tonight would be about them and nothing else.
 
-If she came alone, there would be a door she could lock behind them. Alone meant upstairs. It meant her confession broken by moans, his cock finally where her fingers had only imitated. It meant justice postponed by an hour that might save them or damn them into another pretty silence.
+If she came alone, there would be a door she could lock behind them. Alone would be upstairs: her confession broken by moans, his cock finally where her fingers had only imitated, justice postponed by an hour that might save them or damn them into another pretty silence.
 
 Dawn laid a thin blade over the station roof. Up the hill, the papers waited, enough to end a cover story. Ahead, John waited with anger softening into hunger and a body that had already told her the truth under fluorescent light.
 

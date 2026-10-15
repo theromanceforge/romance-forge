@@ -34,11 +34,11 @@ She set the mug down. She spoke slowly, each sentence a stone placed where it co
 
 "Because your father was already gone, and the debts weren't. Because Henry stood in that front room smelling of woodsmoke and fear and asked me to carry the part of the night that would have made you a different kind of orphan. One who knew about money and ice and how close ruin came."
 
-Her throat worked. "Because I was twenty and stupid with love, and silence sounded like armor. Because the town already liked simple wounds. Because saying no meant watching you learn the uglier facts while you were twenty and raising Clara on diner lights and stubbornness. I thought absence was love in a harder coat. I was wrong in ways that still live in my ribs. I was also trying to keep the creditor's shadow from eating what was left of the Shaw name. Both can be true. Both still make me sick."
+Her jaw worked. "Because I was twenty and stupid with love, and silence sounded like armor. Because the town already liked simple wounds. Because saying no meant watching you learn the uglier facts while you were twenty and raising Clara on diner lights and stubbornness. I thought absence was love in a harder coat. I was wrong in ways that still live in my ribs. I was also trying to keep the creditor's shadow from eating what was left of the Shaw name. Both can be true. Both still make me sick."
 
 John's jaw flexed. He braced both hands on the counter beside her hips, caging without trapping, and the nearness sent heat up her spine that had nothing polite to do with apology.
 
-"You protected a story," he said. "I lived inside it. Every woman I almost dated got measured against a ghost who wanted more than Somerton. Every quiet night above this diner, I told myself you were happier somewhere with longer maps. Do you understand that I built a shrine to a lie and called it maturity?"
+"You protected a story," he said. "I lived inside it. Every woman I nearly dated got measured against a ghost who wanted more than Somerton. Every quiet night above this diner, I told myself you were happier somewhere with longer maps. Do you understand that I built a shrine to a lie and called it maturity?"
 
 "Yes." She didn't look away. "And I built a life that practiced the lie until I nearly believed it. Henry's letter cracked both shrines. Standing here finishes the cracking. Weathering your anger isn't penance theater. It's me refusing to let the crack close with me on the outside again."
 
@@ -50,27 +50,27 @@ Silence roared under the cooling hood. John's breath came rough. His forehead dr
 
 He laughed once, like cracked glass. "Kind is how Shaws drown. I'm trying something uglier."
 
-He pushed back a half-step and paced toward the pie case and back, hands opening and closing. "Clara found papers. Margins. Charcoal over guilt someone tried to tidy into innocence. She'll bring them if I ask. Or Henry will turn up again tomorrow with a speech about protection. Tonight I only have you and this anger and a diner that smells like every year you were gone."
+He pushed back a half-step and paced toward the pie case and back, hands opening and closing. "Clara found papers. Margins. Charcoal over guilt someone tried to tidy into innocence. She'll bring them if I ask. Henry will turn up again tomorrow regardless, with a speech about protection. Tonight I only have you and this anger and a diner that smells like every year you were gone."
 
 [player_name] slid off the stool. She stood within arm's reach and didn't close the last inch. "Then use the anger. Ask the questions that hurt. I'll answer without Henry's microphone. When it softens, if it softens, we decide what to do with the softness. Not before."
 
 John stopped pacing. He looked at her mouth, looked away, looked back like a man losing an argument with his own pulse.
 
-"The question that hurts most is simple," he said. "Are you sorry you left? Or only sorry I found out the costume had seams?"
+"The question that hurts most is simple," he said. "Are you sorry you left, or only sorry I found out the costume had seams?"
 
 The fluorescent lights hummed. Rain sheeted harder.
 
 "I'm sorry for the silence that hardened," she said carefully. "I'm not sure I'm sorry for surviving the winter the only way a twenty-year-old knew how. Those are different apologies. One of them might be what you need. The other might be what I can honestly give."
 
-His hand rose and hovered near her jaw, then dropped without touching. The unfinished contact burned hotter than a bruise.
+His hand rose and hovered near her jaw, then dropped without touching. The withheld contact burned hotter than a bruise.
 
-"Then this is where words become choices," he said. "I'll listen either way. I won't pretend both roads feel the same under my feet."
+"Then this is where words turn into something," he said. "I want sorry. Plain, no coat on it. I'll listen to whatever you give me. I won't pretend anything else would feel the same under my feet."
 
 He waited, too close. His eyes stayed bright with anger that had begun, dangerously, to soften at the edges. Softness she could lean into, or test.
 
 "Before I stop being able to tell anger from wanting you," he said, his voice rough. "Before Henry's third knock invents morning early. Before I put my mouth on yours and forget which apology we were negotiating."
 
-His pulse showed at his throat. Hers answered. Not forgiveness yet, not exile. Only a man waiting to learn whether her next sentence would kneel or stand, and a woman whose body already leaned toward both.`,
+His pulse showed at his neck. Hers answered. Not forgiveness yet, not exile. Only a man waiting to learn whether her next sentence would kneel or stand, and a woman whose body already leaned toward both.`,
   textHot: `The blue door stayed locked.
 
 Henry's knock had faded into the rain. Clara had fled to Willow with charcoal under her nails and a sister's accurate mercy, after reading the page he had slid under the door: shed, oilcloth, key on the hook.
@@ -79,13 +79,13 @@ That left the closed diner. The note still damp on the mat. Fryer oil cooling. L
 
 And John's anger pacing the linoleum like a third person who smelled of coffee and clean sweat and wanted, obscenely, to put his hands on the woman who had just ruined his evening.
 
-[player_name]'s shirt still clung damp at the small of her back. She sat at the far end of the counter with coffee she wasn't drinking, a pulse that had no business showing up for an apology loud in her throat, and watched John wipe the same laminate until the towel squeaked.
+[player_name]'s shirt still clung damp at the small of her back. She sat at the far end of the counter with coffee she wasn't drinking, a pulse that had no business showing up for an apology loud under her jaw, and watched John wipe the same laminate until the towel squeaked.
 
 "You could have lied softer," he said, not looking up, his voice low enough to vibrate in her sternum. "You spilled debts and ice and my uncle's request while standing close enough that I got hard under my apron listening to you leave me in the past tense. Do you understand how fucked that is?"
 
-"Yes." Heat climbed her throat. "I understand I told you the winter and still wanted your hands. I stayed for the ugly presence you asked for. I'm still wet from adrenaline, and from you touching my pulse in the dish pit like you owned the count."
+"Yes." Heat climbed her face. "I understand I told you the winter and still wanted your hands. I stayed for the ugly presence you asked for. I'm still wet from adrenaline, and from you touching my pulse in the dish pit like you owned the count."
 
-John's laugh cracked. He threw the towel and came around the counter until his thighs nearly bracketed her knees on the stool. Flour on his wrist. Grey eyes dropping to her mouth, her throat, the place where her damp shirt clung to her breasts. "Presence," he repeated. "You make the word sound like a bedroom."
+John's laugh cracked. He threw the towel and came around the counter until his thighs nearly bracketed her knees on the stool. Flour on his wrist. Grey eyes dropping to her mouth, her collarbone, the place where her damp shirt clung to her breasts. "Presence," he repeated. "You make the word sound like a bedroom."
 
 "You made my wrist sound like one when you felt my heartbeat." She tipped her chin up. "Weather your anger, John. Shout. Pace. Burn tickets. Just don't go polite while your body is still telling the truth your mouth is afraid of."
 
@@ -99,7 +99,7 @@ His forehead nearly touched hers. His thumb stroked the outside of her knee, onc
 
 She talked. Debts. Ice. Henry's woodsmoke fear. Silence sold as armor. Loving him and leaving him as the same motion. Her voice stayed steady while her body didn't. Her nipples were tight against lace. She ached with humiliating timing. John listened with his jaw flexing and his hand creeping higher on her outer thigh, claiming territory while the story wrecked him.
 
-"I built my quiet years around your brighter rooms," he said when she finished, his thumb rubbing a slow arc that made her breath snag. "Every almost-date. Every night in the flat upstairs. I jerked off to memory and called it grief. Now you tell me the memory was edited, and I still want to put my mouth between your legs until you shake. What kind of man does that make me?"
+"I built my quiet years around your brighter rooms," he said when she finished, his thumb rubbing a slow arc that made her breath snag. "Every half-date. Every night in the flat upstairs. I jerked off to memory and called it grief. Now you tell me the memory was edited, and I still want to put my mouth between your legs until you shake. What kind of man does that make me?"
 
 "A man whose body refused the cover story even when his mind bought it," [player_name] said. She caught his wrist, not to stop him, and slid his palm higher until his fingers spanned the join of hip and thigh. "Same as me spilling winter while wanting you. We're both indecent with honesty tonight. Weather it."
 
@@ -115,7 +115,7 @@ He rolled his hips once against her knee, helpless and filthy, and held still. "
 
 Rain sheeted the awning. She could have opened her knees and ended the negotiation. The knowledge sat bright and dangerous behind her teeth.
 
-John dragged her off the stool. Her back met the pie case glass, cold through her shirt, while his mouth found her throat and sucked hard enough to mark. She gasped. Her hips jerked. His thigh pushed between hers and stayed there, grinding slow, anger still roughening his breath.
+John dragged her off the stool. Her back met the pie case glass, cold through her shirt, while his mouth found the side of her neck and sucked hard enough to mark. She gasped. Her hips jerked. His thigh pushed between hers and stayed there, grinding slow, anger still roughening his breath.
 
 "This isn't forgiveness," he said against her pulse. "This is me refusing to let fury pretend it's celibacy."
 
@@ -131,13 +131,13 @@ His other hand proved it, pressure exact against her clit through the seam, a cr
 
 She laughed, shaky and hungry, and dragged his palm up to rest flat on her stomach under the shirt. Skin to skin. Permission paused above the waistband like a held breath. Her pulse hammered where his mouth had marked her.
 
-"We're at the sorry," John said against her mouth, the kiss unfinished. "Whichever way you say it, I stay hard through the hearing. And you don't get to leave my hands and call it timing."
+"We're at the sorry," John said against her mouth, the kiss withheld. "I want the sorry. Whatever you actually say, I stay hard through the hearing. And you don't get to leave my hands and call it timing."
 
 His thumb stroked once under the hem of her shirt, a brand at her waist. Her body clenched around nothing. The anger at the edges of his eyes had softened into something hungrier and more dangerous than shouting.
 
 "Say it before I forget there's a difference and take you on this laminate while the CLOSED sign watches," he said, his voice wrecked. "Before Henry invents morning."
 
-The unfinished kiss hung between them. Rain hammered. His cock twitched against her hip, and her mouth hovered over his, torn between the clean apology he deserved and the harder truth she had survived on.`,
+The held-off kiss hung between them. Rain hammered. His cock twitched against her hip, and her mouth hovered over his, torn between the clean apology he deserved and the harder truth she had survived on.`,
   choices: [
     { id: "scene6f", text: "Apologize bare — own the fifteen-year silence", textHot: "Apologize bare — then ask him to hold the woman who lied" },
     { id: "scene6p", text: "Refuse the apology — make him hear why you survived", textHot: "Refuse the apology — make him hear why with your mouth on his" }

@@ -36,7 +36,7 @@ Clara snorted softly. "He flinches when I say glove box. There's still a tin und
 
 John braced both hands on the counter and let his head hang for three breaths. When he looked up, his eyes were wet and clear and furious.
 
-"I should be angry you didn't come to me first," he said. "I am. I'm also—" his throat worked "—grateful the first language was hers and not his. Anger and gratitude in the same booth. Clara warned you I do that."
+"I should be angry you didn't come to me first," he said. "I am. I'm also—" his jaw worked "—grateful the first language was hers and not his. Anger and gratitude in the same booth. Clara warned you I do that."
 
 "She did," [player_name] said.
 
@@ -58,18 +58,18 @@ He nodded once, sharp, accepting a limit he hated. He asked about the date that 
 
 John straightened and looked at her as if measuring weight-bearing walls. "Then we don't give him the morning for free." His hand flattened on the sketches, protective and claiming. "Sit with me while I study every margin. No rushing to the shed. No speeches. Just you and the graphite and whatever questions come out of my mouth, even the ugly ones."
 
-His voice hardened. "Or ask me something first. Ask me not to forgive him yet. Put unforgiveness on the table before tenderness tries to tidy this back into family. I can feel both in my chest."
+His voice hardened. "Part of me wants you to ask me something first. Ask me not to forgive him yet. Put unforgiveness on the table before tenderness tries to tidy this back into family." He rubbed his sternum. "Both of those are in here, fighting."
 
 Clara gathered her wet braid over one shoulder and stepped back toward the dish pit. Not leaving. Just giving the counter a thinner privacy.
 
-"I keep waiting to be noble," John admitted. "Noble would send you upstairs with blankets and read alone. I'm not noble tonight. I want you in the blast while I learn my life was edited. Or I want your voice putting a fence around forgiveness before I build a bridge back to Willow out of habit." His charcoal-smudged fingers drummed once on the suitcase sketch. "Habit is how we lost fifteen years."
+"I keep waiting to be noble," John admitted. "Noble would send you upstairs with blankets and read alone. I'm not noble tonight. I want you in the blast while I learn my life was edited, and I'm afraid I'll build a bridge back to Willow out of habit unless somebody fences in my forgiveness." His charcoal-smudged fingers drummed once on the suitcase sketch. "Habit is how we lost fifteen years."
 
-A cup clinked from the dish pit, deliberate. "Uncle will call the landline," Clara said without coming back. "Or he'll walk down in the rain with a story about taxes and misunderstandings. If you two are still deciding when he knocks, he wins another hour of hallway voice."
+A cup clinked from the dish pit, deliberate. "Uncle will call the landline," Clara said without coming back, "unless he walks down in the rain with a story about taxes and misunderstandings. If you two are still deciding when he knocks, he wins another hour of hallway voice."
 
 John's thumb hovered over the winter-road page, not quite turning it. His other hand left the counter edge and found [player_name]'s wrist. Pulse check. Claim. A question wearing touch's coat.
 
 The pie case ticked. The urn clicked off. The fluorescent light didn't flatter anyone. Somewhere up the hill Henry's porch light still burned, and John's grey eyes stayed on hers, waiting to learn whether she would sit down beside him or ask him to hold on to his anger a little longer.`,
-  textHot: `They didn't go to the shed, and [player_name]'s body hated the choice even while her mind held it. The shed meant oilcloth and answers. Market Street meant John's mouth under hard light, and the sketches as an excuse to get his hands close. She took the excuse. Rain in her lashes. Her body already interested in a man who was still allowed to be furious at her.
+  textHot: `They didn't go to the shed, and [player_name]'s body hated the decision even while her mind held it. The shed had oilcloth and answers. Market Street had John's mouth under hard light, and the sketches as an excuse to get his hands close. She took the excuse. Rain in her lashes. Her body already interested in a man who was still allowed to be furious at her.
 
 "He'll reclaim them if we linger," she said. "The sketches leave with us. Now."
 
@@ -83,7 +83,7 @@ The blue door stuck. John shouldered it open and locked them in like a man seali
 
 Clara laid out the sketches. Station. Suitcase. Winter road. Margin scrawls. Henry's line pasted into a notebook: If she stays, he learns the whole of it.
 
-Then she stepped back, dripping. "I'm going up to get out of these wet clothes and sit by the phone," she said. "Uncle will call the landline. Or he'll walk down in the rain with a story about taxes. If he knocks, I'm answering, and I won't be polite." She was already on the stairs. "Don't let him take a single page."
+Then she stepped back, dripping. "I'm going up to get out of these wet clothes and sit by the phone," she said. "Uncle will call the landline, or he'll come down in the rain with some story about taxes. If he knocks, I'm answering, and I won't be polite." She was already on the stairs. "Don't let him take a single page."
 
 The flat door closed overhead. Rain filled the space she left.
 
@@ -93,7 +93,7 @@ John stepped behind [player_name] to look over her shoulder instead of beside he
 
 "Doubt was cleaner than comfort." Her voice frayed when he rolled his hips once, small and filthy and honest. "I needed the map in your light before Henry tidied it back into innocence."
 
-His hands braced the counter on either side of her, caging. "I'm going to study every page. You're going to stay in my arms while I do it. Or you're going to put unforgiveness in my mouth before I go soft. My cock doesn't get a vote. It's voting anyway."
+His hands braced the counter on either side of her, caging. "I'm going to study every page. You're going to stay in my arms while I do it. Unless you put unforgiveness in my mouth first, before I go soft. My cock doesn't get a vote. It's voting anyway."
 
 He turned pages with one hand. The other slid under her coat and cupped her breast over her shirt, his thumb stroking her nipple to a hard peak. Want as a way to concentrate. Filth as a stay against vanishing. [player_name] tipped her head back onto his shoulder and let him. When he pinched lightly she moaned, and he took the sound as proof she hadn't turned into paper.
 
@@ -101,13 +101,13 @@ He turned pages with one hand. The other slid under her coat and cupped her brea
 
 His cock pressed harder against her. "I can feel mercy trying to sneak in, because you smell like rain and you're wet enough I can feel the heat of you through denim. Don't let mercy win by accident."
 
-[player_name] reached back and gripped him through his jeans, hard and straining, and he cursed into her throat.
+[player_name] reached back and gripped him through his jeans, hard and straining, and he cursed into her hair.
 
-"If I sit," she said, stroking him once through the cloth, "you study. You ask. You don't use my body to mute what's on these pages." She squeezed. "If I ask you not to forgive him, you stay angry and you stay hard for me in the same breath. Unforgiveness isn't celibacy. I won't be the prize that smooths away your rage."
+"I sit," she said, stroking him once through the cloth, "and you study. You ask. You don't use my body to mute what's on these pages." She squeezed. "But I'd rather ask you not to forgive him. You stay angry and you stay hard for me in the same breath. Unforgiveness isn't celibacy. I won't be the prize that smooths away your rage."
 
 "Christ." He didn't push inside. He held her there, cupping, possessive, while his other hand turned a page.
 
-"Either way, this sketchbook stays on my counter tonight," he said. "Either way, Henry doesn't get these pages back. And either way I'm going to want to fuck you over this laminate when we're done, and I'm not softening that forecast."
+"This sketchbook stays on my counter tonight," he said. "Henry doesn't get these pages back. And when we're done I'm going to want to fuck you over this laminate, and I'm not softening that forecast."
 
 He stroked her clit once, slow and devastating, then stopped. His mouth hovered at her jaw, the kiss denied. Her body throbbed around his still fingers. His cock throbbed against her palm where she still held him through the cloth.
 
@@ -115,11 +115,11 @@ He could have fucked her with his fingers against the counter and made the choic
 
 He turned her enough to see her face without taking his hand away. The fluorescent light made no one pretty. It made them true. His grey eyes were nearly black, his mouth swollen from almosts he hadn't granted.
 
-"I closed early," he said. "Climbed a hill in the rain. Watched you choose graphite over my door and followed anyway." His fingers curled, still not thrusting, a cradle of heat around her. "I can forgive that if you sit these pages with me like you mean to stay in the blast. And I won't forgive Henry tonight if you ask me not to. Not while you're wet on my knuckles and his handwriting is still trying to climb down Willow in the rain."
+"I closed early," he said. "Climbed a hill in the rain. Watched you take graphite over my door and followed anyway." His fingers curled, still not thrusting, a cradle of heat around her. "I can forgive that if you sit these pages with me like you mean to stay in the blast. And I won't forgive Henry tonight if you ask me not to. Not while you're wet on my knuckles and his handwriting is still trying to climb down Willow in the rain."
 
 [player_name] dragged his mouth to hers for one hard second, tongue and teeth and coffee, then broke it, leaving them both gasping.
 
-"That isn't forgiveness," she said. "That's me refusing to let paper be the only thing between us that gets touched." She squeezed him through the denim until his hips jerked. "Sitting means your hand stays and your questions come raw. Unforgiveness means you say the vow out loud before your cock talks you into mercy. I won't be the easy comfort after fifteen years of quiet."
+"That isn't forgiveness," she said. "That's me refusing to let paper be the only thing between us that gets touched." She squeezed him through the denim until his hips jerked. "Sit with you, and your hand stays and your questions come raw. Fine. What I want is the vow out loud before your cock talks you into mercy. I won't be the easy comfort after fifteen years of quiet."
 
 John's forehead knocked hers. "Dangerous woman."
 

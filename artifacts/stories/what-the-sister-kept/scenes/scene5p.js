@@ -10,7 +10,7 @@ She refused the theater before Marta's face could finish shuttering. Rain ticked
 
 [player_name] looked at Marta's locked shoulders, at the man she wanted too much to watch become the thing that made pier people go blank. "No," she said. Not loud. Final. "Not like this. I asked for witnesses. I didn't ask you to teach a funnel-cake stall what your lessons feel like."
 
-Will's eyes narrowed without losing the smile. Nina's name, which Marta had dropped minutes before, still hung in the air. "Walking out means we lose the paragraph," he said. "It means I chase you instead of her. I warned you anger makes me less charming."
+Will's eyes narrowed without losing the smile. Nina's name, which Marta had dropped minutes before, still hung in the air. "Walking out loses us the paragraph," he said. "I end up chasing you instead of her. I warned you anger makes me less charming."
 
 "Then chase me," [player_name] answered, and pushed the trailer door into rain and pier fog.
 
@@ -22,19 +22,19 @@ He caught her at the edge of the pier lot, not grabbing, matching her pace, rain
 
 Will flinched, small and real. "That landed," he admitted. "The raid landed earlier. I pushed an entry. Nina took the fall. I kept a badge and this charm. You walked out before I could add a vendor to the list of people who paid for my sharpness." He wiped rain from his face. "Don't mistake self-awareness for softness. I'll still hunt. I'll still want the warehouse scrap and the badge spit. I'll still want you. Walking out doesn't retire the case. It moves the pressure onto us."
 
-They reached his car. He didn't open the door. He stood in the rain with her, notebook a dark rectangle in his jacket. "Ellison will ask why the interview ended. I'll say the witness clammed and the sister left. She'll smell romance and obstruction. She won't be wrong about the romance." His gaze held hers. "So now there are two roads. Meet me at the pier anniversary: festival ghosts, posters, crowds, a place to finish what we keep interrupting. Or disappear into Harborwick fog and make me chase both the case and you."
+They reached his car. He didn't open the door. He stood in the rain with her, notebook a dark rectangle in his jacket. "Ellison will ask why the interview ended. I'll say the witness clammed and the sister left. She'll smell romance and obstruction. She won't be wrong about the romance." His gaze held hers. "So I'm asking. Meet me at the pier anniversary: festival ghosts, posters, crowds, a place to finish what we keep interrupting." He read her face, and his jaw set. "You're thinking about the fog. Disappear into it and you make me chase both the case and you."
 
 [player_name] tasted salt. "Disappearing isn't abandoning Renny."
 
-"It's abandoning me as the soft partner," Will said, not unkind, not gentle. "It may be wisdom. It may be fear wearing wisdom's coat. Meeting me at the anniversary means choosing the boards again, and my hand in a crowd. Disappearing means choosing a silence that might protect you from badges and from wanting a man with ash under his shield." He stepped closer. Rain stitched the space between their mouths. "I won't pretend I don't want the anniversary. Wanting that makes me selfish. Offering the fog anyway makes me slightly less. Slightly."
+"It's abandoning me as the soft partner," Will said, not unkind, not gentle. "It may be wisdom. It may be fear wearing wisdom's coat. Meet me at the anniversary and it's the boards again, and my hand in a crowd. The fog is a silence that might protect you from badges and from wanting a man with ash under his shield." He stepped closer. Rain stitched the space between their mouths. "I won't pretend I don't want the anniversary. Wanting that makes me selfish. Saying the fog out loud anyway makes me slightly less. Slightly."
 
-She almost laughed. Almost cried. Owen waited as a ghost she still fed with silence, and walking out of a hard lean had been another kind of soft that cost a paragraph.
+She half laughed, half cried. Owen waited as a ghost she still fed with silence, and walking out of a hard lean had been another kind of soft that cost a paragraph.
 
-"You leaned," [player_name] said. "I walked. If I meet you at the anniversary, the chase gets a date and a place where festival music can lie about safety again. If I disappear, the chase gets no map, and you'll have to decide whether Renny's case or my absence hurts louder."
+"You leaned," [player_name] said. "I walked. You want a date and a place where festival music can lie about safety again." She looked past him at the fog. "Part of me wants no map at all, and you deciding whether Renny's case or my absence hurts louder."
 
-Will's late smile returned, brutal and tired. He opened the passenger door, then closed it again without letting her in. "Walking out was you refusing to let soft fail by turning hard on a woman selling cakes. I respect it. I resent it. I want to kiss you for it and argue until dawn." His voice dropped. "Anniversary or fog. Pick before I stop being able to offer both like a gentleman. I was never a gentleman. The sealed file could tell you."
+Will's late smile returned, brutal and tired. He opened the passenger door, then closed it again without letting her in. "Walking out was you refusing to let soft fail by turning hard on a woman selling cakes. I respect it. I resent it. I want to kiss you for it and argue until dawn." His voice dropped. "I want the anniversary. Tell me soon, before I stop being able to hold the door open on the fog like a gentleman. I was never a gentleman. The sealed file could tell you."
 
-"Cho won't name the remains to soothe this fight," he added quietly. "Owen stays your private weather until you put him on a page. Walking out didn't erase any of that. It only erased my lean for tonight." He touched her elbow, light, asking. "If you disappear, I'll still pull cold files at three a.m. I'll still hate how much your absence feels like another missing person on my board. If you meet me at the anniversary, I'll still be angry about the lean you stopped, and I'll still put my hand on your back in a crowd like I have a right I haven't earned."
+"Cho won't name the remains to soothe this fight," he added quietly. "Owen stays your private weather until you put him on a page. Walking out didn't erase any of that. It only erased my lean for tonight." "I'll still pull cold files at three a.m. if you disappear, hating how much your absence feels like another missing person on my board." He touched her elbow, light, asking. "I'd rather be angry about the lean you stopped in a crowd, my hand on your back like I have a right I haven't earned."
 
 A bus hissed somewhere inland. [player_name] thought of the anniversary the way Harborwick always staged it: cheap lights, funnel-cake smoke, missing-person posters volunteers still taped to poles as if paper could bring back the gone. Meeting Will there would mean standing in Renny's last public geography. Disappearing would mean denying him that stage.
 
@@ -42,9 +42,9 @@ A bus hissed somewhere inland. [player_name] thought of the anniversary the way 
 
 "I can live with a scheduled argument," Will said. "I've lived with worse calendars. If you disappear, I'll live with a blank one and fill it with canvass and Cho calls and the particular insanity of a man who keeps checking whether fog has a phone number." He exhaled, breath white in the cold. "Ellison will prefer you disappearing. Fewer romance optics. Don't let her preference become your compass. Don't let mine, either."
 
-[player_name] almost told him about Owen then, almost put her stepfather on the wet boards between them as payment for the walk-out. The words rose and stalled. Will watched the almost happen in her face and didn't pounce. That restraint cost him; she saw it in the whitened knuckle.
+[player_name] almost told him about Owen then, nearly put her stepfather on the wet boards between them as payment for the walk-out. The words rose and stalled. Will watched it happen in her face and didn't pounce. That restraint cost him; she saw it in the whitened knuckle.
 
-"Keep your secrets a little longer if the fog needs them," he said. "I keep my file. You keep Owen. Expensive quiet on both sides." He opened the passenger door for real this time, an offer, not a trap. "Get in if you want a ride toward either future. Walk if the fog starts now. I won't follow for the first mile. After that, all bets are off. I'm a hunter. You knew that when I showed up with a warrant and a maybe-charm."
+"Keep your secrets a little longer if the fog needs them," he said. "I keep my file. You keep Owen. Expensive quiet on both sides." He opened the passenger door for real this time, an offer, not a trap. "Get in and I'll drive you toward the pier. I'd like that. If the fog starts now, walk. I won't follow for the first mile. After that, all bets are off. I'm a hunter. You knew that when I showed up with a warrant and a maybe-charm."
 
 "Anniversary or fog," he repeated, softer. "The trailer's closed. The interview's over. The night you kept is still open, and so are we, God help us."`,
   textHot: `Will leaned hard, and [player_name] walked out of the interview.

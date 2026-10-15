@@ -32,9 +32,9 @@ Will's laugh was low, the sound of a man who had learned ashes the expensive way
 
 "I won't," she said.
 
-Will finally glanced at her. The late smile arrived. "Good. Because if soft breaks, if he burns a phone, if he runs, I'll know either my unit got spotted or someone sang. I'm allergic to singing that isn't on the record." His hand found the gear shift, then her knee above it: warm, claiming, a detective's punctuation. "You sit with me. You watch. And if your body starts asking for something that isn't surveillance, you tell me with words, not with a pulse I have to decode like a leak."
+Will finally glanced at her. The late smile arrived. "Good. Because if soft breaks, if he burns a phone, if he runs, I'll know my unit got spotted or someone sang. I'm allergic to singing that isn't on the record." His hand found the gear shift, then her knee above it: warm, claiming, a detective's punctuation. "You sit with me. You watch. And if your body starts asking for something that isn't surveillance, you tell me with words, not with a pulse I have to decode like a leak."
 
-Heat climbed her throat. She didn't move his hand. She didn't invite it higher.
+Heat climbed her cheeks. She didn't move his hand. She didn't invite it higher.
 
 At 01:17 the curtain twitched again. Longer. A silhouette crossed behind the glass. Will went still, the thermos forgotten.
 
@@ -42,17 +42,17 @@ At 01:17 the curtain twitched again. Longer. A silhouette crossed behind the gla
 
 The side door cracked. A figure stepped into the drizzle with a phone glow cupped like a secret cigarette. Will's camera, small, department-issue and ugly, lifted. Click. Timestamp. The figure paced the narrow alley between row houses, thumb working, face half-turned toward the wet dark.
 
-"He's checking something," Will said. "Or deleting something. Or calling someone who shouldn't be called at this hour. Still soft. We don't move. If he puts the phone back in his pocket and goes inside like a man who only needed air, we stay. If he—"
+"He's checking something," Will said. "Deleting something, maybe. Calling someone who shouldn't be called at this hour. Still soft. We don't move. He puts the phone back in his pocket and goes inside like a man who only needed air, we stay. But if he—"
 
 The figure stopped. Looked at the phone as if it had bitten him. Then, quick and decisive, Owen Vale strode to the metal trash bin at the alley mouth and popped the lid. Will's camera caught it in fragments: spark, flare, the kiss of a lighter, plastic beginning to warp.
 
-"Fuck," Will said, almost soft. "He's burning it."
+"Fuck," Will said, nearly soft. "He's burning it."
 
 [player_name]'s stomach dropped. Soft breaking. Evidence dying in a Harborwick alley before Cho's lab, before Ellison's clearance, before the charm could become more than might.
 
 Will's hand left her knee. He was calculating, a hard take now against losing the burn to lawyers by morning. The charm had gone from his face, replaced by the hunter under the costume.
 
-"Choose fast," he said without looking at her, voice stripped to metal. "We sit and watch him finish, document the burn, take him later when ashes are all that's left. Or we move now and stop him before the evidence dies in that bin. Soft promised patience. It didn't promise I'd let him torch the case."
+"Talk to me fast," he said without looking at her, voice stripped to metal. "I want to move now and stop him before the evidence dies in that bin." His hand was already on the door. "I know you'd sit and watch him finish, document the burn, take him later when ashes are all that's left. Soft promised patience. It didn't promise I'd let him torch the case."
 
 The porch light burned. The alley flared orange for a heartbeat.`,
   textHot: `Harborwick after midnight wore rain like a second skin. [player_name] sat in Will's unmarked car two blocks from Owen Vale's brick row house, and she had been humming with want since the precinct hallway where he'd agreed to hunt Owen with manners.
@@ -99,7 +99,7 @@ The camera kept working. Engine still off. Will's jaw was set, his want shoved s
 
 Her hand found his thigh without permission from her better angels. Higher. Will hissed and caught her wrist. Not stopping. Pacing. He pressed her palm once against the hard length of him through his jeans, then set her hand back in her own lap.
 
-"Careful," he murmured. "Touch me now and I'll forget which fire we're supposed to put out first. If we watch, I document every second of that, and then I take you somewhere that isn't this block and finish what I started. If we stop him, I kick the soft costume off in that alley." His forehead tipped to hers for one breath. "I'm asking you while you're still shaking, because that's when people tell the truth about what they want to save."
+"Careful," he murmured. "Touch me now and I'll forget which fire we're supposed to put out first. His eyes went to the alley. "I want to kick the soft costume off and stop him. You'd rather we watch, I know: I document every second, and then I take you somewhere that isn't this block and finish what I started." His forehead tipped to hers for one breath. "I'm asking you while you're still shaking, because that's when people tell the truth about what they want to save."
 
 Owen's silhouette jerked back from the bin, done or nearly done. Will's late smile returned, all teeth, no comfort, while the rain silvered the glass.
 

@@ -10,13 +10,13 @@ Behind them, in the dish-pit steam, the night they had just rebuilt still stood.
 
 John's hand found the small of [player_name]'s back. Not hiding her. Bracing her. Clara hugged menus to her chest hard enough to bend the laminate corners. Under them, a receipt with Voss's old exchange number circled in charcoal rode like a fuse. Henry closed the umbrella with the care of a man who had practiced not startling animals or children or truths.
 
-"I thought you should know," Henry said, and the letter's sentence sounded different aloud in a diner that already knew too much. His eyes moved from John to [player_name] to Clara. "I walked down because waiting at Willow felt like another kindness that would harden. May I come in the rest of the way? Or do we do this on the threshold, like people afraid of their own linoleum?"
+"I thought you should know," Henry said, and the letter's sentence sounded different aloud in a diner that already knew too much. His eyes moved from John to [player_name] to Clara. "I walked down because waiting at Willow felt like another kindness that would harden. May I come in the rest of the way, or do we do this on the threshold, like people afraid of their own linoleum?"
 
 John's jaw flexed. The burn scar at his thumb showed white where his other hand gripped the counter. "You're already dripping on my mat. That's a kind of entry." Rain needled the awning. "We rebuilt the night you shipped her out. Our scraps. Not your speech. If you step further, you stand in that. You don't tidy it."
 
 Henry nodded once, as if he had expected the terms and dreaded them accurately. He didn't move past the mat. [player_name] smelled wet boxwood coming off him, Willow carried into Market Street, and under it the faint lemon polish of a house that tried to keep guilt presentable.
 
-"He can stand there all night," Clara said, bright and protective, shaking only if you knew her. "Or I can tell him what I found in the desk before he invents the soft version again. I didn't force those papers open for an umbrella conversation."
+"He can stand there all night," Clara said, bright and protective, shaking only if you knew her. "I'd rather tell him what I found in the desk before he invents the soft version again. I didn't force those papers open for an umbrella conversation."
 
 The knock had become an opening. Now someone had to decide who would speak into it.
 
@@ -24,19 +24,19 @@ The knock had become an opening. Now someone had to decide who would speak into 
 
 "You wrote that you thought I should know," [player_name] said. Her voice didn't hide. "Knowing started without you tonight. John told me what he lived. I told him what I could, without bringing in your full ledger yet. We made a night that belongs to us. You're late to it. Lateness isn't a crime. Trying to overwrite it would be."
 
-Henry's throat worked. "I'm not here to overwrite. I'm here because Clara's charcoal and my own cowardice have the same deadline." He glanced at his niece, pride and fear braided in his face. "I kept a winter from becoming a different kind of orphaning. I used you to do it. I used a story the town could swallow. I'm out of swallowable stories."
+Henry swallowed. "I'm not here to overwrite. I'm here because Clara's charcoal and my own cowardice have the same deadline." He glanced at his niece, pride and fear braided in his face. "I kept a winter from becoming a different kind of orphaning. I used you to do it. I used a story the town could swallow. I'm out of swallowable stories."
 
 John made a sound that wasn't quite a laugh. "Then you can wait one more minute while we decide who gets the microphone. You've had it for fifteen years."
 
 The fluorescent lights hummed. [player_name]'s pulse hammered where John's fingers pressed once, briefly, at her spine. Question and vow. Henry waited on the mat, rainwater darkening around his shoes.
 
-She weighed the risks the way John balanced a till after a bad night. If Henry came fully in, he might weep, or confess clean, or reach for the soothing voice that had turned exile into ambition. Her job would be to refuse it, even if mercy tugged at her ribs. If Clara spoke first, Henry might flinch from a girl's charcoal in a way he wouldn't flinch from adults. That flinch might be the most honest thing left in him. Or it might harden him into a quieter cruelty.
+She weighed it the way John balanced a till after a bad night. Henry fully inside might weep, or confess clean, or reach for the soothing voice that had turned exile into ambition; her job would be to refuse it, even if mercy tugged at her ribs. Clara wanted the first word, and Henry might flinch from her charcoal in a way he wouldn't flinch from the rest of them. That flinch might be the most honest thing left in him, unless it hardened him into a quieter cruelty.
 
 John would follow her lead. She felt that in his hand. The responsibility sat heavy and strangely intimate, like being trusted with a body and a ledger at once.
 
 She remembered the station lamp's unkind yellow. The weight of the suitcase. Saying yes because silence sounded like armor. That armor stood dripping on the mat now in the shape of an old man who had loved them wrongly. Loving wrongly was still love. It was also still wrong. The diner held both facts without collapsing. That was new.
 
-John leaned close, his voice for her alone. "Your call. Our night. His arrival. I can let him past me, and we refuse every soft edge together. Or Clara speaks first, and we stand behind what she found."
+John leaned close, his voice for her alone. "Our night. His arrival. I'd let him past me and we refuse every soft edge together." His eyes went to his sister. "But she's been carrying this longer than either of us, and she's itching to speak. You decide."
 
 [player_name] squeezed his wrist behind her back, out of Henry's sight. She tasted rain on her lip from the draft. Henry's letter sat in her pocket, still not read in full between them, still a third heartbeat.
 
@@ -93,7 +93,7 @@ Henry didn't answer. He looked at the receipt in [player_name]'s hand like it mi
 
 The coffeemaker behind the counter clicked off on its timer. The neon outside buzzed. A car went past on Market Street, slow in the rain.
 
-John spoke close to her ear, low enough that only she could hear. "Your call. I can let him past the mat, and we don't let him soften one word. Clara can go first, and I'll stand right beside you while she does. Whichever you want, I'm not being polite."
+John spoke close to her ear, low enough that only she could hear. "I'd let him past the mat and not let him soften one word. Clara wants to go first; I can see it on her. If she does, I'll stand right beside you while she talks. I'm not being polite tonight."
 
 [player_name] looked at the receipt. At Henry's wet shoes. At Clara, who had found the crack and had been carrying it alone for weeks.
 

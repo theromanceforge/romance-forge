@@ -2,7 +2,7 @@ export default {
   id: "scene5j",
   layer: 5,
   title: "Letter on the Counter",
-  text: `The letter came out of her coat pocket the way a confession comes out of a throat: slow, inevitable, already warm from being carried too long against the body.
+  text: `The letter came out of her coat pocket the way a confession comes out of a mouth: slow, inevitable, already warm from being carried too long against the body.
 
 [player_name] set it on the counter between the two coffee mugs. Not dramatically. Just paper on laminate, the cream envelope gone soft at the corners from rain and handling. Henry's handwriting slanted across the front with the care of a man who believed neatness could redeem a choice. Only her name, and under it the quiet that had finally cracked enough to mail itself.
 
@@ -14,13 +14,13 @@ Rain needled the front glass in short, irritable bursts. The pie case gave its c
 
 "This is Henry's words meeting your eyes without me softening them first." [player_name] kept her hands open at her sides, the same posture she had walked in with. "I told you pieces. The road. The request. The ambition story. Pieces can be arranged into almost-belief. His handwriting can't. Read it. Ask me anything it wakes. I'll stay for every question."
 
-John's jaw worked. His grey eyes flicked from the envelope to her mouth, then away. "If I read this and it matches what you said, I'll be angry at him and grateful to you in the same breath. If it doesn't match, if you softened it coming down the hill, I'll be angry at both of you. And I don't know where that anger puts its hands."
+John's jaw worked. His grey eyes flicked from the envelope to her mouth, then away. "Say this matches what you told me. Then I'm angry at him and grateful to you in the same breath. Say it doesn't, say you softened it coming down the hill, and I'm angry at both of you. And I don't know where that anger puts its hands."
 
 "Then find out." She nudged the envelope an inch closer. "I'm done being the narrator who protects you from the author."
 
 He picked it up. The paper whispered. For a moment he only held it, weighing it the way he weighed a delivery invoice that might be wrong by a zero. Then he slid a thumb under the flap, already opened once by her days ago in a city kitchen, and drew out the pages.
 
-Henry's hand filled the first sheet. Careful. Almost kind. The kindness turned [player_name]'s stomach.
+Henry's hand filled the first sheet. Careful. Nearly kind. The kindness turned [player_name]'s stomach.
 
 John read standing up. His eyes moved the way they moved over rush tickets: thorough, braced. She smelled the coffee going cold in her mug. Shame sat in her like a swallowed coin, old and metallic. Under it ran a stubborn gladness that she had put the paper down instead of kissing him first. This way he wouldn't have to learn the truth only through her softened version.
 
@@ -46,11 +46,11 @@ John laughed once, no humor in it, only release under pressure. Rainlight and fl
 
 "Clara found enough to ask questions," he said. "Henry mailed enough to crack the quiet. You walked far enough to put the crack on my counter.
 
-"I should throw you out for fifteen years of silence. I should kiss you for bringing the paper instead of another speech." His throat worked. "I'm doing neither until I finish being furious at the neatness of his pen."
+"I should throw you out for fifteen years of silence. I should kiss you for bringing the paper instead of another speech." His jaw worked. "I'm doing neither until I finish being furious at the neatness of his pen."
 
 He picked the pages up again. He read the margins where Henry had crossed out a phrase and rewritten it softer. He read the place where Voss's name appeared once, then hid behind the word "arrangements." He read the closing line, which wasn't come home, only I thought you should know, as if knowledge were a gift and not a blade wrapped in stationery.
 
-[player_name] didn't interrupt. When he stabbed a finger at a sentence and said, "True?" she answered. Yes. Or partly. Or: that's the kind version, here's the uglier one. She told him about the hospital bedside. About the glove box Henry still flinched from. About Clara's charcoal margins filling the gaps the letter politely skipped. Each answer cost her. Each one also freed something in her chest, like breath after diving.
+[player_name] didn't interrupt. When he stabbed a finger at a sentence and said, "True?" she answered. Yes. Partly. That's the kind version; here's the uglier one. She told him about the hospital bedside. About the glove box Henry still flinched from. About Clara's charcoal margins filling the gaps the letter politely skipped. Each answer cost her. Each one also freed something in her chest, like breath after diving.
 
 A late car hissed past on Market Street. The urn clicked off its warm cycle. The letter lay between them now not as a summons but as a shared object, creased and read and impossible to pretend unread.
 
@@ -62,13 +62,13 @@ John nodded once, sharp. He accepted the limit without liking it. The acceptance
 
 He braced both hands on the counter and let his head hang for three breaths. When he looked up, his eyes were wet and furious and clear.
 
-"I have questions that'll take an hour," he said. "Maybe all night. I can ask them with you standing here answering until your voice gives out." He glanced toward the dark glass, toward the hill where Willow held Henry and Clara and wet boxwood. "Or you can give me room to read it twice more without performing strength in front of you, and wait with Clara while I decide whether I'm coming up that hill as a nephew or a reckoning."
+"I have questions that'll take an hour," he said. "Maybe all night. I want to ask them with you standing here answering until your voice gives out." He glanced toward the dark glass, toward the hill where Willow held Henry and Clara and wet boxwood. "I can see you thinking I need room. To read it twice more without performing strength in front of you. To let you wait with Clara while I decide whether I'm coming up that hill as a nephew or a reckoning."
 
 Fear came both ways. Fear of leaving him alone with Henry's ink. Fear of crowding him into a forgiveness he didn't owe. Her hands ached from not reaching for him.
 
 His finger stayed on the last line, I thought you should know, as if pressing hard enough might make the ink confess the rest. His other hand found hers without permission and wouldn't let go.
 
-"If you stay," he said, not looking up, "I'm going to ask about the road until your voice cracks, and I'm going to hate how much I need you in the room while I do it. If you walk to Willow, I'll finish this alone, and I don't know what version of me comes up that hill after." His thumb dug into her palm. "Don't make this gentle. Gentle is how we got fifteen years of almost."
+"Stay," he said, not looking up. "I'm going to ask about the road until your voice cracks, and I'm going to hate how much I need you in the room while I do it. Walk out and I'll finish this alone, and I don't know what version of me comes up that hill after." His thumb dug into her palm. "Don't make this gentle. Gentle is how we got fifteen years of nearly."
 
 Rain hit the glass in a sudden sheet. [player_name]'s mouth still wanted his. Her hand still held his. And the door behind her, and the hill beyond it, pulled at her exactly as hard as the man who wouldn't let go.`,
   textHot: `She didn't kiss him first.
@@ -79,7 +79,7 @@ His shoulders went tight. His hands flexed once on the laminate. The heat that h
 
 "You said open hands," John said, voice rough. He stood close enough that she could smell coffee and skin and the faint musk of a man who had been hard earlier and had talked himself down. "This feels like you putting paper where your mouth should be."
 
-"This is me not fucking you into forgetting what Henry wrote." [player_name] kept her hands visible. Her nipples were tight under her shirt anyway. The damp cold and the wanting didn't care about strategy. "Read it. Ask me anything. I'll stay. If you need me quiet while you read, I can be quiet. If a paragraph guts you and you need my mouth after, say so. I'm not offering sex as anesthesia. I'm offering not to leave the room while you hurt."
+"This is me not fucking you into forgetting what Henry wrote." [player_name] kept her hands visible. Her nipples were tight under her shirt anyway. The damp cold and the wanting didn't care about strategy. "Read it. Ask me anything. I'll stay. If you need me quiet while you read, I can be quiet. A paragraph guts you and you need my mouth after, say so. I'm not offering sex as anesthesia. I'm offering not to leave the room while you hurt."
 
 John laughed once, wrecked. "You talk like that and expect me to concentrate on handwriting."
 
@@ -87,7 +87,7 @@ John laughed once, wrecked. "You talk like that and expect me to concentrate on 
 
 He picked up the envelope. Their fingers brushed, electric and stupid and inevitable. She felt it between her legs like a flicked switch and hated how honest her body was. He noticed. His eyes dropped to her mouth, then lower, then forced themselves to the page.
 
-He read standing, hip against the counter, his free hand braced so close to her hip that his knuckles warmed the denim without touching. Rain needled the glass. [player_name] watched his throat work on Henry's kindness and wanted her mouth there. She stayed still. It cost her. Her pulse beat between her legs in time with the fluorescent buzz.
+He read standing, hip against the counter, his free hand braced so close to her hip that his knuckles warmed the denim without touching. Rain needled the glass. [player_name] watched his jaw work on Henry's kindness and wanted her mouth on it. She stayed still. It cost her. Her pulse beat between her legs in time with the fluorescent buzz.
 
 "I thought you should know," John read, flat. Then softer. Then not soft at all when the third page stopped being careful. Ice. Road. Father. The request. She agreed to go, for him.
 
@@ -101,7 +101,7 @@ John set the pages down carefully and turned into her space without asking. One 
 
 He kept one hand on her while he read the crossed-out phrases, the "arrangements" that hid Voss, the closing that wasn't come home. Each time a line landed wrong, he squeezed her hip, a private Morse of fury. Once he turned his face into her neck and breathed there, a claim of oxygen, before going back to the ink.
 
-She answered every stabbed finger. True. Partly. Here's the uglier version. When she said hospital bedside, his mouth opened against her throat and stayed there, vibrating with a swallowed sound.
+She answered every stabbed finger. True. Partly. Here's the uglier version. When she said hospital bedside, his mouth opened against her collarbone and stayed there, vibrating with a swallowed sound.
 
 He made her sit on the cracked stool. Not for romance. For leverage. Standing, she kept drifting toward his mouth. Seated, her knees bracketed his hips when he stepped in to turn a page, and the position was obscene in its usefulness. His free hand stayed at the join of her neck and shoulder, thumb stroking the tendon whenever a sentence landed ugly.
 
@@ -113,29 +113,29 @@ Once, when Henry's mercy-language peaked, John's hand slid down and cupped her b
 
 She didn't ask. She answered the next line with her voice shaking and her cunt clenched around nothing. When he finally took his hand back to the page, she mourned the loss like weather.
 
-"Stay or go," John said at last, his voice wrecked against her skin. His thigh had slotted between hers, and she was riding the pressure in tiny, traitorous shifts she couldn't fully stop. "If you stay, I'm going to ask everything with my hands on you. Not inside your clothes unless you say so. On you. Anchoring. I won't apologize for needing the weight while I tear my uncle's sentences apart."
+"Stay," John said at last, his voice wrecked against her skin. His thigh had slotted between hers, and she was riding the pressure in tiny, traitorous shifts she couldn't fully stop. "I'm going to ask everything with my hands on you. Not inside your clothes unless you say so. On you. Anchoring. I won't apologize for needing the weight while I tear my uncle's sentences apart."
 
-He rolled his hips once, filthy and helpless, his cock thick against her. "If you go to Willow and wait there, I'll finish this alone and come to you when I can want you without tasting rage in your mouth. I don't know which mercy is real. I know if you leave right now, my hands will shake on this paper like a drunk's."
+He rolled his hips once, filthy and helpless, his cock thick against her. "I know you're thinking Willow. Waiting there while I finish this alone and come to you when I can want you without tasting rage in your mouth. Maybe that's the real mercy. I only know if you leave right now, my hands will shake on this paper like a drunk's."
 
 [player_name] slid her palm down his chest, over the hammering heart, and stopped above his belt. She was soaked. Standing this close, he could probably smell the wanting under the rain and coffee.
 
-"If I stay, you don't get to use my body to mute the questions," she said. "You ask. I answer. Touch is allowed. Escape isn't." Her fingers flexed against his stomach. "If I go, you don't punish me later for giving you room. You come to Willow when you can look at me without deciding I'm only the exit wound."
+"I stay, you don't get to use my body to mute the questions," she said. "You ask. I answer. Touch is allowed. Escape isn't." Her fingers flexed against his stomach. "And whatever I do, you don't punish me later for giving you room. You come to Willow when you can look at me without deciding I'm only the exit wound."
 
 John caught her wrist and pressed it lower, over the hard shape of him, for three heartbeats of devastating honesty. Then he moved it back to safer ground like a man returning a borrowed flame.
 
-"Either way, I'm done pretending the letter and the wanting cancel each other out," he said. "They don't. They stack."
+"Whatever you do next, I'm done pretending the letter and the wanting cancel each other out," he said. "They don't. They stack."
 
-"If you go up the hill, go," he added, his mouth near her temple. "If you stay, stay knowing I might put my mouth between your legs after the last question, just to remember we're not only made of paper."
+"Go up the hill if you're going," he added, his mouth near her temple. "But you stay, you stay knowing I might put my mouth between your legs after the last question, just to remember we're not only made of paper."
 
 [player_name] shivered hard enough that the stool leaned its half-degree, as if it agreed. "You don't get to threaten me with your mouth as a reward for surviving your uncle's penmanship."
 
 "Not a threat." His smile was all teeth and grief. "A forecast."
 
-His mouth hovered a breath from hers, the kiss unfinished and cruel with need, while his finger pinned Henry's last line to the laminate.
+His mouth hovered a breath from hers, the kiss withheld and cruel with need, while his finger pinned Henry's last line to the laminate.
 
 "Stay, and I keep you on that stool while I gut every sentence," he said against her lips, making her chase it. "My hand on your thigh. Your answers in my mouth. Go, and I finish this hard and furious alone. When I come for you, it won't be polite. I'll still taste paper. I'll still want you under it."
 
-He didn't close the distance. The letter stared up from the laminate. Her pulse hammered in her throat, rain sheeted against the glass, and his lips brushed hers without granting the kiss, leaving her aching for his hand and for the cold air of the door in the same breath.`,
+He didn't close the distance. The letter stared up from the laminate. Her pulse hammered at her wrists, rain sheeted against the glass, and his lips brushed hers without granting the kiss, leaving her aching for his hand and for the cold air of the door in the same breath.`,
   choices: [
     { id: "scene6a", text: "Stay in the blast — answer every line while he breaks", textHot: "Stay on the stool — answer every line with his hand on your thigh" },
     { id: "scene6m", text: "Leave him the letter — wait at Willow with Clara", textHot: "Leave him hard with the letter — wait at Willow until he comes hungry" }

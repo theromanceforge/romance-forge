@@ -2,7 +2,7 @@ export default {
   id: "scene5f",
   layer: 5,
   title: "Outside Willow",
-  text: `Willow Lane shone black under mist. The porch light threw a pale coin onto wet boards. Behind the shut door, Henry's unfinished yes sat with the mantel clock and the paperweight. Ahead, the hill toward town blurred green and grey. Wet boxwood brushed [player_name]'s sleeve as she stepped into the open air and tugged John with her by the cuff.
+  text: `Willow Lane shone black under mist. The porch light threw a pale coin onto wet boards. Behind the shut door, Henry's half-given yes sat with the mantel clock and the paperweight. Ahead, the hill toward town blurred green and grey. Wet boxwood brushed [player_name]'s sleeve as she stepped into the open air and tugged John with her by the cuff.
 
 "Outside," she said. "Not the diner yet. Here. We decide what this family says next before Market Street decides for us."
 
@@ -20,7 +20,7 @@ She wiped mist from her cheek and tasted rain. Relief at leaving Henry's furnitu
 
 John exhaled, a short white ghost in the cold. "Private family council," he said. "Clara at the table. Not Mae. Not the regulars. Not the pie-case gossip that turns a ledger into entertainment."
 
-His mouth twitched without humor. "Or we steal an hour that has nothing to do with ledgers and everything to do with the fact that I haven't kissed you since the hill, and my hands are tired of being useful."
+His mouth twitched without humor. "What I want is to steal an hour that has nothing to do with ledgers and everything to do with the fact that I haven't kissed you since the hill, and my hands are tired of being useful."
 
 The choice settled in her chest like a coin deciding which face to show.
 
@@ -30,21 +30,21 @@ John stopped where the hedge met the fence. One work-rough hand lifted as if to 
 
 "Tell me what you need from me tonight," he said. "I can be the nephew who schedules a council and brings every circled page. I can also be the man who spent fifteen years listening for a train and is done pretending patience is the same as wanting."
 
-[player_name] stepped into the almost of his hand. His palm cupped her cheek, warm against rain-cold skin, his thumb at the edge of her mouth. Not a kiss yet. A question with heat in it. She closed her eyes and smelled boxwood and him: coffee, rain, the faint metal of the burn scar when his cuff brushed her jaw.
+[player_name] stepped into the curve of his hand. His palm cupped her cheek, warm against rain-cold skin, his thumb at the edge of her mouth. Not a kiss yet. A question with heat in it. She closed her eyes and smelled boxwood and him: coffee, rain, the faint metal of the burn scar when his cuff brushed her jaw.
 
-"Both are true," she murmured. "That's the problem. Or the gift."
+"Both are true," she murmured. "That's the problem, or the gift."
 
 "Not a problem." His voice dropped. "Clara will wait twenty minutes if we ask. Henry will sit with his yes whether we watch or not. The town will invent a story by breakfast if we give it nothing better.
 
-"So. A council, planned hard and private. Or one honest hour in this wet green where I stop being careful with your mouth."
+"So you want a council, planned hard and private." He didn't hide which way he leaned. "I want one honest hour in this wet green where I stop being careful with your mouth."
 
-She opened her eyes. Mist silvered his lashes. Desire lived under the dread, unfinished and adult. The way he had spoken for her in the front room had unbound something in her that still wanted his hands.
+She opened her eyes. Mist silvered his lashes. Desire lived under the dread, unspent and adult. The way he had spoken for her in the front room had unbound something in her that still wanted his hands.
 
 A branch dripped cold onto her collar. She shivered, and John's other hand found her waist, steadying, not claiming harder than she allowed.
 
-From the house, Clara laughed once, surprised and strained, then went quiet. The sound tightened [player_name]'s throat. The girl who had forced paper into the open deserved not to be blindsided by whatever they chose next.
+From the house, Clara laughed once, surprised and strained, then went quiet. The sound tightened [player_name]'s chest. Clara had forced paper into the open; she deserved not to be blindsided by whatever came next.
 
-"If we plan the council," [player_name] said, testing the shape of it, "we do it tonight. Call her out here. Three of us under this hedge if we have to. The order of speaking. What Henry doesn't get to soft-pedal. What you need written down so you stop guessing at your own life."
+"A council has to happen tonight," [player_name] said, testing the shape of it. Call her out here. Three of us under this hedge if we have to. The order of speaking. What Henry doesn't get to soft-pedal. What you need written down so you stop guessing at your own life."
 
 "And if we don't," John said, his forehead finally tipping to hers, "I kiss you until the boxwood knows our names, and we walk back inside with our mouths honest even if the ledgers aren't finished.
 
@@ -52,7 +52,7 @@ From the house, Clara laughed once, surprised and strained, then went quiet. The
 
 Rain thickened into a soft sheet. Somewhere a freight muttered in the yard the way it always did, never quite leaving.
 
-"Whatever I choose," she said, "you don't get to disappear into the diner and call it giving me space. You stay in the consequences with me."
+"Whatever I decide," she said, "you don't get to disappear into the diner and call it giving me space. You stay in the consequences with me."
 
 "I'm not disappearing," John said. "I rebuilt a life out of not disappearing. I'm asking which consequence we walk into first. The one with the pages on a table, or the one where I finally stop treating your mouth like a courtroom."
 
@@ -60,7 +60,7 @@ She thought of Clara's margins, blue circles and one red, and how a council coul
 
 "I'm afraid if we kiss first, I'll lose the spine I walked back into this town with," she admitted. "And I'm afraid if we plan first, I'll turn myself into minutes and motions and forget I have a mouth that missed yours."
 
-John's smile was small and pained. "Then be afraid of both and choose anyway. That's how every real night in Somerton works."
+John's smile was small and pained. "Then be afraid of both and decide anyway. That's how every real night in Somerton works."
 
 Boxwood dripped onto her wrist. His thumb rested beside her lip and didn't cross it. Inside, Henry's chair scraped. Someone was standing, about to open the door and reclaim the night with another careful sentence.
 
@@ -91,43 +91,43 @@ She shivered. Rain ran cold down her nape. His thumb chased it, then stayed, str
 
 John exhaled against her mouth. Almost a kiss. Not yet. "Private council. Family at the table. Not Mae. Not pie-case gossip."
 
-His hips tipped once despite himself. She felt the hard line of him through denim and coat, and her breath punched out. He cursed softly. "Or we steal an hour that has nothing to do with ledgers. I haven't had your tongue since before that room. My hands are done being only useful."
+His hips tipped once despite himself. She felt the hard line of him through denim and coat, and her breath punched out. He cursed softly. "I want to steal an hour that has nothing to do with ledgers. I haven't had your tongue since before that room. My hands are done being only useful."
 
 She walked him deeper into the hedge dark by her grip on his jacket. A car hissed past and vanished. From the house, Henry's voice rose and fell in pieces.
 
 John's hands slid under her coat at last, palms to warm cotton, thumbs finding the undersides of her breasts through thin fabric. Not a full grab. A testing claim that made her arch into him with a sound she smothered against his shoulder.
 
-"Tell me what you need," he said, voice wrecked. "I can schedule a council and lay every circled page on a table. I can also put you against this fence and kiss you until you forget how to be careful. I'd prefer you choose before I stop asking."
+"Tell me what you need," he said, voice wrecked. "I'll schedule a council if that's what you need and lay every circled page on a table. What I want is to put you against this fence and kiss you until you forget how to be careful. Tell me before I stop asking."
 
 [player_name] caught his wrists. Not to stop him. To press his hands harder against her for one filthy second, her nipples tightening into his thumbs. Then she eased him back to her waist, breathing hard. "Both are true."
 
-"Not a problem." His forehead met hers. Rain in his lashes. "The pages will wait twenty minutes. Henry sits with his yes either way. The town invents a story by breakfast if we feed it nothing."
+"Not a problem." His forehead met hers. Rain in his lashes. "The pages will wait twenty minutes. Henry sits with his yes regardless. The town invents a story by breakfast if we feed it nothing."
 
-His mouth brushed the corner of hers, salt and rain and coffee, and retreated. "A council, planned hard and private. Or one honest, hungry hour in this wet green where I stop being careful."
+His mouth brushed the corner of hers, salt and rain and coffee, and retreated. "You're thinking council, planned hard and private," he said. "I'm thinking one honest, hungry hour in this wet green where I stop being careful."
 
-She opened her mouth against his almost-kiss and tasted him without taking him. Heat. Breath. The tremor of a man holding back. Her thigh slid between his. He groaned into her cheek. She felt him throb against her hip and nearly abandoned strategy altogether.
+She opened her mouth against his near-kiss and tasted him without taking him. Heat. Breath. The tremor of a man holding back. Her thigh slid between his. He groaned into her cheek. She felt him throb against her hip and nearly abandoned strategy altogether.
 
-"If we plan the council," she said, voice rough, "we do it tonight.What Henry doesn't get to soft-pedal. What you need written down so you stop guessing."
+"A council has to be tonight," she said, voice rough. "What Henry doesn't get to soft-pedal. What you need written down so you stop guessing."
 
-"And if we don't—" John's hand cupped her ass through wet jeans and hauled her flush, finally letting her feel all of him, hard and aching. "I kiss you until the boxwood knows our names. Hands under your shirt. Mouth on your throat. Maybe my fingers in your cunt, if you ask quietly enough that nobody hears through the seam. Then we walk back inside with our mouths honest, even if the ledgers aren't finished."
+"And if we don't—" John's hand cupped her ass through wet jeans and hauled her flush, finally letting her feel all of him, hard and aching. "I kiss you until the boxwood knows our names. Hands under your shirt. Mouth on your neck. Maybe my fingers in your cunt, if you ask quietly enough that nobody hears through the seam. Then we walk back inside with our mouths honest, even if the ledgers aren't finished."
 
 His breath shook against her ear. "I'm not paper, [player_name]. Neither are you. I'm hard and tired and in love with your courage, and I want to fuck you against this fence somewhere that isn't another speech."
 
 Rain sheeted. Freight muttered in the yard. Her underwear clung. She was soaked from want and weather both. She thought of the circled pages waiting for a seat at a private table. And of John's tongue, the burn scar skating her ribs if she let the hour win.
 
-John's thumb stroked the seam of her jeans between her legs once, light and devastating, and stopped. "Say it. I'll do either. I won't do polite nothing while you shake like this in my hands."
+John's thumb stroked the seam of her jeans between her legs once, light and devastating, and stopped. "Say it. I'll do whatever you say. I won't do polite nothing while you shake like this in my hands."
 
-He waited, and the waiting was its own friction. His hand stayed between her legs over denim, pressure light enough to madden. Her hips tried to chase it. She gripped the fence rail behind her, wet wood biting her palms. She thought of how the burn scar would feel dragged slow along the inside of her thigh, and a soft, broken sound escaped her throat. John answered with another almost-kiss, his lip catching hers, tongue teasing the seam without entering.
+He waited, and the waiting was its own friction. His hand stayed between her legs over denim, pressure light enough to madden. Her hips tried to chase it. She gripped the fence rail behind her, wet wood biting her palms. She thought of how the burn scar would feel dragged slow along the inside of her thigh, and a soft, broken sound escaped her. John answered with his mouth a breath from hers, his lip catching hers, tongue teasing the seam without entering.
 
-"Whatever I choose," she managed against his mouth, "you don't get to disappear into useful work after and call it space. You stay in the consequences. If it's a table and a plan, you stay. If it's my clothes half off in the wet, you stay after that too."
+"Whatever I decide," she managed against his mouth, "you don't get to disappear into useful work after and call it space. You stay in the consequences. A table and a plan, you stay. My clothes half off in the wet, you stay after that too."
 
 "I rebuilt a life out of not disappearing," he said, his voice gone to gravel. "I'm asking which consequence we walk into first. Pages on a table, or my mouth finally treating yours like I mean it."
 
-His fingers pressed once more, precise, then retreated to her hip, leaving her aching and furious. "I can still taste the speech you let me give in that room. I want to taste you next. Or I want your strategy sharp enough that tasting waits until we've earned the quiet. Either way, say it."
+His fingers pressed once more, precise, then retreated to her hip, leaving her aching and furious. "I can still taste the speech you let me give in that room. I want to taste you next. Make me wait for a sharp strategy if you have to, and I'll wait until we've earned the quiet. Just say it."
 
 "I'm afraid if we kiss first, I'll lose the spine I walked back with," she admitted, her lips grazing his stubble. "And I'm afraid if we plan first, I'll turn into minutes and motions and forget I have a mouth that missed yours."
 
-John's laugh broke rough. He nipped her lower lip, sharp and brief. "Then be afraid of both and choose anyway."
+John's laugh broke rough. He nipped her lower lip, sharp and brief. "Then be afraid of both and decide anyway."
 
 Boxwood dripped cold down her collar and into the heat he had woken. His thumb dragged her lower lip down a fraction. He looked at the wet of her mouth and didn't kiss her. Inside, Henry's chair scraped. Footsteps toward the door.
 
@@ -135,7 +135,7 @@ Boxwood dripped cold down her collar and into the heat he had woken. His thumb d
 
 The porch seam brightened. Henry's cough, then the chain rattling on the inside.
 
-John's hips pressed once, filthy and brief, then held agonizingly still. The kiss stayed unfinished on her lip where his thumb had opened her. Her cunt throbbed against nothing. Henry's hand was on the knob. And John's mouth hovered a breath from hers, waiting for her to take it or turn her head toward the door.`,
+John's hips pressed once, filthy and brief, then held agonizingly still. The kiss hung undone on her lip where his thumb had opened her. Her cunt throbbed against nothing. Henry's hand was on the knob. And John's mouth hovered a breath from hers, waiting for her to take it or turn her head toward the door.`,
   choices: [
     { id: "scene6h", text: "Pull Clara into the wet — lock the family's order of truth", textHot: "Pull Clara into the wet — lock the truth before you let him finish the kiss" },
     { id: "scene6i", text: "Take his mouth in the boxwood — steal the hour before Henry opens", textHot: "Take his mouth in the boxwood — finish the kiss before the door opens" }

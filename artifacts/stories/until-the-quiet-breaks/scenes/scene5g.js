@@ -38,13 +38,13 @@ Naming Voss wasn't the end of the night. It was the door into what to do with a 
 
 John looked at [player_name]. Not asking her to soften anything. Asking where she stood now that the syllable had become a man. Under his hard mouth she saw the boy who had been protected into ignorance and the man who ran Market Street on burnt coffee and stubborn care. She wanted to touch him. She didn't, not yet. Touch would become comfort, and comfort could become another cover.
 
-"There's money left to settle," Henry said. "I can take you to it. Show you the ledger lines that still move. Pay what remains with you watching, so you know it ends." His voice cracked toward hope and hated itself for it. "Or you refuse my money and make me say all of this to John without buying myself an easier way out."
+"There's money left to settle," Henry said. "I can take you to it. Show you the ledger lines that still move. Pay what remains with you watching, so you know it ends." His voice cracked toward hope and hated itself for it. "Please. Let me buy that much."
 
 Clara set her sketchbook down hard enough to make the paperweight tremble. "Don't buy anything with us as the change," she said. "I'm twenty-one, not stupid."
 
 The fire popped. [player_name] tasted woodsmoke and the metallic brightness of Voss finally sitting in the air where ambition used to be.
 
-John's voice went quiet and dangerous. "He's offering a road trip to guilt's ATM. Or his mouth telling me the rest without a receipt to hide behind." He looked at her. "[player_name], you forced the name. You decide what we do with it. I'll follow either way. I won't follow a third, softer option where we sleep and pretend the surname didn't just walk in."
+John's voice went quiet and dangerous. "He's offering a road trip to guilt's ATM." He looked at her. "I want his mouth telling me the rest without a receipt to hide behind. [player_name], you forced the name. You decide what we do with it. I won't follow the softer option where we sleep and pretend the surname didn't just walk in."
 
 Henry's lips parted again, on more explanation.
 
@@ -66,13 +66,13 @@ The room tightened. John's attention settled on her like a hand at her nape, ste
 
 "I can drive at first light," Henry offered. "Not a chase. A closing. You beside me, so I can't tidy the numbers along the way."
 
-"Or you can stay in that chair," [player_name] said, "and tell John every threat Voss made, in the order he made them, without offering me a seat in your truck as penance."
+"You could stay in that chair instead," [player_name] said, "and tell John every threat Voss made, in the order he made them, without offering me a seat in your truck as penance."
 
 John's mouth twitched. "She has you boxed. Good."
 
-"I need you to understand," Henry tried, quieter. "Settling isn't erasing. Speaking isn't settling. Both cost. I'm asking which cost you want me to pay in front of you tonight."
+"I need you to understand," Henry tried, quieter. "Settling isn't erasing. Speaking isn't settling. I'd rather pay Voss in daylight numbers with you beside me. I'm asking whether you'll let me pay it in front of you."
 
-"You're asking her to choose your penance," John said. "Hurry, Uncle, or she'll choose one you didn't budget for."
+"You're asking her to set your penance," John said. "Hurry, Uncle, or she'll set one you didn't budget for."
 
 Henry's hand twitched toward the paperweight, toward covering something, anything.
 
@@ -83,7 +83,7 @@ He froze. The number sat unspoken in Clara's book. The truck keys waited somewhe
 
 "No," she said. "We don't come back for it. We take it now."
 
-John's hand found her elbow as she pushed inside, steadying, as if he needed her upright while the night got uglier. Clara stood frozen in the arch. Henry was by the grate, mouth still shaped around the unfinished syllable. Accusing Henry had left [player_name] shaking and sharp.
+John's hand found her elbow as she pushed inside, steadying, as if he needed her upright while the night got uglier. Clara stood frozen in the arch. Henry was by the grate, mouth still shaped around a syllable he couldn't finish. Accusing Henry had left [player_name] shaking and sharp.
 
 "Say the rest," she told Henry. "The creditor. The winter pages. The name you flinched from."
 
@@ -109,11 +109,11 @@ John moved in behind her, chest to her shoulder blades, rain-cold jacket against
 
 She reached back and gripped his thigh, high, warning and claim at once, and felt him shudder. "Hold it," she whispered. "Use it as fuel. Not as escape."
 
-"There's money left," Henry said, wretched. "I can take you to settle it. Watch me pay. Know it ends." His voice cracked toward hope. "Or you refuse my money and make me say all of this to John without buying myself an easier way out."
+"There's money left," Henry said, wretched. "I can take you to settle it. Watch me pay. Know it ends." His voice cracked toward hope. "Let me buy that much, at least."
 
 Clara slammed the sketchbook down. The paperweight trembled. "Don't buy anything with us as the change."
 
-John's hand tightened on [player_name]'s shoulder, then let go. "He's offering a road trip to guilt's ATM," he said low. "Or his mouth telling me the rest without a receipt. You forced the name. You decide. I'll follow either way."
+John's hand tightened on [player_name]'s shoulder, then let go. "He's offering a road trip to guilt's ATM," he said low. "I'd take his mouth telling me the rest without a receipt. You forced the name. You decide. I'm with you whatever you say."
 
 "This isn't distraction. It's me refusing to let this surname make you leverage again. After this, I'm putting my hands on you somewhere this house can't reach. If I don't, I'll break something that isn't furniture."
 
@@ -135,11 +135,11 @@ Firelight threw a pale oval onto Henry's cheek. [player_name] walked to the side
 
 Clara flipped to a page of blue circles. "Page seventeen. The exchange is on the back of a receipt." She looked at [player_name]. "You called the name out of him. You say who touches the number first."
 
-John's murmur was only for her, low and shaking. "Say settle, and I get in his truck like a civil nephew. Say refuse, and I stand right here while he talks until there's nothing left to soften. Either way, we outlast Voss together."
+John's murmur was only for her, low and shaking. "I'd get in his truck like a civil nephew if you asked me to. God help me, I'd rather stand right here while he talks until there's nothing left to soften. We outlast Voss together, whatever you say."
 
 "I can drive at first light," Henry offered. "A closing. You beside me."
 
-"Or you stay in that chair," [player_name] said, "and tell John every threat in order, without offering me a seat in your truck as penance."
+"You could stay in that chair," [player_name] said, "and tell John every threat in order, without offering me a seat in your truck as penance."
 
 John's mouth twitched against her temple. "She has you boxed. Good. God, I love your spine."
 
@@ -147,7 +147,7 @@ She thought of the glove box, morning gossip inventing ambition out of a suitcas
 
 "I need you to understand," Henry tried. "Settling isn't erasing. Speaking isn't settling."
 
-"You're asking her to choose your penance," John said. "Hurry, Uncle, or she'll choose one you didn't budget for."
+"You're asking her to price your penance," John said. "Hurry, Uncle, before she prices it higher than you budgeted."
 
 Henry's hand twitched toward the paperweight.
 
@@ -159,7 +159,7 @@ The fire settled in the grate.
 
 [player_name] turned her head and caught John's mouth for half a second, a promise, then broke it, because finishing would have been escape.
 
-"After," she whispered. "Whichever road. You don't get to disappear into useful rage."
+"After," she whispered. "Wherever this goes. You don't get to disappear into useful rage."
 
 "I'll get mean or I'll get on my knees for you. Depends which way you go."
 
