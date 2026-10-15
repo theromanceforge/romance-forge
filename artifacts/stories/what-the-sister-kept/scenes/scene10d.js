@@ -27,7 +27,7 @@ At night she folded the hoodie and set it on a chair. The bracelet's gap winked.
 By winter's first hard fog she had a routine: work, a walk on the pier on Sundays, memorial committee emails answered late. Will's name appeared in the paper once (the clerk still at large, the detective seeking tips), and [player_name] read it, felt the bruise pulse, and set the paper down. Staying cold wasn't hatred. It was refusing to let unfinished justice reopen a door her judgment had closed. Harborwick kept them both. It didn't get to insist they keep each other.`,
   textHot: `[player_name] stayed in Harborwick, and she didn't stay with Will.
 
-She kept the narrow apartment near the warehouses, close enough to hear the foghorns when the wind came off the water. Dr. Cho's report had settled the question that had eaten seven years of her life. Her sister had a name again, a stone, a date. The clerk had slipped the warrant and left the city chewing on rumor. Will was still hunting him. [player_name] had stopped waiting for Will to come home from it, because she had decided he wasn't going to come home to her.
+She kept the narrow apartment near the warehouses, close enough to hear the foghorns when the wind came off the water. Dr. Cho's report had settled the question that had eaten seven years of her life. Her sister had a name again, a stone, a date. Marcus Hale, the clerk, had walked out a precinct side door and left the city chewing on rumor. Will was still hunting him. [player_name] had stopped waiting for Will to come home from it, because she had decided he wasn't going to come home to her.
 
 He came to her landing once, in October, with rain on his shoulders and his notebook a square shape in his coat pocket.
 

@@ -37,31 +37,89 @@ Will paced once, then stopped with his back to the window so the fog framed him.
 "Renny kept a map," [player_name] said quietly. "I kept a lie. Owen kept a clerk on speed dial. You kept a sealed hallway. Ellison keeps an inbox. Cho keeps bones without a name. Everybody keeps something. The question is which keeping still protects a living hope and which only protects the people who moved crates past a teenager's finger." She looked at Will until he looked back. "If we go to the press, I'll stand beside you on the steps. If we deal quietly, I'll hate every sealed page and still sign what keeps the map breathing. I'm asking which hurt leaves Renny reachable."
 
 He almost kissed her then, and stopped a breath short on purpose, scar white under the strip light. "Clock," Will said softly. "Hold a press conference, or cut a quiet SIM-chain deal." He closed the laptop halfway. The chain stayed alive underneath.`,
-  textHot: `The SIM chain glowed on Will's laptop like a municipal throat clearing itself, and his thigh was pressed against [player_name]'s under the back-lab table.
+  textHot: `The SIM chain filled Will's laptop screen in the back lab, line after line of recovered texts, and his thigh was pressed against [player_name]'s under the table.
 
-Strip light. Solvent. Burnt coffee. Ellison's unread texts sat in his pocket like a second lighter.
+Strip lights. Solvent. A pot of precinct coffee that had been burning since six. The chip from Owen's sink trap sat in a steel dish beside the keyboard, already imaged. Rain ticked on the high window. Captain Ellison had texted Will three times in an hour. He hadn't opened any of them.
 
-"The clerk," Will said, voice low. "A desk that moves permits for crates. Owen reached him when soft got close, in language that treats a teenager's pointing finger like a problem to manage. Enough for a warrant lean. Enough for the press if we decide quiet protects the wrong throats. Enough for a quiet deal if we trade sealed pages for a map. Not an ID. I won't let a text string print Renny on silt."
+"Here," Will said, and turned the screen toward her.
+
+The messages were short and ugly. Timestamps after midnight. A number that resolved to a desk in the city permits office, the name half blacked out in the directory. The same words came back again and again: soft, M, move the paper, quiet or loud.
+
+"The clerk," Will said. "Not a cartoon. A man who moves permits for people who move crates. Owen reached him the night the soft net got close. Reached him again after the alley fire." He scrolled down and stopped on one line. sister pointed. "That's about Renny. Seven years ago, on the pier."
+
+[player_name] read it twice. Her sister had pointed at the wrong man on the wrong night, and somebody had written it down like a shipping problem.
+
+"Is it enough?" she asked.
+
+"For a warrant lean, yes. For a press conference, yes, if we want one. For a quiet deal with Ellison, yes. Sealed pages traded for a name and a map." He rubbed his eyes. "It isn't enough to tell you where she is. I won't let a text message do Cho's job."
 
 "Will Ellison let us go public?"
 
-"Quiet clears her inbox. Public makes politics." The gown tech nodded from the doorway and left. The door clicked. Will turned her chair toward him and stopped with his hands on the armrests. "I've wanted to kiss you since the sink trap. Tell me if that's the wrong thing tonight."
+"Ellison will let us go quiet if quiet clears her inbox. Public makes politics."
 
-"It's the right thing."
+[player_name] pushed her chair back and stood. She walked to the sink at the end of the counter, ran the cold tap, and drank from her cupped hand. Her face felt hot. She'd been staring at the screen for two hours.
 
-He kissed her slowly, then not slowly, and lifted her onto the counter edge. She wrapped her legs around his hips and felt him hard against her through denim. His hand slid under her sweater onto bare ribs, his thumb found her nipple through cotton, and she arched into his palm.
+The gowned tech who'd been logging samples in the doorway caught Will's eye, nodded, and left. The door clicked shut behind her. The lab was quiet except for the fridge compressor and the rain.
 
-"Press," he murmured against her throat, "and I put you against a blind wall after the storm and finish this. A quiet deal, and I take you apart in a locked room when the ink dries."
+Will closed the dish lid and slid the chip into an evidence sleeve and locked it in the drawer. He wrote the time on the log sheet. Then he put the pen down and looked at her.
 
-She guided his hand lower. He cupped her through her jeans, one firm press, then another, and she rocked against his palm until her breath broke. He stopped her hip with exact control. "Not yet. Not on Cho's counter. Not until you pick."
+"I've wanted to kiss you since Owen's kitchen," he said. "Tell me if tonight's wrong."
 
-His forehead dropped to hers. "When my old partner and I—" He stopped. "Raid weather. A hallway. I wear charm so nobody asks. You ask anyway."
+"It's not wrong."
 
-Rain freckled the window. He set her back on her feet, fixed her collar, scar white under the strip light. The screen glowed M and soft and clerk.
+He crossed the room. He kissed her slowly the first time, his hand flat on the counter beside her hip, and then not slowly at all. She grabbed the front of his shirt. He lifted her onto the edge of the counter, clear of the drawers, and she wrapped her legs around his hips and felt him hard against her through his jeans.
 
-[player_name] braced on the lab counter and left her jeans half-honest where his hand had been. The clerk's face was still glowing in pixels. Press conference, or quiet deal. Neither door would finish what his palm had started under fluorescent patience.
+She was twenty-five. He was thirty-six. Both of them had been holding this back for weeks.
 
-"Press means the city hears," he said. "Quiet means the bargain hears. Either way, I leave this lab changed." He cupped her through her jeans once more, exact, tender, stopped, then boxed her in against the counter with the laptop half-closed at her hip. "Press," he said into her throat, "or a quiet deal."`,
+His hand slid under her sweater onto her bare ribs. His thumb found her nipple through her bra, and she arched into it and bit her lip so she wouldn't make noise.
+
+"Somebody could walk in," she said.
+
+"The tech's gone for an hour. Ellison's at City Hall." He kissed her neck, just under her ear. "Tell me to stop."
+
+"Don't stop."
+
+She took his wrist and guided his hand down. He opened the button of her jeans and slid his hand inside, over her underwear, and pressed. She gasped. He rubbed her slowly through the cotton, watching her face, and her hips moved against his palm without her permission.
+
+"God, you're wet," he said, low.
+
+He slipped two fingers under the edge of the fabric and stroked her, and her breath broke apart. She held on to his shoulders. The pressure built fast, too fast, and she rocked against his hand, and just when she was close he slowed and stopped, his palm still cupping her.
+
+"Not here," he said against her mouth. His voice was rough. "Not on Cho's counter. When I finish this, I want a door that locks and all night."
+
+"You're cruel."
+
+"I'm careful. There's a difference." He took his hand back and buttoned her jeans himself, and his fingers shook a little doing it.
+
+She laughed, unsteady, and leaned her forehead against his.
+
+He stayed there, close, breathing with her. Then he said something she didn't expect.
+
+"When my old partner and I—" He stopped. Started again. "There was a raid that went bad. A hallway. I wear the charm so nobody asks about it." His jaw worked. "You ask anyway. I like that you ask."
+
+"I'm asking now."
+
+"Not tonight. But I'll tell you. I promise I'll tell you."
+
+He lifted her down off the counter and set her on her feet and fixed her collar where he'd pulled it. The scar through his eyebrow looked white under the strip lights.
+
+They went back to the laptop. The chain was still there. M. Soft. Clerk.
+
+[player_name] sat down and made herself read the screen again with a clear head. Owen's panic was all over those messages. So was the clerk's calm.
+
+"If we go in front of cameras," she said, "the whole city sees this tomorrow. The clerk sees it too. He runs or he lawyers up."
+
+"And rumor gets loud," Will said. "Some reporter prints a guess about your sister before Cho's done."
+
+"If we do it quiet, Ellison seals half of it."
+
+"And we get a map, maybe. In a room with no cameras." He shut the laptop halfway. The screen still glowed under the lid. "I don't trust the quiet. I don't trust the press much more."
+
+She thought about her sister's finger pointing across the pier at a man nobody was supposed to see. Seven years of silence had already protected the wrong people once.
+
+Part of her wanted to stand on the City Hall steps in the rain and say the clerk's desk out loud where nobody could unhear it. Another part of her wanted the map more than the noise, whatever it cost in black ink.
+
+Will waited. He didn't push her. His hand rested on the table next to hers, close enough to touch.`,
   choices: [
     { id: "scene8k", text: "Hold a press conference", textHot: "Hold a press conference" },
     { id: "scene8l", text: "Cut a quiet SIM-chain deal", textHot: "Cut a quiet SIM-chain deal" }

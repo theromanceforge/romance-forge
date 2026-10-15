@@ -41,29 +41,75 @@ Rain thickened on the high windows. A door shut down the hall like a gavel pract
 "Testify for Will," Rhee summarized without kindness. "Or hide together through the public storm. The review is already here. The choice is whether you answer it with sentences in this room or with silence on a street that will not stay silent long."
 
 Will lowered his voice so only [player_name] heard. "IA isn't soft. Public isn't soft. You're deciding which hard room we walk into. I can do either. I can't do hesitation while old ash stirs and Ellison smiles in memos."`,
-  textHot: `Internal Affairs summoned them into a room that smelled like burnt coffee. In the elevator on the way up, Will had said review in a voice that made it sound like something else, and [player_name] still felt it.
+  textHot: `Internal Affairs summoned them to the third floor at nine in the morning. In the elevator on the way up, Will said "review" in a low voice that made it sound like something else, and [player_name] was still feeling it when the doors opened.
 
-Fluorescents hummed. A recorder sat center-table. Lieutenant Rhee was mild and level. Ellison's folder was thick enough to bruise. Will sat too straight, scar pale, knuckles forced open on his knee.
+The room smelled like burnt coffee and old carpet glue. Fluorescent lights hummed. A recorder sat in the middle of the table. Lieutenant Rhee had brought a second chair for Captain Ellison, whose folder was thick enough to bruise somebody. Will sat too straight beside [player_name], the scar through his eyebrow pale, his knuckles forced flat on his knee.
 
-Rhee named the inquiry: a compromised relationship, the badge-ghost scrap, methods rhyming with old smoke. Will answered with science as his shield: nothing named, closeness not stalling. Ellison listed stairwells and parking garages. [player_name] spoke carefully about maybes and want and protection. Rhee paused the recorder and laid out the choice: testify for Akers in review, or hide together through the public storm that would follow, because Harborwick leaked like a pier piling.
+"Detective Akers," Rhee said, mild and level. "This is a formal review of whether your relationship with [player_name], the sister of the missing girl and the family contact on your case, has compromised your judgment." She turned a page. "Separately, there's the badge-number scrap. You walked it into this office yourself while staying close to the woman who brought it to you. Nina Solis isn't the subject today. That file stays sealed. We're asking whether your methods look like old smoke."
 
-Rhee called a ten-minute recess. In the hallway, Will steered [player_name] into an empty copy room that smelled of toner and shut the door behind them. "I want the loyalty of your testimony," he said, voice wrecked. "Call me a bastard for it. And I want you. Right now. Tell me no and we walk back up."
+Will's jaw moved once at the name. "Dr. Cho hasn't named anyone," he said. "The charm is probable, not proof. A half-heard four-digit number isn't a closed loop. Being close to a witness who held something back isn't stalling. It's a detective refusing to invent a funeral to clear a file."
+
+Ellison didn't look up from her folder. "It looks soft. Conference rooms. Stairwells. A parking garage." Then she looked at [player_name]. "You've covered for him. You've been useful. You've been a problem. I want to know which one you are today."
+
+[player_name] folded her hands on the table so nobody could see them shake. "I held back what I saw on the pier seven years ago," she said. "That's on me. Not on him. He's the only one who didn't treat my sister like paperwork."
+
+Rhee wrote something down. "Noted."
+
+They went around it for forty minutes. Ellison read off dates and places from her folder. Will answered each one with times, case numbers, what he'd logged and what he hadn't. [player_name] answered when they asked her, carefully, about the nights she'd stayed late and why.
+
+At ten-fifteen Rhee clicked off the recorder. "Ten-minute recess. When we come back, Ms. [player_name], I'm going to want a formal statement from you. On the record. Think about what you're willing to put in it."
+
+She stood. Ellison stood. They went out together, talking about coffee.
+
+Will stayed in his chair a moment, looking at the dead recorder. Then he got up and opened the door for [player_name].
+
+The hallway was empty. The copy room across from the elevators was dark, and smelled of toner and warm plastic. He steered her inside with a hand on her back and shut the door.
+
+"I want your testimony," he said quietly. "Call me a bastard for asking. And I want you. Right now. Tell me no, and we walk back in there."
 
 "I'm not saying no."
 
-He kissed her against the cabinet, hard, then dropped to a crouch and drew her jeans down far enough to put his mouth on her: tongue flat, then pointed, sucking her clit with the same precision he used on warrants. She clapped a hand over her own mouth. His cracked knuckles held her thighs open.
+He kissed her against the supply cabinet, hard. She was twenty-five and shaking with adrenaline, and he was a man in his thirties with his job on that table, and none of it slowed them down.
 
-"Testify," he said against her, the words vibrating through her, "and I do this after every sentence you give them. Hide, and I do it in a hotel while the city invents our scandal, blinds taped, news muted." He slid two fingers into her while he licked, slow and then not slow, and she came shaking, vision white at the edges, fist in his hair.
+Then he sank to a crouch and drew her jeans and underwear down to her knees. He put his mouth on her, his tongue flat and slow at first, then pointed, then sucking her clit with the same patience he used on interview tapes. She slapped a hand over her own mouth to keep quiet. His cracked knuckles held her thighs apart.
 
-He stood, wiped his mouth with the back of his hand like a man finishing a statement, and pressed his forehead to hers. He was still hard and didn't chase it. "Not yet. Not on Rhee's ten minutes."
+He slid two fingers into her while he licked. Slow, then not slow. She fisted her other hand in his hair and came hard and fast, shaking against the cabinet, her vision whiting out at the edges.
 
-She fixed her jeans with shaking hands. The copy room's clock jumped a minute like a small betrayal. His phone buzzed: Ellison wanting posture language.
+He stayed there a second, his forehead resting on her hip, breathing.
 
-Upstairs, the folder and the recorder waited. His old partner's file stayed sealed. Owen stayed her weather until she chose a page.
+Then he stood up and wiped his mouth with the back of his hand. He was hard against her thigh, and he didn't do anything about it.
 
-"Testify for me," he whispered, his hand at the small of her back as he steered her toward the elevator, "or hide with me through the public storm. Last chance to breathe before the recorder owns the air."
+"Not on Rhee's ten minutes," he said.
 
-The elevator doors opened. Rhee was already back in her chair.`,
+She pulled her jeans back up with clumsy fingers. The wall clock jumped a minute. His phone buzzed in his pocket: Ellison, probably, wanting him to look calmer than he was.
+
+"You okay?" he asked.
+
+"I'm fine," she said. "I'm better than fine. I'm also scared."
+
+"Me too."
+
+She straightened her shirt and checked her face in the dark glass of the copier lid. Flushed. She splashed water on it from the small sink in the corner and dried it on a paper towel.
+
+"Here's the thing," she said. "If I go in there and put it on the record, I'm tied to you in a file forever. Everything I say about you, Rhee can turn around."
+
+"I know."
+
+"And if I don't, the city's going to hear about this anyway. Somebody's going to leak it. Harborwick leaks like a rotten piling."
+
+"I know that too." He pressed his thumb to the bridge of his nose. "If it gets loud, I'll take you somewhere. A safehouse. Tape the blinds, kill the phones, ride it out until it's boring again. I've done it for witnesses. I've never done it for me."
+
+She thought about her sister, about seven years of keeping her mouth shut because she'd been scared. She was tired of being scared quietly.
+
+She also thought about the sound of the door locking behind her in a room with taped blinds, and him on the other side of it, and nobody asking her anything for days.
+
+"I don't know yet," she said.
+
+"You've got four minutes." He tried to smile. "Not much pressure."
+
+She laughed, unsteady, and he held the door for her.
+
+He kept his hand at the small of her back down the hallway and dropped it before the corner. The elevator doors stood open. Through the glass of the review room, Rhee was already back in her chair, turning the recorder over in her hands.`,
   choices: [
     { id: "scene8n", text: "Testify for Will", textHot: "Testify for Will" },
     { id: "scene8o", text: "Hide together through the public storm", textHot: "Hide together through the public storm" }

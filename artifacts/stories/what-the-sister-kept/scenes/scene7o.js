@@ -37,27 +37,73 @@ Rain thickened on the stairwell glass. Outside, a van replayed [player_name]'s s
 "If we meet at the pier," Will said, "you're choosing the boards and a vow that isn't a vow. Truth as the only ring I know how to offer a woman who just bought my badge with her mouth in front of strangers." His voice dropped. "Cho won't move faster because you went public. What changes is whether dawn finds us taped behind blinds or standing on anniversary planks proposing honesty like a dare."
 
 City Hall's garage mouth held harbor fog like a held breath. She'd gone public without inventing a funeral for Renny, and bought Will a pocket of oxygen. Now love had to choose how to survive the cost she'd called down on purpose.`,
-  textHot: `She went public to protect Will, and the flashbulbs went through [player_name] like rain.
+  textHot: `She went public to protect Will, and the flashbulbs hit [player_name] like cold rain.
 
-City Hall steps. Microphones. A foghorn. Her statement shook once in her hands, then steadied. She called Internal pressure what it was: punishing the detective who kept Cho's pending sacred. Will stepped into frame and refused to apologize for hope. Owen's name fishhooked from a tabloid mouth; she didn't put him on the steps.
+The City Hall steps were wet. A cluster of microphones had been taped to a borrowed podium. Out in the harbor a foghorn went, long and low. [player_name] held a printed statement she'd written at three in the morning, and it shook once in her hands before she made it stop.
 
-They escaped into a service stairwell that smelled like floor wax. When the door shut, Will stopped with his hands flat on the wall on either side of her. "You lit the match," he said, voice rough. "You built me a firebreak. I want to thank you in a way that isn't a word. Say no if you don't want that here."
+Will stood off to the side, out of the camera line, his scar pale under the sodium lights and his hands clasped behind his back. Captain Ellison watched from the bottom step. Two people from Internal Affairs stood in the crowd in dark blazers and didn't clap at anything.
 
-"Say it with your hands."
+"[player_name]!" a reporter called. "Is Detective Akers under review because of a relationship with you? Is your sister one of the people they found upriver?"
 
-He kissed her hard, thigh between hers, hand under her coat and blouse to palm her bare waist and then the underside of her breast until her nipple peaked against his thumb. His cock pressed her hip through his trousers, thick and insistent; she rocked on his thigh and felt how soaked she already was.
+The second question landed like a slap. She thought of Renny at sixteen on the festival boards, laughing, the silver bracelet catching the lanterns.
 
-He worked her jeans open and slid two fingers into her; she gasped; he kissed the sound quiet. "Hide together through the storm," he murmured, pumping slowly, thumb on her clit, "blinds taped, my bed, and I'll keep you until flashbulbs are just weather. Or meet me at the pier, and after the crowd thins I'll take you somewhere warm, away from the boards, and propose truth with my mouth between your thighs."
+"Nothing upriver has been confirmed as my sister," she said, clearly. "If you print otherwise, you're making up grief for clicks. Here's what is confirmed. Seven years ago Renny went missing from the pier festival. One detective refused to close her case to make the numbers look better. And now Internal Affairs is going after him for being close to her family. That looks a lot like punishing the only person still looking."
 
-She rocked on his hand, forehead to his. He freed his cock enough to drag the head through her folds without entering, hot and blunt, painting her clit until she jerked. She came on the head of his cock and his thumb, quiet, shaking, fist in his collar, while a foghorn groaned outside. He eased back without chasing his own finish, tucked himself away with shaking hands, fastened her jeans, and pressed his forehead to hers.
+The crowd murmured. Will's jaw tightened. Ellison's mouth went thin.
 
-"Ellison's drafting," he said when his breath came back. "Rhee's drafting. Volume wakes sealed drawers. Owen's privacy clock just got shorter. I won't bait your secret out of a hide or a proposal."
+Somebody shouted Owen's name. A tabloid guy in a rain jacket, pushing forward. "What about your stepfather? Is he a suspect?"
 
-He walked her down to a garage level where the press vans couldn't easily follow and stopped against a concrete pillar. She put her hand on his cock through his pants, and he caught her wrist and kissed her palm like a man filing a softer evidence bag.
+"I'm not here to talk about him," [player_name] said. "I'm here to talk about a detective who did his job."
 
-"Feel what the volume did," he muttered. "You saved my throat in public and I wanted you more for the mercy. That should scare you. It scares me."
+Will stepped into the frame then, which he hadn't planned to do. "I won't apologize for keeping a missing girl's case open," he said into the mics. "That's all. Thank you."
 
-"Hide with me," he said against her mouth without kissing it, "or the pier: truth as a proposal, no ring." His thumb stroked the underside of her breast through her blouse and stopped there on purpose. She tasted fog and his restraint, and had to speak before the storm finished writing them into someone else's chyron.`,
+A uniformed officer opened the side door for them. They went through it fast, past a security desk and a man mopping the lobby floor, and Will pushed open the door to the service stairwell. It smelled like floor wax. The heavy door swung shut behind them, and the noise from outside dropped to nothing.
+
+[player_name] leaned against the cinderblock and breathed. Her hands were still shaking. Will stood a step below her, so their eyes were level.
+
+"You lit the match," he said, rough. "You built me a firebreak with your own name. I want to thank you, and I don't mean with a word. Say no if you don't want that here."
+
+"Then don't use words."
+
+He stepped up and kissed her hard. His thigh pressed between hers. His hand went under her coat and blouse, flat on her bare waist, then up to the underside of her breast, and his thumb dragged across her nipple until it went tight. She was twenty-five and wound up from the cameras, and he was thirty-six and wound up from watching her, and it showed. His cock pressed her hip through his trousers. She rocked against his thigh and felt how wet she already was.
+
+He opened her jeans and slid his hand in and pushed two fingers inside her. She gasped. He kissed the sound quiet.
+
+"Tell me if somebody's coming," she whispered.
+
+"Nobody's coming but you."
+
+She laughed into his mouth and then stopped laughing. He moved his fingers slowly, his thumb circling her clit, patient, until she was clutching his collar. He freed himself just enough to drag the head of his cock along her, hot and slick, without pushing in, rubbing her clit with it until her hips jerked. She came that way, on his cock and his thumb, quiet and shaking, her face buried in his coat. Somewhere outside a foghorn groaned.
+
+He eased back. He didn't chase his own finish. He tucked himself away with unsteady hands, buttoned her jeans for her, and rested his forehead against hers.
+
+"Ellison's going to have a statement out in an hour," he said, when he could talk again. "Rhee too. Volume wakes up sealed drawers. My old case is going to get looked at harder now."
+
+"I know."
+
+"And your stepfather's going to be on every front page by morning. I won't use that to get anything out of you. I want you to know that."
+
+She nodded against him.
+
+They went down three flights to the parking garage, where the press vans couldn't follow. The concrete was cold and smelled like exhaust. Will stopped beside a pillar near his car and leaned his shoulders on it.
+
+She reached for him through his trousers, and he caught her wrist gently and kissed the inside of her palm instead.
+
+"I want you more for what you just did," he said. "That should scare you. It scares me."
+
+"It doesn't scare me."
+
+"Give it a day." His phone buzzed. He looked at the screen and put it away. "Rhee wants a meeting. She'll want to know if you'll repeat it on the record."
+
+"I'll repeat it anywhere."
+
+He looked at the garage exit, where daylight showed gray at the top of the ramp. "There's a safehouse on Linden Street. Blinds, deadbolt, no TV unless we want one. I could take you there tonight and we wait until this goes boring." He paused. "I keep thinking about the pier too. The anniversary's this week. I'd rather tell you the truth out on those boards than hide from the city in a borrowed room."
+
+Part of her wanted the deadbolt and the dark and his body next to hers while the city screamed at an empty door. Part of her wanted to walk out on the pier in front of everyone and hear him say the truth out loud.
+
+His thumb stroked the underside of her breast through her blouse once and stopped there on purpose.
+
+"Where are we going?" he asked.`,
   choices: [
     { id: "scene8o", text: "Hide with him through the storm", textHot: "Hide with him through the storm" },
     { id: "scene8p", text: "Meet at the pier — propose truth, not marriage", textHot: "Meet at the pier — propose truth, not marriage" }

@@ -45,43 +45,87 @@ A vendor truck idled beyond the lot fence, diesel coughing like a nervous witnes
 Will flipped a page, though he wrote nothing. "If we hold, you speak as family: hope still legal, Cho still pending, Owen named, chain starved. If we endgame, you go quiet on camera and loud in the dark with me. Red door, cold storage, the clerk's initials carried like a dare. I won't pretend I'm only proud of you. I'm also the man who wants you behind my shoulder when the warehouse hums, and the detective who knows that wanting it is how sealed files get born."
 
 Salt air leaked through the stairwell door. The leak had stolen the pier night. The rest of what she kept could still be spent as strategy. Will waited. The next hour would either protect one name in the storm or put steel doors between rumor and evidence.`,
-  textHot: `The copy left Harborwick Precinct the way fog left the pier, without asking permission.
+  textHot: `The copy left Harborwick Precinct the way fog leaves the pier, without asking anybody.
 
-[player_name] learned first from Will's face. He stood in the stairwell between Records and the lot, notebook shut hard, eyes flat with fury. Rain freckled the glass.
+[player_name] found out from Will's face. He was standing in the back stairwell between Records and the parking lot, his notebook shut hard in one hand, his eyes flat with anger. Rain ran down the narrow window behind him.
 
-"Someone walked your raw admission," he said, soft. "Owen at the pier. The companion. The omission. Tip line lit. A tip-sheet drafting. Ellison purple. Internal inventing hobbies for me."
+"Somebody walked your statement," he said quietly. "The whole thing. Owen at the pier. The man in the jacket. What you held back. The tip line's lit up. The Ledger's drafting something for the noon edition. Ellison's purple. Internal's already asking whether I did it."
 
-"How?" she asked, voice rough.
+"Did you?"
 
-"Harborwick leaks." His knuckles whitened on the rail. "I can't bottle the copy. I can choose the next weather with you." He stepped down one tread so they were eye level, his boot between her feet without touching. The not-touching was louder than a hand. She was furious, and frightened, and still she wanted him, and she hated that the adrenaline had gone straight to want.
+"No." He didn't get angry at the question. "Somebody in Records owes somebody at the paper. It's always Records."
 
-Ellison appeared at the landing like judgment in a blazer. "The recording is walking. You won't hide in stairwells and call it strategy. Two moves before the tip-sheet finishes your sentence."
+"So what do we do?"
 
-Will didn't look up. "Say them."
+"I can't put it back in the bottle." His knuckles went white on the rail. "I can decide what we do next, with you. That's it."
 
-"Hold Renny as the only name," Ellison said. "Starve the chain gossip. Family reckoning only, while Cho's language keeps hope from becoming a funeral headline. Or endgame the warehouse: catch the clerk Renny pointed at before the red door becomes mythology. Neither confirms the bones."
+He came down one step so they were eye level. His boot slid between her feet without touching her. She was furious and scared, and under both of those she still wanted him, and she hated how fast the adrenaline turned into that.
 
-[player_name] thought of Renny's hoodie, bracelet gap, warehouse blood-rust, silver maybes—hope with a throat, dread with teeth—while Will's pen tapped.
+The door at the top of the stairs banged open. Captain Ellison came down two steps and stopped on the landing.
 
-"If we hold the name," Will said, steel for Ellison, softer for [player_name], "we manage the press. If we endgame the warehouse, we use the noise as cover and go for the clerk before he shreds what's left, and you stay at my shoulder."
+"The recording is out," she said. "You two aren't going to hide in a stairwell and call it a plan." She looked at [player_name]. "Here's what I want. Keep it to Renny. Your sister's name, Owen's pier night, nothing else. No talk about clerks or chains or warehouses. Starve the gossip. Cho still hasn't named anyone, and I'm not letting the Ledger hold a funeral before she does."
 
-"Internal will ask if you leaked it," Ellison added, eyes on Will. "Don't gift them a hallway rhyme by going cowboy."
+Will didn't look up. "And the clerk?"
 
-"We're choosing an audience for a file that already has a pulse," he said. Ellison went back up the stairs to make calls, and her footsteps faded.
+"The clerk stays a rumor until I say otherwise."
 
-Then, lower, for [player_name] alone: "Choose fast. Watching you survive your own mouth in public undid me. Hold the name, and I walk you through the press like a shield, and later, if you want it, I take you somewhere with a lock. Endgame the warehouse, and I put you behind me at the red door, and after, we let the adrenaline go where it wants."
+"The clerk reads newspapers," Will said. "By tonight he knows Owen's been named. By tomorrow, whatever's behind that red door gets shredded or burned. If we go before dawn, we use the noise as cover. We get him while he's still packing."
 
-"If I hold the one name, I ride the leak as family," she said. "If I endgame the warehouse, I spend it as cover and catch the clerk."
+Ellison's mouth went thin. "Internal is going to ask if you leaked this to give yourself an excuse to go cowboy. Don't give them a rhyme with the Solis hallway."
 
-"Both move," Will said. "Neither bottles the red light. Choose the weather you can live inside."
+"I'm not going cowboy. I'm going early, with backup, on a warrant you sign."
 
-He pinned her lightly to the stairwell rail, mouth at her temple, the leak's static still buzzing in both their phones. "Tell me to stop."
+"I haven't signed anything."
+
+"Not yet."
+
+They looked at each other a long moment. Then Ellison turned to [player_name]. "It's your family. It's your statement. I'll hear from you by noon." She went back up the stairs. Her heels faded down the hall. The door swung shut behind her.
+
+[player_name] sat down on the step. Her legs had gone weak without asking.
+
+She thought about Renny's hoodie folded in a box at her mother's house. The bracelet with one charm missing. The red door on the pencil map. She thought about every reporter in the state calling her sister a runaway for seven years.
+
+"If I keep it to her name," she said, "I'm the family. I stand on the steps and say what Owen did and nothing else, and the city has to hear it."
+
+"And I walk you through the reporters," Will said. "I'm good at that."
+
+"If we go for the clerk," she said, "I'm the one who started all this noise, and I get to use it."
+
+"And you stay behind me at the door. Every second. That's my only rule."
+
+She put her face in her hands for a moment and breathed.
+
+Below them a door banged. Phones were ringing in the bullpen, one after another. Somebody laughed in the corridor, too loud, and somebody else told them to shut up.
+
+Will sat down on the step beside her. He didn't say anything for a while. Then he put his hand on her knee, warm through her jeans.
+
+"Watching you say all that out loud last night," he said, low, "undid me a little. I'm not proud of the timing."
+
+She lifted her head. He was watching her mouth.
+
+"Tell me to stop," he said.
 
 "Don't."
 
-His palm flattened on her stomach under her coat, heat sliding lower, stopping short on purpose. She was slick from adrenaline and his nearness. He kissed her once, hard, the fury going out of him into her mouth, and she gripped his collar and kissed him back. Then he eased away an inch, breathing wrong.
+He stood and pulled her up with him and pinned her lightly against the stairwell rail, his mouth at her temple. His palm slid flat under her coat onto her stomach and stayed there, warm, then moved lower and stopped at her waistband on purpose. She was twenty-five years old and more turned on in a police stairwell than she'd ever been anywhere, and he was thirty-six and knew it.
 
-Below them a door banged. The bullpen's phones were ringing. Noon was coming, whether either of them was steady or not.`,
+She was wet already. She knew he could tell from the way she pushed against his hand.
+
+He kissed her hard, once. All the anger went out of him and into her mouth, and she gripped his collar and kissed him back just as hard.
+
+Then he eased away an inch, breathing wrong.
+
+"Later," he said. "Somewhere with a lock. Whatever you decide."
+
+"Promise me."
+
+"I'm promising." He fixed her collar with careful fingers. "Noon's coming. I'd rather you didn't walk into Ellison's office looking like this."
+
+She laughed, unsteady, and wiped her mouth with the back of her hand.
+
+Part of her wanted the steps and the microphones and one name said loudly enough that nobody could talk over it. Part of her wanted the dark before dawn and the red door and the man who'd needed her sister quiet, in handcuffs, before he could run.
+
+Will waited on the step below her, his hand still resting on the rail beside hers.`,
   choices: [
     { id: "scene8f", text: "Hold Renny as the only name", textHot: "Hold Renny as the only name" },
     { id: "scene8g", text: "Endgame the warehouse — catch the clerk", textHot: "Endgame the warehouse — catch the clerk" }

@@ -45,39 +45,79 @@ The red light blinked its patient accusation. Soft nets were gone. The kept secr
 The clock's hum deepened. Coffee cooled into bitterness. Outside, pier fog thinned and thickened as if Harborwick could not decide what to reveal. Inside, the recorder held enough syllables to ruin a house and maybe save a name that still refused to sit on an evidence tag.
 
 Will waited with the patience of a man who had sat out worse rooms. He offered nothing to soften it. [player_name] felt the decision arrive like a held breath let go: ride the leak toward the press, or breach the warehouse with Will.`,
-  textHot: `The red light on the interview recorder was the size of a blood bead and twice as permanent.
+  textHot: `The red light on the interview recorder was the size of a drop of blood, and it didn't blink.
 
-Room B smelled like burnt coffee and wet wool. Fluorescent hum nested under her ribs. Will sat across from her, notebook open, his working steel somehow making her pulse jump anyway. Stupid. Traitorous.
+Interview Room B smelled like burnt coffee and wet wool. The fluorescent tubes hummed over a scarred table. Rain ticked on the high window. Will sat across from her with his cracked notebook open and his pen between his fingers.
 
-"You asked for this on record," he said, soft. "Raw. Once the red light owns a syllable, it owns the house."
+An hour ago Dr. Cho had called with the timing. Owen's night didn't hold together. The receipt he'd waved around for seven years put him across town at 10:40, but the debris on the pier road said somebody had been there at eleven, and nobody else fit. [player_name] had listened to Cho on speaker in Will's car, and then she'd said, "I want to give a statement. Tonight. On the record."
 
-She looked at the microphone. "I saw Owen Vale near the festival pier the night Renny vanished," she said. "Not across town. A jacketed shoulder with him, office muscle, a silhouette that made Renny go quiet. I accepted his friends-and-debt lullaby because I was eighteen and scared and loyal to the wrong quiet. I never put him at the scene. That omission is mine."
+"You asked for this," Will said now, quietly. "Not your lawyer's version. Not Ellison's. Raw. Once the red light has it, it can walk out of this room without either of us."
 
-Will's pen scratched. "Name the companion if you can."
+"I know."
 
-"I won't invent a face for Ellison's clearance. Renny tracked warehouses east of the fish auction: red door, cold-storage, a clerk's initials like a dare. I'm naming the pier. I'm not naming Renny among the dead. Cho still says unidentified. I won't let this tape become a funeral."
+She looked at the microphone grille.
 
-Will wrote charm = probability like a prayer. "Good. Keep hope on the tape."
+"I saw Owen Vale near the festival pier the night Renny went missing," she said. "Not across town. Not at the bar on his receipt. He was with a man I didn't know. Dark jacket. Built like he worked for somebody. Renny saw him too, and she went quiet, and she pointed. Owen told me later it was about friends and money, and I believed him, because I was eighteen and scared and I wanted to. I never told anyone he was there. That's mine to own."
 
-"Ellison will call this the flip," he said aloud for the recorder. Then he reached over and pressed stop. The red light died. "Off the tape now. I call it overdue."
+Will's pen moved. "Can you name the other man?"
 
-The room changed with the light. She felt it in her chest first, then lower. He'd been watching her mouth the whole time she spoke, and now he didn't bother hiding it.
+"No. And I won't make up a face so Captain Ellison can close a file." Her voice held. "Renny kept a map. Warehouses east of the fish auction. A red door. Cold storage. A clerk's initials. I'm putting Owen on the pier tonight. I'm not putting my sister in the ground. Dr. Cho hasn't named anybody, and I won't let this tape do it for her."
 
-"You were brave," he said. "It makes me want to put you on this table."
+"Understood," Will said, for the tape.
 
-Heat flooded her face and pooled lower. She looked, and saw the hard line of him under the table, an honesty his voice was still trying to keep professional. His boot found her shoe under the scarred wood and pressed, a claim and a dare. She bit her lip on a sound the red light would have loved.
+He asked her five more questions. What time the fireworks started. Where she'd been standing. What Renny was wearing. Whether Owen's car was in the lot. Whether she'd seen him leave. She answered every one. Some of the answers were "I don't know," and he wrote those down too.
 
-Nina Solis lived in the flinch he aborted toward his ribs. The wound showing made her nipples scrape against cotton. She wanted to lick the pulse in his throat.
+At 9:52 he said the time out loud and pressed stop.
 
-"Not here," she said, and it came out a plea.
+The red light went dark.
 
-"Not here," he agreed, roughly. "Mara has ears in the walls."
+He labeled the cassette, sealed it in an evidence sleeve, and initialed the flap. She signed under his initials. He slid it into a manila folder marked for Ellison in the morning and set the folder on the chair beside him, out of reach.
 
-Rain thickened. The foghorn rolled into her ribs. When she could think again, the tape was still sitting on the table, full of syllables that could walk. "What happens when this walks?"
+Then he sat back and rubbed his eyes with the heels of his hands.
 
-"Two weathers," Will said. "Ride the leak toward the press, Harborwick's favorite sport. Your syllables become public weather. I'll be the one with my hand over your mouth in a stairwell so you don't scream my name where Mara can hear. Or we take this tape and breach the warehouse before dawn. Red door, cold-storage. Evidence before headline. You and me in the dark, waiting for a noise that isn't a ghost." His stare pinned her. "Neither one bottles the red light. And I'm not staying professional about your bravery much longer."
+"Ellison's going to call that the flip," he said. "I'm going to call it overdue." He dropped his hands. "You okay?"
 
-[player_name]'s laugh came out broken. The not-touching lived on her skin like heat. Will waited, boot still against hers, while she decided: ride the leak toward the press, or breach the warehouse with him.`,
+"No," she said. "Yes. I don't know."
+
+"That's the right answer."
+
+She drank the cold coffee in front of her because it was there. He watched her do it.
+
+The room felt different with the recorder off. Quieter, and closer. She noticed it in her chest first, then lower. He'd been watching her mouth the whole time she talked, and now he didn't bother hiding it.
+
+"You were brave in here," he said. "It makes me want things I shouldn't want in this room."
+
+Heat rushed up her neck. She was twenty-five and she knew exactly what he was saying, and he was thirty-six and he'd said it on purpose. She glanced down and saw how hard he was under the edge of the table, and his voice was still trying to sound professional. Under the table his boot found her shoe and pressed against it. She bit her lip.
+
+"Not here," she said. It came out softer than she intended.
+
+"Not here," he agreed, rough. "Ellison has ears in these walls."
+
+They sat like that for a minute, her shoe against his boot, not touching anywhere else. It was worse than touching. She could feel her pulse everywhere.
+
+His hand drifted toward his ribs, the old flinch, and stopped. She'd seen him do that before when somebody said a certain name. She wanted to ask. She didn't.
+
+Rain got heavier on the window. Far off, a foghorn went.
+
+When she could think again, she looked at the folder on the chair. "What happens when that walks?"
+
+He let out a breath. "It leaks. Everything in this building leaks. Somebody in records owes somebody at the Ledger, and by the weekend your statement's a headline. We could ride that. Let the city hear it before Ellison sands it down." He tapped the table. "If that happens, I'm going to be the one with my hand over your mouth in a stairwell so you don't say my name where Ellison can hear."
+
+She laughed, surprised.
+
+"There's the quiet way too." He shrugged. "There's a red door on that map. We go before dawn, before anything leaks, and see what's behind it. Evidence first, headlines later. You and me in the dark."
+
+"You want to go in."
+
+"I want to go in with you. And I want everybody in this city to know what Owen did." He held her eyes. "I can't make those come out even."
+
+She thought about the Ledger with her face on the front page. She thought about the red door, the cold behind it, Will's shoulder in the dark beside her.
+
+His boot was still against hers.
+
+"I'm not going to be professional about you much longer," he said.
+
+"I know," she said, and stayed where she was.`,
   choices: [
     { id: "scene7f", text: "Ride the leak toward the press", textHot: "Ride the leak toward the press" },
     { id: "scene7g", text: "Breach the warehouse with Will", textHot: "Breach the warehouse with Will" }
