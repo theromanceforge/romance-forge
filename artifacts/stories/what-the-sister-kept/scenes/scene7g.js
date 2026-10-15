@@ -39,47 +39,81 @@ Footsteps, distant, then nearer. Not yet a face. Will angled the light off, then
 Ellison would call this authorized if the paperwork held and cowboy if a family witness caught a ricochet. Owen's lawyers would call it contamination theater. Cho would call the blood-rust a chain-of-custody question with a sister too close to the smear. The silver display tray winked under the dust. [player_name] didn't touch it. Will bagged it.
 
 The warehouse hummed its low animal note. Chain-link rattled outside. A distant hinge complained. [player_name] drew a breath that tasted like unfinished trust: catch the living clerk Renny had dared, or squeeze Owen with this room as the lever.`,
-  textHot: `The red door gave on the third shove. [player_name] felt the give in her cunt as much as in her shoulders: the breach as a bodily fact, Will's weight turning into wet heat she had no business bringing into a crime scene.
+  textHot: `The red door gave on the third shove.
 
-Pre-dawn fog soft-fisted the warehouse. Salt. Rust. Chain-link. She stayed at his shoulder, flashlight low, thighs already tight from the way he moved.
+Will went through first, low, flashlight angled at the floor. [player_name] came in at his shoulder the way he'd made her rehearse it in the car: one step behind, one step to the left, her own light off until he said otherwise. The door swung back against a stack of pallets with a hollow knock.
 
-In the narrow bay his coat brushed her breast. Her nipples peaked, and her clit throbbed once like a traitor with a badge kink.
+Inside, cold storage breathed a low machine note. Condensation beaded on corrugated steel. The air smelled like diesel and old fish and, underneath, bleach.
 
-"Clear left," Will murmured, the old flinch under the words. Cold storage breathed machine-low. Condensation. A bleach ghost. Diesel. Entry made [player_name] wet with adrenaline and proximity.
+"Clear left," Will murmured. There was something under the words, an old flinch she'd learned to hear.
 
-When he moved her behind him at a metal-on-metal sound, his hand on her coat was brief and professional. It shot straight to her pussy anyway: claim, shield, an unfinished fuck translated into fabric.
+They moved down the narrow bay together. His coat brushed her arm every few steps. Her pulse was going hard, fear and adrenaline and the shape of him a foot ahead of her in the dark, and she hated that the last one was in the mix at all.
 
-"Someone left in a hurry," he said. His eyes flicked to her mouth in the dark. "Or someone is still here. Stay behind me. If you get scared, hand in my coat. If you get wet from the dark, tell me later, when Ellison can't smell it on a report."
+A metal sound came from somewhere deeper in the building, metal on metal, once. Will's hand came back and found her coat, quick and professional, and moved her behind him. Then it was gone.
 
-She almost laughed at later. They moved. Generator carcass. Zip ties. Silver display tray missing teeth. Ledger page with Owen's dates in someone else's hand. Hope argued. Dread answered. [player_name]'s throat tightened.
+"Someone left in a hurry," he said quietly. "Maybe they're still here. Stay behind me. If you get scared, grab my coat."
 
-Will stopped at a frost-latched door. Breath ghosted. His body heat licked her front when she nearly walked into his back.
+They waited. Nothing else came. He moved again.
 
-"Two ways," he said quietly. "Catch the clerk in the warehouse: the live link, the warm shredder. Or press Owen with what this room proves until he partly confesses, while a perimeter team owns the footsteps." His voice roughened. "Either way, I'm hard from watching you survive this dark like it's a kind of sex."
+Evidence surfaced in pieces as his light swept the bay. A generator carcass with its cowling off. A coil of zip ties on a crate. A shredder by the far wall, its motor still faintly warm when Will laid the back of his gloved hand against it. And on the floor beside the shredder, half under a pallet, a ledger page with dates down the left margin in a handwriting [player_name] didn't know. Owen's dates. The nights he'd sworn he was home.
 
-Rain needled the roof. Ellison's radio asked for status. Will answered in shorthand: inside, warm shredder, no hard ID. He didn't say that [player_name]'s breath on his neck was a problem. His boot found her shoe in the dark, a dare, and she bit her tongue on a sound the warehouse would have loved.
+"Don't touch it," Will said.
 
-"If we catch the clerk," she whispered, "we spend the breach on the living link." Her breast brushed his back, and both of them went still. "If we press Owen, we spend this room as a blade across glass."
+"I wasn't going to."
 
-"I push early and people bleed," Will said. "I won't rhyme that hallway with this bay. But if we live through the next five minutes, I'm putting my mouth on yours. Unless you say no."
+He photographed it where it lay, twice, and keyed his radio. "Inside. Warm shredder. Paper. No ID on anyone yet." Ellison's voice crackled back, tinny and far away, asking for his position. He gave it in shorthand.
+
+They moved on toward the back of the building.
+
+At a frost-latched door at the end of the bay, Will stopped. His breath ghosted in the beam of the flashlight. [player_name] almost walked into his back, and caught herself with a hand flat between his shoulder blades.
+
+Neither of them moved.
+
+She was twenty-five and terrified, and her hand was on the warm back of the thirty-six-year-old man who'd put himself between her and every bad door for a month. She felt him breathe under her palm. Slow, deliberate, the breath of someone keeping very still on purpose.
+
+"You're shaking," he murmured without turning around. Not unkind.
+
+"Some of it's the dark."
+
+"And the rest?"
+
+"You," she admitted.
+
+His laugh was silent. She felt it through his coat rather than heard it. He reached back without looking and found her hand, and held it against his side, his thumb moving once over her knuckles.
+
+"I push early and people get hurt," he said, low. "I won't do that here. But if we walk out of this building in five minutes, I'm putting my mouth on yours. Unless you say no."
 
 "I won't say no."
 
-Footsteps, nearer. Will's flashlight stayed low, his bulk a shield. The cold found the gap at her collar and somehow made the heat lower down worse.
+His boot found her shoe in the dark and pressed it, a small, private dare, and she bit her lip on a sound the warehouse didn't need to hear. The cold found the gap at her collar. The heat low in her belly got worse anyway.
 
-She watched his cracked knuckles on the flashlight and imagined them elsewhere: on her hip, in her hair, holding her quiet against corrugated steel while the footsteps owned the dark. She hated how wet fear made her. She shifted closer anyway, until her belly touched his coat and both of them breathed like people who'd forgotten Ellison's radio existed.
+She shifted closer until her front touched his coat. He went very still. His free hand came back inside her open jacket and settled on her lower back, fingers spread warm through her shirt, and then held there, steady, like a safety going on.
 
-"You're shaking," he murmured without turning. Not unkind. Unkind would have been easier. "Tell me if it's the clerk or me."
+"Later," he breathed. "Somewhere Ellison can't hear us breathing on the radio."
 
-"Both," she admitted. "Mostly you."
+"Later," she said.
 
-His laugh was silent and filthy. "Then choose before I choose for us with my mouth. Catch the clerk, and I'll run you out of here afterward like a man who knows adrenaline needs a landing. Press Owen, and I'll put you in the observation booth and stand behind your chair close enough that you feel what watching does to me." His voice dropped. "I'm not pretending my cock is professional when you shake like that against my back."
+He took his hand back. The air between them went cold and correct.
 
-She catalogued her own pulse: throat, wrists, clit. Professional, then personal, then fused. Bravery tonight was fear that had chosen heat as well as justice.
+Footsteps sounded from the other side of the frost-latched door. Soft, then still. Someone on the other side was listening too.
 
-His free hand found the small of her back inside her jacket, fingers spanning warm skin, then stilled like a safety going on. She was wet from the breach and the shape of him in the dark.
+Will lifted his flashlight off the floor a few inches and kept it low. He leaned his head back toward her so she could hear him without his voice carrying.
 
-"Clerk in the act," he breathed against her ear, "or Owen pressed until he cracks." A distant hinge complained. She spoke the choice into the fog between his coat and her mouth before the hinge took the option away.`,
+"Here's where we are," he said. "The shredder's still warm. Somebody was in here within the hour, and maybe they're on the other side of that door right now. If it's the clerk, the man behind the receipts, we've got him in the act, live, with paper still in the machine. That's the strongest link to the chain we'll ever get."
+
+"And if we don't open it?"
+
+"Then we back out. I call the perimeter team in to own the footsteps, whoever they belong to. You and I take that ledger page downtown and put it in front of Owen across the glass. His dates, someone else's handwriting. Make him explain it. He's close to cracking. I've seen it in his hands." He paused. "A partial confession from Owen, with this page, could hold up better than whatever's behind this door."
+
+"Ellison would want the door."
+
+"Ellison always wants the door." He didn't smile. "I've learned the hard way the door isn't always the brave call."
+
+Metal creaked somewhere on the far side. Then nothing.
+
+[player_name] looked at the frost on the latch, then down the dark bay toward the warm shredder and the page on the floor, and back at the scar on Will's brow in the low light.
+
+"Your call," Will said. "I'm right here whichever way you go."`,
   choices: [
     { id: "scene8g", text: "Catch the clerk in the warehouse", textHot: "Catch the clerk in the warehouse" },
     { id: "scene8h", text: "Press Owen until he confesses partially", textHot: "Press Owen until he confesses partially" }
