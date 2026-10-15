@@ -33,32 +33,80 @@ Clara texted once from Willow Lane: "Drawer locked. Watching for rot. Love you b
 "Watching for rot is part of the vow," he said. "So is this." He laced their fingers on the laminate, where customers could have seen and somehow did not. The sealed archive lived at Willow. Their mornings lived here. The split would always ache a little. They opened anyway.
 
 [player_name] slept eventually, with John's arm over her waist and one hand curled as if it could still feel cold glass. It was not victory. It was a sealed drawer, a shared bed, a blue door opening on curated mornings. Some endings keep you by asking you to carry a little quiet again. On purpose, together, eyes open, the cost counted every time the rain began.`,
-  textHot: `The glass weight went back onto the papers at 2:17 a.m. Wet boxwood. Woodsmoke. Rain on slate. Earlier, Clara had marked a charcoal X on the manila folder and gone up to bed.
+  textHot: `The glass weight went back onto the papers at 2:17 a.m. It made a small sound, smaller than a verdict.
 
-Henry had given a relieved nod. Market Street would keep the prettier exit story. One drawer locked. Love with careful silence.
+An hour earlier the parlor had been nothing but John: his hands, the sofa arm, the clock ticking against her spine. Now [player_name] stood by the mantel with her sweater straightened and her legs still unsteady, and watched the truth go back under glass.
 
-[player_name] stood in the empty parlor with John close behind her. In the hallway before the decision, he had pressed her to the wall and kissed her until she shook. They had stopped to come and make this ugly choice. She could still feel him, half-hard, against the small of her back.
+"Sealed," John said quietly. Not proud. Tired. "For now. Not Henry's forever. Ours, and we check on it."
 
-"Sealed archive," John rasped against her ear, his hands spread on her waist under her sweater. "Not Henry's forever. Ours, for now. And you get my mouth every night, so the quiet doesn't get to own your body too."
+They had gone to the kitchen first and told his sister. She'd sat at the table for a long time, a grown woman in a paint-stained shirt, and cried, and then agreed. She took a stick of charcoal from her pocket and drew an X on the manila folder, hard enough to smudge. "If it ever starts to rot," she said, "I'm opening it myself." Then she went up to bed.
 
-The cost landed low in her body as much as in her chest. Want, interrupted by consequence, then redirected. "Say what we're buying," she whispered.
+Henry had only nodded, like a man who'd been granted a stay he didn't deserve. Market Street would keep the prettier story about why [player_name] left fifteen years ago. One drawer upstairs would stay locked.
 
-"Time. A diner that isn't a spectacle. You in my bed without the porches narrating." His palm slid down and pressed against her through her jeans. "And wanting each other like the seal is a door we chose. Not a muzzle."
+John put the folder in the drawer and turned the key. He held the key in his palm a second, then handed it to [player_name].
 
-They left Willow Lane before dawn. They had barely shut the flat door above the diner before John had her against it, his mouth ruthless, grief and lust braided. "I hate the drawer," he confessed, opening her jeans. "I love that you're still wet for me inside the costly peace."
+"You keep it," he said. "So I can't pretend I'm the only one who decides."
 
-He dropped to his knees, pulled her jeans down, and used his tongue until she came shaking, her fist in his hair, trying not to wake Market Street. Then he stood, freed himself, and pushed into her against the door in one thick slide, cursing into her neck.
+She put it on her key ring next to her car key. It was heavier than it looked.
 
-"Resealed doesn't mean celibate," he said, thrusting deep. "Doesn't mean I stop needing this. Wake up next to me with the archive locked and your eyes open about the price."
+They didn't talk on the drive back into town. Rain ran down the windshield. The wipers kept time. At the light on Market Street he reached over and laid his hand on her knee, and she covered it with hers.
 
-[player_name] locked her legs around him and took every stroke like a counter-argument to silence. "I'm not insurance," she gasped. "I'm not Henry's quiet in prettier packaging. Make the seal something we control."
+"Say what we're buying," she said.
 
-He came hard at that, with a broken sound, his forehead to hers. They slid to the floor together, still joined, and laughed once without humor and once with it.
+"Time," he said. "A diner that isn't a crime scene by noon. You in my bed without the porches narrating." He glanced at her. "And the two of us knowing what we did, with our eyes open."
 
-Morning came carefully. Coffee steam, curated smiles for Mae, John's fingers brushing hers under the counter like a secret to match the locked drawer. At close he bent her over the prep table in the empty kitchen and took her from behind, slow and deep, his hand on her clit. She came biting a towel. He followed, muttering her name like a prayer and a protest.
+"That's a lot to buy with a drawer."
 
-After, he kissed the knobs of her spine. "If the seal cages you, we break it," he said. "Until then, I keep you loud where it counts."
+"It is."
 
-That night he woke her with his mouth already between her thighs. Slow, apologetic heat for a peace that cost too much. "Hate the drawer," he murmured. "Love that you still open for me." She came quietly into a pillow, then pulled him up and took him deep while rain needled the window. After, he stayed inside her and whispered the wake-up promise again until sleep finally agreed.`,
+He parked behind the diner. The blue door stuck the way it always did, and he shouldered it open, and they climbed the narrow stairs to the flat above.
+
+He barely got the door shut before he had her against it.
+
+"I hate the drawer," he said into her mouth. His hands were already at her jeans. "I love that you're still here."
+
+She was thirty-five, a grown woman who had come home on her own terms, and John was thirty-five too and had waited half his life for this. She pulled his shirt over his head. He opened her jeans and dropped to his knees and pulled them down, and put his mouth on her. She came fast and shaking with her fist in his hair, trying not to make enough noise to wake Market Street.
+
+He stood, freed himself, and pushed into her against the door in one long slide. She wrapped her legs around his waist.
+
+"Resealed doesn't mean quiet in here," he said, moving deep. "Wake up next to me. Every morning. With your eyes open about the price."
+
+"I'm not insurance," she said. "I'm not anybody's careful silence. If we keep this, it's because we decided to."
+
+He came hard at that, with a broken sound, his forehead on hers. They slid down the door to the floor together and sat there tangled, still joined, and laughed once without any humor and then once with it.
+
+They slept a few hours in his bed with the window cracked. Freight trains moved in the yard.
+
+Morning came carefully. They opened the diner at six. Coffee steamed. Mae came in, tied her apron, looked at the two of them, and asked nothing sharp. The cracked stool still leaned left. The town stayed comfortably wrong. Under the counter, out of sight, John's fingers brushed [player_name]'s, a small secret to match the big one.
+
+At nine her phone buzzed. A text from his sister: Drawer locked. Watching for rot. Love you both anyway. [player_name] showed John. He read it twice and set the phone face down on the counter like even glass might eavesdrop.
+
+"Watching for rot is part of the deal," he said. He laced his fingers through hers on the laminate, where any customer could have seen, and somehow nobody did.
+
+The day went by the way diner days do. Eggs. Refills. A trucker who wanted pie at ten in the morning and got it. At three the lunch rush died, and at four John flipped the sign.
+
+The kitchen was empty and still warm from the grill. He came up behind her at the prep table while she was wiping it down, and put his hands on her hips.
+
+"Mae's gone," he said.
+
+"I know."
+
+He bent her gently over the steel and took her from behind, slow and deep, one hand on her clit. She came biting a dish towel so the sound wouldn't carry to the street. He followed a minute later, saying her name low like a prayer and a protest.
+
+After, he kissed down the knobs of her spine.
+
+"If the seal ever starts to feel like a cage," he said, "we break it. Together."
+
+"Promise."
+
+"I promise."
+
+That night he woke her at two with his mouth already between her thighs, slow and apologetic, as if he were sorry for the cost. She came quietly into the pillow, then pulled him up and wrapped her legs around him and took him deep while the rain needled the window. He stayed inside her afterward and whispered it again. Wake up next to me.
+
+She lay awake a while after he fell asleep. She thought about the key on her ring. She thought about Henry in his parlor, and the charcoal X, and how many years a family could live beside a locked drawer before it changed the taste of everything.
+
+Then she thought about six a.m. The blue door. Coffee. John's hand under the counter.
+
+It wasn't a victory. It was a sealed drawer and a shared bed and a diner that opened on time. Some endings keep you by asking you to carry a little quiet again, on purpose, together, and to count the cost every time it rains.`,
   choices: []
 };

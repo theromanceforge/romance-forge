@@ -31,26 +31,76 @@ At the station the departure board flickered. Will took her hand, squeezed once,
 She boarded and found a window seat. The train pulled out. Harborwick's fog thinned until the pier was only a rumor of water and rust. Will stayed on the platform until distance made him a dark shape whose scar she could no longer see. The city that had kept her sister's absence for seven years let her leave free: Renny's name spoken, Will's respect intact, no new lie required to make the leaving look like love.
 
 She didn't cry theatrically. She watched the industrial edges give way to flatter light, and felt Renny's name travel with her like a ticket stub she'd never throw away. When a stranger asked if she was all right, she said yes, and meant: all right enough to leave without lying.`,
-  textHot: `Leaving shouldn't have made [player_name] wet, and it did. It was a last Harborwick night she refused to pretend was casual.
+  textHot: `"I'm leaving," [player_name] said.
 
-William Akers's apartment smelled like rain and endings. She had already said the pier speech; the bag waited by the door. Will shut the door and looked at her with mid-thirties hunger scraped raw by respect. "Tell me to stop and I stop," he said. "Tell me you want a goodbye that isn't only words."
+She said it in the boathouse, with the work light buzzing over the bench and the patrol boat knocking against its fenders, and Will's hand still resting on her hip. He didn't take the hand away. He closed his eyes for a second and opened them.
 
-"I want you," she answered, her voice rough. "Not as a reason to stay. As a reason I can leave without pretending we were only paperwork."
+"Okay," he said. "Then I respect it."
 
-He crossed the room and kissed her like a man filing a last honest report with his mouth. Their clothes came off in a hurry that still left room for consent in every zipper. Her back hit the mattress. Will's mouth dragged down her sternum, over her belly, and settled between her thighs with a groan she felt before his tongue found her clit. He licked her open, slow and filthy and reverent, sucking until her hips jerked and her fingers fisted in his hair. "Will. Fuck."
+"You said you'd hate it."
 
-"You taste like you're actually leaving," he muttered against her, almost laughing, almost breaking. "I hate that. I love you. Come on my tongue before you board."
+"I do. Both things." He fixed her jeans for her, gently, and stepped back. "Not here, then. Not like this. If it's a goodbye, I want it to be a real one."
 
-She came shaking, her thighs clamped around his head, with a sob that was pleasure and departure sharing the same air. He rose, wiped his mouth with the back of his hand, and pushed into her in one thick slide that knocked the breath out of both of them. They moved like a countdown: deep strokes, foreheads touching, her heels in his back, his thumb on her clit until she came again around him with a broken yes. Will followed with a curse bitten into her shoulder, spilling deep, and held her through the aftershocks as if holding could become a city she didn't have to live in.
+It took three weeks to make it real.
 
-They lay sticky and quiet. Then she climbed down and took him in her mouth while he was still sensitive, tasting them both, not to restart a future but to memorize. Will groaned her name like evidence. When he hardened again she straddled him and rode slow—eyes open, goodbye written in the roll of her hips—until he gripped her waist and came with a shattered sound, and she followed grinding her clit on him, unfinished freedom blooming behind her eyes.
+Dr. Cho called on a Tuesday with the confirmation. The charm matched. The dental records matched. Renny Vale was named among the dead, and the stone at Harborview Cemetery finally got the right dates. Marcus Hale was arrested at a motel off the interstate and charged. Owen's lawyers did what lawyers do. The case was as closed as daylight could make it.
 
-Afterward he cleaned her with a warm cloth, as if tenderness were a closing procedure. At the door he kissed her once more, softly, not claiming. "Go free," he said, his heart loud in his throat. "I'll respect it in the morning, when it hurts worse."
+[player_name] gave Captain Ellison a forwarding address. She signed the memorial papers in Cho's office and shook Cho's hand for a long time. She sublet her apartment to a nursing student. She packed light. A duffel, a backpack, the box of things she couldn't leave behind. She bought a train ticket to Chicago, where she knew exactly one person and liked the idea of that.
 
-She left with her body still remembering him and her ticket honest. Harborwick fog took the street.
+The night before the train, she went to Will's.
 
-In the rideshare to the station her thighs still hummed; she pressed them together and tasted Will on her tongue from the goodbye and did not regret the ache. Freedom included carrying pleasure out of the city that had taught her silence. She boarded sore in the best temporary way, cunt tender, heart bruised clean.
+His apartment smelled like rain and the onions he'd been cooking. He'd set two plates on the little table. They barely ate. They talked about ordinary things. Whether Chicago was colder. Whether she'd keep her phone number. Whether his landlord would ever fix the radiator. Then the dishes were in the sink, and her duffel was by the door, and there wasn't anything ordinary left to say.
 
-She slept on the train in fits, her body remembering the stretch of him, her mind replaying the moment on the platform when he let go of her hand.`,
+He shut the door and turned the lock and looked at her.
+
+"Tell me to stop and I'll stop," he said. "Tell me you want a goodbye that isn't only words."
+
+"I want you," she said. "Not as a reason to stay. So I can leave without pretending we were only paperwork."
+
+She was twenty-five and sure of what she wanted. He was thirty-six and wanted it just as much. He crossed the room and kissed her slowly, then harder. Their clothes came off in a hurry, but he still asked with his eyes at every button and zipper, and she still answered yes every time.
+
+Her back hit his mattress. He kissed down her chest, over her stomach, and settled between her thighs with a groan she felt before his tongue found her. He took his time. He licked her slow and sucked until her hips came off the bed and her fingers were knotted in his hair.
+
+"Will."
+
+"You taste like you're really going," he said against her, half laughing, half something worse. "I hate it. I love you. Come for me before you get on that train."
+
+She came shaking, her thighs tight around his head, and the sound she made was pleasure and grief at the same time. He rose, wiped his mouth on the back of his hand, and pushed into her in one long slide that took the breath out of both of them.
+
+They moved slowly. Foreheads touching. Her heels in the small of his back. His thumb found her clit and stayed there until she came again around him with a broken yes. He followed with a curse bitten into her shoulder and held her through the aftershocks, still inside her, like holding on long enough might change the train schedule.
+
+They lay there, sticky and quiet. The radiator clanked. A car went by in the rain.
+
+After a while she slid down the bed and took him in her mouth while he was still sensitive. She wasn't trying to start anything new. She was trying to remember him. He groaned her name. When he was hard again she climbed on top and rode him slowly, her eyes open on his, until he gripped her waist and came with a sound like something breaking. She followed a moment later, grinding against him, her head thrown back.
+
+Afterward he brought a warm cloth from the bathroom and cleaned her up, careful and slow, as if it were the last procedure in the case.
+
+They slept a few hours. She woke at five to the sound of him making coffee.
+
+He drove her to the station in the gray before sunrise. The wipers squeaked. They didn't fill the quiet with anything clever. At a red light he took her hand and held it on the gearshift until the light changed.
+
+On the platform he carried her duffel. The departure board flickered. Commuters went past with their coffees and earbuds, not knowing anything about them.
+
+"I loved you in the middle of a murder file," Will said. "I'll love you while you leave it. That's not a leash. It's just a fact, and I'm old enough to carry it without making it your problem."
+
+"Don't wait for me like a monument," she said. "Live. Cook something that isn't precinct coffee. Go to the pier once in a while and don't hate it."
+
+"I'll try."
+
+"And tell me about the hallway someday. Write it down if you can't say it."
+
+"When I can," he said. "I promise."
+
+She kissed him, softly. Salt on both their mouths. Then he squeezed her hand once and let it go. Letting go was the whole promise.
+
+"Go," he said, with a small smile that didn't cut. "Before I forget how to be respectable about this."
+
+She boarded and found a window seat. The train pulled out. Will stayed on the platform with his hands in his coat pockets until he was a dark shape she couldn't make out anymore.
+
+Harborwick thinned behind her. Warehouses, then marsh, then flat gray fields under a lightening sky. Her body still hummed from the night before, tender and sore in a way she didn't regret at all.
+
+Somewhere past the state line she opened the box on the seat beside her and looked at what she'd kept. Her sister's hoodie. A festival photo. The pencil map, in a plastic sleeve. She closed the box again and rested her hand on the lid.
+
+When the woman across the aisle asked if she was all right, [player_name] said yes. She was. All right enough to leave without lying to anyone.`,
   choices: []
 };
