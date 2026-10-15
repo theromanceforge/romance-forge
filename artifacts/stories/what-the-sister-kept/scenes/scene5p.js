@@ -47,47 +47,81 @@ A bus hissed somewhere inland. [player_name] thought of the anniversary the way 
 "Keep your secrets a little longer if the fog needs them," he said. "I keep my file. You keep Owen. Expensive quiet on both sides." He opened the passenger door for real this time, an offer, not a trap. "Get in if you want a ride toward either future. Walk if the fog starts now. I won't follow for the first mile. After that, all bets are off. I'm a hunter. You knew that when I showed up with a warrant and a maybe-charm."
 
 "Anniversary or fog," he repeated, softer. "The trailer's closed. The interview's over. The night you kept is still open, and so are we, God help us."`,
-  textHot: `Will leaned hard, and [player_name] walked out of the interview with her conscience louder than his smile, rain hitting her face like a slap she'd chosen.
+  textHot: `Will leaned hard, and [player_name] walked out of the interview.
 
-"Scrap or silence," he had said, soft enough to lick. "Silence gets phone calls."
+She did it before Marta's face could finish shuttering. Rain ticked the aluminum roof of the trailer. The fryer oil had gone cloying. Will's late smile had turned from charm to instrument, his notebook open, one knuckle white on the pen.
 
-"No," she'd answered. "Not like this. I won't watch you become the clean jacket." And she pushed out into pier fog while Marta exhaled behind the aluminum.
+"Scrap or silence," he'd said to Marta, soft enough to lick, hard enough to bruise. "Silence gets phone calls."
 
-Will caught her at the lot edge and matched her pace, rain on his stubble. "You walked. I'm angry. I'm also—" He stopped. "Marta goes blank. The scrap stays fog. You stopped me before I added a vendor to the list of people who paid for my sharpness. I respect it. I resent it."
+[player_name] had looked at Marta's locked shoulders and at the man she wanted too much to watch turn into that. "No," she said. Not loud. "Not like this. I asked for witnesses. I didn't ask you to teach a funnel-cake stall what your lessons feel like."
 
-"If leaning was the only way to hear Renny's last argument," she said, "then the system that failed her is wearing your mouth."
+Then she pushed the trailer door open and walked out into the rain.
 
-He flinched, small and real. "That landed. The raid landed earlier. Nina took the fall. I kept a badge and this charm." He wiped rain from his face. "Walking out doesn't retire the case. It moves the pressure onto us."
+Chain-link rattled somewhere. A foghorn groaned across the harbor. She walked fast without running, her pulse hammering, and she didn't look back. She knew he'd follow. That was half of why she'd done it.
 
-They stopped by a chain-link post out of the main path. Neither of them spoke for a while. The anger drained out of his face and left something rawer.
+He caught up with her at the edge of the pier lot. He didn't grab her. He just fell into step, rain silvering his stubble.
 
-"I want to kiss you for it," he said, "and argue until dawn."
+"You walked," he said.
 
-"Then kiss me first."
+"I did."
 
-He boxed her lightly against the post, not trapping, offering, thighs close, breath shared, and kissed her. She felt him thick against her hip through wet clothes and pulled him closer. His hand gripped her waist under her coat, then slid down and cupped her through soaked jeans. "Will—"
+"I'm angry." He kept pace. "Marta goes blank now. Whatever she knew about the generator argument stays in that trailer. You know that."
 
-He pressed once, firm, thumb rubbing the seam, then opened her jeans and slid his hand inside, fingers through slick heat, while the chain-link bit her shoulders through her coat. She bit his rain-wet collar to stay quiet. He moved slow, filthy, precise, thumb on her clit, until she was rocking into his hand.
+"I know."
 
-"Cruel," she panted, when he slowed.
+"You also stopped me before I added a vendor to the list of people who paid for my sharpness." He wiped rain off his face with the back of his hand. "I respect it. I resent it. I'm not sure which is louder."
 
-"Akers," he answered, curling his fingers. He pressed his forehead to hers, rain stitching their faces, and held her at the edge. "Not here. Not like this. I want you somewhere I can hear you."
+She stopped beside a chain-link post, out of the main lot, under the dark bulk of a shuttered bait shop. "If leaning on a scared woman is the only way to get answers," she said, "then the system that failed my family is wearing your mouth."
+
+He flinched. Small, but real.
+
+"That landed," he said quietly. "The raid landed too, back when. Nina took the fall for me. I kept a badge and this charm." He looked at the wet boards under their feet. "Walking out doesn't close anything. It just moves the pressure onto us."
+
+Neither of them said anything for a while. Rain dripped off the bait shop's gutter in a steady line. The anger went out of his face slowly and left something rawer behind.
+
+"I want to kiss you for it," he said. "And argue until dawn."
+
+"Kiss me first."
+
+He stepped in close and set her back against the post, not trapping her, offering. She was twenty-five and soaked through and furious and she wanted him. He was thirty-six and he'd been holding back since the first interview room. He kissed her, and she grabbed his coat and pulled him closer, and felt him hard against her hip through their wet clothes.
+
+His hand slid under her coat to her waist, then lower, and cupped her through her soaked jeans. She gasped his name. He pressed once, firm, his thumb rubbing the seam, and then he opened her jeans and slid his hand inside. She was slick. His fingers moved through her slowly while the chain-link bit her shoulders through her coat. She bit his wet collar to keep quiet. He worked her with his thumb, slow and precise, until she was rocking into his hand.
+
+When he slowed, she panted, "Cruel."
+
+"Akers," he said, curling his fingers. He pressed his forehead to hers, rain on both their faces, and held her right at the edge. "Not here. Not like this. I want you somewhere I can hear you."
 
 She kissed him like a fight. "You use the chase like a love language."
 
-"It's the only one I trust." He drew his fingers out slowly, glistening in the rain-light, painted her lower lip and kissed the taste back. Then he fastened her jeans with hands that tried to look steady and adjusted himself with a grimace that was almost a laugh. "You left me like this on purpose. Fair. I leaned on purpose. We're even in the mean ways and behind in the tender ones."
+"It's the only one I trust." He drew his fingers out, painted her lower lip, and kissed the taste back off her. Then he fastened her jeans with hands that were trying to look steady and adjusted himself with a grimace that turned into a laugh. "You left me like this on purpose."
 
-She touched the scar at his eyebrow, soft. "If I meet you at the anniversary—"
+"You leaned on purpose."
 
-"Then I spend the weeks until then chasing warehouse doors and badge ghosts without crushing cake stalls," Will said. "And when the anniversary comes, I find you in the crowd and put my hand on your back like a claim. Later, somewhere with a door, I finish this." His eyes burned. "If you disappear, I still chase the case. I also chase you. And when I catch you, I won't be gentle about the miles you made me walk."
+"Fair. We're even in the mean ways. Behind in the tender ones."
 
-She shivered. The rain had cooled her skin, and with it came the rest: Marta's fear, Cho's lab.
+She touched the scar at his eyebrow with one finger.
 
-"Cho won't name anything for our drama," he said, reading her face. "Owen stays your quiet unless fog or anniversary digs him up. Ellison prefers you gone. I prefer you on the boards with me. Preferring isn't ordering. Ordering is what I did in a hallway once. I'm trying, badly, not to order you."
+For a minute they just stood under the gutter, catching their breath. A truck went by on the frontage road, headlights smearing through the fog, and was gone. The trailer's light still glowed down the boards behind them. Somewhere a gull complained.
 
-He stepped back enough to let her choose the open car or the open mist. "Car or fog starts now. I won't follow for the first mile if you walk. After that I hunt. You knew."
+The cold came back into her slowly, and with it everything else. Marta's frightened eyes. Cho's lab upriver with its patient trays. The Harbor Authority truck that had rolled past slow enough to look casual.
 
-Rain sheeted. Chain-link sang. The trailer light glowed behind the fog. Will waited in the rain, brutal, hard, unfinished. "Meet me at the pier anniversary, or disappear into Harborwick fog," he said. "Pick before I offer both like a gentleman I've never been."`,
+"Cho won't name anything to suit us," Will said, reading her face. "Ellison would prefer you gone from this. I'd prefer you on the boards with me. Preferring isn't ordering. Ordering is what I did in a hallway once, and somebody else paid. I'm trying, badly, not to order you."
+
+"The anniversary's in three weeks," she said.
+
+"I know." He'd known for months. It was on the first page of his notebook. "The festival committee's putting the lights back up on the pier. They do it every year. They don't say why."
+
+"Renny would have hated that," she said. "Lights and nobody saying her name."
+
+"Then come and say it." He stepped back to give her room. "Meet me there. I'll spend the weeks until then chasing warehouse doors without crushing cake stalls. When the night comes, I'll find you in the crowd."
+
+"And if I don't come?"
+
+"Then you disappear into the fog for a while, and I don't follow for the first mile." His late smile came back, but smaller. "After that, I hunt. The case and you. You knew that when you walked."
+
+Rain sheeted off the bait shop roof. The chain-link sang in the wind. Will stood in it with his coat soaked and his hands open at his sides and didn't reach for her.
+
+"Pier lights in three weeks," he said. "The fog will still be there if you need it. Tell me before I lose my nerve and offer to drive you home like a gentleman I've never been."`,
   choices: [
     { id: "scene6p", text: "Meet him at the pier anniversary", textHot: "Meet him at the pier anniversary" },
     { id: "scene6a", text: "Disappear into Harborwick fog", textHot: "Disappear into Harborwick fog" }

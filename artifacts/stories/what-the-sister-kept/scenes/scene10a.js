@@ -69,7 +69,7 @@ They walked back up the pier toward the street. His knuckles brushed hers, and t
 
 The case was closed.
 
-At the corner she stopped and looked at him. His scar was pale in the mist. His charm had been scraped down to something plainer and better.
+At the corner she stopped and looked at him. His scar was pale in the mist. Whatever the case had left on him, the bruises and the stitches and the nights without sleep, he still wore it carefully, and she touched his temple with two fingers as if she could check. "Still hurts?" she asked. "Less than it did," he said. His charm had been scraped down to something plainer and better.
 
 "Apartment," she said.
 
@@ -81,7 +81,7 @@ His place smelled like pier salt and soap. The door shut behind them. He pressed
 
 "I know." Her shirt went to the floor, then her bra. His mouth found her nipple and sucked until her knees buckled and she grabbed his shoulders. "You kept a secret for seven years. I kept Solis sealed. Tonight we don't keep anything. Not how wet you are. Not how hard I am."
 
-He got her to the bed and they stripped each other the rest of the way. He pushed his trousers down, and his cock was heavy and flushed against her stomach. She wrapped her hand around him and stroked once, slow, her thumb smearing the wetness over the head until his breath punched out of him.
+He got her to the bed and they stripped each other the rest of the way, her hands slower wherever the case had marked him. He pushed his trousers down, and his cock was heavy and flushed against her stomach. She wrapped her hand around him and stroked once, slow, her thumb smearing the wetness over the head until his breath punched out of him.
 
 "Inside," she said. "I want you in me."
 
