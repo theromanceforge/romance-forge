@@ -41,35 +41,79 @@ Will's pen paused. "When my old partner and I—" He stopped. The wound showed a
 He didn't touch her mouth. Solvent stung [player_name]'s eyes. Will's notebook spine cracked when he closed it. Behind him the screen glowed with partial truths: M, soft, clerk, timestamps that refused to resurrect a girl and refused to bury her.
 
 "Clock," Will said softly, angling the dish so the chip caught the light like a bad star. "Trace the SIM messages, or choose me and break open. Either way, the ash already spoke."`,
-  textHot: `Phone ash smelled like melted plastic and Harborwick rain, and [player_name]'s body answered the evidence tray with a pulse she refused to call pure.
+  textHot: `Phone ash smelled like melted plastic and Harborwick rain, and the smell followed [player_name] into the back lab.
 
-Back-lab strip light. Solvent. Burnt coffee. A nano-SIM from Owen Vale's sink trap lay in a sterile dish, pulled from kitchen grease the fire had failed to reach. Will's scar was pale under the light.
+Will set the evidence tray down on the steel table with care. His scar looked pale under the strip lights. The soft net had ended two nights ago in an alley bin, with Owen feeding a phone to a lighter while Will's camera clicked from two blocks away. The burn had been for show. What Owen actually wanted gone, he'd rinsed down his kitchen sink.
 
-"Sink trap," he said, voice low enough to drag along her spine. "The ash in the alley was theater. What he rinsed was insurance. Cho's tech pulled a chip from the grease. Partly intact. Contacts maybe. We image. We don't invent a funeral out of after-midnight texts."
+"Sink trap," Will said. "The ash in the alley was theater. The chip was insurance. Cho's tech pulled it out of the grease this morning. Partly intact."
 
-[player_name] tasted solvent. "Will the messages name anyone?"
+On the tray, in a sterile dish, sat a nano-SIM the size of a fingernail, still faintly streaked with kitchen sludge.
 
-"They'll name whoever he reached while I watched his porch light." Imaging spat fragments onto the screen: timestamps, partial numbers, call M if soft, a clerk's directory stub. The gown tech nodded and left. The lab door clicked shut.
+"Will it say anything?" [player_name] asked.
 
-Will stepped behind her, chest to her back, mouth near her ear, gun oil and soap. "Ellison wants this bagged before lunch," he said. "I want my hands on you first. Tell me no and I'll go back to the dish."
+"It'll say whoever he called while I was watching his porch light." Will nodded to the gowned tech at the imaging station. She clicked something, and fragments started filling the monitor. Timestamps after midnight. Partial numbers. A string of four words, call M if soft. A city directory stub with half the name blacked out.
+
+[player_name] read it over the tech's shoulder. Her mouth went dry.
+
+"Walk me through how he cleans," Will said quietly. "You know him better than anybody in this building."
+
+"The alley fire first," she said. "So anyone watching sees him destroy something. Then the sink. Dish soap, hot water. It's a ritual with him. He breaks what he can and washes what he thinks water will erase." Her voice shook and held. "I kept his silhouette on the pier out of my statement for seven years. I know exactly what clean hands look like on him."
+
+Will wrote that down. He didn't comfort her. She was grateful.
+
+The tech finished the first pass, peeled off her gloves, and said she'd be back in forty minutes with the full extraction. The lab door clicked shut behind her.
+
+The monitor kept glowing. M. Soft. Clerk.
+
+The fridge compressor hummed in the corner. Somewhere down the hall a phone rang six times and stopped. Rain kept ticking on the high window, steady, like it had nowhere else to be.
+
+Will capped his pen. He set the notebook down on the table beside the tray and closed it. Then he looked at her, and the room changed.
+
+"Ellison wants this bagged and briefed before lunch," he said. "I want to stand closer to you than I should. Tell me no and I'll go back to the dish."
 
 "Don't go back to the dish."
 
-His palm slid under her sweater onto bare ribs, thumb stroking the underside of her breast until her nipple peaked against his knuckles. Then lower. He opened her jeans and slid two fingers in slowly. She clenched; he groaned like confession and pleasure were one sound. "There. Wet for a detective with phone ash on his gloves."
+He came around the table and stopped behind her. Not touching. Close enough that she could feel the heat of him along her back, and smell soap and gun oil and the rain still drying on his coat. She was twenty-five and wide awake, and he was thirty-six and very carefully not putting his hands on her.
 
-He boxed her gently against the counter edge with his hips, the thick line of his cock pressing through denim. "Walk me through his rinse," he murmured, mouth on her jaw. "You know how he cleans a story."
+Then he did. One hand, flat on her waist over her sweater, warm through the wool. She leaned back into him without deciding to.
 
-"Alley fire," she managed. "Then the sink. Soap. Panic ritual. He snaps what he can. He washes what he thinks water erases." Her voice shook. Held. "I hid his pier silhouette for seven years. I know the grammar of clean hands."
+"I've wanted to do a lot more than this since your stepfather's kitchen," he said near her ear. "I'm not going to. Not on Cho's counter. Not with her tech coming back."
 
-"Good." His thumb circled her clit with stakeout patience, cruel and tender. She guided her own hand back to his cock through his jeans and felt him jerk. "When Solis and I—" He stopped against her throat. "Raid weather. A hallway. I play charming so nobody asks. You ask anyway. I won't dump the whole hallway on you tonight. But it's here."
+"I know."
 
-He added a third finger until she cried out softly against her own wrist. "Two ways," he said. "Trace the SIM, every clerk ghost, into warrants and gloves, and I keep tasting you between briefings. Or we choose each other now and break open, before the clerk dig eats the last hour that's still ours, and I put you on this counter and finish what my fingers started with my mouth." He withdrew to paint her lower lip. "Not yet. Not until you pick."
+His thumb moved once along her side. Heat ran down through her, low and heavy. She pressed her thighs together and held very still.
 
-She rocked once against his hip; he stopped her with exact control. "I could finish you right here," he whispered. "I won't. Not until you choose."
+"When Solis and I—" He stopped. She felt him breathe in against her hair. "Raid weather. A hallway. I play charming so nobody asks. You ask anyway. I'm not going to dump the whole hallway on you tonight. But it's there. I want you to know it's there."
 
-Rain streaked the narrow window. He zipped her halfway and adjusted her collar, scar white under the strip light. The screen glowed M and soft and clerk. Ellison's unread texts burned in his pocket.
+"Okay," she said. "Someday."
 
-Will turned her from the tray with two fingers at her jaw—gentle, absolute—and the touch shot straight to her cunt. "Trace the SIM—or choose me mid-war and break open," he said. "Pick the hurt that keeps truth reachable while phone ash cools and I can still smell your wetness under these fluorescents." Grease and soap and her own scent lived on his cracked knuckles. [player_name] pressed her thighs together and felt how ruined she was from proximity and evidence alone. Sink-trap chip. William Akers with badge honest, charm scraped raw, cock still arguing against the patience the lab required. Trace meant clerk-ghost grammar with her body unfinished. Break open meant spending the want the alley fire had not burned out—mid-war, mid-need—while hope kept its impossible job beside dread.`,
+"Someday."
+
+He stood like that a little longer. Then he took his hand away and stepped back, one full step, and let out a breath that sounded like it cost him.
+
+She turned around. He was flushed along his cheekbones, and his eyes were dark.
+
+"So," he said, his voice not quite steady. "Here's where we are."
+
+He picked up the notebook again. It seemed to help.
+
+"I can trace this chip," he said. "Every number, every clerk ghost, until we've got warrants and a name. That's weeks of lab time and Ellison breathing on me. And every day of it, I'll be standing three feet away from you pretending I'm fine."
+
+"And the other thing?"
+
+He didn't answer right away. He looked at the dish, then at her.
+
+"The other thing is I stop pretending. Tonight. Somewhere that isn't this lab. Your kitchen, maybe. I tell you I've been angry since the alley and I still want you anyway, and we stop calling it professional." He tapped the notebook against his palm. "The chip stays put whatever we do. It's just a question of what we do with the hours in between."
+
+[player_name] looked at the monitor. The four words were still there. call M if soft. Owen's grammar, Owen's fear.
+
+She thought about weeks of this: the strip lights, the dish, Will's hand on his notebook instead of on her. She thought about her kitchen, the rain on the window, his badge on her table.
+
+The want was still running through her from his hand on her waist. The case was still glowing on the screen. Both of them pulled at her at once.
+
+Ellison's unread texts buzzed in Will's pocket. He didn't reach for them.
+
+"Take your time," he said. "Forty minutes, anyway."`,
   choices: [
     { id: "scene7k", text: "Trace the SIM messages", textHot: "Trace the SIM messages" },
     { id: "scene7l", text: "Choose Will mid-war — break open", textHot: "Choose Will mid-war — break open" }
