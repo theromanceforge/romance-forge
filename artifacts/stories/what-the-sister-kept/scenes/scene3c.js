@@ -37,43 +37,51 @@ Outside, a foghorn called. [player_name] closed her fingers on the bracelet dish
 "[player_name]," Will said, and her name in his mouth still sounded like evidence. "Whatever Harborwick does next starts with you."
 
 The foghorn called again, low. Renny's room held its breath, and [player_name] understood that anything she did next would still smell like loyalty, and still cost.`,
-  textHot: `She went back in because the bracelet was in there, and because Will wouldn't cross that threshold without her. [player_name] pushed Renny's door open and sat down hard in the desk chair, since her knees had decided for her. Rain freckled the glass. The radiator ticked. And there, with the door open behind them, she finally said it: Owen on the pier, Owen with someone wrong, Owen's runaway-friends story swallowed because family meant silence. Her eyes stung. Her hands shook.
+  textHot: `The bracelet sat in its dish on the dresser, the gap where the anchor charm belonged as loud as a shout. [player_name] sat down hard in the desk chair because her knees had decided for her. Rain freckled the glass. The radiator ticked. And with the door open behind them, she finally said it: Owen on the pier that festival night, Owen with someone who wasn't supposed to be there, Owen's story about Renny running off with friends, swallowed whole because the alternative would have blown the family apart.
 
-Will stopped just inside the doorway, sleep-bruised, the half-smile failing into something raw. "Again. For me. Owen on the pier. You saw him. You erased him."
+Will stopped just inside the doorway. His coat dripped onto the old rug. The half-smile tried to arrive and failed into something raw. "Again," he said. "For me, not for Ellison. Owen was on the pier. You saw him. You kept him out of every statement that mattered."
 
-She said it again. Her voice broke. Will absorbed it like a man who'd taken worse hits in hallways he wouldn't name. The partner-flinch flashed; Solis half-shaped on his tongue and died there. He paced three steps to the window and three back, measuring the room like a cell.
+She said it again. Her voice broke on the second half. Will took it the way men take hits when they've had practice: jaw tight, eyes going somewhere sealed. For a second the name Solis seemed to sit on his tongue. Then it was gone. He paced three steps to the window and three back, measuring the room like a cell.
 
-"That puts him in reach." He stopped in front of her where she sat in the desk chair. "Ellison will want cuffs and fireworks. You'll want a net instead of a door kick, and I'll be the one deciding whether that's mercy." His hand flexed. "I'm not clean. A raid went wrong. There's a folder that doesn't open. Asking me for soft means asking sealed guilt to choose patience. Warning Owen means I'll smell your tip on him even if I smile while I do it."
+"That puts him in reach," he said, stopping in front of her chair. "Ellison will want cuffs and cameras. You'll want a net instead of a door kick. And I'll be the one deciding whether that's mercy." His right hand flexed, the knuckles whitening. "I'm not clean. A raid went wrong once. There's a folder with my name in it that doesn't open. Asking me for soft is asking a man with sealed guilt to be patient. Warning Owen means I'll smell your tip on him, even if I smile while I do it."
 
-"Cho hasn't ID'd anyone," he went on, quieter. "We also don't pretend your silence was nothing. You told me. That matters. What you do in the next hour matters more."
+"Cho hasn't identified anyone," he went on, quieter. "So we don't pretend we know what happened. We also don't pretend your silence was nothing. You told me. That counts. What you do in the next hour counts more."
 
-She couldn't breathe in that room anymore. She stood and walked out past him, and Will followed her down the narrow hall to her own kitchen and its single buzzing bulb.
+She couldn't breathe in that room anymore. She stood, walked out past him, and pulled the door shut behind them both. The latch clicked. Will followed her down the narrow hall without a word.
 
-She filled a glass at the cold tap and didn't drink it. She set it in the sink.
+The kitchen had one buzzing bulb and a sink full of yesterday's mugs. She filled a glass at the cold tap and didn't drink it. She set it in the sink and stood there with her palms flat on the cool steel.
 
-Out here the air was only rain, coffee, and him. She leaned back against the counter and felt the shaking turn into something else.
+Will leaned in the kitchen doorway with his notebook shut in his fist. Rain worked the window over the sink. Neither of them said anything for a long minute. The refrigerator hummed. Somewhere below, a neighbor's television laughed at nothing.
 
-Will stopped close enough that she felt his warmth through her shirt. His voice went soft, and soft was worse. "Ellison wants it loud," he said, gaze dropping to her throat, her breasts. "You want it quiet. I want you, and that's my problem, not the case's."
+When she turned around, he was closer than she expected. Out here the air was only rain, coffee, and him. She leaned back against the counter and felt the shaking in her hands turn into something else.
 
-Ellison's politics slid through her as nausea and heat mixed. Will's eyes would be on Owen now whatever she said, and her body stayed stupidly aware of his mouth. He didn't make restraint sound kind. He made it sound like watching a man burn evidence and deciding, every hour, not to close his hand.
+"Ellison wants it loud," he said. His gaze dropped to her mouth, then lower, and came back up without apology. "You want it quiet. I want you, and that's my problem, not the case's."
 
-"Speed isn't justice. Delay isn't love." His jaw worked. "And wanting you while we argue about your stepfather's wrists is my private disaster. I'd have you against this counter for five minutes we don't have."
+"Is it?"
 
-"Come here," he said.
+"It should be." His jaw worked. "Speed isn't justice. Delay isn't love. And wanting you while we argue about your stepfather's wrists is my private disaster. I'd have you against this counter for five minutes we don't have."
 
-She shouldn't have. She did. Heat punched low. He smelled like pier fog and burnt precinct coffee and the sealed hallway he wouldn't name.
+"Come here," she said.
 
-"Don't," she whispered against his throat, lips grazing stubble, tasting salt, and she couldn't have said whether she meant Owen or his hands. "Not yet."
+He did. He set the notebook on the counter beside her hip. Heat punched low in her belly. He smelled like pier fog and burnt precinct coffee and some hallway he wouldn't name.
 
-Will's laugh was quiet and ruined. His hand slid lower, cupping her through her jeans, pressing the seam into her soaked cunt with blunt, exact pressure until her knees threatened. "Not yet," he repeated, grinding once so she felt how hard he was. Another press, meaner. "Tip him, and I'll smell it on your skin by morning. I'll still want to fuck the guilt out of you before Ellison's spreadsheet learns our names."
+She put her face against his neck, lips grazing stubble, tasting salt. "Don't," she whispered. "Not yet." She couldn't have said whether she was talking about Owen or his hands.
 
-She rocked into his palm. Want held her at the edge while his mouth found the corner of hers, close to a kiss and used like a weapon. The foghorn called inland, Harborwick refusing to let either of them close the tab.
+Will's laugh was quiet and ruined. His hand slid down her stomach and cupped her through her jeans, pressing the seam into her with blunt, exact pressure until her knees threatened. "Not yet," he repeated, and rocked his hips once so she felt how hard he was. Another press, meaner. "Tip him, and I'll know by morning. I'll still want to fuck the guilt out of you before Ellison's spreadsheet learns our names."
 
-"Tell me," he murmured into her lips, fingers working a slow circle that kept her shaking at the edge. "Tell me what you're going to do about him. Then tell me again when my mouth is where my hand is."
+She rocked into his palm. Her fingers knotted in his wet coat. His mouth found the corner of hers and stayed there, not a kiss, a held breath against her skin used like a threat. She could feel him deciding not to take the rest of it.
 
-She nearly came from the slow circle alone, held at the edge by his cruelty and her own refusal to let go before she'd decided. Will was hard against her hip in a kitchen that smelled like rain.
+"Tell me," he murmured against her cheek. His fingers worked a slow circle through the denim that kept her shaking. "Tell me what you're going to do about him. Then tell me again when my mouth is where my hand is."
 
-She pressed her forehead to his damp coat and felt his heart under the wool, too fast for a man pretending this was only procedure. A soft net would keep that heart within reach while Owen walked free under surveillance. A tip would put distance, and a betrayal, between her mouth and his.`,
+She was wet through her underwear and close from the slow circle alone. She held herself back from the edge out of pure stubbornness, because she wasn't going to come before she'd decided. Will was hard against her hip. The bulb buzzed. The glass sat in the sink where she'd left it.
+
+"You're cruel," she said.
+
+"I'm honest. It looks the same in bad light." His hand stilled but didn't leave. "Your call. Not mine."
+
+She pressed her forehead to his damp coat and felt his heart under the wool, too fast for a man pretending this was procedure. A soft net would keep that heart within reach while Owen walked free under surveillance. A tip would put distance between her mouth and his, and a betrayal he'd taste on her for as long as he knew her.
+
+The foghorn called from the water. Will waited, breathing hard, his hand still on her, and let her think.`,
   choices: [
     { id: "scene4e", text: "Beg Will for a soft net on Owen instead of cuffs", textHot: "Beg Will for a soft net — keep Owen uncuffed a little longer" },
     { id: "scene4f", text: "Warn Owen that Will is coming", textHot: "Warn Owen that Will is coming — tip him before the badge arrives" }

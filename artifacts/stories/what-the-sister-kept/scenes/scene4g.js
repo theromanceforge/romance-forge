@@ -61,45 +61,83 @@ Pier salt crept through the vents. [player_name] closed her eyes and saw Renny's
 "I'll hate leaving either," she whispered.
 
 "Good," Will said. "Means both matter. Means you're still in this case with your skin. Pick anyway."`,
-  textHot: `The carnival vendor remembered Renny arguing with a man. They found her in a pier-side trailer that smelled like fried dough and machine oil. Rain ticked the aluminum roof. Marta, early fifties, cigarette voice, tapped ash into a soda can and clicked a nail on the flyer Will had laid on the counter.
+  textHot: `"Go," [player_name] said. "Lean on her. I won't catch your wrist."
 
-"Argued with a man near the Ferris generator. Money or a key or a place she wasn't supposed to know. Jacket too clean for the pier. Charm bracelet flashing. Warehouse, maybe. Maybe badge. Scared under the anger. I remember scared better than faces."
+Will's eyes flicked over her face once, checking whether she'd hold to it. Then the late smile came on like a porch light, and he walked back to the trailer.
 
-Will's late smile switched on. "Describe him," he said, warm and unhurried. "Take your time. Time is the only free thing I offer." His pen paused once at warehouse. "I prefer warehouses with evidence still inside. I've kicked wrong doors. Nina Solis paid for one." He said it lightly, for Marta, a wound flashed like jewelry.
+Marta didn't uncross her arms. Will didn't ask her to. He leaned on the counter beside the cash box, close enough that she had to tip her head back to keep looking at him, and laid the old festival flyer flat between the napkin dispenser and the powdered sugar.
 
-Marta squinted at him. "Name like flowers. My cousin talked about that raid." Will only smiled harder and thanked her with a card.
+"You've been on this strip a long time," he said, easy, warm. "Long enough to know who works the generators, who sells on the side, who's on the books and who isn't. I don't care about any of that tonight. I could, though. Health permits. Cash receipts. Whoever you've got sleeping in the back of this trailer in the off-season." He smiled wider. "Time is the only free thing I offer, Marta. I'm offering a lot of it right now."
 
-Outside in the fog, he put his hand low on [player_name]'s back, then lower, fingers spanning the top of her ass under her coat as they walked. Professional enough to deny. Filthy enough that she clenched. She'd watched him work for twenty minutes, and watching him work did something to her she couldn't defend. "You chose witnesses over naming Owen," he murmured at her ear. "Today that choice grew teeth. Makes me hard when a lead opens because you steered me there."
+Marta's cigarette hand shook. She tapped ash into a soda can and missed.
 
-He pulled her into the narrow gap between the stall and a dumpster, out of the pier footpath, rain dripping from the roof edge onto his collar. He kissed her hard enough to bruise tomorrow, one hand in her hair, the other dragging her hips against the thick ridge of his cock.
+"That one," she said finally, and clicked a nail on the flyer. "Irene. Everybody called her Renny. She argued with a man near the Ferris generator the night she went missing. Not a boyfriend fight. Money, or a key, or a place she wasn't supposed to know about. I couldn't hear all of it over the noise."
 
-"She almost named my raid for sport," he muttered into her mouth. "Teeth. Not tidy. You don't get to use it on me yet. But I felt you get wetter when I smiled through it. Don't lie."
+"What did he look like?"
 
-"I'm not lying," [player_name] panted. Her fingers fumbled at his belt without opening it, wanting the option more than the act. "You use charm like a blade. It works on me. It scares me that I want the blade closer."
+"Jacket too clean for the pier. That's what I remember. Everybody down here smells like fryer oil by ten o'clock, and he didn't." She dragged on the cigarette. "She was angry. Scared under it. I remember scared better than faces."
 
-Will groaned approval and pushed his hand into her jeans, under cotton, two fingers sliding through slick heat until she bit his shoulder to stay quiet. "Warehouse or badge," he said, pumping slow, filthy, precise. "Say one while I fuck you with my hand behind a funnel-cake stand, or I stop and make you choose cold."
+"Words," Will said. "Any words."
 
-She shook. "Will—"
+"Warehouse. Maybe. And she spat numbers at him, like she was reading off a badge or a radio. I don't know." Marta looked at [player_name] for the first time. "I'm sorry. I sell cakes."
 
-"One word." His thumb found her clit. "One."
+Will's pen paused at warehouse and at badge. "I've kicked wrong warehouse doors before," he said lightly, for Marta's benefit. "A partner named Nina Solis paid for one. I prefer doors with the evidence still inside."
 
-The fog horn blew. She clenched around him on the edge, the map burning behind her eyes in two bright lines, while Will smiled against her temple like a man who knew exactly how to turn a lead into hunger and hunger into movement. He stopped. Of course he stopped.
+Marta squinted at him. "Solis. My cousin talked about that raid."
 
-In the car the map burned brighter. [player_name] tried to fasten her jeans, and Will caught her wrist, kissed the pulse there, then guided her hand to the hard line of him under wool so she understood the cost of unfinished.
+Will only smiled harder, set his card on the counter, and thanked her.
 
-"Warehouse cools," he said, voice wrecked. "Badge buries. You pick which hunger we feed while I can still taste you on my fingers." His other hand returned between her legs, two fingers sliding back into slick heat, curling once against the spot that whited out her vision, stopping before she could break. "Not yet. Not until the lead moves. Solis taught me what happens when you rush a door. You're teaching me what happens when I leave a woman shaking on purpose."
+They walked out through the chain-link gate without talking. The calliope had stopped. The Ferris wheel was dark at the top. Fog sat on the lot so thick that the car didn't show up until they were three steps from it.
 
-The engine idled. A foghorn answered. Owen stayed a silhouette she hadn't spent tonight.
+Will opened her door, walked around, and got in. He didn't put the key in. He sat with his hands on the wheel and looked out at nothing for a while, breathing through his nose, the scar at his eyebrow white in the lot light.
 
-"Keep your secrets a little longer if you need," he said. "I keep mine. You get hints. You get my mouth. You get a choice that moves the case without pretending I'm safe."
+"You let me do that," he said.
 
-Harborwick's pier road took them. [player_name] ached. Will drove with one hand and rested the other on her thigh high enough to cheat, thumb stroking the inner seam in time with the wipers. Warehouse silhouettes rose and fell in the mist.
+"I did."
 
-She almost named Owen then, just to see what his hand would do. She didn't. Will glanced over as if he'd heard the almost.
+"I was ugly in there."
 
-"Say it," he said softly, fingers still gleaming on the wheel. "Warehouse or badge. I can still smell how close you were. I won't finish you until the case moves. That's how badly I want both."
+"You were good at it," she said. "That's worse."
 
-She swore. She chose unfinished.`,
+He laughed once, low. The windows had already started to fog. Rain ticked on the roof. She'd watched him work for twenty minutes, and watching him work had done something to her she couldn't defend, and she knew he could see it on her.
+
+He reached over and put his hand on her thigh, high, his thumb on the inside seam of her jeans. Not asking. Waiting.
+
+She didn't move it.
+
+"Makes me hard," he said quietly, "when a lead opens because you pointed me at it." His thumb stroked once. "Tell me to stop."
+
+"No."
+
+He leaned across the console and kissed her, hard enough to bruise tomorrow, one hand in her hair. She opened her mouth for him. He made a sound against her lips and slid his hand up to the button of her jeans, opened it, and pushed under the cotton, two fingers sliding through slick heat until she had to grab the door handle to hold still.
+
+"Will."
+
+"Quiet," he said into her mouth. "There's a fog lamp twenty feet away."
+
+He worked her slowly, exact and filthy, his thumb finding her clit and circling while his fingers curled inside her. She pushed up into his hand. The seat belt buckle dug into her hip. She didn't care. Her breath went ragged and fogged the glass beside her face.
+
+She got close fast. He felt it. He held her right there, at the edge, his fingers still and deep, and kissed the corner of her mouth while she shook.
+
+"Not yet," he murmured.
+
+"You bastard."
+
+"Yes." He drew his hand out slowly and wiped his fingers on his own thigh, his breathing as wrecked as hers. "Solis taught me what happens when you rush a door. You're teaching me what happens when I leave a woman shaking on purpose. Neither one's comfortable."
+
+She fumbled her jeans closed. Her hands weren't working right. He caught her wrist, kissed the pulse there, and guided her palm to the hard line of him under the wool, just for a second, so she understood what holding back was costing him too. Then he let her go.
+
+They sat there. The windshield had gone white with fog. Somewhere out in the lot a car door slammed, and an engine started and pulled away.
+
+She thought about Owen then. His name was right there behind her teeth. She could say it now and watch what Will did with it. She didn't. Owen stayed a silhouette she hadn't spent tonight.
+
+Will wiped a hand across the windshield and looked out through the clear streak at the dark warehouses beyond the pier road.
+
+"Two words came out of that trailer," he said. "Warehouse. Badge. One of them goes cold if we wait. The other gets buried if Ellison hears it first." He looked at her. "You pointed me at Marta. Point me again. I'll follow it."
+
+[player_name] pressed her knees together and breathed until her pulse came down, and didn't answer yet.
+
+Will reached for the key and waited, his fingers on it, for her to tell him where to drive.`,
   choices: [
     { id: "scene5m", text: "Chase the warehouse lead before the trail cools", textHot: "Chase the warehouse lead — follow Renny's anger into the dark" },
     { id: "scene5n", text: "Chase the half-heard badge before Ellison buries it", textHot: "Chase the half-heard badge — dig where the system might bleed" }

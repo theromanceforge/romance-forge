@@ -38,7 +38,7 @@ Fifteen years ago she'd left believing silence would protect him. Tonight she wa
 
 Before the whistle she let herself take stock of what she was leaving, without pretending it was small. Clara's restless honesty, finally aimed outward instead of into margins. Henry in his chair, trying to learn grace late. John counting the till at closing like prayer and inventory were the same religion. She wasn't erasing any of it. She just wasn't going to let it turn into a new kind of quiet that called itself forever.
 
-The conductor cleared his throat.
+The conductor checked his watch.
 
 [player_name] kissed John, slow and deliberate, a closing and not a question. He kissed her back the same way, his hands on her face, rain cold on her cheeks and his mouth warm. When they broke apart, he rested his forehead against hers for one breath.
 
