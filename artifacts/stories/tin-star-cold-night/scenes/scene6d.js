@@ -68,7 +68,7 @@ He didn't answer. He put the bolt back in the rifle and worked it once, a sharp 
 
 "I was going to say something I hadn't made up my mind to say." His voice was very even. "I'd like to leave it there for now. If that's all right."
 
-She looked at him across the black line on the floor. His face had shut, not hard, only closed, the way a man closes a ledger he doesn't want read over his shoulder. She thought of what she knew. He'd been marshal. The town spat his name. A bank draft. A man hanged. And now forty dollars a month, said and then swallowed.
+She looked at him across the black line on the floor. His face had shut, not hard, only closed, the way a man closes a ledger he doesn't want read over his shoulder. She thought of what little she knew. He'd worn a star once. The town spat his name. And now forty dollars a month, said and then swallowed.
 
 "Is it the thing they say you did?"
 
@@ -105,7 +105,7 @@ The wind leaned on the eaves.
 
 He cleaned the Winchester on his knees on his side. She mended a cuff on hers, and the needle went in and out, and she watched his hands over it. His hands on the steel, slow, sure, oiling each part with a rag. She couldn't keep her eyes off them. She had drawn a line on the floor and her body hadn't been told. It kept leaning toward his side. It kept measuring the distance, four feet, five, from her knee to his.
 
-Once he looked up and caught her watching. He didn't look away, and neither did she, and for the length of a breath the whole room narrowed to that look across the coal mark. She felt it in her face, then lower, a slow heat climbing her ribs under the shirtwaist. He was the one who looked down first. She saw his hand tighten on the rag. She bent to her cuff and drove the needle in crooked and had to pull the stitch out, and her fingers were clumsy with it, and she knew he had heard the thread rasp and knew why.
+Once he looked up and caught her watching. He didn't look away. She held it, and for the length of a breath the whole room narrowed to that look across the coal mark. She felt it in her face, then lower, a slow heat climbing her ribs under the shirtwaist. He was the one who looked down first. She saw his hand tighten on the rag. She bent to her cuff and drove the needle in crooked and had to pull the stitch out, and her fingers were clumsy with it, and she knew he had heard the thread rasp and knew why.
 
 "I married a man for money," she said to the needle.
 
@@ -153,7 +153,7 @@ Full gray morning came up behind the frost, the second day of the storm. The lin
 
 She lay down on the bunk after a while, on her side, facing the room, the robe pulled to her shoulder. From there she could see him at the edge of the lamplight, the line of his back, the dark hair at his collar. She could hear him breathe. Every small sound he made reached her across the floor, and she lay and took them in through her skin, the creak of the crate, the click of the rifle's lever, his long slow breath out through his nose.
 
-Her skin knew exactly how far away he was. It hummed with the distance. The stove sat on the line, warm on both sides, and beside his knee the crate stood half empty, and the forty dollars hung half-said in the air between them, and her needle had stopped in her fingers.`,
+Her skin knew exactly how far away he was. It hummed with the distance. The stove sat on the line, warm on both sides, and beside his knee the crate stood half empty, and the forty dollars hung half-said in the air between them, and her needle lay where she had dropped it on the robe.`,
   choices: [
     { id: "scene7b", text: "Ask him to finish the story about the forty dollars", textHot: "Hold his eyes across the line and ask him to finish the story about the forty dollars" },
     { id: "scene7d", text: "Cross the room and sit on his side of the stove", textHot: "Step over the coal line and sit down on his side of the stove, close enough to feel his heat" }

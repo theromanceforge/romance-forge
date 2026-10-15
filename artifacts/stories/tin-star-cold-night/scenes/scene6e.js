@@ -12,7 +12,7 @@ They got him inside between them and kicked the door shut and dropped the bar. T
 
 "Hob," Gideon said.
 
-[player_name] knew the face before she heard the name. She had seen it across Lyman's parlor on the night of the wedding, leaning in a doorway with a glass, young for a range rider and too pleased with himself. She had heard the name through the floor of the widow's root cellar, laughing about biscuits. She stood very still by the woodpile.
+[player_name] knew the face before she heard the name. She had seen it across Lyman's parlor on the night of the wedding, leaning in a doorway with a glass, young for a range rider and too pleased with himself. She had heard the name through the floor of the widow's root cellar, laughing about biscuits. She stood very still by the woodpile. She was twenty-six, and she had never been in a room with a man who'd come to take her.
 
 "Kimbrough's," she said.
 
@@ -24,7 +24,7 @@ They got him inside between them and kicked the door shut and dropped the bar. T
 
 She did it. Her own hands were shaking. Hob, whatever else he was, was twenty-eight years old by his own boast at the widow's table and might lose his fingers on the floor of a line camp, and she found she didn't want that, even now, even knowing who paid him.
 
-They worked over him an hour. Gideon cut his boots off. His feet were bad, but not so bad as the hands. The color began to come back into his cheeks in hard red patches, and with it, the pain, and he came to himself shouting. Gideon held him down by the shoulders and talked to him low, the way he talked to the horses.
+They worked over him an hour. Gideon cut his boots off. His feet were bad, but not so bad as the hands. The color began to come back into his cheeks in hard red patches, and with it, the pain, and he came to himself shouting. Gideon, thirty-five and strong from two winters of line work, held him down by the shoulders and talked to him low, the way he talked to the horses.
 
 "You're in the Hoodoo camp. You walked in off the creek. Lie still."
 
@@ -79,7 +79,7 @@ They got him in between them. She felt the dead weight of him through her arms, 
 
 "Hob," Gideon said.
 
-She knew the face. Her body knew it first, a crawl of skin across the back of her shoulders. Lyman's parlor on the wedding night: this man in a doorway with a glass, watching her too long. And later his voice through the cellar floor, laughing.
+She was twenty-six, and she knew the face. Her body knew it first, a crawl of skin across the back of her shoulders. Lyman's parlor on the wedding night: this man in a doorway with a glass, watching her too long. And later his voice through the cellar floor, laughing.
 
 "Kimbrough's," she said.
 
@@ -89,7 +89,7 @@ She knew the face. Her body knew it first, a crawl of skin across the back of he
 
 She set the pan on the stove with shaking hands. Hob was twenty-eight, he'd bragged once over the widow's biscuits, and he had ridden out to bring her back to Lyman for money, and she still didn't want him to lose his fingers on this floor. She felt that in her chest, a stubborn soft place she couldn't harden.
 
-They worked over him an hour, kneeling side by side on the planks. Gideon cut the boots off. She held the frozen hands in the cool water while Gideon held the man's shoulders, and the color came back, and the pain with it, and Hob came awake shouting. Gideon talked him down low and even, and she knelt beside Gideon with her arm against his and felt his voice through her own body, steady as a floor.
+They worked over him an hour, kneeling side by side on the planks. Gideon cut the boots off. She held the frozen hands in the cool water while Gideon held the man's shoulders, and the color came back, and the pain with it, and Hob came awake shouting. Gideon talked him down low and even, thirty-five years of patience in his voice, and she knelt beside Gideon with her arm against his and felt his voice through her own body, steady as a floor.
 
 Hob's eyes opened. Found Gideon. Then found her.
 
