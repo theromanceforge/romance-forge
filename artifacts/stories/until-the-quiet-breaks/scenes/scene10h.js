@@ -10,9 +10,23 @@ Clara had posted a clean paragraph on the community board that morning. The wint
 
 "You don't have to smile for them," John murmured when he refilled her water glass. His eyes were gold and tired and fierce. Rain still ghosted the shoulders of his coat from the morning walk. "You only have to stay in the room."
 
-"I'm staying," she said. Want lived under the words, along with the taste of rain on her coat and his mouth from the hallway kiss before they flipped the sign to OPEN. The noise was only weather. They had chosen to endure it together.
+"I'm staying," she said. Want lived under the words, along with the taste of rain on her coat and the memory of his mouth in the back hallway before they flipped the sign to OPEN. The noise was only weather. They had chosen to endure it together.
 
 A woman from two streets over asked, careful and cruel, whether it was true about Henry. John wiped his hands on a towel, met her gaze, and said yes without decorating it. [player_name] did not correct, or soften, or flee toward any train. She plated pie. The pie was good. The truth was uglier, and still theirs to serve beside the coffee.
+
+Mae came back at three, without the bright voice this time. She sat at the end of the counter in her post office cardigan and ordered coffee she didn't drink. When [player_name] topped it off, Mae looked at the cup instead of at her.
+
+"I used to tell people you left because you thought you were too good for us," she said. "I said it at the window for years. Selling stamps."
+
+[player_name] set the pot down. "I know."
+
+"I'm not asking you to forgive it." Mae put two dollars under the saucer. "I just wanted to be the one who said it to your face, before somebody else told you I'd said it."
+
+"Thank you," [player_name] said, and found there was nothing more complicated under it.
+
+Mae nodded once and left. The blue door stuck behind her. John came out from the kitchen with a screwdriver in his back pocket and looked at the door, then at [player_name], and put the screwdriver away again.
+
+"Not today," he said. "Let it stick. People should have to push a little."
 
 By midafternoon the rush had thinned into stares with nowhere polite to land. Clara swung through with charcoal on her cuffs. She kissed John's cheek, squeezed [player_name]'s hand, and taped a sketch above the coffee machine: the blue door open, two figures inside, rain outside, no costumes. "Open secret means we don't perform shame," she said. "We perform breakfast. Henry can sit with what he sits with. You two keep feeding people who don't deserve your flinch."
 
@@ -28,7 +42,7 @@ John kissed her slowly. Rain needled on. Woodsmoke from a morning errand at Will
 
 "We endure the noise together," he murmured against her lips.
 
-"Clara keeps rewriting without apology. You take the cracked stool whenever you want it. I take your hand on Market Street, and I don't flinch when someone says your name wrong. Wrong names starve if we stop feeding them."
+"We do," she said. "Clara keeps rewriting without apology. You take the cracked stool whenever you want it. I take your hand on Market Street, and I don't flinch when someone says your name wrong. Wrong names starve if we stop feeding them."
 
 She slept with his arm over her waist and the rain arguing with the slate. Morning came with coffee steam from downstairs before the sign flipped, his sleepy mouth at her temple, and the blue door waiting to stick open on another day of being known. [player_name] woke beside John Shaw and chose it again before her feet hit the floor. Market Street loud beyond the glass. Love louder in the small warm space between them.
 

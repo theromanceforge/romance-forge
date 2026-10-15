@@ -45,37 +45,79 @@ They left Ellison's glass for the bullpen. Detectives glanced and glanced away. 
 Rain thickened on the stairwell glass. Another foghorn spoke across Harborwick. His phone buzzed once, Ellison's night desk confirming the forty-eight. He ignored it and watched [player_name] instead.
 
 "Cameras or pier," Will said. "Shielding me wasn't the end of the cost. It was the beginning of choosing how loud this gets while Renny's finger still points east."`,
-  textHot: `[player_name] shielded Will from Ellison's politics with her mouth first and her body after. Burnt coffee, a glass office, Captain Ellison's distrust like a hand on both their throats.
+  textHot: `Ellison's call came before they'd cleared the pier road. Will put it on speaker. The captain said four words, "My office. Both of you," and hung up.
 
-Will stood at a parade rest that fooled no one, scar pale, late smile banked, knuckles flexing behind his back. [player_name] sat in the family chair and felt his look from before the door closed still on her skin.
+Twenty minutes later [player_name] was sitting in the family chair in a glass office that smelled like burnt coffee, with Captain Ellison's distrust sitting on both of them like a hand.
 
-Ellison wanted him pulled. Soft nets. Sister-shaped interviews. Internal sniffing. [player_name] spoke first. "He treats Cho's findings as a maybe, not a funeral. Pulling him is clearance theater." Will's jaw flexed. Ellison gave forty-eight hours of rope, no civilian-led interviews without her stamp, Internal still circling. They escaped into the stairwell before [player_name]'s knees failed.
+Will stood at a parade rest that fooled nobody. Scar pale. Late smile put away. His knuckles flexed behind his back, one at a time, like a man counting.
 
-Will pressed her against the rain-dark glass the second the landing emptied, then stopped an inch from her mouth. "You lied pretty," he said. "You saved my badge for two days. I want you so badly I can't think. Tell me if that's not what you want here."
+Ellison didn't sit. She stood behind her desk with a printout in one hand and her reading glasses in the other. "Internal Affairs called me at home," she said. "Somebody told them my detective's running sister-shaped interviews at a funnel-cake stand without a stamp from me. Somebody else told them he's carrying a file with Nina Solis's name in it. I'd like to know which part I'm supposed to defend."
+
+"Neither," Will said. "Pull me if you want."
+
+"I want." Ellison looked at [player_name]. "Give me a reason not to."
+
+[player_name] had not planned to speak first. She did anyway.
+
+"He treats Dr. Cho's findings as a maybe," she said. "Not a funeral. Everybody else in this building would have closed the file the day the remains came in. He hasn't. He's careful with witnesses. He was careful with me." She kept her voice level. "If you pull him now, it's for the cameras. It isn't for the case."
+
+Will's jaw flexed. He didn't look at her.
+
+Ellison put her glasses on and read the printout again, slowly, like she was giving them both time to sweat. "Forty-eight hours," she said at last. "No civilian-led interviews without my signature. Internal stays on him whether I like it or not. If I see his face on the six o'clock news, he's on a desk in Records until Christmas." She took the glasses off. "Get out."
+
+They got out.
+
+The hallway was empty. The stairwell door banged shut behind them. [player_name] made it down half a flight before her knees went soft, and she stopped on the landing with one hand on the cold rail.
+
+Rain streaked the tall window over the landing. Below, the lobby doors opened and closed. Nobody came up.
+
+Will stopped one step above her. Then he came down onto the landing and stood very close, not touching.
+
+"You lied pretty," he said.
+
+"I didn't lie."
+
+"You made me sound better than I am. That's a kind of lying." His voice was rough. "You bought my badge two days. I want you so badly I can't think. Tell me if that's not what you want here."
 
 "It's what I want."
 
-His mouth claimed hers, thigh between her legs, hand under her blouse to palm her bare waist and then the underside of her breast until her nipple peaked against his thumb. His cock pressed her hip through his trousers; she rocked on his thigh and felt how soaked she was.
+He backed her against the rain-dark glass and kissed her. His thigh slid between hers. His hand went under her blouse and spread over her bare waist, then moved up to the underside of her breast, and her nipple tightened against his thumb through the thin lace. She could feel him hard against her hip through his trousers. She rocked on his thigh and felt how wet she was.
 
-"Will—someone—"
+"Will. Somebody could—"
 
-"Later," he muttered, working her jeans open with one hand while the other pinned her wrist above her head against cold glass. Two fingers slid into her; she gasped; he kissed the sound quiet. He pumped deep and curled, thumb on her clit in tight circles. "Meet me at the pier and I'll walk those boards with my hand on your back like a man who still has rope. And after the crowd thins, I'll put my mouth on you until you can't stand."
+"Then be quiet," he said against her mouth.
 
-"If I go loud—"
+He opened her jeans with one hand. The other pinned her wrist above her head on the cold glass. Two fingers slid into her and she gasped, and he kissed the sound back into her. He worked her deep and slow, curling, his thumb circling her clit in tight, merciless strokes.
 
-"Public storms dig," Will said, freeing his cock enough to drag the head through her folds without entering, hot, blunt, cruel, until she jerked. "Loud doesn't respect kept silences. The pier keeps us inside the machine a little longer." He pushed just the tip in and held, trembling with restraint, then eased out and rubbed her again.
+She came fast, shaking, her free hand fisted in his collar, while the rain ran down the window behind her head and a foghorn groaned somewhere out past the harbor lights. He held her through it. He didn't chase anything for himself.
 
-She came on his thumb and the head of his cock, quiet, shaking, fist in his collar, while rain streaked the glass and a foghorn groaned. Will eased back without chasing his own finish and tucked himself away with shaking hands. He fastened her jeans and pressed his forehead to hers. "Speak to the cameras for me," he whispered, voice wrecked, "or meet me at the pier. I can sell either to Ellison's night desk. I can't sell hesitation."
+When she could stand on her own again he drew his hand back, fastened her jeans with fingers that weren't steady, and put his forehead against hers.
 
-He walked her down one more flight before the bullpen cameras could invent a story, into the parking garage's concrete chill. He boxed her against a pillar between a cruiser and his own unmarked, rain still beading on his shoulders, and put her hand on his cock through his pants. "Feel what the shield did," he muttered. "You stopped Ellison from cutting me and I got harder for the mercy. That should scare you. It scares me."
+"That's two days I don't deserve," he said.
 
-She stroked him slowly. He groaned and slid his hand back into her jeans, two fingers moving in time with nothing but want. "The pier means crowds and my hand on your back," he said. "And after, fog thick enough to hide us."
+"Take them anyway."
 
-Then he eased his hand free and painted her lower lip once before sucking his knuckles clean. The garage hummed. Ellison's forty-eight was already eating itself.
+He laughed quietly. Then he stepped back to a decent distance, straightened his coat, and looked at her like a man doing arithmetic.
 
-His phone buzzed—Ellison's forty-eight confirmed. He ignored it. He watched her mouth. "Pick," Will said. "I am still hard enough to mean both. Cameras or pier. Hurt to leave either. Good."
+They walked down the rest of the stairs and out into the parking garage. Concrete chill. Fluorescent hum. Puddles under the cruisers. Will's unmarked sat at the end of the row with rain still beaded on the hood.
 
-[player_name] tasted herself and rain and burnt-coffee ghosts. She thought of Marta's red door, of Ellison's glass eye still watching through bureaucracy. Will's cracked knuckles whitened on the pillar beside her head. His late smile returned wrong—weapon and wound—and he tucked a strand of hair behind her ear with a tenderness that felt like a threat. "If you speak to the cameras, I stand behind you like weather that learned your name. If you meet me at the pier, I stand beside you like a man who still believes soft can hunt. Either way I am yours to damn with a verb. Choose, [player_name], before the garage cameras invent a story Ellison can use—and before I forget how to wait for warrants and verbs and anything that is not the wet heat of you against this pillar while all of Harborwick watches through concrete and cold rain."`,
+His phone buzzed. He read it and put it away. "Ellison. Forty-eight, confirmed in writing. She wants it on paper so she can hang me with it later."
+
+[player_name] leaned against the car door. The heat was draining out of her and the case was coming back in its place. Marta's chain-link. The question mark after badge. Ellison watching through glass.
+
+"Forty-eight hours isn't enough," she said.
+
+"It never is." Will looked out at the mouth of the garage, where the harbor fog was rolling in under the barrier arm. "Here's what I can see from where I'm standing. City Hall has a press room. Every reporter in Harborwick would show up if you walked in there and said my name in front of them. That makes me hard to pull. It also makes me a headline, and Ellison already told us what she does with headlines."
+
+"And the pier."
+
+"The anniversary's this week." His voice went careful. "They'll hang the lanterns. Same funnel-cake smoke, same boards. You could walk them with me. My hand on your back, in front of people who remember that night. Quieter. It keeps us inside the machine a little longer." He rubbed the scar on his thumb. "I can sell Ellison's night desk on the cameras, and I can sell them on the pier. What I can't sell them on is us standing in this garage not deciding."
+
+[player_name] looked at him. His late smile came back wrong, weapon and wound at once. He reached out and tucked a strand of wet hair behind her ear with a tenderness that felt like a dare.
+
+"Wherever you go," he said, "I'll be standing there."
+
+The garage hummed. The fog kept coming in under the arm. She held the car door handle and felt the forty-eight hours start to run.`,
   choices: [
     { id: "scene7o", text: "Speak to the cameras for Will", textHot: "Speak to the cameras for Will" },
     { id: "scene7p", text: "Meet him at the pier anniversary", textHot: "Meet him at the pier anniversary" }
