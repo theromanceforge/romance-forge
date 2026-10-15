@@ -2,11 +2,11 @@ export default {
   id: "scene9h",
   layer: 9,
   title: "Leave or Stay",
-  text: `Dawn on Harborwick Pier arrived like unfinished weather: foghorns, salt, rusted chain-link, and festival lantern ghosts that had no right to still smell like funnel cake and grief.
+  text: `Dawn on Harborwick Pier arrived like weather that hadn't made up its mind: foghorns, salt, rusted chain-link, and festival lantern ghosts that had no right to still smell like funnel cake and grief.
 
 [player_name] stood on the boards where Renny had pointed east seven years ago, mid-twenties, silver charm gap aching like a tooth, Renny's old hoodie ghost folded inland across town as if fabric could keep vigil. William Akers stood beside her, mid-thirties, scar nick pale under grey morning, cracked notebook drinking mist in his jacket, brutal charm banked for a truth-proposal that was not a ring and not a tidy ending. Grey-green eyes found the open water and then found her. Hope and dread shared the planks the way they had shared Cho's bag for weeks. Dr. Lila Cho's science stayed careful: remains unidentified, charm probability elevated, age range ugly with hope. Captain Mara Ellison's cruiser idled at the lot edge without lights—caution wearing a unit number. Soft had returned as pier fog. Soft was expensive.
 
-"Answer the boards," Will said quietly. It wasn't soft as comfort. It was soft as honesty without jewelry. "Leave Harborwick free, and I respect it. Pack the kept detail in a suitcase and walk into cities that don't know Warehouse C by smell. I stay with the case as far as the badge requires. I don't chase your freedom into a second obstruction. Or stay in the fog. The unfinished anniversary promise. Hard sentences on these planks, what you kept and what I won't spill yet, while Renny's poster watches like a third judge."
+"Answer the boards," Will said quietly. It wasn't soft as comfort. It was soft as honesty without jewelry. "Leave Harborwick free, and I respect it. Pack the kept detail in a suitcase and walk into cities that don't know Warehouse C by smell. I stay with the case as far as the badge requires. I don't chase your freedom into a second obstruction." He looked out at the water. "Stay in the fog instead, and it's the anniversary promise, still open. Hard sentences on these planks, what you kept and what I won't spill yet, while Renny's poster watches like a third judge."
 
 [player_name] tasted copper and salt. Leaving tasted like survival, and also like the old cover-up with prettier luggage. Staying tasted like loyalty, and also like drowning on purpose in a city that had already failed her sister once.
 
@@ -14,27 +14,29 @@ export default {
 
 "Yes," Will said. He was honest because comfort was a lie he refused. "You're choosing a life the pier doesn't get to own. I'll hate it and respect it in the same breath. Respect isn't the same as not wanting. But wanting you doesn't give me a warrant for your geography."
 
-His late smile arrived, wrong and fond, a man learning how to let go without making a show of being abandoned. "If you stay in the fog, you're choosing bittersweet on purpose. An unfinished anniversary. Truth as a proposal without a wedding. Boards that remember her better than we deserve."
+His late smile arrived, wrong and fond, a man learning how to let go without making a show of being abandoned. "If you stay in the fog, you're choosing bittersweet on purpose. An anniversary that isn't done with us. Truth as a proposal without a wedding. Boards that remember her better than we deserve."
 
 Nina Solis stayed sealed, in the way pier dawn allowed. Will flinched when a partner-shaped word tried to form. From the lot, Ellison's side-eye treated distance like a policy. He didn't unpack the raid. He didn't strip the sealed file for lantern romance.
 
-[player_name] looked at Renny's unfinished smile on a weathered flyer stapled to a post: a teenager pointing at a future that had become absence. Owen's silhouette still lived in the festival fog. This dawn didn't need a killer named to need a choice. Could freedom and love share a body without becoming a different violence?
+[player_name] looked at Renny's smile on a weathered flyer stapled to a post, sixteen forever, pointing at a future that had become absence. Owen's silhouette still lived in the festival fog. This dawn didn't need a killer named to need a choice. Could freedom and love share a body without becoming a different violence?
 
 "Ellison will ask if a truth-proposal on the pier is just proximity with better fog," Will murmured, his eyes on the water. "You standing here isn't theater. I didn't bring you to dawn because we buried your sister. I brought you because honesty is the only jewelry I have. And offering you the door anyway makes me slightly less of a bastard. Slightly."
 
-A vendor's generator coughed somewhere like a festival ghost. "If you leave," Will said, "I'll still be angry on these planks after. At Owen, at the chain, at myself for wanting you to stay while I hold the door. Anger doesn't cancel respect. If you stay, I'll still want your mouth when the ballad dies. Want doesn't make it finished. I need you to hear both."
+A vendor's generator coughed somewhere like a festival ghost. "If you leave," Will said, "I'll still be angry on these planks after. At Owen, at the chain, at myself for wanting you to stay while I hold the door. Anger doesn't cancel respect. If you stay, I'll still want your mouth when the ballad dies. Want doesn't close the case. I need you to hear both."
 
-She almost laughed. Almost cried. Could she love a badge after the system had failed Renny? Could he love a woman who might walk away from Harborwick with the kept detail finally outdoors?
+She nearly laughed. She nearly cried. Could she love a badge after the system had failed Renny? Could he love a woman who might walk away from Harborwick with the kept detail finally outdoors?
 
 "Renny kept a map," she said quietly. "I kept a lie. You kept a sealed hallway. Ellison keeps a cruiser without lights. Cho keeps bones without a name. Everybody keeps something. The question is which keeping still protects a living hope, and which only protects a city that already spent her once."
 
-Will had been writing nothing, only holding the notebook like a talisman. His hand stilled on it. Respect moved through his face like weather changing. He almost kissed her then, and stopped a breath short on purpose.
+Will had been writing nothing, only holding the notebook like a talisman. His hand stilled on it. Respect moved through his face like weather changing. He leaned toward her then, and stopped a breath short on purpose.
 
-"If you leave," he added, almost gently, "I'll send you more of Solis than hints, by letter, when the case earns it. Not a sealed-file striptease for a goodbye. A promise that my ash won't stay private forever after I demanded your pier honesty. If you stay, the ash still waits to be earned. Both are love. Both cost."
+"If you leave," he added, nearly gently, "I'll send you more of Solis than hints, by letter, when the case earns it. Not a sealed-file striptease for a goodbye. A promise that my ash won't stay private forever after I demanded your pier honesty. If you stay, the ash still waits to be earned. Both are love. Both cost."
 
 Ellison's cruiser didn't move. Inland, the warrants and footnotes and Owen's lawyers went on without them for the length of a dawn. Foghorns spoke. Salt stung.
 
-"Clock," Will said softly. "Go, and I won't hold it against you. Or stay in the fog with me. Either way the boards remember her. Your call."`,
+"Clock," Will said softly. "Go, and I won't hold it against you. Stay, and I'll be right here in the fog. The boards remember her whatever you do. Your call."
+
+Down at the end of the pier a gull dropped onto a piling and shook the wet out of its feathers. The first ferry of the morning sounded its horn, short and businesslike, and began to pull away from the slip.`,
   textHot: `Dawn on Harborwick Pier arrived like unfinished weather: foghorns, salt, rusted chain-link, a string of dead lanterns along the rail.
 
 Will stood, scar nick pale under grey morning, cracked notebook drinking mist, charm banked for honesty that was not a ring. Ellison's cruiser idled without lights at the lot edge. They said the hard part out loud on the boards, where anyone could hear it: leave, or stay. Then Will tipped his head toward the commercial wharf and the harbor unit's boathouse at the end of it, and they walked there without touching.

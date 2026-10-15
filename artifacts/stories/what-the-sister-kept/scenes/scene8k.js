@@ -45,49 +45,69 @@ She looked at him until he looked back. "If we ride it open, I stand beside you 
 His expression shifted, slowly, toward respect. He bent toward her mouth and stopped short, deliberately.
 
 "Ride it open," he said, low, "or walk every timestamp into a courtroom before Ellison can soften the story. Either way, she stays a pointed finger, not a headline corpse. Choose before the flashbulbs do."`,
-  textHot: `The SIM chain glowed on a borrowed press-room monitor like a municipal throat clearing itself. [player_name]'s body answered with a pulse she refused to call pure. Behind the podium skirt, where the cameras couldn't fully see, Will's thigh pressed hers. City Hall steps. Rain. Burnt coffee. Shutters clicking.
+  textHot: `The press conference happened on the City Hall steps at nine the next morning, in rain that couldn't decide whether to commit.
 
-The soft net was gone. The quiet deal was refused. The press was chosen. Will stood with the scar pale under the grey sky, notebook open, patient in a way that wasn't celibate. Ellison stood two steps back, texts glowing unread in her pocket.
+Someone from the mayor's office had set up a podium with a skirt around it and a nest of microphones taped to the top. The SIM chain was on a borrowed monitor beside it, enlarged and redacted: timestamps after midnight, a licensing-desk extension, a single initial. Reporters crowded the bottom steps under umbrellas. Ellison stood two steps back, phone glowing unread in her coat pocket, her face arranged for liability.
 
-"Clerk," Will said, even under the shutters. "A desk that moves permits for crates. Owen reached him when soft got close."
+[player_name] stood at the podium. Will stood beside her, close enough that his shoulder touched hers, his notebook open, the scar pale under the gray sky.
 
-"Enough for public lean. Enough for Ellison to stop sanding soft." [player_name] tasted rain and copper and want. Mid-twenties.
+"A desk at City Hall moved permits for people who moved crates," Will said to the cameras. Flat. Even. "Owen Vale reached that desk the night our net got close. These are the texts. The remains upriver are still unidentified. Nobody standing here is going to name a body before the lab does."
 
-"Will rumor get there first?"
+Shutters clattered. The first question came shouted from under a green umbrella: was this about Irene Vale?
 
-"Rumor will try." He didn't soften it. Then, lower: "Ride the press conference open and keep the hunt loud, and after the storm I'll put you against a blind wall and finish what my fingers started, with my mouth. Turn the heat into a trial, fold the shutters into warrants, and I'll take you apart in a locked room when the docket cools."
+"Her sister can answer that," Will said, and stepped half a pace back.
 
-On the steps he walked the press through red doors and pencil Xs without naming a corpse. She spoke when he nodded. Owen. Soft grammar on a nano-SIM. A clerk's desk after midnight.
+[player_name] put both hands on the podium. "My sister's name is Renny," she said. "She saw something on the pier seven years ago that she wasn't supposed to see. I kept part of it quiet because I thought quiet was love. It wasn't. This chain is what quiet grows."
 
-"No," Will said to the first shouted question, flat and fierce, and [player_name] steadied at the refusal. "Next question that doesn't ask me to bury a maybe."
+The questions came in a wave. Will took the ugly ones. "No," he said to a man who asked whether she'd been charged. "Next question that doesn't ask me to bury a maybe." She answered what belonged to Renny and let the rest fall on the wet steps.
 
-After the storm, the elevator again. Will boxed her into the corner the cameras couldn't follow, hips and heat, and slid his hand under her skirt where the podium had hidden what she wanted. Two fingers found her shamelessly slick.
+Forty minutes. Then Ellison said, "That's all," into the nearest microphone, and it was.
 
-He pushed them in slow. She clenched. He groaned like confession and pleasure were one sound. "There," he said. "Wet for a detective holding SIM ghosts and your waist under shutters. Don't pretend municipal daylight made you celibate." His thumb found her clit. His forehead dropped to hers. He didn't kiss her.
+They went in through the side door, past a security guard who looked at Will's badge and away. The corridor inside smelled like floor wax and wet coats. Their footsteps echoed. Neither of them said anything. Somewhere upstairs a phone was ringing and nobody was answering it.
 
-"The next part's yours," he murmured. "Ride it open, keep feeding daylight until the clerk has nowhere soft left, and I'll finish you quiet enough for foghorns. Turn it into a trial and I'll keep you aching through the paperwork." He worked her with stakeout patience until her knees shook, then stopped, exact, and drew his hand out to paint her lower lip.
+At the end of the hall was a service elevator with a hand-lettered sign taped to the door: STAFF ONLY. Will pressed the button. The doors opened on a steel box with a quilted gray pad hanging on one wall. He stepped in, and she stepped in after him, and the doors slid shut.
 
-"Not yet. Not until you pick." She tasted herself and rain. His scar brushed her temple. His late smile came out wrong.
+He didn't push a floor.
 
-"Clock," he said. "Ride it open, or turn the heat into a trial. Either way, the chain spoke under lights." She fixed her skirt a tooth short of tidy and held his gaze.
+For a second they just stood there, breathing. Then he turned and boxed her into the corner, one hand flat on the padded wall beside her head, the other at her hip. She could feel how wound up he was, the press still running through him like current.
 
-Clerk throat breathing in daylight. William Akers with badge honest and charm scraped raw and cock still arguing against patience. Ride open. Or trial. Corridor hum thickened when the doors opened. Will steadied her with the hand that still shone faintly with her slick, grounding, practical, filthy.
+"You were good out there," he said roughly.
 
-"Ellison will smell proximity on this storm," he murmured. "Let her. That is cooperation under shutters that happens to leave you wet. Soft ran out. Press was the next honest grammar. What comes after is the verb that keeps the clerk reachable without turning you into his old wound-weather I already know how to mourn."
+"So were you."
 
-He pressed her palm to his cock, thick and hot through his trousers, and rolled once into her fist in the blind stretch of corridor. "Feel what a press conference does to me. Soft's dead. The hunt's loud. Ride it open, or go to trial. Either way, daylight spoke."
+"I wanted to put my hands on you the whole time." His hand slid down from her hip and under the hem of her skirt. "Behind that podium. Every time you said something true, I wanted it."
 
-"If we ride it open," he said against her jaw, "I stay angry in every elevator and still choose your mouth. If we go to trial, I want you when the docket cools and still hate every camera that follows us. Hear both."
+His fingers found her through cotton and she was already slick. He pushed the fabric aside and slid two fingers into her, slow, and she clenched around him, and he groaned against her temple like confession and pleasure were one sound.
 
-[player_name] watched his throat work and felt want climb her spine while municipal daylight still clung to their clothes like ash. His fingers still shone faintly under the fluorescents. He didn't wipe them. The honesty of that made her clench around nothing.
+He didn't kiss her mouth. His forehead dropped to hers instead, his breath on her lips, while his thumb found her clit and circled with stakeout patience. She grabbed his coat with both hands. The elevator hummed. Her knees started to go.
 
-"I kept a lie," she said. "Owen kept a clerk. You've got a hallway you won't open. The press keeps hunger. Everybody keeps something."
+"Not here," he said. He stopped, exact, and drew his hand out slowly. "Not yet."
 
-"Ride it open, and I stand on every step with you, and you finish me after the storm," she went on. "Trial, and I hate the cameras all the way into the courthouse and still say it all for the record. I'm asking which hurt I can live with while you can still smell me on your hand."
+"You bastard."
 
-Will's breath left him like a wound. "That's the only question worth asking in this corridor."
+"Yes." He painted her lower lip with his fingers and watched her taste herself. His own breathing was wrecked. She pressed her palm against the front of his trousers and felt how hard he was, and he rolled once into her hand and shut his eyes.
 
-"Ride it open and I fuck the adrenaline out of you in the first locked stairwell after the last question," he said. "Convert to trial and I keep you dripping through every recess because unfinished climax is bagged evidence I refuse to log." He rolled his hips once—honest, filthy—and stopped, unfinished held like a vow. Flashbulbs stuttered. [player_name]'s cunt clenched around the public risk.`,
+"Feel what a press conference does to me," he muttered. Then he caught her wrist and moved her hand away, gently, and stepped back to the other side of the elevator.
+
+She smoothed her skirt with hands that weren't steady. He pushed the button for the second floor. The elevator lurched and started up.
+
+"Ellison will smell this on both of us," he said, looking at the numbers above the door. "Let her."
+
+The doors opened on an empty hallway lined with framed photographs of former mayors. Neither of them got out. The doors closed again, and the elevator sat there humming.
+
+"Here's what's next," Will said, the detective coming back into his voice. "The clerk saw that on the noon news, or he will. We can keep it loud. Ride the press as long as it'll carry us: more interviews, more steps, keep daylight on him until there's nowhere soft left for him to stand. That's a hunt with cameras on it."
+
+"And the trial."
+
+"We fold everything we just said into warrants. Take it off the steps and into a courtroom. Slower. Quieter. Every recess, every continuance, every motion the defense files." He looked at her. "Harder to watch. Harder to bury."
+
+[player_name] leaned in the corner with her pulse still going and her lip still tasting of herself, and looked at him: scar, rain-damp collar, hands that weren't quite steady either.
+
+"I kept a lie," she said. "Owen kept a clerk. You keep a hallway you won't open. Everybody keeps something."
+
+"That's the only true thing anyone said all morning."
+
+The elevator hummed. Upstairs, the phone was still ringing. Will waited across the steel box with his hands at his sides, and she tried to decide which hurt she could live with longest.`,
   choices: [
     { id: "scene9c", text: "Ride the press conference open", textHot: "Ride the press conference open" },
     { id: "scene9a", text: "Convert press heat into trial", textHot: "Convert press heat into trial" }
