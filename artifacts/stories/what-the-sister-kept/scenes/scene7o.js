@@ -4,7 +4,7 @@ export default {
   title: "Going Public",
   text: `She went public to protect Will, and Harborwick answered with flashbulbs that smelled like rain and burnt-coffee ambition.
 
-The steps of City Hall were wet. Microphones bristled like a second fence. A foghorn spoke from the harbor as if the city wanted credit for the volume. [player_name] stood at the makeshift podium in a coat that didn't feel like armor, a printed statement shaking once in her hands before she steadied it. Will waited off-camera to the side, scar pale under the sodium light, late smile banked into something almost polite for the lenses, knuckles flexing once behind his back where the press couldn't count them. Captain Ellison watched from a respectful distance that fooled no one. Internal Affairs lived in the crowd as rumor and two blazers that didn't clap.
+The steps of City Hall were wet. Microphones bristled like a second fence. A foghorn spoke from the harbor as if the city wanted credit for the volume. [player_name] stood at the makeshift podium in a coat that didn't feel like armor, a printed statement shaking once in her hands before she steadied it. Will waited off-camera to the side, scar pale under the sodium light, late smile banked into something polite enough for the lenses, knuckles flexing once behind his back where the press couldn't count them. Captain Ellison watched from a respectful distance that fooled no one. Internal Affairs lived in the crowd as rumor and two blazers that didn't clap.
 
 "[player_name]," a reporter called early. "Is it true Detective Akers is under review for a personal relationship with you? Is your sister among the upriver remains?"
 
@@ -12,7 +12,7 @@ The second question was a knife dressed as curiosity. [player_name] remembered f
 
 A murmur moved the crowd. Will's jaw worked. Something behind his eyes flinched. Ellison's mouth was a thin line. Lieutenant Rhee, if she was in the blazers, did not wave.
 
-[player_name] kept going, because stopping would let the knives finish the paragraph. "I'm cooperative family. I've sat in briefings. I've translated carnival scraps into geography. If the department wants to review Detective Akers for caring whether a missing girl's sister can still breathe, they can review me too. On camera, on record, with Renny's flyer looking back at every badge that prefers quiet burial to loud hunting." She lifted the flyer she'd brought: Renny at sixteen, festival lights behind her, her smile unfinished. "This isn't a romance scandal. This is a missing-person case that went cold once and won't go cold again while I have a mouth."
+[player_name] kept going, because stopping would let the knives finish the paragraph. "I'm cooperative family. I've sat in briefings. I've translated carnival scraps into geography. If the department wants to review Detective Akers for caring whether a missing girl's sister can still breathe, they can review me too. On camera, on record, with Renny's flyer looking back at every badge that prefers quiet burial to loud hunting." She lifted the flyer she'd brought: Renny at sixteen, festival lights behind her, her smile caught halfway to a laugh. "This isn't a romance scandal. This is a missing-person case that went cold once and won't go cold again while I have a mouth."
 
 Questions detonated. Charm probability. Warehouse raid rumors. Owen's name floated from a tabloid mouth like a fishhook. [player_name] didn't put Owen on the steps. Her pier sighting still pressed her tongue, and public storms didn't respect kept silences. She sidestepped without lying. "Family pressure exists. It doesn't get to retire the hunt. Neither does Internal weather aimed at the detective who kept Cho's pending sacred instead of inventing a name for your chyron."
 
@@ -24,19 +24,19 @@ Ellison's people ended it with practiced shepherding. The crowd fractured into l
 
 [player_name] leaned into the stair rail. "If I made it worse—"
 
-"You made it loud," Will corrected. "Loud isn't always worse. Loud is a different cost." He stayed where he was. "Here's what the volume bought us. Hide together through the storm: a hotel, my apartment with the blinds taped, the two of us answering the city's invention by being real in a room without windows. Or meet me at the pier anniversary: festival ghosts in posters and crowds, Renny's night under sodium light and fog, a place to propose truth instead of marriage. What we keep. What we put on paper. What we refuse to let Harborwick write for us."
+"You made it loud," Will corrected. "Loud isn't always worse. Loud is a different cost." He stayed where he was. "Meet me at the pier anniversary. Festival ghosts in posters and crowds, Renny's night under sodium light and fog, a place to propose truth instead of marriage. What we keep. What we put on paper. What we refuse to let Harborwick write for us." He watched her face and read it. "You want the blinds taped. A hotel, my apartment, the two of us being real in a room without windows while the city invents us."
 
-[player_name] almost laughed. Almost cried. "Hiding means we let the storm spend itself while we spend ourselves on each other."
+[player_name] laughed, and it came out wet. "I want the storm to spend itself while we spend ourselves on each other. Is that so terrible?"
 
-"The pier means we walk back onto the boards where she vanished and tell each other the truths everything keeps interrupting, without pretending a ring is the point," Will answered. "Either one moves the case. Either one keeps your Owen weather private until you choose otherwise, and the press already dug toward him once today, so that clock is shorter than it was at breakfast." He almost smiled. "I won't pretend I don't want to hide. Selfish, and I know it. Offering the pier anyway makes me slightly less. Slightly."
+"It's not terrible. It's just not what I'm asking for," Will answered. "I want to walk back onto the boards where she vanished and tell you the truths everything keeps interrupting, without pretending a ring is the point. Your Owen weather stays private until you say otherwise, and the press already dug toward him once today, so that clock is shorter than it was at breakfast." His mouth pulled sideways. "Hiding tempts me too. I just think we've both done enough of it."
 
 Rain thickened on the stairwell glass. Outside, a van replayed [player_name]'s sentence about inventing grief for clicks. His phone buzzed endlessly: Ellison, Rhee, unknown numbers. He ignored it and watched her.
 
-"If we hide," [player_name] said carefully, "I am choosing us over the narrative for a night or three."
+"Taped blinds would put us over the narrative," [player_name] said carefully. "For a night or three. I've never once put us first."
 
-"If we meet at the pier," Will said, "you're choosing the boards and a vow that isn't a vow. Truth as the only ring I know how to offer a woman who just bought my badge with her mouth in front of strangers." His voice dropped. "Cho won't move faster because you went public. What changes is whether dawn finds us taped behind blinds or standing on anniversary planks proposing honesty like a dare."
+"The pier's a vow that isn't a vow," Will said. Truth as the only ring I know how to offer a woman who just bought my badge with her mouth in front of strangers." His voice dropped. "Cho won't move faster because you went public. I'd still rather meet the dawn on anniversary planks, proposing honesty like a dare."
 
-City Hall's garage mouth held harbor fog like a held breath. She'd gone public without inventing a funeral for Renny, and bought Will a pocket of oxygen. Now love had to choose how to survive the cost she'd called down on purpose.`,
+City Hall's garage mouth held harbor fog like a held breath. She'd gone public without inventing a funeral for Renny, and bought Will a pocket of oxygen. Now they had to decide how love outlived the cost she'd called down on purpose.`,
   textHot: `She went public to protect Will, and the flashbulbs hit [player_name] like cold rain.
 
 The City Hall steps were wet. A cluster of microphones had been taped to a borrowed podium. Out in the harbor a foghorn went, long and low. [player_name] held a printed statement she'd written at three in the morning, and it shook once in her hands before she made it stop.
@@ -99,9 +99,9 @@ She reached for him through his trousers, and he caught her wrist gently and kis
 
 He looked at the garage exit, where daylight showed gray at the top of the ramp. "There's a safehouse on Linden Street. Blinds, deadbolt, no TV unless we want one. I could take you there tonight and we wait until this goes boring." He paused. "I keep thinking about the pier too. The anniversary's this week. I'd rather tell you the truth out on those boards than hide from the city in a borrowed room."
 
-Part of her wanted the deadbolt and the dark and his body next to hers while the city screamed at an empty door. Part of her wanted to walk out on the pier in front of everyone and hear him say the truth out loud.
+Her body voted for the deadbolt: the dark, his weight beside her while the city screamed at an empty door. The boards were his wish, and she could hear how much he meant it.
 
-His thumb stroked the underside of her breast through her blouse once and stopped there on purpose.
+His thumb stroked the inside of her wrist once and stopped there on purpose.
 
 "Where are we going?" he asked.`,
   choices: [

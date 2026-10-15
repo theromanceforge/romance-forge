@@ -20,7 +20,7 @@ The man did not drop it.
 
 Time stretched the way it did in every story about rooms like this, and then refused to be a story. [player_name] felt the shoot/don't-shoot pressure as a physical weight behind her sternum. Will held his line. Backup shouted. The clean-jacket man shifted, the angular thing flashed again, and Will fired once. Controlled, not chaos. The sound punched the warehouse into a different tense.
 
-The man went down hard against the chain-link, swearing, clutching a shoulder that bled into fabric. Not a kill. A wound. Consequence. Will kicked the angular thing clear, a gun, small and ugly, and the medic was moving before the echo died. Ellison's voice would live in memos about this for weeks. Internal would smell the old ash whether Will invited it or not. [player_name] stood with her hands empty and her throat tight, realizing she hadn't breathed since the headlamp found the wrong shape.
+The man went down hard against the chain-link, swearing, clutching a shoulder that bled into fabric. Not a kill. A wound. Consequence. Will kicked the angular thing clear, a gun, small and ugly, and the medic was moving before the echo died. Ellison's voice would live in memos about this for weeks. Internal would smell the old ash whether Will invited it or not. [player_name] stood with her hands empty and her chest locked, realizing she hadn't breathed since the headlamp found the wrong shape.
 
 "Clear the cage," Will ordered, voice steady, then softer for her channel alone: "You good?"
 
@@ -32,15 +32,15 @@ Will pushed up on one knee, blood dark at his temple, lip split, smile attempted
 
 [player_name] was already at his side, hands on his face, vest to vest, the borrowed nylon squeaking. Rain from the dock leaked in somewhere and made the blood look like rust. "You're not fine. You're bleeding on my raid."
 
-"Our raid," Will corrected, and coughed once, and hated the sound. "Ellison will call this a success with footnotes. IA will call the footnotes old weather. You—" his eyes found hers, tired, hungry, unfinished "—get the choice I didn't want to hand you in fish-rot air. Stay with me at the hospital while they stitch the temple and invent soft language for lightly wounded. Or leave long enough to testify for me at the IA hearing that's already drafting itself out of proximity, a pipe to the head, and a detective who got too close to a witness and then too close to a pipe."
+"Our raid," Will corrected, and coughed once, and hated the sound. "Ellison will call this a success with footnotes. IA will call the footnotes old weather." His eyes found hers, tired and hungry. "The hearing's already drafting itself out of proximity, a pipe to the head, and a detective who got too close to a witness and then too close to a pipe. I need you in that room. Not holding my hand while they stitch the temple and invent soft language for lightly wounded."
 
-Want lived under the dread even here: a man who could hold a shoot/don't-shoot line and still look at her mouth like evidence he refused to bag. She wanted to kiss the blood off his lip in front of backup. She didn't. "If I stay at the hospital—"
+Want lived under the dread even here: a man who could hold a shoot/don't-shoot line and still look at her mouth like evidence he refused to bag. She wanted to kiss the blood off his lip in front of backup. She didn't. "I'm not leaving you on a gurney so I can talk to a recorder—"
 
-"Then you choose the body over the machine for one night," Will said. "You sit while they count my pupils and I pretend I don't need your hand. You let the hearing wait and risk looking like romance over procedure." His cracked knuckles found her wrist, pulse to pulse. "If you testify at the hearing, you walk into the recorders smelling like fish-rot and my blood and tell them Akers still hunts clean enough: the shot held, no early push, backup present, witness behind the line. You feed the machine your loyalty while I lie on a gurney wishing I could control the match."
+"You'd be picking the body over the machine for one night," Will said. "Sitting while they count my pupils and I act like I don't need your hand. The hearing waits, and it looks like romance over procedure." His cracked knuckles found her wrist, pulse to pulse. "Walk into the recorders instead, smelling like fish-rot and my blood, and tell them Akers still hunts clean: the shot held, no early push, backup present, witness behind the line. That saves the badge. I'd rather lie on a gurney alone than lose it because you were kind."
 
 A radio crackled: the second suspect lost in dock fog. The crates yielded nothing that named Renny. Shipping codes. A clerk's jacket left behind. A silver glint of something that might have been a charm fragment and might have been trash. Owen stayed off every official page, [player_name]'s pier sighting still pressing her tongue while Will bled for a door her sister had pointed at seven years ago.
 
-"Cho won't rush an ID because I got cracked," Will murmured, almost gentle. "Remains stay unnamed. What changes is whether dawn finds you in a hospital chair listening to machines beep my name, or under review lights answering whether closeness made me soft before a pipe made me honest." He wiped blood from his eyebrow with the back of his hand and smeared it worse. "I won't pretend I don't want you at the bedside. That's me being selfish. Offering the hearing anyway makes me slightly less. Slightly."
+"Cho won't rush an ID because I got cracked," Will murmured, gentler now. "Remains stay unnamed." He wiped blood from his eyebrow with the back of his hand and smeared it worse. "Part of me wants you in a hospital chair listening to machines beep my name. That part is selfish and it doesn't get a vote. Review lights, [player_name]. Answer whether closeness made me soft before a pipe made me honest."
 
 [player_name] laughed once, broken, rain and oil in her hair. "You use charm like a briefing even when you're leaking."
 
@@ -50,14 +50,14 @@ A radio crackled: the second suspect lost in dock fog. The crates yielded nothin
 
 "It wasn't," Will cut in, soft and sharp. "Don't make the almost into something. I'm lightly wounded. He's zip-tied and swearing. The clerk-shaped shadow ran. That's the raid: pressure, a shot that stopped a gun without becoming a funeral, a hit that put me on one knee, and you deciding which loyalty gets the next hour."
 
-Dock fog took the ambulance light and made it look like a second moon. Will sat on the bumper with gauze at his temple, lip split, still trying to run the scene. Behind them the zip-tied man swore. The clerk-shaped shadow was gone. [player_name] felt the shot's unfinished thunder in her ribs.
+Dock fog took the ambulance light and made it look like a second moon. Will sat on the bumper with gauze at his temple, lip split, still trying to run the scene. Behind them the zip-tied man swore. The clerk-shaped shadow was gone. [player_name] felt the shot still thundering in her ribs.
 
-"Stay with me at the hospital," Will said quietly, "or testify for me at the hearing. Either way I want to finish the kiss we keep parking behind warrants, and now behind gauze."`,
-  textHot: `Raid air smelled like fish-rot and generator oil, and like the filthy unfinished want that danger always woke in [player_name] when Will put his body between her and the dark.
+"Go to the hearing," Will said quietly. "I mean it. And when it's done I want the rest of the kiss we keep parking behind warrants, and now behind gauze."`,
+  textHot: `Raid air smelled like fish-rot and generator oil, and like the filthy, reckless want that danger always woke in [player_name] when Will put his body between her and the dark.
 
 Entry A. Dock side. The borrowed vest was too tight across her chest, her nipples peaked from cold and adrenaline. Will's voice in her earpiece felt like fingers. "[player_name], six," he murmured. She felt the word in her cunt, a ridiculous and true answer to procedural dread.
 
-The warehouse opened in generator dark. Crates. A cage. Water dripping like a clock. Her pulse lived in her throat and lower. Raid rooms shouldn't turn her on. Will walking a red door did it without trying.
+The warehouse opened in generator dark. Crates. A cage. Water dripping like a clock. Her pulse drummed behind her ribs and lower. Raid rooms shouldn't turn her on. Will walking a red door did it without trying.
 
 A clean-jacket shape moved wrong. Hands up, then not. An angular flash. A gun. Will held. Then he fired once, controlled. Shoulder wound. The man went down against the chain-link, swearing, bleeding into fabric. Will kicked the gun clear. The medic moved.
 
@@ -79,29 +79,29 @@ She was on him before the medic finished kneeling, hands framing his face, vest 
 
 His hand went under the vest, under her shirt, thumb finding a tight nipple and rolling it until her hips jerked. Then two fingers pushed into her jeans under soaked cotton. She was dripping. He cursed softly and pumped deep.
 
-"Stay with me at the hospital," he muttered, "and after the stitches I'll fuck you careful in a supply closet, palm over your mouth. Or testify for me at the hearing, and after, I'll take you against a wall in a room the city empties."
+"Testify for me at the hearing," he muttered, "and after, I'll take you against a wall in a room the city empties." His breath hitched. "I know you'd rather sit by my stitches. Do that and I fuck you careful in a supply closet, palm over your mouth, while IA eats me alive."
 
 His thumb found her clit in tight circles, and her knees buckled against the chain-link. He freed himself enough to drag the head of his cock through her folds without entering, hot and blunt, painting her while backup radios crackled ten meters away.
 
-"I won't fuck you in a live warehouse," he breathed. "I'll make you choose while you drip on me."
+"I won't fuck you in a live warehouse," he breathed. "I'll just keep you dripping on me until the radios quit."
 
 She came quiet against the cage, shaking, fist in his vest, biting his shoulder through nylon. Will eased back without chasing his own finish, his cock jumping against her thigh. He tucked himself away with unsteady hands and fastened her jeans with a mock courtesy that didn't reach his eyes.
 
-The medic cleaned the cut. Backup cleared the cage. Radios said the second suspect was lost in dock fog. Will steered her into the warehouse office, which smelled of oil and old clipboards, and kicked the door half-shut.
+The medic cleaned the cut. Backup cleared the cage. Radios said the second suspect was lost in dock fog. Will steered her into the warehouse office, which smelled of oil and old clipboards, and kicked the door half-shut. A wall calendar from some dead shipping season still showed March, a pinup tugboat curling at the corner.
 
 He put her back against a filing cabinet that rattled. The gauze at his temple was a pale insult. He kissed her again, slower, meaner, gratitude with a pulse, and rubbed her clit through wet denim until her knees went.
 
-"Hospital means your mouth on the unbloodied parts after the stitch," he muttered. "Then I bend you over a supply counter and fuck you careful so I don't tear the suture."
+"If you stay, I get your mouth on the unbloodied parts after the stitch," he muttered. "Then a supply counter, slow, so I don't tear the suture. I'm telling you so you know what I'm giving up."
 
-He opened her zipper again. Two fingers slid back into slick heat, curling, relentless. "Hearing means you walk into Rhee's recorders with fish-rot in your hair and my blood under your nails. And I repay you on the table where they asked about proximity."
+He opened her zipper again. Two fingers slid back into slick heat, curling, relentless. "Rhee's recorders, though. Fish-rot in your hair, my blood under your nails, you saving me with sentences. Then I repay you on the table where they asked about proximity."
 
-His old partner's file would stir either way. Sealed stayed sealed tonight. She didn't get the whole hallway because he'd been cracked open. She got this.
+His old partner's file would stir regardless. Sealed stayed sealed tonight. She didn't get the whole hallway because he'd been cracked open. She got this.
 
 He walked her out past the zip-tied, swearing man, into dock fog where an ambulance painted the night red. Out of camera angles, he boxed her against the cold panel and put her hand on his cock through his pants once more.
 
-"Hospital means my fingers back in this exact slick while machines beep," he said. "Hearing means you save my badge with sentences, and I repay you with my tongue until your testimony voice breaks on my name."
+"Go save my badge," he said. "I'll pay you back with my tongue until your testimony voice breaks on my name."
 
-He pressed his forehead to hers, careful of the gauze. "Stay with me at the hospital," Will whispered, "or testify for me at the hearing. Choose before Ellison invents our posture for us."`,
+He pressed his forehead to hers, careful of the gauze. "I want you in that hearing," Will whispered. "Tell me yours before Ellison invents our posture for us."`,
   choices: [
     { id: "scene8m", text: "Stay with Will at the hospital", textHot: "Stay with Will at the hospital" },
     { id: "scene8n", text: "Testify for Will at the IA hearing", textHot: "Testify for Will at the IA hearing" }

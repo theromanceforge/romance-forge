@@ -38,7 +38,7 @@ They left Ellison's glass for the bullpen. Detectives glanced and glanced away. 
 
 "Cameras mean I can't control the match," he said quietly. "The pier keeps us inside the machine a little longer, on the boards where she vanished. Cho won't name the remains for any stage. Owen stays your private weather until you put him on a page, and public storms don't respect kept silences. Wanting the pier is selfish, and I want it anyway. A better man would already be holding the microphone out to you."
 
-[player_name] thought of Renny's hoodie folded in a drawer. Of Marta's red-door scrap in Will's cracked notebook: badge? 2xxx / 5xxx, east cold storage, generator noise. Of Ellison's forty-eight hours ticking like a bomb with manners. "Cameras give me volume over control," she said. "Right now I think volume is what Renny needs."
+[player_name] thought of Renny's hoodie upstairs, still holding its shape. Of Marta's red-door scrap in Will's cracked notebook: badge? 2xxx / 5xxx, east cold storage, generator noise. Of Ellison's forty-eight hours ticking like a bomb with manners. "Cameras give me volume over control," she said. "Right now I think volume is what Renny needs."
 
 "And the pier gives you the boards and my hand in a crowd," Will answered. "Wanting each other in public without lighting the match yet." He dragged both hands through his wet hair. "You shielded me. I'm asking the shield to stay soft one more night, in the open air of an anniversary, instead of going loud enough to scare Internal into blinking."
 

@@ -20,11 +20,11 @@ Ellison appeared at the landing above them like weather with a badge. "The recor
 
 Will did not look up. "Say them."
 
-"Hold Renny as the only name," Ellison said. "Starve the press of chain gossip. Keep the story a family reckoning: one missing teenager, one stepfather on a pier, one sister who finally spoke, while Cho's language still protects hope from becoming a funeral headline. Or endgame the warehouse: move on the clerk Renny pointed at before the generators and the red door become tip-sheet mythology. Catch the living link while the leak is still a wave and not a verdict. Neither confirms the bones are Renny. I won't let this city bury a maybe because a copy got lonely."
+"Hold Renny as the only name," Ellison said. "Starve the press of chain gossip. Keep the story a family reckoning: one missing teenager, one stepfather on a pier, one sister who finally spoke, while Cho's language still protects hope from becoming a funeral headline. " Her eyes went to Will. "I know what Akers wants. Endgame the warehouse, move on the clerk Renny pointed at before the generators and the red door become tip-sheet mythology, catch the living link while the leak is still a wave and not a verdict. None of that confirms the bones are Renny. I won't let this city bury a maybe because a copy got lonely."
 
-[player_name] thought of Renny's hoodie folded in a drawer, the bracelet's missing tooth, Owen's butter-porch lies and the jacketed silhouette she still couldn't give a face. She thought of the warehouse east of the old fish auction: cold-storage row, rust-colored maybes, silver fragments that rhymed without proving anything. Holding Renny as the only name meant riding public weather as a sister, not as a tipster for Harborwick's entire quiet. Endgaming the warehouse meant spending the leak as cover fire for a breach while science still refused a hard ID.
+[player_name] thought of the bracelet's missing tooth, Owen's butter-porch lies and the jacketed silhouette she still couldn't give a face. She thought of the warehouse east of the old fish auction: cold-storage row, rust-colored maybes, silver fragments that rhymed without proving anything. Holding Renny as the only name would let her ride public weather as a sister, not as a tipster for Harborwick's entire quiet. That was the one she wanted. Will's way spent the leak as cover fire for a breach while science still refused a hard ID.
 
-Will's pen tapped once. When had he opened the notebook? "If we hold the name, we manage the press. Statements. No second-victim parade. Owen becomes the face the city wants to hate, and Renny stays a missing girl with hope still legal. If we endgame the warehouse, we use the noise as a distraction and go for the clerk before he reads the tip-sheet and burns what Renny mapped. Ugly either way. Fast either way. Your sister. Your voice on that tape. Your call."
+Will's pen tapped once. When had he opened the notebook? "Holding the name means managing the press. Statements. No second-victim parade. Owen becomes the face the city wants to hate, and Renny stays a missing girl with hope still legal. I get it." His pen tapped again. "I want the warehouse. Use the noise as a distraction and go for the clerk before he reads the tip-sheet and burns what Renny mapped. It's ugly and it's fast. Your sister. Your voice on that tape. I've told you where I stand."
 
 Rain thickened. The stairwell smelled like wet wool and burnt coffee and fluorescent light on fear. [player_name]'s palms left damp prints on the rail. Seven years of silence had become a waveform with feet. The secret had partly broken on record; the leak had finished the breaking in public.
 
@@ -34,17 +34,17 @@ Will's flinch was small and old and then gone. "We're not cowboying. We're choos
 
 [player_name] looked from Ellison's landing to Will's mouth to the rain-freckled glass. Attraction and grief braided until she couldn't tell if she wanted his hand for comfort or for the kind of heat that turned stairwells into almost-rooms. He didn't touch her. The not-touching felt louder than contact.
 
-"If I hold Renny as the only name," [player_name] said, voice rough, "I ride the leak as her sister. I don't feed the city a chain it'll turn into a graveyard before Cho speaks. If I endgame the warehouse, I spend the leak as cover and go after the clerk she pointed at. Catch the living link before rumor finishes the naming science refuses."
+"I want to hold Renny as the only name," [player_name] said, voice rough. "Ride the leak as her sister. I don't feed the city a chain it'll turn into a graveyard before Cho speaks." She looked at Will. "I know the clerk might be packing right now. I know the living link matters before rumor finishes the naming science refuses."
 
-"Both move," Will said. "Both keep hope on the table. Neither puts the red light back. The point of no return already walked out of Records in someone else's pocket. Choose the weather you can live inside."
+"It matters more than a press line," Will said. "Nothing we say puts the red light back. The point of no return already walked out of Records in someone else's pocket. I just don't want the clerk walking out behind it."
 
-Ellison came down one step, then another, until the three of them shared the same damp air. "Decide before the tip-sheet hits at noon. Akers digs either way. I manage either way. Your sister's night doesn't get to be unfinished gossip."
+Ellison came down one step, then another, until the three of them shared the same damp air. "Decide before the tip-sheet hits at noon. Akers digs no matter what. I manage the fallout. Your sister's night doesn't get to be half-told gossip."
 
 A vendor truck idled beyond the lot fence, diesel coughing like a nervous witness. [player_name] remembered Marta's half-heard warehouse geography, Renny's teenage Xs, Owen's late nights that never matched his bleach-clean story. Holding Renny as the only name wasn't smallness. It was refusing to let Harborwick turn one missing girl into a content farm. Endgaming the warehouse wasn't abandonment. It was using the leak's noise as a door while a clerk still had paper to burn.
 
-Will flipped a page, though he wrote nothing. "If we hold, you speak as family: hope still legal, Cho still pending, Owen named, chain starved. If we endgame, you go quiet on camera and loud in the dark with me. Red door, cold storage, the clerk's initials carried like a dare. I won't pretend I'm only proud of you. I'm also the man who wants you behind my shoulder when the warehouse hums, and the detective who knows that wanting it is how sealed files get born."
+Will flipped a page, though he wrote nothing. "I'd rather you went quiet on camera and loud in the dark with me than stood on the steps as family, hope legal and chain starved. Red door, cold storage, the clerk's initials carried like a dare. I won't pretend I'm only proud of you. I'm also the man who wants you behind my shoulder when the warehouse hums, and the detective who knows that wanting it is how sealed files get born."
 
-Salt air leaked through the stairwell door. The leak had stolen the pier night. The rest of what she kept could still be spent as strategy. Will waited. The next hour would either protect one name in the storm or put steel doors between rumor and evidence.`,
+Salt air leaked through the stairwell door. The leak had stolen the pier night. The rest of what she kept could still be spent as strategy. Will waited. The next hour would protect one name in the storm or put steel doors between rumor and evidence. It couldn't do both.`,
   textHot: `The copy left Harborwick Precinct the way fog leaves the pier, without asking anybody.
 
 [player_name] found out from Will's face. He was standing in the back stairwell between Records and the parking lot, his notebook shut hard in one hand, his eyes flat with anger. Rain ran down the narrow window behind him.
@@ -85,13 +85,13 @@ They looked at each other a long moment. Then Ellison turned to [player_name]. "
 
 She thought about Renny's hoodie folded in a box at her mother's house. The bracelet with one charm missing. The red door on the pencil map. She thought about every reporter in the state calling her sister a runaway for seven years.
 
-"If I keep it to her name," she said, "I'm the family. I stand on the steps and say what Owen did and nothing else, and the city has to hear it."
+"I want to keep it to her name," she said. "I'm the family. I stand on the steps and say what Owen did and nothing else, and the city has to hear it."
 
-"And I walk you through the reporters," Will said. "I'm good at that."
+"I'd walk you through the reporters," Will said. "I'm good at that." He hesitated. "But the clerk is packing."
 
-"If we go for the clerk," she said, "I'm the one who started all this noise, and I get to use it."
+"I know. I'm the one who started all this noise," she said. "Part of me wants to use it."
 
-"And you stay behind me at the door. Every second. That's my only rule."
+"Then use it at the door, behind me. Every second. That's my only rule."
 
 She put her face in her hands for a moment and breathed.
 

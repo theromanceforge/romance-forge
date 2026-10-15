@@ -2,13 +2,13 @@ export default {
   id: "scene7k",
   layer: 7,
   title: "Messages to a Clerk",
-  text: `The SIM chain glowed on Will's laptop like a municipal throat clearing itself in fragments.
+  text: `The SIM chain glowed on Will's laptop like City Hall muttering to itself in fragments.
 
 Back-lab strip light. A solvent ghost. Burnt precinct coffee. [player_name] sat shoulder to shoulder with him while rain freckled the high window and Cho's remains still waited upriver without Renny's name. The soft net was ash now. The sink trap had yielded. Phone ash had become recoverable. Now the nano-SIM's surviving messages threaded toward a city clerk: timestamps after midnight, stubs that resolved to a Harborwick directory entry half-redacted by politics, and a repeating vocabulary, soft, M, move the paper, sister pointed, quiet or loud, that made [player_name]'s mouth taste of old festival fog.
 
 Will angled toward the screen, scar pale, notebook open beside the keyboard. His knuckles flexed when a particular string resolved. Captain Ellison had texted three times. He showed [player_name] none of the texts. He showed her the chain instead.
 
-"The clerk," Will said without looking up. "Not a comic villain. A desk that moves permits for people who move crates. Owen reached him the night soft got close. Reached him again after the alley fire. Reached him in language that treats a teenager's pointing finger as a problem to manage, not a sister to find." His smile came late and didn't last. "This is enough for a warrant lean. Enough for Ellison's clearance story if we soften it. Enough for a press conference if we decide quiet deals protect the wrong throats. What it isn't is an ID on Cho's bones. I won't let a text string print Renny on silt."
+"The clerk," Will said without looking up. "Not a comic villain. A desk that moves permits for people who move crates. Owen reached him the night soft got close. Reached him again after the alley fire. Reached him in language that treats a teenager's pointing finger as a problem to manage, not a sister to find." His smile came late and didn't last. "This is enough for a warrant lean. Enough for Ellison's clearance story if we soften it. Enough for a press conference if we decide quiet deals protect the wrong people. What it isn't is an ID on Cho's bones. I won't let a text string print Renny on silt."
 
 [player_name] tasted solvent and rain. Renny's absence pressed under her ribs; the kept secret pressed harder: pier night, Owen, the stranger, seven years of silence that messages could light up without resurrecting anyone. "Will Ellison let us go public?"
 
@@ -20,23 +20,23 @@ A gown tech nodded from the doorway and left them alone with the glow. Will walk
 
 "Walk me through what Renny would have seen," Will said. Not a quiz.
 
-"Red doors," [player_name] said. Her voice held. Barely. "Pencil Xs on a pier map. A man who wasn't supposed to be standing with Owen. She half understood crates and permits. She understood enough to point. I understood enough to hide what I saw, and that hiding is why we're reading after-midnight texts instead of finding her alive in a kitchen that still smells like dryer sheets." She swallowed. "If we hold a press conference, rumor will try to bury her before Cho finishes. If we cut a quiet deal, someone seals a page that might be the only throat that still remembers her laugh."
+"Red doors," [player_name] said. Her voice held. Barely. "Pencil Xs on a pier map. A man who wasn't supposed to be standing with Owen. She half understood crates and permits. She understood enough to point. I understood enough to hide what I saw, and that hiding is why we're reading after-midnight texts instead of finding her alive in a kitchen that still smells like dryer sheets." She swallowed. "A press conference means rumor tries to bury her before Cho finishes. I know." Her chin came up. "A quiet deal seals a page that might be the only thing left that remembers her laugh. I'd rather take the storm."
 
-Will nodded once. "Ellison wants this bagged and briefed. She distrusts family witnesses. She distrusts me when results leave fingerprints on more than evidence bags. So, two ways. Hold a press conference: blow the SIM chain into daylight, name the clerk under lights, take the storm. Or cut a quiet SIM-chain deal: bargain sealed pages and supervised truth for a map that might still lead to Renny's fate, without feeding the city a false funeral. Press keeps the hunt loud. A quiet deal keeps it alive in rooms without cameras."
+Will nodded once. "Ellison wants it sealed by lunch, and she trusts family witnesses about as far as she trusts me." He rubbed his eyes. "I'd cut the quiet deal. Sealed pages and supervised truth for a map that might still lead to Renny's fate, without feeding the city a false funeral. It keeps the hunt alive in rooms without cameras." He looked at her. "You want the lights. The SIM chain blown into daylight, the clerk named on the steps, the storm. I know."
 
 He didn't touch her mouth. Solvent stung [player_name]'s eyes. Behind him the screen glowed with partial truths: M, soft, clerk, timestamps that proved nothing yet.
 
 Rain smeared the window gray. A foghorn rolled inland. [player_name] thought of Owen's clean hands, the alley flare, the silver bracelet's gap like a missing tooth on a dresser across town. The SIM dish sat empty under the strip light now, its contents imaged, the chain living in pixels.
 
-"When my old partner and I—" Will stopped. "When a raid goes bad, everybody washes what they can. Partners take the weather. A kid in a hallway paid for my hurry once. I'm not dumping that file on your SIM dig. I'm telling you why I won't rush an ID or a show arrest for Ellison's inbox while this chain still has a throat we can aim at a stage or a sealed room." His eyes found hers. "You stay in the room."
+"I had a partner once," Will said, and didn't finish it. "A raid went bad. People washed what they could, and a kid in a hallway paid for my hurry. I'm not dumping that file on your SIM dig. I'm telling you why I won't rush an ID or a show arrest for Ellison's inbox while this chain still has someone at the end we can reach in a sealed room." His eyes found hers. "Stay with me on this."
 
-Will paced once, then stopped with his back to the window so the fog framed him. "If we go to the press, I'll still be angry in the elevator after: at Owen, at the clerk, at seven years of silence, at myself for floating soft until ash was the only map. Anger doesn't cancel us. If we go quiet, I'll still want you when the bargain ink dries. Want doesn't cancel the cost of sealed pages. I need you to hear both without softening either."
+Will went to the window. Fog pressed the glass. "Cameras would make me angry for a month: at Owen, at the clerk, at seven years of silence, at myself for floating soft until ash was the only map." He turned back. "That doesn't cancel us. I'd still want you when the bargain ink dries on the deal I'm asking for. And I know sealed pages cost something too."
 
 [player_name] scrolled the chain once more with Will's pen tapping the table beside her: soft, soft, soft. Owen's panic wore the same word Will had used as costume. Soft net. Soft release. Soft manners. Soft had become a municipal password and a family failure. The irony tasted like bleach.
 
-"Renny kept a map," [player_name] said quietly. "I kept a lie. Owen kept a clerk on speed dial. You kept a sealed hallway. Ellison keeps an inbox. Cho keeps bones without a name. Everybody keeps something. The question is which keeping still protects a living hope and which only protects the people who moved crates past a teenager's finger." She looked at Will until he looked back. "If we go to the press, I'll stand beside you on the steps. If we deal quietly, I'll hate every sealed page and still sign what keeps the map breathing. I'm asking which hurt leaves Renny reachable."
+"Renny kept a map," [player_name] said quietly. "I kept a lie. Owen kept a clerk on speed dial. You kept a sealed hallway. Ellison keeps an inbox. Cho keeps bones without a name. Everybody keeps something. The question is which keeping still protects a living hope and which only protects the people who moved crates past a teenager's finger." She looked at Will until he looked back. "I want the steps, with you beside me. I'd hate every sealed page of a quiet deal, and I'd still sign it if it kept the map breathing. I'm asking which hurt leaves Renny reachable."
 
-He almost kissed her then, and stopped a breath short on purpose, scar white under the strip light. "Clock," Will said softly. "Hold a press conference, or cut a quiet SIM-chain deal." He closed the laptop halfway. The chain stayed alive underneath.`,
+He almost kissed her then, and stopped a breath short on purpose, scar white under the strip light. "Clock," Will said softly. "Ellison's number is on my screen. I'm not touching it until you've spoken." He closed the laptop halfway. The chain stayed alive underneath.`,
   textHot: `The SIM chain filled Will's laptop screen in the back lab, line after line of recovered texts, and his thigh was pressed against [player_name]'s under the table.
 
 Strip lights. Solvent. A pot of precinct coffee that had been burning since six. The chip from Owen's sink trap sat in a steel dish beside the keyboard, already imaged. Rain ticked on the high window. Captain Ellison had texted Will three times in an hour. He hadn't opened any of them.
@@ -111,7 +111,7 @@ They went back to the laptop. The chain was still there. M. Soft. Clerk.
 
 "And rumor gets loud," Will said. "Some reporter prints a guess about your sister before Cho's done."
 
-"If we do it quiet, Ellison seals half of it."
+"Quiet, and Ellison seals half of it."
 
 "And we get a map, maybe. In a room with no cameras." He shut the laptop halfway. The screen still glowed under the lid. "I don't trust the quiet. I don't trust the press much more."
 

@@ -18,21 +18,21 @@ When Ellison had said partner at him, Will's hand had gone to his ribs. He didn'
 
 [player_name] looked at the bagged silver, the photographed smear and the dead-eyed camera. Renny's hoodie lived folded across town. Seven years ago Owen had taught the friends-and-debt lullaby on a pier while Renny pointed at steel. Today the steel was real under Will's grid references. Ellison would want a narrative by breakfast. Cho would want fibers and serology, not sisters inventing funerals from penny color.
 
-"Two ways from a rebuilt hour," Will said quietly, for her. He flipped to a page already stubbed with the rain window, smear dilution, cigarette brand, silver direction, Owen's window collapsing under Cho's timing. "Take Owen's partial confession. Put this sequence in front of him until he gives dates, companions, who needed teenagers quiet about harbor traffic. Partial is ugly and usable. Or wire him against the clerk: send Vale back into the chain with a mic and a deal-shaped leash, and let him incriminate the living link Renny dared. Both move. Neither names the bones."
+"Take Owen's partial confession," Will said quietly, for her. He flipped to a page already stubbed with the rain window, smear dilution, cigarette brand, silver direction, Owen's window collapsing under Cho's timing. "Put this sequence in front of him until he gives dates, companions, who needed teenagers quiet about harbor traffic. Partial is ugly and usable. That's where I'd spend the hour." He watched her. "You're thinking wire. Send Vale back into the chain with a mic and a deal-shaped leash, let him incriminate the living link Renny dared. It might work. Nothing names the bones tonight regardless."
 
 Rain began again, fine as needlepoint on a roof deeper in the row. A generator coughed once and died. [player_name]'s palms left damp prints inside Will's spare gloves. Will watched her mouth like it might testify against him.
 
-"If I take the partial," [player_name] said, voice steady by force, "Owen cracks in a room. We spend the hour as a blade across glass. Hope stays legal because Cho hasn't spoken. If I wire him, we spend the hour as bait, Owen as an instrument against the clerk, and I live with using the man who taught me the lullaby as a microphone."
+"The partial gets Owen cracking in a room," [player_name] said, voice steady by force. "A blade across glass. Hope stays legal because Cho hasn't spoken. I understand why you want it." She drew a breath. "I want the wire. Spend the hour as bait, Owen as an instrument against the clerk. I'll live with using the man who taught me the lullaby as a microphone."
 
-"Either way," Will said, "Ellison will prefer the wire if she smells clearance ambition. Internal will prefer the partial if they smell me too close to a family witness. I prefer the truth that doesn't bury hope under a tip-sheet funeral. Your sister's map built this hour. Your call spends it."
+"Ellison will love the wire if she smells clearance ambition," Will said. "Internal will love it less if they smell me too close to a family witness. I prefer the truth that doesn't bury hope under a tip-sheet funeral, and a glass room is where I trust it most. Your sister's map built this hour. You get to spend it."
 
 The fog thinned and thickened. [player_name] thought of Marta's warehouse geography, of red doors and cold-storage rows, of jacketed shoulders she still couldn't give a face. Here the sequence was still theirs.
 
-Will bagged a final photo angle. "Remains unidentified. Charm probability twice over, river and bay, and still not a funeral. Owen's costume has hours left. The clerk has a shredder schedule somewhere else. I'll dig either way. I won't let you cut hope's throat for the comfort of a named tragedy."
+Will bagged a final photo angle. "Remains unidentified. Charm probability twice over, river and bay, and still not a funeral. Owen's costume has hours left. The clerk has a shredder schedule somewhere else. I'll dig wherever this goes. I won't let you trade hope for the comfort of a named tragedy."
 
 "Decide before Ellison's inbox grows teeth," he said. He didn't touch her. The not-touching felt louder than a hand on her waist. "Take Owen's partial confession, or wire him against the clerk."
 
-[player_name] ran the sequence once more in her own mouth, testing it for funeral words and finding none: rain window, smear, bleach miss, cable cut, cigarette brand, silver on exit, Owen's alibi collapsing, Renny's map confirmed as geography and not as a corpse. Someone had cleaned in a hurry. Someone had dropped silver like a missing tooth trying to come home. Vendors began pretending not to see. Partial meant downtown glass and a stepfather's cracked voice. Wire meant sending that voice back into the clerk's dark with a mic under the shirt that had taught lullabies.`,
+[player_name] ran the sequence once more in her own mouth, testing it for funeral words and finding none: rain window, smear, bleach miss, cable cut, cigarette brand, silver on exit, Owen's alibi collapsing, Renny's map confirmed as geography and not as a corpse. Someone had cleaned in a hurry. Someone had dropped silver like a missing tooth trying to come home. Vendors began pretending not to see. Will's partial put her in downtown glass with a stepfather's cracked voice. Her wire sent that voice back into the clerk's dark with a mic under the shirt that had taught lullabies.`,
   textHot: `Dawn came up gray over the warehouse east of the old fish auction, and Will sat on an overturned crate just inside the bay door with his notebook on his knee, rebuilding the last hour of a night seven years gone.
 
 [player_name] stood at the threshold in borrowed nitrile gloves. Fog held the pier district. Salt and rust and old diesel. Upriver, Dr. Cho's tray still said unidentified.
@@ -105,7 +105,7 @@ Will opened his notebook on the wheel and looked at the sequence he'd written.
 
 [player_name] looked out at the warehouse, the red door small at the end of the lot, fog curling off its roofline.
 
-"Ellison wants the wire," Will said. "It's flashier. Internal would prefer the glass room if they ever find out how I'm looking at you." A flicker of the late smile. "I'd prefer you pick. Whichever you pick, I'll be right behind your chair, or right beside you with my hands on the mic."
+"Ellison wants the wire," Will said. "It's flashier. I'd rather the glass room, honestly, even if Internal ever finds out how I'm looking at you." A flicker of the late smile. "But it's your stepfather. Wherever you land, I'll be right behind your chair, or right beside you with my hands on the mic."
 
 The heater finally blew warm. She held her hands to the vent and watched the fog burn off the red door, and thought about Owen's face across glass, and about a clerk she'd never met making a phone call in the dark.`,
   choices: [

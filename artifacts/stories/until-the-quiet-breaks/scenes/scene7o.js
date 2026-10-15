@@ -2,7 +2,7 @@ export default {
   id: "scene7o",
   layer: 7,
   title: "Prepare Clara",
-  text: `Willow Lane's front room held woodsmoke like a held breath, and Clara sat on the rug with her sketchbook open as if charcoal could armor a throat.
+  text: `Willow Lane's front room held woodsmoke like a held breath, and Clara sat on the rug with her sketchbook open as if charcoal could be armor.
 
 [player_name] had chosen preparation over ransacking. She would steel the sister for John's rage instead of turning Henry's desk into a second crime scene. The choice still sat in her shoulders. Rain needled the windows. The mantel clock ticked with furniture arrogance. Henry's glass weight gleamed empty on the sideboard.
 
@@ -14,15 +14,15 @@ Clara did not look up from a margin circle. "I grew up on diner lights and that 
 
 "Knowing it and surviving it in the same room are different things." [player_name] sat on the edge of the sofa, her coat still damp at the hem. "When he walks in, he may aim at Henry first. He may aim at me. He may aim at you, because you found the papers, and finding feels like betrayal to men raised on tidy myths. None of that makes you a child. It makes you a witness in the blast seat."
 
-Clara's pencil paused. "So what is the prep? Duck and cover? Or speak?"
+Clara's pencil paused. "So what is the prep? Duck and cover?"
 
 "Speak when speaking keeps you from becoming furniture. Hold still when holding still keeps you from becoming a shield he didn't ask for. Don't apologize for the graphite. Don't let him shrink you into the little sister who stumbled on an accident. You hunted. Own the hunt."
 
 Clara finally looked up. Her eyes shone with anger, not tears. A Shaw specialty. "And you? Where do you stand when my brother walks in angry enough to break the quiet with his bare hands?"
 
-[player_name] tasted copper and rain. She wanted Clara unbroken. "I stand where the truth is. Not where comfort is. If that puts me in his path, fine."
+[player_name] tasted copper and rain. She wanted Clara unbroken. "I stand where the truth is. Not where comfort is. If that puts me in his way, fine."
 
-Clara snorted. "Pathwork. Cute. Try again without brochure language."
+Clara snorted. "Where the truth is. Cute. Try again without brochure language."
 
 She almost smiled. "I won't leave you alone in the blast. That's the first promise. The second is harder."
 
@@ -30,25 +30,25 @@ She almost smiled. "I won't leave you alone in the blast. That's the first promi
 
 Rain sheeted. The stove ticked. A freight horn complained somewhere. [player_name] leaned forward with her elbows on her knees.
 
-"I can promise I won't abandon this family again," she said. "Not the way I did at twenty, with a prettier map and a silence dressed as protection. I can swear to stay, in words that sound like forever, even knowing Henry used forever like a sedative."
+"I want to promise I won't abandon this family again," she said. "Not the way I did at twenty, with a prettier map and a silence dressed as protection. I want to swear to stay, in words that sound like forever, even knowing Henry used forever like a sedative."
 
-"Or I can promise you only honesty. Not forever. I can swear I won't smooth things over, won't vanish into ambition, won't invent errands when the questions get sharp. And refuse to hand you a promise of permanence I might have to break, if loving John and surviving Somerton turn out to pull in different directions."
+"The safer promise is honesty. Not forever. I could swear I won't smooth things over, won't vanish into ambition, won't invent errands when the questions get sharp, and refuse to hand you a promise of permanence I might have to break, if loving John and surviving Somerton turn out to pull in different directions." She shook her head. "It feels like hedging."
 
-Clara's face did not soften. It clarified. "Staying versus honesty. Loyalty theater versus accuracy."
+Clara's face did not soften. It clarified. "It isn't hedging. It's accuracy. Forever is the one that turns into loyalty theater."
 
-"Both can be love," [player_name] said. "Only one might be true enough to keep you from hating me when morning invents consequences."
+"Forever can be love too," [player_name] said. "You deserve someone who says it out loud and means it when morning invents consequences."
 
 Clara closed the sketchbook on her finger, marking a page like a dare. "John will ask you for forever with his eyes, even if his mouth asks for space. Henry asked forever of quiet and called it care. I'm asking you not to make me the reason you lie beautifully."
 
-She tipped her chin. "If you promise not to abandon us, I'll hold you to the kitchen table when fear tells you to buy another ticket. If you promise only honesty, I'll hold you to your word when fear tells you forever is the kinder gift. Either way I'm not a mascot. Either way I get cut. Pick which cut you're willing to stay for."
+She tipped her chin. "I'd rather you promise honesty. I'll hold you to it when fear tells you forever is the kinder gift. I'm not a mascot. I don't want to be the reason you swear something you can't carry."
 
 [player_name] stood and paced around the cracked floorboard near the rug. Her body leaned toward the door without permission. Preparing Clara asked her to vouch for her own reliability while she was still damp from the rain and still carrying Voss's shadow and Henry's letter.
 
-She stopped at the mantel and touched the clock glass. Cool. Slightly dusty. "If I swear I won't abandon you, family outranks my talent for flight. If I swear only honesty, truth outranks comfort. Even the comfort of promising I'll always be on Willow Lane when you wake."
+She stopped at the mantel and touched the clock glass. Cool. Slightly dusty. "Swearing I won't abandon you puts family over my talent for flight," she said. "That's what I want to give you. Honesty puts truth over comfort, I know. Even the comfort of promising I'll always be on Willow Lane when you wake."
 
 Clara rose, the sketchbook hugged to her chest like a second ribcage. "He's going to smell like coffee and heartbreak. He's going to look at you like you're the only thing in the room, and at me like I'm evidence. I can survive that. I need to know whether you're promising to stay in the room, or promising not to decorate it with soft lies while you decide."
 
-The question was not polite. Good. Polite had drowned Shaws before. [player_name] heard truck tires in her imagination that were not yet real. She heard the blue door stick in memory. She felt her own pulse argue with strategy. Any answer that didn't hurt was just a delay.
+The question was not polite. Good. Polite had drowned Shaws before. [player_name] heard truck tires in her imagination that were not yet real. She heard the blue door stick in memory. Her pulse kept its own count. Any answer that didn't hurt was just a delay.
 
 "Clara," she said, voice low, "I left once believing silence would protect him. It protected a cover story instead. I will not use you as an excuse to invent a prettier silence. The promise I give you now is the spine I can actually carry into the doorway when he arrives."
 

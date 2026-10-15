@@ -14,19 +14,19 @@ Cold-storage row breathed machine-low. Condensation beaded on steel. A bleach gh
 
 They found the clerk's ghost before they found the clerk: a folding table with harbor invoices half shredded, a city routing stamp that didn't match Owen Vale's butter-porch story, and the initials Renny had carried like a dare, scratched into the wood as if someone had been nervous enough to doodle a confession. A cigarette butt, not a pier-tourist brand. Footprints in the dust since the last rain. A side office with a dead monitor and a shredder basket still warm under [player_name]'s gloved knuckle.
 
-"Someone left in a hurry and planned to come back," Will said. Pen out. Notebook spine cracking. "Or someone is still here."
+"Someone left in a hurry and planned to come back," Will said. Pen out. Notebook spine cracking. "Maybe someone is still here."
 
 A sound deeper in the row: metal on metal, not machine. Will's hand found [player_name]'s coat and moved her behind him without asking. The touch was brief, professional, and somehow louder than a kiss. Ellison's warrant language lived in [player_name]'s memory: authorized entry, family tip confirmed. Ellison would smell cowboy if they invented heroics. Will refused to give her a hallway rhyme.
 
-They moved. The flashlight painted blistered paint. A generator carcass in a corner confirmed Renny's map. On a shelf: zip ties, a cheap silver display tray missing teeth, a ledger page with Owen's late-night dates overlapping festival week, in handwriting that wasn't Owen's. [player_name]'s throat tightened. Hope argued that Renny had walked out of this room. Dread answered that someone hadn't wanted her to. This room wasn't a funeral. It was a chain with fingerprints.
+They moved. The flashlight painted blistered paint. A generator carcass in a corner confirmed Renny's map. On a shelf: zip ties, a cheap silver display tray missing teeth, a ledger page with Owen's late-night dates overlapping festival week, in handwriting that wasn't Owen's. [player_name]'s stomach dropped. Hope argued that Renny had walked out of this room. Dread answered that someone hadn't wanted her to. This room wasn't a funeral. It was a chain with fingerprints.
 
-Will stopped at a frost-latched door. His breath ghosted. "Two ways from here," he said quietly, for her. "We catch the clerk in the warehouse: the live link, the routing stamp, the warm shredder, the man Renny's initials dared. Or we press Owen with what this room already proves until he partly confesses, dates, companions, who taught the lullaby, without waiting for a clerk who might already be reading tip-sheets and burning the rest. Both move. Neither confirms Renny among the dead. Cho still speaks first on bone."
+Will stopped at a frost-latched door. His breath ghosted. "I want to take this room to Owen," he said quietly, for her. "Press him with what it already proves until he partly confesses: dates, companions, who taught the lullaby. No waiting on a clerk who might already be reading tip-sheets and burning the rest." His light flicked toward the dark bays. "I know you want the clerk. The live link, the routing stamp, the warm shredder, the man Renny's initials dared. Nothing in here confirms Renny among the dead. Cho still speaks first on bone."
 
 Rain began again on the roof like needlepoint. [player_name] looked at the warm shredder basket, the ledger page, Will's knuckles whitening on the flashlight. His sealed past smoked under the silence. Attraction braided into fear until she couldn't tell if she wanted to chase the clerk for justice or for the man who would walk through the frost-latch first.
 
-"If we catch the clerk," she said, "we spend the breach on the living link Renny mapped. If we press Owen, we spend the breach as proof and put Vale in a room before the clerk finishes erasing."
+"Catching the clerk spends the breach on the living link Renny mapped," she said. "That's what she drew this map for. Owen can sit in a room another day."
 
-"Either one hurts the people who needed her quiet," Will said. "I push early and people bleed. I'm done pushing early for the sake of feeling fast. But I'm not done catching what this room is offering. Your sister's map. Your call. Dawn is coming whether the clerk is or not."
+"Owen in a room hurts the people who needed her quiet too," Will said. "I push early and people bleed. I'm done pushing early for the sake of feeling fast, and chasing a clerk through a dark warehouse is fast. But I'm not done catching what this room is offering. Your sister's map. I've said my piece. Dawn is coming whether the clerk is or not."
 
 A radio crackled on Will's hip: Ellison's channel, clipped, asking for status. Will answered in shorthand: inside, warm shredder, routing stamp, no hard ID. He didn't say [player_name]'s name like a liability. The radio went quiet.
 
@@ -34,11 +34,11 @@ A radio crackled on Will's hip: Ellison's channel, clipped, asking for status. W
 
 Footsteps, distant, then nearer. Not yet a face. Will angled the light off, then on, signaling. His body blocked [player_name]'s without drama.
 
-"Decide before the footsteps decide for us," Will whispered. "Catch the clerk in the warehouse, or press Owen until he partly confesses on the strength of this room. I'll dig either way. I won't let you bury hope under a frost-latch, or turn dread into certainty because a ledger rhymed with a pier night."
+"Decide before the footsteps decide for us," Will whispered. "I'll dig wherever you point me. I won't let you bury hope under a frost-latch, or turn dread into certainty because a ledger rhymed with a pier night."
 
 Ellison would call this authorized if the paperwork held and cowboy if a family witness caught a ricochet. Owen's lawyers would call it contamination theater. Cho would call the blood-rust a chain-of-custody question with a sister too close to the smear. The silver display tray winked under the dust. [player_name] didn't touch it. Will bagged it.
 
-The warehouse hummed its low animal note. Chain-link rattled outside. A distant hinge complained. [player_name] drew a breath that tasted like unfinished trust: catch the living clerk Renny had dared, or squeeze Owen with this room as the lever.`,
+The warehouse hummed its low animal note. Chain-link rattled outside. A distant door complained. [player_name] drew a breath that tasted like trust still under construction. Will wanted Owen squeezed with this room as the lever. She wanted the living clerk Renny had dared.`,
   textHot: `The red door gave on the third shove.
 
 Will went through first, low, flashlight angled at the floor. [player_name] came in at his shoulder the way he'd made her rehearse it in the car: one step behind, one step to the left, her own light off until he said otherwise. The door swung back against a stack of pallets with a hollow knock.
@@ -113,7 +113,7 @@ Metal creaked somewhere on the far side. Then nothing.
 
 [player_name] looked at the frost on the latch, then down the dark bay toward the warm shredder and the page on the floor, and back at the scar on Will's brow in the low light.
 
-"Your call," Will said. "I'm right here whichever way you go."`,
+"I'd still take Owen," Will said. "But I'm right here wherever you go."`,
   choices: [
     { id: "scene8g", text: "Catch the clerk in the warehouse", textHot: "Catch the clerk in the warehouse" },
     { id: "scene8h", text: "Press Owen until he confesses partially", textHot: "Press Owen until he confesses partially" }

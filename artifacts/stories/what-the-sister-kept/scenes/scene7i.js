@@ -4,15 +4,15 @@ export default {
   title: "The Visitation Booth",
   text: `The visitation booth smelled like bleach, old coffee, and the kind of fear that learned to sit still for lawyers.
 
-Owen Vale sat on the other side of the glass with county cuffs dull against his wrists and a public defender's folder already open like a shield. His calm had cracked into something smaller and meaner. [player_name] sat opposite him with a thin mic taped under her collar, where Will had pressed it with a care that felt almost like a kiss and almost like a cuff. The soft net was dead. The hard cuff had happened. Tonight was visit-and-wire: sit across from a stepfather in custody and let him talk toward a city clerk while Ellison's listening van pretended to be weather two floors up.
+Owen Vale sat on the other side of the glass with county cuffs dull against his wrists and a public defender's folder already open like a shield. His calm had cracked into something smaller and meaner. [player_name] sat opposite him with a thin mic taped under her collar, where Will had pressed it with a care that could have been a kiss or a cuff, depending on the light. The soft net was dead. The hard cuff had happened. Tonight was visit-and-wire: sit across from a stepfather in custody and let him talk toward a city clerk while Ellison's listening van pretended to be weather two floors up.
 
 Will stood behind the one-way glass. [player_name] couldn't see him. She could feel him anyway. Upriver, Cho's remains still waited without Renny's name, and none of that science stopped Owen's mouth from opening like a weapon aimed at family.
 
-"You wired yourself to visit me," Owen said. Not a question. He flicked a look at the glass, then at her throat where tape might show if a man knew where to hunt. "Your detective taught you that trick. Or Ellison did. Either way, breakfast is over."
+"You wired yourself to visit me," Owen said. Not a question. He flicked a look at the glass, then at her collar where tape might show if a man knew where to hunt. "Your detective taught you that trick, or Ellison did. Doesn't matter. Breakfast is over."
 
 "Unidentified," [player_name] said, because Will's precision had become her armor. Her voice shook. Held. "Cho hasn't printed Renny on bone. The charm is still only maybe. I'm here because soft ran out of road and your pier silhouette finally came out of hiding. Talk about who stood with you that festival night. Talk about the clerk."
 
-Owen laughed thin through the handset. The bleach air carried the sound wrong. "You kept me off a statement for seven years and then decided badge heat looked like absolution. Now you want a name that'll put a municipal throat on a board beside mine. What do I get? Reduced counts? A softer net dressed as a deal? Or just Will Akers smiling like a knife while you wear his mic against your pulse?"
+Owen laughed thin through the handset. The bleach air carried the sound wrong. "You kept me off a statement for seven years and then decided badge heat looked like absolution. Now you want a name that'll put a municipal face on a board beside mine. What do I get? Reduced counts? A softer net dressed as a deal? Maybe just Will Akers smiling like a knife while you wear his mic against your pulse?"
 
 Behind the glass, Will would be whitening his knuckles on a pen. [player_name] knew the gesture without seeing it. She knew the flinch that lived under his charm when visits rhymed with raids: an old partner, an early entry, a teenager in the wrong hallway. Will was trying not to push early through a stepdaughter's mouth.
 
@@ -26,11 +26,11 @@ Owen's eyes flickered, caught, then masked. The public defender stirred; Owen wa
 
 "Say the clerk's name," she pressed. "Full. On this line. For the recorder and for Renny's map with the pencil Xs."
 
-Owen leaned toward the glass until his breath fogged a coin-sized circle. "You're wearing courage like a costume you borrowed from a detective who keeps a sealed hallway in his teeth. Careful. Chains notice wires. Clerks notice daughters who suddenly visit with perfect posture. If I name him clean, your van gets a gift. If I name him dirty, half a name, a wrong desk, a trap, you get made in a parking garage before Will can reach the stairwell. Thin ice still exists outside this cage. I can still reach."
+Owen leaned toward the glass until his breath fogged a coin-sized circle. "You're wearing courage like a costume you borrowed from a detective who keeps a sealed hallway in his teeth. Careful. Chains notice wires. Clerks notice daughters who suddenly visit with perfect posture. Name him clean and your van gets a gift. I could just as easily name him dirty, half a name, a wrong desk, a trap, and you get made in a parking garage before Will can reach the stairwell. Thin ice still exists outside this cage. I can still reach."
 
 The defender murmured an objection. Owen ignored him. [player_name] felt the mic's tiny weight like a second pulse. Will had taped it himself in a stairwell that smelled like wet wool and gun oil, knuckles cracked, scar white under the emergency light. Visiting keeps steel honest, he'd murmured. The wire keeps the hunt alive. He hadn't kissed her. Then he'd sent her into the bleach air.
 
-"Ellison wants clearance," [player_name] said. "Will wants the truth without a false funeral. I want my sister's fate spoken honestly when science earns it, not when rumor or a stepfather's bargain needs a body. Name the clerk, Owen. Or keep inventing breakfast."
+"Ellison wants clearance," [player_name] said. "Will wants the truth without a false funeral. I want my sister's fate spoken honestly when science earns it, not when rumor or a stepfather's bargain needs a body. Name the clerk, Owen, and stop inventing breakfast."
 
 Silence thickened. Owen's cuffs clicked once against the shelf. Outside the booth, warehouses hunched in fog. Across town, Renny's hoodie lived folded in a drawer and the silver bracelet with its missing charm lived in a dish.
 
@@ -38,11 +38,11 @@ Owen spoke a name: first name only, then a desk code, then a pause that felt lik
 
 The handset went heavy. [player_name] looked at the one-way glass and imagined Will's eyes counting exits, counting lies, counting what a visit-wire cost when it almost worked.
 
-A knock on the booth door. Time. Will's voice in her earpiece, low, frayed, only for her: "We have enough to float a clean lean. Let the wire catch the clerk with what he just gave. Or we push a hotter meet on thin ice and risk you being made. Both leave the bones unnamed tonight."
+A knock on the booth door. Time. Will's voice in her earpiece, low, frayed, only for her: "We have enough to float a clean lean. Let the wire catch the clerk with what he just gave. That's what I want." A breath. "I can hear you thinking about the hotter meet on thin ice. Don't. You'd be made."
 
 [player_name] stood. Owen watched her like a man who'd taught her to hide silhouettes and was learning too late that hiding had an expiration date. The mic itched.
 
-"Clock," Will murmured in her ear. "Let the wire catch the clerk, or risk being made on a hotter wire. Either way, Owen already spoke."`,
+"Clock," Will murmured in her ear. "Owen already spoke. Walk out of there and let the van do the rest."`,
   textHot: `The visitation booth smelled like bleach and old coffee, and the mic Will had taped under [player_name]'s collar felt like a second pulse.
 
 He'd done it himself in the precinct locker room twenty minutes earlier, with an evidence tech holding the roll of tape. Two strips across her sternum, the pack flat under her sweater, the wire run up under her collar. "Breathe normal," he'd said. "If you forget it's there, he will too."

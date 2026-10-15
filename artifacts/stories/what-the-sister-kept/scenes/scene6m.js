@@ -24,7 +24,7 @@ Want lived under the dread, the pull of a man who could map a raid and name a se
 
 "Ellison texted," he said quietly. "She wants to know why a witness is in my planning room. She used the word proximity. That's Internal Affairs weather with manners. I want to push the raid package tonight and move before politics owns the hour. Pausing to face whatever IA shadow she's already drafting about how close I am to you could lose us the door." His jaw worked. "Marta's geography, fish-rot air, Ellison's distrust riding shotgun. I'll take that over letting the machine inspect what we've become before the warehouse gets a chance to answer."
 
-[player_name] thought of Renny's hoodie folded in a drawer. Thought of festival music lying about safety. Thought of a half-scraped number and a girl who knew a building. "If we raid and something goes sideways—"
+[player_name] pictured Renny's hoodie, the one she'd never had the nerve to wash. Thought of festival music lying about safety. Thought of a half-scraped number and a girl who knew a building. "If we raid and something goes sideways—"
 
 "Then I own the entry," Will said. "Not you. Not Ellison's memo. Me. I've owned sideways before. The difference is I won't push early to protect a CI or your guilt. We wait for the warrant ink. We wait for backup." He turned his hand under hers and laced their fingers hard enough to hurt a little. "Planning is how I argue with the nightmares. Having you here gives them a face I'd rather keep."
 

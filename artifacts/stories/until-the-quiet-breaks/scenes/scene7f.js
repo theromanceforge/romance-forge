@@ -16,29 +16,29 @@ Henry flinched. Woodsmoke curled from the grate. Outside, wet boxwood dripped in
 
 "Your father went through the ice on the north road," Henry began, and the mantel clock seemed to tick louder for spite. "I had been drinking. I called it tea when Clara was small enough to believe in cups. There was already a creditor, Voss, circling ledgers I had promised would stay clean. If the town asked why a Shaw died on the ice, I needed the asking to stop at weather."
 
-He looked at [player_name]. "She knew enough to keep the asking alive. She was twenty. She loved you in the unfinished way that makes people dangerous to secrets. I asked her to leave. I told her silence would protect you. I told the town she wanted a bigger life. I told you a cleaner grief than the one you deserved."
+He looked at [player_name]. "She knew enough to keep the asking alive. She was twenty. She loved you the way twenty-year-olds love, loud enough to be dangerous to secrets. I asked her to leave. I told her silence would protect you. I told the town she wanted a bigger life. I told you a cleaner grief than the one you deserved."
 
 John's jaw worked. He did not look at [player_name] yet. He kept his eyes on Henry as if looking away would let the confession escape through the boxwood. "You cast her as ambition so you could keep drinking tea."
 
-"I cast her as ambition so you wouldn't inherit an uncle's debt and a father's death braided into the same shame," Henry said. For a moment his careful mercy sounded almost like love wearing a practical coat. Almost. The almost was the wound. "Voss wanted money and quiet. The town wanted a story it could stamp. You wanted a father who had died clean. I gave everyone a version. I took her yes because she offered it while fear shook in my hands, and I told myself it was her gift instead of my theft."
+"I cast her as ambition so you wouldn't inherit an uncle's debt and a father's death braided into the same shame," Henry said. For a moment his careful mercy sounded like love wearing a practical coat, and the distance between that and the real thing was the wound. "Voss wanted money and quiet. The town wanted a story it could stamp. You wanted a father who had died clean. I gave everyone a version. I took her yes because she offered it while fear shook in my hands, and I told myself it was her gift instead of my theft."
 
 [player_name] felt the kitchen tilt a half-degree, the way the cracked counter stool leaned on Market Street—listening architecture. Rain needled slate roofs beyond Willow. Station platform hiss lived in her memory under every wet sound. Clara would wake soon to graphite and a house that smelled like fear trying to dress as patience. "Say the part about what you told John when I left," she said. Not soft. Not performing. "Say it so he hears the script from the mouth that wrote it."
 
-Henry's throat worked. "I told him you wanted more than Somerton. I told him the diner would always be small if he waited on a platform for a train that had already chosen its destination. I told him grief makes people invent romance out of exits. I smoothed every edge that might have led him to ask why my hands shook the winter his father died."
+Henry's mouth worked. "I told him you wanted more than Somerton. I told him the diner would always be small if he waited on a platform for a train that had already chosen its destination. I told him grief makes people invent romance out of exits. I smoothed every edge that might have led him to ask why my hands shook the winter his father died."
 
 John laughed once, wrecked, without humor. "You raised me on a lie and called it stewardship. You let me rebuild Market Street around a wound you designed. You let Clara find the papers because even paper got tired of your quiet."
 
-He finally looked at [player_name], grey eyes bright. The look held fifteen years of unfinished heat and something new and sharper: partnership in the hearing. "I needed this in stereo. Not relayed. Not softened. His voice breaking where I could watch."
+He finally looked at [player_name], grey eyes bright. The look held fifteen years of heat with nowhere to go and something new and sharper: partnership in the hearing. "I needed this in stereo. Not relayed. Not softened. His voice breaking where I could watch."
 
 Henry set the empty mug down too carefully, as if porcelain might confess next. "I am out of quieter lies," he said. "Voss still owns a shadow in the ledger. Clara's circles are accurate. The letter I sent [player_name] was not mercy—it was the sound of a cover cracking from the inside. You wanted confession in front of John. You have it. What you do with the shape of it is no longer only mine to arrange."
 
-The confession had arrived, ugly and complete enough to breathe. John's hand hung at his side, open, not reaching yet. She could take it. Hold him through the rest of Henry's breathing, make the hearing a shared pulse, refuse to let him face his uncle alone. Or she could stand apart. Give John the clean space of his own rage, and let nephew face uncle without her fingers turning the moment into a comfort that might blunt what had finally been said.
+The confession had arrived, ugly and complete enough to breathe. John's hand hung at his side, open, not reaching yet. He wanted her to take it; she could see that. Hold him through the rest of Henry's breathing, make the hearing a shared pulse, refuse to let him face his uncle alone. Her instinct pulled the other way. Give John the clean space of his own rage, and let nephew face uncle without her fingers turning the moment into a comfort that might blunt what had finally been said.
 
-Rain stitched harder. The clock ticked. Wet boxwood dripped. Coffee memory lived on John's breath. [player_name] tasted copper and the metallic bright of a second choice rising behind the first: loyalty as touch, or loyalty as distance. Both were love wearing different coats. Both would hurt to leave unfinished.
+Rain stitched harder. The clock ticked. Wet boxwood dripped. Coffee memory lived on John's breath. [player_name] tasted copper and the metallic bright of a second question rising behind the first, about what loyalty looked like with Henry watching. Touch would feel like love. Distance might be the truer kind, and it would cost her the warmth of his palm.
 
 "I'm not asking forgiveness with this," Henry added, smaller. "Forgiveness is something you two get to refuse. I'm asking only that you hear I know what I stole. Her youth, shaped as ambition. Your grief, shaped as weather. Clara's childhood, shaped as a house that smiled too carefully at breakfast."
 
-John's burn scar whitened. He didn't answer Henry. He looked at [player_name] instead. The question in his face wasn't whether the confession was enough. It was whether she would hold his hand while the rest of the night learned what to do with the truth. Or whether she would step back and let him stand in the wreckage without a witness soft enough to flinch for him.
+John's burn scar whitened. He didn't answer Henry. He looked at [player_name] instead. The question in his face wasn't whether the confession was enough. He wanted her hand while the rest of the night learned what to do with the truth. He wasn't asking her to step back and let him stand in the wreckage without a witness soft enough to flinch for him, though some part of her thought he needed exactly that.
 
 [player_name] felt want sit beside justice like a second pulse. The simple animal fact of John Shaw breathing hard in the kitchen where she had once said yes. Smoke, rain, wet wool, old paper under glass. Fury braided to pity braided to the ache of watching a family name crack in real time.
 
@@ -49,7 +49,7 @@ Clara's floorboard creaked once upstairs and went still. [player_name] thought o
 The mantel clock ticked. [player_name] drew a breath that tasted of woodsmoke and rain and old coins. John's open hand waited at his side, fingers slightly curled, and she watched them tremble once before her own hand moved.`,
   textHot: `Willow Lane smelled like wet boxwood and woodsmoke and the particular heat of a confession that had hitchhiked into [player_name]'s body before Henry finished a single sentence.
 
-She stood in the Shaw kitchen with John at her back, close enough that his cock pressed a thick line against the curve of her ass through denim whenever he breathed too deep. Half-hard from dread and proximity and the unfinished morning. Rain stitched the windows. The mantel clock ticked like it wanted an audience. Henry's hands shook around an empty mug.
+She stood in the Shaw kitchen with John at her back, close enough that his cock pressed a thick line against the curve of her ass through denim whenever he breathed too deep. Half-hard from dread and proximity and the morning they'd been interrupted out of. Rain stitched the windows. The mantel clock ticked like it wanted an audience. Henry's hands shook around an empty mug.
 
 John's hand stayed at [player_name]'s hip, his thumb under her sweater on the bare skin above her waistband. Out of Henry's line of sight. Claiming the room without softening it.
 
@@ -83,17 +83,17 @@ Henry set the mug down. "I am not asking forgiveness."
 
 John withdrew his fingers slowly enough that she felt every inch of the loss. He caught her wrist instead, his sticky thumb finding her pulse. His cock still pressed her from behind. His breath still wrecked her neck.
 
-"Hold my hand while he speaks through the last of it," John murmured, only for her. "Let me feel your pulse so I don't put my fist where my grief wants it. Or stand apart. Take your heat two steps left and let me face him alone, nephew to uncle, no soft witness. Both honest. Both keep me hard enough to hurt."
+"Hold my hand while he speaks through the last of it," John murmured, only for her. "Let me feel your pulse so I don't put my fist where my grief wants it. I know you think I should face him alone, nephew to uncle, no soft witness. Don't make me."
 
 [player_name] tasted copper and woodsmoke and John. Rain needled the slate. Henry stared at the grate. John's hand, the one that had been inside her, waited palm-up now at her hip, offering a different kind of claim.
 
-John rolled his hips once against her, then held still, breathing hard enough that she felt it in her teeth. "I can tell how wet you got from hearing him break," he whispered, not shaming her for it. "Truth does that when it finally has a room. If you hold on, I'll use your pulse like a rail. If you step apart, I'll take the hit of his face alone and come find you after. Either way I need to be inside you before dawn. Kitchen wall, upstairs hall, the wet boxwood if the house gets too small."
+John rolled his hips once against her, then held still, breathing hard enough that she felt it in her teeth. "I can tell how wet you got from hearing him break," he whispered, not shaming her for it. "Truth does that when it finally has a room. Hold on and I'll use your pulse like a rail. That's what I'm asking for. Whatever you do, I need to be inside you before dawn. Kitchen wall, upstairs hall, the wet boxwood if the house gets too small."
 
 [player_name] shivered, her thighs slick, her bra seams rubbing every breath into a dare. She could still feel the ghost of his fingers resting against her like a held note. Henry's grate-fire popped. The papers under the glass weight caught a flicker of flame-light and looked briefly like something that could burn.
 
-"Then stop describing the wall like a promise," she whispered back, "and let me choose how I stand."
+"Then stop describing the wall like a promise," she whispered back, "and let me work out where I stand."
 
-His thumb stroked her wrist once more. Henry's breathing hung unfinished at the grate. [player_name] felt John's open palm against her hip, warm and waiting, and her fingers hovered a breath above it while the clock ticked through the last inch.`,
+His thumb stroked her wrist once more. Henry's breathing rasped at the grate. [player_name] felt John's open palm against her hip, warm and waiting, and her fingers hovered a breath above it while the clock ticked through the last inch.`,
   choices: [
     { id: "scene8h", text: "Hold John's hand while Henry speaks", textHot: "Hold his hand — keep your pulse in his palm through it" },
     { id: "scene8i", text: "Stand apart — let John face his uncle alone", textHot: "Stand apart — let him face Henry without your body as his shield" }

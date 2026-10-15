@@ -30,7 +30,7 @@ Will hesitated, loyalty and protocol at war in his mouth, then stood. His hand b
 
 "Off-record preference," Rhee said, softer. "Is Akers compromising the hunt because he wants you?" A pause. "Are you protecting him because you want him? Any answer you give me comes with paperwork."
 
-[player_name] thought of Renny's hoodie folded in a drawer. Of bones upriver that might not be hers. Of Will's cracked knuckles and the way he flinched when someone said partner.
+[player_name] thought of the drawer where Renny's hoodie had waited seven years. Of bones upriver that might not be hers. Of Will's cracked knuckles and the way he flinched when someone said partner.
 
 "He's the only detective treating Cho's findings as a maybe instead of a closed grief," she said. "Wanting him doesn't make that false. Protecting him might. I'm trying not to confuse the two."
 

@@ -24,7 +24,7 @@ They reached the chain-link that bordered a cold-storage row Marta had pointed t
 
 "And the box is where she left you instructions," Will answered. "I know. The case moves regardless. I'd just rather chase you through a crowd than chase the geography alone while you dig through purple leather and cream envelopes." He wiped rain from his face. "Cho won't name the remains because you walked into fog. Owen stays your secret until you write him down. Walking didn't free you from the secret. It only freed you from watching me become weather you couldn't love."
 
-[player_name] thought of Renny's hoodie folded in a drawer. Of festival music lying about safety seven years ago. Of the pier sighting she still hadn't put on paper, Owen near the water with someone who wasn't supposed to be there, and how walking hadn't made that truth lighter. Ellison's distrust lived somewhere behind the rain like a weather system with a badge.
+[player_name] thought of Renny's hoodie, still not moved from its drawer. Of carnival speakers that never stopped playing seven years ago. Of the pier sighting she still hadn't put on paper, Owen near the water with someone who wasn't supposed to be there, and how walking hadn't made that truth lighter. Ellison's distrust lived somewhere behind the rain like a weather system with a badge.
 
 "And if I go to the box instead—" she started.
 

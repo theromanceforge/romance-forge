@@ -6,7 +6,7 @@ export default {
 
 The review room on the third floor of Harborwick PD smelled like burnt coffee upgraded to bitterness and carpet glue that had given up in 1998. Fluorescents hummed. A recorder sat center-table like a small black judge. Lieutenant Rhee had brought a second chair for Captain Ellison, whose distrust had condensed into a blazer and a folder thick enough to bruise. Will sat with his spine too straight, scar pale, late smile nowhere. His knuckles flexed once on his knee and then were forced open, as if open hands could prove innocence.
 
-[player_name] sat beside him. Family contact. Lead detective. Repeated off-procedure proximity. A cold-case revival that tasted like unfinished kissing even when nobody said the word.
+[player_name] sat beside him. Family contact. Lead detective. Repeated off-procedure proximity. A cold-case revival that tasted like kissing that kept getting interrupted, even when nobody said the word.
 
 Renny's absence pressed under [player_name]'s ribs. Seven years. Festival fog. Cho's remains still waiting upriver. A silver charm still only like.
 
@@ -18,29 +18,29 @@ Ellison's mouth tightened. "It equals optics that make my precinct look soft. So
 
 The memory of pier salt stung [player_name]'s tongue. Owen was still unnamed on any official page, her pier sighting still pressing her tongue while the machine inspected Will for wanting her. "He treats Cho's findings as a maybe," she said carefully. "That's why I'm here. Wanting him doesn't make the maybe false. Protecting him might. I'm trying not to confuse the two in a room with a recorder."
 
-Rhee made a note. "Trying isn't a posture. Posture is what I leave with." She clicked the recorder to pause, a courtesy that wasn't. "The choice for the sister, stated plainly. Testify for Detective Akers in this review: method, proximity, shoot/don't-shoot where the raid applies, whether badge ghosts should widen into a dig that will brush the sealed file by association. Or hide together through the public storm that starts the minute this inquiry leaks, and it will leak, because Harborwick leaks like a pier piling. Cameras, the sister's story, volume loud enough that Internal can't quietly bury a detective for closeness."
+Rhee made a note. "Trying isn't a posture. Posture is what I leave with." She clicked the recorder to pause, a courtesy that wasn't. "Plainly, for the sister. I want your testimony in this review: method, proximity, shoot/don't-shoot where the raid applies, whether badge ghosts should widen into a dig that will brush the sealed file by association. Some people in your seat go quiet and wait out the public storm that starts the minute this inquiry leaks. It will leak, because Harborwick leaks like a pier piling. Cameras, the sister's story, volume loud enough that Internal can't quietly bury a detective for closeness. I'd advise against hiding in it."
 
-Will let out a slow breath. He looked at [player_name] then, tired, hungry for a break that wouldn't eat them, with no charm on at all. "If you testify for me, I won't let you carry my old partner," he said quietly. "Hints stay hints. Nothing sealed opens without a judge. You speak to my method and my closeness, and I own the ash. If we hide through the storm, I can't control the match. Flashbulbs dig. Reporters invent Renny funerals Cho hasn't authorized. Owen's weather gets harder to keep private." His knuckles whitened. "I won't pretend I don't want the loyalty of your testimony. Call me a bastard for it. Offering the storm anyway makes me slightly less. Slightly."
+Will let out a slow breath. He looked at [player_name] then, tired, hungry for a break that wouldn't eat them, with no charm on at all. "Testify," he said quietly. "I won't let you carry my old partner. Hints stay hints. Nothing sealed opens without a judge. You speak to my method and my closeness, and I own the ash." His knuckles whitened. "I know the storm pulls at you. Somewhere with taped blinds where nobody asks you anything. Out there I can't control the match. Flashbulbs dig. Reporters invent Renny funerals Cho hasn't authorized. Owen's weather gets harder to keep private. I want your testimony, and I'm enough of a bastard to say it out loud."
 
-Silence stretched. The clock hummed. Foghorns spoke faintly from the harbor. [player_name] thought of Renny's hoodie folded in a drawer. Of festival music lying about safety. Of Will's flinch when someone said partner in the bullpen. Of the way love had become a line item.
+Silence stretched. The clock hummed. Foghorns spoke faintly from the harbor. [player_name] thought of the drawer at home she still couldn't open all the way. Of the ballad the festival speakers had played the year Renny vanished. Of Will's flinch when someone said partner in the bullpen. Of the way love had become a line item.
 
 "Cho won't name the remains because a microphone appears," Will added. "Your secret still presses your tongue, and public storms don't respect kept silences. Testify, and you stay inside fluorescent judgment with me. Hide, and we withdraw into each other while the city invents our story without us." He pressed the heels of his hands to his eyes. "Both leave scars. Both leave Renny still a pointed finger."
 
 Rhee started the recorder again. "Ms. [player_name]. For the record: are you prepared to give a formal statement supporting Detective Akers's conduct and proximity boundaries, or do you decline in favor of an outside posture that Internal will read as flight?"
 
-Ellison leaned forward. "Choose carefully. Testimony keeps him lead, on a rope. Hiding may save his sleep and cost his badge. I prefer the machine. You two just want each other."
+Ellison leaned forward. "Careful. Testimony keeps him lead, on a rope, and I prefer the machine. Disappear into the noise and he sleeps fine and wakes up without a badge. You two just want each other."
 
-[player_name] almost touched the white knuckle on his knee. She didn't, because Rhee's eyes were cameras with pensions. Could she trust a badge after the system failed? Could he trust a woman who'd kept a stepfather off paper?
+[player_name] wanted to cover the white knuckle on his knee with her hand. She didn't, because Rhee's eyes were cameras with pensions. Could she trust a badge after the system failed? Could he trust a woman who'd kept a stepfather off paper?
 
-"If I testify," [player_name] said, "I'm saying the machine still deserves a chance to hunt without becoming theater, and that Will's closeness didn't invent the red door or the charm's maybe."
+"Testifying," [player_name] said, "says the machine still deserves a chance to hunt without becoming theater, and that Will's closeness didn't invent the red door or the charm's maybe."
 
-"If we hide through the storm," Will answered, "we're saying the machine already failed once and the only mercy left is each other while Harborwick shouts." He almost smiled. Failed. "Both true. Both useless as comfort."
+"Hiding says the machine already failed once," Will answered, "and the only mercy left is each other while Harborwick shouts." His mouth twisted on the word. Failed. "I've believed that on bad nights. I don't want to believe it in this room."
 
 Rain thickened on the high windows. A door shut down the hall like a gavel practicing. Rhee waited with professional patience. Ellison waited with politics.
 
-"Testify for Will," Rhee summarized without kindness. "Or hide together through the public storm. The review is already here. The choice is whether you answer it with sentences in this room or with silence on a street that will not stay silent long."
+"The review is already here," Rhee said without kindness. "I'd rather have your sentences in this room than your silence on a street that won't stay silent long. That's my bias. Note it."
 
-Will lowered his voice so only [player_name] heard. "IA isn't soft. Public isn't soft. You're deciding which hard room we walk into. I can do either. I can't do hesitation while old ash stirs and Ellison smiles in memos."`,
+Will lowered his voice so only [player_name] heard. "IA isn't soft. Public isn't soft. I've asked for the room with the recorder. What I can't do is hesitation while old ash stirs and Ellison smiles in memos."`,
   textHot: `Internal Affairs summoned them to the third floor at nine in the morning. In the elevator on the way up, Will said "review" in a low voice that made it sound like something else, and [player_name] was still feeling it when the doors opened.
 
 The room smelled like burnt coffee and old carpet glue. Fluorescent lights hummed. A recorder sat in the middle of the table. Lieutenant Rhee had brought a second chair for Captain Ellison, whose folder was thick enough to bruise somebody. Will sat too straight beside [player_name], the scar through his eyebrow pale, his knuckles forced flat on his knee.
@@ -91,11 +91,11 @@ She pulled her jeans back up with clumsy fingers. The wall clock jumped a minute
 
 She straightened her shirt and checked her face in the dark glass of the copier lid. Flushed. She splashed water on it from the small sink in the corner and dried it on a paper towel.
 
-"Here's the thing," she said. "If I go in there and put it on the record, I'm tied to you in a file forever. Everything I say about you, Rhee can turn around."
+"Here's the thing," she said. "I go in there and put it on the record, and I'm tied to you in a file forever. Everything I say about you, Rhee can turn around."
 
 "I know."
 
-"And if I don't, the city's going to hear about this anyway. Somebody's going to leak it. Harborwick leaks like a rotten piling."
+"And staying quiet won't keep this quiet. The city's going to hear about it anyway. Somebody's going to leak it. Harborwick leaks like a rotten piling."
 
 "I know that too." He pressed his thumb to the bridge of his nose. "If it gets loud, I'll take you somewhere. A safehouse. Tape the blinds, kill the phones, ride it out until it's boring again. I've done it for witnesses. I've never done it for me."
 

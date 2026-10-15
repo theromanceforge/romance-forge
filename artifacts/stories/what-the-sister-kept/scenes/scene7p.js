@@ -2,9 +2,9 @@ export default {
   id: "scene7p",
   layer: 7,
   title: "Anniversary Fog",
-  text: `The pier festival anniversary smelled like fried sugar, wet rope, and seven years of unfinished weather.
+  text: `The pier festival anniversary smelled like fried sugar, wet rope, and seven years of weather nobody had cleared.
 
-Harborwick had hung the same cheap lanterns. The same funnel-cake smoke. The same sodium smear on boards that remembered a sixteen-year-old girl's bracelet better than any memo. Crowds moved, memorial-soft and tourist-loud. Missing-person posters of Renny fluttered on a stretch of chain-link near the carnival lot, smile unfinished, age frozen, the tape wrinkling in the rain. Cho's remains still waited upriver. No confirmation. No funeral authorized by science. The city celebrated survival and spectacle anyway, because cities were like that.
+Harborwick had hung the same cheap lanterns. The same funnel-cake smoke. The same sodium smear on boards that remembered a sixteen-year-old girl's bracelet better than any memo. Crowds moved, memorial-soft and tourist-loud. Missing-person posters of Renny fluttered on a stretch of chain-link near the carnival lot, her smile stuck at sixteen, the tape wrinkling in the rain. Cho's remains still waited upriver. No confirmation. No funeral authorized by science. The city celebrated survival and spectacle anyway, because cities were like that.
 
 [player_name] found the boards because Will had chased both the case and her into this night. She was the sister of the missing girl in a crowd that thought anniversary meant closure. She tasted pier salt and stood where Renny had pointed east while a clean jacket held her wrist. No official page carried Owen's name yet. The kept secret pressed her tongue while festival music lied about safety the way it always had.
 
@@ -12,35 +12,35 @@ Will found her by the piling where the fog was thickest, away from the loudest s
 
 "You came," Will said, voice low under the music. "I chased the warehouse scrap and your fog and Ellison's distrust and Internal's ash-smell, and somehow the chase ends on these boards." His eyes held hers, tired, hungry, dangerous. "Anniversary is a cruel word. It pretends time is a circle that comforts. Time is a knife that learned our names.
 
-"I'm still a detective with a sealed drawer humming. You're still the woman who kept something. And I still want you, in a crowd that thinks this is a memorial instead of an unfinished kiss."
+"I'm still a detective with a sealed drawer humming. You're still the woman who kept something. And I still want you, in a crowd that thinks this is a memorial instead of a kiss we keep postponing."
 
-[player_name] almost laughed. Almost cried. Trust under interrogation lights had become trust under lanterns. "If I reunite here, I am choosing the place she vanished."
+[player_name]'s laugh cracked down the middle. Trust under interrogation lights had become trust under lanterns. "Standing here with you means standing where she vanished."
 
 "You already chose it by walking these planks," Will answered. "I chose it by chasing you here instead of inventing another lean or another memo." He flinched, small and real, when a kid ran past shouting partner at a parent in a silly costume. He didn't bring the hallway out. The sealed file stayed shut. "My old partner stays sealed. Ellison stays weather. Cho stays patient. Owen stays your private storm until you put him on a page. And this crowd digs softer than cameras, but it digs anyway if you feed it names."
 
 [player_name] touched the white knuckle at his side. His pulse jumped once under her fingers. Will turned his hand and laced their fingers hard enough to hurt a little, claim and apology, a soft net in public that Internal would photograph if it were watching. Maybe it was. Harborwick leaked.
 
-"Two ways," Will murmured, nodding toward the open pier and then toward the city lights inland. "Propose truth at the pier anniversary. Not marriage, not a ring, not a tidy ending. Truth: what you kept, what I won't dump yet, what we refuse to let the machine write. We stand here and say the hard sentences to each other like a vow the law doesn't recognize."
+"I want to take it to the city," Will murmured, nodding toward the lights inland. "Name the chain in public: Renny's journal geography, the smuggling lines, the clerk-shaped shadows, the harbor's mid-level rot, loud enough that the anniversary becomes an indictment and I become the detective standing beside the sister who blew the windows out on purpose."
 
-"Or name the chain in public instead: Renny's journal geography, the smuggling throat, the clerk-shaped shadows, the harbor's mid-level rot, loud enough that the anniversary becomes an indictment and I become the detective standing beside the sister who blew the windows out on purpose."
+"I know where you'd rather be." He tipped his head toward the open pier. "Out past the lanterns, proposing truth. Not marriage, not a ring, not a tidy ending. What you kept, what I won't dump yet, what we refuse to let the machine write. The hard sentences said to each other like a vow the law doesn't recognize."
 
-[player_name] tasted fried sugar. She thought of Renny's hoodie folded in a drawer. Of a locked box and cream envelopes and a red door east. Of Will's cracked knuckles and the raid noise he dreamed. "Proposing truth means choosing us as the first audience."
+[player_name] tasted fried sugar. She thought of Renny's handwriting shrinking toward the end of the journal. Of a locked box and cream envelopes and a red door east. Of Will's cracked knuckles and the raid noise he dreamed. "I want us to be the first audience," she said. "Before any jury."
 
-"Naming the chain in public means choosing the city as the first jury," Will said. "Both of them move the case. Neither names the bones before science does." He wiped rain from his face with his free hand. "I won't pretend I don't want the truth between us first. Wanting it first is selfish. Offering the public naming anyway makes me slightly less. Slightly. You walked. I chased. Don't waste tonight on hesitation while the boards remember her better than we deserve."
+"The city's already a jury," Will said. "It may as well hear the right evidence. And nothing we say tonight names the bones before science does." He wiped rain from his face with his free hand. "You walked. I chased. Don't waste tonight on hesitation while the boards remember her better than we deserve."
 
 Festival speakers crackled through a ballad that had been popular the year Renny vanished. Someone laughed too loud near a funnel-cake stall like the one Marta had worked. A Harborwick PD cruiser idled at the edge of the lot without lights, Ellison's caution wearing a unit number. Will noticed and didn't turn his head. "We're seen," he said. "Good. Means the chase was real. Means this reunion is a record whether we want it or not."
 
-[player_name] leaned into his shoulder despite the cruiser. "If we propose truth here—"
+[player_name] leaned into his shoulder despite the cruiser. "Stay out here with me. Just us, first—"
 
-"Then I ask you to put Owen in a sentence between us before you put him on a press page," Will said softly. "And I ask myself to give you more of my old partner than hints when the case earns it. Not tonight, not some sealed-file striptease for anniversary romance, but a promise that my ash won't stay private forever while I'm demanding your pier night." His smile came late, crooked and fond. "If you name the chain in public instead, we walk to the steps or the mics or the flyer wall and you read the chain into the city's mouth. I stand with you. I can't control the match. I can hold your hand while it burns."
+"Then I ask you to put Owen in a sentence between us before you put him on a press page," Will said softly. "And I ask myself to give you more of my old partner than hints when the case earns it. Not tonight, not some sealed-file striptease for anniversary romance, but a promise that my ash won't stay private forever while I'm demanding your pier night." His smile came late, crooked and fond. "I still think we walk to the steps or the mics or the flyer wall and read the chain into the city's mouth. I'd stand with you. I can't control the match. I can hold your hand while it burns."
 
 Rain thickened into mist that turned the lanterns into bruises. A foghorn spoke across the water. [player_name] looked at Renny's poster, at the boards under her boots. Was tonight a memorial, a confession booth, or the start of a louder war?
 
-"Cho won't name anything because of tonight," Will added. "What changes is whether dawn finds us having told each other the truth on these planks, or having told Harborwick about the chain while the festival still smelled like sugar and grief."
+"Cho won't name anything because of tonight," Will added. "I'd just rather dawn find us having told Harborwick about the chain while the festival still smells like sugar and grief."
 
-His phone buzzed in his pocket: precinct, Ellison, unknown numbers, the machine that hated soft reunions. He ignored it. He watched [player_name] instead, the chase over for one night, turned into a choice that would start the next one.
+His phone buzzed in his pocket: precinct, Ellison, unknown numbers, the machine that hated soft reunions. He ignored it. He watched [player_name] instead, the chase over for one night, turned into a decision that would start the next one.
 
-"Propose truth here," Will murmured, almost a plea under the grit, "or name the chain in public instead. The walk is done. The chase found you." Lantern light caught the scar at his thumb.`,
+"Come to the steps with me," Will murmured, close to a plea under the grit. "I'll hear you if your answer is the pier. The walk is done. The chase found you." Lantern light caught the scar at his thumb.`,
   textHot: `The pier festival came back every October, the same as it had for thirty years. Fried dough and wet rope. Strings of paper lanterns swinging over the boards. A cover band on a flatbed truck playing songs everybody's parents knew.
 
 Seven years ago tonight, Renny had walked into this crowd and not walked out.

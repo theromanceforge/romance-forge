@@ -18,17 +18,17 @@ Attraction hummed, unwanted: his competence, his refusal to make an early entry,
 
 Owen waited under a warehouse eave where festival fog still lived in [player_name]'s memory: funnel-cake sugar, Renny pointing east, a stranger on the pier, seven years of silence. Dryer-sheet scent cut through salt and rust. He looked thinner without cuffs. Thin ice looked like a man who thought release meant winning.
 
-"You came alone," Owen said, not quite believing it. His eyes hunted her collar, her purse, the tiny tell of a wire. "Or you came with Akers two blocks out, pretending unmarked cars are weather. Which version of my stepdaughter am I buying coffee for? The girl who kept me off a statement, or the woman who wears badge heat like perfume?"
+"You came alone," Owen said, not quite believing it. His eyes hunted her collar, her purse, the tiny tell of a wire. "Maybe Akers is two blocks out, pretending unmarked cars are weather. I can't tell which version of my stepdaughter I'm buying coffee for. The girl who kept me off a statement, or the woman who wears badge heat like perfume."
 
 "Unidentified," [player_name] said, Will's precision her armor. Her voice held. Barely. "Cho hasn't written Renny's name on bone. I'm here because soft burned and your sink trap still talked and a clerk's initial keeps showing up like a toothache. Talk about M. Talk about call M if soft. Talk about who stood with you when Renny was sixteen and pointing at red doors."
 
-Owen smiled wrong. Stepfather theater. "M moves permits and looks the other way when crates need a municipal throat. Soft meant your detective's patience. I warned when soft got close. You want a full name on a dock while rain makes us both look honest? Careful. Chains notice daughters who suddenly want confession without a lawyer. I can give you enough to lean. I can also give you enough to get you made before Akers clears the chain-link." He stepped closer. Rain haloed the security light. "Your sister ran toward trouble she half understood. I tried to keep a house from becoming a precinct annex. You tipped. You untipped. You watched soft die. Now you wear a wire and call it courage. If those bones upriver are Renny, this conversation won't resurrect her."
+Owen smiled wrong. Stepfather theater. "M moves permits and looks the other way when crates need a municipal signature. Soft meant your detective's patience. I warned when soft got close. You want a full name on a dock while rain makes us both look honest? Careful. Chains notice daughters who suddenly want confession without a lawyer. I can give you enough to lean. I can also give you enough to get you made before Akers clears the chain-link." He stepped closer. Rain haloed the security light. "Your sister ran toward trouble she half understood. I tried to keep a house from becoming a precinct annex. You tipped. You untipped. You watched soft die. Now you wear a wire and call it courage. If those bones upriver are Renny, this conversation won't resurrect her."
 
 In [player_name]'s ear, Will's voice stayed low, frayed, only for her: "Steady. Do not invent purity. Do not invent funerals. Get the desk. Get the reach pattern. If he sniffs the pack—walk. Survive first. Hunt second."
 
 She pressed. Owen gave fragments: a first name again, a floor in City Hall, a habit of coffee after midnight, a joke about soft nets that landed like a threat. Then his eyes sharpened on a small bulge at her sternum where the tape had wrinkled under wet fabric. The air changed. Thin ice cracked without a sound.
 
-"Mic," Owen said softly. Almost gentle. Almost proud of catching her. "There it is. Akers's mouth on your pulse. Ellison's van in the rain. You got made, sweetheart. Not by a chain. By your own stepfather, who taught you how to clean a story and can still see the scrub marks."
+"Mic," Owen said softly. Gentle, nearly. Proud of catching her. "There it is. Akers's mouth on your pulse. Ellison's van in the rain. You got made, sweetheart. Not by a chain. By your own stepfather, who taught you how to clean a story and can still see the scrub marks."
 
 [player_name]'s blood went loud. Will in her ear, sharp now: "Walk. Left toward the lot. Do not run. Do not argue. Van is rolling."
 
@@ -36,15 +36,15 @@ Owen didn't grab her. He stepped back like a man releasing a fish he might still
 
 She walked. Rain needled her face. Chain-link silvered. Behind her, Owen's laugh thinned into the warehouse dark. The van door opened on Will's face, scar white, eyes nearly black, every bit of charm scraped down to the wound, and he pulled her in before the street could learn her name.
 
-"You got made," he said. Inventory, not accusation. He checked her for injury with a tenderness steel hadn't required. "You're alive. That's first. The rest is yours. We survive the wire fail: regroup, float backup, keep you breathing while we dig another angle. Or we take the SIM chain to a press conference and stop letting quiet deals protect municipal throats. Both leave Cho's tray open."
+"You got made," he said. Inventory, not accusation. He checked her for injury with a tenderness steel hadn't required. "You're alive. That's first. Now we survive the wire fail: regroup, float backup, keep you breathing while we dig another angle." He glanced at her. "Don't say press conference. I can see it on you. Taking the SIM chain to cameras would stop quiet deals protecting municipal crooks, sure. It also paints a target on the woman in my passenger seat."
 
-[player_name] shook in the passenger seat, the mic pack still warm against her sternum. Will's knuckles whitened on the wheel when a hallway joke almost rose, kids in hallways, and died mid-breath.
+[player_name] shook in the passenger seat, the mic pack still warm against her sternum. Will's knuckles whitened on the wheel and stayed white for three blocks.
 
 The heater ticked like a second interrogation clock. Will drove a slow loop away from the pier while [player_name] peeled off the mic pack with shaking hands and set it in an evidence bag he held open like a sacrament and a scolding sharing one plastic mouth.
 
-"Ellison will ask if family theater taught him to spot tape," Will said, eyes on the wet road. "You sitting here wet and shaking isn't theater. It's cooperation that got made and walked anyway. I didn't float his release because we buried your sister. I floated it because men who reach leave traces, and tonight the trace was you breathing in my passenger seat instead of bleeding in a hallway I already know how to dream." His knuckles whitened once, then steadied. "Surviving means we dig another angle without feeding you to clearance. Press means we stop whispering SIM ghosts into rooms that prefer silence. Neither prints Renny on bone before Cho earns it."
+"Ellison will ask if family theater taught him to spot tape," Will said, eyes on the wet road. "You sitting here wet and shaking isn't theater. It's cooperation that got made and walked anyway. I didn't float his release because we buried your sister. I floated it because men who reach leave traces, and tonight the trace was you breathing in my passenger seat instead of bleeding in a hallway I already know how to dream." His knuckles whitened once, then steadied. "I want to dig another angle without feeding you to clearance. Press would stop us whispering SIM ghosts into rooms that prefer silence, I know. Nothing prints Renny on bone before Cho earns it."
 
-"Clock," he said softly. "Survive the wire fail, or take the SIM chain to the press. Either way, Owen already saw the tape."`,
+"Clock," he said softly. "Owen already saw the tape. Let me get you somewhere with a lock on the door."`,
   textHot: `The wire pack sat against [player_name]'s sternum like a second heartbeat, and the last mic check had left her breathing wrong.
 
 Will's unmarked idled two blocks from the pier warehouse with the lights off. Rain drummed the roof. The tech had gone back to Ellison's van down the block, and it was just the two of them now, the heater ticking, the windshield fogging at the edges.
@@ -69,7 +69,7 @@ She pulled her collar open. He leaned across the console and pressed his palm fl
 
 He nodded. Then he reached into the back seat and pulled out a folder, thick, rubber-banded, and set it on the dash between them.
 
-"This is the other option," he said. "The SIM records from the sink trap. Cho's lab pulled enough off the burned card to show the messages went to a municipal number. City Hall. We could walk this into a press room tomorrow at nine and let the whole city watch. Owen couldn't warn anyone faster than the cameras."
+"Here's what I haven't told you," he said. "The SIM records from the sink trap. Cho's lab pulled enough off the burned card to show the messages went to a municipal number. City Hall. We could walk this into a press room tomorrow at nine and let the whole city watch. Owen couldn't warn anyone faster than the cameras."
 
 "Ellison would hate that."
 
