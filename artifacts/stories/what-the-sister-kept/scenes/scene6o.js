@@ -32,19 +32,19 @@ They left Ellison's glass for the bullpen. Detectives glanced and glanced away. 
 
 "Thank me by not becoming the push that makes witnesses go blank. Thank me by keeping Cho's pending sacred. Thank me by remembering Renny is still a pointed finger and unidentified bones, not a clearance metric."
 
-"Done," Will said. "Also not done. Shielding me bought rope, and rope has two ends. One end is the machine: memos, briefings, me smiling captains into patience while you sit in chairs looking soft enough to keep Internal bored. The other end is volume: cameras, the sister's story, the festival night loud enough that Internal can't quietly bury closeness without looking like they buried a witness." He stopped on the landing. "You can speak to the cameras for me, your voice as the shield instead of your chair. Or you can meet me at the pier anniversary: crowds under sodium light and fog, the festival night said out loud in public. What we keep interrupting waits for somewhere warm afterward, away from the boards, without giving Ellison a press clipping yet."
+"Done," Will said. "Also not done. Shielding me bought rope, and I know which end you keep looking at. Volume. Cameras, the sister's story, the festival night loud enough that Internal can't quietly bury closeness without looking like they buried a witness. Your voice as the shield instead of your chair." He stopped on the landing. "I want the pier anniversary. Crowds under sodium light and fog, the festival night said out loud in public, me beside you. What we keep interrupting waits for somewhere warm afterward, away from the boards, without giving Ellison a press clipping yet."
 
-[player_name] almost touched the white knuckle at his side. Then did. She felt his heartbeat stumble under her touch. Will didn't pull away.
+[player_name] laid her hand over the white knuckle at his side. His heartbeat stumbled where her thumb rested on his wrist. Will didn't pull away.
 
-"Cameras mean I can't control the match," he said quietly. The pier means we stay inside the machine a little longer, on the boards where she vanished. Cho won't name the remains for either stage. Owen stays your private weather until you put him on a page, and public storms don't respect kept silences. I won't pretend I don't want the pier. I know how selfish that is. Offering the cameras anyway makes me slightly less. Slightly."
+"Cameras mean I can't control the match," he said quietly. "The pier keeps us inside the machine a little longer, on the boards where she vanished. Cho won't name the remains for any stage. Owen stays your private weather until you put him on a page, and public storms don't respect kept silences. Wanting the pier is selfish, and I want it anyway. A better man would already be holding the microphone out to you."
 
-[player_name] thought of Renny's hoodie folded in a drawer. Of Marta's red-door scrap in Will's cracked notebook: badge? 2xxx / 5xxx, east cold storage, generator noise. Of Ellison's forty-eight hours ticking like a bomb with manners. "If I speak to cameras, I'm choosing volume over control."
+[player_name] thought of Renny's hoodie folded in a drawer. Of Marta's red-door scrap in Will's cracked notebook: badge? 2xxx / 5xxx, east cold storage, generator noise. Of Ellison's forty-eight hours ticking like a bomb with manners. "Cameras give me volume over control," she said. "Right now I think volume is what Renny needs."
 
-"If you meet me at the pier," Will answered, "you're choosing the boards and my hand in a crowd. Wanting each other in public without lighting the match yet." He dragged both hands through his wet hair. "You shielded me. Now the shield chooses: stay soft in the open air of an anniversary, or go loud enough to scare Internal into blinking."
+"And the pier gives you the boards and my hand in a crowd," Will answered. "Wanting each other in public without lighting the match yet." He dragged both hands through his wet hair. "You shielded me. I'm asking the shield to stay soft one more night, in the open air of an anniversary, instead of going loud enough to scare Internal into blinking."
 
 Rain thickened on the stairwell glass. Another foghorn spoke across Harborwick. His phone buzzed once, Ellison's night desk confirming the forty-eight. He ignored it and watched [player_name] instead.
 
-"Cameras or pier," Will said. "Shielding me wasn't the end of the cost. It was the beginning of choosing how loud this gets while Renny's finger still points east."`,
+"Come to the pier," Will said. "Shielding me wasn't the end of the cost. It was the beginning of deciding how loud this gets while Renny's finger still points east."`,
   textHot: `Ellison's call came before they'd cleared the pier road. Will put it on speaker. The captain said four words, "My office. Both of you," and hung up.
 
 Twenty minutes later [player_name] was sitting in the family chair in a glass office that smelled like burnt coffee, with Captain Ellison's distrust sitting on both of them like a hand.

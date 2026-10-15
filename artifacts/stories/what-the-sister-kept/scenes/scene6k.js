@@ -4,7 +4,7 @@ export default {
   title: "Phone Ash",
   text: `Phone ash smelled like melted plastic and Harborwick rain that had tried to put a fire out too late.
 
-Will set the evidence tray on the back-lab table with a care that looked almost tender and almost like a threat. His scar was pale under the strip light. His cracked notebook lay open to a timeline that still refused to print Renny's name on bone. The soft net had ended in an alley bin, with Owen Vale feeding a phone to panic. Now forensics had followed the ash where guilty men always hoped water would finish what fire started: down a drain, into a trap, into the black sludge Cho's people called recoverable if you loved dirt enough.
+Will set the evidence tray on the back-lab table with a care that could have passed for tenderness in better light. His scar was pale under the strip light. His cracked notebook lay open to a timeline that still refused to print Renny's name on bone. The soft net had ended in an alley bin, with Owen Vale feeding a phone to panic. Now forensics had followed the ash where guilty men always hoped water would finish what fire started: down a drain, into a trap, into the black sludge Cho's people called recoverable if you loved dirt enough.
 
 [player_name] stood opposite him with Renny's absence pressed under her ribs and the kept secret pressing harder: pier night, Owen, the stranger, seven years of silence. The remains still waited upriver on Cho's schedule. Age range compatible. A charm like Renny's missing bracelet piece. Lab ID pending. The bones weren't Renny until science said so. The SIM chip in a sterile dish wasn't a confession until its messages spoke.
 
@@ -12,7 +12,7 @@ Will set the evidence tray on the back-lab table with a care that looked almost 
 
 Captain Ellison had already texted twice. Will showed [player_name] neither message. He showed her the dish instead: black flecks, a silver square smaller than a fingernail, a label that read like patience winning a round against fire. When Ellison's name almost pulled a flinch across his mouth, not another early push, not another hallway, he swallowed it. Solis had taught him what ashes cost. He was trying to dig this ash without making the same weather.
 
-"Deny the leak and dig deeper," Will said quietly, "or follow a warehouse lead and end up here anyway, because burned phones and red doors rhyme in Harborwick. Either way, your hands end up on this table with mine. Soft died. Forensics is how it still talks."
+"Deny the leak, chase a warehouse lead, it wouldn't have mattered," Will said quietly. "Burned phones and red doors rhyme in Harborwick. Your hands were always ending up on this table with mine. Soft died. Forensics is how it still talks."
 
 [player_name] tasted solvent. She was done pretending the ash was only Owen's problem. "Will the messages name her?"
 
@@ -26,7 +26,7 @@ Will's pen scratched. Rain freckled the high lab window. A foghorn rolled inland
 
 The tech left them alone with the screen's glow. Will walked the perimeter of the table the way he walked interview rooms, counting exits, counting lies. [player_name] watched his shoulders under charcoal that still held alley rain. Attraction was a stupid animal to bring into a forensics bay, and it came anyway: the scar catching the light, the tired set of his mouth, the way he treated a nano-SIM like it might bite and might finally tell the truth.
 
-"Walk me through what Owen rinses when he panics," Will said. Not a quiz. Full dig meant her eyes on the same grease he loved.
+"Walk me through what Owen rinses when he panics," Will said. Not a quiz. Full dig put her eyes on the same grease he loved.
 
 "The phone glow in the alley," [player_name] said. Her voice held. Barely. "Bin. Fire. Then, if he's the man who made breakfast with clean hands for seven years, he goes inside and scrubs. Sink. Soap. Maybe pieces he snapped first. Maybe a SIM he thought water would erase better than flame." She swallowed. "I kept him off a statement. I know how he cleans a story. I didn't know how he cleans a chip."
 
@@ -36,11 +36,11 @@ He turned the dish a quarter inch, as if the angle could coax more contacts from
 
 Will's pen paused. "When my old partner and I—" He stopped. The wound showed a tooth and then hid. "When a raid goes sideways, people rinse what they can. Partners take the weather. Kids in hallways pay for urgency dressed as care. I'm not dumping that file on your SIM dig. I'm telling you why I won't rush an ID or a cuff to soothe Ellison's inbox while this chip still has something to say." His eyes found hers. "You stay in the room."
 
-"Ellison wants this bagged and briefed before lunch," Will said. "She wants a story where soft failure became hard progress. She distrusts family witnesses. She distrusts me when results leave fingerprints on more than evidence bags." His jaw worked. "So, two ways. We trace the SIM messages: every fragment, every clerk ghost, every after-midnight reach. Or we choose each other, now, mid-war, and break open what this case has done to us before the clerk dig eats the last hour that isn't badge work. Tracing keeps the hunt sharp. Breaking open keeps us from becoming another sealed silence I already know how to wear."
+"Ellison wants this bagged and briefed before lunch," Will said. "She wants a story where soft failure became hard progress. She distrusts family witnesses. She distrusts me when results leave fingerprints on more than evidence bags." His jaw worked. "So I'll tell you what I want, and you can hate it. I want us to break open what this case has done to us, now, mid-war, before the clerk dig eats the last hour that isn't badge work. I don't want to become another sealed silence I already know how to wear." He nodded at the dish. "You want to trace the SIM messages. Every fragment, every clerk ghost, every after-midnight reach. I know. Tracing keeps the hunt sharp."
 
 He didn't touch her mouth. Solvent stung [player_name]'s eyes. Will's notebook spine cracked when he closed it. Behind him the screen glowed with partial truths: M, soft, clerk, timestamps that refused to resurrect a girl and refused to bury her.
 
-"Clock," Will said softly, angling the dish so the chip caught the light like a bad star. "Trace the SIM messages, or choose me and break open. Either way, the ash already spoke."`,
+"Clock," Will said softly, angling the dish so the chip caught the light like a bad star. "The ash already spoke. I'm waiting to hear whether you will."`,
   textHot: `Phone ash smelled like melted plastic and Harborwick rain, and the smell followed [player_name] into the back lab.
 
 Will set the evidence tray down on the steel table with care. His scar looked pale under the strip lights. The soft net had ended two nights ago in an alley bin, with Owen feeding a phone to a lighter while Will's camera clicked from two blocks away. The burn had been for show. What Owen actually wanted gone, he'd rinsed down his kitchen sink.
@@ -116,6 +116,6 @@ Ellison's unread texts buzzed in Will's pocket. He didn't reach for them.
 "Take your time," he said. "Forty minutes, anyway."`,
   choices: [
     { id: "scene7k", text: "Trace the SIM messages", textHot: "Trace the SIM messages" },
-    { id: "scene7l", text: "Choose Will mid-war — break open", textHot: "Choose Will mid-war — break open" }
+    { id: "scene7l", text: "Break it open with Will before the clerk dig eats the hour", textHot: "Break it open with Will before the clerk dig eats the hour" }
   ]
 };

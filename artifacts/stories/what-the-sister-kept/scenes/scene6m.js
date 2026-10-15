@@ -20,15 +20,15 @@ The clock hummed. Down the hall a printer spat forms. Will pinned a satellite pr
 
 "Stays off the warrant language until the building earns him," Will cut in, not gently. "You still haven't put him on paper. I'm not baiting that confession out of a raid brief. The warehouse gets Renny's finger. Owen gets whatever the concrete says." He leaned both hands on the table, shoulders tight under a shirt that had seen too many 3 a.m.s. "Cho won't rush an ID to soothe a team. We write Renny on a red door until science or a confession earns the rest. That's still mercy. It won't feel like mercy when we're standing in generator dark asking a building to speak."
 
-Want lived under the dread, the pull of a man who could map a raid and name a sealed wound in the same breath. [player_name] almost touched the white knuckle braced on the table edge. Then did. His pulse kicked against her fingertips. Will didn't pull away. He looked at her mouth the way he looked at evidence that might burn him.
+Want lived under the dread, the pull of a man who could map a raid and name a sealed wound in the same breath. [player_name] put two fingers on the white knuckle braced at the table edge. His pulse kicked against her fingertips. Will didn't pull away, but his eyes dropped to her mouth and stayed there, a man rereading a warrant he wasn't sure he'd signed.
 
-"Ellison texted," he said quietly. "She wants to know why a witness is in my planning room. She used the word proximity. That's Internal Affairs weather with manners. If we push the raid package tonight, we move before politics owns the hour. If we pause to face whatever IA shadow she's already drafting about how close I am to you, we might lose the door, or keep our badges long enough to find another one." His jaw worked. "The raid means we take Marta's geography into fish-rot air with Ellison's distrust riding shotgun. IA means we let the machine inspect what we've become before the warehouse gets a chance to answer."
+"Ellison texted," he said quietly. "She wants to know why a witness is in my planning room. She used the word proximity. That's Internal Affairs weather with manners. I want to push the raid package tonight and move before politics owns the hour. Pausing to face whatever IA shadow she's already drafting about how close I am to you could lose us the door." His jaw worked. "Marta's geography, fish-rot air, Ellison's distrust riding shotgun. I'll take that over letting the machine inspect what we've become before the warehouse gets a chance to answer."
 
 [player_name] thought of Renny's hoodie folded in a drawer. Thought of festival music lying about safety. Thought of a half-scraped number and a girl who knew a building. "If we raid and something goes sideways—"
 
 "Then I own the entry," Will said. "Not you. Not Ellison's memo. Me. I've owned sideways before. The difference is I won't push early to protect a CI or your guilt. We wait for the warrant ink. We wait for backup." He turned his hand under hers and laced their fingers hard enough to hurt a little. "Planning is how I argue with the nightmares. Having you here gives them a face I'd rather keep."
 
-Rain ticked the high windows. Harborwick's warehouse district waited beyond the glass and fog like a mouth. Will let go of her hand only to slide a printed roster across the table: names, call signs, a medic on standby. "These people trust me until they don't," he said. "Getting close to a witness is how trust dies in memos. You can walk into the raid with me: vest, earpiece, behind the line, seeing what's behind the door when it opens. Or you can walk with me into the IA shadow first and answer questions about whether Akers forgot how to keep a case from becoming a bed." The smile returned, late and sharp. "I won't pretend I don't want you at the red door. That's the selfish part. Offering the IA pause anyway makes me slightly less. Slightly."
+Rain ticked the high windows. Harborwick's warehouse district waited beyond the glass and fog like a mouth. Will let go of her hand only to slide a printed roster across the table: names, call signs, a medic on standby. "These people trust me until they don't," he said. "Getting close to a witness is how trust dies in memos. I want you walking into the raid with me: vest, earpiece, behind the line, seeing what's behind the door when it opens." He watched her face change. "You're thinking IA first. Sit in front of them with me and answer whether Akers forgot how to keep a case from becoming a bed." The smile returned, late and sharp. "Wanting you at the red door is the selfish part. I'm telling you so you can hold it against me."
 
 [player_name] laughed once, broken. "You use charm like a briefing."
 
@@ -36,13 +36,13 @@ Rain ticked the high windows. Harborwick's warehouse district waited beyond the 
 
 The room felt smaller. [player_name] heard her heartbeat louder than the clock. She thought of Ellison's side-eye, of sealed files, of the way Will flinched when someone said partner in the bullpen. A detective allergic to lies whose career rested on one careful silence. And a sister who had kept Owen near the pier off every official page for seven years.
 
-"If I enter the raid," she said carefully, "I am choosing the building over the machine for one night."
+"If I walk into that raid," she said carefully, "you walk into IA afterward with my name stapled to every report. I'd rather sit in front of the machine first, with you, while it can still see we came in clean."
 
-"If you face IA with me," Will answered, "you're choosing the machine before the building. Either way, the case stays a pointed finger. Either way, I still want to finish the kiss we keep parking behind case maps." He scrubbed a palm along his jaw. "So choose. Enter the raid under pressure: backup, warrant, fish-rot, me between you and the dark. Or face IA over how close I am to you: questions, proximity language, old raid ash stirring because every review smells like old smoke."
+"The machine before the building, and the building might not wait," Will answered. "The case stays a pointed finger regardless. I still want to finish the kiss we keep parking behind case maps." He scrubbed a palm along his jaw. "But I want the raid. Backup, warrant, fish-rot, me between you and the dark. Not proximity language and old raid ash stirring because every review smells like old smoke."
 
-He slid the warrant draft toward her. The language was clean of Owen and clean of romance, dirty with geography and a sister's seven-year silence. [player_name] read without fully seeing, pulse in her throat. A foghorn spoke across Harborwick. Will waited, cracked knuckles on the table.
+He slid the warrant draft toward her. The language was clean of Owen and clean of romance, dirty with geography and a sister's seven-year silence. [player_name] read without fully seeing, pulse loud in her ears. A foghorn spoke across Harborwick. Will waited, cracked knuckles on the table.
 
-"Ellison's night desk wants an answer by two," he said. "Raid package or review posture. I can sell either with a smile that lies. I can't sell hesitation while a red door listens." His voice dropped. "Cho won't name the remains to make this easier. Your stepfather stays weather you haven't put on paper. What changes is whether dawn finds us in cold-storage air or under fluorescent questions about how close a detective is allowed to stand to the woman who kept something."
+"Ellison's night desk wants an answer by two," he said. "Raid package, I hope. I can sell them a review posture too, with a smile that lies, if you make me. I can't sell hesitation while a red door listens." His voice dropped. "Cho won't name the remains to make this easier. Your stepfather stays weather you haven't put on paper. What changes is whether dawn finds us in cold-storage air or under fluorescent questions about how close a detective is allowed to stand to the woman who kept something."
 
 [player_name] looked at the whiteboard's black lines, at the coffee ring on the roster, at Will's mouth.
 
@@ -50,7 +50,7 @@ Could she love a badge after the system failed? Could he love a woman who still 
 
 Will's phone buzzed once on the table—Ellison's name a small bright threat. He did not answer. He watched [player_name] instead, notebook spine cracked on the chair beside him like a small black altar.
 
-"Enter the raid under pressure," he murmured, almost a plea under the grit. "Or face IA over how close I am. The planning's done enough to hurt. What's left is which hunger you feed first: the red door, or the machine that wants to know why I look at you like evidence I refuse to bag."
+"Come to the red door with me," he murmured, close to a plea under the grit. "The planning's done enough to hurt." He didn't look away from her. "And if you make me sit in front of the machine first, explaining why I look at you like evidence I refuse to bag, I'll sit there. I just won't like it."
 
 The rain came down harder, steady as static. Harborwick held its warehouse breath.`,
   textHot: `Warehouse raid planning smelled like burnt coffee and dry-erase marker.
@@ -123,13 +123,13 @@ For a minute neither of them said anything. The rain had started again outside, 
 
 "We could. Clear the air. Tell them the truth before they go digging. Then do the raid clean." He shrugged. "That costs us days. Days are when people move things out of warehouses."
 
-"And if we do the raid first?"
+"And you'd rather the raid."
 
-"Then IA happens anyway, after. With whatever we find, and whatever happens in the dark." His eyes went to the window. "Pressure first, questions later. Questions first means hoping the warehouse waits."
+"I would. IA happens anyway, after. With whatever we find, and whatever happens in the dark." His eyes went to the window. "Pressure first, questions later. Questions first means hoping the warehouse waits."
 
 She looked at the board again. Thursday, before dawn. The third-floor review room. Both were going to happen.
 
-"The planning's done enough to hurt," Will said. "The rest is which room you want to walk into first."`,
+"The planning's done enough to hurt," Will said. "I've told you which door I want. Tell me if I'm wrong."`,
   choices: [
     { id: "scene7m", text: "Enter the raid under pressure", textHot: "Enter the raid under pressure" },
     { id: "scene7n", text: "Face IA over Will's closeness", textHot: "Face IA over Will's closeness" }

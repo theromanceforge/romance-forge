@@ -10,7 +10,7 @@ Will knelt opposite her with his sleeves rolled, sleeplessness carved into the s
 
 [player_name] smoothed a crease that wouldn't stay smooth. The kept detail about Owen near the festival pier had finally begun to spend itself. It had led here: an apartment floor, a detective without his badge on the table, a woman who had invited him up for the map and refused him for everything else. Refusal wasn't cruelty. It was sequencing. The case first. Want later, if later survived the morning.
 
-"Case only," she said again, quieter, because his gaze had drifted to her mouth. "I mean it, Will. If we start—" She stopped. If we start, I won't stop. If we start, Ellison will smell it on you. "The map. The chain. That's the night."
+"Case only," she said again, quieter, because his gaze had drifted to her mouth. "I mean it, Will. If we start—" She stopped. Once she started she wouldn't stop, and by morning Ellison would smell it on him from across the bullpen. "The map. The chain. That's the night."
 
 Will's jaw flexed. When a precinct prefix lit his phone and died unread, he touched his ribs absently, a bruise-check that never yellowed. He let the silence sit, then spoke.
 
@@ -22,7 +22,7 @@ Once his knuckle brushed her wrist as they both reached for the same page. Heat 
 
 When she said pier, festival night came back: chain-link, Owen's jacketed shoulder, someone who wasn't supposed to be there. Will wrote it down. The notebook spine cracked from overuse. Habit. Armor.
 
-"Ellison will push by morning," Will said, sitting back on his heels. "She'll want you to flip on Owen clean, soft net gone. If you don't, she starts talking charge sheets for obstruction. Off-record buys us hours, not immunity. If we walk in with a chain that holds, she may stay her hand. If we walk in with heat she can smell, she'll use it against us." His mouth twitched and stilled. "You refused the other room. That's your right. It also means the only room left is this one: paper, dawn, and whatever Cho has when the lab stops pretending patience."
+"Ellison will push by morning," Will said, sitting back on his heels. "She'll want you to flip on Owen clean, soft net gone. If you don't, she starts talking charge sheets for obstruction. Off-record buys us hours, not immunity. Walk in with a chain that holds and she may stay her hand. Heat she can smell, she'll use against us." His mouth twitched and stilled. "You refused the other room. That's your right. It also means the only room left is this one: paper, dawn, and whatever Cho has when the lab stops pretending patience."
 
 [player_name] pressed her palms flat on the carpet to keep them from reaching. A foghorn rolled inland once, low and lonely. She thought of Ellison's tablet, Cho's careful refusals, Owen's too-calm morning voice seven years ago, and Will's mouth three feet away and closed because she'd asked it to be.
 
@@ -79,7 +79,7 @@ She wanted his hand under her skirt. She wanted the rule she'd made to break by 
 
 The foghorn sounded once, far out on the water. She closed her eyes until it stopped.
 
-"Ellison's going to push in the morning," he said quietly. "She'll want you to flip on Owen formally, on tape, or she'll start talking about charges for the seven years. If we walk in with this chain, maybe she backs off. If we walk in looking like we spent the night on each other, she'll use it."
+"Ellison's going to push in the morning," he said quietly. "She'll want you to flip on Owen formally, on tape, or she'll start talking about charges for the seven years. Walk in with this chain and maybe she backs off. Walk in looking like we spent the night on each other and she'll use it."
 
 "We didn't spend the night on each other."
 

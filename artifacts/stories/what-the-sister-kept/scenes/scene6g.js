@@ -6,15 +6,15 @@ export default {
 
 Fog held the street in a soft fist. Salt and rust and yesterday's rain breathed through the cracked window. Chain-link shivered along an empty lot. [player_name] sat in the passenger seat with Renny's absence riding between them. Cho's careful language still ruled the upriver remains: unidentified, pending. Will's cracked notebook waited on the dash. What little sodium light the pier district offered caught the scar through his eyebrow.
 
-"Soft approach," he said, voice rough with no coffee yet. "We don't kick. We don't announce. If Ellison asks later, we were confirming a family tip before spending a warrant. If Solis—" He stopped. The name almost landed; his hand brushed his ribs and fell away. "If anyone asks, we were careful. I push early and people bleed. I'm done pushing early for the sake of feeling fast."
+"Soft approach," he said, voice rough with no coffee yet. "We don't kick. We don't announce. If Ellison asks later, we were confirming a family tip before spending a warrant. If Solis—" He stopped. The name almost landed; his hand brushed his ribs and fell away. "Anybody asks, we were careful. I push early and people bleed. I'm done pushing early for the sake of feeling fast."
 
 Soap and salt and his sleeplessness filled the cabin. Attraction pressed under the procedural pressure. Trust smelled like cold metal.
 
-They walked. Warehouse silhouettes rose like unfinished arguments. The red door sat where Renny's map had promised: paint blistered, number scraped, a padlock newer than the hinges. Will photographed without flash, sketching the geography in shorthand. [player_name] touched the cold-storage latch with two fingers and felt the temperature leak like a secret. Inside, machines hummed a low animal note.
+They walked. Warehouse silhouettes rose like arguments nobody had won. The red door sat where Renny's map had promised: paint blistered, number scraped, a padlock newer than the hinges. Will photographed without flash, sketching the geography in shorthand. [player_name] touched the cold-storage latch with two fingers and felt the temperature leak like a secret. Inside, machines hummed a low animal note.
 
 "Blood-rust," Will murmured, crouching. Not a pronouncement. An observation with gloves already on. A smear the color of old pennies ghosted the threshold, diluted by rain. "Could be fish. Could be metal. Could be someone who didn't want a clean exit. We don't christen it. Cho christens fluids. We catalogue."
 
-[player_name]'s throat tightened. This rust wasn't a sister. It was a maybe with a smell. "Renny stood here," she said quietly. "Or near here, and pointed. Marta heard warehouse. The generator. Scared under the anger."
+[player_name]'s chest tightened. This rust wasn't a sister. It was a maybe with a smell. "Renny stood here," she said quietly. "Near here, anyway, and pointed. Marta heard warehouse. The generator. Scared under the anger."
 
 Will's eyes flicked to her face, cataloguing grief without devouring it. "We go soft along the cold-storage row. You stay at my shoulder. If a door's open, we look. If it's locked, we don't become burglars for a maybe. Ellison can smell unauthorized entries. I won't gift her my badge on a red door before dawn."
 
@@ -24,19 +24,19 @@ Will stopped at a side bay where the corrugated steel had been pried and badly r
 
 [player_name]'s pulse hammered. She didn't touch. Will bagged it with the patience of a man who had lost evidence to eagerness once. The fragment, if it was a charm, winked like a cousin of the missing tooth. Similar. Not unique. Cho would speak. Rumor would try to speak first.
 
-"Still not a name," Will said, reading her face. "Still a lead. Still a warehouse that answers the map she left. Two ways from here before the city wakes." He stood close enough that his coat brushed hers. "We go in together, breach soft, clear the cold-storage, see what the generator was covering when Renny pointed. Or we hold the threshold, photograph every rust ghost and silver maybe, and reconstruct the last hour without crossing into a room that might still need a warrant. One spends the dark on entry. The other spends it on the timeline: rain sequence, who cleaned, who dropped silver, whether Owen's window still collapses."
+"Still not a name," Will said, reading her face. "Still a lead. Still a warehouse that answers the map she left." He stood close enough that his coat brushed hers. "I want to hold the threshold. Photograph every rust ghost and silver maybe, and reconstruct the last hour without crossing into a room that might still need a warrant: rain sequence, who cleaned, who dropped silver, whether Owen's window still collapses." He watched her look at the pried bay. "You want to go in. Breach soft, clear the cold-storage, see what the generator was covering when Renny pointed. I know."
 
 Rain began again, fine as needlepoint. [player_name] looked at the red door and the bagged maybe and Will's scar catching the wet light.
 
-"If we go in," she said, "we might find a clerk's ghost or an empty room that still smells like fear. If we reconstruct, we might build Cho a story that keeps hope open while still cracking Owen."
+"Inside, we might find a clerk's ghost or an empty room that still smells like fear," she said. "I'd rather know. Reconstructing might build Cho a story that keeps hope open while still cracking Owen. I get that. It isn't enough tonight."
 
-"Both move the case," Will said. "Neither confirms the remains are Renny. I won't let you bury hope under a threshold smear because rust looked like a sentence." His pen tapped the notebook. "Your sister. Your map. Your call."
+"Nothing in there confirms the remains are Renny," Will said. I won't let you bury hope under a threshold smear because rust looked like a sentence." His pen tapped the notebook. "Your sister. Your map. I've said what I'd do."
 
 A generator coughed once somewhere deeper in the row and died. Seven years ago, she had accepted Owen's lullaby on a pier while Renny pointed at steel and fear. Tonight the steel was real under her palm through Will's offered glove. Ellison would want a warrant narrative by breakfast. Cho would want fluids and fibers, not sisters inventing funerals from penny-colored smears.
 
-"Cold-storage bays run north-south," Will said, flipping to a page of Renny's Xs translated into adult shorthand. "The red door's the public face. This pried bay is the honest mouth. If we breach, we clear left first. My shoulder, your eyes on my back, no heroics that rhyme with hallways." The raid lived in his refusal to say more. "If we reconstruct, we own the hour: rain start and stop, smear dilution, cigarette brand, the fragment's orientation under the weatherstrip. That can crack Owen's window without putting your fingerprints on a latch Ellison can use as a leash."
+"Cold-storage bays run north-south," Will said, flipping to a page of Renny's Xs translated into adult shorthand. "The red door's the public face. This pried bay is the honest mouth. If we breach, we clear left first. My shoulder, your eyes on my back, no heroics that rhyme with hallways." The raid lived in his refusal to say more. "But I'd rather own the hour: rain start and stop, smear dilution, cigarette brand, the fragment's orientation under the weatherstrip. That can crack Owen's window without putting your fingerprints on a latch Ellison can use as a leash."
 
-The warehouse breathed its low machine note. Chain-link rattled. The next choice would either put them inside Renny's pointed dark, or hold them at the edge reconstructing a last hour that still refused a hard ID.`,
+The warehouse breathed its low machine note. Chain-link rattled. Whatever she said next would put them inside Renny's pointed dark or hold them at the edge reconstructing a last hour that still refused a hard ID.`,
   textHot: `Dawn was still an hour off when Will parked two blocks from the warehouse east of the old fish auction and turned off the engine.
 
 [player_name] hadn't slept. She'd spent the night holding on to the one thing Cho's report allowed: nothing upriver had a name yet. Owen hadn't given her anything, not alone, not with the porch light on and his voice gone soft. What was left was her sister's pencil map and a red door.
@@ -57,7 +57,7 @@ She leaned across the console. The kiss was short and hungry, his hand in her ha
 
 The cold helped. They walked the two blocks without talking. Will kept to the wall side of the sidewalk.
 
-"Soft approach," he said quietly. "We don't kick anything. We don't announce. If Ellison asks, we were confirming a family tip before spending a warrant." His hand brushed his ribs and dropped. "I pushed early once and people got hurt. I'm not doing it again to feel fast. You stay at my shoulder. If you get scared, put your hand in my coat. Don't grab a doorknob alone."
+"Soft approach," he said quietly. "We don't kick anything. We don't announce. If Ellison asks, we were confirming a family tip before spending a warrant." His hand brushed his ribs and dropped. "I pushed early once and people got hurt. I'm not doing it again to feel fast. You stay at my shoulder. Scared, you put your hand in my coat. Don't grab a doorknob alone."
 
 The red door was where the map said it would be. Blistered paint. The number scraped off. A padlock newer than the hinges. Will photographed it without flash and sketched the layout in his notebook.
 
@@ -103,7 +103,7 @@ His hand found the small of her back. Not quite professional.
 
 "Liar." His coat hung open, and she could see he'd stopped bothering to hide how much he wanted her. His thumb moved once along her spine, slow, and the heat she'd put away in the car came straight back. She stepped in close, just for a breath, and felt his chest rise against hers, and his mouth rest in her hair.
 
-"After this," he said, low. "Whatever you pick, I want you after. Somewhere warm, with a door that locks."
+"After this," he said, low. "Whatever we do in there, I want you after. Somewhere warm, with a door that locks."
 
 "Promise?"
 

@@ -4,7 +4,7 @@ export default {
   title: "The Red Light On",
   text: `The red light on the interview recorder was the size of a blood bead and twice as permanent.
 
-Room B smelled like burnt coffee, wet wool, and seven years of unfinished sentences. The fluorescent tubes hummed a flat hospital note over the scarred table. Rain freckled the high window. Will sat across from her with his cracked notebook open, the spine complaining every time he flexed it, his pen balanced between fingers that had learned hard lessons before they learned patience.
+Room B smelled like burnt coffee, wet wool, and seven years of sentences nobody finished. The fluorescent tubes hummed a flat hospital note over the scarred table. Rain freckled the high window. Will sat across from her with his cracked notebook open, the spine complaining every time he flexed it, his pen balanced between fingers that had learned hard lessons before they learned patience.
 
 "You asked for this on record," he said. Soft. Not gentle. Soft was the sharper knife. "Not counsel's columns. Not Ellison's controlled drip. Raw. Once the red light owns a syllable, it owns the house that syllable can burn. It's a file that walks."
 
@@ -32,19 +32,19 @@ Rain drove harder against the glass. A foghorn rolled in from the pier. [player_
 
 "What happens when this walks?" she asked.
 
-"Two weathers," Will said. He set the pen down. His hand rested on the scarred table close enough that her fingers could have found it. They didn't. "One: a leak toward the press, Harborwick's favorite sport. Your syllables become public weather before Ellison can stage-manage clearance. You ride it, and we manage what the city does with your mouth before the city manages you. Ugly daylight. Possible protection in exposure. Possible ruin for Owen and anyone who needed Renny quiet."
+"It walks toward the press," Will said. He set the pen down. His hand rested on the scarred table close enough that her fingers could have found it. They didn't. "Harborwick's favorite sport. Your syllables become public weather before Ellison can stage-manage clearance. I can see part of you wants that: ride it, manage what the city does with your mouth before the city manages you. Ugly daylight. Possible protection in exposure. Possible ruin for Owen and anyone who needed Renny quiet."
 
-"Two: you breach the warehouse with me. Red door, cold-storage row, the marks she made. Evidence before headline. Risk before rumor finishes the naming Cho refuses."
+"I'd rather we got ahead of it." He said it like a man who had already decided. "Breach the warehouse with me. Red door, cold-storage row, the marks she made. Evidence before headline. Risk before rumor finishes the naming Cho refuses."
 
 The red light blinked its patient accusation. Soft nets were gone. The kept secret had pressed upward and partly broken: Owen at the pier, the companion fogged but admitted as real, the warehouse chain sketched into a waveform.
 
-[player_name]'s palms left damp prints on the table edge. "If I ride the leak, I gamble that public weather is safer than private burial. If I breach with you, I gamble that the warehouse still holds something Cho's tray does not—rust, paper, a clerk's ghost, a last hour that might still argue Renny walked away from the river's rumor."
+[player_name]'s palms left damp prints on the table edge. "Riding the leak is gambling that public weather is safer than private burial. That's where my gut is." She looked at Will. "You want the warehouse. Breaching with you is betting it still holds something Cho's tray doesn't: rust, paper, a clerk's ghost, a last hour that might still argue Renny walked away from the river's rumor."
 
-"Neither one's free," Will said. "Neither lets you put the red light back in its bottle. The case has your voice in it now, the way it should have had seven years ago. I'm not clean enough to pretend I'm only proud of you. I'm also the detective who wants you, and the man who knows wanting a witness is how sealed files get born." His gaze flicked to his own ribs and away. "Choose the audience for what you just said. Press weather, or warehouse dark with me before Ellison turns this tape into her clearance hammer."
+"Nothing about this is free," Will said. "You can't put the red light back in its bottle. The case has your voice in it now, the way it should have had seven years ago. I'm not clean enough to pretend I'm only proud of you. I'm also the detective who wants you, and the man who knows wanting a witness is how sealed files get born." His gaze flicked to his own ribs and away. "Give what you just said an audience. I'm asking for warehouse dark, with me, before Ellison turns this tape into her clearance hammer."
 
 The clock's hum deepened. Coffee cooled into bitterness. Outside, pier fog thinned and thickened as if Harborwick could not decide what to reveal. Inside, the recorder held enough syllables to ruin a house and maybe save a name that still refused to sit on an evidence tag.
 
-Will waited with the patience of a man who had sat out worse rooms. He offered nothing to soften it. [player_name] felt the decision arrive like a held breath let go: ride the leak toward the press, or breach the warehouse with Will.`,
+Will waited with the patience of a man who had sat out worse rooms. He offered nothing to soften it. [player_name] felt the decision arrive like a held breath let go, Will's warehouse pulling one way and her own gut pulling toward the press.`,
   textHot: `The red light on the interview recorder was the size of a drop of blood, and it didn't blink.
 
 Interview Room B smelled like burnt coffee and wet wool. The fluorescent tubes hummed over a scarred table. Rain ticked on the high window. Will sat across from her with his cracked notebook open and his pen between his fingers.

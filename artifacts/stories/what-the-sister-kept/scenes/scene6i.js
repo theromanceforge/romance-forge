@@ -10,7 +10,7 @@ export default {
 
 "She brought you," Owen cut in, pale and vicious because cornered. "My own stepdaughter walked you up my steps with a paper that won't even wear Renny's name, and you reward her with theater."
 
-"Unidentified," Will corrected, precise as Cho. "I won't print a sister on bone for your comfort or for a headline. The lean is enough for steel tonight. Timing contradicts your across-town story. Soft was patience. Patience ended when you tried to outlast it." His gaze flicked once to [player_name], asking without asking, then returned to Owen's hands as he checked the cuff fit with a care that was almost tenderness and almost threat. "You have the right to an attorney. If you can't afford one—"
+"Unidentified," Will corrected, precise as Cho. "I won't print a sister on bone for your comfort or for a headline. The lean is enough for steel tonight. Timing contradicts your across-town story. Soft was patience. Patience ended when you tried to outlast it." His gaze flicked once to [player_name], asking without asking, then returned to Owen's hands as he checked the cuff fit with a care that sat somewhere between tenderness and threat. "You have the right to an attorney. If you can't afford one—"
 
 Owen laughed thin. "I can afford one. What I cannot afford is a girl who kept me off a festival statement for seven years and then decided badge heat looked like absolution."
 
@@ -32,9 +32,9 @@ In the back of the unit Owen sat angled away from the cage mesh. Will closed the
 
 Will's hand found the small of her back once, brief, wool and rain, then fell away as if Ellison were watching from the hedges.
 
-[player_name] felt the almost like a hook under her ribs. Wanting a badge was its own contradiction.
+[player_name] felt that withdrawn hand like a hook under her ribs. Wanting a badge was its own contradiction.
 
-They rode separately: Owen in the unit, Will and [player_name] in his unmarked with the heater ticking. Harborwick slid past. Will drove like a man counting exits. A hallway joke almost rose, kids in hallways, and died mid-breath.
+They rode separately: Owen in the unit, Will and [player_name] in his unmarked with the heater ticking. Harborwick slid past. Will drove like a man counting exits. He started a joke about kids in hallways, then let it die before the second word.
 
 "You don't have to come in," he said at a red light. "Watching the porch was enough for the ledger. Holding cells smell like bleach and bad decisions. Owen will lawyer up. He'll call you every name that isn't Renny's."
 
@@ -54,11 +54,11 @@ Ellison's gaze slid to [player_name]. "You kept him off a statement for seven ye
 
 Will's look at her then was heat and warning braided. Ellison left them a corridor of burnt coffee and wet wool. Alone under the hum, Will stepped into [player_name]'s space, scar white, knuckle flexing as if he might touch her jaw and stop a breath short on purpose.
 
-"Two ways," he murmured. "Owen's in custody. You can sit across from him cuffed: visit, lean, see what booking does to a man who made breakfast with clean hands. Or—" his mouth tilted "—we float a thinner play. Bail pressure. Release on conditions Ellison hates. You wear a wire while he's still out on thin ice, talking to whoever stood on that pier. Visiting keeps steel honest. The wire keeps the hunt alive outside the cage. Both leave Renny unnamed tonight."
+"Owen's in custody," he murmured. "I want you across from him cuffed: visit, lean, see what booking does to a man who made breakfast with clean hands. That keeps steel honest." His mouth tilted. "And I can see you already sketching the thinner play. Bail pressure. Release on conditions Ellison hates. You wearing a wire while he's out on thin ice, talking to whoever stood on that pier. I'd hate every minute of it. Renny stays unnamed tonight no matter what we do."
 
 He didn't kiss her. Rain needled the precinct glass. Owen in holding. Will waiting with his sealed file smoking behind his teeth. Soft was dead. Hard was breathing.
 
-"Clock," Will said softly. "Sit across from Owen cuffed, or wear a wire while he's still out. Either way, I leave this corridor changed."`,
+"Clock," Will said softly, thumb already over Cho's number. "Stop me now if it's the wire. This corridor's already changed me."`,
   textHot: `Will put the cuffs on Owen Vale the way some men finish a sentence, and [player_name]'s body answered the click with a pulse of adrenaline she refused to tidy.
 
 She stood on the butter-colored porch and watched. Rain. Foghorns. Will filled the doorway, coat dark with wet, notebook under one arm. He didn't look at her while he spoke the rights. He looked at Owen like a man who hated artisan liars.
@@ -111,11 +111,11 @@ Down the hall a vending machine dropped a can. Somebody laughed in the bullpen. 
 
 When he spoke again, he'd put the detective back on.
 
-"Owen gets arraigned in the morning," he said. "Before that, somebody can sit across from him in an interview room while he's cuffed and scared and hasn't talked to a lawyer long enough to stop being scared. That's tonight. That's you, if you want it. He taught you to keep quiet. He might break when you're the one asking."
+"Owen gets arraigned in the morning," he said. "You want the interview room tonight. I can see it. Him cuffed and scared and not enough time with a lawyer to stop being scared. He taught you to keep quiet, and you think he'll break when you're the one asking."
 
-"And the wire."
+"And you'd rather wire me."
 
-"The wire is Ellison's least favorite idea, which is why I like it." He rubbed his scar. "Release on conditions. He walks out tomorrow thinking he got lucky, and he calls whoever was on that pier with him. You'd be wearing the mic. It gets the man we don't have yet. It also puts you on thin ice next to somebody who already made one person disappear."
+"Ellison's least favorite idea, which is why I like it." He rubbed his scar. "Release on conditions. He walks out tomorrow thinking he got lucky, and he calls whoever was on that pier with him. You'd be wearing the mic. It gets the man we don't have yet. It also puts you on thin ice next to somebody who already made one person disappear."
 
 [player_name] looked at the holding-area door at the end of the corridor. Somewhere behind it Owen was sitting on a steel bench in his porch slippers.
 

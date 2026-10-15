@@ -16,23 +16,23 @@ Clara watched her face the way she watched a sketch take shape: ruthless, tender
 
 "He will say he protected us," Clara said when [player_name] finished the worst page aloud, voice raw from cold and confession. "He will say Voss would have taken the diner, the house, the story we tell strangers. He will say you left for bigger rooms and expect us to keep nodding like trained dogs who love the hand that files the leash." Her jaw flexed. "I am done nodding. The question is what we do with the original while it is still ours and not his again."
 
-[player_name] sat back on her heels. Cold seeped through denim into bone. Desire flickered anyway, traitor heat for John and the unfinished almosts waiting wherever his hands were tonight. The body didn't clock out when evidence arrived. She wanted him here with his palms on the pages.
+[player_name] sat back on her heels. Cold seeped through denim into bone. Desire flickered anyway, traitor heat for John and whatever waited wherever his hands were tonight. The body didn't clock out when evidence arrived. She wanted him here with his palms on the pages.
 
 She also knew why Clara had fixed the order. Secondhand truth had already stolen fifteen years and called the theft maturity.
 
-"Two roads," [player_name] said. "Photograph every page, so there are copies Henry can't burn when panic shows up dressed as errands. Or walk the original into his face and confront him before noon invents another speech about protection."
+"Photograph every page," [player_name] said. "So there are copies Henry can't burn when panic shows up dressed as errands." She could see Clara wanting the other thing: the original walked into his face before noon invented another speech about protection.
 
-Clara's laugh steamed in the bulb's weak light. "Photographs are insurance. Confrontation is fire. Both can be loyalty. Both can be stupidity wearing courage's coat. Pick knowing John will ask which one you chose and why you did not put his hands on the paper first. Pick knowing I will sketch whichever fury follows."
+Clara's laugh steamed in the bulb's weak light. "Photographs are insurance. Confrontation is fire. I want fire. Insurance is what Henry would do." She shrugged. "John will ask why you didn't put his hands on the paper first, whatever you do. I'll sketch the fury that follows."
 
-"I know." [player_name] touched the ledger's edge. The paper felt soft with age and handling, as if guilt had worn it thin the way rain wore slate. "If we photograph, we buy time and a second set of teeth. If we confront, we force Henry to speak while the ink is still cold from the shed. Either way the quiet ends. Either way someone bleeds, and I am tired of pretending bleeding is optional."
+"I know." [player_name] touched the ledger's edge. The paper felt soft with age and handling, as if guilt had worn it thin the way rain wore slate. "Photographs buy time and a second set of teeth. That's what I want." She looked at Clara. "You want Henry forced to speak while the ink is still cold from the shed. The quiet ends tonight regardless. Someone bleeds, and I am tired of pretending bleeding is optional."
 
-Wind shoved the door against its warped frame. Clara braced it with her boot and didn't look gentle doing it. Chin up. Shaw stubbornness in a younger mouth. "Henry left the key on the peg like a breadcrumb or a dare. John's somewhere wondering why his uncle's patience suddenly smells like fear. We don't get to be decorative with this crate. We choose, or the draft chooses for us when it flips the page."
+Wind shoved the door against its warped frame. Clara braced it with her boot and didn't look gentle doing it. Chin up. Shaw stubbornness in a younger mouth. "Henry left the key on the peg like a breadcrumb or a dare. John's somewhere wondering why his uncle's patience suddenly smells like fear. We don't get to be decorative with this crate. We decide, or the draft decides for us when it flips the page."
 
 [player_name] stood. Her knees complained. The bulb swung, and shadows slid over Clara's sketchbook where it lay beside the ledger, graphite winter roads echoing the numbers. Oil, dust, rain on tin, woodsmoke drifting from the house. Anger braided to protectiveness. Yearning for a man who deserved the truth firsthand. Dread of what a confrontation would unlock in Henry's careful mouth.
 
-She paced the narrow aisle between the crates, counting breaths the way John counted grill tickets when fury needed a job. "If we photograph, we do it now. Page by page, no skipping the Voss lines, no mercy for our own stomachs. We store copies where Henry's tidy hands can't reach. Your room. My phone. A lawyer outside Somerton, if we get brave enough before dawn. If we confront, we carry the original up the wet path to the kitchen table. We put it down like a verdict he wrote himself and tried to file under family."
+She paced the narrow aisle between the crates, counting breaths the way John counted grill tickets when fury needed a job. "If we photograph, we do it now. Page by page, no skipping the Voss lines, no mercy for our own stomachs. We store copies where Henry's tidy hands can't reach. Your room. My phone. A lawyer outside Somerton, if we get brave enough before dawn. Confronting, we'd carry the original up the wet path to the kitchen table and put it down like a verdict he wrote himself and tried to file under family."
 
-Clara rose too, smaller than the rage she carried, fierce enough to fill the shed. "John will be furious either way. Photographing without him looks like exclusion dressed as care. Confronting without him looks like theater dressed as justice. Tell me which fury you can weather—and which one I should stand inside without becoming a mascot again."
+Clara rose too, smaller than the rage she carried, fierce enough to fill the shed. "John will be furious whatever we do. Photographing without him looks like exclusion dressed as care. I'd rather he call it theater than call it care. Tell me which fury you can weather—and which one I should stand inside without becoming a mascot again."
 
 The freight horn complained in the distance, ordinary and cruel. Rain found a new rhythm on the tin.
 
@@ -40,15 +40,15 @@ She thought of John's grey eyes, of the blue door that stuck, of coffee steam an
 
 Clara flipped to a page where Voss's name sat in Henry's careful hand beside a number that still had power. "Say it," she murmured. "Say what you are afraid of besides being right."
 
-"I am afraid photographing makes me a coward who collects teeth and never bites," [player_name] said. "I am afraid confronting makes me a spectacle who burns the house to prove she can strike a match. I am afraid John will look at either choice and see another woman deciding his life without him. And I am still going to choose, because waiting for a fearless hour is how Henry wins."
+"I am afraid photographing makes me a coward who collects teeth and never bites," [player_name] said. "I am afraid confronting makes me a spectacle who burns the house to prove she can strike a match. I am afraid John will look at whatever I do and see another woman deciding his life without him. And I am still going to decide, because waiting for a fearless hour is how Henry wins."
 
-Clara's eyes shone. "Then choose. Before his truck returns smelling like invented errands. Before the bulb dies. Before I decide that waiting for perfect courage is just another cover story with better lighting."
+Clara's eyes shone. "Then do it. Before his truck returns smelling like invented errands. Before the bulb dies. Before I decide that waiting for perfect courage is just another cover story with better lighting."
 
 The pages fluttered in a draft from the warped door. Face-up. Impossible to tidy back into innocence. [player_name]'s pulse hammered. Her mouth still wanted John's. Her hands held the winter.
 
 Outside, the rain turned Willow's gravel to paste. Inside, the coiled hose dripped condensation onto a crate stamped with a year that still belonged to the dead. [player_name] wiped her palms on her jeans and felt the charcoal dust from Clara's earlier grip. Evidence as weight. Grit as a vow.
 
-"He taught me to count tickets," Clara said softly, almost to the bulb. "John. When I was little. Said numbers don't lie unless a person teaches them how. Henry taught these numbers how. I drew over them until the teaching showed." She closed her eyes once and opened them harder. "Photographing is still counting. Confronting is stopping the lesson mid-sentence. I can live with either. Just stop looking at the door like John might appear and make it easy."
+"He taught me to count tickets," Clara said softly, almost to the bulb. "John. When I was little. Said numbers don't lie unless a person teaches them how. Henry taught these numbers how. I drew over them until the teaching showed." She closed her eyes once and opened them harder. "Photographing is still counting. Confronting is stopping the lesson mid-sentence. You know which one I want. Just stop looking at the door like John might appear and make it easy."
 
 [player_name] didn't look at the door. She looked at Clara. At Voss's name. At her own old yes in the margin. Then she reached for the phone on the crate and the ledger beside it at the same time, and her hands stopped an inch from both.`,
   textHot: `The ledger smelled like oilcloth and rain, and [player_name] was not ready for any of it.
@@ -87,7 +87,7 @@ Clara watched her face the way she watched a sketch take shape. Ruthless and ten
 
 Clara sat back on her heels. "Which one scares you?"
 
-"Both." [player_name] laughed, short, without much in it. "I'm afraid photographing is cowardice with a camera roll. I'm afraid confronting him is theater that burns the house down. And I'm afraid John sees whichever I do as one more woman scripting his life without asking him."
+"Both." [player_name] laughed, short, without much in it. "I'm afraid photographing is cowardice with a camera roll. I'm afraid confronting him is theater that burns the house down. And I'm afraid John sees anything I do as one more woman scripting his life without asking him."
 
 "He might."
 

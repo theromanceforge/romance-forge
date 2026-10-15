@@ -14,7 +14,7 @@ John turned pages the way he turned grill tickets, corner to corner, refusing to
 
 "Kindness," John read, flat. "Henry's favorite word for a wound with a receipt."
 
-"Voss," [player_name] said. The name landed between them like a wet coat nobody wanted to hang. "The receipts carry him three times and then never. Clara circled the gaps. Look. Here, the exchange number on the back of a slip, like someone meant to call and chose silence instead. Here, the dates skip a week after your father's accident. And here, my name underlined twice, with a note that I agreed to go. For him. For you."
+"Voss," [player_name] said. The name landed between them like a wet coat nobody wanted to hang. "The receipts carry him three times and then never. Clara circled the gaps. Look. Here, the exchange number on the back of a slip, like someone meant to call and settled for silence instead. Here, the dates skip a week after your father's accident. And here, my name underlined twice, with a note that I agreed to go. For him. For you."
 
 John's jaw flexed. Rain ticked off the gutter in uneven beats. He didn't look at her yet. He looked at the ink as if ink could be punched.
 
@@ -48,7 +48,7 @@ John spread the remaining pages. Bank slips. A faded envelope addressed to an ex
 
 "She's going to want a say," John murmured. "Clara found the crack. She won't forgive us if we photocopy our way into noon without her."
 
-"Then we don't erase her," [player_name] said. "We decide what the papers do next. Burn nothing. That was my promise to myself when I sat down. Burning is Henry's instinct dressed as protection. Copying them and walking them up to Willow at noon is a different kind of weather. Or we keep them intact, and you tell me what justice looks like when it isn't your uncle's word or my old armor."
+"Then we don't erase her," [player_name] said. "We decide what the papers do next. Burn nothing. That was my promise to myself when I sat down. Burning is Henry's instinct dressed as protection." She flattened a slip under her palm. "What I want to know is what justice looks like to you, when it isn't your uncle's word or my old armor."
 
 John's hand found the edge of the table, knuckles pale. He didn't touch her face. The not-touching roared louder than contact.
 
@@ -58,17 +58,17 @@ John's hand found the edge of the table, knuckles pale. He didn't touch her face
 
 Her ribs ached with how badly she wanted his mouth, and how completely the papers refused to become an excuse.
 
-"Noon is public enough to keep him from inventing another draft," she said. "Asking you what justice looks like first is private enough that Clara's circles don't turn into my crusade alone."
+"Noon would be public enough to keep him from inventing another draft," she said. "I know that's what you want. But I want your justice first, in private, so Clara's circles don't turn into my crusade alone."
 
 Rain sheeted harder. John flipped back to the Voss receipt, the exchange number staring up like an eye that had learned patience.
 
-"If we copy them," he said, "we make copies that can't be tidied back into the glove box. We walk into Willow in daylight, and we don't let him offer kindness as currency. If we keep the papers and I name justice—"
+"Copies," he said. "Copies that can't be tidied back into the glove box. We walk into Willow in daylight, and we don't let him offer kindness as currency. That's where I'd go." He let out a breath. "And if I name justice first—"
 
 His gaze dropped to her mouth, then forced itself back to her eyes. "I might name something that scares you. Something that asks you to stay through the town noise. Something that asks whether your body and your confession are the same negotiation, or two invoices I keep trying to pay with the same coin."
 
-Heat climbed her throat. "Then say the scary thing if we go that way. Don't soften it for me the way he softened winter."
+Heat climbed her face. "Then say the scary thing. Don't soften it for me the way he softened winter."
 
-John's pulse showed at his throat. Hers answered.
+A pulse jumped in John's neck. Hers answered.
 
 He gathered the pages into a stack that still looked like a body, Clara's circles facing up, Voss's name not yet swallowed by anyone's mercy.
 
@@ -76,9 +76,9 @@ He gathered the pages into a stack that still looked like a body, Clara's circle
 
 He waited, too close. Coffee and rain and ink lived between them.
 
-"Either way, you don't leave this booth with the circles unread," he said, his voice rough. "And either way, my hands are done pretending paper is colder than wanting you."
+"You don't leave this booth with the circles unread," he said, his voice rough. "And I'm finished acting like these pages are the only thing on this table I'm allowed to want."
 
-His unfinished touch hung near her jaw. The post office copier was four doors down and opened at nine. Up on Willow, Henry waited in woodsmoke. And John waited here, close enough to kiss, for her to say what they would do with the pages under his hand.`,
+His hand hung near her jaw, not landing. The post office copier was four doors down and opened at nine. Up on Willow, Henry waited in woodsmoke. And John waited here, close enough to kiss, for her to say what they would do with the pages under his hand.`,
   textHot: `The blue circles looked like bruises, and [player_name]'s body answered them before her mouth did.
 
 She sat in the back booth with John's thigh pressed hard along hers, heat soaking through denim, the paper stack spread between the coffee mugs like something indecent laid out under fluorescent light. Rain needled the awning. The CLOSED sign watched. Her shirt clung damp at the small of her back. Every time John turned a page, his knuckle brushed her knee, and she clenched around nothing with humiliating timing.
@@ -97,15 +97,15 @@ She read Henry's first draft aloud because he asked, his hand still on her. Ice.
 
 The second draft smoothed it over. The third made her ambition's costume. She hated the third draft with her mouth, and with the way she shifted on the vinyl, soaked through her underwear from nothing but voice and the blunt honesty of his grip.
 
-"Don't tell John. Circled," John muttered. He dragged her hand under the table and pressed it to the thick line of his cock through his jeans, once, deliberately, as proof. Then he put her hand back on the papers, as if evidence and erection belonged in the same negotiation. "The hospital request, circled. Your ticket, circled. Nobody circled the years I built a shrine and set myself on fire inside it. I'm circling those now. With my mouth on your throat, if you keep looking at me like that."
+"Don't tell John. Circled," John muttered. He dragged her hand under the table and pressed it to the thick line of his cock through his jeans, once, deliberately, as proof. Then he put her hand back on the papers, as if evidence and erection belonged in the same negotiation. "The hospital request, circled. Your ticket, circled. Nobody circled the years I built a shrine and set myself on fire inside it. I'm circling those now. With my mouth on your neck, if you keep looking at me like that."
 
 He did. His mouth on her pulse, sucking hard enough to mark while she tried to name Voss's payments in order. Teeth. Tongue. His thigh pressed tighter against hers. She gasped a number, and he groaned as if it were filthy.
 
-"Copies," [player_name] managed, fingers twisted in his shirt, papers crumpling under her other hand. "Or justice, your shape. Don't fuck the vocabulary out of me before I finish these margins."
+"Justice," [player_name] managed, fingers twisted in his shirt, papers crumpling under her other hand. "I want your shape of it before copies. Don't fuck the vocabulary out of me before I finish these margins."
 
-"Then finish fast." John pulled back enough to see her face, his mouth wet from her throat. His thumb found her nipple through shirt and bra, a cruel, precise circle, and her hips jerked.
+"Then finish fast." John pulled back enough to see her face, his mouth wet from her neck. His thumb found her nipple through shirt and bra, a cruel, precise circle, and her hips jerked.
 
-"I want Henry at noon with nothing softened and copies that can't vanish into a glove box," he said. "Or I want you to ask me what justice looks like while I can still feel how wet you are through these jeans. Because if justice includes keeping you in my hands through the town noise, I need to say that before I come in my pants like I'm twenty again over a ledger."
+"I want Henry at noon with nothing softened and copies that can't vanish into a glove box," he said. "That's my vote. But ask me about justice while I can still feel how wet you are through these jeans, and I'll answer. Because if justice includes keeping you in my hands through the town noise, I need to say that before I come in my pants like I'm twenty again over a ledger."
 
 She kept going. Bank slips. The faded envelope. She read them while John worked the button of her jeans open just enough to slide two fingertips inside. Not entering her. Just pressing against soaked cotton until she whimpered a circled date into his mouth.
 
@@ -113,11 +113,11 @@ She kept going. Bank slips. The faded envelope. She read them while John worked 
 
 "Then don't tidy it into forgetting," she said. She caught his wrist, not stopping him, holding him exactly where the pressure narrowed her vision. "Anger gets the papers. My body gets honesty. Whatever we do next, don't pretend my cunt is a distraction from the debt."
 
-"It isn't a distraction." He kissed her hard, coffee-bitter, teeth scraping, and pressed his hand firmer, circling her clit through the wet cotton with a patience that felt like punishment and worship on the same schedule. "It's proof I stayed alive in the shrine. Every quiet year. Every almost-date. You come back, you spread those circles on my table, and my cock votes before my mouth finishes the verdict."
+"It isn't a distraction." He kissed her hard, coffee-bitter, teeth scraping, and pressed his hand firmer, circling her clit through the wet cotton with a patience that felt like punishment and worship on the same schedule. "It's proof I stayed alive in the shrine. Every quiet year. Every date I walked out of early. You come back, you spread those circles on my table, and my cock votes before my mouth finishes the verdict."
 
 Rain sheeted the awning. A receipt slid to the floor, and neither of them reached for it. [player_name] rolled into his palm on purpose, chasing friction, keeping one hand flat on the ledger so the numbers stayed in the room. His other hand found her breast under her shirt, bra shoved aside, thumb stroking the peaked nipple until she arched with a broken sound.
 
-"Willow will want a say," he said against her mouth, the kiss unfinished. "Henry will offer kindness like currency. If we copy them, Mae's machine learns our shame, and noon puts him on a clock with daylight teeth. If you ask me what justice looks like—"
+"Willow will want a say," he said against her mouth, the kiss broken off. "Henry will offer kindness like currency. I'd copy them. Let Mae's machine learn our shame and put him on noon's clock with daylight teeth." He pressed closer. "But you want to ask me what justice looks like. Ask, and—"
 
 His fingers pressed harder. Her breath shattered.
 
@@ -129,9 +129,9 @@ She laughed, shaky and hungry, and eased his hand back up to her waistband. Perm
 
 "I understand," she said, her voice rough. "I understand I got wet reading Voss aloud. I understand you put my hand on your cock to prove the shrine had a body. I understand noon and justice both have teeth."
 
-"Either way, you leave this booth marked," he said, wrecked and clear. "Either way, my body's done pretending ink is colder than wanting you."
+"You leave this booth marked whatever we do," he said, wrecked and clear. "My body quit pretending a ledger could cool it about an hour ago."
 
-His pulse hammered under her palm at his throat. Hers answered between her legs. His mouth hovered over hers, and the stack sat warm under her other hand, and she knew that if she didn't answer him soon, neither of them would remember the papers at all.`,
+His pulse hammered under her palm at the side of his neck. Hers answered between her legs. His mouth hovered over hers, and the stack sat warm under her other hand, and she knew that if she didn't answer him soon, neither of them would remember the papers at all.`,
   choices: [
     { id: "scene7a", text: "Burn nothing — photocopy and confront Henry at noon", textHot: "Burn nothing — copy every shame and put Henry on noon’s clock" },
     { id: "scene7b", text: "Keep the papers but ask John what justice looks like", textHot: "Keep the papers — make him name justice while he is still hard for you" }

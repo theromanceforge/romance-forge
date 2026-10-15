@@ -22,29 +22,29 @@ Will shifted. The notebook spine cracked under his thumb—overuse music. "Mara�
 
 "Partner," Ellison said, and the word landed wrong on purpose. Will's flinch was small and old: ribs, sealed file, a hallway [player_name] wasn't allowed to enter yet. He didn't unpack it. Ellison didn't offer to.
 
-"Akers won't save you from an ultimatum," Ellison continued, eyes back on [player_name]. "Flip on Owen Vale under pressure, full statement, soft net gone, arrest machinery engaged. Or keep dripping while a recording of what you've already said walks toward the places recordings walk. Press. Internal ears. Owen's lawyers, if someone sells a copy. I'm not threatening theater. I'm describing weather. Harborwick leaks."
+"Akers won't save you from an ultimatum," Ellison continued, eyes back on [player_name]. "Flip on Owen Vale under pressure: full statement, soft net gone, arrest machinery engaged. That's what I want on my desk by noon. Keep dripping and a recording of what you've already said walks toward the places recordings walk. Press. Internal ears. Owen's lawyers, if someone sells a copy. I'm not threatening theater. I'm describing weather. Harborwick leaks."
 
 Rain ran sideways across the west glass. A foghorn rolled inland. [player_name] thought of Renny's hoodie still folded in a drawer and the bracelet missing one charm. The bones remained unnamed. Owen remained a silhouette she had protected until protecting him tasted like burying the living.
 
-Will stepped half a pace nearer, not touching. "You can flip," he said quietly, more for her than for Ellison. "Give Mara Owen clean. Ugly daylight. Or you brace for the leak and we manage what the recording does before it manages us. Both move. Neither names anyone among the dead until Cho earns the right."
+Will stepped half a pace nearer, not touching. "Mara wants Owen clean, in ugly daylight," he said quietly, more for her than for Ellison. "I know you'd rather brace for the leak. If you do, we manage what the recording does before it manages us. Nobody gets named among the dead until Cho earns the right."
 
-Ellison's tablet glowed like a dare. "Akers specials always think they can manage leaks," she said. "Management is how sealed files get born. Flip, or brace. The stalling ends in this room either way."
+Ellison's tablet glowed like a dare. "Akers specials always think they can manage leaks," she said. "Management is how sealed files get born. Flip. The stalling ends in this room regardless."
 
-[player_name]'s palms left damp prints on the edge of Ellison's desk. Attraction pressed under the procedural pressure, stupid and bodily and unfinished. And under it, trust, currently on fire.
+[player_name]'s palms left damp prints on the edge of Ellison's desk. Attraction pressed under the procedural pressure, stupid and bodily and unspent. And under it, trust, currently on fire.
 
 "If I flip," [player_name] said, "Owen goes hard. Renny's fate still open. Hope still arguing with dread. You get clearance. Will gets a stepfather in a room. I get the house blown apart while science still says unidentified."
 
-"If you brace," Ellison answered, "you gamble that the recording stays inside this building. I wouldn't take that bet. Someone already asked Records for a copy of your last session. I denied it. Denials have half-lives."
+"Bracing is a gamble that the recording stays inside this building," Ellison answered. I wouldn't take that bet. Someone already asked Records for a copy of your last session. I denied it. Denials have half-lives."
 
-Will's pen tapped once. When had he opened the notebook? "I can pull the warehouse lead while you decide. Red door. Cold-storage row. Or I can sit in this office and watch Mara turn your drip into a flood. Your mouth. Your sister. Your call."
+Will's pen tapped once. When had he opened the notebook? "I can pull the warehouse lead while you decide. Red door. Cold-storage row. Better than sitting in this office watching Mara turn your drip into a flood." He didn't look up. "Your mouth. Your sister. I'm not deciding this one."
 
 [player_name] looked at the CLEARANCE mug and the fog and the scar at Will's eyebrow catching the office light. Seven years of practiced silence trembled. Renny had trusted her with an unless. Now unless was wearing Ellison's blazer and speaking in ultimatums.
 
-"I am not asking you to bury Renny," Ellison said, quieter. Almost human. "I am asking you to stop burying the living men who made her vanish into rumor. Flip on Owen under this pressure, or brace while the recording finds an audience. Akers will live with either. He has lived with worse. Hint—" her gaze cut to Will's ribs and away—"he wears the worse like cologne. Do not make me wear your sandbagging as my clearance failure."
+"I am not asking you to bury Renny," Ellison said, quieter. Almost human. "I am asking you to stop burying the living men who made her vanish into rumor. Flip on Owen under this pressure. Bracing only lets the recording find an audience. Akers will live with whatever you do. He has lived with worse. Hint—" her gaze cut to Will's ribs and away—"he wears the worse like cologne. Do not make me wear your sandbagging as my clearance failure."
 
 The clock's hum deepened. Coffee cooled into bitterness. Will's notebook waited open on a half-written line that might have been Owen, or might have been [player_name]'s name with a question mark beside it.
 
-[player_name] drew a breath that tasted like policy ink and rain on wool. Flip, or brace. The stalling ended either way.`,
+[player_name] drew a breath that tasted like policy ink and rain on wool. Ellison wanted the flip. Something stubborn in her wanted to brace. The stalling ended here regardless.`,
   textHot: `Captain Mara Ellison smelled stalling the way Harborwick smelled rain: constantly, expertly, already halfway to a charge sheet. [player_name] could tell from the doorway that she'd smelled it on her.
 
 The office sat above the interview rooms like a second conscience. Policy binders leaned on the shelf. The west window held pier fog in a soft fist. Burnt coffee steamed from a mug that said CLEARANCE in faded letters, the kind of joke somebody buys once and then keeps as a threat.
@@ -101,7 +101,7 @@ Footsteps came back down the hall. Will straightened and stepped a precise inch 
 
 [player_name] looked at the gray envelope. Flipping on Owen would put him on a table downstairs with his hands cuffed, while the science still said unidentified, and blow the house apart by dinnertime. Sitting tight would mean living inside that envelope, waiting to find out who downstairs wanted the pier night badly enough to steal it.
 
-"I'm not asking you to bury your sister," Ellison said, quieter. "I'm asking you to stop protecting the living men who let her turn into a rumor. Akers will survive whatever you pick. He's survived worse."
+"I'm not asking you to bury your sister," Ellison said, quieter. "I'm asking you to stop protecting the living men who let her turn into a rumor. Akers will survive whatever you do. He's survived worse."
 
 The clock on the wall hummed. [player_name] drew a breath that tasted like policy ink and rain on wool, and looked up at the captain.`,
   choices: [

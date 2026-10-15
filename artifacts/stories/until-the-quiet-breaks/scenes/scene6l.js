@@ -22,7 +22,7 @@ John didn't interrupt. His hand found hers on the booth table and held hard enou
 
 "Yes," [player_name] said. Rain needled the awning. "I know naming isn't absolution. I also know you asked for presence without anything smoothed over. This is me refusing to leave the indictment face-down between us."
 
-He laughed—cracked, fond, furious. "Clara circled lines until the paper tore. She will want into this room. Henry will knock before dawn like a man allergic to unfinished quiet. We have a locked door and a story that is almost whole and a night that will not stay ours."
+He laughed—cracked, fond, furious. "Clara circled lines until the paper tore. She will want into this room. Henry will knock before dawn like a man allergic to quiet he didn't start. We have a locked door and a story that is nearly whole and a night that will not stay ours."
 
 His knee pressed hers. "When you finish—when the last seam is spoken—what do we do with the air after?"
 
@@ -34,19 +34,19 @@ His knee pressed hers. "When you finish—when the last seam is spoken—what do
 
 "Or," [player_name] continued, "when I finish, we do not wait for morning manners. We go to Willow before dawn. We put the finished story on Henry's table while the clock is still vulnerable. We refuse to let him wake into another day of half-truths he controls."
 
-John's jaw flexed. Outside, a pickup idled at the light. Inside, the mop bucket exhaled bleach and old grease. There was no romance in rain on a blue door now. Only the cost of choosing who got the next wound. Clara's ears, or Henry's unfinished sleep.
+John's jaw flexed. Outside, a pickup idled at the light. Inside, the mop bucket exhaled bleach and old grease. There was no romance in rain on a blue door now. Only the cost of deciding who got the next wound: Clara's ears, or Henry's broken sleep.
 
-"Inviting Clara means the three of us become a temporary government of truth," John said. "No uncle in the booth. Just charcoal and diner light and whatever tenderness survives hearing you say yes again in past tense. Going to Henry means we spend the last dark hours as a blade. We wake him with the indictment complete. We do not get soft. We get motion."
+"I could unlock for Clara," John said. "The three of us a temporary government of truth. No uncle in the booth. Just charcoal and diner light and whatever tenderness survives hearing you say yes again in past tense." His jaw set. "I'd rather go to Henry. Spend the last dark hours as a blade. Wake him with the indictment complete. We don't get soft. We get motion."
 
-[player_name] leaned her forehead to his temple. Coffee and clean work-sweat. "Going easy is how we drowned the first time. I can finish the story into a vow if you need one. Us, named, refusing the costume. Or I can finish it into a plan that ends the cover before sunrise. You feel where it splits too."
+[player_name] leaned her forehead to his temple. Coffee and clean work-sweat. "Going easy is how we drowned the first time. I know." She closed her eyes. "But I keep thinking of Clara, who found all of it and still doesn't have the end. You feel the pull of that too."
 
-"I feel it." He turned and kissed the corner of her mouth. "I also feel that locking this door bought us an hour that smells like the fryer and unfinished almosts. Spending it only on the story without deciding what comes next would be another way of hiding."
+"I feel it." He turned and kissed the corner of her mouth. "I also feel that locking this door bought us an hour that smells like the fryer and old want. Spending it only on the story without deciding what comes next would be another way of hiding."
 
 She spoke the last pieces then. How Henry's letter had cracked both their shrines. How returning wasn't penance theater. How wanting John had never quit, even when cities tried to teach her longer maps. How Voss's shadow had eaten at the Shaw name from a distance while Market Street practiced kinder myths. When she was done, the booth felt smaller. The locked door felt louder. John's eyes were bright with something that wasn't only grief.
 
 "It's finished enough to act on," he said. "Not finished enough to forgive. Those are different instruments." His thumb stroked her knuckles.
 
-"Clara first, while the story is still raw. Or Henry before dawn, while his silence is still breakable. Before I forget which loyalty we were spending."
+"Henry before dawn, while his silence is still breakable," he said. "That's my vote. Clara can have it after, still warm. Tell me before I forget which loyalty we were spending."
 
 Rain sheeted harder. The cracked stool leaned. The coffee steam thinned. [player_name] felt her pulse hammer under his thumb.
 
@@ -56,13 +56,13 @@ When the last seam of the story landed, the diner seemed to exhale. Fryer oil ti
 
 "Clara texted an hour ago," John admitted. "Said if I vanished into this booth without her, she'd sketch me as a coward with good coffee. She was half joking. The other half is already reaching for keys." He rubbed his face with his free hand. "Henry hasn't knocked yet. That worries me more than if he had. A man who's been covering for fifteen years gets creative when doors lock."
 
-[player_name] looked at the CLOSED sign, at the cracked stool, at the sink where the winter had spilled before. "Inviting her means we stop hoarding the wound. Going to Willow means we stop letting Henry sleep on a version of tonight that still has corners. I keep trying to feel which loyalty is cleaner. Neither is clean. Clean left town when I did."
+[player_name] looked at the CLOSED sign, at the cracked stool, at the sink where the winter had spilled before. "Inviting her, we stop hoarding the wound. That's where I lean. You want Willow, so Henry stops sleeping on a version of tonight that still has corners. I keep trying to feel which loyalty is cleaner. None of it is clean. Clean left town when I did."
 
 "Then go dirty on purpose," John said. "That's the only adult move left." He lifted her knuckles and kissed them, then held her gaze.
 
-"I'll unlock for Clara and watch my sister become a third pillar under this truth. Or I'll start the truck and drive us into the woodsmoke before dawn, with the indictment still hot enough to burn his clock. I'm done guessing for the Shaw quiet. I won't pretend both keys feel the same in my hand."
+"I'll unlock for Clara if you ask, and watch my sister become a third pillar under this truth. But I want to start the truck and drive us into the woodsmoke before dawn, with the indictment still hot enough to burn his clock. I'm done guessing for the Shaw quiet. I won't pretend those keys weigh the same in my hand."
 
-His pulse showed at his throat. Behind him, the blue door's deadbolt caught the light from the pie case, and [player_name] found herself staring at it as if it might turn on its own.`,
+His knuckles had gone white on the counter edge. Behind him, the blue door's deadbolt caught the light from the pie case, and [player_name] found herself staring at it as if it might turn on its own.`,
   textHot: `The blue door stuck, then sealed, and [player_name]'s body understood the lock as foreplay before her mind caught up.
 
 John flipped the sign to CLOSED. Fryer oil ticked. The pie case hummed. He backed her into the booth until her knees opened around his thigh, and the indictment had to share space with the thick press of his cock through his jeans.
@@ -87,9 +87,9 @@ She finished it shaking. Voss, the letter, the cracked shrines, the wanting that
 
 [player_name] caught his wrist and licked herself from his knuckles, deliberately, watching his cock twitch against denim.
 
-Then she made herself think. "Unlocking means family hears the same shape without a secondhand version. Going to Henry means we spend the last dark as a blade. We wake him with the story complete. No manners."
+Then she made herself think. "If we unlock, family hears the same shape without a secondhand version. That's what I want." She knew his answer before he gave it: the last dark spent as a blade, Henry woken with the story complete. No manners.
 
-John dragged her hand to his zipper. "Then feel what both roads do to me." Hard. Thick. Hot through cloth. "If we unlock, I button up, wash my hands, and open the door with the want put away for later. If it's Henry before dawn, I take you in the truck cab first or I go insane. Then we walk into his woodsmoke with you still sore and his quiet finally breakable."
+John dragged her hand to his zipper. "Then feel what this does to me." Hard. Thick. Hot through cloth. "If we unlock, I button up, wash my hands, and open the door with the want put away for later. I'd rather it was Henry before dawn: I take you in the truck cab first or I go insane. Then we walk into his woodsmoke with you still sore and his quiet finally breakable."
 
 She squeezed him once through his jeans and felt his forehead drop to hers.
 
@@ -107,9 +107,9 @@ When the last seam landed, [player_name] was still fluttering around the ghost o
 
 His hand slid back between her legs over the denim, cupping her through the seam, a possessive hold that made her jolt. "If it's Willow, I'll take you apart in the truck first, or I'll say something unforgivable to his face. Go dirty on purpose. Clean left town when you did."
 
-[player_name] rolled into his palm despite herself, oversensitive and already hungry again. "Both roads leave me unfinished for someone. Your mouth isn't a tie-breaker. It's the whole goddamn argument."
+[player_name] rolled into his palm despite herself, oversensitive and already hungry again. "Whatever I say, someone gets me half-done. Your mouth isn't a tie-breaker. It's the whole goddamn argument."
 
-"Good." He pressed harder, exact on her clit through cloth, then eased off before she could climb. "I'll follow either key. I won't pretend they open the same hunger."
+"Good." He pressed harder, exact on her clit through cloth, then eased off before she could climb. "I'll follow whatever key you turn. I won't pretend they open the same hunger."
 
 Her thighs shook around his. Across the diner, the deadbolt caught the light from the pie case, and [player_name] stared at it with his palm still hot between her legs, already reaching for her buttons.`,
   choices: [

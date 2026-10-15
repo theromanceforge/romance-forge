@@ -8,17 +8,17 @@ export default {
 
 John was not here.
 
-That was the wound wearing a civilized name. However the night had brought her here, the shape held. [player_name] waited in the woodsmoke while the man she had unfinished heat with sat somewhere else, learning to hate the story that raised him.
+That was the wound wearing a civilized name. However the night had brought her here, the shape held. [player_name] waited in the woodsmoke while the man she had left wanting sat somewhere else, learning to hate the story that raised him.
 
 "He texted once," Clara said. Flat. Honest. Young in years and ancient in family weather. "Said do not come. Said the letter needs a room without an audience. Said if you show up he might say something he cannot unsay." She sipped. Winced at the tea. "I told him unsaying is Henry's specialty, not his. He did not answer that. Which means he read it twice and hated that I was right."
 
 [player_name] hung her coat on the peg by the door where her twenty-year-old self used to hang a thinner jacket and a thinner courage. The house remembered her shape. That was worse than forgetting. Memory made the floorboards personal. "How long has Henry been gone?"
 
-"Since before you got here. He left a note that said errands." Clara's laugh had no humor in it. "Errands. Men who invent exile don't run errands. They run from verdicts. He took the truck. The shed key is still on the back peg. Either he's getting careless, or he wants us to find what we already found and pretend it was his idea."
+"Since before you got here. He left a note that said errands." Clara's laugh had no humor in it. "Errands. Men who invent exile don't run errands. They run from verdicts. He took the truck. The shed key is still on the back peg. Maybe he's getting careless. Maybe he wants us to find what we already found and pretend it was his idea."
 
-Rain needled the window in patient sheets. [player_name] crossed to the mantel and touched the clock's glass, cool and slightly dusty. If she didn't touch something solid, she might walk back into the Market Street rain and put her mouth on John's before he finished reading the ugliest line. Waiting hurt on purpose. She had already chosen it, and the choosing didn't make the receipt stop burning.
+Rain needled the window in patient sheets. [player_name] crossed to the mantel and touched the clock's glass, cool and slightly dusty. If she didn't touch something solid, she might walk back into the Market Street rain and put her mouth on John's before he finished reading the ugliest line. Waiting hurt on purpose. She had already decided on it, and deciding didn't make the receipt stop burning.
 
-Clara watched her with an artist's accuracy, the kind that sketched people without asking permission. "You look like someone who left something unfinished on a counter and then pretended space was mercy."
+Clara watched her with an artist's accuracy, the kind that sketched people without asking permission. "You look like someone who left something half-said on a counter and then pretended space was mercy."
 
 "Space can be mercy."
 
@@ -26,13 +26,13 @@ Clara watched her with an artist's accuracy, the kind that sketched people witho
 
 The question landed where it was meant to. Not polite. Not the kind of sentence you could answer with a shrug. [player_name] looked down the hallway toward Henry's study. The door was half-shut, the desk lamp dark, the room hushed the way rooms get after years of hiding ledgers under glass weights. Then she looked at Clara. Charcoal under her nails. The girl who had found the crack and refused to smooth it over for anyone's comfort.
 
-"Two roads," [player_name] said. "We use the wait to search his desk again—properly this time, not the polite version where we stop when the first drawer sticks. Or we use it to prepare you for the version of John that walks up this hill when the letter finishes eating him."
+"I want to spend the wait on you," [player_name] said. "Get you ready for the version of John that walks up this hill when the letter finishes eating him." Clara was already looking down the hall at the study. "You'd rather search his desk again. Properly this time, not the polite version where we stop when the first drawer sticks."
 
 Clara's jaw flexed. "Rage prep. Cute branding."
 
 "Not cute. Necessary," [player_name] said. "If he arrives mid-break, someone in this room has to know where to stand without becoming a target, or a shield he didn't ask for."
 
-They moved without agreeing yet. They paced the front room in a figure eight that avoided the cracked floorboard near the rug, the one John used to warn people about when they were all younger. Woodsmoke thickened near the ceiling. Beyond Willow, a dog barked at nothing and gave up. The Shaw house held its breath like a throat before a shout.
+They moved without agreeing yet. They paced the front room in a figure eight that avoided the cracked floorboard near the rug, the one John used to warn people about when they were all younger. Woodsmoke thickened near the ceiling. Beyond Willow, a dog barked at nothing and gave up. The Shaw house held its breath like a chest before a shout.
 
 Clara pulled a sketchbook from her bag and opened it on the coffee table. Margins. Circles. A winter road drawn over numbers that still had the power to turn a stomach. "He is going to ask me why I did not bring these sooner. He is going to ask you why you said yes on that platform when saying no might have made him a different kind of orphan. He is going to ask Henry things Henry will try to answer with weather reports and protection speeches. I can handle questions. What I cannot handle is being treated like a child who found papers by accident and needs a nap."
 
@@ -40,13 +40,13 @@ Clara pulled a sketchbook from her bag and opened it on the coffee table. Margin
 
 "Exactly." Clara's eyes shone with anger, not tears, the Shaw specialty when softness felt like surrender. "So if we prep, we prep for me as a witness, not a mascot with pretty charcoal. And if we search, we search for what Henry always keeps underneath. The letter under the letter. The note he never mailed. The creditor number he pretends he forgot how to dial. Voss doesn't vanish because an uncle writes errands on a notepad."
 
-[player_name] tasted rain and old diner coffee. Desire sat in her body like a second pulse, unfinished and inconvenient, loyal to a man who had asked her not to come. She wanted his hands. She wanted his fury aimed true instead of sideways into burned grill tickets. She wanted, with a hunger that embarrassed her in a room that smelled like lemon polish, to be the person he came to when the paper finished cutting. Waiting at Willow meant she might not get to be that person tonight.
+[player_name] tasted rain and old diner coffee. Desire sat in her body like a second pulse, stubborn and inconvenient, loyal to a man who had asked her not to come. She wanted his hands. She wanted his fury aimed true instead of sideways into burned grill tickets. She wanted, with a hunger that embarrassed her in a room that smelled like lemon polish, to be the person he came to when the paper finished cutting. Waiting at Willow meant she might not get to be that person tonight.
 
 She walked the hallway as far as Henry's study door and stopped with her palm on the frame. Dark wood. A faint smell of old ink and dust and the lemon oil someone used when guilt needed to look clean. The left drawer stuck—same as always, same as the blue door on Market Street, Shaw craftsmanship: everything that mattered resisted opening. [player_name] did not open it yet. Opening was a choice with a name. She only stood there and let the house press its history into her skin.
 
-Behind her, Clara's voice softened by a degree that was not mercy so much as precision. "John loves you in the ugly way. The way that makes rage and grief share a bloodstream. When he gets here—if he gets here—do not go gentle just because this house smells like the years before the cover story. Gentle is how we got fifteen winters of almost. Gentle is Henry's favorite tool."
+Behind her, Clara's voice softened by a degree that was not mercy so much as precision. "John loves you in the ugly way. The way that makes rage and grief share a bloodstream. When he gets here—if he gets here—do not go gentle just because this house smells like the years before the cover story. Gentle is how we got fifteen winters of nearly. Gentle is Henry's favorite tool."
 
-[player_name] almost smiled. Almost hurt more. "You sound like him."
+[player_name] nearly smiled. It hurt more than it should have. "You sound like him."
 
 "I was raised on his diner lights and that cracked stool. Of course I sound like him." Clara tipped her chin toward the study, then toward the sketches. "The clock is loud. The rain is louder. Decide before Henry invents an errand that brings him home early with a speech. Decide before John's truck turns onto Willow and we're still standing here like women who came to dust the mantel."
 
@@ -85,7 +85,7 @@ Clara watched her. "You look like somebody who left something on a counter and i
 
 Clara was quiet for a moment.
 
-"If we get me ready," she said, "I'm a witness. Not his kid sister with the pretty margins. I say what I saw in the shed and I don't let him talk over me to protect me." She turned a page. "If we search, we find the letter under the letter. Henry always writes two drafts. He did it with Christmas cards when I was little. The real one goes in a drawer."
+"I'd rather search," she said. "We find the letter under the letter. Henry always writes two drafts. He did it with Christmas cards when I was little. The real one goes in a drawer." She turned a page. "If you want to get me ready instead, fine. I'm a witness, not his kid sister with the pretty margins. I say what I saw in the shed and I don't let him talk over me to protect me."
 
 They went down the hall together. [player_name] stopped outside Henry's study. The lamp was off. The room smelled like old ink and dust and lemon furniture polish. She could see the stuck left drawer from the doorway, the one she remembered from fifteen years ago.
 
@@ -117,7 +117,7 @@ It was five-forty.
 
 [player_name] sat on the edge of the sofa. She thought about John at the counter, the letter in front of him, the coffee going cold. She thought about the drawer down the hall, stuck, full of something nobody had read. She could feel both of them pulling at her at once.
 
-"If we search," she said, "we don't stop when the drawer sticks. We go all the way down. If we prep, we figure out exactly where you stand when he walks in. Next to me. Not behind me."
+"If we search," she said, "we don't stop when the drawer sticks. We go all the way down." She studied [player_name]'s face. "You'd still rather prep me. Then we figure out exactly where you stand when he walks in. Next to me. Not behind me."
 
 "I'm not hiding behind anybody's shoulder," Clara said. "Yours included."
 

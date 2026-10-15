@@ -6,7 +6,7 @@ export default {
 
 He stayed on Owen Vale, butter-porch light in the distance, notebook on the dash, folded into an unmarked car two streets over. [player_name] went alone to the warehouse east of the old fish auction, because alone was the bargain soft surveillance bought: badge on the stepfather, sister on the geography Renny had pointed at. Fog held the pier district in a soft fist. Dawn was still deciding whether to arrive. Cho's language still ruled the upriver remains. Unidentified. Pending.
 
-The red door sat where the teenage map had promised: paint blistered, number scraped, a padlock newer than the hinges. [player_name] didn't kick. She wasn't a detective. She was a sister with a phone, a flashlight, and a kept secret that had already started cracking. Soft surveillance meant Will could hear her if she called. It also meant she could be stupid without him watching the stupidity in real time.
+The red door sat where the teenage map had promised: paint blistered, number scraped, a padlock newer than the hinges. [player_name] didn't kick. She wasn't a detective. She was a sister with a phone, a flashlight, and a kept secret that had already started cracking. Soft surveillance let Will hear her if she called. It also let her be stupid without him watching the stupidity in real time.
 
 Cold-storage row breathed machine-low. A camera hung dead-eyed, its cable cut neat. Condensation beaded. Bleach. Diesel. At a side bay where corrugated steel had been pried and badly reset, she found the threshold smear first: blood-rust the color of old pennies, diluted by rain. Not a funeral. Not a name. A maybe with a smell. Hope argued that Renny had walked away from whatever left this. Dread answered that someone hadn't.
 
@@ -16,7 +16,7 @@ Her phone buzzed. Will. Soft. "Talk."
 
 "Blood-rust on the cold-storage threshold," she said, steadier than her pulse. "A silver fragment under the weatherstrip. Looks like a charm. Looks like Renny's missing piece, and also like every cheap silver charm Harborwick ever sold at a festival. I haven't named anything. I haven't gone past the bay. The camera cable's cut. Someone cleaned and missed the smear."
 
-Silence on the line—the kind Will used when he was choosing between praise and fury. "You were supposed to map from the fence line."
+Silence on the line—the kind Will used when he was torn between praise and fury. "You were supposed to map from the fence line."
 
 "I mapped," [player_name] said. "The map had a mouth. I looked in it. I didn't swallow."
 
@@ -24,7 +24,7 @@ A humorless breath came down the line. "Stay where you are. Don't touch anything
 
 The foghorn rolled inland. [player_name] looked at the red door and the bagged maybe and the penny smear. She wanted him here, shoulder to shoulder. She also wanted to keep this find hers for one more hour before the badge turned it into clearance weather.
 
-A distant truck. The warehouse humming. She pocketed the phone without hanging up. Two futures wore the same damp coat. Stay with the charm-and-blood hour: rebuild the rain sequence, the smear dilution, who cleaned, whether Renny's fear had exited through this bay. Or visit Owen in custody: look the living liar in the eye with silver in an evidence chain, and trade reconstruction for confrontation.
+A distant truck. The warehouse humming. She pocketed the phone without hanging up. What she wanted was the charm-and-blood hour: rebuild the rain sequence, the smear dilution, who cleaned, whether Renny's fear had exited through this bay. Will would want Owen in custody instead, the living liar looked in the eye with silver in an evidence chain, reconstruction traded for confrontation.
 
 Will's voice again, closer to engine noise. "I can see the lot. Don't turn around like prey. I'm two minutes out. Cho's on notice. Ellison will call this unauthorized family adventuring and I'll tell her the truth, edited just enough to keep your access. You didn't bury Renny tonight. You also didn't leave the lead for the rain to erase. That's the line."
 
@@ -34,9 +34,9 @@ When Will's headlights finally brushed the chain-link, [player_name] didn't run 
 
 "You did the map right and the risk wrong," he said quietly. Not unkind. Unkind would have been easier. "Soft surveillance was supposed to keep you on the fence line while I turned Owen's porch into a timeline. You turned a bay into a crime scene with familial DNA on a grocery bag. Cho will forgive the bag if the silver sings. Ellison will not forgive the optics unless we give her Owen in a room before breakfast."
 
-[player_name] nodded once, stubbornness in her damp hair. "Then give her Owen. Or give me the hour first. The charm and the blood-rust still need a sequence: rain start, smear dilution, cigarette brand, camera cut, who cleaned and missed the threshold. If Renny pointed here, someone exited here. That exit might still argue she walked away from the river's rumor. Visiting Owen spends the find as a weapon. Staying spends it as science."
+[player_name] nodded once, stubbornness in her damp hair. "Owen can wait. Give me the hour first. The charm and the blood-rust still need a sequence: rain start, smear dilution, cigarette brand, camera cut, who cleaned and missed the threshold. If Renny pointed here, someone exited here. That exit might still argue she walked away from the river's rumor. Visiting Owen spends the find as a weapon. Staying spends it as science."
 
-Will's notebook drank the grid. His eyes flicked from the red door to her mouth to the fog beyond the chain-link. "Both are real," he said. "Neither one christens bone. Pick before dawn finishes arriving and Harborwick's vendors start remembering what they pretend not to see."`,
+Will's notebook drank the grid. His eyes flicked from the red door to her mouth to the fog beyond the chain-link. "I'd put Owen across a table by noon," he said. "Nothing out here christens bone. Tell me before dawn finishes arriving and Harborwick's vendors start remembering what they pretend not to see."`,
   textHot: `"Soft surveillance," [player_name] said on Owen's porch, and Will nodded once, like he'd been hoping she'd say it.
 
 So the deal was made under the butter-yellow porch light. Owen would stay home. No destroyed phones. No leaving town. No calls to anyone from the pier. Will would sit in an unmarked car two streets over and watch the house until dawn. And [player_name] would go alone to the warehouse east of the old fish auction, the one on her sister's map, and look, and not touch, and call.
@@ -95,15 +95,15 @@ He stepped back. His hand drifted toward his ribs, the old check, and stopped ha
 
 "What happens now?"
 
-"Now you pick what to do with it." He leaned on the car roof. "I could stay right here and rebuild the night with you. When it rained, when it stopped, who cleaned the bay and who didn't. Make the last hour tell us what it saw. Slow. Careful."
+"Now you decide what to do with it." He leaned on the car roof. "I'd go see Owen. If Cho leans on that charm, he's in holding by noon. You sit across from him in a visiting booth with a mic taped under your collar and watch what he says when he knows what you found. I'd be behind the glass the whole time."
 
-"And the other thing?"
+"You don't want to stay out here and rebuild it?"
 
-"Owen's not going anywhere. If Cho leans on that charm, he goes to holding by noon. You could sit across from him in a visiting booth with a mic taped under your collar and see what he says when he knows what you found. I'd be behind the glass the whole time."
+"I want to. When it rained, when it stopped, who cleaned the bay and who didn't." He shook his head. "But slow and careful gives Owen one more night to get his story straight."
 
 She thought about Owen's face in the porch light, so soft and so careful. She thought about the smear on the threshold, and the cut cable, and the hour nobody had explained yet.
 
-Part of her wanted to stay out here in the cold with Will and take the night apart minute by minute. Part of her wanted to look Owen in the eye with the charm on the table between them and watch him try to lie.
+She wanted the cold and Will and the night taken apart minute by minute. Will wanted Owen across a table with the charm between them, trying to lie, and she could feel how much.
 
 Will waited, the evidence sleeve a flat square under his coat, the red door at their backs.`,
   choices: [

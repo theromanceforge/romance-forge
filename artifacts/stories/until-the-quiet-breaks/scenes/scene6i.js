@@ -22,31 +22,31 @@ She told him. Not Henry's smoothed version. Hers. The winter. The debt that woul
 
 John listened with his jaw flexing, close enough that wanting and grief shared a breath. When she finished, he kissed the corner of her mouth, soft and then not. The softness hurt worse than shouting would have. His knee found a place between hers, careful, and the pressure sent a bright thread up her spine. He didn't grind. He held. The holding was louder than motion.
 
-"I built years around a shrine to a girl who wanted more than Somerton," he said. "Every almost-date. Every quiet night above the diner with the fryer cooling downstairs. I told myself maturity meant not chasing trains. Now you're in my uncle's hedge telling me the brighter rooms were a costume, and I still want to carry you somewhere the mantel clock can't hear." His laugh cracked. "Do you know how stupid that makes me feel? How grateful?"
+"I built years around a shrine to a girl who wanted more than Somerton," he said. "Every Friday I didn't ask anyone to dinner. Every quiet night above the diner with the fryer cooling downstairs. I told myself maturity meant not chasing trains. Now you're in my uncle's hedge telling me the brighter rooms were a costume, and I still want to carry you somewhere the mantel clock can't hear." His laugh cracked. "Do you know how stupid that makes me feel? How grateful?"
 
 "Stupid and grateful are cousins tonight," [player_name] said. She slid her hands under his jacket, palms flat on the warm cotton of his shirt, and felt the hammer of his heart. "I didn't steal this hour to tidy it into a speech. I stole it because your mouth on mine is the only clock I trust right now. Henry's clock lies. The station clock lied." She pressed harder over his heart. "This doesn't."
 
 Rain thickened. The boxwood dripped down her collar in cold rivulets. A light flicked on upstairs, Clara's window, and John glanced once and cursed under his breath. Then he looked back at [player_name] as if the upstairs light were a timer with teeth. Henry's silhouette paused at the glass, then moved away. A temporary mercy that felt like a dare.
 
-"Henry will open that door," John said. "Someone will come down with keys. We have minutes that pretend to be an hour. Spend them. Tell me what you want from this body of rain and unfinished almosts before the house invents a verdict we cannot refuse."
+"Henry will open that door," John said. "Someone will come down with keys. We have minutes that pretend to be an hour. Spend them with me. Upstairs, all night, if you'll let it be a night. Tell me what you want from this body of rain before the house invents a verdict we cannot refuse."
 
-[player_name] thought of the flat above the diner, years of laundry soap and fryer smell. She thought of Clara somewhere with papers and restless loyalty, keys like a fuse in her pocket. She thought of Henry's fear pacing the kitchen like a third person. Leaving either road would hurt in a way she could already feel in her ribs.
+[player_name] thought of the flat above the diner, years of laundry soap and fryer smell. She thought of Clara somewhere with papers and restless loyalty, keys like a fuse in her pocket. She thought of Henry's fear pacing the kitchen like a third person. Walking away from him would hurt in a way she could already feel in her ribs. So would walking away from the keys.
 
 "I want the hour to grow teeth," she said. "I want it to become a night where we stop performing for the Shaw quiet. Your flat. Your bed. I want to finish the kiss without listening for the door."
 
-Her throat worked. "And I know Clara is holding those keys like a fuse. Cutting this short might be the only mercy that keeps her from walking in on Henry alone, with half the truth and all of her courage burning."
+She wet her lips. "And I know Clara is holding those keys like a fuse. Cutting this short might be the only mercy that keeps her from walking in on Henry alone, with half the truth and all of her courage burning."
 
-"You are choosing between this hour and my sister's safety and calling it a choice. That is the most Somerton sentence I have ever heard."
+"You are setting this hour against my sister's safety like they weigh the same. That is the most Somerton sentence I have ever heard."
 
-"It is also the most us sentence." She tipped her chin up. Rain caught on her lashes. "I left believing silence protected you both. If I let want eat the whole night while the keys wait, I am wearing the old costume in a new cut. If I cut us short and pretend the heat went cold, I am lying with my body the way Henry lies with paper."
+"It is also the most us sentence." She tipped her chin up. Rain caught on her lashes. "I left believing silence protected you both. If I let want eat the whole night while the keys wait, I am wearing the old costume in a new cut. And I won't pretend the heat went cold to get out of it. I'm not lying with my body the way Henry lies with paper."
 
-He kissed her again, harder, coffee-bitter, with a sound in his chest that was almost a groan. When he pulled back, his eyes had gone bright with something between fury and devotion.
+He kissed her again, harder, coffee-bitter, with a sound in his chest close to a groan. When he pulled back, his eyes had gone bright with something between fury and devotion.
 
-"Then hear me clear," John said. "If we cut this short for the keys, I'm not pretending the heat went cold.
+"Then hear me clear," John said. "I want the night. I want it badly enough to be ashamed of it.
 
-"I'll walk into that house wanting you and dreading him, and I'll still choose you in front of Henry's clock. If we let the hour become a night, I'm not pretending the papers vanish. They'll be on the counter at dawn. Either way, I'll taste rain on your mouth when we move."
+"But if we cut this short for the keys, I'll walk into that house wanting you and dreading him, and I'll still stand with you in front of Henry's clock. And the papers don't vanish if we stay. They'll be on the counter at dawn. I'll taste rain on your mouth whenever we move."
 
-[player_name] felt the unfinished kiss like a live wire between them. Leaves soaked her shoulders. His thigh stayed a careful pressure that made thinking cost more than it should. The mantel clock ticked somewhere behind glass. Freight complained again, farther now. Her pulse hammered where his thumbs still framed her jaw.
+[player_name] felt the interrupted kiss like a live wire between them. Leaves soaked her shoulders. His thigh stayed a careful pressure that made thinking cost more than it should. The mantel clock ticked somewhere behind glass. Freight complained again, farther now. Her pulse hammered where his thumbs still framed her jaw.
 
 A car hissed past at the end of Willow Lane, then was gone. The ordinary sound made the hedge feel more secret, not less. [player_name] thought of the papers under the glass weight, and of Henry practicing quieter lies in this same woodsmoke.
 
@@ -54,7 +54,7 @@ The stolen hour wasn't only desire. It was a refusal to let the house narrate th
 
 "You are shaking," John said, not unkind. His thumbs stroked once along her jaw, then stilled as if kindness itself were dangerous. "Cold or wanting?"
 
-"Both. Don't separate them for me." She caught his wrist and held his palm to her throat so he could feel the hammer there. "Somerton taught us to keep everything in separate rooms. Anger in one. Want in another. Truth in a drawer under a glass weight. I'm done with drawers. If we go to your flat, I'm bringing the whole mess upstairs. If we go in now, I'm walking into that kitchen with the mess still on me."
+"Both. Don't separate them for me." She caught his wrist and held his palm to the side of her neck so he could feel the hammer there. "Somerton taught us to keep everything in separate rooms. Anger in one. Want in another. Truth in a drawer under a glass weight. I'm done with drawers. Wherever we go, the whole mess comes with me." She looked toward the house. "And I keep looking at that door."
 
 John's eyes shone. "Good. I was afraid you'd try to make the hour pretty. Pretty is how we lost fifteen years." He glanced at the upstairs light again. "Someone will come down with keys and questions. Before those feet hit the stairs, I need to know where you want me."
 
@@ -65,7 +65,7 @@ Rain-soaked leaves dragged cold along [player_name]'s spine as John backed her i
 
 "One hour," he growled against her lips. "Not Henry. Not a council. Your cunt and my honesty in the same wet green before that door opens." His cock was already a thick line against her hip through jeans—no apology, no polite distance. "Feel that? That is fifteen years of listening for trains answering you in the only language I trust tonight."
 
-[player_name] gasped into his mouth. Boxwood scraped her shoulder. Woodsmoke braided through the wet and somehow made the grind of his thigh worse. Filthy timing, against a house full of unfinished guilt. She hooked a leg around his and dragged him closer until the seam of her jeans rode his muscle and a bright, humiliating pulse lit her clit. Water ran into her collar. She arched into the cold and the heat at once.
+[player_name] gasped into his mouth. Boxwood scraped her shoulder. Woodsmoke braided through the wet and somehow made the grind of his thigh worse. Filthy timing, against a house full of guilt nobody had finished paying. She hooked a leg around his and dragged him closer until the seam of her jeans rode his muscle and a bright, humiliating pulse lit her clit. Water ran into her collar. She arched into the cold and the heat at once.
 
 "Someone up there has keys," she managed.
 
@@ -75,7 +75,7 @@ He popped the button of her jeans. Zipper. Cold air. His hand slid into her unde
 
 "John—"
 
-"Say my name like that again and I'll come in my jeans like I'm twenty again." He bit the hinge of her jaw, gentle and then not, while his fingers worked her open enough to sink one knuckle-deep, then two. She clenched around him with a broken moan she tried to swallow against his throat. "There. That's the reason you came back. Not paperwork. This. You shaking on my hand in my uncle's boxwood while the mantel clock judges us through glass. Say the winter again while I fuck you with my fingers. See if the story still sounds like armor."
+"Say my name like that again and I'll come in my jeans like I'm twenty again." He bit the corner of her jaw, gentle and then not, while his fingers worked her open enough to sink one knuckle-deep, then two. She clenched around him with a broken moan she tried to swallow against his collar. "There. That's the reason you came back. Not paperwork. This. You shaking on my hand in my uncle's boxwood while the mantel clock judges us through glass. Say the winter again while I fuck you with my fingers. See if the story still sounds like armor."
 
 [player_name] rocked down onto his fingers on purpose, shallow and hungry, and dragged his mouth back to hers. Coffee and copper and wet leaves. She told him scraps between gasps. Voss's shadow. The platform yes. Silence as a costume. Cities that never smelled like the diner's blue door. His thumb kept a merciless rhythm on her clit while she spoke.
 
@@ -93,15 +93,15 @@ Her head tipped back into the wet leaves. Pleasure coiled low and mean. She was 
 
 The upstairs light stayed on. John cursed and pressed his forehead to [player_name]'s, breath shaking, fingers still buried while rain sheeted the slate. The wet sound of his hand working her. Freight complaining in the yard. Stopping would hurt. Continuing would cost something neither of them could tidy. [player_name] clenched around him once, deliberately, and watched his eyes go dark.
 
-"You're going to leave me empty either way," she said. "Night means you finish this in a locked room with your cock instead of your fingers. Going in now means I walk into that house aching and unfinished, with your name still in my mouth."
+"You're going to leave me empty for now," she said. "You want the night, a locked room, your cock instead of your fingers. I know. I keep thinking I have to walk into that house aching, with your name still in my mouth."
 
-"Yes." No poetry. He withdrew slowly—obscene care—and painted a wet streak along her lower belly under the sweater before buttoning her jeans with hands that trembled. The unfinished orgasm throbbed like a second heartbeat. His cock twitched against her when she brushed it through denim on purpose, a cruel little stroke that made him hiss. "Either road I taste you on my fingers when we move. Either road you do not get soft. Soft is how Shaws drown. I am done drowning politely."
+"Yes." No poetry. He withdrew slowly—obscene care—and painted a wet streak along her lower belly under the sweater before buttoning her jeans with hands that trembled. The orgasm he'd stopped short throbbed like a second heartbeat. His cock twitched against her when she brushed it through denim on purpose, a cruel little stroke that made him hiss. "I taste you on my fingers wherever we go. And you do not get soft. Soft is how Shaws drown. I am done drowning politely."
 
 He kissed her once more, hard and open, a promise with teeth. Then he held still with his thigh pressed to the soaked seam of her jeans. He rubbed once, twice. Enough to edge her without letting her fall.
 
 A car hissed past at the end of Willow. The ordinary sound made [player_name] clench around nothing, emptier for the loss of his fingers. John noticed—of course he noticed—and rubbed his thigh once against her soaked seam in cruel consolation.
 
-"You're going to walk into that kitchen dripping for me, or walk upstairs and drip on my sheets," he said. "Those are the only countries left on the map." His hand returned to her breast under the sweater, gentler now, almost reverent, which somehow felt filthier than the pinch. "I keep thinking about that cracked counter stool. How many nights I wiped the laminate and pretended I wasn't hard for a ghost. Now the ghost is shaking on my hand and saying Voss like a dare. Don't ask me to be civilized about this."
+"Come upstairs and drip on my sheets," he said. "That's where I want you. Not walking into that kitchen dripping for me." His hand returned to her breast under the sweater, gentler now, almost reverent, which somehow felt filthier than the pinch. "I keep thinking about that cracked counter stool. How many nights I wiped the laminate and pretended I wasn't hard for a ghost. Now the ghost is shaking on my hand and saying Voss like a dare. Don't ask me to be civilized about this."
 
 [player_name] dragged his palm down her stomach and pressed it hard over the button of her jeans, over the ache. "Then be uncivilized and still decide with me. I can sit through Henry's face with my clit still buzzing. I can take you upstairs and let you finish with your tongue. What I can't do is soft. Soft would kill me faster than his clock."
 
@@ -112,6 +112,6 @@ John kissed her like agreement and threat braided together. His cock twitched ag
 Rain hammered. The boxwood held them. His fingers still shone faintly when he lifted them between their bodies, and [player_name] caught his wrist and drew them to her own mouth, eyes on his, while somewhere inside a step creaked on the stairs.`,
   choices: [
     { id: "scene7k", text: "Grow the hour into a night above the diner", textHot: "Grow the hour into a night — come on his tongue, then take his cock" },
-    { id: "scene7c", text: "Cut the hour — pull Clara's keys out of the fuse", textHot: "Cut the hour aching — walk in unfinished for Clara's keys" }
+    { id: "scene7c", text: "Cut the hour — pull Clara's keys out of the fuse", textHot: "Cut the hour short — pull Clara's keys out of the fuse" }
   ]
 };

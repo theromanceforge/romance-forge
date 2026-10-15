@@ -20,7 +20,7 @@ She didn't answer at once. The vinyl cooled under her palms. The same stupid ten
 
 "It's the page where Henry writes what he asked me in the front room," she said carefully. "Not the softened version. The one where he admits the creditor's shadow would eat the Shaw name if the town learned how the debt sat beside your father's body. The one where my agreement is itemized like a line on an invoice. The one where he notes that telling you then would have made you a different kind of orphan."
 
-Her throat worked. "Clara circled the edges. She didn't circle the center hard enough. Or she did, and I took the center out before you finished reading."
+She swallowed hard. "Clara circled the edges. She didn't circle the center hard enough. Maybe she did, and I took the center out before you finished reading."
 
 John went still. The ice machine dropped a load into its bin. He extended his hand across the laminate, palm up. Not gentle. Demanding.
 
@@ -32,11 +32,11 @@ John went still. The ice machine dropped a load into its bin. He extended his ha
 
 The accusation landed. [player_name] flinched, because it was partly true, and because her body still leaned toward him even while her pocket burned.
 
-"I'm wearing an hour," she said. "One hour where you get to stand up from this booth without the ugliest line already living behind your teeth. One hour for Clara to read it and tell me whether the center means what I think it means. I've been wrong about protection before. I'm trying not to be wrong the same way twice. And I'm trying not to use a page as a weapon just because I can."
+"I'm wearing an hour," she said. "One hour where you get to stand up from this booth without the ugliest line already living behind your teeth. One hour for Clara to read it and tell me whether the center says what I think it says. I've been wrong about protection before. I'm trying not to be wrong the same way twice. And I'm trying not to use a page as a weapon just because I can."
 
 John's jaw flexed. He pulled his hand back and braced both palms on the table edge until the scar went white. "You think Clara will soften it?"
 
-"I think Clara draws what she sees," [player_name] said. "Her charcoal doesn't love me enough to lie. If I take her the page, she'll tell me whether I'm holding a knife or a key. If I show you now, the hour dies, and the knife is just a knife in your hands."
+"I think Clara draws what she sees," [player_name] said. "Her charcoal doesn't love me enough to lie. She'll tell me whether I'm holding a knife or a key. That's what I want, before you." She met his eyes. "Show you now, and the hour dies, and the knife is just a knife in your hands."
 
 "Maybe I need the knife."
 
@@ -48,15 +48,15 @@ John stopped pacing, close enough that she smelled rain on his shirt. "Widen it,
 
 "Sometimes," [player_name] said. "Sometimes understanding is what keeps a person from swinging a page like a verdict before they know who it sentences."
 
-Silence filled the closed diner. John's hand rose and hovered near the pocket over her heart, then dropped without taking. The unfinished theft burned hotter than a bruise.
+Silence filled the closed diner. John's hand rose and hovered near the pocket over her heart, then dropped without taking. The theft he wouldn't commit burned hotter than a bruise.
 
-"If you show me," he said, "I'll read every word. I won't thank you for the hour you stole first. I'll decide what justice looks like with the center in daylight."
+"Show me," he said. "I'll read every word. I won't thank you for the hour you stole first. I'll decide what justice looks like with the center in daylight."
 
-His eyes flicked toward Market Street, toward the dark that led eventually to Willow and a sister with charcoal under her nails. "If you take it to Clara, you're choosing her eyes before mine. Again. Different shape. Same order of who gets to know."
+His eyes flicked toward Market Street, toward the dark that led eventually to Willow and a sister with charcoal under her nails. "Take it to Clara and you're putting her eyes before mine. Again. Different shape. Same order of who gets to know."
 
 Her pulse hammered against the folded paper. "Clara already knows enough to circle. I'm asking her to read the center with me, so I don't decide alone whether this page owns me or I own it."
 
-"Owns you," John repeated. He laughed once, cracked. "Hear what you just said. It already owns you. That's why it's in your pocket instead of on the table. Show me before it finishes owning you. Or admit you're still practicing exile in smaller doses."
+"Owns you," John repeated. He laughed once, cracked. "Hear what you just said. It already owns you. That's why it's in your pocket instead of on the table. Show me before it finishes owning you. Anything else is exile in smaller doses."
 
 "I'm afraid," [player_name] said plainly. "Afraid that if you read it, you'll look at me and see the invoice, not the woman. Afraid that if Clara reads it first, she'll sketch me into a villain with better handwriting than Henry. Afraid protection is still my favorite drug, and I'm high on an hour I haven't earned."
 
@@ -89,23 +89,23 @@ Heat punched through her. "Henry's request, raw," she managed. "The girl will ca
 
 "Christ." John's forehead dropped to hers. When he stepped in, his cock was already a thick line against her hip, anger and arousal refusing separate rooms. "You hid the part that makes you an invoice. And you did it while I was hard under the table, listening to Voss's name like it was dirty talk. Do you understand how fucked that is?"
 
-"Yes." She arched into his hand on purpose, paper crackling, shame and hunger sharing a bloodstream. "I understand I got soaked showing you almost everything and then practiced exile in a coat pocket. I understand your hand on that fold is the most honest thing in this diner right now."
+"Yes." She arched into his hand on purpose, paper crackling, shame and hunger sharing a bloodstream. "I understand I got soaked showing you nearly everything and then practiced exile in a coat pocket. I understand your hand on that fold is the most honest thing in this diner right now."
 
 He kissed her once, hard and coffee-bitter, then tore back as if the kiss betrayed the page he still hadn't read. His fingers worked into her coat and found the fold, but didn't pull it free. Instead he used the edge of the paper to trace her nipple through cloth, a cruel, slow drag that made her whimper.
 
 "Show me anyway," he said against her mouth. "Before this page owns you and my patience. Before I fuck you against the pie case with the secret still in your pocket, like you think sex can pay for the hour you stole."
 
-"Or a second reading first," [player_name] breathed. She caught his wrist, not stopping the drag, only owning it. "Fresh eyes that don't love me enough to lie. If the center is a knife, they'll say knife. If I hand it to you raw, you might swing it before dawn and call the swinging justice."
+"I want a second reading first," [player_name] breathed. She caught his wrist, not stopping the drag, only owning it. "Fresh eyes that don't love me enough to lie. If the center is a knife, they'll say knife. Hand it to you raw and you might swing it before dawn and call the swinging justice."
 
 John laughed, cracked and hungry. He pushed her coat open and pulled her shirt up far enough to set the folded page directly against the bare skin above her bra. Cold ink, hot flesh. He held it there with his palm.
 
-"Feel that? That's ownership. Your body is filing the page under want, whether your mouth chooses me or the second reading."
+"Feel that? That's ownership. Your body is filing the page under want, whatever your mouth decides."
 
 His other hand popped the button of her jeans, slid in over soaked cotton, and pressed two fingers against her clit until her knees dipped. "You're dripping on a cover story. Again. Keep hiding, and I'll make you come with Henry's handwriting on your tits, then ask if protection still feels clean."
 
 "John—fuck—"
 
-He circled, exact and merciless, the paper warming between his palm and her breast. "Show me, and you read it while my fingers are in your jeans, so you can't pretend the truth is separate from how wet you get on shame. Or take it up to Willow while you're still shaking, and find out there whether this center sentences you before I get to taste it. Either way, this hour ends with your pocket empty. Either way, I stay hard through the verdict."
+He circled, exact and merciless, the paper warming between his palm and her breast. "Show me. Read it while my fingers are in your jeans, so you can't pretend the truth is separate from how wet you get on shame." His jaw tightened. "I know you want it up at Willow first, while you're still shaking, so other eyes can tell you whether it sentences you before I get to taste it. This hour still ends with your pocket empty. And I stay hard through the verdict."
 
 Rain sheeted. [player_name] rolled into his hand, chasing, hating how much the threat of the page sharpened the pleasure. He eased back just enough for speech to return, though his cock stayed pressed to her hip and the folded sheet stayed branded to her skin.
 
@@ -113,27 +113,27 @@ Rain sheeted. [player_name] rolled into his hand, chasing, hating how much the t
 
 "Then overdose on a choice instead of an hour," John said.
 
-He kissed the corner of her mouth, unfinished. He peeled the page from her breast, cool air replacing it, and tucked it into her fingers, closing them around the fold. His hand left her jeans with one last deliberate stroke that left her clenched and empty.
+He kissed the corner of her mouth and stopped there. He peeled the page from her breast, cool air replacing it, and tucked it into her fingers, closing them around the fold. His hand left her jeans with one last deliberate stroke that left her clenched and empty.
 
-"Strip the center in this booth while I can put my mouth on the woman and not only the invoice," he said. "Or walk it to Willow and accept that other eyes get it before mine. Decide before I bury myself in you with that paper still unread and teach us both the wrong lesson about mercy."
+"Strip the center in this booth while I can put my mouth on the woman and not only the invoice," he said. "Walk it to Willow and other eyes get it before mine, and I hate that. Decide before I bury myself in you with that paper still unread and teach us both the wrong lesson about mercy."
 
 The CLOSED sign faced the street like a dare. [player_name] could have opened her coat and ended the negotiation. The knowledge sat bright behind her teeth beside the taste of his kiss. Instead she held the fold and let her body tell the truth her protection kept trying to edit. Nipples tight where the paper had branded her. Jeans damp. Thighs unsteady.
 
-John braced both hands on the booth behind her hips, caging without trapping. "Last chance to stop performing the uncle," he murmured. "Show me the center and let me hate the invoice while I still want to drop to my knees and put my mouth on you until you shake. Or take it uphill, and I'll wait here hard and furious with an empty, pocket-shaped hole in my patience."
+John braced both hands on the booth behind her hips, caging without trapping. "Last chance to stop performing the uncle," he murmured. "Show me the center and let me hate the invoice while I still want to drop to my knees and put my mouth on you until you shake."
 
 She laughed, shaky and filthy with honesty. "You make justice sound like oral sex."
 
-"Tonight everything sounds like oral sex and a courtroom," John said bluntly. "That's what you did when you hid the page after letting me touch you through denim. You braided them. Live with the braid. Choose inside it."
+"Tonight everything sounds like oral sex and a courtroom," John said bluntly. "That's what you did when you hid the page after letting me touch you through denim. You braided them. Live with the braid and answer me from inside it."
 
 He paced a tight line between the booth and the pie case, adjusting himself once with a blunt shamelessness that made her mouth go dry.
 
 "Every time you protect me, my body hears abandon," he said. "Every time you hide a page, I get hard and furious in the same breath, because the shrine I built was also a bed I never got to share with the real you. Taking it up the hill first might save us from a bad swing. Showing me anyway might finally let me stop fucking a ghost in my head when the woman is standing here soaked and scared."
 
-"If I show you," [player_name] said, her voice rough, "you read it with your hands off me long enough to hear the words. Or with your hands on me, and we admit the invoice and the want are one negotiation. If I go up the hill, I walk through the rain with this page under my coat, and you don't follow until I come back."
+"If I show you," [player_name] said, her voice rough, "you read it with your hands off me long enough to hear the words." She pressed the fold flat against her ribs. "But I want to go up the hill. Walk through the rain with this page under my coat, and you don't follow until I come back."
 
 John came back and stopped close. Rainlight silvered the glass behind him.
 
-"I can live with either," he said. "I can't live with you pretending the pocket is empty while you're still fluttering from my fingers."
+"I can live with the hill if I have to," he said. "I can't live with you pretending the pocket is empty while you're still fluttering from my fingers."
 
 The page had gone warm from her skin. His hand hovered an inch from hers, open, and the ghost of his fingers still throbbed between her legs while she decided whether to put the fold in his palm or button her coat over it and walk into the rain.`,
   choices: [

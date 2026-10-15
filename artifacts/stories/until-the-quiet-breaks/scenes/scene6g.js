@@ -34,7 +34,7 @@ Henry's hands flexed on his knees. "You want me to say I was wrong."
 
 "I want you to hear that I was wrong too," she said. "Wrong in ways that still live in my ribs. Wrong and trying. Both. The town liked simple wounds. We gave them one. John lived inside it. Clara sketched around it. You drank tea that wasn't tea and called it stewardship."
 
-Clara's pencil moved in quick lines in the margin. "He's going to cry or confess or both," she muttered. "Decide what you put in his hands when he breaks. Forgiveness you might not mean. Or restitution with teeth. Don't hand him an easy way out because the woodsmoke smells like childhood."
+Clara's pencil moved in quick lines in the margin. "He's going to cry or confess or both," she muttered. "When he breaks, don't put forgiveness in his hands if you might not mean it. Make it restitution, with teeth. Don't hand him an easy way out because the woodsmoke smells like childhood."
 
 John finally spoke to [player_name], not Henry. "You didn't have to bare that for him. You could have let him swing first." He paused. "I'm glad you didn't. Watching you own the yes is worse than hating only him. It's also the first true thing this room has held since the ice."
 
@@ -44,13 +44,13 @@ Henry looked at his nephew like a man seeing a verdict he had written himself. "
 
 [player_name] tasted copper and chimney rain. She thought of the diner's blue door, of Voss's closed file and open shadow. And she thought of what she would demand of the man who had asked a twenty-year-old for silence and received it.
 
-"I can ask you for forgiveness I may not give," she said slowly, placing each word like a stone. "I can put the question in your hands and watch you reach for an absolution you haven't earned, while I decide whether mercy is possible."
+"Clara wants me to bill you," she said slowly, placing each word like a stone. "Restitution. The truth spoken where it counts. Papers copied. The cover ended in daylight, the cost falling on your name instead of on John's life and Clara's childhood."
 
-She let that sit. "Or I can refuse forgiveness entirely and demand restitution instead. The truth spoken where it counts. Papers copied. The cover ended in daylight. Whatever the cost, it falls on your name instead of on John's life and Clara's childhood. One road leaves room for a softer ending I don't trust yet. The other makes the ledger bleed until the quiet can't be stacked back up."
+She let that sit. "Part of me wants to ask you for forgiveness instead. Forgiveness I may not give. Put the question in your hands and watch you reach for an absolution you haven't earned, while I decide whether mercy is possible. I don't trust that softer ending yet. I still want to see what you do with it."
 
 The mantel clock struck a small, ordinary chime that felt obscene. Clara's pencil stopped. John's hand found [player_name]'s, brief.
 
-"He'll take whichever door you open," John murmured. "Open the one you can walk through tomorrow without hating your own mouth."
+"He'll take what you hand him," John murmured. "Hand him something you can live with tomorrow without hating your own mouth."
 
 Henry rose halfway and sat again, as if his body couldn't decide whether confession required standing. "When I wrote the letter," he said, "I told myself I was cracking the quiet on purpose. I wasn't. I was tired. Tired men make dangerous honesty. You coming here and speaking first is more courage than my handwriting deserved."
 
@@ -64,7 +64,7 @@ Every pretty word for grief had burned off in the grate. What remained was the s
 
 John squeezed her hand once and released it, returning her fully to herself. Henry leaned forward, elbows on his knees, the posture of a man ready to bargain with ghosts.
 
-"If you ask," he said hoarsely, "I'll say whatever you need to hear. If you demand, I'll open every drawer Clara hasn't already emptied. I'm out of clean stories. I'm not out of fear."
+"Ask," he said hoarsely, "and I'll say whatever you need to hear. I'd rather you demanded. Then I open every drawer Clara hasn't already emptied. I'm out of clean stories. I'm not out of fear."
 
 "Fear isn't currency anymore," Clara said. "It spent itself."
 
@@ -101,9 +101,9 @@ Henry closed his mouth.
 
 Henry stared at her. The mantel clock ticked.
 
-"I could ask you for forgiveness," she said, "knowing I might never give it back. Put absolution in your hands like bait, and decide later if mercy's even possible." She held his eyes. "I could also refuse it. Demand restitution. The truth where it counts. Papers copied. The cover ended. The cost on your name, where it belongs."
+"I could ask you for forgiveness," she said, "knowing I might never give it back. Put absolution in your hands like bait, and decide later if mercy's even possible." She held his eyes. "That's what I keep reaching for, and I don't trust why."
 
-John bent his head close to hers. "I won't pick it for you," he said, too low for anyone else. "Ask him or bill him. I'll stand right here through whichever."
+John bent his head close to hers. "Bill him," he said, too low for anyone else. "Papers copied, the cover ended, the cost on his name where it belongs. That's what I want. But it's your floor, and I'll stand right here whatever you hand him."
 
 Henry's hands flattened harder on his knees. He rose halfway out of the chair and sat back down again, an old man in a cardigan who had once been the biggest person in every room she'd stood in.
 

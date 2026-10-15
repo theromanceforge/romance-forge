@@ -4,31 +4,31 @@ export default {
   title: "Choose You",
   text: `Dawn didn't soften anything. It only made the crack visible.
 
-[player_name] stood in the diner's thin first light with the apology still warm on her tongue. Fifteen years owned without softening. The leaving named as the wound it was, not a costume with nicer seams. John had taken the words the way he took heat from a grill: carefully, without pretending they didn't burn. Now he paced from the pie case to the blue door and back, burn scar white at his thumb each time he flexed his hands, as if looking for a plate to break and choosing, again, not to.
+[player_name] stood in the diner's thin first light with the apology still warm on her tongue. Fifteen years owned without softening. The leaving named as the wound it was, not a costume with nicer seams. John had taken the words the way he took heat from a grill: carefully, without pretending they didn't burn. Now he paced from the pie case to the blue door and back, burn scar white at his thumb each time he flexed his hands, as if looking for a plate to break and deciding, again, not to.
 
-Rain whispered on the slate. The cracked stool leaned its half-degree like a spectator who had seen too many almosts. Clara's charcoal waited upstairs. Henry's woodsmoke waited on Willow. Between them stood a man who had rebuilt a life around the Shaw quiet, and a woman asking him to choose her over the silence that had written her exit as mercy.
+Rain whispered on the slate. The cracked stool leaned its half-degree like a spectator who had seen too many almosts. Clara's charcoal waited upstairs. Henry's woodsmoke waited on Willow. Between them stood a man who had rebuilt a life around the Shaw quiet, and a woman asking him to put her before the silence that had written her exit as mercy.
 
 "Say it again," John said. Not cruel. Hungry for the shape of it. "Not the pretty version. The one that hurts."
 
-"I left," [player_name] said. Fryer oil ticked its dying hymn. "I said yes to Henry's cover because I loved you and silence sounded like armor. I practiced wanting more until the practice nearly became a life. I'm sorry for the years that hardened between us. I'm not asking you to call the sorry enough. I'm asking what owning it buys, and whether you can choose me while the quiet still has your family's name on the deed."
+"I left," [player_name] said. Fryer oil ticked its dying hymn. "I said yes to Henry's cover because I loved you and silence sounded like armor. I practiced wanting more until the practice nearly became a life. I'm sorry for the years that hardened between us. I'm not asking you to call the sorry enough. I'm asking what owning it buys, and whether you can stand with me while the quiet still has your family's name on the deed."
 
 John stopped pacing and came close enough that she smelled coffee and clean sweat. He didn't touch her yet. The not-touching had become its own dialect.
 
-"The Shaw quiet kept the lights on," he said. "It raised Clara on diner wages and stubbornness. It let Market Street believe in simple wounds. It also made me the curator of a lie about you. Every almost-date. Every freight horn. Every time I wiped this laminate and told myself maturity tasted like missing someone correctly."
+"The Shaw quiet kept the lights on," he said. "It raised Clara on diner wages and stubbornness. It let Market Street believe in simple wounds. It also made me the curator of a lie about you. Every dinner with somebody else that ended at the door. Every freight horn. Every time I wiped this laminate and told myself maturity tasted like missing someone correctly."
 
-His jaw flexed. "Choosing you means I stop curating. Henry's softened mercy becomes a problem I don't swallow for the family's sake. Clara gets the ugly truth without me translating it into something she can sketch prettier. It means you."
+His jaw flexed. "Standing with you, I stop curating. Henry's softened mercy becomes a problem I don't swallow for the family's sake. Clara gets the ugly truth without me translating it into something she can sketch prettier. It's you, then."
 
-"That's what I'm asking," she said, her pulse loud in her throat. "Not a speech for the regulars. A stance. You over the quiet. Or the quiet over me for one more hour while we pretend morning can wait."
+"That's what I'm asking," she said, her pulse loud in her ears. "Not a speech for the regulars. A stance. You over the quiet, not the quiet over me for one more hour while we pretend morning can wait."
 
 John's laugh cracked once, glass under a boot. "You think I haven't already chosen? I chose when I locked that door on Henry's knock. I chose when you spilled winter into my hands and I stayed angry instead of putting you on a train. I chose when your apology landed and I didn't use it as a broom to sweep you out."
 
 He braced both hands on the counter beside her hips, caging without trapping. The nearness sent heat up her spine.
 
-"But choosing in private is cheap," he went on, his voice rough. "Somerton runs on what people see. Mae at the post office. The booth regulars. The way a town invents stories when you don't hand them one. If I claim you out loud, where the quiet can hear, then the secret becomes a clock. We can wind it in public and let the town watch us build something honest on the wreckage. Or we can keep the choice between us and hold the ugliest pages back a little longer, while we learn how to stand in the same room without bleeding on the menus."
+"But saying it in private is cheap," he went on, his voice rough. "Somerton runs on what people see. Mae at the post office. The booth regulars. The way a town invents stories when you don't hand them one. I want to claim you out loud, where the quiet can hear. Then the secret becomes a clock, and we wind it in public and let the town watch us build something honest on the wreckage." He searched her face. "You're thinking we keep it between us a while. Hold the ugliest pages back while we learn how to stand in the same room without bleeding on the menus. I hear that too."
 
 [player_name] tasted burnt coffee and rain.
 
-"A public claim means heat without hiding," she said carefully. "It means kissing you where Market Street can invent gossip that happens to be true. It means we stop rehearsing vanishing. Keeping the secret longer means I accept your choice and still protect the Shaw name from the full weather until we pick the hour. Together. Not with Henry holding the microphone."
+"A public claim is heat without hiding," she said carefully. "Kissing you where Market Street can invent gossip that happens to be true. No more rehearsing vanishing." She hesitated. "I keep wanting a little longer, though. Accept you, and still protect the Shaw name from the full weather until we set the hour. Together. Not with Henry holding the microphone."
 
 John's forehead nearly touched hers. The habit of a careful man, breaking. "Both leave a mark," he murmured. "One marks us in the open. One marks us in the delay. I won't pretend delay is free. Every day we hold the ugliest page back is a day the sketches circle a hole and Henry practices another careful sentence. But a public claim without a plan is a spectacle that could eat what we just started rebuilding."
 
@@ -40,25 +40,25 @@ She lifted her hand to his jaw, finally touching, and felt him lean into it like
 
 The fluorescent lights hummed. Something in her chest that had been clenched since the station platform loosened enough to hurt. Want rushed into the space. So did fear.
 
-John kissed her then. Not unfinished, not a tease. Full and claiming and coffee-bitter, his mouth open, his hand sliding to the nape of her neck as if he could keep her from becoming a train whistle again by touch alone. She kissed back like a woman who had practiced absence and was done practicing. When they broke, his breath shook against her lip.
+John kissed her then. Not held back, not a tease. Full and claiming and coffee-bitter, his mouth open, his hand sliding to the nape of her neck as if he could keep her from becoming a train whistle again by touch alone. She kissed back like a woman who had practiced absence and was done practicing. When they broke, his breath shook against her lip.
 
-"Now the hard part," he said. "We walk out that sticking door with my hand in yours while Mae unlocks the post office and the regulars invent tomorrow's gospel. Or we keep the claim between us until Willow and Voss's shadow are handled, without turning our wanting into the town's entertainment."
+"Now the hard part," he said. "I want to walk out that sticking door with my hand in yours while Mae unlocks the post office and the regulars invent tomorrow's gospel." He felt her hesitate and didn't let go. "I know you want the claim kept between us until Willow and Voss's shadow are handled, without turning our wanting into the town's entertainment."
 
-His thumb stroked her pulse. "I won't choose that for you. I already spent my choosing on your name."
+His thumb stroked her pulse. "I won't decide that for you. I already spent everything I had on your name."
 
 Clara texted once while they stood there. Three words, like charcoal: Is he okay.
 
-John typed back with one thumb: Choosing. Tell Henry to wait.
+John typed back with one thumb: With her. Tell Henry to wait.
 
-No apology to the uncle. No softening for the sister. Only a boundary drawn in cheap diner light. [player_name] watched him send it and understood that choosing her had already begun to cost the family its favorite anesthetic.
+No apology to the uncle. No softening for the sister. Only a boundary drawn in cheap diner light. [player_name] watched him send it and understood that standing with her had already begun to cost the family its favorite anesthetic.
 
 "She'll come," John said. "She always comes when the quiet cracks. That's her honesty. Mine used to be work. Now it's you standing here asking me to say the dangerous sentence in a town that eats sentences for breakfast."
 
-He glanced at the CLOSED sign, at the street beading with leftover rain. "Public means Mae hears before Henry finishes his coffee. Delay means we owe Clara a timeline she can trust. I won't lie to either of them for comfort. I'll lie to the whole of Market Street for one more night only if you ask me to, and only if the ask comes with a clock."
+He glanced at the CLOSED sign, at the street beading with leftover rain. "If we go public, Mae hears before Henry finishes his coffee, and I want that. Waiting, we owe Clara a timeline she can trust. I won't lie to either of them for comfort. I'll lie to the whole of Market Street for one more night only if you ask me to, and only if the ask comes with a clock."
 
-[player_name] nodded, her throat tight. She set her hand on his chest and felt his pulse under her palm. Relief sharp enough to cut. Fear of daylight. Hunger that wasn't only for his mouth.
+[player_name] nodded, her chest tight. She set her hand on his chest and felt his pulse under her palm. Relief sharp enough to cut. Fear of daylight. Hunger that wasn't only for his mouth.
 
-"I can feel the town leaning in," she said. "Even closed. Even raining. Somerton has always had ears for Shaw business. If we step out claimed, we hand them a story that happens to be true. If we stay secret a little longer, we hand ourselves time, and we hand Henry one more hour to invent a softer morning. I need to know you won't vanish into protecting your uncle the moment the claim gets hard."
+"I can feel the town leaning in," she said. "Even closed. Even raining. Somerton has always had ears for Shaw business. Step out claimed and we hand them a story that happens to be true. I keep wanting to hand ourselves time instead, even knowing it hands Henry one more hour to invent a softer morning. I need to know you won't vanish into protecting your uncle the moment the claim gets hard."
 
 "I won't." John's eyes didn't flinch. "I chose you. That sentence survives spectacle, and it survives delay. What it doesn't survive is you leaving again to spare me."
 
@@ -69,13 +69,13 @@ The apology had left her mouth raw. Fifteen years owned without softening, while
 
 "Say it again," John said, low enough to vibrate in her sternum. He stood between her knees where she sat on the cracked stool, his thigh pressed in, denim to denim, heat exact against her through too many layers. "The sorry that hurts. Then ask me what it buys. And keep looking at me while you do it, or I'll think you're performing."
 
-"I left," [player_name] said, and rolled her hips once against his thigh on purpose, because honesty had a body now. "I said yes to Henry's cover because I loved you. Silence sounded like armor. I'm sorry for the years that hardened. I'm asking you to choose me over the Shaw quiet that wrote my exit as mercy. And I'm asking already wet from watching you try not to fuck me through the apology."
+"I left," [player_name] said, and rolled her hips once against his thigh on purpose, because honesty had a body now. "I said yes to Henry's cover because I loved you. Silence sounded like armor. I'm sorry for the years that hardened. I'm asking you to put me before the Shaw quiet that wrote my exit as mercy. And I'm asking already wet from watching you try not to fuck me through the apology."
 
 John's laugh cracked. "Christ."
 
 He kissed her hard, coffee and teeth, then pulled her off the stool until her back met the pie case glass, cold through her shirt. His hand pushed under the fabric and cupped her breast, thumb stroking the peaked nipple until she gasped.
 
-"Choosing you means I stop curating the lie," he said. "It means Henry's mercy becomes a problem. It means I put my mouth on you in rooms the quiet thinks it owns." He pinched lightly, and her hips jerked. "It also means I'm done pretending my cock hasn't been voting since you walked back through that sticking door."
+"Standing with you, I stop curating the lie," he said. "Henry's mercy becomes a problem. I put my mouth on you in rooms the quiet thinks it owns." He pinched lightly, and her hips jerked. "And I'm done pretending my cock hasn't been voting since you walked back through that sticking door."
 
 "Then vote," she whispered.
 
@@ -83,33 +83,33 @@ She popped his button, dragged down his zipper, and wrapped her hand around him,
 
 "I choose you." He said it into her mouth while she stroked him, his voice breaking, his hips thrusting into her fist. "Over the Shaw quiet. Over Henry. Over the version of me that swallowed loneliness like black coffee. You, [player_name]. The woman who lied, and the woman who came back and got wet apologizing. Fuck. Say you accept it."
 
-"I accept it." She tightened her grip and twisted on the upstroke and felt him shudder. "Now tell me what comes next, before I drop to my knees and make the choosing a different kind of public."
+"I accept it." She tightened her grip and twisted on the upstroke and felt him shudder. "Now tell me what comes next, before I drop to my knees and make this a different kind of public."
 
 John caught her wrist, not stopping her, steadying himself, and pressed his forehead to hers. His other hand pushed into her jeans, past soaked cotton, and two fingers slid inside her with a groan that sounded like prayer and curse braided.
 
-"A public claim," he rasped, fucking her slow on his hand while she held his cock like a vow. "We walk out that door with my mouth still tasting you and my hand on you where Mae can see enough to invent true gossip. We seal it in daylight. Or we keep the secret a little longer. My cock in you upstairs, the ugliest pages closed until we deal with Willow Lane without turning our heat into the town's show. Either way, I stay yours. Either way, you don't get to leave my hands and call it timing."
+"A public claim," he rasped, fucking her slow on his hand while she held his cock like a vow. "We walk out that door with my mouth still tasting you and my hand on you where Mae can see enough to invent true gossip. We seal it in daylight. That's what I want." He felt her falter and slowed. "You want my cock in you upstairs and the ugliest pages closed a little longer, until Willow Lane is dealt with, without turning our heat into the town's show. I stay yours whatever you say. You just don't get to leave my hands and call it timing."
 
 She clenched around his fingers. He swore. The fluorescent lights hummed like cheap witnesses.
 
-"If we go public," she managed, "you don't soften me into a respectable homecoming. You claim the woman who said yes on a platform and came back anyway." She thumbed the head of his cock and spread the wetness there and watched his jaw go tight. "If we keep it secret longer, you don't use the delay as a softer exile. You fuck me like the choice already happened, because it did. And we put a clock on the quiet together."
+"If we go public," she managed, "you don't soften me into a respectable homecoming. You claim the woman who said yes on a platform and came back anyway." She thumbed the head of his cock and spread the wetness there and watched his jaw go tight. "But I want it secret a little longer. You don't use the delay as a softer exile. You fuck me like it already happened, because it did. And we put a clock on the quiet together."
 
-"Either way, I'm taking you apart before the regulars unlock their opinions."
+"Whatever you say, I'm taking you apart before the regulars unlock their opinions."
 
-John dropped to his knees with a diner owner's ease turned filthy. He dragged her jeans and underwear down in one motion and put his mouth on her without preamble, tongue flat, then pointed, sucking her clit while two fingers hooked deep. [player_name] cried out, fists in his hair, back arched against the cold glass. He ate her like a man starving on principle, as if choosing had a flavor and it was her.
+John dropped to his knees with a diner owner's ease turned filthy. He dragged her jeans and underwear down in one motion and put his mouth on her without preamble, tongue flat, then pointed, sucking her clit while two fingers hooked deep. [player_name] cried out, fists in his hair, back arched against the cold glass. He ate her like a man starving on principle, as if devotion had a flavor and it was her.
 
 When she came, hard and shaking, his name broken in her mouth, he stood, wiped his mouth with the back of his wrist, and kissed her so she tasted herself.
 
-His cock nudged her bare stomach, still hard, still unfinished. He didn't let her pull her jeans up. He kept her bare from the waist down against the pie case while he talked logistics like filth, stroking himself once against her hip.
+His cock nudged her bare stomach, still hard, still waiting. He didn't let her pull her jeans up. He kept her bare from the waist down against the pie case while he talked logistics like filth, stroking himself once against her hip.
 
-"Public means I walk you to the post office with your legs still shaking, and Mae smells me on your mouth," he said. "Delay means I carry you up those stairs and bury myself in you until the secret has a deadline you can scream." His eyes held hers. "Henry can wait in woodsmoke until we decide how loud the quiet dies."
+"I want to walk you to the post office with your legs still shaking, so Mae smells me on your mouth," he said. "You want me to carry you up those stairs and bury myself in you until the secret has a deadline you can scream. God help me, that sounds good too." His eyes held hers. "Henry can wait in woodsmoke until we decide how loud the quiet dies."
 
-[player_name] wrapped her leg around his hip, open and shameless. The head of his cock slid through her slick without entering. A cruel almost.
+[player_name] wrapped her leg around his hip, open and shameless. The head of his cock slid through her slick without entering. A cruel near-miss.
 
-"Then stop making almost a religion," she said. "You chose me. I accept it. Now either take me into daylight marked, or take me upstairs and fuck the delay into something with teeth. I won't stand here half-dressed while Somerton invents our story for us."
+"Then stop making almost a religion," she said. "You chose me. I accept it. I want the stairs, and the delay fucked into something with teeth. If you need daylight, say so now. I won't stand here half-dressed while Somerton invents our story for us."
 
 John groaned and rolled his hips until he notched against her entrance, and held there. Not pushing in. Not retreating.
 
-"Feel that?" he said. "That's me not stealing the choice. Both ways end with my cock and your name. Only one ends with witnesses. Decide before I forget restraint and choose the stairs for both of us."
+"Feel that?" he said. "That's me not stealing it from you. I still want witnesses. Decide before I forget restraint and carry you up the stairs for both of us."
 
 Rain needled the glass. His forehead dropped to hers. She could have tipped her hips and ended the negotiation. The knowledge sat bright and dangerous. Instead she held still and let it hurt on purpose.
 

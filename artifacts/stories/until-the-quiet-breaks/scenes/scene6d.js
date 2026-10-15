@@ -10,7 +10,7 @@ Rain ticked on the hood. The Shaw house sat dark except for a spill of kitchen l
 
 "We wake him," she said. Not asking. The drive from the diner had worn small talk down to breath and windshield wipers. "We wake him with the number, and we don't let kindness invent morning early."
 
-John's jaw flexed. "If I go in with you, I won't be polite. If you go in alone first, I'll stand in the wet boxwood counting minutes like a man waiting for a building to burn." His grey eyes found hers. "Either way, he confesses. The only question is who hears it. Me in the room, or you alone, and then you bring me every word without softening it."
+John's jaw flexed. "I want to be in the room. I won't be polite." His grey eyes found hers. "I know you'd rather go in alone first and bring me every word after, without softening it. Then I stand in the wet boxwood counting minutes like a man waiting for a building to burn. He confesses tonight regardless."
 
 [player_name] tasted copper and rain. The steering wheel was cold under her palms. Old fear had dressed itself as courage. Under it ran tenderness for the man beside her, who had rebuilt a diner while his uncle rebuilt silence, and a rage clean enough to drink.
 
@@ -22,11 +22,11 @@ A chair scraped inside. Henry opened the door in a cardigan, wearing the face of
 
 "Voss," [player_name] said, and held up the scrap. The name landed in the doorway like a wet coat. "We're not coming in for tea. We're waking you with the creditor you tried to erase after the third receipt. Forty-eight thousand. Then twelve. Settled in kindness. Clara circled the gaps. I drove the gaps to your porch."
 
-Henry's throat worked. He glanced at John, the boy the silence had been built to spare, and the glance was a mistake. John saw it. He stepped up onto the porch boards, which creaked the old family creak.
+Henry's mouth worked. He glanced at John, the boy the silence had been built to spare, and the glance was a mistake. John saw it. He stepped up onto the porch boards, which creaked the old family creak.
 
 "Don't look at me for permission to lie prettier," John said, his voice flat. "She brought a number. You bring the truth. Now."
 
-Rain sheeted off the eaves. Inside, the kitchen light made a stage of the linoleum and the table where papers had once been tidied under a glass weight. Henry didn't step aside. The doorway became a throat, neither swallowing them nor spitting them out.
+Rain sheeted off the eaves. Inside, the kitchen light made a stage of the linoleum and the table where papers had once been tidied under a glass weight. Henry didn't step aside. The doorway became a held breath, not letting them in and not shutting them out.
 
 "You shouldn't have come like this," Henry murmured. "There are ways to—"
 
@@ -40,7 +40,7 @@ Silence stretched. The mantel clock ticked louder, or her pulse had borrowed its
 
 Henry looked at the scrap without touching it. "Voss doesn't answer that line anymore," he said finally. "That isn't mercy. That's time. The debt is complicated."
 
-"Then uncomplicate it," [player_name] said. "In front of John. Or to me alone, while he waits in the boxwood, and then I carry every syllable back without your microphone. Those are the only doors left on this porch."
+"Then uncomplicate it," [player_name] said. "To me, alone, while John waits in the boxwood, and I carry every syllable back to him without your microphone." John's hand tightened on her back; he wanted to hear it himself, and she felt how badly. "That's what's left on this porch."
 
 Henry flinched at the clarity. John didn't.
 
@@ -64,24 +64,24 @@ Henry still stood undecided in the doorway. "I'll speak," he said. "I'm tired of
 
 "There it is," John murmured. "The alone option, dressed as concern."
 
-Her ribs ached. Want flared at a viciously inconvenient hour. His hand on her back. His rain smell. The unfinished heat they had left in other rooms to come wake a liar.
+Her ribs ached. Want flared at a viciously inconvenient hour. His hand on her back. His rain smell. The heat they had left banked in other rooms to come wake a liar.
 
 "Before he finds another draft," John said, his voice rough. "Before he rehearses another kindness. Before I kiss you in his doorway and forget which confession we came for."
 
 A freight horn sounded far off toward the yard. [player_name] thought of the girl of twenty who had said yes in a front room that smelled of this same woodsmoke. And of the woman who had driven a number here instead of vanishing into brighter rooms.
 
-"I'm not your cleaner story anymore," she told Henry. "I'm the woman on your step with your nephew's hand on my back and a creditor's number in my fist. You don't get to choose who hears it. I do. That's what my coming home cost you."
+"I'm not your cleaner story anymore," she told Henry. "I'm the woman on your step with your nephew's hand on my back and a creditor's number in my fist. You don't get to decide who hears it. I do. That's what my coming home cost you."
 
 Henry nodded once, small, defeated at the edges. The clock ticked behind him. John's heat at her spine didn't fade. If anything the pause made it louder. Henry stepped back half a pace, holding the door wider, and waited to see whether she would bring John across the threshold with her or ask him to stay out in the rain.`,
   textHot: `Willow Lane smelled of wet boxwood and woodsmoke. Clara had texted from Mae's: she was staying off Willow tonight, and they should not soften. The upstairs windows over Henry's kitchen stayed dark.
 
 Whatever Henry had said tonight, and wherever he had said it, it had been the smoothed version. He had gone home to Willow to sit with it alone.
 
-[player_name]'s body still hummed from the diner, unfinished heat riding shotgun beside John. She killed the engine. Rain ticked the hood. The scrap with Voss's exchange number stuck to her damp palm. John's hand found her thigh in the dark. Not comforting. Claiming. His thumb stroked the inner seam where she was still sensitive, still wet from everything they had postponed to come wake a liar.
+[player_name]'s body still hummed from the diner, postponed heat riding shotgun beside John. She killed the engine. Rain ticked the hood. The scrap with Voss's exchange number stuck to her damp palm. John's hand found her thigh in the dark. Not comforting. Claiming. His thumb stroked the inner seam where she was still sensitive, still wet from everything they had postponed to come wake a liar.
 
 "We wake him," she said, her voice rough. "With the number. No kindness."
 
-"If I go in with you, I won't be polite," John said. "If you go alone, I'll stand in the boxwood, hard and furious, counting minutes. Either I hear him break, or you hear it and then pour it into me afterward with your mouth so nothing gets softened. Decide knowing my cock's still in this conversation, because you left me aching to chase paper."
+"I want to be in there, and I won't be polite," John said. "You want to go in alone and pour it into me afterward with your mouth so nothing gets softened. I know. Then I stand in the boxwood, hard and furious, counting minutes. Decide knowing my cock's still in this conversation, because you left me aching to chase paper."
 
 "Jesus, John."
 
@@ -93,11 +93,11 @@ They walked. The boxwood brushed her coat and soaked her sleeve. Henry opened on
 
 Henry looked at John in the rain, and the look was a plea. John stepped onto the porch boards, rain in his hair, jaw set. Desire and rage shared his bloodstream so obviously that [player_name] clenched at the wrong holy moment.
 
-"Don't ask her to be your priest again," John said. "Don't look at me for permission to lie. Speak. In front of me. Or alone to her, while I wait outside inventing ways to ruin this doorway with my hands."
+"Don't ask her to be your priest again," John said. "Don't look at me for permission to lie. Speak. In front of me, if she lets me stay; I'd rather. Otherwise I wait in the boxwood inventing ways to ruin this doorway with my hands."
 
 [player_name] leaned into his hand at her hip even as she held the scrap up like a warrant. Her nipples peaked in the cold. Adrenaline and leftover arousal made a filthy braid. She hated how much waking Henry felt like foreplay, for something that had no right to be erotic and was anyway, because John's voice kept dropping to the pitch he used when he talked about fucking her through an apology.
 
-"Confess the winter," she told Henry. "Ice. The body. What you asked. My yes. The creditor. Nothing softened. And choose who hears it. Your nephew in the room, or me alone, and then I put every word in John's ear with my mouth close enough to bite."
+"Confess the winter," she told Henry. "Ice. The body. What you asked. My yes. The creditor. Nothing softened. You don't get to set the audience. I'd sooner hear it alone, then put every word in John's ear with my mouth close enough to bite."
 
 Henry flinched. "Some of it will hurt him."
 
@@ -107,7 +107,7 @@ Henry flinched. "Some of it will hurt him."
 
 "I'm negotiating justice with the woman I want to take home and bury myself in after this old man finally says the ugly line," John answered bluntly. "Both invoices. Same night. Don't tidy it."
 
-Rain sheeted off the eaves. The mantel clock ticked inside. Henry's hand whitened on the doorframe. [player_name] felt her unfinished orgasm like a ghost between her legs, John's fingers digging into her hipbone, the scrap burning her palm.
+Rain sheeted off the eaves. The mantel clock ticked inside. Henry's hand whitened on the doorframe. [player_name] felt her denied orgasm like a ghost between her legs, John's fingers digging into her hipbone, the scrap burning her palm.
 
 "If he confesses in front of you," she said to John, loud enough for Henry, "you hear every syllable. You don't turn it into a fist before the sentence ends. If he confesses to me alone, you wait in the boxwood. When I come out, I give it to you raw. My mouth at your ear, no kindness, maybe my hand on your cock to keep you from turning pain into a shrine again."
 
@@ -123,7 +123,7 @@ Then she turned the rest of the way and caught John's mouth in a kiss that was a
 
 She wiped rain from his jaw with her thumb, tender and filthy at once. "Itemize this, then. I want him broken open. I want you after. I want the quiet finished. And I want your fingers back where the drive interrupted them the moment the ugly line is spoken."
 
-John's hand slid from her hip to splay over her stomach under the wet shirt, possessive and grounding. "Both ways end with Voss named. Both end with my mouth on you, if you still want it after. The only difference is whose eyes Henry has to hold while he stops being kind."
+John's hand slid from her hip to splay over her stomach under the wet shirt, possessive and grounding. "Voss gets named tonight no matter what. You get my mouth on you after, if you still want it. The only difference is whose eyes Henry has to hold while he stops being kind."
 
 The kitchen light held steady behind Henry.
 
@@ -135,7 +135,7 @@ The kitchen light held steady behind Henry.
 
 She could smell her own want under the rain, salt and skin, and she refused to be ashamed of it on a porch built for quieter performances. His thumb stroked once under her soaked shirt at the hip, skin to skin.
 
-"Last thing," he murmured against her ear, pitched for her alone. "If I'm in the room, I stay. I hear. I might shake. I might get harder when he says your name like a line item, because my body's a bastard. If you go alone and then tell me, I'll put my mouth between your legs in the car while you talk, until the telling and the orgasm stop being separate things. Fair warning."
+"Last thing," he murmured against her ear, pitched for her alone. "I want to be in the room. I'll stay, I'll hear, I might shake. I might get harder when he says your name like a line item, because my body's a bastard." His breath went hot. "And if you go alone and tell me after, I'll put my mouth between your legs in the car while you talk, until the telling and the orgasm stop being separate things. Fair warning."
 
 Her knees went doubtful. "You're obscene."
 

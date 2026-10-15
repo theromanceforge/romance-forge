@@ -22,9 +22,9 @@ Owen stepped forward until the dryer-sheet scent hit [player_name]'s face, laund
 
 "Enough," [player_name] said, voice shaking, holding. Rain made halos around the streetlamp. "You were near the pier with someone who wasn't supposed to be there. I accepted your story because I was afraid. That fear isn't a virtue. Cho's table still says unidentified. None of that gives you the right to burn a phone while Will watches and call it fatherhood."
 
-Will's notebook stayed closed against his thigh, restraint as a different kind of cuff. His knuckles whitened when Owen's volume rose. A hallway joke almost rose behind his teeth, kids in hallways, and died mid-breath. Ellison's muttered not another early push lived in the wet air. Will was trying not to push early.
+Will's notebook stayed closed against his thigh, restraint as a different kind of cuff. His knuckles whitened when Owen's volume rose. Whatever joke he kept for hallways stayed behind his teeth. Ellison's muttered not another early push lived in the wet air. Will was trying not to push early.
 
-"Inside," Will said, not asking. "Or the unit comes and Ellison gets the clearance story she prefers. Your choice of weather. The blowup stays on the porch if you want an audience. Truth prefers a kitchen table and a recorder that isn't on fire."
+"Inside," Will said, not asking. "Unless you want the unit here and Ellison writing the clearance story she prefers. The blowup stays on the porch if you want an audience. Truth prefers a kitchen table and a recorder that isn't on fire."
 
 Owen didn't invite them. He spat near [player_name]'s shoe, not at her, near. The rest of the blowup came in fragments: Owen naming betrayal, [player_name] naming the pier silhouette at last into open rain, Will naming obstruction without yet naming arrest. A neighbor's dog barked. A trash lid clanged like the alley ghost of burned plastic.
 
@@ -32,15 +32,15 @@ They ended in Owen's narrow kitchen under a fluorescent strip that hummed like a
 
 "You won't arrest me tonight," Owen said at last, quieter, calculating. "Because soft still sells. Because Ellison hates stalling and you hate early entries. Because my stepdaughter still wants hope more than a funeral the lab hasn't authorized."
 
-"I won't arrest you tonight," Will agreed, suddenly older with the cost of restraint. "I'll wire the thin ice if that's what keeps you talking to whoever stood on that pier. Or I'll dig what your sink trap and your bin ash still remember: SIM ghosts, clerk initials, the map you tried to feed to fire. You walk free enough to reach. Men who reach leave traces. Men who burn leave ash. Both are still hunt."
+"I won't arrest you tonight," Will agreed, suddenly older with the cost of restraint. "But your sink trap and your bin ash still remember things: SIM ghosts, clerk initials, the map you tried to feed to fire. You walk free enough to reach. Men who reach leave traces. Men who burn leave ash. Ash is still hunt."
 
 His gaze found [player_name] across the kitchen, hungry for a break that wouldn't eat them, scar white under the strip light. The silver bracelet with its missing charm lived in a dish. Upriver silt kept its silence.
 
-"Two ways from this kitchen," Will murmured, low enough that Owen's next rant became wallpaper. "We float thin ice: Owen still out, talking, reaching, and you wear a wire. Or we chase the sink-trap SIM and the ash forensics before Ellison turns this into a hard warrant that teaches everyone to lawyer up. The wire keeps the hunt alive outside any cage. The sink trap keeps the burned phone from winning. Both leave Renny unnamed tonight."
+"I want the sink trap," Will murmured, low enough that Owen's next rant became wallpaper. "The SIM and the ash forensics, before Ellison turns this into a hard warrant that teaches everyone to lawyer up. That keeps the burned phone from winning." His eyes went to her collar. "You're thinking wire. Owen still out, talking, reaching, and you carrying the mic. I don't love it. Nothing in this kitchen names Renny tonight, whatever we do."
 
 He didn't kiss [player_name]. Rain needled the kitchen glass. Owen slammed a cabinet for punctuation. Will's cracked knuckles flexed around the pen, choosing, for one more hour, not to.
 
-"Clock," Will said softly, pen tapping the notebook once. "Wire the thin-ice talk, or chase the sink-trap SIM to whatever clerk ghost lives in the ash. Either way, I leave this kitchen changed."`,
+"Clock," Will said softly, pen tapping the notebook once. "I'll call for the plumber's warrant the minute you nod. If you're going to argue for the mic, argue now, before this kitchen finishes changing both of us."`,
   textHot: `Will didn't put steel on Owen Vale's wrists. He put his boot on the butter-colored porch instead, knocked twice with the side of his fist, and waited with his notebook closed against his thigh.
 
 [player_name] stood half a step behind him. Rain ran off the gutter in a steady rope. Down the alley the bin still breathed a thin gray thread, wet paper and plastic stink, the phone already gone to ash somewhere gloves would have to dig for it.
@@ -101,15 +101,15 @@ He didn't take anything for himself. He drew his hand back, did up her button wi
 
 For a minute the car held only the heater and their breathing. The windshield cleared in two widening ovals from the defrost. A cat crossed the wet road under somebody's porch light. Will wiped his fingers on a handkerchief and folded it into his coat.
 
-"Sink trap," he said finally, the detective back in his voice. "He dropped something down it before he burned the phone. A SIM, if he was smart, and he's smart. If we pull that trap with a warrant tomorrow, the lab gets a chain of texts and maybe a clerk at the end of it. Ellison gets her hard evidence. Owen knows we're coming the second the plumber knocks."
+"Sink trap," he said finally, the detective back in his voice. "That's where I'd go. "He dropped something down it before he burned the phone. A SIM, if he was smart, and he's smart. If we pull that trap with a warrant tomorrow, the lab gets a chain of texts and maybe a clerk at the end of it. Ellison gets her hard evidence. Owen knows we're coming the second the plumber knocks."
 
 She waited.
 
-"The other honest move is you," he said. "Owen's still out. Still reaching. He called you tonight's driver like it was a dare. You go back in wearing a mic, you let him think the soft version of you still exists, and maybe he says the clerk's name himself." His knuckles whitened on the wheel. "Thin ice. I'd be two rooms away. I hate it already."
+"You're going to say the wire," he said. "I can see it on you. Owen's still out. Still reaching. He called you tonight's driver like it was a dare. You go back in wearing a mic, you let him think the soft version of you still exists, and maybe he says the clerk's name himself." His knuckles whitened on the wheel. "Thin ice. I'd be two rooms away. I hate it already."
 
 [player_name] looked down the street at the butter-colored porch. The light went off while she watched.
 
-"I'm asking you," Will said. "Not telling. Whichever you pick, I'm in it with you."`,
+"I still want the trap," Will said. "But you're the one he talks to. Say wire, and I'm two rooms away all night."`,
   choices: [
     { id: "scene7j", text: "Wire the thin-ice talk", textHot: "Wire the thin-ice talk" },
     { id: "scene7k", text: "Chase the sink-trap SIM to a clerk", textHot: "Chase the sink-trap SIM to a clerk" }

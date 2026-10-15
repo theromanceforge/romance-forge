@@ -22,13 +22,13 @@ Rhee made a note. "Noble. Also relevant to the closeness question." She set a re
 
 [player_name] sat because her knees suggested it. Rain ticked the high windows. Owen was still unnamed on any official page, her own pier sighting still pressing her tongue while the machine inspected Will for wanting her. The irony tasted like salt.
 
-"Renny spat something that sounded like a badge," she said carefully. "Marta wasn't sure of the digits. Starting with two or five. Or the word badge and then noise. My sister looked like she knew what the numbers meant. That's the scrap. I didn't invent it to hurt him."
+"Renny spat something that sounded like a badge," she said carefully. "Marta wasn't sure of the digits. Starting with two or five. Maybe just the word badge and then noise. My sister looked like she knew what the numbers meant. That's the scrap. I didn't invent it to hurt him."
 
 "No one accused you of inventing," Rhee said. "We accused the situation of being combustible." She glanced at Will. "Detective, step into the hall for three minutes. Sister first."
 
 Will hesitated, loyalty and protocol at war in his mouth, then stood. His hand brushed [player_name]'s shoulder once, claim and apology, and he left the glass door half open like a man who refused full exile. Rhee's recorder kept listening.
 
-"Off-record preference," Rhee said, softer. "Is Akers compromising the hunt because he wants you? Or are you protecting him because you want him? Both answers come with paperwork."
+"Off-record preference," Rhee said, softer. "Is Akers compromising the hunt because he wants you?" A pause. "Are you protecting him because you want him? Any answer you give me comes with paperwork."
 
 [player_name] thought of Renny's hoodie folded in a drawer. Of bones upriver that might not be hers. Of Will's cracked knuckles and the way he flinched when someone said partner.
 
@@ -36,31 +36,31 @@ Will hesitated, loyalty and protocol at war in his mouth, then stood. His hand b
 
 Rhee's mouth twitched, almost human. "Try harder before Ellison stops asking politely." She nodded at the door. Will returned on cue, his smile attempted and failing.
 
-"Here's the choice," Rhee said, including both of them now. "Stand for Detective Akers under formal IA review: a statement on method, on proximity, on whether a half-heard badge number should widen into a precinct-wide dig that will touch the sealed file by association if not by evidence. Or go public to protect him. Sister story, festival night, Renny's words loud enough that Internal can't quietly bury a detective for closeness without looking like they buried a missing girl's last scrap." She clicked the recorder off. "Both leave scars. One keeps you inside the machine. One blows the windows out. Ellison prefers the machine. Missing-person posters prefer the noise. I prefer facts. You two prefer each other. Decide which gets the next hour."
+"Here's what I want," Rhee said, including both of them now. "Stand for Detective Akers under formal IA review: a statement on method, on proximity, on whether a half-heard badge number should widen into a precinct-wide dig that will touch the sealed file by association if not by evidence." She clicked the recorder off. "I can see you thinking about going public instead. Sister story, festival night, Renny's words loud enough that Internal can't quietly bury a detective for closeness without looking like they buried a missing girl's last scrap. That blows the windows out. Ellison prefers the machine. Missing-person posters prefer the noise. I prefer facts. You two prefer each other. I'd like an answer inside the hour."
 
-Will exhaled through his nose. "If she stands for me in review, I won't let her carry the sealed file. Hints stay hints. Sealed stays sealed unless a judge says otherwise. If she goes public, I can't control the match." His gaze found [player_name]'s. "I won't pretend I don't want the private loyalty. I know what that makes me. Offering the public storm anyway makes me slightly less. Slightly."
+Will exhaled through his nose. "I want her in the review, where I can keep the sealed file off her back. Hints stay hints. Sealed stays sealed unless a judge says otherwise." His gaze found [player_name]'s. "Public, I can't control the match. I'd rather have your loyalty in a quiet room than your voice on the news. I know what wanting that makes me."
 
-[player_name] almost laughed. Almost cried. She'd fed IA a carnival echo, or walked a path that put the echo here, and now the echo had grown a folder and a lieutenant and a question about whether love was obstruction.
+[player_name] wanted to laugh, and under it, to cry. She'd fed IA a carnival echo, or done something that carried the echo here, and now the echo had grown a folder and a lieutenant and a question about whether love was obstruction.
 
-"Cho won't name the remains because a microphone appears," Will added quietly. "Owen stays your private weather until you put him on a page, and public storms don't respect the secrets you still keep." He pinched the bridge of his nose. "Stand for me under IA review. Or go public to protect me. Pick before Rhee starts enjoying the silence."
+"Cho won't name the remains because a microphone appears," Will added quietly. "Owen stays your private weather until you put him on a page, and public storms don't respect the secrets you still keep." He pinched the bridge of his nose. "Stand for me in the review. Don't go to the cameras for me. Say it before Rhee starts enjoying the silence."
 
 Rhee waited with a professional patience that felt like a held breath. [player_name] looked at Will's mouth, the scar, the ink line scoring badge? into the pulp of his open notebook.
 
 Could she trust a badge after the system failed Renny? Could he trust a woman who'd kept a stepfather off paper while lighting Internal weather with a sister's words?
 
-"If I stand for you," [player_name] said, "I am saying the machine still deserves a chance to hunt without becoming theater."
+"If I stand for you in there," [player_name] said, "I'm telling the machine it still deserves a chance to hunt without becoming theater. I'm not sure it does."
 
-"If you go public," Will answered, "you're saying the machine already failed once and volume is the only mercy left." He stepped closer despite Rhee's eyes, close enough that [player_name] felt his heat. "Both true. Both useless as comfort. Marta remembered. We brought the scrap into the light. Now the light wants an answer."
+"So you'd tell the street it already failed once and volume is the only mercy left," Will answered. He stepped closer despite Rhee's eyes, close enough that [player_name] felt his heat. "Maybe it did. That's no comfort to me. Marta remembered. We brought the scrap into the light. Now the light wants an answer."
 
 Rain streaked the precinct glass. Down the hall Ellison's office door shut with a sound like a gavel practicing. The remains stayed unnamed. The kept secret pressed. Will waited, the sealed file humming under a charm he couldn't afford right now.
 
-Rhee tapped the folder. "Review or press. Stand or storm. I leave this room with a posture either way. Give me the one you can survive looking at in Renny's flyer eyes."
+Rhee tapped the folder. "I leave this room with a posture tonight. Make it one you can survive looking at in Renny's flyer eyes."
 
-Will's voice dropped for [player_name] alone. "IA isn't soft. Public isn't soft. You're choosing which hard room you walk me into while a half-heard badge sits between us like a live wire. I can do either. I can't do hesitation while old ash stirs and Ellison smiles in memos."
+Will's voice dropped for [player_name] alone. "IA isn't soft, and the street is worse. I want the review. I don't want you spending Renny's scrap on my reputation while a half-heard badge sits between us like a live wire. What I can't do is hesitation while old ash stirs and Ellison smiles in memos."
 
-"Stand for Will under IA review," Rhee summarized without kindness. "Or take it to the street and shield him there. The shadow is already here. The choice is whether you answer it in a room with recorders or on a street with cameras."
+"Stand for Will under IA review," Rhee said without kindness, as if she'd already typed it. "The shadow is already here. Answer it in my room, where the recorders are honest, and not out where the cameras aren't."
 
-Will's cracked knuckles whitened at his sides. He didn't reach for [player_name] in front of Rhee. The not-reaching hurt louder than a touch. Harborwick held its breath, the way it always did when badges inspected badges and sisters had to decide whose throat to cover with their hands.
+Will's cracked knuckles whitened at his sides. He didn't reach for [player_name] in front of Rhee. The not-reaching hurt louder than a touch. Harborwick held its breath, the way it always did when badges inspected badges and sisters had to decide whose back to cover.
 
 [player_name] drew a breath that tasted like precinct bitterness and pier salt.`,
   textHot: `Internal Affairs arrived the next afternoon like weather that had learned their names.
@@ -113,15 +113,15 @@ The cold came back into the room slowly. [player_name] fixed her jeans with shak
 
 When he turned around, his face was back to work.
 
-"The lab won't name anything because a microphone shows up," he said. "Owen stays your private weather until you put him on a page. If you go loud, loud digs, and I can't control where. If you stay inside the review with me, the machine still has teeth, but they're teeth I know. I won't let you carry my ash for me in there. Hints stay hints."
+"The lab won't name anything because a microphone shows up," he said. "Owen stays your private weather until you put him on a page. I want you inside the review with me. The machine still has teeth, but they're teeth I know. Loud digs, and I can't control where. I won't let you carry my ash for me in there. Hints stay hints."
 
-"If I stand for you in that room," she said, "I'm saying the system still deserves a chance to do this right. Without turning it into a show."
+"If I stand for you in that room," she said, "I'm saying the system still deserves a chance to do this right. Without turning it into a show. I don't know that it does."
 
-"And if you go public, you're saying it already failed once and volume is the only mercy left." He stepped closer, despite the open door. "Both of those are true. Neither one is any comfort."
+"So you'd go public and say it already failed once, that volume is the only mercy left." He stepped closer, despite the open door. "Maybe it did fail. That's no comfort, and I still don't want you spending yourself on cameras for me."
 
 She looked at the recorder on the table, dark now. At the folder. At his hands, still not quite steady at his sides.
 
-"I'll still want you when the cameras turn away," he said. "Whichever it is. I just need you to know that before you walk out that door."
+"I'll still want you when the cameras turn away," he said. "Even if you take it to the street. I just need you to know that before you walk out that door."
 
 Down the hall, Ellison's door shut like a gavel practicing. The clock on the wall said she had eight minutes left.`,
   choices: [

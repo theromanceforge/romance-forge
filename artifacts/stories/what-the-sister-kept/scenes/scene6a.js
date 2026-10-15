@@ -10,13 +10,13 @@ Will stood in the doorway with his cracked notebook closed against his thigh. Ra
 
 "Ellison gets the pier night," he said quietly. Full cooperation had bought them this hour under Captain Mara Ellison's reluctant seal: Owen Vale named near the festival pier, the omission confessed, access kept on a leash. "This is what she doesn't get until we know what it is. You open it with me. We decide what becomes evidence and what becomes grief she'll weaponize for clearance."
 
-[player_name]'s throat worked. Renny had been a teenager when she vanished, seven years of absence folded into cotton and silver and this locked scrap of trust. Upriver, unidentified remains waited in Dr. Lila Cho's careful language: an age range that could fit, a charm that could match, lab ID pending. The remains weren't Renny until science said so. Rumor had already tried to bury her. [player_name] wouldn't help.
+[player_name] swallowed hard. Renny had been a teenager when she vanished, seven years of absence folded into cotton and silver and this locked scrap of trust. Upriver, unidentified remains waited in Dr. Lila Cho's careful language: an age range that could fit, a charm that could match, lab ID pending. The remains weren't Renny until science said so. Rumor had already tried to bury her. [player_name] wouldn't help.
 
 "She left the key in the hoodie pocket," [player_name] said. Her voice held. Barely. "I found it three years ago and put it back. I told myself opening it alone would be stealing the last private thing she had. That was a lie. I was afraid of what she kept."
 
 Will knelt opposite her, not touching. When Ellison had almost named Nina Solis upstairs, he had touched his ribs like checking a bruise that never yellowed. He didn't explain now. He offered her his attention instead, the dangerous kind, the kind that opened people.
 
-"Afraid she was in trouble," he said. "Or afraid she was trying to tell you, and you already knew enough to burn the house down."
+"Afraid she was in trouble," he said. "Maybe afraid she was trying to tell you, and you already knew enough to burn the house down."
 
 "Both." [player_name] slid her hand into the hoodie's pocket. The fabric still held a faint ghost of Renny's cheap vanilla perfume and river wind. The key was small, warm from years against cotton and cowardice.
 
@@ -32,19 +32,19 @@ Will's notebook opened at last. Pen scratched. Rain freckled the window. Downsta
 
 Later, out on the landing, she would remember that his steadiness had been the only thing in that room she let herself lean on. Here, neither of them named anything.
 
-"Ellison will want the USB tonight," Will said. "The journal on record. The map photographed. She'll also want to know if Owen's name in here matches the pier sighting you finally put on paper." He almost made a joke and let it die when his eyes found the envelope still half-buried. "That letter stays face-down until you say otherwise. Full coop doesn't mean I steal the last private page from a sister. It means I ask you to choose whether private is still protection, or just another way of leaving her alone with what she knew."
+"Ellison will want the USB tonight," Will said. "The journal on record. The map photographed. She'll also want to know if Owen's name in here matches the pier sighting you finally put on paper." He started a joke and let it die when his eyes found the envelope still half-buried. "That letter stays face-down until you say otherwise. Full coop doesn't mean I steal the last private page from a sister. I'm asking you to decide whether private is still protection, or just another way of leaving her alone with what she knew."
 
 [player_name] stared at Renny's handwriting on the cream paper. Only if. Only if what? If [player_name] was brave enough, if Owen lied, if the river gave something back that science couldn't yet name? The bracelet on the desk winked under the lamp, the gap like a missing tooth. Cho's lab still said pending.
 
-Will sat back on his heels, cracked knuckles pale against his thighs. "Two doors from here," he said softly. "We open the journal all the way: every warehouse mark, every initial, the smuggling chain Renny was tracking. Or you keep that letter hidden, slide it into your pocket before I catalogue the rest, and we pretend full cooperation has a soft edge. I'll feel the lie. I always feel the lie. But I'll also understand why a sister might need one scrap that isn't evidence yet."
+Will sat back on his heels, cracked knuckles pale against his thighs. "I want the journal open all the way," he said softly. "Every warehouse mark, every initial, the smuggling chain Renny was tracking." His eyes went to the envelope and stayed there a moment. "I know you want that letter in your pocket before I catalogue the rest. Do it, and we pretend full cooperation has a soft edge. I'll feel the lie. I always feel the lie. But I'll also understand why a sister might need one scrap that isn't evidence yet."
 
 Fog pressed the glass. The lockbox lid yawned. The USB waited like a held breath. The letter waited like a second spine.
 
 She thought of Owen Vale's too-calm morning voice seven years ago, of Ellison's tablet casting cold light under a captain's chin, of Cho's careful refusal to christen bone with a sister's name. Renny might be among the upriver dead. Renny might still be breathing somewhere Harborwick refused to look. The journal argued for danger without arguing for a corpse. That ambiguity was sacred. Will treated it as sacred too.
 
-Outside, a truck hissed past on wet asphalt. Choosing the journal fully meant handing Renny's investigation to the badge. Choosing the hidden letter meant keeping one warm secret while the case map bloomed around a silence Will would eventually find anyway.
+Outside, a truck hissed past on wet asphalt. Opening the journal fully would hand Renny's investigation to the badge, and Will wanted that with every careful inch of him. Her hand wanted the hidden letter: one warm secret kept while the case map bloomed around a silence Will would eventually find anyway.
 
-The key cooled in her fist. The foghorn answered from the river. Whatever [player_name] did next would either open her sister's kept truth under partnership light, or teach a cold-case detective that some locks still belonged to family, even when family had already failed the girl who trusted a black box under a bed.`,
+The key cooled in her fist. The foghorn answered from the river. Whatever [player_name] did next would open her sister's kept truth under partnership light, or teach a cold-case detective that some locks still belonged to family, even when family had already failed the girl who trusted a black box under a bed.`,
   textHot: `The foghorn rolled in off the harbor, low and long, and [player_name] felt it in her ribs. Her hand was on the doorknob of the room upstairs. She hadn't opened this door in a long time.
 
 Will stood a step behind her on the landing. He didn't touch her. He didn't tell her to hurry.

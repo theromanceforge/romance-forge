@@ -26,7 +26,7 @@ They reached his car. He didn't open the door. He stood in the rain with her, no
 
 [player_name] tasted salt. "Disappearing isn't abandoning Renny."
 
-"It's abandoning me as the soft partner," Will said, not unkind, not gentle. "It may be wisdom. It may be fear wearing wisdom's coat. Meet me at the anniversary and it's the boards again, and my hand in a crowd. The fog is a silence that might protect you from badges and from wanting a man with ash under his shield." He stepped closer. Rain stitched the space between their mouths. "I won't pretend I don't want the anniversary. Wanting that makes me selfish. Saying the fog out loud anyway makes me slightly less. Slightly."
+"It's abandoning me as the soft partner," Will said, not unkind, not gentle. "It may be wisdom. It may be fear wearing wisdom's coat. Meet me at the anniversary and it's the boards again, and my hand in a crowd. The fog is a silence that might protect you from badges and from wanting a man with ash under his shield." He stepped closer. Rain stitched the space between their mouths. "The anniversary's what I want, selfish as that is. I said the fog out loud so you'd at least know what I'm weighing it against."
 
 She half laughed, half cried. Owen waited as a ghost she still fed with silence, and walking out of a hard lean had been another kind of soft that cost a paragraph.
 
