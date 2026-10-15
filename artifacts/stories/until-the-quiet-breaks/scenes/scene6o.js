@@ -63,23 +63,23 @@ Rain followed them in. Oilcloth. Dust. The ledger open. John's hands were on the
 
 He groaned, his forehead nearly to hers. One hand stayed on the ledger. The other gripped her hip hard enough to bruise through denim. "I want to break the lock. I want to fuck you against this crate until the bulb swings. I want both. Say it before I stop asking."
 
-"Two roads," she managed, rolling her hips once against his thigh because honesty had abandoned etiquette. "I hand you the crowbar and stay in the wreckage, wet and loyal. Or I hold you back. Wrists, mouth, body. Because smashing won't rewrite the dead, and I won't let wreckage become the only language you speak while Voss still sits in ink."
+She rolled her hips once against his thigh, because honesty had abandoned etiquette. "I could hand you the crowbar," she managed, "and stay in the wreckage with you, wet and loyal. I could also hold you back. Wrists, mouth, body. Because smashing won't rewrite the dead, and I won't let wreckage become the only language you speak while Voss still sits in ink."
 
 John's laugh cracked. He shoved his thigh between hers and held her there, grinding slow, angry, precise. "Hold me back with your cunt? That is a hell of a restraint strategy."
 
-"Hold you back with my hands on your wrists and my mouth telling you living beats wreckage," she said. "If that fails, my cunt is not a tool. It is a fact. You can feel how soaked I am and still choose whether breaking is justice or tantrum."
+"Hold you back with my hands on your wrists and my mouth telling you living beats wreckage," she said. "If that fails, my cunt is not a tool. It is a fact. You can feel how soaked I am and still decide whether breaking is justice or tantrum."
 
 He cursed and kissed her hard, coffee-bitter, all teeth, then pulled back as if the kiss itself were a betrayal of the crowbar. His cock pressed thick against her hip. "Henry's out inventing errands. If I smash this place, I need you not to flinch. If you hold me back, I need you not to sound like him."
 
 [player_name] slid her palms up his chest and felt his heart hammer. Then down to his belt. She paused there. She moved to his wrists instead and held them loosely, a preview of the hold.
 
-"I'm aching either way," she said. "Choose with me. Don't use my body as a delay."
+"I'm aching whatever you do," she said. "Decide it with me. Don't use my body as a delay."
 
 Rain hammered the tin. The bulb swung. John's pulse jumped under her fingers. He looked at the padlock, at her mouth, at the Voss line, and the wanting won the argument for one long second. He dragged her wrist down and pressed her palm flat over his zipper. Hard. Hot through denim. She squeezed, and his head dropped back with a sound like something tearing.
 
 "If I break, you stay," he said through his teeth. "If you hold, you stay. No trains."
 
-"I'm not leaving this shed as a softer story," she whispered. She throbbed against his thigh. "I'm leaving it as a woman who chose with you. Before you fuck the choice out of both of us on this crate and call it fate."
+"I'm not leaving this shed as a softer story," she whispered. She throbbed against his thigh. "I'm leaving it as a woman who decided with you. Before you fuck the deciding out of both of us on this crate and call it fate."
 
 He rolled his hips once more—helpless, filthy—then forced stillness, breathing like a man on a cliff. Wet boxwood pressed the night outside. Woodsmoke ghosted in. Fryer hymns lived only in memory on Market Street. Here: oil, rage, want, ledger, crowbar.
 
@@ -89,7 +89,9 @@ His free hand found the hem of her sweater and pushed under it. Rough palm, cold
 
 "Then say it," she breathed against his lip.
 
-"Let me break," John said, the kiss hanging unfinished between them. "Or hold me back. Either way I stay hard. Only one decides whether morning finds wreckage or a man who chose living with his hands still shaking."
+"Hand me the bar and I'll break it," John said, the kiss still hanging between them. "Hold my wrists and I won't. I'll stay hard through both. What I need to know is whether morning finds wreckage, or a man who picked living with his hands still shaking."
+
+Somewhere up at the house a door opened and shut. The minutes they'd been given were running. Neither of them looked toward the sound. The ledger lay open on the crate beside her hip, the Voss line in Henry's careful hand, and the rain kept drumming the tin roof as if it planned to wear through.
 
 The crowbar's cold weight leaned against the workbench an arm's length away. Her fingers were still circled around his wrist, and his pulse was slamming against them. [player_name] tightened her grip and felt him go still, waiting, while the bulb swung light across both their faces.`,
   choices: [

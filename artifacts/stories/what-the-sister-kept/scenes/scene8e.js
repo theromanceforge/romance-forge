@@ -47,51 +47,67 @@ Proximity was already a sealed complaint waiting for ink. [player_name] knew it 
 Ellison's phone glowed partner across the room and Will's jaw flexed once. Old bruise, no speech. The second-victim file lay open like a throat that had learned a second name without naming Renny's.
 
 "Widen into full trial testimony, and every other girl's mark becomes a vertebra under oath," Will said, pen still. "Name Renny's killer when the clerk is caught, and keep the lens narrow enough that hope still has a corridor upriver. I won't invent funerals to make a pattern prettier. I won't shrink a pattern to make your grief tidier." Outside, pier fog argued with itself.`,
-  textHot: `Widening tasted like burnt precinct coffee and a second pulse between [player_name]'s legs that she had no business bringing to a war room. Her cunt clenched while Will drew lines on a whiteboard.
+  textHot: `Widening looked like a whiteboard with too many lines on it.
 
-Ellison's west glass held pier fog. The CLEARANCE mug sat empty like a joke with teeth. Owen Vale had flipped hard. [player_name] was still wet from the ultimatum room, where Will's boot had found her shoe under the table and Ellison had smelled proximity like a complaint waiting to happen.
+Ellison's war room was the corner office with the west glass, the one that held pier fog all morning and gave it back at night. The CLEARANCE mug sat empty on the conference table. Cho's second file lay open beside it: thin, provisional, stamped with hedges. Other remains, other years, small marks that looked like they'd come off the same kind of chain. Not a hard identification. Enough to change the temperature of a building.
 
-Will stood at the board, cracked notebook open, his working steel somehow making the air warmer and filthier at the same time.
+Will stood at the board with a dry-erase marker, drawing the shape of it. Owen at the center, because Owen had flipped. A line from Owen to a clerk's desk at City Hall. A line from the clerk to the pier money. Dotted lines from the pier money to question marks.
 
-"You flipped him," Ellison said. Soft. Final. "Vale's on a plate. Widening spends him as a door. I want the chain. Clerk, mid-level, lullaby teachers. Ambitious clearance photographs better than one unfinished pier."
+"Vale's on a plate," Ellison said. Soft. Final. "Widening spends him as a door. I want the chain. The clerk, whoever's above the clerk, whoever moved the crates. Ambitious clearance photographs better than a single night."
 
-Will's pen scratched. When Ellison said partner into the air, his flinch went through the room. It tightened [player_name]'s nipples under her blouse until the cotton scraped. She wanted to lick his pulse point while a captain talked blast radius.
+"Accurate isn't the same as ambitious," Will said without turning around. "Nobody gets named in this room until Cho names them. I'm fishing for living links. Not funerals."
 
-"Not a funeral," Will said, eyes on her throat, then her mouth. "Nobody named. Widening fishes for living links. Accurate isn't the same as ambitious. And I'm not only looking at her like a witness while we fish."
+[player_name] sat at the end of the table with her hands around a cup of coffee she hadn't touched. She had said widen. She'd said it out loud. Now she was watching it turn into marker lines.
 
-She shifted. Damp fabric clung, and Will's gaze flicked to the motion like a man reading a waveform he wasn't supposed to want.
+"If we widen right," she said, "the pier stops being one night and becomes the tip of something. Other silences come into the light without anybody inventing a corpse to make the pattern prettier."
 
-"If we widen," she said, voice rough, "the pier becomes the tip of a chain. Other silences come in without becoming named corpses on Ellison's schedule. Owen spends as a door. The clerk spends as a pulse." She bit off the rest, too late. Will's mouth twitched like he could read what pressure did to her.
+"And if we widen badly," Will said, "Harborwick buries hope under a parade of maybes." He capped the marker and finally looked at her. "I'll dig the chain. I just won't pretend it's tidy."
 
-"If we widen badly, Harborwick buries hope under a parade of maybes," Will said. He stepped half a pace nearer, soap and salt, until his heat licked the air and her clit throbbed once, hard and humiliating under fluorescent honesty. "I'll dig the chain. I'll also put you against a wall after the brief, if you survive this board without coming from the scope alone."
+Ellison's phone buzzed on the table. She looked at it and swore. "DA. Don't redraw anything." She took the phone out into the corridor and pulled the door shut behind her.
 
-Ellison's laugh came out dry. "Akers invents temperatures and hard-ons and calls it strategy. The scope is chosen. Widen. And nobody fucks the case closed in my war room. I mention it because your witness is dripping on my timeline."
+The room went quiet. Fluorescent hum. Fog on the glass.
 
-A foghorn rolled into [player_name]'s ribs and lower.
+Will didn't come around the table right away. He stood by the board with the capped marker in his hand, and [player_name] could feel him looking at her the way she could feel the radiator, steady heat along one side of her body.
 
-Will murmured at her ear, soft enough that Ellison would hear words and miss the filth. "A trial puts the chain in daylight. I sit in the gallery hard as a sealed file and watch your mouth tell the truth under oath. The hunt puts a clerk in steel. And after either one, I eat you quiet enough for fluorescent lights."
+"You're shaking," he said.
 
-She pictured the trial stand with Will in the gallery: scar catching courthouse light, cracked knuckles white on his knee, cock hard under wool while she named Owen and clerk and chain under oath.
+"I'm tired."
 
-Afterward, a locked conference room. He'd shove her skirt up and fuck the leftover adrenaline out of her, his palm over her mouth so the bailiffs wouldn't learn how justice sounded when it came.
+"That's not tired." He came around the table then and sat on the edge of it beside her chair, close enough that his knee touched her shoulder. His hand found the inside of her wrist where it rested on the table, his thumb on her pulse like a wire check. "That's you, at the end of a long week, sitting next to me with the door shut."
 
-She pictured the clerk catch instead: warehouse steel, Will's shoulder as a wall, and after, in the van, her cunt throbbing against his thigh. Either fantasy made her wetter.
+Heat went through her, low and humiliating. She'd been aware of him all morning: the scar catching the fluorescent light, the roll of his shoulders when he reached for the top of the board, his voice when he said nobody gets named. She'd been wet since he'd stood behind her chair at nine and leaned over to read Cho's file past her shoulder.
 
-"Decide how wide the daylight runs," Ellison said, quieter, almost human and therefore worse. "Trial or catch-and-name. I can smell Akers on you from across the room. Don't make me smell him on a sealed complaint."
+"Don't," she said.
 
-Will's boot found her shoe again under the table edge, an unfinished fuck translated into leather. [player_name] pressed her thighs together against a spasm that made her vision narrow.
+"I'm not doing anything." His thumb stroked once, slow. "I'm sitting on a table."
 
-When Ellison turned to take a call, Will's hand found the inside of [player_name]'s wrist under the table, his thumb on her pulse like a wire check and a claim.
+"You're doing that."
 
-"You flipped him," he whispered. "You widened. Now you choose how loud. Trial means your mouth in daylight and my cock aching through every sentence. Catch means steel, and me finishing what the ultimatum started in a supply closet that smells like toner and rain."
+"Yes." His voice roughened. "After this, when she's done with us, I'm going to find a room with a lock and put you against the wall and make you come with my hand over your mouth. Quiet enough for fluorescent lights. I want you to know that now, so it isn't sitting in the room unsaid while we decide the rest."
 
-She almost moaned. His thumb stroked once, filthy-soft, and she felt herself drip further into cotton already ruined by a morning of chain maps.
+She pressed her thighs together under the table. He saw her do it. His breath went out of him slow.
 
-"Partner," Ellison said into the phone, wrong on purpose. Will's flinch traveled through his thumb into [player_name]'s pulse. She wanted to put her mouth on the bruise under that word and make him say something honest that wasn't a case number. Not here. Later.
+"That's not fair," she whispered.
 
-He let go of her wrist. The cold came back between them like a third chair.
+"No." He let go of her wrist. "It's honest."
 
-"Widen into full trial testimony," Will said, louder, pen still, "and every other girl's mark becomes a vertebra under oath. Name Renny's killer when the clerk is caught, and keep the lens narrow enough that hope still has a corridor upriver." Outside, pier fog argued with itself.`,
+Footsteps in the corridor. Will stood and was back at the board with the marker uncapped before the handle turned. [player_name] sat with her pulse hammering and her face hot and stared at Cho's file until the letters held still.
+
+Ellison came back in and looked at the two of them for one long second. She didn't say anything. She sat down.
+
+"DA likes widening," she said. "DA wants to know how loud. Full trial testimony means you on a stand, under oath, naming Owen and the clerk and the whole chain in public, and the defense dragging every year you kept quiet through the mud. The other version is quieter. We catch the clerk first. We hold Owen's statement and Cho's file until the cuffs are on, and then we name whoever we can prove did what."
+
+Will tapped the marker against the board, once, on the question marks.
+
+"Here's the cost," he said quietly. "A trial puts every one of those other marks under oath. Every family Cho calls gets a reporter on their porch. It's daylight for all of them, whether they want it or not."
+
+"And the catch," [player_name] said.
+
+"The catch names your sister's killer when we have him, and keeps the lens narrow enough that hope still has a corridor upriver." He looked at the file on the table. "For the others, it's slower. Maybe never."
+
+Outside, the fog leaned on the glass and didn't move. Ellison folded her hands. Will waited by the board with the marker in his fingers and didn't look away from her.
+
+[player_name] put her hand flat on Cho's second file and felt the thin pages under her palm, and tried to decide how loud she could stand for this to get.`,
   choices: [
     { id: "scene9a", text: "Widen into full trial testimony", textHot: "Widen into full trial testimony" },
     { id: "scene9e", text: "Name Renny's killer when the clerk is caught", textHot: "Name Renny's killer when the clerk is caught" }
