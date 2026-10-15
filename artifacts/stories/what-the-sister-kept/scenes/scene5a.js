@@ -57,11 +57,11 @@ Ellison set her tablet down like a verdict. "Access is not a right. Everything y
 
 "Define everything," she managed. She hated how rough her voice sounded, as if he had already been kissing her neck.
 
-Ellison listed Owen's timeline, the pier sighting, the omission at eighteen. She started to say a name, Nina Solis, and stopped. The pause bruised the room.
+Ellison listed it all, item by item, in her flat captain's voice, the way other people read grocery lists. She started to say a name, Nina Solis, and stopped. The pause bruised the room.
 
 The flinch at Will's jaw made [player_name]'s nipples tighten under her blouse. Damaged men shouldn't be this hot. Will wore his damage like cologne she wanted to lick off his pulse point.
 
-Rain freckled the glass. She still tasted the half-confession from downstairs: Owen at the pier with someone wrong, the lie that kept the house standing, seven years of sleeping on a secret.
+Rain freckled the glass. She still tasted the half-confession from downstairs, and seven years of sleeping on a secret.
 
 The timing was filthy. Want flooded her anyway. Her thighs pressed hard together, and her clit throbbed once when Will stepped half a pace nearer. Soap and salt filled her nose until she had to part her lips to breathe him without looking like she was breathing him.
 
@@ -95,7 +95,7 @@ The office hummed. [player_name]'s body hummed louder. Her lips parted and her n
 
 Holding the line would be walking out with access bleeding and her thighs still slick for a man Ellison called a liability.
 
-She shifted, and wet fabric kissed her clit. A small, humiliating jolt of pleasure flickered up her spine in a captain's office. Ellison waited like a fuse. Will waited like a man who'd either catch her or ruin her if she fell forward.
+She shifted, and wet fabric kissed her clit. A small, humiliating jolt of pleasure flickered up her spine in a captain's office. Ellison waited like a fuse. Will waited like a man who'd catch her if she fell forward, and maybe ruin her too.
 
 She could still feel the ghost of his knee from the interview room, a brand on the inside of her thigh. If she held the line, she'd walk into the rain with desire still burning. Later she'd press her own fingers to the memory of his voice saying lean into me, like it was case strategy and the filthiest thing anyone had ever asked of her in a room with a clock.
 
