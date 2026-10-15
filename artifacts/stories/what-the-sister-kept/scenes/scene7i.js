@@ -45,45 +45,83 @@ A knock on the booth door. Time. Will's voice in her earpiece, low, frayed, only
 "Clock," Will murmured in her ear. "Let the wire catch the clerk, or risk being made on a hotter wire. Either way, Owen already spoke."`,
   textHot: `The visitation booth smelled like bleach and old coffee, and the mic Will had taped under [player_name]'s collar felt like a second pulse.
 
-Owen's cuffs dulled against the shelf. His public defender's folder lay open like a shield. Visit-and-wire: sit across from a stepfather and let him talk toward a clerk while Ellison's van listened and Will watched from one-way glass she couldn't see.
+He'd done it himself in the precinct locker room twenty minutes earlier, with an evidence tech holding the roll of tape. Two strips across her sternum, the pack flat under her sweater, the wire run up under her collar. "Breathe normal," he'd said. "If you forget it's there, he will too."
 
-"You wired yourself to visit me," Owen said. Not a question. Eyes on her throat. "Your detective taught you. Breakfast is over."
+She had not forgotten it was there.
 
-"Unidentified," [player_name] said, Will's precision her armor. "Cho hasn't printed Renny on bone. Talk about the clerk. Talk about who stood with you when Renny was a teenager pointing at warehouses."
+Owen sat on the other side of the scratched glass in an orange jumpsuit, his cuffs resting on the steel shelf. His public defender's folder lay open beside him like a shield. Cho had leaned on the charm from the warehouse that morning, and the timing on the pier road had done the rest. He'd been in holding since noon.
 
-Owen laughed thin through the handset. "Seven years off the statement. Now a mic looks like courage."
+He picked up the handset. She picked up hers.
 
-"You get a chance to stop inventing purity," she said. "Name M. Tell me what call M if soft meant while you rinsed a SIM into a sink trap."
+"You wired yourself to visit me," Owen said. Not a question. His eyes went to her collar. "Your detective taught you that. Breakfast is over, I guess."
 
-Owen's eyes flickered. "M works City Hall-adjacent. A clerk who moves paper for people who move crates. Call if soft meant warn the chain."
+"Dr. Cho hasn't named anyone," [player_name] said. She kept her voice the way Will had taught her: flat, exact. "So I'm not here to talk about a funeral. I'm here to talk about the clerk. About who was standing with you on the pier when Renny pointed."
 
-"Say the name. Full. For the recorder."
+Owen laughed through the handset, thin. "Seven years you kept that out of your statement. Now a microphone makes you brave."
 
-Owen fogged the glass. "Chains notice wires. Name him clean, your van gets a gift. Name him dirty, you get made in a garage before Will reaches the stairwell. Thin ice still exists outside these cuffs."
+"You can stop pretending you're the clean one," she said. "Tell me who M is. Tell me what you were saying when you texted call if soft, right before you rinsed a SIM card down the sink."
 
-Will's voice in her earpiece, low: "Steady. Breathe. Get the name."
+Owen's eyes flickered. He leaned back. "M works near City Hall. A clerk. Moves paper for people who move crates. Call if soft was a warning. If anybody got close, warn the chain."
 
-She pressed. Owen gave a first name, a desk code, a pause like a blade turning. "Enough for a clean lean. Want more, take thin ice outside."
+"Say his name. All of it. For the recorder."
 
-A knock. Time. Will in her ear: "We float a clean lean and let the wire catch the clerk, or we push a hotter meet and risk you being made. Pick."
+Owen breathed on the glass until it fogged. "Chains notice wires, sweetheart. Name him clean, your van gets a present. Name him wrong, and somebody makes you in a parking garage before your detective reaches the stairs. It's still thin ice outside these cuffs."
 
-She stood. Owen watched her like a man learning that hiding expired.
+Will's voice came low in her earpiece. "Steady. Breathe. Get the name."
 
-In the corridor, out of the booth and away from the glass, Will pulled her into a blind alcove before Ellison's van door opened. He stopped with his mouth an inch from hers. "That was the bravest thing I've watched in years. I want my hands on you. Yes or no."
+She pressed. Owen gave her a first name, Marcus, and a four-digit desk code, and then he stopped and smiled like a blade turning over.
+
+"That's enough for a lean," he said. "You want more, you'll have to go out on the ice yourself."
+
+A guard knocked twice on the door behind her. Time.
+
+[player_name] put the handset back on its hook. She stood. Owen watched her the whole way, like a man finally understanding that hiding came with an expiration date.
+
+In the corridor the fluorescent lights buzzed. A guard walked her past three closed doors and a water fountain that didn't work and buzzed her through a gate. Will was waiting on the other side, his notebook in his hand, his face blank for the cameras.
+
+"Walk with me," he said.
+
+They walked. Past the booking desk. Past the sergeant who didn't look up. Down a short hall that ended at a supply closet and a fire door with a broken alarm sign taped over it. Nobody came down here. Will stopped in the blind alcove by the fire door, out of view of the hallway camera, and turned to her.
+
+He stopped with his mouth an inch from hers.
+
+"That was the bravest thing I've seen in years," he said quietly. "I want my hands on you. Yes or no."
 
 "Yes."
 
-Chest to hers, thigh between her legs, his mouth on her jaw, the kiss denied on purpose. His hand slid under her sweater, around the mic pack, down into her jeans, where she was shamelessly slick from fear and the mercy of being believed. Two fingers. She clenched. He groaned like confession and hunger were one sound. Thumb on her clit. Forehead to hers.
+He stepped in. His chest against hers, his thigh between her legs, his mouth on her jaw, the kiss held back on purpose. She was twenty-five and still shaking from the booth, and he was thirty-six and had been listening to her voice in his ear for forty minutes. His hand slid up under her sweater, around the edge of the mic pack, then down into the front of her jeans. She was wet, from fear and from being believed.
 
-"Let the wire catch the clerk," he murmured, "clean lean, warrants, gloves, and I finish you after the brief with my mouth. Or risk being made on a hotter wire, and I keep you aching through the meet." He moved in a slow, filthy rhythm, then stopped, exact, cruel, and drew his fingers free to paint her lower lip. "Not yet. Not until you pick."
+He slid two fingers into her. She clenched around them and bit back a sound. He groaned low, and moved his thumb over her clit, slow, his forehead pressed to hers.
 
-He pressed her palm to his cock through his jeans and rolled once into her fist. "Feel what tonight does to me. Any partner I ever had would call this compromised. She wouldn't be wrong."
+Then he stopped, right when she was close, and drew his fingers free and touched her lower lip with them.
 
-Rain freckled the precinct glass. His free hand cupped her nape, thumb stroking her hairline. "Early entries leave ashes," he said against her temple. "This visit wasn't early. What comes next is where I stay human or become Ellison's fear."
+"Not yet," he said. His voice was rough. "Not in a jail hallway. After."
 
-He zipped her halfway and adjusted her collar over the mic with cuff-tenderness, scar white under the fluorescents. Down the hall, Owen was being walked back to holding.
+She pressed her palm flat against the front of his jeans. He was hard. He rolled into her hand once and closed his eyes.
 
-[player_name] left the zipper where Will had set it—one tooth short—and met his eyes in the van's bad light. Owen in holding. Catch the clerk clean, or walk back into risk with her pulse still wired to honesty. Neither door would finish the kiss he was banking like evidence. Her pulse answered low and shameless; Will's nearness made the unfinished want feel like a third warrant neither of them could ignore.`,
+"Any partner I ever had would call this compromised," he said. "She wouldn't be wrong."
+
+His free hand cupped the back of her neck, his thumb moving along her hairline. He stood like that a while, breathing.
+
+Then he stepped back and fixed her jeans and zipped them, and straightened her collar over the wire with careful fingers. The scar through his eyebrow looked white under the lights.
+
+Down the hall, a door clanged. They both looked toward the sound.
+
+"Owen's going back to holding," Will said, all business again. "Ellison's in the van out back. She heard everything."
+
+"Was it enough?"
+
+"For a warrant on the desk code, maybe. For Marcus Hale, not yet." He tapped his notebook against his thigh. "I can run what we've got clean, warrants and gloves, let the wire on his phone do the slow work and catch him when he calls somebody. Then there's pushing. We set up a hotter meet. Owen's lawyer is already making noise about a soft release. If Owen walks out on conditions and goes to see Hale, you could be wearing the mic when he does."
+
+"And if I get made?"
+
+"Then I'm the one who sent you." He held her eyes. "I pushed early once. I know what it costs."
+
+She thought about Owen's face fogging the glass. About Hale's first name, finally, and a desk somewhere in City Hall that moved paper for people who moved crates.
+
+Part of her wanted the slow way: warrants, gloves, nobody getting hurt. Part of her wanted to look Hale in the face with the tape running.
+
+Will waited by the fire door, his notebook closed, the alcove quiet around them.`,
   choices: [
     { id: "scene8i", text: "Let the wire catch the clerk", textHot: "Let the wire catch the clerk" },
     { id: "scene8j", text: "Risk being made on the wire", textHot: "Risk being made on the wire" }
