@@ -51,13 +51,15 @@ Ellison cleared her throat like a gavel. Will didn't look away from [player_name
 Will's pen stopped. Respect settled into the lines around his eyes. He closed the draft halfway, the ink dimming, the chain still alive underneath.
 
 "Seal what the deal demands," he said, "or walk the bargain into a room with oaths anyway. Either way, I'm in that room with you. Choose."`,
-  textHot: `Ellison's draft glowed on the tablet like a softer knife. Black lines where names had been. Stubs where the chain still breathed.
+  textHot: `The quiet deal had a room of its own: a records annex on the third floor, after hours, with one long table and a tablet glowing in the middle of it. [player_name] had said yes to quiet. She had said it out loud, to Will, and he had nodded and made the call. Now quiet had paperwork.
 
-[player_name] felt every redaction in her throat. She felt Will at her shoulder somewhere lower.
+Ellison's draft glowed on the screen like a softer knife. Black lines where names had been. Stubs where the chain still breathed. Will sat at [player_name]'s shoulder, reading over it with her, close enough that she could feel the warmth of his chest along her back.
+
+[player_name] felt every redaction like a hand on her mouth.
 
 The annex smelled like burnt coffee and wet wool. Rain spattered the high window. Foghorns complained inland.
 
-"Quiet clears my inbox," Ellison said. "Public makes politics. Seal what the deal demands and I keep the hunt alive in rooms without cameras. Or fold it into mercy testimony. Supervised truth on a stand. Both leave Cho's tray contested. Both leave Detective Akers closer to a witness than Internal prefers."
+"Quiet clears my inbox," Ellison said. "Public makes politics. Seal what the deal demands and I keep the hunt alive in rooms without cameras. Fold it into mercy testimony instead, and you get supervised truth on a stand. Both leave Cho's tray contested. Both leave Detective Akers closer to a witness than Internal prefers."
 
 Will's knuckles whitened on the table when she said *witness*. Just once. Then his hand went flat again.
 
@@ -89,7 +91,7 @@ He groaned quietly. "Every black line on that page and you're like this."
 
 "I know." Two fingers eased into her. Slow. Deep. His thumb settled on her clit. "I know what it is."
 
-She gripped the shelf behind her. Paper shifted. He moved his hand in slow, steady strokes, watching her face the whole time, as if every flicker was evidence he meant to keep.
+She gripped the shelf behind her. Paper shifted. He moved his hand in slow, steady strokes, watching her face the whole time, as if every flicker was evidence he planned to keep.
 
 "Seal," he murmured, "and I bring you here after every bargain session. I make you come against this shelf until the dark feels like something we chose."
 
@@ -119,17 +121,17 @@ They walked back to the table. Her legs were unsteady. The tablet lid was still 
 
 She thought of red doors and pencil Xs on a pier map. Of a man who was never supposed to stand with Owen. Renny had understood enough to point. [player_name] had understood enough to scrub. Every black line on that draft felt like her own hand.
 
-Ellison came in with a cup she didn't drink. She looked at them both a beat too long.
+Ellison came in with a cup she didn't drink. She looked at them both a second too long, set the cup down beside the tablet, and didn't sit.
 
 "Well?" she said.
 
 [player_name] sat. Her body ached, empty and humming. Will stood behind her chair. She could feel him there without looking.
 
-Seal the pages. Keep the hunt alive in rooms without cameras. Let Hale be leaned without a chyron. Accept supervised truth that tasted like betrayal.
+If she sealed the pages, the hunt went on in rooms without cameras. Hale would be leaned on without a chyron. She would carry a supervised truth that tasted like betrayal.
 
-Or fold it into mercy. Carry partial protection onto a stand. Speak enough to keep the map breathing. Watch Owen get a thinner net.
+If she folded it into mercy testimony, she'd take partial protection onto a stand and speak enough to keep the map breathing, and watch Owen get a thinner net.
 
-Neither brought Renny home. Neither named her. Both would hurt.
+Nothing on that tablet brought her sister home. Nothing on it gave her a name. All of it would hurt.
 
 Rain tapped the glass. Ellison waited. Will's hand came to rest on the back of her chair.
 

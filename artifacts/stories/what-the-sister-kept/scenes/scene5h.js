@@ -59,15 +59,15 @@ Owen's laugh had no humor. "Leash. Listen to yourself. He has already got one on
 Will did not rise to it. His cracked knuckles whitened once on the notebook, then eased—the restraint that was his remaining charm. "She asked. I am holding. Answer her."
 
 Owen's porch had hosted birthdays and silences and the night Renny didn't come home. Tonight it hosted a lean. [player_name] folded Cho's paper smaller until UNIDENTIFIED disappeared into her fist. She had brought Will to the door. Now she had to tell him what the door was for.`,
-  textHot: `Will took Owen Vale's porch steps like a man who had kicked doors and regretted one of them, and like a man who'd spent the drive still wanting [player_name] from a pier almost the rain had left unfinished.
+  textHot: `Will took Owen Vale's porch steps like a man who had kicked doors and regretted one of them, and like a man who'd spent the whole drive still wanting [player_name] from the pier, where she'd stopped his hand before it reached her cheek.
 
-His hand brushed the small of her back, heat through wet cloth, not professional, and fell away as if Ellison were watching from the hedges. Her body answered the brush anyway.
+His hand brushed her lower back, heat through wet cloth, not professional, and fell away as if Ellison were watching from the hedges. Her body answered the brush anyway.
 
 "You sure?" he asked, low, rough under the detective flat.
 
 "I'm sure I can't do this without you. I'm not sure what we do when he opens." She made herself step away from his hand and set her face for her stepfather's door. Cho's report was folded in her fist: unidentified, timing lean.
 
-"Soft net or hard cuffs," Will said. "Ellison prefers hard. My ribs prefer soft." The Solis flinch passed through it. Trying, on him, looked like hunger on a leash.
+"Ellison prefers cuffs," Will said. "My ribs prefer a soft net." The Solis flinch passed through it. Trying, on him, looked like hunger on a leash.
 
 Owen opened. Denial loading. His eyes found the badge, her face and Cho's paper, and did a math that left him pale. "You brought the dog."
 
@@ -81,23 +81,27 @@ Owen laughed, thin. "She kept family off your pages seven years. Now she burns t
 
 The kept secret hit the porch air. [player_name] felt it leave her like heat. Owen's hand whitened on the frame. "Not enough for cuffs."
 
-"Not yet. Enough for a soft net: surveillance, phone work, patience that makes captains nervous and stepfathers sloppy. Or—" his eyes on [player_name], asking "—she says escalate. Your call. Soft or hard. I'm the badge. You're why I'm on this porch instead of a raid van."
+"Not yet. Enough for a soft net: surveillance, phone work, patience that makes captains nervous and stepfathers sloppy. Unless—" his eyes on [player_name], asking "—she says escalate. Her call. I'm the badge. You're why I'm on this porch instead of a raid van."
 
 "You sleeping with him?" Owen asked, vicious. "That why the badge climbs for free?"
 
-"Careful," Will said, and the word was a hand on a throat without touching.
+"Careful," Will said, and the word landed like a hand on Owen's collar without touching it.
 
-"Don't." [player_name] said it to both of them. To Owen: "My body isn't your alibi." To Will, quieter: "Your past isn't my leash. Cho gave us a crack. We watch it widen, or we kick."
+"Don't." [player_name] said it to both of them. To Owen: "My body isn't your alibi." To Will, quieter: "Your past isn't my leash. Cho gave us a crack. We watch it widen. If it doesn't, we kick."
 
 Will nodded, eyes saying he wanted Owen on the boards. "Soft means no cuffs tonight. I park. I listen. He thinks the lean is small. Hard means a unit, and the porch theater's over. You brought me. You finish it."
 
-"Soft means you haunt me," Owen said. "Hard means you own the morning. Either way she loses the version of me that made breakfast."
+"Soft means you haunt me," Owen said. "Hard means you own the morning. She loses the version of me that made breakfast whatever she says."
 
-"I want your pier-someone in a statement," [player_name] said. "I want Will to leave without another rhyme for his file if soft works, and I want him to cuff you if soft is just bleach and stalling. Those are the only doors left."
+"I want your pier-someone in a statement," [player_name] said. "I want Will to leave without another rhyme for his file if soft works, and I want him to cuff you if soft is just bleach and stalling."
 
 Will shifted so his coat blocked the rain, and leaned to her ear. Wool and soap and gun oil. "I want him downtown. I also remember what pushing early costs. Help me not be Ellison's fear tonight." His breath stayed there a moment longer than it should. "And later, if you still want it, help me finish what the pier started."
 
-The murmur ran down her spine and settled low. She stood very still with her thighs pressed together and her face blank for Owen, and wanted Will's mouth at her throat so badly her knees nearly went. Later. She would hold him to later.
+The murmur ran down her spine and settled low. She stood very still with her thighs pressed together and her face blank for Owen, and wanted Will's mouth on her neck so badly her knees nearly went. Later. She would hold him to later.
+
+Behind Owen, the hallway light showed the same runner carpet she'd walked down for years, the same brass hooks, his gray work jacket hanging where it always had. A television murmured somewhere deeper in the house. The kitchen smelled of onions and bleach. She wondered, coldly, when he'd started cleaning with bleach.
+
+Owen saw her looking down the hall and shifted to fill the doorway. "You've got a minute," he said. "Then I've got a lawyer, and you can both explain to him why you came up my steps at night with a piece of paper that doesn't say anything."
 
 A car passed slow on the wet street, and Will's posture changed by a fraction, raid memory in muscle. "Decide," he said, not unkind. "Rain isn't getting warmer. Neither is Ellison. Neither am I, standing this close without touching you the way I want."
 
@@ -107,7 +111,7 @@ Owen's laugh had no humor. "Leash. He's got one on you already."
 
 Will didn't rise to it. His knuckles whitened, then eased. "She asked. I'm holding. Answer her before I forget how to be soft."
 
-She folded UNIDENTIFIED into her fist. She had brought Will to the door. Now she had to tell him what the door was for: soft surveillance, or cuffs now.`,
+She folded UNIDENTIFIED into her fist. She had brought Will to the door. Now she had to tell him what the door was for, and Owen was standing in it, waiting to hear.`,
   choices: [
     { id: "scene6h", text: "Ask Will for soft surveillance", textHot: "Ask Will for soft surveillance" },
     { id: "scene6i", text: "Let him cuff Owen now", textHot: "Let him cuff Owen now" }
