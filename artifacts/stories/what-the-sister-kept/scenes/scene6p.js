@@ -41,7 +41,7 @@ Rain needled the chain-link. A Harbor Authority truck idled and moved on, leavin
 "I know," Will said. "I feel the lie the way I feel rain. I won't bait it out of a reunion or a lockbox hour. That's the softest hard I can offer after you fled my teeth." He almost smiled. Failed. "You walked because I turned into an instrument. Fair. Now the instrument learns to wait while still hunting. That's new for me. Ellison won't trust it. You get to test it."
 
 "Festival or box," Will said. "I'll chase either. I won't chase hesitation while a red door listens. You walked. Now decide where the walking leads: back to the boards where she vanished, or back to the box where she tried to tell you what Harborwick looked like before the fog took her."`,
-  textHot: `She left the pier lot alone, and Will had to chase both the case and her through Harborwick fog.
+  textHot: `After the trailer, she left the pier lot alone. Marta had gone quiet behind the aluminum door, Ellison's name was already lighting her phone, and whatever [player_name] had decided in there about protecting Will was still loud in her ears. Will had to chase both the case and her through Harborwick fog.
 
 She didn't go far. She drove six blocks to the harbor overlook, the gravel turnout above the ferry slips where couples used to park, and turned the engine off and sat with her hands on the wheel. The windshield fogged. Down below, the ferry lights moved slowly through the mist.
 
@@ -91,9 +91,9 @@ A ferry horn sounded below, long and low. The mist thinned for a second and the 
 
 Will leaned on the guardrail and looked out at the water. When he spoke again his voice had gone back to something closer to normal.
 
-"The festival committee hangs the lanterns again in three weeks," he said. "Same pier. Same night. They don't say why, but everybody knows." He glanced at her. "If you came, I'd find you in the crowd. We could stand there like we're partners in daylight and see who looks at us. Who looks away. Sometimes that's the whole case, who looks away."
+"The festival committee hangs the lanterns again on the anniversary," he said. "Same pier. Same night. They don't say why, but everybody knows." He glanced at her. "If you came, I'd find you in the crowd. We could stand there like we're partners in daylight and see who looks at us. Who looks away. Sometimes that's the whole case, who looks away."
 
-"And if I don't want to wait three weeks?"
+"And if I don't want to wait that long?"
 
 He was quiet a moment. "Then there's the box."
 
@@ -109,7 +109,7 @@ She looked down at the ferry lights.
 
 He opened her car door for her, an offer, not a push. The rain picked up again, fine and steady on the roofs of both cars.
 
-"Pick," he said gently. "You walked first. Now decide where the walking leads. I'll chase whichever."
+"Pick," he said gently. "You left first. Now decide where the leaving leads. I'll chase whichever."
 
 She stood with one hand on the cold door frame, the harbor below and the long road home behind her, and thought about lanterns on the boards, and about a small brass key in a dish.`,
   choices: [

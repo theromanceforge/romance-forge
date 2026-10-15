@@ -107,13 +107,13 @@ The cold came back into her slowly, and with it everything else. Marta's frighte
 
 "Cho won't name anything to suit us," Will said, reading her face. "Ellison would prefer you gone from this. I'd prefer you on the boards with me. Preferring isn't ordering. Ordering is what I did in a hallway once, and somebody else paid. I'm trying, badly, not to order you."
 
-"The anniversary's in three weeks," she said.
+"The anniversary's coming," she said.
 
 "I know." He'd known for months. It was on the first page of his notebook. "The festival committee's putting the lights back up on the pier. They do it every year. They don't say why."
 
 "Renny would have hated that," she said. "Lights and nobody saying her name."
 
-"Then come and say it." He stepped back to give her room. "Meet me there. I'll spend the weeks until then chasing warehouse doors without crushing cake stalls. When the night comes, I'll find you in the crowd."
+"Then come and say it." He stepped back to give her room. "Meet me there. I'll spend the time until then chasing warehouse doors without crushing cake stalls. When the night comes, I'll find you in the crowd."
 
 "And if I don't come?"
 
@@ -121,7 +121,7 @@ The cold came back into her slowly, and with it everything else. Marta's frighte
 
 Rain sheeted off the bait shop roof. The chain-link sang in the wind. Will stood in it with his coat soaked and his hands open at his sides and didn't reach for her.
 
-"Pier lights in three weeks," he said. "The fog will still be there if you need it. Tell me before I lose my nerve and offer to drive you home like a gentleman I've never been."`,
+"Pier lights on the anniversary," he said. "The fog will still be there if you need it. Tell me before I lose my nerve and offer to drive you home like a gentleman I've never been."`,
   choices: [
     { id: "scene6p", text: "Meet him at the pier anniversary", textHot: "Meet him at the pier anniversary" },
     { id: "scene6a", text: "Disappear into Harborwick fog", textHot: "Disappear into Harborwick fog" }
