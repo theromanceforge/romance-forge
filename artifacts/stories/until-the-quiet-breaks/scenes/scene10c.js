@@ -2,39 +2,69 @@ export default {
   id: "scene10c",
   layer: 10,
   title: "Leave Free",
-  text: `The station platform hissed the way it had the night she came home. [player_name] stood with a ticket that meant leaving Somerton unburdened. Free of the lie. Free of Henry's cover. Free even of the temptation to rebuild her life as a sealed drawer beside John Shaw's.
+  text: `The headlight grew until it filled the end of the platform, and [player_name] let go of John's sleeve.
 
-Rain needled the slate roofs beyond the freight yard. Market Street's fryer was only a memory on the wind. John stood with her in the wet, his collar dark, his gold eyes holding hers without bargaining. He did not ask her to stay. That was the mercy that hurt cleanest.
+"I'm getting on," she said.
 
-"You don't owe the diner your forever because the truth finally came out," he said, his voice rough. "You came back. You told what you could tell. You let Clara stop drawing alone. If freedom is the train, I respect it. I lost you once to someone else's silence. I won't keep you with mine."
+He nodded once. He didn't argue. She watched him take the words in and decide not to fight them, and it was the bravest thing she'd ever seen him do.
 
-The blue door would stick tomorrow without her shoulder behind his. The cracked stool would lean for someone else. Willow Lane would keep its wet boxwood and woodsmoke, and Henry would keep learning, too late, that sparing people could still be theft. None of that was her cage anymore. The secret that made her leave at twenty had been named. The woman boarding now was not running from a cover story. She was choosing a life that did not need Somerton's rain to feel whole.
+"Okay," he said. His voice was rough. "Then go clean."
 
-Want still lived under her sternum. Unfinished. The almost-love had never been the hard part. John's hand found hers, rough from work, warm despite the rain.
+The 11:40 came in hissing and shuddering and stopped. Doors opened down the length of it. A conductor in a wet cap leaned out of the second car, looked at the two of them, and waited without saying anything.
 
-Clara had hugged her at Willow Lane that afternoon, charcoal on her fingers, and given her a fierce, young blessing. "Go if going is honest. Don't stay to be our furniture."
+Rain needled the slate roofs beyond the freight yard. John stood with her in the wet, collar dark, his eyes holding hers without bargaining. He didn't ask her to stay. That was the mercy that hurt cleanest.
 
-"I'll write," [player_name] said.
+"You don't owe the diner your forever because the truth finally came out," he said. "You came back. You told what you could. You let Clara stop drawing alone. If freedom is the train, I respect the train." He swallowed. "I lost you once to somebody else's silence. I'm not going to keep you with mine."
 
-"Write when you want. Not as penance." His thumb traced her knuckles.
+Tomorrow the blue door would stick without her shoulder behind his. The cracked stool would lean for somebody else. Willow Lane would keep its wet boxwood and woodsmoke, and Henry would keep learning, too late, that sparing people could still be a kind of theft. None of it was her cage anymore. The secret that had sent her away at twenty had been named out loud. The woman boarding tonight wasn't running from a cover story. She was picking a life that didn't need Somerton's rain to feel whole.
 
-"Clara has my number, and my swear that I won't turn into Henry the minute you're gone. The papers stay face-up where they need to. The town can talk. I'll pour coffee through it. Voss's name can sit in daylight without you serving eggs beside it every morning."
+She thought about Clara at the kitchen table on Willow Lane that afternoon, charcoal on her fingers, hugging her hard. "Go if going is honest," Clara had said into her shoulder. "Don't stay to be our furniture."
 
-She laughed once, low and broken. Freight waited in the yard like an old argument. Fifteen years ago she had left believing silence would protect him. Tonight she was leaving believing the truth had already done what silence never could. Loving him sometimes meant not making him the geography of her freedom.
+"I'll write," [player_name] said now.
 
-"I wanted you," she admitted. "I still do. That's not why I'm boarding."
+"Write when you want to." John's thumb moved over her knuckles. "Not as penance."
 
-"I know." John's mouth twitched. "Wanting was never the hard part. Go be unburdened. I'll be here with the fryer and a blue door that sticks. If a train brings you back as a visitor who isn't haunted, I'll make your coffee. If it doesn't, I'll still have respected the freedom I once lost."
+"I mean it."
 
-Before the whistle, she took stock of what she was leaving, without pretending it was small. Clara's restless honesty, finally aimed outward. Henry's unfinished grace. John's hands counting the till as if prayer and inventory were the same religion. She was not erasing those years. She was refusing to let them become a new quiet dressed as forever. The ticket in her pocket felt like daylight she could carry alone.
+"I know you do." He looked down the length of the train and back. "Clara has my number, and my word that I won't turn into Henry the minute you're gone. The papers stay face-up. The town can talk. I'll pour coffee through it. Voss's name can sit in daylight without you serving eggs next to it every morning."
 
-The whistle cut the wet air. [player_name] kissed him, slow and deliberate, a closing rather than a question. Heat rose and did not get to become a reason to stay. The press of his chest. The catch of his breath. Rain cold on her cheek while his mouth stayed warm. When they parted, his forehead rested against hers for one held breath. Then he stepped back and gave her the platform the way a man gives a gift he hates giving.
+She laughed once, low and broken.
 
-She boarded. Through the window she saw him. Market Street in his posture, Willow Lane in the set of his shoulders, rain in his hair. He lifted a hand. He did not chase the train.
+Fifteen years ago she'd left believing silence would protect him. Tonight she was leaving because the truth had already done what silence never could. Loving him, she was learning, didn't have to mean making him the map of where she was allowed to be free.
 
-Somerton slid away in streaks of slate and steam. The quiet that had broken them once did not follow her into the car. What followed was lighter. Consequence without a cage. Desire without a debt. John's name still sharp in her mouth, and finally not a chain.
+"I wanted you," she said. "I still do. That isn't why I'm going."
 
-She woke the next morning in a different city's thin hotel light. Rain still lived in the memory of her coat, and diner coffee in the back of her throat. Free. Unfinished, the way living is unfinished. Not cold. Not sealed. Just gone on purpose, with John Shaw's respect as the last honest thing Somerton had pressed into her palm.`,
+"I know." His mouth twitched. "Wanting was never the hard part."
+
+Before the whistle she let herself take stock of what she was leaving, without pretending it was small. Clara's restless honesty, finally aimed outward instead of into margins. Henry in his chair, trying to learn grace late. John counting the till at closing like prayer and inventory were the same religion. She wasn't erasing any of it. She just wasn't going to let it turn into a new kind of quiet that called itself forever.
+
+The conductor cleared his throat.
+
+[player_name] kissed John, slow and deliberate, a closing and not a question. He kissed her back the same way, his hands on her face, rain cold on her cheeks and his mouth warm. When they broke apart, he rested his forehead against hers for one breath.
+
+Then he stepped back and gave her the platform like a gift he hated giving.
+
+She picked up her bag and climbed the two metal steps into the car. The conductor touched his cap. The doors slid shut behind her with a hiss.
+
+Through the window she could see John on the platform under the thin overhang. Market Street was in his posture. Willow Lane was in the set of his shoulders. Rain in his hair. He lifted one hand. He didn't walk alongside. He didn't chase the train.
+
+The 11:40 jolted and began to roll. Somerton slid away in streaks of slate and steam, the station lights, the freight yard, the dark hill where Willow Lane would be. Then fields. Then nothing but her own reflection in the black glass.
+
+The quiet that had broken them once didn't follow her into the car. What came with her was lighter. Consequence without a cage. Wanting him without owing him. His name still sharp in her mouth, and finally not a chain.
+
+She slept for an hour with her head against the window and woke when the train stopped in a town she didn't know. She bought bad coffee from a cart on the platform and drank it standing up and got back on.
+
+She woke the next morning in a different city, in the thin gray light of a hotel room with a radiator that clanked. Rain still lived in the memory of her coat. Diner coffee still lived somewhere in the back of her mouth.
+
+She sat on the edge of the bed for a while with her phone in her hand. Then she typed a text to Clara: Made it. Raining here too.
+
+The answer came back in under a minute: a photo of a charcoal sketch. The station platform, empty, the overhang, one figure under it with a hand raised.
+
+Underneath, Clara had written: He stayed till the lights were gone.
+
+[player_name] looked at it a long time. Then she put the phone down and opened the curtains.
+
+Free. Not cold. Not sealed. Just gone on purpose, with John Shaw's respect as the last honest thing Somerton had pressed into her palm.`,
   textHot: `The headlight grew until it filled the end of the platform, and [player_name] let go of John's sleeve.
 
 "I'm getting on," she said.

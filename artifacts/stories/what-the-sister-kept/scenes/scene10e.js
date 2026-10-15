@@ -2,29 +2,61 @@ export default {
   id: "scene10e",
   layer: 10,
   title: "Sister's Reckoning",
-  text: `The microphone smelled like metal and rain when [player_name] took Renny's story public and refused to let Harborwick tidy it into someone else's narrative.
+  text: `The microphone smelled like metal and rain when [player_name] stepped up to it and took her sister's story back.
 
-Press lights whitened the precinct steps. Captain Mara Ellison stood to one side, her jaw set for liability. Dr. Lila Cho's confirmation lived in the packets on the table: remains identified, charm matched, timeline reconstructed. The clerk's name sat in the charging documents like a bruise the city would have to look at. Owen Vale's role (the pier night, the pressure to stay quiet, his desperation inside the smuggling chain) was spoken without the varnish of family protection. [player_name] didn't ask Will to hold the microphone. She asked him to stand where the cameras would see a badge that had finally stopped treating her as only a difficult witness.
+The press had set up on the precinct steps this time, not in a warehouse lot. Floodlights on stands. A cluster of microphones taped to a borrowed podium. Captain Ellison stood off to one side with her jaw set for liability. Dr. Cho's confirmation sat in the press packets on the folding table: identification made, charm matched, timeline rebuilt. Marcus Hale's name was on the charging documents now. So was Owen's.
 
-"My sister was Irene," she said, her voice carrying over the foghorns. "We called her Renny. She was a teenager when Harborwick failed her. I failed her too. I kept a detail off the record because I thought silence was love. It wasn't. Today I lead her story. Not the rumor. Not the runaway fiction. The truth: she saw something she wasn't supposed to see, she was silenced, and the people who benefited from that silence included a city clerk, and a stepfather who taught me fear dressed up as care."
+Will stood a step behind her and to the left, where the cameras could see him. She hadn't asked him to hold the microphone. She'd asked him to stand there, with his badge visible, so the city would see a detective standing beside a family it had failed instead of in front of it.
 
-The questions came like weather. She answered what belonged to Renny and refused what belonged to spectacle. When a reporter lunged for a gotcha about her relationship with the detective on the case, Will stepped in just long enough to speak. "Ask about the chain. Ask about the festival night. Ask about the girl. The rest isn't your clearance." Then he stepped back, the scar catching the flashbulbs, his charm banked entirely into presence, and let [player_name] own the reckoning.
+"My sister's name was Irene Vale," she said. Her voice carried over the foghorns. "We called her Renny. She was sixteen when this city failed her. I failed her too. I kept a detail out of my statement for seven years because I thought silence was a kind of love. It wasn't."
 
-Afternoon emptied into a small memorial at the pier—chain-link, salt, neighbors who had gossiped and now had to learn a harder grammar. [player_name] set Renny's hoodie on the railing for a moment, then folded it away again; cotton was not an altar, but it was allowed to witness. A teenager from the block left a cheap silver charm that did not match and somehow still mattered. Ellison approached after the cameras left, unexpected.
+The crowd went quiet. Somebody's camera shutter clicked twice and stopped.
 
-"You led that clean," the captain said. Not warm. Respectful. "If you'd done it earlier, we'd have had a different case. Since you did it now, don't let the city turn you into a mascot. Lead, then live. And keep Akers from making himself the headline. He's useful when he remembers the file isn't a romance novel."
+"She saw something she wasn't supposed to see. A city clerk moving paperwork for people who moved crates. My stepfather, standing next to him on the pier. She pointed. And then she was gone." [player_name] looked straight into the nearest lens. "She didn't run away. Anybody who printed that owes her an apology."
 
-Will walked [player_name] home through warehouse weather. Rain ticked the glass. "The reckoning looks good on you," he said quietly. "Terrifying. Good. I meant what I told the press. This was yours to carry into the light. I just refused to let them make me the story instead of her."
+The questions came like weather. Was Hale talking. Would Owen take a deal. Who leaked the statement. She answered what belonged to Renny and refused what belonged to spectacle.
 
-"I needed the badge visible," [player_name] admitted. "Not as a leash. As proof the system can stand beside a woman it failed without stealing her mouth." She stopped under a streetlamp. "Will you stay with me through the noise? Not a forever promised on a pier. Just the weeks while Harborwick chews this and tries to spit out a simpler girl, or a dirtier detective."
+When a reporter in the second row asked about her relationship with the lead detective, Will stepped forward just long enough to lean into the microphone.
 
-Will's knuckles brushed hers. "I'm here. The Solis file's still sealed. I'm not pretending I'm fully in daylight. But I can stand in yours while I learn mine. That's the deal, if you want it."
+"Ask about the chain," he said. "Ask about the festival night. Ask about Renny. The rest isn't your business." Then he stepped back again, the scar catching the flashbulbs, and let her keep the podium.
 
-She did. They went upstairs. The reckoning didn't end when the microphones died. Will cooked badly and listened well. [player_name] slept without the old lie sitting on her chest like a second ribcage. A week later she spoke at a community board meeting about missing teens and harbor oversight. Will sat in the back row and didn't speak unless asked. Leadership looked like that too: his silence as support, her voice as the point.
+It went on for forty minutes. When it was over, Ellison waited until the cameras had packed up before she came over.
 
-In the third week a local advocacy group asked her to help draft harbor-watch posters that named missing teens without turning them into cautionary folklore. She said yes. Will proofread nothing unless she asked. He brought sandwiches to the library annex where she worked and left without claiming credit.
+"You led that clean," the captain said. Not warm. Respectful. "If you'd done it earlier, we'd have had a different case. You did it now. Don't let the city turn you into a mascot. Lead, then live." She glanced at Will. "And keep Akers from making himself the headline."
 
-Harborwick wouldn't become kind. Kindness wasn't the point. The reckoning had become a practice, not a single press conference: her mouth leading, his badge available, Renny's story no longer hostage to family fear or department optics. The ending was public, unfinished in the way justice always is, and it was held between them without her surrendering the story to anyone else's badge.`,
+"He won't," [player_name] said.
+
+"He'd better not." Ellison nearly smiled, and went inside.
+
+In the late afternoon there was a small gathering at the pier. Nobody had organized it. People just came. Chain-link and salt and the old festival boards, and neighbors who'd gossiped for seven years now standing in the drizzle with their hands in their pockets, learning a harder way to talk.
+
+[player_name] laid Renny's gray hoodie over the railing for a minute. Then she folded it and put it back in her bag. Cotton wasn't an altar. It was allowed to be there, that was all.
+
+A boy from the block, maybe fourteen, came up and hung a cheap silver charm on the chain-link. It didn't match anything on Renny's bracelet. It mattered anyway. He walked off before she could thank him.
+
+Marta came, too, in her rain jacket, and stood at the back and didn't say anything, and left.
+
+Will walked [player_name] home after dark through warehouse weather. Rain ticked on the shop awnings. They didn't talk for the first few blocks.
+
+"The reckoning looks good on you," he said finally. "Terrifying. But good. I stand by what I said to the press. This was yours to carry. I just wasn't going to let them make me the story instead of her."
+
+"I needed the badge there," she admitted. "Not as a leash. As proof the system could stand next to somebody it failed without taking over her mouth." She stopped under a streetlamp. "Will you stay with me through the noise? Not a forever on a pier. Just the weeks while Harborwick chews on this and tries to spit out an easier version."
+
+His knuckles brushed hers. "I'm here. The Solis file's still sealed. I'm not pretending I'm all the way in daylight myself." He looked down at her. "But I can stand in yours while I work on mine. That's the deal, if you want it."
+
+She did.
+
+The reckoning didn't end when the microphones went off. Will cooked badly and listened well. [player_name] slept through a whole night for the first time in years, without the old lie sitting on her chest like a second ribcage.
+
+A week later she spoke at a community board meeting about harbor oversight and the missing-persons hotline. Will sat in the back row and didn't say a word unless somebody asked him something. That was leadership too: his quiet as support, her voice as the point.
+
+In the third week a local advocacy group asked her to help write harbor-watch posters, the kind that named missing kids without turning them into cautionary tales. She said yes. Will brought sandwiches to the library annex where she worked on them, and left without asking to read a draft.
+
+On Sundays she walked out to the end of the pier alone and stood at the railing for ten minutes, and then went home.
+
+Harborwick didn't become kind. Kindness wasn't the point. The reckoning had become a practice, not a single press conference: her voice leading, his badge available, Renny's story out of the hands of family fear and department optics for good.
+
+Justice never felt finished. She'd stopped expecting it to. It was public now, and it was hers, and he stood beside it without reaching for it.`,
   textHot: `The microphone smelled like metal and rain when [player_name] stepped up to it and took her sister's story back.
 
 The press had set up on the precinct steps this time, not in a warehouse lot. Floodlights. A cluster of mics taped to the podium. Captain Ellison stood off to one side with her jaw set. Dr. Cho's confirmation sat in the press packets on the table: identification made, charm matched, timeline rebuilt. Marcus Hale's name was on the charging documents now, in black and white. So was Owen's.

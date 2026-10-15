@@ -51,7 +51,7 @@ The woman they'd come for worked a funnel-cake trailer at the end of the strip, 
 
 Will laid a grainy flyer on the sticky aluminum like a tip.
 
-"Irene," he said. "Everybody called her Renny. Festival night, seven years back. What did you see that never made it onto a tip sheet?"
+"Irene Vale," he said. "Everybody called her Renny. Festival night, seven years back. What did you see that never made it onto a tip sheet?"
 
 "Lots of kids. Lots of nights." Marta tapped ash into a soda can. "I sell dough. I don't sell missing persons."
 
