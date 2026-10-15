@@ -29,29 +29,67 @@ When she said pier, festival night came back: chain-link, Owen's jacketed should
 Will's phone buzzed again. He silenced it without looking. "Two ways from the refusal," he said softly. He didn't touch her. "You admit the want mid-briefing. Say out loud what we're both swallowing, and let the case-only streak break on purpose before Ellison breaks us on her schedule. Or we face her flip-or-charge ultimatum with the map as our only weapon and see whether a captain prefers a chain to a spectacle. One spends the honesty between us before dawn. The other spends it on Ellison's desk. Neither lets me kiss you unless you rewrite the vestibule rule."
 
 Will kept his hands on the photocopies. [player_name] tasted copper where she'd bitten her cheek to keep from leaning. Chain-link rattled. The USB waited in its sleeve. Choosing meant either ending the case-only fiction before morning, or walking the chain into Ellison's office with his hands still clean of her skin and both of them loud with a hunger they had agreed not to spend.`,
-  textHot: `Off-record didn't mean soft. It meant Will's badge stayed in his pocket while he noticed every shift of [player_name]'s knees on the carpet. It meant she had said case only in the vestibule with her mouth looking like a place he wasn't allowed to go. Rain ticked the chain-link in the alley. Burnt coffee steamed from mismatched mugs.
+  textHot: `Off the record didn't make it soft. Will's badge stayed in his coat pocket, on the hook by her door, while the whole case spread across [player_name]'s living-room floor.
 
-He knelt opposite her, sleeves rolled, shirt open at the throat enough that she could see the place she wanted to lick and had forbidden herself. His restraint was so visible it felt like a hand on the back of her neck. "Ellison thinks off-record is stalling," he said, low. "We build the chain. Warehouses. Clerk initials. Owen's late nights. And I keep my hands on paper because you asked. Don't ask me to keep my eyes polite. Polite is a lie, and I'm allergic."
+She had said it raw that afternoon, in the interview room, with the clock ticking: Owen near the festival pier, the man in the dark jacket beside him, seven years of keeping it to herself. No lawyer's columns. No shading. Afterward Will had walked her out past Ellison's office without a word, and in the rain on the steps he'd said, "Tonight. Your place. Off the record. We build the chain."
 
-"Case only," she said, voice rough. "If we start, I won't stop. Map. Chain. That's the night."
+Downstairs in her damp vestibule she had told him the rule. "Case only."
 
-They read. Her voice broke on Owen's late nights and a clerk's initials. His pen scratched. When she said pier, festival night came back: Owen's jacketed shoulder, seven years of a kept detail spending itself in ink. Will wrote it all down. Nina Solis lived in the flinch he aborted toward his ribs when a precinct buzz died unread.
+He'd looked at her mouth for one second too long, and then nodded. "Case only."
 
-Later, when the pages were stacked and the coffee was cold, she looked up and found him watching her. The case had gone quiet. The heat hadn't.
+Now rain ticked on the rusted chain-link in the alley. Two mismatched mugs of reheated coffee steamed on the carpet. Photocopied pier maps covered the floor, and Cho's lab sheets, and Will's cracked notebook lay open between them.
 
-"I heard you," he said. "Case only. I won't put my mouth on you. I won't put my fingers anywhere you haven't asked for them. But don't pretend you're not wet. I can see it in how you sit, how you swallow. Wanting isn't touching. I can live with the difference until dawn, even if my body doesn't agree."
+He knelt across from her with his sleeves rolled up. "Ellison thinks off the record means stalling," he said. "So we build something she can't wave away. The warehouses on your sister's map. The clerk's initials. Owen's late nights against the alibi he's been telling at family dinners for seven years."
 
-She looked. The hard line in his trousers was visible, denied, a blunt honesty his mouth was keeping professional by force. Heat flooded her until she had to shift, and the shift made damp fabric drag across her clit. She pressed her thighs together. Her nipples tightened until her blouse scraped.
+"Start with the nights," she said.
 
-His knuckle brushed her wrist when he reached for a mug. She jerked away. He set his hand on his own thigh hard enough that his fingers dented denim. The not-touching lived on her skin like heat. She wanted his hand under her skirt. She wanted the rule she had written to break by itself so she wouldn't have to be the one who broke it.
+They read. She went through Owen's calendar from the year Renny vanished, the one she'd taken from his desk drawer at Christmas and never given back. He worked late every Thursday that fall. Every Thursday. Will cross-checked the dates against the warehouse permit log Cho's office had pulled, and three of them lined up with deliveries to a building on the red-door row.
 
-She pressed her palms flat on the carpet to keep them from his belt. The foghorn rolled inland once and she almost moaned with it. His phone buzzed; he silenced it without looking, attention locked on her hands.
+Her voice cracked on the third one. She kept going.
 
-"Ellison will push by morning," he murmured. "Flip on Owen clean, or she talks charges. If we walk in with a chain that holds, maybe she stays her hand. If we walk in with heat she can smell, she'll use it."
+When she got to the festival night, she put the calendar down. "That week he didn't write anything," she said. "Not one entry. The only blank week all year."
 
-"Two ways from the refusal," he said, still not touching her. "You admit the want mid-briefing. Say out loud that you want me while we catalogue clerk initials, and let the case-only streak break on purpose. Or we face Ellison's flip-or-charge ultimatum with the chain as our only weapon, and walk into fluorescent honesty without having spent the night on each other."
+Will wrote it down. He didn't say anything comforting. She was grateful for that.
 
-[player_name]'s heartbeat lived low and slick. She could smell herself under the coffee and the pier salt. She could see the hard, denied line of him. Choosing meant either handing him the want she had refused to spend, or walking the chain into Ellison's ultimatum with his hands clean of her skin.`,
+Somewhere downtown his phone buzzed with a precinct alert. His hand drifted toward his ribs, the old flinch, and stopped. He silenced the phone without looking at it.
+
+They kept working. Around one in the morning Will taped three sheets of paper together and drew the chain in pencil: Owen, a question mark, the initials M.H., the red door, the pier. He held it up for her. It was ugly and incomplete and it was the first time anyone had drawn it at all.
+
+"That holds," he said. "Not all of it. Enough."
+
+She took the sheet from him and looked at it a long time. Then she set it down on the stack, squared the edges, and put her mug on top so it wouldn't curl.
+
+The coffee was cold. The rain had slowed to a drip from the gutter. The lamp by the couch was the only light on.
+
+When she looked up from the papers, he was watching her.
+
+The case had gone quiet. The heat hadn't.
+
+"I heard you," he said, low. "Case only. I'm not going to touch you. I'm not going to put my hands anywhere you didn't ask for them." He held her eyes. "But don't ask me to pretend I'm not looking. I'm bad at pretending. It's my worst skill."
+
+She looked back. She was twenty-five and he was thirty-six, and they had spent six hours on her floor three feet apart. She could see how hard he was through his trousers. He didn't hide it and he didn't move toward her. His jaw was tight with the effort.
+
+Heat went through her so fast she had to shift where she sat. The shift pulled her damp underwear tight against her, and she pressed her thighs together and felt her nipples go hard under her blouse.
+
+His knuckle brushed her wrist when he reached for his mug. She pulled her hand back like she'd been burned. He set his own hand flat on his thigh and pressed down hard enough that his fingers dented the denim.
+
+Not touching was worse than touching. She could feel it everywhere.
+
+She wanted his hand under her skirt. She wanted the rule she'd made to break by itself, so she wouldn't have to be the one to break it. She put both palms flat on the carpet so they wouldn't go to his belt.
+
+The foghorn sounded once, far out on the water. She closed her eyes until it stopped.
+
+"Ellison's going to push in the morning," he said quietly. "She'll want you to flip on Owen formally, on tape, or she'll start talking about charges for the seven years. If we walk in with this chain, maybe she backs off. If we walk in looking like we spent the night on each other, she'll use it."
+
+"We didn't spend the night on each other."
+
+"I know." He nearly smiled. "She won't."
+
+[player_name] looked at the pencil chain under her mug. She looked at Will's hand pressed flat on his thigh.
+
+Part of her wanted to say it out loud, right here, with the papers still on the floor: that she wanted him, that case only had been a lie she told herself in the vestibule. Part of her wanted to keep the rule one more day, walk into Ellison's office with the chain and her hands clean, and make the captain deal with the case and not with them.
+
+Will didn't push her. He waited, three feet away, and kept looking.`,
   choices: [
     { id: "scene7d", text: "Admit the want mid-briefing", textHot: "Admit the want mid-briefing" },
     { id: "scene7e", text: "Face Ellison's flip-or-charge ultimatum", textHot: "Face Ellison's flip-or-charge ultimatum" }
