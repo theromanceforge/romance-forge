@@ -268,7 +268,7 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
 
 ## Layer 8
 
-*(The storm is over and it's minus forty. Everything is decided out in the open.)*
+*(Everything is decided out in the open. Dates follow the parents: 8a runs straight on from the dusk lull of Jan 10. 8b opens the morning of Jan 11 with a one-line time cue. The storm breaks in the night of Jan 11, and Jan 12 dawns still at minus forty: 8k and 8o open that morning, each with a one-line time cue. 8l opens on Jan 13 with Lodestone in sight. 8e and 8m are in Lodestone on the morning of Jan 13, when the first train gets through, and 8g is in Lodestone that night. 8c, 8d, 8f, 8h, 8i, 8j, 8n and 8p stay undated, because their parents sit on different days.)*
 
 - **`scene8a` — Kimbrough Falls** — Gideon kills Kimbrough in the snow at the cutbank. *Changes:* The hunt has lost its leader, and Gideon has a killing to answer for.
   - → `scene9g` "Lash Kimbrough across his saddle and take him to Sheriff Bligh"
@@ -276,13 +276,13 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
 - **`scene8b` — Hands Empty** — Gideon gives himself up so she stays hidden or unharmed. They take him toward Lodestone. *Changes:* She's alone, free, and responsible for him.
   - → `scene9b` "Wait at the cabin for the man who sent them"
   - → `scene9d` "Follow the riders' tracks down to Lodestone"
-- **`scene8c` — The Root Hole** — From under the floor she hears them take him, and hears Ashby laugh. *Changes:* She knows where they're taking him and who will be holding the keys again.
+- **`scene8c` — Earth Overhead** *(retitled from "The Root Hole": the potato pit in 7g and the trapper's hole in 7h are different holes, so the prose names neither)* — From hiding in the dark under the earth she hears them take him, and hears Ashby laugh. *Changes:* She knows where they're taking him and who will be holding the keys again.
   - → `scene9d` "Follow the drag marks down the coulee"
   - → `scene9f` "Go for the gun case in Stroud's study while every rider is out hunting"
 - **`scene8d` — The Second Barrel** — She fires for the first time and wounds a Kimbrough man to save Gideon. *Changes:* She has fired the gun everyone says she fired once before.
   - → `scene9d` "Let Gideon swear the shot was his"
   - → `scene9g` "Bring the wounded man to Bligh herself"
-- **`scene8e` — Lodgepole Station** — Pettibone, the sounder, and whatever answer from Helena is waiting. *Changes:* The outside law is reached, and Stroud is reading over its shoulder.
+- **`scene8e` — Lodestone Depot** *(moved from Lodgepole Station, because parent 7m is already in Lodestone; on the 7n line they came down to town)* — The first morning the line is open: the depot's telegraph window, an operator in Stroud's pay, Blessing's grand-jury notice from Helena on the board, and a copy going up the hill. *Changes:* The outside law is in reach, and Stroud is reading over its shoulder.
   - → `scene9a` "Buy two tickets on the westbound to Helena"
   - → `scene9h` "Wire the judge and wait at the cabin for his answer"
 - **`scene8f` — The Preacher from Bismarck** — Gideon lays it out. A preacher settled over no Montana congregation, and a marriage never consummated, is one the statute won't save. The proof is in Lodestone: Doak's line in Signe Lund's boardinghouse register, where he wrote "evangelist, of Bismarck, D.T." The recorder's empty book and the blank witness line only help. Stroud's answer will be common-law marriage. *Changes:* She knows exactly what proof could set her free, and that it makes the marriage arguable, not dead.
@@ -320,6 +320,12 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
   - → `scene9f` "Go into Lodestone after Stroud's gun case"
 
 L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a/9e, 8g→9f/9g, 8h→9e/9g, 8i→9b/9c, 8j→9c/9h, 8k→9b/9c, 8l→9d/9e, 8m→9a/9h, 8n→9b/9f, 8o→9c/9e, 8p→9a/9f. Every L9 scene has exactly four parents.
+
+**L9 date and setting notes (from L8 as written):**
+- `9h` "wait at the cabin" is offered from 8e and 8m, which are both in Lodestone. 9h has to say they went back up to the cabin, or be set where they are.
+- `9h` via 8j: "the judge's man". No judge has been contacted on the 7b/7d lines.
+- `9b`: its parents run from 8b (cabin, Jan 11, Stroud promised to come himself) to 8k (on the trail north, Jan 12) and 8i/8n (undated cabin).
+- `9d`: parents 8b, 8c and 8d have Gideon taken or at risk, and 8l has him walking into town.
 
 **L9 merge notes:**
 - `9d` must not assert whether she fired (8d) or not.
