@@ -35,36 +35,70 @@ She boarded. Through the window she saw him. Market Street in his posture, Willo
 Somerton slid away in streaks of slate and steam. The quiet that had broken them once did not follow her into the car. What followed was lighter. Consequence without a cage. Desire without a debt. John's name still sharp in her mouth, and finally not a chain.
 
 She woke the next morning in a different city's thin hotel light. Rain still lived in the memory of her coat, and diner coffee in the back of her throat. Free. Unfinished, the way living is unfinished. Not cold. Not sealed. Just gone on purpose, with John Shaw's respect as the last honest thing Somerton had pressed into her palm.`,
-  textHot: `They had each other once more before the train. Not to keep her. Not to bind her. Leaving free did not mean leaving untouched, and John Shaw refused to let her board with want rotting unspoken between them.
+  textHot: `The headlight grew until it filled the end of the platform, and [player_name] let go of John's sleeve.
 
-The papers were face-up where they needed to be.
+"I'm getting on," she said.
 
-His flat above the diner smelled of coffee and rain. The blue door was locked downstairs. [player_name] pushed John back onto the bed and straddled him. She pulled off her sweater and guided his mouth to her breast while she ground down against the hard line of him through his jeans.
+He nodded once. He didn't argue. She watched him take the words in and decide not to fight them, and it was the bravest thing she had ever seen him do.
 
-"This isn't a reason to stay," she said, her voice rough. "This is a reason to remember I wanted you when I go."
+"Okay," he said. "Then go clean."
 
-"Then take what you want." He opened his belt and freed himself, thick and already wet at the tip. "Every filthy thing we didn't get fifteen years ago. Then board. I'll still respect the ticket."
+The 11:40 came in hissing and shuddering and stopped. Doors opened down the length of it. A conductor in a wet cap leaned out of the second car and looked at them and waited.
 
-She sank onto him in one slow slide until she was seated full and shaking. His hands gripped her hips hard enough to bruise. She would carry the marks onto the platform like a secret that belonged only to her body. She rode him with rolling hips, rain ticking the window. He thrust up to meet her, his mouth on her throat, his thumb circling her clit until sparks ran down her legs.
+[player_name] stood there one more second. Her body still hummed from his hand under her coat ten minutes ago. Her jeans were damp. She could still feel the iron post against her shoulders and his mouth at her ear.
 
-"John—fuck—"
+"I wanted you," she said. "I still do. That's not why I'm going."
 
-"Say my name while you come." His voice scraped. "Then take it with you. Not as a chain. As proof the lie didn't get the last word on what we were."
+"I know." His mouth twitched. "Wanting was never the hard part."
 
-She came hard, clenching around him, crying out into his shoulder. He rolled her under him without pulling out and drove deep in long strokes, his forehead pressed to hers, his gold eyes wrecked and honest. "I lost you once to silence," he gritted. "I won't keep you with my body. But I want you to leave knowing what honest want feels like when nobody's covering anything."
+She kissed him. Slow, on purpose, a closing and not a question. He kissed her back the same way, his hands on her face, rain cold on her cheeks and his mouth warm. When they broke apart he rested his forehead against hers for one breath. Then he stepped back and gave her the platform like a gift he hated giving.
 
-"Then come in me," she gasped, her legs locked around him. "Mark the goodbye."
+"Write when you want," he said. "Not as penance. I'll pour coffee through whatever Somerton says."
 
-John drove home and came with a groan like a prayer and a curse. She shook through a second climax that left her limp and laughing wetly against his mouth. When he eased out, he cleaned her with shaking hands. He dressed her with a care that hurt worse than the rest. Then he walked her through the rain to the station, her pulse still stuttering.
+She climbed the steps. The doors closed. She found a window seat and pressed her palm to the glass, and through the streaks of rain she saw him standing under the overhang with his hands in his coat pockets. He lifted one hand. He didn't chase the train.
 
-On the platform he kissed her once. Slow, heavy with memory, his tongue brief and devastating. Not a plea. "Go unburdened. Write when you want. I'll pour coffee through whatever Somerton says."
+Somerton slid away in dark slate and yard lights and then nothing.
 
-She boarded tasting him. Through the window he stood in the rain, Market Street in his bones, his hand lifted, not chasing. The train took her.
+She sat with her coat still on for the first hour. The car was nearly empty. A woman across the aisle slept with her head on a rolled-up sweatshirt. [player_name] took the bent ticket out of her pocket and smoothed it on her knee and looked at it.
 
-Every shift of the seat woke the good ache between her legs. The tender stretch. The bruises on her hips where his thumbs had held her. She pressed her thighs together and felt him still. A goodbye that had not lied with its body. She did not cry for the diner. She did not rewrite the ending into a promise to return. Freedom included the right to keep the memory and refuse the cage of his mornings.
+One way. No return. She had said it at the window without thinking, and John hadn't blinked.
 
-When the conductor passed, she bought water with hands that still smelled faintly of coffee and John. She smiled like a woman who had finally left without a cover story writing the timetable.
+She put it back in her pocket.
 
-She woke in thin hotel light, sore and free of the lie. John's name was sharp in her mouth and finally not a cage. The quiet could not follow her here.`,
+Somewhere past Millbrook she finally cried a little, quietly, into her sleeve. Not because she was wrong to go. Because she wasn't.
+
+Earlier that afternoon Clara had hugged her on the porch at Willow Lane, charcoal on her fingers, twenty-one and fierce about it. "Go if going is honest," she'd said. "Don't stay to be our furniture." Henry had shaken her hand at the door like a man who knew he didn't get to say more than that. [player_name] thought about both of them for a while, and then let them go back to Somerton where they belonged.
+
+The train rocked. The heater ticked. She leaned her head against the cold window and slept.
+
+The city met her at six in the morning with gray light and car horns. She took a cab to her own apartment, the one she'd kept all fifteen years, and unlocked the door, and stood in the doorway looking at it. Same couch. Same plants, half dead. Same window looking at the same brick wall.
+
+It felt different anyway. Nobody's lie was in this room now.
+
+She showered for a long time. She slept again until noon. In the afternoon she walked to the corner market and bought coffee beans and bread and a bunch of grocery-store tulips, and put the tulips in a glass on the kitchen table. Small things. Her own.
+
+That night she lay in her own bed in the dark with the radiator clanking, and she thought about John.
+
+Not about the diner. Not about Somerton. Just him. His rough palms. The way he'd said tell me to stop on the platform and then hadn't needed to. His mouth at her ear.
+
+She was thirty-five, alone in her own apartment, and nobody's careful silence was standing over her. She slid her hand down under the waistband of her sleep shorts and didn't pretend she didn't want to.
+
+She was already wet. She touched herself slowly, picturing the iron post and the rain and his thigh between hers. Then picturing more than that: his weight on her in a bed, the slow push of him inside her, his voice saying her name low. Her hips lifted off the mattress. She pressed two fingers inside herself and rubbed her clit with her thumb and came hard, with her face turned into the pillow and his name in her mouth.
+
+She lay there breathing afterward, her thighs trembling, her heart loud.
+
+She didn't feel guilty. She didn't feel like she had to call him. Wanting him was hers to keep. It didn't have to turn into a ticket back.
+
+She fell asleep and didn't dream.
+
+Three days later she wrote him a postcard. A picture of the river with a bridge on it. On the back she wrote: Got here. Bought tulips. The stool can lean without me. I miss you and I'm fine. Both. She addressed it to the diner on Market Street and dropped it in the box on her corner before she could change her mind.
+
+A week after that a postcard came back. Somerton's water tower, badly photographed. In John's square, careful handwriting: Blue door still sticks. Clara says hi. So do I. Pouring coffee. Glad you went.
+
+She stuck it to the refrigerator with a magnet shaped like a lemon.
+
+Some nights she still thought about him with her hand between her legs and the lights off. Some mornings she thought about him over coffee and smiled. None of it was a promise to go back. None of it was a cage.
+
+She woke most days in thin city light, free of the lie. John's name was still sharp in her mouth, and it was finally not a chain. The quiet that had broken them once couldn't follow her here.`,
   choices: []
 };
