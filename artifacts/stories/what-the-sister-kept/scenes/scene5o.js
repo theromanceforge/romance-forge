@@ -63,7 +63,7 @@ Will looked at her mouth like he wanted to argue with it. "Five minutes. Then we
 
 Marta exhaled like someone who'd been holding her lungs hostage. "That smile. You sure you want to stand between a man like that and my lease?"
 
-"I'm sure I don't want him to burn you for a half-memory," [player_name] said, hands flat on the counter where Marta could see them. "I'm her sister. I'm not here to cost your kid a stall. One more scrap. Height, a word, a direction. I'll translate it into something that doesn't itch."
+"I'm sure I don't want him to burn you for a half-memory," [player_name] said, hands flat on the counter where Marta could see them. "I'm her sister. I'm not here to cost your family a stall. One more scrap. Height, a word, a direction. I'll translate it into something that doesn't itch."
 
 "He'll still lean if I clam."
 
@@ -79,6 +79,8 @@ She gasped, grinding on his thigh, rain dripping from the roof edge onto both of
 
 "Car," he agreed, and took her hand.
 
+They crossed the lot through the chain-link gate without talking. Gravel crunched. The Ferris wheel had gone dark at the top, and the calliope had stopped mid-song. He opened her door for her, walked around the hood in the rain, and got in, and for a second they both just sat there breathing.
+
 In the car he didn't drive. He dragged her close across the console and put her hand on his cock through his pants while his mouth found her ear. "Feel what the shield did to me. You stopped the lean and I got harder for the mercy. That should scare you. It scares me."
 
 She stroked him slowly, feeling heat jump against her palm. He groaned and slid his hand into her jeans, two fingers sliding into slick heat, thumb on her clit. Fog for curtains. She bit his shoulder to keep quiet. He moved in a slow, filthy rhythm, and she clenched around him, forehead to his wet collar.
@@ -93,7 +95,13 @@ She kissed him like a fight. "You use want like a warrant."
 
 The phone buzzed once on the dash, a preview of Ellison, not yet a full summons. Will didn't look at it. When he spoke again, the heat was still in his voice but the detective had come back.
 
-"Politics next. Stand between me and Ellison the way you stood between me and Marta: private loyalty, memos, me smiling the captain into rope. Or go public: press, sister-story, the case loud enough that Ellison can't bury it quietly. If politics comes for me over you, the old ash stirs. If you go public, you light a match."
+"Politics next," he said. "Ellison's going to want to know why a family witness was standing at that counter instead of me. You could stand between me and her the way you stood between me and Marta. Private loyalty. Memos. Me smiling the captain into rope." He rubbed the scar on his thumb. "The other thing you could do is go loud. Press. The sister story. Make the case so public Ellison can't bury it quietly. If politics comes for me over you, the old ash stirs. If you go public, you light a match."
+
+She looked out at the fog. A truck went by on the pier road with its wipers going. Down by the trailer, the fryer light clicked off, and Marta's shape crossed the window once and was gone.
+
+"You make both sound like fires," she said.
+
+"They are. I've just stood in one of them before."
 
 "If I stand between you and politics—"
 
@@ -101,7 +109,7 @@ The phone buzzed once on the dash, a preview of Ellison, not yet a full summons.
 
 [player_name] flinched. The kept detail pressed her tongue: Owen near the pier, someone who shouldn't have been there.
 
-"I let Nina take it alone when the raid fell," Will said. "You shielded Marta from me. Now decide whether you shield me from Ellison, or from quiet burial."
+"I let Nina take it alone when the raid fell," Will said. "You shielded Marta from me. Now it's your turn to decide what you're shielding me from. Ellison. Quiet burial. I don't get a vote."
 
 Foghorn. Phone glow. She tasted sugar and Will and a choice that wouldn't let her pretend mercy was free. She had to speak before Ellison owned the hour.`,
   choices: [

@@ -35,7 +35,7 @@ Ellison's mouth thinned. She set a second file beside the tablet, thin, provisio
 Ellison slid the tablet closer until the draft memo glowed against [player_name]'s reflection in the glass. "Decide. Vale on a plate, or your name on a sheet. Then tell me whether this office spends the next forty-eight hours fishing a chain or finishing one family's pier." Her gaze cut to Will's ribs and away. "Akers survives either way. He's lived with worse. Don't make me wear your stalling as my clearance failure."
 
 Outside, the fog thinned and thickened as if Harborwick couldn't decide what to reveal. Will watched her mouth the way he watched evidence that might burn him. His knuckles whitened on his pen. The CLEARANCE mug steamed between them like a small ultimatum. The flip was no longer optional. The blast radius still belonged to [player_name].`,
-  textHot: `By nine the next morning the controlled drip was over, and Captain Mara Ellison didn't bother raising her voice to end it.
+  textHot: `The controlled drip ended in Captain Mara Ellison's office, and Ellison didn't bother raising her voice to end it.
 
 Her office held pier fog in the west glass and burnt coffee in a mug that said CLEARANCE. Will stood to Ellison's left, close enough to [player_name]'s chair that she could feel the heat of him without turning her head. He hadn't shaved.
 

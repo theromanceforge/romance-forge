@@ -2,7 +2,7 @@ export default {
   id: "scene10g",
   layer: 10,
   title: "Henry Exiled",
-  text: `The diner keys hit the laminate with a sound too small for what they meant. [player_name] watched Henry Shaw flinch as if John had thrown a brick instead of metal. Rain silvered Market Street beyond the blue door. Coffee steam ghosted the CLOSED sign.
+  text: `The diner keys hit the laminate with a sound too small for what they carried. [player_name] watched Henry Shaw flinch as if John had thrown a brick instead of metal. Rain silvered Market Street beyond the blue door. Coffee steam ghosted the CLOSED sign.
 
 "You're cut from the diner's future," John said. His voice was diner-rough and final. "Not from breathing. Not from Willow, if Clara and I decide the house still holds you on Sundays, with rules. From this." He gestured at the grill, the stools, the fryer that had raised Clara beside him while Henry wrote quiet over uglier facts. "You don't get to own the Shaw name when the lights are on. The wound gets named. Today."
 
@@ -12,7 +12,7 @@ Henry's mouth worked. "I was trying to keep you—"
 
 Clara slid a folded page across the counter. Henry's own cramped hand, annotated in charcoal. "Public enough for the people who eat here. Mae already knows half. We finish the half. You don't get to correct the porches anymore."
 
-Henry looked at [player_name] as if she might soften the sentence. She did not. Softening had been the old quiet. The old quiet had broken her once and almost broken John twice. Exile from the diner's future was the shape grace took when it had run out of chairs behind the counter.
+Henry looked at [player_name] as if she might soften the sentence. She did not. Softening had been the old quiet. The old quiet had broken her once and nearly broken John twice. Exile from the diner's future was the shape grace took when it had run out of chairs behind the counter.
 
 John's hand found hers under the pass-through. Warm, slightly shaking. Want lived even here, under the fluorescent honesty. It had survived papers and votes and the parlor courtroom on Willow Lane. Attraction had never been the hard part. Living with the named wound was.
 
@@ -25,6 +25,14 @@ Henry took the keys he was no longer allowed to use and set them beside John's. 
 Henry left through the rain toward wet boxwood and woodsmoke. The diner felt larger and colder at once. Clara exhaled hard. She hugged John briefly, then [player_name], charcoal dust transferring like a seal. "I'll put the accounting language on the community board tomorrow. Not a spectacle. A record. You two open when you're ready."
 
 She left them the empty diner and the rain and the blue door.
+
+For a while neither of them moved. The two sets of keys lay side by side on the laminate, Henry's ring with its brass tag from the old hardware store, John's with the bottle opener he'd had since high school. John picked up Henry's and turned it over in his fingers. Then he opened the drawer under the register, where the spare order pads lived, and dropped the ring inside and shut it.
+
+"I'm not throwing them out," he said. "I just don't want to look at them."
+
+"That's fair," [player_name] said.
+
+He wiped down the counter where Henry had sat, though it was already clean. He turned off the grill. He flipped the fryer switch and listened to it tick as it cooled. Every small closing-up task he did twice, slowly, like a man saying goodbye to a room that was staying.
 
 John locked it from inside and leaned his forehead against the wood. [player_name] stepped in and wrapped her arms around him from behind, her cheek to his shoulder blade. He smelled of coffee and metal, and of the night he had chosen costly justice over a prettier peace.
 
@@ -51,13 +59,21 @@ Henry started the old defense. He had only been trying to keep them safe.
 
 Clara pushed the annotated page across the laminate. "A record, not a spectacle. Mae knows half. We finish it. You don't correct the porches anymore."
 
+Henry looked at [player_name] as if she might soften it. She didn't. "I love you," he said to John. "Badly. Late. I know."
+
+"I know," John said. "Love isn't a veto on consequences."
+
 Henry left into the rain toward wet boxwood and woodsmoke. The diner felt larger and colder. Clara hugged them both, charcoal dust transferring like a seal, and went out after him.
 
 The fryer ticked as it cooled. Rain ran in the gutter along Market Street.
 
-John locked the blue door behind her. Then he pulled [player_name] against it in one motion, his mouth open on hers. Grief and want collided so hard her knees dipped.
+The two sets of keys lay side by side on the laminate, Henry's ring with its brass tag from the old hardware store, John's with the bottle opener he'd carried since high school. John picked up Henry's, turned it over once, and dropped it in the drawer under the register with the spare order pads. "I'm not throwing them out," he said. "I just don't want to look at them."
 
-"I feel cut open," he muttered into her throat. "And I'm still hard for you like the day didn't happen. Tell me that's not broken."
+He wiped down the counter where Henry had sat, though it was already clean. He turned off the grill. Every small closing task he did twice, slowly, like a man saying goodbye to a room that was staying.
+
+John locked the blue door. Then he pulled [player_name] against it in one motion, his mouth open on hers. Grief and want collided so hard her knees dipped.
+
+"I feel cut open," he muttered against her neck. "And I'm still hard for you like the day didn't happen. Tell me that's not broken."
 
 "It's not broken." She slid her hand into his jeans and found him thick and slick at the tip. "It's us refusing to let exile become another silence. Take me like the wound has a name and we're still standing in it."
 
