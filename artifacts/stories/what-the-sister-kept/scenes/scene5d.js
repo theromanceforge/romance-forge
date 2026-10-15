@@ -55,33 +55,53 @@ Counsel left. The door click stripped the room naked. Fluorescent hum. Rain. Wil
 
 "Raw, then," Will said, voice low enough to fuck. "No polish. Say the pier sighting clean, while Mara argues with a schedule and before Cho's next call makes rumor louder than your breathing."
 
-She stood because sitting hid nothing anymore, and for a moment the heat drained out of her and left only the night.
+She stood because sitting hid nothing anymore. She walked to the wired-glass window and looked out at the empty corridor, the mop bucket, the tipped yellow cone, and made herself breathe until her hands stopped shaking.
+
+Then she turned around and said it to the wall above his head.
 
 "The night Renny vanished I went looking. Ferry slip. Owen Vale. Someone who shouldn't have been there: jacket, shoulder, wrong stillness. He saw me. Told me she ran off with friends. Drugs. Debt. Soft shame. I left him out. I was eighteen. That's what I kept."
 
 Will's pen stopped. "Clean. Christ. Late. Exactly what Mara will weaponize." His thumb found the pen cap. "There's no going back from that sentence. You handed me Owen and your obstruction. Don't lie about that either."
 
-"Rumor wants to finish Cho early," she said. "You're not a clean badge. Ellison almost names Nina Solis and you touch your ribs like the past has a pulse. I don't need your sealed file. I need to know if raw means we dig together, or I become the problem she clears off your desk."
+"I'm not lying."
 
-Will stood, circled the end of the table, and stopped close enough that soap and salt filled her mouth before she opened it. "Dig together. That's the offer. A raw admission on record is a door that stays open. You can admit it clean on a path that still lets us choose how the case and this share a night. My mouth on yours after the recorder stops, or not, your call. Or you can start shading again now that counsel's gone, while my cock is still hard from your honesty."
+"Good." He wrote two lines and looked up. "What did Owen say to you, word for word? Not the version in your statement. The one on the slip."
 
-She glanced down before she could stop herself. Yes. Hard. Want, reciprocal and brutal and unfinished. Attraction pressed under the confession like a second climax waiting: his listening body, his scar in the light. Her clit throbbed against damp cotton.
+She closed her eyes. "He said, 'Go home. She's with her friends. Don't make this a thing.' He had his hand on my shoulder. He was steering me back toward the lot." She opened her eyes again. "The other man didn't say anything. He just turned so I couldn't see his face."
 
-"I'm not shading," she started. Hesitated. The companion was still unnamed. Clean was relative. Will saw it, and his charm went tender-cruel.
+Will wrote it down exactly. He didn't look up again until he'd finished, and when he did, his face had changed, the professional blankness gone thin enough to see through.
 
-"There it is. The leftover soft." He lifted a hand, almost cupped her jaw, stopped a breath short. She leaned toward the almost-touch until her nipples brushed the air between them like traitors. "Finish clean and we walk into the recording. Or keep shading, the jacket fogged, Owen softened, while I pretend I'm not imagining my fingers inside you as a reward for honesty you only half gave. Only one lets me trust your mouth tomorrow, and put mine on it tonight."
+"Thank you," he said. Just that.
 
-He didn't close the last inch. She made a small sound that had nothing to do with Owen and everything to do with seven years of silence breaking beside a man who smelled like rain and gun oil. Ellison's heels clicked in the corridor.
+"Rumor wants to finish Cho early," she said. "You're not a clean badge. Ellison nearly names Nina Solis and you touch your ribs like the past has a pulse. I don't need your sealed file. I need to know if raw means we dig together, or I become the problem she clears off your desk."
 
-"I won't pretend this is gentle," Will said against the almost-touch. "Clean means Mara gets a statement she can hang steel on. Shade means I dig with a limp while you go home and touch yourself thinking about the truth you almost finished saying. Either way I stay hard for a witness I shouldn't want."
+Will stood, circled the end of the table, and stopped in front of her. Not touching. Close enough that soap and salt and rain filled her mouth before she opened it.
 
-"If you shade," he went on, fingertips still hovering, "I'll still chase Owen. What I won't do is pretend your mouth is safe harbor. Shading after a raw start is how sealed files get born, and how I learn not to put my hands on you. If you go clean, we plan the recording like adults. And after the recorder stops, if you still look at me like that, I stop pretending my cock is only a metaphor."
+"Dig together," he said. "That's the offer. A raw statement on the record is a door that stays open. You say it clean, and we work out the rest like adults, the case and this, whatever this is." His voice dropped. "My mouth on yours after the recorder stops, if you want it. That's yours to say."
 
-Standing without counsel felt like standing naked in March wind: exposed, awake, wetter for the clarity.
+She glanced down before she could stop herself. He was hard. The want was mutual and brutal and nowhere near spent, and her clit throbbed against damp cotton.
 
-He let his fingertips graze her jaw at last, barely, and she shuddered with another rush of heat, lips parted on a breath that wanted to be his name. "That," he whispered, "is what clean costs and pays. Your body already signed. Your mouth still has a choice. Clean or shade. My trust or my professional ice. I'll dig either way. I'll want you either way. But I'll only fuck the truth into tomorrow if you stop feeding me soft versions of a hard night."
+"I'm not shading," she started. Then she hesitated. The man beside Owen was still unnamed. Clean was relative. Will saw it, and his charm went tender and cruel at once.
 
-The clock ticked its hospital note. She wanted to drag him down onto the scarred table and finish the confession with her mouth on his throat. She wanted, equally, to fog the jacket and run. She had to answer before Ellison's heels owned the hour, and before her own body finished choosing without her.`,
+"There it is," he said. "The leftover soft."
+
+He lifted a hand toward her jaw and stopped a breath short of touching her. She leaned toward it without meaning to. Her nipples had gone tight under her blouse and she could feel the air on them through the cotton like a hand.
+
+"If you finish it clean," he said quietly, "Mara gets a statement she can hang steel on, and I get to trust your mouth tomorrow. If you start shading again now that counsel's gone, the jacket fogged, Owen softened, I'll still dig. I'll dig with a limp. And I'll learn not to put my hands on you, because shading after a raw start is how sealed files get born."
+
+He still didn't close the last inch. She made a small sound that had nothing to do with Owen and everything to do with seven years of silence breaking beside a man who smelled like rain and gun oil.
+
+Out in the corridor, Ellison's heels clicked past the door and kept going.
+
+Standing without counsel felt like standing in March wind without a coat: exposed, awake, and wetter for the clarity.
+
+He let his fingertips graze her jaw at last, barely, and she shuddered, her lips parted on a breath that wanted to be his name.
+
+"That," he whispered, "is what clean costs and what it pays. Your body already signed. Your mouth hasn't yet. I'll want you whatever you say. But I'll only take you to bed with the truth if you stop feeding me soft versions of a hard night."
+
+He took his hand away and stepped back to the table, and picked up the recorder, and turned it over in his fingers without switching it on.
+
+The clock ticked its hospital note. She wanted to drag him down onto the scarred table and finish the confession with her mouth on his. She wanted, just as badly, to fog the jacket and run. She had to answer before Ellison's heels came back, and before her own body answered for her.`,
   choices: [
     { id: "scene6d", text: "Admit the pier sighting clean", textHot: "Admit the pier sighting clean" },
     { id: "scene6e", text: "Keep shading what you saw", textHot: "Keep shading what you saw" }
