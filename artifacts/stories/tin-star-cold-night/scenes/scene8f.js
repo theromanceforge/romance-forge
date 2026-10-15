@@ -44,19 +44,15 @@ Gideon nodded slowly. "A traveling preacher out of Dakota, one night in Lodeston
 
 She turned her cup slowly on the table. "You said proof. More than one."
 
-He raised another finger. "The certificate. Who has it?"
-
-"I do."
-
-"Where's the copy?"
+He raised another finger. "The recorder."
 
 She looked at him.
 
-"The law says the man who performs a marriage files a certificate of it with the county recorder. The recorder copies it into his book. That's how a marriage becomes a thing the county knows about." He leaned back. "The recorder's book in Lodestone has no Stroud in it for December, because the only certificate is the one in your keeping. A marriage can be good with nothing in the book, but there's no county paper saying you were married. There's only Stroud's say-so, and a blank page."
+"The law says the man who performs a marriage files a certificate of it with the county recorder. The recorder copies it into his book. That's how a marriage becomes a thing the county knows about." He leaned back. "The recorder's book in Lodestone won't have a Stroud in it for December. Doak was on the eastbound before light, and nobody filed a thing. A marriage can be good with nothing in the book, but there's no county paper saying you were married. There's only Stroud's say-so, and a blank page."
 
 "And the witness."
 
-"And the witness." He set his finger on the table. "Two lines for witnesses on the form. Kimbrough signed one, thirty-nine and pleased with himself. The other's empty. I'd wager it was meant for Orrin Bligh. A sheriff's name on a wedding certificate is good for a man who wants the town to know who stands with him. Bligh never put pen to it. There's a line on that paper with no name on it, and Bligh, fifty-four and scared of his own shadow, knows why."
+"And the witness." He set his finger on the table. "There were two lines for witnesses on that form. Kimbrough signed one, thirty-nine and pleased with himself. The other stayed empty. I'd wager it was meant for Orrin Bligh. A sheriff's name on a wedding certificate is good for a man who wants the town to know who stands with him. Bligh never put pen to it. There was a line on that form with no name on it, and Bligh, fifty-four and scared of his own shadow, knows why."
 
 She sat very still.
 
@@ -123,19 +119,15 @@ His thumb moved on her knee as he talked, slow, back and forth, and she was not 
 
 "You said proof. More than one."
 
-"The certificate. Who has it?"
-
-"I do."
-
-"Where's the copy?"
+"The recorder."
 
 She looked at him.
 
-"The man who performs a marriage files a certificate with the county recorder, and the recorder copies it into his book. The recorder's book in Lodestone has no Stroud in it for December, because the only certificate is the one you're keeping. A marriage can stand with nothing in the book, but there's no county paper that says you were married. There's Stroud's say-so and a blank page."
+"The man who performs a marriage files a certificate with the county recorder, and the recorder copies it into his book. The recorder's book in Lodestone won't have a Stroud in it for December. Doak was gone on the eastbound before light, and nobody filed a thing. A marriage can stand with nothing in the book, but there's no county paper that says you were married. There's Stroud's say-so and a blank page."
 
 "And the witness."
 
-"Two lines on the form. Kimbrough signed one, thirty-nine and pleased with himself. The other's empty. I'd wager it was meant for Orrin Bligh. A sheriff's name on your wedding paper tells the town who stands behind you. Bligh never put pen to it. There's a line with no name on it, and Bligh, fifty-four and scared of his own shadow, knows why."
+"Two lines on that form. Kimbrough signed one, thirty-nine and pleased with himself. The other stayed empty. I'd wager it was meant for Orrin Bligh. A sheriff's name on your wedding paper tells the town who stands behind you. Bligh never put pen to it. There was a line with no name on it, and Bligh, fifty-four and scared of his own shadow, knows why."
 
 "That's three."
 

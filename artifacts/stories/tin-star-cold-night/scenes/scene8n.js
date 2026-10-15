@@ -46,7 +46,7 @@ She pulled the robe tighter. Her heart was going hard and slow.
 
 "Even if I'm no wife of his."
 
-"That's the worst of it." He lifted his eyes to her. "Say you prove it. Say you get the preacher thrown out and the certificate torn up and Blessing himself rules there never was any marriage at all. You're a single woman, then, free and clear." He paused. "The same section has a line in it for that. Any man and woman, not married to each other, who live and cohabit together. It's the same law. It's only shorter."
+"That's the worst of it." He lifted his eyes to her. "Say you prove it. Say you get the preacher thrown out and the marriage struck off and Blessing himself rules there never was any marriage at all. You're a single woman, then, free and clear." He paused. "The same section has a line in it for that. Any man and woman, not married to each other, who live and cohabit together. It's the same law. It's only shorter."
 
 She sat very still.
 
@@ -115,7 +115,7 @@ She pulled the robe tighter. Her heart went hard and slow, and she was aware of 
 
 "Even if I'm no wife of his."
 
-"That's the worst of it." He lifted his eyes to hers. "Say you prove it. The preacher thrown out, the certificate torn up, Blessing himself ruling there never was a marriage. You're a single woman, free and clear. The same section has a line for that too. Any man and woman, not married to each other, who live and cohabit together. Same law. Shorter."
+"That's the worst of it." He lifted his eyes to hers. "Say you prove it. The preacher thrown out, the marriage struck off, Blessing himself ruling there never was a marriage. You're a single woman, free and clear. The same section has a line for that too. Any man and woman, not married to each other, who live and cohabit together. Same law. Shorter."
 
 She sat very still.
 
