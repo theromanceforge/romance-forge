@@ -4,11 +4,11 @@ export default {
   title: "Soft Rebuild",
   text: `The soft rebuild didn't arrive as a parade. It arrived as a Tuesday that smelled like pier salt and kettle steam, with one page still sealed and healing anyway.
 
-[player_name] woke in William Akers's bed to rain ticking warehouse glass and the knowledge that Renny's case was mostly closed—clerk charged, Owen's testimony locked into a mercy deal Ellison had swallowed like bitter medicine, Cho's confirmation spoken in a room that still echoed. Renny was named among the dead. What remained unfinished was not the sister's fate. It was a sealed page in Will's past: the IA file with Nina Solis's name, the hallway, the chaos Will had ordered into being. Ellison had agreed, quietly, that opening it now would fracture the prosecution calendar and feed a press already drunk on Harborwick scandal. Will had not fought hard enough to reopen it. [player_name] had not demanded he bleed for spectacle.
+[player_name] woke in William Akers's bed to rain ticking warehouse glass and the knowledge that Renny's case was mostly closed—clerk charged, Owen's testimony locked into a mercy deal Ellison had swallowed like bitter medicine, Cho's confirmation spoken in a room that still echoed. Renny was named among the dead. What remained open was not the sister's fate. It was a sealed page in Will's past: the IA file with Nina Solis's name, the hallway, the chaos Will had ordered into being. Ellison had agreed, quietly, that opening it now would fracture the prosecution calendar and feed a press already drunk on Harborwick scandal. Will had not fought hard enough to reopen it. [player_name] had not demanded he bleed for spectacle.
 
 Love with one sealed page still healing. That was the shape of them.
 
-"Coffee's burnt," Will said from the kitchenette. His voice was rough with sleep, and the scar caught the grey light. His charm had softened into domestic apology. "I can walk for better. Or we can drink this and pretend we're competent."
+"Coffee's burnt," Will said from the kitchenette. His voice was rough with sleep, and the scar caught the grey light. His charm had softened into domestic apology. "I can walk for better. We can also drink this and pretend we're competent."
 
 "Burnt is fine." [player_name] pulled Renny's old hoodie around her shoulders—not evidence, not costume, just cotton that remembered a sister. Grief had learned to sit at the table with them without taking over the room. "I don't need perfect mornings. I need ones where you don't flinch when I say Solis."
 
@@ -16,7 +16,7 @@ Will's knuckles whitened on the mug. Then loosened. Progress measured in millime
 
 She crossed the narrow floor and took the mug from him, their fingers brushing. "I kept Owen off a statement for seven years. You don't get to win the guilt Olympics. We take it in order. We heal around the sealed page without pretending it isn't there. Soft doesn't mean false."
 
-They spent the day in small labors. Will filed the last of the paperwork at the precinct. [player_name] sat with Cho over a quiet cup and asked questions that were no longer about hope or dread, only remembrance. Ellison passed them in the hallway and didn't bark. Her distrust of family witnesses had thinned into wary acceptance. Outside, the foghorns rolled. Harborwick gossip still chewed on their names. They didn't correct every mouth. Rebuilding meant choosing which battles still deserved blood.
+They spent the day in small labors. Will filed the last of the paperwork at the precinct. [player_name] sat with Cho over a quiet cup and asked questions that were no longer about hope or dread, only remembrance. Ellison passed them in the hallway and didn't bark. Her distrust of family witnesses had thinned into wary acceptance. Outside, the foghorns rolled. Harborwick gossip still chewed on their names. They didn't correct every mouth. Rebuilding was choosing which battles still deserved blood.
 
 Evening brought takeout and Will's cracked notebook left deliberately closed on the table. [player_name] told him a Renny story that was not about the pier—about a stolen hoodie and a festival laugh and a silver charm bought with babysitting money. Will listened like listening was a skill he was relearning after years of cataloguing. When she finished, he said, "I love you," without armor, and the words landed soft and irreversible.
 
@@ -32,7 +32,7 @@ They stood at the window, watching rain rewrite the river. Will's arms circled h
 
 The case was mostly closed. Her sister had been spoken about out loud, at a kitchen table, like a person. Harborwick kept its fog. William Akers kept his scar and his sealed silence and his willingness to be known around it. [player_name] kept Renny's hoodie and the bracelet's gap and a man who did not require her purity to stay. Soft rebuild. One sealed page. Healing measured not in spectacle but in burnt coffee shared without flinching.
 
-Midweek, they walked the pier without cameras. [player_name] told Will about Renny's terrible taste in pop songs. Will told her one careful sentence about Solis (partner, fall, sealed file, hallway) and then stopped when his voice scraped. She didn't push. Rebuilding meant knowing when a sealed page needed air and when it needed time.
+Midweek, they walked the pier without cameras. [player_name] told Will about Renny's terrible taste in pop songs. Will told her one careful sentence about Solis (partner, fall, sealed file, hallway) and then stopped when his voice scraped. She didn't push. Rebuilding was knowing when a sealed page needed air and when it needed time. On the walk back he bought two paper cups of coffee from the cart by the ferry slip, better than his, and handed her one without a word, and she understood it as the rest of the sentence he couldn't say yet.
 
 They bought bad pier coffee and drank it anyway. A stranger recognized [player_name] from a news photo and offered awkward condolences. Will's hand found hers in public, without making the moment about the badge.
 

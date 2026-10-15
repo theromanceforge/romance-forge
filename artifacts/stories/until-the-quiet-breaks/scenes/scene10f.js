@@ -71,7 +71,7 @@ Henry sat in the smaller chair on purpose. The old armchair beneath the mantel c
 
 [player_name] looked at Henry, the uncle who had tidied the winter accident and the debt and Voss into a fiction that cast her exit as ambition. "I forgive the man willing to be smaller," she said. "I don't forgive the lie. The lie is dead. Resurrect it and I walk, and I take John's hand with me."
 
-Clara almost smiled. "The only grace I'll co-sign." She set a sketch on the table: Henry in the smaller chair, wet boxwood outside, the glass weight empty. "I drew the ending I can live with. Make it true."
+Clara nearly smiled. "The only grace I'll co-sign." She set a sketch on the table: Henry in the smaller chair, wet boxwood outside, the glass weight empty. "I drew the ending I can live with. Make it true."
 
 Henry nodded, tears standing. "I wrote you out of the uglier facts because I loved this family badly. Love without truth is a quieter violence. Late. Ugly. Mine."
 
@@ -79,11 +79,13 @@ Henry nodded, tears standing. "I wrote you out of the uglier facts because I lov
 
 They made the grace concrete with ink and chores. Henry signed the list on John's order pad. Clara photographed it and stayed inside to file it.
 
-The gate latch was cold and beaded with rain. A gutter ran over somewhere behind the house.
+The front door shut behind them. The porch boards were slick, and the gate latch at the end of the front walk was cold and beaded with rain. A gutter ran over somewhere behind the house.
 
-[player_name] walked the wet boxwood path in the rain with John behind her. Halfway to the gate, out of sight of the windows, he pressed her against the fence.
+They didn't talk on the way down the steps. John walked with his hands in his coat pockets and his head down, the way he did after a long shift, letting the rain land on him. [player_name] let him have the quiet. Willow Lane was empty in both directions, wet slate roofs and dripping hedges and a single light on in a house three doors down.
 
-His thigh slid between hers. "After he signed," he muttered against her throat, "I promised myself I'd take the courtroom out of your body." His hand slid down the front of her jeans and found her slick.
+[player_name] walked the wet boxwood-lined walk in the rain with John behind her. Halfway to the gate, out of sight of the windows, he pressed her against the fence.
+
+His thigh slid between hers. "After he signed," he muttered against her neck, "I promised myself I'd take the courtroom out of your body." His hand slid down the front of her jeans and found her slick.
 
 "Say it," he said, two fingers curling inside her. "Say the ending while I make you come in the rain."
 
@@ -109,7 +111,7 @@ They did not make it all the way upstairs before he needed her again. On the sta
 
 He turned them near the top of the stairs and moved her through a second climax until she was laughing wetly into his shoulder from overload and relief. Freight shifted in the yard. The flat above the diner took their coats and their bodies and an ending that was not fairy-tale soft.
 
-John kissed her breasts, her throat, her mouth, gentler as the heat eased. "Tomorrow we open again," he murmured. "Tonight we're not the cover story."
+John kissed her breasts, her collarbone, her mouth, gentler as the heat eased. "Tomorrow we open again," he murmured. "Tonight we're not the cover story."
 
 [player_name] held him and felt the destination settle in muscle and bone. Forgiveness landed. Willow open. She slept, and the sleep was not escape. It was arrival.`,
   choices: []
