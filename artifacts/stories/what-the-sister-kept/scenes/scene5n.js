@@ -49,51 +49,75 @@ A Harbor Authority truck crawled past two streets over. Will tracked it, eyes na
 "I need a minute that is not a minute," she said.
 
 "You can have the length of one foghorn," Will answered. "Then the case moves. Soft nets rot if you stare at them too long. So do sealed files." His late smile flickered. "Feed IA, or bury it for my sake. Renny spat something at the system. Tell me whether we listen with teeth or with another careful quiet."`,
-  textHot: `Marta named a badge number half-heard, and [player_name] watched Will go predator-still in the rain, the late smile arriving wrong and sharp while Internal Affairs weather walked into the case on carnival breath.
+  textHot: `Marta named a badge number, half heard, and [player_name] watched Will go very still in the rain.
 
-"She spat numbers at the clean jacket. Four digits. Started with a two, I think. Or a five. Could've been badge and then noise. Your sister looked like she knew what they meant." Marta twisted the rag. "That edge cuts. I sell cakes."
+They were already out of the trailer. Marta had come after them as far as the chain-link, rag twisted in both hands, rain on her cheeks. "She spat numbers at him," she said. "The clean jacket. Four digits. Started with a two, I think. Maybe a five. Could've been a badge and then noise. Your sister looked like she knew what they were." She twisted the rag tighter. "That edge cuts. I sell cakes."
 
-Will's notebook took the scrap like a mouth taking a blade. "Thank you," he said. Marta was already gone, and the trailer door shut on the fryer light.
+Will's notebook took it down. "Thank you," he said. Marta was already walking back, and the trailer door shut on the fryer light.
 
-In the car he didn't start the engine. He stared at the wipers, jaw working. "Nina Solis took a fall I ordered. Sealed IA. If Renny spat a badge number at a clean jacket, this case rhymes with rooms I don't visit. Feed IA the scrap and Ellison opens every drawer with my name. Bury it for my sake and you may be protecting me, and whatever badge she tried to name."
+They got in the car. Will didn't start the engine. He sat with both hands on the wheel and stared at the wipers, which weren't moving, and his jaw worked.
 
-"You're asking me to choose your sealed file over her spit."
+"Nina Solis took a fall I ordered," he said at last. "There's a sealed IA file with both our names on it. Everybody upstairs knows it exists. Nobody reads it out loud." He tapped the steering wheel once. "If a badge number came up on that pier, this case rhymes with rooms I don't visit. If we feed IA the scrap, Ellison opens every drawer with my name in it. If we bury it for my sake, you might be protecting me. And you might be protecting whoever that badge belongs to."
 
-"I'm telling you the weather." He tore a page from the notebook, wrote badge? 2xxx / 5xxx, folded it and pressed it into her hand. "Your call. I won't decide for you. I decided for Nina once."
+"You're asking me to pick your sealed file over what she heard."
 
-She held the page. Rain sheeted the glass. For a long minute neither of them spoke, and the silence slowly changed into something closer and warmer.
+"I'm telling you what the weather is." He tore a page from the notebook, wrote badge? 2xxx / 5xxx, folded it twice, and pressed it into her hand. "Your call. I won't make it for you. I made it for Nina once."
 
-"I'm terrified of hallways," Will said at last, low, "and I want you so badly I can't think. Both at once. Tell me to drive."
+She held the page. Rain sheeted the glass.
+
+For a long minute neither of them spoke. A gull landed on the hood, looked at them, and left. The trailer light went off down the boards. The silence in the car changed slowly from something heavy into something closer and warmer, and she felt the moment it turned.
+
+She was twenty-five and soaked and had been sitting next to him in cars for weeks. He was thirty-six and had kept his hands on the wheel every time.
+
+"I'm terrified of hallways," he said, low, "and I want you so badly I can't think. Both at once. Tell me to drive."
 
 "Don't drive."
 
-He pulled her sideways across the console into his lap and kissed her like a man punishing a rumor for existing. She fisted his shirt. His hand found the button of her jeans and she lifted her hips to help him. His fingers slid inside, slow, thumb on her clit, brutal and precise.
+He pulled her sideways across the console into his lap and kissed her hard. She fisted his shirt. His hand found the button of her jeans and she lifted her hips to help him. His fingers slid inside her, slow, his thumb on her clit.
 
-She moaned, head dropping to his shoulder. His cock strained under her thigh; she ground against it through the cloth while his fingers moved. Fog wrapped the car like a curtain. "Will—God—"
+She moaned and dropped her head to his shoulder. He was hard under her thigh, and she ground down against him through his trousers while his fingers moved. Fog wrapped the car like a curtain.
 
-She stroked him through his trousers and felt him jerk, felt her own climax gathering. Will slowed his hand, holding her at the edge. "Not yet."
+"Will."
+
+She stroked him through the cloth and felt him jerk under her hand, and felt her own climax gathering. He slowed, holding her right at the edge.
+
+"Not yet."
 
 "Cruel," she panted.
 
-He lifted his glistening fingers to her lips; she tasted herself while he watched, eyes gone dark. Then he kissed the taste back into her mouth and put his hand back between her legs without entering. Just pressure. Just promise. He shifted her so she felt every thick inch of him, grinding up once, deliberate.
+He lifted his fingers to her lips and she tasted herself while he watched, his eyes gone dark. Then he kissed the taste back out of her mouth and set his hand between her legs again without moving it. Just pressure. Just promise.
 
 "You're using my orgasm as a timer," she said, laughing brokenly into his neck.
 
-"I'm using everything I have." He kissed her hard enough to bruise tomorrow, then eased his hand away and fastened her jeans with the mock courtesy she'd learned to read as both care and claim. He set her back in the passenger seat, both of them breathing hard.
+"I'm using everything I have." He kissed her once more, hard, and then fastened her jeans with careful hands and set her back in the passenger seat. They both sat breathing.
 
-The foghorn groaned across the water. The folded page was still in her fist, creased damp. When she could think, the numbers came back with it.
+The foghorn groaned across the water. The windows had fogged solid. He cracked his an inch and the cold came in.
 
-"If I bury it and the badge was real—"
+Neither of them talked for a while. A truck went by on the frontage road. Her heart slowed. The folded paper was still in her fist, damp now, creased soft at the corners.
 
-"Then we both own another pier night," Will said. "Another kept thing. I won't lie to you about that. If you feed it and the digits are fog, we light a match in sealed paper for a carnival echo, and I may lose what I need to keep Cho's drip and the warehouse scrap moving."
+When she could think again, the numbers came back.
+
+"If I bury it," she said, "and the badge was real—"
+
+"Then we both own another kept thing," Will said. "I won't lie to you about that. And if you feed it and the digits turn out to be fog, we light a match in a sealed file for a carnival echo, and I might lose what I need to keep Cho's lab and the warehouse lead moving."
 
 "And if I feed IA?"
 
-"Then I walk it in. I smile Ellison's storm into a memo. I let Internal look at how close I am to you and I don't deny the heat, only the obstruction." His smile cut. "If you bury it, I owe you. I pay debts with my silence and the kind of loyalty that looks like a threat."
+"Then I walk it in myself. Tonight. I smile Ellison's storm down into a memo. I let Internal look at how close I am to you, and I don't deny that part. Only the obstruction." His smile cut. "If you bury it, I owe you. I pay debts with my silence and a kind of loyalty that looks like a threat."
 
-A Harbor Authority truck crawled past two streets over. Will tracked it, eyes narrowing. "If the digits start with two, harbor-adjacent units. If five, downtown rotations. If it was only the word badge, we're arguing theology in the rain."
+A Harbor Authority truck crawled past two streets over. Will tracked it with his eyes until it turned.
 
-"Speak," he said. "Feed or bury. I'll still want you after. I'll still dream hallways if soft fails." The folded page burned in her fist like a second pulse. She had to answer before Harborwick decided for them.`,
+"If the digits start with a two," he said, "that's harbor-adjacent units. If it's a five, downtown rotations. If it was only the word badge and she was guessing, we're arguing theology in the rain."
+
+"Do you want me to feed it?"
+
+He was quiet a long time.
+
+"I want you to do the thing you can live with in seven years," he said. "I'll still want you after, whichever it is. I'll still dream about hallways if it goes wrong."
+
+The folded page sat in her palm. She opened her hand and looked at it, at his blocky handwriting, at the question mark after badge. Down the boards, the fog swallowed the last of the trailer.
+
+Will put the key in the ignition and didn't turn it, and waited for her to tell him where to drive.`,
   choices: [
     { id: "scene6n", text: "Feed IA the half-heard badge", textHot: "Feed IA the half-heard badge" },
     { id: "scene6o", text: "Bury the badge rumor for Will's sake", textHot: "Bury the badge rumor for Will's sake" }

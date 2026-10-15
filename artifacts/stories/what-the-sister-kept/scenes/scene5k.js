@@ -53,41 +53,87 @@ She thought of the festival lights in Renny's hair at sixteen, of the silver bra
 "Both can be true," Will said. "Both can be bait. Guilt spirals make people grab shiny threads. I grab with you. I don't grab for you while you drown privately and call it penance." He released her chin and stepped back half a pace that felt like punishment. "If you follow the warehouse, we go before dawn tomorrow, with Ellison's blessing or without it. If you follow the badge rumor, we walk into politics that can end my career and your access in the same memo. Neither path is safe. Both beat sitting in guilt while Owen finishes ordering his house."
 
 [player_name] exhaled. Somewhere far off, the foghorn answered, as if the harbor itself were tired of secrets. She chose to carry the guilt instead of drowning in it. The next dig wouldn't undo the tip, but it might finally make the tip mean something other than betrayal.`,
-  textHot: `Guilt arrived like a second heartbeat [player_name] couldn't silence. All night she replayed the stairwell tip: Will Akers is coming. Get your house in order. Owen's careful breath. The deleted log. Will's hand on her nape in the car, asking her to make him believe a lie her pulse had already confessed.
+  textHot: `Guilt arrived like a second heartbeat [player_name] couldn't silence.
 
-Dawn text from Will: Soft holding. You sleep? She hadn't. By nine she was in the precinct lobby, burnt coffee and wet wool, telling herself she'd come for an update.
+All night she'd replayed the stairwell call. Will Akers is coming. Get your house in order. Owen's careful breath on the other end. The call log she'd deleted, which deleted nothing. Will's hand on the back of her neck in the car afterward, steady, asking her nothing, which was worse than if he'd asked.
 
-Will met her at the corkboard. Stubble, the scar, notebook, badge visible, hunger idle in his stance even in public. His eyes took inventory of her sleepless mouth.
+At six-fifteen her phone lit up. Will: Soft holding. You sleep?
 
-"You look like you lost an argument with your conscience," he said lightly, dangerous. "Soft held. Owen burned nothing I saw. He slept like a man pre-warned. Stairwells do not do that. Phone calls do."
+She hadn't. By nine she was in the precinct lobby with wet hair and a coffee she wasn't drinking, telling herself she'd come for an update.
 
-He walked her to the Records stairwell, ironic theater, and the moment the door clicked he had her back to the plaster. "Honesty before Ellison at eleven," he murmured against her ear, "or a performance. You tipped him. I'm done pretending the question's open. What's open is what we do with it."
+Will found her at the corkboard by the elevators. Stubble. The scar pale. Notebook in one hand, badge visible on his belt. He took one look at her face and something went flat in his eyes.
+
+"You look like you lost an argument with your conscience," he said lightly. It wasn't light. "Soft held. Owen didn't burn anything I could see. He slept like a man who'd been warned. Stairwells don't do that. Phone calls do."
+
+She didn't answer.
+
+"Walk with me," he said.
+
+He took her to the Records stairwell at the back of the building, past the vending machines, holding the door for her like it was nothing. The moment it clicked shut behind them, he stepped in close and put her back to the plaster, not rough, just certain.
+
+"Ellison's at eleven," he murmured near her ear. "Be honest with me before that. Performing for her won't help us. I'm done pretending the question's open. You tipped him. What's open is what we do about it."
 
 "If I say yes—"
 
-"You become the woman I know how to want with my eyes open. Worse and better than an enemy." His thigh slid between hers. "Soft was currency I earned in ashes. You may have spent it with one call. I need the ledger before Ellison invoices us both."
+"Then you're the woman I know how to want with my eyes open." His voice was low. "Worse than an enemy. Better, too. Soft was currency I earned. You may have spent it with one call. I need the ledger before Ellison invoices us both."
 
-"Yes," she said. "I called him."
+She looked at him. Her coffee had gone cold in her hand. She set it on the stair.
 
-His breath went out of him. He didn't step back. He pressed closer, hard against her hip, and she felt how much the confession had cost and how little it had cooled him. "Thank you," he said, rough. "Now I can stop interrogating you."
+"Yes," she said. "I called him. From the stairwell in my building, while you were in the lobby. I told him you were coming."
 
-She pulled his mouth down to hers, and this time he gave her the center. The kiss was angry and grateful at once. His hand slid under her coat, opened her jeans and found her slick. She gasped into his mouth. He worked her slow, thumb precise, forehead to hers, his breath coffee-bitter. Rain freckled the wired glass; the lobby murmured far below.
+His breath went out of him all at once.
 
-She rocked on his hand, wrecked. When she cried out, he covered her mouth with his other hand, not to be cruel but for the precinct walls, and smiled late against her cheek. "Quiet," he whispered. "Ellison has ears in the plaster." He curled his fingers; she shook; he stopped just short, exact, and painted her lower lip with her own slick. "Not yet. Later. When we've earned it."
+He didn't step back. He pressed closer instead, his forehead nearly on her temple, and she felt how much the confession had cost him and how little it had cooled him. He was hard against her hip.
 
-He zipped her halfway, pressed her palm once to his cock through his jeans, shameless, then stepped back enough that the stairwell air felt like punishment. "My sealed past would call me compromised. It wouldn't be wrong. Compromised is how I stay human after ashes."
+"Thank you," he said roughly. "Now I can stop interrogating you."
 
-She leaned on the plaster and let her breathing slow. Footsteps crossed the floor above. Rain needled the glass. When she could think again, the case was waiting: Owen moving through a warned morning, Cho's lab still silent.
+She was twenty-five and wrecked and grateful in a way that frightened her. He was thirty-six, angry, and still here.
 
-"Say the dig," Will said, voice frayed but working now. "Warehouse lead before Ellison turns patience into a hammer, or the badge-number rumor that keeps crawling out of pier bars. Both move the case. Both keep you close enough to watch. I'll walk either path. I'll still want my mouth on you later, and I'll still be angry. The spiral ends when you move."
+His mouth went to her jaw, not her lips. He kept it there, breathing. His hand slid under her coat, opened her jeans, and found her slick. She gasped. He worked her slowly, his thumb precise, his forehead against her hair, his breath bitter with precinct coffee. Rain freckled the wired glass of the stairwell window. Far below, the lobby murmured.
+
+She rocked on his hand. When she cried out, he covered her mouth with his other palm, gently, for the walls.
+
+"Quiet," he whispered against her cheek. "Ellison has ears in the plaster."
+
+He curled his fingers and she shook, and he stopped just short, exactly, and drew his hand back and painted her lower lip with her own wetness. He didn't kiss it away.
+
+"Not yet," he said. "Later. When we've both earned it."
+
+He zipped her jeans halfway, pressed her palm once against the front of his, and then stepped back far enough that the stairwell air felt like punishment.
+
+"My old file would call me compromised," he said. "It wouldn't be wrong."
+
+She leaned on the plaster and let her breathing slow.
+
+Footsteps crossed the floor above. A door banged somewhere on three. Someone laughed in the corridor and kept walking. The rain kept on at the little window. Will stood two steps down from her with his hands in his coat pockets and looked at the wall until his own breathing evened out.
+
+When she could think again, the case was waiting. Owen moving through a warned morning. Whatever he'd hidden, hidden now. Cho's lab still quiet.
+
+"All right," Will said. His voice was frayed but working. "Here's what we've got. A couple of leads that aren't Owen, since Owen's going to be a wall for a while."
+
+"Tell me."
+
+"The warehouse." He took out the notebook. "Marta's red door, east cold-storage row. If Owen was warned, whoever he works for might get warned too. We go before Ellison turns patience into a hammer. I put you in the car before dawn with bad coffee and a vest if I can steal one without paperwork. I keep my hands on the wheel until we're off precinct cameras."
+
+"And then?"
+
+"And then I don't." The ghost of the late smile. "That's the loud lead."
+
+"What's the quiet one?"
+
+"The badge-number rumor that keeps crawling out of pier bars. Four digits, half heard, maybe nothing." He tapped the page. "We go softer. Bars, off-duty mouths, an old harbor unit roster. A mid-level shadow that makes my sealed file itch. Slower. But if it's real, it's the thing nobody upstairs wants found."
+
+"Both move the case."
+
+"Both keep you close enough that I can watch you." He looked at her. "I'll still be angry. I'll still want my mouth on you later. I'll walk whichever one you pick."
 
 "I'm not drowning," she said. "I'm deciding."
 
-"Good." He fixed her collar with a tenderness that felt like a threat. "If it's the warehouse, I put you in the car before dawn with coffee that tastes like this building and a vest if I can steal one without paperwork. I keep my hands on the wheel until we're off precinct cameras. Then I don't. If it's the badge rumor, we go quieter: bars, off-duty mouths, a mid-level shadow that makes my sealed file itch."
+"Good." He reached out and fixed her collar with a tenderness that felt like a threat.
 
-He recited the briefing he'd give Ellison if she chose strategy: soft net as patience, Owen under quiet pressure, family witness cooperative. The words were professional. His eyes weren't. They kept dropping to her mouth and to the zipper she hadn't finished closing.
+She looked down. Her zipper was still a tooth short of closed. She fixed it with shaking fingers and left it that way, one tooth short, on purpose.
 
-[player_name] fixed it with shaking fingers and left it a tooth short of closed, his unfinished grammar becoming hers. "Warehouse or badge," she whispered. Will nodded once, eyes bright, and reached for the stairwell door.`,
+He saw. He didn't say anything. He picked her cold coffee up off the stair, handed it back to her, and reached for the stairwell door, and waited with his hand on the bar for her to tell him which way.`,
   choices: [
     { id: "scene6k", text: "Follow the warehouse lead", textHot: "Follow the warehouse lead" },
     { id: "scene6l", text: "Follow the badge-number rumor", textHot: "Follow the badge-number rumor" }
