@@ -37,35 +37,77 @@ When she nodded toward the stack on the table, the case came back into the room.
 "Two ways from here," Will said softly, and tucked a strand of hair behind her ear with a gentleness that felt more dangerous than his jokes. "We take Cho's call, a second-victim pattern or whatever she has that widens the case, and let science walk into what we just built. Or we let want break whatever case-only streak we try to put back on after this. Stop pretending we can brief like strangers while your mouth still looks kissed, and finish what the carpet started before dawn makes us detectives again. One keeps the night hinged to forensics. The other keeps it hinged to us. Neither is free."
 
 Cho's name kept glowing. [player_name] looked at it, and at Will's open collar, and at the pulse jumping in his throat when she breathed. Choosing Cho meant letting a second-victim almost walk into the warmth they'd made. Choosing want meant admitting the case-only mask was already a fiction.`,
-  textHot: `Off-record meant Will's badge stayed in his pocket, and he was already half-hard by the time [player_name] unlocked her apartment, which was a problem neither of them named in the stairwell. Rain wrote wet code on the warehouse glass across the alley. Pier salt drifted through the kitchen window.
+  textHot: `Because it was off the record, Will's badge went in his coat pocket in the stairwell, and neither of them mentioned it.
 
-He knelt on her carpet and spread the case out: pier maps, Cho's pending language, vendor scraps, the timeline. When [player_name] dropped opposite him, her knees opened just enough that his gaze dropped, caught, and dragged back up like a man hauling a chain. "Ellison doesn't get this layout," he said, voice rough. "Cho still hasn't confirmed anything. And we don't pretend I came upstairs only for paper."
+[player_name] unlocked her apartment and turned on the lamp by the couch. Rain ran down the warehouse windows across the alley. Pier salt drifted in through the kitchen window she always forgot to close. Will stood in the doorway a second longer than he needed to, like a man checking the exits, and then came in and shut the door behind him.
 
-They worked anyway, because the work mattered. Warehouse marks. A clerk's initials. Owen's late nights. Nina Solis lived in the flinch he aborted when a precinct buzz lit her phone. He didn't bring the raid onto her carpet. "Stalling or partnership," he murmured. "Same scent to Ellison. I'm choosing partnership. That means the map. It also means I'm done pretending your mouth isn't a problem my badge can't solve."
+"Ellison doesn't get this layout," he said. "Not tonight. Cho still hasn't confirmed anything. This is just us and paper."
 
-When the timeline stopped needing their hands, he gathered every page into a careful stack and set it on the coffee table, squared and out of reach. Then he looked at her.
+"Just paper," she said.
 
-She closed the distance. Kiss first, careful violence, seven years of silence cracking. Will groaned into her mouth like a man released from a warrant he'd been serving on himself. His hand found the back of her neck, then her waist under cotton, then the underside of her breast through her bra until she arched.
+He knelt on her carpet and spread it all out. The pier maps with his pencil marks. Cho's lab memo with its careful pending language. Vendor scraps from the trailer. A timeline on yellow legal paper, taped together from four sheets. [player_name] sat down across from him with her back against the couch. When she drew her knees up, his eyes dropped, caught, and dragged back up to the map.
 
-He tasted like coffee and rain. She pushed his shirt open and dragged her mouth down his throat, felt his pulse jump against her tongue. He pushed her blouse loose and kissed lower, mouth open on the upper slope of her breast where the bra had slipped.
+They worked anyway, because the work mattered.
 
-"Floor," he managed. His palm slid under her waistband, found her soaked, and both of them went still. "[player_name]." Her name like a filthy prayer. Two fingers stroked through her slick without entering, a question asked in friction. "Tell me this is for the right reasons. Tell me you want me, not a way to forget."
+Warehouse marks on the dock map, two of them, a block apart. A clerk's initials, M.H., on a fish-auction receipt Marta had kept in a cigar box. Owen's late nights, plotted against harbor tide tables. Will talked through each one in a low, even voice, and she wrote down what he said and argued when he was wrong, and twice he was wrong and said so.
 
-"I want you," she gasped, hips tipping into his hand. "Not to forget. A choice. You. Now. Will—" His name broke on a moan when he finally pushed his fingers in, slow and deep enough that she clenched around him. Thumb on her clit in a circle that matched the rain on the warehouse glass. Mouth on her breast, then skin, tongue, teeth careful.
+At ten-forty his phone buzzed on the carpet. A precinct number. He looked at it and something went across his face, quick, a flinch he stopped halfway.
 
-She rode his hand without shame. She came hard and quiet against his fingers with pier salt in her nose and Will's scarred brow pressed to her sternum like he was listening to her heart for lies.
+"Nina?" she asked.
 
-Aftershocks fluttered. He didn't fuck her fully, not yet. He held himself back with a discipline that made her furious and grateful, cock still hard against her hip, while he kissed her through the shaking.
+"No. Just the desk." He turned the phone over. "Every time it buzzes after ten I think it's the night they called me about her." He didn't say more, and she didn't push.
 
-"That," Will said, a wrecked laugh against her mouth, "is going to destroy my judgment in the morning. Worth every look Ellison gives me when I walk in smelling like your living room."
+By midnight the timeline didn't need their hands anymore. Will gathered every page into a careful stack, squared the edges against his knee, and set it on the coffee table, out of reach.
 
-His phone lit with Dr. Lila Cho's name. He didn't answer. [player_name] could feel her own wetness cooling on her thighs, could see the hard line of him unanswered. The radiator knocked like an interview-room clock that had followed them home.
+Then he looked at her.
 
-She sat up and pulled her blouse closed. Her eyes went to the stack on the coffee table, and the case came back into the room with them.
+She was twenty-five. He was thirty-six. They'd spent weeks in interview rooms and cars with a table or a console between them.
 
-"Two ways from the floor," he said. "We take the call, a second-victim pattern, something that widens the chain, and let science walk into this while I'm still aching. Or we let want break the case-only streak we haven't even put back on yet. Stop pretending we can brief like strangers, and I take you to bed and stay inside you until the shake leaves your voice before dawn makes me a detective again."
+She closed the distance. The kiss was careful for about a second and then not careful at all. Will groaned into her mouth like a man released from something. His hand found the back of her neck, then her waist under her shirt, then the underside of her breast through her bra until she arched into his palm.
 
-She looked at Cho's glow, at the shine still on Will's knuckles, at the way his pulse jumped when she shifted and her thigh brushed him. Choosing Cho meant opening the phone in afterglow. Choosing want meant admitting case-only was already a joke.`,
+He tasted like coffee and rain. She pushed his shirt open and put her mouth on his neck and felt his pulse jump against her tongue. He tugged her blouse loose and kissed lower, his mouth open on the curve of her breast where the bra had slipped.
+
+"Floor," he managed.
+
+His palm slid under her waistband and found her soaked, and they both went still.
+
+"[player_name]." Her name came out of him like a prayer. Two fingers stroked through her without entering, a question. "Tell me this is for the right reasons. Tell me you want me, not a way to forget."
+
+"I want you," she gasped, her hips tipping into his hand. "Not to forget anything. You. Now."
+
+He pushed his fingers into her, slow and deep, and she clenched around him. His thumb found her clit and circled in time with the rain on the glass. His mouth moved back to her breast, careful with his teeth.
+
+She rode his hand without shame. She came hard and quiet, his scarred brow pressed against her sternum like he was listening to her heart.
+
+He didn't take her fully, not yet. He held himself back with a discipline that made her furious and grateful at once, hard against her hip, kissing her through the shaking.
+
+"That," Will said against her mouth, with a wrecked laugh, "is going to destroy my judgment in the morning. Worth every look Ellison gives me."
+
+They lay on the carpet for a while without saying anything. The radiator knocked twice. Across the alley someone turned off a light in the warehouse office, and the rain went on in the dark. Will's breathing slowed against her shoulder. She traced the scar through his eyebrow with one fingertip and he let her.
+
+His phone lit up on the carpet beside the stack of pages. Dr. Lila Cho.
+
+He looked at it. He didn't answer. It rang out, and then a text came through, and the screen stayed lit.
+
+He read it without picking it up. His face changed.
+
+"She wants to talk tonight," he said. "Something about a second case. Upriver, four years after the first. Same pattern in the knots, she thinks." He sat up slowly. "If she's right, the chain's bigger than Owen. A lot bigger."
+
+[player_name] sat up too and pulled her blouse closed. She looked at the squared stack on the coffee table, and the case came back into the room with them.
+
+"If you call her back now," she said, "we're working again."
+
+"We're working again." He rubbed his face. "All night, probably. You and me on this floor with a second victim and Cho on speaker, and I'm still aching for you the whole time."
+
+"And if you don't?"
+
+He looked at her for a long moment. "Then I put the phone face down and take you to bed and stay till dawn. And tomorrow we pretend in the briefing room that we can still be case-only, and everybody in that building knows we can't."
+
+The screen dimmed. The text was still there.
+
+She looked at it, and at the shine still on his knuckles, and at the way his pulse jumped when her knee brushed his.
+
+"I'm not going to pick for you," Will said quietly. "I'll do whichever. I just won't pretend there's a version where I don't want both."`,
   choices: [
     { id: "scene7c", text: "Stay for Cho's second-victim call", textHot: "Stay for Cho's second-victim call" },
     { id: "scene7d", text: "Let want break the case-only streak", textHot: "Let want break the case-only streak" }
