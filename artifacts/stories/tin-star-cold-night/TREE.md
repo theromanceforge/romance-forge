@@ -349,7 +349,7 @@ L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a
   - → `scene10g` "Walk into the courthouse and swear to everything with him in irons"
 - **`scene9e` — Signe Lund's Kitchen** — The woman who hates him hides them. Her boardinghouse register shows the preacher who married Stroud. Ephraim Doak signed in on December 18 as "evangelist, of Bismarck, D.T." and left on the morning eastbound. *Changes:* The grudge has turned into an ally, and the marriage is arguably void, in the preacher's own hand.
   - → `scene10c` "Speak at the reopened inquest in the Odd Fellows hall"
-  - → `scene10b` "Give her deposition at Signe's table and go home to the creek"
+  - → `scene10b` "Give your deposition at Signe's table and go home to the creek"
 - **`scene9f` — The Cased Pair** — Stroud's study: the case, the empty slot, the 1884 stub book in the safe in Stroud's study *(was "the Hall's safe", which is the bank's; this keeps the scene in one room)*. *Changes:* She holds proof of both crimes.
   - → `scene10a` "Carry the case and the stub book straight to the judge"
   - → `scene10h` "Put the case in Gideon's hands and take the eastbound alone"
@@ -357,7 +357,7 @@ L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a
   - → `scene10c` "Make Bligh say it in front of the coroner's jury"
   - → `scene10h` "Take Bligh's confession and buy a ticket east"
 - **`scene9h` — The Marshal at the Door** — Deputy U.S. Marshal Quarles comes up the coulee with a summons for her to appear before the grand jury on February 7 *("and a warrant" dropped: no 9h line gives Blessing grounds he could name)*. *Changes:* The outside law has come to her, and she can answer it without leaving the land.
-  - → `scene10b` "Swear her deposition to the marshal at the cabin table"
+  - → `scene10b` "Swear your deposition to the marshal at the cabin table"
   - → `scene10e` "Send the marshal back down the coulee empty-handed"
 
 L9→L10: 16 arrows onto 10 endings: 9a→10a/10g, 9b→10i/10j, 9c→10d/10f, 9d→10i/10g, 9e→10c/10b, 9f→10a/10h, 9g→10c/10h, 9h→10b/10e.

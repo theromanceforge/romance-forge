@@ -10,7 +10,7 @@ She was twenty-six. She had pinned her hair as flat as it would go and worn the 
 
 Gideon sat with his hat on his knees and his hands folded on the crown. He was thirty-five, and in that hall full of clerks and men in good boots he looked like exactly what he was, a ranch hand who had once been something else.
 
-"They'll call you first," he said, very low. "Before me. So there's a thing I want you to have heard from me, and not in there with a roomful of strangers watching your face."
+"They'll call you first," he said, very low. "Before me. So there's a thing I want said plain, to you, before I say it to them, and not in there with a roomful of strangers watching your face."
 
 She waited.
 
@@ -73,9 +73,9 @@ The bench was oak, worn pale down the middle by thirty years of people waiting o
 
 She was twenty-six. She had pinned her hair as flat as it would go and worn the plainest thing she owned, and still she felt every eye in the corridor slide over her and stop. The only place on her that was warm was her left side, where Gideon's shoulder pressed against hers through two layers of wool, and she kept still so it would stay there.
 
-Gideon sat with his hat on his knees and his hands folded on the crown. He was thirty-five, and in that hall full of clerks and men in good boots he looked like exactly what he was, a ranch hand who had once been something else. She knew the hands on that hat. She knew the weight of them on her back in the dark, and she thought of it anyway, a slow heat climbing under her collar.
+Gideon sat with his hat on his knees and his hands folded on the crown. He was thirty-five, and in that hall full of clerks and men in good boots he looked like exactly what he was, a ranch hand who had once been something else. She knew the hands on that hat. She knew the weight of them on her back in the dark, and thinking of it here sent a slow heat climbing under her collar.
 
-"They'll call you first," he said, very low. "Before me. So there's a thing I want you to have heard from me, and not in there with a roomful of strangers watching your face."
+"They'll call you first," he said, very low. "Before me. So there's a thing I want said plain, to you, before I say it to them, and not in there with a roomful of strangers watching your face."
 
 She waited.
 

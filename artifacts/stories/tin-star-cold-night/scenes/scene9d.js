@@ -4,7 +4,7 @@ export default {
   title: "The Same Cell",
   text: `Lon Ashby let her into the jail himself, and stood by with the keys while [player_name] went down the row to the end cell.
 
-The jail was in the back of the courthouse, down six stone steps from the yard, a long low room with a whitewashed ceiling and four cells along one wall, each one strap iron riveted in a lattice, each door with a padlock hasp and a lock box the size of a family Bible. There was a desk at the front by the stove, and a coal scuttle, and a chair with a broken rung mended with wire. The stove was red on one side. By the time the heat got to the far end of the room it was nothing, and her breath went ahead of her in clouds.
+The jail was in the back of the courthouse, down six stone steps from the yard, a long low room with a whitewashed ceiling and four cells along one wall, each one strap iron riveted in a lattice, each door with a padlock hasp and a lock box the size of a brick. There was a desk at the front by the stove, and a coal scuttle, and a chair with a broken rung mended with wire. The stove was red on one side. By the time the heat got to the far end of the room it was nothing, and her breath went ahead of her in clouds.
 
 Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door, and they rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her for a long moment and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
 
@@ -36,7 +36,7 @@ The ring in Ashby's fist rang against itself. He did not look down from the wall
 
 Gideon turned back to her. His hands moved under hers on the iron.
 
-"There's a thing I never told anybody," he said, "and you'd better hear it here, through these bars, with him listening. It's the right place for it." He drew a breath. "When I wore the star, the city paid me seventy-five a month. And on the first of every month there was an envelope at the cashier's window in Stroud's bank with forty dollars in it. Association money. Fourteen months I picked it up. I never asked what it bought. I didn't have to ask."
+"There's a thing I've never said out loud in this town," he said, "and you'd better hear it here, all of it, through these bars, with him listening. It's the right place for it." He drew a breath. "When I wore the star, the city paid me seventy-five a month. And on the first of every month there was an envelope at the cashier's window in Stroud's bank with forty dollars in it. Association money. Fourteen months I picked it up. I never asked what it bought. I didn't have to ask."
 
 She held his hands. She did not take hers away.
 
@@ -61,7 +61,7 @@ She went back up the row ahead of the keys, past the three empty cells with thei
 Ashby shut the outer door behind her, and she heard the short key turn.`,
   textHot: `Lon Ashby let her into the jail himself, and stood by with the keys while [player_name] went down the row to the end cell.
 
-The jail was in the back of the courthouse, down six stone steps from the yard, a long low room with a whitewashed ceiling and four cells along one wall, each one strap iron riveted in a lattice, each door with a padlock hasp and a lock box the size of a family Bible. There was a desk at the front by the stove, and a coal scuttle, and a chair with a broken rung mended with wire. The stove was red on one side. By the time the heat got to the far end of the room it was nothing, and her breath went ahead of her in clouds.
+The jail was in the back of the courthouse, down six stone steps from the yard, a long low room with a whitewashed ceiling and four cells along one wall, each one strap iron riveted in a lattice, each door with a padlock hasp and a lock box the size of a brick. There was a desk at the front by the stove, and a coal scuttle, and a chair with a broken rung mended with wire. The stove was red on one side. By the time the heat got to the far end of the room it was nothing, and her breath went ahead of her in clouds.
 
 Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door, and they rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her for a long moment and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
 
@@ -93,7 +93,7 @@ The ring in Ashby's fist rang against itself. He did not look down from the wall
 
 Gideon turned back to her. His hands moved under hers on the iron.
 
-"There's a thing I never told anybody," he said, "and you'd better hear it here, through these bars, with him listening. It's the right place for it." He drew a breath. "When I wore the star, the city paid me seventy-five a month. And on the first of every month there was an envelope at the cashier's window in Stroud's bank with forty dollars in it. Association money. Fourteen months I picked it up. I never asked what it bought. I didn't have to ask."
+"There's a thing I've never said out loud in this town," he said, "and you'd better hear it here, all of it, through these bars, with him listening. It's the right place for it." He drew a breath. "When I wore the star, the city paid me seventy-five a month. And on the first of every month there was an envelope at the cashier's window in Stroud's bank with forty dollars in it. Association money. Fourteen months I picked it up. I never asked what it bought. I didn't have to ask."
 
 She held his hands. She did not take hers away. She slid her fingers through the lattice instead, between his, until they were laced together through the iron and she could feel the hard pad of his palm against hers and the pulse in his wrist under her thumb.
 
