@@ -68,11 +68,11 @@ The widow said nothing for a while. The stove ticked. Outside, a horse stamped a
 
 [player_name] stood holding the coat. The gold pulled at the hem. She thought of a train ticket west, out of the territory. She thought of the dead steers along the fence, legs straight out, and of the widow's face, which was not asking for anything.
 
-"I'm not asking you to pay me," Delphine said. "I want that plain. I'd think less of you for paying, maybe. Or more. I don't know which."
+"I'm not asking you to pay me," Delphine said. "I want that plain. What's sewn in your hem is your business. I'm a widow with a note coming due, not a toll gate on the Benton road."
 
-"And if I keep it?"
+"And your mail?"
 
-"Then keep it. And I'll answer my mail as I see fit."
+"I'll answer my mail as I see fit."
 
 The door opened. Cold came in, and Gideon with it, snow on his hat and his shoulders. He took in the room in one look: the widow by the stove, the coat in her arms, the shades drawn.
 

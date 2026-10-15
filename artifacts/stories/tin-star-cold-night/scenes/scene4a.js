@@ -40,7 +40,7 @@ Pettibone read it. His lips moved over STROUD and stopped.
 
 "Go on."
 
-"Everything that goes over this key, I copy. One copy for the railroad. One for Mr. Stroud. The Lodestone operator walks it across to the bank every morning." He wasn't looking at either of them. "It was that or lose my key. I've got no other trade."
+"Everything that goes over this key, I copy. One copy for the railroad. One for Mr. Stroud. The Lodestone operator walks it across to the bank every morning." He wasn't looking at the two of them. "It was that or lose my key. I've got no other trade."
 
 The coals ticked in the stove.
 

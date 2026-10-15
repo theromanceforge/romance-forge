@@ -139,7 +139,7 @@ It wasn't. It was a foot nearer him. He'd said it so she could take it back with
 
 She lay down. The ropes gave under her hip. The robe was warm against her cheek, and her thigh was light and bare under her skirt, and three feet away the man who had her gun sat watching the door with his back to her. She could see the line of his shoulders against the stove's red glow. The gun was one long step away. He was nearer than that.
 
-No. 2 shone on the shelf. Somewhere a No. 1 lay in its own velvet bed, or didn't. The wind hit the door. He didn't close his eyes, and she lay looking at the back of his head and felt the warmth of the robe settle into her, and did not close hers either.`,
+No. 2 shone on the shelf. Somewhere a No. 1 lay in its own velvet bed, or didn't. The wind hit the door. He didn't close his eyes, and she lay looking at the back of his head and felt the warmth of the robe settle into her, and kept her own eyes open too.`,
   choices: [
     { id: "scene5e", text: "Let him keep the gun and lie down within his reach", textHot: "Leave the gun on his shelf and turn toward him under the robe, close enough to touch" },
     { id: "scene5f", text: "Ask him where the other gun of the pair would be", textHot: "Sit up in the robe and ask him where its twin is sleeping tonight" }

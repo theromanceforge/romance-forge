@@ -40,7 +40,7 @@ She took off her coat. It was stiff with ice down the front, and when she hung i
 
 "That's the point of coming."
 
-"That's the point." He set a pot of snow on the stove to melt. "It cuts both ways. Kimbrough can't find you. Nobody else can either. You get sick, there's no doctor. I break a leg out at that woodpile, there's you."
+"That's the point." He set a pot of snow on the stove to melt. "It cuts both ways. Kimbrough can't find you. Nor can anybody else. You get sick, there's no doctor. I break a leg out at that woodpile, there's you."
 
 "Then don't break a leg."
 

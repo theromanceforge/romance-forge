@@ -68,7 +68,7 @@ Gideon was looking at her now. She couldn't tell what he was adding.
 
 "So tell me plainly. Am I something you can use?"
 
-He took that without flinching. That was the worst of it. He didn't look away and he didn't say *neither*.
+He took that without flinching. That was what undid her. He didn't look away and he didn't say *neither*.
 
 "I don't know yet," he said. "That's the truth. I'd rather give you that than something prettier."
 

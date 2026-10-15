@@ -12,7 +12,7 @@ It was folded in three, heavy, cream-colored, with a printed border of vines. Sh
 
 "There," she said. "That's what else I brought."
 
-He unfolded his arms. He didn't pick it up. He bent over it with both hands flat on the table, one each side of the paper, and he read it the way she had seen a clerk in her father's store read a bank note held up to the window. Top to bottom. Every line.
+He unfolded his arms. He didn't lift it. He bent over it with both hands flat on the table, one each side of the paper, and he read it the way she had seen a clerk in her father's store read a bank note held up to the window. Top to bottom. Every line.
 
 CERTIFICATE OF MARRIAGE, Territory of Montana. She watched his finger go down past the printed words to the written ones.
 

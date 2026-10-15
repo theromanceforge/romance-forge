@@ -177,7 +177,7 @@ It was not all of it. The study, the safe, the gold sewn heavy in her hem. She f
 
 She turned around. He was a foot away, and his face was nothing she could read, but his hand had stopped in the air between them as if it hadn't been told it was done.
 
-"Hob counted the plates," he said. "He'll be back with Kimbrough." He tapped the barometer by the door with one knuckle. "The glass won't give them two days. It won't give us two days either."
+"Hob counted the plates," he said. "He'll be back with Kimbrough." He tapped the barometer by the door with one knuckle. "The glass won't give them two days. It won't give us two days, and that's the hard part."
 
 "Then I'll say it to somebody who can do something." Her voice had come back, rough. "There's a telegraph at Lodgepole. There's a judge in Helena. Lyman said at supper the man couldn't be bought. He said it like a complaint."
 
