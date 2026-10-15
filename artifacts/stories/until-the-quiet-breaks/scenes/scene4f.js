@@ -65,7 +65,7 @@ Henry stood in the study doorway as they passed, smaller than his confession. "I
 
 "Understanding isn't the assignment," [player_name] said. "Evidence is. John gets the rest in a language that isn't weather. What I want from him can wait. His name on the truth can't."
 
-The study was the narrow heart of the house: one rain-streaked window, shelves of ledgers, a blotter stained with old ink. Sketches spilled across the desk from the false bottom. The station platform. A suitcase inked too dark. A younger John half-hidden behind a pillar, watching an ending he hadn't been told was an ending.
+The study was the narrow heart of the house: one rain-streaked window, shelves of ledgers, a blotter stained with old ink. Sketches spilled across the desk from the false bottom: a platform under a station clock, a suitcase shaded so hard the nib had torn the paper, and behind an iron pillar John in a borrowed coat, his hair still dark, waiting for a train nobody had told him was already gone.
 
 [player_name] traced it with one finger and left a charcoal smudge on her own skin like a vow. Looking at his drawn face made her chest ache, even here.
 
