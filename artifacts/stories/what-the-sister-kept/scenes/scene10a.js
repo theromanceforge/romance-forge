@@ -6,7 +6,7 @@ export default {
 
 Dr. Lila Cho's lab language had finally hardened. The upriver remains were Renny. Age range matched. Charm matched the gap in the bracelet. The city clerk who had wanted a teenager quiet about a smuggling chain was named in daylight; Owen Vale's partial confession sat in a file that no longer needed family protection to stay useful. Captain Mara Ellison had closed the cold case with the kind of nod that meant liability had been spent and justice, imperfect, had been filed.
 
-Will's notebook rested shut in his coat pocket for once. His eyes were raw from sleep he hadn't taken. The charm he usually wore like armor had banked low into something almost gentle. He didn't joke. He didn't armor the morning with a threat shaped like humor. He looked at [player_name] as if the truth hadn't ruined wanting her. It had finally given the wanting a place that didn't taste like betrayal.
+Will's notebook rested shut in his coat pocket for once. His eyes were raw from sleep he hadn't taken. The charm he usually wore like armor had banked low into something close to gentle. He didn't joke. He didn't armor the morning with a threat shaped like humor. He looked at [player_name] as if the truth hadn't ruined wanting her. It had finally given the wanting a place that didn't taste like betrayal.
 
 "We bury her properly," he said. It wasn't a question. It was a vow with procedural bones. "A public statement. No sealed drawer for the sister. No charm left as rumor. You speak if you want to. I speak if you need the badge to carry weight you shouldn't have to lift alone."
 
@@ -18,7 +18,7 @@ They walked the pier at noon. Festival ghosts lived in the chain-link and the sa
 
 [player_name] spoke first, her voice steady. She named the night. She named Owen near the water with someone who shouldn't have been there. She named her omission. She named the remains. She named Irene—Renny—as murdered and mourned, and no longer a maybe.
 
-Will spoke second: the case closed in daylight, the clerk charged, the chain mapped, the cold file retired. He didn't make it about the romance. He made it about a victim who'd deserved better than Harborwick's appetite for unfinished stories. When he finished, his hand found the small of [player_name]'s back, public and irreversible. Ellison's side-eye softened into something like reluctant respect.
+Will spoke second: the case closed in daylight, the clerk charged, the chain mapped, the cold file retired. He didn't make it about the romance. He made it about a victim who'd deserved better than Harborwick's appetite for stories without endings. When he finished, his hand found the small of [player_name]'s back, public and irreversible. Ellison's side-eye softened into something like reluctant respect.
 
 The afternoon emptied into Will's narrow apartment above a block that smelled like pier salt and old brick. The interview-room clock hum was gone. What remained was rainlight on the warehouse glass across the street, a kettle he set on like a domestic religion, and the quiet that comes after a case stops screaming.
 

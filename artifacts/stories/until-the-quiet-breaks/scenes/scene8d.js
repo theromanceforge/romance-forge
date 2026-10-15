@@ -50,7 +50,7 @@ John shifted so the shared coat covered more of her from the sideways rain. A pr
 
 [player_name] nodded, rain cold on her cheek, her pulse loud under his thumb. Willow's woodsmoke. Market Street coffee. The years, the wound, the wanting. All of it under one overhang.
 
-She drew a breath that tasted of rain and old coins and fryer oil. The overhang held steady.`,
+She breathed in rain and fryer oil and let it out slowly. The overhang held steady.`,
   textHot: `Rain made a private room of the diner's overhang. [player_name] stood in it with John's cock hard against her stomach through two layers of wet denim. She refused to become only someone else's injury, even while he wanted inside her.
 
 The blue door stuck at their backs. Coffee steam drifted. The cracked stool leaned behind the glass. John's coat wrapped them both. His hand was already under her sweater at the hip, and rain dripped off the awning onto their boots. Henry's name sat between them like a third body.

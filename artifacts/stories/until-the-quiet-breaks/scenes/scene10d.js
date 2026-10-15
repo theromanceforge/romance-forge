@@ -28,7 +28,7 @@ John poured her coffee when she came into the diner, the same as any customer. H
 
 His jaw flexed. "That's cold."
 
-"It's honest." She held his gaze. "Wanting you was never the hard part. Building a life on top of the wreckage might be. I'm not ready to call the wreckage home just because I can see the diner from my window."
+"It's honest." She held his gaze. "I never had trouble wanting you. Building a life on top of the wreckage might be. I'm not ready to call the wreckage home just because I can see the diner from my window."
 
 He looked at her for a long moment, and then nodded once, like a man accepting a verdict he hated and respected.
 

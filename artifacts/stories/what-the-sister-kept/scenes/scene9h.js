@@ -49,7 +49,7 @@ Inside, the boathouse was diesel and wet rope and one work light. Attraction pre
 
 "I want to leave," she managed, rocking. "I think. Air instead of us."
 
-"I know." Honest, comfort refused. He pumped slow and precise, his thumb on her clit. "I'll hate it and respect it in the same breath. Respect isn't not wanting. But wanting you isn't a warrant for your geography." His late smile was wrong and fond. "I'd still rather you stayed, bittersweet on purpose. I'll ache through every hard sentence until you know."
+"I know." Honest, comfort refused. He worked her slowly, his thumb circling her clit. "I'll hate it and respect it in the same breath. Respect isn't not wanting. But wanting you isn't a warrant for your geography." His late smile was wrong and fond. "I'd still rather you stayed, bittersweet on purpose. I'll ache through every hard sentence until you know."
 
 Nina Solis stayed sealed: a hint, a flinch, Ellison's side-eye from the lot. Not a sealed-file striptease for boathouse romance.
 

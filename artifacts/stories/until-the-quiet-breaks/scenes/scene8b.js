@@ -34,7 +34,7 @@ Outside, a gutter overflowed onto the walk. Clara's footsteps moved upstairs. [p
 
 "Then stop arguing my side for me," John murmured, and the softness of it stung worse than a shout. His thumb found her wrist. "Clara's coming. The county office closes at four when it rains like this. The diner sink is always open, which is exactly the problem. I've asked for the seal. Don't stand here while the ink skins over and call it thinking."
 
-Clara appeared in the doorway with graphite on her fingers. Her eyes went straight to the pad. "He wrote it," she said. Not a question. "Wherever that paper goes next, a clerk's desk or a drain, I'm in the room. I found the crack. I don't get shut out of the fire."
+Clara leaned in the doorway, graphite smudged to the knuckle. Her eyes went straight to the pad. "He wrote it," she said. Not a question. "Wherever that paper goes next, a clerk's desk or a drain, I'm in the room. I found the crack. I don't get shut out of the fire."
 
 Henry started to speak. John shook his head once. [player_name] held the pad against her ribs inside her coat. Rain sheeted Willow Lane. Across town the blue door stuck. Voss's name sat under her tongue like a coin she didn't yet know how to spend.
 
@@ -50,7 +50,7 @@ Clara came into the kitchen and set her charcoal-stained hands on the table edge
 
 John's thumb stroked once at her pulse. "Decide while the ink can still smear. Smeared truth is still truer than silence."
 
-[player_name] drew a breath that tasted of wet boxwood and old coins and woodsmoke. The pad waited under her coat. The kitchen light held steady.`,
+[player_name] breathed in boxwood and woodsmoke and held it. The pad waited under her coat. The kitchen light held steady.`,
   textHot: `The match tin was still in [player_name]'s hand when John turned her around against the diner's steel prep counter. The pilot light hissed orange behind him. The napkin with the creditor's number on it was folded in her back pocket, and she could feel it there, a small hard square against the steel.
 
 "You kept it," John said.

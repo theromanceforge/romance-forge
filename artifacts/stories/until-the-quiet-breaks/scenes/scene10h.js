@@ -111,7 +111,7 @@ In the flat he undressed her slowly and laid her down and moved into her, deep a
 
 After, still inside her, he kissed her breasts and her neck and her mouth.
 
-"Wake up next to me," he said. "We'll open on time. We'll let them look. And I'll want you every time you walk past the pass-through."
+"Sleep here tonight," he said. "We'll open on time. We'll let them look. And I'll want you every time you walk past the pass-through."
 
 She laughed and squeezed around him just to hear him hiss. "You'll have me. Noise and all."
 

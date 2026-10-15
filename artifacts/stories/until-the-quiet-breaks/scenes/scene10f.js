@@ -14,7 +14,7 @@ John's jaw flexed. Coffee still clung faintly to his coat from the early run to 
 
 "I forgive the man who's willing to be smaller," she said. "I don't forgive the lie. The lie is dead. If you try to resurrect it, I walk out of this house and take John's hand with me."
 
-Clara's mouth twitched. Almost a smile, almost a warning. "Good. That's the only grace I'll co-sign." She stepped into the room and set a fresh sketch on the table: Henry in the smaller chair, wet boxwood outside the window, the glass weight empty. "I drew the ending I can live with. Make it true."
+Clara's mouth twitched. Half a smile, half a warning. "Good. That's the only grace I'll co-sign." She stepped into the room and set a fresh sketch on the table: Henry in the smaller chair, wet boxwood outside the window, the glass weight empty. "I drew the ending I can live with. Make it true."
 
 Henry nodded. Tears stood without falling. "I wrote you out of the accident's uglier facts because I loved this family badly. Love without truth is just a quieter violence. I see that now. Late. Ugly. Mine."
 
@@ -28,11 +28,11 @@ John kissed her then, slow and deliberate, a vow with ordinary salt in it. Not a
 
 "Stay," he said. "Not as penance. As a promise. Willow reopens around a thinner quiet. I love you in the work of it."
 
-She nodded. Her throat burned. Coming home had never been the same as finishing the story. Finishing looked like Henry's smaller chair, Clara's sketch face-up, John's hand finding hers again, and a parlor that finally smelled like woodsmoke instead of guilt.
+She nodded and blinked hard. Coming home had never been the same as finishing the story. Finishing looked like Henry's smaller chair, Clara's sketch face-up, John's hand finding hers again, and a parlor that finally smelled like woodsmoke instead of guilt.
 
 They spent the afternoon making the grace concrete. John wrote the chore list on the back of an old diner order pad. Dishes, trash, no storytelling to customers without Clara's nod. Henry signed it with a hand that shook. Clara photographed the signed page for a family archive that would no longer be sealed insurance, but a living record. [player_name] walked the wet boxwood path to the gate and back, rain in her hair, testing whether her body believed the ending. It did. The belief ached.
 
-At dusk they drove to Market Street. The blue door stuck, and John shouldered it with the ease of a man who had rebuilt a business while raising a sister. Inside, coffee steam rose. Mae was already in the window booth, off shift from the post office, eyes bright with unfinished gossip. John flipped the sign to OPEN without flinching.
+At dusk they drove to Market Street. The blue door stuck, and John shouldered it with the ease of a man who had rebuilt a business while raising a sister. Inside, coffee steam rose. Mae was already in the window booth, off shift from the post office, eyes bright with gossip she was saving for later. John flipped the sign to OPEN without flinching.
 
 "Henry's not behind the counter," he told Mae when she asked, his voice even. "He's at Willow learning how to tell the truth. You want eggs, you get eggs. You want the old fiction, you get empty air."
 

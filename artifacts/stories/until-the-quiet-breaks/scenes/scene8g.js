@@ -26,7 +26,7 @@ John finally sat on the edge of the mattress beside her. "Read everything and we
 
 "Whatever you do with them, decide while they're face-up, not after we've folded them like laundry."
 
-Outside, Market Street woke fully. A delivery truck hissed. Mae's gold lettering fogged and cleared. Downstairs, the blue door stuck when someone tried it too gently, then yielded to the familiar shove. Across town, Henry's mantel clock kept its guilty time.
+Outside, Market Street woke fully. A delivery truck hissed. Mae's gold lettering fogged and cleared. Downstairs, the blue door stuck when someone tried it too gently, then yielded to the familiar shove. On Willow Lane, Henry's clock would be ticking on as if nothing had happened.
 
 [player_name] watched John's hands, scarred and steady. Putting papers on a bed could become another quiet cover if she stopped too early, out of a mercy that tasted like fear. Henry sat alone with an empty mug, unable to hide anything now that the pages had left the house. How much of the truth belonged to a quilt, and how much to an uncle's living mouth?
 
@@ -67,11 +67,11 @@ She read another line aloud. Ice thickness. Tea. A payment to Voss dressed up as
 
 [player_name] tasted copper and toner and herself and John. Rain sheeted Market Street. Henry's name sat half-written in the drafts under her knee. John's hand stayed on her wrist, warm and marked, refusing to steer, refusing to leave.
 
-He rolled his hips once, helplessly, then held still. "I rebuilt this diner around a wound," he murmured against her sternum. "I can survive every line aloud. What I can't survive is you inventing a softer stack because you think I'm too fragile for the whole ledger in the same hour as wanting. Read it loud, or save his part on a clock. Don't invent a third road where nobody gets muddy."
+He rolled his hips once, helplessly, then held still. "I rebuilt this diner around a wound," he murmured against her sternum. "I can survive every line aloud. What I can't survive is you inventing a softer stack because you think I'm too fragile for the whole ledger in the same hour as wanting. Read it loud, or save his part on a clock. Don't go hunting for a version where nobody gets muddy."
 
 She caught John's hand and held it where it was, for balance more than refusal. "Stopping isn't covering it up," she said. "It makes his breath part of the cost. You're not cruel for wanting every page. I just think Henry's own voice owes us more than my reading does."
 
-John kissed the words off her mouth, filthy and tender. "Then decide before the regulars rattle the latch. This quilt doesn't care about Henry's tea. It cares what leaves your mouth, and in which order."
+John kissed her before she could finish, rough and gentle at once. "Then say it before the regulars start rattling the latch. This quilt doesn't care about Henry's tea. It only cares what you say, and what you say first."
 
 He pushed the top pages aside, just enough to pull her into his lap without burying Voss. His cock pressed hard against her soaked cotton. His mouth was at her ear. "I listened for a train for fifteen years," he said, his voice wrecked. "I want to listen to every line while you grind on me. Make me walk Henry into his own drafts instead and I'll do it with your taste still on my fingers. What I won't do is let you tidy this into manners because you think heat and honesty can't share a quilt."
 

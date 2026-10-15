@@ -4,7 +4,7 @@ export default {
   title: "Owen's Partial Truth",
   text: `The partial confession tasted like cold glass-room coffee, and like a stepfather's voice finally cracking where the porch-light calm used to live: usable, ugly, still refusing to name bone. Downtown Harborwick held the interview suite in fluorescent honesty. The clock hummed under [player_name]'s ribs like a second interrogation. Rain freckled the one-way glass. Will stood with his notebook open, the scar through his eyebrow catching the overhead light every time Owen Vale looked away.
 
-Captain Mara Ellison watched from the observation side with her CLEARANCE mug and a face that preferred complete sentences. Dr. Lila Cho's language still ruled the upriver remains, even here: unidentified, pending, consistent with. The silver charm was still only like. The warehouse endgame had turned into glass-room pressure the minute Will chose to use the breach ledger and the reconstructed hour against Owen, instead of chasing footsteps into the dark after the clerk.
+Captain Mara Ellison watched from the observation side with her CLEARANCE mug and a face that preferred complete sentences. Dr. Lila Cho's language still ruled the upriver remains, even here: unidentified, pending, consistent with. The silver charm stayed at like, no further. The warehouse endgame had turned into glass-room pressure the minute Will chose to use the breach ledger and the reconstructed hour against Owen, instead of chasing footsteps into the dark after the clerk.
 
 Owen's public defender's folder lay open like a shield that no longer fit. His calm had cracked mean around the mouth.
 
@@ -20,7 +20,7 @@ Ellison's voice came through Will's earpiece and used the word partner wrong on 
 
 Will's pen stopped. "Use it," he said quietly, for her, while Owen breathed and Ellison's observation light stayed red. "Owen's partial catches the clerk: desk codes, cigarette brand, routing stamp, a living municipal pulse Renny's map dared to point at." He glanced at Owen. "I know you're thinking about trading mercy for more. A deal, a bargained sentence, more names if he has them. None of it confirms Renny among the dead. Cho still speaks first."
 
-Owen laughed once, thin and scared. "You talk like the bones are still a maybe. Good. Maybes make deals. Use me to catch the clerk, and I become a microphone in cuffs. Trade mercy, and I become a leash that still knows desk codes. Whatever you do with it, I didn't name your sister. Pending is my leash as much as yours."
+Owen laughed once, thin and scared. "You keep treating the bones like a maybe. Good. Maybes make deals. Use me to catch the clerk, and I become a microphone in cuffs. Trade mercy, and I become a leash that still knows desk codes. Whatever you do with it, I didn't name your sister. I'm on the same pending leash you are."
 
 Rain thickened on the glass. The harbor horn reached even downtown, more vibration than sound. [player_name] thought of Renny at sixteen, cotton sleeves shoved to the elbow, vanilla on her skin, festival night, the bracelet missing one charm that could match upriver silver and still refused confirmation. She thought of the warehouse east of the old fish auction—red door, warm shredder, frost latch, ledger dates in handwriting that wasn't Owen's—and felt the partial land as geography with teeth, not as a funeral.
 

@@ -18,7 +18,7 @@ She wiped the counter. John watched her do it as if the ordinary act were a vow 
 
 "I want to." She met his eyes. Gold caught the rainlight from the window. "If we're building a life in daylight, I don't get to be a guest who only shows up for the confessions."
 
-His mouth twitched. Almost a smile. Almost a wound healing into something usable. "Then take the stool side. People will stare. Let them. I've been stared at for worse reasons than loving you in public."
+His mouth twitched. Not quite a smile. More like a wound healing into something usable. "Then take the stool side. People will stare. Let them. I've been stared at for worse reasons than loving you in public."
 
 Loving. The word landed gently, and it could not be taken back. Fifteen years ago she had left believing silence would protect him. Henry's letter had cracked the quiet open. Now the quiet was gone. What remained was not only spectacle. It was the work of mornings, of coffee poured without flinching, of Clara sketching at the end booth.
 
@@ -56,7 +56,7 @@ John looked over. "Sounds like a vow."
 
 "It is." She held out her hand. He took it. "Not tidy. Not bloodless. Daylight, John. You and me and whatever Somerton does with what it knows. Clara setting the sketches face-up. Henry learning that sparing people can still be a kind of theft. Me learning that coming home doesn't have to mean disappearing into someone else's mercy."
 
-He kissed her, slow and deliberate, unfinished only in the way living things stay unfinished. The press of his chest. The catch of his breath. His hand settled at her nape. When they parted, his forehead stayed against hers. The old quiet tried to sneak back in and found no sealed drawer to hide in.
+He kissed her, slow and deliberate, the kind of kiss that didn't need to prove anything. The press of his chest. The catch of his breath. His hand settled at her nape. When they parted, his forehead stayed against hers. The old quiet tried to sneak back in and found no sealed drawer to hide in.
 
 "Monday's done," he murmured. "Tomorrow we open again. And the day after. And the day after that. No insurance. Just us."
 
@@ -79,7 +79,7 @@ By the time John locked the diner after the lunch rush, [player_name]'s mouth ta
 
 His flat above the diner smelled of coffee steam through the floorboards and the rain that had followed them all autumn. The door shut. John pressed her back against it and kissed her like a man who had waited fifteen years, and then a morning of Somerton staring, and was done waiting for permission from anyone but her.
 
-She dragged his shirt up. He pulled hers over her head. His mouth found her throat, then her breast. He sucked her nipple until she gasped and arched. "They know," he muttered against her skin. "Every bastard with a coffee cup knows. And I still want you until the only story left in this room is us."
+She dragged his shirt up. He pulled hers over her head. His mouth found her neck, then her breast. He sucked her nipple until she gasped and arched. "They know," he muttered against her skin. "Every bastard with a coffee cup knows. And I still want you until the only story left in this room is us."
 
 "Then do it." She opened his belt, slid her hand into his jeans, and wrapped her fingers around him, already thick and wet at the tip. She stroked once, slowly, watching his jaw go tight. "Daylight, John. No sealed silence. I want you in me while the town's still talking downstairs."
 

@@ -10,7 +10,7 @@ Sealing parts of the file kept collateral as collateral. Certain witness names w
 
 Will's knuckles flexed on the windowsill. Ellison's gaze flicked to him, Nina Solis plainly on the tip of her tongue. He didn't flinch for the glass. "I hate this deal," he said plainly. "I'm still signing the parts that keep a kid's bones from becoming headline theater before science speaks. Renny deserves honesty. She doesn't deserve a circus. I'd reseal the worst of it and live with the cost. [player_name] gets the last word on which quiet we live inside. I stay regardless."
 
-[player_name] tasted copper and pier salt that had followed them inland from earlier warehouse weather. Mid-twenties shame shared the office with mid-thirties hunger for clean pages Will did not trust quiet to write. She had kept Owen off the official statement for seven years. Hope and dread still shared the doorway. Lab ID still pending. Charm upstairs still only like. Cho's tray waited on a name. The seal would not change that. The seal would change how loudly Harborwick got to scream about everything else.
+[player_name] tasted copper and pier salt that had followed them inland from earlier warehouse weather. Mid-twenties shame shared the office with mid-thirties hunger for clean pages Will did not trust quiet to write. She had kept Owen off the official statement for seven years. Hope and dread kept each other company. Lab ID still pending. Charm upstairs still only like. Cho's tray waited on a name. The seal would not change that. The seal would change how loudly Harborwick got to scream about everything else.
 
 Owen's name sat on the tablet in lesser-count language: usable, ugly, supervised. Not buried. Not in full daylight either. Ellison slid the signature tabs across. "Akers signs as investigating detective. The family witness initials the seal acknowledgment. Owen's counsel has already initialed the quiet clauses. You don't get to pretend this is the same as blowing it open. And you don't get to use the seal to bury the chain entirely, because I won't let you. The chain stays. The circus softens. That's the deal."
 
@@ -53,7 +53,7 @@ On the side stair, rain hit the concrete and a foghorn sounded inland. Will stop
 
 "Solis took a fall I ordered. I kept the badge. Quiet is a language I speak and hate. Reseal what costs, and I'll hold you through the reburial without calling you a coward, my mouth on your neck, my fingers inside you, teaching your body that sealed doesn't have to mean unused. If you need the soft rebuild instead, I'll touch the sealed page like a bruise we agreed to keep. And right now I'm keeping myself out of Ellison's paperwork."
 
-She pressed into his hand for one filthy second and felt him groan, low enough that only she owned it.
+She leaned into his hand for one shameless second, and the groan he gave was pitched for her alone.
 
 The stairwell duct leaked an interview-room clock hum into the quiet like a second conscience. Will kissed her slowly this time, with less storm and more patience. His fingers stayed under her waistband, not entering yet, just stroking until her hips chased him. "Quiet isn't soft," he murmured. "Quiet is deciding which teeth stay indoors. Reseal, and I take you apart tonight, bent over the first locked door, skirt up, filling you while I remind you a reburial isn't Owen's lie." Her hips answered before she could, and what they said sounded a lot more like rebuild.
 

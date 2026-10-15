@@ -48,7 +48,7 @@ They got off one town over, in a quieter rain. The only place open was a no-name
 
 John locked the door and turned around and just looked at her.
 
-"Wake up next to me," he said. "Even here. Even with that ticket still damp on the nightstand."
+"Stay till morning," he said. "Even here. I'd rather wake up to you and a train timetable than to an empty room. Even with that ticket still damp on the nightstand."
 
 "Especially then?"
 
@@ -125,7 +125,7 @@ John locked the door and turned around.
 
 He peeled her wet coat off and then her sweater and then everything else, slowly, and laid her down on the clean white bed. He kissed down her body until he was between her thighs, and he took his time with his mouth until she was gripping the sheets and coming with a cry she didn't bother to keep quiet. Then he moved up over her and slid into her in one long, deep stroke, his forehead on hers, rain still in their hair.
 
-"Wake up next to me," he said, moving slow. "With the ticket still wet in your coat. Not forever. Not goodbye. Just this."
+"Be here when it gets light," he said, moving slow. "With the ticket still wet in your coat. Not forever. Not goodbye. Just this."
 
 "Trying," she said, and wrapped her legs around him.
 

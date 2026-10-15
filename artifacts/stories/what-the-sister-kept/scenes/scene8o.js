@@ -61,11 +61,11 @@ Nipples peaked under her shirt from adrenaline and the way Will watched her mout
 
 "You lit a match, or Internal leaked one," Will growled, already closing the distance. He boxed her against the taped window, where fog showed as a gray slice. His thigh pushed between hers until she gasped at the pressure through denim.
 
-"Whichever it was, the volume arrived. Ellison's drafting. Rhee's drafting. The old raid is getting sniffed harder, because flashbulbs wake sealed drawers." His cock pressed her hip through his trousers, blunt and insistent. She rocked on his thigh and felt how soaked she already was.
+"Whichever it was, the volume arrived. Ellison's drafting. Rhee's drafting. The old raid is getting sniffed harder, because flashbulbs wake sealed drawers." She felt him hard against her hip through his trousers. She rocked on his thigh and felt how soaked she already was.
 
 "Thank you sounds like a bastard's word," he said. "Feel what the bastard means, when soft is a deadbolt and you're the only true story Harborwick doesn't get tonight." He kissed her hard enough to bruise, rain still in his hair. His hand slid under her shirt to her bare waist, then the underside of her breast, until her nipple peaked against his thumb.
 
-"I want pier dawn," he muttered, and pushed his hand into her jeans, under cotton. She was dripping. Two fingers slid into her without preamble. "Leave Harborwick or stay. We walk the boards when the flashbulbs thin and decide with teeth. And before dawn I take you through every muted news cycle in this bed that isn't ours." He pumped deep, his thumb circling her clit.
+"I want pier dawn," he muttered, and pushed his hand into her jeans, under cotton. She was dripping. He was inside her with two fingers before she'd finished gasping. "Leave Harborwick or stay. We walk the boards when the flashbulbs thin and decide with teeth. And before dawn I take you through every muted news cycle in this bed that isn't ours." He pumped deep, his thumb circling her clit.
 
 "I know you're thinking about the storm. Blowing the windows wider. Fine. Then after, I take you in the first stairwell off the steps, my palm over your mouth, my name inside you while the city shouts." [player_name] rocked on his hand. It felt like loyalty's filthy twin.
 

@@ -22,7 +22,7 @@ John huffed a laugh with an edge in it. "I rebuilt this place around a wound. I 
 
 Rain on slate. Hardware rust under the awning. John's coffee breath. Fury braided with tenderness, and with the fear of becoming entertainment before justice had finished landing.
 
-A delivery truck hissed past toward the freight yard. Inside the diner glass, the cracked counter stool leaned left like a witness waiting for a verdict. [player_name] watched her reflection fog and clear beside John's. Two people who had nearly loved at twenty, deciding whether nearly could survive noon.
+Out on the street, a van splashed through the gutter toward the yard. Inside the diner glass, the cracked counter stool leaned left like a witness waiting for a verdict. [player_name] watched her reflection fog and clear beside John's. Two people who had nearly loved at twenty, deciding whether nearly could survive noon.
 
 "Whatever we do, I need you angry and present, not polite," she said. "Polite is how the cover lasted. And if we go, the leaving has to be oxygen, not exile—tickets with return dates, hands that do not let go on the platform, no ambition story reinvented for the women who sort mail."
 

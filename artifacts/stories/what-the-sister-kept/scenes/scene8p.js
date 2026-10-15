@@ -51,17 +51,17 @@ A vendor's generator coughed near the lot. [player_name] thought of red doors an
 
 He found her by the deepest piling, the scar at his eyebrow catching the lanterns, his knuckles arguing with the urge to reach for her. He didn't, not here. "Not on these boards," he said. "Not tonight." He had a key to the harbor unit's boathouse at the far end of the commercial wharf, a quarter mile from the lanterns, and he walked her there through the fog without a word.
 
-The boathouse door shut out the noise. Inside it was diesel, wet rope and a single work light over a bench of coiled line. The noise of the crowd was gone. There was only rain on the tin roof and Will, and the want that always woke in [player_name] when he finally stopped being careful. His mouth found her ear. His thigh pushed between hers until she gasped at the pressure through denim.
+The boathouse door shut out the noise. Inside it was diesel, wet rope and a single work light over a bench of coiled line. The noise of the crowd was gone. There was only rain on the tin roof and Will, and the want that always woke in [player_name] when he finally stopped being careful. His mouth found her ear. He wedged his thigh between hers and she gasped at the pressure through denim.
 
 "You came," Will growled. "Soft is still possible. Feel how soft I'm not." Rain beaded on his shoulders. His hand slid under her coat and shirt to her bare waist, his thumb stroking the underside of her breast until her nipple peaked. His cock pressed her hip, thick and insistent.
 
-"I'm proposing truth, not marriage. Hard sentences between us, like a vow. Truth is the only jewelry I know how to offer." He pushed his hand into her jeans, under cotton. She was soaked. He slid two fingers into her, no warning.
+"I'm proposing truth, not marriage. Hard sentences between us, like a vow. Truth is the only jewelry I know how to offer." His hand slid down the front of her jeans. She was soaked. He slid two fingers into her, no warning.
 
-"Answer it at dawn," he muttered, pumping slow and precise, his thumb circling her clit. "Stand on these planks and say what you kept, and what I won't spill yet. And before dawn, I take you against this piling until honesty is just how hard you clench." "That's what I want." He curled his fingers until her hips jerked. "I know you're half thinking of walking inland instead, letting me repay you in a supply closet that smells like antiseptic, my palm over your mouth."
+"Answer it at dawn," he muttered, pumping slow and precise, his thumb circling her clit. "Stand on these planks and say what you kept, and what I won't spill yet. And before dawn, I take you against this piling until honesty is just how hard you clench." "That's what I want." He crooked his fingers and her hips bucked. "I know you're half thinking of walking inland instead, letting me repay you in a supply closet that smells like antiseptic, my palm over your mouth."
 
 "If I answer—" "We're each other's first audience," Will snarled. "Inland, a soft rebuild is the first room. Public and private storms dig if you feed them wrong. I want the boards and the vow more than I want the gauze." He freed himself enough to smear the head of his cock through her folds without entering—hot, blunt, cruel, painting her while the patrol boat knocked against its fenders.
 
-"I won't take you all the way against a workbench," he said. "Think about it while you drip on a detective who offered truth instead of a ring." She came quietly against the bench, shaking, her fist in his jacket, biting his shoulder through the wool. Will eased back without chasing his own finish.
+"I won't take you all the way against a workbench," he said. "Think about it while you drip on a detective who offered truth instead of a ring." She came quietly against the bench, shaking, her fist in his jacket, biting his shoulder through the wool. Will drew back, leaving himself wanting.
 
 He tucked himself away with shaking hands, fastened her jeans with mock courtesy, and pressed his forehead to hers. Then he backed her against the stacked fenders. Despite Ellison's caution, he crouched, drew her jeans down far enough, and put his mouth on her, slow at first and then greedy, working her clit until her knees shook.
 

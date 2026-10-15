@@ -34,7 +34,7 @@ John turned his head toward the glass as if he felt her thinking. His eyes found
 
 Henry's mug clicked against the table. "Whatever she does out there," he said carefully, "I won't smooth it over, and I won't call the porch exile. The quiet is already broken, John. You decide who stands inside the break with you. Not me. Not anymore."
 
-Rain thickened. Voss's name sat under [player_name]'s tongue like a coin. Trust waited in the shape of a porch post and a closed kitchen door.
+Rain thickened. Voss's name stayed unspoken, a flat metal taste she couldn't swallow. Trust waited in the shape of a porch post and a closed kitchen door.
 
 [player_name] wiped rain from her mouth with the back of her hand. She thought of the night she left. Henry too still on the station platform. John not yet told the uglier facts. Ambition invented like a civic virtue. And now she had come back with Henry's letter in her pocket and John's want still humming in her blood.
 
@@ -83,7 +83,7 @@ Rain answered. Boxwood scraped her wrist. Inside, Henry's shoulders shook once. 
 
 [player_name] rested her forehead against the glass and let the ache sit where it was. She kept her hands on the railing and her boots planted. The decision stayed bright behind her teeth, where copper lived beside John's name.
 
-Freight complained longer this time, a whole train arguing with the yard. Two streets away, the blue door stuck. Mae's slots sharpened somewhere in the dark. All of it narrowed to this door, her pulse, and the man who had told her he would need her before the rain stopped.
+Freight complained longer this time, a whole train arguing with the yard. Somewhere on Market Street, the diner's door would be sticking again. Mae's slots sharpened somewhere in the dark. All of it narrowed to this door, her pulse, and the man who had told her he would need her before the rain stopped.
 
 John's eyes flicked to the glass once more, as if he felt her deciding. [player_name] drew a breath that tasted of rain and woodsmoke and his kiss. The porch post held.`,
   choices: [

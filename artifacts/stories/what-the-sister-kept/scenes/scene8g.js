@@ -8,9 +8,9 @@ export default {
 
 "Hands where I can count them," Will said. Not loud. Final. The clerk's hands rose, invoices still crumpled in one fist and a city routing stamp smeared on the other. Zip ties waited on Will's belt. Captain Ellison's warrant language lived in [player_name]'s memory from the planning hours: authorized entry, family tip confirmed, soft-to-hard. Ellison would smell cowboy if a family witness caught bad luck.
 
-Will didn't give her a hallway rhyme. His old partner showed only in the way he cleared every angle before he cuffed. Catalogue over eagerness. Soft lessons from hard history. Even here, with a living clerk breathing diesel and bleach, Dr. Lila Cho's language still ruled the remains upriver: unidentified, pending, consistent with.
+Will didn't give her a hallway rhyme. His old partner showed only in the way he cleared every angle before he cuffed. Catalogue over eagerness. Soft lessons from hard history. Even here, with a living clerk breathing diesel and bleach, Dr. Cho still wouldn't go past unidentified, pending, consistent with.
 
-The silver charm was still only like. Steel on wrists didn't name bone. Steel only asked what a municipal mouth knew about teenagers who pointed at warehouses.
+Nobody had moved the charm past like. Steel on wrists didn't name bone. Steel only asked what a municipal mouth knew about teenagers who pointed at warehouses.
 
 [player_name] stepped out when Will nodded. Attraction pressed stupidly under the pressure: soap and sleeplessness when his coat brushed hers as he angled the clerk toward the folding table.
 

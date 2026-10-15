@@ -8,7 +8,7 @@ John had not asked her to come to the station. She had asked him.
 
 "You don't have to prove you're free by vanishing," John said. His voice was low and diner-rough even here. Coffee and night still lived faintly in his coat from closing the blue door an hour ago. "Freedom can look like staying. It can also look like leaving without the lie on your back. I just need to know which freedom you're buying with that ticket."
 
-[player_name] watched the rain stitch the tracks silver. Fifteen years ago she had left believing silence would protect him. Henry's cover story had cast her exit as ambition, while the debt, a failed promise, and a winter accident involving John's father were tidied into something Somerton could swallow. She had come home because Henry's letter cracked that quiet. Now it was cracked enough that the platform felt honest for the first time.
+[player_name] watched the rain stitch the tracks silver. At twenty she had boarded a train like this one, sure her silence was keeping him safe. Henry's cover story had cast her exit as ambition, while the debt, a failed promise, and a winter accident involving John's father were tidied into something Somerton could swallow. She had come home because Henry's letter cracked that quiet. Now it was cracked enough that the platform felt honest for the first time.
 
 "If I board alone," she said, "I leave unburdened. Free of the lie. You respect a freedom you once lost, when staying cost you Clara and the diner and every winter I wasn't here. Clean. Sharp. Lonely in daylight."
 

@@ -4,15 +4,15 @@ export default {
   title: "One Name Only",
   text: `Keeping Renny the only name felt like a single blade laid across a kitchen table that still remembered butter and lies: narrow, sharp, refusing Harborwick a parade. Captain Mara Ellison didn't like narrow. Clearance season preferred ambitious weather. But [player_name] had flipped Owen Vale under ultimatum pressure and then spent the mercy of scope on one sister's pier night instead of Cho's whispered second pattern. The war-room whiteboard still held Will's dry-erase cousins (age-range adjacent, harbor traffic, teenagers quieted), and he'd drawn a hard line through them without erasing the ink. A detective's way of saying seen, not spent.
 
-Will stood very still with his notebook open. Dr. Lila Cho's language still ruled the remains upriver: unidentified, pending, consistent with. The silver charm was still only like.
+Will stood very still with his notebook open. Dr. Upriver, Cho's vocabulary held: unidentified, pending, consistent with. The charm was still a maybe.
 
 "Renny only," Ellison said, soft, final, displeased. "Vale burns for your pier night. Soft nets gone. Arrest machinery engaged. We do not fish the chain beyond what your flip and his statement already put on a plate. No second funeral promised. No clerk parade until a living mouth earns one without inventing bone. Clearance will look like justice for one missing girl. Photograph that carefully. The press prefers a sister's knife to a city's messy math."
 
 Will's pen scratched once and stopped. The notebook spine cracked. When Ellison said partner wrong on purpose, his old partner showed in the small flinch, then went back under his ribs. He looked at [player_name] first, his eyes cataloguing liability and something hungrier, and then at the board's crossed-out cousins.
 
-"Not a funeral," he said. "Not Renny named. Cho hasn't printed a sister on bone. Keeping her the only name spends Owen as a single-house reckoning: the festival night, the pier silhouette, the omission you smoothed over for seven years, the lullaby that turned into a costume. It doesn't spend Harborwick's other silences. It doesn't pretend a second pattern is a second corpse. Accurate can be narrow. Ambitious isn't a moral synonym."
+"Not a funeral," he said. "Not Renny named. Cho hasn't put a name to the bone. Keeping her the only name spends Owen as a single-house reckoning: the festival night, the pier silhouette, the omission you smoothed over for seven years, the lullaby that turned into a costume. It doesn't spend Harborwick's other silences. It doesn't pretend a second pattern is a second corpse. Accurate can be narrow. Ambitious isn't a moral synonym."
 
-[player_name] had bitten her cheek raw through Owen's statement. Flipping had blown the house apart: lawyers calling grief coercion, the press smelling a family cracking, Internal cataloguing a detective too close to a family witness.
+Owen's statement had left the inside of [player_name]'s cheek raw from biting. Flipping had blown the house apart: lawyers calling grief coercion, the press smelling a family cracking, Internal cataloguing a detective too close to a family witness.
 
 "Keeping Renny the only name," [player_name] said, steady by force, "means Owen answers for one night that still has no hard ID. The house cuts open or cuts clean without turning Cho's whisper into a parade. Hope stays legal because the bones stay unnamed. Dread stays armed, because one night was enough to vanish a teenager and teach a family how to soften every noun."
 
@@ -22,7 +22,7 @@ Will's pen scratched once and stopped. The notebook spine cracked. When Ellison 
 
 Water sheeted down the window behind Ellison's desk. [player_name] counted the bracelet in her head, link by link, to the one empty ring that might fit the silver upriver. She thought of Cho's provisional second file sitting unopened on Ellison's side table like a temptation with hedges, and felt the narrow choice hold. One sister, one night, one blade.
 
-Will stepped half a pace nearer. Not touching. Close enough that his sleeplessness reached her like a hand on the back of her neck.
+Will stepped half a pace nearer. Not touching. Close enough that she could feel how little he'd slept.
 
 "I'll dig the single house," he said quietly, for her. "Owen. The pier. Your omission corrected into something usable. I won't invent a second funeral because Mara's mug is empty. Take the mercy deal. Keep Renny central and let him keep talking." He saw her jaw set. "You want the full fire, no softener. I know."
 

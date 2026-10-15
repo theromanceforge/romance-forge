@@ -18,7 +18,7 @@ Henry's eyes found [player_name]'s and then John's and then their joined hands a
 
 Clara's footsteps sounded on the stair, then stopped. Listening. John did not look away from Henry. His thumb stroked once across [player_name]'s knuckles. "She gets to decide," John told his uncle. "I'll tell you what I want, since nobody in this family ever says it out loud. I want her to refuse you. Keep holding my hand, stay loyal to the wound, and let you sit in it." His jaw worked. "I know she wants to try grace. She stays in this kitchen whatever she says. None of it lets us pretend the quiet was weather."
 
-[player_name] thought of fifteen years of practiced belief in the girl who wanted more. Forgiveness spoken aloud could become another quiet cover if it came before the cost had finished landing. She thought of John rebuilding a life around a wound Henry had arranged into a season. The question was whether grace belonged in the same breath as the story.
+Fifteen years of Somerton telling itself she'd wanted more. She thought of that now. Forgiveness spoken aloud could become another quiet cover if it came before the cost had finished landing. She thought of John rebuilding a life around a wound Henry had arranged into a season. The question was whether grace belonged in the same breath as the story.
 
 "Forgiving you in John's hearing wouldn't be asking the kitchen to be kind for your sake," [player_name] said carefully. "It would let mercy sit beside the ledger without erasing the ledger." She felt John's fingers tighten. "I know refusing isn't cruelty. It's loyalty to John's wound, Clara's proof, and the years your quiet stole from my mouth. I still want to try grace."
 

@@ -12,7 +12,7 @@ Will stood with her in the wet, his collar dark, his scar catching what light th
 
 Will's knuckles flexed once, then went still. He didn't turn on the charm to bargain. "Then go free," he said, his voice steady as cooling coffee. "I respect it. I hate it. Those can share a room. You don't owe Harborwick forever because the file finally got honest. And you don't owe me forever because we learned how to trust under fluorescent light."
 
-Rain needled the river. A foghorn rolled, low and lonely. Will's wound was still sealed in places. Solis was still a name he flinched around. The love was still real. "If I stay, I'll build a shrine out of grief and call it home," she admitted. "If I leave, I carry Renny without letting the pier own my mornings. You taught me daylight. Daylight includes the right to get on a train."
+Rain needled the river. A foghorn rolled, low and lonely. Will's wound was still sealed in places. Solis was still a name he flinched around. The love was still real. "Here, I'd build a shrine out of grief and call it home," she admitted. "I have to carry Renny somewhere the pier doesn't own my mornings. You taught me daylight. Daylight includes the right to get on a train."
 
 His eyes held hers without pleading. "I'll keep the case clean behind you. No press ambush I can stop. No message from Owen I can intercept. When you want the memorial date, you call. When you don't want my voice, you don't. Respect isn't a performance, [player_name]. It's me not turning your freedom into another interrogation."
 

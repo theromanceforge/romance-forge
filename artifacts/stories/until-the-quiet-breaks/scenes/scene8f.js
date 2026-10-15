@@ -24,7 +24,7 @@ He kissed her. Slow, coffee-bitter, stopping short. Then he rested his forehead 
 
 "Then finish it this morning," John said. "In your own words. Ice, whiskey, Voss, Henry's ask, your yes, ambition as the cover — whatever of that isn't already living in this room. Not the outline. The room. While the vow is still warm on both our mouths." He felt her go still. "I know. You want a day. Twenty-four hours of loving without the ledger between us. I'd give it to you and hate every hour, because Mae's trays won't wait forever."
 
-[player_name] thought of fifteen years of practiced belief in the girl who wanted more. Love spoken aloud could become another quiet cover if what remained stayed buried under tenderness. She thought of John under diner lights, rebuilding a life around a wound Henry had arranged into weather.
+[player_name] thought of how long the town had believed she'd left for something bigger. Love spoken aloud could become another quiet cover if what remained stayed buried under tenderness. She thought of John under diner lights, rebuilding a life around a wound Henry had arranged into weather.
 
 "Finishing this morning wouldn't ask the vow to be kind," she said carefully. "It would ask it to survive the ledger in the same breath. I don't know if it can yet." She traced his scar. "One more day isn't me protecting Henry. It's love before paper. It might save us. It might give the wound one more soft hour before it learns its real name. I want the day anyway."
 

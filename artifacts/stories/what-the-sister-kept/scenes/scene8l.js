@@ -4,7 +4,7 @@ export default {
   title: "The Quiet Deal",
   text: `The quiet deal smelled like burnt precinct coffee and sealed paper. Captain Mara Ellison preferred both to City Hall shutters. Will hated every page of it and was still signing whatever kept a map breathing. A back-room annex. Soft light. Rain on the high window. Foghorns complained inland like the river grumbling over a sister it still wouldn't name.
 
-[player_name] sat across from Ellison with Will at her shoulder. Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that stopped the SIM chain from becoming a bargain instead of a stage.
+[player_name] sat across from Ellison with Will at her shoulder. Dr. Cho still had remains without a name and a charm that matched without proving anything. None of that stopped the SIM chain from becoming a bargain instead of a stage.
 
 The soft net had burned. The sink trap had given up its secret. The nano-SIM messages had named a City Hall desk in fragments. A quiet deal meant sealed pages and supervised truth: a clerk leaned on without chyrons, Owen's reach pattern traded for the kind of partial mercy Ellison could sell upstairs.
 
@@ -14,7 +14,7 @@ The soft net had burned. The sink trap had given up its secret. The nano-SIM mes
 
 "Then you're asking for mercy testimony later, and I'll fight you on it. Supervised truth on a stand, partial protection for cooperation, Owen and the clerk under rules instead of rumor. Cho's tray stays contested tonight regardless. And Detective Akers ends up closer to a witness than Internal Affairs prefers." Ellison tapped the draft. "Sign."
 
-Will's notebook lay open on the table. The scar at his eyebrow was pale under the annex lights. His knuckles whitened once when Ellison said closer to a witness. The old hallway smoked behind his eyes without being unpacked.
+Will's notebook lay open on the table. The scar at his eyebrow was pale under the annex lights. His knuckles whitened once when Ellison said closer to a witness. Something old moved behind his eyes, and he didn't let it out.
 
 "She isn't a clearance story," Will said, flat and fierce. "The remains stay unidentified until Cho earns a name. Soft grammar stays evidence whether we seal a page or fold it into mercy. I won't name silt for your inbox, and I won't pretend sealed pages are free." Something like a smile flickered and went out.
 
@@ -40,7 +40,7 @@ Will nodded once. He respected the line, even while his eyes said he wanted to t
 
 Rain beat a slow tattoo on the annex window. [player_name] thought of Owen's clean hands, of the alley flare, of the silver bracelet gap like a missing tooth on a dresser across town, of Renny's hoodie folded inland. The SIM dish glowed in memory: contents imaged, a chain living in pixels Will refused to turn into a corpse, now becoming ink that could seal or speak.
 
-"When my partner and I—" Will stopped. The armor slid; something old showed and went back under. "When a raid goes sideways, people rinse what they can. I lived inside one of those rinses. I won't unload it on this table tonight. I'm only telling you why I won't rush an ID for Ellison's inbox while this chain still has names left to give up."
+"Years ago, my partner—" Will stopped. The armor slid; something old showed and went back under. "When a raid goes sideways, people rinse what they can. I lived inside one of those rinses. I won't unload it on this table tonight. I'm only telling you why I won't rush an ID for Ellison's inbox while this chain still has names left to give up."
 
 He stopped with his back to the window, so the fog framed him like a second interrogation light. "I'd sign it," he said. "I'll be angry when the ink dries. Mostly at myself, for every soft hour I spent before ash was the only trail left. And if you take it to a stand instead, I'll still want your mouth when the stand cools. I need you to hear that."
 

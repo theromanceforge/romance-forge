@@ -6,7 +6,7 @@ export default {
 
 Family had blown apart on a butter-colored porch, and no cell had kept him. Now the hunt lived outside any clean cage. [player_name] stood under a warehouse eave where festival fog still lived in her memory. Will's unmarked car idled two blocks out. Rain needled the chain-link silver. Foghorns complained across the channel.
 
-Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that pending science stopped Owen's eyes from sharpening on the tiny bulge at her sternum, where damp fabric had wrinkled the tape.
+Dr. Upriver, Cho's remains still had no name: a timing lean, a charm that fit but didn't prove, an age range ugly with hope. None of that pending science stopped Owen's eyes from sharpening on the tiny bulge at her sternum, where damp fabric had wrinkled the tape.
 
 "Mic," Owen said softly. Gentle about it. Proud of catching her. "There it is. Akers's mouth on your pulse. Ellison's van in the rain. You got made, sweetheart. Not by a chain. By the stepfather who taught you how to clean a story and can still see the scrub marks."
 
@@ -42,7 +42,7 @@ The van heater ticked like a second interrogation clock. "When my partner and Iâ
 
 He paced it out with his voice the way he walked interview rooms, counting exits and lies and costs. "I'll be angry in every warehouse after, whatever you say. At Owen, at the clerk, at seven years of scrubbed silhouettes, at myself for floating soft until tape became the only map. Anger doesn't cancel us. And I'll want your mouth when the storm cools, cameras or no cameras. Want doesn't cancel the cost. I need you to hold both of those."
 
-"Renny made a map," she said, low. "I made a lie. Owen kept a clerk on speed dial and used it the second he saw tape. You've got your sealed hallway. We're all hanging on to something. The question is which keeping still protects a living hope."
+"Renny made a map," she said, low. "I made a lie. Owen kept a clerk on speed dial and used it the second he saw tape. You've got your sealed hallway. We're all hanging on to something. I need to know which secrets still keep hope alive."
 
 She held Will's gaze until he met it. "I'd hate every minute you were out of sight. I want the press. I'll hate every camera too and still stand on the steps, because cameras can't lose Hale in the fog."
 
