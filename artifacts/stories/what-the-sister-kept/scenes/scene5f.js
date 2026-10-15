@@ -83,7 +83,7 @@ A warehouse door slammed inland. [player_name] turned from the water, and found 
 
 He grimaced, still watching her. "Occupational haunting. I pushed early once. People bled. I won't push Owen early unless you tell me the lean is worth it." His hand hovered at her elbow, then brushed, barely, the wet fabric over her waist. Not quite professional. She sucked in a breath. The heat she'd shut down on the pier came back all at once. He pulled back like he'd been burned. "Chase the hole with me." His voice dropped. "I know you want to hold the hope. Then I wait with a hard-on and a conscience, and that isn't free."
 
-"You shut me down and then stood close enough that I can smell your shampoo," Will said, low, sex-rough under detective flat. "That isn't fair play. Neither is asking me to be patient while my body hasn't gotten the memo that we're professionals on a pier. Decide. I'll follow you. I won't do calm."
+"You shut me down and then stood close enough that I can smell your shampoo," Will said, low, sex-rough under detective flat. "That isn't fair play. Neither is asking me to be patient while my body hasn't gotten the memo that we're professionals on a pier. Go where you're going. I'll be a step behind you, and I won't do calm."
 
 Her nipples were tight under the wet shirt, and not from the cold. She pressed her thighs together once and felt how ready she still was for a man offering forensics instead of fingers. She wanted to put her mouth on the flinch at his ribs, on the jaw he kept clenching. "Not here," she said, and didn't move away.
 

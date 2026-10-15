@@ -105,7 +105,7 @@ Will opened his notebook on the wheel and looked at the sequence he'd written.
 
 [player_name] looked out at the warehouse, the red door small at the end of the lot, fog curling off its roofline.
 
-"Ellison wants the wire," Will said. "It's flashier. I'd rather the glass room, honestly, even if Internal ever finds out how I'm looking at you." A flicker of the late smile. "But it's your stepfather. Wherever you land, I'll be right behind your chair, or right beside you with my hands on the mic."
+"Ellison wants the wire," Will said. "It's flashier. I'd rather the glass room, honestly, even if Internal ever finds out how I'm looking at you." A flicker of the old mischief. "But it's your stepfather. Wherever you land, I'll be right behind your chair, or right beside you with my hands on the mic."
 
 The heater finally blew warm. She held her hands to the vent and watched the fog burn off the red door, and thought about Owen's face across glass, and about a clerk she'd never met making a phone call in the dark.`,
   choices: [

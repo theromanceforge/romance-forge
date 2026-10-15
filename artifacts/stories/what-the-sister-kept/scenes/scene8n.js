@@ -4,7 +4,7 @@ export default {
   title: "The Hearing",
   text: `The Internal Affairs hearing room smelled like burnt coffee gone bitter and carpet glue that had given up in 1998. Fluorescents hummed. A recorder sat at the center of the table like a small black judge. Lieutenant Rhee had brought a second chair for Captain Mara Ellison, whose glass-office distrust had condensed into a blazer and a folder thick enough to bruise.
 
-Will sat with his spine too straight. The scar at his eyebrow was pale. His late smile was nowhere. His knuckles flexed once on his knee, then forced themselves open, as if open hands could prove innocence. [player_name] sat beside him. She'd chosen testimony over hiding, and sentences under fluorescent judgment over the storm.
+Will sat with his spine too straight. The scar at his eyebrow was pale. He'd left his charm in the elevator. His knuckles flexed once on his knee, then forced themselves open, as if open hands could prove innocence. [player_name] sat beside him. She'd chosen testimony over hiding, and sentences under fluorescent judgment over the storm.
 
 "Ms. [player_name]," Rhee began, mild as a laid-down blade. "You're here to give a formal statement on Detective Akers's conduct, proximity boundaries and judgment in the revival of the Irene, or Renny, cold file. Separately, we'll note raid participation, warehouse geography, and whether closeness compromised his shoot/don't-shoot or soft-net decisions. Nina Solis is not the subject of today's hearing. The Solis file remains sealed. We are asking whether today's methods rhyme with old smoke. That's association, not accusation. Yet."
 
@@ -51,7 +51,7 @@ Will's voice dropped for [player_name] alone. "IA wasn't soft. Trial won't be so
 The recorder's red light made every breath look like evidence. [player_name] drew one that tasted like precinct bitterness and pier salt.
 
 "Tell me," Will murmured. "Nobody in this building gets to invent a funeral for clearance."`,
-  textHot: `The Internal Affairs hearing room smelled like burnt coffee and the ridiculous truth that [player_name] was already wet for Will under fluorescent judgment, while she prepared to put his method in her mouth for a recorder. Fluorescents hummed. The recorder sat at the center of the table. Lieutenant Rhee was mild as a laid-down blade. Captain Mara Ellison's folder was thick enough to bruise. Will sat too straight, his late smile dead, his knuckles forced open on his knee, his cock a problem he was pretending policy could solve.
+  textHot: `The Internal Affairs hearing room smelled like burnt coffee and the ridiculous truth that [player_name] was already wet for Will under fluorescent judgment, while she prepared to put his method in her mouth for a recorder. Fluorescents hummed. The recorder sat at the center of the table. Lieutenant Rhee was mild as a laid-down blade. Captain Mara Ellison's folder was thick enough to bruise. Will sat too straight, nothing playful left in his face, his knuckles forced open on his knee, his cock a problem he was pretending policy could solve.
 
 Proximity. Closeness. Soft nets. his old wound sealed— pressure only. [player_name]'s pulse lived in her wrists and lower. Her thighs pressed. Jeans already a quiet crime from the elevator ride where Will had said hearing like a filthy word dressed as procedure. She was scared and hopeful at once. Her statement still didn't name Owen. Rhee brought up Will's old case as a mark against him, and Will answered calmly that being close to her didn't mean he'd hidden anything.
 

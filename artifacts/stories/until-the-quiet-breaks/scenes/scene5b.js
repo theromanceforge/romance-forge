@@ -36,7 +36,7 @@ She tapped the station sketch. "I drew this before I had words. The papers gave 
 
 "There's a red circle," Clara said. She let only the edge of that page show. "I circled everything that didn't fit in blue. Dates that skip. Numbers that won't add. A name that shows up three times and then never again. Red is different. Red names what Voss threatened if the debt went public. What Henry traded besides money. A signature on a line that shouldn't exist if the story about that winter road was clean."
 
-She swallowed. "I want to narrate it. When you call him over, I speak first. I've practiced." Her gaze flicked toward John's silhouette. "Though I can see you'd rather send me upstairs with headphones and keep the booth, so you can ask my brother what he wants from you tonight while the truth sits here cooling. He's going to look at you like tonight was a promise and the papers are the fine print. Both are honest. They aren't the same honesty."
+She swallowed. "I want to narrate it. When you call him over, I speak first. I've practiced." Her gaze flicked toward John's silhouette. "Though I can see you'd rather send me upstairs with headphones and keep the booth, so you can ask my brother what he wants from you tonight while the truth sits here cooling. He's going to look at you like tonight was a promise and the papers are the fine print. I'd rather he heard it from the girl who dug it up with a pencil."
 
 Outside, Henry's umbrella dipped and lifted. John's shoulders blocked the lamp. The blue door shivered in its frame and held.
 

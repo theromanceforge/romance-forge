@@ -75,9 +75,9 @@ He kissed her once, hard and coffee-bitter, then pulled back so she could see Ma
 
 "Before I fuck you against this brick with a post office lamp for a witness," he said. "Before Henry invents morning and we lose the hour when your body and your courage are answering the same question."
 
-She could have come from the sentence alone. She fought it, thighs shaking, because coming under Mae's window felt like letting the town in before she had decided what the town was allowed to know. John felt the fight and eased. Cruel mercy. His fingers stayed buried, his strokes gentled to a throb that matched the rain.
+His words alone nearly tipped her over. She fought it, thighs shaking, because coming under Mae's window felt like letting the town in before she had decided what the town was allowed to know. John felt the fight and eased. Cruel mercy. He kept his fingers inside her and slowed to a pulse that matched the drip off Mae's gutter.
 
-"Good," he murmured against her temple. "Hold it. Anger and want in the same fist. That's how we survive Market Street without becoming Henry."
+"Good," he murmured against her temple. "Hold it. Keep the mad and the wanting together. Henry split them apart, and look what he built."
 
 The blue door stuck like a promise that needed force. POST OFFICE glowed gold. She thought of Mae's tidy stamps and untidy curiosity. Of regulars who had practiced believing she wanted more. She felt John twitch against her and refused to let wanting settle the knife alone.
 

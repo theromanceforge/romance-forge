@@ -12,7 +12,7 @@ Will stood sleep-deprived, scar through the eyebrow, cracked notebook closed har
 
 [player_name] licked rain from her lip. She was still not ready to hear a detective offer breaking up and breaking open in the same breath. "I was afraid you'd push early. I was afraid Owen would burn the map. I was afraid Cho's maybe would become a clearance story before she finished speaking. Fear isn't a virtue. It's also not the same as wanting you gone."
 
-"Wanting me gone would be cleaner." Will's late smile arrived wrong, no velvet. "Cleaner than standing in your kitchen while Ellison waits on a tidy witness file and I try to talk you into breaking open, so the tip becomes a scar we both touch instead of a silence I already know how to wear." His knuckles whitened on the chair back. Something like a joke started in his face and never made it out. "I pushed early once. A partner took the official weather. I kept a badge. Going soft on Owen was me spending that on your ask. You spent a tip on your fear. Ledger entries, both of us. Now we deal with what comes after."
+"Wanting me gone would be cleaner." Will's mouth moved toward a smile and came out hard, no velvet. "Cleaner than standing in your kitchen while Ellison waits on a tidy witness file and I try to talk you into breaking open, so the tip becomes a scar we both touch instead of a silence I already know how to wear." His knuckles whitened on the chair back. Something like a joke started in his face and never made it out. "I pushed early once. A partner took the official weather. I kept a badge. Going soft on Owen was me spending that on your ask. You spent a tip on your fear. Ledger entries, both of us. Now we deal with what comes after."
 
 The radiator knocked like a second interrogation clock. [player_name] thought of festival fog, funnel-cake sugar, Renny pointing east, Owen's careful breath on a stairwell line, Will Akers is coming, and the deleted call log that had deleted nothing from her ribs.
 
@@ -67,7 +67,7 @@ Will didn't sit. He walked to her window and looked down at the street, the wet 
 
 That stopped him.
 
-"Wanting me gone would be cleaner," he said finally. His late smile came out wrong. "You know what Ellison wants? She wants me to break this off. Clean witness file. Clean detective. Nobody standing in your kitchen at eleven at night."
+"Wanting me gone would be cleaner," he said finally. His attempt at a grin went sideways. "You know what Ellison wants? She wants me to break this off. Clean witness file. Clean detective. Nobody standing in your kitchen at eleven at night."
 
 "And what do you want?"
 

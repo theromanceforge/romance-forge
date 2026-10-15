@@ -63,7 +63,7 @@ Pier salt crept through the vents. [player_name] closed her eyes and saw Renny's
 "Good," Will said. "Then they both matter, and you're still in this case with your skin." He opened her door and waited.`,
   textHot: `"Go," [player_name] said. "Lean on her. I won't catch your wrist."
 
-Will's eyes flicked over her face once, checking whether she'd hold to it. Then the late smile came on like a porch light, and he walked back to the trailer.
+Will's eyes flicked over her face once, checking whether she'd hold to it. Then he grinned, sudden as a porch light switching on, and he walked back to the trailer.
 
 Marta didn't uncross her arms. Will didn't ask her to. He leaned on the counter beside the cash box, close enough that she had to tip her head back to keep looking at him, and laid the old festival flyer flat between the napkin dispenser and the powdered sugar.
 

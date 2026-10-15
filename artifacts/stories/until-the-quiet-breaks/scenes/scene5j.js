@@ -22,7 +22,7 @@ He picked it up. The paper whispered. For a moment he only held it, weighing it 
 
 Henry's hand filled the first sheet. Careful. Nearly kind. The kindness turned [player_name]'s stomach.
 
-John read standing up. His eyes moved the way they moved over rush tickets: thorough, braced. She smelled the coffee going cold in her mug. Shame sat in her like a swallowed coin, old and metallic. Under it ran a stubborn gladness that she had put the paper down instead of kissing him first. This way he wouldn't have to learn the truth only through her softened version.
+John read standing up. His eyes moved the way they moved over rush tickets: thorough, braced. She smelled the coffee going cold in her mug. The old shame was there, tin-tasting, lodged under her breastbone. Under it ran a stubborn gladness that she had put the paper down instead of kissing him first. This way he wouldn't have to learn the truth only through her softened version.
 
 "I thought you should know," John read aloud, voice flat. Then softer, as the lines stacked. Papers. Clara. A winter Henry had tried to keep small. A paragraph that cast her leaving as mercy. A paragraph that named debt without naming the full number.
 

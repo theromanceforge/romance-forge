@@ -8,7 +8,7 @@ One minute Marta had been tapping ash and squinting at Renny's flyer; the next h
 
 "I said what I said," Marta muttered. "Generator noise. Maybe an argument. Maybe I mixed festival nights. Girls argue. Men leave. Posters went up. I sell cakes. We done?"
 
-Will's late smile arrived on cue, patient, the weapon half of him gleaming under the fog light. His eyes cooled from hunger to something sharper. His whitened knuckle flexed once on the notebook he didn't close. "Marta," he said softly, charm dialed to intimate threat. "You were doing so well. Warehouse. Clean jacket. Scared under angry. Don't take it back now because a truck rolled by with the wrong logo."
+Will smiled on cue, patient, the weapon half of him gleaming under the fog light. His eyes cooled from hunger to something sharper. His whitened knuckle flexed once on the notebook he didn't close. "Marta," he said softly, charm dialed to intimate threat. "You were doing so well. Warehouse. Clean jacket. Scared under angry. Don't take it back now because a truck rolled by with the wrong logo."
 
 "I don't know warehouses." Her voice hardened. "I don't know jackets. I got a stall lease and a kid who needs me not talking to badges like we are friends."
 
@@ -46,14 +46,14 @@ Rain thickened. The truck was gone; its ghost remained in Marta's shoulders. [pl
 
 "Stand with me," Will murmured, close enough that only she heard the grit under the polish. "You're the only thing that keeps me from teaching Marta how hard soft can get."
 
-Outside, pier fog pressed the trailer windows. Inside: fryer oil and fear and a notebook open to a half-written line. [player_name] drew a breath that tasted like sugar and consequence. Staying would mean owning his brutality by tempering it. She kept looking at the door anyway, and at the witness she'd be leaving half-heard. The notebook spine cracked when he shifted. His late smile waited.`,
+Outside, pier fog pressed the trailer windows. Inside: fryer oil and fear and a notebook open to a half-written line. [player_name] drew a breath that tasted like sugar and consequence. Staying would mean owning his brutality by tempering it. She kept looking at the door anyway, and at the witness she'd be leaving half-heard. The notebook spine cracked when he shifted. He waited, mouth curved, saying nothing.`,
   textHot: `[player_name] caught Will's wrist before he reached the counter.
 
 She didn't squeeze. She just held on, her cold fingers around the warm bone of it, and felt him go still under her hand. Marta saw it from the doorway. Her cigarette stopped halfway to her mouth.
 
 "Let me," [player_name] said. "Five minutes."
 
-Will looked down at her hand on his wrist, then at her face. Something moved behind the late smile that she couldn't read. "Five," he said, and stepped back against the crates with his notebook shut.
+Will looked down at her hand on his wrist, then at her face. Something moved behind his easy expression that she couldn't read. "Five," he said, and stepped back against the crates with his notebook shut.
 
 [player_name] went to the trailer window. Up close, Marta smelled of fryer oil and menthols. She was older than she'd looked from the strip, early fifties, lines bracketing her mouth, a burn scar on the back of one hand.
 

@@ -10,7 +10,7 @@ Will stood in the kitchen doorway with rain still darkening his hair. His eyes h
 
 [player_name] swallowed. Renny had been sixteen when she vanished. Seven years later, all [player_name] had left was a hoodie that still smelled faintly of vanilla, a bracelet with one charm missing, and this envelope she'd told herself was mercy.
 
-Attraction hummed, unwanted: Will's cracked knuckles pale against the doorframe, the tired set of his shoulders, the way he watched her. She wanted his steadiness and hated that she wanted it.
+Attraction hummed, unwanted: Will's cracked knuckles pale against the doorframe, the tired set of his shoulders, the way he watched her. She resented how badly she wanted to lean on him.
 
 "Only if," [player_name] said. Her voice held. Barely. "Renny wrote only if. I don't know if the if has happened. If Cho confirms. If Owen burns. If the chain Renny named in the journal has already—" She stopped. She wouldn't invent a corpse because paper was dramatic. Will had taught her that refusal like a sacrament. "I told myself it was one scrap that isn't evidence yet. That was half a lie. I was afraid of what she kept for me."
 
@@ -30,7 +30,7 @@ He waited for her nod. Then he opened the envelope.
 
 Inside: one page, Renny's looping script, dated three days before the festival night. If you are reading this, something went wrong and Owen is still explaining. The letter named the smuggling chain in plainer language than the journal: Warehouse C, clerk M.H., sealed crates under foghorn cover. Then came the sentence that made [player_name]'s vision tunnel. I saw him move a girl once. Not me. Someone quieter. If I disappear, do not let him tell you I ran. Ask William Akers if he still works Harborwick. Badges can be wrong, but silence is worse. Renny had written Will's name years before he'd knocked on [player_name]'s door with a charm that might be hers. Maybe Renny had looked up which detectives still worked cold cases. Maybe it was luck. It hit [player_name] like a hand pressed flat against her chest.
 
-Will went very still. His pen didn't move. "A second-victim pattern," he said finally, soft. "Renny thought she saw another girl moved. That's not an ID on our upriver remains. That's a sister hunting a chain while she still had breath. We don't collapse them." His knuckles whitened on the page. "Ellison will want this. The press would eat it alive."
+Will went very still. His pen didn't move. "A second-victim pattern," he said finally, soft. "Renny thought she saw another girl moved. It doesn't put a name on the bones upriver. That's a sister hunting a chain while she still had breath. We don't collapse them." His knuckles whitened on the page. "Ellison will want this. The press would eat it alive."
 
 The page shook in Will's hands. Pier salt leaked through the cracked window. Renny's hoodie lay open on the couch arm like a body that wasn't a body.
 

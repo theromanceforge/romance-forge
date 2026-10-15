@@ -4,7 +4,7 @@ export default {
   title: "Shielding Will",
   text: `Shielding Will from Ellison's politics smelled like burnt precinct coffee and practiced smiles.
 
-Captain Mara Ellison's office was glass and judgment. Rain streaked the window behind her desk. A foghorn spoke faintly from the harbor, as if the city wanted a seat at the table. Will stood at a parade rest that fooled no one, scar pale under the fluorescents, late smile banked into something almost polite, knuckles flexing once behind his back where Ellison couldn't see. [player_name] sat in the family-contact chair with Renny's absence pressed under her ribs. The shield role was still warm in her palms from Marta's trailer: soft voice, the choice to stand between Will and the machine that wanted him managed.
+Captain Mara Ellison's office was glass and judgment. Rain streaked the window behind her desk. A foghorn spoke faintly from the harbor, as if the city wanted a seat at the table. Will stood at a parade rest that fooled no one, scar pale under the fluorescents, his charm tamped down into something nearly polite, knuckles flexing once behind his back where Ellison couldn't see. [player_name] sat in the family-contact chair with Renny's absence pressed under her ribs. The shield role was still warm in her palms from Marta's trailer: soft voice, the choice to stand between Will and the machine that wanted him managed.
 
 "Detective Akers used a civilian to soften a reluctant vendor," Ellison said without preamble. "Then he brought that civilian into planning rooms and off-procedure proximity that Internal has already sniffed. Explain why I shouldn't pull him off the cold-case revival and hand your sister's file to someone who doesn't look at you like a liability with a pulse."
 
@@ -26,7 +26,7 @@ Ellison exhaled through her nose. "Forty-eight hours of rope. Controlled access.
 
 "Clear," [player_name] echoed, shield humming under her sternum like a second heartbeat.
 
-They left Ellison's glass for the bullpen. Detectives glanced and glanced away. Will didn't touch her until the stairwell. Then his hand found the small of her back, steadying, professional enough to deny if a camera blinked. "You lied pretty," he murmured. "You also told a truth that saved my badge for two days. That's politics. That's you standing between me and a captain who prefers numbers to names." His late smile arrived wrong and fond. "My old partner took a fall I should've shared. You just refused to let Ellison make you my next one. I don't know how to thank you without sounding like a bastard."
+They left Ellison's glass for the bullpen. Detectives glanced and glanced away. Will didn't touch her until the stairwell. Then his hand found the small of her back, steadying, professional enough to deny if a camera blinked. "You lied pretty," he murmured. "You also told a truth that saved my badge for two days. That's politics. That's you standing between me and a captain who prefers numbers to names." He smiled at her, crooked and fond. "My old partner took a fall I should've shared. You just refused to let Ellison make you my next one. I don't know how to thank you without sounding like a bastard."
 
 [player_name] leaned into his hand despite herself.
 
@@ -113,7 +113,7 @@ His phone buzzed. He read it and put it away. "Ellison. Forty-eight, confirmed i
 
 "The anniversary's this week." His voice went careful. "They'll hang the lanterns. Same funnel-cake smoke, same boards. You could walk them with me. My hand on your back, in front of people who remember that night. Quieter. It keeps us inside the machine a little longer." He rubbed the scar on his thumb. "I can sell Ellison's night desk on the cameras, and I can sell them on the pier. What I can't sell them on is us standing in this garage not deciding."
 
-[player_name] looked at him. His late smile came back wrong, weapon and wound at once. He reached out and tucked a strand of wet hair behind her ear with a tenderness that felt like a dare.
+[player_name] looked at him. The grin that came back was half weapon, half wound. He reached out and tucked a strand of wet hair behind her ear with a tenderness that felt like a dare.
 
 "Wherever you go," he said, "I'll be standing there."
 

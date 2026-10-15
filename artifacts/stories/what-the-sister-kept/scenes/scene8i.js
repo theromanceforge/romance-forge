@@ -52,7 +52,7 @@ She peeled the mic pack off with shaking hands and set it in the evidence bag he
 
 She looked at Will until he looked back. "I'll stand beside you at Hale's door if that's where we go," she said. "But I want this tape in front of a jury. I'll hate every camera and still speak. I'm not inventing purity or a funeral. I'm asking what leaves Renny reachable."
 
-Will's pen stopped against his notebook. Respect moved through his face like weather changing. "That's the only question worth asking in this alcove." He leaned in and then didn't, his late smile coming out wrong.
+Will's pen stopped against his notebook. Respect moved through his face like weather changing. "That's the only question worth asking in this alcove." He leaned in and then didn't, his mouth doing something unhappy.
 
 "I still say tonight," he said. "Hale's name is breathing. Decide before the fog does."`,
   textHot: `The wire pack sat against [player_name]'s sternum like a second heartbeat. Tape pulled at her skin every time she breathed. Under it, her pulse ran fast and low.

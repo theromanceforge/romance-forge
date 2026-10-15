@@ -10,7 +10,7 @@ Her earpiece was dead. Her pulse wasn't. Behind them, the warehouse raid was tur
 
 "Pupils equal," the medic said. "Scalp lac. No signs that scare me yet. You still want a CT for the lawyers."
 
-"I want a unit on the pier road," Will answered. His voice was steady. His late smile tried and failed into a grimace that made [player_name]'s sternum hurt. "Suspect two fled east along the dock. Cho's bones don't get a vote because I bled on concrete."
+"I want a unit on the pier road," Will answered. His voice was steady. He tried to smile and it failed into a grimace that made [player_name]'s sternum hurt. "Suspect two fled east along the dock. Cho's bones don't get a vote because I bled on concrete."
 
 Captain Mara Ellison's name already lived in someone's phone two blocks away. Lieutenant Rhee's review would smell the old raid on this whether Will invited it or not. His eyes found [player_name] across the bay. Hungry. Tired. Nowhere near done.
 

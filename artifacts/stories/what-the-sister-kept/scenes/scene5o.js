@@ -4,7 +4,7 @@ export default {
   title: "Her Shield",
   text: `Will leaned hard, and [player_name] became the bad-cop shield.
 
-She stepped between him and Marta before the next sentence could grow teeth. Rain ticked the aluminum roof of the funnel-cake trailer; fryer oil and cigarette ghosts thickened the air. Will's late smile had gone from charm to instrument, the scar pale, a whitened knuckle flexed on the open notebook.
+She stepped between him and Marta before the next sentence could grow teeth. Rain ticked the aluminum roof of the funnel-cake trailer; fryer oil and cigarette ghosts thickened the air. Will's charm had hardened into a tool, the scar pale, a whitened knuckle flexed on the open notebook.
 
 "Let me," [player_name] said, palm light on his chest. Soft voice. Sister voice. "Without the badge voice. Please."
 
@@ -54,7 +54,7 @@ Will opened the passenger door with a mock courtesy that didn't reach his eyes. 
 
 [player_name] almost asked for the whole hallway story. She didn't. She reached across and touched his whitened knuckle once. "I shielded you from Marta because leaning without mercy makes you someone Renny would have spat numbers at. I won't shield you into becoming that man. I also won't pretend going public is gentle."
 
-Will's late smile flickered, the wound showing. "Then do the ungentle thing that still feels like love. I'd still rather you stood between me and the politics. If it's the microphone, do it to protect me, not to punish yourself. The trailer's behind us. Ellison's ahead. Tell me before the phone lights."`,
+Will tried for lightness and the wound showed through. "Then do the ungentle thing that still feels like love. I'd still rather you stood between me and the politics. If it's the microphone, do it to protect me, not to punish yourself. The trailer's behind us. Ellison's ahead. Tell me before the phone lights."`,
   textHot: `Will leaned hard, and [player_name] became the bad-cop shield with her body as much as her voice: a palm on his chest, soft words for Marta.
 
 "Let me," she said. "Without the badge voice."

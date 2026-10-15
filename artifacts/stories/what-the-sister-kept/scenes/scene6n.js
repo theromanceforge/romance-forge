@@ -4,7 +4,7 @@ export default {
   title: "The Badge Number",
   text: `Internal Affairs arrived like weather that had learned their names.
 
-Not a raid. Not cuffs. A soft knock on the conference-room glass, and a woman in a charcoal blazer who smiled without warmth, badge on a lanyard, folder already thick enough to bruise. Will went still the way predators go still. His scar was pale. His late smile was nowhere. One white knuckle flexed on the table edge, where Marta's half-heard digits still lived in ink: badge? 2xxx / 5xxx — generator.
+Not a raid. Not cuffs. A soft knock on the conference-room glass, and a woman in a charcoal blazer who smiled without warmth, badge on a lanyard, folder already thick enough to bruise. Will went still the way predators go still. His scar was pale. There was no humor anywhere in him. One white knuckle flexed on the table edge, where Marta's half-heard digits still lived in ink: badge? 2xxx / 5xxx — generator.
 
 [player_name] felt the air change. The fluorescents hummed. Burnt coffee haunted the hall. The IA investigator introduced herself as Lieutenant Rhee and didn't offer a hand. "Detective Akers. Ms.—" A glance at the file. "[player_name]. Family contact on the Akers cold-case revival. We have a few questions about a vendor statement involving a possible badge number spat by a missing teenager seven years ago. And about the proximity between the lead detective and that family contact."
 

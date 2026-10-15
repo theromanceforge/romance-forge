@@ -34,7 +34,7 @@ He helped her peel the mic pack into an evidence bag. His knuckle brushed hers. 
 
 "Ellison will want to know how Owen spotted the tape," Will said, eyes on the wet road. "You standing here wet and shaking isn't theater. It's cooperation that got made and walked anyway. Tonight the trace was you breathing in my passenger seat instead of bleeding in a hallway I already know how to dream. And a phone call that means the clerk is running."
 
-His late smile came and went too fast to count. "Waiting keeps you reachable while I hunt. I know the press feels cleaner to you than whispering failed wires into rooms that prefer silence. Nobody prints Renny on bone before Cho earns it."
+A grin crossed his face too fast to count. "Waiting keeps you reachable while I hunt. I know the press feels cleaner to you than whispering failed wires into rooms that prefer silence. Nobody prints Renny on bone before Cho earns it."
 
 The van heater ticked like a second interrogation clock. "When my partner and I—" Will stopped. The armor slid. The wound showed a tooth, then hid.
 

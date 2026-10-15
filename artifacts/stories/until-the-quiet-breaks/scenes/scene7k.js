@@ -34,7 +34,7 @@ She stepped into him. His mouth met hers at last—coffee, rain, woodsmoke, the 
 
 Outside, Mae's gold light held steady. The quiet of Somerton leaned on the glass, as if curious whether this particular upstairs would become a home or a nicer waiting room.
 
-John's thumb stroked once at her wrist. The bed waited. [player_name] drew a breath that tasted of rain and old coins and coffee.
+His thumb found the pulse at her wrist and stayed there. The bed waited. [player_name] breathed in the room: wet wool, his soap, the cold coffee on the sill.
 
 The choice sat bright between their mouths. The night refused to land soft.
 
@@ -77,7 +77,7 @@ He fucked her in strokes that matched the rain on the roof. Measured. Deep. Each
 
 "Let them knock," John groaned, hitching her knee higher and grinding against her clit with the base of his cock until her vision whitened. "Morning can wait. Tonight belongs to this locked door and whatever sentence you put in my mouth before dawn."
 
-He slowed on purpose, denying the finish, his burn scar white where he gripped the sheets, his forehead against hers. Her nipples ached against his chest. She fluttered around the thick, still length of him. Mae's gold light held across the wet walk.
+He slowed on purpose, denying the finish, his burn scar white where he gripped the sheets, his forehead against hers. Her nipples ached against his chest. She clenched on him in small, helpless pulses while he held still. Mae's gold light held across the wet walk.
 
 "Morning knocks like a dare," John said into her neck, rolling his hips in slow, deep strokes that dragged every inch of him across the place that made her shake. "Let it knock. I'm not giving this door back until you've said what you came here to say."
 

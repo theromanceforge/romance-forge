@@ -47,7 +47,7 @@ Will pinned the badge back on at last, metal finding wool with a sound small eno
 
 [player_name] tasted rain and him. "If we choose each other, what does Ellison get?"
 
-"An ugly paragraph." His late smile came out wrong. "Leak. Soft. Ash. Proximity. Liability language. I'll defend us anyway." He held back from her mouth for one breath, then broke into it: rain, precinct coffee, a want that refused clearance. The badge got shoved aside. Her coat hit the floor. His mouth was on her neck saying I stay while her hands found his scar and his belt.
+"An ugly paragraph." He tried to smile and it came out like a wince. "Leak. Soft. Ash. Proximity. Liability language. I'll defend us anyway." He held back from her mouth for one breath, then broke into it: rain, precinct coffee, a want that refused clearance. The badge got shoved aside. Her coat hit the floor. His mouth was on her neck saying I stay while her hands found his scar and his belt.
 
 They didn't get a whole night. War didn't hand out whole nights. They took the kitchen. Will pushed her jeans down far enough; she hooked a leg around his hip, and he pushed into her slow and exact, thick and hot, his forehead against hers, kissing her between thrusts. "Mid-war," he muttered against her mouth. "Not absolution. Trust under reconstruction, while I fuck you through the tip weather and you take it like a woman who stopped pretending alone was bravery."
 

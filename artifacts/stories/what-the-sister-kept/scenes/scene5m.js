@@ -8,7 +8,7 @@ Not in the trailer. After. Will had walked [player_name] halfway to the car unde
 
 "Cold-storage row," she said, voice scraped raw by cigarette and second thoughts. "East of the old fish auction. Red door with a number half scraped—looked like fourteen or forty-one, I never got close. Renny pointed that way when the clean jacket grabbed her wrist. She said that warehouse knows, or they know at that warehouse. Generator ate the grammar. But the direction was east. Red door. You wanted edges. Take them and leave my lease alone."
 
-Will stopped so cleanly that [player_name] nearly walked into his shoulder. Fog light silvered his stubble. The late smile didn't arrive. Something hungrier and quieter did: notebook already open, pen moving like a pulse. This was the part of him that lived for doors with numbers half erased.
+Will stopped so cleanly that [player_name] nearly walked into his shoulder. Fog light silvered his stubble. He didn't smile. Not once. Something hungrier and quieter did: notebook already open, pen moving like a pulse. This was the part of him that lived for doors with numbers half erased.
 
 "East cold-storage," he repeated. "Red door. Fourteen or forty-one. Renny pointed. Clean jacket on her wrist." He looked at Marta without the theater. "That's a real paragraph. Thank you. If anyone in a truck asks, you remembered a delivery address for powdered sugar. Are we clear?"
 

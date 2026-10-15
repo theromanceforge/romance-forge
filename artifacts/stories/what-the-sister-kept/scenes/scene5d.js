@@ -59,7 +59,7 @@ She stood because sitting hid nothing anymore. She walked to the wired-glass win
 
 Then she turned around and said it to the wall above his head.
 
-"The night Renny vanished I went looking. Ferry slip. Owen Vale. Someone who shouldn't have been there: jacket, shoulder, wrong stillness. He saw me. Told me she ran off with friends. Drugs. Debt. Soft shame. I left him out. I was eighteen. That's what I kept."
+"The night Renny vanished I went looking. Ferry slip. Owen Vale. Someone who shouldn't have been there: jacket, shoulder, wrong stillness. He saw me. Said she'd gone off with some crowd. Drugs. Debt. Soft shame. I left him out. I was eighteen. That's what I kept."
 
 Will's pen stopped. "Clean. Christ. Late. Exactly what Mara will weaponize." His thumb found the pen cap. "There's no going back from that sentence. You handed me Owen and your obstruction. Don't lie about that either."
 

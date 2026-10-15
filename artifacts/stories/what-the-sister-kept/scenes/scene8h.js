@@ -61,7 +61,7 @@ He gave them part of it. He'd been near the pier that night. He'd been there to 
 
 He didn't look at her once after that.
 
-Will took him through the dates three times, patient, unhurried, the late smile nowhere. Times. Places. The make of the clerk's car. Where the money changed hands. When Owen started repeating himself, Will closed the notebook.
+Will took him through the dates three times, patient, unhurried, not a flicker of charm on him. Times. Places. The make of the clerk's car. Where the money changed hands. When Owen started repeating himself, Will closed the notebook.
 
 "That's what you've got?"
 

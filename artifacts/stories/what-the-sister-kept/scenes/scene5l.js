@@ -2,7 +2,7 @@ export default {
   id: "scene5l",
   layer: 5,
   title: "Obstruction",
-  text: `The fallout didn't knock. It walked in with Will's keyless authority and a face stripped of the late smile.
+  text: `The fallout didn't knock. It walked in with Will's keyless authority and a face scraped clean of charm.
 
 [player_name] opened her apartment door to rain on his shoulders and obstruction already named in his eyes. His dark hair was wet. The scar at his eyebrow stood white against flushed anger. A whitened knuckle flexed around his cracked notebook like he might break the spine the rest of the way. The badge was on his belt tonight, not hidden under the jacket. The charm was banked so hard it looked like absence.
 
@@ -28,7 +28,7 @@ Will set the notebook on her narrow entry table, open to a page where he had wri
 
 "I want the truth on my side of the ledger before hers." Will finally stepped into her space. His hand lifted and hung near her jaw without landing. "I want you to understand that wanting you didn't stop when you became a leak. That's my problem. Yours is consequence. Walk into Ellison's office with me and help me sell a version where the soft net still holds. Shield me from the politics of your tip by owning cooperation so loudly she can't smell the panic. That's what I'm asking." He read her face and his mouth went flat. "I can see the door in your eyes. Walk out of this apartment and out of my morning, and you make me chase both the case and you."
 
-His eyes had gone nearly black. He was refusing to use the late smile, because charm would have been mercy and he wasn't offering mercy.
+His eyes had gone nearly black. He was refusing to smile at all, because charm would have been mercy and he wasn't offering mercy.
 
 "If I shield you," [player_name] said carefully, "I'm still the woman who tipped him."
 
@@ -51,7 +51,7 @@ Will's refusal to kiss her felt like the only honest procedure left in the room.
 Inside, Will waited with his badge honest on his belt, a man who had admitted wanting her and still put obstruction first, because that was the only way the wanting might survive.
 
 "Clock," he said softly. "I'm asking you to stand with me. Walk instead and I'll chase. I leave this entry changed whatever you do. Make it something you can live with."`,
-  textHot: `The fallout walked in with Will and a face stripped of the late smile. Before the door had even clicked, he said it in the entry: "You tipped him."
+  textHot: `The fallout walked in with Will and a face with every trace of play wiped off it. Before the door had even clicked, he said it in the entry: "You tipped him."
 
 Not a question. Rain on his shoulders. The scar white. A whitened knuckle on the cracked notebook, the badge visible on his belt, the charm locked down into pure hunter.
 

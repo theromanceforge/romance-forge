@@ -49,7 +49,7 @@ Inside, the boathouse was diesel and wet rope and one work light. Attraction pre
 
 "I want to leave," she managed, rocking. "I think. Air instead of us."
 
-"I know." Honest, comfort refused. He worked her slowly, his thumb circling her clit. "I'll hate it and respect it in the same breath. Respect isn't not wanting. But wanting you isn't a warrant for your geography." His late smile was wrong and fond. "I'd still rather you stayed, bittersweet on purpose. I'll ache through every hard sentence until you know."
+"I know." Honest, comfort refused. He worked her slowly, his thumb circling her clit. "I'll hate it and respect it in the same breath. Respect isn't not wanting. But wanting you isn't a warrant for your geography." He looked at her with a crooked, aching fondness. "I'd still rather you stayed, bittersweet on purpose. I'll ache through every hard sentence until you know."
 
 Nina Solis stayed sealed: a hint, a flinch, Ellison's side-eye from the lot. Not a sealed-file striptease for boathouse romance.
 
@@ -73,7 +73,7 @@ Rain needled the tin roof. [player_name] pictured packing with his come still im
 
 "If you leave," Will said, soft and rough, "I'll want your mouth in every warehouse after and not get to have it. Want doesn't cancel respect. I'm saying it without comfort while your thighs shine and Ellison's cruiser pretends not to invent our posture and Solis ash stays a tooth I won't pull for free."
 
-"Tell me," Will whispered, his late smile cutting wrong. "I'm still tasting you. That isn't in any memo yet. Keep it that way until you say where our next hour goes."`,
+"Tell me," Will whispered, his voice gone rough at the edges. "I'm still tasting you. That isn't in any memo yet. Keep it that way until you say where our next hour goes."`,
   choices: [
     { id: "scene10c", text: "Leave Harborwick free, and let Will respect it", textHot: "Leave Harborwick free, and let Will respect it" },
     { id: "scene10j", text: "Stay with Will on the pier in the fog", textHot: "Stay with Will on the pier in the fog" }

@@ -26,7 +26,7 @@ Ellison came in without ceremony. She set a thin file beside Hale's cuffs: draft
 
 [player_name] looked at Will until he looked back. Could he love the woman who'd obstructed her own sister's case? Could she trust a badge after the system had failed Renny once?
 
-"I want us to speak it together," Will murmured, his late smile wrong. "We walk out in daylight as partners who won't let the press invent a corpse before Cho finishes. Renny's fate spoken honestly: contested science, plus a living killer named. I stay compromised in ways Solis would recognize. And I stay anyway."
+"I want us to speak it together," Will murmured, his try at lightness falling flat. "We walk out in daylight as partners who won't let the press invent a corpse before Cho finishes. Renny's fate spoken honestly: contested science, plus a living killer named. I stay compromised in ways Solis would recognize. And I stay anyway."
 
 His knuckles brushed her wrist behind the notebook, then fell away, as if Ellison's glass were a second recorder. "I know you're thinking of the other thing. Leading the public story yourself. Microphones. Rain. If that's where you go, I stand beside you or behind you, as the city requires. Hale's mouth is spent and Cho stays careful regardless. And whatever you say, I want to take you somewhere soft after bleach and burnt coffee and a name that finally stuck."
 
@@ -91,7 +91,7 @@ He slid two fingers into her while he licked, in time with the corridor clock, a
 
 Ellison's voice murmured through the wall, asking for posture. Will didn't answer it. "Solis stays sealed. Hale stays named. The only thing still open is what you say next."
 
-"Tell me," Will whispered, late smile cutting wrong. "I'm still tasting you. That isn't in any memo yet. Keep it that way until you say which ending gets our next hour. You know which one I'm hoping for."`,
+"Tell me," Will whispered, half grinning, half wrecked. "I'm still tasting you. That isn't in any memo yet. Keep it that way until you say which ending gets our next hour. You know which one I'm hoping for."`,
   choices: [
     { id: "scene10a", text: "Speak Renny's fate honestly together", textHot: "Speak Renny's fate honestly together" },
     { id: "scene10e", text: "Carry Hale's naming into your sister's public reckoning", textHot: "Carry Hale's naming into your sister's public reckoning" }

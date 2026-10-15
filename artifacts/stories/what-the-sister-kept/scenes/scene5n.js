@@ -8,7 +8,7 @@ She caught them at the car this time too: same fryer glow, same rag, different s
 
 "She spat numbers," Marta said. "At the clean jacket. Like she was reading a badge or a radio code or both. Four digits. Started with a two, I think. Maybe a five. Generator was chewing everything. Could've been twenty something. Could've been badge and then noise. I told myself it was festival trash talk for seven years because remembering made my lease itch." Her eyes flicked to Will's jacket where the shield lived. "You asked for edges. That one cuts. You do what you want with it. I sell cakes."
 
-Will went very still. Rain beaded on his stubble; the scar was pale under the sodium light. The late smile arrived wrong, too bright, too sharp, aimed at a rumor that could eat a precinct from the inside. Notebook open. Pen hovering.
+Will went very still. Rain beaded on his stubble; the scar was pale under the sodium light. His smile came too bright and too sharp, aimed at a rumor that could eat a precinct from the inside. Notebook open. Pen hovering.
 
 "Four digits," he repeated carefully. "Possibly starting with two or five. Possibly the word badge. Renny spat it at a man too clean for the pier." He looked at Marta. "Anything else? A precinct patch. A color. A name she used like a curse."
 
@@ -48,7 +48,7 @@ A Harbor Authority truck crawled past two streets over. Will tracked it, eyes na
 
 "I need a minute that is not a minute," she said.
 
-"You can have the length of one foghorn," Will answered. "Then the case moves. Soft nets rot if you stare at them too long. So do sealed files." His late smile flickered. "Feed IA, or bury it for my sake. Renny spat something at the system. Tell me whether we listen with teeth or with another careful quiet."`,
+"You can have the length of one foghorn," Will answered. "Then the case moves. Soft nets rot if you stare at them too long. So do sealed files." Something wry crossed his face and left. "Feed IA, or bury it for my sake. Renny spat something at the system. Tell me whether we listen with teeth or with another careful quiet."`,
   textHot: `Marta named a badge number, half heard, and [player_name] watched Will go very still in the rain.
 
 They were already out of the trailer. Marta had come after them as far as the chain-link, rag twisted in both hands, rain on her cheeks. "She spat numbers at him," she said. "The clean jacket. Four digits. Started with a two, I think. Maybe a five. Could've been a badge and then noise. Your sister looked like she knew what they were." She twisted the rag tighter. "That edge cuts. I sell cakes."

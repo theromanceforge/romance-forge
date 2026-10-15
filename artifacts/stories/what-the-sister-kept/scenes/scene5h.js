@@ -44,13 +44,13 @@ The porch light buzzed, haloed in damp. Captain Mara Ellison would want hard. Wi
 
 Will shifted so his coat blocked the rain from her printout hand. The brush of wool was almost comfort. "I won't pretend I don't want him downtown," he murmured for her ear only. "I also won't pretend I forgot what pushing early costs. You kept a secret seven years. I've kept one five. Different crimes. Same shape. Help me not become the man Ellison already fears."
 
-Owen watched their nearness with ugly understanding. "So you haunt me, or you own the narrative by morning. She loses the version of me that made breakfast whatever you do. That what you want, kid?"
+Owen watched their nearness with ugly understanding. "So now I get a car parked across the street and my name in every mouth by breakfast. She loses the version of me that made breakfast whatever you do. That what you want, kid?"
 
-"I want my sister's name to stay off bone until science earns it," [player_name] said. "I want your pier-someone in a statement. I want Will to leave this porch without another rhyme for his file if soft can still work. And I want him to cuff you if soft is just you buying bleach and time." Her voice shook and held. "Soft surveillance, or cuffs now. Those are the only doors left."
+"I want my sister's name to stay off bone until science earns it," [player_name] said. "I want your pier-someone in a statement. I want Will to leave this porch without another rhyme for his file if soft can still work. And I want him to cuff you if soft is just you buying bleach and time." Her voice shook and held. "Will thinks a watched man slips. I think you've had years of practice not slipping."
 
 A car passed slow on the wet street, possible unit, possible nobody, and Will's posture changed by a fraction, raid memory living in muscle. [player_name] saw the old wound in that fraction without knowing the hallway, and loved him a little for trying to go soft when hard would feed every captain who'd ever side-eyed him.
 
-"Decide," Will said, not unkind. "The rain isn't getting warmer. Neither is Ellison's inbox."
+"Leash him and watch where he runs," Will said, not unkind, eyes still on the street. "Ellison will want it clean, and the rain isn't getting warmer."
 
 "If we go soft," she said, testing the shape, "you don't destroy your phone. You don't leave town. You don't call whoever stood with you that night. Soft isn't free. Soft is a leash I'm asking Will to hold instead of steel."
 
@@ -103,7 +103,7 @@ Behind Owen, the hallway light showed the same runner carpet she'd walked down f
 
 Owen saw her looking down the hall and shifted to fill the doorway. "You've got a minute," he said. "Then I've got a lawyer, and you can both explain to him why you came up my steps at night with a piece of paper that doesn't say anything."
 
-A car passed slow on the wet street, and Will's posture changed by a fraction, raid memory in muscle. "Decide," he said, not unkind. "Rain isn't getting warmer. Neither is Ellison. Neither am I, standing this close without touching you the way I want."
+A car passed slow on the wet street, and Will's posture changed by a fraction, raid memory in muscle. "Let him run and we follow," he said, not unkind. "That's the clean version. Ask what I'd rather do, standing this close without touching you the way I want, and you'll get a less professional answer."
 
 "If we go soft," she said, voice rough, "no destroyed phone. No leaving town. No calling the pier-someone. Soft isn't free. Soft is a leash I'm asking Will to hold instead of steel."
 

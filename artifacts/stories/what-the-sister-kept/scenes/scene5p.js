@@ -4,7 +4,7 @@ export default {
   title: "Walking Out",
   text: `Will leaned hard, and [player_name] walked out of the interview.
 
-She refused the theater before Marta's face could finish shuttering. Rain ticked the aluminum roof; the fryer oil turned cloying. Will's late smile had gone from charm to instrument, the notebook open, a whitened knuckle flexed, the scar catching the trailer light like a warning.
+She refused the theater before Marta's face could finish shuttering. Rain ticked the aluminum roof; the fryer oil turned cloying. Will had put his charm away and kept only the method, the notebook open, a whitened knuckle flexed, the scar catching the trailer light like a warning.
 
 "Scrap or silence," Will had said, soft enough to lick, hard enough to bruise a lease. "Silence gets phone calls."
 
@@ -22,7 +22,7 @@ He caught her at the edge of the pier lot, not grabbing, matching her pace, rain
 
 Will flinched, small and real. "That landed," he admitted. "The raid landed earlier. I pushed an entry. Nina took the fall. I kept a badge and this charm. You walked out before I could add a vendor to the list of people who paid for my sharpness." He wiped rain from his face. "Don't mistake self-awareness for softness. I'll still hunt. I'll still want the warehouse scrap and the badge spit. I'll still want you. Walking out doesn't retire the case. It moves the pressure onto us."
 
-They reached his car. He didn't open the door. He stood in the rain with her, notebook a dark rectangle in his jacket. "Ellison will ask why the interview ended. I'll say the witness clammed and the sister left. She'll smell romance and obstruction. She won't be wrong about the romance." His gaze held hers. "So I'm asking. Meet me at the pier anniversary: festival ghosts, posters, crowds, a place to finish what we keep interrupting." He read her face, and his jaw set. "You're thinking about the fog. Disappear into it and you make me chase both the case and you."
+They reached his car. He didn't open the door. He stood in the rain with her, notebook a dark rectangle in his jacket. "Ellison will ask why the interview ended. I'll say the witness clammed and the sister left. She'll smell romance and obstruction. On that count she'll have me dead to rights." His gaze held hers. "So I'm asking. Meet me at the pier anniversary: festival ghosts, posters, crowds, a place to finish what we keep interrupting." He read her face, and his jaw set. "You're thinking about the fog. Disappear into it and you make me chase both the case and you."
 
 [player_name] tasted salt. "Disappearing isn't abandoning Renny."
 
@@ -32,7 +32,7 @@ She half laughed, half cried. Owen waited as a ghost she still fed with silence,
 
 "You leaned," [player_name] said. "I walked. You want a date and a place where festival music can lie about safety again." She looked past him at the fog. "Part of me wants no map at all, and you deciding whether Renny's case or my absence hurts louder."
 
-Will's late smile returned, brutal and tired. He opened the passenger door, then closed it again without letting her in. "Walking out was you refusing to let soft fail by turning hard on a woman selling cakes. I respect it. I resent it. I want to kiss you for it and argue until dawn." His voice dropped. "I want the anniversary. Tell me soon, before I stop being able to hold the door open on the fog like a gentleman. I was never a gentleman. The sealed file could tell you."
+Will smiled again, brutal and tired. He opened the passenger door, then closed it again without letting her in. "Walking out was you refusing to let soft fail by turning hard on a woman selling cakes. I respect it. I resent it. I want to kiss you for it and argue until dawn." His voice dropped. "I want the anniversary. Tell me soon, before I stop being able to hold the door open on the fog like a gentleman. I was never a gentleman. The sealed file could tell you."
 
 "Cho won't name the remains to soothe this fight," he added quietly. "Owen stays your private weather until you put him on a page. Walking out didn't erase any of that. It only erased my lean for tonight." "I'll still pull cold files at three a.m. if you disappear, hating how much your absence feels like another missing person on my board." He touched her elbow, light, asking. "I'd rather be angry about the lean you stopped in a crowd, my hand on your back like I have a right I haven't earned."
 
@@ -49,7 +49,7 @@ A bus hissed somewhere inland. [player_name] thought of the anniversary the way 
 "Anniversary or fog," he repeated, softer. "The trailer's closed. The interview's over. The night you kept is still open, and so are we, God help us."`,
   textHot: `Will leaned hard, and [player_name] walked out of the interview.
 
-She did it before Marta's face could finish shuttering. Rain ticked the aluminum roof of the trailer. The fryer oil had gone cloying. Will's late smile had turned from charm to instrument, his notebook open, one knuckle white on the pen.
+She did it before Marta's face could finish shuttering. Rain ticked the aluminum roof of the trailer. The fryer oil had gone cloying. Will had stopped smiling and started working, his notebook open, one knuckle white on the pen.
 
 "Scrap or silence," he'd said to Marta, soft enough to lick, hard enough to bruise. "Silence gets phone calls."
 
@@ -117,7 +117,7 @@ The cold came back into her slowly, and with it everything else. Marta's frighte
 
 "And if I don't come?"
 
-"Then you disappear into the fog for a while, and I don't follow for the first mile." His late smile came back, but smaller. "After that, I hunt. The case and you. You knew that when you walked."
+"Then you disappear into the fog for a while, and I don't follow for the first mile." A smaller smile found its way back to him. "After that, I hunt. The case and you. You knew that when you walked."
 
 Rain sheeted off the bait shop roof. The chain-link sang in the wind. Will stood in it with his coat soaked and his hands open at his sides and didn't reach for her.
 

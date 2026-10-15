@@ -36,7 +36,7 @@ John would follow her lead. She felt that in his hand. The responsibility sat he
 
 She remembered the station lamp's unkind yellow. The weight of the suitcase. Saying yes because silence sounded like armor. That armor stood dripping on the mat now in the shape of an old man who had loved them wrongly. Loving wrongly was still love. It was also still wrong. The diner held both facts without collapsing. That was new.
 
-John leaned close, his voice for her alone. "Our night. His arrival. I'd let him past me and we refuse every soft edge together." His eyes went to his sister. "But she's been carrying this longer than either of us, and she's itching to speak. You decide."
+John leaned close, his voice for her alone. "Our night. His arrival. I'd let him past me and we refuse every soft edge together." His eyes went to his sister. "But she's been carrying this longer than either of us, and she's itching to speak. And I can see you want to hand her the floor."
 
 [player_name] squeezed his wrist behind her back, out of Henry's sight. She tasted rain on her lip from the draft. Henry's letter sat in her pocket, still not read in full between them, still a third heartbeat.
 

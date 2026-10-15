@@ -83,7 +83,7 @@ Rain thickened against the bay glass like a second recorder. Will walked the len
 
 His cracked knuckles brushed her jaw. Fog horns spoke from the east where the pier road waited. [player_name] pictured him walking into damp history with Solis ash under his charm and her taste still on his tongue, loyalty and lust knotted so tight she couldn't tell them apart. She pictured the apartment without his cracked notebook on the table—cold stay as self-preservation that might also be another sanding. The two pictures hurt in different places.
 
-"Tell me," Will whispered, his late smile cutting wrong, his coat already half on. "I'm still tasting you. No file has that. Keep it that way until you say where I'm coming back to."`,
+"Tell me," Will whispered, mouth tight, his coat already half on. "I'm still tasting you. No file has that. Keep it that way until you say where I'm coming back to."`,
   choices: [
     { id: "scene10j", text: "Hold the pier promise open while Will hunts", textHot: "Hold the pier promise open while Will hunts" },
     { id: "scene10d", text: "Stay in the city, cold, without Will", textHot: "Stay in the city, cold, without Will" }

@@ -47,7 +47,7 @@ She thought of Captain Mara Ellison's distrust, a weather front already moving i
 Will's gaze flicked to her mouth again—habit, hunger, interrogation technique braided until she could not tell which was which. "Cho's timing is a knife we do not hold. Ellison's calendar is another. Your soft net sits between them like a woman trying to catch both blades with bare hands." He nearly smiled. "I have always liked dangerous women. That is not a compliment. That is a warning that sounds like one."
 
 Rain needled the high windows. Somewhere upriver, the remains waited on Cho's schedule. Somewhere across Harborwick, Owen Vale slept or didn't, unaware that the stepdaughter who'd protected him had finally spoken, and that Will had agreed, for now, to hunt him with patience.`,
-  textHot: `The precinct's second-floor hallway smelled like burnt coffee and wet wool. [player_name] stood with her back to the plaster while Owen Vale's name left her mouth, and Will's body answered before his badge did: stillness first, then that late smile that landed like a hand on her without touching.
+  textHot: `The precinct's second-floor hallway smelled like burnt coffee and wet wool. [player_name] stood with her back to the plaster while Owen Vale's name left her mouth, and Will's body answered before his badge did: stillness first, then a slow, crooked smile that landed like a hand on her without touching.
 
 "Owen Vale," Will repeated, soft and level. Eyes gone nearly black under the fluorescents, badge half-hidden under his jacket. Whitened knuckle on his right hand. Scar nick at the eyebrow. "Your stepfather. Pier night. You kept him off the page for seven years while this city learned to say cold case like a lullaby. And you're telling me now because a charm turned up in evidence and your conscience finally stopped agreeing that silence was love."
 
@@ -79,7 +79,7 @@ His phone buzzed against her hip where their bodies met. Ellison, or the desk, o
 
 A door slammed down the corridor. Night shift. [player_name] straightened her sweater with shaking hands and found her voice again. "If soft finds nothing, you still have me. On record when you need it. I'm not asking you to bury him. I'm asking you not to scatter him before Cho finishes with the bones."
 
-"Cho's timing is a knife we don't hold. Ellison's calendar is another. Your soft net sits between them like a woman trying to catch both blades barehanded." The late smile returned. "I've always liked dangerous women. That's not a compliment. That's a warning that sounds like one."
+"Cho's timing is a knife we don't hold. Ellison's calendar is another. Your soft net sits between them like a woman trying to catch both blades barehanded." The corner of his mouth lifted again. "I've always liked dangerous women. That's not a compliment. That's a warning that sounds like one."
 
 "So," he said. "You want to walk out of here trusting the hunter with the soft net. I think it breaks before morning." His eyes held hers. "Ask me what happens when Owen destroys the first thing he reaches for. I'd rather you asked now."
 

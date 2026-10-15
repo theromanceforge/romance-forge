@@ -14,7 +14,7 @@ Will angled toward the screen, scar pale, notebook open beside the keyboard. His
 
 "Ellison will let us go quiet if quiet clears her inbox." Will finally met her eyes, tired, hungry for a break that wouldn't eat them. "Public makes politics. Quiet makes bargains. A press conference puts the clerk on a stage and the chain under lights the city can't pretend not to see. A quiet deal trades partial immunity or sealed pages for a name and a map. Soft justice with hard costs. Both leave your sister a question mark tonight."
 
-Attraction hummed under the dread: his competence, his refusal to stage false funerals, the way his cracked knuckle brushed hers when they scrolled the same thread. She wanted his steadiness and hated that she wanted it.
+Attraction hummed under the dread: his competence, his refusal to stage false funerals, the way his cracked knuckle brushed hers when they scrolled the same thread. His steadiness pulled at her, and she was furious with herself for letting it.
 
 A gown tech nodded from the doorway and left them alone with the glow. Will walked the perimeter of the table the way he walked interview rooms, counting exits, counting lies. Outside, fog swallowed the warehouse roofs. Inside, the clock hummed.
 

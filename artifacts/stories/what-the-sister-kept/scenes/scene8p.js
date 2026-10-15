@@ -69,7 +69,7 @@ She smothered a cry against her palm. His knuckles braced her thighs open. "Give
 
 He slid two fingers back into her while he licked, in time with the rain on the roof. She came again, harder, shaking, her vision white at the edges. Will got to his feet and wiped his mouth slowly, watching her the whole time. He was still hard. A deliberate denial.
 
-"Tell me before the shift changes and soft gets expensive," he whispered, his voice wrecked. His late smile cut wrong.
+"Tell me before the shift changes and soft gets expensive," he whispered, his voice wrecked. His mouth tilted, more ache than humor.
 
 "I dream raid noise when soft fails. I want the boards and the vow, and some coward part of me wants the gauze too, with my cock aching and my notebook drinking mist in my jacket. Answer before Ellison invents our posture for us." He braced both hands on the wall beside her head and rolled his hips once against hers, slow and deliberate, so she felt exactly how hard he still was.
 

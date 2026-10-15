@@ -32,7 +32,7 @@ The question hung with the rain.
 
 [player_name] smelled coffee and his skin and the faint lemon polish from Willow still clinging to her coat. She could still taste the kiss they had held back in the hall.
 
-"A plan, then," she said carefully. "This locked hour deciding how the cover story dies. Who speaks. Who hears. What the papers force into daylight." She turned his hand over in hers. "I'd rather make a vow. Claim each other inside the night we rebuilt. Say what fifteen years tried to unsay, before strategy gets its hands on us. Both are love. They spend courage differently."
+"A plan, then," she said carefully. "This locked hour deciding how the cover story dies. Who speaks. Who hears. What the papers force into daylight." She turned his hand over in hers. "I'd rather make a vow. Claim each other inside the night we rebuilt. Say what fifteen years tried to unsay, before strategy gets its hands on us. Strategy can have us by breakfast. Tonight I want the words first."
 
 John's thumb stroked her knuckles. "A vow without a plan might become another pretty silence. A plan without a vow might become a war room where we forget we have mouths." His eyes went to her mouth and held. "I'm greedy. I want both. The night's only long enough to lead with one."
 
@@ -65,7 +65,7 @@ That left the closed diner to steam and rain.
 
 John turned the deadbolt a second time. Then he had her against it, his mouth on hers, before the shared memory could become only talk again.
 
-The kiss wasn't polite. Coffee-bitter. Wet from the rain still on her lip. His thigh pushed between hers, and his cock, already hard from almosts and locked doors, pressed a thick line against her hip. She fisted his shirt and opened for him with a sound she didn't bother to swallow.
+The kiss wasn't polite. Coffee-bitter. Rain ran off her hair into the corner of his mouth. His thigh pushed between hers, and his cock, already hard from almosts and locked doors, pressed a thick line against her hip. She fisted his shirt and opened for him with a sound she didn't bother to swallow.
 
 "You chose the lock," John said against her mouth, wrecked. "Good. If we'd opened, I'd have fucked you in that hall with his umbrella still dripping. Now I get to finish the night without an audience."
 
@@ -83,7 +83,7 @@ He popped her button. Zipper. His hand slid into her jeans over her underwear an
 
 Two fingers pressed her clit through damp cotton in a slow circle that whitened her vision. She gasped his name into his neck.
 
-"You want a plan," she panted. "How the lie dies, who speaks, who hears. I want the vow first, us claiming each other raw before strategy. Then you take me upstairs on the decision like a seal." Her hand found him through his jeans and stroked the thick length of him once, proprietary. "Both are love. My cunt isn't a gavel. You still have to know which sentence we lead with."
+"You want a plan," she panted. "How the lie dies, who speaks, who hears. I want the vow first, us claiming each other raw before strategy. Then you take me upstairs on the decision like a seal." Her hand found him through his jeans and stroked the thick length of him once, proprietary. "The plan keeps till morning. My cunt isn't a gavel, and I'm not asking you for a ruling. I'm asking you upstairs."
 
 John laughed, broken, and pushed her underwear aside. His fingers slid over her, slick, circling and dipping, not yet inside, teasing the choice itself.
 

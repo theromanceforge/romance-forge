@@ -4,7 +4,7 @@ export default {
   title: "Going Public",
   text: `She went public to protect Will, and Harborwick answered with flashbulbs that smelled like rain and burnt-coffee ambition.
 
-The steps of City Hall were wet. Microphones bristled like a second fence. A foghorn spoke from the harbor as if the city wanted credit for the volume. [player_name] stood at the makeshift podium in a coat that didn't feel like armor, a printed statement shaking once in her hands before she steadied it. Will waited off-camera to the side, scar pale under the sodium light, late smile banked into something polite enough for the lenses, knuckles flexing once behind his back where the press couldn't count them. Captain Ellison watched from a respectful distance that fooled no one. Internal Affairs lived in the crowd as rumor and two blazers that didn't clap.
+The steps of City Hall were wet. Microphones bristled like a second fence. A foghorn spoke from the harbor as if the city wanted credit for the volume. [player_name] stood at the makeshift podium in a coat that didn't feel like armor, a printed statement shaking once in her hands before she steadied it. Will waited off-camera to the side, scar pale under the sodium light, his expression ironed flat for the lenses, knuckles flexing once behind his back where the press couldn't count them. Captain Ellison watched from a respectful distance that fooled no one. Internal Affairs lived in the crowd as rumor and two blazers that didn't clap.
 
 "[player_name]," a reporter called early. "Is it true Detective Akers is under review for a personal relationship with you? Is your sister among the upriver remains?"
 

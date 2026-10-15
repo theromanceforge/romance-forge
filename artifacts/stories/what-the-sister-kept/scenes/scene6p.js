@@ -4,13 +4,13 @@ export default {
   title: "The Chase in Fog",
   text: `She walked, and Will had to chase both the case and her.
 
-Fog took [player_name] like a second skin. Pier boards wet under her boots. Chain-link rattled somewhere in the dark. Foghorns groaned across the water, as if the city had started to say her sister's name and then thought better of it. She'd left the trailer lean, or the precinct politics, or both. She'd left the shape of Will's late smile when it went from charm to instrument. The leaving tasted like necessary mercy and a cowardice she refused to name yet.
+Fog took [player_name] like a second skin. Pier boards wet under her boots. Chain-link rattled somewhere in the dark. Foghorns groaned across the water, as if the city had started to say her sister's name and then thought better of it. She'd left the trailer lean, or the precinct politics, or both. She'd left Will standing there, his charm already hardening into method. The leaving tasted like necessary mercy and a cowardice she refused to name yet.
 
 Renny had been sixteen. Festival lights. A bracelet missing one charm. The remains still waited on Cho's patience upriver, the silver charm in evidence still only like Renny's missing piece. Walking away from Will didn't retire the hunt. It moved the pressure onto her spine and his pride.
 
 He found her at the edge of the pier lot, where sodium light smeared the rain into gold bruises. Dark stubble, wet. Scar catching the streetlight. His knuckles flexed once at his sides, as if he were arguing with the urge to grab. He didn't grab. He matched her pace when she started walking again, notebook a dark rectangle in his jacket.
 
-"You walked," Will said, voice low. "I'm angry. I'm also the man who knows soft nets fail, and I still hated watching you look at me like I was about to become a clean jacket with a wrist-grab." The late smile flickered off, then on wrong. "Marta will remember nothing useful if the lean was the last weather she felt. Ellison will smell romance and obstruction if politics was the room you fled. Whatever you left behind, I'm chasing you and Renny's scrap in the same breath. That's the cost. The gain is you still looking at me like I might be worth the chase."
+"You walked," Will said, voice low. "I'm angry. I'm also the man who knows soft nets fail, and I still hated watching you look at me like I was about to become a clean jacket with a wrist-grab." His face shut, then opened again at the wrong angle. "Marta will remember nothing useful if the lean was the last weather she felt. Ellison will smell romance and obstruction if politics was the room you fled. Whatever you left behind, I'm chasing you and Renny's scrap in the same breath. That's the cost. The gain is you still looking at me like I might be worth the chase."
 
 [player_name] kept moving toward the warehouse district's silhouette, salt on her tongue. Festival ghosts lived in the wet boards. Owen was still unnamed on any official page. "If leaning was the only way to hear Renny's last argument, then the system that failed her is wearing your mouth. If politics was the only way to keep your badge, then the machine is wearing mine. I needed air that didn't taste like warrants."
 
@@ -63,7 +63,7 @@ The rain was lighter up here. It came sideways off the harbor, fine as mist. She
 
 "I don't either," she said. "But I'm not afraid of you."
 
-He looked at her for a long moment. "You should be a little."
+He took his time answering, eyes steady on hers. "You should be a little."
 
 "I'm not."
 

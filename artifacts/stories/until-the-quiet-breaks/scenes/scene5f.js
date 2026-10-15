@@ -28,11 +28,11 @@ She walked farther into the boxwood dark, shoes soft on slick mulch. John matche
 
 John stopped where the hedge met the fence. One work-rough hand lifted as if to touch her face and waited in the air between them.
 
-"Tell me what you need from me tonight," he said. "I can be the nephew who schedules a council and brings every circled page. I can also be the man who spent fifteen years listening for a train and is done pretending patience is the same as wanting."
+"Tell me what you need from me tonight," he said. "The sensible thing is a council at dawn with every circled page on the table. I'd do it. I'd hate it. I spent fifteen years listening for a train, and I'm done pretending patience is the same as wanting."
 
 [player_name] stepped into the curve of his hand. His palm cupped her cheek, warm against rain-cold skin, his thumb at the edge of her mouth. Not a kiss yet. A question with heat in it. She closed her eyes and smelled boxwood and him: coffee, rain, the faint metal of the burn scar when his cuff brushed her jaw.
 
-"Both are true," she murmured. "That's the problem, or the gift."
+"I know," she murmured. "You're shaking with how polite you're being."
 
 "Not a problem." His voice dropped. "Clara will wait twenty minutes if we ask. Henry will sit with his yes whether we watch or not. The town will invent a story by breakfast if we give it nothing better.
 
@@ -99,7 +99,7 @@ John's hands slid under her coat at last, palms to warm cotton, thumbs finding t
 
 "Tell me what you need," he said, voice wrecked. "I'll schedule a council if that's what you need and lay every circled page on a table. What I want is to put you against this fence and kiss you until you forget how to be careful. Tell me before I stop asking."
 
-[player_name] caught his wrists. Not to stop him. To press his hands harder against her for one filthy second, her nipples tightening into his thumbs. Then she eased him back to her waist, breathing hard. "Both are true."
+[player_name] caught his wrists. Not to stop him. To press his hands harder against her for one filthy second, her nipples tightening into his thumbs. Then she eased him back to her waist, breathing hard. "You can't schedule what I want."
 
 "Not a problem." His forehead met hers. Rain in his lashes. "The pages will wait twenty minutes. Henry sits with his yes regardless. The town invents a story by breakfast if we feed it nothing."
 

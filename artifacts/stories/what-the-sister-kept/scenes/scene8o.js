@@ -32,7 +32,7 @@ A laugh started and stalled. She touched the white knuckle at his side. His puls
 
 A foghorn spoke. A phone buzzed through a pillow: Ellison, Rhee, unknown. Will ignored it.
 
-"If it's the storm again," he said, "it's volume as mercy's cousin. Loud enough that Internal can't quietly bury a detective for closeness without looking like they buried a missing girl's last scrap." His late smile showed up wrong and fond. "Cho's bones stay unnamed whatever we do. And the press already dug toward Owen once, so private is a thinner wall than this paint."
+"If it's the storm again," he said, "it's volume as mercy's cousin. Loud enough that Internal can't quietly bury a detective for closeness without looking like they buried a missing girl's last scrap." He looked at her, rueful and fond. "Cho's bones stay unnamed whatever we do. And the press already dug toward Owen once, so private is a thinner wall than this paint."
 
 His notebook lay open on the scarred table, pages dry for once. [player_name] looked at Renny's folded flyer.
 

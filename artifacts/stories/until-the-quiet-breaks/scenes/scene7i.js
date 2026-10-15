@@ -67,7 +67,7 @@ She could have come from the sentence alone. She fought it, thighs shaking. Comi
 
 "Hold it," he murmured. "Anger and want in the same fist."
 
-The blue door stuck like a promise that needed force. [player_name] thought of Mae's tidy stamps. Of Henry's pages. Of Willow waking to a house that smelled like fear dressed as patience. She felt John's cock twitch against her belly and refused to let wanting hold the knife alone.
+Behind them the blue door sat swollen in its frame, the way it did every wet October. [player_name] thought of Mae's tidy stamps. Of Henry's pages. Of Willow waking to a house that smelled like fear dressed as patience. She felt John's cock twitch against her belly and refused to let wanting hold the knife alone.
 
 "I want it burned," she breathed. "Keep your hand on me until the ash is wet. Don't go gentle after. Stay hard and angry and mine while I put the hang-up in Henry's face."
 

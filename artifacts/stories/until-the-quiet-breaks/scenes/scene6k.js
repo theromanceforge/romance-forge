@@ -40,7 +40,7 @@ Clara's eyes flashed. "I call it a pattern."
 
 Henry lifted his hands from the table. "It turns on her, same as fifteen years ago. I asked her once to carry silence. Now she decides whether you carry presence." He looked older in the woodsmoke. "For what it's worth, and it may be worth nothing, I think he's stronger than the boy I protected. I also think protection is a drug. I'm a poor doctor to ask."
 
-John's hand rose. Hovered near [player_name]'s jaw. Dropped back to his side. "The papers are found. You refused money. Voss has a surname in this room now. The only open question is whether my ears are part of the refusal or the aftermath." His grey eyes held hers. "I want to be in the room. I am also terrified of becoming someone who cannot look at Henry again without wanting to break the mantel clock. Both things are true. Both things are yours to weight tonight."
+John's hand rose. Hovered near [player_name]'s jaw. Dropped back to his side. "The papers are found. You refused money. Voss has a surname in this room now. The only open question is whether my ears are part of the refusal or the aftermath." His grey eyes held hers. "I want a chair in that room. I am also terrified of becoming someone who cannot look at Henry again without wanting to break the mantel clock. Both things are true. I'd rather say it out loud than make you read it off my face."
 
 [player_name] thought of the diner. The cracked counter stool leaning half a degree left. The CLOSED sign. John wiping laminate while his anger filled the room. She thought of the station platform, and how shielding had once worn love's coat until the coat became a cage.
 

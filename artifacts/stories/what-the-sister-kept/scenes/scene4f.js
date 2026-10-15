@@ -26,7 +26,7 @@ They drove through fog that smelled like the harbor. Will talked procedure in a 
 
 "I'd still like to walk the soft road with you," Will said at a red light, eyes on the road, profile cut sharp. "But you want to keep whatever you just did in that stairwell and hope I am too charmed by your mouth to notice the leak. I notice leaks, [player_name]. It is the only religion I kept."
 
-She said nothing useful. He parked two blocks from Owen's street—not close enough to announce, close enough to begin. Rain needled the hood. Will turned in the seat, notebook spine cracked on the dash, and studied her with that late smile that arrived too sharp to be comfort.
+She said nothing useful. He parked two blocks from Owen's street—not close enough to announce, close enough to begin. Rain needled the hood. Will turned in the seat, notebook spine cracked on the dash, and studied her with a smile that showed up too sharp to be comfort.
 
 "Tell me you did not tip him," he said softly. "Tell me, and make me believe it. I am very good at believing women when I want to. That is the problem with me. Want makes me generous. Generosity gets people hurt."
 
@@ -54,7 +54,7 @@ He started the engine without asking if she wanted to leave. Harborwick slid pas
 
 "Take me home," she said.
 
-"I am," Will answered. "Then I work. Then morning comes, and soft holds or becomes a story we tell about how fast family burns evidence when given a head start." His late smile flashed in the dash light. "Sleep if you can. If you dream of me, at least dream the part where I catch you. I'm told it's flattering."`,
+"I am," Will answered. "Then I work. Then morning comes, and soft holds or becomes a story we tell about how fast family burns evidence when given a head start." His teeth caught the dash light for a second. "Sleep if you can. If you dream of me, at least dream the part where I catch you. I'm told it's flattering."`,
   textHot: `The tip left her hands before courage could renegotiate, and [player_name]'s body knew the sin before her mouth finished it—thighs tight, stomach dropped, cunt already aching with the particular heat of doing something Will would want to punish and kiss in the same breath.
 
 She stood in the stairwell with rain freckling the narrow window and Owen Vale's number ringing. Will waited three floors down in the lobby, soft net still an open offer after she'd named Owen in a hallway that smelled like burnt coffee. She had asked for patience. Then she chose family.

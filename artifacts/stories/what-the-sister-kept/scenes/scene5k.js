@@ -26,7 +26,7 @@ Captain Mara Ellison's name landed like a weather front. "What do you want from 
 
 "Honesty before the office," Will said. "Failing that, a performance good enough to survive it. Want makes me stupid in useful ways. Don't count on useful forever." He offered coffee in a paper cup that tasted like the building's bitterness. Their fingers touched on the sleeve. Heat. "Walk with me. Not Interview Two. The stairwell by Records. Ironic, I know. I want your pulse without a red light."
 
-They climbed. Rain freckled the narrow wired glass. Will braced a shoulder on the wall and watched her, the late smile held in reserve. When she said nothing useful, he filled the silence the way he filled interview rooms.
+They climbed. Rain freckled the narrow wired glass. Will braced a shoulder on the wall and watched her, giving nothing away. When she said nothing useful, he filled the silence the way he filled interview rooms.
 
 "I ran a harbor warrant once with a partner who trusted my speed," he said, almost casual. "Nina Solis. The raid went sideways. A kid in the wrong hallway paid for my early entry. She took the official fall. I kept the badge and a sealed file I still won't open for pretty eyes. Soft nets are expensive for me. If your tip spent that currency, I need to know before Ellison invoices us both." The wound scraped audible for a breath, then smoothed. "You don't get my whole past because you look guilty in a stairwell. You get the part that rhymes."
 
@@ -117,7 +117,7 @@ When she could think again, the case was waiting. Owen moving through a warned m
 
 "And then?"
 
-"And then I don't." The ghost of the late smile. "That's the loud lead."
+"And then I don't." A ghost of humor at the corner of his mouth. "That's the loud lead."
 
 "What's the quiet one?"
 

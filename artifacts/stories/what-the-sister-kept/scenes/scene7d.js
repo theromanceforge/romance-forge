@@ -49,7 +49,7 @@ She was tired of keeping it.
 
 "You're giving her the board," [player_name] said. "You're not giving her the distance."
 
-He turned around. He looked at her for a long moment.
+He turned around and held her gaze until the room felt small.
 
 "No," he said. "I'm not."
 

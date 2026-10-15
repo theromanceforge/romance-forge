@@ -14,7 +14,7 @@ Owen Vale was out: released on conditions Captain Ellison hated, bail pressure d
 
 His hand found the small of her back, heat through her coat, then fell away as if the pier cameras were Ellison's eyes. "Or, if the talk dies and the SIM chain is cleaner than his mouth, we take the municipal messages to a press conference and stop pretending quiet nets can hold a clerk who moves paper for crates. Surviving keeps you breathing. Going to the press keeps the city from swallowing another maybe."
 
-Attraction hummed, unwanted: his competence, his refusal to make an early entry, the way his cracked knuckle brushed hers when he checked the mic pack one last time. She wanted his steadiness and hated that she wanted it.
+Attraction hummed, unwanted: his competence, his refusal to make an early entry, the way his cracked knuckle brushed hers when he checked the mic pack one last time. Needing his calm felt like a debt she hadn't agreed to.
 
 Owen waited under a warehouse eave where festival fog still lived in [player_name]'s memory: funnel-cake sugar, Renny pointing east, a stranger on the pier, seven years of silence. Dryer-sheet scent cut through salt and rust. He looked thinner without cuffs. Thin ice looked like a man who thought release meant winning.
 

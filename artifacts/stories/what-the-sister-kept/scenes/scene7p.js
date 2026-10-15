@@ -8,7 +8,7 @@ Harborwick had hung the same cheap lanterns. The same funnel-cake smoke. The sam
 
 [player_name] found the boards because Will had chased both the case and her into this night. She was the sister of the missing girl in a crowd that thought anniversary meant closure. She tasted pier salt and stood where Renny had pointed east while a clean jacket held her wrist. No official page carried Owen's name yet. The kept secret pressed her tongue while festival music lied about safety the way it always had.
 
-Will found her by the piling where the fog was thickest, away from the loudest speakers. Dark stubble, wet. Scar catching the lantern light. His knuckles flexed once at his sides, as if arguing with the urge to grab. He didn't grab. He stopped close enough that she felt his heat through the damp. His late smile came and went, replaced by something more honest.
+Will found her by the piling where the fog was thickest, away from the loudest speakers. Dark stubble, wet. Scar catching the lantern light. His knuckles flexed once at his sides, as if arguing with the urge to grab. He didn't grab. He stopped close enough that she felt his heat through the damp. A practiced smile flickered and gave way to something more honest.
 
 "You came," Will said, voice low under the music. "I chased the warehouse scrap and your fog and Ellison's distrust and Internal's ash-smell, and somehow the chase ends on these boards." His eyes held hers, tired, hungry, dangerous. "Anniversary is a cruel word. It pretends time is a circle that comforts. Time is a knife that learned our names.
 
@@ -81,7 +81,7 @@ He kissed her back slowly, like he'd been afraid she wouldn't. Then deeper. His 
 
 His hand slid inside her coat, under her sweater, and spread across her bare waist. She shivered. His thumb moved up her ribs and brushed the underside of her breast, and her nipple went tight. Heat ran straight down through her belly and pooled low. She made a small sound against his mouth.
 
-"Tell me if this is wrong," he said.
+"Stop me if I've misread you," he said.
 
 "It isn't."
 

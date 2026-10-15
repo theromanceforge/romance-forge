@@ -57,7 +57,7 @@ He reached for her, stopped, and reached for the padlock instead, closing his fi
 
 Rain followed them in. Oilcloth. Dust. The ledger open. John's hands were on the pages at last, firsthand, no glass. He was already hard in his jeans from fury and nearness. The thick line of him was impossible to miss when he turned and boxed her against a crate without quite pinning her. Coffee on his shirt. Rain in his hair. Grey eyes bright with a violence that wanted an outlet and a woman in the same breath.
 
-"This is what he filed under love," John said, voice wrecked. "And you brought me here knowing I would get hard looking at the proof and at your mouth. Do you understand how fucked that is?"
+"This is what he filed under love," John said, voice wrecked. "And you brought me here knowing I would get hard looking at the proof and at your mouth. Tell me you see how sick that is."
 
 "Yes." [player_name]'s cunt clenched. Her nipples peaked in the cold under lace. "I understand firsthand truth includes your cock and your rage sharing a bloodstream. I did not bring you here for purity. I brought you so secondhand mercy would die."
 

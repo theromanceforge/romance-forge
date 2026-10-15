@@ -16,7 +16,7 @@ Will's pen scratched. His eyes didn't leave her mouth. "Name the companion if yo
 
 "I can't invent a face to make Ellison's clearance prettier," [player_name] said, steady by force. "I can say Renny was tracking warehouse marks along the waterfront: east of the old fish auction, red door, cold-storage row, a generator loud enough to eat grammar. She had a clerk's initials in her head like a dare. Owen's late nights didn't match the bleach-clean story he carved into family dinners. I kept that map soft because I was eighteen and scared and loyal to the wrong quiet. I'm not eighteen anymore. I'm still scared. I'm done being loyal to a quiet that might have helped bury my sister's last honest hour."
 
-The recorder took every word without mercy. Will's jaw flexed. His cracked knuckles whitened on the pen. He let the silence sit, then spoke.
+The recorder took every word without mercy. Will's jaw flexed. His cracked knuckles whitened on the pen. He gave the tape ten seconds of nothing before he answered.
 
 "Ellison will call this the flip she smelled," he said. "Owen's lawyers will call it coercion wrapped in grief. The press will call it a headline if a copy walks. Internal ears will call it a detective who got too close to a familial witness." His mouth tilted—late, sharp, almost kind. "I call it overdue. I also call it a door we cannot shut. You understand?"
 
@@ -95,7 +95,7 @@ Heat rushed up her neck. She was twenty-five and she knew exactly what he was sa
 
 They sat like that for a minute, her shoe against his boot, not touching anywhere else. It was worse than touching. She could feel her pulse everywhere.
 
-His hand drifted toward his ribs, the old flinch, and stopped. She'd seen him do that before when somebody said a certain name. She wanted to ask. She didn't.
+His palm went to his side, to the bruise nobody had ever seen, and he caught it halfway. She'd seen him do that before when somebody said a certain name. She wanted to ask. She didn't.
 
 Rain got heavier on the window. Far off, a foghorn went.
 

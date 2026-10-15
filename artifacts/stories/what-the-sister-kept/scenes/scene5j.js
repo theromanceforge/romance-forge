@@ -12,7 +12,7 @@ She stayed. She watched the glow die into ash and warped circuitry. She watched 
 
 Will lowered the camera. A whitened knuckle flexed around the thermos he wasn't drinking. His notebook was open to a line he'd written when soft was new: patience / reach / document. He drew a hard stroke through patience.
 
-"Soft broke," he said. Not to her. To the case. Then he looked at [player_name], eyes gone nearly black in the streetlamp bleed. "He knew something. Men who sleep clean don't torch phones at one in the morning in the rain. Someone sang, or someone got spotted, or someone—" the late smile arrived wrong, all edge "—someone tipped him that I was coming with a net."
+"Soft broke," he said. Not to her. To the case. Then he looked at [player_name], eyes gone nearly black in the streetlamp bleed. "He knew something. Men who sleep clean don't torch phones at one in the morning in the rain. Someone sang, or someone got spotted, or someone—" his mouth twisted, all edge "—someone tipped him that I was coming with a net."
 
 The word tipped landed in the car like a third body.
 
@@ -34,7 +34,7 @@ His voice caught on what came next. "I've been the reason soft failed before. A 
 
 "Pretty theory." Will's thumb found her chin and tipped her face into the dash light, precise, not gentle. "Pretty theories keep detectives warm while cases cool. Confess a tip if there was one, and we dig into whatever ash forensics can still use. Deny it and we dig deeper another way: warehouse angles, pier witnesses, Cho's timing. Deny, and I watch you like a second soft net. Confess, and I'll be angry in a way that still wants your mouth."
 
-Rain hammered the bridge overhead. Will didn't release her chin. The late smile was gone. What remained was tenderness that felt like a threat.
+Rain hammered the bridge overhead. Will didn't release her chin. Whatever humor he'd had was gone. What remained was tenderness that felt like a threat.
 
 "Ellison will ask how soft failed," he said. "I can tell her Owen spooked. I can tell her the unit got made. I can't tell her I sat in a car with the sister who named him and didn't ask whether her loyalty made a phone call." His thumb stroked once along her jaw, apology and interrogation braided. "So I'm asking now. I won't pretend I'd stop wanting you over this. I won't pretend wanting you makes obstruction cute."
 
@@ -55,7 +55,7 @@ Two blocks. Drizzle. Porch light lying. Will's camera clicking. Heater ticking. 
 
 She stayed. Watched plastic warp. Watched Owen kick the bin and go back inside. Watched soft die. Will lowered the camera and looked at her like the leak might be living under her tongue.
 
-"Soft broke," he said. "He knew. Someone sang. Someone tipped him I was coming." The late smile arrived wrong, all edge. "Was it you?"
+"Soft broke," he said. "He knew. Someone sang. Someone tipped him I was coming." His mouth went crooked and hard. "Was it you?"
 
 "I didn't call him," [player_name] said, pulse loud.
 
