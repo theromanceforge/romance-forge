@@ -43,43 +43,75 @@ John paced once to the window and back, rainlight striping his coat. "If the pag
 Clara stepped one pace into the room, not touching the desk. "Uncle taught us sparing. I'm done being a good student of it. Read it or hand it over. I'm a witness either way."
 
 The second letter waited in [player_name]'s hands. It had already waited fifteen years too long.`,
-  textHot: `Henry's study smelled of lemon oil. A secret had ridden in [player_name]'s body all the way from the stuck drawer to this lamp, and John in the doorway did not make paper feel celibate. Rain needled the glass. Wet boxwood scraped. His coat dripped. He was already wound tight from the walk up Willow and the sight of her holding an envelope with his name in Henry's script, as if she had stolen a piece of his throat.
+  textHot: `Henry's study smelled of lemon oil and old paper. The envelope had come out of the false panel behind the stuck drawer with a whisper of dust, and [player_name] had been holding it ever since, standing under the green desk lamp with her heart going too fast.
 
-Downstairs, someone was keeping Henry company over cold tea.
+John's name was on the front in Henry's cramped hand. Sealed. Never sent.
 
-For a few minutes, the study was theirs.
+She heard the front door, then John's boots on the stairs, taking them two at a time. He came into the study with his coat still dripping from the walk up Willow Lane and stopped when he saw what she was holding.
 
-"You found it," John said. He stepped in and crowded her against the desk until the blotter's edge bit her and his thigh pressed between hers. His scarred thumb braced beside the letter. "Henry's second mouth. Read it to me. Aloud, here, while I'm still shaking enough to remember this isn't another quiet morning. Or put it in my hands and let me choose. Open it, burn it, or have you first, so my body has somewhere to put the sentences. Soft would be sliding it back under the panel because you think I'm too fragile for grief and wanting in the same hour."
+"You found it," he said.
 
-[player_name]'s nipples peaked against lace. She ached, unfinished, the want braided with dread. "I asked what he sacrificed to pay," she said, steadier than her thighs. "This may be the receipt. If I read it to you, I refuse to let him edit your grief from behind his silence. If I give you the choice, I refuse to be one more Shaw deciding what truths you can hold. Neither lets me play savior with ink while your mouth is this close."
+"It was behind the panel. Behind the stuck drawer."
 
-John laughed once into her neck, an open-mouthed kiss that left heat behind, and slid two fingers past her waistband. He found cotton soaked through and pressed once against her clit through the fabric. Not to finish her. To make her decide. "Read it," he rasped, "and I'll hold the desk while you speak. If my breath breaks, you keep going unless I say stop like a man, not like a cover. Or give me the choice. And if I keep the seal shut tonight, don't decide my refusal means I'm soft. It might mean I need to be inside you before I can stand another sentence about ice and Voss."
+He crossed the room and crowded her back against the desk until the edge of the blotter bit into her hips. His thigh pressed between hers. His scarred thumb braced on the desk beside her hand, beside the letter, not touching it.
 
-[player_name] rocked a fraction against his hand, then made herself still. The page deserved a voice that could still speak. "If I read it aloud," she breathed, gripping the envelope hard enough to crease his name, "you stay angry and hard and mine while the sentences land. If I give you the choice, you don't waste it on manners. You open it, or refuse it, or take me over this blotter first, so the cost has a body to land in."
+"Henry's second mouth," he said, very low. "Everything he never said to my face."
 
-"Either way," John promised.
+She could feel him shaking. Not much. A fine tremor through his chest where it pressed against hers. Rain needled the window behind the desk and the wet boxwood scraped the glass.
 
-Footsteps sounded on the stairs. John drew his hand back and stepped away, just far enough. [player_name] straightened her sweater. By the time Clara reached the threshold with her sketchbook hugged to her ribs, the letter lay between them on the blotter.
+"I asked him what he sacrificed to pay," she said. "This might be the receipt."
 
-"I heard the drawer," Clara said. "I heard the seal. I won't leave if you read it. I won't leave if you hand it to him. I'll leave if you both start softening things for my benefit. Decide before I come in and take the letter myself."
+John laughed once, rough, into her neck. His mouth was open on her skin and hot. Then he kissed her, hard, coffee-bitter, and she kissed him back with the envelope crushed between them, her free hand fisted in his wet collar.
 
-[player_name] planted her free palm on the blotter. Woodsmoke thickened. The stuck drawer hung open like a dare. Henry's absence sat heavier than furniture. Reading it aloud would bind her to speaking the wound into John's hearing, with Clara as witness. Giving him the choice would bind her to watching his hands decide the seal.
+His hand slid down to her waistband and pushed past it. He found her soaked through cotton and pressed once against her clit through the fabric, slow, deliberate. She gasped into his mouth.
 
-John's hands rested on the desk edge, white-knuckled. "I rebuilt that diner around a wound," he murmured. "I can survive hearing the page. I can survive choosing the seal. What I can't survive is you inventing a softer drawer because you think my name is too fragile for the truth."
+"I'm not doing this to finish you," he said against her lips. "I'm doing it so you know I'm not glass. I can want you and hear the worst thing he ever wrote in the same hour. Don't you dare decide I can't."
 
-Clara cleared her throat. "Spine is the question."
+"I won't."
 
-"I have spine," [player_name] said, and proved it by holding the envelope up between them. Rain needled harder. Wet boxwood scraped the glass.
+"Say it again."
 
-"If the page says he paid with what was mine," John said, "I want the sentence while I can still put the rage somewhere useful. You reading it means you won't cut me off from the facts. You handing it over means you won't cut me off from my own spine. Henry wrote and hid. Breaking that pattern is the point."
+"I won't decide that for you." She rocked once against his hand, then made herself go still. "Not ever again."
 
-[player_name] met his eyes. "I left thinking silence protected you. This letter is what silence grows. I won't use it against you. I won't bury it. Sparing faces is how ice became weather."
+He held her there a moment longer, breathing hard, his forehead against hers. Then he drew his hand back and stepped away, far enough that air came between them, and leaned on the bookshelf with his eyes shut.
 
-"I'm a witness," Clara said from the doorway. "Not a chaperone. Not soft."
+She straightened her sweater. Her hands weren't steady. The envelope had a crease through his name now where she'd gripped it.
 
-Rain thickened. [player_name] kept her nerve. For now, the letter was the fact that mattered, and it had already stopped being furniture.
+Downstairs, the kettle began to whistle and someone took it off the heat. A chair scraped on the kitchen floor. The house settled around them the way old houses do, every board with its own complaint.
 
-She looked at him over the envelope. Coffee breath, burn scar, eyes that refused easy comfort. Then she drew a breath to answer.`,
+John opened his eyes and looked at the open drawer, the pried-loose panel lying on the rug, the little rectangle of darker wood where it had hidden all this time.
+
+"He sat at this desk every night," he said. "I've stood right here and talked to him a hundred times. That was in the wall the whole time."
+
+Footsteps came up the stairs, lighter than his. Clara stopped in the doorway with her sketchbook hugged to her ribs and charcoal on her fingers. She looked at the open panel, at the envelope, at the two of them, and didn't come in.
+
+"I heard the drawer," she said. "I heard the panel come off. I'm not leaving if you read it. I'm not leaving if you hand it to him. I'll leave if you both start softening things for my benefit." Her chin lifted. "I'm a witness. Not a chaperone."
+
+"Nobody's softening anything," [player_name] said.
+
+"Good." Clara leaned on the doorframe. "Then somebody decide before Henry comes up those stairs with a tray of tea and a face."
+
+John looked at the letter in [player_name]'s hand. His knuckles were white on the shelf edge.
+
+"I rebuilt that diner around a wound," he said quietly. "I can survive hearing the page. I can survive deciding about the seal myself. What I can't survive is anybody in this family inventing a softer drawer because they think my name's too fragile for what's inside it."
+
+[player_name] held the envelope up between them under the lamp.
+
+"If I read it to you," she said, "I'm not cutting you off from the facts. You get every sentence in my voice, right now, with Clara standing there, and you don't get to wonder later what I skipped."
+
+"And the other way."
+
+"If I hand it to you, I'm not cutting you off from your own spine. You open it. You burn it. You put it in your coat and carry it around for a year. It's yours." She swallowed. "Henry wrote and hid. Breaking that is the point. I just don't know which way breaks it cleaner."
+
+John's mouth twisted. "Neither do I."
+
+"I left thinking silence protected you," she said. "This is what silence grows when you leave it in a wall. I won't use it against you. I won't bury it."
+
+Clara said nothing. She didn't need to. She stood in the doorway with her sketchbook and her charcoal fingers and watched them like someone who intended to draw this later, exactly as it was.
+
+Rain thickened on the glass. The desk lamp hummed. Downstairs, a spoon chimed against china.
+
+[player_name] looked at John over the envelope. Coffee on his breath. Burn scar across his thumb. Eyes that refused easy comfort. She drew a breath to answer.`,
   choices: [
     { id: "scene9a", text: "Read Henry's unsent letter to John", textHot: "Read the unsent letter aloud — keep him hard through every sentence" },
     { id: "scene9e", text: "Give John the choice to read or not", textHot: "Give him the seal — let him choose before he takes you on the desk" }

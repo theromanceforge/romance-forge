@@ -10,31 +10,31 @@ John wiped the same clean stretch of counter twice. The cracked stool leaned its
 
 She set her palm on the laminate. Cool. Familiar. "Your terms are stay. Love you here. Let the town make its noise and refuse to run from it."
 
-"Or stay beside me and keep one page sealed for now." His eyes flicked up, gold and tired. "Not forever. Not Henry's forever. Just enough that Clara gets an easier time of it while the noise finds its level."
+"There's another way to stay," he said. "Beside me, with one page sealed for now." His eyes flicked up, gold and tired. "Not forever. Not Henry's forever. Just enough that Clara gets an easier time of it while the noise finds its level."
 
-The distinction mattered. Open noise meant loving him inside everything Somerton already whispered. One sealed page meant presence without total exposure, loyalty with a temporary lock. Either way, she did not board a train tonight. Either way, John's gravity won the geography, even if the secret's shape was still negotiable.
+The distinction mattered. Open noise would be loving him inside everything Somerton already whispered. One sealed page would be presence without total exposure, loyalty with a temporary lock. She would not board a train tonight whatever she said. John's gravity had already won the geography, even if the secret's shape was still negotiable.
 
 Rain streaked the front window. A freight shifted in the yard and did not leave. [player_name] thought of Willow Lane's wet boxwood, Henry's mantel clock, Clara's charcoal asking questions the adults had postponed for fifteen years. Her years away sat in her chest like luggage she had never fully unpacked.
 
 "If I love you inside the noise," she said, "I stop flinching when someone says your uncle's name wrong. I stop correcting. I hold your hand on Market Street and let them look."
 
-John's mouth quirked without humor. "They'll look anyway. Looking is free here. What costs is whether we give them a show of us breaking—or a show of us staying."
+John's mouth quirked without humor. "They'll look anyway. Looking is free here. What costs is whether we give them a show of us breaking. A show of us staying is harder to sell."
 
-She wanted him with an ache that was not teenage nostalgia. It thickened every time the door stuck and he shouldered it open for someone who might be carrying gossip instead of a tip.
+She wanted him with an ache that had nothing to do with nostalgia. It thickened every time the door stuck and he shouldered it open for someone who might be carrying gossip instead of a tip.
 
 "And the sealed page?" she asked.
 
-"One page." He held up a finger, as if the number could make the ethics lighter. "Voss's ugliest numbers. Or Henry's ugliest sentence. Something we keep until Clara sleeps through a night without sketching panic in the margins. You stay. I stay. The town gets most of the truth. We keep one blade sheathed."
+"One page." He held up a finger, as if the number could make the ethics lighter. "Voss's ugliest numbers, maybe. Henry's ugliest sentence. Something we keep until Clara sleeps through a night without sketching panic in the margins. You stay. I stay. The town gets most of the truth. We keep one blade sheathed."
 
 She walked around the counter until she stood in his workspace, her hip against the register. She was close enough to smell night rain on his shirt. "Your terms used to scare me. They sounded like forever without room for the woman I became away from here."
 
 "Do they still?"
 
-"They scare me because they sound like home." Honesty scraped her throat. "Home with an audience. Home with Henry's shadow on the stool. Home with you asking me to choose how loud we live."
+"They scare me because they sound like home." Honesty scraped on the way out. "Home with an audience. Home with Henry's shadow on the stool. Home with you asking me to decide how loud we live."
 
 John's hand settled at her waist, brief and claiming, careful of the eyes beyond the glass. "I'm not asking you to erase your years. I'm asking you to spend the next ones where I can reach you when the noise gets mean."
 
-She leaned in until their foreheads nearly touched, the diner steam wrapping them like private weather. Outside, Somerton practiced its new volume. Inside, the choice had narrowed to two kinds of staying. Open love in the town's noise. Or love with one page still face-down while the rest of them stood in the weather.
+She leaned in until their foreheads touched, the diner steam wrapping them like private weather. Outside, Somerton practiced its new volume. Inside, everything had narrowed to two kinds of staying: open love in the town's noise, and love with one page still face-down while the rest of them stood in the weather.
 
 "Tell me what the noise sounds like on a Tuesday," she whispered.
 
@@ -42,13 +42,13 @@ She leaned in until their foreheads nearly touched, the diner steam wrapping the
 
 She kissed him—quick enough for a diner, deep enough to hurt.
 
-Her years away could not be erased. They were weight she carried into his arms. He would either hold it in daylight or help her hide one corner of it.
+Her years away could not be erased. They were weight she carried into his arms. He might hold all of it in daylight. He might help her hide one corner. He had offered both. He would not decide which for her.
 
 The blue door stuck when a customer pushed in. John moved to help. Then he looked back at her over his shoulder, steady, hungry, afraid, present. It was worse than beauty. It was home with teeth.
 
-Stay in the noise. Or stay with one page sealed.
+Mae came in behind the customer, shaking her umbrella, and took the stool by the pie case without being asked. She ordered coffee and looked at [player_name] over the rim with frank, unhurried interest, the way the whole street would look at her for months. [player_name] looked back. She didn't smile. She didn't look away.
 
-Either way, Somerton on his terms meant she could no longer pretend distance was safety. The quiet had broken. What was left was how much of the breaking she would claim beside him, and how much she would tuck away for a gentler night that might never come.`,
+Somerton on his terms left her no room to pretend distance was safety. The quiet had broken. What was left was how much of the breaking she would claim beside him, and how much she would tuck away for a gentler night that might never come.`,
   textHot: `Market Street wore its new noise like a fever, and [player_name] felt it in her teeth.
 
 Somerton had always gossiped. Now the gossip had papers behind it. Henry's name came out wrong in public mouths. People slowed on the sidewalk to look in through the diner glass, and two women from the church had ordered pie at the counter just to sit near John for twenty minutes and say nothing. Every time the blue door stuck, three heads turned to see who was shoving it.
