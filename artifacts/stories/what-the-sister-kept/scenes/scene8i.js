@@ -65,7 +65,7 @@ Will was two rooms away. She could feel him anyway. His voice lived in the earpi
 
 He had not kissed her. He had looked at her mouth instead, long enough to count. She had walked into the booth wet from that look alone.
 
-Now Owen leaned toward the glass. "You came with Akers's mouth on your pulse," he said. "Or you came alone and the glass is lying."
+Now Owen leaned toward the glass. "You came with Akers's mouth on your pulse," he said. "Don't tell me the glass is lying. I can see it on you."
 
 "Cho hasn't named anyone," [player_name] said. Her voice held. Barely. "I'm here because of a clerk. Talk about M. Talk about *call M if soft*."
 
@@ -81,13 +81,15 @@ The praise went straight down her spine. She hated how much. She pressed her thi
 
 Owen gave more. Times that matched the SIM ghosts. A warehouse eave. A sentence that hung in the bleach light like yellow tape.
 
-"Hale said if the girl kept pointing, the pier would get quiet," Owen said. "I told myself that meant running."
+"Hale said if she kept pointing east, the pier would get quiet," Owen said. "I told myself he was talking about a bus ticket."
 
-Her blood went loud. Not a name on bone. Not Renny found. But a throat. A desk. A man.
+Her blood went loud. Not a name on bone. Not an answer about where. But a floor. A desk. A man with a first name.
 
 "You just named a clerk on a wire," she said.
 
 "I know what I said." Owen sat back. "Tell Akers not to wait. Hale walks a hallway and he's gone."
+
+She set her palm flat on the counter and slid the visitor log back under the slot, signature still wet, because procedure was the only thing in the room that wasn't shaking. The guard behind Owen looked at the clock and wrote down the minute.
 
 "Walk," Will said in her ear. "Left. Slow. Don't run. I'm here."
 
@@ -135,15 +137,19 @@ He drew his hand out. His fingers shone under the ugly light. He painted her low
 
 She could feel his cock through denim, thick and insistent against her hip. He didn't move it. He didn't ask for anything. He just held her while she shook.
 
-"We move now," he said. "Catch Hale before City Hall wakes up. Backup, a room, his name on paper before it rinses. Or we carry this tape into full testimony. Court lights. Ellison's story. Everything on record."
+He stepped back first. He fixed her button with two fingers, careful as sealing a bag, and tugged her shirt straight over the pack.
 
-"And Renny?"
+Down the hall the guard station laughed again. A cart rolled past the corner. The fluorescent tube over the alcove buzzed and steadied. Will took the evidence bag out of his coat, wrote the time on the label, and held it open between them so she could watch him do it right.
 
-"Still unnamed. Either way." His voice gentled. "Cho's tray stays a question tonight. I won't pretend otherwise."
+"We move now," he said. "Catch Hale before City Hall wakes up. Backup, a room, his name on paper before it rinses. The other honest move is slower: we carry this tape into full testimony. Court lights. Ellison's story. Everything on record."
+
+"And the rest of it?"
+
+"Still a question tonight, whatever we do." His voice gentled. "Cho's tray stays open. I won't pretend otherwise."
 
 She looked at the dark glass down the hall. At his mouth. At the evidence bag waiting in his coat for the wire.
 
-Her body wanted one answer. The case wanted another. She stood in the alcove wet and unfinished, his hand spread on her back, and tried to decide which hurt she could live with.`,
+Her body wanted one answer. The case wanted another. She stood in the alcove with the tape pulling at her skin, his hand spread on her back, and tried to decide which hurt she could live with.`,
   choices: [
     { id: "scene9e", text: "Clerk caught off the wire", textHot: "Clerk caught off the wire" },
     { id: "scene9a", text: "Carry the wire into full testimony", textHot: "Carry the wire into full testimony" }

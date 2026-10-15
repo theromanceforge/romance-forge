@@ -41,49 +41,75 @@ His gaze found [player_name] across the kitchen, hungry for a break that wouldn'
 He didn't kiss [player_name]. Rain needled the kitchen glass. Owen slammed a cabinet for punctuation. Will's cracked knuckles flexed around the pen, choosing, for one more hour, not to.
 
 "Clock," Will said softly, pen tapping the notebook once. "Wire the thin-ice talk, or chase the sink-trap SIM to whatever clerk ghost lives in the ash. Either way, I leave this kitchen changed."`,
-  textHot: `Will didn't put steel on Owen Vale's wrists. [player_name]'s body answered the missing click with a filthy pulse of adrenaline and want she refused to tidy. His boot claimed the butter-colored porch. His bulk filled the doorway like an unfinished sentence and an unfinished fuck braided into one threat.
+  textHot: `Will didn't put steel on Owen Vale's wrists. He put his boot on the butter-colored porch instead, knocked twice with the side of his fist, and waited with his notebook closed against his thigh.
 
-She stood half a step behind him. Rain. Foghorns. The phone had burned in the alley, and ash cooled somewhere gloves would still dig. Will looked at Owen like a man who hated artisan liars.
+[player_name] stood half a step behind him. Rain ran off the gutter in a steady rope. Down the alley the bin still breathed a thin gray thread, wet paper and plastic stink, the phone already gone to ash somewhere gloves would have to dig for it.
 
-"You brought him," Owen spat, pale, vicious. "A paper that won't wear Renny's name. Theater for badge heat."
+The porch light came on. The door opened four inches on the chain.
 
-"Unidentified." Precise as Cho. "I won't put a sister's name on bone. Soft watched you feed a phone to fire. Now soft is standing on your porch asking if you'll talk before steel is all that's left." His eyes flicked to [player_name], asking, then back to Owen's empty hands. "Invite us in. Or shut the door and teach Ellison that soft nets end in hard warrants. And don't talk about her like she's your alibi."
+"You brought him," Owen said to her, pale and vicious through the gap. "At this hour. Theater for badge heat."
 
-Owen laughed thin. "She hid my pier silhouette for seven years. She tips and untips depending on who's in her passenger seat. If those bones upriver turn out to be Renny's, your theater won't resurrect her."
+"I brought myself," Will said. "She came because she wanted to see your face when I said it. Take the chain off, Mr. Vale. I'm not here to arrest you."
 
-"Careful." Will didn't cuff him. He herded him with boot, shoulder and notebook spine until they were in Owen's narrow kitchen under a fluorescent strip that hummed like interrogation. He blocked the alley door with his body, a soft cage with no steel, while Owen shouted breakfast lies into the cabinets.
+"Then you're here to waste my night."
 
-[player_name] stood opposite the sink. The strip light hummed like the pulse between her thighs. Will's cock was a thick line in his jeans that he didn't bother to hide from her. Not pushing early looked, on him, like hunger with a leash.
+"I watched you feed a phone to a fire." Will's voice stayed even, precise as Cho reading a tray. "I can stand out here and say that loud enough for your neighbors. I'd rather say it in your kitchen."
 
-"You won't arrest me tonight," Owen said, quieter, calculating. "Soft still sells. Ellison hates stalling. You hate early entries."
+The chain slid. Owen stepped back into a narrow hall that smelled of bleach and burnt toast. Will went in first and kept his body between Owen and [player_name] without seeming to try, shoulder angled, hands loose.
 
-"I won't arrest you tonight," Will agreed, his voice flat and sex-rough under the manners. "I'll wire thin ice if that keeps you reaching. Or I'll dig the sink-trap ash before Ellison turns this into a warrant that shuts every mouth."
+The kitchen strip light hummed. The sink was wet. Not rinsed-a-mug wet: the whole basin beaded, the faucet still dripping, a sponge wrung out and set on the edge like an alibi. Will looked at it for one long second and then looked away, as if it bored him.
 
-He crossed the small distance as Owen slammed a cabinet. His palm settled on the small of her back, heat through wet cloth, and his thumb stroked once at her waistband.
+"Those bones upriver," Owen said. "Your paper wants them to be Renny so badly it can taste it."
 
-She tasted rain and the almost of him. Owen's rant became wallpaper. Will leaned to her ear, wool and soap and gun oil, and slid his hand under her sweater onto bare ribs. His other hand kept the notebook angled like a shield.
+"Unidentified," Will said. "I won't put a sister's name on bone until Cho does. You know that about me. It's why you're still talking."
 
-"I could cuff him," he murmured. "I'm not. Restraint is its own filthy discipline. Budget for that honesty, and for what I'm going to do to you when this kitchen stops echoing."
+"She hid my pier silhouette for seven years." Owen jerked his chin at [player_name]. "Ask her who she protects. Depends who's driving."
 
-His fingers found her nipple, already peaked. He pinched once, precise, then flattened his palm as if professionalism could still pretend. [player_name] bit her lip.
+[player_name] felt it land. She didn't flinch. She looked at the sponge, at the drip, at the cabinet under the sink with its door not quite shut, and said nothing at all. Will noticed her noticing. A muscle moved in his jaw.
 
-Owen accused betrayal at the fridge. Will's thigh slotted briefly between hers against the counter edge: pressure, promise, denial.
+"You won't arrest me tonight," Owen said, quieter now, calculating. "Soft still sells. Ellison hates stalling. You hate early entries."
 
-"Two ways," he murmured, voice frayed, only for her. "Wire the thin-ice talk: Owen still out, reaching, you wearing a mic. Or we chase the sink-trap SIM and the bin ash to a clerk before Ellison's warrant teaches everyone silence."
+"I don't arrest men for burning their own phones," Will agreed. "I arrest them for what was on the phone." He set a card on the counter beside the toaster, squared it with one finger. "When you want to talk about who you were texting, you call that number. Not hers. Mine."
 
-Under the counter line Owen couldn't see, he opened her jeans a tooth and slid two fingers into her panties. She was shamelessly slick. He groaned low, like confession and hunger were one sound.
+Owen didn't touch the card. He watched them out the way he'd let them in, chain in his fist before the door had finished closing.
 
-"Guilty and wet for the detective who didn't cuff your stepfather," he breathed. He curled his fingers. "His old partner would call me compromised. She wouldn't be wrong."
+The rain had thickened. They walked to the unmarked car parked three houses down under a dead streetlight, and neither of them spoke until the doors were shut and the engine was running and the heater was pushing cold air that smelled like dust.
 
-He rolled his hips against hers, cock thick through denim at her hipbone, then stopped, exact. "I could finish you here against his sink," he whispered. "I won't. Not until you choose. You stay wet on my hand and still have to decide."
+Will wrote in the notebook first. Time. Sink wet. Trap nut, fresh scratch, under-sink door ajar. Card left. He wrote slowly, and his hand was not entirely steady.
 
-"Old raids taught me early entries leave ashes," he said against her temple. "This porch wasn't early. What comes after is where I stay human or become Ellison's fear."
+Then he capped the pen and put both palms flat on the steering wheel and let out a breath that fogged the windshield.
 
-[player_name] tasted copper and rain off his coat. His scar brushed her forehead. His late smile finally arrived, crooked and wrong, the one that had first made her want him under procedural pressure.
+"You saw the cabinet," he said.
 
-He zipped her halfway and adjusted her collar with a tenderness he hadn't spent on steel. Owen slammed another cabinet. Soft still held the doorway like a leash.
+"I saw the scratch."
 
-Will's hand found the small of her back under Owen's strip light—proprietary, brief, filthy with restraint. "Wire the thin-ice talk—or chase the sink-trap SIM," he said against her hair. "Pick the hurt that keeps truth reachable while I can still smell you on my fingers in your stepfather's kitchen." [player_name] fixed her blouse where Owen's shout had made her clutch it, and felt Will's nearness answer between her thighs like a second argument. Owen still uncuffed and furious. William Akers with badge honest, charm scraped raw, cock still thick with what soft nets cost. Wire meant wearing the machine against a blowup. Sink-trap meant chasing ash while her body still hummed from how close he had stood when steel stayed holstered. Good. Fog erased the curb, and the unfinished kiss waited like a cuff that had not clicked.`,
+"Good." He turned his head. The streetlight was dead, but the dash glow found the scar nick at his eyebrow and the dark of his eyes. "You stood in that kitchen and let him swing at you and you watched his sink instead. Do you know what that does to me?"
+
+"Tell me."
+
+He didn't tell her. He reached across the console and laid his hand on her thigh, heavy and warm through wet denim, and left it there until she shifted toward him. Then he slid it higher, slow, giving her time to stop him. She didn't.
+
+"Not my mouth," he said, low, close to apologetic. "I'm not kissing you in a car down the street from that porch. You'll get that somewhere better than this." His thumb pressed along the inseam. "But I'm not leaving you like this either."
+
+He opened her jeans one button. His fingers went under cotton and found her already slick, and he made a rough sound like the case had hit him in the chest. He stroked her slowly, his forehead resting against her temple, breath hot at her ear.
+
+"Quiet," he murmured. "Windows fog. Neighbors watch."
+
+She gripped the door handle and his wrist both. He curled two fingers into her and kept his thumb where she needed it, steady, unhurried, as if he had all night and intended to spend it here. The heater finally blew warm. Rain drummed the roof. She came with her teeth in her lower lip and her hips lifting off the seat, and he held her through it with his free hand spread over her stomach.
+
+He didn't take anything for himself. He drew his hand back, did up her button with care, and sat back in his seat breathing hard, his jeans tight across his lap and his eyes shut.
+
+For a minute the car held only the heater and their breathing. The windshield cleared in two widening ovals from the defrost. A cat crossed the wet road under somebody's porch light. Will wiped his fingers on a handkerchief and folded it into his coat.
+
+"Sink trap," he said finally, the detective back in his voice. "He dropped something down it before he burned the phone. A SIM, if he was smart, and he's smart. If we pull that trap with a warrant tomorrow, the lab gets a chain of texts and maybe a clerk at the end of it. Ellison gets her hard evidence. Owen knows we're coming the second the plumber knocks."
+
+She waited.
+
+"The other honest move is you," he said. "Owen's still out. Still reaching. He called you tonight's driver like it was a dare. You go back in wearing a mic, you let him think the soft version of you still exists, and maybe he says the clerk's name himself." His knuckles whitened on the wheel. "Thin ice. I'd be two rooms away. I hate it already."
+
+[player_name] looked down the street at the butter-colored porch. The light went off while she watched.
+
+"I'm asking you," Will said. "Not telling. Whichever you pick, I'm in it with you."`,
   choices: [
     { id: "scene7j", text: "Wire the thin-ice talk", textHot: "Wire the thin-ice talk" },
     { id: "scene7k", text: "Chase the sink-trap SIM to a clerk", textHot: "Chase the sink-trap SIM to a clerk" }

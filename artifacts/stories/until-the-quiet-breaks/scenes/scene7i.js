@@ -41,25 +41,25 @@ The cracked stool listened through the rain. A match would blacken the digits, a
 John's hand found her wrist, his thumb at the place where her pulse argued with strategy. "Either way moves us," he murmured. "Both keep me here. Going easy is how we got the lie."
 
 Outside, a delivery truck hissed toward the freight yard. Henry's name sat half-spoken in her mouth. [player_name] reached past John for the match tin and closed her fingers around it, cold metal in one hand and the soft napkin in the other, and held both over the steel.`,
-  textHot: `The receiver went dead in [player_name]'s hand. The click went straight through her like a second hang-up. Sharp, final, unfinished heat with nowhere to dial.
+  textHot: `The receiver went dead in [player_name]'s hand. The click went straight through her like a second hang-up. Sharp, final, and all that heat with nowhere to dial.
 
 Rain needled Market Street beyond the blue door. Fryer oil ticked in the cooling vat. On the cracked counter stool, John sat hard already from watching her refuse the past a callback. His burn scar was white at the thumb, his grey eyes bright, his cock a thick line against denim he wasn't bothering to hide. The napkin with Voss's number lay between them like a fuse. [player_name] set the phone down hard enough that the cord jumped.
 
-"You hung up," John said. He stood and backed her against the three-compartment sink before the sentence finished landing. His coat was open, his chest to hers. "Good. They don't get your voice. They don't get Shaw like a plea. Now decide what the number gets. Ash in this sink, or leverage warm in your pocket. While I finish what that phone call started, with your pulse under my mouth."
+"You hung up," John said. He stood and backed her against the three-compartment sink before the sentence finished landing. His coat was open, his chest to hers. "Good. They don't get your voice. They don't get Shaw like a plea. Now decide what the number gets. Ash in this sink. Leverage warm in your pocket. One of them. While I finish what that phone call started, with your pulse under my mouth."
 
-She tasted copper and rain. His thigh pushed between hers. His mouth was already open against her neck, sucking hard enough to mark. "If I burn it," she managed, steadier than the clench of her thighs, "I choose poverty. No proof when Henry starts softening things again. Only the hang-up, and the papers, and whatever noon demands of my mouth."
+She tasted copper and rain. His thigh pushed between hers. His mouth was already open against her neck, sucking hard enough to mark. "If I burn it," she managed, steadier than the clench of her thighs, "I pick poverty. No proof when Henry starts softening things again. Only the hang-up, and the papers, and whatever noon demands of my mouth."
 
-"If you keep it," he rasped, his hand under her sweater, his thumb brushing the underside of her breast until her nipple peaked against lace, "you choose a different poverty. A number under the mattress. Mornings wondering whether today you dial Uncle into silence with a ghost's digits."
+"If you keep it," he rasped, his hand under her sweater, his thumb brushing the underside of her breast until her nipple peaked against lace, "it's a different poverty. A number under the mattress. Mornings wondering whether today you dial Uncle into silence with a ghost's digits."
 
 His fingers pushed past her waistband and the cotton already betraying her. Damp. Honest. Two fingers found her with an accuracy that had nothing to do with phone etiquette. "Both honest," he said. "Both keep me hard enough to hurt."
 
 [player_name] bit her lip to keep the sound off Market Street. A bus sighed at the corner stop and pulled away. His cock rolled once against her hip, helpless, and then held still. Bleach and lemon rose from the steel at her back.
 
-"Burn it," he said into her hair, with a slow stroke through slick, "and I'll watch the digits blacken while my hand stays in your jeans. Fire and water and you shaking on my fingers with nothing left to dial. Or keep it. Fold it into your pocket like a second pulse, and walk us back to Willow with leverage aimed at Henry and my taste still on your mouth."
+"Burn it," he said into her hair, with a slow stroke through slick, "and I'll watch the digits blacken while my hand stays in your jeans. Fire and water and you shaking on my fingers with nothing left to dial. Keep it, then. Fold it into your pocket like a second pulse, and walk us back to Willow with leverage aimed at Henry and my taste still on your mouth."
 
 She laughed once, wrecked, the sound fogging between their mouths. John curled his fingers inside her, thick and sure, crooking against the place that whitened the edges of the fluorescent strip. The heel of his palm ground slow.
 
-"I'm not doing penance with your hand in my jeans," she whispered, turning until her lip brushed his. "I'm deciding whether the past dies wet in this sink or lives folded as a knife for the man who cast me as ambition. If you stop touching me, I'll choose for the wrong reasons."
+"I'm not doing penance with your hand in my jeans," she whispered, turning until her lip brushed his. "I'm deciding whether the past dies wet in this sink or lives folded as a knife for the man who cast me as ambition. If you stop touching me, I'll pick for the wrong reasons."
 
 "Then I won't stop." He kissed her hard, coffee-bitter, then pulled back so she could still see the napkin on the steel edge over his shoulder. His thumb found her clit. Her hips jerked, and he held her up with the arm across her ribs. "Before I fuck you against this sink with the CLOSED sign for a witness. Before we lose the hour when your body and your courage are answering the same question."
 
@@ -71,11 +71,13 @@ The blue door stuck like a promise that needed force. [player_name] thought of M
 
 "If I burn it," she breathed, "you keep your hand on me until the ash is wet. If I keep it, you don't go gentle on the walk to Willow. You stay hard and angry and mine while I put the number in my pocket and the hang-up in Henry's face."
 
-He nodded against her neck and gave her one slow, filthy grind of his palm. Then he withdrew his fingers with a wet sound the rain almost covered, brought them to his mouth, and tasted her like evidence. He caught her wrist, his sticky thumb on her pulse.
+He nodded against her neck and gave her one slow, filthy grind of his palm. Then he withdrew his fingers with a wet sound the rain nearly covered, brought them to his mouth, and tasted her like evidence. He caught her wrist, his sticky thumb on her pulse.
 
-"I'm here for either," he said, his voice ruined. "I'll only need you after. Upstairs above the pie case, or against the wet boxwood."
+"I'm here whichever you do," he said, his voice ruined. "I'll only need you after. Upstairs above the pie case. Against the wet boxwood. Wherever."
 
-The napkin waited on the stainless steel. The pilot whispered orange. Her nipples ached against lace. She throbbed with the unfinished circle of his thumb. [player_name] reached past his shoulder for the match tin, his breath still hot on her neck, and her other hand settled over the napkin without lifting it.`,
+Behind the counter the coffee urn clicked off on its timer. Somewhere upstairs a pipe knocked twice and went quiet. John didn't step away from her; he only shifted so the napkin sat in plain view between his hip and the steel, the ink smudged at one corner where her damp thumb had pressed it.
+
+The napkin waited on the stainless steel. The pilot whispered orange. Her nipples ached against lace. She throbbed where his thumb had stopped circling. [player_name] reached past his shoulder for the match tin, his breath still hot on her neck, and her other hand settled over the napkin without lifting it.`,
   choices: [
     { id: "scene8l", text: "Burn the creditor's number in the diner sink", textHot: "Burn the number in the sink — shaking, still wet for him" },
     { id: "scene8b", text: "Keep the number — leverage for Henry", textHot: "Keep the number warm — leverage for Henry, ache for John" }
