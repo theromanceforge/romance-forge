@@ -271,8 +271,8 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
 *(Everything is decided out in the open. Dates follow the parents: 8a runs straight on from the dusk lull of Jan 10. 8b opens the morning of Jan 11 with a one-line time cue. The storm breaks in the night of Jan 11, and Jan 12 dawns still at minus forty: 8k and 8o open that morning, each with a one-line time cue. 8l opens on Jan 13 with Lodestone in sight. 8e and 8m are in Lodestone on the morning of Jan 13, when the first train gets through, and 8g is in Lodestone that night. 8c, 8d, 8f, 8h, 8i, 8j, 8n and 8p stay undated, because their parents sit on different days.)*
 
 - **`scene8a` — Kimbrough Falls** — Gideon kills Kimbrough in the snow at the cutbank. *Changes:* The hunt has lost its leader, and Gideon has a killing to answer for.
-  - → `scene9g` "Lash Kimbrough across his saddle and take him to Sheriff Bligh"
-  - → `scene9h` "Stay with the body and wait for law that isn't Stroud's"
+  - → `scene9g` "Lash Kimbrough across a saddle and take him to Sheriff Bligh"
+  - → `scene9h` "Lay Kimbrough in the shed and wait for law that isn't Stroud's"
 - **`scene8b` — Hands Empty** — Gideon gives himself up so she stays hidden or unharmed. They take him toward Lodestone. *Changes:* She's alone, free, and responsible for him.
   - → `scene9b` "Wait at the cabin for the man who sent them"
   - → `scene9d` "Follow the riders' tracks down to Lodestone"
@@ -281,7 +281,7 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
   - → `scene9f` "Go for the gun case in Stroud's study while every rider is out hunting"
 - **`scene8d` — The Second Barrel** — She fires for the first time and wounds a Kimbrough man to save Gideon. *Changes:* She has fired the gun everyone says she fired once before.
   - → `scene9d` "Let Gideon swear the shot was his"
-  - → `scene9g` "Bring the wounded man to Bligh herself"
+  - → `scene9g` "Bring the wounded man to Bligh yourself"
 - **`scene8e` — Lodestone Depot** *(moved from Lodgepole Station, because parent 7m is already in Lodestone. On the 7n line they came in on the plow train from Lodgepole siding. 8e opens with that train already standing at the platform, so it reads true from both parents.)* — The first morning the line is open: the depot's telegraph window, an operator in Stroud's pay, Blessing's grand-jury notice from Helena on the board, and a copy going up the hill. *Changes:* The outside law is in reach, and Stroud is reading over its shoulder.
   - → `scene9a` "Buy two tickets on the westbound to Helena"
   - → `scene9h` "Wire the judge and wait at the cabin for his answer"
@@ -296,10 +296,10 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
   - → `scene9g` "Meet Bligh alone at the stock pens"
 - **`scene8i` — Gray Light** — The morning after, tender and frightened. *Changes:* There's a promise without words, and something worth losing.
   - → `scene9b` "Open the door when Stroud's cutter comes up the coulee"
-  - → `scene9c` "Saddle for the Milk River before anyone comes"
+  - → `scene9c` "Strap on the webs and start for the Milk River before anyone comes"
 - **`scene8j` — Not Wasted** — First sex for the slower lines, chosen after confession or after waiting. *Changes:* They're lovers, and it was her decision.
   - → `scene9c` "Ride north while the crust holds"
-  - → `scene9h` "Stay one more day and let the judge's man find them"
+  - → `scene9h` "Stay on at the cabin and let the law come up the coulee to you"
 - **`scene8k` — Sun on Her Right Shoulder** — North in daylight, with Stroud's cutter on the trail ahead. *Changes:* Running has a face, and it has found them.
   - → `scene9b` "Hear Stroud out where his cutter blocks the trail"
   - → `scene9c` "Ride wide around the cutter and keep north"
@@ -310,8 +310,8 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
   - → `scene9a` "Follow the pages to Helena"
   - → `scene9h` "Wait for the judge's answer at the cabin"
 - **`scene8n` — Under the Statute** — Gideon says it from memory. A wife who deserts and "lives and cohabits" with another man gets sixty days, and the man gets up to six months and a fine. One night under a roof wouldn't make the charge, but days snowed into one room with one bunk might, and Stroud's lawyer will say so. If she's no wife at all, the same section still reaches a single man living with a woman. *Changes:* She sees that the marriage poisons everything, not just the testimony, and the cabin itself is now evidence. *(Sex-state neutral: the charge rests on the days together, not on anything that happened in them.)*
-  - → `scene9b` "Send word to Stroud that she'll talk terms"
-  - → `scene9f` "Go after the proof she was never his wife"
+  - → `scene9b` "Send word to Stroud that you'll talk terms"
+  - → `scene9f` "Go after the proof you were never his wife"
 - **`scene8o` — What North Costs Him** — Running means his name is never cleared, and Jory's never is either. *Changes:* She sees exactly what love-first takes from him.
   - → `scene9c` "Go north anyway, with his name still dirty"
   - → `scene9e` "Turn back and go to the sister who hates him"
@@ -323,7 +323,8 @@ L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a
 
 **L9 date and setting notes (from L8 as written):**
 - `9h` "wait at the cabin" is offered from 8e and 8m, which are both in Lodestone. 9h has to say they went back up to the cabin, or be set where they are.
-- `9h` via 8j: "the judge's man". No judge has been contacted on the 7b/7d lines.
+- `9h` via 8j: the label now reads "let the law come up the coulee to you", so no judge contact is assumed.
+- The L9 plan (/workspace/tin-star-L9-plan.md, approved) governs the openings, catch-ups and omissions. 9d has Gideon tell the forty dollars through the bars. 9a has him tell it as his own admission.
 - `9b`: its parents run from 8b (cabin, Jan 11, Stroud promised to come himself) to 8k (on the trail north, Jan 12) and 8i/8n (undated cabin).
 - `9d`: parents 8b, 8c and 8d have Gideon taken or at risk, and 8l has him walking into town.
 
@@ -340,22 +341,22 @@ L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a
 - **`scene9b` — Stroud's Cutter** — Stroud comes himself, courteous, with terms. *Changes:* She learns the price of Gideon's life, set by her husband.
   - → `scene10i` "Get into Stroud's cutter so Gideon walks free"
   - → `scene10j` "Sign Stroud's paper for both their lives and leave the territory"
-- **`scene9c` — The Milk River** — River ice and Fort Assinniboine's flag, with the boundary mounds three days on. *Changes:* Freedom is in reach, and the truth is still in her pocket.
+- **`scene9c` — The Milk River** — River ice and Fort Assinniboine's flag, with the boundary mounds three days on. *Changes:* Freedom is in reach, and the truth is still in her head. *(Was "in her pocket": no 9c line has sworn pages, because there's no 6m in its ancestry.)*
   - → `scene10d` "Ride past the boundary mound into the Queen's country"
-  - → `scene10f` "Post her sworn pages to Helena from the fort before the line"
+  - → `scene10f` "Write out her sworn account at the fort and post it to Helena" *(relabelled: no 9c line has pages)*
 - **`scene9d` — The Same Cell** — Gideon is in the cell Jory was taken from, and Ashby has the keys. *Changes:* History is repeating, and she decides whether it does.
   - → `scene10i` "Go to Stroud's door and offer herself for the key"
   - → `scene10g` "Walk into the courthouse and swear to everything with him in irons"
 - **`scene9e` — Signe Lund's Kitchen** — The woman who hates him hides them. Her boardinghouse register shows the preacher who married Stroud. Ephraim Doak signed in on December 18 as "evangelist, of Bismarck, D.T." and left on the morning eastbound. *Changes:* The grudge has turned into an ally, and the marriage is arguably void, in the preacher's own hand.
   - → `scene10c` "Speak at the reopened inquest in the Odd Fellows hall"
   - → `scene10b` "Give her deposition at Signe's table and go home to the creek"
-- **`scene9f` — The Cased Pair** — Stroud's study: the case, the empty slot, the stub book in the Hall's safe. *Changes:* She holds proof of both crimes.
+- **`scene9f` — The Cased Pair** — Stroud's study: the case, the empty slot, the 1884 stub book in the safe in Stroud's study *(was "the Hall's safe", which is the bank's; this keeps the scene in one room)*. *Changes:* She holds proof of both crimes.
   - → `scene10a` "Carry the case and the stub book straight to the judge"
   - → `scene10h` "Put the case in Gideon's hands and take the eastbound alone"
 - **`scene9g` — Bligh's Price** — The sheriff will turn if he's spared. *Changes:* The bought law confesses, and she decides what mercy costs.
   - → `scene10c` "Make Bligh say it in front of the coroner's jury"
   - → `scene10h` "Take Bligh's confession and buy a ticket east"
-- **`scene9h` — The Marshal at the Door** — Deputy U.S. Marshal Quarles comes up the coulee with a summons and a warrant. *Changes:* The outside law has come to her, and she can answer it without leaving the land.
+- **`scene9h` — The Marshal at the Door** — Deputy U.S. Marshal Quarles comes up the coulee with a summons for her to appear before the grand jury on February 7 *("and a warrant" dropped: no 9h line gives Blessing grounds he could name)*. *Changes:* The outside law has come to her, and she can answer it without leaving the land.
   - → `scene10b` "Swear her deposition to the marshal at the cabin table"
   - → `scene10e` "Send the marshal back down the coulee empty-handed"
 

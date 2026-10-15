@@ -160,6 +160,6 @@ He drew the robe up over her shoulder and tucked it under her and left his hand 
 "A while longer," he said, and neither of them moved.`,
   choices: [
     { id: "scene9b", text: "Open the door when Stroud's cutter comes up the coulee", textHot: "Kiss him slow with the robe around you both, then open the door when Stroud's cutter comes up the coulee" },
-    { id: "scene9c", text: "Saddle for the Milk River before anyone comes", textHot: "Dress with his hands still on you, then saddle for the Milk River before anyone comes" }
+    { id: "scene9c", text: "Strap on the webs and start for the Milk River before anyone comes", textHot: "Dress with his hands still on you, then strap on the webs and start for the Milk River before anyone comes" }
   ]
 };

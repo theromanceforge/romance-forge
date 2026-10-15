@@ -165,7 +165,7 @@ She put her other hand on his face. His jaw was rough and cold and he turned his
 
 The stove ticked. The smoke thinned. Outside, the dark came down over the cutbank and the willows and the shape in the snow, and somewhere down the creek a horse was still running.`,
   choices: [
-    { id: "scene9g", text: "Lash Kimbrough across his saddle and take him to Sheriff Bligh", textHot: "Kiss Gideon's powder-black knuckles, then help him lash Kimbrough across a saddle for Sheriff Bligh" },
-    { id: "scene9h", text: "Stay with the body and wait for law that isn't Stroud's", textHot: "Keep Gideon's arms around you through the night and wait with the body for law that isn't Stroud's" }
+    { id: "scene9g", text: "Lash Kimbrough across a saddle and take him to Sheriff Bligh", textHot: "Kiss Gideon's powder-black knuckles, then help him lash Kimbrough across a saddle for Sheriff Bligh" },
+    { id: "scene9h", text: "Lay Kimbrough in the shed and wait for law that isn't Stroud's", textHot: "Help Gideon lay Kimbrough in the shed, then wait in his arms for law that isn't Stroud's" }
   ]
 };

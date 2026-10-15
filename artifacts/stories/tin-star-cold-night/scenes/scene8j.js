@@ -134,6 +134,6 @@ For a long time he said nothing. Then he lifted their joined hands and pressed h
 The stove ticked. Out past the logs the cold went on. Under the robe it couldn't reach them. Her skin was still warm everywhere he'd touched it, which was everywhere, and she lay listening to his heart slow under her ear and felt no need to say anything else at all.`,
   choices: [
     { id: "scene9c", text: "Ride north while the crust holds", textHot: "Kiss him awake, dress in the cold with his hands helping, and ride north while the crust holds" },
-    { id: "scene9h", text: "Stay one more day and let the judge's man find them", textHot: "Pull the robe back over you both, stay one more day in his arms, and let the judge's man find you" }
+    { id: "scene9h", text: "Stay on at the cabin and let the law come up the coulee to you", textHot: "Pull the robe back over you both, stay on at the cabin in his arms, and let the law come up the coulee to you" }
   ]
 };
