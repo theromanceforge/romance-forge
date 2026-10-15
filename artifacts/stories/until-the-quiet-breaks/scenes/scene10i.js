@@ -2,37 +2,69 @@ export default {
   id: "scene10i",
   layer: 10,
   title: "Quiet Resealed",
-  text: `The glass weight went back onto the papers at 2:17 a.m. The sound it made was smaller than a verdict and heavier than a kiss. [player_name] stood in Henry's parlor on Willow Lane with John Shaw behind her and watched the truth disappear under glass. Clear, but not the same as honest. Wet boxwood scraped the window. Woodsmoke clung to the curtains. Rain needled the slate roof like a clock that refused to stop arguing.
+  text: `The glass weight went back onto the papers at 2:17 a.m. The sound it made was smaller than a verdict and heavier than a kiss.
 
-"Sealed archive," John said quietly. Not proud. Not cruel. Tired to the bone. "Kin keeping kin by keeping mouths shut. For now. Clara gets the key only if something threatens her harder than silence does. Market Street keeps the prettier exit story. We keep each other."
+[player_name] stood in Henry's parlor on Willow Lane with John behind her and watched the truth go back under glass. Clear, but not the same as honest. Wet boxwood scraped the window. Woodsmoke clung to the curtains. Rain needled the slate roof.
 
-Clara had cried, and then agreed with a charcoal X on a manila folder, which was not the same as peace. Henry had nodded like a man granted a stay he did not deserve. The cover would not grow. It would also not die in public. Love with careful silence. A life beside John while one drawer stayed locked.
+"Sealed," John said quietly. Not proud. Not cruel. Tired to the bone. "For now. Not Henry's forever. Ours, and we check on it."
 
-[player_name] tasted the cost at once. Want still lived in her body from the way John had held her in the hallway before the decision, forehead to forehead, breath shared. But the want now sat beside a sealed thing. The sealed thing changed the flavor of every morning to come.
+They had gone to the kitchen first and told Clara. She'd sat at the table a long time in a paint-stained shirt, and cried, and then agreed. She took a stick of charcoal out of her pocket and drew an X on the manila folder, hard enough to smudge. "If it ever starts to rot," she said, "I'm opening it myself." Then she went up to bed without saying goodnight, which was its own kind of goodnight.
 
-"I need you to say what we're buying," she whispered.
+Henry had only nodded, like a man granted a stay he didn't deserve. Market Street would keep the prettier story about why [player_name] had left fifteen years ago. One drawer in that house would stay locked.
 
-"Time," John answered. "An easier road for the family. A diner that doesn't become a crime scene in the gossip overnight. You in my bed without the porches narrating our sheets. And knowing we chose this with our eyes open. Not Henry's forever. Our temporary, renewable only if it doesn't start to rot."
+John put the folder in the drawer of Henry's writing desk and turned the small brass key. He held it in his palm for a second. Then he handed it to her.
 
-She turned into him. His coat still smelled of coffee and the fryer from closing the blue door hours ago. Rain, woodsmoke, the memory of cold glass, his hands warm at her waist. There was no triumph in it.
+"You keep it," he said. "So I can't pretend I'm the only one who decides."
 
-"I won't pretend this is daylight," she said. "I won't pretend it doesn't scare me, that careful silence is another name for the quiet that broke us once."
+She put it on her key ring next to her car key. It was heavier than it looked.
 
-"Good." John's thumb stroked her hip. "If you pretended, I'd know we'd lost. We reseal. We watch for rot. We love louder in private than the archive can mute. Wake up next to me anyway."
+"I need you to say what we're buying," she said.
 
-They left Willow Lane before dawn. In the flat above the diner, [player_name] lay awake listening to freight in the yard while John's breathing slowed beside her. Desire hummed unanswered for a long stretch. Not rejected. Postponed by grief for the public truth they had declined. When he woke enough to find her staring, he kissed her temple. "Still here," he whispered. "Still choosing you inside the costly peace."
+"Time." He leaned against the mantel. "An easier road for the family. A diner that doesn't turn into a crime scene in the gossip overnight. You and me without the porches narrating everything. And knowing we picked this with our eyes open." He looked at the glass weight. "Temporary. Renewable, only if it doesn't start to go bad."
 
-Morning came carefully. They opened the diner on time. Mae asked nothing sharp. The old fiction still held enough air. John's fingers brushed [player_name]'s under the counter, a secret tenderness to match the secret drawer. The blue door stuck. Coffee steamed. The town stayed comfortably wrong.
+"I won't pretend this is daylight," she said. "I won't pretend careful silence isn't just another name for the quiet that broke us the first time."
 
-At close, John locked up and held her in the dark dining room longer than comfort required. "If the seal starts feeling like a cage, we break it," he said into her hair. "You're not insurance. You're not Henry's quiet in prettier packaging. You're the woman I listen for trains about. Even when we decide not to make the station a stage."
+"Good. If you pretended, I'd know we'd lost." He crossed the room and took both her hands. "We seal it. We watch it. We love louder in private than any drawer can mute. And you wake up next to me anyway."
 
-She nodded against his chest. Love holding. Peace thinner than it looked. Rain on the slate. Want still alive in the glass weight's shadow, adult and unfinished, honest about the price.
+They left Willow Lane before dawn. Neither of them talked in the truck. Rain ran down the windshield. At the light on Market Street he reached over and laid his hand on her knee, and she covered it with hers, and they sat like that through a green light nobody else was there to see.
 
-Clara texted once from Willow Lane: "Drawer locked. Watching for rot. Love you both anyway." [player_name] showed John the message over cooling coffee. He read it twice, then laid the phone face-down, as if even glass could eavesdrop.
+In the flat above the diner she lay awake a long time, listening to freight in the yard and John's breathing slow beside her. Wanting him hummed under her skin. It wasn't refused. It was just waiting, quieted by grief for the public truth they'd decided not to tell.
 
-"Watching for rot is part of the vow," he said. "So is this." He laced their fingers on the laminate, where customers could have seen and somehow did not. The sealed archive lived at Willow. Their mornings lived here. The split would always ache a little. They opened anyway.
+When he woke enough to find her staring at the ceiling, he kissed her temple.
 
-[player_name] slept eventually, with John's arm over her waist and one hand curled as if it could still feel cold glass. It was not victory. It was a sealed drawer, a shared bed, a blue door opening on curated mornings. Some endings keep you by asking you to carry a little quiet again. On purpose, together, eyes open, the cost counted every time the rain began.`,
+"Still here," he whispered. "Still picking you. Even inside the costly version."
+
+She turned toward him and kissed him, slow, and fell asleep with her forehead against his shoulder.
+
+Morning came carefully. They opened the diner on time. Mae came in for her usual and asked nothing sharp. Ray from the hardware store ordered eggs and talked about the weather. The old story still held enough air for one more day. The blue door stuck. Coffee steamed. The town stayed comfortably wrong.
+
+John's fingers brushed hers under the counter once, passing a plate. A secret tenderness to go with the secret drawer.
+
+At closing, he locked up and held her in the dark dining room longer than comfort needed.
+
+"If the seal starts to feel like a cage," he said into her hair, "we break it. You hear me? You aren't insurance. You aren't Henry's quiet in nicer packaging. You're the woman I used to listen for trains about."
+
+"I hear you."
+
+Her phone buzzed on the counter. Clara: Drawer locked. Watching for rot. Love you both anyway.
+
+[player_name] showed it to him over the last pot of coffee. He read it twice and laid the phone face down, like even glass could eavesdrop.
+
+"Watching for rot's part of the vow," he said. He laced his fingers with hers on the laminate counter, right out in the open where anyone passing the window could have seen. Nobody did. "So's this."
+
+The sealed papers lived at Willow. Their mornings lived here. The split would always ache a little.
+
+Weeks went by like that. She learned the rhythm of the diner, the lunch rush, the slow hour at three when John read the paper at the end of the counter and she did the books. On Sundays they drove up to Willow for dinner, and Henry passed the potatoes and did not look at the writing desk, and Clara looked at it every single time, and nobody said a word.
+
+Once, in November, [player_name] found herself standing in the parlor alone with the key in her hand. She stood there a while. Then she put the key back in her pocket and went to help with the dishes.
+
+That night John asked her, lightly, if anything had changed.
+
+"No," she said. "Not yet."
+
+"Okay." He kissed her knuckles. "Ask me again next month."
+
+She slept, eventually, with his arm over her waist and one hand curled like it could still feel cold glass. It wasn't victory. It was a locked drawer, a shared bed, and a blue door opening every morning on a town that only knew half the story. Some endings keep you by asking you to carry a little quiet again. On purpose, together, eyes open, counting the cost every time the rain began.`,
   textHot: `The glass weight went back onto the papers at 2:17 a.m. It made a small sound, smaller than a verdict.
 
 An hour earlier the parlor had been nothing but John: his hands, the sofa arm, the clock ticking against her spine. Now [player_name] stood by the mantel with her sweater straightened and her legs still unsteady, and watched the truth go back under glass.
