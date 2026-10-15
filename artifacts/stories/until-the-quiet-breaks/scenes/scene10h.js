@@ -33,36 +33,84 @@ John kissed her slowly. Rain needled on. Woodsmoke from a morning errand at Will
 She slept with his arm over her waist and the rain arguing with the slate. Morning came with coffee steam from downstairs before the sign flipped, his sleepy mouth at her temple, and the blue door waiting to stick open on another day of being known. [player_name] woke beside John Shaw and chose it again before her feet hit the floor. Market Street loud beyond the glass. Love louder in the small warm space between them.
 
 The town knew. They endured. The want remained. The quiet stayed broken on purpose, and morning kept arriving with John still there.`,
-  textHot: `Market Street knew by noon. Clara's paragraph on the community board had named the winter accident, the debt, Henry's cover, [player_name]'s misnamed exit. Somerton was eating it alive.
+  textHot: `Market Street knew by noon.
 
-The lunch rush filled the stools. Orders stacked on the rail. Rain beaded the front window.
+Clara had posted one clean paragraph on the community board outside the post office at eight that morning. The winter accident. The debt to Voss. Henry's cover story. The lie that said [player_name] left Somerton fifteen years ago for a bigger life. By ten, somebody had photographed it. By noon, the whole town was chewing on it at the lunch counter.
 
-Behind the counter, [player_name] felt the knowing like hands on her skin every time John's hip brushed hers. Rain needled the slate. The blue door stuck and surrendered under his shoulder. Coffee steam. The cracked stool, leaning. John flipped eggs as if the town's hunger could not touch what they planned for the dark.
+The stools were full. Orders stacked on the rail. Rain beaded the front window. Chairs scraped a half-second slower than usual, and conversations stopped when [player_name] walked past with the coffeepot and started again when she'd gone.
 
-"You don't have to smile," he murmured, low enough that only she heard. His palm claimed the small of her back under her apron for a moment, fingers flexing once in promise. "Just stay in the room. Tonight I'll have you like they already know you're mine, because they do. Open secret. Closed door. My mouth where their gossip can't reach."
+The blue door stuck. John shouldered it open for a delivery man and let it swing shut.
 
-Heat punched through her mid-shift. She pressed her thighs together under her skirt and plated orders with hands that wanted his belt instead. "I'm staying," she said, and meant later as much as now.
+Mae came in at twelve-fifteen on her lunch break from the post office and sat at the end of the counter. "Well," she said, too brightly. "Well, well."
 
-They endured Mae's too-bright questions, the careful-cruel neighbor, the stares that stuck harder than the blue door. John answered yes without decorating it. [player_name] served pie and kept her face still.
+"Morning, Mae," John said. "It's noon."
 
-Lockup came like a starting gun. John shoved the CLOSED sign into place, backed [player_name] against the blue door, and kissed her hard. Tongue, teeth, the grind of him against her belly through their clothes. "Open secret," he growled. "They know about Henry. That's ours. Say you want it."
+"I know what time it is, John Shaw." Mae looked at [player_name] for a long moment. Her face softened. "Fifteen years," she said. "And we all thought you just didn't like us."
 
-"I want it," she breathed. "Take the noise out of my head. Leave the truth. Take everything else."
+"I liked you fine," [player_name] said. "I didn't like me."
 
-He dropped to his knees on the diner tile, pushed her skirt up, dragged her underwear aside, and put his mouth on her without preamble. Hungry, precise, two days of withheld heat in one act of defiance. [player_name] knotted her fist in his hair and came against his tongue, Market Street neon ghosting the wet glass, biting her own wrist to stay quiet. John stood and wiped his mouth with the back of his hand, wrecked with tenderness and triumph.
+Mae reached over the counter and squeezed her wrist and then ordered the meatloaf.
 
-"Upstairs," he said. "I want you on my bed, where the noise can't narrate how you sound."
+At one, a woman named Darlene from the Methodist auxiliary came in and stood at the register instead of sitting. She asked, loudly, whether it was true Henry Shaw had paid people to keep quiet about a death. John wiped his hands on his apron.
 
-In the flat he stripped her and took her slowly at first. Deep strokes, eyes open, forehead to hers. Then harder when she begged, the headboard answering the rain. "Say it," he said, his thumb circling her clit. "Say we endure it together."
+"It's true he kept quiet," he said. "It's true it was wrong. It's in the paragraph. You can read the rest there."
 
-"Open secret. Market Street knows. We endure." She broke, clenching around him. He cursed and spilled into her, moving through it as if he could turn the town's noise into something survivable and sweet.
+"And you're just going to keep serving eggs?"
 
-After, still joined, he kissed her breasts, her throat, her mouth. "Wake up next to me," he whispered. "We'll open on time. We'll let them look. And I'll want you every time you pass the pass-through, because you're still here in the loud version of our life."
+"Yes, ma'am," John said. "Every morning at six."
 
-She laughed breathlessly and squeezed around him just to hear him hiss. "You'll have me. Noise and all."
+Darlene left without ordering. Two regulars at the counter looked at each other and then went back to their pie.
 
-Morning arrived as promised. Coffee steam, his lazy morning hardness against the curve of her ass, rain still arguing with the slate. [player_name] reached back and stroked him until he groaned into her hair and slid into her from behind. They came quietly, together. Then they washed, dressed, and went down to feed a town that knew.
+At two Henry came in. He took the back booth, the one nobody liked because it was by the kitchen door. He didn't look at anyone. John brought him coffee and toast without being asked and set them down, and stood there a second.
 
-Before the lunch rush fully owned them, John pulled her into the walk-in for thirty stolen seconds. Cold air, his mouth on her neck. "Noise outside. This inside," he muttered. She bit his shoulder to keep from laughing. Then they went back to eggs and stares, with the heat still written under their clothes like a private ledger the town could never audit.`,
+"You didn't have to come," John said.
+
+"I did," Henry said. "If I'm going to be talked about, I'd rather be talked about to my face."
+
+John nodded once and went back to the grill. It wasn't forgiveness. It wasn't nothing.
+
+By three the rush had thinned to two tables. [player_name] stood at the coffee station refilling the sugar caddies. Her hands had finally stopped shaking from the morning.
+
+John passed behind her with a tray of clean mugs and set it down and didn't move on.
+
+"You don't have to smile at them," he said, low enough that only she could hear. His palm settled on the small of her back under her apron for a moment, fingers flexing once. "Just stay in the room. Tonight I'm going to have you like they all know you're mine. Because they do."
+
+Heat went through her in the middle of the shift. She was thirty-five and so was he, and the whole town knew now, and somehow that made it worse and better at once. She pressed her thighs together and filled the next sugar caddy too full.
+
+"I'm staying," she said.
+
+They made it to close. John flipped the CLOSED sign and turned the deadbolt and turned around and backed her up against the blue door, and kissed her hard. She could feel how hard he was against her stomach.
+
+"Open secret," he said against her mouth. "They know. Say you want it anyway."
+
+"I want it. Take the noise out of my head."
+
+He dropped to his knees on the diner tile, pushed her skirt up, pulled her underwear aside, and put his mouth on her. Hungry and exact, two days of waiting in it. She knotted her fist in his hair and came against his tongue with the neon from the street glowing on the wet glass, biting her wrist so she wouldn't cry out.
+
+He stood and wiped his mouth with the back of his hand. "Upstairs," he said. "I want you in my bed, where the noise can't hear how you sound."
+
+In the flat he undressed her slowly and laid her down and moved into her, deep and slow, his eyes open on hers. Then harder, when she asked for it. The headboard knocked the wall in time with the rain.
+
+"Say it," he said, his thumb on her clit. "Say we get through it together."
+
+"Market Street knows. We get through it." She broke apart around him. He cursed and came inside her and kept moving through it, slow, like he could turn all that noise into something they could live in.
+
+After, still inside her, he kissed her breasts and her neck and her mouth.
+
+"Wake up next to me," he said. "We'll open on time. We'll let them look. And I'll want you every time you walk past the pass-through."
+
+She laughed and squeezed around him just to hear him hiss. "You'll have me. Noise and all."
+
+Morning came the way he promised. Coffee steam. Rain still arguing with the slate. His lazy morning hardness against the curve of her back. She reached behind her and stroked him until he groaned into her hair and slid into her from behind, and they came quietly together while the radiator ticked.
+
+Then they washed and dressed and went down at five-forty to start the coffee.
+
+At six the blue door stuck, and John shouldered it open. Two regulars were already waiting outside under the awning. One of them was Darlene's husband, who sat down at the counter, ordered two eggs over easy, and said, "My wife's an idiot. Don't tell her I said that."
+
+"Wouldn't dream of it," John said.
+
+Before the lunch rush owned them, John pulled her into the walk-in for thirty stolen seconds. Cold air, the smell of lettuce and milk crates, his mouth on her neck. "Noise outside," he said. "This in here." She bit his shoulder so she wouldn't laugh.
+
+Then they went back out to eggs and stares, and the heat stayed under their clothes like a private ledger the town would never get to read.`,
   choices: []
 };

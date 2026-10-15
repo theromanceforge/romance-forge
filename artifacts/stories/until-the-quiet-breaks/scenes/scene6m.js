@@ -57,49 +57,75 @@ The mantel clock struck a thin half hour that vibrated in [player_name]'s teeth.
 "Before the quiet pretends it still works," Clara said, her voice low. "Before I decide for both of us and resent you for making me."
 
 [player_name] looked back down the hallway at the stuck left drawer, then at Clara's hands, and felt her own fingers curl as if they already knew which one they wanted to hold.`,
-  textHot: `Willow Lane smelled like wet boxwood and woodsmoke, and [player_name] did not care that waiting was supposed to be virtuous.
+  textHot: `Willow Lane smelled like wet boxwood and a woodstove fed too carefully, and [player_name] had stopped believing that waiting was a virtue.
 
-Rain still clung to her jeans from Market Street. She stood in the Shaw front room with Clara's sketchbook on the coffee table and Henry's absence loud as a slammed drawer.
+Rain still darkened the hem of her coat from Market Street. She had left John at the diner counter with Henry's letter open on the laminate in front of him and his jaw set like a door. He'd asked for a room without an audience. She'd given it to him. Now she stood in the Shaw front room, with Clara's sketchbook on the coffee table and the glass weight on the sideboard holding nothing, and every minute felt like a mistake.
 
-All she could think about was John alone with that letter. His jaw locked. Furious and unfinished. Reading Henry's pen while she stood here pretending space was mercy instead of a slow torture she had chosen with her eyes open.
+Clara sat curled in the armchair with a mug that said WORLD'S OKAY UNCLE in faded blue letters. Charcoal under her nails. She was twenty-one and had the look of someone who hadn't slept since the papers came out of the shed.
 
-"He texted don't come," Clara said, charcoal under her nails like war paint. "Said the letter needs a room without an audience. Which means he wants you there and he's punishing both of you for it."
+"He texted once," Clara said. "Don't come. The letter needs a room without an audience. If you show up I might say something I can't take back." She sipped the tea and made a face. "So he wants you there and he's punishing both of you for it. Classic John."
 
-[player_name] hung her coat. The house remembered her. That made it worse. "How long has Henry been gone?"
+[player_name] hung her coat on the peg by the door. The house remembered her. That made it worse. "Where's Henry?"
 
-"Errands." Clara's mouth twisted. "Men who bury debts under glass weights don't run errands. They run. The shed key's still on the peg. The desk is still full of whatever he thinks we're too polite to find twice."
+"Errands." Clara's mouth twisted. "Men who hide debts under glass weights don't run errands. They run. He took the truck an hour ago. The shed key's still on the hook. The desk in the study is still full of whatever he thinks we're too polite to look at twice."
 
-Waiting hurt as much as anything in her chest. That was the indecent truth. She paced. The cracked floorboard creaked near the rug. The mantel clock ticked like a finger on a bruise she kept pressing.
+[player_name] paced. The cracked floorboard by the rug creaked every time she crossed it. The mantel clock ticked like a finger pressing on a bruise.
 
-Clara watched her with ruthless accuracy. "You look like someone who left something unfinished on a counter and then pretended space was mercy."
+Clara watched her. "You look like somebody who left something on a counter and is pretending that was kind."
 
-[player_name] laughed once—cracked glass. "Fair. Brutally fair."
+[player_name] laughed once. It came out cracked. "That's fair."
 
-"Two roads," [player_name] said, her voice rough. "Search Henry's desk again and get what's underneath before he comes home smelling like errands and lemon oil. Or get you ready for John, for when the letter finishes eating him and he walks up this hill furious."
+"It's accurate. Fair is a different thing." Clara set the mug down on the floor and opened the sketchbook across her knees. A winter road, drawn in hard lines. A set of numbers circled three times. Graphite rubbed over the name Voss until the paper had gone shiny. "So what are we doing while he reads? Because I'm not sitting here being decorative."
 
-"Rage prep," Clara said. "Or evidence theft. Both honest. Neither pretty." She opened the sketchbook. Winter road, circled numbers, graphite over a creditor thread. "If we prep, I'm a witness. Not a doodler with pretty margins. If we search, we look for the letter under the letter. The one he never mailed."
+[player_name] stopped pacing. "There's the desk," she said. "We search it properly this time. All the way down. Find whatever's under the letter, the thing he never mailed. Before he comes home smelling like lemon oil and excuses."
 
-They moved through the house. [player_name] stopped in the hallway outside Henry's study. Dark lamp. The stuck left drawer she remembered from when she was twenty and stupid with love. The smell of old ink and dust. Her palm flattened on the doorframe.
+"And?"
 
-"Christ," she muttered.
+"And there's you." [player_name] looked at her. "When John's done reading, he's going to come up that hill angry. At Henry, at me, at himself. If you're going to be in the room when he gets here, I want you ready for it. Where to stand. What to say. What not to let him take from you."
 
-Behind her, Clara said, "Say it out loud. So we stop lying to the mantel clock."
+Clara was quiet for a moment.
+
+"If we get me ready," she said, "I'm a witness. Not his kid sister with the pretty margins. I say what I saw in the shed and I don't let him talk over me to protect me." She turned a page. "If we search, we find the letter under the letter. Henry always writes two drafts. He did it with Christmas cards when I was little. The real one goes in a drawer."
+
+They went down the hall together. [player_name] stopped outside Henry's study. The lamp was off. The room smelled like old ink and dust and lemon furniture polish. She could see the stuck left drawer from the doorway, the one she remembered from fifteen years ago.
+
+She put her palm flat on the doorframe.
+
+"Say it out loud," Clara said behind her. "Whatever it is. So we stop lying to the mantel clock."
 
 "I want to be the one he comes to," [player_name] said. "Not the one he hears about later."
 
-She didn't say the rest. Waiting here was supposed to give him room. It was also leaving her useless.
+"Good," Clara said. "That's the first true thing anybody's said in this house all week."
 
-"Good," Clara said. "Gentle built the cover story. Use the wait like a weapon." She tipped her chin at the study, then at her own chest. "Desk or me. The clock won't wait. Neither will his truck. And if you pick me, I need you sharp, not staring at the door."
+They stood there a minute, looking at the dark desk.
 
-[player_name] turned back toward the front room. Rain sheeted the slate.
+"Gentle is how Henry built the cover story," Clara said. "So don't be gentle with the wait. Use it."
 
-Clara had poured fresh tea that neither of them would drink. [player_name] sat on the edge of the sofa and waited.
+They went back to the front room. Clara put the kettle on in the kitchen, and the sound of the water heating filled the quiet. She came back with two fresh mugs and set one in front of [player_name]. They didn't drink.
 
-"If we search," she said, "we dig until we find what he hid. No polite stopping when the drawer sticks. If we prep, we map where you stand when he arrives mid-break. Witness, not shield. And I don't get to use your shoulder to hide."
+Outside, a car went by on the lane, slow, and kept going. Both of them looked at the window and then away.
 
-Clara nodded once, eyes bright. "Either way I stay in the room. Decide before Henry's headlights catch us looking decorative."
+"How long does it take him to read a letter?" [player_name] asked.
 
-The mantel clock struck. Wet boxwood breathed against the glass. Somewhere on Market Street John was furious and reading, and [player_name]'s whole body was turned toward the hill. She stood, and her hand found the cold brass of the study doorknob while her eyes stayed on the window and the empty road.`,
+"Depends on the letter." Clara pulled her knees up. "He read the bank's letter about the diner loan for three days. Kept it in his apron pocket the whole time. I don't think he's ever told you that."
+
+"He hasn't."
+
+"He won't. He'll tell you he's fine and make you eggs." Clara looked at the clock. "Henry gets back by six usually. When he runs, he's back by eight, because running is tiring at his age."
+
+It was five-forty.
+
+[player_name] sat on the edge of the sofa. She thought about John at the counter, the letter in front of him, the coffee going cold. She thought about the drawer down the hall, stuck, full of something nobody had read. She could feel both of them pulling at her at once.
+
+"If we search," she said, "we don't stop when the drawer sticks. We go all the way down. If we prep, we figure out exactly where you stand when he walks in. Next to me. Not behind me."
+
+"I'm not hiding behind anybody's shoulder," Clara said. "Yours included."
+
+"I know. That's the point."
+
+The mantel clock struck the three-quarter hour. Rain sheeted across the slate. Wet boxwood scratched at the glass.
+
+[player_name] stood up. She looked down the hall toward the dark study door, then at the window and the empty road. Clara watched her and waited.`,
   choices: [
     { id: "scene7m", text: "Ransack Henry's desk — find the letter under the letter", textHot: "Ransack his desk aching — steal the letter under the letter" },
     { id: "scene7o", text: "Steel Clara for the blast — meet John's rage as kin", textHot: "Steel Clara — then take John's rage with your body honest" }
