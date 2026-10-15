@@ -2,86 +2,132 @@ export default {
   id: "scene9g",
   layer: 9,
   title: "Hospital Dawn",
-  text: `Dawn arrived like soft language: antiseptic, machine beeps, rain freckling the hospital window while Harborwick fog tried to erase the pier road.
+  text: `Dawn came to Harborwick General the way it came to every waiting room: gray first, then fluorescent, then a vending machine humming louder than anyone had noticed in the dark.
 
-Will sat on the edge of a bed that wasn't quite his. The gauze at his temple was neat enough for Ellison's footnotes and still ugly enough to remember the night that put it there, a night that still lived in [player_name]'s ribs like thunder. His notebook lay open on the tray table to a timeline that still refused to print Renny on bone. His eyes found her in the chair. She had picked this room and this dawn, and now she was tasting what that cost while the trail cooled.
+The family room on the fourth floor had six chairs, a box of tissues, a television bolted high in the corner with the sound off, and a window that looked east over wet roofs toward the river. Dr. Lila Cho had said she would call at first light. The precinct sent people here to wait for calls like that. [player_name] had never pictured herself in one of these chairs, and now she had been in it long enough to know which armrest wobbled.
 
-Captain Mara Ellison's memo had already arrived by tablet: success with footnotes, proximity flagged, Internal humming, the clerk's trail cooling into weather Ellison would blame on soft nets if she needed a villain. Dr. Lila Cho's latest line stayed careful. Remains unidentified. Charm probability higher. An age range ugly with hope.
+Will sat beside her with his coat still on. His notebook lay closed on his knee. He hadn't opened it once since they'd come up in the elevator, and she understood that as a kind of promise.
 
-"You stayed," Will said. It wasn't an accusation. It wasn't quite gratitude. It was something more dangerous: recognition. "CT clear enough. Stitch count boring. Ellison's calling this a win in ink that tastes like caution. The clerk got the hours we spent on machines. I offered you the chase anyway. You took dawn."
+The night behind them sat in her body like weather. She didn't try to sort it. She held the paper cup of machine coffee he'd brought her and let it go cold in her hands.
 
-[player_name] nearly laughed. Nearly cried. Want pressed under the quiet: soap and salt under the gauze smell, every kiss they hadn't let happen on rain nights and under festival lanterns.
+At ten past six, his phone buzzed against the table.
 
-Could she love a badge after the system failed Renny? Could he love the woman who still kept a pier secret?
+He put it on speaker without asking. That was a promise too.
 
-"If dawn is a future," she said carefully, "I need to know which kind. Together in truth: the case closed enough for daylight, Renny's fate spoken honestly as contested science. The other kind is a soft rebuild with one sealed page still healing. Solis. Your hallway. My pier night. The pages we haven't opened."
+"Detective. [player_name]." Cho's voice came through careful and level, the voice of someone who weighed words like samples. "I don't have a name for you. I want to say that first so you're not waiting for it. The remains are still unidentified. The charm comparison came back stronger than last week. The age range is consistent. None of that is a match, and I won't call it one until it is."
 
-Will's late smile arrived, wrong and fond, learning bedside manners. His knuckles found her wrist, pulse to pulse. "Together in truth means we walk out of this room into warrants and statements and Cho's careful mouth, and we don't let the press invent a corpse before science earns a name. We speak honestly. Partnership in daylight."
+[player_name] heard herself say, "Thank you."
 
-His thumb brushed her knuckles. "A soft rebuild means we keep one page healing on purpose. My IA drawer, or a detail you're not ready to put on a stand yet. And we love anyway, under machines and footnotes. That isn't cowardice. It's temperature. And whichever you want, I want to take you somewhere softer than a hospital chair after Ellison's ink dries."
+"I'll call again when I know," Cho said. "Not before. I'm sorry it's not more."
 
-Nina Solis stayed sealed, in the way dawn allowed. It showed in Ellison's side-eye when his methods got sharp, and in Will's flinch at the word partner, still visible under jokes that died mid-breath. He didn't unpack the raid. He didn't strip the sealed file for bedside comfort.
+The line went quiet. Will set the phone face-down. For a while nothing in the room moved. Down the hall a cart rolled past with a squeaking wheel. A nurse laughed at something at the station and then caught herself.
 
-[player_name] tasted copper where she'd bitten her cheek in the night. She thought of Owen Vale's lies, of Warehouse C, of the clerk, of Renny's pointed finger still living in east-dock geography. Hospital dawn didn't finish the mystery. It only spent the hours. What came next was still hers.
+"You stayed," Will said finally. He wasn't looking at her. He was looking at the window, where the light had started to pick out gutters and chimney pots. "I keep expecting you to stand up and walk out. Every room we've been in, I've expected it."
 
-"Ellison will ask if this is just proximity with better lighting," Will murmured, his eyes on the wet parking lot. "You sitting through my CT isn't theater. I asked for dawn because lightly wounded is still a man who wants your hand while machines beep his name."
+"I'm still here."
 
-Rain thickened. A foghorn spoke from far enough away that the pier felt like a rumor. "If we go together in truth," Will said, "I'll still be angry at every footnote. At Owen, at the trail we let cool, at myself for wanting bedside quiet while the fog ate a clerk's shoes. Anger doesn't cancel us. If we take the rebuild, I'll still want your mouth when the beeps calm. Want doesn't cancel the sealed page. Hold both with me."
+"I know." His knuckles found her wrist and rested there, pulse to pulse. "That's what scares me."
 
-[player_name] looked at him until he looked back. "Renny drew a map nobody read," she said softly. "I told a lie everybody believed. You had a hallway the court sealed. Ellison keeps footnotes. Cho's tray still has no name. Everybody keeps something. The question is which keeping still protects a living hope, and which only protects us from daylight we already earned the hard way."
+Captain Ellison's message lit his screen a minute later. He read it and turned the phone so she could see: *Statements at nine. Bring her if she's willing.* Under it, a second line: *Press office wants a quote by noon.*
 
-His pen stopped. Respect broke over his face like light through fog. He nearly kissed her and visibly decided to wait.
+Will put the phone in his coat.
 
-"If we walk out together in truth," he added, gently, "I'll give you more of Solis than hints when the case earns it. Not a sealed-file striptease for bedside romance. A promise that my ash won't stay private forever while I demand your honesty about the pier night. The rebuild keeps that page healing longer, on purpose. Both are love. Both cost."
+"Here's what I want," he said. He said it plainly, the way he'd learned she needed things said. "I want to walk out of this hospital and into that precinct at nine with you beside me, and give the statements in full. Your pier night. My part of how this case got handled. All of it on the record, before the press writes a softer version. I want people to know we did this in daylight." He paused. "And I want the sealed part of my history opened to you, too. Not today. But when the case lets me. I won't keep asking you for honesty while I keep a drawer locked."
 
-For a while the room held only the monitor and the rain. The monitor counted. Rain worked at the window.
+She looked down at his hand on her wrist. It was a good hand. Steady. Warmer than the room.
 
-A nurse came in, checked the drip, wrote two numbers on the whiteboard by the door, and left without looking at their hands. The whiteboard already had Will's name on it in green marker, misspelled, and a smiley face someone on the night shift had drawn beside DISCHARGE: PENDING. Ellison's tablet buzzed again. Will ignored it. He leaned in carefully, minding the throb at his temple, his knuckles warm around her wrist.
+"And if I'm not ready for daylight?" she said. "If I want to go home first and sleep, and start over slower, and keep one page closed a little longer? Mine or yours. Just one." She swallowed. "Not to hide it. To let it heal before everyone gets to read it."
 
-Outside, Harborwick tried to become day. [player_name] drew a breath that tasted like antiseptic and soap.
+Will's jaw moved. She watched him want to argue.
 
-"Clock," Will said softly. "Truth in daylight. A soft rebuild in hospital light. You already stayed. Tell me which."`,
-  textHot: `Dawn arrived like soft language: antiseptic, machine beeps, rain freckling the hospital glass. And [player_name]'s body answered Will's bedside quiet with a pulse she refused to tidy.
+"Slower isn't cowardice," he said at last, and it cost him. "I know that. I've seen people heal faster with a door shut than with every light on. I just don't trust myself with a sealed page. I've had one for years, and it hasn't healed. It's festered."
 
-Will sat on the edge of the bed. The gauze at his temple was neat enough for Ellison's footnotes and ugly enough to remember the pipe and the red door. The quiet had come back as bedside stillness, and as the hard line of Will's cock under a thin gown he didn't apologize for.
+"Maybe that's because you kept it alone."
 
-"You stayed," Will said, his voice sex-rough under the detective flatness. It was recognition, dangerous as any warrant. "CT clear enough. The clerk got the hours we spent on machines. You chose dawn. And I'm still hard for the way you said my name when I went down."
+He turned his head and looked at her. Something in his face gave.
 
-Want pressed under the quiet: soap and salt under the gauze, the unfinished heat of rain nights and festival crates. Close enough to burn.
+"Maybe," he said.
 
-"If dawn is a future," she said, "which kind? Together in truth, or a soft rebuild with one sealed page still healing?"
+The television in the corner switched to the morning news. A reporter stood on the precinct steps under an umbrella, her lips moving without sound. The scroll at the bottom said HARBORWICK PD: NEW DEVELOPMENTS IN PIER DISAPPEARANCE. Will reached up, found the remote on top of the set, and turned it off.
 
-Will's late smile arrived, wrong and fond. His knuckles found her wrist. Then, with a nurse choosing not to see in the hall, he drew her palm under the edge of the gown, over the hammer of his heart, and lower, for one stolen second, against the thick line of his cock. Adrenaline hard. Pain hard. Want hard.
+"Ellison will call this a win in ink that tastes like caution," he said. "Internal will call it proximity. Owen's lawyers will call it whatever sells. I don't care what any of them call it. I care what you call it."
 
-"Together in truth means we walk out in daylight as partners," he said. "And after the first statement I take you, carefully, in a supply closet that smells like antiseptic, my palm over your mouth, my temple throbbing while I make you come for surviving the shot with me." He rolled her palm once.
+[player_name] thought of Renny's map, the one nobody had read in time. She thought of the lie she'd told and everyone had believed. She thought of Cho's careful voice saying *none of that is a match*, and how hope could live a long time on a sentence like that.
 
-"A soft rebuild means we keep one sealed page healing. The Solis drawer, or a detail you're not ready to put on a stand. And I go down on you quietly after every soft beep until the rebuild tastes like sweat, and you clench around my tongue for every footnote Ellison invents. Either way I stay aching."
+"Everybody keeps something," she said quietly. "Renny kept a map. I kept a lie. You kept a hallway. Ellison keeps footnotes. Cho keeps a tray without a name. I'm trying to work out which keeping still protects someone and which only protects us from the light."
 
-Nina Solis stayed sealed: a hint, a flinch at partner, the charm he wore like armor. Not a striptease for bedside comfort.
+He was quiet. Then: "I'll still want daylight. I'll push for it. I'll stand in the precinct at nine whether you come or not, and I'll hope you come. But if you tell me you need to go home and sleep and start slow, I'll drive you there and sit on your stairs until you wake up. I'm not walking away over the speed."
 
-[player_name] tasted copper and want. Hospital dawn did not finish the mystery. It left her choosing body over trail, the choice still hot in her hands. Her jeans were still damp from the night's stolen alcove. "Ellison will call this proximity with better lighting," Will murmured, eyes on wet parking lot, free hand already under her shirt finding a tight nipple and rolling until her hips jerked. "You sitting through CT is cooperation that chose a wounded detective. I asked for dawn because lightly wounded still wants your hand—and your cunt—while machines beep. Offering chase made me slightly less bastard. Slightly."
+The window had gone fully pale now. Harborwick lay under it, wet and ordinary, the pier a dark line at the edge of the river.
 
-When the corridor cleared, he pulled her into the blind corner of the bay. The gauze brushed her temple as he kissed her, hard enough to bruise, copper shared, teeth both threat and tenderness. His thigh pushed between hers. She gasped. He groaned into her mouth as if the sound hurt more than the cut. His fingers pushed into her jeans, under soaked cotton. She was dripping. He cursed softly and pumped deep.
+[player_name] set the cold coffee on the table. She turned her wrist under his hand so their palms met, and held on, and opened her mouth to tell him which morning she wanted.`,
+  textHot: `Dawn came to Harborwick General gray first, then fluorescent, then loud with a vending machine nobody had noticed humming in the dark.
 
-"Together in truth at dawn," he muttered, "and I finish what the pipe started, until you shake quietly enough for the monitors. A soft rebuild from hospital light, and I keep you aching through every soft-language question, because unfinished is how your body tells the truth your mouth is still learning."
+The family room on the fourth floor had six chairs, a box of tissues, a mute television bolted high in the corner, and a window facing east over wet roofs toward the river. Dr. Lila Cho had said she would call at first light. The precinct sent people here to wait for calls like that. Will was thirty-six and had sat in this room with other families more times than he would say. [player_name] was twenty-five and had never pictured herself in one of these chairs. By six she knew which armrest wobbled.
 
-"I kept a lie. You kept a door sealed. Everybody keeps something," she said, and clenched around his fingers. "Together, and I speak with you, and you take the leftover soft out of me after. The rebuild, and I love with one page sealed and still soak for your mouth under the footnotes. I'm not inventing purity. I'm asking which one we can live with."
+Will sat beside her with his coat on and his notebook closed on his knee. He hadn't opened it once since the elevator.
 
-Will stopped, exact and cruel and tender as a threat, and withdrew to paint her lower lip. "Not yet. Not until you pick."
+At ten past six, his phone buzzed. He put it on speaker without asking.
 
-"Clock," he said. "Together in truth at dawn, or a soft rebuild from hospital light. Either way you stayed. Decide while my hand still smells like you."
+"I don't have a name for you," Cho said, careful and level. "I want to say that first. The remains are still unidentified. The charm comparison came back stronger than last week. The age range is consistent. None of that is a match, and I won't call it one until it is. I'll call again when I know."
 
-Before the nurse came back with discharge paperwork, he walked her into the supply closet that had been daring them all night and shut the door with his heel. He knelt. She bit down on her palm to keep quiet. His knuckles braced her thighs open against the saline shelves. "Together means I do this after every honest sentence," he said against her. "The rebuild means I do this after every sealed-page quiet, my tongue writing a better story than any footnote about proximity." She came with her hand still over her mouth. Will stood, wiped his mouth like a statement, and rested his forehead carefully against hers.
+"Thank you," [player_name] said.
 
-He braced both hands on the shelf beside her head and rolled his hips once against hers—slow, deliberate, promise with a pulse—so she felt exactly how unfinished dawn left him. "If you choose soft rebuild, I will spend the first hour of healing aching and the first closet minute making you invent new ways to stay quiet while Harborwick invents our raid story." Cracked knuckles brushed her jaw. Rain ticked glass. Machines beeped like a third recorder. "Either way leaves Solis sealed tonight. Neither way lets me pretend I am clean. Choose, [player_name]. The bay is waiting. So is my mouth. So is the inland soft."
+The line went quiet. Will set the phone face-down on the table. Down the hall a cart rolled past on a squeaking wheel. A nurse laughed at the station and caught herself.
 
-[player_name] stood between antiseptic and fluorescent future, wet jeans—and the choice sitting between them like unfinished fucking: together in truth at dawn with Will's blood under gauze, or soft rebuild with one sealed page still healing while Solis ash stirred without a full dump.
+Captain Ellison's message came a minute later. Will turned the screen so [player_name] could read it: *Statements at nine. Bring her if she's willing.*
 
-Rain thickened. Will paced once more—counting exits, counting what soft cost when it returned as antiseptic—and then put both hands on either side of her head against the closet shelf so she was caged in heat and dawn-clock without being trapped. "If you choose together in truth, I will still be angry at every cooled trail hour and still walk daylight smelling like your decision," he said, voice raw. "Anger does not cancel the braid. If you choose soft rebuild, I will still want your mouth when sealed pages itch—want does not cancel healing time. I need both sentences without comfort while your thighs are still wet from my mouth and Ellison is still inventing proximity as policy and Solis ash is still a tooth I will not dump in your lap for free."
+"I need air," [player_name] said.
 
-His cracked knuckles brushed her jaw. Fog horns spoke faintly. [player_name] pictured walking out into warrants with his taste still on her tongue—daylight honesty as jewelry. She pictured rebuilding with one page sealed—hospital soft as first room—while hope kept its impossible job beside dread.
+He didn't argue. He stood, took her cold coffee out of her hands and dropped it in the bin, and walked her to the elevator.
 
-"Pick," Will whispered, his late smile cutting wrong. "Together in truth, or the soft rebuild. I'm still tasting you. Nobody's written that down. Keep it that way until you choose."`,
+The parking garage was nearly empty at that hour, concrete sweating, a single sodium light still on over the ramp. His unmarked car sat on level two facing the open side, where the sky over the river had gone the color of pewter. He unlocked it and they got in, and for a long minute they only sat there with the engine off, listening to rain run down a drainpipe somewhere above them.
+
+Then she reached across the console and took his face in her hands and kissed him.
+
+He made a low sound and kissed her back, slow at first and then not slow at all. His hand slid into her hair. Hers went to his collar, his chest, the warm skin under his shirt. The windows started to fog.
+
+"Here?" he said against her mouth.
+
+"Here. Now. I'm tired of waiting rooms."
+
+He pushed his seat back hard. She climbed over the console, awkward and laughing once, knee knocking the gearshift, until she was straddling his lap with her back against the wheel. He held her hips and looked up at her in the gray light like he couldn't quite believe she'd stayed.
+
+He opened her jeans and slid his hand inside. She was already wet. He groaned and pressed his forehead to her collarbone, and his fingers moved over her clit in slow, sure circles until she was rocking against him.
+
+"Your belt," she said, tugging at it.
+
+He caught her wrist and kissed the inside of it. "Not in a parking garage," he said, rough. "Not the first time. When I'm inside you, I want a bed and a locked door and the whole day."
+
+"That's cruel."
+
+"That's the only kind of patience I've got left." He slid two fingers into her and curled them, thumb steady where she needed it. "This, though. This I can give you."
+
+She rode his hand with the wheel cold against her back, both palms braced on his shoulders. He kept his eyes on her face the whole time, his own breathing ragged, his cock hard under her through denim and not asking for anything. When she started to shake, he held her down against his palm and didn't let up, and she came with her mouth open against his temple and his name breaking in half.
+
+For a while they stayed tangled, breathing hard. The windshield was white with fog. A car rolled down the ramp below them and its headlights swept the concrete and were gone.
+
+She climbed back to her own seat eventually and did up her jeans. He handed her a packet of tissues from the glove box with an expression so solemn she laughed. He wiped the windshield clear with his sleeve. Outside, the rain had thinned to drizzle, and a hospital shuttle idled by the elevator doors.
+
+He started the engine for the heat and didn't put the car in gear.
+
+"Here's what I want," Will said. He said it plainly, so she'd know exactly where he stood. "I want to walk into the precinct at nine with you beside me and give the statements in full. Your night on the pier. My part in how this case got handled. All of it on the record before the press writes a softer version. And I want the sealed part of my history opened to you. Not today. When the case lets me. I won't keep asking you for honesty while I keep a drawer locked."
+
+She watched the drizzle on the glass. "I want to go home," she said. "Sleep. Start slower. Keep one page closed a little longer, mine or yours, just one. Not to hide it. To let it heal before everybody gets to read it."
+
+His jaw worked. She watched him want to argue.
+
+"I've had a sealed page for years," he said finally. "It didn't heal. It festered."
+
+"Maybe because you kept it alone."
+
+He turned and looked at her. Something in his face gave.
+
+"I'll still push for daylight," he said. "I'll stand in that precinct at nine whether you come or not, and I'll hope you come. But if you tell me to drive you home, I'll drive you home and sit on your stairs until you wake up. I'm not leaving over the speed."
+
+The sky over the river had gone fully pale. Harborwick lay under it, wet and ordinary, the pier a dark line at the edge of the water.
+
+[player_name] put her hand over his on the gearshift and held it there, and told him which way to turn out of the garage.`,
   choices: [
     { id: "scene10a", text: "Choose together in truth at dawn", textHot: "Choose together in truth at dawn" },
     { id: "scene10b", text: "Soft rebuild from hospital light", textHot: "Soft rebuild from hospital light" }
