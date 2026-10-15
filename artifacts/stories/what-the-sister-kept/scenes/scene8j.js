@@ -8,7 +8,7 @@ Family had blown apart on a butter-colored porch, and no cell had kept him. Now 
 
 Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that pending science stopped Owen's eyes from sharpening on the tiny bulge at her sternum, where damp fabric had wrinkled the tape.
 
-"Mic," Owen said softly. Almost gentle. Almost proud of catching her. "There it is. Akers's mouth on your pulse. Ellison's van in the rain. You got made, sweetheart. Not by a chain. By the stepfather who taught you how to clean a story and can still see the scrub marks."
+"Mic," Owen said softly. Gentle about it. Proud of catching her. "There it is. Akers's mouth on your pulse. Ellison's van in the rain. You got made, sweetheart. Not by a chain. By the stepfather who taught you how to clean a story and can still see the scrub marks."
 
 In her ear, Will's voice went sharp. "Walk. Left toward the lot. Don't run. Don't argue. The van's rolling. Survive first. Hunt second."
 
@@ -16,39 +16,39 @@ She walked. Rain needled her face. Behind her, Owen's laugh thinned into the war
 
 The van door opened on Will's face, the scar white, his eyes nearly black. He pulled her in before the street could learn her name. His hands checked her for injury. His notebook lay open on the dash, a timeline that still refused to print Renny on bone.
 
-"You got made," he said. Inventory, not accusation. "You're alive. That's the first thing. The second is already burning. Owen just reached. Marcus, or M, or whatever municipal throat soft protects, is moving."
+"You got made," he said. Inventory, not accusation. "You're alive. That's the first thing. The second is already burning. Owen just reached. Marcus, or M, or whatever City Hall desk soft protects, is moving."
 
 "So what do we do?"
 
-"We can wait while I hunt the escape: float backup, lean on the warehouses, keep you breathing inland while I chase a clerk who now knows the wire failed. Or we blow the failed wire into the press, and stop letting quiet deals protect throats that just got a tip. Both leave Cho's tray contested."
+"Let me hunt the escape. Float backup, lean on the warehouses, keep you breathing inland while I chase a clerk who now knows the wire failed. That's what I want." He kept both hands on the wheel. "Cho's tray stays contested no matter what we do tonight."
 
-[player_name] shook in the passenger seat, the mic pack still warm. Across town, Renny's hoodie was still folded; the silver charm gap ached like a tooth. Getting made hadn't only endangered her. It had bought the clerk minutes.
+[player_name] shook in the passenger seat, the mic pack still warm, her nails dug into the seatbelt strap. Getting made hadn't only endangered her. It had bought the clerk minutes.
 
 "What if Hale walks?" Her voice held. Barely.
 
 "Then I hunt," Will said. He didn't offer comfort; comfort was a lie he refused. "Warehouses. City Hall after midnight. Coffee habits. Ellison would rather have a messy story than a dead witness. You don't end up as somebody's clearance rate. Renny doesn't get a false funeral because a wire went loud and a stepfather still knows how to dial." His knuckles whitened on the wheel.
 
-"Or we take the failure public," he went on. "The failed wire becomes daylight. The press eats municipal paper before it can rinse. Rumor will try to bury your sister before Cho finishes. I'll stand on the steps with you anyway, if that's the choice you can live inside."
+"I know you're thinking of taking the failure public," he went on. "The failed wire becomes daylight. The press eats municipal paper before it can rinse. Rumor will try to bury your sister before Cho finishes. I'd hate it. I'd stand on the steps with you anyway."
 
 He helped her peel the mic pack into an evidence bag. His knuckle brushed hers. She wanted his steadiness and hated wanting it while a clerk somewhere in City Hall was already packing. Will drove a slow loop away from the pier: warehouses, chain-link, fog eating the street signs.
 
-"Ellison will ask if family theater taught him to spot tape," Will said, eyes on the wet road. "You standing here wet and shaking isn't theater. It's cooperation that got made and walked anyway. Tonight the trace was you breathing in my passenger seat instead of bleeding in a hallway I already know how to dream. And a phone call that means the clerk is running."
+"Ellison will want to know how Owen spotted the tape," Will said, eyes on the wet road. "You standing here wet and shaking isn't theater. It's cooperation that got made and walked anyway. Tonight the trace was you breathing in my passenger seat instead of bleeding in a hallway I already know how to dream. And a phone call that means the clerk is running."
 
-His late smile arrived and died in the same breath. "Waiting means I hunt while you stay reachable. The press means we stop whispering failed wires into rooms that prefer silence. Neither prints Renny on bone before Cho earns it."
+His late smile came and went too fast to count. "Waiting keeps you reachable while I hunt. I know the press feels cleaner to you than whispering failed wires into rooms that prefer silence. Nobody prints Renny on bone before Cho earns it."
 
 The van heater ticked like a second interrogation clock. "When my partner and I—" Will stopped. The armor slid. The wound showed a tooth, then hid.
 
-"When a raid goes sideways, people rinse what they can," he said instead. "Partners take the weather. Kids in hallways pay for urgency dressed as care. I'm not dumping that sealed file on your failed wire. I'm telling you why I won't leave you on a pier to prove you're tough while this clerk still has a throat we can aim at."
+"When a raid goes sideways, people rinse what they can," he said instead. "Partners take the weather. Kids in hallways pay for urgency dressed as care. I'm not dumping that sealed file on your failed wire. I'm telling you why I won't leave you on a pier to prove you're tough while this clerk still has a face we can put in a lineup."
 
-He paced the choice with his voice the way he walked interview rooms, counting exits and lies and costs. "If we wait, I'll still be angry in every warehouse after. At Owen, at the clerk, at seven years of scrubbed silhouettes, at myself for floating soft until tape became the only map. Anger doesn't cancel us. If we go to the press, I'll still want your mouth when the storm cools. Want doesn't cancel the cost of daylight. I need you to hold both of those."
+He paced it out with his voice the way he walked interview rooms, counting exits and lies and costs. "I'll be angry in every warehouse after, whatever you say. At Owen, at the clerk, at seven years of scrubbed silhouettes, at myself for floating soft until tape became the only map. Anger doesn't cancel us. And I'll want your mouth when the storm cools, cameras or no cameras. Want doesn't cancel the cost. I need you to hold both of those."
 
 "Renny made a map," she said, low. "I made a lie. Owen kept a clerk on speed dial and used it the second he saw tape. You've got your sealed hallway. We're all hanging on to something. The question is which keeping still protects a living hope."
 
-She held Will's gaze until he met it. "If I wait while you hunt, I'll hate every minute you're out of sight and still stay reachable. If we blow this into the press, I'll hate every camera and still stand on the steps. I'm asking which hurt keeps Renny within reach."
+She held Will's gaze until he met it. "I'd hate every minute you were out of sight. I want the press. I'll hate every camera too and still stand on the steps, because cameras can't lose Hale in the fog."
 
-Something like respect crossed his face and stayed. He almost kissed her, then stopped a breath short, on purpose. The van smelled like wet wool and failed quiet.
+Something like respect crossed his face and stayed. He didn't argue. He touched two fingers to her jaw and took them away. The van smelled like wet wool and failed quiet.
 
-"Clock," Will said softly. "Wait while I hunt, or blow the failed wire into the press. Owen already saw the tape. He already reached. Pick before Hale gets another mile."`,
+"Owen already saw the tape," Will said softly. "He already reached. Say it before Hale gets another mile."`,
   textHot: `The wire went live at 11:52. The tech in Ellison's van said "Rolling" in [player_name]'s earpiece, and Will said nothing at all, which was worse.
 
 Owen had picked the meet himself: the old Warehouse C eave at the end of the pier lot, under the same sodium lamp the festival crews used to smoke beneath. He was already there when she walked up, collar turned against the weather, hands in his pockets.
@@ -137,7 +137,7 @@ She thought of Renny under festival lights, pointing east. Of Owen's phone at hi
 
 "I know," she said.
 
-"Both keep the case moving," he said. "Nothing either of us does tonight invents a funeral."
+"The case moves regardless," he said. "Nothing either of us does tonight invents a funeral."
 
 Rain ran down the windshield in silver threads. Her jeans were open. Her body ached for the finish he'd denied her. Somewhere across the city, a clerk was running.
 

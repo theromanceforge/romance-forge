@@ -109,7 +109,7 @@ He was quiet a long time. His hand moved slowly up and down her back.
 
 The radiator knocked again. The clock on the dresser said 1:52. She didn't answer him yet, and he didn't ask her to.`,
   choices: [
-    { id: "scene9g", text: "Choose a hospital-dawn future with Will", textHot: "Choose a hospital-dawn future with Will" },
-    { id: "scene9h", text: "Decide at pier dawn — leave or stay", textHot: "Decide at pier dawn — leave or stay" }
+    { id: "scene9g", text: "Build a hospital-dawn future with Will", textHot: "Build a hospital-dawn future with Will" },
+    { id: "scene9h", text: "Face the pier at dawn and settle where you belong", textHot: "Face the pier at dawn and settle where you belong" }
   ]
 };

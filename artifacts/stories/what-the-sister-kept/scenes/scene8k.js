@@ -2,7 +2,7 @@ export default {
   id: "scene8k",
   layer: 8,
   title: "Steps and Flashbulbs",
-  text: `The SIM chain glowed on a borrowed press-room monitor like a municipal throat clearing itself. Captain Mara Ellison hadn't wanted the lights. Will had insisted on them anyway. City Hall's steps smelled like rain and burnt coffee and the kind of rumor that runs faster than science. Camera shutters clicked like cheap interrogation clocks.
+  text: `The SIM chain glowed on a borrowed press-room monitor like a confession City Hall hadn't meant to make. Captain Mara Ellison hadn't wanted the lights. Will had insisted on them anyway. City Hall's steps smelled like rain and burnt coffee and the kind of rumor that runs faster than science. Camera shutters clicked like cheap interrogation clocks.
 
 [player_name] stood shoulder to shoulder with Will. Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that stopped Will from reading timestamps into the microphones. After-midnight stubs. Move the paper. Sister pointed. A city clerk's desk code, half-redacted by politics until daylight made redaction look like guilt.
 
@@ -16,35 +16,35 @@ She had chosen the stage. Quiet deals had been offered and refused. Ellison stoo
 
 "Will rumor bury her before Cho finishes?" [player_name] had asked in the elevator on the way up.
 
-"Rumor will try," Will had said. He didn't offer comfort. "We ride the press conference open, keep the hunt loud and name the chain under lights. Or we turn the press heat into a trial as fast as warrants allow, and stop letting cameras be the only courtroom. Both leave Cho's tray contested tonight."
+"Rumor will try," Will had said. He didn't offer comfort. "We ride the press conference open, keep the hunt loud and name the chain under lights. I want cameras on this until there's nowhere soft left."
 
 Now he walked the press through red doors and pencil Xs without naming a corpse. She spoke when he nodded. The pier night. Owen. A stranger wrong on the pier. A clerk's desk that never slept after midnight. Renny, sixteen and pointing.
 
 "If those bones upriver are Renny," a reporter shouted, "why won't you say so?"
 
-"Because Cho hasn't earned a name," Will said, flat and fierce. "Because printing a sister on silt for a better chyron is how cities make false funerals. The SIM chain names a clerk. The wire and the warehouse leads name a smuggling throat. The remains stay unidentified until science finishes. Next question that doesn't ask me to bury a maybe."
+"Because Cho hasn't earned a name," Will said, flat and fierce. "Because printing a sister on silt for a better chyron is how cities make false funerals. The SIM chain names a clerk. The wire and the warehouse leads name a smuggling pipeline. The remains stay unidentified until science finishes. Next question that doesn't ask me to bury a maybe."
 
 [player_name]'s blood went loud with gratitude and want. Standing beside him under the shutters felt like another kind of intimacy. Ellison's jaw tightened further. Somewhere in City Hall, a licensing desk went dark.
 
 After the storm of questions, they rode an elevator that smelled like wet wool and gun oil. Will boxed her gently into the corner the cameras couldn't follow, the scar white under the fluorescents, and stopped a breath short of her mouth on purpose.
 
-"You didn't invent a funeral," he said. "That's the first part. The second is yours. We ride it open: keep feeding daylight, refuse sealed pages, let the city choke on paper until the clerk has nowhere soft left. Or we turn this heat into a trial: shutters into warrants, Owen and the desk in a room with rules instead of chyrons."
+"You didn't invent a funeral," he said. "That's the first part. The second is yours. I say we ride it open. Keep feeding daylight, refuse sealed pages, let the city choke on paper until the clerk has nowhere left to hide." He watched her. "You want a courtroom. Shutters into warrants, Owen and the desk in a room with rules instead of chyrons."
 
-[player_name] shook against the elevator wall. Across town, Renny's hoodie was still folded; the silver charm gap ached like a tooth. Will's knuckles whitened when a joke about kids in hallways almost rose in him and died mid-breath.
+[player_name] shook against the elevator wall. Across town, the silver charm gap still ached like a missing tooth. Will's knuckles whitened on the rail, and whatever he'd been about to say stayed behind his teeth.
 
-The doors opened on a corridor that still smelled like rain. "Ellison will ask if family theater taught you to love shutters," Will said, eyes on the wet street beyond the lobby glass. "You standing wet and shaking on City Hall steps isn't theater. It's cooperation that went loud without naming silt. I didn't float a press conference because we buried your sister. I floated it because quiet deals protect the wrong throats."
+The doors opened on a corridor that still smelled like rain. "Ellison will say you enjoyed the shutters," Will said, eyes on the wet street beyond the lobby glass. "She's wrong. You up there wet and shaking wasn't theater. It was cooperation that went loud without naming silt. I didn't float a press conference because we buried your sister. I floated it because quiet deals protect the wrong people."
 
-"When my partner and I—" He stopped. The armor slid. The old wound flashed and went under. "Raids go sideways and people scrub whatever they touched. Partners take the weather. I'm not dumping that file on your press storm. I'm telling you why I won't rush an ID for Ellison's inbox while this chain still has a throat we can aim at."
+"When my partner and I—" He stopped. The armor slid. The old wound flashed and went under. "Raids go sideways and people scrub whatever they touched. Partners take the weather. I'm not dumping that file on your press storm. I'm telling you why I won't rush an ID for Ellison's inbox while this chain still has links we can grab."
 
-His eyes found hers. "If we ride it open, I'll still be angry in every elevator after. At Owen, at the clerk, at myself for floating soft until ash was the only map loud enough. If we go to trial, I'll still want your mouth when the docket cools. Neither cancels the other."
+His eyes found hers. "I'll be angry in every elevator after, whatever we do. At Owen, at the clerk, at myself for floating soft until ash was the only map loud enough. And I'll want your mouth when the docket cools. One doesn't cancel the other."
 
 [player_name] thought of the festival fog, Renny pointing east, and of the SIM ghosts finishing sentences the soft nets had tried to drown. "Renny left a map," she said under her breath. "I left a lie in its place. Owen had a clerk a phone call away. You have a hallway you won't unseal. The press has its hunger. Everybody's holding on to something. I want the keeping that still protects a living hope."
 
-She looked at him until he looked back. "If we ride it open, I stand beside you on every step. If we go to trial, I'll hate every camera that follows us into the courthouse and still speak. Which hurt leaves Renny reachable?"
+She looked at him until he looked back. "I'll stand beside you on every step if that's what it takes. But I want the courthouse. I'll hate every camera that follows us in and still speak, because a jury can't be bored into forgetting."
 
 His expression shifted, slowly, toward respect. He bent toward her mouth and stopped short, deliberately.
 
-"Ride it open," he said, low, "or walk every timestamp into a courtroom before Ellison can soften the story. Either way, she stays a pointed finger, not a headline corpse. Choose before the flashbulbs do."`,
+"I'd still rather ride it open," he said, low. "But if you need every timestamp walked into a courtroom before Ellison can soften the story, I'll carry the boxes. Renny stays a pointed finger, not a headline corpse. Tell me before the flashbulbs decide for us."`,
   textHot: `The press conference happened on the City Hall steps at nine the next morning, in rain that couldn't decide whether to commit.
 
 Someone from the mayor's office had set up a podium with a skirt around it and a nest of microphones taped to the top. The SIM chain was on a borrowed monitor beside it, enlarged and redacted: timestamps after midnight, a licensing-desk extension, a single initial. Reporters crowded the bottom steps under umbrellas. Ellison stood two steps back, phone glowing unread in her coat pocket, her face arranged for liability.

@@ -12,7 +12,7 @@ Will's jaw worked. The flinch at that name was small and real. "Cho's remains ar
 
 Ellison's mouth tightened. "It equals optics. Sister-shaped interviews. Conference rooms. Stairwells. Parking garages. A family contact who has shielded, walked, planned, and now sits here ready to feed the machine a loyalty statement." She looked at [player_name].
 
-"You asked for this. Testify. Make it useful. Or carry whatever you say here into Owen Vale's trial when that docket ripens. Family pressure and stepfathers' names have a way of becoming the next room after Internal finishes chewing a detective for wanting a sister."
+"You asked for this. Testify. Make it useful. I'd rather it end here than follow you into Owen Vale's trial when that docket ripens. Family pressure and stepfathers' names have a way of becoming the next room after Internal finishes chewing a detective for wanting a sister."
 
 [player_name] tasted pier salt in memory. Seven years. Festival fog. Renny at sixteen. Remains still waiting in Dr. Lila Cho's patience upriver, and a silver charm still only like.
 
@@ -30,32 +30,32 @@ Will exhaled through his nose. He looked at [player_name] then, tired and hungry
 
 A foghorn spoke faintly from the harbor beyond the brick. Down the hall a printer spat out forms that would outlive mercy.
 
-"Cho won't name the remains because a hearing appears," Will added when Rhee glanced at him. "Her secret still presses her tongue, and hearing rooms don't respect a silence you feed them wrong. What she's giving you is method. What she isn't giving you is a stepfather on a platter or a sealed file's throat."
+"Cho won't name the remains because a hearing appears," Will added when Rhee glanced at him. "Her secret still presses her tongue, and hearing rooms don't respect a silence you feed them wrong. What she's giving you is method. What she isn't giving you is a stepfather on a platter or a sealed file's contents."
 
 Silence stretched. Rhee resumed like a woman who'd heard loyalty before and priced it. "For the record: the sister's statement supports Detective Akers's conduct as hunting without clearance theater. Proximity is admitted. Compromise is denied. Soft nets are framed as witness preservation rather than romance. Solis remains association smoke." She clicked her pen.
 
-Ellison leaned forward. "Choose carefully. A future after this keeps him lead under rope and you in his mornings. A trial makes your loyalty a weapon against the man who raised pressure in your house, and it'll dig toward everything you've kept off paper. I prefer the machine's quiet rebuild. You two prefer each other. Decide which gets the next hour."
+"Be careful," Ellison said, leaning forward. "A future after this keeps him lead under rope and you in his mornings. A trial makes your loyalty a weapon against the man who raised pressure in your house, and it'll dig toward everything you've kept off paper. I prefer the machine's quiet rebuild. You two prefer each other. Tell me which gets the next hour."
 
-[player_name] almost touched the white knuckle on his knee. She didn't. Rhee's eyes were cameras with pensions.
+[player_name] wanted to cover the white knuckle on his knee. She didn't. Rhee's eyes were cameras with pensions.
 
-"If we build a future after IA," she said, "I'm saying the machine still deserves a chance to hunt without becoming theater. And that Will's closeness didn't invent the red door or the charm's maybe."
+"I want to take it into Owen's trial," she said. "A future after IA says the machine still deserves a chance to hunt without becoming theater, and that Will's closeness didn't invent the red door or the charm's maybe. I believe all of it. It also leaves Owen in his kitchen."
 
-"If you carry the stand into Owen's trial," Will answered, "we're saying the machine already failed once, and the only mercy left is using loyalty as a blade against the pier night you still taste." He almost smiled. Failed. "Both true. Both useless as comfort."
+"Carry the stand into Owen's trial," Will answered, "and we're telling the room the machine already failed once, and the only mercy left is loyalty used as a blade against the pier night you still taste. I'd rather rebuild." His mouth twisted on failed. "None of it is comfort."
 
 Rain thickened on the high windows. Somewhere a door shut like a gavel practicing. Rhee waited with professional patience. Ellison waited with politics.
 
 "Build a future after IA," Rhee summarized, without kindness, "or carry the IA stand into Owen's trial. The hearing took your sentences. The choice is whether dawn finds you rebuilding under rope, or walking them into a courtroom that won't love how much you kept."
 
-Will's voice dropped for [player_name] alone. "IA wasn't soft. Trial won't be soft. A future is still a hard room with better lighting. You're choosing which hard room you walk me into. I can do either. I can't do hesitation while Ellison smiles in memos."
+Will's voice dropped for [player_name] alone. "IA wasn't soft. Trial won't be soft. A future is still work, only with daylight in it. I'll walk into whatever room you need. I can't do hesitation while Ellison smiles in memos."
 
 The recorder's red light made every breath look like evidence. [player_name] drew one that tasted like precinct bitterness and pier salt.
 
-"Pick," Will murmured. "Neither invents a funeral for clearance."`,
+"Tell me," Will murmured. "Nobody in this building gets to invent a funeral for clearance."`,
   textHot: `The Internal Affairs hearing room smelled like burnt coffee and the ridiculous truth that [player_name] was already wet for Will under fluorescent judgment, while she prepared to put his method in her mouth for a recorder. Fluorescents hummed. The recorder sat at the center of the table. Lieutenant Rhee was mild as a laid-down blade. Captain Mara Ellison's folder was thick enough to bruise. Will sat too straight, his late smile dead, his knuckles forced open on his knee, his cock a problem he was pretending policy could solve.
 
-Proximity. Closeness. Soft nets. his old wound sealed— pressure only. [player_name]'s pulse lived in her throat and lower. Her thighs pressed. Jeans already a quiet crime from the elevator ride where Will had said hearing like a filthy word dressed as procedure. She was scared and hopeful at once. Her statement still didn't name Owen. Rhee brought up Will's old case as a mark against him, and Will answered calmly that being close to her didn't mean he'd hidden anything.
+Proximity. Closeness. Soft nets. his old wound sealed— pressure only. [player_name]'s pulse lived in her wrists and lower. Her thighs pressed. Jeans already a quiet crime from the elevator ride where Will had said hearing like a filthy word dressed as procedure. She was scared and hopeful at once. Her statement still didn't name Owen. Rhee brought up Will's old case as a mark against him, and Will answered calmly that being close to her didn't mean he'd hidden anything.
 
-Ellison catalogued stairwells and parking garages like a woman who could read arousal through memos. [player_name] testified: the soft nets were witness preservation; the shoot/don't-shoot had held. Rhee priced the loyalty and laid out the choice like a dare: build a future after IA, or carry the IA stand into Owen's trial. Then Rhee and Ellison stepped out for three manufactured minutes. Coffee neither of them needed. A test dressed as courtesy.
+Ellison catalogued stairwells and parking garages like a woman who could read arousal through memos. [player_name] testified: the soft nets were witness preservation; the shoot/don't-shoot had held. Rhee priced the loyalty and dared her to haul the IA stand into Owen's trial, in a tone that said a quiet rebuild was the grown-up answer. Then Rhee and Ellison stepped out for three manufactured minutes. Coffee neither of them needed. A test dressed as courtesy.
 
 The door snicked shut. Will had [player_name] against the filing cabinet before the latch settled, his hand on her hip, his mouth at her ear, his thigh pushing between hers until she gasped.
 
@@ -65,33 +65,33 @@ The door snicked shut. Will had [player_name] against the filing cabinet before 
 
 "[player_name]—Jesus—they'll come back—" "Then come quiet," Will murmured, pumping slow, filthy, precise, thumb on her clit in tight circles that made her knees buckle. "Nobody in that room gets to grade this part. Whatever you tell them when they come back, I'll stand behind it." He curled his fingers until her hips jerked.
 
-A third finger stretched her. She bit his shoulder through his shirt to stay silent for the hall. "Pick while you clench around the detective Internal wanted to muzzle for loving a witness," he breathed. He kissed her hard enough to bruise, then eased his fingers out, painted her lower lip once, and sucked his own knuckles clean as footsteps came back.
+A third finger stretched her. She bit his shoulder through his shirt to stay silent for the hall. "Remember this when Rhee asks what I am to you," he breathed. "The detective Internal wanted to muzzle for loving a witness." He kissed her hard enough to bruise, then eased his fingers out, painted her lower lip once, and sucked his own knuckles clean as footsteps came back.
 
 He stepped back a foot. His cock still strained against his fly. Her jeans were a wet crime. They both breathed wrong. Rhee resumed as if nothing had happened. Ellison's eyes said she smelled something anyway. Will didn't reach for [player_name] in front of them. The not-reaching hurt louder than a touch.
 
 "Build a future after IA," Rhee said, "or carry the IA stand into Owen's trial. Posture. Now."
 
-Will's voice dropped when the women looked down at their notes. "This hearing wasn't soft. Trial won't be soft. A future is still teeth with better lighting. You're choosing which hard room, while I can still taste you. Choose. Please."
+Will's voice dropped when the women looked down at their notes. "This hearing wasn't soft. Trial won't be soft. I want the rebuild, and I want it with you in it. Tell me where you stand while I can still taste you. Please."
 
-The please was a crack in the armor. It went through her like a finger. When the session recessed (not ended; recessed, a bureaucratic almost), Will walked her to the stairwell like a professional escort. Then he pressed her into the landing's blind corner, mouth claiming hers, his hand back in her jeans, working her with two fingers while rain streaked the glass.
+The please was a crack in the armor. It went through her like a finger. When the session recessed (not ended; recessed, a bureaucratic maybe), Will walked her to the stairwell like a professional escort. Then he pressed her into the landing's blind corner, mouth claiming hers, his hand back in her jeans, working her with two fingers while rain streaked the glass.
 
-"A future means you saved my badge with your mouth," he said softly, "and I repay you with mine until your voice breaks on hospital-dawn sheets."
+"Build the future with me and you'll have saved my badge with your mouth," he said softly, "and I'll repay you with mine until your voice breaks on hospital-dawn sheets."
 
-"Both leave you shaking. Both move the case." Pulse hammered. Wet jeans. Hearing unfinished. Want unfinished and louder. In the recess hallway, after Rhee called ten minutes, Will pulled [player_name] into a copy room that smelled like toner and burnt coffee and shoved her onto the edge of a low cabinet.
+"Trial would leave you shaking. So would I." Pulse hammered. Wet jeans. Hearing still open. Want louder. In the recess hallway, after Rhee called ten minutes, Will pulled [player_name] into a copy room that smelled like toner and burnt coffee and shoved her onto the edge of a low cabinet.
 
 She pressed her forearm to her mouth to muffle the sound. He knelt, drew her jeans down, and braced her thighs open with his knuckles.
 
 "A future, and I do this after every rebuild hour," he said against her, his voice vibrating through her. "Trial, and I do this between prep sessions, blinds taped, news muted, my tongue writing a better story than any leak about proximity." He slid two fingers back into her while he licked, in time with the fluorescent flicker, and she came again, harder, shaking, her vision white at the edges.
 
-Will stood and wiped his mouth with the back of his hand, like a man finishing a statement, and pressed his forehead to hers. He was still hard, unfinished, on purpose. "The Solis file stays sealed. Your Owen weather stays yours until you choose a page or a docket. What doesn't stay unfinished is the choice, before Rhee's ten minutes run out." He kissed her once more, tasting of her.
+Will stood and wiped his mouth with the back of his hand, like a man finishing a statement, and pressed his forehead to hers. He was still hard and kept it to himself, on purpose. "The Solis file stays sealed. Your Owen weather stays yours until you open a page or a docket yourself. What I need is your answer, before Rhee's ten minutes run out." He kissed her once more, tasting of her.
 
 "If you build a future, I'll sit through every proximity footnote smelling like you and answering like a professional," he said, his voice raw. He grazed her jaw with his knuckles.
 
-"Either verb leaves his old wound sealed tonight. Neither verb lets me pretend I am clean. Pick, [player_name]. The machine is waiting. So is my mouth." His phone buzzed—Ellison demanding posture language. [player_name] fixed her jeans with shaking hands and tasted toner and Will and unfinished justice. The copy room's clock jumped a minute like a small betrayal.
+"Nothing we do unseals my old wound tonight. Nothing lets me pretend I'm clean. Say it, [player_name]. The machine is waiting. So is my mouth." His phone buzzed—Ellison demanding posture language. [player_name] fixed her jeans with shaking hands and tasted toner and Will and justice still owed. The copy room's clock jumped a minute like a small betrayal.
 
 His hand found the small of her back, steadying, professional enough to deny if a camera blinked, and steered her toward the elevator that would return them to fluorescent judgment.
 
-"Last chance to breathe before the recorder owns the air again," he murmured. "Future or trial. I'm still tasting you. That isn't in any memo yet. Keep it that way until you choose which room gets our next hour: a rebuild under rope, or Owen's docket with your IA sentences sharpened into a blade that might cut everything we've been protecting. Including us."`,
+"Last chance to breathe before the recorder owns the air again," he murmured. "I'm still tasting you. That isn't in any memo yet. Keep it that way. I'd rather spend the next hour on a rebuild under rope than watch your IA sentences sharpened on Owen's docket into a blade that might cut everything we've been protecting. Including us. But it's your sentence to give."`,
   choices: [
     { id: "scene9g", text: "Build a future after IA", textHot: "Build a future after IA" },
     { id: "scene9a", text: "Carry the IA stand into Owen's trial", textHot: "Carry the IA stand into Owen's trial" }

@@ -2,11 +2,11 @@ export default {
   id: "scene8f",
   layer: 8,
   title: "One Name Only",
-  text: `Keeping Renny the only name felt like a single blade laid across a kitchen table that still remembered butter and lies: narrow, sharp, refusing Harborwick a parade. Captain Mara Ellison didn't like narrow. Clearance season preferred ambitious weather. But [player_name] had flipped Owen Vale under ultimatum pressure and then spent the mercy of scope on one sister's unfinished pier instead of Cho's whispered second pattern. The war-room whiteboard still held Will's dry-erase cousins (age-range adjacent, harbor traffic, teenagers quieted), and he'd drawn a hard line through them without erasing the ink. A detective's way of saying seen, not spent.
+  text: `Keeping Renny the only name felt like a single blade laid across a kitchen table that still remembered butter and lies: narrow, sharp, refusing Harborwick a parade. Captain Mara Ellison didn't like narrow. Clearance season preferred ambitious weather. But [player_name] had flipped Owen Vale under ultimatum pressure and then spent the mercy of scope on one sister's pier night instead of Cho's whispered second pattern. The war-room whiteboard still held Will's dry-erase cousins (age-range adjacent, harbor traffic, teenagers quieted), and he'd drawn a hard line through them without erasing the ink. A detective's way of saying seen, not spent.
 
 Will stood very still with his notebook open. Dr. Lila Cho's language still ruled the remains upriver: unidentified, pending, consistent with. The silver charm was still only like.
 
-"Renny only," Ellison said, soft, final, displeased. "Vale burns for your pier night. Soft nets gone. Arrest machinery engaged. We do not fish the chain beyond what your flip and his statement already put on a plate. No second funeral promised. No clerk parade until a living mouth earns one without inventing bone. Clearance will look like justice for one missing girl. Photograph that carefully. The press prefers a sister's knife to a city's unfinished math."
+"Renny only," Ellison said, soft, final, displeased. "Vale burns for your pier night. Soft nets gone. Arrest machinery engaged. We do not fish the chain beyond what your flip and his statement already put on a plate. No second funeral promised. No clerk parade until a living mouth earns one without inventing bone. Clearance will look like justice for one missing girl. Photograph that carefully. The press prefers a sister's knife to a city's messy math."
 
 Will's pen scratched once and stopped. The notebook spine cracked. When Ellison said partner wrong on purpose, his old partner showed in the small flinch, then went back under his ribs. He looked at [player_name] first, his eyes cataloguing liability and something hungrier, and then at the board's crossed-out cousins.
 
@@ -14,33 +14,33 @@ Will's pen scratched once and stopped. The notebook spine cracked. When Ellison 
 
 [player_name] had bitten her cheek raw through Owen's statement. Flipping had blown the house apart: lawyers calling grief coercion, the press smelling a family cracking, Internal cataloguing a detective too close to a family witness.
 
-"If we keep Renny the only name," [player_name] said, steady by force, "Owen answers for one night that still has no hard ID. The house cuts open or cuts clean without turning Cho's whisper into a parade. Hope stays legal because the bones stay unnamed. Dread stays armed, because one night was enough to vanish a teenager and teach a family how to soften every noun."
+"Keeping Renny the only name," [player_name] said, steady by force, "means Owen answers for one night that still has no hard ID. The house cuts open or cuts clean without turning Cho's whisper into a parade. Hope stays legal because the bones stay unnamed. Dread stays armed, because one night was enough to vanish a teenager and teach a family how to soften every noun."
 
-"If we keep her only and then go soft," Will answered, his voice going to steel, "Ellison will call it cowardice dressed as mercy. I'll dig Owen either way. I won't let you bury the pier under a mercy deal that sounds like the friends-and-debt lullaby again, and I won't let Mara widen through the back door because narrow photographs poorly." Ellison set a thinner file on the desk: Owen's charging packet, the corrected pier statement, Cho's timing leans that cracked alibis without naming bone.
+"If we keep her only and then go soft," Will answered, his voice going to steel, "Ellison will call it cowardice dressed as mercy. I'll dig Owen regardless. I won't let you bury the pier under a mercy deal that sounds like the friends-and-debt lullaby again, and I won't let Mara widen through the back door because narrow photographs poorly." Ellison set a thinner file on the desk: Owen's charging packet, the corrected pier statement, Cho's timing leans that cracked alibis without naming bone.
 
-"Mercy is still on the table as a deal shape, not a disappearing act," Ellison said. "Trial with mercy: Vale cooperates further, names what he can about living links without you promising the city a chain parade, sentence bargained, Renny still the central name the jury hears. Or you testify fully anyway: no softener, every smoothed-over noun undone in daylight, Owen burned clean for the pier night while Cho's second pattern stays in a drawer marked not today. Both keep Renny the only name. Neither names the remains."
+"Mercy is still on the table as a deal shape, not a disappearing act," Ellison said. "Trial with mercy: Vale cooperates further, names what he can about living links without you promising the city a chain parade, sentence bargained, Renny still the central name the jury hears. That's the tidy version." She tapped the file. "You could testify fully anyway. No softener, every smoothed-over noun undone in daylight, Owen burned clean for the pier night while Cho's second pattern stays in a drawer marked not today. Nothing in this room names the remains."
 
-Rain slid down the west glass in sheets. A foghorn rolled inland. [player_name] thought of Renny's hoodie still folded in a drawer across town, the bracelet missing one charm that could match the silver upriver. She thought of Cho's provisional second file sitting unopened on Ellison's side table like a temptation with hedges, and felt the narrow choice hold. One sister, one night, one blade.
+Water sheeted down the window behind Ellison's desk. [player_name] counted the bracelet in her head, link by link, to the one empty ring that might fit the silver upriver. She thought of Cho's provisional second file sitting unopened on Ellison's side table like a temptation with hedges, and felt the narrow choice hold. One sister, one night, one blade.
 
 Will stepped half a pace nearer. Not touching. Close enough that his sleeplessness reached her like a hand on the back of her neck.
 
-"I'll dig the single house," he said quietly, for her. "Owen. The pier. Your omission corrected into something usable. I won't invent a second funeral because Mara's mug is empty. Your call on the spend: a mercy deal with Renny still central, or testify fully and let daylight burn without softener."
+"I'll dig the single house," he said quietly, for her. "Owen. The pier. Your omission corrected into something usable. I won't invent a second funeral because Mara's mug is empty. Take the mercy deal. Keep Renny central and let him keep talking." He saw her jaw set. "You want the full fire, no softener. I know."
 
-Ellison's mouth thinned. "Akers will survive whichever way you go. He's lived with worse." Her gaze cut to his ribs and away. "Don't make me wear your hesitation as my clearance failure after you already chose narrow. Mercy leash or clean burn. The city will call both justice if you photograph the sister carefully. Internal will call both proximity if you keep standing that close, Akers."
+Ellison's mouth thinned. "Akers will survive what you decide. He's lived with worse." Her gaze cut to his ribs and away. "Don't make me wear your hesitation as my clearance failure after you already chose narrow. Mercy leash or clean burn. The city will call both justice if you photograph the sister carefully. Internal will call both proximity if you keep standing that close, Akers."
 
 Outside, pier fog argued with itself. Will watched her mouth the way he watched evidence that might burn him. Owen Vale's costume was dead. The living question was whether a sister's flip got spent as mercy or as full fire.
 
 Marta the vendor's warehouse geography still lived in [player_name]'s head (red door, cold storage, a generator that ate grammar), but the board's hard line said not today. Clerk desk codes from Owen's statement sat in a folder Ellison had labeled for later. Narrow didn't mean ignorant. Narrow meant refusing to spend hope on a parade.
 
-"Mercy photographs as weakness if you flinch," Ellison continued, softer, almost human and therefore worse. "Full testimony photographs as vengeance if you smile. Choose the one you can sleep beside. Cho won't rush an ID because you picked a deal shape."
+"Mercy photographs as weakness if you flinch," Ellison continued, softer, close to human and therefore worse. "Full testimony photographs as vengeance if you smile. Take the one you can sleep beside. Cho won't rush an ID because you settled on a deal shape."
 
 Owen's lawyers would call the narrow a sister's private war dressed as cooperation. The press would call it incomplete if they smelled Cho's drawer. [player_name] accepted that the way she accepted the bracelet gap in Renny's dish across town: absence as fact, not an invitation to invent.
 
 Will had learned it the hard way. Push early and people bleed. Narrow late and people still bleed, but the blood stays named by science instead of by hunger.
 
-"Single blade means single sleep," he added, quieter, almost gentle and therefore more dangerous. "You'll dream either way. Mercy or full fire changes the dream's teeth, not who's in it. I'll be there if you let me. Notebook shut, badge on the dresser. That's not a proposal. That's a temperature."
+"Single blade means single sleep," he added, quieter, gentle in the way that made him more dangerous. "You'll dream regardless. What you decide changes the dream's teeth, not who's in it. I'll be there if you let me. Notebook shut, badge on the dresser. That's not a proposal. That's a temperature."
 
-The narrow file stayed narrow on purpose: Renny's name underlined twice, the other marks only margin ghosts Ellison hated. Will's pen didn't move. His eyes did. "Mercy with Renny central means you bargain without letting the city rinse her into a statistic," he said. "Testifying fully means you spend every plate and late night, even if the lens stays sister-shaped. I won't widen for clearance theater. And I won't pretend narrow is cowardice, when narrow is how hope keeps a corridor."`,
+The narrow file stayed narrow on purpose: Renny's name underlined twice, the other marks only margin ghosts Ellison hated. Will's pen didn't move. His eyes did. "Mercy with Renny central lets you bargain without the city rinsing her into a statistic," he said. "That's why I'm asking for it. Full testimony spends every plate and late night, even with the lens kept sister-shaped. I won't widen for clearance theater. And I won't pretend narrow is cowardice, when narrow is how hope keeps a corridor."`,
   textHot: `Ellison's west window held pier fog like a held breath. Rain ticked the glass. Owen Vale had flipped an hour ago in the interview room downstairs, hard and ugly, and now his statement sat on Ellison's desk in a gray folder with a yellow tab.
 
 [player_name] sat in the chair across from the desk. Will stood by the filing cabinet to her left, close enough that she could feel the heat of him without looking. The CLEARANCE mug steamed between Ellison's hands.
@@ -101,7 +101,7 @@ The rain picked up against the glass. Down the hall, someone dropped a box of fi
 
 "It's never over," Ellison said. "But it's on the record."
 
-Will unfolded his arms. "Mercy with Renny at the center," he said, quietly, for the room. "The full testimony is still on the table too. Narrow lens, loud mouth. I'll be there for whichever one you pick. I'm not going to talk you out of it."
+Will unfolded his arms. "Mercy with Renny at the center," he said, quietly, for the room. "That's where I'd land." He looked at [player_name]. "If it's the full testimony, narrow lens and loud mouth, I'll be there. I'm not going to talk you out of it."
 
 Ellison slid the folder across the desk to [player_name] and leaned back with her mug.
 

@@ -6,13 +6,13 @@ export default {
 
 The scar through his left eyebrow. His charm banked so low it looked like grief standing in a badge's posture. Captain Ellison expected leverage by morning. She wasn't getting this page. The journal copies and USB were still sealed in Will's chain of custody. The letter, with Renny's conditional truth, the second girl moved, Will's name written years early, and the pier night [player_name] had kept, was about to become smoke in a bowl that smelled like dish soap and river damp.
 
-"Say it out loud before the match," Will said quietly. Not absolution. "Mercy or cowardice. I won't choose the word for you. I'll hold the bowl steady either way. I won't pretend ash is the same as justice, and I won't pretend every page deserves a microphone while Cho still says pending." [player_name]'s throat worked. Renny had been a teenager when she vanished. Seven years of absence folded into a hoodie upstairs and a silver charm bracelet missing one piece that could match Cho's debris.
+"Say it out loud before the match," Will said quietly. Not absolution. "Mercy or cowardice. That word is yours, not mine. I'll hold the bowl steady. I won't pretend ash is the same as justice, and I won't pretend every page deserves a microphone while Cho still says pending." [player_name]'s jaw worked. Renny had been a teenager when she vanished. Seven years of absence folded into a drawer upstairs and a silver charm bracelet missing one piece that could match Cho's debris.
 
 Only the lab could make those bones a sister. Burning the letter wouldn't make them Renny. It wouldn't unmake them. It would only decide whether Renny's last private words became evidence or a private mercy, which might also be the same soft cowardice that had kept Owen Vale off the official pier-night statement for seven years.
 
-"Mercy," [player_name] tried, and the word tasted wrong. "If Cho confirms, if the remains become her, this letter becomes a second funeral in handwriting. If Cho spares her, this letter still hands Ellison a second-victim pattern and Owen's throat and your name in a dead girl's ink for IA to chew. Burning it keeps one scrap from becoming a rumor corpse before science speaks. That's what I'm telling myself."
+"Mercy," [player_name] tried, and the word tasted wrong. "If Cho confirms, if the remains become her, this letter becomes a second funeral in handwriting. If Cho spares her, this letter still hands Ellison a second-victim pattern and Owen's neck and your name in a dead girl's ink for IA to chew. Burning it keeps one scrap from becoming a rumor corpse before science speaks. That's what I'm telling myself."
 
-Will's mouth twitched, almost a joke about captains and clearance, and then didn't. When Ellison had almost named his old partner, he'd touched his ribs like a man checking a bruise that never yellowed. He touched nothing now.
+Will said nothing clever. Earlier, when Ellison had come within a syllable of his old partner's name, he'd touched his ribs like a man checking a bruise that never yellowed. He touched nothing now.
 
 "Cowardice," he said, not unkind, "is the twin that sleeps in the same bed. I've buried things. I'm allergic to watching someone bury a kid's handwriting for comfort. I'm also allergic to watching a city invent a corpse because cream paper was dramatic. Both allergies are true. Light the match when you mean it. Not when you want me to stop looking at you like I can see both words on your face."
 
@@ -28,15 +28,15 @@ When the last corner collapsed into the bowl, he ran tap water over the embers u
 
 "I won't write the letter into my notebook. That's me spending something too. Don't thank me like it was free." Silence took the kitchen. [player_name] stared at the wet ash until it stopped looking like language. She thought of Renny at sixteen arguing about a pier curfew; of Owen's too-calm morning voice; of Ellison's tablet light; of the IA file Will still wouldn't open.
 
-Mercy and cowardice sat on the counter beside the chipped mugs and refused to leave. "Two doors from the ash," Will said, low. He leaned against the counter close enough that she could smell soap and salt, not quite touching.
+Mercy and cowardice sat on the counter beside the chipped mugs and refused to leave. "Now we live with it," Will said, low. He leaned against the counter close enough that she could smell soap and salt, not quite touching.
 
-"Live with the sealed pages: stay inside Ellison's quiet architecture, let the journal hunt the clerk while this letter stays smoke, and wake up beside what we buried on purpose, deciding whether it was protection. Or walk the pier dawn choice: take the smell of this ash to the water where she vanished, and decide whether leaving Harborwick is the only way to stop being someone who burns truths for sleep, or whether staying means learning to breathe pier salt without lighting another match."
+"Live with the sealed pages. Stay inside Ellison's quiet architecture, let the journal hunt the clerk while this letter stays smoke, and wake up beside what we buried on purpose, deciding whether it was protection. That's what I'd do." He watched her stare at the window. "You want the pier. Take the smell of this ash to the water where she vanished and find out whether leaving Harborwick is the only way to stop burning truths for sleep, or whether staying means learning to breathe pier salt without lighting another match."
 
-"Either way, I smelled the smoke with you. Either way, I'm not clean enough to lecture you on courage. I'm only clean enough to tell you which door burns hotter after the fire's out." [player_name] tasted smoke at the back of her throat. Will's knuckles were still damp from the tap.
+"I smelled the smoke with you. I'm not clean enough to lecture you on courage. I'm only clean enough to tell you the pier burns hotter after the fire's out." [player_name] tasted smoke at the back of her tongue. Will's knuckles were still damp from the tap.
 
 The foghorn answered from the river, low enough to feel in the bones. Rain hit the glass harder.
 
-"I can love a woman who burned a page to keep hope clear," he said. "I can respect a woman who walks to the pier because ash tastes like the seven-year silence she swore she was done with. I can't do both kinds of careful while the bowl is still warm. Pick the door. I'll walk it. And I won't use my badge to make whatever you tell yourself afterward prettier."
+"I can love a woman who burned a page to keep hope clear," he said. "I can respect a woman who walks to the pier because ash tastes like the seven-year silence she swore she was done with. I can't do both kinds of careful while the bowl is still warm. Tell me where we're going. I'll walk it. And I won't use my badge to make whatever you tell yourself afterward prettier."
 
 Downstairs the radiator knocked. A truck hissed past on wet asphalt. [player_name] looked from the wet ash to Will's scar to the dark warehouse window. Burning the letter hadn't ended the kept secret. It had moved it into a different tense. The matches sat beside the bowl like a smaller weapon. Cho's pending still lived in both their phones.
 
@@ -65,7 +65,7 @@ Will looked at her for a long time. He didn't tell her it was the right call. He
 
 "Okay," he said. "Then I'm here."
 
-"Say it before the match," Will said quietly. "Whatever you call it. I'll hold the bowl. I won't pick the word for you. Light it when you're sure."
+"Say it before the match," Will said quietly. "Whatever you call it. I'll hold the bowl. The word is yours. Light it when you're sure."
 
 [player_name] struck the match. The flame caught the loops. Will held the bowl steady with both hands while the ink curled. She watched his own name go, Ask William Akers, and the smoke rose between them.
 
@@ -108,6 +108,6 @@ She got up for water and came back and got under the blanket again. Will had his
 Will didn't argue. He lay still beside her and looked at the ceiling, and she could feel him hoping.`,
   choices: [
     { id: "scene9d", text: "Live with the sealed pages", textHot: "Live with the sealed pages" },
-    { id: "scene9h", text: "Walk the pier dawn choice", textHot: "Walk the pier dawn choice" }
+    { id: "scene9h", text: "Carry the ash to the pier at dawn", textHot: "Carry the ash to the pier at dawn" }
   ]
 };

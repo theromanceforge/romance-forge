@@ -4,7 +4,7 @@ export default {
   title: "The Chain, Out Loud",
   text: `Rain silvered Harborwick's precinct steps like a second set of handcuffs. Wet iron, pier salt on the wind, foghorns arguing beyond the warehouse roofs. [player_name] stood under the ugly overhang with Renny's cracked purple journal against her ribs, and Will at her shoulder like a weather system that had decided to stay. Charcoal jacket over a shirt that still smelled faintly of burnt precinct coffee.
 
-The scar through his left eyebrow. Eyes bloodshot and sharp. His charm was filed down to a public edge; he watched the press pack gathering at the bottom of the steps like a second interrogation room with worse lighting. Captain Mara Ellison had wanted a sealed drip. She wasn't getting one. The journal was going into daylight: Warehouse C, midnight trucks that didn't match any shipping board, clerk initials M.H., Owen Vale's late nights in a teenager's looping script. Harborwick was about to learn that Renny had been looking at the city's throat while the official story still pretended she'd run.
+The scar through his left eyebrow. Eyes bloodshot and sharp. His charm was filed down to a public edge; he watched the press pack gathering at the bottom of the steps like a second interrogation room with worse lighting. Captain Mara Ellison had wanted a sealed drip. She wasn't getting one. The journal was going into daylight: Warehouse C, midnight trucks that didn't match any shipping board, clerk initials M.H., Owen Vale's late nights in a teenager's looping script. Harborwick was about to learn that Renny had been looking at the city's underbelly while the official story still pretended she'd run.
 
 "Last chance to walk it back," Will said quietly, at her shoulder. "Once your sister's handwriting hits those mics, Ellison can't soft-pedal the clerk. Owen's name stops being a family whisper. The press will invent a corpse before Cho finishes speaking. Don't let them. You name the chain. You don't name bone."
 
@@ -16,7 +16,7 @@ Ellison appeared in the glass doors, tablet tucked under one arm, mouth a line t
 
 "Akers," she said, pitched for the overhang and not the mics yet. "You're making my morning into a circus."
 
-"I'm making your morning honest," Will answered. His almost-smile died halfway. When Ellison's gaze flicked, almost naming a sealed file the way captains name warnings, his cracked knuckles flexed against his notebook spine. He didn't flinch for the cameras. The hallway, the partner's fall, the silence he still wouldn't open: all of it stayed under his badge. Pressure only.
+"I'm making your morning honest," Will answered. His half-smile died early. When Ellison's gaze flicked, as near to naming a sealed file as captains came to naming warnings, his cracked knuckles flexed against his notebook spine. He didn't flinch for the cameras. The hallway, the partner's fall, the silence he still wouldn't open: all of it stayed under his badge. Pressure only.
 
 "Familial contact is ready to read," he said. "I'm ready to corroborate chain of custody. Cho's pending stays pending on every answer. Anyone who asks you to pronounce those remains Renny gets sent to the lab like they asked for a miracle and got a protocol."
 
@@ -38,19 +38,19 @@ Will's knuckles brushed the back of her hand once. Heat, calluses, a pulse the c
 
 "USB and map copies are logged," he added for the recorders. "The journal was imaged under seal this morning, before this statement. Anyone who wants the paperwork can file like an adult. Anyone who wants a funeral before Cho speaks can wait in the rain." Ellison angled in as the first wave broke, close enough that burnt coffee and starch cut through the salt.
 
-"Two doors from my office by end of day," she said, soft enough for only them. "Testify fully at trial—you put Owen and the chain under oath with no soft edges, and my precinct rides the political weather. Or you blow the rest open in the press yourselves—USB, map, every plate number Renny scratched—before someone else leaks a worse version. Choose carefully. Akers's closeness to you is already an IA-shaped shadow. Public heroes make pretty targets."
+"My office by end of day," she said, soft enough for only them. "I want full testimony at trial. You put Owen and the chain under oath with no soft edges, and my precinct rides the political weather." Her eyes cut to the cameras. "I know what you're thinking. Blow the rest open in the press yourselves, USB, map, every plate number Renny scratched, before someone else leaks a worse version. Don't. Akers's closeness to you is already an IA-shaped shadow. Public heroes make pretty targets."
 
-Will's jaw flexed. He didn't say hallway. His shoulders said it anyway. "She chooses," he said. "I stay. That's the whole of my politics today." The foghorn rolled inland, low enough to feel in her chest. [player_name] felt the almost of a kiss they couldn't finish on precinct steps while cameras ate their profiles.
+Will's jaw flexed. He didn't say hallway. His shoulders said it anyway. "She decides," he said. "I stay. That's the whole of my politics today." The foghorn rolled inland, low enough to feel in her chest. [player_name] felt the kiss they couldn't have on precinct steps hang between them while cameras ate their profiles.
 
-The trial path meant walking Renny's certainty into a courtroom that might destroy what was left of her family in fluorescent grammar. The press meant handing Harborwick every warehouse mark before Ellison could leash the story, and accepting that rumor might bury hope under a headline before Cho's lab found its voice. The microphones kept listening.
+Ellison's trial would walk Renny's certainty into a courtroom that might destroy what was left of her family in fluorescent grammar. [player_name] kept thinking about the press anyway: every warehouse mark handed to Harborwick before Ellison could leash the story, even if rumor buried hope under a headline before Cho's lab found its voice. The microphones kept listening.
 
-Chain-link rattled. [player_name] closed the journal against her chest and felt Will shift half a degree closer, blocking one more lens from her throat without touching her.
+Chain-link rattled. [player_name] closed the journal against her chest and felt Will shift half a degree closer, blocking one more lens from her face without touching her.
 
-"You did it," Will murmured under the noise. "The chain's in daylight. Now the city decides whether daylight is justice or a slaughterhouse with better lighting. You get the next move before Ellison takes it. Trial or press. Either way I walk it. Either way Cho's pending stays the only honest word about those remains."
+"You did it," Will murmured under the noise. "The chain's in daylight. Now the city finds out what daylight costs. You get the next move before Ellison takes it, and I walk beside you whatever it is. Cho's pending stays the only honest word about those remains."
 
 [player_name] looked past the mics toward the pier district where a festival had once swallowed her sister, toward the stretch upriver where bone waited without a name. The journal's last open page fluttered: She saw him. She knows she saw him.
 
-"The trial puts Owen under oath with the timeline as the spine," Will murmured. "The press hands Harborwick every plate number before Ellison can leash the narrative. I walk either. I won't invent a corpse because daylight is dramatic." His knuckles hovered a breath from her wrist, near enough to feel the heat, far enough that the cameras couldn't invent a romance angle without lying.`,
+"The trial puts Owen under oath with the timeline as the spine," Will murmured. "I'd take that. Slower, but it holds." He watched her face. "You want the plate numbers in Harborwick's hands before Ellison can leash the narrative. I get it. I won't invent a corpse because daylight is dramatic." His knuckles hovered a breath from her wrist, near enough to feel the heat, far enough that the cameras couldn't invent a romance angle without lying.`,
   textHot: `Rain silvered the precinct steps. Six microphones were taped to a folding podium, and behind them a dozen reporters stood under umbrellas, waiting. [player_name] held Renny's purple journal in its clear evidence sleeve, the seal still signed with her name and Will's.
 
 Will stood at her shoulder. Close enough that she could smell soap and wet wool. Not close enough for the cameras to call it anything.
@@ -125,11 +125,11 @@ Will stood by the door with his arms folded. He didn't speak. [player_name] coul
 
 "What do you think?" she asked him.
 
-"I think she's right about the defense," Will said. "And I think you're right about the clerk." He met her eyes. "I'm not going to pick it for you."
+"I think she's right about the defense," Will said. "And I think you're right about the clerk." He met her eyes. "I'd still lean toward trial. It's not mine to decide."
 
 Ellison's desk phone started to ring. She didn't answer it. She just looked at [player_name] and waited.`,
   choices: [
-    { id: "scene9a", text: "Take the full-testify trial path", textHot: "Take the full-testify trial path" },
+    { id: "scene9a", text: "Testify fully at trial", textHot: "Testify fully at trial" },
     { id: "scene9c", text: "Blow it open in the press", textHot: "Blow it open in the press" }
   ]
 };

@@ -88,6 +88,6 @@ Freight complained longer this time, a whole train arguing with the yard. Two st
 John's eyes flicked to the glass once more, as if he felt her deciding. [player_name] drew a breath that tasted of rain and woodsmoke and his kiss. The porch post held.`,
   choices: [
     { id: "scene9e", text: "Wait outside; trust him to return", textHot: "Wait outside soaked for him — trust him to return and take you" },
-    { id: "scene9a", text: "Interrupt if the silence lasts too long", textHot: "Break the door if silence lasts — put your body back in the hinge" }
+    { id: "scene9a", text: "Interrupt if the silence lasts too long", textHot: "Break the door if silence lasts — put your body back in that kitchen" }
   ]
 };

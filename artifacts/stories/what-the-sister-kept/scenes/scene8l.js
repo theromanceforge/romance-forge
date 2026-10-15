@@ -2,17 +2,17 @@ export default {
   id: "scene8l",
   layer: 8,
   title: "The Quiet Deal",
-  text: `The quiet deal smelled like burnt precinct coffee and sealed paper. Captain Mara Ellison preferred both to City Hall shutters. Will hated every page of it and was still signing whatever kept a map breathing. A back-room annex. Soft light. Rain on the high window. Foghorns complained inland like the river clearing a throat that still had no sister's name.
+  text: `The quiet deal smelled like burnt precinct coffee and sealed paper. Captain Mara Ellison preferred both to City Hall shutters. Will hated every page of it and was still signing whatever kept a map breathing. A back-room annex. Soft light. Rain on the high window. Foghorns complained inland like the river grumbling over a sister it still wouldn't name.
 
 [player_name] sat across from Ellison with Will at her shoulder. Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that stopped the SIM chain from becoming a bargain instead of a stage.
 
-The soft net had burned. The sink trap had given up its secret. The nano-SIM messages had named a municipal throat in fragments. A quiet deal meant sealed pages and supervised truth: a clerk leaned on without chyrons, Owen's reach pattern traded for the kind of partial mercy Ellison could sell upstairs.
+The soft net had burned. The sink trap had given up its secret. The nano-SIM messages had named a City Hall desk in fragments. A quiet deal meant sealed pages and supervised truth: a clerk leaned on without chyrons, Owen's reach pattern traded for the kind of partial mercy Ellison could sell upstairs.
 
 "Quiet clears my inbox," Ellison said, without softness. "Public makes politics. You want a map that might still lead to Renny's fate without feeding the city a false funeral on the steps. Fine. Seal what the deal demands: desk codes, certain after-midnight stubs, the names that would torch mid-level officials before the warrants finish. And I keep the hunt alive in rooms without cameras."
 
-"Or?" [player_name] asked.
+"And if I won't sign?" [player_name] asked.
 
-"Or fold this deal into mercy testimony later. Supervised truth on a stand, partial protection for cooperation, Owen and the clerk under rules instead of rumor. Both leave Cho's tray contested tonight. Both leave Detective Akers closer to a witness than Internal Affairs prefers. Pick."
+"Then you're asking for mercy testimony later, and I'll fight you on it. Supervised truth on a stand, partial protection for cooperation, Owen and the clerk under rules instead of rumor. Cho's tray stays contested tonight regardless. And Detective Akers ends up closer to a witness than Internal Affairs prefers." Ellison tapped the draft. "Sign."
 
 Will's notebook lay open on the table. The scar at his eyebrow was pale under the annex lights. His knuckles whitened once when Ellison said closer to a witness. The old hallway smoked behind his eyes without being unpacked.
 
@@ -28,29 +28,29 @@ Under the table, where Ellison couldn't see, his knuckle brushed hers. She wante
 
 Ellison slid a draft across. Black lines where names had been. Soft grammar surviving in the stubs. A clause about supervised contact with Owen Vale that made [player_name]'s mouth taste of dryer sheets and bleach.
 
-"Marcus Hale gets leaned on without a chyron if you seal," Ellison said. "Owen gets a thinner net if you fold into mercy. Neither one resurrects a maybe. Both keep Harborwick from eating another festival anniversary alive."
+"Marcus Hale gets leaned on without a chyron if you seal," Ellison said. "Mercy testimony gives Owen a thinner net, and I hate thin nets. Nothing on this table resurrects a maybe. I'm trying to keep Harborwick from eating another festival anniversary alive."
 
 Will walked the edge of the annex the way he walked interview rooms, counting exits and lies and what soft nets cost when they became sealed vows. Outside, the warehouses had gone gray in the fog. Inside, the clock hummed.
 
 "Red doors," [player_name] said. Her voice held. Barely. "Pencil Xs on a pier map. A man who wasn't supposed to be standing with Owen. She half-understood the crates and permits. She understood enough to point. I understood enough to scrub. And that scrubbing is why we're bargaining over after-midnight texts instead of finding her alive in a kitchen that still smells like dryer sheets."
 
-She swallowed. "If we seal, I'll hate every black line and still sign what keeps the map breathing. If we fold into mercy testimony, I'll hate every camera that finds the stand and still speak."
+She swallowed. "I'll hate every camera that finds the stand. I'd still rather speak under oath than sign black lines over the one map that might be breathing."
 
 Will nodded once. He respected the line, even while his eyes said he wanted to take her somewhere soft after all this coffee.
 
 Rain beat a slow tattoo on the annex window. [player_name] thought of Owen's clean hands, of the alley flare, of the silver bracelet gap like a missing tooth on a dresser across town, of Renny's hoodie folded inland. The SIM dish glowed in memory: contents imaged, a chain living in pixels Will refused to turn into a corpse, now becoming ink that could seal or speak.
 
-"When my partner and I—" Will stopped. The armor slid. The wound showed a tooth, then hid. "When a raid goes sideways, people rinse what they can. Partners take the weather. I'm not dumping that file on your quiet deal. I'm telling you why I won't rush an ID for Ellison's inbox while this chain still has a throat we can aim at."
+"When my partner and I—" Will stopped. The armor slid; something old showed and went back under. "When a raid goes sideways, people rinse what they can. I lived inside one of those rinses. I won't unload it on this table tonight. I'm only telling you why I won't rush an ID for Ellison's inbox while this chain still has names left to give up."
 
-He stopped with his back to the window, so the fog framed him like a second interrogation light. "If we seal, I'll still be angry when the ink dries. At Owen, at the clerk, at myself for floating soft until ash became the only map quiet enough. If we fold into mercy, I'll still want your mouth when the stand cools. Neither cancels the other. I need you to hear both."
+He stopped with his back to the window, so the fog framed him like a second interrogation light. "I'd sign it," he said. "I'll be angry when the ink dries. At Owen, at the clerk, at myself for floating soft until ash became the only map quiet enough. And if you take it to a stand instead, I'll still want your mouth when the stand cools. I need you to hear that."
 
-Ellison cleared her throat like a gavel. Will didn't look away from [player_name].
+Ellison rapped one knuckle on the table like a gavel. Will didn't look away from [player_name].
 
-"Renny kept a map," [player_name] said quietly. "I kept a lie. Owen kept a clerk on speed dial. You keep a sealed hallway. Ellison keeps an inbox. Everybody keeps something." She looked at Will until he looked back, then at Ellison until the captain looked back too. "I'm asking which hurt leaves my sister reachable."
+"Renny kept a map," [player_name] said quietly. "I kept a lie. Owen kept a clerk on speed dial. You keep a sealed hallway. Ellison keeps an inbox. Everybody keeps something." She looked at Will until he looked back, then at Ellison until the captain looked back too. "I want whatever leaves my sister findable."
 
 Will's pen stopped. Respect settled into the lines around his eyes. He closed the draft halfway, the ink dimming, the chain still alive underneath.
 
-"Seal what the deal demands," he said, "or walk the bargain into a room with oaths anyway. Either way, I'm in that room with you. Choose."`,
+"I'd seal it," he said, "and you'd rather walk the bargain into a room with oaths. Whichever room it ends up being, I'm in it with you. Say which."`,
   textHot: `The quiet deal had a room of its own: a records annex on the third floor, after hours, with one long table and a tablet glowing in the middle of it. [player_name] had said yes to quiet. She had said it out loud, to Will, and he had nodded and made the call. Now quiet had paperwork.
 
 Ellison's draft glowed on the screen like a softer knife. Black lines where names had been. Stubs where the chain still breathed. Will sat at [player_name]'s shoulder, reading over it with her, close enough that she could feel the warmth of his chest along her back.
@@ -127,9 +127,9 @@ Ellison came in with a cup she didn't drink. She looked at them both a second to
 
 [player_name] sat. Her body ached, empty and humming. Will stood behind her chair. She could feel him there without looking.
 
-If she sealed the pages, the hunt went on in rooms without cameras. Hale would be leaned on without a chyron. She would carry a supervised truth that tasted like betrayal.
+Will wanted the pages sealed; she could feel it in how still he stood. The hunt in rooms without cameras. Hale leaned on without a chyron. A supervised truth that would taste like betrayal on her tongue for years.
 
-If she folded it into mercy testimony, she'd take partial protection onto a stand and speak enough to keep the map breathing, and watch Owen get a thinner net.
+She wanted the stand. Partial protection, a raised hand, enough spoken aloud to keep the map breathing, even if Owen slipped through a thinner net.
 
 Nothing on that tablet brought her sister home. Nothing on it gave her a name. All of it would hurt.
 

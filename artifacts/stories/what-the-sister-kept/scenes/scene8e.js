@@ -6,7 +6,7 @@ export default {
 
 Will stood at the whiteboard with his notebook open, very still, and drew a line from Owen's pier silhouette to a cousin silence Cho had whispered into the record (second victim pattern, age-range adjacent, harbor traffic, teenagers quieted) without naming anyone among the dead. Dr. Lila Cho's language still ruled the remains upriver: unidentified, pending, consistent with. The silver charm was still only like.
 
-"You flipped him," Ellison said, soft and final as always. "Vale is on a plate. Widening spends him as a door. I want the chain: the clerk, mid-level routing, whoever taught the lullabies that turned festival nights into omissions. Clearance season is hungry. Ambitious clearance photographs better than one family's unfinished pier, as long as science doesn't make liars of us before lunch."
+"You flipped him," Ellison said, soft and final as always. "Vale is on a plate. Widening spends him as a door. I want the chain: the clerk, mid-level routing, whoever taught the lullabies that turned festival nights into omissions. Clearance season is hungry. Ambitious clearance photographs better than one family's open wound on the pier, as long as science doesn't make liars of us before lunch."
 
 Will's pen scratched. The notebook spine cracked, the sound of a man who wrote everything twice because once had failed him in a hallway he wouldn't narrate. His old partner lived in that flinch as pressure only. He didn't bring it into the room.
 
@@ -16,23 +16,23 @@ He pointed at the second pattern's ugly cousins: the warehouse east of the old f
 
 Flipping had blown the house apart. Owen's lawyers were already calling grief coercion. The press already smelled a family cracking. Internal was already cataloguing a detective who stood too close to a family witness.
 
-"If we widen," [player_name] said, steady by force, "Renny stops being the only blade. She becomes the tip of a chain. Other silenced teenagers come into the room as a pattern, without becoming named corpses on a schedule Ellison likes. Owen spends as a door. The clerk becomes a pulse we can catch. Cho still gets to speak first on bone."
+"Widening," [player_name] said, steady by force, "means Renny stops being the only blade. She becomes the tip of a chain. Other silenced teenagers come into the room as a pattern, without becoming named corpses on a schedule Ellison likes. Owen spends as a door. The clerk becomes a pulse we can catch. Cho still gets to speak first on bone."
 
 "If we widen badly," Will answered, his voice going to steel, "Harborwick buries hope under a parade of maybes. I've seen clearance eat a maybe and call it justice. I won't let Mara turn dread into certainty because a second pattern rhymes with a charm that's still only like." Ellison's mouth thinned. She set Cho's provisional file beside the tablet that still held [player_name]'s corrected pier statement.
 
-"Akers always invents caution and calls it morality. The scope is chosen. Widen. Fish the chain. Keep Renny's fate contested on purpose until science earns otherwise. Your next move is either courtroom-shaped or hunt-shaped. Full trial testimony that puts the widened case in daylight: Owen, clerk, chain, every lullaby. Or hold the clerk when we catch him and name Renny's killer when the catch earns a name, without inventing a funeral first. Both move. Both spend the flip."
+"Akers always invents caution and calls it morality. The scope is chosen. Widen. Fish the chain. Keep Renny's fate contested on purpose until science earns otherwise. And I want it courtroom-shaped. Full trial testimony that puts the widened case in daylight: Owen, clerk, chain, every lullaby." She didn't look at Will. "Akers will tell you to hold for the clerk and name Renny's killer when the catch earns a name. That's slower, and slow is how cases go cold twice."
 
-Rain blurred the west glass. A foghorn rolled inland, low enough to feel in the sternum. [player_name] thought of Renny's hoodie still folded in a drawer across town, the festival night, the bracelet missing one charm that could match the silver upriver. She thought of a second silhouette Cho wouldn't swear to yet, and felt dread grow a second set of teeth without killing hope.
+Rain blurred the west glass. Somewhere past the breakwater a foghorn sounded, long and flat. [player_name] pictured the festival night again, and the bracelet missing one charm that could match the silver upriver. She thought of a second silhouette Cho wouldn't swear to yet, and felt dread grow a second set of teeth without killing hope.
 
-Widening wasn't burying Renny. It was refusing to let one family's unfinished pier be the only thing Harborwick was allowed to remember.
+Widening wasn't burying Renny. It was refusing to let one family's worst night on the pier be the only thing Harborwick was allowed to remember.
 
 Will stepped half a pace nearer. Not touching. Close enough that his sleeplessness reached her like a hand on the back of her neck.
 
-"I'll dig the chain," he said quietly, for her. "Clerk. Routing. Whoever needed teenagers quiet about crates. I won't let you bury hope under Ellison's clearance or turn the second pattern into a funeral because her mug is empty. Your call on the next spend: full trial testimony, every name the flip unlocked, in daylight. Or name Renny's killer when the clerk is caught and he talks. Either keeps science honest."
+"I'll dig the chain," he said quietly, for her. "Clerk. Routing. Whoever needed teenagers quiet about crates. I won't let you bury hope under Ellison's clearance or turn the second pattern into a funeral because her mug is empty. I'd hold for the clerk. Name Renny's killer when he's caught and he talks, not before." He met her eyes. "I know Ellison's trial pulls at you. Every name the flip unlocked, in daylight. It only keeps science honest if nobody on that stand guesses."
 
 Ellison slid a second tablet closer: draft subpoenas, clerk desk codes from Owen's statement, a mid-level title that turned [player_name]'s stomach without becoming a press release yet.
 
-"Decide how wide the daylight runs. The trial spends the chain in a room with a recorder and a jury that will want a body. The hunt spends it in a warehouse and a holding cell until a living man says who quieted whom. Akers can carry either one. He's lived with worse." She glanced at Will's ribs and didn't linger.
+"Decide how wide the daylight runs. A jury will want a body, and I can live with that. Akers wants a warehouse and a holding cell until a living man says who quieted whom. He can carry whatever you hand him. He's lived with worse." She glanced at Will's ribs and didn't linger.
 
 Marta the vendor's warehouse geography was on the whiteboard now in Will's spare handwriting: red door, cold-storage row, generator carcass, the bay where Renny had pointed. Owen's statement had given desk codes and a first name that sounded municipal and small, until you remembered what small hands could move when crates needed quiet teenagers.
 
@@ -44,7 +44,7 @@ Ellison didn't smile. She rarely did when Will filed her ambition down into accu
 
 Proximity was already a sealed complaint waiting for ink. [player_name] knew it in the heat that had survived rain and red lights and ultimatums into a room that smelled like dry-erase and dread.
 
-Ellison's phone glowed partner across the room and Will's jaw flexed once. Old bruise, no speech. The second-victim file lay open like a throat that had learned a second name without naming Renny's.
+Ellison's phone glowed partner across the room and Will's jaw flexed once. Old bruise, no speech. The second-victim file lay open like a mouth that had learned a second name without naming Renny's.
 
 "Widen into full trial testimony, and every other girl's mark becomes a vertebra under oath," Will said, pen still. "Name Renny's killer when the clerk is caught, and keep the lens narrow enough that hope still has a corridor upriver. I won't invent funerals to make a pattern prettier. I won't shrink a pattern to make your grief tidier." Outside, pier fog argued with itself.`,
   textHot: `Widening looked like a whiteboard with too many lines on it.
@@ -95,7 +95,7 @@ Footsteps in the corridor. Will stood and was back at the board with the marker 
 
 Ellison came back in and looked at the two of them for one long second. She didn't say anything. She sat down.
 
-"DA likes widening," she said. "DA wants to know how loud. Full trial testimony means you on a stand, under oath, naming Owen and the clerk and the whole chain in public, and the defense dragging every year you kept quiet through the mud. The other version is quieter. We catch the clerk first. We hold Owen's statement and Cho's file until the cuffs are on, and then we name whoever we can prove did what."
+"DA likes widening," she said. "DA wants to know how loud. I'd say full trial testimony. You on a stand, under oath, naming Owen and the clerk and the whole chain in public, and the defense dragging every year you kept quiet through the mud." She glanced at Will. "Akers wants it quieter. Catch the clerk first, hold Owen's statement and Cho's file until the cuffs are on, and then we name whoever we can prove did what."
 
 Will tapped the marker against the board, once, on the question marks.
 

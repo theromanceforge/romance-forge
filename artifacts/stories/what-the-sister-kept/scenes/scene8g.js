@@ -20,25 +20,25 @@ The silver charm was still only like. Steel on wrists didn't name bone. Steel on
 
 "I move paper. People move crates. Soft meant your patience act. Hard means I want a lawyer and a deal before I name anyone who can end me with a phone call." Rain began again on the roof like needlepoint. [player_name] looked at the warm shredder basket, at a ledger page with Owen's late-night dates in handwriting that wasn't Owen's, at Will's knuckles whitening on a flashlight he no longer needed.
 
-The catch wasn't an identification. It was a door with a living hinge. "Two ways from a caught mouth," Will said quietly, for [player_name], while the clerk breathed and Ellison's radio crackled on Will's hip.
+The catch wasn't an identification. It was a door that could still swing either direction. "A caught mouth can still lie," Will said quietly, for [player_name], while the clerk breathed and Ellison's radio crackled on Will's hip.
 
-"Hold him: clean lean, gloves, warrants walking, work him until Renny's killer can be named as a living fact, without inventing bone first. Or watch him slip, with tip sheets already burning somewhere and a body that knows how to vanish into Harborwick's damp history, and I hunt while you wait. Both move. Neither one buries Renny."
+"Hold him. Clean lean, gloves, warrants walking, work him until Renny's killer can be named as a living fact, without inventing bone first. That's what I want." He kept the flashlight steady. "Let him slip and tip sheets are already burning somewhere, and a man who knows how to vanish goes back into Harborwick's damp history while I hunt and you wait. I'll do it if you ask. Nothing here buries Renny."
 
 Ellison's voice clipped through the radio: status, no cowboy, no family ricochet, pending on every report that left the bay. Will answered in shorthand: clerk in cuffs, routing stamp, warm shredder, no hard ID. He didn't say [player_name]'s name like a liability. The radio went quiet.
 
-"The killer gets named when his mouth earns it," [player_name] said. "If he slips, if a phone call or a mid-level title opens a door we can't see, you hunt and I wait with Renny's hoodie still folded across town and a bracelet gap that still refuses confirmation."
+"The killer gets named when his mouth earns it," [player_name] said. "If he slips, if a phone call or a mid-level title opens a door we can't see, you hunt and I wait, with a bracelet gap that still refuses confirmation."
 
-"Either one hurts the people who needed her quiet," Will said. "I pushed early once and people bled. I'm done pushing early to feel fast. But I'm not done holding what this bay gave us. Your sister's map led here. Your call."
+"Holding him hurts the people who needed her quiet," Will said. "I pushed early once and people bled. I'm done pushing early to feel fast. But I'm not done holding what this bay gave us. Your sister's map led here. I'd like to keep what it found."
 
-The clerk laughed once, thin, scared under the municipal calm. "You talk like the bones are still a maybe. Good. Maybes make deals. I know who needed quiet. I know who stood near a pier with a stepfather who taught lullabies. I know a mid-level throat that moves paper into crates. I won't paint your sister on Cho's table for free. Pending is my leash as much as yours."
+The clerk laughed once, thin, scared under the municipal calm. "You talk like the bones are still a maybe. Good. Maybes make deals. I know who needed quiet. I know who stood near a pier with a stepfather who taught lullabies. I know a mid-level fixer who moves paper into crates. I won't paint your sister on Cho's table for free. Pending is my leash as much as yours."
 
 [player_name] tasted salt. She thought of festival fog seven years gone, of Owen's friends-and-debt story, of a jacketed shoulder she still couldn't invent without becoming Ellison's favorite liar. The catch had given them a face and a stamp and a warm basket. It hadn't given them Renny's name on an evidence tag. She wouldn't let a scared clerk hand her a named tragedy too early just for the comfort of an ending.
 
-Someone had shredded in a hurry, though. Someone had smoked the wrong brand beside a frost latch. Will bagged the crumpled invoices without taking his eyes off the clerk's hands. His gaze flicked from the cuffs to [player_name]'s throat to the fog beyond the chain-link.
+Someone had shredded in a hurry, though. Someone had smoked the wrong brand beside a frost latch. Will bagged the crumpled invoices without taking his eyes off the clerk's hands. His gaze flicked from the cuffs to [player_name]'s face to the fog beyond the chain-link.
 
-"You're the living link the initials dared," he told the clerk. "Hold you and we work you until a killer can be named without theater. Slip you and I hunt every desk code and cigarette kiosk until Harborwick runs out of fog. She chooses. I dig either way." A perimeter team's flashlight painted the red door from outside: Ellison's patience with a warrant attached.
+"You're the living link the initials dared," he told the clerk. "I'd rather hold you and work you until a killer can be named without theater. If she lets you run, I hunt every desk code and cigarette kiosk until Harborwick runs out of fog. She decides. I dig regardless." A perimeter team's flashlight painted the red door from outside: Ellison's patience with a warrant attached.
 
-Minutes left before the bay filled with other badges and other hungers for clearance photographs. [player_name] flexed cold fingers in Will's spare glove and felt seven years press upward. Surveillance, raw admissions and warehouse breaches had all poured into this catch. Endgame wasn't emptying every pocket. It was standing over a cuffed municipal pulse and choosing.
+Minutes left before the bay filled with other badges and other hungers for clearance photographs. [player_name] flexed cold fingers in Will's spare glove and felt seven years press upward. Surveillance, raw admissions and warehouse breaches had all poured into this catch. Endgame wasn't emptying every pocket. It was standing over a cuffed municipal pulse and deciding.
 
 "Decide before the perimeter decides for us," Will whispered. "Hold the clerk until his mouth earns a name, or watch the slip and let me hunt while you keep hope intact. I won't let you bury hope under a cuff, or turn dread into certainty because a routing stamp rhymed with a pier night." The warehouse hummed its low animal note. Chain-link rattled.
 
@@ -46,7 +46,7 @@ Ellison would call this authorized if the paperwork held, and cowboy if a family
 
 Sodium light leaked through the corrugated gaps. The clerk's wrists shone. The warm shredder still ticked somewhere in the dark like a mechanical conscience. Hope argued that Renny had walked out of rooms like this. Dread answered that someone hadn't wanted her to.
 
-"Hold the clerk, and we work him while the steel is fresh and Renny's map stays geography, not a corpse," Will said, notebook spine cracking. "Watch him slip, and you choose vigil over certainty, and I spend dawn chewing restraint two blocks away. Both leave Cho's tray unnamed." He let the silence sit, unpadded. [player_name] drew a breath that tasted like rust and soap and unfinished trust.`,
+"Hold the clerk, and we work him while the steel is fresh and Renny's map stays geography, not a corpse," Will said, notebook spine cracking. "I know part of you wants vigil over certainty, and me chewing restraint two blocks away at dawn. Cho's tray stays unnamed regardless." He let the silence sit, unpadded. [player_name] drew a breath that tasted like rust and soap and half-built trust.`,
   textHot: `The clerk had a face after all.
 
 It was a small face, municipal and tired around the eyes, with a kiosk cigarette stuck to his lower lip like he'd forgotten it was there. He was kneeling on the concrete beside a shredder that still ticked as it cooled, both hands up, a strip of half-fed paper hanging out of the machine's mouth.

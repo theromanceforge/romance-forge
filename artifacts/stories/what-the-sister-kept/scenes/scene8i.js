@@ -4,7 +4,7 @@ export default {
   title: "Owen on the Wire",
   text: `The wire pack sat against [player_name]'s sternum like a second heartbeat. Will had taught her to carry it into a booth that smelled like bleach and dryer sheets. Across the visitation glass, Owen Vale sat with steel on his wrists. The rumor of a soft release was already dying in Captain Mara Ellison's inbox. Rain freckled the high slit of window.
 
-Foghorns complained inland. Renny's absence filled the booth like a fourth person who'd never learned to leave. Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that stopped [player_name] from pressing her stepfather for a municipal throat while Will listened two rooms away.
+Foghorns complained inland. Renny's absence filled the booth like a fourth person who'd never learned to leave. Dr. Lila Cho's remains still waited upriver without a name: a timing lean, a charm consistent but not unique, an age range ugly with hope. None of that stopped [player_name] from pressing her stepfather for a name inside City Hall while Will listened two rooms away.
 
 "Breathe," Will had murmured in the alcove before the door. The scar at his eyebrow was pale under the corridor lights. His notebook was open to a timeline that still refused to print Renny on bone.
 
@@ -20,11 +20,11 @@ His hand had found the small of her back, warm through her coat, then fallen awa
 
 Owen watched her sit. He looked like a man who'd taught her to scrub silhouettes and was learning too late that scrubbing had an expiration date. He still believed panic could outrun a stepdaughter with a mic taped to her sternum.
 
-"You came with Akers's mouth on your pulse," Owen said. Not quite a question. His eyes hunted her collar for the tiny tell of tape. "Or you came alone and the glass is lying. Which stepdaughter am I confessing to? The girl who scrubbed me off a statement, or the woman who wears badge heat like perfume and calls it courage?"
+"You came with Akers's mouth on your pulse," Owen said. Not quite a question. His eyes hunted her collar for the tiny tell of tape. "Maybe you came alone and the glass is lying. Which stepdaughter am I confessing to? The girl who scrubbed me off a statement, or the woman who wears badge heat like perfume and calls it courage?"
 
 "Unidentified," [player_name] said, using Will's precision as armor. Her voice held. Barely. "Cho hasn't printed Renny on bone. I'm here because soft burned and your sink trap still talked, and a clerk's initial keeps showing up like a toothache. Talk about M. Talk about call M if soft. Talk about who stood with you when Renny was sixteen and pointing at red doors."
 
-Owen smiled wrong. Stepfather theater, cracking at the edges. "M moves permits and looks the other way when crates need a municipal throat. I warned him when your detective's patience got close. You want a full name on visitation glass while the rain makes us both look honest?" He leaned forward. Steel whispered.
+Owen smiled wrong. Stepfather theater, cracking at the edges. "M moves permits and looks the other way when crates need a stamp nobody reads. I warned him when your detective's patience got close. You want a full name on visitation glass while the rain makes us both look honest?" He leaned forward. Steel whispered.
 
 "Marcus Hale. City Hall, third floor, the licensing desk that never sleeps after midnight. Coffee habit. Makes jokes about soft nets that land like threats. He moved paper the night your sister pointed east. He moved paper again when your detective floated soft. He thinks bracelets mean the chain is safe. Tell Akers that. Tell Ellison."
 
@@ -34,27 +34,27 @@ She pressed. Owen gave more: timestamps that matched the SIM ghosts, a warehouse
 
 "Hale said if the girl kept pointing, the pier would get quiet. I told myself that meant running. I told you it meant friends. I scrubbed my own silhouette off your statement because admitting otherwise would have blown the house apart. And because I was already in too deep with a desk that moves crates past teenagers who half-understand."
 
-[player_name]'s blood went loud. Not confirmation. Not Renny on bone. A municipal throat, named. "You just incriminated a clerk on a wire," she said, her voice shaking and clear.
+[player_name]'s blood went loud. Not confirmation. Not Renny on bone. A desk inside City Hall, named. "You just incriminated a clerk on a wire," she said, her voice shaking and clear.
 
-Owen's eyes sharpened. Not on the tape. On her face. Almost proud. Almost broken. "I know what I said. Catch him off this booth, if Akers moves fast enough. Or carry this tape into a courtroom and watch Ellison turn family into clearance. Either way, Cho's tray stays contested tonight." He sat back. "Tell your detective the clerk still thinks soft might hold. Tell him if he waits too long, Hale walks a municipal hallway and becomes weather."
+Owen's eyes sharpened. Not on the tape. On her face. Something near pride. Something near ruin. "I know what I said. Catch him off this booth, if Akers moves fast enough. A courtroom just lets Ellison turn family into clearance. Cho's tray stays contested tonight regardless." He sat back. "Tell your detective the clerk still thinks soft might hold. Tell him if he waits too long, Hale walks a municipal hallway and becomes weather."
 
 Will, low and frayed, only for her: "Walk when you're ready. Left toward the alcove. Don't run. Don't argue. You didn't get made. You got a name."
 
 She stood. Owen watched her like a man releasing a fish he might still need. The booth door opened on corridor hum and Will's face, his scar white, his eyes nearly black. He pulled her into the alcove before the cameras could learn how hard she was shaking.
 
-"You got Hale," he said. His hands checked her for injury, then flattened the mic pack once, as if counting her heartbeat. "Alive. Name on tape. That's the first part. The second is yours. We catch the clerk off the wire: lean hard, float backup, put Marcus Hale in a room before municipal paper can rinse itself. Or we carry this wire into full testimony, and stop pretending soft nets can hold a chain that already named a desk."
+"You got Hale," he said. His hands checked her for injury, then flattened the mic pack once, as if counting her heartbeat. "Alive. Name on tape. That's the first part. The second is yours. I want to catch the clerk off the wire tonight. Lean hard, float backup, put Marcus Hale in a room before municipal paper can rinse itself." He searched her face. "You're thinking full testimony. Carry this wire into daylight and stop pretending soft nets can hold a chain that already named a desk."
 
-[player_name] shook in the alcove, the mic pack still warm. Across town, Renny's hoodie was still folded; the silver charm gap ached like a tooth. A hallway cart rattled and Will's knuckles whitened. Old bruise, no speech.
+[player_name] shook in the alcove, the mic pack still warm. The empty link on the bracelet in evidence felt as if it were on her own wrist. A hallway cart rattled and Will's knuckles whitened. Old bruise, no speech.
 
 She peeled the mic pack off with shaking hands and set it in the evidence bag he held open. "Ellison will ask if family theater taught him to sing," Will said, his eyes on the wet street beyond the glass doors. "You standing here shaking with a full name isn't theater. It's cooperation that got a clerk without getting made. I didn't float this visit because we buried your sister. I floated it because reaching men leave traces. Tonight the trace was Marcus Hale on tape, instead of you bleeding in a hallway I already know how to dream."
 
 "Renny drew a map," she said, barely above the rain. "I told a lie and sat on it for seven years. Owen had a clerk on speed dial until a wire made him say the name. You've got a hallway nobody's allowed to open. Ellison has her inbox. Cho has bones with no name on them. Everybody's holding something. The question is which keeping still protects a living hope."
 
-She looked at Will until he looked back. "If we catch Hale off the wire, I stand beside you at the door. If we carry this into full testimony, I'll hate every camera and still speak. I'm not inventing purity or a funeral. I'm asking which hurt leaves Renny reachable."
+She looked at Will until he looked back. "I'll stand beside you at Hale's door if that's where we go," she said. "But I want this tape in front of a jury. I'll hate every camera and still speak. I'm not inventing purity or a funeral. I'm asking what leaves Renny reachable."
 
-Will's pen stopped against his notebook. Respect moved through his face like weather changing. "That's the only question worth asking in this alcove." He almost kissed her, then stopped a breath short on purpose, his late smile coming out wrong.
+Will's pen stopped against his notebook. Respect moved through his face like weather changing. "That's the only question worth asking in this alcove." He leaned in as if to kiss her and stopped a breath short on purpose, his late smile coming out wrong.
 
-"Catch him tonight," he said, "or take the tape into daylight. Hale's name is breathing either way. Pick before the fog does."`,
+"I still say tonight," he said. "Hale's name is breathing. Decide before the fog does."`,
   textHot: `The wire pack sat against [player_name]'s sternum like a second heartbeat. Tape pulled at her skin every time she breathed. Under it, her pulse ran fast and low.
 
 Visitation smelled like bleach and dryer sheets. Rain freckled the slit of window. Owen Vale sat behind the glass with steel on his wrists and a smile that had already started to crack.
