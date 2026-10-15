@@ -49,47 +49,73 @@ The blue door stuck when a customer pushed in. John moved to help. Then he looke
 Stay in the noise. Or stay with one page sealed.
 
 Either way, Somerton on his terms meant she could no longer pretend distance was safety. The quiet had broken. What was left was how much of the breaking she would claim beside him, and how much she would tuck away for a gentler night that might never come.`,
-  textHot: `Market Street wore its new noise like a fever, and [player_name] felt it in her teeth. Somerton had always gossiped. Now the gossip had papers behind it, Henry's name wrong in public mouths, and eyes on the blue diner door every time John Shaw shouldered it open. Coffee steam. Fryer hymn. The cracked stool's lean. John wiped a clean counter and looked at her as if the town outside the glass did not exist.
+  textHot: `Market Street wore its new noise like a fever, and [player_name] felt it in her teeth.
 
-"My terms aren't a cage," he said, voice scraped low. "They're Somerton. Clara. This place staying open when people come hungry for spectacle instead of eggs."
+Somerton had always gossiped. Now the gossip had papers behind it. Henry's name came out wrong in public mouths. People slowed on the sidewalk to look in through the diner glass, and two women from the church had ordered pie at the counter just to sit near John for twenty minutes and say nothing. Every time the blue door stuck, three heads turned to see who was shoving it.
 
-"Or stay beside me and keep one page sealed for now," he said. "Not Henry's forever. Voss's ugliest numbers. Or Henry's ugliest sentence. Something we keep until Clara sleeps through a night. You stay. I stay. The town gets most of the truth. We keep one blade sheathed."
+By two o'clock the lunch rush had thinned. Coffee steam. The fryer humming. The cracked stool by the register leaning its half degree. John wiped down a stretch of counter that was already clean and looked at her as if the town outside the glass didn't exist.
 
-Rain streaked the window. A freight shifted and did not leave. She thought of Willow Lane's wet boxwood, Henry's clock, the charcoal panic in the margins. Her years away sat in her chest.
+"My terms aren't a cage," he said, low. "They're this. Somerton. This place staying open when people come in hungry for a show instead of eggs."
 
-She set her palm on the laminate, then covered his hand with hers. Her thumb stroked the base of his thumb until his breath caught. "Your terms are stay. Love you here. Let the town make its noise, and still have you after close like their mouths can't touch what we are."
+"I know."
 
-"You in my bed either way," he said, eyes dark. "Geography first. Then how much blade we leave sheathed."
+"The way I see it, you stay," he said. "We let them talk. All of it out in daylight, Voss and Henry and the winter, and we don't flinch." He set the rag down. "There's another way to stay, too. We keep one page sealed for now. Not Henry's forever. Ours. Something we hold back until things settle at Willow and everybody's sleeping through the night again. The town gets most of the truth. We keep one blade sheathed."
 
-"If I love you inside the noise," she said, stepping into his workspace until her thigh pressed his, "I stop flinching when they say your uncle's name wrong. I hold your hand on Market Street. I let them look, and I refuse to be ashamed of wanting you in daylight."
+Rain streaked the front window. A freight train shifted down in the yard and didn't leave.
 
-John's laugh was rough. "They'll look anyway. What costs is whether we give them a show of us breaking, or of us staying so hard it pisses them off." His hand slid to the small of her back, hidden from the window booths by the counter. His fingers dipped just under her waistband. "Staying means after close I lock that blue door and bury myself in you until the gossip is just weather."
+She thought of the house on Willow Lane, the wet boxwood, Henry's clock, the charcoal circles in the margins of every page. Her years away sat in her chest like a stone she'd gotten used to carrying.
 
-She was already wet from the promise. Adult want, earned and mean.
+"I'm staying no matter what," she said.
 
-She walked him backward a half step into the pass-through shadow, where the kitchen light fell dimmer. "Your terms used to scare me. They sounded like forever without room for the woman I became away from here."
+"You're staying no matter what." He let out a breath. "That's the part I needed to hear."
+
+A man at the window booth asked for more coffee. John went and poured it and came back. The two church women paid and left, and the bell over the door jangled behind them, and for a moment the diner was nearly empty.
+
+She put her palm flat on the laminate, then covered his hand with hers. Her thumb moved along the base of his thumb until his breath caught.
+
+"If we live inside the noise," she said, stepping into his space behind the counter until her thigh pressed his, "I stop flinching when they say your uncle's name wrong. I hold your hand on Market Street. I let them look, and I'm not ashamed of wanting you in daylight."
+
+John laughed, rough. "They'll look anyway. The question's whether we give them a show of us breaking or of us staying so hard it makes them mad." His hand slid to her lower back, hidden from the window booth by the counter. His fingers dipped just under her waistband. "Staying means after close I lock that blue door and bury myself in you until the gossip is just weather."
+
+She was already wet from the promise. She was thirty-five, and so was he, and she was done pretending she didn't want him.
+
+She walked him backward half a step into the shadow of the pass-through, where the kitchen light fell dimmer.
+
+"Your terms used to scare me," she said. "They sounded like forever with no room for the woman I turned into while I was gone."
 
 "Do they still?"
 
-"They scare me because they sound like home." She put her mouth to his ear. "Home with an audience. Home with Henry's shadow on the stool. Home with you hard against my hip while you ask me how loud we live."
+"They scare me because they sound like home." She put her mouth to his ear. "Home with an audience. Home with you hard against my hip, asking me how loud we're going to live."
 
-John turned his face and kissed her, diner-quick and tongue-deep, a claim that left her lips swollen. When he broke it, he kept her close enough that she felt him through denim. "I'm not asking you to erase your years. I'm asking you to spend the next ones where I can reach you when the noise gets mean. And where you can reach me when silence starts lying again."
+He turned his head and kissed her, quick and deep, a claim that left her lips swollen. When he broke it he kept her close enough that she could feel him through his jeans.
 
-She rolled her hips once, deliberately. His curse was quiet enough for the regulars to miss.
+"I'm not asking you to erase your years," he said. "I'm asking you to spend the next ones where I can reach you when the noise gets mean. And where you can reach me when silence starts lying again."
+
+She rolled her hips against him once, on purpose. His curse was quiet enough that the man in the booth didn't look up.
 
 "Tell me what the noise sounds like on a Tuesday," she whispered.
 
-"Like pity that wants a seat. Like people who think they know you." His hand pressed flat and low on her belly, over her jeans. "Like me needing you in the booth after close, jeans down, my mouth on you, so I remember why I stayed all those years you were gone."
+"Like pity that wants a seat. Like people who think they know you." His hand pressed flat and low on her belly over her jeans. "Like me needing you in the back booth after close, jeans down, my mouth on you, so I remember why I stayed all those years you were gone."
 
 She bit her lip hard. "John."
 
-"After close," he promised, his voice wrecked. "Door locked. Noise outside. You on this counter if you want the symbolism, or upstairs if you want me deeper. Noise or sealed page, I'm inside you before midnight."
+"After close," he said, his voice wrecked. "Door locked. The noise outside. You on this counter if you want the symbolism. Upstairs if you want me deeper. Whatever we decide about the page, I'm inside you before midnight."
 
-The blue door stuck. A customer shoved. John pulled away with visible effort, wiped his hands on a towel as if nothing had happened, and went to help. Then he looked back over his shoulder, gold-eyed and hungry and present. It was worse than beauty. It was home with teeth.
+He stepped back, slowly, and let his hand fall away.
 
-Stay in the noise. Or stay with one page sealed.
+For a minute she just stood in the shadow of the pass-through with her pulse in her ears. The fryer ticked. The man in the booth turned a page of his newspaper. Out on the sidewalk somebody's umbrella blew inside out, and they swore, and fought it back into shape, and walked on.
 
-Either way, Somerton on his terms meant she could no longer treat distance as safety. The quiet had broken. What was left was how much of the breaking she would claim beside him, and how much she would tuck away for a gentler night that might never come.`,
+John picked up the rag again and wiped the counter he'd already wiped.
+
+"I'm not going to pick for you," he said, without looking up. "Daylight for all of it, one page in a drawer. I can live with whichever. I just can't live with you leaving again."
+
+"I'm not leaving."
+
+"I know." He did look up then. "I just like hearing it."
+
+The blue door stuck. A customer shoved at it from outside. John wiped his hands on a towel and went to help, and then looked back at her over his shoulder, gold-eyed and hungry and present.
+
+It was worse than beauty. It was home with teeth.`,
   choices: [
     { id: "scene10h", text: "Stay and love him inside the town's new noise", textHot: "Stay and love him — fuck through the town's new noise" },
     { id: "scene10b", text: "Stay beside him but keep one page sealed for now", textHot: "Stay beside him — keep one page sealed while you still burn" }

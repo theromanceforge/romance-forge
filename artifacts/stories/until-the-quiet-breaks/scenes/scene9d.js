@@ -2,45 +2,71 @@ export default {
   id: "scene9d",
   layer: 9,
   title: "Clara's Stage",
-  text: `Clara Shaw had cleared the dining table on Willow Lane as if it were a stage, and the papers were props that had waited too long for the lights. Charcoal still shadowed her fingers. Wet boxwood tapped the window in the rain. Henry's mantel clock ticked like a heckler who refused to leave.
+  text: `Clara Shaw had cleared the dining table on Willow Lane like it was a stage, and set the papers out on it in rows. Charcoal still shadowed her fingers. Wet boxwood tapped the window in the rain. Henry's mantel clock ticked in the next room.
 
-[player_name] stood with John at the threshold. The next ending would not be written by the two of them alone. Clara had taken the story by the throat.
+[player_name] stood with John at the threshold. Whatever happened next, it wasn't going to be written by the two of them alone. Clara had taken the story into her own hands.
 
-"I'm done letting adults whisper over my head," Clara said. Not cruel. Exact. "I found the papers. I drew on them because drawing was the only way I could stand to look at them. Now I talk. Out loud. With an audience I choose."
+"I'm done letting people whisper over my head," Clara said. Not cruel. Exact. "I found the papers. I drew on them because drawing was the only way I could stand to look at them. Now I talk. Out loud. With an audience I pick."
 
-John's hand found [player_name]'s without looking. Coffee and fear lived in his grip. "Audience meaning..."
+John's hand found [player_name]'s without looking. His grip was cold. "Audience meaning who?"
 
-"Meaning you. Her. Maybe Henry, if he can sit without rewriting." Clara's chin lifted. "Or I speak, and Henry speaks last. If redemption is something we still believe in giving him a throat for."
+"Meaning you. Her. Henry, maybe, if he can sit in a chair without rewriting anything." Clara lifted her chin. "Maybe he gets to talk last. If we still think redemption is something worth giving him room for. I haven't decided."
 
-The choice landed between them like a third plate on the table. [player_name] could stand behind Clara as she rewrote the family aloud. That was loyalty to John's sister, to restless honesty, to a girl who had grown up while men called silence protection. Or she could ask Clara to let Henry speak last. That was a gentler justice, a chance for the uncle's confession to close the night instead of Clara's indictment alone.
+Nobody said anything for a moment. The question sat on the table like a third plate.
 
-[player_name] tasted woodsmoke and old guilt. Fifteen years ago she had left to protect John. Henry had arranged the covers. Clara had lived inside the consequences without being handed the script. Now Clara was writing it.
+[player_name] tasted woodsmoke and old guilt. Fifteen years ago she'd left Somerton to keep John from uglier facts. Henry had arranged the story. Clara had grown up inside the consequences without anybody handing her the script. Now Clara was writing it.
 
-"If I stand behind you," [player_name] said carefully, "I don't get to soften your sentences for John's sake. I don't get to smooth Henry into someone gentler than his papers. I stand. You rewrite. The family hears what you decide they hear."
+"If I stand behind you," [player_name] said carefully, "I don't get to soften your sentences for John's sake. I don't get to make Henry sound gentler than his own papers. I stand there. You talk. The family hears what you decide it hears."
 
-Clara's eyes flicked to John, then back. "Can you do that? Both of you?"
+Clara's eyes flicked to John and back. "Can you do that? Both of you?"
 
-John's jaw worked. "I can stand behind you. I've stood behind silence long enough to know what it costs." His voice frayed as he turned to [player_name]. "What I don't know is whether asking for Henry's last word is mercy, or another delay dressed as grace."
+John's jaw worked. "I can stand behind you. I've stood behind silence long enough to know what it costs." His voice frayed as he looked at [player_name]. "What I don't know is whether letting Henry go last is mercy, or just another delay wearing a nicer coat."
 
-Henry was in the house. They all felt it in the way the floorboards announced an old man who had run out of tidy places to put his guilt. Redemption was not abstract here. It was whether Clara would yield the last breath of the night to the man who had authored half the lie.
+Henry was in the house. They could all feel it in the floorboards overhead, an old man pacing a short stretch of hall because he'd run out of tidy places to put his guilt. Redemption wasn't an idea in this room. It was a question of whether Clara would hand the last minute of the night to the man who'd written half the lie.
 
-Rain needled the slate. Market Street felt far away and somehow still present, as if the blue door and the cracked stool were listening across wet Somerton. [player_name] thought of John raising Clara beside the fryer and the coffee steam. Of sketches in schoolbook margins. Of papers under a glass weight that had never been heavy enough.
+Rain needled the slate. [player_name] thought about John raising Clara between the fryer and the coffee urn after their father died. Sketches in the margins of schoolbooks. Papers under a glass weight that had never been heavy enough to keep them down.
 
-"Clara," she said, "what do you need that isn't polite?"
+"Clara," she said. "What do you need? Not the polite version."
 
-Clara's mouth trembled once, then steadied. "I need not to be the child in the story anymore. I need the Shaw name to have my voice in it. And I need to know if the people I love will stand behind that. Or ask me to hand the mic to Henry because forgiveness looks prettier when an old man cries."
+Clara's mouth trembled once, then steadied.
 
-The honesty hurt. John closed his eyes. When he opened them, gold caught the lamp. "I love you," he told his sister. Simple. Adult. "I'm also terrified of what public rewriting does to the diner, and to her." He nodded toward [player_name]. "Terrified isn't a veto."
+"I need to stop being the little sister in this story," she said. "I'm twenty-one. I need the Shaw name to have my voice in it. And I need to know the people I love will stand behind that, instead of asking me to hand the floor to Henry because forgiveness looks prettier when an old man cries."
 
-[player_name] stepped closer to the table. Charcoal fingerprints marked a ledger corner. Voss's numbers. Henry's cramped hand. The ghost of the winter accident. Even here, even now, John's gravity still pulled at her through the fracture.
+It hurt to hear. John closed his eyes. When he opened them, the lamp caught gold in them.
 
-"If we ask Henry to speak last," she said, "we're choosing redemption as a structure. We're saying Clara's truth can share air with his remorse. If we stand behind her alone, we're saying the family's new story starts with her throat, not his."
+"I love you," he told his sister. Simple. "I'm also scared of what saying this all out loud does to the diner. And to her." He nodded toward [player_name]. "But scared isn't a veto."
 
-Clara waited. Not soft. Ready. The mantel clock ticked. John's thumb stroked [player_name]'s knuckles once, a private tether in a public turning.
+Clara's shoulders came down half an inch.
 
-Outside, wet boxwood scraped the glass. Inside, patience had run out of places to hide. John did not choose for her. Clara did not soften the ask. The papers stayed face-up.
+[player_name] stepped up to the table. Charcoal fingerprints marked the corner of a ledger page. Voss's numbers. Henry's cramped handwriting. The date of the winter accident, circled twice.
 
-Stand behind Clara as she rewrote the family aloud. Or ask Clara to let Henry speak last, for redemption.`,
+"If we let Henry speak last," she said, "we're building the night around redemption. We're saying your truth can share air with his remorse. That's not nothing. It might even be kind."
+
+"And if he doesn't?"
+
+"Then the family's new story starts with you. Your voice first, and last. Henry hears it the way everybody else does." [player_name] held her gaze. "That isn't cruel. It's just true."
+
+Clara looked down at the rows of paper. Then up at the ceiling, where the pacing had paused.
+
+"He's listening," she said.
+
+"He's been listening for fifteen years," John said. "He's just never had to answer."
+
+Clara picked up a stick of charcoal from the edge of the table and turned it in her fingers without drawing anything. Her nails were black to the first knuckle. On the top page in front of her she had circled the same date three times, so hard the paper had gone thin.
+
+The mantel clock ticked. John's thumb stroked [player_name]'s knuckles once under the edge of the table, a private tether, and then went still.
+
+Outside, wet boxwood scraped the glass. Inside, patience had run out of places to hide. John didn't pick for her. Clara didn't soften what she'd asked. The papers stayed face-up on the table in their rows, and Clara stood at the head of it with her charcoal-black hands flat on the wood.
+
+"I'm not asking you to decide for me," Clara said to [player_name]. "I'm asking whether you'll stand behind me while I decide. And whether, if I give him the last word, you'll still think I was brave."
+
+"I'll think you were brave no matter what," [player_name] said, and then stopped, because that wasn't an answer, and Clara knew it.
+
+Overhead, a floorboard creaked. The pacing started again, slower.
+
+Clara squared the nearest stack of papers with both hands and waited.
+
+[player_name] looked at John. He looked back, steady, afraid, present. Then she looked at Clara, and at the empty chair at the far end of the table where Henry would sit if anybody called him down, and opened her mouth.`,
   textHot: `The upstairs hall on Willow Lane was dark, and John had her against the doorframe of the old sewing room before they had decided to stop there.
 
 It had been a long night already. Every page read, every word said out loud, nothing softened, nothing tidied. When it was over and they'd come up the stairs for a breath, he had turned to her in the dark and she had pulled him in by his collar.
