@@ -47,43 +47,81 @@ Rain thickened. The truck was gone; its ghost remained in Marta's shoulders. [pl
 "Choose," Will murmured, close enough that only she heard the grit under the polish. "Shield or walk. Only one keeps me from teaching Marta how hard soft can get."
 
 Outside, pier fog pressed the trailer windows. Inside: fryer oil and fear and a notebook open to a half-written line. [player_name] drew a breath that tasted like sugar and consequence. Shield meant owning his brutality by tempering it. Walking meant owning her fear by leaving a witness unfinished. The notebook spine cracked when he shifted. His late smile waited.`,
-  textHot: `The vendor clammed up, and [player_name] felt Will go predatory in a way that made her body tighten even as her conscience flinched: late smile on, charm with the safety off, the badge worn like an afterthought.
+  textHot: `[player_name] caught Will's wrist before he reached the counter.
 
-Marta's face shuttered when the Harbor Authority truck rolled past. "Maybe I mixed festival nights. We done?"
+She didn't squeeze. She just held on, her cold fingers around the warm bone of it, and felt him go still under her hand. Marta saw it from the doorway. Her cigarette stopped halfway to her mouth.
 
-"Marta," Will said softly, leaning in, voice warm enough to lick. "You were doing so well. Warehouse. Clean jacket. Scared under angry. Don't take it back because a truck taught you fear." His thigh pressed the counter edge. [player_name] stood close enough to feel the heat rolling off him, to smell rain and burnt coffee and the metallic edge of a man about to lean hard.
+"Let me," [player_name] said. "Five minutes."
 
-"I got a stall lease," Marta snapped. "That smile—cousin said a detective smiled like that after a raid went to teeth. Solis. Lean somewhere else."
+Will looked down at her hand on his wrist, then at her face. Something moved behind the late smile that she couldn't read. "Five," he said, and stepped back against the crates with his notebook shut.
 
-Will's eyes narrowed without losing the smile. "Campfire stories," he murmured. His hand was already at the small of [player_name]'s back under her coat, fingers spanning low, possessive. "You brought me witnesses," he said to her, quieter. "Witnesses sometimes need weight. I can lean harder. Or you become the shield that keeps my bad-cop mouth off her. Or you walk out and I chase you instead of her."
+[player_name] went to the trailer window. Up close, Marta smelled of fryer oil and menthols. She was older than she'd looked from the strip, early fifties, lines bracketing her mouth, a burn scar on the back of one hand.
 
-[player_name] flushed. "Will. Soft."
+"I'm not police," [player_name] said. "I'm her sister."
 
-"Soft is how we got bones without a name," he said against her ear. Then louder, for Marta: "Scrap or silence. Silence gets phone calls."
+Marta looked at the old festival flyer still lying on the counter, then at [player_name], and something in her shoulders let go a quarter inch.
 
-Marta watched them like a storm choosing a roof. "Blank is easy," she warned.
+"Irene," she said. "Everybody called her Renny. I remember her. She argued with a man by the Ferris generator, the night she went missing. Not a boyfriend thing. He had a jacket too clean for down here. Everybody on this pier smells like oil by ten, and he didn't."
 
-Will smiled with teeth. "Memory under pressure is easier for me. Give me a height. A word. A direction. Then I take this dangerous woman outside and stop looking at your lease."
+"What were they arguing about?"
 
-Marta snorted, stubbed her cigarette, and pushed through the curtain to the back where the fryer hissed. "Think about it, you mean," Will called after her. The curtain swung. They were alone in the front of the trailer with fryer heat and rain hammering aluminum.
+"Money, maybe. A place she wasn't supposed to know about. I heard warehouse. I think I heard warehouse." Marta tapped ash into a soda can. "She was mad. Scared under it. I remember scared better than faces."
 
-Will's free hand found [player_name]'s hip and pulled her flush to his side so she felt how hard he was. Leaning as arousal, power as heat. "Shield me into manners," he murmured, lips brushing her temple in a kiss that was also a brand. "Or walk. Either way you're wet. Only one keeps Solis's lesson from running my mouth."
+Behind them a Harbor Authority truck rolled down the strip with its amber light turning. Marta's eyes followed it. Her face shut like a door.
 
-He backed her half a step to the wall where fryer heat had warped the paneling, thigh slotting between hers so her soaked seam rode muscle through jeans. [player_name] gasped into his collar. His cock pressed her hip, blunt proof that lean and lust shared a nervous system in him.
+"Maybe I've got the nights mixed up," she said. "Lot of festivals. We done?"
 
-"Shield," he said, grinding once, slow, filthy, controlled, "means you put this body between my mouth and her fear. Soft voice. Soft hands on my chest when I get sharp. You become the good-cop temperature while I still get to be the threat." His thumb found her nipple through her shirt and rolled until her knees dipped. "Walk means you leave her to me. Means I chase you into the fog and teach you what it costs to abandon a scrap because my cruelty made you wet and guilty at the same time."
+Will came off the crates.
 
-She could barely stand. Sugar and rain and his soap-and-salt filled her mouth. "Let me talk to her," she whispered. "Without the badge voice."
+"Marta," he said softly, leaning in beside [player_name], one forearm on the counter. His voice had gone warm enough to lick. "You were doing so well. Warehouse. Clean jacket. Scared under angry. Don't take it back because a truck went by."
 
-"Shield option." His hand slid around to cup her through her jeans for one brazen second, pressing her soaked seam, and she rocked into his palm despite herself. Then he withdrew slowly and licked the tip of his thumb as if it had already tasted her.
+"I've got a stall lease," Marta snapped. "And I know that smile. My cousin said a detective smiled like that after a raid went bad. Solis, the partner's name was. Go lean somewhere else."
 
-The fryer hissed. The curtain stirred. Will stepped back just enough that air rushed cold into the places he had owned. "I'll be hard either way," he said. "I won't be nice either way. You get hints of why. You get this choice. You don't get a clean man."
+Will's smile didn't move. His eyes did. "Campfire stories," he said.
 
-Marta pushed back through the curtain and folded her arms like a locked file.
+Marta stubbed out her cigarette, said, "Give me a minute," and pushed through the curtain into the back, where the fryer hissed.
 
-Will moved toward the door without waiting, then paused with his hand on the latch and glanced back over his shoulder with that late smile. "If you shield, stay close enough that I can feel you choosing me softer. If you walk, walk like you mean to be caught. I've always preferred chasing to paperwork."
+The curtain swung shut. They were alone at the front of the trailer with the fryer heat and the rain on the aluminum roof.
 
-The trailer held its breath. Fryer oil. Cigarette ghost. A notebook open to a half-line about a generator argument. [player_name] felt his absence from her body as sharply as his presence. Shield meant walking back into his heat as conscience. Walking meant making him follow her, furious and useful. The choice sat on her tongue with sugar and him, unfinished.`,
+[player_name] turned on him. "I had her."
+
+"You had her until a truck went by." He was close. Too close. He smelled like rain and burnt coffee and something sharp under it, a man wound tight. "I let you have five minutes. I'll hate myself if I let you have ten and she clams up for good."
+
+"You'll scare her into nothing."
+
+"Maybe." His hand found her hip under her coat. "Maybe not."
+
+He was hard. She felt it when he drew her against his side, and the knowledge went through her low and hot and shameful. Leaning did this to him. Watching him lean did it to her. She hated both facts.
+
+He backed her half a step to the paneling by the window, where the fryer heat had warped the wood, and slid his thigh between hers. She gasped into his collar. Her seam rode the hard muscle of his leg through her jeans, and she was already wet, and he knew it.
+
+"Tell me to stop," he murmured against her temple.
+
+She didn't.
+
+His thumb found her nipple through her shirt and rolled it until her knees dipped. He rocked his thigh once, slow and controlled. Then his hand slid down and cupped her through her jeans for one brazen second, pressing hard, and she pushed into his palm before she could stop herself.
+
+Then he took his hand away and stepped back, and cold air rushed into everywhere he'd been.
+
+"I'll still be hard after she talks," he said, his voice wrecked. "I won't be nice about it. That's what you get with me. Not a clean man."
+
+She leaned on the paneling and breathed. Her face was burning. Through the curtain she could hear the fryer, and a radio somewhere, and Marta coughing.
+
+Will straightened his coat. He looked at the curtain, and then at her, and the warmth was going out of his face, getting packed away somewhere for later. What was left looked like the man who'd kicked down a door once and let his partner pay for it.
+
+"Here's what happens now," he said, low. "She comes back through that curtain and she's had time to get scared of the wrong person. I'm going to lean. Hard. I'll say things about her lease and her cousin and her cash box. Maybe she breaks. Maybe she runs." His jaw worked. "You can stand next to me while I do it. Put your hand on my chest when I get too sharp. Be the soft voice. I'll take that. If you walk out that door instead, I'll come find you after. I'll be angry. I'll still come."
+
+"You make it sound like you've already decided."
+
+"I have. You haven't."
+
+The curtain moved. Marta came back through it with a dishrag in both hands and her arms folded over it like a locked file. She didn't look at [player_name]. She looked at Will.
+
+Will stepped up to the counter and leaned on it with both forearms, and the smile came back, all teeth.
+
+"Scrap or silence, Marta," he said, soft enough to lick, hard enough to bruise. "Silence gets phone calls."
+
+[player_name] stood at the warped paneling with her pulse still going and her jeans still damp, and watched Marta's shoulders lock, and felt Will's heat beside her like a stove she could still put her hand on.`,
   choices: [
     { id: "scene5o", text: "Step in as shield — keep Will from leaning too hard", textHot: "Step in as shield — soft voice, body between Will and the lean" },
     { id: "scene5p", text: "Walk out of the interview — refuse the hard lean", textHot: "Walk out — make Will chase you instead of breaking her" }

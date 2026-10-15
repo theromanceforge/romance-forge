@@ -35,49 +35,77 @@ Ellison's mouth thinned. She set a second file beside the tablet, thin, provisio
 Ellison slid the tablet closer until the draft memo glowed against [player_name]'s reflection in the glass. "Decide. Vale on a plate, or your name on a sheet. Then tell me whether this office spends the next forty-eight hours fishing a chain or finishing one family's pier." Her gaze cut to Will's ribs and away. "Akers survives either way. He's lived with worse. Don't make me wear your stalling as my clearance failure."
 
 Outside, the fog thinned and thickened as if Harborwick couldn't decide what to reveal. Will watched her mouth the way he watched evidence that might burn him. His knuckles whitened on his pen. The CLEARANCE mug steamed between them like a small ultimatum. The flip was no longer optional. The blast radius still belonged to [player_name].`,
-  textHot: `Captain Mara Ellison didn't raise her voice. [player_name] felt the softness land between her legs like a held threat, practiced, already halfway to something irreversible.
+  textHot: `By nine the next morning the controlled drip was over, and Captain Mara Ellison didn't bother raising her voice to end it.
 
-Her office held pier fog in the west glass and burnt coffee steam, and the low animal thrum of two people who shouldn't want each other this hard under a captain's eye. Will stood to Ellison's left, close enough to [player_name]'s chair that she could feel the heat of him.
+Her office held pier fog in the west glass and burnt coffee in a mug that said CLEARANCE. Will stood to Ellison's left, close enough to [player_name]'s chair that she could feel the heat of him without turning her head. He hadn't shaved.
 
-On the tablet sat Owen's name in ugly yellow and a draft charging memo. It used obstruction like a finger on a clit: precise, unwelcome, effective enough to make her shift in the chair and feel damp fabric cling.
+On the tablet in front of her sat Owen Vale's name in ugly yellow highlight, and under it a draft charging memo. Seven-year omission. Material withholding. The words were precise and unwelcome and she couldn't stop reading them.
 
-"Flip on Owen Vale," Ellison said. Soft. Final. "Full statement under pressure. Soft nets gone. Or I charge you for the seven-year omission. This is the end of the controlled drip."
+"Flip on Owen," Ellison said. Soft. Final. "Full statement, on tape, today. No more soft nets. No more pieces handed to Akers in parking lots. Do that, and this memo goes in a drawer. Don't, and I file it before lunch."
 
-Will's jaw flexed. His eyes dragged over [player_name]'s throat, her mouth, the place her pulse hammered. "She corrected the record. Cho's lab is probability. We're not burying a maybe for your schedule, and we're not pretending I'm only looking at her like a witness."
+Will's jaw flexed. "She corrected the record. Cho's lab is still probability. We don't bury a maybe to fit your calendar."
 
-"Partner," Ellison said, wrong on purpose. Will's flinch was small and old: ribs, a sealed file, a hallway [player_name] wasn't allowed into.
+"Partner," Ellison said, wrong on purpose.
 
-The flinch tightened her nipples under her blouse until the cotton scraped. She wanted to lick his pulse point while Ellison watched and catalogued the flush climbing a family witness's chest.
+Will's flinch was small and old. Ribs. A sealed file. A hallway [player_name] wasn't allowed into. She saw it, and hated that Ellison had seen it too.
 
-"Akers won't save you from an ultimatum," Ellison went on. "Flip clean on Vale, or wear the charge while I take the case somewhere your mouth can't soften it. Internal already has opinions about detectives who stand too close."
+"Akers won't save you from this," Ellison went on, to [player_name]. "Internal already has opinions about detectives who stand too close to family witnesses. I'd rather not hand them more."
 
-Rain freckled the glass. A foghorn rolled into [player_name]'s ribs and lower, a vibration that shouldn't have felt like sex and did. Will's heat licked the air between them until her clit throbbed once, hard and humiliating under Ellison's stare.
+[player_name] put both hands flat on the edge of the desk. "If I flip, Owen goes hard. The house comes apart. Cho still says unidentified. And I'm the one who pulled the lever."
 
-"If I flip," [player_name] said, voice rough, "Owen goes hard. The house blows. Science still says unidentified. I become the hand that pulled the lever, and my body—" She bit off the rest, too late. Will's gaze dropped to her parted lips.
+"If you don't, you get a charge sheet with your name on it and your stepfather walks out of it a free man." Ellison's mouth thinned. "Don't romanticize martyrdom. It photographs badly."
 
-"If you refuse, you get a charge sheet that walks," Ellison said. Her mouth thinned. "Don't romanticize martyrdom. It photographs poorly. So does a detective watching his witness like he wants to fuck the rest of the truth out of her mouth before breakfast."
+Rain freckled the glass. A foghorn rolled in off the harbor.
 
-Heat flooded [player_name]'s face. Will opened the notebook, and the spine cracked. Under the desk, his boot found her shoe and pressed, an unfinished fuck translated into leather. The contact shot straight to her cunt. She had to bite her tongue on a sound Ellison would have entered into evidence with a smile.
+Ellison's phone rang. She looked at it, swore under her breath, and stood. "DA's office. Five minutes. Don't touch my desk." She went out and pulled the door nearly shut behind her so the gap stayed open to the bullpen.
 
-Ellison let the silence sit. The CLEARANCE mug steamed between them.
+The room went quiet.
 
-"There's a second temperature," Will said quietly. "Cho's pattern whisper. Not a hard ID. After you flip, and you're flipping, because the charge sheet is real, you choose the scope. Widen the case and spend Vale as a door into the clerk and the chain. Or keep Renny the only name and make Owen answer for one night."
+Will didn't move. He didn't need to. [player_name] could feel his attention on her the way she could feel the radiator, steady heat against one side of her body. She'd slept three hours. She'd spent most of the night aware of exactly how far his hand had been from hers on her living-room floor, and now there was a captain's desk between them and the bullpen and she was still aware of it.
 
-Ellison's laugh was dry as burnt coffee. "Akers always invents temperatures and calls it strategy. Decide the flip. Then decide the blast."
+Under the desk his boot found her shoe and pressed.
 
-[player_name]'s palms dampened the desk. Will leaned to murmur at her ear, and his breath on her skin made her pussy clench empty and furious, a spasm she couldn't hide from anyone reading her thighs.
+That was all. Leather against leather. It went through her like a lit fuse, straight down, and she had to close her eyes for a second.
 
-"Flip," he whispered. "Then tell me how wide we go. After hours, I'll put you against a wall and remind your body what honesty feels like. Fingers. Mouth. The kind of confession that doesn't need a red light. If you survive this room without coming from the pressure alone."
+"Don't," she said, very low.
 
-"You're dripping on my ultimatum," Ellison said, not quite joking. "I can smell Akers on your pulse from here. Don't make me smell him on a sealed complaint."
+"I'm not doing anything." His voice was rough. "I'm standing here being professional."
 
-She slid the tablet closer. The obstruction language glowed against [player_name]'s reflection. Owen's costume dying on a schedule.
+"You're standing there with your foot on mine."
 
-"Vale on a plate," Ellison said, quieter, almost human and therefore worse, "or your name on a sheet. And whether this stays a single blade or becomes the tip of a chain. Akers, keep your hands professional while she chooses."
+"Yes." He didn't take it away. "I want to put you against that wall and make you say the true thing with my mouth on you instead of a microphone. I want it so bad I can't read the memo. I'm telling you so you know it isn't why I'm saying flip."
 
-Will kept his hands professional. It was worse than if he hadn't. [player_name] shifted, and his eyes followed the motion like a man reading a waveform he wasn't supposed to want.
+Heat climbed her chest and into her face. Her nipples had gone tight under her blouse and the cotton scraped every time she breathed. She pressed her thighs together under the desk and he saw her do it, and his breath went out of him slow.
 
-She tasted burnt coffee and an unfinished dare. Widen the case, or hold it to one name. She had to choose while the mug steamed and his restraint made her shameless.`,
+"After this," he said, "after hours, I'll show you what honesty feels like. Hands. Mouth. No red light on the wall."
+
+"You're cruel."
+
+"I'm honest. In this building it looks the same."
+
+His boot stayed where it was. She didn't move hers. They sat like that, not touching anywhere else, breathing too loud, until footsteps came back down the hall. Then he eased his foot away and stood up straight and was a detective again, and she had to sit there with her pulse still going and her face hot.
+
+Ellison came back in and shut the door all the way this time. She looked at the two of them for a long second and didn't say anything about it. She sat down.
+
+"Well?"
+
+[player_name] looked at the yellow name on the tablet. She thought about the house on the hill, and the kitchen table,. She thought about seven years of saying nothing.
+
+"I'll flip," she said. "Full statement. Today."
+
+Ellison nodded once, as though she'd expected nothing else, and moved the memo off the screen.
+
+"Good." She folded her hands. "Now the part Akers is going to want to talk about."
+
+"There's a second file," Will said quietly. "Cho's pattern note. Not a hard ID. Other marks on other remains that look like they came off the same kind of chain. If we spend Owen's statement on that, it opens the clerk, the pier money, everything else. It also turns this into a different case."
+
+"We could hold it narrow," [player_name] said. "My sister's name. One night. Owen answers for that."
+
+Ellison's laugh was dry as the coffee. "Akers invents complications and calls them strategy." She looked at [player_name]. "You've decided the flip. You haven't decided the size. Wide gets you a parade I'll have to pay for. Narrow gets you one name and a lot of people asking why we stopped."
+
+Will kept his hands at his sides. He didn't look at her. That was worse than if he had.
+
+[player_name] sat with her palms on the desk and the yellow name gone from the screen and the fog pressing on the window, and thought about how big she wanted this to get before it was over.`,
   choices: [
     { id: "scene8e", text: "Widen the case", textHot: "Widen the case" },
     { id: "scene8f", text: "Keep Renny the only name", textHot: "Keep Renny the only name" }
