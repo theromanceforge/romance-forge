@@ -41,39 +41,77 @@ Rain needled the chain-link. A Harbor Authority truck idled and moved on, leavin
 "I know," Will said. "I feel the lie the way I feel rain. I won't bait it out of a reunion or a lockbox hour. That's the softest hard I can offer after you fled my teeth." He almost smiled. Failed. "You walked because I turned into an instrument. Fair. Now the instrument learns to wait while still hunting. That's new for me. Ellison won't trust it. You get to test it."
 
 "Festival or box," Will said. "I'll chase either. I won't chase hesitation while a red door listens. You walked. Now decide where the walking leads: back to the boards where she vanished, or back to the box where she tried to tell you what Harborwick looked like before the fog took her."`,
-  textHot: `She walked, and Will had to chase both the case and her through Harborwick fog.
+  textHot: `She left the pier lot alone, and Will had to chase both the case and her through Harborwick fog.
 
-[player_name] had left the lean or the politics or both. She'd left the shape of his late smile when charm became instrument. The rain soaked her jeans and didn't kill the want.
+She didn't go far. She drove six blocks to the harbor overlook, the gravel turnout above the ferry slips where couples used to park, and turned the engine off and sat with her hands on the wheel. The windshield fogged. Down below, the ferry lights moved slowly through the mist.
 
-He found her at the edge of the pier lot, silvered wet, scar catching the sodium light. He didn't grab. He stepped into her path by the chain-link instead. "You walked," he said. "I'm angry. I'm also hard. Don't confuse the two. Or do. Both are true." He stood close enough to feel and touched nothing. "If you want me to back off, say it, and I'll walk you to your car and go."
+Twelve minutes later his unmarked pulled in beside her. He didn't honk. He got out and stood by her window in the rain and waited until she rolled it down.
 
-"I needed air that doesn't taste like warrants," she said. "I don't need you gone."
+"You left," he said.
 
-He boxed her against the fence, mouth at her ear, thigh pushing between hers until she gasped at the pressure through denim. His hand slid under her coat, under her shirt, palm on her bare waist, thumb stroking the underside of her breast until her nipple peaked against cold wet cotton. Then into her jeans. She was dripping from rain and fury and him. Two fingers slid into her; she bit his shoulder through his jacket to stay quiet for the pier path. A third stretched her. Chain-link rattled at her shoulder blades.
+"I needed air that doesn't taste like warrants."
 
-"If I reunite—"
+"Fair." He looked at the water, then back at her. "I'm angry. I'm also glad you're here and not on the highway. Both are true. If you want me to go, say it, and I'll go."
 
-"The crowd," Will snarled, pumping slow, filthy, precise. "My hand on your back like we're partners in daylight—and after I put you against the car and fuck the walk out of you until fog knows your moan, until you feel how hard I get for a woman who fled my lean and still soaks my hand." He freed his cock enough to smear the head through her folds without entering—hot, blunt, cruel, painting her clit until she jerked. "Or take the other road while I take the warehouse alone and come back smelling like fish-rot and unfinished want."
+She got out of the car instead.
 
-She clenched around nothing when he drew his fingers free and rubbed her with the wet head of his cock instead, shallow, maddening, never fully inside. "Walking didn't free your secret," Will muttered against her mouth. "Public storms dig. Quiet digs too."
+The rain was lighter up here. It came sideways off the harbor, fine as mist. She walked to the guardrail and leaned on it and he came and stood next to her, close enough to feel and not touching.
 
-He tucked himself away with shaking hands, fastened her jeans and pressed his forehead to hers. Pulse hammering. Rain thickening.
+"Tonight was a lot," she said.
 
-"Reunite at the pier festival," he whispered, voice wrecked, "or take the other road. You walked. I chase. Ellison won't forgive fog. Decide."
+"Tonight was a lot." He pushed his wet hair back. "Marta. Ellison texting every ten minutes. Me leaning on a woman who sells funnel cake like she was a gang lieutenant." He shook his head. "I kept a badge once by letting a partner take a fall I should have shared. I don't like what I turn into when I'm close to a break."
 
-"Feel what the walk did," Will muttered. "You left and I wanted you more for it. That should scare you. It scares me."
+"I don't either," she said. "But I'm not afraid of you."
 
-She stroked him, slow, feeling thick heat jump against her palm. "The crowd means I meet you under sodium light and then take you somewhere the crowd cannot see until you come with my name in your teeth. The other road means I chase fourteen-or-forty-one alone—and when I find you after, I put you on the hood in this fog and finish what the fence started." "Both leave you shaking. Both move the case. Both leave me chasing case and woman until one of us breaks open."
+He looked at her for a long moment. "You should be a little."
 
-She whimpered. He kissed her hard enough to bruise, then pulled back and cupped her jaw with cracked knuckles. The fog came back between them, and so did the case.
+"I'm not."
 
-"I kept a badge by letting a partner take a fall I should've shared," he said. "You kept Owen off paper. We're both fluent in expensive quiet. Walking doesn't make either of us clean. It makes us honest about what quiet costs." The red door still waited in rumor.
+He turned and set his hands on the rail, one at each side of her. She was twenty-five and soaked and her heart was going hard. He was thirty-six and he looked at her mouth like he'd been trying not to all night.
 
-He lifted her onto the hood of the unmarked, metal cold through wet jeans, and stood between her knees with his mouth at her throat. "If you meet me in public, I'll be soft in the crowd and filthy in the first alley we find. If you take the other road, I'll come back for you after. Either way, I chase." His hand cupped her through denim, one firm press, and she arched.
+She kissed him first.
 
-"Pick," Will said. "You walked first. Now decide where the walking leads, before the fog decides for us."
+He made a low sound and kissed her back, deep and slow, then not slow. He walked her back two steps until her hips met the cold fender of the unmarked, then lifted her onto the hood. The metal was cold through her wet jeans. He stood between her knees with one hand at her waist under her coat and the other cradling the back of her head, and kissed her until she was breathless.
 
-He stepped back and let the cold come in between them. The other road was the locked box, still waiting under a bed across town.`,
+His palm slid up under her shirt, warm on her bare skin. His thumb stroked the underside of her breast and her nipple peaked against wet cotton. She arched into his hand. He pressed his thigh against her, and she rocked against it and gasped his name.
+
+"Feel what you do to me," he muttered against her jaw. She did. He was hard against her through his trousers, and she pressed her palm there and stroked him once, slowly, and felt him jump under her hand.
+
+"Will."
+
+"I know." His forehead pressed hers. His breath was ragged. "Not on a car hood in the rain. Not tonight. When I have you I want a door and a bed and all night."
+
+"Promise?"
+
+"I promise."
+
+He kissed her once more, softer, and then he stepped back and helped her down off the hood with both hands, steady, careful. She stood with her back against the car for a minute, catching her breath. He stood in front of her and did the same.
+
+A ferry horn sounded below, long and low. The mist thinned for a second and the lights of the far shore showed through, and then it closed again. A pickup went by on the harbor road with one headlight out. Somewhere down by the slips, a dog barked twice and gave up.
+
+Will leaned on the guardrail and looked out at the water. When he spoke again his voice had gone back to something closer to normal.
+
+"The festival committee hangs the lanterns again in three weeks," he said. "Same pier. Same night. They don't say why, but everybody knows." He glanced at her. "If you came, I'd find you in the crowd. We could stand there like we're partners in daylight and see who looks at us. Who looks away. Sometimes that's the whole case, who looks away."
+
+"And if I don't want to wait three weeks?"
+
+He was quiet a moment. "Then there's the box."
+
+She knew which box. The locked one under Renny's bed, in the room nobody had changed in seven years, the key in her jewelry dish at home where she'd put it the first week and never touched it again.
+
+"You don't have to open it," he said. "I'm not asking for it. But it's the one thing in this whole case that's yours and not mine. Whatever's in there, you'd see it first. Then you'd decide what I get."
+
+She looked down at the ferry lights.
+
+"Both of those scare me," she said.
+
+"They should." He pushed off the rail. "Public digs. Quiet digs too. Walking didn't make us clean tonight. It just made us honest about what quiet costs."
+
+He opened her car door for her, an offer, not a push. The rain picked up again, fine and steady on the roofs of both cars.
+
+"Pick," he said gently. "You walked first. Now decide where the walking leads. I'll chase whichever."
+
+She stood with one hand on the cold door frame, the harbor below and the long road home behind her, and thought about lanterns on the boards, and about a small brass key in a dish.`,
   choices: [
     { id: "scene7p", text: "Reunite at the pier festival", textHot: "Reunite at the pier festival" },
     { id: "scene7a", text: "Circle back to Renny's locked box", textHot: "Circle back to Renny's locked box" }

@@ -53,39 +53,83 @@ Will's phone buzzed once on the table—Ellison's name a small bright threat. He
 "Enter the raid under pressure," he murmured, almost a plea under the grit. "Or face IA over how close I am. The planning's done enough to hurt. What's left is which hunger you feed first: the red door, or the machine that wants to know why I look at you like evidence I refuse to bag."
 
 The rain came down harder, steady as static. Harborwick held its warehouse breath.`,
-  textHot: `Warehouse raid planning smelled like burnt coffee and want.
+  textHot: `Warehouse raid planning smelled like burnt coffee and dry-erase marker.
 
-Will had her in a back conference room with maps and a cracked whiteboard, scar catching the fluorescents, late smile banked while he drew the east cold-storage row in hard black lines. Red door. Fourteen or forty-one. The dry-erase pen squeaked. [player_name] felt the sound in her teeth and lower, absurd and true.
+Will had a back conference room on the second floor, a table covered in maps, and a cracked whiteboard he'd wheeled in from somewhere. He drew the east cold-storage row in hard black lines while [player_name] sat on the edge of the table and watched. Loading docks. Chain-link. The red door at the end, number half scraped. He wrote 14 / 41? beside it and underlined the question mark twice.
 
-"Ellison wants clearance language," Will said. "I want a raid that doesn't rhyme with Nina Solis. Early pushes cost. Owen stays off the warrant until concrete earns him. Cho won't rush an ID." He capped the marker and tapped the roster. "Entry A, dock side. Backup. Radios that work. No you in a costume badge."
+"Marta was sure about the color," [player_name] said. "Not the number."
 
-Then he looked at her, and the briefing tone left his voice. "Ellison texted proximity. She's not wrong. I plan better when you're breathing my air, and I'm hard just standing this close. Tell me to step back."
+"Colors are easier to remember than numbers." He capped the marker. "She said your sister pointed that way. That's enough for a warrant on a warehouse. It isn't enough for a warrant on Owen."
+
+"Ellison wants him on it."
+
+"Ellison wants a clearance." He tapped the roster taped to the board. "I want a raid that doesn't look like the one that cost Nina Solis her badge. Early pushes cost. So Owen stays off the paper until something concrete earns him a place. Cho won't rush an ID for anybody. We go in on what we have."
+
+He walked her through it. Entry A, dock side, the quiet approach. Entry B as backup. Four officers and a medic. Radios checked twice. [player_name] behind the line in a vest, with an earpiece, because she was the only one who'd been inside the family long enough to recognize anything that mattered.
+
+"No you in a costume badge," he said. "No you through the door first. You stand where I put you."
+
+"And if I don't?"
+
+"Then I stop the raid." He said it flat. "I've done it before."
+
+She believed him.
+
+He leaned both hands on the table and looked at the map for a long time without saying anything. The clock on the wall hummed. Down the hall a printer spat out forms. Somebody laughed in the bullpen and stopped.
+
+Then he looked up at her, and the briefing voice was gone.
+
+"Ellison texted me an hour ago," he said. "One word. Proximity." He straightened. "She's not wrong. I plan better when you're in the room. And I'm standing here wanting you so badly I can't think straight. Tell me to step back."
+
+[player_name] was twenty-five and had been watching his hands on that marker for half an hour. He was thirty-six and had been careful with her since the first interview, every single time.
 
 "Lock the door," she said.
 
-He did. When he came back he pinned her hip to the table edge with one hand. His thigh pressed between hers, and she gasped at the pressure through denim. She rolled once against him without meaning to, then meaning to. The clock hummed. A printer down the hall spat forms.
+He did. When he came back, he stepped between her knees where she sat on the table edge and set one hand on her hip. His thigh pressed between hers. She gasped at the pressure through denim and rocked against him, once without meaning to, then again meaning it.
 
-He kissed her hard enough to bruise, tongue claiming, teeth threat and tenderness, and she opened for him like the last confession she had. He boosted her onto the table beside the roster. Papers slid. A magnet clicked to the floor. He pushed her knees apart and stepped in, grinding slowly while his fingers worked her jeans open. The zipper sound was filthy in the quiet.
+He kissed her hard. She opened for him. Papers slid off the table. A magnet clicked to the floor and rolled. He worked the button of her jeans open and the zipper sounded loud in the quiet room.
 
-He slid two fingers into her, thumb finding her clit like a man who studied evidence. She clenched around him, forehead to his, biting her lip for the hallway. "Enter the raid under pressure," he growled, "vest, earpiece, behind the line, my body between you and the dark. Or face IA over how close I am, and let the machine ask whether Akers forgot how to keep a witness out of his bed." He pumped deep, curling, watching her try not to moan. "Both cost."
+He slid two fingers into her, his thumb finding her clit, and she clenched around him and pressed her forehead to his, biting her lip so the hallway wouldn't hear.
 
-"If the raid goes sideways—"
+"Not inside you," he said against her mouth, rough. "Not on Ellison's conference table. I won't let this turn into a raid mistake or an exhibit." He curled his fingers and she shook. "But I'm not going to pretend I don't want you."
 
-"I own the entry." He freed his cock enough that the head dragged hot and blunt along her inner thigh, smearing her wetness until both of them shook. "Not you. I wait for ink. I wait for backup. I don't push early." He rubbed the head through her folds without entering, cruel, teasing, and every slick pass made her hips chase him.
+"Will. Please."
 
-Rain ticked the windows. He drew her closer to the edge and kept at it, cock against her clit, then her entrance, then her clit again, three fingers now. "If you enter the raid, I put you behind me where I can feel your breath between radio checks. And after, if we walk out, I take you in the car until you come with my palm over your mouth. If you face IA first, I walk into review smelling like you."
+"I know."
 
-She shook, close, conscience loud, body louder. "Please—"
+He kept at it, slow and steady, three fingers now, his free hand flat on her lower back holding her against him. She came quietly, shaking, her fist against her mouth, his name muffled in her knuckles. He groaned through it with his forehead pressed to hers and didn't ask anything for himself.
 
-"Not yet," Will whispered, almost kind, entirely cruel. "Not inside. Not on Ellison's conference laminate. I won't fuck you into a raid mistake or an IA exhibit." He pushed just the tip in and held, trembling with restraint, then eased out and circled her clit with the wet head until she jerked and bit his shoulder through his shirt.
+Afterward he fastened her jeans with careful hands that weren't quite steady, and held her wrist until both their pulses slowed down.
 
-"You use charm like a blade," she gasped.
+"You use charm like a blade," she said, breathless.
 
-"Teeth are how I wait." He worked her in shallow, maddening strokes that never became more, fingers curling inside her until she came, quiet, shaking, fist against her mouth. He groaned through it, forehead to hers, and didn't chase his own. Then he tucked himself away with shaking hands, fastened her jeans with a mock courtesy that didn't reach his eyes, and held her wrist until both their pulses slowed.
+"Teeth are how I wait." He tried to smile. It came out crooked.
 
-The cold came back slowly. Ellison's name glowed on his phone. He ignored it. Outside, Harborwick's warehouses waited like teeth, and the whiteboard's red door looked back at them.
+She slid off the table. Her legs were unsteady. He picked the magnet up off the floor and stuck it back on the whiteboard, and gathered the fallen maps, and squared them in a pile.
 
-"Pick," he said. "Enter the raid under pressure. Or face IA over how close I am. The planning's done enough to hurt." On the map, Renny was still a pointed finger. The remains were still unnamed.`,
+For a minute neither of them said anything. The rain had started again outside, ticking the window. His phone lit up on the table with Ellison's name and went dark. He didn't touch it. In the bullpen someone's radio crackled a call number and went quiet.
+
+[player_name] tucked her shirt in and looked at the board. The black lines. The red door with its question mark.
+
+"So," she said.
+
+"So." Will folded his arms. "This week is going to hit us from both sides, and we don't get to control the order. The raid's planned. Warrant signs tomorrow, if the judge is in a good mood. We could go in Thursday, before dawn, vest and earpiece, you behind me."
+
+"What about Rhee?"
+
+"Internal Affairs. Ellison didn't text proximity just to me. Rhee's going to call us both in. They'll want to know how close I am to a family witness, and whether I've compromised the case." He looked at the locked door. "They wouldn't be entirely wrong."
+
+"We could walk into IA first."
+
+"We could. Clear the air. Tell them the truth before they go digging. Then do the raid clean." He shrugged. "That costs us days. Days are when people move things out of warehouses."
+
+"And if we do the raid first?"
+
+"Then IA happens anyway, after. With whatever we find, and whatever happens in the dark." His eyes went to the window. "Pressure first, questions later. Questions first means hoping the warehouse waits."
+
+She looked at the board again. Thursday, before dawn. The third-floor review room. Both were going to happen.
+
+"The planning's done enough to hurt," Will said. "The rest is which room you want to walk into first."`,
   choices: [
     { id: "scene7m", text: "Enter the raid under pressure", textHot: "Enter the raid under pressure" },
     { id: "scene7n", text: "Face IA over Will's closeness", textHot: "Face IA over Will's closeness" }
