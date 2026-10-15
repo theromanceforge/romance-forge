@@ -4,21 +4,21 @@ export default {
   title: "Hospital Dawn",
   text: `Dawn arrived like soft language: antiseptic, machine beeps, rain freckling the hospital window while Harborwick fog tried to erase the pier road.
 
-Will sat on the edge of a bed that wasn't quite his. The gauze at his temple was neat enough for Ellison's footnotes and still ugly enough to remember the pipe, the red door, and the shoot/don't-shoot second that still lived in [player_name]'s ribs like thunder. His notebook lay open on the tray table to a timeline that still refused to print Renny on bone. His eyes found her in the chair. She'd chosen the hospital dawn over the chase, and now she was tasting what that cost while the trail cooled.
+Will sat on the edge of a bed that wasn't quite his. The gauze at his temple was neat enough for Ellison's footnotes and still ugly enough to remember the night that put it there, a night that still lived in [player_name]'s ribs like thunder. His notebook lay open on the tray table to a timeline that still refused to print Renny on bone. His eyes found her in the chair. She had picked this room and this dawn, and now she was tasting what that cost while the trail cooled.
 
 Captain Mara Ellison's memo had already arrived by tablet: success with footnotes, proximity flagged, Internal humming, the clerk's trail cooling into weather Ellison would blame on soft nets if she needed a villain. Dr. Lila Cho's latest line stayed careful. Remains unidentified. Charm probability higher. An age range ugly with hope.
 
-"You stayed," Will said. It wasn't an accusation. It wasn't quite gratitude. It was something more dangerous: recognition. "CT clear enough. Stitch count boring. Ellison's calling this a win in ink that tastes like caution. The clerk got the hours we spent on machines. I offered you the chase anyway. You chose dawn."
+"You stayed," Will said. It wasn't an accusation. It wasn't quite gratitude. It was something more dangerous: recognition. "CT clear enough. Stitch count boring. Ellison's calling this a win in ink that tastes like caution. The clerk got the hours we spent on machines. I offered you the chase anyway. You took dawn."
 
-[player_name] almost laughed. Almost cried. Want pressed under the quiet: soap and salt under the gauze smell, every unfinished almost-kiss from rain nights and festival lanterns.
+[player_name] nearly laughed. Nearly cried. Want pressed under the quiet: soap and salt under the gauze smell, every kiss they hadn't let happen on rain nights and under festival lanterns.
 
 Could she love a badge after the system failed Renny? Could he love the woman who still kept a pier secret?
 
-"If dawn is a future," she said carefully, "I need to know which kind. Together in truth: the case closed enough for daylight, Renny's fate spoken honestly as contested science. Or a soft rebuild with one sealed page still healing. Solis. Your hallway. My pier night. The pages we haven't opened."
+"If dawn is a future," she said carefully, "I need to know which kind. Together in truth: the case closed enough for daylight, Renny's fate spoken honestly as contested science. The other kind is a soft rebuild with one sealed page still healing. Solis. Your hallway. My pier night. The pages we haven't opened."
 
 Will's late smile arrived, wrong and fond, learning bedside manners. His knuckles found her wrist, pulse to pulse. "Together in truth means we walk out of this room into warrants and statements and Cho's careful mouth, and we don't let the press invent a corpse before science earns a name. We speak honestly. Partnership in daylight."
 
-His thumb brushed her knuckles. "A soft rebuild means we keep one page healing on purpose. My IA drawer, or a detail you're not ready to put on a stand yet. And we love anyway, under machines and footnotes. That isn't cowardice. It's temperature. And either way I want to take you somewhere softer than a hospital chair after Ellison's ink dries."
+His thumb brushed her knuckles. "A soft rebuild means we keep one page healing on purpose. My IA drawer, or a detail you're not ready to put on a stand yet. And we love anyway, under machines and footnotes. That isn't cowardice. It's temperature. And whichever you want, I want to take you somewhere softer than a hospital chair after Ellison's ink dries."
 
 Nina Solis stayed sealed, in the way dawn allowed. It showed in Ellison's side-eye when his methods got sharp, and in Will's flinch at the word partner, still visible under jokes that died mid-breath. He didn't unpack the raid. He didn't strip the sealed file for bedside comfort.
 
@@ -26,21 +26,21 @@ Nina Solis stayed sealed, in the way dawn allowed. It showed in Ellison's side-e
 
 "Ellison will ask if this is just proximity with better lighting," Will murmured, his eyes on the wet parking lot. "You sitting through my CT isn't theater. I asked for dawn because lightly wounded is still a man who wants your hand while machines beep his name."
 
-Rain thickened. A foghorn spoke from far enough away that the pier felt like a rumor. "If we choose together in truth," Will said, "I'll still be angry at every footnote. At Owen, at the trail we let cool, at myself for wanting bedside quiet while the fog ate a clerk's shoes. Anger doesn't cancel us. If we choose the rebuild, I'll still want your mouth when the beeps calm. Want doesn't cancel the sealed page. Hold both with me."
+Rain thickened. A foghorn spoke from far enough away that the pier felt like a rumor. "If we go together in truth," Will said, "I'll still be angry at every footnote. At Owen, at the trail we let cool, at myself for wanting bedside quiet while the fog ate a clerk's shoes. Anger doesn't cancel us. If we take the rebuild, I'll still want your mouth when the beeps calm. Want doesn't cancel the sealed page. Hold both with me."
 
 [player_name] looked at him until he looked back. "Renny drew a map nobody read," she said softly. "I told a lie everybody believed. You had a hallway the court sealed. Ellison keeps footnotes. Cho's tray still has no name. Everybody keeps something. The question is which keeping still protects a living hope, and which only protects us from daylight we already earned the hard way."
 
-His pen stopped. Respect broke over his face like light through fog. He nearly kissed her and chose, visibly, to wait.
+His pen stopped. Respect broke over his face like light through fog. He nearly kissed her and visibly decided to wait.
 
-"If we walk out together in truth," he added, almost gently, "I'll give you more of Solis than hints when the case earns it. Not a sealed-file striptease for bedside romance. A promise that my ash won't stay private forever while I demand your honesty about the pier night. The rebuild keeps that page healing longer, on purpose. Both are love. Both cost."
+"If we walk out together in truth," he added, gently, "I'll give you more of Solis than hints when the case earns it. Not a sealed-file striptease for bedside romance. A promise that my ash won't stay private forever while I demand your honesty about the pier night. The rebuild keeps that page healing longer, on purpose. Both are love. Both cost."
 
-Neither of them said anything for a while. The monitor counted. Rain worked at the window.
+For a while the room held only the monitor and the rain. The monitor counted. Rain worked at the window.
 
-A nurse passed the door and chose not to see. Ellison's tablet buzzed again. Will ignored it. He leaned in carefully, minding the throb at his temple, his knuckles warm around her wrist.
+A nurse came in, checked the drip, wrote two numbers on the whiteboard by the door, and left without looking at their hands. The whiteboard already had Will's name on it in green marker, misspelled, and a smiley face someone on the night shift had drawn beside DISCHARGE: PENDING. Ellison's tablet buzzed again. Will ignored it. He leaned in carefully, minding the throb at his temple, his knuckles warm around her wrist.
 
 Outside, Harborwick tried to become day. [player_name] drew a breath that tasted like antiseptic and soap.
 
-"Clock," Will said softly. "Together in truth at dawn, or a soft rebuild from hospital light. Either way you stayed. Pick."`,
+"Clock," Will said softly. "Truth in daylight. A soft rebuild in hospital light. You already stayed. Tell me which."`,
   textHot: `Dawn arrived like soft language: antiseptic, machine beeps, rain freckling the hospital glass. And [player_name]'s body answered Will's bedside quiet with a pulse she refused to tidy.
 
 Will sat on the edge of the bed. The gauze at his temple was neat enough for Ellison's footnotes and ugly enough to remember the pipe and the red door. The quiet had come back as bedside stillness, and as the hard line of Will's cock under a thin gown he didn't apologize for.

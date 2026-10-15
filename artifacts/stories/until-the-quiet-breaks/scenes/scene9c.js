@@ -2,9 +2,9 @@ export default {
   id: "scene9c",
   layer: 9,
   title: "Honesty Before Spectacle",
-  text: `The flat above the diner held its breath the way people do before vows they have not practiced. [player_name] sat on the edge of John Shaw's bed with her boots still on. Taking them off felt like a promise she was not ready to make. Honesty before spectacle. That was the bargain they had clawed toward through rain and what of the winter was already spoken. What still sat between them first. Family theater later, if at all.
+  text: `The flat above the diner held its breath the way people do before vows they have not practiced. [player_name] sat on the edge of John Shaw's bed with her boots still on. Taking them off felt like a promise she was not ready to make. Honesty before spectacle. That was the bargain they had clawed toward through rain and the parts of the winter already spoken. What still sat between them came first. Family theater later, if at all.
 
-John stood at the window overlooking Market Street. Neon ghosted his profile. Coffee steam from downstairs still clung to his shirt. Behind him, Somerton arranged itself into porch lights and wet slate. It was a town that loved a public reckoning almost as much as it loved pretending it never needed one.
+John stood at the window overlooking Market Street. Market Street's light ghosted his profile. Coffee steam from downstairs still clung to his shirt. Behind him, Somerton arranged itself into porch lights and wet slate. It was a town that loved a public reckoning nearly as much as it loved pretending it never needed one.
 
 "If we do this clean," he said without turning, "we commit without erasing your years away. You don't become a woman who only ever belonged to Somerton. I don't pretend fifteen years didn't carve you. We build anyway."
 
@@ -14,7 +14,7 @@ She watched his shoulders. "And the other door?"
 
 The words hurt because they were kind. [player_name] had left once believing silence protected him. A back door was not silence. It was named uncertainty, adult and visible.
 
-Spectacle waited downstairs in the shape of Henry's name, Clara's papers, Voss's numbers, gossip with a seat at the cracked stool. Honesty meant finishing what still sat unfinished between them before the town could narrate it. Commitment meant deciding whether that honesty came with a locked-in forever, or a tried-for-now with an exit left ajar.
+Spectacle waited downstairs in the shape of Henry's name, Clara's papers, Voss's numbers, gossip with a seat at the cracked stool. Honesty was finishing what still sat between them before the town could narrate it. Commitment was the harder question underneath it: how much forever that honesty could carry, and whether an exit left ajar would make it stronger or only make it easier to leave.
 
 She stood and crossed to him. Willow Lane's woodsmoke lived faintly in her hair from the afternoon. His hands smelled like the diner. "Say what you're afraid of."
 
@@ -24,7 +24,7 @@ He finally looked at her. Gold. Raw. "That I want you so much I'll accept a back
 
 She set her palm on his chest over his heart. "My years away aren't a debt you collect. They're part of why I can stand here and not lie."
 
-"I know." His hand covered hers. "That's why one path is commit without erasing them. Full stop. Us. Somerton. Daylight when it comes. No back door pretending it isn't a crack."
+"I know." His hand covered hers. "That's why I'll offer it plain: commit without erasing them. Full stop. Us. Somerton. Daylight when it comes. No back door pretending it isn't a crack."
 
 "And trying?"
 
@@ -32,23 +32,23 @@ She set her palm on his chest over his heart. "My years away aren't a debt you c
 
 The rule had brought them here. No family meeting first. No Henry confession as theater. No Clara forced to host adults who hadn't finished being honest with each other — even if parts of the winter already lived in this room. Just [player_name] and John Shaw in a flat that had held his mother's recipes and his father's silences, deciding what kind of vow could survive the noise gathering on Market Street.
 
-She kissed him slowly. Not softly. Deliberately. Forever without erasure. Trying, with a door left open. Neither was a clean fairytale.
+She kissed him slowly. Not softly. Deliberately. Forever without erasure. Trying, with a door left open. No clean fairytale waited in this room.
 
-"If I commit without erasing my years," she said against his mouth, "you don't get to rewrite me into the girl who left. You get the woman who came back."
+"If I commit without erasing my years," she said against his mouth, "you don't get to rewrite me into the one who left. You get the woman who came back."
 
-"Good." His forehead tipped to hers. "I want her. I've always wanted her. I was just too proud to admit the girl and the woman were both ghosts I kept feeding."
+"Good." His forehead tipped to hers. "I want her. I've always wanted her. I was just too proud to admit the one who left and the one who came back were both ghosts I kept feeding."
 
-Rain needled the window. Below, someone tried the blue door and found it locked after hours. The sound traveled up the stairs like a reminder that spectacle always knocked eventually. [player_name] thought of Henry's letter, "I thought you should know," and of how knowing had never been the same as choosing.
+Rain needled the window. Below, someone tried the blue door and found it locked. The sound traveled up the stairs like a reminder that spectacle always knocked eventually. [player_name] thought of Henry's letter, "I thought you should know," and of how knowing had never been the same as deciding.
 
-John's voice dropped. "Spectacle will come. Clara's stage, or Henry's mouth, or Voss's polite knife. Tonight we decide whether our honesty is a locked vow, or a tried vow with an exit. Both are brave. Both can break us differently."
+John's voice dropped. "Spectacle will come. Clara's stage. Henry's mouth. Voss's polite knife. Tonight we decide what our honesty is: a locked vow, a tried vow with an exit. Both are brave. Both can break us differently."
 
-She nodded, her throat burning. The imagined back door stood in the hall like a third person. The locked vow stood by the bed like a fourth. Outside, Somerton breathed its wet-slate breath and waited for them to become a story it could tell wrong or right.
+She nodded, her eyes burning. The imagined back door stood in the hall like a third person. The locked vow stood by the bed like a fourth. Outside, Somerton breathed its wet-slate breath and waited for them to become a story it could tell wrong or right.
 
-She took in the room the way people take in exits. Window, hall, John's mouth, what truth still waited unfinished between them. She could leave the room. She would not leave the choice.
+She took in the room the way people take in exits. Window, hall, John's mouth, whatever truth still waited between them. She could leave the room. She would not leave the question.
 
 John stepped back just enough to give her space, his fingers still linked with hers, Market Street lights catching in his eyes. Steady, hungry, afraid, present.
 
-Commit without erasing. Or commit to trying, with a back door left open enough to hurt.`,
+She looked at the hall closet door, at the bed, at his hand in hers, and felt the answer start to form in her mouth. Whatever she said next would decide how wide that closet door stood tonight, and whether one of them would ever pack the bag inside it.`,
   textHot: `Whatever had been said tonight, on the platform, under the overhang, in the kitchenette with the coffee going cold, it had brought them both up the narrow stairs to the flat above the diner. The door was shut. The blue door downstairs was locked. Market Street hummed through the floorboards.
 
 [player_name] sat on the edge of John Shaw's bed with her boots still on. Taking them off felt like a promise she wasn't ready to make yet.
