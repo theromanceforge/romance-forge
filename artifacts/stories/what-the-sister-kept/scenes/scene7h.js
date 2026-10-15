@@ -33,39 +33,81 @@ Will bagged a final photo angle. "Remains unidentified. Charm probability twice 
 "Decide before Ellison's inbox grows teeth," he said. He didn't touch her. The not-touching felt louder than a hand on her waist. "Take Owen's partial confession, or wire him against the clerk."
 
 [player_name] ran the sequence once more in her own mouth, testing it for funeral words and finding none: rain window, smear, bleach miss, cable cut, cigarette brand, silver on exit, Owen's alibi collapsing, Renny's map confirmed as geography and not as a corpse. Someone had cleaned in a hurry. Someone had dropped silver like a missing tooth trying to come home. Vendors began pretending not to see. Partial meant downtown glass and a stepfather's cracked voice. Wire meant sending that voice back into the clerk's dark with a mic under the shirt that had taught lullabies.`,
-  textHot: `Dawn arrived at the warehouse threshold like a reluctant witness. Will rebuilt the last hour in his notebook, and [player_name] felt him rebuild it in her body too, a pulse between her legs she had no business bringing to a smear.
+  textHot: `Dawn came up gray over the warehouse east of the old fish auction, and Will sat on an overturned crate just inside the bay door with his notebook on his knee, rebuilding the last hour of a night seven years gone.
 
-Soft reconstruction. His word. Fog held the pier district. Salt. Rust. Cho still said unidentified.
+[player_name] stood at the threshold in borrowed nitrile gloves. Fog held the pier district. Salt and rust and old diesel. Upriver, Dr. Cho's tray still said unidentified.
 
-"Rain after midnight, stopped before three," Will said, pen scratching. "Smear dilution. Cho decides if it's blood. Bleach missed the lip. Camera cable cut neat. Cigarette brand from the clerk kiosk. Not unique. Not proof. Still a sequence. Still enough to lean on Owen without inventing a funeral."
+"Rain started after midnight," Will said, pen moving. "Stopped before three. The harbor log has it. That matters for the smear." He pointed with the pen at the brown mark under the weatherstrip on the threshold. "If it went down wet, it dilutes like that. If it went down dry, it doesn't. Cho decides if it's blood. I just decide when."
 
-His voice was soft enough to stroke. He refused to give hope a funeral, and that refusal kept her upright. [player_name] wanted to lick the bruise under the catalogue, and knew she would, later, if later survived Owen.
+"And the bleach?"
 
-Will stood. Soap. Salt. "Two ways from this hour," he said, his eyes dragging over her mouth. "Take Owen's partial confession: the sequence in his face until he cracks dates, companions, lullaby teachers. Or wire him against the clerk and hunt. Either way, I'm hard from watching you hold up through this."
+"Somebody cleaned the floor and missed the lip of the door. People always miss the lip." He turned a page. "Camera cable cut neat, not torn. Somebody brought cutters. The cigarette butt by the drain is the brand they sell at the fish-auction kiosk. Not unique. Not proof. But it's a sequence. Enough to sit across from Owen and lean without inventing a funeral."
 
-She almost moaned at hard. Rain needled a deeper roof. A generator coughed and died. When he tugged her glove's wrist cuff straight, his thumb brushed her pulse and her pussy fluttered.
+[player_name] crouched and looked at the threshold for a long time without touching it. Her sister had drawn this door in pencil on a map and circled it twice. Somebody had walked out through here, and maybe it had been her, and maybe it hadn't.
 
-"If I take the partial, Owen cracks in a room," she whispered. Her breath rose. Will watched, and she watched him watch. "If I wire him, I use the man who taught me the lullaby as a microphone while my body—"
+"If she pointed here," [player_name] said, "somebody exited here."
 
-She bit it off, too late. His gaze dropped to the flush at her throat as if he could smell how wet the last hour had made her.
+"Yes."
 
-"While your body what?" he said. Soft. Filthy. The professional voice dying mid-sentence. "Say the case out loud. Say the rest with your eyes. Ellison prefers the wire for clearance ambition. Internal prefers the partial if they smell me wanting to fuck the family witness. I prefer you choosing before I put my mouth on the place your pulse is hammering and call it a status check."
+"That could mean she walked away from the river."
 
-He bagged the last photo angle and walked her out of the bay, past the chain-link, to the car. Only there, with the threshold behind them and the engine ticking, did she let herself feel the rest of it.
+"It could." He didn't make it sound like more than it was. "I'm not giving hope a funeral. I'm not giving it a parade either."
 
-She catalogued her own pulse: throat, wrists, clit. The partial meant downtown glass and Will behind her chair, close enough that watching Owen crack would feel like a hand on her thigh. The wire meant his hands over hers on the mic, and the almost-touch becoming a promise for after.
+She stood up. Her knees ached from the cold concrete.
 
-"Decide before Ellison's inbox grows teeth," Will murmured at her ear. His breath was a filthy kindness that made her cunt clench. "Glass-room pressure, or a living mic. Either way you're soaked and choosing. I'll be the landing afterward if you ask with more than your eyes."
+Will photographed the last angle of the threshold, bagged the cigarette butt, and wrote the time in the corner of the page. 6:14. He capped his pen.
 
-A vendor truck coughed diesel beyond the lot fence, and the vibration found her clit like Harborwick telling a filthy joke at the worst possible moment. She hated herself for noticing. She stepped half an inch closer anyway, until her shoulder touched his arm.
+They walked out past the chain-link to the car. A vendor truck coughed diesel on the far side of the lot fence. Somewhere a forklift beeped backing up. The fog had begun to thin at the edges, gulls showing through it in pieces.
 
-He didn't kiss her. The not-kissing was louder than contact, a cruelty that somehow made her wetter than kindness would have.
+He opened her door for her, which he never did, and went around and got in, and for a while they just sat with the engine ticking and the heater not yet warm.
 
-"You're dripping on my timeline," he murmured, almost kind, almost not. "The partial puts Vale in a room where I can stand behind you and let you feel what cracking a liar does to both of us. The wire puts my hands on yours while we dress him in a mic. Afterward I take you somewhere Ellison can't smell, and remind your body that hope is allowed to shake."
+"Owen next," Will said.
 
-[player_name] laughed once, broken, furious with a pulse that answered his catalogue voice like a vow. Owen still lived. The clerk still lived. The reconstructed hour had bought them leverage without a burial.
+"I know."
 
-His cracked knuckles found her hip and rested there. "Partial across glass," he said, mouth almost on hers, "or wire him at the clerk and hunt." Dawn finished arriving. Vendors began pretending not to see. She had to pick before the fog burned off.`,
+"You've been up all night."
+
+"So have you."
+
+He looked at her then. Really looked. She was twenty-five and running on burnt coffee and nerves, and he was thirty-six and had spent the whole night three feet from her in a dark warehouse being careful. She saw the care go out of his face, just a little.
+
+"I've been watching you hold yourself together for six hours," he said, low. "It's doing something to me I shouldn't say out loud on a case."
+
+"Say it anyway."
+
+"I want you." He said it plainly. "I've wanted you since the first interview room. Watching you crouch at that door and not cry, not touch anything, just look, I wanted to put my mouth on your neck and tell you you're the bravest person I've worked with."
+
+Her pulse jumped. She felt it everywhere at once: wrists, chest, the low heat between her legs that had no business showing up at dawn in a parked car.
+
+She leaned across the console. He met her halfway. The kiss was slow at first and then not slow, his hand coming up to the back of her neck, his thumb on her jaw. She made a sound against his mouth. His other hand found her thigh and stayed there, warm through her jeans, then slid higher, and pressed, once, firmly, where she was already aching.
+
+She gasped. He pressed again, slow, the heel of his hand rocking, and she pushed into it shamelessly while the windows fogged.
+
+"Will."
+
+"I know." He pulled back an inch, breathing hard, his forehead against hers. "Not here. Not two blocks from a scene with Ellison's inbox filling up. But I'm not pretending I don't want to."
+
+"Later," she said.
+
+"Later. Somewhere warm, with a door that locks." His thumb stroked her jaw once more. Then he took his hand away and set it on the steering wheel, and she saw it shake a little before it settled.
+
+She sat back. Her face was hot. Her body was still humming.
+
+For a minute neither of them said anything. Outside, the fog kept lifting. The vendor truck pulled away. A man in a yellow slicker walked a dog along the fence line and didn't look at them.
+
+Will opened his notebook on the wheel and looked at the sequence he'd written.
+
+"So," he said. His voice was nearly normal. "Owen. We can take him downtown and put this hour in front of him. Rain, smear, cable, cigarette. Sit him in the glass room and let him watch us know things he thought nobody knew. People crack when the timeline's tighter than their story. He might give us dates. Companions. A partial."
+
+"What else is there?"
+
+"We don't show him anything." Will tapped the cigarette entry. "The kiosk. The clerk who sells this brand and works the night desk at the auction. Owen knows him. We wire Owen and send him to talk, and see who the clerk calls afterward. Riskier. Bigger. Owen could tip him."
+
+[player_name] looked out at the warehouse, the red door small at the end of the lot, fog curling off its roofline.
+
+"Ellison wants the wire," Will said. "It's flashier. Internal would prefer the glass room if they ever find out how I'm looking at you." A flicker of the late smile. "I'd prefer you pick. Whichever you pick, I'll be right behind your chair, or right beside you with my hands on the mic."
+
+The heater finally blew warm. She held her hands to the vent and watched the fog burn off the red door, and thought about Owen's face across glass, and about a clerk she'd never met making a phone call in the dark.`,
   choices: [
     { id: "scene8h", text: "Take Owen's partial confession", textHot: "Take Owen's partial confession" },
     { id: "scene8i", text: "Wire Owen against the clerk", textHot: "Wire Owen against the clerk" }

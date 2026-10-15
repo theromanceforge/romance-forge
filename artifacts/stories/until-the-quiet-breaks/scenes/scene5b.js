@@ -45,43 +45,67 @@ Outside, Henry's umbrella dipped and lifted. John's shoulders blocked the lamp. 
 John didn't look back. Clara waited, the red ink bright under the fluorescent light, ready to begin or ready to climb the stairs.
 
 The kiss still hummed in [player_name]'s blood, and she could feel exactly where his hands had been.`,
-  textHot: `The kiss he gave her after the interruption was not the first of the night. It was the one that insisted the first had not been a mistake, and that stopping had nearly undone him.
+  textHot: `Henry knocked once on the blue door, polite, the way he'd knock on a hospital room.
 
-Rain sheeted Market Street into slate and lamplight. Henry's umbrella tilted under the lamp. John Shaw put both hands on [player_name]'s face as if he meant to memorize her with his mouth before the papers could steal the heat from under his skin.
+Nobody moved for a second. Rain sheeted Market Street into slate and lamplight. Through the glass [player_name] could see his umbrella tilted under the streetlamp, the shape of his good wool coat, his face turned toward the window as if he could read the counter from there.
 
-"Once more," he said, voice rough. "Deep enough that I feel it while I'm standing at that door pretending I'm only angry. Then you two take the stack, and I hold Henry off. Give me something true to carry while I stand guard."
+John took his hand off her waist. He looked at her once, steady, and then at his sister.
 
-[player_name] rose onto her toes and gave him exactly that.
+"Take the stack to the back booth," he said. "Both of you. I'll hold the door."
 
-His mouth tasted of burnt coffee. She tipped her head, and he kissed down to the place beneath her ear that made her shiver. His other hand slid under the back of her shirt far enough to find bare skin at her waist, fingers splayed, possessive without being rough. She made a sound into his mouth that would have embarrassed her in daylight. It only made him press closer, until the counter edge bit her hip and she felt every unfinished inch of him.
+"John," Clara said.
 
-When he drew back, he was breathing like he had run. His thumb brushed her lower lip, wet from him.
+"I've let him in first for fifteen years." He picked up a dish towel from the counter, for no reason, and set it down again. "He can stand in the rain for ten minutes. Read it. Then call me."
 
-"Go," he murmured. "Be braver than I am for ten minutes. If I follow you into that booth right now, I won't read. I'll put you against the vinyl and finish what the stairs interrupted." A wrecked almost-smile. "Call me when the paper's had its turn. Or send her up and call me sooner. I'll know what you mean either way."
+Clara gathered the papers against her chest and went to the back booth without another word. [player_name] followed. The vinyl was cool under her palms when she slid in. The fluorescent light over the booth buzzed and steadied.
 
-Under the lamp, Henry's umbrella tipped and steadied.
+At the front, John put his hand on the latch and didn't turn it. Henry knocked again.
 
-Clara gathered the papers and nodded toward the back booth without comment. [player_name] followed.
+"Not yet, Uncle," John said through the glass. His voice carried, low and edged. "You had fifteen years of yet. She gets a turn with what you filed under false bottoms. Stand in the rain."
 
-John took the front, hand on the latch. Henry knocked. John's voice carried, low and edged. "Not yet, Uncle. You had fifteen years of yet. She gets a turn with the truth you filed under false bottoms. Stand in the rain."
+Clara's mouth twitched. "He hates that," she said. "Good."
 
-"He hates that," Clara said. "Good."
+She spread the pages across the table one at a time, the way she'd spread sketches at the kitchen table when she was little and wanted everybody to look. A carbon copy with a winter date. [player_name]'s name underlined twice beside four words in Henry's cramped hand: she agreed to go. Then, smaller, after a dash: for him.
 
-She spread the pages. A winter date. [player_name]'s name underlined twice beside she agreed to go—for him. Drafts softened from ice into ambition. Receipts stamped with the surname Voss. An exchange number grooved in pencil hard enough to scar.
+[player_name] read it twice. She'd known it. She'd lived it. Seeing it in ink was different.
 
-"I found these because I stopped believing the neat version," Clara said. "False bottom. A glove-box ledger photocopy. A draft that still had the accident in it before he erased the winter into a prettier exile." She tapped her sketch. "I drew the gap before I could name it. The papers named it. You walked into the diner and made the naming worth the risk."
+"There's more," Clara said.
 
-The vinyl was cool under [player_name]'s palms. Shame and gratitude tangled in her.
+There were drafts. Three versions of the same letter to someone in Portland, each one softer than the last, the accident on the county road sanding down over three pages into a young woman who'd simply wanted a bigger life. Receipts with the surname Voss stamped across the top. A photocopy of a glove-box ledger. An exchange number pressed into the paper so hard with a pencil it had nearly torn through.
 
-Clara's finger stopped on a page not yet fully shown. Red ink, a warning and a dare.
+"I found these because I stopped believing the neat version," Clara said. "False bottom in his desk. The glove box. A draft that still had the accident in it before he erased the winter into a prettier exile." She tapped a charcoal sketch tucked in among the pages: the diner counter, two stools, a gap drawn between them where a third should have been. "I drew the gap before I could name it. The papers named it. Then you walked into the diner, and the naming got worth the risk."
 
-"There's a red circle," she said. "Blue is what didn't fit. Red is what Voss threatened. What Henry traded besides money. A signature on a line that shouldn't exist if that winter road was clean." She swallowed. "I can narrate every circled line when you call him over. I've practiced. Or I go upstairs with headphones, like I promised during the storm, and you ask my brother what he wants from you tonight while this stack sits here cooling. Both are honest. They aren't the same honesty."
+[player_name] put both hands flat on the vinyl. Shame and gratitude tangled in her so tight she couldn't tell where one stopped.
 
-From the front, John's voice came again, quieter: "If you came to confess, you can wait until she's finished deciding how much of you she still owes the rain." Something in [player_name] loosened at that. Gratitude braided with loyalty. The relief of being defended without being handled.
+"You were six when I left," she said. "You shouldn't have had to dig."
 
-"For what it's worth," Clara said, almost a whisper, "I didn't bring the papers down to stop you two. I brought them so whatever this is would have ground under it. Either way, don't soften the ledger. Softening is how we got the lie."
+"I'm twenty-one now," Clara said. "And somebody did."
 
-Henry knocked again, softer, resigned. John didn't look back. Clara sat across from her with the red page half-turned, waiting to read or to leave.`,
+At the front, Henry said something [player_name] couldn't make out. John's answer came back quieter. "If you came to confess, you can wait until she's done deciding how much of you she still owes the rain."
+
+Something in [player_name] loosened at that. Being defended without being handled. She hadn't had that in Somerton before.
+
+Clara's finger stopped on a page that was only half turned over. Red ink showed at the edge.
+
+"Blue circles are what didn't fit," she said. "Red is what Voss threatened. What Henry traded besides money." She turned the page the rest of the way and kept her hand on it. "There's a signature on a line that shouldn't exist if that winter road was clean."
+
+[player_name] didn't reach for it yet.
+
+"I can narrate every circled line," Clara said. "I've practiced. In the bathroom mirror, which is humiliating, so don't tell John. I can sit right here and walk you through it before he comes back, page by page, so when Henry gets in you already know what you're looking at."
+
+"And if I'd rather not?"
+
+"Then I go upstairs with headphones, like I promised during the storm." Clara shrugged, but her eyes stayed sharp. "And you go back to the counter and ask my brother what he actually wants from you tonight. Not the papers. You. While this stack sits here and waits."
+
+"Both of those are honest."
+
+"They're not the same honesty." Clara squared the edges of the red page with two fingers. "For what it's worth, I didn't bring the papers down to stop you two. I brought them so whatever this is would have something solid under it. Just don't soften the ledger. Softening is how we got the lie."
+
+Henry knocked a third time. Softer. Resigned.
+
+At the front, John didn't look back. He stood with one hand on the latch and the other flat on the cold glass, watching his uncle's umbrella, holding the door like he'd promised.
+
+The fryer ticked as it cooled. Rain ran in the gutters. [player_name] looked at the red ink, and then down the length of the diner at John's back, and then at Clara across the table, who had the red page half-turned and her other hand already on the strap of her bag, ready to read or ready to go.`,
   choices: [
     { id: "scene6b", text: "Let Clara narrate what she found", textHot: "Let Clara narrate what she found while your mouth still tastes like him" },
     { id: "scene6c", text: "Send Clara out — ask John what he wants from you tonight", textHot: "Send Clara out — ask John what he wants from your body tonight" }
