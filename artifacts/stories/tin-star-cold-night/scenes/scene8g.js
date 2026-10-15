@@ -16,7 +16,7 @@ She was twenty-six. She had stood inside that window in silk on the afternoon of
 
 "How do you know all that?"
 
-"Two years I walked this alley every night at eleven with a lantern, rattling doors. It was the job. Mr. Stroud liked to see the lantern go by. Said it let him sleep." He was thirty-five, and there was something flat and old in the way he said it. "I knew every bolt on this hill."
+"Fourteen months I walked this alley every night at eleven with a lantern, rattling doors. It was the job. Mr. Stroud liked to see the lantern go by. Said it let him sleep." He was thirty-five, and there was something flat and old in the way he said it. "I knew every bolt on this hill."
 
 "Then tell me," she said. "How does a man get into that study at night?"
 
@@ -85,7 +85,7 @@ She was twenty-six. On the afternoon of her wedding she had stood inside that wi
 
 "How do you know?"
 
-"Two years I walked this alley at eleven every night with a lantern, rattling doors. Mr. Stroud liked to see the lantern go by. Said it let him sleep." He was thirty-five, and his voice was flat and old with it. "I knew every bolt on this hill."
+"Fourteen months I walked this alley at eleven every night with a lantern, rattling doors. Mr. Stroud liked to see the lantern go by. Said it let him sleep." He was thirty-five, and his voice was flat and old with it. "I knew every bolt on this hill."
 
 "Then tell me how a man gets into that study at night."
 

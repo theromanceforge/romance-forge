@@ -339,13 +339,13 @@ L8→L9 map: 8a→9g/9h, 8b→9b/9d, 8c→9d/9f, 8d→9d/9g, 8e→9a/9h, 8f→9a
   - → `scene10a` "Swear to the carriage house and let Gideon answer for himself"
   - → `scene10g` "Swear to all of it, his forty dollars a month included"
 - **`scene9b` — Stroud's Cutter** — Stroud comes himself, courteous, with terms. *Changes:* She learns the price of Gideon's life, set by her husband.
-  - → `scene10i` "Get into Stroud's cutter so Gideon walks free"
+  - → `scene10i` "Ride home under Stroud's robes so Gideon walks free" *(was "Get into Stroud's cutter": 9b opens with her already in it)*
   - → `scene10j` "Sign Stroud's paper for both their lives and leave the territory"
-- **`scene9c` — The Milk River** — River ice and Fort Assinniboine's flag, with the boundary mounds three days on. *Changes:* Freedom is in reach, and the truth is still in her head. *(Was "in her pocket": no 9c line has sworn pages, because there's no 6m in its ancestry.)*
-  - → `scene10d` "Ride past the boundary mound into the Queen's country"
-  - → `scene10f` "Write out her sworn account at the fort and post it to Helena" *(relabelled: no 9c line has pages)*
+- **`scene9c` — Below the Fort** *(was "The Milk River": the title words appear in the prose)* — River ice and Fort Assinniboine's flag, with the boundary mounds three days on. *Changes:* Freedom is in reach, and the truth is still in her head. *(Was "in her pocket": no 9c line has sworn pages, because there's no 6m in its ancestry.)*
+  - → `scene10d` "Walk past the boundary mound into the Queen's country" *(was "Ride": 9c has them on webs)*
+  - → `scene10f` "Write out your sworn account at the fort and post it to Helena" *(relabelled: no 9c line has pages)*
 - **`scene9d` — The Same Cell** — Gideon is in the cell Jory was taken from, and Ashby has the keys. *Changes:* History is repeating, and she decides whether it does.
-  - → `scene10i` "Go to Stroud's door and offer herself for the key"
+  - → `scene10i` "Go to Stroud's door and offer yourself for the key"
   - → `scene10g` "Walk into the courthouse and swear to everything with him in irons"
 - **`scene9e` — Signe Lund's Kitchen** — The woman who hates him hides them. Her boardinghouse register shows the preacher who married Stroud. Ephraim Doak signed in on December 18 as "evangelist, of Bismarck, D.T." and left on the morning eastbound. *Changes:* The grudge has turned into an ally, and the marriage is arguably void, in the preacher's own hand.
   - → `scene10c` "Speak at the reopened inquest in the Odd Fellows hall"
