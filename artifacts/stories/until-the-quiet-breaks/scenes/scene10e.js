@@ -2,39 +2,71 @@ export default {
   id: "scene10e",
   layer: 10,
   title: "Clara's Reckoning",
-  text: `Clara Shaw stood in the diner after close with charcoal on her fingers and the family's new story in her mouth. [player_name] stood behind her. Not as John's guest. Not as Henry's penance. As a sister in all but blood, who had agreed to let the youngest Shaw set the terms.
+  text: `[player_name] pulled out the chair beside Clara and didn't sit in it. She stood behind it, one hand on the wooden back, where Clara could feel her there without having to look.
 
-The blue door was locked. Rain needled the slate outside. The cracked stool leaned like a witness. Coffee steam still ghosted the air. John wiped the same mug twice and watched his sister the way a man watches a fuse he loves. Henry sat near the register, his hands empty of glass weights and excuses. The papers lay face-up on the counter in the fryer's last heat.
+"We stand behind her," she said. She said it to Henry's empty chair, and to the ceiling where his pacing had stopped, and to John in the doorway. "Not in front. Behind. She found the papers. She gets to say what they mean."
 
-"I'm done letting adults narrate what I found," Clara said. Her voice did not shake. Her restless honesty had grown a spine. "Voss. The debt. The winter accident. The cover that made [player_name] look like she left for a bigger life, when she left to keep John from uglier facts. Henry's silence. John's half-knowing. My sketches in the margins, because nobody would say it plain."
+John came in from the threshold and stood on Clara's other side. He didn't touch the papers. He put his palm flat on the table next to them.
 
-"From now on, the Shaw name in Somerton gets told the way I draw it. Lines visible. No pretty smudge over the break."
+"I'm with Clara," he said. Simple as coffee. "Whatever she tells Market Street, I'll be behind the counter when they come in to ask about it."
 
-Pride braided under [player_name]'s sternum. John's eyes found hers across the counter. Gold, wrecked, proud, afraid. Trust was still the heart of it. Only now the story had a younger narrator.
+Clara breathed out. Her shoulders came down half an inch. She was twenty-one and had been carrying this stack since the attic in August, and [player_name] watched the weight shift off her and onto the three of them.
 
-"We stand behind her," [player_name] said aloud, for Henry and John and the rain-wet town beyond the glass. "Not in front. Behind. She found the crack. She gets to name what grows in it."
+The stairs creaked. Henry came down slowly, one hand on the rail, cardigan buttoned wrong. He stopped at the bottom and looked at the table, at his niece and nephew and the woman he'd paid to leave town.
 
-Henry's mouth opened. Clara lifted a charcoal-blackened hand. "You speak last, if you speak at all. Redemption isn't a speech you schedule. It's what you do when I tell Market Street the truth and you don't run to tidy it."
+"Clara," he started.
 
-John set the mug down. "I'm with Clara." Simple as coffee. Costly as blood. "The diner opens tomorrow in her daylight. [player_name] beside me, if she wants. Beside us. No sealed drawer. No insurance. My sister sets the terms."
+She lifted a charcoal-black hand. "You speak last, if you speak at all. Not tonight. Redemption isn't a speech you schedule, Uncle Henry. It's what you do tomorrow when I tell people the truth and you don't run around behind me tidying it."
 
-Clara's grin was sharp and young and ancient. She hugged [player_name] hard enough to leave charcoal on her coat. "Sisters," she muttered. "Even if the paperwork never says it. You came back. You didn't steal the story from me when you could have. That's the family I want."
+Henry's mouth worked. Then he nodded, once, and sat on the bottom stair with his hands empty on his knees. He didn't argue. [player_name] had never seen him not argue.
 
-Willow Lane that night smelled of wet boxwood and woodsmoke that finally felt like warmth instead of cover. Clara slept with her sketches stacked like a manifesto. Henry kept to the back rooms, his grace shortened to what Clara allowed.
+Clara squared the papers with both hands. "Voss. The debt. The winter accident. The check that made [player_name] look like she left for a bigger life. Henry's silence. John's half-knowing. All of it, the way I drew it in the margins, with the lines showing." She looked up at [player_name]. "You could have told it yourself. You had the letters first. You didn't."
 
-John walked [player_name] through the rain to the flat above the diner. Her hand was in his. He wasn't leading. They walked level, as if Clara's reckoning had leveled more than the Shaw name.
+"It was yours to find," [player_name] said. "I just came back."
 
-"You okay being second to my sister's stage?" he asked quietly on the stairs.
+Clara stood up so fast the chair scraped, and hugged her hard enough to leave charcoal on her sleeve. "Sisters," she muttered into her shoulder. "Even if the paperwork never says it. That's the family I want."
 
-"I'm okay being family on her terms." She squeezed his fingers. Rain ticked the stairwell window. "Letting a girl with charcoal rewrite the adults was. We did it. Let Somerton learn the Shaw story from the person who found the papers, not the people who buried them."
+Then she let go, embarrassed, and started making a list on the back of a grocery receipt: who on Market Street would hear which piece first, and in what order. Mrs. Pell at the pharmacy before the church ladies. The Gazette last, so nobody could say she'd gone looking for a headline.
 
-He kissed her forehead, then her mouth, slow and grateful. She slept with his arm across her waist and the taste of diner coffee and reckoning on her tongue.
+John watched his sister write. [player_name] watched John. His eyes were wet and he didn't bother hiding it.
 
-Morning came with Clara already at the end booth. Charcoal ready. A list of who on Market Street would hear which piece first. John opened the blue door with his shoulder. [player_name] poured coffee. Henry stayed away until Clara texted him a time.
+It was past midnight when Clara finally went up to bed, the papers in a folder under her arm and the receipt list on top. Henry went to the back bedroom without a word. The furnace kicked on. Somewhere in the walls a pipe knocked twice.
 
-The town began to learn the Shaw story in a girl's cadence. Not spectacle for its own sake. A reckoning with an author who refused to be edited by guilt. Behind the counter, John's hand brushed [player_name]'s once. A private thank-you that did not steal the mic.
+John walked [player_name] out through the rain to his truck and drove her to the flat above the diner. Neither of them said much. Wipers. Wet slate on the shop roofs. The blue door dark at the bottom of the stairs.
 
-The quiet that had broken them once did not get the last word. Clara did. John loved [player_name] inside that new grammar. That was enough to wake up to.`,
+On the landing he stopped.
+
+"You okay being second to my sister's story?" he asked.
+
+"I'm okay being family on her terms." She took his hand. "It was the right call. Somerton should hear it from the person who found the papers, not from the people who buried them."
+
+He kissed her forehead, then her mouth, slow and grateful, the rain ticking the stairwell window behind him. She fell asleep later with his arm across her waist and the taste of coffee still on her tongue.
+
+Morning came gray and early. When [player_name] came down at six, Clara was already in the end booth with a sketchbook open, a pencil behind her ear, and the folder on the table.
+
+"You're early," John said, unlocking the blue door with his shoulder the way he always did, because the frame stuck in wet weather.
+
+"I've been early for seven years," Clara said. "Everybody else is late."
+
+[player_name] put on an apron and started the coffee. The first customer was Mrs. Pell, right on schedule, umbrella dripping. Clara slid out of the booth and asked if she had ten minutes. Mrs. Pell had ten minutes.
+
+[player_name] didn't listen in. She poured coffee and wiped the counter and kept her back mostly turned, the way Clara had asked. But she heard pieces of it. The winter road. The check. Voss's name, said plain. Mrs. Pell's cup going down on the saucer too hard, and then a long quiet, and then Mrs. Pell reaching across the table to take Clara's hand.
+
+By ten o'clock four more people had sat in the end booth. By noon the diner was fuller than [player_name] had seen it on a weekday, people coming in for coffee and staying for the story, low voices, nobody making a scene. Clara told it the same way every time, the lines showing.
+
+Henry came at two, when Clara texted him a time. He sat at the counter. He didn't defend himself. When Ray from the hardware store asked him straight out if it was true, he said, "Yes," and drank his coffee, and that was all.
+
+Behind the counter, John's hand brushed [player_name]'s once, passing a plate. He didn't say anything. He didn't need to.
+
+At closing, Clara came over and set the folder on the counter between them.
+
+"I'm keeping the originals," she said. "But I made you copies. Both of you. So nobody can ever lock it in a drawer again."
+
+[player_name] took hers. The paper was still warm from the copier at the library.
+
+The quiet that had broken them seven years ago didn't get the last word. Clara did. And John loved [player_name] inside the new story she'd told, out loud, in her own words.
+
+That was enough to wake up to.`,
   textHot: `"I'll stand behind you," [player_name] said. "Not in front. Behind."
 
 Clara looked at her for a long second across Henry's dining table. Then she nodded once, like she was signing something.

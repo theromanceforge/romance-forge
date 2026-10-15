@@ -47,47 +47,85 @@ The heater ticked like a second interrogation clock. Will drove a slow loop away
 "Clock," he said softly. "Survive the wire fail, or take the SIM chain to the press. Either way, Owen already saw the tape."`,
   textHot: `The wire pack sat against [player_name]'s sternum like a second heartbeat, and the last mic check had left her breathing wrong.
 
-Owen Vale was out on conditions Ellison hated, curfew instead of cuffs, still reaching. Will's unmarked idled two blocks from the pier warehouse. Rain. Foghorns.
+Will's unmarked idled two blocks from the pier warehouse with the lights off. Rain drummed the roof. The tech had gone back to Ellison's van down the block, and it was just the two of them now, the heater ticking, the windshield fogging at the edges.
 
-"Breathe," Will said. His palm flattened the mic under her bra band, knuckles brushing her nipple until it peaked against the tape. She bit her lip. "He thinks soft still sells. You're a wire with a pulse. Get the clerk: M, the desk, after midnight. If it goes dirty, you walk. You come back to this van."
+Owen Vale was out on conditions Ellison hated. Curfew instead of cuffs. A promise not to leave Harborwick. And at eleven-forty he'd texted [player_name] from a number she didn't know: Eave. Midnight. Alone.
 
-"What if he makes me?"
+"Let me see it again," Will said.
 
-"Then we survive the fail. Alive first. Hunt second." His thigh pressed hers in the dark. "Or, if the talk dies and the SIM is cleaner, we take the municipal messages to a press conference."
+She pulled her collar open. He leaned across the console and pressed his palm flat over the mic under her bra band, checking the tape. His knuckles brushed her nipple and it tightened against the adhesive. She bit her lip. He didn't apologize and he didn't move his hand right away.
 
-Owen waited under the warehouse eave, dryer-sheet scent cutting through salt and rust, thinner without cuffs. "Alone? Or Akers two blocks out?"
+"The tape's holding," he said. "Barely. The rain's going to work on it."
 
-"Unidentified," she said, armor shaking. "Cho hasn't printed Renny. Talk about M. Talk about call M if soft."
+"Then I'll stay under the eave."
 
-Owen smiled wrong. "M moves permits. I warned when soft got close. Full name on a dock? Chains notice. I can give you enough to lean. I can get you made before he clears the chain-link."
+"You'll stay where he puts you." He sat back. His jaw was tight. "Listen. He thinks soft still sells. He thinks you're the same woman who called him from a stairwell. Let him think it. You want the clerk. The M on the call log. A desk, a floor, a time. That's all. If he gives you a first name, that's a win."
 
-Will in her ear, low: "Steady. Desk. Reach pattern. If he sniffs, walk."
+"And if he makes me?"
 
-She pressed. Fragments: a name, a City Hall floor, midnight coffee. Then Owen's eyes sharpened on the wrinkled tape at her sternum. "Mic," he said, almost gentle. "You got made. Not by a chain. By me."
+"Then you walk. Left, toward the streetlight. You don't run. You come back to this car." He held her eyes. "Alive first. Hunt second. Say it."
 
-Will, sharp: "Walk. Left. Don't run. Van rolling."
+"Alive first," she said. "Hunt second."
 
-Owen stepped back. "Tell him thin ice cuts both ways. Go to the press with SIM ghosts and the city eats you faster than a garage."
+He nodded. Then he reached into the back seat and pulled out a folder, thick, rubber-banded, and set it on the dash between them.
 
-She walked. The van door opened. She fell into the passenger seat and Will was already reaching for her, checking her face, her hands, her throat. "You got made," he said. "You're alive." His voice cracked on the second word.
+"This is the other option," he said. "The SIM records from the sink trap. Cho's lab pulled enough off the burned card to show the messages went to a municipal number. City Hall. We could walk this into a press room tomorrow at nine and let the whole city watch. Owen couldn't warn anyone faster than the cameras."
 
-They drove three blocks. He pulled into the dark lee of a closed fish market, killed the lights, and turned to her. "I need to touch you. Tell me if you don't want that right now."
+"Ellison would hate that."
+
+"Ellison would hate it more than anything I've ever done." His scar went white when he smiled. "Which is a point in its favor."
+
+[player_name] looked at the folder. Then down the block at the warehouse, the eave black, a single bulb over the loading door.
+
+"If I walk in there and he sees the tape, he warns the clerk," she said.
+
+"Yes."
+
+"And if we go to the press, the clerk runs anyway. Just with an audience."
+
+"Also yes." He rubbed his face. "I don't have a clean one for you. I've looked."
+
+The dash clock said eleven fifty-one. Rain ran down the windshield in silver threads. She was twenty-five years old, wired, scared, and sitting two feet from a thirty-six-year-old detective who had spent the whole drive not looking at her mouth. She felt it like a hum under her skin.
+
+"Will."
+
+"I know." His voice was rough. "I know. Tell me if you don't want this right now. You've got nine minutes and a mic on you."
+
+"The mic's not live until the tech flips it."
+
+"I know that too."
 
 "I want it."
 
-His hand slid into her jeans, and his fingers found her shamelessly slick from fear and adrenaline and him. He curled them slowly, thumb on her clit, forehead to hers, while rain hammered the roof. "Survive the wire fail and regroup," he murmured, "and I take you apart in a room that locks. Take the SIM chain to the press, and I keep you aching through the storm." He stopped, exact, cruel, and drew back to paint her lip. "Not yet. Not until you pick."
+He leaned across the console and kissed her. Not careful. Like he'd been holding it since the porch. She grabbed his coat and pulled him closer, and the gearshift dug into her hip and neither of them cared. His hand went to the button of her jeans and opened it and slid inside, and she was already wet from fear and adrenaline and him. He pushed two fingers into her slowly. She gasped against his mouth. His thumb found her clit and circled, patient, while the rain hammered the roof.
 
-She pressed her palm to his cock through his jeans and he rolled once into her fist. "Feel what tonight does to me," he said. "My old partner would call me compromised. She wouldn't be wrong."
+"That's it," he murmured against her jaw. "Breathe for me. Not the way the mic check made you breathe. This way."
 
-His free hand cupped her nape. "Early entries leave ashes. This meet wasn't early. What comes next is where I stay human."
+She rocked into his hand. He curled his fingers and she made a sound she'd never made in a car. He held her right at the edge, steady, and didn't let her over.
 
-He zipped her halfway and adjusted her collar over the pack, scar white under the dash light. Rain ran down the windshield. Upriver, Cho's tray still had no name on it.
+"Not yet," he said, and drew his hand back and touched her lower lip with his wet fingers. She tasted herself. "Not in a car two blocks from Owen Vale. When this is done, I'm taking you somewhere with a door that locks, and I'm taking my time."
 
-[player_name] tasted rain on her lip where his mouth had almost been and kept the zipper one tooth short because he had asked without asking. Owen free enough to warn someone. Survive the fail, or take the chain public. Neither door would let her pretend thin ice had been soft.
+She pressed her palm against the front of his jeans. He was hard. He rolled once into her hand and shut his eyes and let out a breath like it hurt.
 
-Ellison's unread texts burned in Will's pocket like a second lighter. Will waited without softening, mic pack still warm against [player_name]'s sternum, the unfinished kiss still the sharpest hook in the van while wire-fail cooled into either regroup or a public storm she could already taste on her own lip beside his thumb's ghost.
+"Feel what tonight does to me," he said. "My old partner would call me compromised."
 
-He held the evidence bag open while she peeled the mic pack free with shaking hands. "Survive the fail and regroup," he said, "or take the SIM chain public before Owen finishes warning the clerk."`,
+"Would she be wrong?"
+
+"No." He opened his eyes. "She'd also tell me to keep my head on the job. So."
+
+He zipped her jeans halfway, gently, and fixed her collar over the wire pack, smoothing the tape again with his thumb. His hand shook a little. Hers did too.
+
+The dash clock said eleven fifty-six.
+
+Down the block, the bulb over the loading door flickered. A shape moved under the eave: a man in a pale sweater, hands in his pockets, waiting. Owen. Thinner without cuffs.
+
+Will's phone buzzed on the console. Ellison. He turned it face down without reading it.
+
+"Tech's ready to flip it on your word," he said. "I can also call him off, we drive back, and at nine tomorrow you and I stand on the City Hall steps with this folder and let the cameras do the work."
+
+[player_name] looked at the shape under the eave. Then at the folder on the dash. The wire pack was warm against her chest.
+
+Will didn't push. He just sat with his hand on the door handle, ready to go wherever she went, and waited.`,
   choices: [
     { id: "scene8j", text: "Survive the wire fail", textHot: "Survive the wire fail" },
     { id: "scene8k", text: "Take the SIM chain to a press conference", textHot: "Take the SIM chain to a press conference" }
