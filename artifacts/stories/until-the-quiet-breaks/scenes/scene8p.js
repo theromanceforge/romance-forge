@@ -47,43 +47,69 @@ John nodded, rain running off his jaw. "Useful broken is the only kind of Shaw I
 His forehead touched hers. Water ran between them. "I rebuilt a diner around a wound," he whispered. "I can rebuild what this shed means without pretending the lock was never forced. I can also stand on a platform and not demand you marry the town tonight. What I can't do is watch the wreckage become another Shaw silence because we were too polite to choose."
 
 [player_name] nodded, her throat tight, her boots deep in honest mud. Rain kept writing. The quiet of Somerton had broken wrong, and usefully, and it leaned closer to hear her.`,
-  textHot: `Rain sheeted the Shaw shed yard until oil rainbows swam in the mud. [player_name] stood dripping beside John and the wreck of the lock he had almost smashed. Crowbar, crooked door, cold rope, solvent. He was breathing hard. Wet boxwood watched. Woodsmoke thinned.
+  textHot: `Rain sheeted the Shaw shed yard until oil rainbows swam in the mud. [player_name] stood dripping beside John and the wreck of the lock he had nearly smashed. Crowbar. Crooked door. Cold rope. The sharp smell of solvent from the shelf inside. He was breathing hard. The wet boxwood hedge stood along the fence like a row of witnesses.
 
-Clara's silhouette filled the back doorway of the house, her sketchbook hugged under a sweater. Her charcoal-dark eyes took in the crowbar, the lock, two adults dripping like survivors. "If you come inside, I'll help sort," she called. "If you walk to the station, I won't chase you with a forever speech. What I won't do is watch you rehearse this into another pose for my benefit. Uncle taught us poses. I'm done modeling."
+Clara's silhouette filled the back doorway of the house, her sketchbook hugged under a sweater. Her dark eyes took in the crowbar, the lock, the two of them dripping like survivors.
+
+"If you come inside, I'll help sort," she called. "If you walk to the station, I won't chase you with a forever speech. What I won't do is watch you rehearse this into another pose for my benefit. Uncle taught us poses. I'm done modeling."
 
 "We hear you," [player_name] called back.
 
-Clara nodded once. "Then I'm starting on the papers. Face-up." The door shut behind her.
+Clara nodded once. "Then I'm starting on the papers. Face-up." She went in. The door shut behind her, and a moment later the kitchen light came on behind the steamed window.
 
-A kitchen light came on.
+John set the crowbar down on the shed's sill, very carefully, as if it might go off. He looked at his hands. His knuckles were scraped raw where he'd caught them on the hasp. A little blood ran pink in the rain.
 
-John let out a breath and crowded [player_name] against the warped siding, his scraped knuckles bracketing her hips. "We chose living over smashing every board," he growled against her mouth. "That doesn't make the wreckage imaginary."
+[player_name] took his hand and turned it over. The old burn scar across the thumb. The fresh scrape across the knuckles. She held it out under the stream of water running off the shed roof until the blood rinsed away, and he let her, standing very still, watching her face instead of his hand.
 
-"Go back inside and start cleaning the truth. I'll wash my hands at the sink and stack pages at the table until the work is done. Then I'll take you somewhere with a lock that holds. Or walk with me to the station in this rain with the ending undecided. No ticket, no speech. Just my coat around you on the platform until stay-or-go stops being philosophy. Soft would be apologizing to the mud and calling it careful."
+"I nearly put that through the wall," he said.
 
-She gripped his wrist hard enough to feel the burn scar. "Cleaning the truth isn't lemon-oil theology," she said, wrecked and steady. "It's pages face-up, the lock photographed, your knuckles washed, every hard question at that table answered without Henry's permission."
+"I know."
 
-Her nipples peaked under soaked lace. She pressed back against him. "And after, your hands on me behind a locked door. I won't let the wreckage go celibate just because the night asked for bleach."
+"You stopped me."
 
-"Walking to the station means your hand in mine the whole hiss. No secret ticket. And the right to decide after my body and my courage finish arguing in the same language."
+"You stopped yourself. I just said your name."
 
-John laughed once against her throat, rain almost covering the sound. His thigh pressed between hers. His mouth found the pulse under her jaw and stayed there until her knees went loose. "Inside," he rasped, "means we shake through the labor first. Then I take every bit of this adrenaline out of you where nobody can hear. The station means we shake through the hiss, and I keep you close under my coat until you say stay or go like the woman who pulled me out of smashing."
+The rain kept coming. Up at the house, a shadow crossed the kitchen window and was gone. Somewhere down Willow Lane a car door shut, and an engine turned over and pulled away slowly into the wet.
 
-"Either way," she breathed, "you stay angry and wanting and mine through the bleach and the papers. Nothing smoothed over for my comfort. And if we walk, you don't invent a forever speech in the rain. You keep me shaking until the ending earns a name."
+John let out a long breath and crowded her back against the warped siding of the shed, out of the kitchen's line of sight, his scraped knuckles bracketing her hips on the wet boards.
 
-He kissed her hard, rain running between their mouths. Then he eased back an inch, his thumb on her pulse. "I won't love you less either way," he said. "I'll just need you after. Watching you choose labor or hiss is going to live in my body longer than any lock Henry ever hid behind."
+"We picked living over smashing every board," he said against her mouth. "That doesn't make the wreckage imaginary."
 
-She took in the wreckage like evidence. Oil rainbows. The crooked door. His scraped knuckles. His heat. The kitchen light in the house. Henry's absence. Voss thinned but not gone.
+"I know it doesn't."
 
-John rolled his hips once against her, helpless, and breathed hard enough that the rain seemed to flinch. "I rebuilt a diner around a wound," he murmured. "I can clean what this shed means. I can stand undecided on a platform. What I can't survive is watching the wreckage become silence because you still think my wanting and my grief are too fragile for the same night as bleach or tickets."
+He kissed her. Hard, rain running between their mouths. His thigh pressed between hers and she pushed back against it, shameless. Her nipples had gone tight under soaked lace, and when his hand slid up under her wet shirt and found one, she gasped into his mouth.
 
-Rain thickened until the yard became one wet mirror. She saw herself pressed to the siding, his mouth on her throat, the crowbar at rest like a held breath. She refused to tidy the picture into something Market Street could call weather.
+"I want you," he said roughly. "Right now. In the rain against Henry's shed. I don't care how that sounds."
 
-"Living is the decision," she whispered against his teeth. "Cleaning is living with witnesses. The station is living with tracks. Both can hold your hands on me later. Both can hold my fear out loud. Inventing a prettier mud is how ice learned manners, and I'm done with manners that taste like solvent and lies."
+"It sounds right." She dragged his mouth back down. "Don't make it polite."
 
-John bit her lower lip, gentle and filthy, and set the last of the crowbar's weight out of reach. "Then speak," he said, "before the mud freezes into a monument. My hands are ready. The only undecided mouth left in this yard is the one about to answer."
+He bit her lower lip, gentle and filthy, and rolled his hips once against her so she could feel exactly how hard he was. His mouth moved to the pulse under her jaw and stayed there until her knees went loose. She gripped his wrist and felt the burn scar under her fingers.
 
-She tasted solvent and rain and John. Oil rainbows swam at their feet. The lock would not grow back, and neither would the silence.`,
+He didn't go further. She could feel him decide not to. He held her against the siding with his forehead on her shoulder, breathing like a man who'd run a long way, and she held the back of his wet neck and let him.
+
+"Not here," he said finally. "Not with the truth sitting on that table in there, waiting on us."
+
+"No," she agreed. Her voice wasn't steady. "Not here."
+
+He eased back an inch. The rain had soaked them both through. His thumb rested on her pulse at her wrist, and she could feel his own heartbeat in it.
+
+"Here's what I want," he said. "I want to go in there. Wash my hands at the sink. Sit down at that table and help Clara put every page face-up, and answer every hard question she asks without Henry's permission. And after, when it's done, I want you behind a door with a lock that holds."
+
+"And if I don't go in."
+
+He didn't flinch. "Then I walk you down to the station. No ticket in my pocket. No speech. My coat around you on the platform until you know if you're staying or going. I'll stand there with you till the train comes, and I won't decide it for you." He swallowed. "I won't love you any less on the platform. I'll just need you after, however it lands."
+
+She took in the wreckage like evidence. Oil rainbows in the mud. The crooked door. His scraped knuckles. His heat. The kitchen light in the house, and Clara's shadow moving inside it, steady. Henry's absence. Voss thinned but not gone.
+
+"Cleaning is living with witnesses," she said slowly. "The station is living with tracks."
+
+"Both are living."
+
+"Both are living." She looked at the house. "And I'm done inventing a prettier mud to stand in."
+
+He laughed once, low, and rested his forehead against hers. "Then say it," he said. "Before the mud freezes into a monument. My hands are ready. The only undecided mouth left in this yard is yours."
+
+She tasted solvent and rain and John. The lock would not grow back on the chest, and neither would the silence. Up at the house the kitchen light burned, and somewhere past the freight yard the station would be lit too, waiting for the 11:40.`,
   choices: [
     { id: "scene9d", text: "Go back inside and start cleaning the truth", textHot: "Go inside — clean the truth first, then a locked door with him" },
     { id: "scene9h", text: "Walk to the station in the rain — ending undecided", textHot: "Walk to the station wet — ending undecided under his coat" }

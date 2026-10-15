@@ -39,7 +39,7 @@ A cart rattled past in the corridor—evidence bags, the soft plastic sound of o
 She looked at Renny's empty chair, at Will's scar catching the light, at Patel's pen poised over never. The kept secret pressed upward. Harborwick's foghorn sounded from the river, low enough to feel in the ribs. Whatever she chose next would either keep the shield intact while trust eroded grain by grain, or spend the shield on an honesty Will wouldn't forget, and might not forgive if it came too late.
 
 Patel's peppermint breath sharpened when [player_name]'s silence stretched. Will didn't fill it. Filling silence was counsel's job; his job was making silence expensive. [player_name] could still walk out legally armored and unfinished, or she could stop the metronome and feed the dig. Either way Will's eyes would follow her mouth into the next room.`,
-  textHot: `Ms. Patel smelled like peppermint gum and expensive caution. She sat at [player_name]'s left with a legal pad quartered into say / do not say / later / never. Fluorescents hummed. Will sat across the scarred table with his cracked notebook open and his charm locked behind a blankness that somehow made [player_name]'s pulse beat harder, his eyes working her mouth with patience alone while counsel built a glass wall he intended to fog.
+  textHot: `Ms. Patel smelled like peppermint gum and expensive caution. She sat at [player_name]'s left with a legal pad quartered into say / do not say / later / never. Fluorescents hummed. Will sat across the scarred table with his cracked notebook open and his charm locked behind a blankness that somehow made [player_name]'s pulse kick harder, his eyes working her mouth with patience alone while counsel built a glass wall he intended to fog.
 
 "My client answers festival timeline and prior statement," Patel said. "No speculation on unidentified remains. Cho has not confirmed. We will not bury a maybe for clearance."
 
@@ -49,6 +49,10 @@ Will's pen tapped. "I'm not here to bury anyone. Quiet has a body count even whe
 
 "Renny went to the pier. I went looking later. I saw Owen near the ferry slip." Patel squeezed: pace. "He wasn't alone. Jacket. Shoulder. Stance. He told me she ran off with friends. Drugs. Debt. I left him out of the statement. I was eighteen. I protected the house."
 
+Patel wrote one word on her pad and turned it so [player_name] could see it: enough. [player_name] looked at it and didn't nod.
+
+Outside the wired glass, a uniformed officer walked a man in a wet windbreaker toward Interview Three. The clock over the door said 4:12. Somewhere down the hall a phone rang six times and nobody answered it.
+
 Will's pen moved in vicious strokes. "That's the drip. Seven years late." Velvet wrong-side out. "What else did she leave locked? A letter. A box. A password. Sisters always keep something."
 
 Patel: "No inventory without warrant talk. Today's scope is the statement."
@@ -57,21 +61,21 @@ Will leaned. The table narrowed. His gaze dragged over [player_name] and heat po
 
 "Ellison distrusts me more when I look at a witness like I want to fuck the truth out of her with my mouth." He didn't apologize for the crudeness. Patel's pen froze. [player_name]'s nipples went tight enough to ache. "Like I forget the badge has rules."
 
-Controlled drip meant Patel scripting every word while Will starved on measured sentences and [player_name]'s body throbbed unused. Speaking raw meant shoving the pad aside, rebuilding trust in a ruinous rush that might end with his hand between her legs the minute counsel stepped out for a call.
+If she let Patel script every word, Will would starve on measured sentences and her body would throb unused. If she shoved the pad aside and spoke raw, she'd be rebuilding trust in a ruinous rush that might end with his hand between her legs the minute counsel stepped out for a call.
 
 Ellison's shadow passed the hallway glass. Will's jaw flexed. "Your captain is circling," Patel murmured. "Stay on script."
 
-"Or stop playing metronome with the truth," Will said to [player_name] alone. Pilot-light charm: heat without open flame. "I'm ugly under this badge in ways Mara hints at when she says partner wrong. I can work with ugly. I can't work with your mouth on a lawyer's schedule while Owen burns links. I don't have seven more minutes of watching you choke on honesty you won't speak."
+"You could stop playing metronome with the truth," Will said to [player_name] alone. Pilot-light charm: heat without open flame. "I'm ugly under this badge in ways Mara hints at when she says partner wrong. I can work with ugly. I can't work with your mouth on a lawyer's schedule while Owen burns links. I don't have seven more minutes of watching you swallow honesty you won't speak."
 
-Patel's breath caught. [player_name]'s face burned. He'd seen. Of course he had. Men like Will catalogued flushed throats and the way a woman held her breath under scarred tables.
+Patel's breath caught. [player_name]'s face burned. He'd seen. Of course he had. Men like Will catalogued flushed skin and the way a woman held her breath under scarred tables.
 
 Under the table his knee pressed again, deliberate, and [player_name] had to bite her tongue to keep from rocking into it. Patel offered water, air, a break. Will smiled without humor. "She doesn't need air. She needs to decide if her mouth belongs to your pad or to the truth making her squirm in that chair."
 
-"I'm not your enemy," he added, quieter, for her body as much as her ears. "I'm the dig. Measured teaspoons keep Mara calm and keep me hard and unfinished while you perform careful. The whole truth about Owen costs you counsel's smile and buys you my trust. And maybe, if you still want it after, my mouth where your pulse is loudest."
+"I'm not your enemy," he added, quieter, for her body as much as her ears. "I'm the dig. Measured teaspoons keep Mara calm and keep me hard and starving while you perform careful. The whole truth about Owen costs you counsel's smile and buys you my trust. And maybe, if you still want it after, my mouth where your pulse is loudest."
 
 Her clit throbbed once, hard, traitorous. A cart rattled past in the corridor, evidence bags on soft wheels. Patel's pen hovered over later. Will's want sat across from her silence and didn't apologize for thickening behind his zipper while counsel talked columns.
 
-"Whatever you choose," Will said, almost gentle, filthy underneath, "don't choose because you're afraid of my badge. Choose because you're afraid of another seven years of sleeping next to a secret. Fear me after. Just don't fear your own mouth into another omission while I sit here hard from your drip and starving for the flood." His thumb rubbed the pen cap. Under the table his knee stayed pressed to hers like a second argument. She was soaked through. He knew.
+"Whatever you say next," Will said, nearly gentle, filthy underneath, "don't say it because you're afraid of my badge. Say it because you're afraid of another seven years of sleeping next to a secret. Fear me after. Just don't fear your own mouth into another omission while I sit here hard from your drip and starving for the flood." His thumb rubbed the pen cap. Under the table his knee stayed pressed to hers like a second argument. She was soaked through. He knew.
 
 The foghorn rolled again, closer, as if the river were impatient with columns. Script would send her into the hallway armored and aching, replaying his voice until her own fingers finished what his knee had started. Raw would spend Patel's shield and might earn his mouth: truth first, then whatever filthy mercy a sealed-past detective could offer a woman who had obstructed her own case for love.
 
