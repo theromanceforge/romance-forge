@@ -56,7 +56,7 @@ Spice: Warm (`text`) + Hot (`textHot`), same choice ids. Each version runs 900�
 - **`scene3c` — The Preacher's Hand** — The marriage certificate carries Stroud's hand, hers, Kimbrough's as witness, and the officiant's: *Rev. Ephraim Doak, Bismarck, D.T.* The second witness line is blank. Gideon reads it like a warrant. He never heard of a Doak with a pulpit in this territory, the paper was never filed in Lodestone, and a wife can't testify against her husband. *Changes:* She learns the paper is a weapon that cuts both ways. It binds her to Stroud, and it names the man who may unmake the marriage.
   - → `scene4e` "Sew the certificate into the lining of her corset"
   - → `scene4f` "Hide the certificate in the widow's flour barrel"
-- **`scene3d` — Rotten Ice** — She walks. At the creek crossing the ice gives, and Gideon, who followed, drags her out. With the storm coming in and her soaked to the waist, he gets her to the Hoodoo cabin. *Changes:* She tried to leave him and nearly died. She's in one room with no dry clothes and a man she lied to.
+- **`scene3d` — Rotten Ice** — *(Distance note: 3d has Gideon say the camp is "five miles up" after she has walked four miles from the ranch, so it agrees with the canonical nine miles; 4g's "five miles in the dark" is the same leg. No fix needed.)* She walks. At the creek crossing the ice gives, and Gideon, who followed, drags her out. With the storm coming in and her soaked to the waist, he gets her to the Hoodoo cabin. *Changes:* She tried to leave him and nearly died. She's in one room with no dry clothes and a man she lied to.
   - → `scene4g` "Tell him the name of the man she married"
   - → `scene4h` "Tell him she married a banker and leave it there"
 
@@ -156,7 +156,7 @@ L5→L6 map: 5a→6a/6b, 5b→6c/6d, 5c→6e/6f, 5d→6g/6h, 5e→6c/6g, 5f→6a
 
 ## Layer 6
 
-*(Day two of the storm. Kisses are allowed; no sex.)*
+*(Kisses are allowed; no sex. Dates as written, each scene continuous from its L5 parents: 6n, 6o, 6p are the night of Jan 8 (the storm just begun); 6i, 6k, 6l are Jan 9 into the storm's first night; 6j runs from Jan 9 to the dusk lull of Jan 10, when Kimbrough calls; 6a–6h run from the night of Jan 9 through day two, Jan 10; 6m is Jan 10, in Lodestone, opening "Two days later" after its parents' night of Jan 8, and it acknowledges Kimbrough at the widow's at dawn Jan 9.)*
 
 - **`scene6a` — Coyle** — The dead man is named. Gideon tells what Coyle swore in '84. *Changes:* She sees that proving the wedding-night killing would prove Gideon's innocence of the sale. *Merge note: works from 5a or 5f. Don't assert how the face was described.*
   - → `scene7a` "Lay her derringer on the table under the lamp"
@@ -171,7 +171,7 @@ L5→L6 map: 5a→6a/6b, 5b→6c/6d, 5c→6e/6f, 5d→6g/6h, 5e→6c/6g, 5f→6a
   - → `scene7b` "Ask him to finish the story about the forty dollars"
   - → `scene7d` "Cross the room and sit on his side of the stove"
 - **`scene6e` — The Rider at the Door** — Hob Gentry, Kimbrough's man, half-frozen and taken in. A hunter is in their one room. *Changes:* The danger is now inside, and so is a man who might talk.
-  - → `scene7e` "Rub the rider's frozen hands and ask him who sent him"
+  - → `scene7e` "Tend the rider's frozen hands and ask him who sent him" *(changed from "Rub" in the written scene: Gideon says frozen hands must not be rubbed, which is period-correct.)*
   - → `scene7f` "Sleep, and leave Gideon to sit up with the rider"
 - **`scene6f` — Overdue** — Gideon went out and didn't come back. She goes along the rope blind and finds him in the shed beside a dead horse. *Changes:* She has saved his life, and they're down to one horse. *Merge note: from 5c or 5f. Don't assert why he went out.*
   - → `scene7c` "Get him warm by the stove, then under the robe with her"
@@ -211,7 +211,7 @@ L6→L7 map: 6a→7a/7l, 6b→7b/7i, 6c→7c/7d, 6d→7b/7d, 6e→7e/7f, 6f→7c
 
 ## Layer 7
 
-*(The storm's last night. The earliest first sex is here: `7c` and `7k` only.)*
+*(Not one night. Dates follow the parents: cabin scenes stay undated where their parents differ, or else run in the storm (7b, 7d, 7e on day two, Jan 10; 7g and 7j in the dusk lull of Jan 10; 7f the morning of Jan 11). 7n opens the still morning after the storm breaks. 7l opens at the next daylight after either parent. 7a and 7m open in Lodestone (7m the night of Jan 10, 7a the night of Jan 11, wind down) with a one-line time cue; from a cabin parent, one or two plain sentences say they rode for town. Town scenes never assume the storm's last night. Every catch-up is one or two plain sentences, never a recap. The earliest first sex is here: `7c` and `7k` only. 7c assumes no prior kiss.)*
 
 - **`scene7a` — The Short Gun** — Derringer No. 2 lies under the lamp. A .41 rimfire kills at ten feet, and a cased pair has a twin. *Changes:* The murder weapon theory now points at Stroud's study. *Merge note: from 6a or 6m.*
   - → `scene8g` "Ask him how a man gets into Stroud's study at night"
