@@ -2,37 +2,61 @@ export default {
   id: "scene10d",
   layer: 10,
   title: "Stay Cold",
-  text: `[player_name] stayed in Somerton and did not stay with John Shaw.
+  text: `[player_name] stayed in Somerton, and she did not stay with John Shaw.
 
-It was an ending that felt like walking through rain without opening an umbrella. Present. Untied. She rented a narrow room above the dry goods shop two streets off Market Street. It was close enough to hear the fryer if the wind was wrong, and far enough that the blue door's stick-and-shove rhythm was no longer the soundtrack of her mornings.
+It felt like walking through rain without opening an umbrella. Present. Untied. She rented a narrow room above the dry goods shop two streets off Market, close enough to hear the fryer when the wind was wrong, far enough that the blue door's stick-and-shove was no longer the sound her mornings started with.
 
-Willow Lane kept its wet boxwood and woodsmoke. Henry kept his unfinished redemption. Clara kept sketching. Sometimes she left a drawing under [player_name]'s door. Not a summons to family. Proof that the girl who found the papers still considered her a person worth charcoal.
+The room had a radiator that knocked, a window over the alley, and a bed that was too short. She bought a kettle at the hardware store, and a lamp, and a secondhand table from the church sale. Mrs. Pell from the pharmacy carried one end of it up the stairs and didn't ask a single question, which in Somerton was a kind of love.
 
-John poured her coffee when she came in, like any customer. His gold eyes held want and refusal in the same glance. He did not offer her the cracked stool as if it were a reserved throne. She did not put her shoulder behind his when the blue door stuck.
+Willow Lane kept its wet boxwood and its woodsmoke. Henry kept to his chair by the fire. Clara kept sketching. Sometimes she left a drawing under [player_name]'s door, folded once. Never a summons. Just proof that Clara still thought she was worth the charcoal.
 
-"You're staying in town," he said once, wiping the same stretch of stainless steel twice. Not a question.
+John poured her coffee when she came into the diner, the same as any customer. His gold eyes held want and refusal in the same glance. He didn't offer her the cracked stool by the register like it was hers. She didn't put her shoulder to the blue door when it stuck.
 
-"I am." She wrapped her hands around the mug. Rain needled the window. Coffee steamed between them like a truce that refused to become a treaty. "I'm not staying in your bed. I'm not rewriting the Shaw name as Mrs. Anyone. I'm here because the lie is done, and I refuse to let leaving be the only way I prove I'm free."
+"You're staying in town," he said one morning, wiping the same stretch of steel twice. Not a question.
 
-John's jaw flexed. "That's cold."
+"I am." She wrapped both hands around the mug. Rain needled the front window. "I'm not staying in your bed. I'm not rewriting the Shaw name with mine stuck on the end. I'm here because the lie is done, and I won't let leaving be the only way I can prove I'm free."
 
-"It's honest." She met his gaze without flinching. "Wanting you was never the hard part. Building a life on the wreckage might be. I'm not ready to call wreckage home just because I can see the diner from my window. Somerton gets me present. You get me untied. We both get unfinished, and we both survive it."
+His jaw flexed. "That's cold."
 
-He nodded once, like a man accepting a verdict he hated and respected. "Clara will still talk to you. Henry will still flinch when he sees you. I'll still make your eggs the way you like them. And I won't pretend the stool doesn't lean toward the door when you walk in."
+"It's honest." She held his gaze. "Wanting you was never the hard part. Building a life on top of the wreckage might be. I'm not ready to call the wreckage home just because I can see the diner from my window."
 
-Somerton watched them orbit. Gossip wanted a reunion. It got something harder to package. Want lived under her sternum when she passed Market Street at close and saw John lock up alone. Consequence lived in her rented room's thin walls when she woke to rain on the slate and no arm across her waist. Staying cold was a temperature she had chosen. It meant John Shaw's heat would not decide her geography again before she decided it herself.
+He looked at her for a long moment, and then nodded once, like a man accepting a verdict he hated and respected.
 
-She worked odd hours at the library annex. She met Clara for coffee that was not diner coffee, and listened to her restless honesty without trying to mother it. She nodded at Henry across Willow Lane without granting absolution.
+"Clara will still talk to you," he said. "Henry will still flinch when he sees you on the street. I'll still make your eggs the way you like them." He set the rag down. "And I won't pretend the stool doesn't lean toward the door when you walk in."
 
-One evening John found her on the station platform, watching freight that never quite left the yard. Rain in his hair. Coffee on his coat. "If you change your mind," he said quietly, "the door sticks the same. If you don't, I'll still respect the distance you're keeping in a town too small for easy distance."
+"I'd never ask you to pretend."
 
-"I know." She did not take his hand. The almost-touch hurt, because there was nowhere left for it to go. This was already the ending. "Wake up next to your diner, John. I'll wake up next to the rain. We're both still here. That has to be enough for now."
+Somerton watched the two of them orbit. The gossip wanted a reunion. It got something harder to package.
 
-He left her on the platform. She stayed until the hiss faded. Somerton did not become kind. She did not become his. The quiet that had broken them once stayed broken. What grew in its place was not a rebuild or a daylight marriage. It was a woman unfinished and present, his name still sharp in her mouth, the blue door still sticking without her. Cold enough to keep. Real enough to hurt.
+The want didn't go anywhere. It lived under her sternum when she walked past Market Street at closing time and saw John through the glass, locking up alone, turning off the lights one bank at a time. It lived in the thin walls of her rented room when she woke at four to rain on the slate and nobody's arm across her waist. Staying cold was a temperature she had picked on purpose, so that John Shaw's warmth wouldn't decide where she lived before she'd decided it herself.
 
-Weeks stacked up. Autumn deepened. She learned which hour let her buy bread without passing the blue door. She learned which hour to choose the door on purpose, just to prove she could stand in the steam without asking for his key.
+She took a job working odd hours at the library annex, shelving returns and running the old microfiche machine for retirees researching their family trees. She met Clara for coffee at the bakery on Pine, which was not the diner and did not pretend to be. Clara talked about art school applications and a boy from the community college who couldn't draw hands. [player_name] listened and didn't try to mother her.
 
-Clara sketched her once from across the library annex: present, untied, unfinished. She left the page without comment. [player_name] kept it. John kept his distance like a vow with teeth. The cold never fully thawed. That tension was where she had chosen to live.`,
+She nodded to Henry across Willow Lane when she passed. She didn't stop. He didn't ask her to.
+
+One evening in October, John found her on the station platform. She'd taken to walking there after the annex closed. She liked watching the freight cars shunt back and forth in the yard, going nowhere.
+
+He came up the steps with rain in his hair and coffee on his coat and stood a few feet away.
+
+"If you change your mind," he said quietly, "the door sticks the same as always. And if you don't, I'll still respect the distance you're keeping. In a town this small, that's not easy."
+
+"I know it isn't." She didn't take his hand. They stood with a foot of cold air between them, and it hurt, because it had nowhere left to go. "Wake up next to your diner, John. I'll wake up next to the rain. We're both still here. That has to be enough for now."
+
+He stood there a while longer. Then he nodded, and touched the brim of a cap he wasn't wearing, out of old habit, and went back down the steps.
+
+She stayed until the freight's hiss faded.
+
+Somerton didn't become kind. She didn't become his. The quiet that had broken them once stayed broken, and what grew in its place wasn't a rebuild and wasn't a marriage. It was a woman standing on her own two feet in the town that had lied about her, with his name still sharp in her mouth and the blue door still sticking without her.
+
+Weeks stacked up. Autumn deepened into the first frost. She learned which hour let her buy bread without passing the diner. She learned, too, which hour to walk past on purpose, and go in, and stand in the steam, and order coffee, just to prove she could do it without asking for his key.
+
+In November, Clara sketched her from across the library annex while [player_name] was bent over the microfiche machine. She left the page on the desk without a word and went back to her table.
+
+It was a drawing of a woman alone at a machine, lit from below, her face calm. In the corner, very small, Clara had written: Still here.
+
+[player_name] kept it. She pinned it over the secondhand table in her narrow room, by the window over the alley.
+
+John kept his distance like a vow with teeth. The cold never fully thawed. That was where she'd decided to live.`,
   textHot: `[player_name] stayed in Somerton and did not stay with John Shaw.
 
 She rented a narrow room above the dry goods shop two streets off Market Street. It had a radiator that knocked, a window that looked at the back of the hardware store, and a bathtub too short to lie down in. It was close enough to hear the fryer when the wind was wrong, and far enough that the blue door's rhythm no longer ran her mornings.

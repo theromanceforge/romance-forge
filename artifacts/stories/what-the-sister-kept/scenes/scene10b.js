@@ -39,36 +39,64 @@ They bought bad pier coffee and drank it anyway. A stranger recognized [player_n
 That night she dreamed of Renny laughing, not vanishing.
 
 She woke to find Will already watching her, patient. "Still here," he said. "Sealed page and all." She kissed him for the practice of it: love as repetition, healing as weather that sometimes cleared.`,
-  textHot: `The soft rebuild woke [player_name] already wet. Not frantic precinct wet, not interrogation-edge wet: the slow heat of safety earning its own. Will slept on his stomach beside her, his scarred brow relaxed, his body warm, one hand splayed on her bare thigh, as if even asleep he refused to lose contact.
+  textHot: `The soft rebuild started with a Tuesday nobody would ever write down.
 
-She shifted. His fingers flexed. He woke the way detectives wake, alert first, then soft when he found her face. "Morning," he rasped, and the word went straight through her. "You smell like sleep and me."
+Some weeks after the last signature, after the last hallway and the last bad coffee, [player_name] woke in Will's flat above the warehouse block on Pier Street to rain on the window and nothing she had to do. No hearing. No briefing. No phone on the nightstand lit up with Ellison's name. One page of the file was still sealed downtown, and would stay sealed, and she had decided she could live beside it.
 
-"There's a sealed page downtown," she murmured, straddling his hip. "It doesn't get to ban this."
+Will slept on his stomach beside her, scarred brow relaxed, one hand splayed on her bare thigh as if even asleep he refused to lose track of her. Whatever the case had left on him, the bruises and the bad nights, was fading at its own pace. She lay still and watched him breathe for a while.
 
-Will's hands gripped her ass and drew her along the hard line of his cock through thin sleep pants until she moaned. "The soft rebuild includes this," he said, his humor finally kind. "I checked the statute."
+Then she shifted, and his fingers flexed, and he woke the way detectives wake: alert first, then soft when he found her face.
 
-She laughed into his mouth. The laugh broke into a gasp when he shoved the pants down and she sank onto him, slow, stretched and filled deep, fluttering around him while rain ticked the glass. They moved like people who'd survived the case and were learning pleasure without panic. She ground in slow circles. His thumbs found her nipples. Somewhere in the city the Solis file stayed sealed, and her body refused to wait for perfect honesty before coming.
+"Morning," he said, rough. "You smell like sleep and me."
 
-"Look at me," Will said gently. Their eyes locked. "I love you with the bruise still under my badge. Come on my cock knowing that."
+"There's a sealed page downtown," she murmured, and swung a leg over his hip. "It doesn't get a vote on this."
 
-She did, shaking, clenching, with a wet cry into his throat that was trust as much as orgasm. He followed, his hips jerking up, spilling into her, his forehead pressed to hers.
+His hands went to her hips and drew her down along the hard line of him through his sleep pants until she moaned. "The soft rebuild includes this," he said, with a kind humor she was still getting used to. "I checked the statute."
 
-Later, in the shower, he fingered her to a second climax against the tile, slow and filthy and careful, two fingers crooking while his thumb circled her clit and the water sheeted over their shoulders. Healing could be this, he murmured: steam, his mouth on her neck, her thigh over his hip, no warrant, no Ellison clock, two bodies practicing repair.
+She laughed into his mouth. The laugh broke into a gasp when he pushed the pants down and she sank onto him, slow, stretched and full, fluttering around him while the rain ticked the glass. They moved like two people who'd survived something and were learning pleasure without panic. She rocked in slow circles. His thumbs found her nipples.
 
-The afternoon was ordinary: a grocery list, Will's notebook left shut on purpose. Then he caught her at the kitchen counter, and [player_name] came hard enough to knock a spoon to the floor. Will laughed into her spine and came after, cursing fondly, staying inside her until he softened.
+"Look at me," Will said gently. She did. "I love you with the bruise still under my badge. Come knowing that."
 
-Before sleep he laid her out and went down on her slowly, tongue flat and patient, filthy praise muffled against her, until she pulled his hair near the scar and came a fourth time with her heels on his back. He crawled up and slid into her, lazy and deep, for one last quiet round, their faces close.
+She did, shaking, clenching around him, with a wet cry against his neck that was trust as much as anything. He followed with his hips jerking up, spilling into her, his forehead pressed to hers.
 
-That night they lay tangled, sore, soft. "One sealed page," she whispered.
+Later, in the shower, he stood behind her and slid two fingers into her and brought her to a second climax against the tile, slow and careful, his thumb circling her clit, his mouth on her shoulder while the water sheeted over them both.
 
-"Still healing," he answered, soft against her thigh, his heart loud. "Stay anyway."
+"Healing can look like this," he murmured. "Steam. No warrant. No clock."
 
-She stayed. Harborwick rain wrote on the window. Love rebuilt itself around what they couldn't open yet, and around what they opened every time she took him into her body without tasting betrayal. Soft didn't mean chaste. Soft meant honest heat, with room for a bruise to yellow at its own pace.
+The afternoon was ordinary, which was the point. They walked to the market on Fulton in the rain and bought onions and bread and a bag of oranges he insisted were the good kind. He left his notebook on the counter, shut, on purpose, and she saw him look at it twice and not open it. She read on the couch for an hour with her feet in his lap. He fixed the drip in the kitchen faucet with a wrench he had to borrow from the man downstairs. At four the sky cleared for ten minutes and they stood at the window and watched the light go gold on the harbor, and then the rain came back.
 
-Two mornings later the soft rebuild earned another kind of daylight: Will came home from a short Ellison briefing with rain in his hair and hunger that had nothing to do with burnt coffee. He found [player_name] at the window in his old police-academy sweatshirt and nothing underneath; the discovery made his breath leave like a confession. "Sweatshirt stays," he said, voice ruined. "Everything else is mine for the next hour."
+At six he caught her at the kitchen counter while the onions were frying, and turned off the burner, and she came hard enough to knock a spoon to the floor. He laughed into her spine and followed, cursing fondly, and stayed inside her until he softened. They ate dinner late, cold, on the floor of the living room, and didn't care.
 
-He knelt, lifted the cotton hem, and put his mouth on her bare cunt while she braced on the glass—foghorn weather outside, his tongue inside, sealed page downtown irrelevant while she soaked his chin and came with her palm squeaking on the pane. Then he stood, turned her, and fucked her from behind with the sweatshirt still on, one hand cupping her breast under soft fabric, the other rubbing her clit until she shattered again and he followed with a groan bitten into her shoulder. They slid to the floor laughing and shaking. "Healing," he muttered, "is going to kill me."
+Before sleep he laid her out on the bed and went down on her slowly, his tongue flat and patient, praise muffled against her skin, until she pulled his hair and came a fourth time with her heels on his back. Then he crawled up and slid into her, lazy and deep, one last quiet round, their faces close.
 
-"Good death," she said, wiping his mouth with her thumb and tasting herself. Rebuilding meant this too: making love through the bruise without waiting for the file to open, loud enough to drown Harborwick's gossip, and then making tea like ordinary people who still wanted each other in the morning.`,
+After, they lay tangled and sore in the dark.
+
+"One sealed page," she whispered.
+
+"Still healing," he said against her shoulder. "Stay anyway."
+
+She stayed.
+
+Two mornings later he came home from a short briefing with rain in his hair. She was at the window in his old police academy sweatshirt and nothing else, drinking coffee, watching the ferries. He stopped in the doorway and his breath went out of him.
+
+"Sweatshirt stays," he said. "Everything else is mine for the next hour."
+
+He knelt in front of her and lifted the hem and put his mouth on her while she braced one hand on the glass. Foghorns outside. His tongue slow and certain. She came with her palm squeaking on the pane. Then he stood and turned her and took her from behind with the sweatshirt still on, one hand under the soft cotton on her breast and the other between her legs, until she came again and he followed with a groan pressed into her shoulder.
+
+They slid down the wall to the floor together, laughing and shaking.
+
+"Healing," he muttered, "is going to kill me."
+
+"Good way to go," she said, and wiped his mouth with her thumb.
+
+He made tea after. She sat on the counter in the sweatshirt and watched him do it, the kettle, the two mismatched mugs, the careful way he measured the leaves like it was evidence. Outside the rain let up and the gulls came back to the pilings. Somewhere downtown a single page of a file stayed sealed in a drawer, and nobody in this kitchen was thinking about it.
+
+"What do you want to do today?" he asked.
+
+"Nothing," she said. "With you."
+
+He handed her the mug and kissed her forehead. "That I can do."
+
+Soft wasn't chaste. Soft was honest heat, and room for a bruise to yellow at its own pace, and two people making tea in the morning who still wanted each other.`,
   choices: []
 };
