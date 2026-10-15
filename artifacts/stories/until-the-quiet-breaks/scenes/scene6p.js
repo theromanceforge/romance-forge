@@ -71,43 +71,71 @@ His fist was still closed at his side. She looked down at it, and then reached o
 "I know you are." His voice was rough. "That's why I can wait."
 
 The rain kept time on the glass. The pie case ticked. John stood there with her hand around his fist, steady, and waited for her to tell him which way they were going to stand.`,
-  textHot: `Not yet.
+  textHot: `"Not yet," [player_name] said.
 
-John said it back to her like a filthy prayer, his mouth close enough that [player_name] felt the words on her lip. Her body answered before her conscience could tidy anything.
+John said it back to her, low, his mouth close enough that she felt the words on her lip. "Not yet."
 
-They were pressed together, his thigh between hers, his cock a thick insistence against her hip. Her bra lace tormented her peaked nipples. Unforgiveness had become the hottest vow in the room.
+They were pressed together against the end of the counter in the closed diner, his thigh between hers, the CLOSED sign turned to the street and the fluorescent tube over the grill buzzing like it had something to say. He was hard against her hip. Her bra lace scraped her nipples every time she breathed.
 
-"Say it again," he demanded, hand shoved under her shirt, palm spanning ribs, thumb stroking just under her breast. "Not-yet-forgive. Or refuse the apology for surviving while you grind on my leg. I need the sentence while I am still hard enough to remember it is not mercy."
+"Say the rest," he said. His hand slid under her shirt and spread over her ribs, his thumb resting just under her breast. "I need the sentence while I'm still hard enough to remember it isn't mercy."
 
-[player_name] rolled into him on purpose. Wet through cotton. Shameless. "Do not forgive Henry yet. Early grace is another cover story. It lets him tidy Voss into love." Her breath snagged as his thumb found her nipple over lace, then under. "And I refuse to apologize for surviving. Silence calcified—that I own. Living—I will not kneel for. Hear why with your hand in my clothes if that is the only way your body listens."
+She rolled her hips into his thigh on purpose. She was wet through cotton and didn't care that he could feel it.
 
-John cursed and kissed her, hard and coffee-bitter, then bit the hinge of her jaw as if marking the vow into skin. "Unforgiveness as foreplay. Christ." He popped her jeans button. His fingers slid down and found her soaked, and circled her clit with cruel patience. "You want me to stand in this with you while I finger you. You want later mercy as a door we don't open tonight, while my cock aches to bury itself in you. Both make me mean. Both make me honest."
+"Don't forgive Henry yet," she said. "Early grace is another cover story. It lets him tidy Voss into love." Her breath snagged as his thumb moved up over the lace, then under it. "And I'm not apologizing for surviving. The silence, I own. I let it set like concrete. Living, I won't kneel for."
 
-"Stand with me in it," she gasped, her hips chasing his hand. "Public spine. Private heat. No early grace. Or leave room for later mercy without giving him today. Keep the fist closed while you fuck me like a man who hasn't absolved anyone."
+John swore and kissed her, hard and bitter with coffee. Then he put his mouth on the edge of her jaw and bit, not gently, as if he could press the words into her skin.
 
-He pushed two fingers into her cunt and groaned when she clenched. "Say which. I can do unforgiveness. I can do a cracked door. I cannot do you coming on my hand while the sentence stays vague."
+"Unforgiveness as foreplay," he muttered. "Christ."
 
-Rain sheeted the glass. [player_name] gripped his wrist, not stopping him, pacing the thrust of his fingers. "If we stand in it, we walk into Willow as a united no. If we leave room, we admit hating forever is another trap. And we still don't hand Henry a comfort he hasn't earned. Either way you keep your hand honest."
+He opened the button of her jeans. His fingers slid down and found her soaked, and he circled her clit with a patience that was nearly cruel. She grabbed the counter edge behind her. The laminate was cold. His hand was not.
 
-John's forehead dropped to hers. His cock jerked against her hip when she squeezed around his fingers. "You came back and ruined my quiet with your mouth and your body and your not-yet," he muttered. "Good. Ruin me further."
+"Henry wrote fifteen years of my life," he said against her temple. "He wrote yours. He wrote you as a woman who left because she was too ambitious for us." His voice cracked on the last word, and he pushed two fingers into her, slow. "I believed it for a while. I want you to know that. I believed it."
 
-She was close, white-edged and shaking, when he eased the rub just enough that speech came back. Cruel. Careful. "Stand with me, or ask me to leave room," he said. "Before I forgive him by accident with my mouth between your legs. Before kindness drowns us. Before I come in my jeans like I'm twenty again and forget what justice was for."
+"I know you did."
 
-[player_name] tasted rain and him and copper truth. Her nipples ached from his pinching attention. Her cunt fluttered around emptiness when he withdrew his fingers and painted her lower lip with her own slick—filthy benediction. "Choose," he whispered. "I will lick this clean after you name the road. Not before."
+"I'm sorry."
 
-He held her there, a finger's width from the edge, and didn't let her fall. His other hand found her breast under her shirt and rolled the nipple slowly between his fingers until she bit his shoulder through cotton.
+"Don't." She clenched around his fingers and felt him groan. "Don't apologize to me while you're doing that. Be angry. Be angry with me."
 
-"Stand or leave room," [player_name] said against his coated thumb, her voice wrecked. "Both cut. Both leave me aching. Neither lets Henry tidy this into love tonight."
+"I am."
 
-His grey eyes burned. His belt stayed buckled, for now, like a held breath. She reached for the buckle and stopped with her fingers on cold metal. Not yet. Not until it meant what she chose.
+"Good."
 
-Outside, a car alarm whooped twice and quit, the town going on without permission. She thought of Henry's glass weight, Voss's number like a bruise that still changed color when pressed. Kindness had drowned Shaws before. They were trying something uglier and more accurate.
+Rain sheeted down the front glass. Somewhere out on Market Street a car went by slow, headlights sliding across the ceiling. She gripped his wrist, not to stop him, just to feel the tendons move while he worked her.
 
-His burn scar flashed white where his fist stayed closed at her hip. He hadn't opened that hand all night. He wasn't going to open it for her either, unless she asked.
+She was close, white-edged and shaking, when he eased off just enough that she could think again. On purpose. She could see it on his face.
 
-"Look at me," he said.
+"You're cruel," she said.
 
-She did. She kept her eyes open through the wanting, because closed eyes were how costumes became lives. Then she wrapped her fingers around his closed fist and pressed it harder against her hip, and felt his whole body lean into whatever she was about to say.`,
+"I learned from the best." He pulled his fingers out of her slowly and painted her lower lip with them, then kissed it clean. "Not yet. You said."
+
+She laughed, ragged. Her knees were water. He held her up with one arm around her back and the other hand flat on the counter beside her hip, closed in a fist. He'd kept that hand closed half the night, she realized. The one with the burn scar across the thumb.
+
+She did up her jeans with fingers that wouldn't work right. He watched her do it and didn't help.
+
+They stood there breathing. The urn clicked. The pie case hummed. The diner smelled of lemon cleaner and cold fryer oil and the two of them.
+
+When John spoke again he'd stepped back half a pace, and his voice had more of the counter in it than the bed.
+
+"Tomorrow he'll come back," he said. "Henry. He'll knock, and he'll have his good coat on, and he'll want a cup of coffee and a conversation about family. I need to know what I'm doing when I open that door."
+
+"We could open it together," she said. "And say no. Both of us. Out loud, on the step, where Mae can hear it from across the street if she wants to. No grace this week. No comfort he hasn't earned."
+
+John nodded slowly. "And the other thing."
+
+"The other thing is we say not today," she said. "And we mean not today. Not never. We leave a crack. Not for him. For us. Because hating him for the rest of our lives is its own kind of trap, and I've lived in one of those already." She looked at his fist on the counter. "Both of them cut. I don't know which one cuts cleaner."
+
+"Neither do I." He opened the fist finally and looked at his own palm like it belonged to somebody else. "Fifteen years I kept this hand shut. Every time someone said your name. Every time somebody at the counter said Henry Shaw was a good man." He closed it again. "I don't know how to open it halfway."
+
+She took his closed hand in both of hers and held it against her hip, hard.
+
+Outside, a car alarm whooped twice and quit. Up the hill, Henry's porch light would still be burning on Willow Lane, the way it always did, like a man waiting to be told he'd been forgiven.
+
+"Look at me," John said.
+
+She did. She kept her eyes open through the wanting, because closed eyes were how costumes turned into lives.
+
+He was still hard. She could feel it. His breathing hadn't settled. Neither had hers. He leaned into her until his forehead touched hers, his fist warm under her hands, and waited for her to tell him what kind of door they were going to stand behind in the morning.`,
   choices: [
     { id: "scene7p", text: "Stand in unforgiveness — spine hard beside him", textHot: "Stand in unforgiveness — take him angry without granting grace" },
     { id: "scene7b", text: "Crack the door for later mercy — not today", textHot: "Crack the door for later mercy — take him with the fist still closed" }

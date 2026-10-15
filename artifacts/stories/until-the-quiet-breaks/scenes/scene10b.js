@@ -8,7 +8,7 @@ It was not Henry's silence. Not the old quiet that had cast her as selfish fligh
 
 Clara knew enough to stop drawing ghosts in every margin. John knew enough to stop flinching when the winter accident came up. The town got a quieter version. The debt was acknowledged without Voss's ugliest numbers taped to the blue diner door. Henry's failure was spoken without turning Market Street into a courtroom. Love held. The quiet was thinner, not gone.
 
-Rain still needled the slate roofs. The blue door still stuck. John still put his shoulder into it each morning. [player_name] still tasted coffee and unfinished heat when she sat on the cracked stool that leaned its half-degree left. A soft rebuild meant mornings that looked almost ordinary, and nights that carried the drawer like a third pulse in the house.
+Rain still needled the slate roofs. The blue door still stuck. John still put his shoulder into it each morning. [player_name] still tasted coffee and banked heat when she sat on the cracked stool that leaned its half-degree left. A soft rebuild turned out to be mornings that looked nearly ordinary, and nights that carried the drawer like a third pulse in the house.
 
 "I hate myself a little every time I lock it," John admitted one evening above the diner. Tea cooled between them. Rain ticked the window. "Then I look at you and Clara, and I unlock the part that matters. Us. And I leave the rest until we're stronger."
 
@@ -20,15 +20,21 @@ She crossed to him. Wet boxwood clung to her coat from the walk up Willow Lane. 
 
 Clara, for her part, had negotiated terms like a young woman who had found the papers and refused to be a child in the aftermath. "One page," she had said at the kitchen table, charcoal black under her nails. "One. And you both tell me when it comes out. No more adults deciding I can't handle ink."
 
-They had agreed. The glass weight no longer pressed guilt into false innocence on the mantel. It held grocery lists, and Clara's sketch of the diner door half-open.
+They had agreed. Clara made them write it down, too, on the back of a diner receipt: One page. Face-down. Upstairs drawer. Reopen on request. She had them both sign it, and then she signed it herself, and taped it inside the drawer above the folded page so that anyone who opened it would see the terms first.
 
-Market Street gossip eased into speculation instead of spectacle. John poured coffee. [player_name] learned the lunch rush. Henry kept to the back rooms and short visits, his redemption unfinished. Grace came in doses that sometimes felt like weakness and sometimes like the only way the Shaw name could keep a roof.
+"Now it's a contract," she said. "Not a secret. Secrets don't have signatures."
 
-The freight yard whistled. Life went on in small currency. A hand at the small of her back when a question came too close to the sealed drawer. A kiss behind the locked blue door that tasted of coffee and careful hope.
+John had laughed at that, the first real laugh [player_name] had heard from him in weeks. Then he'd gone quiet and put his hand flat on the closed drawer for a moment, the way he put his hand on the blue door before he shouldered it open every morning.
+
+The glass weight no longer pressed guilt into false innocence on the mantel. It held grocery lists, and Clara's sketch of the diner door half-open.
+
+Market Street gossip eased into speculation instead of spectacle. John poured coffee. [player_name] learned the lunch rush. Henry kept to the back rooms and short visits, his redemption still in progress. Grace came in doses that sometimes felt like weakness and sometimes like the only way the Shaw name could keep a roof.
+
+The freight yard whistled. Life went on in small currency. A hand at her back when a question came too close to the sealed drawer. A kiss behind the locked blue door that tasted of coffee and careful hope.
 
 Clara laughing once, really laughing, over burnt toast.
 
-Want still lived between [player_name] and John, unfinished even in tenderness. Soft did not mean cold. It meant they chose not to set the whole town on fire while their trust was still knitting. At night he kissed her like a man who hated the lock and loved the woman enough to carry both into sleep. She woke to rainlight and his breath. The quiet had not won. It had only been thinned, made survivable, made shared.
+Want still lived between [player_name] and John, even in tenderness. Soft was not cold. Soft was choosing not to set the whole town on fire while their trust was still knitting. At night he kissed her like a man who hated the lock and loved the woman enough to carry both into sleep. She woke to rainlight and his breath. The quiet had not won. It had only been thinned, made survivable, made shared.
 
 "Stay," he murmured into her hair one dawn. He was not asking her to stay in Somerton. She already had. He was asking her to stay inside the rebuild when the sealed page whispered that daylight would be cleaner.
 

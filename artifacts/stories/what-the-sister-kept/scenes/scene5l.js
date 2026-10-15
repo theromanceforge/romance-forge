@@ -59,11 +59,15 @@ Not a question. Rain on his shoulders. The scar white. A whitened knuckle on the
 
 [player_name]'s back found the wall. "I was trying to keep him from burning maps."
 
-"You burned trust instead." Will set the notebook down and stood very still. "Forty minutes before Ellison. Shield me in her office, own cooperation so loud she can't smell your tip, or walk out and make me chase the case and you while Owen finishes ordering his house."
+"You burned trust instead." Will set the notebook down on the radiator cover and stood very still. "Forty minutes until Ellison. She'll want to know why Owen's porch light was on at four in the morning and his truck was gone by five."
 
 "What did he burn?" she whispered.
 
 "Nothing I can prove yet. That's the insult. You bought him time and he used it clean, or clean enough. The unit's still watching. But the air changed. He knows we're close. He knows your mouth opened somewhere it shouldn't have." He tapped the notebook, open to a page where he'd written stairwell / pulse / soft compromised? and underlined the last word twice. "Ellison already distrusts you. She distrusts me when I smile. If I walk in smelling this, she takes Owen hard to punish the softness, and maybe my badge with him."
+
+He looked around her entry for the first time: the coat hooks, the umbrella stand, the bowl where she dropped her keys. The other night he'd left her standing right here with her jeans open, and walked out into the rain. Neither of them said so. He picked up her keys, weighed them in his palm, and set them back in the bowl.
+
+"I sat outside his place till six," he said. "Watched him carry two boxes to the truck. Didn't stop him. Couldn't. I had nothing but a feeling and your voice on a phone log I'm not supposed to know about yet."
 
 She tasted the tip again: the stairwell, Owen's careful sweetheart, the deleted log. Map, family, fear. None of the motives undid the word.
 
@@ -73,11 +77,11 @@ She looked at him and saw what the anger was sitting on. "You're still here," sh
 
 "Then make it mine too."
 
-His hand slid under her sweater onto bare ribs, then up, thumb finding a nipple already peaked from adrenaline and shame. He kissed the hinge of her jaw open-mouthed, teeth a threat, the center still denied, and opened her jeans one-handed while the other braced beside her head. His fingers found her soaked through cotton, and he groaned low.
+His hand slid under her sweater onto bare ribs, then up, thumb finding a nipple already peaked from adrenaline and shame. He kissed the edge of her jaw open-mouthed, teeth a threat, the center still denied, and opened her jeans one-handed while the other braced beside her head. His fingers found her soaked through cotton, and he groaned low.
 
 Two fingers pushed in slow. She clenched around him. He worked her with stakeout patience turned filthy, forehead to hers, eyes nearly black, thumb circling her clit until she rocked on his hand.
 
-She pressed her palm to the thick line of him through his jeans, and he rolled once into her fist, then held her at the edge, exact and cruel. "Not yet," he said. He painted her lower lip with her own slick, then slid those fingers into her mouth. "Not until you pick."
+She pressed her palm to the thick line of him through his jeans, and he rolled once into her fist, then held her at the edge, exact and cruel. "Not yet," he said. He painted her lower lip with her own slick, then slid those fingers into her mouth. "Not until you decide what you are this morning."
 
 He withdrew, zipped her halfway, and left her shaking and shining against the wall. She breathed until the plaster stopped tilting. When he spoke again, he was a detective.
 
@@ -91,9 +95,9 @@ He tucked the notebook into his coat against the cracked spine. "You're also the
 
 [player_name] fixed her zipper a tooth short of closed, his grammar becoming hers, and held his gaze.
 
-"The last time I confused speed with care," he said, almost against his will, "a partner took the fall. I wear charm so nobody asks. You asked anyway." He checked his watch, scarred knuckle white against cheap metal. "Thirty-five minutes. Shield or walk. Pick which one you're trying to save when you open your mouth."
+"The last time I confused speed with care," he said, as if it cost him, "a partner took the fall. I wear charm so nobody asks. You asked anyway." He checked his watch, scarred knuckle white against cheap metal. "Thirty-five minutes. Figure out which one of us you're trying to save before you open your mouth in that office."
 
-She nodded toward the door, not walking yet, not shielding yet. Will waited without softening, badge bright, the unfinished kiss still the sharpest thing in the room.`,
+She nodded toward the door, not walking yet, not shielding yet. Will waited without softening, badge bright, the kiss he hadn't given her still the sharpest thing in the room.`,
   choices: [
     { id: "scene6l", text: "Shield Will from Ellison", textHot: "Shield Will from Ellison" },
     { id: "scene6m", text: "Walk out — make him chase both", textHot: "Walk out — make him chase both" }
