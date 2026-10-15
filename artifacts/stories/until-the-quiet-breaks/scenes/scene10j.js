@@ -2,37 +2,83 @@ export default {
   id: "scene10j",
   layer: 10,
   title: "Bittersweet Train",
-  text: `The station platform hissed the way it had the night [player_name] left Somerton at twenty, and every time she had almost left again. Rain needled the slate beyond the tracks. Freight breathed in the yard. The board flickered a delay that felt like fate practicing mercy. She stood under the thin overhang with John Shaw's hand in hers and the ticket still in her coat pocket, limp at the edge from the damp. She did not board alone.
+  text: `By the time they reached the station, the thing she'd said upstairs in the flat had turned into a ticket in her coat pocket, damp at the corner and bent from her hand.
 
-She pulled him into the rain instead.
+The platform hissed the way it had the night [player_name] left Somerton at twenty. Rain needled the slate roofs beyond the tracks. Freight clanked and settled in the yard. The board above the ticket window flickered, then changed the 11:40 to DELAYED.
 
-It was boots wet on purpose. Departure and devotion sharing a timetable. An unfinished promise spoken out loud while the conductor's call grew nearer down the line. John's hair darkened in the rain. His gold eyes shone. Coffee and night still lived faintly in his coat from closing the blue door to follow her here.
+John stood next to her under the thin overhang with his hands in his coat pockets. He'd closed the blue door early to drive her here. His coat still smelled like coffee and the fryer.
 
-"You're not leaving as fiction," he said, his voice low and diner-rough even here. "You're not staying as penance. So what are we?"
+"You're not leaving as fiction," he said, low. "You're not staying as penance. So what are we?"
 
-"Trying," [player_name] answered. Rain stitched silver between them. "A back door left open. Not a threat. A mercy. In case honesty isn't enough some season. In case the spectacle comes and we need an exit that isn't another fifteen-year silence. Tonight, the door is us on these boards, deciding the story isn't finished, even if the ticket says otherwise."
+"Trying," [player_name] said. She took the ticket out and held it where he could see it. "With a back door. Not a threat. A mercy. In case honesty isn't enough some season, I want an exit that isn't another seven years of nobody saying anything."
 
-John kissed her once, slow and deliberate, a vow with open edges. Then he pulled back just enough to give her air. Want echoed through the cold. Market Street's cracked stool and Willow Lane's woodsmoke still ghosted her hair from the morning. The platform refused neat morals.
+"And tonight?"
 
-"I can live inside unfinished," he said. "I've been living inside unfinished since you first left. The difference is that now you're narrating it with me instead of for me." His thumb brushed rain from her cheekbone. "We ride as far as the next honest stop. We come back when the diner needs us. The family knows. Henry can sit with whatever truth he can stand. We don't owe Somerton a single pretty ending on a porch."
+"Tonight I don't want to get on this train alone."
 
-A porter rattled past. Ordinary station noise tried to make the night small. [player_name] refused to let it. Departure and devotion in the same rain. John Shaw's gravity and her own spine, agreeing without costumes.
+He looked at the ticket for a long moment. Then at her.
 
-They did not catch the first train. The delay stretched. They used it to stand forehead to forehead under the overhang, breathing the shared cold, wanting without resolving it into forever. When a later train finally sighed in, John carried her small bag. She kept the ticket visible. Not as an escape staged for witnesses. As proof the back door existed on paper as well as in promise.
+"Buy me one," he said.
 
-They rode one town over and got off in a quieter rain. A no-name inn above a shuttered bakery. Thin walls. Clean sheets. John locked the door and looked at her as if looking were a vow.
+She laughed, surprised. "John."
 
-"Wake up next to me," he said. "Even here. Even with the ticket still damp in your coat. Especially then."
+"I mean it. Back door goes both ways. If you need a way out, I want to know where it leads." He took one hand out of his pocket and held it out. "Next town over. Two days. The diner can survive Ray making the coffee."
 
-She did. Morning came with freight far off and his arm heavy over her waist. The bittersweet held. Not Somerton's full repair. Not a clean cut free. An unfinished promise, and coffee from a lobby machine that was not the diner and still tasted like choosing each other.
+"Ray makes terrible coffee."
 
-They texted Clara: "Trying. Back door open. Back by the Friday shift." Clara replied with a photo of a charcoal sketch, the blue door propped open, and a single line: "I'll keep the stool leaning for you."
+"Then Somerton can suffer."
 
-On the return platform two days later, in the rain again, John laced his fingers with [player_name]'s and smiled the hurt-true smile she loved. "Same unfinished?" he asked.
+She went back to the window. The clerk, a heavy man with reading glasses on a chain, sold her a second ticket without looking up. When she came back, John was standing out past the overhang in the rain, face turned up, hair already darkening.
 
-"Same unfinished," she said.
+"What are you doing?"
 
-On the Friday shift, Clara left two mugs at the cracked stool and a charcoal note: "Unfinished looks good on you." John read it, smiled that same smile, and brushed [player_name]'s knuckles under the counter. The blue door stuck open on a town that did not get to own their timetable. The back door intact. Devotion still traveling. Rain still possible on any platform they chose next.
+"Getting wet on purpose," he said. "Come here."
+
+She walked out into it. The rain was cold and soft and it got into her collar right away. He cupped her face in both hands and kissed her, once, slow, the rain running between them. Then he pulled back just enough to let her breathe.
+
+"I can live with a door left open," he said. "I've been living with one since you left. The difference is you're telling me about it this time."
+
+A porter rattled past with an empty cart. The vending machine under the overhang hummed. Ordinary station noise, trying to make the night small. She didn't let it.
+
+They waited out the delay under the overhang, forehead to forehead, sharing the cold. Nobody promised forever. Nobody needed to.
+
+The train finally sighed in at twelve-twenty. John carried her small bag. She kept the ticket in her hand instead of her pocket the whole ride, where she could see it. Not to run. Just as proof the door was real.
+
+They got off one town over, in a quieter rain. The only place open was a no-name inn above a shuttered bakery, three rooms, a bell on the desk. The night clerk gave them the key to number two. The walls were thin and the sheets were clean and the radiator banged twice and then settled.
+
+John locked the door and turned around and just looked at her.
+
+"Wake up next to me," he said. "Even here. Even with that ticket still damp on the nightstand."
+
+"Especially then?"
+
+"Especially then."
+
+She did. Morning came gray, with freight far off and his arm heavy over her waist and the smell of bread from the bakery downstairs starting up at five. She lay still and listened to him breathe and didn't feel like running anywhere at all. That surprised her more than anything.
+
+They had coffee from a machine in the lobby that wasn't the diner's and still tasted like something they'd picked together. They walked the town's one main street. They bought a paper they didn't read. At a bench by the river, John asked her about the seven years, the real version, and she told him some of it, and he didn't try to fix any of it.
+
+Around noon [player_name] texted Clara: Trying. Back door open. Back by Friday shift.
+
+Clara wrote back with a photo of a charcoal sketch. The blue door of the diner, propped open with a coffee can. Under it, one line: I'll keep the stool leaning for you.
+
+John looked at it over her shoulder and laughed out loud. "She's going to frame that."
+
+"She's going to sell it at the farmers market."
+
+"Same thing, with Clara."
+
+Two days later they stood on the return platform in the rain again. The board said ON TIME. John laced his fingers through hers.
+
+"Same deal?" he asked.
+
+"Same deal," she said. "Door open. Me staying anyway."
+
+On Friday, the blue door stuck the way it always did in wet weather, and John opened it with his shoulder. Clara had left two mugs at the cracked stool and a note in charcoal on a napkin: Looks good on you.
+
+She didn't say what. She didn't have to.
+
+John read it and smiled the hurt-true smile [player_name] loved, and his hand brushed her knuckles under the counter while the first customers shook rain off their coats. The town could talk about them however it wanted. It didn't get to own their timetable.
 
 The quiet had broken into something that could travel.`,
   textHot: `The 11:40 came in, sighed, and left without her.
