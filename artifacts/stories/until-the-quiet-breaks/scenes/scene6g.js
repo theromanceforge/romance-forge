@@ -69,61 +69,61 @@ John squeezed her hand once and released it, returning her fully to herself. Hen
 "Fear isn't currency anymore," Clara said. "It spent itself."
 
 Smoke, graphite, wet wool. Fury braided with pity braided with the heat of John standing close. The station platform of her leaving flickered and died. [player_name] turned from the mantel to face the old man in the chair, and the clock ticked under her fingertips while she decided what he would have to hold when he finally broke.`,
-  textHot: `Willow Lane smelled of wet boxwood and woodsmoke and the particular fear of a house that had practiced silence too long. And [player_name]'s pulse still hammered where John had kissed her before they knocked.
+  textHot: `Willow Lane smelled of wet boxwood and woodsmoke and the particular fear of a house that had practiced silence too long. [player_name]'s pulse was still hammering where John had kissed her before they knocked.
 
-He had crowded her against the porch post in the rain, mouth hungry, thigh pushed between hers. "Your part first," he had whispered. "Before he finds a sentence. And keep my hand on you while you do it, so you don't float away into penance."
+He'd crowded her against the porch post in the rain, his mouth hungry, his thigh pushed between hers, both of them soaked and shaking. "Your part first," he'd whispered against her lips. "Before he finds a sentence. I'll keep my hand on you while you do it, so you don't float off into penance."
 
-His palm had stayed at her back when Henry opened the door. It stayed there now in the front room, steadying her while she stripped the cover aloud.
+Then he'd stepped back and wiped the rain off her face with his thumb, and knocked.
 
-"I said yes," [player_name] began, her voice steady. "You asked me to carry the winter. Debts. Ice. Voss. I loved John. Silence sounded like armor. I said yes. I left on a story about brighter rooms. I enforced the lie with my absence, living in other cities while a man here thought I wanted maps more than him."
+Now the front room held firelight and the mantel clock and Henry in the chair he had always used for weather talk. Clara sat on the arm of the sofa with her sketchbook closed on her knee. The glass paperweight caught the fire on the mantel. John's palm rested at the middle of [player_name]'s back, steady, not moving, the way a man holds a ladder for someone else.
 
-Henry flinched at the bluntness. Clara's mouth twitched, not quite a smile. John stood very still behind her.
+"I said yes," [player_name] began. Her voice held. "You asked me to carry the winter. The debts. The ice. Voss. I loved John, and silence sounded like armor, so I said yes. I left on a story about brighter rooms. I enforced the lie with my absence. I lived in other cities for fifteen years while a man here thought I wanted maps more than him."
 
-"Keep going," he murmured, too low for courtesy.
+Henry flinched at how plain it was. Clara's mouth moved, not quite a smile. John stood very still behind her.
 
-"My part is the yes," she said, louder. Heat from the grate licked her shins. Heat from John licked everywhere else. "Not only your request. My consent. I hurt him with a mercy he never ordered. I'm done letting you narrate me as a girl who simply wanted out. I agreed to become an exit. I came back because your letter cracked the quiet. And because I still want him the way I wanted him at twenty, and I'm done being ashamed of it."
+"Keep going," he said quietly.
 
-"Christ," John whispered. She felt him thicken against her hip where he stood close as a second coat. Henry's front room wasn't a bedroom, and their bodies hadn't received the memo.
+"My part is the yes," she said, louder. The heat from the grate reached her shins. "Not only your request. My consent. I hurt him with a mercy he never asked for. And I'm done letting you tell people I was a young woman who simply wanted out. I agreed to become an exit. I came back because your letter cracked the quiet. And because I still love him, the way I loved him at twenty, and I'm done being ashamed of that."
 
-The fire popped in the grate.
+John let out a breath behind her. His hand pressed once, flat, between her shoulder blades.
 
-Clara tapped her pencil. "He's going to break. Decide what you put in his hands."
+The fire popped.
+
+Clara tapped her pencil on the sketchbook cover. "He's going to break," she said to [player_name]. "Decide what you put in his hands."
 
 Henry's voice scraped. "I was trying to protect—"
 
-"Brand name noted," John said flatly. His fingers dug into [player_name]'s side hard enough to bruise. "Her floor."
+"Brand name noted," John said flatly. "It's her floor."
 
-She stepped closer to the grate, and the movement pressed her back against him. Neither of them moved away.
+Henry closed his mouth.
 
-"I was wrong too," she said to Henry. "Wrong and trying. Both. John lived inside the lie. You called fear stewardship. My yes is on the table. So is my return. So is the fact that your nephew's hand is on me right now, because we're done pretending tenderness and truth belong in different rooms."
+[player_name] stepped closer to the grate. "I was wrong too," she said to Henry. "Wrong and trying. Both. John lived inside the lie. You called fear stewardship. My yes is on the table. So is my coming back. So is the fact that John's standing here with me, and we're done pretending tenderness and truth belong in different rooms."
 
-Henry stared. The mantel clock ticked like a metronome for sin.
+Henry stared at her. The mantel clock ticked.
 
-"I can ask you for forgiveness I may not give," she said, each word vibrating through the place where his chest met her back. "Put absolution in your hands like bait and decide later whether mercy is possible. Or I can refuse forgiveness and demand restitution. The truth where it counts. Papers copied. The cover ended. The cost on your name, where it belongs."
+"I could ask you for forgiveness," she said, "knowing I might never give it back. Put absolution in your hands like bait, and decide later if mercy's even possible." She held his eyes. "I could also refuse it. Demand restitution. The truth where it counts. Papers copied. The cover ended. The cost on your name, where it belongs."
 
-John lowered his mouth to her ear, too quiet for anyone else. "Either way, I stay hard through the hearing," he admitted, shameless. "Ask him or bill him. Then let me get you out of this woodsmoke and into a room with a lock, before I forget he's my uncle."
+John bent his head close to hers. "I won't pick it for you," he said, too low for anyone else. "Ask him or bill him. I'll stand right here through whichever."
 
-Henry's hands flattened harder on his knees. Just the tip. A promise.
+Henry's hands flattened harder on his knees. He rose halfway out of the chair and sat back down again, an old man in a cardigan who had once been the biggest person in every room she'd stood in.
 
-"Open the door you can live with tomorrow without hating your own mouth," John murmured. "I won't choose it. I'll only keep my hand where it is until you do."
+"You coming here and speaking first," he managed, "is more courage than my letter deserved."
 
-Wet boxwood dripped outside. The mantel chimed.
+"Don't praise me," [player_name] said, sharp enough to cut the woodsmoke. "Praise is just another way to smooth it over. I'm not here to be a better story. I'm here to end one."
 
-Henry rose halfway and sat again. John didn't move his hand. If anything, he drew her tighter, as if shielding her from softened mercy with sheer heat.
+Clara opened her sketchbook and turned it around without a word. On the page was the front room in charcoal, tonight, already: the fire, the chair, Henry's hands on his knees, two figures standing close in front of the grate. Underneath she'd written one line in block capitals: NO MORE COSTUMES.
 
-"You coming here and speaking first," Henry managed, "is more courage than my letter deserved."
+Henry looked at it a long time. His eyes shone.
 
-"Don't praise me while his hand is on me," [player_name] said, sharp enough to cut the woodsmoke. "Praise is just another way to smooth it over. I'm not here to be a better story. I'm here to end one."
+"I've drawn this room a hundred times," Clara said. "Every version had the fire out, and Uncle in that chair, and everybody looking at the floor instead of each other." She closed the book. "Not this one. This one I'm keeping. I'm going to pin it up in the diner next to the register, where he has to look at it every time he comes in for coffee."
 
-She kept her eyes on Henry. "You'll get one word from me. Forgiveness asked, or restitution demanded. After that, you get whatever daylight we choose. You don't get to read my wanting as proof I've already pardoned you."
+The rain kept on outside. Wet boxwood dripped from the eaves. Somewhere in the kitchen a tap was running slowly, the way it always had, because nobody had fixed the washer in years.
 
-John's laugh was wrecked against her neck. His voice dropped to a breath only she could hear. "Tell him. If you ask him, I'll hold you through the word, even if you never hand it over. If you bill him, I'll help you collect. And then I'll take you somewhere that isn't this house, and we'll burn the adrenaline off together."
+"You'll get one word from me," [player_name] told Henry. "Forgiveness asked, or restitution demanded. After that, you get whatever daylight we decide on. You don't get to read anything about how I feel for John as proof I've already pardoned you."
 
-[player_name] shivered. She ached. She kept her eyes on Henry, because looking at John would end speech.
+Henry nodded slowly. He didn't argue.
 
-"That's what your quiet bought us," she told the old man. "Wanting that refuses to wait outside while we settle ledgers. Understand it or fear it. Either way, I'm done with costumes."
-
-The mantel clock ticked under the glass weight's watch. John's hand stayed an anchor at her spine, and Henry's eyes shone with something like ruin as he waited for the word she was already shaping.`,
+John's hand stayed at her back, an anchor. Clara sat with the closed sketchbook on her knee and watched. The mantel clock ticked under the glass weight, and Henry's eyes held something like ruin as he waited for the word she was already shaping.`,
   choices: [
     { id: "scene7g", text: "Ask Henry for forgiveness you may not give", textHot: "Ask for forgiveness you may withhold — while John still holds you" },
     { id: "scene7a", text: "Refuse forgiveness — demand restitution", textHot: "Refuse forgiveness — bill him, then let John take you apart" }
