@@ -120,6 +120,6 @@ John looked at her for a long time. The light came on far down the track, small 
 The headlight grew. The platform started to shake under her feet. She held the bent ticket in one hand and reached for John's sleeve with the other.`,
   choices: [
     { id: "scene10c", text: "Board the train alone — free of the lie", textHot: "Board alone — free of the lie, still tasting him" },
-    { id: "scene10j", text: "Pull John onto the platform — unfinished promise", textHot: "Pull John into the rain — fuck the unfinished promise" }
+    { id: "scene10d", text: "Walk back into town alone. Stay, but not as his.", textHot: "Walk back into town alone. Stay, but not as his." }
   ]
 };

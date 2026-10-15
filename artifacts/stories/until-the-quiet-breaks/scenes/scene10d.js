@@ -2,7 +2,17 @@ export default {
   id: "scene10d",
   layer: 10,
   title: "Stay Cold",
-  text: `[player_name] stayed in Somerton, and she did not stay with John Shaw.
+  text: `The train came in hissing, doors folding open on a car of sleeping strangers, and [player_name] did not get on it.
+
+She didn't take John's hand. She stood on the wet concrete with the ticket in her coat pocket while the conductor looked at her, then at John, then at his watch, and when the doors closed she was still standing there. The train pulled out. The rails went quiet. Rain kept stitching the gap where it had been.
+
+"You're not going," John said.
+
+"I'm not going." She turned to face him. "And I'm not coming home with you." The words came out steady, which surprised her. "I'm going to walk back into town by myself. Tonight, and for a while after."
+
+He took it the way he took a bad delivery, jaw first. Then he stepped back and gave her the platform. He didn't follow her down the station steps. She heard his truck start only after she'd reached the end of the station road, and heard him take the long way round so he wouldn't pass her in the rain.
+
+So [player_name] stayed in Somerton, and she did not stay with John Shaw.
 
 It felt like walking through rain without opening an umbrella. Present. Untied. She rented a narrow room above the dry goods shop two streets off Market, close enough to hear the fryer when the wind was wrong, far enough that the blue door's stick-and-shove was no longer the sound her mornings started with.
 
@@ -57,7 +67,17 @@ It was a drawing of a woman alone at a machine, lit from below, her face calm. I
 [player_name] kept it. She pinned it over the secondhand table in her narrow room, by the window over the alley.
 
 John kept his distance like a vow with teeth. The cold never fully thawed. That was where she'd decided to live.`,
-  textHot: `[player_name] stayed in Somerton and did not stay with John Shaw.
+  textHot: `The 11:40 came in shaking the platform, and [player_name] let go of John's sleeve.
+
+She had grabbed the wool to pull him somewhere, into the rain, against her, she didn't know. Then the doors folded open and she understood she didn't want to be carried anywhere, not by the train and not by him. She stood with the bent ticket in her fist until the conductor shrugged and the doors shut. The train pulled out. The vending machine went on humming.
+
+"Say it," John said. His voice had gone rough.
+
+"I'm staying." She tucked the ticket into his coat pocket, because she couldn't think what else to do with it. "Not with you. Not as yours. I'm walking back into town by myself."
+
+He looked at her like a man who had already lost an argument with his own body. He didn't touch her. He stepped back under the overhang and let her go down the station steps alone, and she felt him watching all the way to the road.
+
+So [player_name] stayed in Somerton and did not stay with John Shaw.
 
 She rented a narrow room above the dry goods shop two streets off Market Street. It had a radiator that knocked, a window that looked at the back of the hardware store, and a bathtub too short to lie down in. It was close enough to hear the fryer when the wind was wrong, and far enough that the blue door's rhythm no longer ran her mornings.
 

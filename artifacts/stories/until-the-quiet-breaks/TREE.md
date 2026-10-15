@@ -186,7 +186,7 @@ Canonical ages (see PREMISE): [player_name] and John were 20 at the cover-up and
 | `scene9e` | Mercy and Deadlines | → `scene10h` — End the cover story this week — no extensions | → `scene10f` — Extend mercy to Henry; shorten mercy to the lie |
 | `scene9f` | Public Consequences | → `scene10g` — Push for Henry's public accounting | → `scene10h` — Push for town truth without destroying Henry |
 | `scene9g` | Forgive or Exile | → `scene10f` — Vote with John to keep Henry at Willow in grace | → `scene10g` — Vote with John to cut Henry out of the diner's future |
-| `scene9h` | Station Undecided | → `scene10c` — Board the train alone — free of the lie | → `scene10j` — Pull John onto the platform — unfinished promise |
+| `scene9h` | Station Undecided | → `scene10c` — Board the train alone — free of the lie | → `scene10d` — Walk back into town alone. Stay, but not as his. |
 
 ## Layer 10 — endings (`choices: []`)
 
@@ -195,7 +195,7 @@ Canonical ages (see PREMISE): [player_name] and John were 20 at the cover-up and
 | `scene10a` | Together in Truth | John and [player_name] stay; the secret is spoken; the diner opens in daylight. |
 | `scene10b` | Soft Rebuild | Love holds while a partial silence still heals; the quiet is thinner, not gone. |
 | `scene10c` | Leave Free | She leaves Somerton unburdened; John respects the freedom he once lost. |
-| `scene10d` | Stay Cold | She remains in town without John — present, untied, unfinished. |
+| `scene10d` | Stay Cold | She lets the train go and walks back into town alone — present, untied, not his. |
 | `scene10e` | Clara's Reckoning | Clara leads the family's new story; the sisters-in-all-but-blood set the terms. |
 | `scene10f` | Henry Redeemed | Forgiveness lands; Willow reopens; Henry earns a smaller, honest place. |
 | `scene10g` | Henry Exiled | Costly justice; Henry is cut from the diner's future; the wound is named. |
