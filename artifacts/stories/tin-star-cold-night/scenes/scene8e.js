@@ -2,11 +2,11 @@ export default {
   id: "scene8e",
   layer: 8,
   title: "Lodestone Depot",
-  text: `On the morning of January 13th the first train in four days came into Lodestone behind a rotary plow, and half the town walked down to the depot to watch it.
+  text: `On the morning of January 13th the first train in four days stood at the Lodestone platform with a rotary plow still coupled ahead of its engine, and half the town had walked down to the depot to look at it. It had been cutting its way east from Lodgepole siding since before light.
 
 They had come down to Lodestone for this. [player_name] stood at the end of the platform with a borrowed shawl over her hat and her face turned toward the tracks, and Gideon stood beside her with his collar up and his hat brim pulled low, and neither of them looked at the crowd, which was the surest way she knew to keep the crowd from looking at them.
 
-The cold was a living thing. It was forty below at sunrise, the stationmaster had said to someone, and it had not warmed since. The air hurt to breathe. Every sound carried: the ring of a boot heel on the frozen planks, the squeal of the baggage cart, a dog barking clear across town by the stock pens. The plow had thrown up walls of snow higher than a man on both sides of the track, and the engine stood steaming between them like a horse in a stall, black and huge and ticking with heat.
+The cold was a living thing. It was forty below at sunrise, the stationmaster had said to someone, and it had not warmed since. The air hurt to breathe. Every sound carried, a boot heel on the frozen planks, a dog barking clear across town. The plow had thrown up walls of snow higher than a man on both sides of the track, and the engine stood steaming between them like a horse in a stall, black and huge and ticking with heat.
 
 She was twenty-six years old and she had not been this near so many people since the night she ran.
 
@@ -66,11 +66,11 @@ The agent behind the ticket glass had a napkin from the Lodestar tucked in his v
 She felt Gideon's hand find hers in the fold of her skirt, out of sight, and hold it. His hand was cold through the wool, and his grip was not.
 
 Up the hill, in one of the tall windows of the house, a curtain moved.`,
-  textHot: `On the morning of January 13th the first train in four days came into Lodestone behind a rotary plow, and half the town walked down to the depot to see it.
+  textHot: `On the morning of January 13th the first train in four days stood at the Lodestone platform with a rotary plow still coupled ahead of its engine, and half the town had walked down to the depot to see it. It had been cutting its way east from Lodgepole siding since before light.
 
 They had come down to Lodestone for this. [player_name] stood at the far end of the platform with a borrowed shawl over her hat, and Gideon stood so near behind her that she could feel the front of his coat against her shoulder blades every time she breathed in. Neither of them looked at the crowd. It was the surest way she knew to keep the crowd from looking back.
 
-The cold had teeth. Forty below at sunrise, the stationmaster told someone, and not a degree warmer since. Breathing hurt. Every sound carried: a boot heel ringing on frozen planks, the baggage cart squealing, a dog clear across town by the stock pens. The plow had thrown up walls of snow taller than a man along both sides of the track, and the engine stood steaming between them, black and enormous and ticking with heat.
+The cold had teeth. Forty below at sunrise, the stationmaster told someone, and not a degree warmer since. Breathing hurt. Every sound carried, a boot heel on frozen planks, a dog clear across town. The plow had thrown up walls of snow taller than a man along both sides of the track, and the engine stood steaming between them, black and enormous and ticking with heat.
 
 She was twenty-six, and she hadn't stood among so many people since the night she ran. Her skin knew it. Every nerve she had was turned outward toward the crowd, except the strip down her back where he stood, which was turned toward him.
 

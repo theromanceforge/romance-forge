@@ -253,7 +253,7 @@ L6→L7 map: 6a→7a/7l, 6b→7b/7i, 6c→7c/7d, 6d→7b/7d, 6e→7e/7f, 6f→7c
   - → `scene8e` "Carry the pages to the station the hour the snow quits"
   - → `scene8m` "Seal the pages in oilcloth for the mail"
 - **`scene7n` — The Storm Breaks** — Stillness, minus forty, sundogs, the crust hard enough to walk. *Changes:* The cabin is no longer safe, and staying is a decision now.
-  - → `scene8e` "Walk for the station on the crust"
+  - → `scene8e` "Ride down to Lodgepole siding by dark and take the first train east into Lodestone" *(was "Walk for the station on the crust". Walking ~49 miles on the crust in a day isn't believable in Jan 1887. On this line they ride the two camp horses 21 miles down the creek to Lodgepole siding on Jan 12, leave them with the section house, and ride the plow train into Lodestone on the morning of Jan 13. 8k already has them mounted on this line.)*
   - → `scene8k` "Turn north with the sun on her right shoulder"
 - **`scene7o` — How Far to the Milk River** — The miles, the horses, the money, Fort Assinniboine, the boundary mounds. *Changes:* North turns from a wish into a plan with a price.
   - → `scene8k` "Leave for the Milk River at first light"
@@ -282,13 +282,13 @@ L7→L8 map: 7a→8g/8m, 7b→8j/8o, 7c→8i/8n, 7d→8j/8p, 7e→8g/8h, 7f→8b
 - **`scene8d` — The Second Barrel** — She fires for the first time and wounds a Kimbrough man to save Gideon. *Changes:* She has fired the gun everyone says she fired once before.
   - → `scene9d` "Let Gideon swear the shot was his"
   - → `scene9g` "Bring the wounded man to Bligh herself"
-- **`scene8e` — Lodestone Depot** *(moved from Lodgepole Station, because parent 7m is already in Lodestone; on the 7n line they came down to town)* — The first morning the line is open: the depot's telegraph window, an operator in Stroud's pay, Blessing's grand-jury notice from Helena on the board, and a copy going up the hill. *Changes:* The outside law is in reach, and Stroud is reading over its shoulder.
+- **`scene8e` — Lodestone Depot** *(moved from Lodgepole Station, because parent 7m is already in Lodestone. On the 7n line they came in on the plow train from Lodgepole siding. 8e opens with that train already standing at the platform, so it reads true from both parents.)* — The first morning the line is open: the depot's telegraph window, an operator in Stroud's pay, Blessing's grand-jury notice from Helena on the board, and a copy going up the hill. *Changes:* The outside law is in reach, and Stroud is reading over its shoulder.
   - → `scene9a` "Buy two tickets on the westbound to Helena"
   - → `scene9h` "Wire the judge and wait at the cabin for his answer"
 - **`scene8f` — The Preacher from Bismarck** — Gideon lays it out. A preacher settled over no Montana congregation, and a marriage never consummated, is one the statute won't save. The proof is in Lodestone: Doak's line in Signe Lund's boardinghouse register, where he wrote "evangelist, of Bismarck, D.T." The recorder's empty book and the blank witness line only help. Stroud's answer will be common-law marriage. *Changes:* She knows exactly what proof could set her free, and that it makes the marriage arguable, not dead.
   - → `scene9a` "Go to Helena and swear before the judge"
   - → `scene9e` "Go to Lodestone for the register the preacher signed"
-- **`scene8g` — The Empty Slot** — The case in Stroud's study has two velvet beds, and No. 1 is either there or isn't. *Changes:* The shooter now has a likely name: Stroud.
+- **`scene8g` — The Empty Slot** — The case in Stroud's study has two velvet beds, and No. 1 is either there or isn't. *Changes:* The empty bed in the case is hers, and they know why it matters to him. Nobody names the shooter, and the other bed stays unseen.
   - → `scene9f` "Go into Stroud's house for the cased pair"
   - → `scene9g` "Take what they know to Bligh and watch him sweat"
 - **`scene8h` — Bligh Is Afraid** — Bligh moved the body, and Bligh cut Jory down. *Changes:* There's a weak plank in Stroud's floor, and it wears a badge.

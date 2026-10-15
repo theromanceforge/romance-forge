@@ -127,7 +127,7 @@ He drew back no more than an inch. His breath and hers made one cloud.
 
 The cottonwood cracked again by the creek. Far off, past the bend, a crow called, or she thought so. The sundogs had gone to pale smudges. He was thirty-five, and his hand was warm at the small of her back, and hers was on his heart, and the white country lay open below them, glittering, readable, every direction clear and every direction a place where someone could follow.`,
   choices: [
-    { id: "scene8e", text: "Walk for the station on the crust", textHot: "Lace your fingers through his mitten and walk for the station on the crust" },
+    { id: "scene8e", text: "Ride down to Lodgepole siding by dark and take the first train east into Lodestone", textHot: "Lace your fingers through his mitten, ride for Lodgepole siding by dark, and take the first train east into Lodestone" },
     { id: "scene8k", text: "Turn north with the sun on your right shoulder", textHot: "Kiss him once more in the cold doorway, then turn north with the sun on your right shoulder" }
   ]
 };
