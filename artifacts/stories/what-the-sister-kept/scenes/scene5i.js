@@ -57,7 +57,7 @@ Will's hand left her knee. He was calculating, a hard take now against losing th
 The porch light burned. The alley flared orange for a heartbeat.`,
   textHot: `Harborwick after midnight wore rain like a second skin. [player_name] sat in Will's unmarked car two blocks from Owen Vale's brick row house, and she had been humming with want since the precinct hallway where he'd agreed to hunt Owen with manners.
 
-Two blocks from Owen Vale's brick row house. Heater ticking. Windshield freckled. Porch light performing innocence.
+The heater ticked. Rain freckled the windshield. Down the block, Owen's porch light performed innocence over the same three concrete steps and the same dented mailbox it had lit for years. They had been parked here since eleven-forty. Will had moved the car once, at half past twelve, so a neighbor walking a dog wouldn't remember the same sedan in the same spot.
 
 Will kept the soft promise. No cuffs. Surveillance. He looked like restraint was a kink he hated and excelled at.
 
@@ -85,7 +85,7 @@ At 01:17 the curtain twitched. Silhouette. Will went still, the hunter rising th
 
 The side door opened. Will eased his hand free and reached for the ugly department camera. She fumbled her zipper closed with shaking fingers. A figure stepped into the drizzle with a phone glow cupped like a secret. Click. Timestamp.
 
-"Checking. Deleting. Calling," Will murmured, voice metal now. "Still soft. We don't move—unless—"
+"Checking. Deleting. Calling," Will murmured, voice metal now. "Still soft. We don't move. Not yet."
 
 Owen stopped. Looked at the phone like it bit him. Then he strode to the alley trash bin. Lid up. A lighter's kiss. Plastic warping. A flare of orange in the rain.
 
@@ -93,17 +93,17 @@ Owen stopped. Looked at the phone like it bit him. Then he strode to the alley t
 
 [player_name]'s body was still shaking from his hand, and her mind had gone cold. Evidence was dying in an alley while she sat in a detective's car. Soft was breaking in front of her.
 
-The camera kept working. Engine still off. Will's jaw was set, his want shoved somewhere he could find it later. "Choose fast," he said, stripped raw. "Watch him finish, document the burn, take him later when ashes are Ellison's favorite story. Or we move now and stop him before the evidence dies. Soft promised patience. It didn't promise I'd let him torch the case."
+The camera kept working. Engine still off. Will's jaw was set, his want shoved somewhere he could find it later. "Talk to me fast," he said, stripped raw. "We can sit here and watch him finish. I document the burn and we take him later, when ashes are Ellison's favorite story. We can also get out of this car right now and stop him before the evidence dies. Soft promised patience. It didn't promise I'd let him torch the case."
 
-"Ellison will smell this either way," he went on. "Family witness in the car. She already thinks I work my cases sideways. Tonight she won't be wrong about the sideways."
+"Ellison will smell this whatever we do," he went on. "Family witness in the car. She already thinks I work my cases sideways. Tonight she won't be wrong about the sideways."
 
 Her hand found his thigh without permission from her better angels. Higher. Will hissed and caught her wrist. Not stopping. Pacing. He pressed her palm once against the hard length of him through his jeans, then set her hand back in her own lap.
 
-"Careful," he murmured. "Touch me now and I'll forget which fire we're supposed to put out first. If we watch, I document every second of that, and then I take you somewhere that isn't this block and finish what I started. If we stop him, I kick the soft costume off in that alley." His forehead tipped to hers for one breath. "Either way, I'm asking you while you're still shaking, because that's when people tell the truth about what they want to save."
+"Careful," he murmured. "Touch me now and I'll forget which fire we're supposed to put out first. If we watch, I document every second of that, and then I take you somewhere that isn't this block and finish what I started. If we stop him, I kick the soft costume off in that alley." His forehead tipped to hers for one breath. "I'm asking you while you're still shaking, because that's when people tell the truth about what they want to save."
 
 Owen's silhouette jerked back from the bin, done or nearly done. Will's late smile returned, all teeth, no comfort, while the rain silvered the glass.
 
-Porch light. Alley flare.`,
+Porch light. Alley flare. Black ash lifting off the bin into the rain, and Will's hand already on the door handle, waiting for her word.`,
   choices: [
     { id: "scene6i", text: "Watch Owen burn the phone", textHot: "Watch Owen burn the phone" },
     { id: "scene6j", text: "Stop him before the evidence dies", textHot: "Stop him before the evidence dies" }
