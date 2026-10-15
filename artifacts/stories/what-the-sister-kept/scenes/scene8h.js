@@ -37,45 +37,87 @@ Owen's cuffs clicked once against the table. "I gave you enough to lean on," he 
 Will closed the notebook without looking away from her face. "Decide before the tip-sheets decide for us," he said. "Use the partial to catch the clerk, or trade mercy for what he gave. Science stays patient either way. And either way I want your mouth after the cuffs, for reasons that aren't clearance."
 
 The interview-room clock hummed. Ellison waited with an empty mug. [player_name] drew a breath that tasted like rust and soap. Whatever she chose would spend a cracked confession without spending Renny early.`,
-  textHot: `The partial confession tasted like cold glass-room coffee and a stepfather's voice finally cracking. Downtown fluorescents hummed. Rain freckled the one-way glass. Owen's cuffs dulled on the table. Ellison watched from observation with her CLEARANCE mug.
+  textHot: `Owen's partial confession came out at ten past eight in the morning, in a downtown interview room that smelled like cold coffee and floor wax.
 
-Will stood with his notebook open, his working steel somehow making the air warmer and filthier at the same time. [player_name] sat where he'd put her, too aware of him to be comfortable and too angry at Owen to care.
+Rain freckled the one-way glass. Fluorescent tubes hummed overhead. Owen sat cuffed to the bolted table in yesterday's shirt, his reading glasses folded in his breast pocket like he expected to be handed something to sign. Captain Ellison watched from the observation side with her CLEARANCE mug. [player_name] sat where Will had put her, in the corner chair by the door, close enough to see her stepfather's hands.
 
-"Dates," Will said. "Companions. Who taught the lullaby. Who needed the pier quiet."
+Will stood. He didn't sit across from Owen. He leaned on the wall beside the table with his notebook open and let Owen look up at him.
 
-Owen gave a partial: near the pier, the friends-and-debt story he'd smoothed over for years, a clerk-shaped municipal mouth, a mid-level title moving paper into crates. No body in a river, he said. No death he'd watched. He wanted a deal.
+"Dates," Will said. "Who you met. Who needed the pier quiet."
 
-[player_name] shifted. Damp fabric clung, and Will's gaze flicked to the motion like a man reading a waveform he wasn't supposed to want under Ellison's glass.
+Owen looked at the glass, then at [player_name], then at the tabletop.
 
-"Two ways from a cracked mouth," Will said quietly, for her, soft enough that Ellison might hear words and miss the filth. "Use Owen's partial to catch the clerk: hunt weather, living steel. Or trade mercy for what Owen gave: a deal shape, further names on a leash."
+He gave them part of it. He'd been near the pier that night. He'd been there to meet a man from the city, a clerk with a desk in the licensing office, someone who moved paperwork so that crates moved with it. There was money owed. There had been for a long time. The friends-and-debt story he'd told the family for seven years had a true shape inside it; he'd just filled it in with a lie.
 
-"Either way," he went on, lower, "after the lean I put you against a locked-room wall. I fuck the leftover adrenaline out of you with my palm over your mouth, so Internal doesn't learn how justice sounds when it comes."
+"No river," Owen said. "I never saw anything happen in any river. I didn't watch anybody die. I want that on the tape."
 
-Heat flooded her face. Ellison clipped clearance hunger through the earpiece. Will answered in shorthand, partial, no hard ID, without saying [player_name]'s name. Under the table his boot found her shoe, an unfinished fuck translated into leather, and she bit her tongue on a sound Owen would have used as theater.
+"It's on the tape," Will said.
 
-"If we use the partial," [player_name] said, voice rough, "we catch the clerk with Owen's own words as the blade. If we trade mercy, we leash him for more while my body—" She stopped, too late. Will's mouth twitched like he could smell her.
+"I want a deal."
 
-Will stepped half a pace nearer, soap and salt, until his heat licked the air and her clit throbbed once, hard and humiliating under fluorescent honesty and a stepfather's cuffs.
+"Everybody wants a deal."
 
-"I dig either way," he said. "I won't bury hope under a lullaby-shaped deal, and I won't let Mara turn dread into certainty because a stepfather cracked on cue. I'll also remind your cunt what honesty feels like afterward, if you survive this booth without coming from the partial alone."
+[player_name] watched Owen's hands while he talked. They were steady until he said the clerk's title, and then the left one jumped on the table and he had to flatten it. She had watched those hands carve turkeys and fix a bicycle chain and sign permission slips. She had never watched them shake.
 
-Ellison entered soft and final, draft mercy language and clerk desk codes in a thinner file. Her gaze cut to Will's ribs, then to the flush climbing [player_name]'s throat. "Akers invents temperatures and hard-ons and calls it strategy. Catch leash or mercy leash. And nobody fucks the case closed in my suite. I mention it because your witness is dripping on my timeline again."
+He didn't look at her once after that.
 
-When Ellison turned to murmur at the glass, Will's hand found the inside of [player_name]'s wrist under the table, his thumb on her pulse like a wire check and a claim.
+Will took him through the dates three times, patient, unhurried, the late smile nowhere. Times. Places. The make of the clerk's car. Where the money changed hands. When Owen started repeating himself, Will closed the notebook.
 
-"You pressed him. He cracked. Now choose the spend," he whispered. "Choose with your cunt telling the truth your mouth is still learning." She almost moaned. His thumb stroked once, filthy-soft, and she dripped further into cotton already ruined by a morning of glass-room pressure.
+"That's what you've got?"
 
-"Use me to catch him before the tip sheets burn," Owen said, scared under the costume, "or trade mercy and I keep talking. Soft is dead. Hard is what's left. And your detective is looking at you like the hard includes something that isn't my confession."
+"That's what I've got." Owen's voice had gone thin. "Use me. I'll give you the clerk. Don't, and I stop talking. Whatever she wants." He nodded at [player_name] without meeting her eyes. "It's her call now, isn't it? It's been her call since she opened her mouth."
 
-[player_name] didn't look at Owen. She looked at the glass. She would not give him anything of hers, not even her face.
+Two officers came in for the transfer. Owen stood when they told him to. At the door he hesitated, as if he might say something to her, and then he didn't, and they took him down the hall.
 
-She pictured catching the clerk off Owen's dates, then Will's fingers in her in a locked conference room until she shook quiet enough for fluorescent lights. She pictured the mercy deal, and Will keeping her dripping through the bargain language. Her thighs were slick by the end of it.
+Ellison's voice came through the speaker by the glass. "Five minutes, Akers. I'm calling the DA. Then I want to know what we're spending that on." The speaker clicked off. Through the glass, [player_name] watched the captain pick up her mug and walk out of the observation room.
 
-"You are inventing filth on my partial," Ellison said, not quite joking, eyes on the flush. "Use it as fuel. Speak the spend before tip-sheets burn the clerk's road." Will's thumb stroked her pulse once more—filthy-soft—and [player_name] nodded before grammar caught up, body ahead of oath, soaked and furious and precise. Copper and want filled her mouth. One detective and a sealed hallway she was not allowed to enter yet and still wanted to kiss open.
+The interview room was empty except for the two of them. The chair Owen had sat in was still pushed back from the table. The cuffs had left two pale scratches in the steel.
 
-Will's thumb left her wrist. The room came back: the clock, the cuffs ticking, Owen's breath. Ellison's empty mug. Rain on the glass.
+[player_name] didn't realize she was shaking until Will crouched in front of her chair and put his hands on her knees. Not to hold her down. Just to be there.
 
-"Clock," Will murmured. "Catch the clerk off Owen's dates, and I put you on this table after transfer, fingers first, mouth second. Or trade mercy for what he gave. Your call."`,
+"You did fine," he said.
+
+"I didn't say anything."
+
+"That's what I mean." He looked up at her. "You sat in that chair and let him see you and didn't give him your face. That's hard. I've seen cops who couldn't."
+
+She laughed, and it came out wrong. He stayed where he was until her breathing evened. Then he stood, and she stood with him, and somehow her back was against the wall beside the door and his hands were on the wall beside her head, flat on the painted cinderblock.
+
+"Ellison has a camera in here," she said.
+
+"Ellison's camera points at the table." His voice was rough. "I checked it the first week."
+
+She kissed him. He made a sound against her mouth and kissed her back, hard, the adrenaline of the last hour pouring out of both of them at once. His thigh pushed between hers. She was wet already. She had been since he'd stood beside her chair in the dark observation room before Owen came in, his hand on her shoulder, not moving.
+
+He opened her jeans with one hand and slid his fingers inside, under the cotton, and she bit his collar to keep quiet.
+
+"Five minutes," she breathed.
+
+"I don't need five."
+
+He didn't. He worked her fast and deep, his thumb hard on her clit, his other hand over her mouth when the sound she made got too loud. She came shaking against the cinderblock with his palm over her lips and his forehead pressed to hers, and he held her through it until her knees came back.
+
+Then he took his hand away, fixed her jeans with careful fingers, and stepped back to the table. He was breathing hard. He was hard. He didn't touch himself.
+
+"After," he said. "Not here."
+
+She leaned on the wall. The fluorescents hummed. Rain kept freckling the glass. Somewhere down the hall a door banged and a phone rang twice.
+
+Will picked up his notebook again and opened it to Owen's dates.
+
+"He gave us a clerk," he said, the detective coming back into his voice. "Licensing office. A car. A cash drop every second Thursday. If we go now, before the tip sheets burn, we can catch the man while he still thinks Owen's keeping quiet. That's living steel. That's hunting."
+
+"And mercy."
+
+"And mercy." He didn't pretend. "Ellison writes Owen a deal. Lesser counts. He keeps talking, on a leash, and maybe he gives us more names before the lawyers get comfortable. Slower. Safer for the case. Harder on you, because he stays in the story."
+
+The door opened. Ellison came in with the mug and a thin file and looked at both of them for one long second. Her eyes went to [player_name]'s face and stayed there.
+
+"DA's on hold," she said. "He wants to know what we're buying."
+
+Will looked at [player_name]. So did Ellison.
+
+[player_name] stood against the wall with her pulse still going, her stepfather's empty chair in front of her, and opened her mouth to tell them.`,
   choices: [
     { id: "scene9e", text: "Use Owen's partial to catch the clerk", textHot: "Use Owen's partial to catch the clerk" },
     { id: "scene9b", text: "Trade mercy for what Owen gave", textHot: "Trade mercy for what Owen gave" }

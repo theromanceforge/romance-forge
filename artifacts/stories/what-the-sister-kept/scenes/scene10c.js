@@ -10,7 +10,7 @@ Will stood with her in the wet, his collar dark, his scar catching what light th
 
 "I packed light," she said. Renny's hoodie in the bag. Bracelet on her wrist, gap honest. "I gave Ellison the forwarding she needs. Cho has my number for the memorial paperwork. I'm not running from the truth. I'm walking away from the geography that taught me to lie."
 
-Will's knuckles flexed once, then went still. He didn't turn on the charm to bargain. "Then go free," he said, his voice steady as cooling coffee. "I respect it. I hate it. Those can share a throat. You don't owe Harborwick forever because the file finally got honest. And you don't owe me forever because we learned how to trust under fluorescent light."
+Will's knuckles flexed once, then went still. He didn't turn on the charm to bargain. "Then go free," he said, his voice steady as cooling coffee. "I respect it. I hate it. Those can share a room. You don't owe Harborwick forever because the file finally got honest. And you don't owe me forever because we learned how to trust under fluorescent light."
 
 Rain needled the river. A foghorn rolled, low and lonely. Will's wound was still sealed in places. Solis was still a name he flinched around. The love was still real. "If I stay, I'll build a shrine out of grief and call it home," she admitted. "If I leave, I carry Renny without letting the pier own my mornings. You taught me daylight. Daylight includes the right to get on a train."
 
@@ -20,9 +20,17 @@ They walked past warehouse glass beaded with old rain. A gate rattled in the all
 
 "I know." Will's hand hovered, then settled briefly on her shoulder: an offer, not a claim. "Ghosts don't buy tickets. You're buying a ticket. That's living."
 
+They stopped at a diner near the station because neither of them had eaten. Will ordered eggs he didn't touch. She drank half a cup of coffee and watched the waitress refill the sugar jars one by one. He paid before she could reach for her wallet, and folded the receipt into his notebook, between two pages of the case, like it was evidence of something.
+
+"Habit," he said, when he caught her looking.
+
+"Keep it," she said. "Somebody should have a record of the last normal thing."
+
+Outside, the fog had started to lift off the water. A gull stood on a piling and complained at nobody.
+
 At the station the departure board flickered. Will took her hand, squeezed once, and let go. The letting go was the vow. Commuters passed without knowing they were walking through the end of something that had never been simple enough for a headline.
 
-"I loved you in the middle of a murder file," he said quietly. "I'll love you while you leave it. That's not a leash. It's a fact I'm adult enough to hold without making it your problem. Open what you can, wherever you land. I'll try to open Solis when the calendar isn't a weapon. If our paths cross later, let them cross honest. No hiding, no almost."
+"I loved you in the middle of a murder file," he said quietly. "I'll love you while you leave it. That's not a leash. It's a fact I'm adult enough to hold without making it your problem. Open what you can, wherever you land. I'll try to open Solis when the calendar isn't a weapon. If we cross again later, let it be honest. No hiding. No half-measures."
 
 [player_name] kissed him, softly, final for now, not theatrical. Salt on both their mouths. "Don't wait like a monument," she whispered. "Live. Stay dangerous and kind. Cook something that isn't precinct coffee. If I come back for the memorial, I come back as a guest who already told the truth, not as a witness you have to manage."
 
@@ -30,7 +38,7 @@ At the station the departure board flickered. Will took her hand, squeezed once,
 
 She boarded and found a window seat. The train pulled out. Harborwick's fog thinned until the pier was only a rumor of water and rust. Will stayed on the platform until distance made him a dark shape whose scar she could no longer see. The city that had kept her sister's absence for seven years let her leave free: Renny's name spoken, Will's respect intact, no new lie required to make the leaving look like love.
 
-She didn't cry theatrically. She watched the industrial edges give way to flatter light, and felt Renny's name travel with her like a ticket stub she'd never throw away. When a stranger asked if she was all right, she said yes, and meant: all right enough to leave without lying.`,
+She didn't cry theatrically. She watched the industrial edges give way to flatter light, and felt Renny's name travel with her like a ticket stub she'd never throw away. When a stranger asked if she was all right, she said yes. All right enough to leave without lying. That was what she had.`,
   textHot: `"I'm leaving," [player_name] said.
 
 She said it in the boathouse, with the work light buzzing over the bench and the patrol boat knocking against its fenders, and Will's hand still resting on her hip. He didn't take the hand away. He closed his eyes for a second and opened them.
