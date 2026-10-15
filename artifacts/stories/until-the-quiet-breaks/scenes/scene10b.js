@@ -37,40 +37,80 @@ Want still lived between [player_name] and John, unfinished even in tenderness. 
 John's laugh was low and broken and fond. "Sounds like a vow for cowards who are trying."
 
 "Sounds like a soft rebuild." She kissed the corner of his mouth. Outside, the slate roofs shone. Below, the diner waited. Upstairs at Willow, the drawer stayed shut. And [player_name] woke next to John Shaw in a life that held. Imperfect, rain-scented, true enough to keep choosing.`,
-  textHot: `The sealed page stayed face-down in the upstairs drawer at Willow Lane. [player_name] learned what it meant to love John Shaw with one careful silence still locked. Want loud. Truth partial. Their bodies refusing to wait for perfect daylight.
+  textHot: `The customer who'd pushed in through the sticking door was Ray from the hardware store, and he only wanted coffee to go. John poured it, took his two dollars, and said "Have a good one" in the voice he used for everyone. Ray left. The bell over the door jangled and went still.
 
-The terms had been settled at the kitchen table at Willow. One page sealed, everything else spoken, and no more adults deciding who couldn't handle ink. Henry got short grace. The town got a thinner quiet.
+[player_name] stood behind the register and made up her mind.
 
-That night, John got [player_name] in his bed above the diner. Rain needled the slate. The blue door was locked downstairs. The drawer was a ghost they could both name.
+"One page," she said. "Sealed. The rest we say out loud."
 
-"I hate the lock," he said into her throat, peeling off her sweater. His mouth was hot on her breast, his teeth grazing her nipple until she arched. "I hate that we're careful. I still need to be inside you like careful never existed."
+John set the pot back on the burner. He didn't answer right away. He looked at her the way he'd looked at the cracked stool for seven years, like something he'd learned to live with leaning.
 
-"Then stop talking about the drawer." She opened his jeans and wrapped her hand around him, already slick at the tip. "Have me like the rebuild is real. Careful with the town doesn't mean gentle with me."
+"Which page?" he asked.
 
-John groaned and laughed against her skin, broken and fond. He pulled her jeans down and pushed two fingers into her without teasing. She was already wet from a day of glances across the counter. "Christ. You've been thinking about this through the lunch rush."
+"The one from the winter that's about your family, not about me." She kept her voice low. "It isn't mine to hand out. It isn't Henry's to hide. It belongs to you and Clara, and I don't think Market Street gets to hold it."
 
-"I've been thinking about your mouth, and that sealed page, and whether loving you with a lock makes me Henry." She rocked onto his hand. "Then I decided I'd rather come on your fingers than spiral."
+He was quiet a long time. Out on the street, two women from the church slowed by the window and pretended not to look in.
 
-He curled his fingers, his thumb hard on her clit, his other hand pinning her hip to the mattress. Coffee steam ghosted through the floorboards. This heat belonged to the rebuild. Not daylight spectacle, not leaving. The private claiming of two people who chose a thinner quiet and refused to let it make their bodies polite.
+"Okay," he said finally. "One page. In the drawer at Willow. Clara gets a key."
 
-She came with a sharp cry. He didn't wait. He lined up and drove into her in one thick stroke that punched the air from her lungs. "Look at me," he said. "Not the drawer. Me."
+They settled it that evening at the kitchen table on Willow Lane. Henry sat at the far end and said nothing, which was the closest he'd come to grace. Clara read the page once, folded it, and put it in the drawer herself, and turned the little brass key, and handed it to John.
 
-She looked. Gold eyes, wrecked. Jaw tight. He moved in deep, grinding thrusts, the bed knocking, her legs wrapped around him, her heels urging him harder.
+"You keep it," she said. "I don't need to look at it again. I just need to know nobody's deciding for me anymore."
 
-"I'm careful with Somerton," he said, hauling her thigh higher, his thumb circling her clit until she shook again. "I'm not careful with you. Your mornings are mine. The lock is a scar we share. Not a third person in this bed."
+Then she went up to her room and put music on, loud enough to mean she was done for the night.
 
-She dragged his mouth to hers and kissed him, tasting coffee and rain and the vow they kept rewriting. He pulled out, turned her, and took her from behind, one hand fisted in her hair and the other spread on her belly. She pushed back, shameless. The sealed page stayed at Willow. Here there was only skin, and her name groaned like a prayer and a curse.
+Henry went to bed. The furnace kicked on. John rinsed the cups and set them upside down on the rack, and [player_name] dried them, and neither of them said anything for a while. The town would talk. It would get most of it right this time. That would have to be enough.
 
-"Come in me," she gasped. "Mark the rebuild."
+They drove back to the diner in the rain. The blue door stuck, and John put his shoulder into it, and they went up the narrow stairs to the flat without turning on the lights.
 
-John drove deep and came hard, his forehead pressed to her spine as he shuddered. She clenched around him and followed, the want that had lived under her sternum all day ripping loose. She ended up limp and full and laughing once into the pillow. A careful rebuild, it turned out, still included this.
+On the landing he turned around.
 
-After, he cleaned her with a warm cloth, slow and proprietary, and pressed a kiss to the inside of her thigh. "Hate the lock. Love you. Wake up next to me anyway."
+"I hate the lock," he said.
 
-"I will." She combed her fingers through his hair. Rain ticked the window. Market Street cooled. She fell asleep with his arm across her waist. An imperfect ending, earned heat, a life that held because they chose it.
+"I know."
 
-Morning came with rainlight and the blue door waiting to stick. John made coffee like penance and pleasure braided together. [player_name] felt him in every step downstairs: the good ache, the sealed page's distant weight, the want that the rebuild never cured, only housed.
+"I still need you like there isn't one."
 
-He caught her behind the register before opening and kissed her slowly. "Thinner quiet," he murmured. "Real us." She nodded against his mouth and poured the first cup for Somerton.`,
+He kissed her against the doorframe, hard, and she pulled him inside by his collar. They didn't make it far. He peeled her sweater over her head and his mouth went to her breast, teeth grazing her nipple until she arched into him.
+
+"Then stop talking about the drawer," she said, opening his jeans. She wrapped her hand around him. He was already slick at the tip. "Have me like this is real. Careful with the town doesn't mean gentle with me."
+
+John laughed against her skin, broken and fond. He got her jeans down and pushed two fingers into her without teasing. She was wet from a whole day of glances across the counter.
+
+"Christ," he said. "You've been thinking about this through the lunch rush."
+
+"I've been thinking about your mouth." She rocked onto his hand. "And whether loving you with a lock makes me Henry. Then I decided I'd rather come on your fingers than spiral."
+
+He walked her backward to the bed and pinned her hip to the mattress, his fingers curling inside her, his thumb hard on her clit. Rain needled the slate roof. Coffee smell rose faintly through the floorboards from the kitchen below.
+
+She came with a sharp cry. He didn't wait. He lined himself up and drove into her in one thick stroke that knocked the air out of her.
+
+"Look at me," he said. "Not the drawer. Me."
+
+She looked. Gold eyes, wrecked. Jaw tight. He moved in deep, grinding thrusts, the bed knocking the wall, her legs wrapped around him and her heels pulling him harder.
+
+"I'm careful with Somerton," he said, hauling her thigh higher, his thumb working until she shook again. "I'm not careful with you. Your mornings are mine. The lock is a scar we share. It's not a third person in this bed."
+
+She dragged his mouth to hers and kissed him, tasting coffee and rain. He pulled out, turned her over, and took her from behind, one hand in her hair, the other spread on her belly. She pushed back against him, shameless.
+
+"Come in me," she gasped.
+
+He drove deep and came hard, forehead pressed between her shoulder blades, shuddering. She clenched around him and followed, everything she'd held under her ribs all day ripping loose at once. She ended up limp and full and laughing once into the pillow.
+
+Afterward he got a warm cloth from the bathroom and cleaned her, slow, and kissed the inside of her thigh.
+
+"Hate the lock," he said. "Love you. Wake up next to me anyway."
+
+"I will." She combed her fingers through his hair. Rain ticked at the window. Down on Market Street a car went by slow, headlights sliding across the ceiling, and then it was dark again.
+
+She fell asleep with his arm across her waist.
+
+Morning came with rainlight and the smell of the first pot brewing downstairs. John had gone down early. [player_name] felt him in every step on the stairs, the good ache, and somewhere across town the small brass key on his ring.
+
+He caught her behind the register before opening and kissed her slowly.
+
+"Thinner quiet," he said against her mouth.
+
+"Real us," she said, and went to unlock the blue door, and put her shoulder into it, and poured the first cup for Somerton.`,
   choices: []
 };

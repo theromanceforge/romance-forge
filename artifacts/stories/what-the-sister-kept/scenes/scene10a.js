@@ -43,34 +43,76 @@ At the window, fog thinned over the river. Will's arms circled her from behind. 
 Will kissed her forehead, then her mouth, soft as rain after a long drought. "Then we take it. Daylight. Work. Grief that gets to breathe. And you in my bed, without either of us tasting betrayal in the morning."
 
 They stood there until the kettle clicked off and the city noise rose like a tide that no longer threatened to erase a girl's name. Harborwick would gossip. Ellison would monitor. Owen would face what he faced. None of that wrote the ending. The ending was this: the two of them, the case closed in daylight, Renny's fate spoken honestly, and a love that no longer needed a lie to survive the night.`,
-  textHot: `She had spoken Renny's name into the public record, and the record had held.
+  textHot: `They walked out of the building together, into rain and gray daylight, and didn't let go of each other's hands on the steps.
 
-Truth sat in her mouth.
+Ellison had wanted a statement through the press office. Will had told her no. If the city was going to hear it, it would hear it from the people who'd carried it. So at four that afternoon they stood at the end of the old pier, where the festival lights used to hang, in front of a dozen reporters and a few people from the neighborhood who'd come because they remembered.
 
-On the walk to the pier, Will's knuckles brushed hers, and the brush went through her like a touch she hadn't been given yet. The scar through his brow was pale. His charm had been scraped raw into devotion. Want sat lower, shameless and earned.
+[player_name] read from a single sheet of paper. Renny's full name. The date. What Dr. Cho's lab had confirmed. That Marcus Hale had been charged. That Owen Vale had lied for seven years, and why. She didn't add adjectives. She didn't cry, though her voice thinned once on the last line.
 
-By the time the gathering emptied, Will's hand at the small of her back was not comfort alone—it was a claim she arched into, damp already from hours of almost-touch under fluorescent honesty. "Apartment," he said, voice velvet-blade low. "Now. Daylight did not ruin this. Daylight made me hard for the woman who finally stopped sandbagging the truth."
+Will stood beside her and answered the questions about the case. He didn't answer the ones about Solis or the sealed file. "That's mine to carry," he said, "not hers," and the reporter let it go.
 
-His place smelled like pier salt and soap. The door shut. Will pressed her gently against it and kissed her like a man who'd waited through warrants and withheld truths, and was done waiting. [player_name] opened for him: mouth, thighs, the hunger that had lived under every interrogation-room look.
+When it was over, an old woman in a yellow raincoat came up and took [player_name]'s hand in both of hers and said she'd worked the fish-auction kiosk that summer and had always wondered. Then she walked away down the pier without giving her name.
 
-"Fuck. Will."
+The reporters packed up. The neighbors drifted off. The rain eased to mist. Somebody's dog barked at a gull.
 
-"I know." Her bra followed her shirt to the floor. His mouth found her nipple and sucked hard enough that her knees buckled. She clutched at him and felt him smile against her breast. "You kept a secret for seven years. I kept Solis sealed. Tonight we don't keep anything. Not how wet you are. Not how hard I am. Not the way you say my name when you come."
+[player_name] stood at the railing and looked out at the gray water for a long time. Will didn't hurry her. He stood a foot away with his hands in his coat pockets and let the quiet be quiet.
 
-He got her to the bed, stripped to skin. His eyes were dark. He shoved his trousers down, and his cock sprang heavy and flushed against her stomach. [player_name] wrapped her hand around him and stroked once, filthy and reverent, her thumb smearing the wetness over the head until his breath punched out. "Inside," she said, certain. "I want you in me while the case is closed."
+"I thought I'd feel lighter," she said finally.
 
-Will groaned as if she'd filed a warrant on his restraint. He hooked her knees wide, drew her to the edge of the mattress, and pushed in slowly. Thick stretch. Burn blooming into heat. She clenched around him as if her body were trying to keep the truth from leaving. "Christ, you're soaked," he muttered, his forehead to hers. "For daylight. For me. For the fact that we don't have to taste betrayal."
+"Do you?"
 
-He took her in long, deep strokes that made the headboard knock the wall in a rhythm older than Harborwick's foghorns. She took every inch with her heels locked at his back and her nails in his shoulders, moaning his name into the rainlight. When he angled up and dragged over the spot that turned her vision white, she came hard, pulsing around him, with a sob: a body finally allowed to want without lying.
+"I feel like I can breathe all the way down." She turned. "That's different."
 
-Will followed with a curse bitten into her throat, spilling deep, his hips stuttering, his control cracking into something helpless and holy. They stayed joined while the sweat cooled. Outside, a foghorn rolled. Inside, he softened in her, and she clenched around the leaving as if she weren't ready to be empty of him yet.
+"That's better," he said.
 
-Later there was shower steam, and his fingers inside her while she braced on the tile. She came on his hand with her forehead on the cool porcelain, laughing wetly when he muttered that Ellison would never believe partnership could look like this.
+They walked back up the pier toward the street. His knuckles brushed hers, and the brush went through her like a touch she'd been waiting months for. She was twenty-five. He was thirty-six. They'd spent the whole case stopping right before this, in interview rooms and cars and stairwells, because the case came first.
 
-Night found them tangled and sore in the best way. "Together in truth," he said into her hair.
+The case was closed.
 
-"Together," she answered, thighs sticky, heart loud, case closed, body claimed without shame. Harborwick could gossip itself hoarse.
+At the corner she stopped and looked at him. His scar was pale in the mist. His charm had been scraped down to something plainer and better.
 
-Morning after, Will made eggs that were only half a disaster and fed them to her in bed with his bare thigh against hers, cock soft until she licked salt from his fingers and he thickened again with a helpless laugh. They moved slow in daylight—her on her back, him rocking deep, talking filthy-soft about closed files and open mouths until she came quiet and shaking with his name warm on her tongue. Afterward he said, "Daylight again tomorrow," and [player_name] believed him the way she had not believed Owen's old story: because this promise tasted like coffee and sweat, not like protection wearing a lie.`,
+"Apartment," she said.
+
+He took her there.
+
+His place smelled like pier salt and soap. The door shut behind them. He pressed her gently back against it and kissed her like a man who'd waited through warrants and was done waiting. She opened for him, mouth first, then all of her, the hunger that had lived under every look across a table.
+
+"Will."
+
+"I know." Her shirt went to the floor, then her bra. His mouth found her nipple and sucked until her knees buckled and she grabbed his shoulders. "You kept a secret for seven years. I kept Solis sealed. Tonight we don't keep anything. Not how wet you are. Not how hard I am."
+
+He got her to the bed and they stripped each other the rest of the way. He pushed his trousers down, and his cock was heavy and flushed against her stomach. She wrapped her hand around him and stroked once, slow, her thumb smearing the wetness over the head until his breath punched out of him.
+
+"Inside," she said. "I want you in me."
+
+He groaned. He hooked her knees wide, drew her to the edge of the mattress, and pushed into her slowly. Thick stretch. The burn opening into heat. She clenched around him.
+
+"Christ, you're soaked," he muttered, forehead to hers.
+
+"For you," she said. "Only ever for you."
+
+He took her in long, deep strokes that knocked the headboard against the wall. She locked her heels at his back and dug her nails into his shoulders and said his name into the gray window light. When he angled up and dragged over the spot that whited out her vision, she came hard, pulsing around him, with a sob that surprised her. A body allowed, finally, to want without lying.
+
+He followed with a curse against her neck, spilling deep, his hips stuttering, his control cracking into something helpless. They stayed joined while the sweat cooled. Outside, a foghorn rolled across the harbor.
+
+Later there was shower steam, and his fingers inside her while she braced on the tile, and she came again with her forehead on the cool wall, laughing when he said Ellison would never believe this was what partnership looked like.
+
+Night found them tangled and sore in the best way.
+
+"Together in truth," he said into her hair.
+
+"Together," she said.
+
+In the morning he made eggs that were only half a disaster and fed them to her in bed with his bare thigh against hers. She licked salt from his fingers and he got hard again with a helpless laugh. They moved slow in the daylight, her on her back, him rocking deep, talking soft and filthy about closed files and open mouths until she came quiet and shaking with his name on her tongue.
+
+Afterward he lay with his head on her stomach and traced circles on her hip.
+
+"Daylight again tomorrow," he said.
+
+"And the day after."
+
+"And the day after that."
+
+She believed him. Not the way she'd once believed Owen's story, because it was easier. Because this promise tasted like coffee and sweat, and nobody had to lie to keep it.`,
   choices: []
 };
