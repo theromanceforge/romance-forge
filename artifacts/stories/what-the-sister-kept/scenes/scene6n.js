@@ -63,43 +63,67 @@ Will's voice dropped for [player_name] alone. "IA isn't soft. Public isn't soft.
 Will's cracked knuckles whitened at his sides. He didn't reach for [player_name] in front of Rhee. The not-reaching hurt louder than a touch. Harborwick held its breath, the way it always did when badges inspected badges and sisters had to decide whose throat to cover with their hands.
 
 [player_name] drew a breath that tasted like precinct bitterness and pier salt.`,
-  textHot: `Internal Affairs arrived like weather that had learned their names.
+  textHot: `Internal Affairs arrived the next afternoon like weather that had learned their names.
 
-Lieutenant Rhee's smile had no heat in it, only folder weight and a recorder's red patience. Will went predator-still beside [player_name], scar pale, late smile dead. His cracked knuckle whitened on the table where badge? 2xxx / 5xxx still scored the notebook like a bruise.
+Whatever [player_name] had done with the night before, it had reached the third floor by noon. A soft knock on the conference-room glass, and Lieutenant Rhee came in with a smile that had no heat in it, a folder thick enough to bruise, and a small recorder she set in the middle of the table with its red light already on.
 
-"Shadow briefing," Rhee said. "No charges yet. Inquiry posture. A vendor scrap about badge-adjacent numbers spat by a missing teen, and repeated off-procedure contact between the lead detective and the sister." Her eyes cut. "The sealed file stays sealed today. We're asking whether methods rhyme with old smoke."
+Will went still beside [player_name]. Scar pale. Late smile gone. On the notebook in front of him, in his own blocky hand, the scrap from the pier still sat in ink: badge? 2xxx / 5xxx.
 
-"Nothing is named yet. Half-heard isn't a loop," Will said, soft, precise. "I walked the scrap in. Burn me first."
+"Shadow briefing," Rhee said. "No charges. Not yet. Call it a posture review." She opened the folder. "A vendor scrap about badge-adjacent numbers, from a missing-persons case seven years cold. And repeated off-procedure contact between the lead detective and the victim's sister." Her eyes cut to Will. "The sealed file stays sealed today. We're asking whether your methods rhyme with old smoke."
 
-Rhee sent him to the hall anyway. The glass door stayed half open. Rhee asked whether he'd gone soft for her or she for him. [player_name] answered as honestly as fluorescent light allowed: he treated Cho's findings as a maybe; wanting him didn't make that false; protecting him might. Rhee's mouth twitched and she made a note.
+"Half heard isn't a pattern," Will said. Soft. Precise. "I walked the scrap in myself. Burn me first if you need to burn somebody."
 
-Will returned. Rhee laid it out. "Stand for Akers under formal IA review: method, proximity, whether badge ghosts widen into a dig that brushes the sealed file. Or go public to protect him, loud enough that Internal can't bury closeness without burying the evidence." Recorder off. "Review or storm. Decide."
+Rhee sent him to the hall anyway.
 
-Rhee stepped out for coffee she didn't need, three minutes of manufactured privacy, a test as much as a courtesy. The door snicked shut. The case stayed on the table. The heat didn't.
+The glass door stayed half open. Rhee asked [player_name] whether he'd gone soft for her, or she for him. [player_name] answered as honestly as the fluorescent light allowed. He'd treated every lab finding as a maybe, never a certainty. Wanting him didn't make that false. Protecting him might. Rhee's mouth twitched, and she wrote something down.
 
-Will crowded [player_name] the second the hall emptied, hand on the doorframe, body boxing her against the filing cabinet, mouth at her ear. "I want the private loyalty," he said, voice wrecked. "I know what that makes me. Say stop and I stop."
+Will came back in. Rhee laid it out.
+
+"Formal IA review is what's on my table," she said. "Method, proximity, whether these badge ghosts widen into a dig that brushes the sealed file. You'd stand for him in that room, on the record." She tapped the recorder. "There's also the street. You go public, loud enough that Internal can't bury closeness without burying evidence with it. Cameras. Statements. Your face on the Ledger."
+
+She switched the recorder off.
+
+"I'm going for coffee I don't need," she said. "Three minutes." She went out and pulled the door shut behind her.
+
+The room hummed. Rain ticked the high windows. Down the hall a printer started and stopped. Neither of them said anything for a long moment. [player_name] looked at the notebook, at the question mark after badge, and then made herself look away from it.
+
+Will stood up and walked to the window and back. He stopped in front of her chair.
+
+"I want you to stand for me," he said, very low. "In that room. On the record. I know what that makes me. Selfish. I want it anyway."
+
+She stood up.
+
+She was twenty-five and wrung out from a night without sleep. He was thirty-six and had held himself professional through every inch of Rhee's briefing. Now it came off him all at once. He crowded her back against the filing cabinet, one hand on its edge beside her head, his mouth at her ear.
+
+"Say stop and I stop."
 
 "Don't stop."
 
-His thigh pushed between hers; she was already soaked from fear and fury and the way he'd said proximity. The hard line of his cock pressed her hip through his trousers. He opened her jeans and slid two fingers in, then a third, stretching her. She bit his shoulder through his shirt to stay silent and rocked on his hand. He kissed her hard enough to bruise, then eased his fingers out and painted her lower lip once, obscene and careful, before sucking his own knuckles clean as footsteps returned.
+His thigh pressed between hers. She was already wet from fear and fury and the way he'd said proximity like it was a confession. He was hard against her hip through his trousers. He opened her jeans and slid two fingers into her, slow, and she bit his shoulder through his shirt to keep quiet and rocked against his hand.
 
-He stepped back a foot. Both of them breathed wrong.
+He kissed her hard, once. Then he eased his fingers out and touched her lower lip with them, careful, before he heard footsteps in the hall and stepped back a foot.
 
-Rhee came back to find them a foot apart and ruined. She noticed. She always would. "Stand for Will under IA review," she said flatly, "or go public to protect him. The shadow doesn't wait for you to finish whatever that was. I'll be in Ellison's outer office for ten minutes. After that I write a posture without your answer." She left the door open this time. No gift. A countdown.
+Both of them were breathing wrong.
 
-Will didn't waste it. He pulled [player_name] into the narrow space between the whiteboard and the wall, out of the hallway sightline, and pushed her jeans down just far enough. "Ten minutes isn't enough to be decent," he said against her mouth. "It's enough to be honest."
+Rhee came back with a paper cup and found them a foot apart. She noticed. She always would. She didn't sit.
 
-"You're going to make me choose while I'm—"
+"Ten more minutes," she said flatly. "I'll be in Ellison's outer office. After that I write a posture without your answer." She left the door open this time. Not a gift. A countdown.
 
-"Ruined," he finished, smiling with teeth. He pushed in, just the tip, and held, trembling, then pulled out and rubbed her clit with the wet head of his cock until she shook and came quietly against his neck, fist in his collar. He groaned through it and didn't chase his own. He tucked himself away with shaking hands and fastened her jeans with a mockery of courtesy.
+The cold came back into the room slowly. [player_name] fixed her jeans with shaking hands. Will turned to the window and put both palms flat on the sill and stood there with his head down until his breathing steadied. Out in the bullpen a phone rang twice and someone picked it up.
 
-Then he cupped her jaw, and the room came back: rain on the high windows, Ellison's door shutting down the hall like a gavel practicing.
+When he turned around, his face was back to work.
 
-"Cho won't name the remains because a microphone appears," he murmured. "Owen stays your private weather until you put him on a page. If you go loud, loud digs. If you stay inside the machine with me, it still has teeth. I won't let you carry my ash if you stand for me. Hints stay hints. If you go public, I can't control the match. But I'll still want you when the cameras turn away."
+"The lab won't name anything because a microphone shows up," he said. "Owen stays your private weather until you put him on a page. If you go loud, loud digs, and I can't control where. If you stay inside the review with me, the machine still has teeth, but they're teeth I know. I won't let you carry my ash for me in there. Hints stay hints."
 
-"If I stand for you," she said, voice rough, "I'm saying the machine still deserves a chance to hunt without becoming theater."
+"If I stand for you in that room," she said, "I'm saying the system still deserves a chance to do this right. Without turning it into a show."
 
-"If you go public, you're saying it already failed once and volume is the only mercy left." He stepped closer, despite the open door. "Both true. Both useless as comfort. Stand for me under review, or go public to protect me. Rhee's ten minutes are running."`,
+"And if you go public, you're saying it already failed once and volume is the only mercy left." He stepped closer, despite the open door. "Both of those are true. Neither one is any comfort."
+
+She looked at the recorder on the table, dark now. At the folder. At his hands, still not quite steady at his sides.
+
+"I'll still want you when the cameras turn away," he said. "Whichever it is. I just need you to know that before you walk out that door."
+
+Down the hall, Ellison's door shut like a gavel practicing. The clock on the wall said she had eight minutes left.`,
   choices: [
     { id: "scene7n", text: "Stand for Will under IA review", textHot: "Stand for Will under IA review" },
     { id: "scene7o", text: "Go public to protect him", textHot: "Go public to protect him" }
