@@ -14,25 +14,25 @@ Will stood just inside the doorway, as if crossing the threshold fully would mak
 
 The hoodie on the chair seemed to listen. [player_name] thought of Owen's voice inventing friends; of her own mouth agreeing; of seven years of protection that had protected the wrong silence. Will's knuckles flexed at his side. He didn't unload his own past on Renny's carpet. He only let it sit behind his eyes, and waited.
 
-"I'm not clean," he said, almost conversational, which made it feel like a trapdoor. "Charm got me out of places résumés don't list. A raid went wrong in a hallway that still shows up when kids laugh at the wrong time. There's a folder with my name next to a name I won't finish saying in your sister's room." His smile flickered. "That's not an excuse. It's a warning. Restraint doesn't come easy to a man with sealed consequences. And I know the smell of a tip, even when I can't prove it."
+"I'm not clean," he said, close to conversational, which made it feel like a trapdoor. "Charm got me out of places résumés don't list. A raid went wrong in a hallway that still shows up when kids laugh at the wrong time. There's a folder with my name next to a name I won't finish saying in your sister's room." His smile flickered. "That's not an excuse. It's a warning. Restraint doesn't come easy to a man with sealed consequences. And I know the smell of a tip, even when I can't prove it."
 
 Rain ran in crooked lines down the pane. [player_name] sat on the edge of Renny's bed because her knees had opinions. Will stayed standing, refusing the chair, as if sitting would domesticate what she'd just handed him.
 
 "Cho still has not ID'd the remains," he reminded her, gentler, and the gentleness hurt. "We do not get to bury Renny to make Owen's arrest feel cleaner. We also do not get to pretend your silence was nothing. You told me. That matters. What you do in the next hour matters more."
 
-He outlined the hard path without relish. Pick Owen up. Interview under fluorescents. Let Ellison smell blood in the water and risk the family detonating while science still refused to name the dead. Then the soft net: surveillance, patience, watching Owen's hands before cuffing them. A chance for [player_name] to be wrong about how deep the rot went, or right without fireworks. Every version of it went through Will.
+He laid out the hard way first, without relish, and she could tell it was the one he'd argue for in front of Ellison: bring Owen in, interview him under fluorescents, let the captain smell blood in the water and risk the family detonating while science still refused to name the dead. The soft net was what [player_name] wanted, and she watched him understand that before she said a word: surveillance, patience, watching Owen's hands before cuffing them, a chance to be wrong about how deep the rot went, or right without fireworks. Every version of it went through Will.
 
-"I can be the badge that kicks the door," Will said. "I can wait outside it, too. What I can't be is the man who pretends you didn't just put Owen on that pier." He leaned a shoulder to the doorframe, keeping his sightlines.
+"My instinct is to be the badge that kicks the door," Will said. "I've waited outside doors before, too, and hated every minute. What I can't be is the man who pretends you didn't just put Owen on that pier." He leaned a shoulder to the doorframe, keeping his sightlines.
 
-Ellison's name hung unspoken between them like another kind of weather. If Will went hard, the captain would get a clearance narrative and a family scandal in the same afternoon. If he went soft, Ellison might smell foot-dragging and punish them both. [player_name] felt the politics in her stomach, the drop when she imagined Owen in cuffs in front of neighbors who'd brought casseroles the first year and nothing after. Will watched that land and didn't reach for a joke.
+Ellison's name hung unspoken between them like another kind of weather. The captain would love a clearance narrative and a family scandal in the same afternoon, and she would call anything slower foot-dragging and punish them both. [player_name] felt the politics in her stomach, the drop when she imagined Owen in cuffs in front of neighbors who'd brought casseroles the first year and nothing after. Will watched that land and didn't reach for a joke.
 
-"Soft doesn't mean safe," he said, still low. "Soft means I watch him burn a phone or move a box, and I decide when to close my hand. Soft means you live with knowing you asked for that delay. Hard means we end the wondering faster and start a different grief." He glanced at the hoodie, then away, as if eye contact with absence required manners. "I've done both kinds of doors. Speed and justice aren't synonyms. Neither are delay and love."
+"Soft doesn't mean safe," he said, still low. "It means I watch him burn a phone or move a box and decide when to close my hand. And you live with knowing you asked for that delay. I'd rather end the wondering faster, even if it starts a different grief." He glanced at the hoodie, then away, as if eye contact with absence required manners. "I've done both kinds of doors. Speed and justice aren't synonyms. Neither are delay and love."
 
 [player_name] stood. The room felt smaller upright. She could cross to him, put her hand on his wet coat, and beg. She could walk past him down the stairs, find Owen's number, and speak a warning that would feel like sisterhood and function like obstruction. Will didn't block the doorway. He only occupied it, rain still finding new paths down his temple.
 
 "Whatever you do," he said, "don't do it to make me like you. Do it for Renny, alive or not yet named, and for the version of yourself that can sleep after."
 
-Outside, a foghorn called. [player_name] closed her fingers on the bracelet dish until the silver bit her skin, and met Will's eyes across posters and folded cotton and seven years of quiet finally broken. Somewhere across town, Owen's porch light waited for a tip that would either buy time or burn the map.
+Outside, a foghorn called. [player_name] closed her fingers on the bracelet dish until the silver bit her skin, and met Will's eyes across posters and folded cotton and seven years of quiet finally broken. Somewhere across town, Owen's porch light waited for a tip that could buy time and burn the map in the same breath.
 
 "[player_name]," Will said, and her name in his mouth still sounded like evidence. "Whatever Harborwick does next starts with you."
 
@@ -77,7 +77,7 @@ She was wet through her underwear and close from the slow circle alone. She held
 
 "You're cruel," she said.
 
-"I'm honest. It looks the same in bad light." His hand stilled but didn't leave. "Your call. Not mine."
+"I'm honest. It looks the same in bad light." His hand stilled but didn't leave. "It's yours to say. Not mine."
 
 She pressed her forehead to his damp coat and felt his heart under the wool, too fast for a man pretending this was procedure. A soft net would keep that heart within reach while Owen walked free under surveillance. A tip would put distance between her mouth and his, and a betrayal he'd taste on her for as long as he knew her.
 

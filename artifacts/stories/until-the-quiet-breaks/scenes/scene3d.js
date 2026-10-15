@@ -23,7 +23,7 @@ John steered [player_name] through the swing door into the narrow back hall by t
 
 John closed his eyes for a breath. When he opened them, the grey was steady and still capable of breaking.
 
-"Clara found papers," he said quietly. "Henry went pale. I knew he'd mailed something. I didn't know you'd walk into my diner smelling of his woodsmoke with half a confession in your pocket, rain on your face like you'd run from a fire before it finished burning." His hand flexed on the shelf. "So tell me what he hinted. Or ask me what I remember of the night you left, and we build from my scraps instead of his speech. I won't hate either answer. I'll feel both."
+"Clara found papers," he said quietly. "Henry went pale. I knew he'd mailed something. I didn't know you'd walk into my diner smelling of his woodsmoke with half a confession in your pocket, rain on your face like you'd run from a fire before it finished burning." His hand flexed on the shelf. "So tell me what he hinted. I'd rather hear it from you tonight than from him tomorrow."
 
 Through the swing door, Clara's voice rose, correcting an order and deflecting a question about the woman who had just walked in. The blue door stuck and gave again. John did not look away. He had built a life from plate, napkin, refill, small motions that kept the lights on while the real conversation waited. Now it had nowhere left to hide.
 
@@ -33,12 +33,12 @@ He swallowed. "I remember the winter my father died, and how the town's story ne
 
 Rain hammered the alley door. A cup shattered somewhere in the pit, and Clara swore softly, ordinary damage interrupting everything.
 
-John waited, offering her the kind of choice Henry never had: the last inch without demand. "If you tell me everything he hinted, I'll listen," he said. "I'll be angry. I'll probably walk up Willow before close and make him say it again to my face. If you'd rather I tell you what I remember first, I'll give you every scrap I have, and we'll decide together how much of my uncle's voice we let back in. Either way, don't vanish between this hall and the rain."
+John waited, offering her the kind of choice Henry never had: the last inch without demand. "Tell me everything he hinted," he said. "I'll listen. I'll be angry. I'll probably walk up Willow before close and make him say it again to my face." He saw her hesitate, and his voice gentled. "I know you want to keep his voice out of this a little longer. I can see it. I have my own scraps from that night, and I'd give you every one. I'm just tired of being the last to hear things. Whatever you do, don't vanish between this hall and the rain."
 
 [player_name] tasted soap steam and coffee and the cold still clinging to her coat. She thought of Henry's hand hovering near her sleeve an hour ago, the same almost-gesture from the night he asked her to leave and called it love. She thought of a boy with rain in his hair, grown into this man with flour on his wrist and fear held like a plate still hot.
 
 Henry's stones sat heavy in her chest. John's hand stayed on the shelf above her shoulder, close enough to feel like a question, and his eyes asked which night she wanted to open first.`,
-  textHot: `Rain took [player_name] out of Willow like a theft she chose. Henry was still mid-sentence, his guilt only half-softened into something swallowable, and her body ran ahead of her conscience downhill toward John. Half a confession and a full night's unfinished wanting rode under her coat.
+  textHot: `Rain took [player_name] out of Willow like a theft she chose. Henry was still mid-sentence, his guilt only half-softened into something swallowable, and her body ran ahead of her conscience downhill toward John. Half a confession and a full night's wanting rode under her coat.
 
 She would not let Henry's careful eyes narrate this reunion. He had started: debts, a winter road, a cover story that cast her as ambition. She walked out anyway. Some truths needed John's face before an uncle's voice filled the room. Some hungers needed John's mouth more than neat sentences. Her body agreed. Shamelessly. Already.
 
@@ -60,11 +60,11 @@ When he turned, there was no room left between them. Her back found the shelf. T
 
 "He started," [player_name] said. The words wanted to catch and become something else: come closer, kiss me before the ledger. "I stopped him. Debts. A winter road. A cover that cast me as ambition so you wouldn't see the whole of your father's death. He was softening it as he spoke. I wanted your voice in the room before his filled it."
 
-She swallowed. "I also wanted your face. Not his. I wanted to walk in here wet from the rain and wet from thinking about your mouth, and put the unfinished truth in your hands while I still had the courage to stand this close without climbing you. That isn't tidy. It's true."
+She swallowed. "I also wanted your face. Not his. I wanted to walk in here wet from the rain and wet from thinking about your mouth, and put the half-told truth in your hands while I still had the courage to stand this close without climbing you. That isn't tidy. It's true."
 
 John closed his eyes for a breath. When he opened them, they were dark with a hunger the steam couldn't hide.
 
-"I knew he'd mailed something," he said. "I didn't know you'd walk into my diner smelling of his woodsmoke, rain on your face like you'd run from a fire, looking at me like you might let me finish something else entirely." His other hand hovered near her waist and didn't land. "Tell me what he hinted. Or ask what I remember of the night you left, and we build from my scraps instead of his speech."
+"I knew he'd mailed something," he said. "I didn't know you'd walk into my diner smelling of his woodsmoke, rain on your face like you'd run from a fire, looking at me like you might let me finish something else entirely." His other hand hovered near her waist and didn't land. "Tell me what he hinted. I'd rather hear it from you than from him."
 
 His voice roughened. "God help me, standing this close I feel more than answers. I feel my cock voting while my mouth tries to be careful. I'm done pretending those are separate rooms."
 
@@ -76,9 +76,9 @@ His voice dropped further. "I remember wanting you on those steps. Wanting you e
 
 Rain hammered the alley door. A cup shattered somewhere out front. John's thigh brushed hers again. Heat flared low and bright. She didn't step back. She rolled her hips a fraction, deliberately, and felt him suck a breath through his teeth.
 
-"If you tell me everything he hinted, I'll listen," he said. "I'll get angry. I'll probably walk up Willow before close and make him say it to my face. If you'd rather hear what I remember first, I'll give you every scrap, and we decide together how much of my uncle's voice we let back in."
+"Tell me everything he hinted," he said. "I'll listen. I'll get angry. I'll probably walk up Willow before close and make him say it to my face." He read her hesitation and gentled. "I know you'd rather keep his voice out a little longer and build from my scraps instead. I'd give you every one. I'm just tired of hearing things last."
 
-His gaze went to her mouth, then her eyes. "Either way, don't vanish between this hall and the rain. And after the words, if you still want my hands, they're yours. If you want my cock, say it, and I'll fuck the carefulness out of this night against this shelf with the rush an inch away."
+His gaze went to her mouth, then her eyes. "Whatever you tell me, don't vanish between this hall and the rain. And after the words, my hands are yours if you still want them. Say you want my cock and I'll fuck the carefulness out of this night against this shelf with the rush an inch away."
 
 Henry's stones sat in her chest. John's hand stayed on the shelf above her shoulder. If she turned her face, her lips would brush the inside of his wrist, and she could already taste salt and flour there.`,
   choices: [

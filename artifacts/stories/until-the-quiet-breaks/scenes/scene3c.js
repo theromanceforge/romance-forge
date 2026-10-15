@@ -15,7 +15,7 @@ He spoke of a winter road black with ice. Of a car that should not have been on 
 
 "You were there for parts of it," Henry said, fingertips resting on the paperweight. Firelight threw a pale coin across the pages. "You saw enough to know why I sat a twenty-year-old girl down in this room and asked her to become an exit wound. So the boy wouldn't learn how close the Shaw name had come to swallowing itself."
 
-He drew a breath. "I told you silence would protect John. You left. We told him you wanted a bigger life, brighter rooms, a map that didn't end at Market Street. It was almost true. You were bright and restless and worthy of trains. It was also a lie with a purpose, and the purpose hardened. I mistook silence for love."
+He drew a breath. "I told you silence would protect John. You left. We told him you wanted a bigger life, brighter rooms, a map that didn't end at Market Street. It was nearly true. You were bright and restless and worthy of trains. It was also a lie with a purpose, and the purpose hardened. I mistook silence for love."
 
 [player_name] tasted metal and old anger and something like pity she didn't trust yet. The letter crackled in her pocket when she shifted. She didn't take it out. She needed his mouth to keep doing the work his handwriting had refused for fifteen years.
 
@@ -23,23 +23,23 @@ He drew a breath. "I told you silence would protect John. You left. We told him 
 
 Soft footsteps. Clara appeared in the kitchen doorway, sketchbook hugged to her chest, charcoal dark on her knuckle. She didn't apologize for listening.
 
-"I found the ledger pages," she told [player_name], voice steady. "I found the note where he practiced what to tell John. Drafts of the ambition story. Crossed-out lines that almost told the truth and then didn't. I found dates in the margins of my own old schoolbooks, where I'd been sketching without knowing I was mapping a wound. I didn't find you. He did that with a stamp."
+"I found the ledger pages," she told [player_name], voice steady. "I found the note where he practiced what to tell John. Drafts of the ambition story. Crossed-out lines that nearly told the truth and then didn't. I found dates in the margins of my own old schoolbooks, where I'd been sketching without knowing I was mapping a wound. I didn't find you. He did that with a stamp."
 
 She lifted the sketchbook. "I drew the gap before I found the papers that named it. Rain. A car. Your silhouette on the station steps. John waiting. Henry standing between. Charcoal doesn't lie as easily as uncles."
 
-Henry's mouth twitched, almost a smile, almost a flinch. "She forced my hand. The letter was late courage. This—" he gestured at the papers and the cooling tea "—is what late courage sounds like when it runs out of euphemism."
+Henry's mouth twitched, half a smile, half a flinch. "She forced my hand. The letter was late courage. This—" he gestured at the papers and the cooling tea "—is what late courage sounds like when it runs out of euphemism."
 
-The confession left the room thinner, as if the words had used up the air. [player_name] went to the table and looked at the papers under the glass. A name she remembered from that winter. A charcoal study of hands, fingers open as if dropping something too heavy to hold. Fifteen years of practiced silence tried to climb her throat. She swallowed it.
+The confession left the room thinner, as if the words had used up the air. [player_name] went to the table and looked at the papers under the glass. A name she remembered from that winter. A charcoal study of hands, fingers open as if dropping something too heavy to hold. Fifteen years of practiced silence tried to climb up out of her chest. She held it down.
 
 "You asked me to leave so he wouldn't have to see the whole of it," she said. "I did. I practiced being the girl who wanted more until the practice became a life. Standing here, I'm not sure who the silence protected. John, or you, or Somerton's neat story about itself."
 
 Henry inclined his head. "Then take what you will of this. Carry it to John as proof I finally spoke. He's at the diner. He's always suspected. Go to him with open hands and let him decide whether my voice belongs in the room."
 
-His gaze moved to Clara, who lifted her chin. "Or doubt every word. God knows you've earned doubt. Clara can show you where the rest was hidden. The glove-box pages. The ones I still flinch from naming. The drafts I didn't put under glass, because even late courage has corners it prefers dark."
+His gaze moved to Clara, who lifted her chin. "You'll doubt every word, I expect. God knows you've earned doubt. Clara can show you where the rest was hidden. The glove-box pages. The ones I still flinch from naming. The drafts I didn't put under glass, because even late courage has corners it prefers dark."
 
 Clara stepped fully into the room. The sketchbook's edges were soft with handling, its margins crowded with the blue door, rain, hands, a winter she had only half inherited.
 
-"I know where he tucked the rest," she said. "Behind the false panel in the desk. In the envelope taped under the bottom drawer. In the schoolbook he thought was only mine. If you want the map instead of his speech, I'll give it to you. If you want John first, I'll wait. I've waited this long. Another hour won't kill me. It might kill the tidy version, though. Good."
+"I know where he tucked the rest," she said. "Behind the false panel in the desk. In the envelope taped under the bottom drawer. In the schoolbook he thought was only mine. I'd rather you took the map than his speech. I'll give it to you right now. And if you go to John first, I'll wait. I've waited this long. Another hour won't kill me. It might kill the tidy version, though. Good."
 
 [player_name] felt the diner's closing hour like a second clock in her bones. John would be wiping counters, listening for a step that might be hers, the burn scar catching the light as he flexed his hand against laminate he had already cleaned.
 
@@ -54,9 +54,9 @@ Henry poured tea he didn't drink. The cup clicked the saucer. Then his voice fou
 
 Money John's father hid behind jokes and overtime. Debts higher than Shaw pride admitted. Collectors who didn't wait politely when winter made cruelty efficient. A promise at a hospital bedside to keep the diner solvent and the family intact, broken before the snow melted. A winter road black with ice. A car that shouldn't have been on it, with panic and owed money in the driver's chest.
 
-[player_name] listened with her whole body locked: jaw tight, coat buttoned, thighs pressed together as if stance could hold the past out of her bones. Every time he said John, it landed lower than grief allowed. Unfinished wanting for a man she had almost claimed at twenty rode Henry's careful sentences like contraband.
+[player_name] listened with her whole body locked: jaw tight, coat buttoned, thighs pressed together as if stance could hold the past out of her bones. Every time he said John, it landed lower than grief allowed. Old wanting for a man she had nearly claimed at twenty rode Henry's careful sentences like contraband.
 
-"You were there for parts of it," Henry said, fingertips on the paperweight. "Enough to know why I sat a twenty-year-old girl in this room and asked her to become an exit wound, so my nephew wouldn't learn how close the Shaw name came to swallowing itself. I told you silence would protect John. You left. We told him you wanted a bigger life. Almost true. You were bright and restless and worthy of trains. It was also a lie with a purpose, and the purpose hardened. I mistook silence for love."
+"You were there for parts of it," Henry said, fingertips on the paperweight. "Enough to know why I sat a twenty-year-old girl in this room and asked her to become an exit wound, so my nephew wouldn't learn how close the Shaw name came to swallowing itself. I told you silence would protect John. You left. We told him you wanted a bigger life. Nearly true. You were bright and restless and worthy of trains. It was also a lie with a purpose, and the purpose hardened. I mistook silence for love."
 
 She tasted metal and old anger and a pity she didn't trust. Under it, shameless, came the body-memory of John at twenty: mouth, hands, the almost that Henry's ask interrupted before it became a claiming. For fifteen years she had practiced wanting more. In this room she wanted John specifically. Grown. Scarred at the thumb. Still hers in ways Henry's story never owned.
 
@@ -66,7 +66,7 @@ Desire didn't belong here. It lived anyway, a second fire under the grate. John 
 
 Soft footsteps. Clara stood in the kitchen doorway, sketchbook hugged to her chest, charcoal on her knuckle. She didn't apologize for listening.
 
-"I found the ledger pages," Clara said. "I found the note where he practiced what to tell John. Ambition drafts. Crossed-out almost-truths. Dates in my schoolbook margins, where I sketched without knowing I was mapping a wound. I didn't find you. He did that with a stamp."
+"I found the ledger pages," Clara said. "I found the note where he practiced what to tell John. Ambition drafts. Crossed-out near-truths. Dates in my schoolbook margins, where I sketched without knowing I was mapping a wound. I didn't find you. He did that with a stamp."
 
 She lifted the sketchbook. "I drew the gap before the papers named it. Rain. A car. Your silhouette on the station steps. John waiting. Henry standing between. Charcoal doesn't lie as easily as uncles."
 
@@ -78,13 +78,13 @@ Henry's mouth twitched. "She forced my hand. The letter was late courage. This�
 
 She held his eyes. "What I am sure of is that I left a man I wanted, and the wanting didn't die politely because you called it ambition. My body never got the cover story. It still votes for him. It's voting now."
 
-Henry inclined his head. For a flicker he looked almost human. "Then take what you will. Carry it to John as proof I finally spoke. He's at the diner. He suspects. He always has. Go with open hands and let him decide whether my voice belongs in the room. Open hands, [player_name], aren't empty hands."
+Henry inclined his head. For a flicker he looked nearly human. "Then take what you will. Carry it to John as proof I finally spoke. He's at the diner. He suspects. He always has. Go with open hands and let him decide whether my voice belongs in the room. Open hands, [player_name], aren't empty hands."
 
-His gaze went to Clara, whose chin lifted. "Or doubt every word. You've earned it. Clara will show you the rest. The glove-box pages. The ones I still flinch from naming. The drafts I kept off the glass, because even late courage has dark corners."
+His gaze went to Clara, whose chin lifted. "You'll doubt every word. You've earned it. Clara will show you the rest. The glove-box pages. The ones I still flinch from naming. The drafts I kept off the glass, because even late courage has dark corners."
 
 Clara stepped fully into the room. Her margins were crowded with the blue door, rain, and hands.
 
-"I know where he tucked the rest," she said. "False panel in the desk. Envelope taped under the bottom drawer. The sketchbook he thought was only mine. If you want the map instead of his speech, I'll give it to you. If you want John first, I'll wait. Another hour won't kill me. It might kill the tidy version. Good." A ghost of a smile. "And he's been wiping the same stretch of counter since dusk. Like a man waiting for a woman, not a rumor."
+"I know where he tucked the rest," she said. "False panel in the desk. Envelope taped under the bottom drawer. The sketchbook he thought was only mine. I'd rather you took the map than his speech. I'll hand it over right now. And if you go to John first, I'll wait. Another hour won't kill me. It might kill the tidy version. Good." A ghost of a smile. "And he's been wiping the same stretch of counter since dusk. Like a man waiting for a woman, not a rumor."
 
 Henry waited. Clara waited. The taped envelope waited under a drawer an arm's length away.
 

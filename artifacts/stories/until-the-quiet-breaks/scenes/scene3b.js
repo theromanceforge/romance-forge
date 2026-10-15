@@ -19,9 +19,9 @@ Halfway up the hill their hands brushed. Neither pulled away. The second brush b
 
 At the gate John stopped. Rain beaded on his lashes.
 
-"If I speak first, he'll look at me and remember I'm still the boy he protected," he said. "He'll soften the truth for my sake again and call it love. He's called it love for fifteen years while I lived inside a sentence that never fit."
+"I can't go first," he said. "He'll look at me and remember I'm still the boy he protected. "He'll soften the truth for my sake again and call it love. He's called it love for fifteen years while I lived inside a sentence that never fit."
 
-He turned to face her. The burn scar showed pale when he flexed his hand on the gatepost. "If you speak first, he has to face the woman he sent away. He can't tidy you into ambition while you're standing in his front room smelling of rain and refusal. I'll follow your lead. I won't leave you alone in there either way. But I'm done getting the truth secondhand. Whatever he says, I want to watch his face while he says it."
+He turned to face her. The burn scar showed pale when he flexed his hand on the gatepost. "You go first. Then he has to face the woman he sent away. He can't tidy you into ambition while you're standing in his front room smelling of rain and refusal. I'll follow your lead. I won't leave you alone in there. But I'm done getting the truth secondhand. Whatever he says, I want to watch his face while he says it."
 
 [player_name] nodded. The latch was cold under her fingers. Henry's porch light was on, a pale coin in the dusk. They climbed the steps together. John's shoulder brushed hers once more, not an accident and not quite a claim. He raised his hand to knock.
 
@@ -41,7 +41,7 @@ His eyes found [player_name]'s. "You've already heard pieces. John has lived wit
 
 The fire popped. Boxwood dripped onto the porch boards. John glanced at [player_name], fear held like a plate still hot from the pass. His hand hung near hers without taking it, the same last inch he had offered at the counter.
 
-[player_name] tasted rain and woodsmoke and the old metal of an anger she had carried for fifteen years. John was ready to become the man who refused protection. Henry was waiting to be spoken to or spoken for. The clock ticked, Henry's mouth parted on another unfinished sentence, and the first word in the room was still hers to give or to hand away.`,
+[player_name] tasted rain and woodsmoke and the old metal of an anger she had carried for fifteen years. John was ready to become the man who refused protection. Henry was waiting to be spoken to or spoken for. The clock ticked, Henry's mouth parted on another sentence he couldn't finish, and the first word in the room was still hers to give or to hand away.`,
   textHot: `[player_name] left the diner with the bell still ringing behind her.
 
 John left the tickets with Clara and promised to be back before close. Clara's mouth flattened into something older than twenty-one. "Bring her back in one piece," she told him.
@@ -50,13 +50,13 @@ Then she looked at [player_name]. "Bring yourself back able to look at me. Don't
 
 John shrugged a dark jacket over his diner shirt and put his shoulder to the blue door. Cold air rushed in: wet iron, slate.
 
-The cold should have cooled what the diner had banked. It didn't. Wet wool only made her more aware of her nipples scraping her blouse, her thighs brushing with every step. She walked half a step behind him so she could watch the line of his throat, and hated herself a little for wanting her mouth there before Henry's porch light ruined the hill.
+The cold should have cooled what the diner had banked. It didn't. Wet wool only made her more aware of her nipples scraping her blouse, her thighs brushing with every step. She walked half a step behind him so she could watch the line of his neck, and hated herself a little for wanting her mouth there before Henry's porch light ruined the hill.
 
 Rain beaded on John's lashes. She wanted, absurdly, filthily, to lick it off. She wanted the walk to be longer and shorter at once.
 
 He talked in fragments, as if the truth needed warming like coffee left on a burner. The lean years. The empty pie case. The night the papers came downstairs, charcoal-smudged, and dropped Henry onto the cracked stool. When John said [player_name]'s name in the story, his voice roughened.
 
-She talked too. Trains that never smelled like boxwood. Cities that rewarded leaving and punished return. Nights alone when the memory of his hands at twenty was the only heat she allowed herself. The grown man beside her made those memories feel almost chaste, almost insulting to what she wanted now.
+She talked too. Trains that never smelled like boxwood. Cities that rewarded leaving and punished return. Nights alone when the memory of his hands at twenty was the only heat she allowed herself. The grown man beside her made those memories feel chaste, nearly insulting to what she wanted now.
 
 John's eyes found her face under the streetlamps. Once they dropped, shameless, to her mouth and to the open V of her coat, where rain darkened the fabric over her breasts. She didn't close the coat. Heat was a kind of truth too.
 
@@ -64,11 +64,11 @@ Halfway up the hill their hands brushed. Neither pulled away. The second brush b
 
 She wondered if he was hard under the jacket. She wondered if the rain would hide it if she checked. She didn't check. The wondering soaked her anyway.
 
-At the gate John stopped. "If I speak first, he remembers the nephew he protected," he said, voice low enough to live in her sternum. "He softens it again and calls it love. Fifteen years of love that never fit, while I wanted you in ways a protected nephew wasn't supposed to keep wanting."
+At the gate John stopped. "I can't go first," he said, voice low enough to live in her sternum. "He'd see the nephew he protected. He'd soften it again and calls it love. Fifteen years of love that never fit, while I wanted you in ways a protected nephew wasn't supposed to keep wanting."
 
-He turned to face her. Close enough that she smelled his skin under the rain: coffee, mint, clean sweat from the rush. "If you speak first, he faces the woman he sent away. He can't tidy you into ambition while you stand in his front room smelling of rain and refusal." An almost-smile. "And of me, if I'm honest about how close I've walked."
+He turned to face her. Close enough that she smelled his skin under the rain: coffee, mint, clean sweat from the rush. "You go first. Then he faces the woman he sent away. He can't tidy you into ambition while you stand in his front room smelling of rain and refusal." A crooked half smile. "And of me, if I'm honest about how close I've walked."
 
-His gaze stayed on her mouth. "I'll follow your lead. I won't leave you alone in there. But I'm done getting the truth secondhand. I watch his face while he says it. And after, whatever we choose is ours. Mouth or silence. My cock or my patience. Ours. Not his."
+His gaze stayed on her mouth. "I'll follow your lead. I won't leave you alone in there. But I'm done getting the truth secondhand. I watch his face while he says it. And after, whatever comes is ours. My mouth, my silence, my patience, what's left of it. Ours. Not his."
 
 The gate latch was cold. Henry's porch light glowed, a pale coin. They climbed the steps. John's shoulder brushed hers, solid heat, a promise and a distraction. A lean would have pressed her breast to his arm. She didn't lean. The wanting leaned for her.
 
@@ -80,7 +80,7 @@ He aged a year in a second. His eyes flicked, uncle-sharp, over John's damp hair
 
 Henry stepped aside. Wood heat, old books, lemon polish. A photograph of John at twenty stood on the mantel. The paperweight sat on its stacked pages. Henry's hands shook once and stilled.
 
-Rain cooled on [player_name]'s coat. The heat John had banked in her didn't. Standing in Henry's careful room with desire still under her skin felt like carrying a lit match into church, her cunt still slick from one stroke of a thumb and a hill of almost.
+Rain cooled on [player_name]'s coat. The heat John had banked in her didn't. Standing in Henry's careful room with desire still under her skin felt like carrying a lit match into church, her cunt still slick from one stroke of a thumb and a whole hill of nearly.
 
 A kettle began a thin whistle in the kitchen and seemed to think better of it. The letter felt louder in the room where it had been written.
 
@@ -90,9 +90,9 @@ His eyes went to [player_name]. "You've heard pieces. John has lived with the wr
 
 The fire popped. John glanced at her: permission, fear, and under it the hill's unwashed hunger. His body was angled as if he would follow her into the truth or into her. His hand hung near hers without taking it.
 
-She could let him speak and watch the nephew Henry protected refuse protection, standing close enough to feel John's heat like a second fire. Or she could force the letter open with her own voice before anyone softened it, before the wanting between her and John became one more excuse to delay.
+John wanted her voice first; he'd said so at the gate. Part of her wanted to hand it to him anyway, to stand close enough to feel his heat like a second fire and watch the nephew Henry protected refuse protection out loud. The rest of her wanted to force the letter open herself before anyone softened it, before the wanting between her and John became one more excuse to delay.
 
-John's grey eyes held hers. Henry's mouth parted on another unfinished sentence. Her pulse kept its shameless time, and the room waited for her to open her mouth.`,
+John's grey eyes held hers. Henry's mouth parted on another sentence he couldn't finish. Her pulse kept its shameless time, and the room waited for her to open her mouth.`,
   choices: [
     { id: "scene4c", text: "Let John speak for you when Henry opens the door", textHot: "Let John speak — watch him refuse Henry's protection" },
     { id: "scene4d", text: "Take the lead — confront Henry yourself", textHot: "Take the lead — confront Henry before desire softens you" }

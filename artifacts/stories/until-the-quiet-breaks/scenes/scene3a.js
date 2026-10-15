@@ -21,7 +21,7 @@ On her next pass, soup bowls stacked along her forearms, she added, "He stayed f
 
 Between tickets, John leaned close enough that only [player_name] could hear. "You don't have to earn the right to stand here by feeding strangers," he said. "But thank you."
 
-His breath smelled of coffee and the mint he kept in the register drawer for late shifts. Heat climbed her throat that had nothing to do with the grill. She nodded, not trusting her voice, and carried two plates to the back booth, where the locals who had watched her arrive pretended not to watch her stay.
+His breath smelled of coffee and the mint he kept in the register drawer for late shifts. Heat climbed her neck that had nothing to do with the grill. She nodded, not trusting her voice, and carried two plates to the back booth, where the locals who had watched her arrive pretended not to watch her stay.
 
 The hours thinned. The specials board emptied of stew. When the last couple drifted out into the rain, John locked the blue door and flipped the sign to CLOSED. The soft finality of it sounded louder than the bell. Fluorescent light hummed. The diner narrowed to the two of them and every conversation they had never finished.
 
@@ -29,7 +29,7 @@ Clara retreated upstairs with her sketchbook. "I'm not asleep," she called down 
 
 John poured fresh coffee and set it in front of [player_name], handle toward her hand. It was the same gesture as the afternoon, heavier now with the emptied booths. He came around the counter and sat on the cracked stool beside her, close enough that their knees nearly touched.
 
-"I used to invent reasons you left that made me the fool instead of the abandoned," he said, voice low. "It was easier than wondering if Henry had asked you to disappear. Easier than wondering if I'd been too small a life to keep you. On good days I almost believed you wanted trains and brighter rooms. On bad days I remembered your face on the station steps. You said sorry like someone carrying a weight that wasn't ambition."
+"I used to invent reasons you left that made me the fool instead of the abandoned," he said, voice low. "It was easier than wondering if Henry had asked you to disappear. Easier than wondering if I'd been too small a life to keep you. On good days I half believed you wanted trains and brighter rooms. On bad days I remembered your face on the station steps. You said sorry like someone carrying a weight that wasn't ambition."
 
 [player_name] wrapped her fingers around the mug. She told him what she could without Henry's full confession in the room. She had been asked to carry a cleaner story than the winter deserved. Loving him and leaving him had been one motion, folded into a single night of rain and debt and his father's death. The letter wasn't forgiveness so much as a crack in a wall she had spent fifteen years pretending was architecture.
 
@@ -41,7 +41,7 @@ Thunder rolled over Market Street, low enough to make the pie-case glass tremble
 
 He stood and came closer. She smelled coffee and rain on his shirt and the fryer oil that never left a cook's skin. Fifteen years pressed in from the windows. He lifted a hand toward her cheek and stopped short of touching, leaving her the last inch.
 
-"We can have this before the papers and the uncle and the rest," he said, his voice dropped low, the one he used when the booths were empty and the truth had nowhere else to hide. "Or we can do this clean. Truth first, whatever follows after. I won't hate either answer. I'll feel both."
+"I want to do this clean," he said, his voice dropped low, the one he used when the booths were empty and the truth had nowhere else to hide. "Truth first, whatever follows after. Before the papers and the uncle and the rest get a vote." He didn't sound like a man who trusted his own patience. "I'll hate the waiting. I'll do it anyway."
 
 His grey eyes held hers, practiced at weather, still capable of breaking. "The papers cracked Henry open. Henry wrote enough to bring you home. What happens next is ours. If you want every ugly line before I touch you, I'll give you what I have, even if my hands shake doing it."
 
@@ -88,9 +88,9 @@ She didn't name every debt. She watched him take the shape of Henry's ask the wa
 
 Thunder rolled over Market Street. The pie-case glass trembled. Somewhere a shutter knocked, and John's gaze flicked to the window and back.
 
-He stood and came closer: coffee, rain, clean male heat. He lifted a hand toward her cheek and stopped, leaving her the last inch. She felt the warmth as if he had already claimed her. She wanted that palm on her face, her throat, her waist. She wanted it under the apron, fingers slick with what the rush had built.
+He stood and came closer: coffee, rain, clean male heat. He lifted a hand toward her cheek and stopped, leaving her the last inch. She felt the warmth as if he had already claimed her. She wanted that palm on her face, her neck, her waist. She wanted it under the apron, fingers slick with what the rush had built.
 
-"We can have this before the papers and the uncle and the rest," John said, voice dropped low. "Or we do this clean. Truth first, whatever follows. I won't hate either answer. My hands shake either way." His eyes didn't hide the hunger.
+"I want to do this clean," John said, voice dropped low. "Truth first. Before the papers and the uncle and the rest get a vote." His hands were shaking, and his eyes didn't hide the hunger. "I'll hate every minute of waiting. I'll still wait."
 
 He swallowed. "The papers cracked Henry. Henry wrote you home. What happens next is ours. If you want every ugly line before I touch you, you'll get them, even if standing this close without my tongue in your mouth kills me a little."
 
