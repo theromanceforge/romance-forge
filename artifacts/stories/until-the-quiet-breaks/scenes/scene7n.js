@@ -61,55 +61,87 @@ Rain needled the tin. The ledger waited under Clara's palm. The phone sat warm a
 She drew a breath that tasted of rust and rain. Copies could be love, if love meant refusing to let one man hold the only match.`,
   textHot: `The shed bulb flickered and held. [player_name] steadied the phone.
 
-She braced the ledger on the oilcloth crate. Clara stood close enough that charcoal grit striped her sleeve. Rain hammered the tin. Wet boxwood pressed the warped door. Phone unlocked. Hands steady. She had chosen to photograph. What remained was who got the copies when the roll filled: a lawyer outside Somerton, or Clara and John only.
+She propped the ledger open on the oilcloth-covered crate. Clara stood close enough that a stripe of charcoal dust came off on [player_name]'s sleeve. Rain hammered the tin roof. Wet boxwood scraped the warped door. She had decided to photograph every page. What came after was the harder question: who got the pictures.
 
-"Every page," Clara said. "No mercy skips. If you soft-focus a sum because it hurts, I'll take the phone."
+"Every page," Clara said. "No skipping. If you soft-focus a number because it hurts, I'm taking the phone."
 
-"I won't." [player_name] shot the first spread. White light. Afterimage. "I can hurt and still frame Voss correctly."
+"I won't." [player_name] shot the first spread. The flash went white and left a ghost on her eyes. "I can hurt and still get Voss in focus."
 
-Clara's mouth twitched. Almost a smile. Not soft. "Then do it with teeth."
+Clara's mouth twitched, not quite a smile. "Then do it with teeth."
 
-[player_name] photographed. Dates. Payments. Margin arrows in Clara's graphite. The rubber band's scar on the cover. Halfway through, the phone flashed a low-battery warning.
+She photographed. Dates in Henry's cramped hand. Payments, each one smaller than the last, as if he'd been haggling with his own guilt. Arrows in the margins in Clara's graphite. The pale scar on the cover where the rubber band had sat for fifteen years.
 
-"Charger's in the kitchen drawer," Clara said. "Don't stop. I'll be two minutes." She pulled her hood up and ducked out into the rain. The warped door banged behind her.
+On the eleventh page there was a line that stopped her. January 14. V. paid in full. Niece gone Thursday. Account closed.
+
+Niece gone. That was her. Twenty years old, on a train, crying into her sleeve, and here she was in her uncle's ledger as a line item next to a closed account.
+
+[player_name] took the picture. Then she took a second one, closer, so the handwriting was unmistakable.
+
+"You okay?" Clara asked.
+
+"No," [player_name] said. "Keep going."
+
+Halfway through, the phone flashed a low-battery warning.
+
+"Charger's in the kitchen drawer," Clara said. "Don't stop. I'll be two minutes." She pulled her hood up and ducked out into the rain. The warped door banged shut behind her.
 
 Rain drummed the tin. The bulb swung once and settled.
 
-Alone, [player_name] let out a breath she had been holding since the diner. The want hadn't gone anywhere. It had only been waiting for the door to close.
+Alone in the shed, [player_name] let out the breath she'd been holding since the diner. She thought about John. Somewhere down the hill, behind the counter, not knowing yet what this book said about his family. She thought about his face when he saw Voss's name this clear, in this light.
 
-She pictured John's face when he saw Voss in pixel clarity, and kept shooting.
+She kept shooting.
 
-She photographed a page that mentioned "platform" in a margin Henry had tried to erase with pressure instead of ink. The paper was scarred lighter where the apology had been scraped away. The flash made the scar glow. The want did not derail the archive. It funded it.
+One page had the word platform in a margin. Henry had tried to erase it by pressing hard with something blunt instead of crossing it out, so the paper had gone thin and shiny where the word used to be. Under the flash, the scraped place glowed. It was the only apology in the whole book, and he'd tried to rub it out.
 
-Then she made herself still. She was going to stay sharp. Sharp was the point.
+She photographed it twice.
 
-The door banged again. Clara came in shaking rain off her hood and handed over the charger. [player_name] plugged in and finished the last pages with steady hands. Freight horn. Ordinary Somerton. Inside: rope smell, oil, rain-cold, the ledger's ugly math.
+The door banged again. Clara came in shaking rain off her hood and held out the charger. [player_name] plugged the phone into the outlet by the workbench and finished the last pages with steady hands. Somewhere in the yard a freight horn went. Ordinary Somerton. In here: rope, oil, cold, and the ledger's ugly arithmetic.
 
-Clara closed the ledger. "So. Where do they go?"
+Clara closed the ledger and set her hand flat on the cover. "So. Where do they go?"
 
-"I know." [player_name] scrolled the roll. The winter was bright and undeniable. "A lawyer outside Somerton. Teeth beyond the town line. Henry can't charm a county stranger into calling silence love. Or copies only for you and John. Family as the vault, no outside eyes. With the risk that our vaults have burned before, with protection speeches for kindling."
+[player_name] scrolled back through the pictures. The winter was all there, bright and undeniable.
 
-"And John?"
+"I've been thinking about a lawyer outside Somerton," she said. "Somebody in the city, or the county seat. Somebody who's never had a cup of Henry's free coffee. He can't charm a stranger into calling silence love."
 
-"If I send them out, he may hate that I shared his family without asking. If I keep them in, he may hate that I trusted blood over locks." [player_name] met her eyes. "Either way he gets the truth."
+"And the other thing?"
 
-Clara nodded once. "Then pick the ugly tool."
+"Copies for you and John. Nobody else. The family keeps it." She shook her head. "Except this family has kept things before, and it's how we got here."
 
-"If I upload, you help me find the name. Someone who never drank Henry's free coffee. If I hand these only to you and John, you don't soften it when you put the phone in his hand. You say Voss. You say winter. You say I left because Uncle bought quiet with my yes."
+Clara didn't argue.
+
+"If I send them out," [player_name] said, "John might hate that I handed his family to a stranger without asking him. If I keep them in, he might hate that I trusted blood over a locked file. He gets the truth whatever I do. I just don't know which way he can stand."
+
+"Then pick the ugly tool," Clara said. "Whichever one it is."
+
+"If I send it out, I need you to help me find the right name. Somebody with no ties to this town at all."
+
+"I can do that. There's a woman in Harlan who did Mae's sister's divorce. She hates everybody here equally."
+
+[player_name] laughed despite herself. "And if I keep it in, you don't soften it when you hand John the phone. You say Voss. You say January. You say I left because Henry bought quiet with my yes."
 
 "I don't soften," Clara said. "I sketch. It's the opposite."
 
-The bulb hummed. The charger light blinked green.
+The bulb hummed. The charger light blinked from red to green.
 
-When [player_name] pictured uploading, she saw herself walking into John's heat empty-handed and explaining why a stranger held their winter. When she pictured keeping the files in the family, she saw herself pressing the warm phone into his palm while he backed her into the blue door and made her say every sum. Both pictures left her shaking. She kept the tremor visible. Hiding it was Henry's move.
+[player_name] pictured a stranger in an office two towns over opening the files, reading Niece gone Thursday, and making a note. She pictured herself pressing the warm phone into John's hand behind the diner counter and watching him read the same line.
 
-Rain hammered harder. Woodsmoke ghosted from the house. [player_name] tasted copper and rust and the memory of John's coffee breath. She thumbed the screen until Voss's name filled the glass like a bruise.
+Both pictures made her hands shake. She let Clara see them shake. Hiding it would have been Henry's move.
 
-Clara waited. The ledger waited. The phone grew warm in her hand as it charged.
+Rain hammered harder. Woodsmoke drifted from the chimney of the house. She thumbed the screen until Voss's name filled the glass like a bruise.
 
-She would spend what she had on outside teeth or on the family vault. Not on pretending the camera had made her pure.
+"Can I tell you something?" Clara said.
 
-Clara's nod was a blade approving another blade. Rain wrote its last impatient sentence on the tin. The ledger's scar watched.`,
+"Yes."
+
+"When I found this, I didn't tell anybody for nine days. I carried it around in my backpack. I kept thinking, if I wait long enough, somebody will tell me what to do with it." She looked at the ledger. "Nobody did. So don't wait for me to tell you. I'm not going to."
+
+[player_name] nodded slowly.
+
+She unplugged the phone. It was warm in her palm. Clara picked up the ledger and held it against her chest the way she'd held the diner menus, corners bending.
+
+The rain wrote one last hard sentence on the tin roof and eased. Through the gap in the warped door, the lights of the house glowed yellow across the wet yard.
+
+[player_name] put the phone in her pocket and looked at Clara, and Clara looked back, and waited for her to say it.`,
   choices: [
     { id: "scene8k", text: "Upload out of town — lawyer teeth beyond Somerton", textHot: "Upload out of town — stranger holds proof while you stay wet" },
     { id: "scene8e", text: "Vault in-family — copies for Clara and John only", textHot: "Vault in-family — put the warm phone in John's hand" }

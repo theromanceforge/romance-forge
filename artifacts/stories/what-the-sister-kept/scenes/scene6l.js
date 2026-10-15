@@ -45,35 +45,73 @@ He didn't kiss her. The badge cooled between them.
 Renny's hoodie waited on the chair like a held breath. Will's cracked knuckles flexed, choosing, for one more hour, to spend the fight on them instead of on Owen.
 
 "Clock," Will said softly. "Choose each other now, or take the raid shoot/don't-shoot call. Either way, obstruction already spoke. Choose the one you can live inside."`,
-  textHot: `The obstruction fight didn't start with raised voices. It started with Will setting his badge on [player_name]'s kitchen table hard enough to make the salt shaker jump. The sound went through her like a slap and a caress at once.
+  textHot: `The fight didn't start with raised voices. It started with Will setting his badge down on [player_name]'s kitchen table hard enough to make the salt shaker jump.
 
-Rain. Foghorns. The soft net had burned. Phone ash was bagged. Ellison's briefing clock was eating the hour, and his eyes counted her like a clock.
+He'd come in out of the rain without taking off his coat. Water dripped off the hem onto her linoleum. The soft net had burned in an alley two nights ago. The phone ash was bagged at the lab. Ellison wanted a briefing by noon, and Will had spent the last thirty-five minutes in her entry telling her exactly what she'd done.
 
-"Say it plain," Will said, flat and rough. "You obstructed a homicide revival. You dialed Owen. Soft failed partly because panic found a stairwell. I can work through guilt. I can't partner with someone who pretends the tip was weather."
+Now he stood at her table and looked at her like a clock.
 
-[player_name] tasted rain and the almost of his mouth. "I was afraid you'd push early. Afraid he'd burn the map. Fear isn't virtue. It's also not wanting you gone."
+"Say it plain," he said. "You called Owen. From the stairwell. You told him I was coming, and he went home and got his house in order. That's obstruction on a homicide case. I can work with guilt. I can't work with somebody who pretends the tip was weather."
 
-"Wanting me gone would be cleaner." His late smile came wrong. He stepped into her space until his thigh slotted between hers against the counter, the badge cold on the table beside her hip, his cock a thick line against her belly through denim. "Cleaner than standing here hard for you and asking whether we break up so Ellison gets a tidy witness file, or break open so the tip becomes a scar we both touch."
+"I called him," [player_name] said. Her voice was steady. Her hands weren't. "I was afraid you'd push too early. I was afraid he'd burn the map before you got there. He burned a phone instead."
 
-"Break it open," she said. "Here. Now. I want this."
+"So you saved him a step."
 
-His hand opened her jeans and slid into her panties, where she was shamelessly slick from the fight. Two fingers pushed in slowly; she clenched; he groaned like anger and pleasure were one sound. He curled his fingers, thumb on her clit, forehead to hers, the kiss denied on purpose.
+"I know what I did."
 
-"Break up," he said, "and I brief Ellison alone with a hole shaped like your empty chair. I stop the stairwells. I don't stop the case. Break open, and the tip stays on the table between us. I stay angry and still choose you. You stop inventing purity. And when the raid call comes, we take it as people who already decided the war includes us."
+Will didn't sit. He walked to her window and looked down at the street, the wet curb, the bus shelter with its broken light, and came back.
 
-She rocked on his hand. He stopped her hip with exact control. "Having you open on my wrist is the only thing tonight that feels honest. Ellison calling that a liability doesn't make it less true."
+"Fear isn't a virtue," he said. "I know it isn't, because I've used it as one. A partner took the fall for me once because I called my fear caution."
 
-He withdrew to paint her lower lip, then pressed her palm to his cock through his jeans and rolled once into her fist. "Feel what the fight does to me. Don't tidy it."
+"Fear isn't the same as wanting you gone," she said.
 
-Will paced once, coat dripping, then boxed her against the counter again, mouth on her jaw. "If we choose each other now, I'll still be angry in the elevator after, and I'll put you against a blind wall and finish this with my mouth. If we take the raid call first, I'll keep you aching through the briefing. Anger doesn't cancel us. Want doesn't cancel the entry."
+That stopped him.
 
-His hand returned under her open jeans, not thrusting, just cupping, holding her on the edge. The downpour hammered harder at the window. His free hand cupped the back of her neck, thumb stroking her hairline. "Two ways," he murmured, voice frayed. "Choose each other, and I take you apart in this kitchen until you come quietly enough for the foghorns. Or take the shoot/don't-shoot call as the pressure test and let consequence decide." He added a third finger until she cried out against his teeth, then stopped, exact, cruel, tender. "Not yet. Not until you pick."
+"Wanting me gone would be cleaner," he said finally. His late smile came out wrong. "You know what Ellison wants? She wants me to break this off. Clean witness file. Clean detective. Nobody standing in your kitchen at eleven at night."
 
-She tasted herself and wet wool. His scar brushed her forehead when he leaned.
+"And what do you want?"
 
-[player_name] held his gaze with her pulse loud between her legs. Tip alive. William Akers with badge honest and charm scraped raw and cock still arguing against patience. Choose each other mid-war. Or take the raid call.
+He didn't answer with words. He crossed the kitchen and stopped in front of her, close, his coat still wet. She backed up until her hips met the counter. The badge sat on the table beside her, cheap metal under the light.
 
-He set both their palms flat on either side of the badge, his covering hers, cracked knuckle white, pulse jumping into her skin. "Choosing each other means I stay," Will said, voice wrecked. "The raid call means we earn staying under fish-rot air and radio crackle. Whichever it is, I don't walk out of this kitchen the same."`,
+"I want to stop pretending I don't want you," he said. "I'm angry. I'm going to stay angry for a while. And I want you anyway. Both of those are true."
+
+She was twenty-five and furious at herself and wanted him so much it scared her. He was thirty-six, and he'd been holding himself back since the first interview room. She put her hand flat on his chest. His heart was going hard under the wet shirt.
+
+"Then don't pretend," she said.
+
+His thigh slid between hers against the counter. She felt him hard against her stomach through his jeans. He opened the button of her jeans and slid his hand inside, and she was already wet from the fight and the waiting. He pushed two fingers into her slowly. She clenched around them and gasped. He groaned like anger and wanting made the same sound.
+
+He curled his fingers. His thumb found her clit. He pressed his forehead to hers and didn't kiss her.
+
+"This is the only thing tonight that feels honest," he said, low. "Ellison calling it a liability doesn't make it less true."
+
+She rocked against his hand. He held her hip still with his other hand, exact, and kept her right there at the edge without letting her go over.
+
+"Not yet," he said. "Not until we decide what this is."
+
+He slid his hand free and touched her lower lip with his wet fingers. She tasted herself. He took her hand and pressed it flat against the front of his jeans, and he rolled once into her palm and shut his eyes.
+
+"Feel what the fight does to me," he said. "Don't tidy it."
+
+For a while they just stood there against the counter, breathing. The rain got louder on the window. Somewhere down the block a car alarm went off and stopped.
+
+Then he stepped back. Just a little. Enough to think.
+
+He picked up the badge off the table and turned it over in his fingers.
+
+"Here's what I keep coming back to," he said. "If we stop pretending, right now, tonight, the tip stays on the table between us. I don't forget it. You don't explain it away. We carry it like a scar we both know about. And I stay." He looked at her. "That's what tonight looks like."
+
+"And if not tonight?"
+
+"Ellison's going to call a raid on the warehouse row before the week's out. Shoot-or-don't calls in the dark, radio crackle, the whole thing. I could take you in with me as the family witness. Let the pressure test us. If we come out the other side still standing next to each other, then we've earned it." He set the badge back down. "Anger doesn't cancel us. Wanting doesn't cancel the raid."
+
+She looked at him. His shirt was soaked through at the shoulders. His jaw was tight. His hand was still shaking a little.
+
+Part of her wanted him to stay right now, in this kitchen, and stop holding back. Part of her wanted to earn it first, in the dark on the warehouse row, so that nobody, not Ellison and not herself, could say it was only want.
+
+He put both their palms flat on the table flanking the badge, his hand covering hers. His knuckle was white. His pulse jumped against her skin.
+
+"Whatever you pick," he said, "I'm not walking out of this kitchen the same."`,
   choices: [
     { id: "scene7l", text: "Choose each other mid-war", textHot: "Choose each other mid-war" },
     { id: "scene7m", text: "Take the raid shoot/don't-shoot call", textHot: "Take the raid shoot/don't-shoot call" }
