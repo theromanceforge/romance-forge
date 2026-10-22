@@ -4,7 +4,7 @@ export default {
   title: "Time of Death",
   text: `The number on the back of Hollis's fire coat is 4.
 
-It used to be Lonnie's. The company retired it for six months after the funeral, the way they do, and then in May the captain came to the house with the coat folded over his arm and stood in the yard and wouldn't come in.
+It used to be Lonnie's, coat and number both, from his years as captain of the fire company. When a member dies the company retires his number for six months, the way they do, and then in May the captain came to the house with the coat folded over his arm and stood in the yard and wouldn't come in.
 
 "Nobody else is going to wear it," he said. "He'd want it on a back that knows what to do with it."
 
@@ -65,7 +65,7 @@ At noon you head in. He lets you take her through the cut by the marsh, the one 
 When you come up to the dock, the fire coat is hanging on the peg inside the back door, where you can see it through the screen, the big white 4 on the back of it catching the light.`,
   textHot: `The number on the back of Hollis's fire coat is 4.
 
-It used to be Lonnie's. The company retired it for six months after the funeral, the way they do, and then in May the captain came to the house with the coat folded over his arm and stood in the yard and wouldn't come in.
+It used to be Lonnie's, coat and number both, from his years as captain of the fire company. When a member dies the company retires his number for six months, the way they do, and then in May the captain came to the house with the coat folded over his arm and stood in the yard and wouldn't come in.
 
 "Nobody else is going to wear it," he said. "He'd want it on a back that knows what to do with it."
 

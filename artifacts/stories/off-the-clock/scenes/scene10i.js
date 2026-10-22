@@ -68,7 +68,7 @@ Then it's the three of you in the empty bay, folding chairs.
 
 You look at the plastic necks on the tables, twenty-two of them, scarred with practice cuts. You look at Lonnie by the door, pulling himself up on his cane, getting the new leg under him.
 
-"I want," you say.
+"I want to," you say.
 
 Lonnie gets himself upright. He comes down the aisle between the empty chairs on the leg, slow, the cane tapping. He stops at the whiteboard and picks up the marker. Underneath your corrected timeline he writes: T 0312.`,
   textHot: `The night before the first class, you can't sleep.
@@ -159,7 +159,7 @@ Then it's the three of you in the empty bay, folding chairs.
 
 You look at the plastic necks on the tables, twenty-two of them, scarred with practice cuts. You look at Lonnie by the door, pulling himself up on his cane, getting the new leg under him.
 
-"I want," you say.
+"I want to," you say.
 
 Lonnie gets himself upright. He comes down the aisle between the empty chairs on the leg, slow, the cane tapping. He stops at the whiteboard and picks up the marker. Underneath your corrected timeline he writes: T 0312.`,
   choices: []
