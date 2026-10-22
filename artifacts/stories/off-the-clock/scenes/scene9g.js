@@ -40,7 +40,7 @@ Then the long night.
 
 He bags. You trade when his hand cramps, and you take the bag and squeeze it, and your hand on the bag is fine. Steady. You watch it do the job, and you don't say anything about that, and neither does he.
 
-At a quarter past five you try the pressure dressing, because you want blood in that foot. You pack the wound yourself, and your hands are fine for that too. It holds a minute and bleeds through, and Hollis turns the rod back down, and you write the time on Lonnie's forehead, T 0312, in letters that don't shake at all.
+At a quarter past five you try the pressure dressing, because you want blood in that foot. You pack the wound yourself, and your hands are fine for that too. It holds a minute and bleeds through. Hollis turns the rod back down. You write the time on Lonnie's forehead, T 0312, in letters that don't shake at all.
 
 Around seven Lonnie opens his eyes. They find Hollis over the bag, and stay on him, and close again. Hollis bends down close to his ear and says something you don't hear.
 
@@ -58,15 +58,15 @@ She looks at him. "You a medic?"
 
 "Nice work. Leave the tourniquet," she tells her partner. "For the surgeon."
 
-They take Lonnie out through the yard. The helicopter lifts and turns and goes south over the water, and the sound of it goes down to nothing, and then it's just the drip off the eaves.
+They take Lonnie out through the yard. The helicopter lifts and turns and goes south over the water. The sound of it goes down to nothing. Then it's just the drip off the eaves.
 
 You sit down on the kitchen floor with your back against the cabinets. Your hands are in your lap. You look at them.
 
 Hollis comes and sits down beside you.
 
-He doesn't say anything. Not "It's all right." Not "You did the right thing." Not your name. He doesn't ask what happened on the porch. He doesn't tell you what it was like to cut. He just sits there next to you on his own kitchen floor with his back against the same cabinets, his knees up, his forearms on his knees, his hands hanging loose between them. There's still blood in the creases of his knuckles.
+He doesn't say anything. Not "It's all right." Not "You did the right thing." Not your name. He doesn't ask what happened on the porch. He doesn't tell you what it was like to cut. He just sits there next to you on his own kitchen floor, his back against the same cabinets. Knees up, forearms on his knees, hands hanging loose between them. There's still blood in the creases of his knuckles.
 
-You sit there a long time.
+Neither of you gets up.
 
 The light moves across the floor. A gull comes down on the porch rail, shouts at nothing, and goes away again. The refrigerator, dead since Sunday, stands there with its door taped shut. Somewhere down the road a chainsaw starts, and stops, and starts.
 
@@ -74,7 +74,9 @@ He still doesn't say anything.
 
 You lean your shoulder against his, a little. He doesn't move away. He doesn't move closer. He lets you lean.
 
-On the linoleum in front of you both, where Lonnie was, there's a dark patch drying at the edges, a strip of cotton tape, and the scalpel, lying on its side where Hollis set it down.`,
+On the linoleum in front of you both, where Lonnie was, there's a dark patch drying at the edges, a strip of cotton tape, and the scalpel, lying on its side where Hollis set it down.
+
+You want him to pick it up and put it away somewhere you won't see it. You want him to say something first. Anything.`,
   textHot: `You take your hands away from the throat and sit back on your heels.
 
 "Take it," you say. "Hollis. Take it."
@@ -113,7 +115,7 @@ Then the long night.
 
 He bags. You trade when his hand cramps, and you take the bag and squeeze it, and your hand on the bag is fine. Steady. You watch it do the job, and you don't say anything about that, and neither does he.
 
-At a quarter past five you try the pressure dressing, because you want blood in that foot. You pack the wound yourself, and your hands are fine for that too. It holds a minute and bleeds through, and Hollis turns the rod back down, and you write the time on Lonnie's forehead, T 0312, in letters that don't shake at all.
+At a quarter past five you try the pressure dressing, because you want blood in that foot. You pack the wound yourself, and your hands are fine for that too. It holds a minute and bleeds through. Hollis turns the rod back down. You write the time on Lonnie's forehead, T 0312, in letters that don't shake at all.
 
 Around seven Lonnie opens his eyes. They find Hollis over the bag, and stay on him, and close again. Hollis bends down close to his ear and says something you don't hear.
 
@@ -131,15 +133,15 @@ She looks at him. "You a medic?"
 
 "Nice work. Leave the tourniquet," she tells her partner. "For the surgeon."
 
-They take Lonnie out through the yard. The helicopter lifts and turns and goes south over the water, and the sound of it goes down to nothing, and then it's just the drip off the eaves.
+They take Lonnie out through the yard. The helicopter lifts and turns and goes south over the water. The sound of it goes down to nothing. Then it's just the drip off the eaves.
 
 You sit down on the kitchen floor with your back against the cabinets. Your hands are in your lap. You look at them.
 
 Hollis comes and sits down beside you, close enough that his knee touches yours.
 
-He doesn't say anything. Not "It's all right." Not "You did the right thing." Not your name. He doesn't ask what happened on the porch. He doesn't tell you what it was like to cut. He just sits there next to you on his own kitchen floor with his back against the same cabinets, his knees up, his forearms on his knees, his hands hanging loose between them. There's still blood in the creases of his knuckles.
+He doesn't say anything. Not "It's all right." Not "You did the right thing." Not your name. He doesn't ask what happened on the porch. He doesn't tell you what it was like to cut. He just sits there next to you on his own kitchen floor, his back against the same cabinets. Knees up, forearms on his knees, hands hanging loose between them. There's still blood in the creases of his knuckles.
 
-You sit there a long time.
+Neither of you gets up.
 
 The light moves across the floor. A gull comes down on the porch rail, shouts at nothing, and goes away again. The refrigerator, dead since Sunday, stands there with its door taped shut. Somewhere down the road a chainsaw starts, and stops, and starts.
 
@@ -153,7 +155,9 @@ He still doesn't say a word. His thumb moves on your upper arm, back and forth, 
 
 His heartbeat is slow under your cheek. Slower than yours. You match it, after a while, without trying.
 
-On the linoleum in front of you both, where Lonnie was, there's a dark patch drying at the edges, a strip of cotton tape, and the scalpel, lying on its side where Hollis set it down.`,
+On the linoleum in front of you both, where Lonnie was, there's a dark patch drying at the edges, a strip of cotton tape, and the scalpel, lying on its side where Hollis set it down.
+
+You want him to pick it up and put it away somewhere you won't see it. You want him to say something first. Anything.`,
   choices: [
     { id: "scene10f", text: "Stay and let him love the woman who froze", textHot: "Stay and let him love the woman who froze" },
     { id: "scene10h", text: "Go home for peer review and leave the door open", textHot: "Go home for peer review and leave the door open" }

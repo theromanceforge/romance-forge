@@ -30,7 +30,7 @@ Lonnie's eyes are open. They're on Hollis. His fingers tighten.
 
 You don't ask again.
 
-You put the bag between your knees and squeeze it there, pressing your thighs together, and with both hands you pack gauze into the ruined nose and hold your palm flat on the cheek. You let go of the cheek to squeeze the bag with your hand when your knees slip. You go back to the cheek. Bag. Cheek. Bag. The gauze goes dark and you pack more.
+You put the bag between your knees and squeeze it there, pressing your thighs together. With both hands you pack gauze into the ruined nose and hold your palm flat on the cheek. You let go of the cheek to squeeze the bag with your hand when your knees slip. You go back to the cheek. Bag. Cheek. Bag. The gauze goes dark and you pack more.
 
 Hollis holds Lonnie's hand. He talks to him the whole time. You don't listen to the words. They're for Lonnie.
 
@@ -38,7 +38,7 @@ The sky to the south has gone black.
 
 "We have to move him," you say. "Now. The door."
 
-Hollis lets go of Lonnie's hand to get the screen door off its hinge. It's the only time he lets go. Then he's back, and his hand is back in Lonnie's while you slide him onto the door, and when you lift, Hollis carries the foot end one-handed and holds Lonnie's hand with the other, walking sideways through the water.
+Hollis lets go of Lonnie's hand to get the screen door off its hinge. It's the only time he lets go. Then he's back, and his hand is back in Lonnie's while you slide him onto the door. When you lift, Hollis carries the foot end one-handed. He holds Lonnie's hand with the other, walking sideways through the water.
 
 You carry your end. The head end. The door frame in one hand, the bag in the other, squeezing every five seconds, and your forearm pressed against the gauze on his cheek where you can reach it.
 
@@ -74,7 +74,7 @@ You look at your watch in the light. The face of it is smeared with blood and yo
 
 Hollis sits back on his heels in the hall. Then he reaches out and takes Lonnie's hand again, and holds it, the way he held it on the porch.
 
-You sit with your back to the wall. The bag is still in your hand. You set it down on the floor. Then, because there's nothing else to do with your hands, you take the tape off the tube, gently, and ease the tube out, and lay a clean square of gauze over the cut in his throat. You fold his other hand on his chest.
+You sit with your back to the wall. The bag is still in your hand. You set it down on the floor. There's nothing else to do with your hands. You take the tape off the tube, gently, and ease the tube out. You lay a clean square of gauze over the cut in his throat. You fold his other hand on his chest.
 
 Outside the storm comes back as hard as it ever was. Inside, there's no sound in the hall but the wind, and Hollis breathing.
 
@@ -111,7 +111,7 @@ Lonnie's eyes are open. They're on Hollis. His fingers tighten.
 
 You don't ask again.
 
-You put the bag between your knees and squeeze it there, pressing your thighs together, and with both hands you pack gauze into the ruined nose and hold your palm flat on the cheek. You let go of the cheek to squeeze the bag with your hand when your knees slip. You go back to the cheek. Bag. Cheek. Bag. The gauze goes dark and you pack more.
+You put the bag between your knees and squeeze it there, pressing your thighs together. With both hands you pack gauze into the ruined nose and hold your palm flat on the cheek. You let go of the cheek to squeeze the bag with your hand when your knees slip. You go back to the cheek. Bag. Cheek. Bag. The gauze goes dark and you pack more.
 
 Hollis holds Lonnie's hand. He talks to him the whole time. You don't listen to the words. They're for Lonnie.
 
@@ -119,7 +119,7 @@ The sky to the south has gone black.
 
 "We have to move him," you say. "Now. The door."
 
-Hollis lets go of Lonnie's hand to get the screen door off its hinge. It's the only time he lets go. Then he's back, and his hand is back in Lonnie's while you slide him onto the door, and when you lift, Hollis carries the foot end one-handed and holds Lonnie's hand with the other, walking sideways through the water.
+Hollis lets go of Lonnie's hand to get the screen door off its hinge. It's the only time he lets go. Then he's back, and his hand is back in Lonnie's while you slide him onto the door. When you lift, Hollis carries the foot end one-handed. He holds Lonnie's hand with the other, walking sideways through the water.
 
 You carry your end. The head end. The door frame in one hand, the bag in the other, squeezing every five seconds, and your forearm pressed against the gauze on his cheek where you can reach it.
 
@@ -155,7 +155,7 @@ You look at your watch in the light. The face of it is smeared with blood and yo
 
 Hollis sits back on his heels in the hall. Then he reaches out and takes Lonnie's hand again, and holds it, the way he held it on the porch.
 
-You sit with your back to the wall. The bag is still in your hand. You set it down on the floor. Then, because there's nothing else to do with your hands, you take the tape off the tube, gently, and ease the tube out, and lay a clean square of gauze over the cut in his throat. You fold his other hand on his chest.
+You sit with your back to the wall. The bag is still in your hand. You set it down on the floor. There's nothing else to do with your hands. You take the tape off the tube, gently, and ease the tube out. You lay a clean square of gauze over the cut in his throat. You fold his other hand on his chest.
 
 Outside the storm comes back as hard as it ever was. Inside, there's no sound in the hall but the wind, and Hollis breathing.
 

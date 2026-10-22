@@ -48,11 +48,11 @@ He does it. His hands are fast now. You tie it off at the tube in a knot you cou
 
 He's already looking at the house. The screen door is hanging off its top hinge at the end of the porch. He kicks it the rest of the way loose and lays it flat on the boards beside Lonnie.
 
-You go on the count again. His count. You slide Lonnie onto the screen door, the tube held in your fingers the whole way, and Hollis takes the end by Lonnie's feet, and you take the end by his head, the bag in one hand and the door frame in the other, squeezing every five seconds.
+You go on the count again. His count. You slide Lonnie onto the screen door, holding the tube in your fingers the whole way. Hollis takes the end by Lonnie's feet. You take his head, the bag in one hand and the door frame in the other, squeezing every five seconds.
 
 "Walk," Hollis says. "Don't run. I'll call the holes."
 
-Two lots. The water is up past your shins. He calls every board and every hole in it, and you squeeze, and the chest rises, and the sky to the south has gone a solid black wall with no stars in it at all.
+Two lots. The water is up past your shins. He calls every board and every hole in it. You squeeze, and the chest rises. To the south the sky has gone a solid black wall with no stars in it at all.
 
 You get him up the back stairs and through the door and onto the kitchen floor, and the wind comes back.
 
@@ -62,7 +62,7 @@ It's 03:31 by the stove clock, which runs on a battery. You find the marker in t
 
 Then it's just hours.
 
-You squeeze the bag. Every five seconds, for a long time. When your hand cramps, Hollis takes it. When his does, you take it back. You trade without talking, the bag going from hand to hand over Lonnie's chest, and the other one checks the tube and the tie and the color of his lips in the light. At four you put a towel under his head. At half past four Hollis makes coffee on the camp stove with one hand and bags with the other, and you drink it out of the same mug.
+You squeeze the bag. Every five seconds, for hours. When your hand cramps, Hollis takes it. When his does, you take it back. You trade without talking. The bag goes from hand to hand over Lonnie's chest. Whoever's free checks the tube and the tie and the color of his lips in the light. At four you put a towel under his head. At half past four Hollis makes coffee on the camp stove with one hand and bags with the other, and you drink it out of the same mug.
 
 At 05:15, you look at the tourniquet. You've been looking at it for two hours.
 
@@ -80,7 +80,7 @@ The storm goes on. You keep squeezing. The kitchen gets gray at the windows, and
 
 At 10:50 you hear the helicopter.
 
-It comes in low over the sound, orange and white, and sets down on the road where the water is shallowest, and two people come running in through the yard with a litter. One of them kneels by Lonnie's head. She looks at the tube, and the tie, and the bag in your hand. She looks at the strap on his thigh. Then she looks at his forehead.
+It comes in low over the sound, orange and white, and sets down on the road where the water is shallowest. Two people come running in through the yard with a litter. One of them kneels by Lonnie's head. She looks at the tube, and the tie, and the bag in your hand. She looks at the strap on his thigh. Then she looks at his forehead.
 
 "T 0312," she reads. "That's the tourniquet?"
 
@@ -94,7 +94,7 @@ She looks at you. Then she looks at the tube again. Then she looks back at you, 
 
 "Leave the tourniquet," she says to her partner. "That's for the surgeon."
 
-They take him. You let go of the bag, and the medic's partner takes it without missing a squeeze, and your hand stays curled in the shape of it, on your knee, on Hollis's kitchen floor.`,
+They take him. You let go of the bag. The medic's partner takes it without missing a squeeze. Your hand stays curled in the shape of it, on your knee, on Hollis's kitchen floor.`,
   textHot: `"Count me in," you say.
 
 Hollis doesn't ask what you mean. He's at Lonnie's shoulder with the light on the throat, and his voice comes out low and even, the voice he must have used on a hundred roadsides.
@@ -141,11 +141,11 @@ He does it. His hands are fast now. You tie it off at the tube in a knot you cou
 
 He's already looking at the house. The screen door is hanging off its top hinge at the end of the porch. He kicks it the rest of the way loose and lays it flat on the boards beside Lonnie.
 
-You go on the count again. His count. You slide Lonnie onto the screen door, the tube held in your fingers the whole way, and Hollis takes the end by Lonnie's feet, and you take the end by his head, the bag in one hand and the door frame in the other, squeezing every five seconds.
+You go on the count again. His count. You slide Lonnie onto the screen door, holding the tube in your fingers the whole way. Hollis takes the end by Lonnie's feet. You take his head, the bag in one hand and the door frame in the other, squeezing every five seconds.
 
 "Walk," Hollis says. "Don't run. I'll call the holes."
 
-Two lots. The water is up past your shins. He calls every board and every hole in it, and you squeeze, and the chest rises, and the sky to the south has gone a solid black wall with no stars in it at all.
+Two lots. The water is up past your shins. He calls every board and every hole in it. You squeeze, and the chest rises. To the south the sky has gone a solid black wall with no stars in it at all.
 
 You get him up the back stairs and through the door and onto the kitchen floor, and the wind comes back.
 
@@ -155,7 +155,7 @@ It's 03:31 by the stove clock, which runs on a battery. You find the marker in t
 
 Then it's just hours.
 
-You squeeze the bag. Every five seconds, for a long time. When your hand cramps, Hollis takes it. When his does, you take it back. You trade without talking, the bag going from hand to hand over Lonnie's chest, his fingers sliding over yours at every handoff so the squeeze never misses, and the other one checks the tube and the tie and the color of his lips in the light. At four you put a towel under his head. At half past four Hollis makes coffee on the camp stove with one hand and bags with the other, and you drink it out of the same mug. When he hands it to you his thumb brushes the inside of your wrist and stays a second.
+You squeeze the bag. Every five seconds, for hours. When your hand cramps, Hollis takes it. When his does, you take it back. You trade without talking. The bag goes from hand to hand over Lonnie's chest, his fingers sliding over yours at every handoff so the squeeze never misses. Whoever's free checks the tube and the tie and the color of his lips in the light. At four you put a towel under his head. At half past four Hollis makes coffee on the camp stove with one hand and bags with the other, and you drink it out of the same mug. When he hands it to you his thumb brushes the inside of your wrist and stays a second.
 
 At 05:15, you look at the tourniquet. You've been looking at it for two hours.
 
@@ -173,7 +173,7 @@ The storm goes on. You keep squeezing. The kitchen gets gray at the windows, and
 
 At 10:50 you hear the helicopter.
 
-It comes in low over the sound, orange and white, and sets down on the road where the water is shallowest, and two people come running in through the yard with a litter. One of them kneels by Lonnie's head. She looks at the tube, and the tie, and the bag in your hand. She looks at the strap on his thigh. Then she looks at his forehead.
+It comes in low over the sound, orange and white, and sets down on the road where the water is shallowest. Two people come running in through the yard with a litter. One of them kneels by Lonnie's head. She looks at the tube, and the tie, and the bag in your hand. She looks at the strap on his thigh. Then she looks at his forehead.
 
 "T 0312," she reads. "That's the tourniquet?"
 
@@ -203,7 +203,7 @@ When he pulls back his forehead stays against yours.
 
 On the linoleum between your knees there's a ring of torn wrappers and a strip of cotton tape, and the marker, uncapped, lying where you dropped it.`,
   choices: [
-    { id: "scene10a", text: "Stay. The island needs a doctor, and you want it to be you", textHot: "Stay. The island needs a doctor, and you want it to be you" },
+    { id: "scene10a", text: "Stay and be the island's doctor", textHot: "Stay and be the island's doctor" },
     { id: "scene10j", text: "Walk away from medicine on a night it went right", textHot: "Walk away from medicine on a night it went right" }
   ]
 };

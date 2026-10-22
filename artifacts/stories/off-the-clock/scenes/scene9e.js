@@ -56,11 +56,11 @@ You tie the tube off. You can barely make the knot. He takes the bag out of your
 
 You keep shaking through all of it.
 
-Through the screen door off its hinge and Lonnie slid onto it. Through the carry, two lots in the water, Hollis at the feet and you at the head, squeezing the bag with your hand shaking so hard the squeezes come out uneven, and him calling every board. Through the back wall coming in on the house as you get him down on the floor, the windows going white, the long scream in the eaves.
+Through the screen door off its hinge and Lonnie slid onto it. Through the carry, two lots in the water, Hollis at the feet and you at the head. Your hand shakes so hard the squeezes come out uneven. He calls every board. Through the back wall coming in on the house as you get him down on the floor, the windows going white, the long scream in the eaves.
 
 You trade the bag through the rest of the night. He puts a dry towel over your shoulders at some point and you don't remember him doing it. He puts a sleeve of saltines by your knee and you eat four of them, one at a time, between squeezes. Your squeezes shake. His don't. When you look at your hands on the bag you can see them trembling in the light, and every time the chest rises anyway.
 
-At a quarter past five you try the pressure dressing, and your hands shake packing the gauze. It holds a minute and goes dark, and Hollis turns the rod back down, and you write the tourniquet time on his forehead, big, T 0312, the letters wobbling.
+At a quarter past five you try the pressure dressing, and your hands shake packing the gauze. It holds a minute and goes dark. Hollis turns the rod back down. You write the tourniquet time on his forehead, big, T 0312, the letters wobbling.
 
 When the light comes, you're still shaking. Smaller now. A hum under the skin. You hold a mug of coffee in both hands and it rattles on your teeth.
 
@@ -151,11 +151,11 @@ You tie the tube off. You can barely make the knot. He takes the bag out of your
 
 You keep shaking through all of it.
 
-Through the screen door off its hinge and Lonnie slid onto it. Through the carry, two lots in the water, Hollis at the feet and you at the head, squeezing the bag with your hand shaking so hard the squeezes come out uneven, and him calling every board. Through the back wall coming in on the house as you get him down on the floor, the windows going white, the long scream in the eaves.
+Through the screen door off its hinge and Lonnie slid onto it. Through the carry, two lots in the water, Hollis at the feet and you at the head. Your hand shakes so hard the squeezes come out uneven. He calls every board. Through the back wall coming in on the house as you get him down on the floor, the windows going white, the long scream in the eaves.
 
 You trade the bag through the rest of the night. He puts a dry towel over your shoulders at some point and you don't remember him doing it. He puts a sleeve of saltines by your knee and you eat four of them, one at a time, between squeezes. Your squeezes shake. His don't. When you look at your hands on the bag you can see them trembling in the light, and every time the chest rises anyway.
 
-At a quarter past five you try the pressure dressing, and your hands shake packing the gauze. It holds a minute and goes dark, and Hollis turns the rod back down, and you write the tourniquet time on his forehead, big, T 0312, the letters wobbling.
+At a quarter past five you try the pressure dressing, and your hands shake packing the gauze. It holds a minute and goes dark. Hollis turns the rod back down. You write the tourniquet time on his forehead, big, T 0312, the letters wobbling.
 
 When the light comes, you're still shaking. Smaller now. A hum under the skin. You hold a mug of coffee in both hands and it rattles on your teeth.
 
@@ -191,7 +191,13 @@ Hollis sits down beside you, close, his thigh against yours. He takes both your 
 
 "I know you did," he says. "I watched it go into you."
 
-He lifts one of your hands and puts his mouth to the back of it, just above the knuckles. Then he lets go, and leans over, and kisses you. It's slow. Your mouth is shaking against his and he doesn't seem to mind. When it ends he rests his forehead on your temple and breathes.
+He lifts one of your hands and puts his mouth to the back of it, just above the knuckles.
+
+"Can I kiss you?" you ask him.
+
+"Yes," he says. "God, yes."
+
+Your mouth is shaking against his, and he doesn't seem to mind. He kisses you the way he held your hands, patient, waiting for it to settle. When it ends he stays close, his breath warm on your cheek.
 
 You hold your hands out in front of you, side by side, palms down, and watch them tremble in the gray light from the window over the sink.`,
   choices: [

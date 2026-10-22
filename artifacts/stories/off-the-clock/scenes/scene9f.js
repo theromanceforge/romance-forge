@@ -108,7 +108,7 @@ The medic looks at the two of you, kneeling on either side of the old man on the
 
 They take him out. The helicopter lifts and goes south over the sound.
 
-Hollis is still holding the scalpel. You don't know when he picked it up off the floor. It's in his right hand, and he's looking at it, and you reach over and take it out of his fingers and set it down on the linoleum between you, blade turned away from you both.`,
+Hollis is still holding the scalpel. You don't know when he picked it up off the floor. It's in his right hand, and he's looking at it. You reach over and take it out of his fingers. You set it down on the linoleum between you, blade turned away from you both.`,
   textHot: `Your hands won't move, so you give him one of them.
 
 You turn the scalpel round in your fingers. That much they'll do. You hold it out to him across Lonnie's chest, handle first.
@@ -215,9 +215,9 @@ The medic looks at the two of you, kneeling on either side of the old man on the
 
 They take him out. The helicopter lifts and goes south over the sound.
 
-Hollis is still holding the scalpel. He's kneeling so close beside you now that his arm is against yours from shoulder to wrist. You don't know when he picked it up off the floor. It's in his right hand, and he's looking at it, and you reach over and take it out of his fingers and set it down on the linoleum between you, blade turned away from you both.
+Hollis is still holding the scalpel. He's kneeling so close beside you now that his arm is against yours from shoulder to wrist. You don't know when he picked it up off the floor. It's in his right hand, and he's looking at it. You reach over and take it out of his fingers. You set it down on the linoleum between you, blade turned away from you both.
 
-Then you take his empty hand and lace your fingers through his, and he holds on, hard, and lifts your joined hands and presses his mouth to your knuckles, and keeps it there. His breath is warm on the back of your hand. Beside your knee, the scalpel lies on the linoleum in the gray window light.`,
+Then you take his empty hand and lace your fingers through his. He holds on, hard. He lifts your joined hands and presses his mouth to your knuckles, and keeps it there. His breath is warm on the back of your hand. Beside your knee, the scalpel lies on the linoleum in the gray window light.`,
   choices: [
     { id: "scene10i", text: "Teach what happened tonight, with him", textHot: "Teach what happened tonight, with him" },
     { id: "scene10f", text: "Put down medicine. Your hands have told you enough", textHot: "Put down medicine. Your hands have told you enough" }

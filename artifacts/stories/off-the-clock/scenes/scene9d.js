@@ -6,7 +6,7 @@ export default {
 
 And then, with no warning at all, your hands come back.
 
-It's like a cramp letting go. There's nothing you did. One second the blade is resting on the skin and your arm won't answer, and the next second the weight goes down into it on its own, and the point goes in, and you're cutting.
+It's like a cramp letting go. There's nothing you did. One second the blade is resting on the skin and your arm won't answer. The next, the weight goes down into it on its own. The point goes in, and you're cutting.
 
 Straight down, an inch and a half. Finger in. The membrane, tight. The blade crossways and through, and the wet hiss of air. Quarter turn. Hook. The bougie down along your finger, ticking over the rings. The 6.0 tube over it, bougie out, cuff up, bag on.
 
@@ -38,9 +38,9 @@ You feel it skip. Then skip again.
 
 He looks up from the bag.
 
-You don't need to say anything else. He's seen this. He was a medic for longer than you've been a doctor. He keeps squeezing, slower now, the way you tell him to, and you put both hands on Lonnie's chest and wait, and the pulse under your fingertips goes ragged, and slow, and stops.
+You don't need to say anything else. He's seen this. He was a medic for longer than you've been a doctor. He keeps squeezing, slower now, the way you tell him to. You put both hands on Lonnie's chest and wait. The pulse under your fingertips goes ragged, and slow, and stops.
 
-You start compressions. He bags. You go for a long time. There's gray light at the windows. The wind is dropping. You go round, and check, and go round again.
+You start compressions. He bags. You go on like that. There's gray light at the windows. The wind is dropping. You go round, and check, and go round again.
 
 At seven twenty you stop.
 
@@ -79,7 +79,7 @@ On the floor by your knee is the bag you squeezed for four hours, the mask still
 
 And then, with no warning at all, your hands come back.
 
-It's like a cramp letting go. There's nothing you did. One second the blade is resting on the skin and your arm won't answer, and the next second the weight goes down into it on its own, and the point goes in, and you're cutting.
+It's like a cramp letting go. There's nothing you did. One second the blade is resting on the skin and your arm won't answer. The next, the weight goes down into it on its own. The point goes in, and you're cutting.
 
 Straight down, an inch and a half. Finger in. The membrane, tight. The blade crossways and through, and the wet hiss of air. Quarter turn. Hook. The bougie down along your finger, ticking over the rings. The 6.0 tube over it, bougie out, cuff up, bag on.
 
@@ -111,9 +111,9 @@ You feel it skip. Then skip again.
 
 He looks up from the bag.
 
-You don't need to say anything else. He's seen this. He was a medic for longer than you've been a doctor. He keeps squeezing, slower now, the way you tell him to, and you put both hands on Lonnie's chest and wait, and the pulse under your fingertips goes ragged, and slow, and stops.
+You don't need to say anything else. He's seen this. He was a medic for longer than you've been a doctor. He keeps squeezing, slower now, the way you tell him to. You put both hands on Lonnie's chest and wait. The pulse under your fingertips goes ragged, and slow, and stops.
 
-You start compressions. He bags. You go for a long time. There's gray light at the windows. The wind is dropping. You go round, and check, and go round again.
+You start compressions. He bags. You go on like that. There's gray light at the windows. The wind is dropping. You go round, and check, and go round again.
 
 At seven twenty you stop.
 

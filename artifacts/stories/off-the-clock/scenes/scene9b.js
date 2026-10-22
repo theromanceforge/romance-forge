@@ -30,7 +30,7 @@ You look up then. Hollis is looking at you over the light. His face is wet and h
 
 "I saw," he says.
 
-He gets the screen door off its hinge and lays it on the boards. You slide Lonnie onto it, the tube in your fingers, and carry the head end with the bag in your other hand, squeezing every five seconds, while Hollis takes the feet and calls the holes. Two lots. The sky to the south has gone solid black. You get Lonnie through the back door and onto the floor as the back wall hits the house.
+He gets the screen door off its hinge and lays it on the boards. You slide Lonnie onto it, the tube in your fingers. You carry the head end with the bag in your other hand, squeezing every five seconds. Hollis takes the feet and calls the holes. Two lots. The sky to the south has gone solid black. You get Lonnie through the back door and onto the floor as the back wall hits the house.
 
 Then the long part.
 
@@ -48,7 +48,7 @@ You sit on the back steps for a long time. Your hands are in your lap. They don'
 
 Two days later, the towers come back.
 
-You're at Hollis's kitchen table with a mug of coffee, and your phone, which has been a dead weight in your pocket since the storm, starts buzzing on the table and doesn't stop. It goes for almost a minute. Texts. Missed calls. Voicemails. Forty emails, then sixty.
+You're at Hollis's kitchen table with a mug of coffee. Your phone has been a dead weight in your pocket since the storm. Now it starts buzzing on the table and doesn't stop. It goes for almost a minute. Texts. Missed calls. Voicemails. Forty emails, then sixty.
 
 Hollis looks at it from the stove. "Somebody wants you."
 
@@ -80,7 +80,7 @@ He looks at you for a while across the table. Then he picks up his fork.
 
 "Eat," he says. "Then tell me."
 
-You turn the phone back over. The letter is still open on the screen, and the time is there at the top in plain type, T 0312, the same four numbers that are still written on Lonnie's thigh in a trauma bay in Greenville.`,
+You turn the phone back over. The letter is still open on the screen. The time is there at the top in plain type, T 0312. The same four numbers are written on Lonnie's thigh in a trauma bay in Greenville.`,
   textHot: `You don't wait for anyone.
 
 There's no count but the one in your own chest, and you don't need it. The blade goes down through the skin in one straight line, an inch and a half, top to bottom. Dark blood comes up along it. You put your finger into the cut and find the membrane, taut under your fingertip like the skin of a drum.
@@ -109,7 +109,7 @@ You look up then. Hollis is looking at you over the light. His face is wet and h
 
 "I saw," he says.
 
-He gets the screen door off its hinge and lays it on the boards. You slide Lonnie onto it, the tube in your fingers, and carry the head end with the bag in your other hand, squeezing every five seconds, while Hollis takes the feet and calls the holes. Two lots. The sky to the south has gone solid black. You get Lonnie through the back door and onto the floor as the back wall hits the house.
+He gets the screen door off its hinge and lays it on the boards. You slide Lonnie onto it, the tube in your fingers. You carry the head end with the bag in your other hand, squeezing every five seconds. Hollis takes the feet and calls the holes. Two lots. The sky to the south has gone solid black. You get Lonnie through the back door and onto the floor as the back wall hits the house.
 
 Then the long part.
 
@@ -123,11 +123,11 @@ At 10:50 the Coast Guard helicopter comes in low over the water and sets down on
 
 The flight medic kneels at Lonnie's head and looks at the tube and the tie and the tourniquet, and asks who did the airway, and you say you did. She nods once. "Leave the tourniquet," she tells her partner. "For the surgeon." And then they're gone, out over the sound, and the rotor noise goes down to nothing.
 
-You sit on the back steps for a long time. Your hands are in your lap. They don't shake. Hollis comes out and sits one step below you, his back against your shins, his head tipped back on your knee, and the two of you watch a heron walk the flooded road like it owns it.
+You sit on the back steps for a long time. Your hands are in your lap. They don't shake. Hollis comes out and sits one step below you, his back against your shins, his head tipped back on your knee. The two of you watch a heron walk the flooded road like it owns it.
 
 Two days later, the towers come back.
 
-You're at Hollis's kitchen table with a mug of coffee, and your phone, which has been a dead weight in your pocket since the storm, starts buzzing on the table and doesn't stop. It goes for almost a minute. Texts. Missed calls. Voicemails. Forty emails, then sixty.
+You're at Hollis's kitchen table with a mug of coffee. Your phone has been a dead weight in your pocket since the storm. Now it starts buzzing on the table and doesn't stop. It goes for almost a minute. Texts. Missed calls. Voicemails. Forty emails, then sixty.
 
 Hollis looks at it from the stove. "Somebody wants you."
 
@@ -165,9 +165,15 @@ You eat. Halfway through, you tell him. All of it: Rowe, the date, the letter, t
 
 "I watched you do it," he says. "I want them to know what I watched."
 
-He gets up and comes round the table and kisses you, standing, one hand on the back of your neck. Slow. He tastes of coffee. When he straightens up he leaves his hand where it is a moment longer.
+He gets up and comes round the table and stands over you.
 
-You turn the phone back over. The letter is still open on the screen, and the time is there at the top in plain type, T 0312, the same four numbers that are still written on Lonnie's thigh in a trauma bay in Greenville.`,
+"Can I?" he says.
+
+"Yes."
+
+He kisses you with one hand on the back of your neck, and you have to tip your head back to reach him. Your chair scrapes on the floor. When he straightens up, his hand stays where it is.
+
+You turn the phone back over. The letter is still open on the screen. The time is there at the top in plain type, T 0312. The same four numbers are written on Lonnie's thigh in a trauma bay in Greenville.`,
   choices: [
     { id: "scene10b", text: "Go back to face peer review and ask him to come with you", textHot: "Go back to face peer review and ask him to come with you" },
     { id: "scene10a", text: "Turn down Raleigh and stay where your hands came back", textHot: "Turn down Raleigh and stay where your hands came back" }

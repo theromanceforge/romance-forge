@@ -6,11 +6,11 @@ export default {
 
 You say it again when he doesn't move. "I'm fine."
 
-The blade is on the skin. Your hand is on the blade. Your hand will not push. You count it out loud, and then you stop counting out loud and count it in your head, so he won't hear the numbers getting bigger, and every few seconds you say it again, "I'm fine," to the throat, to the light, to him.
+The blade is on the skin. Your hand is on the blade. Your hand will not push. You count it out loud. Then you count it in your head instead, so he won't hear the numbers getting bigger. Every few seconds you say it again, "I'm fine," to the throat, to the light, to him.
 
 He believes you. Then he doesn't.
 
-You see the second it changes. He's kneeling across from you with the light, watching your face, and then he looks down at your hand on the scalpel, at the point resting in the dimple it's made in the skin and the bead of blood standing up around it, and he sees that it hasn't moved.
+You see the second it changes. He's kneeling across from you with the light, watching your face. Then he looks down at your hand on the scalpel. The point rests in the dimple it's made in the skin, a bead of blood standing up around it. He sees that it hasn't moved.
 
 "Give it to me," he says.
 
@@ -26,11 +26,11 @@ Hollis cuts. Straight down, too fast, a little ragged. His finger in. Across. Th
 
 "Compressions," you say. "I'll bag."
 
-He pushes. You bag. On the wet boards under the folded roof. He pushes a long time. You count the cycles out loud, and now your voice is perfectly steady, and you hate it.
+He pushes. You bag. On the wet boards under the folded roof. He pushes and pushes. You count the cycles out loud, and now your voice is perfectly steady, and you hate it.
 
 "Door," he says, between pushes. "We have to move him. The back wall."
 
-You get him onto the screen door with Hollis still pushing on his chest, and you carry him with the bag going, and you stop twice in the water so Hollis can push, and the sky to the south is solid black. Up the back stairs. Into the hall.
+You get him onto the screen door with Hollis still pushing on his chest. You carry him with the bag going. Twice you stop in the water so Hollis can push. The sky to the south is solid black. Up the back stairs. Into the hall.
 
 On the hall floor, as the back wall hits, you feel it. A flutter under your fingertips at the neck. Then a beat. Then another.
 
@@ -38,7 +38,7 @@ On the hall floor, as the back wall hits, you feel it. A flutter under your fing
 
 He stops. He puts his own fingers beside yours. He feels it too. He sits back on his heels and puts his hands over his face, and the house shakes with the wind, and you keep squeezing the bag.
 
-You trade it through the worst of the storm on the hall floor. Neither of you talks. The pulse stays. Thin and fast, but there. At a quarter past five you try a pressure dressing so the foot gets some blood, and it bleeds through, and Hollis cranks the rod back down without a word, and you watch more of what Lonnie doesn't have soak into the gauze.
+You trade it through the worst of the storm on the hall floor. Neither of you talks. The pulse stays. Thin and fast, but there. At a quarter past five you try a pressure dressing so the foot gets some blood. It bleeds through. Hollis cranks the rod back down without a word, and you watch more of what Lonnie doesn't have soak into the gauze.
 
 A little before six the pulse starts to slip.
 
@@ -60,11 +60,11 @@ You know exactly how long you held the blade.
 
 You don't need a clock for it. You counted. Out loud at first, and then in your head, after you started lying, and you didn't lose the count once. One minute and thirty-four seconds from the time your blade touched his skin to the time Hollis opened your fingers. Then the time it took him to cut. Then the time it took you to get a pulse back. You know all of those, too.
 
-At Bay Three it was forty-one seconds, and you never told anyone what those seconds were.
+At Bay Three it was forty-one seconds.
 
 Here you told him you were fine.
 
-You don't know what the minute and thirty-four seconds did. Maybe Lonnie stopped breathing because of them. Maybe he was going to stop breathing anyway, on that porch, with that face, at his age, whatever anybody did. Maybe the blood took him and the airway never mattered. You don't know. You turn it over and it doesn't come out one way or the other.
+You don't know what that minute and a half did. Maybe Lonnie stopped breathing because of them. Maybe he was going to stop breathing anyway, on that porch, with that face, at his age, whatever anybody did. Maybe the blood took him and the airway never mattered. You don't know. You turn it over and it doesn't come out one way or the other.
 
 Except the part where you said "I'm fine." That part you know.
 
@@ -79,11 +79,11 @@ On the hall floor by your knee, where you set it down, the scalpel lies on its s
 
 You say it again when he doesn't move. "I'm fine."
 
-The blade is on the skin. Your hand is on the blade. Your hand will not push. You count it out loud, and then you stop counting out loud and count it in your head, so he won't hear the numbers getting bigger, and every few seconds you say it again, "I'm fine," to the throat, to the light, to him.
+The blade is on the skin. Your hand is on the blade. Your hand will not push. You count it out loud. Then you count it in your head instead, so he won't hear the numbers getting bigger. Every few seconds you say it again, "I'm fine," to the throat, to the light, to him.
 
 He believes you. Then he doesn't.
 
-You see the second it changes. He's kneeling across from you with the light, watching your face, and then he looks down at your hand on the scalpel, at the point resting in the dimple it's made in the skin and the bead of blood standing up around it, and he sees that it hasn't moved.
+You see the second it changes. He's kneeling across from you with the light, watching your face. Then he looks down at your hand on the scalpel. The point rests in the dimple it's made in the skin, a bead of blood standing up around it. He sees that it hasn't moved.
 
 "Give it to me," he says.
 
@@ -99,11 +99,11 @@ Hollis cuts. Straight down, too fast, a little ragged. His finger in. Across. Th
 
 "Compressions," you say. "I'll bag."
 
-He pushes. You bag. On the wet boards under the folded roof. He pushes a long time. You count the cycles out loud, and now your voice is perfectly steady, and you hate it.
+He pushes. You bag. On the wet boards under the folded roof. He pushes and pushes. You count the cycles out loud, and now your voice is perfectly steady, and you hate it.
 
 "Door," he says, between pushes. "We have to move him. The back wall."
 
-You get him onto the screen door with Hollis still pushing on his chest, and you carry him with the bag going, and you stop twice in the water so Hollis can push, and the sky to the south is solid black. Up the back stairs. Into the hall.
+You get him onto the screen door with Hollis still pushing on his chest. You carry him with the bag going. Twice you stop in the water so Hollis can push. The sky to the south is solid black. Up the back stairs. Into the hall.
 
 On the hall floor, as the back wall hits, you feel it. A flutter under your fingertips at the neck. Then a beat. Then another.
 
@@ -111,7 +111,7 @@ On the hall floor, as the back wall hits, you feel it. A flutter under your fing
 
 He stops. He puts his own fingers beside yours. He feels it too. He sits back on his heels and puts his hands over his face, and the house shakes with the wind, and you keep squeezing the bag.
 
-You trade it through the worst of the storm on the hall floor. Neither of you talks. The pulse stays. Thin and fast, but there. At a quarter past five you try a pressure dressing so the foot gets some blood, and it bleeds through, and Hollis cranks the rod back down without a word, and you watch more of what Lonnie doesn't have soak into the gauze.
+You trade it through the worst of the storm on the hall floor. Neither of you talks. The pulse stays. Thin and fast, but there. At a quarter past five you try a pressure dressing so the foot gets some blood. It bleeds through. Hollis cranks the rod back down without a word, and you watch more of what Lonnie doesn't have soak into the gauze.
 
 A little before six the pulse starts to slip.
 
@@ -129,7 +129,7 @@ He doesn't say anything to you. He looks at Lonnie for a long time, and then he 
 
 You sit on the hall floor with your back against the wall.
 
-After a long time he comes back. He has a blanket. He lays it over Lonnie first, carefully, to the chest. Then he takes the quilt off the back of the hall chair and puts it round your shoulders, and his hands rest there on you, both of them, heavy and warm through the cloth, for the space of three breaths. You feel his thumbs press once into the tight muscle at the top of your back.
+After a long time he comes back. He has a blanket. He lays it over Lonnie first, carefully, to the chest. Then he takes the quilt off the back of the hall chair and puts it round your shoulders. His hands rest there, both of them, heavy and warm through the cloth, for the space of three breaths. You feel his thumbs press once into the tight muscle at the top of your back.
 
 Then he takes his hands away and goes back to the kitchen.
 
@@ -137,11 +137,11 @@ You know exactly how long you held the blade.
 
 You don't need a clock for it. You counted. Out loud at first, and then in your head, after you started lying, and you didn't lose the count once. One minute and thirty-four seconds from the time your blade touched his skin to the time Hollis opened your fingers. Then the time it took him to cut. Then the time it took you to get a pulse back. You know all of those, too.
 
-At Bay Three it was forty-one seconds, and you never told anyone what those seconds were.
+At Bay Three it was forty-one seconds.
 
 Here you told him you were fine.
 
-You don't know what the minute and thirty-four seconds did. Maybe Lonnie stopped breathing because of them. Maybe he was going to stop breathing anyway, on that porch, with that face, at his age, whatever anybody did. Maybe the blood took him and the airway never mattered. You don't know. You turn it over and it doesn't come out one way or the other.
+You don't know what that minute and a half did. Maybe Lonnie stopped breathing because of them. Maybe he was going to stop breathing anyway, on that porch, with that face, at his age, whatever anybody did. Maybe the blood took him and the airway never mattered. You don't know. You turn it over and it doesn't come out one way or the other.
 
 Except the part where you said "I'm fine." That part you know.
 
