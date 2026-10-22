@@ -50,7 +50,7 @@ At two-thirty somebody knocks. It isn't Hollis. It's an old man with a stepladde
 
 "Summer people. Dingbatters." He sets the ladder under the hall detector. "No offense, Doc. You're just late."
 
-"How do you know I'm a doctor?"
+"How do you know what I do?"
 
 "It's on the booking." He's up the ladder, twisting the cover off. "Also Hollis said."
 
@@ -146,7 +146,7 @@ At two-thirty somebody knocks, and your pulse jumps, and it's an old man with a 
 
 "Summer people. Dingbatters." He sets the ladder. "No offense, Doc. You're just late."
 
-"How do you know I'm a doctor?"
+"How do you know what I do?"
 
 "Booking." He's up the ladder. "Also Hollis said."
 
