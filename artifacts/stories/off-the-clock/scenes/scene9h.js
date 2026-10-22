@@ -72,7 +72,7 @@ At 10:50 you hear the helicopter. You hear it set down on the road. You hear the
 
 Hollis lets them in.
 
-The strap is still on Lonnie's thigh, T 0312 in square capitals, and the flight medic reads it, and looks at the tube, and writes something on her glove. Nobody asks who did the airway.
+T 0312 is still on Lonnie's forehead in square capitals, and the flight medic reads it, and looks at the tube, and writes something on her glove. Nobody asks who did the airway.
 
 On the hall floor by your knee, where you set it down, the scalpel lies on its side with Lonnie's blood dried brown along the edge of the blade.`,
   textHot: `"I'm fine," you say. "I've got it."
@@ -149,7 +149,7 @@ At 10:50 you hear the helicopter. You hear it set down on the road. You hear the
 
 Hollis lets them in. Passing you, he stops, and his hand comes down on the top of your head, and rests there, and lifts.
 
-The strap is still on Lonnie's thigh, T 0312 in square capitals, and the flight medic reads it, and looks at the tube, and writes something on her glove. Nobody asks who did the airway.
+T 0312 is still on Lonnie's forehead in square capitals, and the flight medic reads it, and looks at the tube, and writes something on her glove. Nobody asks who did the airway.
 
 On the hall floor by your knee, where you set it down, the scalpel lies on its side with Lonnie's blood dried brown along the edge of the blade.`,
   choices: [

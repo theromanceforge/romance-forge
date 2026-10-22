@@ -80,7 +80,7 @@ He looks at you for a while across the table. Then he picks up his fork.
 
 "Eat," he says. "Then tell me."
 
-You turn the phone back over. The letter is still open on the screen. The time is there at the top in plain type, T 0312. The same four numbers are written on Lonnie's thigh in a trauma bay in Greenville.`,
+You turn the phone back over. The letter is still open on the screen. The time is there at the top in plain type, T 0312. The same four numbers are written on Lonnie's forehead in a trauma bay in Greenville.`,
   textHot: `You don't wait for anyone.
 
 There's no count but the one in your own chest, and you don't need it. The blade goes down through the skin in one straight line, an inch and a half, top to bottom. Dark blood comes up along it. You put your finger into the cut and find the membrane, taut under your fingertip like the skin of a drum.
@@ -173,7 +173,7 @@ He gets up and comes round the table and stands over you.
 
 He kisses you with one hand on the back of your neck, and you have to tip your head back to reach him. Your chair scrapes on the floor. When he straightens up, his hand stays where it is.
 
-You turn the phone back over. The letter is still open on the screen. The time is there at the top in plain type, T 0312. The same four numbers are written on Lonnie's thigh in a trauma bay in Greenville.`,
+You turn the phone back over. The letter is still open on the screen. The time is there at the top in plain type, T 0312. The same four numbers are written on Lonnie's forehead in a trauma bay in Greenville.`,
   choices: [
     { id: "scene10b", text: "Go back to face peer review and ask him to come with you", textHot: "Go back to face peer review and ask him to come with you" },
     { id: "scene10a", text: "Turn down Raleigh and stay where your hands came back", textHot: "Turn down Raleigh and stay where your hands came back" }

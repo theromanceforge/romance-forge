@@ -64,7 +64,7 @@ At 10:50 the helicopter comes in low over the sound. You hear it from a long way
 
 Nobody hurries after that.
 
-The flight medic kneels by Lonnie and checks what you checked. She looks at the tube and the tie. She looks at the strap on his thigh, at the square capitals, T 0312. She writes something on her glove.
+The flight medic kneels by Lonnie and checks what you checked. She looks at the tube and the tie. She looks at the strap on his thigh, and at his forehead, at the square capitals, T 0312. She writes something on her glove.
 
 "Who did the airway?"
 
@@ -141,7 +141,7 @@ At 10:50 the helicopter comes in low over the sound. You hear it from a long way
 
 Nobody hurries after that.
 
-The flight medic kneels by Lonnie and checks what you checked. She looks at the tube and the tie. She looks at the strap on his thigh, at the square capitals, T 0312. She writes something on her glove.
+The flight medic kneels by Lonnie and checks what you checked. She looks at the tube and the tie. She looks at the strap on his thigh, and at his forehead, at the square capitals, T 0312. She writes something on her glove.
 
 "Who did the airway?"
 

@@ -82,7 +82,7 @@ You don't know whether two more hands on the porch would have changed it. Two mo
 
 Across the hall, Hollis bends his head over Lonnie's hand and puts his forehead down on it.
 
-The strap is still on Lonnie's thigh. T 0312, in square capitals.`,
+The time is still on Lonnie's forehead. T 0312, in square capitals.`,
   textHot: `The airway goes in clean.
 
 Straight down through the skin. Your finger in the cut, on the membrane. The blade crossways and through, and air hissing out wet. A quarter turn. Hook under the ring. Bougie down along your finger, ticking over the rings inside. The 6.0 tube over it and in, bougie out, cuff up. Bag on the tube.
@@ -167,7 +167,7 @@ Neither of you says anything.
 
 Over his shoulder you watch him bend his head over Lonnie's hand and put his forehead down on it.
 
-The strap is still on Lonnie's thigh. T 0312, in square capitals.`,
+The time is still on Lonnie's forehead. T 0312, in square capitals.`,
   choices: [
     { id: "scene10e", text: "Stay with Hollis through the funeral", textHot: "Stay with Hollis through the funeral" },
     { id: "scene10c", text: "Go home when the bridge opens and let him grieve his way", textHot: "Go home when the bridge opens and let him grieve his way" }
