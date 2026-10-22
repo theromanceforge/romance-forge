@@ -427,11 +427,11 @@ const CATALOG = [
     // GATED: preview:true keeps it out of the public catalog and share pages.
     // Visible/playable only with ?preview=off-the-clock (see previewIds()).
     preview: true,
-    // TODO(Editor): placeholder blurb / blurbShort / hook / pull / chips / badge / coverAlt, built only from PREMISE.md facts (nothing past scene 1).
+    // Catalog copy: PREMISE.md facts only (nothing past scene 1).
     blurb:
-      "You're an ER doctor on forced leave, hiding in a beach rental after the summer crowds are gone. You've stopped eating. The man who manages the cottage takes your phone and cooks you eggs. A storm is on its way.",
+      "You're an ER doctor on forced leave, hiding in a beach cottage on Pelican Shoal after the summer crowds have gone. You've stopped eating. Then Hollis Tillett, the man who manages the place, pockets your phone and cooks you eggs. And a storm is coming.",
     /** Phone one-liner (<640px) shown instead of the full blurb. */
-    blurbShort: 'A doctor who stopped eating. A man who cooks for her. A storm on the way.',
+    blurbShort: "A doctor who's stopped eating. A man who cooks for her. A storm on the way.",
     available: true,
     accentSrc: assetUrl('/brand/cover-off-the-clock-square.png'),
     coverSrc: assetUrl('/brand/cover-off-the-clock.png'),
@@ -440,7 +440,7 @@ const CATALOG = [
     sceneArt: ['scene1'],
     // Share-page OG image (when ungated): the square cover.
     shareImage: '/brand/cover-off-the-clock-square.png',
-    hook: 'The Outer Banks in October. Hollis Tillett in your kitchen. Your phone in his pocket.',
+    hook: 'Pelican Shoal in October. Hollis Tillett in your kitchen. Your phone in his pocket.',
     pull: 'Eat that, and you get it back Sunday.',
     chips: ['Outer Banks', 'Hollis Tillett', '10 endings'],
     badge: '10 endings · Warm & Hot / Beach-town romance',

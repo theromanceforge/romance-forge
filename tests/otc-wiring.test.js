@@ -119,10 +119,10 @@ describe('Off the Clock preview gate — ?preview=off-the-clock', () => {
     for (const k of ['title', 'blurb', 'blurbShort', 'hook', 'badge', 'coverAlt']) expect(entry[k], k).toBeTruthy();
     expect(JSON.stringify(entry)).not.toMatch(/\[player_name\]/);
     expect(entry.sceneArt).toEqual(['scene1']);
-    // TODO(Editor) placeholder copy.
-    expect(entry.blurb).toBe("You're an ER doctor on forced leave, hiding in a beach rental after the summer crowds are gone. You've stopped eating. The man who manages the cottage takes your phone and cooks you eggs. A storm is on its way.");
-    expect(entry.blurbShort).toBe('A doctor who stopped eating. A man who cooks for her. A storm on the way.');
-    expect(entry.hook).toBe('The Outer Banks in October. Hollis Tillett in your kitchen. Your phone in his pocket.');
+    // Catalog copy.
+    expect(entry.blurb).toBe("You're an ER doctor on forced leave, hiding in a beach cottage on Pelican Shoal after the summer crowds have gone. You've stopped eating. Then Hollis Tillett, the man who manages the place, pockets your phone and cooks you eggs. And a storm is coming.");
+    expect(entry.blurbShort).toBe("A doctor who's stopped eating. A man who cooks for her. A storm on the way.");
+    expect(entry.hook).toBe('Pelican Shoal in October. Hollis Tillett in your kitchen. Your phone in his pocket.');
     expect(entry.pull).toBe('Eat that, and you get it back Sunday.');
     expect(entry.badge).toBe('10 endings · Warm & Hot / Beach-town romance');
     expect(entry.coverAlt).toMatch(/^Off the Clock — a woman and a man .*porch/);
