@@ -4,7 +4,7 @@ export default {
   title: "Signe's Brother",
   text: `Gideon ground the coffee at first light, slow, the box mill squeaking between his knees, and when he had tipped the grounds into the pot and set it on the stove, he said, "Jory had a sister."
 
-[player_name] sat up on the bunk with the robe around her. The window had gone from black to the gray of dishwater, and the storm was still at it, but in daylight it seemed a smaller thing, only wind and snow, not the end of the world.
+[player_name] sat up on the bunk with the robe around her. The window had gone from black to the gray of dishwater. The storm was still at it, but in daylight it seemed a smaller thing, only wind and snow, not the end of the world.
 
 "Signe," he said. "Signe Lund. She's thirty-one now. Five years older than him. Their folks came out from Minnesota in '79 and were both in the ground inside two winters, and after that it was the two of them, her cooking for the section crews and him breaking sod. When he proved up on the creek, she bought the house by the depot and started taking boarders, so he'd have somewhere to come Saturdays."
 
@@ -40,7 +40,7 @@ She was twenty-six, and she had spent three weeks thinking of the killing she sa
 
 "She'd want names. She'd want the men who stood under that trestle with lanterns." His jaw moved. "I've got a few. I've never had the proof to say them out loud."
 
-The wind leaned on the wall and let go. In the gray light she could see the pale stripe on his left hand where a glove had worn through, and the line between his eyes that never quite smoothed out, and the way he sat, braced, as if waiting for something to be thrown at him.
+The wind leaned on the wall and let go. In the gray light she could see the pale stripe on his left hand where a glove had worn through. The line between his eyes that never quite smoothed out. The way he sat, braced, as if waiting for something to be thrown at him.
 
 "Clearing it means going back," she said. "Doesn't it. Standing in front of her."
 
@@ -48,10 +48,10 @@ The wind leaned on the wall and let go. In the gray light she could see the pale
 
 She set the cup down on the crate. The grounds had settled to the bottom, black.
 
-Outside, the gray was growing. The woodpile along the wall had a bare stretch at the end of it now, plank floor showing. She sat on the bunk with the robe around her and the taste of thin coffee in her mouth and the whole long chain of it in the room with them, from a sister in an apron to a cashier in the snow, and Gideon across from her with his hands open on his knees, telling her the one thing he was most afraid of, as if she were someone it was safe to tell it to.`,
+Outside, the gray was growing. The woodpile along the wall had a bare stretch at the end of it now, plank floor showing. She sat on the bunk with the robe around her and the taste of thin coffee in her mouth and the whole long chain of it in the room with them, from a sister in an apron to a cashier in the snow. Gideon across from her with his hands open on his knees, telling her the one thing he was most afraid of, as if she were someone it was safe to tell it to.`,
   textHot: `Gideon ground the coffee at first light, the box mill squeaking between his knees, and when the pot was on the stove he said, "Jory had a sister."
 
-[player_name] sat up on the bunk with the robe round her shoulders. Her body was stiff with the night and warm under the fur, and the cold of the cabin found her face and her bare hands at once. The window had gone the gray of dishwater. In daylight the storm seemed smaller. Only wind.
+[player_name] sat up on the bunk with the robe round her shoulders. Her body was stiff with the night and warm under the fur. The cold of the cabin found her face and her bare hands at once. The window had gone the gray of dishwater. In daylight the storm seemed smaller. Only wind.
 
 "Signe Lund. Thirty-one now. Five years older than him." He watched the pot. "Their folks came from Minnesota in '79 and were both buried inside two winters. After that it was her cooking for the section crews and him breaking sod. When he proved up on the creek she bought the house by the depot and took boarders so he'd have a table to come to Saturdays."
 
@@ -77,7 +77,7 @@ The coffee burned her tongue. She drank it anyway. She needed the heat going dow
 
 She was twenty-six, and for three weeks she had thought of the killing behind the carriage house as hers. Her danger. Her secret. Now she felt how far back it reached, a chain going down into the dark, link by link: a cashier in the snow, a forged draft, a man under a trestle, a woman in an apron sitting in the dirt.
 
-She put her cup down. She got up off the bunk with the robe still round her and crossed the cold floor in her stocking feet, and the boards bit her soles, and she sat down on the end of the crate beside him, close, her hip against his.
+She put her cup down. She got up off the bunk with the robe still round her and crossed the cold floor in her stocking feet. The boards bit her soles, and she sat down on the end of the crate beside him, close, her hip against his.
 
 He didn't look at her. She felt him breathe out.
 
@@ -103,7 +103,7 @@ She kept her hand on his wrist. Her thumb moved once over the inside of it, over
 
 Outside the gray was growing. The woodpile along the wall had a bare stretch at its end now, plank floor showing. The coffee had gone cold in two cups on the floor. She sat hip to hip with him on the crate with the robe slipping off one shoulder and her fingers on his racing pulse, and the whole long chain in the room with them, from a sister in an apron to a cashier in the snow, and him beside her telling her the thing he feared most as if she were the one person alive it was safe to give it to.`,
   choices: [
-    { id: "scene8h", text: "Ask who else stood under the trestle that night", textHot: "Lace your fingers through his and ask who else stood under the trestle that night" },
+    { id: "scene8h", text: "Ask who else stood under the trestle that night", textHot: "Lace your fingers in his and ask who else stood under the trestle" },
     { id: "scene8l", text: "Tell him to take you down to Lodestone", textHot: "Hold his face in your hands and tell him to take you down to Lodestone" }
   ]
 };

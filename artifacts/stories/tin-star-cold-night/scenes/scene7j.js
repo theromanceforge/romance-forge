@@ -64,9 +64,9 @@ He turned the black horse and walked it back down toward the willows, unhurried,
 
 She stood with her palms flat on the cold logs and her heart going so hard she could feel it in her teeth.
 
-Gideon's life was on the table now. Kimbrough had laid it there as neatly as a card, and priced it, and the price was her. Every stick of wood along the wall had gone over to Kimbrough's side of the ledger, and every hour, and every cartridge, and he knew it, and he had ridden away to let her count them.
+Gideon's life was on the table now. Kimbrough had laid it there as neatly as a card, and priced it, and the price was her. Every stick of wood along the wall had gone over to Kimbrough's side of the ledger, and every hour, and every cartridge. He knew it, and he had ridden away to let her count them.
 
-The light was going. The thin dry flakes had almost stopped. Down in the willows a small red fire bloomed and steadied, and she could see the shapes of men moving around it, and the black horse standing apart. Gideon stood at her shoulder with the rifle, not touching her, his breath going white in the cold room. The stove had burned down to coals. Somewhere beyond the willows the storm was gathering itself to come back, and before it did, she would have to give Royal Kimbrough his answer.`,
+The light was going. The thin dry flakes had almost stopped. Down in the willows a small red fire bloomed and steadied. She could see the shapes of men moving around it, and the black horse standing apart. Gideon stood at her shoulder with the rifle, not touching her, his breath going white in the cold room. The stove had burned down to coals. Somewhere beyond the willows the storm was gathering itself to come back, and before it did, she would have to give Royal Kimbrough his answer.`,
   textHot: `Kimbrough came up the creek in the dusk lull on the storm's second day, on a tall black horse, and stopped in the open below the cabin where the window could see him.
 
 [player_name] saw him through the hole she'd breathed in the frost, and her whole body went cold from the scalp down. He sat the horse loose and easy, long in the body, the way he'd stood in Lyman's parlor. Royal Kimbrough, thirty-nine, who had taken his gloves off one finger at a time to sign as witness under her name. Two riders waited behind him at the willows with rifles across their saddles. The snow had thinned to a few dry flakes falling straight. She could see the frost on the black horse's muzzle.
@@ -103,7 +103,7 @@ Behind her Gideon went still. She felt it all down her back, every muscle in him
 
 "Then I wait." Pleasant. Unhurried. "I've got men and horses and a fire in the willows. You've got a little wood and a man who'll get very cold on your account. I'd hate that on your conscience. I'd hate for anything to come to Pruett because of you." He let it hang in the dry air. "It's a long night up here, ma'am. Longer than you know."
 
-She turned her head. Gideon's face was right there over her shoulder, flat, closed, every line shut. But his eyes weren't shut. She saw the arithmetic in them, the wood and the brass and three men in the willows, and the sum he didn't want her to read.
+She turned her head. Gideon's face was right there over her shoulder, flat, closed, every line shut. But his eyes weren't shut. She saw the arithmetic in them, the wood and the brass and three men in the willows. The sum he didn't want her to read.
 
 "Don't," he said, so low only she could hear. His breath was warm on her ear. "Whatever's in your head. Don't."
 
@@ -129,11 +129,11 @@ She let her breath go. Her knees went loose under her.
 
 Gideon's arm came around her waist. He did it slowly, the way he did everything with her, giving her time to step out of it, and she didn't step out. She put both her hands over his forearm and held on, hard, and felt his heart going against her shoulder blades as fast as hers.
 
-Kimbrough had laid Gideon's life on the table as neat as a card and named the price, and the price was her. Every stick of wood along the wall belonged to Kimbrough's side of the ledger now, and every hour, and every cartridge, and he'd ridden off to let her count them.
+Kimbrough had laid Gideon's life on the table as neat as a card and named the price, and the price was her. Every stick of wood along the wall belonged to Kimbrough's side of the ledger now, and every hour, and every cartridge. He'd ridden off to let her count them.
 
-The light was going. The flakes had nearly stopped. Down in the willows a small red fire bloomed and held, and shapes moved round it, and the black horse stood apart. Behind them the fire was down to red. She stood in the circle of Gideon's arm with her back against his chest and her palms burning on his sleeve, and somewhere past the willows the storm was gathering to come back, and before it did, she would have to give Royal Kimbrough his answer.`,
+The light was going. The flakes had nearly stopped. Down in the willows a small red fire bloomed and held, and shapes moved round it, and the black horse stood apart. Behind them the fire was down to red. She stood in the circle of Gideon's arm with her back against his chest and her palms burning on his sleeve. Somewhere past the willows the storm was gathering to come back, and before it did, she would have to give Royal Kimbrough his answer.`,
   choices: [
-    { id: "scene8a", text: "Tell Gideon to answer Kimbrough with the Winchester", textHot: "Turn in the circle of his arm, put your mouth to his ear, and tell him to answer Kimbrough with the Winchester" },
-    { id: "scene8b", text: "Let Gideon open the door with his hands empty", textHot: "Hold his empty hands against your heart one breath, then let him open the door with them" }
+    { id: "scene8a", text: "Tell Gideon to answer Kimbrough with the Winchester", textHot: "Whisper in his ear to answer Kimbrough with the Winchester" },
+    { id: "scene8b", text: "Let Gideon open the door with his hands empty", textHot: "Hold his empty hands to your heart, then let him open the door" }
   ]
 };

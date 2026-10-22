@@ -2,7 +2,7 @@ export default {
   id: "scene7g",
   layer: 7,
   title: "Siege at Dusk",
-  text: `By the time the light began to go, every gun in the cabin was loaded, and the spare cartridges stood on the buffalo robe in rows of ten like brass soldiers.
+  text: `By the time the light began to go, every gun in the cabin was loaded. The spare cartridges stood on the buffalo robe in rows of ten like brass soldiers.
 
 [player_name] had counted them twice. Forty-four for the rifle and the Colt, which took the same load. Two in the derringer, and no more of that size anywhere she knew of. She had laid them out the way her father laid out buttons on the counter for a customer, so you could see at a glance how much you had and how fast it would go.
 
@@ -64,10 +64,10 @@ Her knees wanted to fold. She didn't let them. She went down instead, on purpose
 
 The smoke stung her eyes. Outside, in the gap between two gusts, a horse blew, close, and a man laughed, low, the way a man laughs at a card game.
 
-The light was going. In a quarter hour it would be too dark to shoot by, and too dark to see who was coming down off the cutbank in the dusk. Gideon stood at the window with his rifle and his steady breathing. The cartridges were warming in her fists. The root hole lay under its planks by the bunk, and the stovepipe ticked where the bullet had gone through, and the tall man on the black horse stood on the rim against the last of the light with his bare hand held against his coat, and waited.`,
+The light was going. In a quarter hour it would be too dark to shoot by, and too dark to see who was coming down off the cutbank in the dusk. Gideon stood at the window with his rifle and his steady breathing. The cartridges were warming in her fists. The root hole lay under its planks by the bunk, and the stovepipe ticked where the bullet had gone through. The tall man on the black horse stood on the rim against the last of the light with his bare hand held against his coat, and waited.`,
   textHot: `By the time the light began to fail, every gun in the cabin was loaded, and [player_name] had the spare cartridges lined up on the buffalo robe in rows of ten.
 
-She'd touched every one of them. Forty-four brass cases for the rifle and the Colt, cold and slick and heavier than they looked, and she'd stood each one on its end with her own fingers until her fingertips smelled of brass and grease. Two in the derringer, and no more of that size anywhere she knew of. She was twenty-six and her hands were steady. She hadn't expected them to be.
+She'd touched every one of them. Forty-four brass cases for the rifle and the Colt, cold and slick and heavier than they looked. She'd stood each one on its end with her own fingers until her fingertips smelled of brass and grease. Two in the derringer, and no more of that size anywhere she knew of. She was twenty-six and her hands were steady. She hadn't expected them to be.
 
 Gideon sat on the crate at the window with the Winchester across his thighs and one eye to a hole he'd scraped in the frost.
 
@@ -107,7 +107,7 @@ The square of loose boards at the foot of the bunk. The old potato pit lined wit
 
 "I know." She picked up a row of cartridges and closed her fist on them, hard, until the brass bit her palm. "No."
 
-He looked at her. He was thirty-five, and she watched him want to argue and watched him not. Something hot went through her at that, fierce and steadying, low in her belly, and for a breath there were no riders, only his eyes on hers in the failing light.
+He looked at her. He was thirty-five, and she watched him want to argue and watched him not. Something hot went through her at that, fierce and steadying, low in her belly. For a breath there were no riders, only his eyes on hers in the failing light.
 
 The first shot.
 
@@ -125,11 +125,11 @@ Her knees wanted to give. She went down on purpose instead, onto the robe, and s
 
 The smoke stung her eyes and the inside of her nose. In the gap between gusts a horse blew outside, close, and a man laughed, low and easy, like a man over cards.
 
-Her fists were full of brass, and the brass was going warm from her hands, warm as skin, and she held it against her chest and felt her heart slamming under it.
+Her fists were full of brass, and the brass was going warm from her hands, warm as skin. She held it against her chest and felt her heart slamming under it.
 
-The light was going. In a quarter hour it'd be too dark to shoot, too dark to see who came down the cutbank. Gideon stood over her, breathing slow and even, and she knelt against his leg with the warm cartridges in her fists and soot in her hair. The planks lay over the root hole by the bunk. The pipe ticked where the bullet had gone through. On the rim against the last of the light the tall man on the black horse held his bare wrapped hand against his coat, and waited.`,
+The light was going. In a quarter hour it'd be too dark to shoot, too dark to see who came down the cutbank. Gideon stood over her, breathing slow and even. She knelt against his leg with the warm cartridges in her fists and soot in her hair. The planks lay over the root hole by the bunk. The pipe ticked where the bullet had gone through. On the rim against the last of the light the tall man on the black horse held his bare wrapped hand against his coat, and waited.`,
   choices: [
-    { id: "scene8a", text: "Load for him while he works the Winchester", textHot: "Kneel at his boots with the brass warm in your fists and load for him while he works the Winchester" },
-    { id: "scene8c", text: "Drop into the root hole under the floor while he holds the door", textHot: "Kiss his hand on the rifle once, hard, then drop into the root hole under the floor while he holds the door" }
+    { id: "scene8a", text: "Load for him while he works the Winchester", textHot: "Kneel at his boots and load for him while he shoots" },
+    { id: "scene8c", text: "Drop into the root hole under the floor while he holds the door", textHot: "Kiss his hand on the rifle, then drop into the root hole" }
   ]
 };

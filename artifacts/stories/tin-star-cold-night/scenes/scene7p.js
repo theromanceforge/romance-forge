@@ -4,7 +4,7 @@ export default {
   title: "How a Grand Jury Listens",
   text: `"The first thing to know," Gideon said, "is that nobody in that room wants to hear you."
 
-He was sitting on the crate across from her with his forearms on his knees and his hands clasped, the way she imagined he had once sat across from frightened men in his office, and he said it so plainly that [player_name] laughed before she could stop herself.
+He was sitting on the crate across from her with his forearms on his knees and his hands clasped, the way she imagined he had once sat across from frightened men in his office. He said it so plainly that [player_name] laughed before she could stop herself.
 
 "That's encouraging."
 
@@ -14,7 +14,7 @@ He was sitting on the crate across from her with his forearms on his knees and h
 
 "Ranchers. Merchants. A saloonkeeper, likely. A man who runs a feed store." He spread his hands. "Men with notes at a bank. Men who've been waiting all winter to see whether their cattle are alive. Every one of them will know Lyman Stroud's name before you say it. Half of them will owe him money. None of them will want to be the one who put him in the dock and then had to walk past him on Front Street."
 
-She sat with that. She was twenty-six. She had stood in front of men who owed her father money, and men her father owed, and she knew the look on a man's face when the truth would cost him.
+She sat with that. She was twenty-six. She had stood in front of men who owed her father money, and men her father owed. She knew the look on a man's face when the truth would cost him.
 
 "Then how does anyone ever get indicted?"
 
@@ -60,11 +60,11 @@ She looked down at her hands.
 
 The lamp burned low. Outside the storm was only beginning, the wind still finding its voice against the logs.
 
-She sat across from him with her hands folded and her heart going steady, and she said it back to him, all of it, in her own words. Lantern, collar, sound, fall. *I didn't see his face.* Stop. *I took it, and I have it.* No wife of his. He listened the way a juror would, without a flicker, and when she got to the end he nodded once.
+She sat across from him with her hands folded and her heart going steady. She said it back to him, all of it, in her own words. Lantern, collar, sound, fall. *I didn't see his face.* Stop. *I took it, and I have it.* No wife of his. He listened the way a juror would, without a flicker, and when she got to the end he nodded once.
 
 "Again," he said.
 
-She said it again. Then once more, slower. The fire ticked. The wood along the wall was a little lower than it had been at dark. Somewhere fifty miles south a sheriff was lying awake, and a room full of men who owed a bank money was waiting to not hear her, and Gideon sat across from her with his clasped hands and his steady eyes and taught her, word by careful word, how to make them.`,
+She said it again. Then once more, slower. The fire ticked. The wood along the wall was a little lower than it had been at dark. Somewhere fifty miles south a sheriff was lying awake, and a room full of men who owed a bank money was waiting to not hear her. Gideon sat across from her with his clasped hands and his steady eyes and taught her, word by careful word, how to make them.`,
   textHot: `"The first thing to know," Gideon said, "is that nobody in that room wants to hear you."
 
 He'd pulled the crate round to face the bunk, so close that when he sat, his knees came against hers. [player_name] felt them there, two hard warm points through her skirt, and didn't move hers away. She laughed instead, startled, and the laugh shook loose something tight in her chest.
@@ -141,9 +141,9 @@ When she finished the third time, his knee pressed hers once, deliberate, a smal
 
 "Again," he said, softer.
 
-The fire ticked. The woodpile had dropped a little since dark. Fifty miles south a sheriff lay awake, and a room of men who owed a bank was waiting not to hear her. She sat with her knees against his and her pulse running quick and sure, and he taught her, word by careful word, how to make them listen.`,
+The fire ticked. The woodpile had dropped a little since dark. Fifty miles south a sheriff lay awake, and a room of men who owed a bank was waiting not to hear her. She sat with her knees against his and her pulse running quick and sure. He taught her, word by careful word, how to make them listen.`,
   choices: [
-    { id: "scene8f", text: "Make him explain how the law might set you loose", textHot: "Take both his hands off his knees and make him explain how the law might set you loose" },
-    { id: "scene8l", text: "Start down the coulee toward Lodestone", textHot: "Kiss him hard at the cabin door and start down the coulee toward Lodestone" }
+    { id: "scene8f", text: "Make him explain how the law might set you loose", textHot: "Take his hands and make him explain how the law might set you loose" },
+    { id: "scene8l", text: "Start down the coulee toward Lodestone", textHot: "Kiss him hard at the door and start down toward Lodestone" }
   ]
 };

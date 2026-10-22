@@ -32,7 +32,7 @@ Something went through his face at that, quick and unguarded, and was gone.
 
 She was twenty-six years old, and in all her life nobody had ever asked her what she wanted and then waited to hear it. Her father hadn't. Lyman certainly hadn't. Lyman had asked her father. The whole of her marriage had been arranged across a desk between two men while she sat in the next room with her hands in her lap.
 
-Gideon had asked her what she saw. Gideon had asked her what she wanted to do about it, every time, and then stood back. Even now his hand lay over hers without pressing, and his arm lay across her waist without holding, and she understood that he would lie like this until morning if she told him to, and never once make her say why.
+Gideon had asked her what she saw. Gideon had asked her what she wanted to do about it, every time, and then stood back. Even now his hand lay over hers without pressing, and his arm lay across her waist without holding. She understood that he would lie like this until morning if she told him to, and never once make her say why.
 
 "I want you," she said.
 
@@ -60,7 +60,7 @@ When he drew back to look at her, his face was open in a way she had never seen 
 
 She undid the button. Then the next.
 
-The stove burned on, red at its seams, and the storm worked at the walls, and the cabin held the two of them in its small warm dark the way a closed hand holds a coal.
+The stove burned on, red at its seams, and the storm worked at the walls. The cabin held the two of them in its small warm dark the way a closed hand holds a coal.
 
 Afterward, a long time afterward, she lay with her head on his shoulder and the robe pulled up over both of them and his heart going slow again under her ear.
 
@@ -123,15 +123,15 @@ He kissed her slow, and then not slow. His hand slid into her hair and held her 
 
 Her shirtwaist. The hooks of her stays, one by one, his fingers clumsy and patient, and when the last one gave and the stays came away she gasped at the air on her ribs and then at his hand, warm and rough, sliding up her side under the chemise. She arched into it. She hadn't known her body would do that, arch, ask, and it did it without her, and she let it.
 
-He pulled the chemise over her head. The cold of the cabin touched her bare skin for a moment and then he was over her, his chest on hers, all that heat, and she wrapped her arms around his back and held him down against her and shook.
+He pulled the chemise over her head. The cold of the cabin touched her bare skin for a moment and then he was over her, his chest on hers, all that heat. She wrapped her arms around his back and held him down against her and shook.
 
 "Cold?"
 
 "No." She laughed, unsteady. "No."
 
-His mouth moved down her. Her collarbone. The soft skin under it. Lower. Her breath went ragged. She put her hands in his hair and held on while his mouth learned her, and every place it went turned hot and tight and wanting, and she heard herself saying his name, quiet, over and over, as if she needed to keep hold of it.
+His mouth moved down her. Her collarbone. The soft skin under it. Lower. Her breath went ragged. She put her hands in his hair and held on while his mouth learned her, and every place it went turned hot and tight and wanting. She heard herself saying his name, quiet, over and over, as if she needed to keep hold of it.
 
-Her skirt and petticoat went. His trousers. The robe slid half to the floor and neither of them cared. Then there was nothing between them at all, his skin against hers from shoulder to knee, and she felt the whole hard length of him against her thigh, and she wanted.
+Her skirt and petticoat went. His trousers. The robe slid half to the floor and neither of them cared. Then there was nothing between them at all, his skin against hers from shoulder to knee. She felt the whole hard length of him against her thigh, and she wanted.
 
 "Look at me," he said.
 
@@ -141,13 +141,13 @@ She looked. His face was right over hers, open, every guard down.
 
 "Yes."
 
-He came into her slowly. It stung, and then it didn't, and then it was only fullness and heat and his weight, and she lifted her hips to take more of him and heard him groan against her temple. He held still. He held still so long she felt him shaking with it.
+He came into her slowly. It stung, and then it didn't, and then it was only fullness and heat and his weight. She lifted her hips to take more of him and heard him groan against her temple. He held still. He held still so long she felt him shaking with it.
 
 "Move," she told him. "Please."
 
-He moved. Slow and deep. She felt each stroke all the way up through her belly into her chest, and the heat built and built in a place low and center, gathering, and she wrapped her legs around him to keep him close and found the rhythm and met it. His hand slid under her head. His breath was ragged in her ear. She dug her fingers into his back and felt the muscles working and couldn't get close enough.
+He moved. Slow and deep. She felt each stroke all the way up through her belly into her chest, and the heat built and built in a place low and center, gathering. She wrapped her legs around him to keep him close and found the rhythm and met it. His hand slid under her head. His breath was ragged in her ear. She dug her fingers into his back and felt the muscles working and couldn't get close enough.
 
-It took her by surprise. It came up through her like a wave lifting a boat, and broke, and she cried out and clung to him while her whole body clenched and loosened and shook, and she felt him follow her with a sound torn out of his chest, and then go still, heavy, his face in her hair.
+It took her by surprise. It came up through her like a wave lifting a boat, and broke. She cried out and clung to him while her whole body clenched and loosened and shook. She felt him follow her with a sound torn out of his chest, and then go still, heavy, his face in her hair.
 
 They lay tangled under the half-fallen robe. Her skin was damp and burning. Her heart was slamming. His was too, against her ribs, slowly easing.
 
@@ -169,7 +169,7 @@ The wood along the wall was lower. She'd seen it, and so had he, and neither of 
 
 She didn't want the word yet. She lay with his heart against her back and his palm warm on her belly and her own pulse slowing to meet his, and the window still black, and the gray not yet come.`,
   choices: [
-    { id: "scene8i", text: "Keep him in the bunk until the light comes gray", textHot: "Hook your leg over his and keep him in the bunk until the light comes gray" },
-    { id: "scene8n", text: "Ask him what the territory calls what you just did", textHot: "Lie skin to skin under the robe and ask him what the territory calls what you just did" }
+    { id: "scene8i", text: "Keep him in the bunk until the light comes gray", textHot: "Hook your leg over his and keep him in the bunk till dawn" },
+    { id: "scene8n", text: "Ask him what the territory calls what you just did", textHot: "Lie skin to skin and ask what the territory calls this" }
   ]
 };

@@ -4,7 +4,7 @@ export default {
   title: "The Storm Breaks",
   text: `The silence woke her.
 
-[player_name] lay under the buffalo robe with her eyes open in the dark and didn't know at first what was wrong. Then she knew. The wind had stopped. For three days it had leaned on the cabin without a breath's rest, and her body had learned it the way a sailor learns the sea, and now it was gone and the quiet rang in her ears like a struck glass.
+[player_name] lay under the buffalo robe with her eyes open in the dark and didn't know at first what was wrong. Then she knew. The wind had stopped. For three days it had leaned on the cabin without a breath's rest. Her body had learned it the way a sailor learns the sea, and now it was gone and the quiet rang in her ears like a struck glass.
 
 Gideon's arm lay across her waist. She felt him wake when she did. Neither of them moved.
 
@@ -12,13 +12,13 @@ Gideon's arm lay across her waist. She felt him wake when she did. Neither of th
 
 "It's broken," he said. "That's not the same."
 
-She didn't ask him what the difference was. She lay still and listened to the nothing, and after a while she heard the stove ticking as it cooled, and then, far off, a sharp crack like a rifle shot that made her flinch.
+She didn't ask him what the difference was. She lay still and listened to the nothing, and after a while she heard the stove ticking as it cooled. Then, far off, a sharp crack like a rifle shot that made her flinch.
 
 "Cottonwood," he said against her hair. "Splitting in the cold. It'll do that all morning."
 
 When the window went gray he got up and fed the stove with the last of the split wood and went to the door. He had to put his shoulder to it. It gave with a groan and a slab of snow fell in across the sill, and then the cold came in.
 
-She had thought she knew cold. She had lived three weeks on Lodgepole Creek and three days in a storm. This was different. It came through the doorway like something solid and stood in the room. It took the breath out of her mouth and froze it, and she heard her breath crackle faintly as it left her lips, a small dry sound like tissue paper.
+She had thought she knew cold. She had lived three weeks on Lodgepole Creek and three days in a storm. This was different. It came through the doorway like something solid and stood in the room. It took the breath out of her mouth and froze it. She heard her breath crackle faintly as it left her lips, a small dry sound like tissue paper.
 
 She wrapped the robe around her and went to the door beside him.
 
@@ -40,7 +40,7 @@ He stepped out of the doorway onto the drift. She waited for him to sink. He did
 
 She heard what was under that. She didn't need it said.
 
-She looked down the creek. In the drifts along the cutbank there were shapes she hadn't been able to see in the storm. Humps. A dozen, maybe more. One had a horn sticking up out of the snow at an angle, and another a stiff leg, and she understood all at once that they were cattle, drifted down the coulee ahead of the wind and piled against the bank, and frozen where they stood.
+She looked down the creek. In the drifts along the cutbank there were shapes she hadn't been able to see in the storm. Humps. A dozen, maybe more. One had a horn sticking up out of the snow at an angle, and another a stiff leg. She understood all at once that they were cattle, drifted down the coulee ahead of the wind and piled against the bank, and frozen where they stood.
 
 "Whose?"
 
@@ -64,7 +64,7 @@ He bent his head and kissed her, once, in the doorway, with the cold pouring in 
 
 "We can't stay," he said. "Not long. A day at most. Staying's a thing we do on purpose now."
 
-The cottonwood cracked again down by the creek. Far off, past the bend, so faint she couldn't be sure, a crow called. The sundogs had faded to two pale smudges. The crust glittered all the way down to the frozen water. He was thirty-five, and he stood in the doorway with his hand over hers on his heart, and the whole white country lay open in front of them, clean and hard and readable, every direction open, and every direction a place where someone could follow.`,
+The cottonwood cracked again down by the creek. Far off, past the bend, so faint she couldn't be sure, a crow called. The sundogs had faded to two pale smudges. The crust glittered all the way down to the frozen water. He was thirty-five, and he stood in the doorway with his hand over hers on his heart. The whole white country lay open in front of them, clean and hard and readable, every direction open, and every direction a place where someone could follow.`,
   textHot: `The silence woke her.
 
 [player_name] lay in the dark under the buffalo robe and felt the wrongness before she could name it. Her whole body had braced against the wind for three days, every muscle set against that long leaning roar, and now the roar was gone and her body didn't know what to do with itself. Her ears rang with the quiet.
@@ -79,13 +79,13 @@ Far off, something cracked like a rifle shot. She flinched hard against him, and
 
 "Cottonwood," he said into her hair. "Splitting. It'll do that all morning."
 
-She lay against him in the warm dark and let her heart slow. His chest was against her back from shoulder to hip. His knees were tucked in behind hers. She could feel him breathing, slow and deep, and she matched him without meaning to, and for a while there was nothing in the world but that, his warmth soaking into her spine and the cold standing in the dark just past the edge of the robe.
+She lay against him in the warm dark and let her heart slow. His chest was against her back from shoulder to hip. His knees were tucked in behind hers. She could feel him breathing, slow and deep, and she matched him without meaning to. For a while there was nothing in the world but that, his warmth soaking into her spine and the cold standing in the dark just past the edge of the robe.
 
 When the window went gray he got up. The cold rushed into the place he'd been, down her whole back at once, and she gasped and pulled the robe tight.
 
 He fed the stove the last split wood and shouldered the door. It gave with a groan. A slab of snow fell across the sill, and the cold came in.
 
-It wasn't like any cold she knew. It came in through the doorway like a solid thing and stood in the room. It went into her nose and burned. It took her breath as it left her lips and froze it, and she heard it, a tiny dry crackle like tissue paper, her own breath turning to ice in front of her mouth.
+It wasn't like any cold she knew. It came in through the doorway like a solid thing and stood in the room. It went into her nose and burned. It took her breath as it left her lips and froze it. She heard it, a tiny dry crackle like tissue paper, her own breath turning to ice in front of her mouth.
 
 She wrapped the robe round her and went to stand beside him.
 
@@ -109,7 +109,7 @@ Along the cutbank down the creek she saw shapes the storm had hidden. Humps in t
 
 He stopped in the doorway in front of her. The sun was full on his face. He hadn't slept much. He was looking at her as though this were the first clear morning of the world.
 
-She slid one hand out of the robe and laid it on his chest. The cold bit her fingers instantly. Under the wool his heart was going steady and strong, and the warmth of him came up into her palm, and the two feelings ran up her arm side by side, ice and heat.
+She slid one hand out of the robe and laid it on his chest. The cold bit her fingers instantly. Under the wool his heart was going steady and strong, and the warmth of him came up into her palm. The two feelings ran up her arm side by side, ice and heat.
 
 "It's beautiful," she said.
 
@@ -119,15 +119,15 @@ She was twenty-six, and three days ago she had been grateful for every wall. Now
 
 He bent and kissed her.
 
-His lips were cold. The inside of his mouth was warm. The cold air poured round them and the sun lay on her eyelids, red through the lids, and his hand came up under the edge of the robe to the small of her back, through her shirtwaist, and held her against him. She pressed into it. Her body went warm all down the front where it met his, and the back of her stayed in the cold, and the difference made her shiver hard. He felt it and pulled her closer.
+His lips were cold. The inside of his mouth was warm. The cold air poured round them and the sun lay on her eyelids, red through the lids. His hand came up under the edge of the robe to the small of her back, through her shirtwaist, and held her against him. She pressed into it. Her body went warm all down the front where it met his. The back of her stayed in the cold, and the difference made her shiver hard. He felt it and pulled her closer.
 
 He drew back no more than an inch. His breath and hers made one cloud.
 
 "We can't stay," he said. "A day at the most. Staying is something we'd have to mean now."
 
-The cottonwood cracked again by the creek. Far off, past the bend, a crow called, or she thought so. The sundogs had gone to pale smudges. He was thirty-five, and his hand was warm at the small of her back, and hers was on his heart, and the white country lay open below them, glittering, readable, every direction clear and every direction a place where someone could follow.`,
+The cottonwood cracked again by the creek. Far off, past the bend, a crow called, or she thought so. The sundogs had gone to pale smudges. He was thirty-five, and his hand was warm at the small of her back, and hers was on his heart. The white country lay open below them, glittering, readable, every direction clear and every direction a place where someone could follow.`,
   choices: [
-    { id: "scene8e", text: "Ride down to Lodgepole siding by dark and take the first train east into Lodestone", textHot: "Lace your fingers through his mitten, ride for Lodgepole siding by dark, and take the first train east into Lodestone" },
-    { id: "scene8k", text: "Turn north with the sun on your right shoulder", textHot: "Kiss him once more in the cold doorway, then turn north with the sun on your right shoulder" }
+    { id: "scene8e", text: "Ride for Lodgepole siding and take the first train to Lodestone", textHot: "Hold his mittened hand and ride for the train to Lodestone" },
+    { id: "scene8k", text: "Turn north with the sun on your right shoulder", textHot: "Kiss him in the doorway, then turn north" }
   ]
 };

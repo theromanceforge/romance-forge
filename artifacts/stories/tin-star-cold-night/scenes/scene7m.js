@@ -16,7 +16,7 @@ Gideon didn't take the pencil at once. He sat on the harness bench beside her, c
 
 "Then write it."
 
-He took the pencil. He turned the second sheet over to the half side that was still blank and bent over it, and she watched him write, small and square, the way he did everything, without a wasted stroke. It took him a long time. Twice he stopped and looked at the wall, and once he crossed out a word and wrote it again exactly the same, as if the first time it hadn't been true enough.
+He took the pencil. He turned the second sheet over to the half side that was still blank and bent over it. She watched him write, small and square, the way he did everything, without a wasted stroke. It took him a long time. Twice he stopped and looked at the wall, and once he crossed out a word and wrote it again exactly the same, as if the first time it hadn't been true enough.
 
 When he was done he read it to her, low.
 
@@ -28,7 +28,7 @@ He set the pencil down.
 
 "I wrote *I believe*. A man can swear to what he believes, if he says that's what it is." He looked at the page. "Never swear to more than you saw. That goes for me too."
 
-He picked up the pencil again and signed below his own lines, and then, at the very bottom of the sheet, under her name, he wrote it again: *Witness, G. Pruett, late City Marshal.* His name and hers, one above the other, on the same piece of paper, in the same gray lead.
+He picked up the pencil again and signed below his own lines. Then, at the very bottom of the sheet, under her name, he wrote it again: *Witness, G. Pruett, late City Marshal.* His name and hers, one above the other, on the same piece of paper, in the same gray lead.
 
 She looked at it for a long time.
 
@@ -44,7 +44,7 @@ He was thirty-five, and tired, and the lamp found the gray at his temple and the
 
 She didn't think about it. She leaned in and kissed him.
 
-It was brief. His mouth was warm and surprised and then not surprised, and his hand came up and lay along her jaw, light as a moth, and he kissed her back, slow, as if he'd been waiting at a door a long time and wanted to be sure it had really opened. When she drew back, his hand stayed.
+It was brief. His mouth was warm and surprised and then not surprised, and his hand came up and lay along her jaw, light as a moth. He kissed her back, slow, as if he'd been waiting at a door a long time and wanted to be sure it had really opened. When she drew back, his hand stayed.
 
 "I've been wanting to do that for two days," she said, because she didn't know what else to say.
 
@@ -62,14 +62,14 @@ It was brief. His mouth was warm and surprised and then not surprised, and his h
 
 They listened to it. The wind came down Front Street and thumped against the boarded window and shook the bridles on their pegs.
 
-The pages lay on the bench between them, her name and his, one under the other. Two sheets of plain paper that could put a banker in front of a grand jury, or burn in a stove in a minute. Somewhere up the hill a lamp would be burning in a study window. Her mouth still felt his. She sat beside him with her shoulder an inch from his shoulder and the pencil stub cooling on the page, and the snow went on, and the question of how two sheets of paper got from a tack room to Helena sat in the lamplight between them, unanswered.`,
+The pages lay on the bench between them, her name and his, one under the other. Two sheets of plain paper that could put a banker in front of a grand jury, or burn in a stove in a minute. Somewhere up the hill a lamp would be burning in a study window. Her mouth still felt his. She sat beside him with her shoulder an inch from his shoulder and the pencil stub cooling on the page, and the snow went on. The question of how two sheets of paper got from a tack room to Helena sat in the lamplight between them, unanswered.`,
   textHot: `Lodestone, the night of January 10th, the wind still loud in the stovepipe. They had ridden for town to put it on paper, and come the last of the way in a plow-train caboose out of Lodgepole, and now it lay written under the one lamp in the tack room over the City Livery: two sheets, both sides, close.
 
 [player_name] signed first.
 
 Her own name. The real one, from St. Louis. Under it, small, *called Mrs. Lyman Stroud*. The pencil stub was warm from her fingers. Her hand was steady, and she felt the steadiness all the way up her arm into her shoulder, a firm quiet strength she hadn't known was in her.
 
-Gideon sat beside her on the harness bench. His shoulder was against hers. It had been there for an hour, through all the writing, and her body had stopped thinking of it as a touch and started thinking of it as part of her own side.
+Gideon sat beside her on the harness bench. His shoulder was against hers. It had been there for an hour, through all the writing. Her body had stopped thinking of it as a touch and started thinking of it as part of her own side.
 
 "Your turn," she said.
 
@@ -77,7 +77,7 @@ Gideon sat beside her on the harness bench. His shoulder was against hers. It ha
 
 He took the pencil. His fingers closed over the warm place hers had left, and she felt that, absurdly, in her stomach.
 
-He turned the second sheet to its blank half and wrote. She watched his hand. Small square letters, no wasted stroke. He stopped twice and looked at the wall. Once he crossed out a word and wrote the same word again, as if the first time it hadn't been true enough, and she felt her chest go tight watching him do it.
+He turned the second sheet to its blank half and wrote. She watched his hand. Small square letters, no wasted stroke. He stopped twice and looked at the wall. Once he crossed out a word and wrote the same word again, as if the first time it hadn't been true enough. She felt her chest go tight watching him do it.
 
 He read it to her, low, his breath stirring her hair.
 
@@ -101,7 +101,7 @@ She turned her head. He was right there. Thirty-five and worn thin with the road
 
 She kissed him.
 
-She didn't plan it. Her body leaned the last inch on its own. His mouth was warm, and still for one startled heartbeat, and then it moved under hers, slow, and his hand came up and lay along her jaw so lightly she could hardly feel it except as heat. She opened her mouth a little. He made a low sound in his chest and she felt it through her own. His fingers found their way into her hair behind her ear. The kiss went deeper, unhurried, careful, as if he were testing whether the door had truly opened, and every place he touched her came alive, her scalp, her jaw, her lower lip where his caught it.
+She didn't plan it. Her body leaned the last inch on its own. His mouth was warm, and still for one startled heartbeat, and then it moved under hers, slow. His hand came up and lay along her jaw so lightly she could hardly feel it except as heat. She opened her mouth a little. He made a low sound in his chest and she felt it through her own. His fingers found their way into her hair behind her ear. The kiss went deeper, unhurried, careful, as if he were testing whether the door had truly opened, and every place he touched her came alive, her scalp, her jaw, her lower lip where his caught it.
 
 When she drew back she was breathing hard. So was he. His hand stayed in her hair.
 
@@ -123,9 +123,9 @@ He let her go slowly. She watched the lawman come back into his face, careful an
 
 The wind came down Front Street and thumped the boarded window and set the bridles swaying on their pegs.
 
-Her mouth still felt his. Her scalp still felt his fingers. She sat with her shoulder against his shoulder and her pulse still running quick, and the two sheets lay on the bench in front of them, her name and his. Plain paper. It could put a banker in front of a grand jury, or go up in a stove in a minute. Somewhere up the hill a lamp burned in a study. The snow went on. And the question of how two sheets got from a tack room to Helena sat in the lamplight between them, warm from both their hands, unanswered.`,
+Her mouth still felt his. Her scalp still felt his fingers. She sat with her shoulder against his shoulder and her pulse still running quick. The two sheets lay on the bench in front of them, her name and his. Plain paper. It could put a banker in front of a grand jury, or go up in a stove in a minute. Somewhere up the hill a lamp burned in a study. The snow went on. And the question of how two sheets got from a tack room to Helena sat in the lamplight between them, warm from both their hands, unanswered.`,
   choices: [
-    { id: "scene8e", text: "Carry the pages to the station the hour the snow quits", textHot: "Fold the pages inside your shirtwaist, warm against your skin, and carry them to the station the hour the snow quits" },
-    { id: "scene8m", text: "Seal the pages in oilcloth for the mail", textHot: "Seal the pages in oilcloth for the mail with his hands over yours on the knot" }
+    { id: "scene8e", text: "Carry the pages to the station the hour the snow quits", textHot: "Carry the pages in your shirtwaist to the station when the snow quits" },
+    { id: "scene8m", text: "Seal the pages in oilcloth for the mail", textHot: "Seal the pages in oilcloth with his hands over yours on the knot" }
   ]
 };

@@ -2,7 +2,7 @@ export default {
   id: "scene7k",
   layer: 7,
   title: "The Tin Star",
-  text: `The coffee can came down out of the rafters in a sift of dust and old mouse leavings, and Gideon stood holding it in both hands as if it were hot.
+  text: `The coffee can came down out of the rafters in a sift of dust and old mouse leavings. Gideon stood holding it in both hands as if it were hot.
 
 It was a plain tin with the paper label long since peeled away and the lid rusted at the rim. Something inside shifted when he moved it, a small flat weight sliding against the side.
 
@@ -34,7 +34,7 @@ She was twenty-six years old, and she had watched him for a long time now. She'd
 
 "And now?"
 
-He looked at her then. He was thirty-five, and the stove light found every line in his face, and she thought she had never seen anybody look so tired or so honest.
+He looked at her then. He was thirty-five, and the stove light found every line in his face. She thought she had never seen anybody look so tired or so honest.
 
 "Now it means I'm a liar who kept a piece of tin," he said. "And that I still think, God help me, that I'm the man who ought to be wearing it."
 
@@ -62,7 +62,7 @@ He let out his breath, long and unsteady, against her mouth.
 
 "Yes," he said. "God, yes."
 
-He kissed her, and this time he didn't hold anything back. She felt the whole weight of him come into it, two years and five months and every careful inch between them, and she put her arms around him and pulled him down onto the bunk, and the lamp guttered on its nail, and neither of them turned it up.
+He kissed her, and this time he didn't hold anything back. She felt the whole weight of him come into it, two years and five months and every careful inch between them. She put her arms around him and pulled him down onto the bunk. The lamp guttered on its nail, and neither of them turned it up.
 
 The star lay on the crate in the lamplight, face up. Outside the storm went on, and on, and the small hot room held them.
 
@@ -76,8 +76,8 @@ Much later she lay with her head on his shoulder and the robe pulled over them b
 
 She smiled against his skin.
 
-On the crate the star caught a last gleam from the stove and held it. The lamp was low. The stove ticked, settling, and soon it would want feeding, and soon after that the wood would want counting, and somewhere beyond the storm there was a town that spat his name and a man who called her his. She didn't move. She lay with her palm over his heart and the marks of the star's five points fading slowly from her other hand, and watched it shine.`,
-  textHot: `The coffee can came down out of the rafters in a sift of dust, and Gideon held it in both hands as if it might burn him.
+On the crate the star caught a last gleam from the stove and held it. The lamp was low. The stove ticked, settling, and soon it would want feeding, and soon after that the wood would want counting. Somewhere beyond the storm there was a town that spat his name and a man who called her his. She didn't move. She lay with her palm over his heart and the marks of the star's five points fading slowly from her other hand, and watched it shine.`,
+  textHot: `The coffee can came down out of the rafters in a sift of dust. Gideon held it in both hands as if it might burn him.
 
 A plain tin, label long peeled off, lid rusted at the rim. Something inside slid when he moved it, small and flat and heavy.
 
@@ -129,21 +129,21 @@ He reached up slowly and laid his hands on her hips, over her skirt, and held he
 
 "Yes," he said. "God help me. Yes."
 
-She finished the buttons herself. She let the shirtwaist fall. He undid her stays with fingers that shook, and she stepped out of her skirt and petticoat and stood in her chemise in the stove light with her heart slamming, and then she drew that off over her head too, and stood bare in front of him, and let him look.
+She finished the buttons herself. She let the shirtwaist fall. He undid her stays with fingers that shook. She stepped out of her skirt and petticoat and stood in her chemise in the stove light with her heart slamming. Then she drew that off over her head too, and stood bare in front of him, and let him look.
 
 The look was like heat from an open stove door. She felt it on her shoulders, her belly, her thighs. Everywhere it went, her skin rose.
 
 "Come here," he said, hoarse.
 
-She came. She knelt astride him on the bunk and pulled his shirt off over his head and put her hands flat on his chest, the five red marks still in her palm, and felt his heart pounding under them. She kissed him. His mouth opened under hers and his arms closed around her bare back and pulled her against him, skin to skin, and the heat of him went into her everywhere at once and she moaned into his mouth.
+She came. She knelt astride him on the bunk and pulled his shirt off over his head and put her hands flat on his chest, the five red marks still in her palm, and felt his heart pounding under them. She kissed him. His mouth opened under hers and his arms closed around her bare back and pulled her against him, skin to skin. The heat of him went into her everywhere at once and she moaned into his mouth.
 
 They fell back together onto the robe. His hands moved over her, slow, learning, her ribs, the small of her back, the curve of her hip, and wherever they went she pressed into them. She got his belt open. She felt him hard against her and reached for him and heard him groan her name.
 
-She took him into her herself. Slowly. Watching his face. It burned and stretched and then it was only full, only heat, and she sat still over him with her hands on his chest and her eyes on his and felt him tremble under her, holding still for her, letting her have it.
+She took him into her herself. Slowly. Watching his face. It burned and stretched and then it was only full, only heat. She sat still over him with her hands on his chest and her eyes on his and felt him tremble under her, holding still for her, letting her have it.
 
 Then she moved.
 
-It built slow. She found it, the angle, the rhythm, and his hands on her hips helped her find it, and his eyes never left her face. Heat coiled low and tight and climbed. She heard her own breath going short and high. He sat up under her and wrapped her in his arms and put his mouth against her shoulder, and she clung to him and rocked, and it broke over her all at once, shuddering, and she cried out against his hair and felt him follow her, his arms locked around her, his breath tearing.
+It built slow. She found it, the angle, the rhythm, and his hands on her hips helped her find it, and his eyes never left her face. Heat coiled low and tight and climbed. She heard her own breath going short and high. He sat up under her and wrapped her in his arms and put his mouth against her shoulder, and she clung to him and rocked. It broke over her all at once, shuddering. She cried out against his hair and felt him follow her, his arms locked around her, his breath tearing.
 
 They lay tangled under the robe afterward. Her cheek on his chest. His hand in her hair. Her body felt loose and heavy and entirely her own, humming in every inch.
 
@@ -155,7 +155,7 @@ They lay tangled under the robe afterward. Her cheek on his chest. His hand in h
 
 On the crate the star caught a last gleam from the stove. The lamp was low. Soon the fire would want feeding, and the wood counting, and past the storm a town spat his name and a man called her his. She lay with her palm over his heart, the five small marks fading out of her skin one by one, and watched the tin shine.`,
   choices: [
-    { id: "scene8i", text: "Stay under the robe until the stove ticks cold", textHot: "Fit yourself along his bare back and stay under the robe until the stove ticks cold" },
-    { id: "scene8p", text: "Pin the star on his shirt with your own hands", textHot: "Sit up with the robe around your shoulders and pin the star on his shirt with your own hands" }
+    { id: "scene8i", text: "Stay under the robe until the stove ticks cold", textHot: "Fit yourself along his bare back and stay till the stove goes cold" },
+    { id: "scene8p", text: "Pin the star on his shirt with your own hands", textHot: "Pin the star on his shirt with your own hands" }
   ]
 };

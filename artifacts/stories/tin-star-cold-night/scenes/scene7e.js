@@ -50,7 +50,7 @@ She felt cold all through, the deep cold that the stove couldn't reach.
 
 "Why would he say that? The sheriff's office is in the courthouse. Bligh is Lyman's. Bligh put out the handbill."
 
-"Bligh's frightened." Gideon said it as if he'd known it a long while and only now had leave to say it. "Bligh was at that wedding. Whatever happened behind the carriage house, Bligh knows the shape of it, and he's lived in Lodestone long enough to know what Stroud does with men who know the shape of things. Kimbrough doesn't want her near Bligh because Bligh might look at her and lose his nerve." He rubbed his jaw. "That's a man who could be made to talk. If he were scared of the right person."
+"Bligh's frightened." Gideon said it as if he'd known it a long while and only now had leave to say it. "Bligh was at that wedding. Whatever happened behind the carriage house, Bligh knows the shape of it. He's lived in Lodestone long enough to know what Stroud does with men who know the shape of things. Kimbrough doesn't want her near Bligh because Bligh might look at her and lose his nerve." He rubbed his jaw. "That's a man who could be made to talk. If he were scared of the right person."
 
 The stove ticked. The wind went on and on outside, but it had changed its note. It came in gusts now, with gaps between, and in the gaps she could hear the snow hiss against the window.
 
@@ -60,7 +60,7 @@ She was twenty-six years old, and an hour ago she had thought she knew what she 
 
 She got up and went to him and sat down on the floor at his knee. She didn't know what else to do. He put his hand on her hair, lightly, and left it there.
 
-The gusts came and went. The wood along the wall was lower again. Somewhere out on the creek Kimbrough was waiting for the weather to give him one clear hour. In her stocking the little gun lay warm against her leg, the gun a banker wanted back in its velvet, and she sat with Gideon's hand on her head and Kimbrough's words in the room, and more questions than the night had hours for.`,
+The gusts came and went. The wood along the wall was lower again. Somewhere out on the creek Kimbrough was waiting for the weather to give him one clear hour. In her stocking the little gun lay warm against her leg, the gun a banker wanted back in its velvet. She sat with Gideon's hand on her head and Kimbrough's words in the room, and more questions than the night had hours for.`,
   textHot: `*Bring the woman in alive and unmarked. Mr. Stroud's particular on that. Take the little gun off her first thing and keep it whole, he wants it back in its box. Pruett don't signify. If he makes trouble, do him like the Swede, and nobody in the county will ask.*
 
 Kimbrough's orders, as near word for word as they could be got. [player_name] felt them before she understood them. Her skin went tight all over, the way it did when a door opened somewhere behind her in an empty house. She knew the shape of that voice in any words. She'd heard it say *I do so witness* over her marriage.
@@ -115,17 +115,17 @@ The wind changed outside. It came in gusts now, with gaps between, and in each g
 
 She couldn't sit on the bunk any longer. Her body got up without her. She crossed the floor and went down on her knees beside the crate and laid her cheek against his knee.
 
-He went still. Then his hand came down on her hair. Light at first. Then heavier, warm, the whole palm, cupping the back of her head, and she felt the heat of it go through her scalp and down into her shoulders, and the shaking began to come apart.
+He went still. Then his hand came down on her hair. Light at first. Then heavier, warm, the whole palm, cupping the back of her head. She felt the heat of it go through her scalp and down into her shoulders, and the shaking began to come apart.
 
 She shut her eyes. His knee was hard under her cheek, the wool of his trousers rough and smelling of woodsmoke and horse. His fingers moved in her hair, slowly, not stroking, only holding on. She felt his pulse in the heel of his hand where it lay against her temple. It was going fast. Faster than his voice had let on.
 
 She turned her face a little into his leg and breathed him in.
 
-The cold in her belly didn't go. But it had company now, his warmth spreading down from her head through her chest, and the two lay in her side by side, and she could bear it.
+The cold in her belly didn't go. But it had company now, his warmth spreading down from her head through her chest. The two lay in her side by side, and she could bear it.
 
-The gusts came and went. The woodpile along the wall had dropped again. Out on the creek Kimbrough was waiting for one clear hour. The derringer lay warm against her calf, the gun a banker wanted back in its velvet, and Gideon's hand cupped her head, and she knelt against his knee with her eyes shut and more questions in her than the night had hours left to answer.`,
+The gusts came and went. The woodpile along the wall had dropped again. Out on the creek Kimbrough was waiting for one clear hour. The derringer lay warm against her calf, the gun a banker wanted back in its velvet, and Gideon's hand cupped her head. She knelt against his knee with her eyes shut and more questions in her than the night had hours left to answer.`,
   choices: [
-    { id: "scene8g", text: "Ask what the orders say about your derringer", textHot: "Draw the warm derringer out of your stocking, lay it in his palm, and ask what the orders say about it" },
-    { id: "scene8h", text: "Ask which man in Lodestone is frightened enough to talk", textHot: "Keep your cheek against his knee and ask which man in Lodestone is frightened enough to talk" }
+    { id: "scene8g", text: "Ask what the orders say about your derringer", textHot: "Lay the derringer in his palm and ask what the orders want with it" },
+    { id: "scene8h", text: "Ask which man in Lodestone is frightened enough to talk", textHot: "Cheek on his knee, ask who in Lodestone is scared enough to talk" }
   ]
 };

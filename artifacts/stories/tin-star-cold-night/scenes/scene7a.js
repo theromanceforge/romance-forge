@@ -4,19 +4,19 @@ export default {
   title: "The Short Gun",
   text: `The wind quit Lodestone at dusk on the eleventh of January, and by full dark the town was so quiet that [player_name] could hear a dog bark three streets over and the stove in the tack room tick as it cooled.
 
-They had ridden for town, and come the last of the way in the caboose of a plow train out of Lodgepole, and the room over the City Livery was the one roof in Lodestone that owed Gideon anything. It smelled of neatsfoot oil and horse. Bridles hung from pegs along the slanted wall. One lamp stood on a plank table under the eaves, turned low, with a horse blanket nailed over the window so no light showed to the street.
+They had ridden for town, and come the last of the way in the caboose of a plow train out of Lodgepole. The room over the City Livery was the one roof in Lodestone that owed Gideon anything. It smelled of neatsfoot oil and horse. Bridles hung from pegs along the slanted wall. One lamp stood on a plank table under the eaves, turned low, with a horse blanket nailed over the window so no light showed to the street.
 
 She took the derringer out of her stocking and laid it on the table under the lamp.
 
 It looked like nothing there. A toy with a bird's-head grip, two barrels one above the other, short as her palm. The white ribbon was still tied on, gone gray at the edges from three weeks against her leg. She was twenty-six, and she had carried it so long she'd stopped feeling it as a gun. Now it lay in the light and she felt it again, all of it, the evening it was given, the hand that gave it.
 
-Gideon didn't touch it at first. He was thirty-five, and he had handled more guns than she'd handled spoons, and he sat on the upturned feed box and looked at this one the way he'd look at a track in the snow.
+Gideon didn't touch it at first. He was thirty-five, and he had handled more guns than she'd handled spoons. He sat on the upturned feed box and looked at this one the way he'd look at a track in the snow.
 
 "May I?"
 
 "It's why I put it there."
 
-He picked it up by the frame, not the grip, and turned it to the lamp. He pressed the latch and the barrels swung up on their pivot, and he looked down both of them, and turned them to the light again, and sniffed once, the way a man smells milk.
+He picked it up by the frame, not the grip, and turned it to the lamp. He pressed the latch and the barrels swung up on their pivot. He looked down both of them, and turned them to the light again, and sniffed once, the way a man smells milk.
 
 "Both loaded," he said. "Both clean. Nobody's fired this since it was oiled." He set it down open. "Remington double. Forty-one rimfire. It's a sorry little cartridge. Across a street it'd hardly make a man sit down." He touched the muzzle with one finger. "At ten feet it'll kill him as dead as a Winchester."
 
@@ -40,7 +40,7 @@ They both looked at it.
 
 Gideon wrote on the sheet at his elbow with the stub of pencil, small and square, the way he wrote everything. *Remington double derringer, .41 rimfire. Stamped No. 2. Engraved L.S. to his bride. Given by L. Stroud, 18 Dec. 1886, from a cased pair, walnut case, blue velvet.* He didn't write anything he hadn't been told.
 
-"Nobody buys one of these alone," he said. "They come two in a box. A man buys them for a wedding present or a pair of dueling toys, and he keeps them together, because a pair is worth more than two singles. You've got No. 2." He laid the pencil down. "Then somewhere there's a No. 1. And the last place you saw it, if you saw it at all, was a velvet hollow in Lyman Stroud's study, an hour before a man was shot behind the carriage house with a small gun."
+"Nobody buys one of these alone," he said. "They come two in a box. A man buys them for a wedding present or a pair of dueling toys. He keeps them together, because a pair is worth more than two singles. You've got No. 2." He laid the pencil down. "Then somewhere there's a No. 1. And the last place you saw it, if you saw it at all, was a velvet hollow in Lyman Stroud's study, an hour before a man was shot behind the carriage house with a small gun."
 
 She heard the care in it. He hadn't said Lyman fired. He hadn't said anybody did.
 
@@ -58,10 +58,10 @@ She knew that window. She had stood inside it in white silk and been handed a gu
 
 "He's always home." Gideon came and stood beside her, not touching, looking where she looked. "That's the trouble with a man like Stroud. He doesn't have to go anywhere. Everything comes up the hill to him."
 
-The lamp in the study burned on. Behind her the derringer lay open under the light, its two barrels clean, its number bared. Gideon's half page of pencil sat next to it with room left at the bottom. The cold came in around the window frame against her fingers, and up the hill a velvet hollow sat in a walnut box in a lit room, filled or empty, she couldn't say which, and she was the only one in Lodestone who had ever seen it open.`,
+The lamp in the study burned on. Behind her the derringer lay open under the light, its two barrels clean, its number bared. Gideon's half page of pencil sat next to it with room left at the bottom. The cold came in around the window frame against her fingers, and up the hill a velvet hollow sat in a walnut box in a lit room, filled or empty, she couldn't say which. She was the only one in Lodestone who had ever seen it open.`,
   textHot: `The wind quit Lodestone at dusk on the eleventh of January, and by full dark the quiet was so deep that [player_name] could feel it on her skin, the way she'd feel a held breath in a crowded room.
 
-They had ridden for town and come the last of the way in a plow-train caboose out of Lodgepole, and the room over the City Livery was the one roof in Lodestone that owed Gideon a debt. Neatsfoot oil and horse. Bridles on pegs. A lamp on a plank table, turned low, a horse blanket nailed over the window.
+They had ridden for town and come the last of the way in a plow-train caboose out of Lodgepole. The room over the City Livery was the one roof in Lodestone that owed Gideon a debt. Neatsfoot oil and horse. Bridles on pegs. A lamp on a plank table, turned low, a horse blanket nailed over the window.
 
 She put her foot up on the feed box, drew her skirt to the knee, and slid the derringer out of her stocking.
 
@@ -73,7 +73,7 @@ Gideon had watched her take it out. She'd seen him watch, his eyes going to her 
 
 "That's why it's on the table."
 
-He lifted it by the frame. She watched his hands, the scarred tips of two fingers, the patience in them. He thumbed the latch and the barrels tipped up on their pivot, and he held them to the lamp and looked down each one and sniffed, once.
+He lifted it by the frame. She watched his hands, the scarred tips of two fingers, the patience in them. He thumbed the latch and the barrels tipped up on their pivot. He held them to the lamp and looked down each one and sniffed, once.
 
 "Both loaded. Both clean. Nobody's fired this since the oil." He set it down open between them. "Forty-one rimfire. Across a street, it's a poor thing. A man might not even fall." His finger rested on the muzzle. "At ten feet it kills him."
 
@@ -87,11 +87,11 @@ She bent to the lamp, and he leaned in beside her so they could both see, and hi
 
 "And under the ribbon?"
 
-She untied it herself. Her fingers weren't steady, and his hand came over hers, not taking the knot, only holding her hand still while she worked it, and the ribbon came loose and lay on the boards like something shed.
+She untied it herself. Her fingers weren't steady, and his hand came over hers, not taking the knot, only holding her hand still while she worked it. The ribbon came loose and lay on the boards like something shed.
 
 No. 2. Stamped small and deep.
 
-His hand stayed over hers on the table. She didn't take hers away. She could feel his pulse in the heel of his palm, and her own answering it through the back of her hand, and she spoke to the lamp because she couldn't look at him and say it.
+His hand stayed over hers on the table. She didn't take hers away. She could feel his pulse in the heel of his palm, and her own answering it through the back of her hand. She spoke to the lamp because she couldn't look at him and say it.
 
 "He gave it to me in his study. Before the supper. A walnut box on the desk with brass corners. Blue velvet inside. Two hollows, shaped for it." She swallowed. "He lifted one out. The ribbon was already on."
 
@@ -111,7 +111,7 @@ She heard what he didn't say. He hadn't named Lyman. He hadn't named anyone.
 
 "Anyone that house let in could have walked into that study. But he'd have to know the box was there. He'd have to want a gun that small. He'd have to carry it out under a coat, and carry it back, or not."
 
-She got up and went to the window and lifted the corner of the blanket. He came behind her. Not touching. Then touching, his chest against her back, his breath at her hair, and she leaned into him before she knew she would and felt him take her weight.
+She got up and went to the window and lifted the corner of the blanket. He came behind her. Not touching. Then touching, his chest against her back, his breath at her hair. She leaned into him before she knew she would and felt him take her weight.
 
 Lodestone lay white under the stars. Front Street drifted to the sills. The bank, dark on its corner. And up the hill, above all of it, the Stroud house, pale and square, with one lamp burning low in a ground-floor window on the east side.
 
@@ -121,9 +121,9 @@ Her body knew that window before she did. Her stomach dropped. She had stood beh
 
 "He's always home." His voice moved against her hair. "Everything comes up the hill to him."
 
-She felt his arms come round her waist, slow, asking, and she put her hands over his and held them there. Her back was warm all down its length where he pressed it. Her fingertips were cold on the glass. Behind them the derringer lay open on the table, clean and bared, beside a half page of pencil with room still at the foot of it. Up the hill a lamp burned in a study where a walnut box sat on a desk with its velvet hollow full or empty, and she was the only one in this town who had ever seen it open.`,
+She felt his arms come round her waist, slow, asking, and she put her hands over his and held them there. Her back was warm all down its length where he pressed it. Her fingertips were cold on the glass. Behind them the derringer lay open on the table, clean and bared, beside a half page of pencil with room still at the foot of it. Up the hill a lamp burned in a study where a walnut box sat on a desk with its velvet hollow full or empty. She was the only one in this town who had ever seen it open.`,
   choices: [
-    { id: "scene8g", text: "Ask him how a man gets into Stroud's study at night", textHot: "Keep your shoulder against his at the window and ask him how a man gets into Stroud's study at night" },
-    { id: "scene8m", text: "Write down every mark on the derringer and seal the page", textHot: "Take the pencil out of his warm fingers, write down every mark on the derringer, and seal the page" }
+    { id: "scene8g", text: "Ask him how a man gets into Stroud's study at night", textHot: "Ask him how a man gets into Stroud's study at night" },
+    { id: "scene8m", text: "Write down every mark on the derringer and seal the page", textHot: "Take the pencil and write down every mark on the derringer" }
   ]
 };

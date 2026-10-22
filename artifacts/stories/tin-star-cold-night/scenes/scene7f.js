@@ -38,7 +38,7 @@ No horse.
 
 He looked at her a moment longer than he needed to. Then he nodded.
 
-Outside, he knelt in the snow and bound the webs to her felt overshoes, working the stiff rawhide with his bare fingers until they went red, then white, and she made him put his mittens back on and let her tie the last knot herself, the way he showed her. She stood. The webs lay on the crust like two great leaves. She took a step and the left frame caught the right and she went down sideways into the drift with a sound she was glad nobody else heard.
+Outside, he knelt in the snow and bound the webs to her felt overshoes, working the stiff rawhide with his bare fingers until they went red, then white. She made him put his mittens back on and let her tie the last knot herself, the way he showed her. She stood. The webs lay on the crust like two great leaves. She took a step and the left frame caught the right and she went down sideways into the drift with a sound she was glad nobody else heard.
 
 "Roll," he said. "Onto the frames. Push."
 
@@ -60,9 +60,9 @@ The cottonwoods along the creek bottom stood black against the white, a mile off
 
 "Coming here."
 
-"Coming up the creek. There's nowhere else up the creek to come." He didn't move. He stood with his rifle on his shoulder and watched them, and she watched him, and saw the arithmetic go across his face again and come out to a number he didn't like. "They've got horses and we've got webs. They know it. That's why they're not hurrying."
+"Coming up the creek. There's nowhere else up the creek to come." He didn't move. He stood with his rifle on his shoulder and watched them. She watched him, and saw the arithmetic go across his face again and come out to a number he didn't like. "They've got horses and we've got webs. They know it. That's why they're not hurrying."
 
-The wind breathed in and out across the snow. The webs pressed cold through the felt at her soles. Behind her the cabin door stood open and the stove smoke went up thin and gray, a mark on the sky anybody on the creek could read. Gideon stood beside her with the Winchester and his breath going white, and the three dark shapes came on through the cottonwoods, slow and sure, like men who already knew how this ended and were only coming up to see it done.`,
+The wind breathed in and out across the snow. The webs pressed cold through the felt at her soles. Behind her the cabin door stood open and the stove smoke went up thin and gray, a mark on the sky anybody on the creek could read. Gideon stood beside her with the Winchester and his breath going white. The three dark shapes came on through the cottonwoods, slow and sure, like men who already knew how this ended and were only coming up to see it done.`,
   textHot: `In the morning there was no living horse in the shed.
 
 [player_name] stood in the lean-to doorway with the rope in her mitten and felt it in her stomach first, a slow drop, the way a stair that isn't there drops under your foot in the dark. Gnawed stall boards. Frozen dung. A halter rope hanging from its ring with nothing on the end. The smell of horse still thick in the cold, and that was the worst of it, the smell without the warm body.
@@ -95,13 +95,13 @@ His fingers went white. She saw it.
 
 "Mittens," she said. "Now. I'll do the last."
 
-He looked up at her. Something went across his face. He put the mittens on and guided her hands instead, his over hers, and she tied the last knot with his mittened hands closed around her own, and her heart was going hard for no reason that had anything to do with rawhide.
+He looked up at her. Something went across his face. He put the mittens on and guided her hands instead, his over hers. She tied the last knot with his mittened hands closed around her own. Her heart was going hard for no reason that had anything to do with rawhide.
 
 She stood. Took a step. The left frame caught the right and she went over sideways into the drift, snow down her collar and up her sleeves, cold all along her ribs.
 
 "Roll," he said. "Push."
 
-She rolled. She pushed. She came up white to the elbows with her face burning, and he didn't laugh, and she could see in his eyes what it cost him.
+She rolled. She pushed. She came up white to the elbows with her face burning. He didn't laugh, and she could see in his eyes what it cost him.
 
 She fell four more times. Each time the snow found a new place on her skin. Each time she came up hotter in the face and colder everywhere else. The fifth time she didn't fall. She went twenty steps along the cutbank, feet wide, leaning, her thighs already on fire, every muscle from hip to knee shaking. When she turned at the end, he was watching her with a look that went through her like a swallow of hot coffee.
 
@@ -121,11 +121,11 @@ Her legs, which had been burning, went weak. Her heart was knocking against her 
 
 "Coming here."
 
-"Nowhere else up this creek to come." He stood still with the rifle on his shoulder. He moved, one step, so that his arm came against hers, and stayed there, and the pressure of it went through her sleeve and into the bone. "They have horses and we have webs. They know it. That's why they aren't in a hurry."
+"Nowhere else up this creek to come." He stood still with the rifle on his shoulder. He moved, one step, so that his arm came against hers, and stayed there. The pressure of it went through her sleeve and into the bone. "They have horses and we have webs. They know it. That's why they aren't in a hurry."
 
 The wind breathed in and out across the snow. The webs pressed cold through the felt at her soles, and her thighs trembled from the falling, and her cheeks stung. Behind them the cabin door stood open and the stove smoke went up thin and gray, a mark on the sky for anyone. Gideon's arm stayed hard against hers. She leaned on it. The three dark shapes came on through the cottonwoods, slow and certain, like men who knew already how this ended and were only coming up to watch.`,
   choices: [
-    { id: "scene8b", text: "Let Gideon walk out to the riders alone", textHot: "Hold his face in your mittens one breath too long, then let him walk out to the riders alone" },
-    { id: "scene8d", text: "Walk out beside him with the derringer up your sleeve", textHot: "Slide the warm derringer up your sleeve and walk out beside him, close enough to feel his arm against yours" }
+    { id: "scene8b", text: "Let Gideon walk out to the riders alone", textHot: "Hold his face a breath too long, then let him go out alone" },
+    { id: "scene8d", text: "Walk out beside him with the derringer up your sleeve", textHot: "Slide the derringer up your sleeve and walk out at his side" }
   ]
 };

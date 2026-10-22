@@ -2,7 +2,7 @@ export default {
   id: "scene7o",
   layer: 7,
   title: "How Far to the Milk River",
-  text: `Gideon took the widow's old survey map out of his saddlebag and unfolded it across the bunk, and it was bigger than [player_name] had expected, and older, and the creases had worn through in places so that the country fell apart along the folds.
+  text: `Gideon took the widow's old survey map out of his saddlebag and unfolded it across the bunk. It was bigger than [player_name] had expected, and older. The creases had worn through in places so that the country fell apart along the folds.
 
 It was drawn in brown ink on linen-backed paper, the work of some government man with a steady hand. Rivers in fine blue lines. Ranges in little hatched caterpillars. Here and there a name in tiny copperplate: *Judith R.*, *Arrow Cr.*, *Bear Paw Mts.* Across the top, a dotted line ran from one edge of the map to the other with nothing written over it at all.
 
@@ -30,7 +30,7 @@ She looked at it. Three hundred miles. She had come out from St. Louis on the ca
 
 "Horses."
 
-"Horses, two weeks. But a horse this winter eats hay that can't be bought for love or money, and there's no grass under that crust for two hundred miles. Every ranch between here and the Missouri is watching its stock die. We'd have to carry feed, or buy it from men who'll remember the price and the faces." He touched the paper. "And the faces are on handbills."
+"Horses, two weeks. But a horse this winter eats hay that can't be bought for love or money. There's no grass under that crust for two hundred miles. Every ranch between here and the Missouri is watching its stock die. We'd have to carry feed, or buy it from men who'll remember the price and the faces." He touched the paper. "And the faces are on handbills."
 
 She looked at the map until the lines blurred.
 
@@ -64,14 +64,14 @@ She was twenty-six, and she sat on the cold floor with her finger on the edge of
 
 She didn't answer that. She didn't trust her voice.
 
-The lamp hissed. The wind went on outside, and the window was black. On the crate his saddlebag hung open, empty now, and the map lay across the bunk with its worn creases and its blue thread of a river at the top, and his finger and hers rested side by side on a row of dots that was the end of Lyman Stroud's reach.
+The lamp hissed. The wind went on outside, and the window was black. On the crate his saddlebag hung open, empty now. The map lay across the bunk with its worn creases and its blue thread of a river at the top, and his finger and hers rested side by side on a row of dots that was the end of Lyman Stroud's reach.
 
-She looked at the two hands on the paper, his scarred and brown, hers red at the knuckles, a quarter inch apart. Three hundred miles. A month on webs, or two weeks on horses nobody could feed. She didn't move her hand away, and he didn't move his, and the map lay between them with all its price written on it in a government man's brown ink, waiting to be paid.`,
+She looked at the two hands on the paper, his scarred and brown, hers red at the knuckles, a quarter inch apart. Three hundred miles. A month on webs, or two weeks on horses nobody could feed. She didn't move her hand away, and he didn't move his. The map lay between them with all its price written on it in a government man's brown ink, waiting to be paid.`,
   textHot: `Gideon took the widow's old survey map out of his saddlebag, and [player_name] sat down beside him on the bunk, close enough that her shoulder fit against his, and he unfolded it across both their laps.
 
 It was bigger than she'd thought, and older. Linen-backed, the creases worn through so the country came apart along the folds. Brown ink, fine blue rivers, ranges drawn as little hatched caterpillars. *Judith R.* *Arrow Cr.* *Bear Paw Mts.* Across the top a dotted line ran edge to edge with nothing written over it.
 
-The paper lay warm on her thighs from his saddlebag and his hands. His thigh was against hers under it. She could feel the long muscle there through two layers of wool, and her body attended to it with a kind of helpless thoroughness, even while her eyes followed the map.
+The paper lay warm on her thighs from his saddlebag and his hands. His thigh was against hers under it. She could feel the long muscle there through two layers of wool. Her body attended to it with a kind of helpless thoroughness, even while her eyes followed the map.
 
 "Here," he said, and laid his finger near the bottom on a thin nameless thread. "Lodgepole Creek."
 
@@ -95,7 +95,7 @@ She'd come out from St. Louis on the cars, eleven hundred miles, three days of b
 
 "Two weeks. But there's no grass under that crust for two hundred miles, and no hay to be bought from men who won't remember the faces that bought it." His finger tapped the paper, and she felt the tap in her leg. "The faces are on handbills."
 
-The lamp hissed. She leaned harder into his shoulder. He leaned back. Their weight met and held, like two halves of an arch, and she felt the warmth of him go through her sleeve and into the bone.
+The lamp hissed. She leaned harder into his shoulder. He leaned back. Their weight met and held, like two halves of an arch. She felt the warmth of him go through her sleeve and into the bone.
 
 "What's in between?"
 
@@ -125,11 +125,11 @@ She was twenty-six, and she sat with her shoulder against his and her finger on 
 
 "No." A long breath. She felt it go out of him against her side. "I've thought of it. I never had a reason good enough."
 
-She couldn't answer that. Her eyes had gone hot. She turned her face toward his shoulder instead and pressed her cheek against the wool, and felt him go still, and then felt his head tip, very slightly, until his jaw rested against her hair.
+She couldn't answer that. Her eyes had gone hot. She turned her face toward his shoulder instead and pressed her cheek against the wool, and felt him go still. Then felt his head tip, very slightly, until his jaw rested against her hair.
 
-The wind went on outside, and the window was black. The empty saddlebag hung on the crate. The map lay warm across their laps with its worn creases and its blue thread at the top. His finger and hers rested on a row of dots that was the end of Lyman Stroud's reach, a quarter inch apart, and neither of them closed it, and the price of three hundred miles lay written all over the paper in a government man's brown ink, waiting to be paid.`,
+The wind went on outside, and the window was black. The empty saddlebag hung on the crate. The map lay warm across their laps with its worn creases and its blue thread at the top. His finger and hers rested on a row of dots that was the end of Lyman Stroud's reach, a quarter inch apart, and neither of them closed it. The price of three hundred miles lay written all over the paper in a government man's brown ink, waiting to be paid.`,
   choices: [
-    { id: "scene8k", text: "Leave for the Milk River at first light", textHot: "Fold the map against his chest, press your mouth to his jaw, and tell him you leave for the Milk River at first light" },
-    { id: "scene8o", text: "Ask him what he leaves behind if you go", textHot: "Lay your hand over his on the map and ask him what he leaves behind if you go" }
+    { id: "scene8k", text: "Leave for the Milk River at first light", textHot: "Kiss his jaw and tell him you leave for the Milk River at first light" },
+    { id: "scene8o", text: "Ask him what he leaves behind if you go", textHot: "Lay your hand on his and ask what he leaves behind if you go" }
   ]
 };

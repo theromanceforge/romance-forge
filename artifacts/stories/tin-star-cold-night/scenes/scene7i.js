@@ -4,7 +4,7 @@ export default {
   title: "A Wife in Law",
   text: `"There are three things the law says about a wife," Gideon said, "and Lyman Stroud needs every one of them."
 
-He was sitting on the crate with his hands loose between his knees, and he said it the way he said most things, quietly, as if he'd been turning it over for a long time before he let it out. [player_name] sat on the edge of the bunk across from him. The stove ticked between them.
+He was sitting on the crate with his hands loose between his knees. He said it the way he said most things, quietly, as if he'd been turning it over for a long time before he let it out. [player_name] sat on the edge of the bunk across from him. The stove ticked between them.
 
 "Tell me," she said. "All three. Don't make them sound kinder than they are."
 
@@ -16,9 +16,9 @@ He was sitting on the crate with his hands loose between his knees, and he said 
 
 He held up a second finger.
 
-"A wife can't give evidence against her husband. Not without his say-so. It's in the statutes, black and white. If Stroud were ever charged with anything, anything at all, and his wife stood up to say what she saw, the judge would sit her down before she got her name out. It doesn't matter what she saw or how plain. She's not a witness. She's furniture."
+"A wife can't give evidence against her husband. Not without his say-so. It's in the statutes, black and white. If Stroud were ever charged with anything, anything at all. His wife stood up to say what she saw, the judge would sit her down before she got her name out. It doesn't matter what she saw or how plain. She's not a witness. She's furniture."
 
-[player_name] felt that one go into her and stay. She was twenty-six. She had sat in her father's parlor while men talked over her head about the note, and she had thought she knew what it was to be furniture.
+[player_name] felt that one go into her and stay. She was twenty-six. She had sat in her father's parlor while men talked over her head about the note. She had thought she knew what it was to be furniture.
 
 "I could still speak," she said. "If they put me on trial. For the man in the snow."
 
@@ -74,10 +74,10 @@ Something moved across Gideon's face, quick and unguarded. He was thirty-five, a
 
 "Don't promise his money back yet," he said. He leaned forward. "Nobody knows what a judge will end up calling you. I won't pretend I do."
 
-She held his eyes. Between them the stove burned low, and the wood along the wall was lower than it had been, and outside the storm went on. She sat on the edge of the bunk with the law of wives laid out in front of her like three cold coins on a table, and she was no longer sure which one she was, and for the first time since the eighteenth of December she wanted badly to find out.`,
+She held his eyes. Between them the stove burned low, and the wood along the wall was lower than it had been, and outside the storm went on. She sat on the edge of the bunk with the law of wives laid out in front of her like three cold coins on a table. She was no longer sure which one she was, and for the first time since the eighteenth of December she wanted badly to find out.`,
   textHot: `"There are three things the law says about a wife," Gideon said, "and Lyman Stroud needs all three."
 
-[player_name] felt the word *wife* land on her skin like a cold hand. She sat on the edge of the bunk across from him, and her body drew in on itself without asking her, knees together, arms close, as if the word could find its way under her clothes.
+[player_name] felt the word *wife* land on her skin like a cold hand. She sat on the edge of the bunk across from him. Her body drew in on itself without asking her, knees together, arms close, as if the word could find its way under her clothes.
 
 "Tell me," she said. "Don't make them gentle."
 
@@ -91,7 +91,7 @@ A second finger.
 
 "A wife can't give evidence against her husband without his leave. If Stroud ever stood charged, and his wife got up to say what she saw, the judge would sit her down before she'd said her name. She's not a witness. She's a chair in his parlor."
 
-She felt that one go down through her chest and settle in her belly, cold and heavy. She was twenty-six. She had sat in her father's parlor while men discussed the note over her head, and she'd thought she knew already what it was to be a chair.
+She felt that one go down through her chest and settle in her belly, cold and heavy. She was twenty-six. She had sat in her father's parlor while men discussed the note over her head. She'd thought she knew already what it was to be a chair.
 
 "At my own trial I could speak."
 
@@ -147,7 +147,7 @@ She felt that stillness more than she'd have felt a touch. It went straight thro
 
 The stove ticked. The wind leaned in and drew off. The stacked wood by the door had shrunk again. She sat across from him with her own body under her own hands and the law of wives laid out between them like three cold coins, and for the first time since the eighteenth of December she wanted, with every inch of her skin, to know exactly what she was.`,
   choices: [
-    { id: "scene8f", text: "Ask him how a woman stops being a wife in Montana", textHot: "Take his hand off his knee, hold it in both of yours, and ask him how a woman stops being a wife in Montana" },
-    { id: "scene8n", text: "Ask what the law would call the two of you in one bed", textHot: "Look at the one bunk, then at his mouth, and ask what the law would call the two of you in it" }
+    { id: "scene8f", text: "Ask him how a woman stops being a wife in Montana", textHot: "Hold his hand and ask how a woman stops being a wife in Montana" },
+    { id: "scene8n", text: "Ask what the law would call the two of you in one bed", textHot: "Look at the one bunk and ask what the law would call you two in it" }
   ]
 };

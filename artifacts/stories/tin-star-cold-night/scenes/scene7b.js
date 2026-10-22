@@ -4,7 +4,7 @@ export default {
   title: "Forty Dollars a Month",
   text: `"Forty dollars a month," Gideon said.
 
-He said it to the stove, not to her. He was sitting with his forearms on his knees and his hands hanging, and he said it the way a man reads out a figure he has added up too many times and always gets the same.
+He said it to the stove, not to her. He was sitting with his forearms on his knees and his hands hanging. He said it the way a man reads out a figure he has added up too many times and always gets the same.
 
 [player_name] waited. The fire ticked. Outside the second day of the storm went on throwing itself at the wall.
 
@@ -14,7 +14,7 @@ He said it to the stove, not to her. He was sitting with his forearms on his kne
 
 "Because the city paid seventy-five, and forty on top of it was the difference between a cot behind the jail and a room with a window and a stove of my own. Because every man before me had taken it and nothing had happened to any of them. Because I told myself a man can take money and still not be bought, so long as he doesn't let it tell him what to do." His mouth went thin. "That's the thing every bought man tells himself. I'd heard drunks say it in my own jail and despised them."
 
-She was twenty-six, and she sat on the edge of the bunk with her hands folded hard in her lap, and she didn't say anything, because nothing she could think of was true enough.
+She was twenty-six, and she sat on the edge of the bunk with her hands folded hard in her lap. She didn't say anything, because nothing she could think of was true enough.
 
 "Then the summer of '84," Gideon said. "Stroud swore out a complaint against a homesteader on the creek south of town. Jory Lund. Two hides with the brands cut out and a man who'd seen him near Stroud's range. I read the complaint and I knew it was thin. A grand jury would have laughed. I arrested him anyway." He was thirty-five, and he said it without dropping his eyes. "I told myself it was to keep him safe. There were night riders in the county that month, and a cell is safer than a claim shack. Maybe that was even true. But I can't swear to you that forty dollars a month didn't make Stroud's complaint read a little thicker than it was. I've had two years to look at it, and I still can't swear that."
 
@@ -62,14 +62,14 @@ She turned around.
 
 He was looking at her the way a man looks at weather he can't change, steady and unasking. He had given her the whole of it, the money and the cell and the night he didn't stay, laid out with nothing rubbed off. He hadn't asked her to forgive him. He hadn't asked her for anything.
 
-The wood along the wall was lower than yesterday. The light in the window was as bright as it would get today, and it would start going in a few hours. She stood with her back to the frost and her hands cold and her heart going hard, and the forty dollars lay in the room between them like a coin on a table, and Gideon sat by the stove and waited to learn what she would do with it.`,
+The wood along the wall was lower than yesterday. The light in the window was as bright as it would get today, and it would start going in a few hours. She stood with her back to the frost and her hands cold and her heart going hard. The forty dollars lay in the room between them like a coin on a table. Gideon sat by the stove and waited to learn what she would do with it.`,
   textHot: `"Forty dollars a month," Gideon said.
 
-[player_name] felt the number land in her stomach before her mind took it up. He said it to the stove door, forearms on his knees, hands hanging loose between them, and she watched those hands because she couldn't watch his face.
+[player_name] felt the number land in her stomach before her mind took it up. He said it to the stove door, forearms on his knees, hands hanging loose between them. She watched those hands because she couldn't watch his face.
 
 "The stock growers paid it. Through Stroud's bank. First of every month, an envelope at Coyle's window with my name on it in a clerk's hand. Every city marshal in Lodestone drew it, before me and after. A retainer, they called it, to watch the pens and the cattle cars." His thumb rubbed the scarred tip of his finger. "It was a bribe that wiped its boots at the door. I knew it the first month. I took it fourteen months."
 
-Her hands went cold in her lap. She pressed them together between her knees. She was twenty-six, and she'd heard men in her father's store explain away every kind of money, and she had never once wanted so badly to hear an explanation work.
+Her hands went cold in her lap. She pressed them together between her knees. She was twenty-six, and she'd heard men in her father's store explain away every kind of money. She had never once wanted so badly to hear an explanation work.
 
 "Why?"
 
@@ -83,7 +83,7 @@ The stove ticked. The second day of the storm leaned on the wall. Her heart was 
 
 "Never saw it till the council table. That's true, and you can weigh it." His jaw moved. "But you see why I never shouted it in the street. A man who takes forty in an envelope hasn't got much ground to say he'd never take two hundred."
 
-She stood up. She had to. Her body couldn't sit still with it. She went to the window and put her palm flat on the frost, and the cold bit into her hand and she held it there, because it gave her something to feel besides the heat crawling up her face.
+She stood up. She had to. Her body couldn't sit still with it. She went to the window and put her palm flat on the frost. The cold bit into her hand and she held it there, because it gave her something to feel besides the heat crawling up her face.
 
 He'd been bought first. Before Lyman's parlor. Before she'd heard the word Lodestone.
 
@@ -115,13 +115,13 @@ She crossed the floor without meaning to. She stopped in front of him, close, he
 
 "Because you asked. And because if you ever stand up in a court and say a true word about Stroud, his lawyer finds that envelope in a week." His eyes held hers. "Better from me, here, than from him, there."
 
-She looked down at him. Her palm still burned from the frost. She wanted to put it on his face, cold, and make him feel it. She wanted to hit him. She wanted to put her mouth where his jaw was working and stop it. Every one of those wants ran through her at once, and her hand lifted an inch from her side and hung there in the warm air between them.
+She looked down at him. Her palm still burned from the frost. She wanted to put it on his face, cold, and make him feel it. She wanted to hit him. She wanted to put her mouth where his jaw was working and stop it. Every one of those wants ran through her at once. Her hand lifted an inch from her side and hung there in the warm air between them.
 
 He saw it. He didn't move toward it. He only waited, with the whole of it given over, nothing rubbed out, asking for nothing.
 
-The wood along the wall was lower than yesterday. The light in the frost was as bright as it would get, and in a few hours it would start to fail. Her hand hung in the air by his face, cold palm and hot fingers, and her pulse knocked in her wrist, and the forty dollars lay between them like a coin on a table, and Gideon sat under her hand and let her be the one to move.`,
+The wood along the wall was lower than yesterday. The light in the frost was as bright as it would get, and in a few hours it would start to fail. Her hand hung in the air by his face, cold palm and hot fingers, and her pulse knocked in her wrist. The forty dollars lay between them like a coin on a table. Gideon sat under her hand and let her be the one to move.`,
   choices: [
-    { id: "scene8j", text: "Forgive him with your mouth instead of your words", textHot: "Cross to him, take his face in your cold hands, and forgive him with your mouth instead of your words" },
-    { id: "scene8o", text: "Tell him north is the one place nobody knows what he took", textHot: "Sit down against his knees and tell him north is the one place nobody knows what he took" }
+    { id: "scene8j", text: "Forgive him with your mouth instead of your words", textHot: "Take his face in your cold hands and forgive him with your mouth" },
+    { id: "scene8o", text: "Tell him north is the one place nobody knows what he took", textHot: "Sit against his knees and tell him nobody up north knows what he took" }
   ]
 };
