@@ -10,7 +10,7 @@ The advisory comes through the Sandpiper's crank radio while you're putting your
 
 Lonnie's house is on the sound side, two lots down from a tall silver-shingled house that you know without asking is Hollis's, because of the truck-shaped bare spot in the yard. Lonnie's is low and old and patched in three colors of siding. There's a boat on a lift at the end of a short dock, and a screened porch across the whole back, facing the water, with a roof that sags in the middle like a hammock. Somebody has wedged a four-by-four under one corner of it, a long time ago, from the look of the wood.
 
-He's on the porch with a crab pot across his knees and a pair of pliers, closing it up with hog rings for the winter. The VHF on the windowsill is muttering in two voices about whether the Coast Guard station is pulling its boats out.
+He's on the porch with a crab pot across his knees and a pair of pliers, closing it up with hog rings for the winter. The boat radio on the windowsill is muttering in two voices about whether the Coast Guard station is pulling its boats out.
 
 "Doc." He kicks a five-gallon bucket toward you with his foot. "Sit."
 
@@ -30,7 +30,7 @@ You sit on the bucket. He pours you coffee from a thermos into a mug that says O
 
 "Six years ago this January. Fish house down at the end of Pound Net Road caught at two in the morning. Old wooden building, ice plant and all, been there since my granddaddy's time. I was captain of the company then." He taps his chest, once, with two fingers. "Me. I had four on the truck, counting me. Should have had eight. One on the pump, me in the yard, two to go in. It was January, half the roster was off-island or sick or drunk, and I had four, and Hollis was one of them. He was county then. He was off duty. He come because I called him."
 
-The VHF says something about Oregon Inlet. Lonnie reaches over and turns it down without looking.
+The boat radio says something about Oregon Inlet. Lonnie reaches over and turns it down without looking.
 
 "I sent two men in with a line. Hollis and Danny Oakes. Danny was his best friend since they could walk. Thirty-one years old." He stops. "I sent them in with nobody standing outside the door. You're supposed to have somebody standing outside the door, ready to go in after. That's the rule. I didn't have anybody to put there, so I didn't put anybody there."
 
@@ -85,7 +85,7 @@ Lonnie's house is on the sound side, two lots down from a tall silver-shingled h
 
 Lonnie's is low and old, patched in three colors of siding. A boat hangs on a lift at the end of a short dock. A screened porch runs across the whole back, facing the water, its roof sagging in the middle like a hammock. Somebody wedged a four-by-four under one corner of it a long time ago, from the look of the wood.
 
-He's on the porch with a crab pot across his knees, closing it with hog rings for the winter. The VHF on the windowsill mutters about whether the Coast Guard station is pulling its boats.
+He's on the porch with a crab pot across his knees, closing it with hog rings for the winter. The boat radio on the windowsill mutters about whether the Coast Guard station is pulling its boats.
 
 "Doc." He kicks a five-gallon bucket at you. "Sit."
 
@@ -105,7 +105,7 @@ You sit on the bucket. He pours thermos coffee into a mug that says OREGON INLET
 
 "Six years ago this January. Fish house at the end of Pound Net Road caught at two in the morning. Old wooden building, ice plant and all. I was captain of the company then." He taps his chest once with two fingers. "Me. I had four on the truck, counting me. Should have had eight. One on the pump, me in the yard, two to go in. Half the roster was off-island or sick or drunk, and Hollis was off duty from the county. He come because I called him."
 
-The VHF says something about Oregon Inlet. He turns it down without looking.
+The boat radio says something about Oregon Inlet. He turns it down without looking.
 
 "I sent two men in with a line. Hollis and Danny Oakes. Danny was his best friend since they could walk. Thirty-one years old. I sent them in with nobody standing outside the door. You're supposed to have somebody outside the door, ready to go in after. I didn't have anybody to put there."
 

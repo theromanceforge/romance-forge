@@ -6,7 +6,7 @@ export default {
 
 Wednesday breakfast is at the office again. Hollis is inside on the landline with an owner in Ohio who wants to know whether his shutters are rated for a storm that is, at this moment, a smudge on a map eleven hundred miles away. You can hear him through the screen door saying, "Yes, sir," for the fourth time, flat as a level.
 
-Lonnie rocks. He has the VHF on the rail and a honey bun on his knee, and he's been watching Hollis through the screen like a pot he's set to boil.
+Lonnie rocks. He has the boat radio on the rail and a honey bun on his knee, and he's been watching Hollis through the screen like a pot he's set to boil.
 
 "He tell you the safe's for deposits?"
 
@@ -96,7 +96,7 @@ He's standing there, waiting, with his hands in his pockets, like a man who'll s
 
 Wednesday breakfast is at the office again. Hollis is inside on the landline with an owner in Ohio who wants to know whether his shutters are rated for a storm that is a smudge on a map eleven hundred miles away. Through the screen door you hear him say, "Yes, sir," for the fourth time, flat as a level, and you watch his back while he says it.
 
-Lonnie rocks, a honey bun on his knee, the VHF on the rail. He's been watching you watch Hollis.
+Lonnie rocks, a honey bun on his knee, the boat radio on the rail. He's been watching you watch Hollis.
 
 "He tell you the safe's for deposits?"
 

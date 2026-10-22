@@ -14,7 +14,7 @@ It moves behind his porch screens, a small white beam, going back and forth alon
 
 "What's he doing?" you whisper. You don't know why you're whispering. Nobody could hear you over the wind.
 
-"Checking the roof." Hollis's voice is right beside you. "It sags in the middle. He's been meaning to put a post under it for two years."
+"Checking the roof." Hollis's voice is right beside you. "It sags in the middle. He's been meaning to put a post under it since Easter."
 
 "Can he fix it tonight?"
 
@@ -89,7 +89,7 @@ It moves behind his porch screens, a small white beam going the length of the po
 
 "What's he doing?" you whisper.
 
-"Checking the roof." Hollis's mouth is close to your ear; he's whispering too. "It sags in the middle. He's been meaning to put a post under it for two years."
+"Checking the roof." Hollis's mouth is close to your ear; he's whispering too. "It sags in the middle. He's been meaning to put a post under it since Easter."
 
 The wind comes across the marsh with a long tearing sound, and the plywood shudders, and a spray of rain comes in through the gap and hits both your faces. Neither of you pulls back. Your shoulders are pressed together. His upper arm is warm and hard through two layers of flannel, and when he breathes you feel it all down your side.
 
