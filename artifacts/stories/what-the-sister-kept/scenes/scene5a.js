@@ -26,7 +26,7 @@ Will's mouth twitched, the start of a joke about turkey and knives, and the humo
 
 [player_name] thought of Renny's empty chair downstairs. Of the silver charm that was close enough to gut hope and not close enough to bury it. Of Owen's bleach-clean alibi, and the way his voice had sounded the morning after the festival, too calm, too practiced.
 
-She thought of Will's knee under the interview table, accidental, devastating. Attraction was a stupid animal to bring into Ellison's office, and it came anyway: the sleep-deprived set of his shoulders, the scar catching light, a man who used charm as armor over something that still bled when named sideways.
+She thought of Will's knee under the interview table, accidental, devastating. Exhaustion was a stupid animal to bring into Ellison's office, and it came anyway: the sleep-deprived set of his shoulders, the scar catching light, a man who used charm as armor over something that still bled when named sideways.
 
 "Full cooperation is me putting Owen at the pier," [player_name] said. The words tasted like cutting a rope and finding it was also a noose. "Admitting I saw him with someone who shouldn't have been there. Admitting I lied by omission, because I was eighteen and scared and he made Renny's trouble sound like the kind you hide if you love her. Drugs, debt. The soft crimes families bury so the hard ones never get a hearing."
 

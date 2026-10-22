@@ -6,7 +6,7 @@ export default {
 
 [player_name] walked half a pace ahead with Cho's partial ME report folded in her fist: unidentified remains, timing lean, charm consistent but not unique. She had chosen the badge on the boards. Renny's fate stayed as open as a lab tray. Will's bulk filled the butter-colored porch light behind her, scar wet, coat dark, the charm locked into working steel.
 
-His hand brushed the small of her back once, not quite professional, not quite admitted, and then fell away as if Ellison were watching from the wet hedges.
+His hand bumped her elbow once, not quite professional, not quite admitted, and then fell away as if Ellison were watching from the wet hedges.
 
 "You sure?" he asked, low.
 

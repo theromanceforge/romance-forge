@@ -6,9 +6,9 @@ export default {
 
 Dr. Lila Cho's lab language had finally hardened. The upriver remains were Renny. Age range matched. Charm matched the gap in the bracelet. The city clerk who had wanted a teenager quiet about a smuggling chain was named in daylight; Owen Vale's partial confession sat in a file that no longer needed family protection to stay useful. Captain Mara Ellison had closed the cold case with the kind of nod that meant liability had been spent and justice, imperfect, had been filed.
 
-Will's notebook rested shut in his coat pocket for once. His eyes were raw from sleep he hadn't taken. The charm he usually wore like armor had banked low into something close to gentle. He didn't joke. He didn't armor the morning with a threat shaped like humor. He looked at [player_name] as if the truth hadn't ruined wanting her. It had finally given the wanting a place that didn't taste like betrayal.
+Will's notebook rested shut in his coat pocket for once. His eyes were raw from sleep he hadn't taken. The charm he usually wore like armor had banked low into something close to gentle. He didn't joke. He didn't armor the morning with a threat shaped like humor. He looked at [player_name] as if the truth hadn't ruined anything between them. It had finally given what they had a place that didn't taste like betrayal.
 
-"We bury her properly," he said. It wasn't a question. It was a vow with procedural bones. "A public statement. No sealed drawer for the sister. No charm left as rumor. You speak if you want to. I speak if you need the badge to carry weight you shouldn't have to lift alone."
+"We bury her properly," he said. It wasn't a question. It was a vow with procedure in it. "A public statement. No sealed drawer for the sister. No charm left as rumor. You speak if you want to. I speak if you need the badge to carry weight you shouldn't have to lift alone."
 
 [player_name]'s mid-twenties hands did not shake until she let them. Renny's old hoodie was folded in a bag at her feet—vanilla ghost and river wind still living in the cotton. The silver bracelet with its missing tooth sat on her wrist now, gap filled by honesty if not by metal. "I kept Owen off the statement because I thought protection was love," she said. "It wasn't. It was fear wearing sisterhood's perfume. Today I say her name without sandbagging the pier."
 
@@ -30,7 +30,7 @@ He shook his head. The scar caught the light. "Wanting you was never the hard pa
 
 She stepped into him until her forehead found his. Want had always lived under pressure. Today the pressure was relief, not interrogation. "I'm not erasing the years I held back," she said. "I'm not pretending the silence was noble. I'm staying. With you. In the light. And your Solis file: if you open it, you open it with me in the room. No more sealed pages between us that we pretend are armor."
 
-"Good." His thumb traced her cheek, rough from work, warm from the day. "You don't have to carry the hard part alone. And I don't get to wear charm as a substitute for being known."
+"Good." His hand rested on her shoulder, rough from work, warm from the day. "You don't have to carry the hard part alone. And I don't get to wear charm as a substitute for being known."
 
 Evening settled. They ate badly and honestly—takeout that tasted like freedom more than flavor. Will's notebook stayed shut. [player_name] set Renny's hoodie on a chair like a guest who was allowed to stay without being evidence. Outside, Harborwick did not suddenly become kind. Kindness was not the point. Honesty was. Redemption, if it came, would come in the slow currency of mornings like this—coffee not burnt for once, a badge that did not feel like a different country, a mid-twenties woman and a mid-thirties detective choosing each other after the worst telling.
 

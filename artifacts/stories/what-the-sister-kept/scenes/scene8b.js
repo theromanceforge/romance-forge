@@ -2,7 +2,7 @@ export default {
   id: "scene8b",
   layer: 8,
   title: "Ellison's Bargain",
-  text: `Captain Mara Ellison's office smelled like burnt precinct coffee and the kind of paper that outlived people. Rain needled the high window facing the warehouse roofs. A foghorn rolled inland, muffled by glass. [player_name] sat in the chair Will had angled slightly toward her instead of toward Ellison's desk, a small rebellion of furniture that felt like a hand at the small of her back.
+  text: `Captain Mara Ellison's office smelled like burnt precinct coffee and the kind of paper that outlived people. Rain needled the high window facing the warehouse roofs. A foghorn rolled inland, muffled by glass. [player_name] sat in the chair Will had angled slightly toward her instead of toward Ellison's desk, a small rebellion of furniture that felt like a hand on her shoulder.
 
 Her pulse was hammering. Renny's cracked purple journal lay in a sealed evidence sleeve on Ellison's blotter beside Will's notebook and a tablet already lit with Cho's careful language: unidentified remains upriver; an age range that could fit; a charm that could match; lab ID pending. Will stood rather than sat, sleeves rolled, the scar through his left eyebrow catching the ugly light.
 
@@ -16,7 +16,7 @@ Renny, a teenager when she vanished, missing seven years, still wasn't confirmed
 
 Partnership before procedure. "Controlled drip," he said. Soft. Professional. The softness cost him. "Journal and letter under seal. USB imaged, map photographed, a clerk package built for a room with teeth, not a livestream. Owen gets pressure without a public slaughter that paints [player_name] as the girl who killed her own family for cameras. Cho's pending stays the only honest word about those bones until the lab says more. I won't lie to you about how we got here. I won't invent a corpse to make your clearance numbers prettier, either."
 
-Ellison leaned back. Rain freckled the glass. Down the hall a radiator knocked like a second interrogation clock. Attraction was a stupid animal to bring into a captain's office, and it came anyway: the care in Will's refusal to name bone, a man bargaining away his own comfort for her kept secret.
+Ellison leaned back. Rain freckled the glass. Down the hall a radiator knocked like a second interrogation clock. Loyalty was a stupid animal to bring into a captain's office, and it came anyway: the care in Will's refusal to name bone, a man bargaining away his own comfort for her kept secret.
 
 "Here's what I can live with," Ellison said finally. She tapped the tablet. "A mercy deal. You testify, Owen gets a narrow door if he flips on the clerk, seals hold on the ugliest pages until Cho clears or denies the remains, my precinct looks measured instead of bloodthirsty." Her mouth flattened. "Akers will tell you to seal parts of the file quietly and let the clerk hunt go sideways through other channels. Then you live with pages that never see a jury, and a city that never quite knows what Renny kept. What I won't do is watch Akers become a press hero who then becomes a press meal."
 

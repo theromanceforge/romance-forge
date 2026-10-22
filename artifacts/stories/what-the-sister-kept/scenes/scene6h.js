@@ -36,7 +36,7 @@ When Will's headlights finally brushed the chain-link, [player_name] didn't run 
 
 [player_name] nodded once, stubbornness in her damp hair. "Owen can wait. Give me the hour first. The charm and the blood-rust still need a sequence: rain start, smear dilution, cigarette brand, camera cut, who cleaned and missed the threshold. If Renny pointed here, someone exited here. That exit might still argue she walked away from the river's rumor. Visiting Owen spends the find as a weapon. Staying spends it as science."
 
-Will's notebook drank the grid. His eyes flicked from the red door to her mouth to the fog beyond the chain-link. "I'd put Owen across a table by noon," he said. "Nothing out here christens bone. Tell me before dawn finishes arriving and Harborwick's vendors start remembering what they pretend not to see."`,
+Will's notebook drank the grid. His eyes flicked from the red door to her face to the fog beyond the chain-link. "I'd put Owen across a table by noon," he said. "Nothing out here christens bone. Tell me before dawn finishes arriving and Harborwick's vendors start remembering what they pretend not to see."`,
   textHot: `"Soft surveillance," [player_name] said on Owen's porch, and Will nodded once, like he'd been hoping she'd say it.
 
 So the deal was made under the butter-yellow porch light. Owen would stay home. No destroyed phones. No leaving town. No calls to anyone from the pier. Will would sit in an unmarked car two streets over and watch the house until dawn. And [player_name] would go alone to the warehouse east of the old fish auction, the one on her sister's map, and look, and not touch, and call.

@@ -44,7 +44,7 @@ He slid the warrant draft toward her. The language was clean of Owen and clean o
 
 "Ellison's night desk wants an answer by two," he said. "Raid package, I hope. I can sell them a review posture too, with a smile that lies, if you make me. I can't sell hesitation while a red door listens." His voice dropped. "Cho won't name the remains to make this easier. Your stepfather stays weather you haven't put on paper. What changes is whether dawn finds us in cold-storage air or under fluorescent questions about how close a detective is allowed to stand to the woman who kept something."
 
-[player_name] looked at the whiteboard's black lines, at the coffee ring on the roster, at Will's mouth.
+[player_name] looked at the whiteboard's black lines, at the coffee ring on the roster, at Will's hands.
 
 Could she love a badge after the system failed? Could he love a woman who still kept a pier secret while planning a raid that might finally make concrete speak?
 

@@ -22,7 +22,7 @@ Ellison appeared in the glass doors, tablet tucked under one arm, mouth a line t
 
 [player_name] stepped to the edge of the overhang. Microphones bristled. Rain freckled the purple cover. Behind the warehouse roofs, chain-link rattled in the wind like applause from a city that remembered everything except the official story.
 
-Attraction was a stupid animal to bring onto precinct steps, and it came anyway: the sleepless set of Will's shoulders, the care it took to refuse a corpse for a headline, the heat of a man who'd stand in fluorescent ruin beside her shame and call it partnership.
+Gratitude was a stupid animal to bring onto precinct steps, and it came anyway: the sleepless set of Will's shoulders, the care it took to refuse a corpse for a headline, the nerve of a man who'd stand in fluorescent ruin beside her shame and call it partnership.
 
 "My sister Renny kept a journal," [player_name] said into the mics, voice holding. Barely. "She was a teenager when she vanished seven years ago from a pier-side festival. The journal names a smuggling and evidence-tampering chain touching Harborwick Pier Warehouse C, a city clerk's initials, and my stepfather Owen Vale's late nights. I am naming that chain in public because silence already failed her once. I am not naming unidentified upriver remains as hers. Lab identification is pending. Hope is still allowed. Dread is still honest. Anyone who collapses those into one story for clicks is doing the chain's work for free."
 
@@ -34,13 +34,13 @@ A reporter near the front shoved a phone closer. "If the journal is real, why di
 
 "Because I was afraid," [player_name] said, and the honesty scraped. "Because Owen implied Renny's trouble was drugs and debt I did not want on the record. Because admitting I saw him near the pier with someone who was not supposed to be there would have blown what was left of my family apart—and because I told myself protection and meant cowardice. Renny wrote that I knew. She was right. I am done letting her be right alone."
 
-Will's knuckles brushed the back of her hand once. Heat, calluses, a pulse the cameras might catch and Ellison would certainly catalogue. He didn't smile for the lenses.
+Will's knuckles bumped the back of her hand once. Heat, calluses, a pulse the cameras might catch and Ellison would certainly catalogue. He didn't smile for the lenses.
 
 "USB and map copies are logged," he added for the recorders. "The journal was imaged under seal this morning, before this statement. Anyone who wants the paperwork can file like an adult. Anyone who wants a funeral before Cho speaks can wait in the rain." Ellison angled in as the first wave broke, close enough that burnt coffee and starch cut through the salt.
 
 "My office by end of day," she said, soft enough for only them. "I want full testimony at trial. You put Owen and the chain under oath with no soft edges, and my precinct rides the political weather." Her eyes cut to the cameras. "I know what you're thinking. Blow the rest open in the press yourselves, USB, map, every plate number Renny scratched, before someone else leaks a worse version. Don't. Akers's closeness to you is already an IA-shaped shadow. Public heroes make pretty targets."
 
-Will's jaw flexed. He didn't say hallway. His shoulders said it anyway. "She decides," he said. "I stay. That's the whole of my politics today." The foghorn rolled inland, low enough to feel in her chest. [player_name] felt the kiss they couldn't have on precinct steps hang between them while cameras ate their profiles.
+Will's jaw flexed. He didn't say hallway. His shoulders said it anyway. "She decides," he said. "I stay. That's the whole of my politics today." The foghorn rolled inland, low enough to feel in her chest. [player_name] felt the comfort they couldn't have on precinct steps hang between them while cameras ate their profiles.
 
 Ellison's trial would walk Renny's certainty into a courtroom that might destroy what was left of her family in fluorescent grammar. [player_name] kept thinking about the press anyway: every warehouse mark handed to Harborwick before Ellison could leash the story, even if rumor buried hope under a headline before Cho's lab found its voice. The microphones kept listening.
 

@@ -26,11 +26,11 @@ Evening in their quarters above the lower wards. Kettle, map, rainlight, his coa
 
 Outside, Veil Sea fog climbed the cliff stairs. Inland, the aurora-glass towns argued themselves hoarse.
 
-The noise had textures. Gratitude that felt like pressure. Blame that felt like salt. A child's question about whether living keys still got taken. Cassian's hand finding hers on a dais while she answered without becoming a saint. They endured town after town, until enduring became a craft as real as ward-braids.
+The noise had textures. Gratitude that felt like pressure. Blame that felt like salt. A ferryman's question about whether living keys still got taken. Cassian's hand finding hers on a dais while she answered without becoming a saint. They endured town after town, until enduring became a craft as real as ward-braids.
 
 Back on Ashmere, the pamphlets yellowed on their table, like trophies that refused polish. [player_name] read one aloud in bed until Cassian laughed and kissed the ink off her thumb. Calderyn knew. Knowing stayed loud. Together stayed louder.
 
-The noise followed them home in letters. Threats, thanks, theology, a child's drawing of a cracked charm holding up a cliff. [player_name] pinned the drawing above the kettle, and filed the threats with Collegium security without letting fear reseal the secret. Cassian read every letter once, then made her tea, then checked the lower wards, because endurance included chores. The continent's mouth stayed open. Their job wasn't to shut it. Only to refuse to become its sacrifice.
+The noise followed them home in letters. Threats, thanks, theology, a sailor's drawing of a cracked charm holding up a cliff. [player_name] pinned the drawing above the kettle, and filed the threats with Collegium security without letting fear reseal the secret. Cassian read every letter once, then made her tea, then checked the lower wards, because endurance included chores. The continent's mouth stayed open. Their job wasn't to shut it. Only to refuse to become its sacrifice.
 
 They held a public questioning on Ashmere's quay, in spray and fog. The questions cut. The answers held. Want stayed banked under duty until the crowd emptied, and Cassian's eyes said quarters. Knowing didn't finish wanting. Together did.`,
   textHot: `The open secret made [player_name] wet in ways the Assembly never scheduled. Power, fear, and Cassian Rook's public glove on her wrist translated into heat she carried from market dais to inn bed without apology.

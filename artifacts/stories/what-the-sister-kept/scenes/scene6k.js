@@ -18,13 +18,13 @@ Captain Ellison had already texted twice. Will showed [player_name] neither mess
 
 "They'll name whoever he reached while my unit watched his porch light perform innocence." Will finally met her eyes, tired, hungry for a break that wouldn't eat them. "City clerk initials showed up once in Renny's shorthand on a pier map. If this SIM uses the same alphabet, we get a thread. If it's something else, smuggling or debt or a shadow Ellison already smells, we get a different knife. I won't let a text string name those bones."
 
-Attraction hummed, unwanted, under the dread: his competence, his refusal to guess, the way his cracked knuckle brushed hers when they both reached to steady the tray. She wanted his steadiness and hated that she wanted it.
+Respect hummed, unwanted, under the dread: his competence, his refusal to guess, the way his cracked knuckle brushed hers when they both reached to steady the tray. She wanted his steadiness and hated that she wanted it.
 
 A tech in a gown nodded from the doorway. Imaging spat progress onto a screen: fragmented timestamps, partial numbers. One string had survived grease better than fire: call M if soft. A contact stub resolved, after Will's quiet swear, toward a Harborwick municipal directory entry, half-redacted by politics and half by damage. Clerk. Not a name that wore Renny's laugh. A bureaucracy that might have swallowed a kid's pointing finger.
 
 Will's pen scratched. Rain freckled the high lab window. A foghorn rolled inland. [player_name] thought of Owen's dryer-sheet kitchen, the alley flare, Ellison's hunger for clearance, the gap in a silver bracelet like a missing tooth. The SIM dish winked under the strip light.
 
-The tech left them alone with the screen's glow. Will walked the perimeter of the table the way he walked interview rooms, counting exits, counting lies. [player_name] watched his shoulders under charcoal that still held alley rain. Attraction was a stupid animal to bring into a forensics bay, and it came anyway: the scar catching the light, the tired set of his mouth, the way he treated a nano-SIM like it might bite and might finally tell the truth.
+The tech left them alone with the screen's glow. Will walked the perimeter of the table the way he walked interview rooms, counting exits, counting lies. [player_name] watched his shoulders under charcoal that still held alley rain. Hope was a stupid animal to bring into a forensics bay, and it came anyway: the scar catching the light, the tired set of his mouth, the way he treated a nano-SIM like it might bite and might finally tell the truth.
 
 "Walk me through what Owen rinses when he panics," Will said. Not a quiz. Full dig put her eyes on the same grease he loved.
 
@@ -36,7 +36,7 @@ He turned the dish a quarter inch, as if the angle could coax more contacts from
 
 Will's pen paused. "When my old partner and I—" He stopped. The wound showed a tooth and then hid. "When a raid goes sideways, people rinse what they can. Partners take the weather. Kids in hallways pay for urgency dressed as care. I'm not dumping that file on your SIM dig. I'm telling you why I won't rush an ID or a cuff to soothe Ellison's inbox while this chip still has something to say." His eyes found hers. "You stay in the room."
 
-"Ellison wants this bagged and briefed before lunch," Will said. "She wants a story where soft failure became hard progress. She distrusts family witnesses. She distrusts me when results leave fingerprints on more than evidence bags." His jaw worked. "So I'll tell you what I want, and you can hate it. I want us to break open what this case has done to us, now, mid-war, before the clerk dig eats the last hour that isn't badge work. I don't want to become another sealed silence I already know how to wear." He nodded at the dish. "You want to trace the SIM messages. Every fragment, every clerk ghost, every after-midnight reach. I know. Tracing keeps the hunt sharp."
+"Ellison wants this bagged and briefed before lunch," Will said. "She wants a story where soft failure became hard progress. She distrusts family witnesses. She distrusts me when results leave fingerprints on more than evidence bags." His jaw worked. "So I'll tell you what I want, and you can hate it. I want us to break open what this case has done to us, now, mid-war, before the clerk dig eats the last hour that isn't badge work. I don't want to become another sealed silence I already know how to wear." He nodded at the dish. "You mean to trace the SIM messages. Every fragment, every clerk ghost, every after-midnight reach. I know. Tracing keeps the hunt sharp."
 
 He didn't touch her mouth. Solvent stung [player_name]'s eyes. Will's notebook spine cracked when he closed it. Behind him the screen glowed with partial truths: M, soft, clerk, timestamps that refused to resurrect a girl and refused to bury her.
 

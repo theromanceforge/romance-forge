@@ -44,7 +44,7 @@ Clara slid one page forward. A date, a winter night, a note in Henry's hand abou
 
 "I want him to read this aloud on Market Street," Clara said. "The keeper naming himself. John wants to summarize without putting him on a spit, and I get it. The town still hears. Henry gets to live with the summary instead of performing his own hanging." She looked at [player_name]. "I love my uncle the complicated way you love someone who raised half your childhood and wrote half your wound. I still want the wound named. How loud is up to you two."
 
-John's knee pressed [player_name]'s under the table. Steady. Asking. Rain thickened. A freight called from the yard.
+John's boot nudged [player_name]'s under the table. Steady. Asking. Rain thickened. A freight called from the yard.
 
 "I keep thinking about how this ends," [player_name] admitted. "Open secret with you in the noise. Henry exiled with the wound quoted. Henry given a smaller chair. All of it starts with what we do before noon."
 

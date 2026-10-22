@@ -12,11 +12,11 @@ Will stopped. The charm shuttered, and the wound showed: a man used to being all
 
 Rain ticked the faded evidence stake: UNIDENTIFIED / PENDING ID. The silver charm in the lab photos was only like Renny's missing piece. Will's cracked notebook sagged in his hand, the pier sketch bleeding at the edges from damp.
 
-"You think I brought you here to kiss the case better?" His voice went flat, then soft—weapon finding a new angle. "I brought you because festival memory lives in bodies better than in statements. Because Owen's alibi still smells wrong. Because you almost told me under fluorescents what you will not tell me in the rain if I let this become about us."
+"You think I brought you here to sweet-talk the case better?" His voice went flat, then soft—weapon finding a new angle. "I brought you because festival memory lives in bodies better than in statements. Because Owen's alibi still smells wrong. Because you almost told me under fluorescents what you will not tell me in the rain if I let this become about us."
 
 "There is no us." The lie tasted like metal. "Call Cho. Put her on speaker. I want the ME update on the remains as unidentified. Not as a name, not as closure theater. Science. Now."
 
-Will stared at her for a long wet second, cataloguing the refusal the way he catalogued lies. Then he laughed once, humorless, and the charm came back wrong-side out: respect edged with hunger he didn't get to spend. "Copy that. Witness declines romance. Demands forensics." He thumbed Cho and put her on speaker, sheltering the phone under his coat between them. Close enough that [player_name] still smelled soap and salt. Far enough that the refused kiss stayed refused.
+Will stared at her for a long wet second, cataloguing the refusal the way he catalogued lies. Then he laughed once, humorless, and the charm came back wrong-side out: respect edged with hunger he didn't get to spend. "Copy that. Witness declines romance. Demands forensics." He thumbed Cho and put her on speaker, sheltering the phone under his coat between them. Close enough that [player_name] still smelled soap and salt. Far enough that the refused moment stayed refused.
 
 Dr. Lila Cho answered on the third ring, voice precise over lab vent noise. "Akers. Timing notes are preliminary. Partial remains upriver—still no hard ID, do not let anyone tell the family otherwise. Age range broad enough to keep hope ugly. Charm metallurgy consistent with the bracelet type in your file but not unique to it. More useful: soil and associated debris timing contradict the window Owen Vale gave for being across town. Soft contradiction. Not a cuff. Enough to lean."
 
@@ -26,7 +26,7 @@ Will's jaw flexed. "Say again for the witness."
 
 The call ended. Rain filled the silence. [player_name] felt the crack in Owen's story open under her feet like a plank giving way. Seven years of kept detail pressed up against Cho's soft contradiction. The remains stayed unnamed. The stepfather's alibi didn't.
 
-Will lowered the phone. Water ran off his scarred brow. "You got your ME update. No kiss. No comfort. Just a crack with Owen's name on it." His hand hovered near his ribs again—Solis muscle memory when cases turned from paper to people. "Ellison will want him brought in hard. I can do hard. I can also do careful. What I cannot do is pretend you refusing me makes you less tangled in what happens next."
+Will lowered the phone. Water ran off his scarred brow. "You got your ME update. No comfort. No comfort. Just a crack with Owen's name on it." His hand hovered near his ribs again—Solis muscle memory when cases turned from paper to people. "Ellison will want him brought in hard. I can do hard. I can also do careful. What I cannot do is pretend you refusing me makes you less tangled in what happens next."
 
 [player_name] looked at the black water where festival lights had once lived. Owen's silhouette in memory near the rail. The kept night climbing toward her mouth without Will's mouth as excuse.
 
@@ -63,7 +63,7 @@ He stopped. The charm shuttered, and the wound showed: a man used to being allow
 
 The evidence stake wept ink: UNIDENTIFIED / PENDING ID. Will's notebook sagged, damp. She kept her eyes on the stake and her arms folded.
 
-"You think I brought you here to kiss the case better?" Flat, then soft, the weapon reinvented. Rain on his mouth. "I brought you because memory lives in bodies. Because Owen smells wrong. Because you almost came apart telling me under fluorescents, and if I let this become about my cock and your mouth, you'll hide again."
+"You think I brought you here to sweet-talk the case better?" Flat, then soft, the weapon reinvented. Rain on his mouth. "I brought you because memory lives in bodies. Because Owen smells wrong. Because you almost came apart telling me under fluorescents, and if I let this become about my cock and your mouth, you'll hide again."
 
 "There is no us." A metal lie. Her thighs were slick under rain-cold clothes. "Call Cho. Speaker. Science. Now."
 
@@ -73,7 +73,7 @@ Cho, precise over lab noise: "Preliminary. Partial remains—still no hard ID. A
 
 Will made her hear it twice. The call died. Owen's story cracked under [player_name]'s feet. Owen at this pier with someone wrong; the friends story swallowed; the statement scrubbed. Cho's crack met seven years of silence.
 
-Will lowered the phone. Water on scarred brow. Hand near ribs—Solis muscle memory. "No kiss. No comfort. Crack with Owen's name. Ellison will want hard. I can do hard. I can do careful. Refusing my mouth does not untangle you from what happens next—or from how badly I still want you while we do it."
+Will lowered the phone. Water on scarred brow. Hand near ribs—Solis muscle memory. "No comfort. No comfort. Crack with Owen's name. Ellison will want hard. I can do hard. I can do careful. Refusing my mouth does not untangle you from what happens next—or from how badly I still want you while we do it."
 
 [player_name] looked at black water. Festival ghosts. Owen's silhouette. "I have to face him."
 

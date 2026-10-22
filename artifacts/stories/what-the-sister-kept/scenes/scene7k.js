@@ -24,7 +24,7 @@ A gown tech nodded from the doorway and left them alone with the glow. Will walk
 
 Will nodded once. "Ellison wants it sealed by lunch, and she trusts family witnesses about as far as she trusts me." He rubbed his eyes. "I'd cut the quiet deal. Sealed pages and supervised truth for a map that might still lead to Renny's fate, without feeding the city a false funeral. It keeps the hunt alive in rooms without cameras." He looked at her. "You want the lights. The SIM chain blown into daylight, the clerk named on the steps, the storm. I know."
 
-He didn't touch her mouth. Solvent stung [player_name]'s eyes. Behind him the screen glowed with partial truths: M, soft, clerk, timestamps that proved nothing yet.
+He didn't touch her. Solvent stung [player_name]'s eyes. Behind him the screen glowed with partial truths: M, soft, clerk, timestamps that proved nothing yet.
 
 Rain smeared the window gray. A foghorn rolled inland. [player_name] thought of Owen's clean hands, the alley flare, the silver bracelet's gap like a missing tooth on a dresser across town. The SIM dish sat empty under the strip light now, its contents imaged, the chain living in pixels.
 
@@ -36,7 +36,7 @@ Will went to the window. Fog pressed the glass. "Cameras would make me angry for
 
 "Renny kept a map," [player_name] said quietly. "I kept a lie. Owen kept a clerk on speed dial. You kept a sealed hallway. Ellison keeps an inbox. Cho keeps bones without a name. Everybody keeps something. The question is which keeping still protects a living hope and which only protects the people who moved crates past a teenager's finger." She looked at Will until he looked back. "I want the steps, with you beside me. I'd hate every sealed page of a quiet deal, and I'd still sign it if it kept the map breathing. I'm asking which hurt leaves Renny reachable."
 
-He almost kissed her then, and stopped a breath short on purpose, scar white under the strip light. "Clock," Will said softly. "Ellison's number is on my screen. I'm not touching it until you've spoken." He closed the laptop halfway. The chain stayed alive underneath.`,
+He reached for her then, and stopped a breath short on purpose, scar white under the strip light. "Clock," Will said softly. "Ellison's number is on my screen. I'm not touching it until you've spoken." He closed the laptop halfway. The chain stayed alive underneath.`,
   textHot: `The SIM chain filled Will's laptop screen in the back lab, line after line of recovered texts, and his thigh was pressed against [player_name]'s under the table.
 
 Strip lights. Solvent. A pot of precinct coffee that had been burning since six. The chip from Owen's sink trap sat in a steel dish beside the keyboard, already imaged. Rain ticked on the high window. Captain Ellison had texted Will three times in an hour. He hadn't opened any of them.

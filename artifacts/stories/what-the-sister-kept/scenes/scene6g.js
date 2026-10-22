@@ -6,7 +6,7 @@ export default {
 
 Fog held the street in a soft fist. Salt and rust and yesterday's rain breathed through the cracked window. Chain-link shivered along an empty lot. [player_name] sat in the passenger seat with Renny's absence riding between them. Cho's careful language still ruled the upriver remains: unidentified, pending. Will's cracked notebook waited on the dash. What little sodium light the pier district offered caught the scar through his eyebrow.
 
-"Soft approach," he said, voice rough with no coffee yet. "We don't kick. We don't announce. If Ellison asks later, we were confirming a family tip before spending a warrant. If Solis—" He stopped. The name almost landed; his hand brushed his ribs and fell away. "Anybody asks, we were careful. I push early and people bleed. I'm done pushing early for the sake of feeling fast."
+"Soft approach," he said, voice rough with no coffee yet. "We don't kick. We don't announce. If Ellison asks later, we were confirming a family tip before spending a warrant. If Solis—" He stopped. The name almost landed; his hand went to his ribs and fell away. "Anybody asks, we were careful. I push early and people bleed. I'm done pushing early for the sake of feeling fast."
 
 Soap and salt and his sleeplessness filled the cabin. Attraction pressed under the procedural pressure. Trust smelled like cold metal.
 

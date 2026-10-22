@@ -69,6 +69,8 @@ John set the crowbar down on the shed's sill, very carefully, as if it might go 
 
 "You stopped yourself. I just said your name."
 
+He flexed the scraped hand. "Henry keeps the key to that lock on his watch chain. I asked him for it at supper. He said there was nothing in the shed worth opening." He looked at the crooked door. "That's when I went for the bar."
+
 The rain kept coming. Somewhere down Willow Lane a car door shut, and an engine turned over and pulled away slowly into the wet.
 
 John let out a long breath and crowded her back against the warped siding of the shed, out of the kitchen's line of sight, his scraped knuckles bracketing her hips on the wet boards.

@@ -28,7 +28,7 @@ Ellison came in without ceremony. She set a thin file beside Hale's cuffs: draft
 
 "I want us to speak it together," Will murmured, his try at lightness falling flat. "We walk out in daylight as partners who won't let the press invent a corpse before Cho finishes. Renny's fate spoken honestly: contested science, plus a living killer named. I stay compromised in ways Solis would recognize. And I stay anyway."
 
-His knuckles brushed her wrist behind the notebook, then fell away, as if Ellison's glass were a second recorder. "I know you're thinking of the other thing. Leading the public story yourself. Microphones. Rain. If that's where you go, I stand beside you or behind you, as the city requires. Hale's mouth is spent and Cho stays careful regardless. And whatever you say, I want to take you somewhere soft after bleach and burnt coffee and a name that finally stuck."
+His knuckles bumped her wrist behind the notebook, then fell away, as if Ellison's glass were a second recorder. "I know you're thinking of the other thing. Leading the public story yourself. Microphones. Rain. If that's where you go, I stand beside you or behind you, as the city requires. Hale's mouth is spent and Cho stays careful regardless. And whatever you say, I want to take you somewhere soft after bleach and burnt coffee and a name that finally stuck."
 
 Hale stared at the bolted table as if routing stamps might still save him. They would not. Outside, Harborwick fog pressed the precinct glass. Fog horns spoke from the pier where a teenager had pointed east seven years ago. The bracelet with its one empty link sat in [player_name]'s memory like a splinter. The upriver remains stayed a maybe. Marcus Hale became a charge with a face.
 

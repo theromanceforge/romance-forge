@@ -6,7 +6,7 @@ export default {
 
 [player_name] sat because standing would have looked like flight. Under that light she felt younger than her years, and older too, seven years of festival night lodged under her breastbone like a swallowed coin. Renny had been sixteen the last time anyone reliable saw her, restless, the silver bracelet already missing its tiny anchor by dusk. The file on the table didn't say Renny was dead. It said unidentified remains, upriver, partial, ID pending. [player_name] pressed her knees together hard enough to ache.
 
-Will took the seat across from her without hurry. Sleep lived under his eyes in bruises that looked earned in places paperwork didn't name. He set a recorder between them and didn't start it yet. The half-smile arrived first, easy and practiced, the kind that made people lean closer before they noticed the edge. He was never the kind of detective they put on recruitment flyers. Attraction to him tasted like touching a live wire and calling it warmth.
+Will took the seat across from her without hurry. Sleep lived under his eyes in bruises that looked earned in places paperwork didn't name. He set a recorder between them and didn't start it yet. The half-smile arrived first, easy and practiced, the kind that made people lean closer before they noticed the edge. He was never the kind of detective they put on recruitment flyers. Trusting him tasted like touching a live wire and calling it warmth.
 
 "Formal interview," he said, soft enough to feel like a hand at the back of the neck. Soft was worse. Soft meant he'd learned how to make danger wear manners. "Captain Ellison wants something she can stamp before the press invents a name for those remains. Dr. Cho still won't rush. Age range broad, nothing locked, charm probability not gospel. Me?" His gaze flicked to [player_name]'s mouth, then to the pulse at her collar, then away, deliberate as a touch. "I want the page you tore out seven years ago. I'd like it on record gentle, before Ellison walks in and makes gentle impossible."
 
@@ -30,7 +30,7 @@ She hadn't put Owen at the scene in the official statement. Will hadn't accused 
 
 Rain thickened on the high glass. The recorder sat between them, still dark, a dare with a red light waiting. Renny's absence felt like a third person in the room. Not a corpse, not a confirmed name on Cho's table: just a girl who'd walked into festival fog and never walked out. The upriver remains could be her. They could be someone else's missing child wearing a charm that wanted to be an anchor. Will refused both extremes. He lived in the middle and invited her there with him.
 
-He didn't plead. He offered the dangerous kindness of a man who could make cooperation feel like desire, and confession feel like the only way to stay in the room without drowning. The half-smile returned, softer and somehow crueler for the softness.
+He didn't plead. He offered the dangerous kindness of a man who could make cooperation feel like relief, and confession feel like the only way to stay in the room without drowning. The half-smile returned, softer and somehow crueler for the softness.
 
 "I won't hate you for protecting someone," he said. "I might hate you for making me dig it out of you while Ellison watches through glass. Lean toward the truth with me now, before the captain walks in, and we still own what goes on that tape. Call a lawyer mid-interview and shut the drip, and I do this the hard way. Only one of those leaves us something to build on after the fluorescents quit humming."
 

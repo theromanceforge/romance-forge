@@ -28,7 +28,7 @@ They stood at the window, watching rain rewrite the river. Will's arms circled h
 
 "I'm not leaving Harborwick," she said. "Not tonight. Not for a cleaner story. Soft is enough, if soft is honest about what still hurts."
 
-"Good." Will kissed her temple. "Because I don't know how to do daylight without you in it. Even the cloudy kind. Even the kind with one page still healing."
+"Good." Will pressed his shoulder to hers. "Because I don't know how to do daylight without you in it. Even the cloudy kind. Even the kind with one page still healing."
 
 The case was mostly closed. Her sister had been spoken about out loud, at a kitchen table, like a person. Harborwick kept its fog. William Akers kept his scar and his sealed silence and his willingness to be known around it. [player_name] kept Renny's hoodie and the bracelet's gap and a man who did not require her purity to stay. Soft rebuild. One sealed page. Healing measured not in spectacle but in burnt coffee shared without flinching.
 

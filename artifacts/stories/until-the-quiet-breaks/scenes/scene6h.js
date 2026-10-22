@@ -26,7 +26,7 @@ John stopped her under the hardware awning with a hand at her elbow. Not grippin
 
 John's mouth tilted, wrecked and nearly smiling. "Do not protect me with my own surname. I rebuilt a diner around a wound and called it maturity. I raised Clara beside fluorescent lights and fryer hymn. I can survive Mae. What I cannot survive is watching you invent a softer blade because you still think my love is fragile enough to shatter on gossip."
 
-The kiss they hadn't had lived at the edge of her attention like a second conversation. Rain came harder against the awning. Across the street, the post office lamp brightened as someone, Mae surely, moved behind the glass. [player_name]'s pulse hammered once, hard. Everything in her leaned toward that light, toward putting the whole truth into Mae's tidy stamps. John's way was Willow Lane: the threat used only on Henry, the reckoning kept in the family, the winter told straight without feeding Market Street a story it would chew into entertainment before noon.
+The talk they still owed each other lived at the edge of her attention like a second conversation. Rain came harder against the awning. Across the street, the post office lamp brightened as someone, Mae surely, moved behind the glass. [player_name]'s pulse hammered once, hard. Everything in her leaned toward that light, toward putting the whole truth into Mae's tidy stamps. John's way was Willow Lane: the threat used only on Henry, the reckoning kept in the family, the winter told straight without feeding Market Street a story it would chew into entertainment before noon.
 
 John's hand slid from her elbow to her wrist, his thumb finding the place where her pulse argued with strategy.
 

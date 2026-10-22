@@ -10,7 +10,7 @@ The Headmistress's office smelled of ashwood, and salt wind worked at the leaded
 
 "Living keys can be refused," [player_name] said, and laid the fragment on the desk. "The cost clause is missing. The full sacrifice map is absent. You won't seal me as key on half a hymn. Not while Calderyn's wards thin and Thorne's aim stays a mystery."
 
-Isolde's smile was thin as old parchment. She didn't deny the burned candidates. She tapped the brass dual-consent key, still waiting for its dusk. "Refusal without cost is children's theology. You confront me alone because Rook's mouth makes you soft. Soft Wardens die inland first."
+Isolde's smile was thin as old parchment. She didn't deny the burned candidates. She tapped the brass dual-consent key, still waiting for its dusk. "Refusal without cost is a novice's theology. You confront me alone because Rook's mouth makes you soft. Soft Wardens die inland first."
 
 Want still ached from the refused kiss. Her body hadn't forgiven the solitude. "I confront you alone because the truth shouldn't need his body as witness," she said. "There's a bell-tower lead. Drowned copper beyond the fog. I can take it with him before dawn. Or alone, if partnership is another collar."
 

@@ -56,7 +56,7 @@ She stepped into the corridor. The building's hush settled around her like a coa
 
 Nolan followed. His hand found the small of her back, there and gone, public enough for the camera dome overhead, private enough to make her breath catch.
 
-A clock above the elevator bank read four-fifteen. Three days to Friday. She counted them the way she used to count the twelve steps between their doors, knowing exactly where the ninth one creaked.
+A clock above the elevator bank read a quarter past four. Three days to Friday. She counted them the way she used to count the twelve steps between their doors, knowing exactly where the ninth one creaked.
 
 "If I go loud," she said, "you lose the board."
 
@@ -115,7 +115,7 @@ Nolan's fingers spread wider across her back, the tip of his little finger grazi
 
 "I lose it anyway." His thumb moved once along her spine. "This way I lose it next to you."
 
-The clock above the elevator bank read four-fifteen. Three days to Friday. She counted them the way she used to count the twelve steps between their doors, knowing exactly where the ninth one creaked. The memory of that creak went through her like a fingertip.
+The clock above the elevator bank read a quarter past four. Three days to Friday. She counted them the way she used to count the twelve steps between their doors, knowing exactly where the ninth one creaked. The memory of that creak went through her like a fingertip.
 
 "I want to go somewhere without cameras," she said.
 

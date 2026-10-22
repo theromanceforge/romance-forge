@@ -56,6 +56,8 @@ She did. Morning came gray, with freight far off and his arm heavy over her wais
 
 They had coffee from a machine in the lobby that wasn't the diner's and still tasted like something they'd picked together. They walked the town's one main street. They bought a paper they didn't read. At a bench by the river, John asked her about the fifteen years, the real version, and she told him some of it, and he didn't try to fix any of it.
 
+Then he told her something of his own. "I called Ray from the inn while you were asleep. He's taking Tuesdays from now on, for good. I've opened that door seven days a week for fifteen years like closing it once would let the roof fall in." He folded the unread paper in half. "If you're keeping a back door, I can keep a day off. Tuesdays are ours, wherever we are."
+
 Around noon [player_name] texted Clara: Trying. Back door open. Back by Friday shift.
 
 Clara wrote back with a photo of a charcoal sketch. The blue door of the diner, propped open with a coffee can. Under it, one line: I'll keep the stool leaning for you.

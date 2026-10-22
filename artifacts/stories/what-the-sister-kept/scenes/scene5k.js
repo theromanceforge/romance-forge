@@ -6,7 +6,7 @@ export default {
 
 She sat on the edge of her bed in the dark with Renny's old hoodie unfolded across her lap for the first time in months, the fabric soft from years of not being worn, and replayed the stairwell tip until the words lost their edges and became only damage. Will Akers is coming. Get your house in order. Owen's careful breath. The deleted call log that deleted nothing from her ribs.
 
-In the car Will had put his hand on her nape and asked her to make him believe she hadn't tipped. She had given him an incomplete truth. Now morning pressed grey at the blinds while her phone lay face-down like a guilty relic.
+In the car Will had put his hand over hers on the gearshift and asked her to make him believe she hadn't tipped. She had given him an incomplete truth. Now morning pressed grey at the blinds while her phone lay face-down like a guilty relic.
 
 Will had texted at dawn: Soft holding. Curtain quiet. You sleep?
 

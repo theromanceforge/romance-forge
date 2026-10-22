@@ -6,7 +6,7 @@ export default {
 
 Will shut his door softer than Ellison would have believed him capable of. His jaw was set in the way that meant the charm was offline and the wound was driving. He didn't start the engine. He put both hands on the wheel and stared at the wet windshield as if it might confess first.
 
-"Off-record," he said. Quiet. Not gentle—precise. "What you almost said upstairs before Mara hauled me into the hallway like I was a rookie with a hard-on for a witness. Which, for the record, I am not supposed to be." A flicker of the velvet-blade smile, gone. "Talk to me like I am not wearing the badge. Then we decide what Ellison gets."
+"Off-record," he said. Quiet. Not gentle—precise. "What you almost said upstairs before Mara hauled me into the hallway like I was a rookie with a crush on a witness. Which, for the record, I am not supposed to be." A flicker of the velvet-blade smile, gone. "Talk to me like I am not wearing the badge. Then we decide what Ellison gets."
 
 [player_name] watched a raindrop crawl down the glass. Seven years. The festival pier. Partial remains upriver, ID pending. Their breath and the weather fogged the cabin at the same temperature.
 
@@ -45,7 +45,7 @@ A truck hissed past on wet asphalt beyond the chain-link. Will's profile in the 
 
 Will shut his door soft. His jaw was set because the charm was offline, and because wanting her in a parked car behind the precinct was the kind of stupid that got badges broken. He didn't start the engine. Both hands on the wheel. She watched the tendons flex and imagined those hands elsewhere: on her jaw tipping her mouth open, on her hip dragging her across the console, between her legs where she was already slick from nothing but proximity.
 
-"Off-record," he said, voice low enough to stroke. "What you almost said before Mara hauled me out like a rookie with a hard-on for a witness. Which, fuck, I'm not supposed to be." The smile flickered and died. "Talk like I'm not wearing the badge. Then we decide what Ellison gets. And what I get."
+"Off-record," he said, voice low enough to stroke. "What you almost said before Mara hauled me out like a rookie with a crush on a witness. Which, fuck, I'm not supposed to be." The smile flickered and died. "Talk like I'm not wearing the badge. Then we decide what Ellison gets. And what I get."
 
 The what I get landed between her legs like a finger. She let out a shaky breath. Will's knee was inches from hers. Heat jumped the gap.
 
@@ -67,7 +67,7 @@ His right hand left the wheel and settled, warm and heavy, just above her knee. 
 
 "If I give her everything," [player_name] whispered, "do I stay in the room when Cho calls? I need that. I won't become a folder."
 
-"I fight to keep you in the room whatever she gets." Bone-honest. "Keep the card and I become the man who helped you stonewall a captain. I'd do it anyway. My charm doesn't survive that audit clean. Neither does this." He squeezed her knee. Claim, warning, promise. "I'm not a clean-hands detective. I'm Harborwick cold case with a sealed silence and a smile that opens people. You should be afraid of me."
+"I fight to keep you in the room whatever she gets." Blunt as a ledger. "Keep the card and I become the man who helped you stonewall a captain. I'd do it anyway. My charm doesn't survive that audit clean. Neither does this." He squeezed her knee. Claim, warning, promise. "I'm not a clean-hands detective. I'm Harborwick cold case with a sealed silence and a smile that opens people. You should be afraid of me."
 
 She could feel her heartbeat in her clit, absurd and undeniable, every rain-hit on the roof a metronome for how badly she wanted him to slide that hand higher. Giving Ellison everything would mean climbing the stairs with wet jeans and an honest mouth while Will's want stayed banked behind professional eyes.
 

@@ -87,6 +87,8 @@ A floorboard creaked somewhere below.
 
 "No," she said. "Let's go anyway."
 
+At the top of the stairs he caught her elbow. "Whatever she asks for at that table," he said, "I don't answer for her. Not once. If I start to, kick my ankle." Her pulse was still uneven from the hall, and she felt it slow into something steadier as she nodded.
+
 They went down the stairs together, John a step behind her, his hand on the rail beside hers.
 
 Clara Shaw had cleared the dining table like a stage. The papers lay in the middle in a neat stack. Charcoal shadowed her fingers. Wet boxwood tapped the window. Henry's mantel clock ticked in the next room like it was keeping score.
@@ -130,6 +132,6 @@ Overhead, Henry stopped pacing. The house went so quiet that [player_name] could
 She squared the stack of papers with both hands and looked at [player_name], and didn't look away.`,
   choices: [
     { id: "scene10e", text: "Stand behind Clara as she rewrites the family aloud", textHot: "Stand behind Clara — rewrite the family aloud with her" },
-    { id: "scene10f", text: "Ask Clara to let Henry speak last for redemption", textHot: "Ask Clara to let Henry speak last — give redemption a throat" }
+    { id: "scene10f", text: "Ask Clara to let Henry speak last for redemption", textHot: "Ask Clara to let Henry speak last — give redemption a voice" }
   ]
 };

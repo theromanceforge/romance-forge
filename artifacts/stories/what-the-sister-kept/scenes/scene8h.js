@@ -14,7 +14,7 @@ Owen's eyes flicked to [player_name], then back to Will. "I was near the pier. I
 
 Ellison's voice came through Will's earpiece and used the word partner wrong on purpose. Will flinched, small. The sealed IA file hummed under his ribs. He didn't unpack it in Owen's booth. He wrote.
 
-[player_name] sat where Will had put her: confirmed family source, cooperating witness, not tourist. She tasted salt where she'd bitten her cheek. Want pressed stupidly under the procedure: his soap and salt when he leaned to mark a line, every interrupted kiss that had no business surviving into a room with Owen's cuffs.
+[player_name] sat where Will had put her: confirmed family source, cooperating witness, not tourist. She tasted salt where she'd bitten her cheek. Want pressed stupidly under the procedure: his soap and salt when he leaned to mark a line, every interrupted conversation that had no business surviving into a room with Owen's cuffs.
 
 "If this is partial," she said, her voice steady by force, "Owen gives dates, companions, the clerk's desk, the mid-level name. Hope stays legal, because the bones stay unnamed. Dread stays armed, because one night and one lullaby were enough to make a teenager vanish and teach a family how to smooth it over. We spend what he gave." She looked at Owen's cuffed hands. "And I keep wondering what mercy would buy beyond this."
 
@@ -24,7 +24,7 @@ Owen laughed once, thin and scared. "You keep treating the bones like a maybe. G
 
 Rain thickened on the glass. The harbor horn reached even downtown, more vibration than sound. [player_name] thought of Renny at sixteen, cotton sleeves shoved to the elbow, vanilla on her skin, festival night, the bracelet missing one charm that could match upriver silver and still refused confirmation. She thought of the warehouse east of the old fish auction—red door, warm shredder, frost latch, ledger dates in handwriting that wasn't Owen's—and felt the partial land as geography with teeth, not as a funeral.
 
-Will stepped half a pace nearer to her chair, not touching, close enough that his sleeplessness reached her like a hand on the back of her neck. "I dig regardless," he said quietly. "I'd rather dig with the partial as a map than with a mercy leash keeping Vale talking. I won't let you bury hope under a deal that tastes like friends-and-debt again. And I won't let Mara turn dread into certainty because a stepfather cracked on cue."
+Will stepped half a pace nearer to her chair, not touching, near enough that his sleeplessness reached her like a hand on her shoulder. "I dig regardless," he said quietly. "I'd rather dig with the partial as a map than with a mercy leash keeping Vale talking. I won't let you bury hope under a deal that tastes like friends-and-debt again. And I won't let Mara turn dread into certainty because a stepfather cracked on cue."
 
 Ellison came into the suite without ceremony. She set a thin file beside Owen's cuffs: draft mercy language, the clerk's desk codes scraped from the partial, a mid-level title that turned [player_name]'s stomach.
 

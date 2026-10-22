@@ -60,7 +60,7 @@ Henry nodded once, wrecked. "Voss kept a room above the old feed store on County
 
 "If you don't, I'll find it in Clara's photocopy and call anyway," John answered. "The difference is whether you stand in the room while I do."
 
-Clara flipped her sketchbook open to a margin dense with blue circles. "Page seventeen. An exchange penciled on the back of a receipt. I thought it was a grocery note until the V showed up in the ledger." She didn't hand it over. She looked at [player_name]. "You called the name out of him. You say who touches the number first."
+Clara flipped her sketchbook open to a margin dense with blue circles. "Page nineteen. An exchange penciled on the back of a receipt. I thought it was a grocery note until the V showed up in the ledger." She didn't hand it over. She looked at [player_name]. "You called the name out of him. You say who touches the number first."
 
 The room tightened. John's attention settled on her like a hand at her nape, steady, asking. Desire lived under the dread: his arm under hers on the porch, the burn scar through cloth, a kiss deferred for truth.
 
@@ -133,7 +133,7 @@ Firelight threw a pale oval onto Henry's cheek. [player_name] walked to the side
 
 "If you don't, I find Clara's photocopy and call anyway. The difference is whether you stand in the room while I do."
 
-Clara flipped to a page of blue circles. "Page seventeen. The exchange is on the back of a receipt." She looked at [player_name]. "You called the name out of him. You say who touches the number first."
+Clara flipped to a page of blue circles. "Page nineteen. The exchange is on the back of a receipt." She looked at [player_name]. "You called the name out of him. You say who touches the number first."
 
 John's murmur was only for her, low and shaking. "I'd get in his truck like a civil nephew if you asked me to. God help me, I'd rather stand right here while he talks until there's nothing left to soften. We outlast Voss together, whatever you say."
 

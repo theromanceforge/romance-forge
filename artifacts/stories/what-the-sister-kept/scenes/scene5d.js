@@ -24,7 +24,7 @@ Will's pen moved, then stopped. He looked up, respect and hunger braided so tigh
 
 Will stood. The table between them felt suddenly ceremonial. His smile flickered like a blade wrapped in wanting. "Dig together," he said. "That's the offer. But a raw admission on record is a door that doesn't close. Ellison will smell blood in the water. So will Owen, if a single syllable leaks. You can admit the pier sighting clean, or you can start shading again now that counsel is gone. Soft edges back on the jacketed shoulder, because fear just remembered your name."
 
-Rain thickened on the high glass. A foghorn rolled inland. [player_name] tasted copper where she'd bitten her cheek. Attraction pressed up under the confession like a second confession: the way Will listened with his whole body, the way his scar caught the light when he leaned. Dangerous. Earned. Trust trying to be born in fluorescent honesty.
+Rain thickened on the high glass. A foghorn rolled inland. [player_name] tasted copper where she'd bitten her cheek. Guilt pressed up under the confession like a second confession: the way Will listened with his whole attention, the way his scar caught the light when he leaned. Dangerous. Earned. Trust trying to be born in fluorescent honesty.
 
 "I am not shading," she started, then stopped. Was she? The unnamed companion was still unnamed. The locked box under Renny's bed was still unmentioned. Clean was relative. Will saw the hesitation—of course he did—and the charm sharpened into something close to tender and close to cruel.
 
@@ -44,7 +44,7 @@ Will's cracked notebook held the ferry-slip X and Owen's name and a question mar
 
 The clock ticked too loud, same as always. [player_name] thought of the locked box under Renny's bed, of the unless that had arrived without confirmation. Whatever she said next would cost her. Standing still cost more.
 
-Will didn't rush her. Rushing was Ellison's tool. His was attention, the kind that felt like fingers at the nape. Shading now wouldn't restore the old climate. It would only teach Will what kind of coward love could make.`,
+Will didn't rush her. Rushing was Ellison's tool. His was attention, the kind that felt like a lamp turned toward her face. Shading now wouldn't restore the old climate. It would only teach Will what kind of coward love could make.`,
   textHot: `"You're dismissed," [player_name] said, and the words felt like pulling a zipper down her own spine. Exposure as decision.
 
 Ms. Patel blinked, peppermint paused. "I advise against—"

@@ -26,7 +26,7 @@ Rain blurred the west glass. Somewhere past the breakwater a foghorn sounded, lo
 
 Widening wasn't burying Renny. It was refusing to let one family's worst night on the pier be the only thing Harborwick was allowed to remember.
 
-Will stepped half a pace nearer. Not touching. Close enough that his sleeplessness reached her like a hand on the back of her neck.
+Will stepped half a pace nearer. Not touching. Near enough that his sleeplessness reached her like a hand on her shoulder.
 
 "I'll dig the chain," he said quietly, for her. "Clerk. Routing. Whoever needed teenagers quiet about crates. I won't let you bury hope under Ellison's clearance or turn the second pattern into a funeral because her mug is empty. I'd hold for the clerk. Name Renny's killer when he's caught and he talks, not before." He met her eyes. "I know Ellison's trial pulls at you. Every name the flip unlocked, in daylight. It only keeps science honest if nobody on that stand guesses."
 

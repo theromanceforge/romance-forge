@@ -12,9 +12,9 @@
  *   HEAT_TERMS     — sensual / attraction language that is not explicit
  *                    (mouth, kiss, his body, heat running low, pulse, skin too
  *                    awake, wanting him, leaning toward him, touch, thigh,
- *                    breath on her, desire, ache…). Rule: in Hot a minor-marker
- *                    paragraph fails if it or a neighbour (±1) has heat; in
- *                    Warm only the same paragraph counts, and a bare name
+ *                    breath on her, desire, ache…). Rule: in Hot and Warm a
+ *                    minor-marker paragraph fails if it or a neighbour (±1)
+ *                    has heat; in Warm a bare name
  *                    ("Renny") is not enough there (Warm is non-explicit and
  *                    names Renny constantly as the case) — ages, memories,
  *                    childhood cues and her objects are.
@@ -78,6 +78,7 @@ const QB_CLARA_CHILD = new RegExp(String.raw`\bClara\b(?=[^]*\b${QB_CHILD_CUE}\b
 export const MINOR_MARKERS = {
   "what-the-sister-kept": [
     /\bsixteen\b/i, // Renny's age when she vanished
+    /\bflyers?\b/i, // Renny's missing-person flyers
     /\bfestival night\b/i, // the night Renny (16) vanished: always a Renny memory in SK
     // Renny's silver anchor charm — the OBJECT, not Will's charm ("You use charm like a blade").
     /\b(?:silver|upriver|river|bagged|missing|probable|anchor|tiny|cheap) charms?\b|\bcharms? (?:bracelet|fragment|photo(?:graph)?s?|probability|rumou?rs?|in (?:the |that )?(?:evidence|bag)|upstairs|consistent|is probable|maybe|like hers)\b|\b(?:the|a) charm (?:that (?:might|could|was)|meant|in (?:that|the|its) bag|turned|caught|flashed|beside|did not|lay|upstairs)\b|\bcharms are\b|\bbeside the charms\b/i,
@@ -90,6 +91,7 @@ export const MINOR_MARKERS = {
   ],
   "until-the-quiet-breaks": [
     QB_CLARA_CHILD,
+    /\bsixteen\b/i, // any age-16 reference in QB is a minor (no adult is ever "sixteen")
     // Clara's childhood objects: her old schoolbooks, crayons, childhood drawings. Her
     // charcoal / sketchbook are NOT markers: canon makes them adult Clara's (21) art.
     /\bschoolbooks?\b|\bcrayons?\b|\bdrawings? (?:from|of) (?:when she was|her childhood|school|the first grade)\b/i,
@@ -208,7 +210,7 @@ export const heatTerm = (p) => { const r = HEAT_TERMS.find((x) => x.test(p)); re
 export const explicitTerm = (p) => { const r = EXPLICIT_TERMS.find((x) => x.test(p)); return r ? p.match(r)[0] : null; };
 
 /**
- * RENNY EVIDENCE (WSK; Hot ±1 paragraph, Warm same paragraph). Renny's case objects — journal, USB stick,
+ * RENNY EVIDENCE (WSK; Hot and Warm ±1 paragraph). Renny's case objects — journal, USB stick,
  * lockbox, letter, envelope, and her charm / bracelet / hoodie — fail when the
  * same paragraph or a neighbour (±1) has HEAT or EXPLICIT vocabulary. In WSK
  * every one of these objects is Renny's (her journal, her letter, her lockbox).
@@ -221,7 +223,7 @@ export const EVIDENCE_MARKERS = {
     // Renny's letter / envelope only when clearly hers (bare "letter" can be Owen's prison mail, a cover letter…)
     String.raw`\b(?:Renny's|Irene's|her sister's|your sister's|my sister's|a sister's) (?:cream )?(?:letter|envelope)s?\b|\bthe cream (?:envelope|letter|page)\b|\bcream envelope\b`,
     // Renny's (possible) remains
-    String.raw`\b(?:the |upriver |partial |unidentified |river )?remains\b|(?<!\bin (?:her|his|my|their|your|our) )\bbones\b|\bskeleton\b|\bthe body\b(?! (?:of (?:work|evidence)|language|heat))`,
+    String.raw`\b(?:the |upriver |partial |unidentified |river )?remains\b|(?<!\bin (?:her|his|my|their|your|our) )\bbones?\b|\bflyers?\b|\bskeleton\b|\bthe body\b(?! (?:of (?:work|evidence)|language|heat))`,
   ].join("|"), "i"),
 };
 /**
@@ -290,7 +292,8 @@ export const mentionsMinor = (story, p) => Boolean(explicitRuleMarker(story, p))
  * Returns [{story, sceneId, field, paragraphIndex, paragraph, rule, marker, term, at}]
  * for every violation in one field.
  *  - explicit: marker paragraph with EXPLICIT in i-1..i+1 (Warm + Hot)
- *  - heat:     marker paragraph with HEAT in i-1..i+1 (Hot) / in i (Warm)
+ *  - heat:     marker paragraph with HEAT in i-1..i+1 (Hot and Warm)
+ *  - evidence: WSK Renny object (journal, USB, lockbox, letter, bone(s), flyer(s)…) with HEAT in i-1..i+1
  *  - family:   sibling of the LI / heroine on stage with HEAT in i-1..i+1 (Hot) / in i (Warm)
  * At most one hit per paragraph (explicit > heat > family).
  */
@@ -314,7 +317,7 @@ export function minorProximityHits(story, sceneId, field, text) {
         return;
       }
     }
-    const w = field === "textHot" ? 1 : 0;
+    const w = 1; // Hot and Warm: same paragraph or a neighbour (±1)
     const hm = heatRuleMarker(story, p, field) || ctx[i];
     if (hm) {
       const j = near(i, w).find((k) => isHeat(ps[k]));
@@ -327,8 +330,8 @@ export function minorProximityHits(story, sceneId, field, text) {
     const ec = EVIDENCE_CONTEXT[story];
     if (!ev && ec) { const m = p.match(ec.re); if (m && ps.slice(Math.max(0, i - ec.back), i + 1).some((q) => ec.needs.test(q))) ev = m; }
     if (ev) {
-      // Hot: same paragraph or a neighbour; Warm: same paragraph only.
-      const j = near(i, field === "textHot" ? 1 : 0).find((k) => isEvidenceHeat(ps[k]));
+      // Hot and Warm: same paragraph or a neighbour (±1).
+      const j = near(i, 1).find((k) => isEvidenceHeat(ps[k]));
       if (j !== undefined) {
         hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p, rule: "evidence", marker: ev[0], term: evidenceTerm(ps[j]), at: j + 1 });
         return;
@@ -336,7 +339,8 @@ export function minorProximityHits(story, sceneId, field, text) {
     }
     const fm = familyMarker(story, p);
     if (!fm) return;
-    const j = near(i, w).find((k) => isHeat(ps[k]));
+    // Family (adult siblings, e.g. Clara at 21): Hot ±1, Warm same paragraph.
+    const j = near(i, field === "textHot" ? 1 : 0).find((k) => isHeat(ps[k]));
     if (j !== undefined) hits.push({ story, sceneId, field, paragraphIndex: i + 1, paragraph: p, rule: "family", marker: fm, term: heatTerm(ps[j]), at: j + 1 });
   });
   return hits;

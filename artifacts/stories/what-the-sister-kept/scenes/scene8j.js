@@ -8,7 +8,7 @@ Family had blown apart on a butter-colored porch, and no cell had kept him. Now 
 
 Dr. Upriver, Cho's remains still had no name: a timing lean, a charm that fit but didn't prove, an age range ugly with hope. None of that pending science stopped Owen's eyes from sharpening on the tiny bulge at her sternum, where damp fabric had wrinkled the tape.
 
-"Mic," Owen said softly. Gentle about it. Proud of catching her. "There it is. Akers's mouth on your pulse. Ellison's van in the rain. You got made, sweetheart. Not by a chain. By the stepfather who taught you how to clean a story and can still see the scrub marks."
+"Mic," Owen said softly. Gentle about it. Proud of catching her. "There it is. Akers's hand on your leash. Ellison's van in the rain. You got made, sweetheart. Not by a chain. By the stepfather who taught you how to clean a story and can still see the scrub marks."
 
 In her ear, Will's voice went sharp. "Walk. Left toward the lot. Don't run. Don't argue. The van's rolling. Survive first. Hunt second."
 
@@ -40,7 +40,7 @@ The van heater ticked like a second interrogation clock. "When my partner and Iâ
 
 "When a raid goes sideways, people rinse what they can," he said instead. "Partners take the weather. Kids in hallways pay for urgency dressed as care. I'm not dumping that sealed file on your failed wire. I'm telling you why I won't leave you on a pier to prove you're tough while this clerk still has a face we can put in a lineup."
 
-He paced it out with his voice the way he walked interview rooms, counting exits and lies and costs. "I'll be angry in every warehouse after, whatever you say. At Owen, at the clerk, at seven years of scrubbed silhouettes, at myself for floating soft until tape became the only map. Anger doesn't cancel us. And I'll want your mouth when the storm cools, cameras or no cameras. Want doesn't cancel the cost. I need you to hold both of those."
+He paced it out with his voice the way he walked interview rooms, counting exits and lies and costs. "I'll be angry in every warehouse after, whatever you say. At Owen, at the clerk, at seven years of scrubbed silhouettes, at myself for floating soft until tape became the only map. Anger doesn't cancel us. And I'll want your company when the storm cools, cameras or no cameras. Want doesn't cancel the cost. I need you to hold both of those."
 
 "Renny made a map," she said, low. "I made a lie. Owen kept a clerk on speed dial and used it the second he saw tape. You've got your sealed hallway. We're all hanging on to something. I need to know which secrets still keep hope alive."
 

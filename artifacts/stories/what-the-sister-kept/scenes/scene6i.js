@@ -52,7 +52,7 @@ Ellison's gaze slid to [player_name]. "You kept him off a statement for seven ye
 
 "The one who won't print her sister on bone before science earns it," [player_name] said. Her voice shook. Held. "And the one who'll sit across from him if that's what the truth needs, or wear whatever else this case asks."
 
-Will's look at her then was heat and warning braided. Ellison left them a corridor of burnt coffee and wet wool. Alone under the hum, Will stepped into [player_name]'s space, scar white, knuckle flexing as if he might touch her jaw and stop a breath short on purpose.
+Will's look at her then was heat and warning braided. Ellison left them a corridor of burnt coffee and wet wool. Alone under the hum, Will stepped into [player_name]'s space, scar white, knuckle flexing as if he might reach for her and stop a breath short on purpose.
 
 "Owen's in custody," he murmured. "I want you across from him cuffed: visit, lean, see what booking does to a man who made breakfast with clean hands. That keeps steel honest." His mouth tilted. "And I can see you already sketching the thinner play. Bail pressure. Release on conditions Ellison hates. You wearing a wire while he's out on thin ice, talking to whoever stood on that pier. I'd hate every minute of it. Renny stays unnamed tonight no matter what we do."
 

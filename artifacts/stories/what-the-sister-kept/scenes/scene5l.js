@@ -36,11 +36,11 @@ His eyes had gone nearly black. He was refusing to smile at all, because charm w
 
 Will released her chin and stepped back. "I won't let you bury hope under fallout because you need punishment for a stairwell call. Stand in the light with me against Ellison's hammer. I'd rather have that than chase you."
 
-He didn't kiss her. The denial hung there, deliberate.
+He didn't press her. The denial hung there, deliberate.
 
 Rain needled the glass. She thought of festival night in fragments while the bulb hummed: funnel-cake sugar, Owen's silhouette, the stranger's wrongness, the statement that had never held his name. The tip had been the same sin in a smaller key.
 
-Will's refusal to kiss her felt like the only honest procedure left in the room.
+Will's refusal to crowd her felt like the only honest procedure left in the room.
 
 "If I walk," she said, "you will still have the soft net."
 

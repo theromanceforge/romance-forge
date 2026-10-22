@@ -6,7 +6,7 @@ export default {
 
 They had left the precinct before Captain Mara Ellison could turn the formal interview into a stamped performance. From burnt coffee and a bolted table to this: wet wood, diesel braided through fog, yellow-tape memory ghosting the stretch of rail where Renny, sixteen and restless, had argued about staying out later and then become absence. The upriver remains were still unidentified. Dr. Lila Cho's lab hadn't named anyone. With every careful step, [player_name] grew more aware that leaving with Will had been its own kind of confession.
 
-Will stopped where the boardwalk widened into the old carnival mouth. Sleep bruised under his eyes in colors the rain couldn't wash out. Drops beaded at his collarbone where the collar had loosened, a pulse point that looked too human for a man who used charm like a blade. The half-smile arrived without humor, practiced, meant to make a witness lean closer before she noticed the edge. Attraction to him tasted like touching a wet live wire and calling the burn curiosity.
+Will stopped where the boardwalk widened into the old carnival mouth. Sleep bruised under his eyes in colors the rain couldn't wash out. Drops beaded at his collarbone where the collar had loosened, a vein that looked too human for a man who used charm like a blade. The half-smile arrived without humor, practiced, meant to make a witness lean closer before she noticed the edge. Trusting him tasted like touching a wet live wire and calling the burn curiosity.
 
 "Walk it with me," he said, soft enough to feel against the inside of a wrist. Soft was worse on the pier; soft made the black water sound closer. "Not for Ellison's report. For the night you keep replaying when the horn calls. Show me where Renny stood. Show me where you stopped looking. Show me the angle your old statement smoothed over."
 
@@ -22,7 +22,7 @@ Rain thickened into sheets that silvered the rail. Will stepped closer, close en
 
 He walked her to the stretch of water that construction chatter had loosely linked to the upriver find. Not a proven dump site. Not a grave labeled sister. Debris paths. Currents. Maybes drawn in rain. "Cho will call when timing and age range tighten," Will said, tapping the rail with that pale-lined thumb. "Until then we don't bury Renny under a probability, and we don't pretend the charm in that bag is junk. You left the precinct with me instead of waiting for Ellison's stamp. That means you still want truth more than clearance. Good."
 
-His voice dropped into something that wasn't only detective. "Truth on a Harborwick pier looks like this. Wet, half-done. Close enough to kiss if you're reckless, close enough to ruin if you're honest."
+His voice dropped into something that wasn't only detective. "Truth on a Harborwick pier looks like this. Wet, half-done. Close enough to trust if you're reckless, close enough to ruin if you're honest."
 
 The last words landed between them like a match on damp paper that somehow still caught.
 

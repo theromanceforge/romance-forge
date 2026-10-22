@@ -28,7 +28,7 @@ The lamp hummed. [player_name] turned another page and found Renny's hand gettin
 
 Will's pen paused. "Other girl," he repeated, soft. "Renny thought the chain had already taken someone. That's not an ID on our upriver remains. That's a pattern she was hunting while she was still breathing. We don't collapse those into one body because dread wants a shortcut."
 
-[player_name] nodded too hard. She'd spent seven years collapsing hope into dread and dread into silence. Will's refusal to invent a corpse felt like a hand under her elbow on a pier that still tilted. She wanted to lean across the table and put her mouth on the scar through his eyebrow, not as seduction but as gratitude with teeth. She didn't.
+[player_name] nodded too hard. She'd spent seven years collapsing hope into dread and dread into silence. Will's refusal to invent a corpse felt like a hand under her elbow on a pier that still tilted. She wanted to lean across the table and grip his wrist hard, not as seduction but as gratitude with teeth. She didn't.
 
 "Ellison already smells stalling on the pier night," Will went on. "Take this public and she loses the option to soft-pedal the clerk. That's why I lean that way. A private bargain hands her a leash that might choke Renny's case the second clearance metrics matter more than a teenager's pencil. I've watched a precinct choose metrics." The sealed-file flinch came and went. "I'm not clean enough to lecture you on courage. I'm only clean enough to tell you which door burns hotter."
 

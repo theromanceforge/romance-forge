@@ -28,7 +28,7 @@ Ellison exhaled through her nose. "Forty-eight hours of rope. Controlled access.
 
 They left Ellison's glass for the bullpen. Detectives glanced and glanced away. Will didn't touch her until the stairwell. Then his hand found the small of her back, steadying, professional enough to deny if a camera blinked. "You lied pretty," he murmured. "You also told a truth that saved my badge for two days. That's politics. That's you standing between me and a captain who prefers numbers to names." He smiled at her, crooked and fond. "My old partner took a fall I should've shared. You just refused to let Ellison make you my next one. I don't know how to thank you without sounding like a bastard."
 
-[player_name] leaned into his hand despite herself.
+[player_name] let his hand stay despite herself.
 
 "Thank me by not becoming the push that makes witnesses go blank. Thank me by keeping Cho's pending sacred. Thank me by remembering Renny is still a pointed finger and unidentified bones, not a clearance metric."
 

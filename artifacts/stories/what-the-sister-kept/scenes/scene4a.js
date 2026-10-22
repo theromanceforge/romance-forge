@@ -16,7 +16,7 @@ She swallowed. Precinct coffee. The faint metallic tang of the radiator. His col
 
 Will's pen didn't move. His eyes did, sleep-deprived and too sharp. "Owen Vale. Stepfather. Estranged now. Convenient witness with an alibi that still smells like bleach." He tipped his head, and that half smile flickered. "You flinch when I say his name. That's not nothing. That's a door with your fingerprints on the frame."
 
-Heat crawled up her neck. Not only fear. Attraction had arrived with him at her threshold and refused to leave: the way he listened like a body listens, the way his voice could cut or cradle. She wanted his attention and hated wanting it, while unidentified bone waited in Cho's lab for an answer that might shatter hope or feed it.
+Heat crawled up her neck. Not only fear. Attraction had arrived with him at her threshold and refused to leave: the way he listened like a body listens, the way his voice could cut or cradle. She wanted his attention and hated wanting it.
 
 "I was eighteen," she said. "I believed him because believing him kept the house standing. Because he implied Renny's trouble was the kind you don't put on a police form if you want anyone left to love her."
 
@@ -89,7 +89,7 @@ Will closed the notebook slowly. [player_name]'s broken-off sentence hung betwee
 
 "You're mid-something," Ellison said. "Family witness. You're leaning like this is a date with a case number. I will not have another Akers special. Not after Nina Solis. Outside."
 
-Will's eyes held hers: apology, filthy promise, a vow that Ellison had only interrupted, not ended. Then the charm shuttered into blank professionalism so fast it was frightening. Interest still showed in the set of his shoulders, in the way he didn't adjust his jacket quite fast enough. His palm went to his ribs when Ellison said special, as if the Solis raid still lived under the bone. He didn't explain.
+Will's eyes held hers: apology, filthy promise, a vow that Ellison had only interrupted, not ended. Then the charm shuttered into blank professionalism so fast it was frightening. Interest still showed in the set of his shoulders, in the way he didn't adjust his jacket quite fast enough. His palm went to his ribs when Ellison said special, as if the Solis raid still lived under the rib. He didn't explain.
 
 "Stay," he told her, low enough to stroke her clit without a touch. "Don't finish that sentence for anyone else. That mouth is mine for the truth when we get the room back."
 

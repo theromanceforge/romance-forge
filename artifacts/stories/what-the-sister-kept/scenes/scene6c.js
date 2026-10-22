@@ -18,7 +18,7 @@ Nina Solis lived in the small flinch he aborted when [player_name]'s phone buzze
 
 "Here," [player_name] said, pointing to a clerk's initials Renny had scrawled like a dare. "She was tracking harbor traffic someone didn't want tracked. Owen's desperation sits next to it: money, debt, late nights that smell like someone else's problem becoming family weather. The upriver find could be the chain eating its witnesses. It could also be rumor wearing my sister's bracelet size. I won't christen bone because the map is tidy."
 
-"Good," Will said. Soft. Dangerous in a different key than Ellison. "Tidy gets people buried early." His gaze lifted from the paper to her mouth, then deliberately back to the map, as if professionalism were a door he was holding shut with both hands. "I didn't come upstairs only for the map. You know that."
+"Good," Will said. Soft. Dangerous in a different key than Ellison. "Tidy gets people buried early." His gaze lifted from the paper to her face, then deliberately back to the map, as if professionalism were a door he was holding shut with both hands. "I didn't come upstairs only for the map. You know that."
 
 They worked another hour. Warehouse marks, Owen's cracks, Cho's pending language. When the timeline stopped needing their hands, Will gathered the papers into a careful stack and set them on the coffee table, Renny's copies on top, squared like something sacred.
 

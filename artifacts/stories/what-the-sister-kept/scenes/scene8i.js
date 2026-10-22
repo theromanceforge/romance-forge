@@ -20,7 +20,7 @@ His hand had found the small of her back, warm through her coat, then fallen awa
 
 Owen watched her sit. He looked like a man who'd taught her to scrub silhouettes and was learning too late that scrubbing had an expiration date. He still believed panic could outrun a stepdaughter with a mic taped to her sternum.
 
-"You came with Akers's mouth on your pulse," Owen said. Not quite a question. His eyes hunted her collar for the tiny tell of tape. "Maybe you came alone and the glass is lying. Which stepdaughter am I confessing to? The girl who scrubbed me off a statement, or the woman who wears badge heat like perfume and calls it courage?"
+"You came with Akers's hand on your leash," Owen said. Not quite a question. His eyes hunted her collar for the tiny tell of tape. "Maybe you came alone and the glass is lying. Which stepdaughter am I confessing to? The girl who scrubbed me off a statement, or the woman who wears badge heat like perfume and calls it courage?"
 
 "Unidentified," [player_name] said, using Will's precision as armor. Her voice held. Barely. "Cho hasn't printed Renny on bone. I'm here because soft burned and your sink trap still talked, and a clerk's initial keeps showing up like a toothache. Talk about M. Talk about call M if soft. Talk about who stood with you when Renny was sixteen and pointing at red doors."
 

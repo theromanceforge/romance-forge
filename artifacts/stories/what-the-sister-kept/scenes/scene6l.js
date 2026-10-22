@@ -16,7 +16,7 @@ Will stood sleep-deprived, scar through the eyebrow, cracked notebook closed har
 
 The radiator knocked like a second interrogation clock. [player_name] thought of festival fog, funnel-cake sugar, Renny pointing east, Owen's careful breath on a stairwell line, Will Akers is coming, and the deleted call log that had deleted nothing from her ribs.
 
-Attraction flickered anyway, the heat of being seen while obstruction still wore her name.
+Relief flickered anyway, the shock of being seen while obstruction still wore her name.
 
 "Ellison wants proximity language in a memo," Will went on. "Breaking up would hand it to her. Professionally and the rest of it. I brief her alone with a hole shaped like your empty chair and a tip I can call panic instead of partnership. Optics, protected. I don't want that. I want us to walk upstairs together and tell her the leak and the soft net and the ash dig in one ugly paragraph, then keep choosing each other while Cho's bones stay unnamed and a warehouse raid waits for warrant ink. That's the trust we've got. I'm not spending it on a memo."
 
@@ -28,7 +28,7 @@ Attraction flickered anyway, the heat of being seen while obstruction still wore
 
 "Means the tip stays on the table between us like a third person we both have to look at." His voice frayed. "Means I stay angry and still choose you. Means you stop inventing purity and stop inventing funerals the lab hasn't authorized. Means when the raid call comes, we take it as people who already decided the war includes us. That's what I'm asking for." He exhaled. "I know you'd rather walk into the raid first and let it tell you what we are. That won't put Renny's name on bone. Nothing tonight will."
 
-Silence thickened, and the rain with it. Will picked up the badge and set it down again, a man arguing with his own metal. [player_name] almost touched the scar; then did. His pulse jumped once under her fingers. He didn't pull away. He looked at her mouth the way he looked at evidence that might burn him.
+Silence thickened, and the rain with it. Will picked up the badge and set it down again, a man arguing with his own metal. [player_name] almost touched the scar; then did. His pulse jumped once under her fingers. He didn't pull away. He looked at her the way he looked at evidence that might burn him.
 
 "An obstruction fight is just a raid in a kitchen instead of an alley," he said quietly. "Having you here is the part I didn't plan for. Ellison calling that a liability doesn't make it less true. My old partner would call me compromised. She wouldn't be wrong. Sometimes compromised is how I stay human."
 
@@ -40,7 +40,7 @@ Will paced once, coat dripping a dark coin of rain onto the floor, then stopped 
 
 "I'm asking you to break it open," Will murmured. "The tip, the soft failure, the want. Walk out of here as something Ellison hates and I'll defend." His mouth flattened. "Not a pressure test. Not warehouse ink and backup and letting consequence decide whether we survive the entry. I know that's the one you'd trust more."
 
-He didn't kiss her. The badge cooled between them.
+He didn't reach for her. The badge cooled between them.
 
 Renny's hoodie waited on the chair like a held breath. Will's cracked knuckles flexed. He'd decided, for tonight at least, to spend the fight on the two of them instead of on Owen.
 

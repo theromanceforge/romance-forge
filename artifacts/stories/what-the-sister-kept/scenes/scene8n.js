@@ -16,7 +16,7 @@ Ellison's mouth tightened. "It equals optics. Sister-shaped interviews. Conferen
 
 [player_name] tasted pier salt in memory. Seven years. Festival fog. Renny at sixteen. Remains still waiting in Dr. Lila Cho's patience upriver, and a silver charm still only like.
 
-Owen was still unnamed on any official page; her own pier sighting still pressed her tongue while the machine inspected Will for wanting her. The irony was thick enough to choke on.
+Owen was still unnamed on any official page; her own pier sighting still pressed her tongue while the machine inspected Will for favoritism. The irony was thick enough to choke on.
 
 She spoke carefully, the recorder catching every breath. "Detective Akers treated Cho's findings as a maybe when the city wanted a chyron. He kept Dr. Cho's pending sacred. He put me behind the line in the raid instead of using me as a costume badge. Soft nets existed because hard nets make pier people forget. Wanting him doesn't make the maybe false. Protecting him is why I'm in this chair. I'm trying not to confuse the two in a room with a recorder."
 

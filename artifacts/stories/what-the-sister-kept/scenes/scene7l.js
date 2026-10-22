@@ -32,7 +32,7 @@ He almost smiled, late and wrong and softer than comfort.
 
 [player_name] thought of festival fog—Renny's laugh, funnel-cake sugar, Owen's silhouette, a stranger wrong on the pier—and of how seven years of protection had become a different violence. Break-open did not erase that violence. It named it in a kitchen that smelled like rain and wet wool and the peach-plastic ghost of a hoodie that still waited for a girl science had not agreed to bury.
 
-Will's hand stayed at the small of her back, grounding, professional and not, while the badge cooled on the table like a note they had rewritten together.
+Will's hand stayed at her shoulder, grounding, professional and not, while the badge cooled on the table like a note they had rewritten together.
 
 "Ellison will ask if romance compromised the dig," Will said. "Tell her the dig compromised the romance first, and that we chose to keep both alive anyway. My old file lives in this too. I still won't unpack it for you on linoleum. You get hints. You get my staying. You don't get the whole hallway while Cho's tray still says pending and a clerk still has a pulse. That isn't distance. That's me learning not to push early and call the smoke care."
 

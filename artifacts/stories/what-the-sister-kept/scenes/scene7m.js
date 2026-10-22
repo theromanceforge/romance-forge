@@ -34,7 +34,7 @@ Will pushed up on one knee, blood dark at his temple, lip split, smile attempted
 
 "Our raid," Will corrected, and coughed once, and hated the sound. "Ellison will call this a success with footnotes. IA will call the footnotes old weather." His eyes found hers, tired and hungry. "The hearing's already drafting itself out of proximity, a pipe to the head, and a detective who got too close to a witness and then too close to a pipe. I need you in that room. Not holding my hand while they stitch the temple and invent soft language for lightly wounded."
 
-Want lived under the dread even here: a man who could hold a shoot/don't-shoot line and still look at her mouth like evidence he refused to bag. She wanted to kiss the blood off his lip in front of backup. She didn't. "I'm not leaving you on a gurney so I can talk to a recorder—"
+Want lived under the dread even here: a man who could hold a shoot/don't-shoot line and still look at her like evidence he refused to bag. She wanted to wipe the blood off his lip in front of backup. She didn't. "I'm not leaving you on a gurney so I can talk to a recorder—"
 
 "You'd be picking the body over the machine for one night," Will said. "Sitting while they count my pupils and I act like I don't need your hand. The hearing waits, and it looks like romance over procedure." His cracked knuckles found her wrist, pulse to pulse. "Walk into the recorders instead, smelling like fish-rot and my blood, and tell them Akers still hunts clean: the shot held, no early push, backup present, witness behind the line. That saves the badge. I'd rather lie on a gurney alone than lose it because you were kind."
 

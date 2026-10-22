@@ -12,7 +12,7 @@ Her teeth found the same raw spot in her cheek. Cho's language still ruled the u
 
 "Still not Renny," Will said, reading her face before she could bury hope under a smear. "Still a sequence. Still enough to lean on Owen Vale without inventing a funeral. This hour turns harder: ledger overlap if we have it, cigarette brand, exit direction, the bleach miss. Owen's across-town alibi keeps costuming itself. We don't need a hard ID to ask him what he knows about a warm shredder and a clerk's initials. We need him scared enough to talk partly, or wired enough to talk to the man who taught the lullaby."
 
-When Will stood, his coat brushed hers, and soap and salt rose between them. Attraction pressed in, even here. Trust currently smelled like evidence tags and Will's refusal to let her name the dead early.
+When Will stood, his coat brushed hers, and soap and salt rose between them. Worry for him pressed in, even here. Trust currently smelled like evidence tags and Will's refusal to let her name the dead early.
 
 When Ellison had said partner at him, Will's hand had gone to his ribs. He didn't bring it onto the threshold now. "I push early and people bleed," he said. "Reconstruction is me refusing to let that night rhyme with this bay. We own the hour. We don't invent the body."
 

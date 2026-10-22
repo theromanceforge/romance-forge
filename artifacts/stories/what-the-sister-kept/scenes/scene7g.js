@@ -10,7 +10,7 @@ Pre-dawn still held the warehouse east of the old fish auction in a soft fist of
 
 Cold-storage row breathed machine-low. Condensation beaded on steel. A bleach ghost. Diesel. Blood-rust on a threshold deeper in. Tonight they were inside the mouth Renny had pointed at. Cho's language still ruled the upriver remains: unidentified, pending, consistent with. Entry didn't christen bone. Entry only asked what the dark still held.
 
-[player_name] tasted salt. Attraction pressed in even here, soap and sleeplessness when Will's coat brushed hers in the narrow bay. Trust currently smelled like cold metal and Will's refusal to let her walk first.
+[player_name] tasted salt. Awareness of him pressed in even here, soap and sleeplessness when Will's coat brushed hers in the narrow bay. Trust currently smelled like cold metal and Will's refusal to let her walk first.
 
 They found the clerk's ghost before they found the clerk: a folding table with harbor invoices half shredded, a city routing stamp that didn't match Owen Vale's butter-porch story, and the initials Renny had carried like a dare, scratched into the wood as if someone had been nervous enough to doodle a confession. A cigarette butt, not a pier-tourist brand. Footprints in the dust since the last rain. A side office with a dead monitor and a shredder basket still warm under [player_name]'s gloved knuckle.
 
@@ -22,7 +22,7 @@ They moved. The flashlight painted blistered paint. A generator carcass in a cor
 
 Will stopped at a frost-latched door. His breath ghosted. "I want to take this room to Owen," he said quietly, for her. "Press him with what it already proves until he partly confesses: dates, companions, who taught the lullaby. No waiting on a clerk who might already be reading tip-sheets and burning the rest." His light flicked toward the dark bays. "I know you want the clerk. The live link, the routing stamp, the warm shredder, the man Renny's initials dared. Nothing in here confirms Renny among the dead. Cho still speaks first on bone."
 
-Rain began again on the roof like needlepoint. [player_name] looked at the warm shredder basket, the ledger page, Will's knuckles whitening on the flashlight. His sealed past smoked under the silence. Attraction braided into fear until she couldn't tell if she wanted to chase the clerk for justice or for the man who would walk through the frost-latch first.
+Rain began again on the roof like needlepoint. [player_name] looked at the warm shredder basket, the ledger page, Will's knuckles whitening on the flashlight. His sealed past smoked under the silence. Loyalty braided into fear until she couldn't tell if she wanted to chase the clerk for justice or for the man who would walk through the frost-latch first.
 
 "Catching the clerk spends the breach on the living link Renny mapped," she said. "That's what she drew this map for. Owen can sit in a room another day."
 

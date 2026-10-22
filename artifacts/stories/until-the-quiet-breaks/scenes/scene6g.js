@@ -119,7 +119,9 @@ Henry looked at it a long time. His eyes shone.
 
 "You'll get one word from me," [player_name] told Henry. "I'm not telling you in advance what it is. After that, you get whatever daylight we decide on. You don't get to read anything about how I feel for John as proof I've already pardoned you."
 
-Henry nodded slowly. He didn't argue.
+Henry nodded slowly. He didn't argue. Then, finally: "When? Not what. Just when."
+
+"Before Clara pins that drawing up," [player_name] said. "So whatever I tell you, you'll be standing under it every morning you come in for coffee." Her knees had stopped shaking. She noticed it the way she'd notice weather turning, and kept both feet planted on the hearth rug.
 
 John's hand stayed at her back, an anchor. Clara sat with the closed sketchbook on her knee and watched. The mantel clock ticked under the glass weight, and Henry's eyes held something like ruin as he waited for the word she was already shaping.`,
   choices: [

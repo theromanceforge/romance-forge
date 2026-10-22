@@ -30,7 +30,7 @@ Will found her by the piling where the fog was thickest, away from the loudest s
 
 Festival speakers crackled through a ballad that had been popular the year Renny vanished. Someone laughed too loud near a funnel-cake stall like the one Marta had worked. A Harborwick PD cruiser idled at the edge of the lot without lights, Ellison's caution wearing a unit number. Will noticed and didn't turn his head. "We're seen," he said. "Good. Means the chase was real. Means this reunion is a record whether we want it or not."
 
-[player_name] leaned into his shoulder despite the cruiser. "Stay out here with me. Just us, first—"
+[player_name] stayed at his shoulder despite the cruiser. "Stay out here with me. Just us, first—"
 
 "Then I ask you to put Owen in a sentence between us before you put him on a press page," Will said softly. "And I ask myself to give you more of my old partner than hints when the case earns it. Not tonight, not some sealed-file striptease for anniversary romance, but a promise that my ash won't stay private forever while I'm demanding your pier night." His smile came late, crooked and fond. "I still think we walk to the steps or the mics or the flyer wall and read the chain into the city's mouth. I'd stand with you. I can't control the match. I can hold your hand while it burns."
 

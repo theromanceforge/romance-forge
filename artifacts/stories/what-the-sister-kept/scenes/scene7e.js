@@ -18,7 +18,7 @@ Will's eyes flicked to [player_name]'s mouth and away. "Mara. She corrected the 
 
 Rain freckled the west glass. A foghorn rolled inland, low enough to feel in the sternum. [player_name] thought of Renny's hoodie still folded in a drawer across town: festival night, vanilla ghost, a bracelet missing one charm. She thought of Owen's butter-porch lies, and the jacketed shoulder she still couldn't give a face without becoming Ellison's favorite kind of liar.
 
-Attraction pressed stupidly under the pressure: Will's nearness, soap and salt, half-taken kisses that had no business surviving into a captain's office with a CLEARANCE mug watching.
+Nerves pressed stupidly under the pressure: Will's nearness, soap and salt, half-said apologies that had no business surviving into a captain's office with a CLEARANCE mug watching.
 
 "If I flip," [player_name] said, voice steady by force, "Owen goes hard. The house blows apart while science still says unidentified. You get clearance. Will gets a stepfather in a room. I get to be the hand that pulled the lever before anyone has earned a hard ID."
 

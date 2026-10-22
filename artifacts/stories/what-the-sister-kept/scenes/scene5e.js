@@ -32,7 +32,7 @@ He ignored it. His mouth moved to the corner of hers, then to the rain-cold skin
 
 "Don't," she whispered.
 
-Will went still, his lips at her pulse. He pulled the phone out and turned the screen so she could see it. Cho, it said. Dr. Lila Cho, the medical examiner, calling at ten at night.
+Will went still, his forehead against her temple. He pulled the phone out and turned the screen so she could see it. Cho, it said. Dr. Lila Cho, the medical examiner, calling at ten at night.
 
 "She said she'd call when the timing came back," Will said. "On the remains. When they went into the water." He kept his voice level. "If the window doesn't match Owen's story, his alibi's done."
 

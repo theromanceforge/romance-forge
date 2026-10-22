@@ -40,7 +40,7 @@ Rain needled the chain-link. A Harbor Authority truck idled and moved on, leavin
 
 "I know," Will said. "I feel the lie the way I feel rain. I won't bait it out of a reunion or a lockbox hour. That's the softest hard I can offer after you fled my teeth." He tried a smile. It failed. "You walked because I turned into an instrument. Fair. Now the instrument learns to wait while still hunting. That's new for me. Ellison won't trust it. You get to test it."
 
-"The boards," Will said. "That's where I want you. Back where she vanished, standing in it with me." He didn't look away. "I know the box is calling louder, the place she tried to tell you what Harborwick looked like before the fog took her. I won't chase hesitation while a red door listens."`,
+"The boards," Will said. "That's where I need you. Back where she vanished, standing in it with me." He didn't look away. "I know the box is calling louder, the place she tried to tell you what Harborwick looked like before the fog took her. I won't chase hesitation while a red door listens."`,
   textHot: `After the trailer, she left the pier lot alone. Marta had gone quiet behind the aluminum door, Ellison's name was already lighting her phone, and whatever [player_name] had decided in there about protecting Will was still loud in her ears. Will had to chase both the case and her through Harborwick fog.
 
 She didn't go far. She drove six blocks to the harbor overlook, the gravel turnout above the ferry slips where couples used to park, and turned the engine off and sat with her hands on the wheel. The windshield fogged. Down below, the ferry lights moved slowly through the mist.

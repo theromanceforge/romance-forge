@@ -26,7 +26,7 @@ Will's mouth tried for a smile and gave up. He crouched in front of her chair so
 
 The boards, Will beside her, a promise that refused to close because closing would invent comfort. Then the picture he hadn't asked for: Harborwick without him, an apartment inland, the bracelet's empty link, case noise without his cracked-knuckle patience, cold as a city that had already failed her sister once. It scared her how much of her wanted that one. Science still wouldn't baptize bone for the sake of a slip.
 
-"Take the pier promise," Will said quietly, his knuckles finding her wrist, "and I come back when I can, with a cuff or an empty pier road. We stand on the boards and say the hard sentences without pretending the hunt finished what seven years started. That's what I want." His thumb traced the bones of her hand. "Stay cold without me and you keep the city and cut the badge out. I hunt alone. You rebuild alone. I'd survive it. I wouldn't much like who I'd be."
+"Take the pier promise," Will said quietly, his knuckles finding her wrist, "and I come back when I can, with a cuff or an empty pier road. We stand on the boards and say the hard sentences without pretending the hunt finished what seven years started. That's what I want." His thumb pressed her knuckles once. "Stay cold without me and you keep the city and cut the badge out. I hunt alone. You rebuild alone. I'd survive it. I wouldn't much like who I'd be."
 
 Rain thickened against the bay glass. Will rubbed his thumb over the gauze as if it itched. "I'm going to be furious out there. At Owen. At Hale. At the side door. At myself, mostly. None of that cancels us. Wanting you doesn't cancel the cost of the fog."
 
@@ -34,7 +34,7 @@ Her laugh broke in the middle. Could she love a man with a badge after the badge
 
 "Renny left me a map," she said, voice gone thin. "I left a lie on top of it. Owen had a clerk on speed dial. Hale had the habit of vanishing. You had a hallway under seal. Cho still has bones and no name.
 
-"We've all hidden something. I keep wondering whether waiting for you protects a living hope, or only protects me from wanting you back."
+"We've all hidden something. I keep wondering whether waiting for you protects a living hope, or only protects me from needing you back."
 
 Will had been writing desk codes even crouched. His pen stopped. His face changed, and what it changed into was respect. His mouth came close enough to feel, and no closer.
 

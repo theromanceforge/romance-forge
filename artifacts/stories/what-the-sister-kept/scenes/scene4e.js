@@ -26,11 +26,11 @@ A door slammed somewhere down the corridor. The night shift turning over. Will d
 
 "Softer net," he murmured, testing the phrase the way he tested alibis. "I put eyes on him. You stay available. You don't tip him. You don't call home with a weather report dressed as concern. If he reaches for a phone, a bag, a pier key, we tighten. If he reaches for nothing, we still have your statement naming him at the scene, and Ellison will use it like a hammer."
 
-His free hand lifted, nearly touched her jaw, and stopped a breath short. "You named him in a hallway that records nothing. Tomorrow you may have to name him where the red light blinks. Are you ready for that? I think you're buying time for a man who stood on a pier that night."
+His free hand lifted toward her and stopped a breath short. "You named him in a hallway that records nothing. Tomorrow you may have to name him where the red light blinks. Are you ready for that? I think you're buying time for a man who stood on a pier that night."
 
 [player_name]'s voice roughened. "I am buying time for evidence. For Cho's lab. For the chance that the upriver bones are not my sister—and the chance that they are, and Owen knows which chance is true." She held his gaze. "Soft net. Please, Will. I will stay available. I will not tip him. Just—do not let the first move be the kind that teaches him we are already at war."
 
-The near-touch became a touch: two fingers under her chin, tipping her face up under the sick fluorescent light. Not gentle. Not rough. Precise. For a second the wound behind his charm showed, some private ledger of doors kicked and ashes left. Then the smile returned, softer only in shape.
+The hand found her after all: two fingers under her chin, tipping her face up under the sick fluorescent light. Not gentle. Not rough. Precise. For a second the wound behind his charm showed, some private ledger of doors kicked and ashes left. Then the smile returned, softer only in shape.
 
 "All right," he said. "Soft. For now. Because you asked like someone who still has skin in the truth, not just in the family name." He released her chin. Stepped back. The hallway expanded again, mop bucket and caution cone reclaiming their small tragedy. "I will set the car tonight. You go home. You do not look at Owen's house like a guilty daughter making rounds. And if soft breaks—if he burns something, if he runs—you remember I warned you that restraint is a hunt with better manners."
 
@@ -44,7 +44,7 @@ She thought of Captain Mara Ellison's distrust, a weather front already moving i
 
 "If soft finds nothing," she said, "you still have me. On record when you need it. I am not asking you to bury Owen. I am asking you not to scatter him before Cho finishes with bones that might not even be Renny."
 
-Will's gaze flicked to her mouth again—habit, hunger, interrogation technique braided until she could not tell which was which. "Cho's timing is a knife we do not hold. Ellison's calendar is another. Your soft net sits between them like a woman trying to catch both blades with bare hands." He nearly smiled. "I have always liked dangerous women. That is not a compliment. That is a warning that sounds like one."
+Will's gaze flicked to her face again—habit, worry, interrogation technique braided until she could not tell which was which. "Cho's timing is a knife we do not hold. Ellison's calendar is another. Your soft net sits between them like a woman trying to catch both blades with bare hands." He nearly smiled. "I have always liked dangerous women. That is not a compliment. That is a warning that sounds like one."
 
 Rain needled the high windows. Somewhere upriver, the remains waited on Cho's schedule. Somewhere across Harborwick, Owen Vale slept or didn't, unaware that the stepdaughter who'd protected him had finally spoken, and that Will had agreed, for now, to hunt him with patience.`,
   textHot: `The precinct's second-floor hallway smelled like burnt coffee and wet wool. [player_name] stood with her back to the plaster while Owen Vale's name left her mouth, and Will's body answered before his badge did: stillness first, then a slow, crooked smile that landed like a hand on her without touching.

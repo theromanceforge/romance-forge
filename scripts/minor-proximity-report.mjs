@@ -3,6 +3,8 @@
  * Minor-proximity report: `node scripts/minor-proximity-report.mjs [repoRoot] [--verbose]`
  * Prints hit counts per story (Warm/Hot, explicit/heat rule) for every story dir
  * under <repoRoot>/artifacts/stories. Read-only.
+ * Heat and evidence rules check ±1 paragraph in both Warm and Hot; markers include
+ * 'sixteen' (both stories) and WSK 'bone'/'bones', 'flyer'/'flyers'.
  */
 import fs from "node:fs";
 import path from "node:path";

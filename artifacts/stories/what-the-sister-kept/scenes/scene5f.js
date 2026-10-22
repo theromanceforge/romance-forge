@@ -6,7 +6,7 @@ export default {
 
 "Akers. Preliminary timing notes. Are you alone?"
 
-Will's eyes flicked to [player_name]. Water beaded the scar through his eyebrow; the charm was shuttered into working mode. The almost of his mouth still lived in the air between them like heat lightning that had refused to strike. He hadn't kissed her. She had gone with science. "Witness is present," he said. "Family. Put it in language she can use."
+Will's eyes flicked to [player_name]. Water beaded the scar through his eyebrow; the charm was shuttered into working mode. The almost of his mouth still lived in the air between them like heat lightning that had refused to strike. He hadn't pushed. She had gone with science. "Witness is present," he said. "Family. Put it in language she can use."
 
 Cho didn't sigh, but the lab vent behind her sounded like one. "Partial remains upriver remain unidentified. I'll say that twice, because rumor is faster than science and I'm tired of headlines wearing other people's grief. No hard ID. Age range still broad. Charm metallurgy consistent with the bracelet type in your file, silver alloy, similar tooling marks, but not unique to it. Probability, not proof. Don't let anyone tell the family it's Renny. Not named. Not confirmed. A question with silt on it."
 
@@ -26,7 +26,7 @@ The call ended. Rain filled the silence. Foghorns answered across the channel. C
 
 "If I chase the timing," she said, "I make Owen a target before we know whether the upriver dead are my sister."
 
-"If you sit with hope," Will answered, "you give him time to hear Ellison's inbox ping and invent a better story." Respect, edged with a hunger he hadn't been allowed to spend. "I'd pull him in hard. I can stand here and wait while my coat still smells like the kiss you shut down, but I'd rather be moving. I'm allergic to being lied to, and I work for a captain who thinks my feelings get people hurt."
+"If you sit with hope," Will answered, "you give him time to hear Ellison's inbox ping and invent a better story." Respect, edged with a hunger he hadn't been allowed to spend. "I'd pull him in hard. I can stand here and wait while my coat still smells like the argument you shut down, but I'd rather be moving. I'm allergic to being lied to, and I work for a captain who thinks my feelings get people hurt."
 
 She looked at the black water where festival lights had once stuttered. Renny laughing. Owen's silhouette near the rail. The silver gap on the bracelet like a withheld sentence. Will's notebook sagged in his coat pocket, the pier sketch bleeding from damp.
 
@@ -42,7 +42,7 @@ A flatbed rumbled past on the access road, headlights cutting Will's scar into a
 
 "If the remains are not her," [player_name] said quietly, "and I help you break Owen anyway, what am I? A daughter of convenience? A witness who needed a villain so the waiting would end?"
 
-"You're a woman standing in rain with a detective who wants you, a captain who wants clearance, and a medical examiner who won't let you lie to yourself with a name." Will's mouth twitched, nearly the old smile, then not. "Villains are earned. Owen earned a lean. He hasn't earned a funeral. Those are different receipts. I can hold both if you can."
+"You're a woman standing in rain with a detective who's on your side, a captain who wants clearance, and a medical examiner who won't let you lie to yourself with a name." Will's mouth twitched, nearly the old smile, then not. "Villains are earned. Owen earned a lean. He hasn't earned a funeral. Those are different receipts. I can hold both if you can."
 
 She thought of Owen's kitchen light inland, of bleach and old arguments, of the way he'd said Renny ran off with friends with his hands too clean and his eyes too careful. Cho's timing didn't name the silhouette beside him. It only cracked the across-town lie. The rest was still hers to spend or keep.
 
