@@ -10,7 +10,7 @@ The eye is warm and wet and dead still. Stars overhead in a ragged hole. Your ow
 
 The beams reach Lonnie's porch at the same moment.
 
-The roof is down. The long tin has come off its posts and folded onto the deck, and a post lies across the boards with it, and under the low edge, on his back, is Lonnie. The post is across his left leg below the knee. Both your beams go to his face at once and both of you stop.
+The roof is down. The long tin has come off its posts and folded onto the deck, and the beam that held it lies across the boards, and under the low edge, on his back, is Lonnie. The beam is across his left leg below the knee. Both your beams go to his face at once and both of you stop.
 
 The face is broken in the middle. The nose flat. The jaw hanging sideways. Blood in the mouth, and a sound coming out of it, a wet, sucking pull of breath, and a stop.
 
@@ -26,9 +26,9 @@ Hollis swings the bag off and snaps the zip tie. His hands know the bag. They go
 
 He presses two fingers into the inside of Lonnie's wrist and holds them. "Pulse. Fast and thin." His voice has gone level, the old work voice, and you hear what it costs him.
 
-"Post," he says.
+"Beam," he says.
 
-You both get under it and heave, and it comes off and rolls into the water.
+You both get under it and heave, and it comes up off his leg and you drag him clear and it drops back into the water.
 
 Then you're at the head, and he's across from you, and the two beams come together on Lonnie's face.
 
@@ -89,7 +89,7 @@ The eye is warm and wet and dead still. Stars overhead in a ragged hole. Your ow
 
 The beams reach Lonnie's porch at the same moment.
 
-The roof is down. The long tin has come off its posts and folded onto the deck, and a post lies across the boards with it, and under the low edge, on his back, is Lonnie. The post is across his left leg below the knee. Both your beams go to his face at once and both of you stop.
+The roof is down. The long tin has come off its posts and folded onto the deck, and the beam that held it lies across the boards, and under the low edge, on his back, is Lonnie. The beam is across his left leg below the knee. Both your beams go to his face at once and both of you stop.
 
 The face is broken in the middle. The nose flat. The jaw hanging sideways. Blood in the mouth, and a sound coming out of it, a wet, sucking pull of breath, and a stop.
 
@@ -105,9 +105,9 @@ Hollis swings the bag off and snaps the zip tie. His hands know the bag. They go
 
 He presses two fingers into the inside of Lonnie's wrist and holds them. "Pulse. Fast and thin." His voice has gone level, the old work voice, and you hear what it costs him.
 
-"Post," he says.
+"Beam," he says.
 
-You both get under it and heave, and it comes off and rolls into the water.
+You both get under it and heave, and it comes up off his leg and you drag him clear and it drops back into the water.
 
 Then you're at the head, and he's across from you, and the two beams come together on Lonnie's face.
 
