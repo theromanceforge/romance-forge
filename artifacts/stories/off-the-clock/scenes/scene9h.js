@@ -68,7 +68,7 @@ You don't know what that minute and a half did. Maybe Lonnie stopped breathing b
 
 Except the part where you said "I'm fine." That part you know.
 
-At 10:50 you hear the helicopter. You hear it set down on the road. You hear the boots in the yard, and you hear them slow at the door.
+The helicopter comes at 10:50. You hear it set down on the road. You hear the boots in the yard, and you hear them slow at the door.
 
 Hollis lets them in.
 
@@ -145,7 +145,7 @@ You don't know what that minute and a half did. Maybe Lonnie stopped breathing b
 
 Except the part where you said "I'm fine." That part you know.
 
-At 10:50 you hear the helicopter. You hear it set down on the road. You hear the boots in the yard, and you hear them slow at the door.
+The helicopter comes at 10:50. You hear it set down on the road. You hear the boots in the yard, and you hear them slow at the door.
 
 Hollis lets them in. Passing you, he stops, and his hand comes down on the top of your head, and rests there, and lifts.
 

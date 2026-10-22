@@ -104,7 +104,7 @@ You look at Hollis. He looks at you.
 
 "He did," you say. "I talked him through it."
 
-The medic looks at the two of you, kneeling on either side of the old man on the kitchen floor. "Leave the tourniquet," she tells her partner. "For the surgeon." Then, to Hollis: "Nice cut."
+The medic looks at the two of you, kneeling on either side of the old man on the kitchen floor. "Tourniquet stays," she tells her partner. "For the surgeon." Then, to Hollis: "Nice cut."
 
 They take him out. The helicopter lifts and goes south over the sound.
 
@@ -211,7 +211,7 @@ You look at Hollis. He looks at you.
 
 "He did," you say. "I talked him through it."
 
-The medic looks at the two of you, kneeling on either side of the old man on the kitchen floor. "Leave the tourniquet," she tells her partner. "For the surgeon." Then, to Hollis: "Nice cut."
+The medic looks at the two of you, kneeling on either side of the old man on the kitchen floor. "Tourniquet stays," she tells her partner. "For the surgeon." Then, to Hollis: "Nice cut."
 
 They take him out. The helicopter lifts and goes south over the sound.
 

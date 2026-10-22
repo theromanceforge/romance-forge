@@ -86,7 +86,7 @@ She looks at Hollis, and back at you, and nods. "Good," she says. "Whatever you 
 
 They lift Lonnie onto the litter. The bag goes over to her partner. They're out the door and through the yard and up into the helicopter, and it lifts, and turns, and goes off south along the sound until you can't hear it.
 
-You sit down on the kitchen floor where he was. Your hands are in your lap. They're still shaking, a little.
+You sit down on the kitchen floor where he was. Your hands lie in your lap. They're still shaking, a little.
 
 Hollis sits down beside you.
 
@@ -181,7 +181,7 @@ She looks at Hollis, and back at you, and nods. "Good," she says. "Whatever you 
 
 They lift Lonnie onto the litter. The bag goes over to her partner. They're out the door and through the yard and up into the helicopter, and it lifts, and turns, and goes off south along the sound until you can't hear it.
 
-You sit down on the kitchen floor where he was. Your hands are in your lap. They're still shaking, a little.
+You sit down on the kitchen floor where he was. Your hands lie in your lap. They're still shaking, a little.
 
 Hollis sits down beside you, close, his thigh against yours. He takes both your hands in his and just holds them, still, on his knee, until the tremor in them slows.
 

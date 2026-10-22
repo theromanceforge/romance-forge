@@ -16,7 +16,7 @@ He doesn't look at you. He doesn't ask you where. He was a medic for years. He d
 
 He cuts.
 
-Straight down, through the skin. A little long, a little to the left of where you'd have put it. It doesn't matter. Dark blood comes up along it. He puts his finger in. You see him feel the membrane, see his jaw set.
+Straight down, through the skin. A little long, a little to the left of where you'd have put it. It doesn't matter. Blood wells up along it, dark. He puts his finger in. You see him feel the membrane, see his jaw set.
 
 Then the blade across, and his whole arm goes into the push, and the air comes out. The wet hiss. Hollis lets out a breath at the same moment.
 
@@ -40,7 +40,7 @@ Then the long night.
 
 He bags. You trade when his hand cramps, and you take the bag and squeeze it, and your hand on the bag is fine. Steady. You watch it do the job, and you don't say anything about that, and neither does he.
 
-At a quarter past five you try the pressure dressing, because you want blood in that foot. You pack the wound yourself, and your hands are fine for that too. It holds a minute and bleeds through. Hollis turns the rod back down. You write the time on Lonnie's forehead, T 0312, in letters that don't shake at all.
+At a quarter past five you try the pressure dressing, because you want blood in that foot. You pack the wound yourself, and your hands are fine for that too. It holds for a minute, then bleeds through. Hollis cranks the rod back down. You write the time on Lonnie's forehead, T 0312, in letters that don't shake at all.
 
 Around seven Lonnie opens his eyes. They find Hollis over the bag, and stay on him, and close again. Hollis bends down close to his ear and says something you don't hear.
 
@@ -60,7 +60,7 @@ She looks at him. "You a medic?"
 
 They take Lonnie out through the yard. The helicopter lifts and turns and goes south over the water. The sound of it goes down to nothing. Then it's just the drip off the eaves.
 
-You sit down on the kitchen floor with your back against the cabinets. Your hands are in your lap. You look at them.
+You sit down on the kitchen floor with your back against the cabinets. You look at your hands in your lap.
 
 Hollis comes and sits down beside you.
 
@@ -91,7 +91,7 @@ He doesn't look at you. He doesn't ask you where. He was a medic for years. He d
 
 He cuts.
 
-Straight down, through the skin. A little long, a little to the left of where you'd have put it. It doesn't matter. Dark blood comes up along it. He puts his finger in. You see him feel the membrane, see his jaw set.
+Straight down, through the skin. A little long, a little to the left of where you'd have put it. It doesn't matter. Blood wells up along it, dark. He puts his finger in. You see him feel the membrane, see his jaw set.
 
 Then the blade across, and his whole arm goes into the push, and the air comes out. The wet hiss. Hollis lets out a breath at the same moment.
 
@@ -115,7 +115,7 @@ Then the long night.
 
 He bags. You trade when his hand cramps, and you take the bag and squeeze it, and your hand on the bag is fine. Steady. You watch it do the job, and you don't say anything about that, and neither does he.
 
-At a quarter past five you try the pressure dressing, because you want blood in that foot. You pack the wound yourself, and your hands are fine for that too. It holds a minute and bleeds through. Hollis turns the rod back down. You write the time on Lonnie's forehead, T 0312, in letters that don't shake at all.
+At a quarter past five you try the pressure dressing, because you want blood in that foot. You pack the wound yourself, and your hands are fine for that too. It holds for a minute, then bleeds through. Hollis cranks the rod back down. You write the time on Lonnie's forehead, T 0312, in letters that don't shake at all.
 
 Around seven Lonnie opens his eyes. They find Hollis over the bag, and stay on him, and close again. Hollis bends down close to his ear and says something you don't hear.
 
@@ -135,7 +135,7 @@ She looks at him. "You a medic?"
 
 They take Lonnie out through the yard. The helicopter lifts and turns and goes south over the water. The sound of it goes down to nothing. Then it's just the drip off the eaves.
 
-You sit down on the kitchen floor with your back against the cabinets. Your hands are in your lap. You look at them.
+You sit down on the kitchen floor with your back against the cabinets. You look at your hands in your lap.
 
 Hollis comes and sits down beside you, close enough that his knee touches yours.
 
