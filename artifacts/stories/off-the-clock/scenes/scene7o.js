@@ -4,7 +4,7 @@ export default {
   title: "Hold Him Back",
   text: `At eight he has his boots on.
 
-You're standing between him and the back door. You've been standing there, more or less, since six. The wind outside has climbed past anything you've ever heard, a solid roar with gusts screaming up out of it, and the whole house leans and creaks on its pilings with every one. The power's been out since ten last night. The boat radio on the counter is reading out wind speeds that sound like typos.
+You're standing between him and the back door. You've been standing there, more or less, since six. The wind outside has climbed past anything you've ever heard, a solid roar with gusts screaming up out of it, and the whole house leans and creaks on its pilings with every one. The boat radio on the counter, on batteries since the lights went at ten last night, is reading out wind speeds that sound like typos.
 
 "Move," he says.
 
@@ -24,7 +24,7 @@ He looks at you. His jaw is working.
 
 It's a dirty trick. You know it. You watch it land.
 
-He stands there with his boots on for a long time. Then he sits down on the bench by the door, heavily, and puts his elbows on his knees and his face in his hands.
+He stands there with his boots on and doesn't move. Then he sits down on the bench by the door, heavily, and puts his elbows on his knees and his face in his hands.
 
 You sit down next to him.
 
@@ -34,9 +34,9 @@ You sit down next to him.
 
 The house shudders. Something hits the plywood over the kitchen window, hard, and skids away.
 
-All evening it goes like that. He gets up and goes to the window, and the gap in the plywood, and looks through it two lots down at the lantern in Lonnie's front room, and comes back. He gets up and checks the bag on its hook by the door, the orange one, a red zip tie through both zipper pulls, untouched for six years, and the two headlamps hanging beside it on their elastic straps. He doesn't take any of it down. He comes back and sits.
+All evening it goes like that. He gets up and goes to the window, and the gap in the plywood, and looks through it two lots down at the lantern in Lonnie's front room, and comes back. He gets up and checks the orange bag on its hook by the door. The red tie is still on the zipper, the way it's been for six years. He checks the two headlamps beside it. He doesn't take any of it down. He comes back and sits.
 
-At ten he stands at the gap and watches Lonnie's lantern for a long time without moving. The lantern doesn't move either. "He's in his chair," Hollis says. "He's sitting it out." Then he comes back to the bench and sits, and his knee bounces, and you put your hand on it until it stops.
+At ten he stands at the gap and watches Lonnie's lantern for a quarter of an hour. The lantern doesn't move either. "He's in his chair," Hollis says. "He's sitting it out." Then he comes back to the bench and sits, and his knee bounces, and you put your hand on it until it stops.
 
 Once he makes it all the way to the door with his hand on the knob.
 
@@ -50,17 +50,19 @@ At eleven you make him eat. He doesn't want to. You set a plate of crackers and 
 
 "I know. I learned it from you."
 
-He eats. He eats all of them, and the last one he breaks in half and hands you. While he eats, his sleeve rides up, and you see the scar on his left forearm, wrist to halfway up, pale and smooth where the skin was grafted.
+He chews like it's a chore. You watch every bite go down, the way he watched yours on Saturday, and you don't apologize for it.
+
+He eats. He eats all of them, and the last one he breaks in half and hands you. While he eats, his sleeve rides up over the burn on his forearm.
 
 "Was that the same night?" you ask. "As Danny?"
 
-"Same night." He doesn't look at it. "I let go of the line after a voice. It was a radio. Danny came in after me, and his air ran out. I got this going out a back door."
+"Same night." He doesn't look at it. "I went after a voice. It was a radio. Danny went after me. I came out, and he didn't."
 
 "So that's rule two."
 
 "That's rule two." He looks at you. "What's yours?"
 
-"Bay Three," you say. "Forty-one seconds, with a blade over a man's throat, and my hands not moving. He died. My rule is I count everything now."
+"Bay Three," you say. "Forty-one seconds I couldn't make my hand cut. He died. My rule is I count everything now."
 
 "You're not counting now."
 
@@ -74,13 +76,19 @@ He puts the plate down on the bench. He reaches over and takes your hand, the on
 
 "Come here."
 
-You go. He pulls you in against his side and kisses your temple, and then, when you turn your face up, your mouth. It's slow and tired and it tastes of peanut butter. He holds on afterward with his face in your hair.
+You go. He pulls you in against his side.
+
+"I want to kiss you," he says. "Yes?"
+
+"Yes."
+
+He kisses your temple first, and then, when you turn your face up, your mouth. It's slow and tired and it tastes of peanut butter. He holds on afterward with his face in your hair.
 
 You stay on the bench by the door together. You don't sleep. Every gust, his arm tightens.
 
-At three the wind stops.
+At three, it quits.
 
-It's gone all at once, like a slammed door. In the silence you hear the eaves dripping and your own breath.
+It's gone all at once. In the silence you hear your own breath and the house ticking as it settles.
 
 He's up. He's at the gap in the plywood. You're beside him.
 
@@ -97,7 +105,7 @@ Hollis looks at you. He doesn't say rule one. Neither do you.
 By the back door the orange bag hangs on its hook, and the two headlamps hang beside it on their straps, swinging a little now from where his shoulder brushed them.`,
   textHot: `At eight he has his boots on.
 
-You're standing between him and the back door. You've been standing there, more or less, since six. The wind outside has climbed past anything you've ever heard, a solid roar with gusts screaming up out of it, and the whole house leans and creaks on its pilings with every one. The power's been out since ten last night. The boat radio on the counter is reading out wind speeds that sound like typos.
+You're standing between him and the back door. You've been standing there, more or less, since six. The wind outside has climbed past anything you've ever heard, a solid roar with gusts screaming up out of it, and the whole house leans and creaks on its pilings with every one. The boat radio on the counter, on batteries since the lights went at ten last night, is reading out wind speeds that sound like typos.
 
 "Move," he says.
 
@@ -117,7 +125,7 @@ He looks at you. His jaw is working.
 
 It's a dirty trick. You know it. You watch it land.
 
-He stands there with his boots on for a long time. Then he sits down on the bench by the door, heavily, and puts his elbows on his knees and his face in his hands.
+He stands there with his boots on and doesn't move. Then he sits down on the bench by the door, heavily, and puts his elbows on his knees and his face in his hands.
 
 You sit down next to him.
 
@@ -127,9 +135,9 @@ You sit down next to him.
 
 The house shudders. Something hits the plywood over the kitchen window, hard, and skids away.
 
-All evening it goes like that. He gets up and goes to the window, and the gap in the plywood, and looks through it two lots down at the lantern in Lonnie's front room, and comes back. He gets up and checks the bag on its hook by the door, the orange one, a red zip tie through both zipper pulls, untouched for six years, and the two headlamps hanging beside it on their elastic straps. He doesn't take any of it down. He comes back and sits.
+All evening it goes like that. He gets up and goes to the window, and the gap in the plywood, and looks through it two lots down at the lantern in Lonnie's front room, and comes back. He gets up and checks the orange bag on its hook by the door. The red tie is still on the zipper, the way it's been for six years. He checks the two headlamps beside it. He doesn't take any of it down. He comes back and sits.
 
-At ten he stands at the gap and watches Lonnie's lantern for a long time without moving. The lantern doesn't move either. "He's in his chair," Hollis says. "He's sitting it out." Then he comes back to the bench and sits, and his knee bounces, and you put your hand on it until it stops.
+At ten he stands at the gap and watches Lonnie's lantern for a quarter of an hour. The lantern doesn't move either. "He's in his chair," Hollis says. "He's sitting it out." Then he comes back to the bench and sits, and his knee bounces, and you put your hand on it until it stops.
 
 Once he makes it all the way to the door with his hand on the knob.
 
@@ -143,17 +151,19 @@ At eleven you make him eat. He doesn't want to. You set a plate of crackers and 
 
 "I know. I learned it from you."
 
-He eats. He eats all of them, and the last one he breaks in half and hands you. While he eats, his sleeve rides up, and you see the scar on his left forearm, wrist to halfway up, pale and smooth where the skin was grafted.
+He chews like it's a chore. You watch every bite go down, the way he watched yours on Saturday, and you don't apologize for it.
+
+He eats. He eats all of them, and the last one he breaks in half and hands you. While he eats, his sleeve rides up over the burn on his forearm.
 
 "Was that the same night?" you ask. "As Danny?"
 
-"Same night." He doesn't look at it. "I let go of the line after a voice. It was a radio. Danny came in after me, and his air ran out. I got this going out a back door."
+"Same night." He doesn't look at it. "I went after a voice. It was a radio. Danny went after me. I came out, and he didn't."
 
 "So that's rule two."
 
 "That's rule two." He looks at you. "What's yours?"
 
-"Bay Three," you say. "Forty-one seconds, with a blade over a man's throat, and my hands not moving. He died. My rule is I count everything now."
+"Bay Three," you say. "Forty-one seconds I couldn't make my hand cut. He died. My rule is I count everything now."
 
 "You're not counting now."
 
@@ -167,7 +177,13 @@ He puts the plate down on the bench. He reaches over and takes your hand, the on
 
 "Come here."
 
-You go. He pulls you into his lap on the narrow bench, his arms locked round your waist, and kisses your temple, and then, when you turn your face up, your mouth. It's slow and tired and it tastes of peanut butter. He holds on afterward with his face in your hair. Then he kisses you again, harder, his hand spread flat on your back under your shirt, warm on your bare skin, and you feel him breathe in like a man coming up from under water.
+You go. He pulls you into his lap on the narrow bench, his arms locked round your waist.
+
+"I want to kiss you," he says. "Yes?"
+
+"Yes."
+
+He kisses your temple first, and then, when you turn your face up, your mouth. It's slow and tired and it tastes of peanut butter. He holds on afterward with his face in your hair. Then he kisses you again, harder, his hand spread flat on your back under your shirt, warm on your bare skin. You feel him breathe in like a man coming up from under water.
 
 "Tell me to stop," he says, "and I'll stop."
 
@@ -177,9 +193,9 @@ He just kisses you. For a long time.
 
 You stay on the bench by the door together. You don't sleep. Every gust, his arm tightens.
 
-At three the wind stops.
+At three, it quits.
 
-It's gone all at once, like a slammed door. In the silence you hear the eaves dripping and your own breath.
+It's gone all at once. In the silence you hear your own breath and the house ticking as it settles.
 
 He's up. He's at the gap in the plywood. You're beside him.
 

@@ -84,7 +84,7 @@ Hollis throttles back. There's a marker ahead, green, with an osprey nest on top
 
 "Which side?" he says.
 
-You know the answer. You learned it. You point, and he turns the wheel, and Lonnie's boat goes past with the green marker on your right, which is how it goes heading south on the waterway, with the osprey watching, and the channel opens up wide and empty ahead of you, south.`,
+You know the answer. You learned it. You point, and he turns the wheel. Lonnie's boat slides past with the green marker on your right and the osprey watching. The channel opens up wide and empty ahead of you, south.`,
   textHot: `You resign on a Tuesday, by email, from the parking lot of the rehab hospital in Norfolk.
 
 It's three lines long. You've been writing it in your head since the kitchen floor. You thank Rowe. You tell her the peer review on November 2 was fair, and that you're grateful it cleared you. You tell her you're leaving clinical medicine, effective immediately.
@@ -181,6 +181,6 @@ Hollis throttles back. There's a marker ahead, green, with an osprey nest on top
 
 "Which side?" he says.
 
-You know the answer. You learned it. You point, and he turns the wheel, and Lonnie's boat goes past with the green marker on your right, which is how it goes heading south on the waterway, with the osprey watching, and the channel opens up wide and empty ahead of you, south.`,
+You know the answer. You learned it. You point, and he turns the wheel. Lonnie's boat slides past with the green marker on your right and the osprey watching. The channel opens up wide and empty ahead of you, south.`,
   choices: []
 };

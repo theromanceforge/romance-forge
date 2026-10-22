@@ -4,11 +4,11 @@ export default {
   title: "The Window Goes",
   text: `At midnight you're still downstairs with him, by the windows.
 
-The plywood is up on every one of them but the little window over the kitchen sink, which he taped in an X because he ran out of plywood on Saturday. The power's been out since ten last night. The lantern is on the table. The boat radio is on the counter, turned low, reading the same numbers it has read all day. Lonnie went behind the back bedroom door at eight and hasn't come out.
+The plywood is up on every one of them but the little window over the kitchen sink, which he taped in an X because he ran out of plywood on Saturday. The lantern on the table is all the light there is, and has been since ten last night. The boat radio is on the counter, turned low, reading the same numbers it has read all day. Lonnie said good night at eight and shut his door, and hasn't come out.
 
 The gusts are climbing. You can hear each one coming a long way off, a rising scream across the sound, and then it hits the house and the whole frame leans and creaks.
 
-You've stopped counting between them. You noticed that an hour ago. You've counted everything for five weeks, since Bay Three: forty-one seconds with a blade over a man's throat, and your hands not moving, and the man dying. Tonight the gusts come too close together to count.
+You've stopped counting between them. You noticed that an hour ago. You've counted everything for five weeks, since Bay Three. Since the forty-one seconds your hands wouldn't cut, and a man died on the table. Tonight the gusts come too close together to count.
 
 "That one was bad," you say.
 
@@ -18,7 +18,7 @@ You listen.
 
 The one after hits, and the window over the sink comes in.
 
-It bursts. The tape holds the glass together in one bowed sheet for half a second and then the whole frame lets go, and the sheet comes across the counter in a blast of rain and wind, and the lantern goes over, and the dish rack goes over, and the boat radio slides off the counter onto the floor and keeps talking. The noise is enormous. Rain is coming straight in, sideways, across the kitchen.
+It bursts. The tape holds the glass together in one bowed sheet for half a second. Then the whole frame lets go. The sheet comes across the counter in a blast of rain and wind. The lantern goes over, and the dish rack goes over, and the boat radio slides off the counter onto the floor and keeps talking. The noise is enormous. Rain is coming straight in, sideways, across the kitchen.
 
 "Towels," Hollis shouts. "Hall closet. All of them."
 
@@ -26,7 +26,7 @@ You run. You come back with your arms full. He's already at the sink with a shee
 
 "Hold it," he says. "Hold it against the frame. Lean on it."
 
-You hold it. You lean your whole body on it. The wind pushes back like a live thing, and the rain comes in around the edges and down your arms, and he's beside you with the drill, and the drill screams, and a screw goes in. Another. The plywood bucks under your shoulder.
+You hold it. You lean your whole body on it. The wind pushes back like a live thing, and the rain comes in around the edges and down your arms. Then he's beside you with the drill. The drill screams, and a screw goes in. Another. The plywood bucks under your shoulder.
 
 "It won't cover," you shout. "The top."
 
@@ -36,7 +36,7 @@ You jam them. He screws a strip of furring across them to hold them in. Screw. S
 
 The wind screams across the front of it and can't get in.
 
-You're both breathing like you've run a mile. The kitchen is a lake. Glass everywhere, in the lantern light, glittering. The boat radio is still going on the floor by the stove.
+You're both heaving for air. The kitchen is a lake. Glass everywhere, in the lantern light, glittering. The boat radio is still going on the floor by the stove.
 
 The back bedroom door opens.
 
@@ -48,15 +48,15 @@ Lonnie looks at the plywood, and the towels, and the lake on the floor, and the 
 
 Hollis picks the lantern up. It's cracked but it lights. He sets it on the table. Then he looks down at his arm.
 
-There's a cut across the back of his left wrist, not deep, bleeding. It runs right across the old scar there, the long pale one that goes halfway up his forearm, smooth and shiny where the skin was grafted.
+There's a cut across the back of his left wrist, not deep, bleeding. It runs right across the old burn there, the graft that covers half his forearm.
 
 "Let me see it," you say.
 
-He holds it out. You take his wrist into the light. The cut is clean. The scar under it is old and pale.
+He holds it out. You take his wrist into the light. The cut is clean. Under it the graft is cool and slick against your thumb.
 
-"Is that from the fish house?" you ask.
+"That's from the fish house?" you ask.
 
-"That's from the fish house." He watches you turn his arm. "I let go of the line. Danny came in after me, and his air ran out. I got this coming out a back door."
+"That's from the fish house." He watches you turn his arm. "I dropped the hose to chase a voice. Danny came in to find me and ran out of air. I got this coming out a back door."
 
 You press a clean dish towel over the cut and hold it there.
 
@@ -88,22 +88,22 @@ You do it again. It's better.
 
 At three the wind stops.
 
-You hear it go. The last gust drops away across the sound, and then there's nothing. Water dripping off the eaves. The towels in the window gap dripping. The boat radio on the floor, still talking.
+You hear it go. The last gust drops away across the sound, and then there's nothing. The towels in the window gap dripping. The boat radio on the floor, still talking.
 
 "Eye," Hollis says.
 
 He goes to the back bedroom door and opens it. The bed is empty. Lonnie's rain jacket is gone off the chair.
 
-By the back door, on its hook, the orange jump bag hangs where it's hung untouched for six years, a red zip tie through both zipper pulls. Your boots are beside it, unlaced, where you kicked them off at midnight.
+Your boots are by the back door, unlaced, where you kicked them off at midnight. Above them the orange jump bag hangs on its hook, sealed with red plastic, the way it's hung for six years.
 
-Outside, in the dark, something big shifts and settles with a long groan of metal, two lots down, toward the water.`,
+Outside, in the dark, something big shifts and settles two lots down, toward the water, with a long complaint of tin.`,
   textHot: `At midnight you're still downstairs with him, by the windows.
 
-The plywood is up on every one of them but the little window over the kitchen sink, which he taped in an X because he ran out of plywood on Saturday. The power's been out since ten last night. The lantern is on the table. The boat radio is on the counter, turned low, reading the same numbers it has read all day. Lonnie went behind the back bedroom door at eight and hasn't come out.
+The plywood is up on every one of them but the little window over the kitchen sink, which he taped in an X because he ran out of plywood on Saturday. The lantern on the table is all the light there is, and has been since ten last night. The boat radio is on the counter, turned low, reading the same numbers it has read all day. Lonnie said good night at eight and shut his door, and hasn't come out.
 
 The gusts are climbing. You can hear each one coming a long way off, a rising scream across the sound, and then it hits the house and the whole frame leans and creaks.
 
-You've stopped counting between them. You noticed that an hour ago. You've counted everything for five weeks, since Bay Three: forty-one seconds with a blade over a man's throat, and your hands not moving, and the man dying. Tonight the gusts come too close together to count.
+You've stopped counting between them. You noticed that an hour ago. You've counted everything for five weeks, since Bay Three. Since the forty-one seconds your hands wouldn't cut, and a man died on the table. Tonight the gusts come too close together to count.
 
 "That one was bad," you say.
 
@@ -113,7 +113,7 @@ You listen.
 
 The one after hits, and the window over the sink comes in.
 
-It bursts. The tape holds the glass together in one bowed sheet for half a second and then the whole frame lets go, and the sheet comes across the counter in a blast of rain and wind, and the lantern goes over, and the dish rack goes over, and the boat radio slides off the counter onto the floor and keeps talking. The noise is enormous. Rain is coming straight in, sideways, across the kitchen.
+It bursts. The tape holds the glass together in one bowed sheet for half a second. Then the whole frame lets go. The sheet comes across the counter in a blast of rain and wind. The lantern goes over, and the dish rack goes over, and the boat radio slides off the counter onto the floor and keeps talking. The noise is enormous. Rain is coming straight in, sideways, across the kitchen.
 
 "Towels," Hollis shouts. "Hall closet. All of them."
 
@@ -121,7 +121,7 @@ You run. You come back with your arms full. He's already at the sink with a shee
 
 "Hold it," he says. "Hold it against the frame. Lean on it."
 
-You hold it. You lean your whole body on it, and he leans in behind you, his chest against your back and his arm braced past your shoulder, holding it with you. The wind pushes back like a live thing, and the rain comes in around the edges and down your arms, and he's beside you with the drill, and the drill screams, and a screw goes in. Another. The plywood bucks under your shoulder.
+You hold it. You lean your whole body on it, and he leans in behind you, his chest against your back and his arm braced past your shoulder, holding it with you. The wind pushes back like a live thing, and the rain comes in around the edges and down your arms. Then he's beside you with the drill. The drill screams, and a screw goes in. Another. The plywood bucks under your shoulder.
 
 "It won't cover," you shout. "The top."
 
@@ -131,7 +131,7 @@ You jam them. He screws a strip of furring across them to hold them in. Screw. S
 
 The wind screams across the front of it and can't get in.
 
-You're both breathing like you've run a mile. The kitchen is a lake. Glass everywhere, in the lantern light, glittering. The boat radio is still going on the floor by the stove.
+You're both heaving for air. The kitchen is a lake. Glass everywhere, in the lantern light, glittering. The boat radio is still going on the floor by the stove.
 
 The back bedroom door opens.
 
@@ -143,15 +143,15 @@ Lonnie looks at the plywood, and the towels, and the lake on the floor, and the 
 
 Hollis picks the lantern up. It's cracked but it lights. He sets it on the table. Then he looks down at his arm.
 
-There's a cut across the back of his left wrist, not deep, bleeding. It runs right across the old scar there, the long pale one that goes halfway up his forearm, smooth and shiny where the skin was grafted.
+There's a cut across the back of his left wrist, not deep, bleeding. It runs right across the old burn there, the graft that covers half his forearm.
 
 "Let me see it," you say.
 
-He holds it out. You take his wrist into the light. The cut is clean. The scar under it is old and pale.
+He holds it out. You take his wrist into the light. The cut is clean. Under it the graft is cool and slick against your thumb.
 
-"Is that from the fish house?" you ask.
+"That's from the fish house?" you ask.
 
-"That's from the fish house." He watches you turn his arm. "I let go of the line. Danny came in after me, and his air ran out. I got this coming out a back door."
+"That's from the fish house." He watches you turn his arm. "I dropped the hose to chase a voice. Danny came in to find me and ran out of air. I got this coming out a back door."
 
 You press a clean dish towel over the cut and hold it there.
 
@@ -179,7 +179,7 @@ He kisses you. It's shaking and clumsy and it tastes of sawdust and rain, and hi
 
 "It was," he says. "Again."
 
-You do it again. It's better. He backs you up against the table edge, slow, his hands on your hips, and you pull him in by the belt loops and feel him breathe out hard against your cheek. His thumb finds the wet skin at your waist under your shirt and stays there, still, and you put your hand over it to keep it there.
+You do it again. It's better. He backs you up against the table edge, slow, his hands on your hips. You pull him in by the belt loops and feel him breathe out hard against your cheek. His thumb finds the wet skin at your waist under your shirt and stays there, still, and you put your hand over it to keep it there.
 
 "Okay?" he says.
 
@@ -189,15 +189,15 @@ He doesn't. You stand like that in the wrecked kitchen until the shaking eases.
 
 At three the wind stops.
 
-You hear it go. The last gust drops away across the sound, and then there's nothing. Water dripping off the eaves. The towels in the window gap dripping. The boat radio on the floor, still talking.
+You hear it go. The last gust drops away across the sound, and then there's nothing. The towels in the window gap dripping. The boat radio on the floor, still talking.
 
 "Eye," Hollis says.
 
 He goes to the back bedroom door and opens it. The bed is empty. Lonnie's rain jacket is gone off the chair.
 
-By the back door, on its hook, the orange jump bag hangs where it's hung untouched for six years, a red zip tie through both zipper pulls. Your boots are beside it, unlaced, where you kicked them off at midnight.
+Your boots are by the back door, unlaced, where you kicked them off at midnight. Above them the orange jump bag hangs on its hook, sealed with red plastic, the way it's hung for six years.
 
-Outside, in the dark, something big shifts and settles with a long groan of metal, two lots down, toward the water.`,
+Outside, in the dark, something big shifts and settles two lots down, toward the water, with a long complaint of tin.`,
   choices: [
     { id: "scene8j", text: "Get your boots on, then follow him to the water", textHot: "Get your boots on, then follow him to the water" },
     { id: "scene8k", text: "Wait for the gusts to drop, and run when they don't", textHot: "Wait for the gusts to drop, and run when they don't" }

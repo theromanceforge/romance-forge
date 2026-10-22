@@ -4,11 +4,11 @@ export default {
   title: "Spare Room Door",
   text: `By ten on Monday night you can't hold your head up.
 
-You've been awake since before the light came gray this morning. You've taped windows and filled the tub and carried water jugs up from the truck, and in the afternoon you sat at the kitchen table with Lonnie and a pot of coffee while the wind climbed. Now the wind is a long steady roar with no gaps in it, and the house creaks on its pilings, and Lonnie has been behind the back bedroom door since eight. The power's been out since ten last night. There's one lantern on the counter and the boat radio turned low beside it, reading out the same numbers.
+You've been awake since before the light came gray this morning. You've taped windows and filled the tub and carried water jugs up from the truck. In the afternoon you sat at the kitchen table with Lonnie and a pot of coffee while the wind climbed. Now the wind is a long steady roar with no gaps in it, and the house creaks on its pilings, and Lonnie has been behind the back bedroom door since eight. The lights went at ten last night and haven't come back. There's one lantern on the counter and the boat radio turned low beside it, reading out the same numbers.
 
 Hollis is at the sink, washing the two mugs. His sleeves are pushed up for the water.
 
-In the lantern light you see the scar on his left forearm. It runs from the wrist to halfway up, pale and smooth and a little shiny, like skin that came from somewhere else.
+In the lantern light you see the burn on his left forearm, a long shiny patch like skin that came from somewhere else.
 
 "Does it hurt?" you ask.
 
@@ -18,9 +18,9 @@ He looks down at it as if he'd forgotten it was there. "Not anymore. It pulls wh
 
 "It's starting to be." He dries the mug. He doesn't add anything, and you don't ask for more.
 
-"Mine don't show," you say. "Bay Three. Forty-one seconds with a blade over a man's throat, and my hands didn't move, and he died."
+"Mine don't show," you say. "Bay Three. I had the scalpel on a man's neck and couldn't make the cut. Forty-one seconds. He died."
 
-He nods, slowly, and hangs the towel on the oven door. "Mine's the fish house. I let go of the line. Danny came in after me, and his air ran out." He says it flat and plain, like reading it off a page. "The rest some other night."
+He nods, slowly, and hangs the towel on the oven door. "Mine's the fish house. I heard somebody behind a door and I left the hose to get him. There wasn't anybody. Danny came looking for me and never found the way out." He says it flat, like he's reading it off a page. "The rest some other night."
 
 "Some other night," you agree.
 
@@ -32,11 +32,11 @@ You stand up from the table. Your legs feel a long way off.
 
 "I want to sleep," you say. "I don't want to sleep alone. I'm asking for sleep. Nothing else."
 
-He sets the mug down. He looks at you across the kitchen for a long moment, the dish towel still in his hand.
+He sets the mug down. He looks at you across the kitchen, the dish towel still in his hand.
 
 "All right," he says. "Just sleep."
 
-His room is at the top of the stairs. It's plain: a bed, a dresser, a chair with a folded quilt on it, plywood over the window and the wind behind the plywood. He gives you a T-shirt from the dresser and turns his back while you put it on. You get in on the side by the wall. He sets the lantern on the dresser and turns it down low, and lies down on top of the covers beside you in his jeans.
+He sleeps at the top of the stairs. It's plain: a bed, a dresser, a chair with a folded quilt on it, plywood over the window and the wind behind the plywood. He gives you a T-shirt from the dresser and turns his back while you put it on. You get in on the side by the wall. He sets the lantern on the dresser and turns it down low, and lies down on top of the covers beside you in his jeans.
 
 "Under," you say. "You'll freeze. Under."
 
@@ -50,7 +50,7 @@ You lie on your side facing the wall, and after a minute he moves up behind you,
 
 The wind roars. The house shifts and settles. You lie there and listen to it and wait for the count to start in your head, the way it starts every night.
 
-It doesn't start.
+It doesn't start. There's only the wind, and his breathing, and the slow tick of the house.
 
 "I can't sleep with my hands," you say, into the dark. "I lie there and I feel them."
 
@@ -60,7 +60,13 @@ You give them to him. He folds both your hands inside one of his, against your s
 
 He holds your hands. After a while you stop feeling them as hands. They're just warm.
 
-You're almost gone when you turn your head on the pillow. You mean to say good night. His face is right there in the dark, and you don't say anything, and he doesn't either. He leans in and kisses you, once, soft, at the corner of your mouth, and then properly, slow and sleepy and a little off where you're both half-turned. It's barely a kiss.
+You're almost gone when you turn your head on the pillow. You mean to say good night. His face is right there in the dark.
+
+"Can I?" he whispers.
+
+"Yes."
+
+He leans in and kisses you, once, soft, at the corner of your mouth, and then properly, slow and sleepy and a little off where you're both half-turned. It's barely a kiss.
 
 "Sleep," he says against your mouth.
 
@@ -80,16 +86,16 @@ The lantern in the kitchen is guttering. In its light you see what he's looking 
 
 The back bedroom door is standing open. The bed inside is empty, the quilt thrown back. And the back door to the outside is open too, wide, swinging a little on its hinges in no wind at all.
 
-By the back door, on its hook, his orange jump bag hangs where it has hung for six years, with a red zip tie through both zipper pulls. Hollis is standing in front of it, very still, with his flashlight in his hand.
+Hollis is standing at the back door with his flashlight in his hand, not moving. On the hook in front of him is his orange jump bag, the red zip tie still on it after six years.
 
 From two lots down, across the water, there's a long low groan of metal, and then nothing.`,
   textHot: `By ten on Monday night you can't hold your head up.
 
-You've been awake since before the light came gray this morning. You've taped windows and filled the tub and carried water jugs up from the truck, and in the afternoon you sat at the kitchen table with Lonnie and a pot of coffee while the wind climbed. Now the wind is a long steady roar with no gaps in it, and the house creaks on its pilings, and Lonnie has been behind the back bedroom door since eight. The power's been out since ten last night. There's one lantern on the counter and the boat radio turned low beside it, reading out the same numbers.
+You've been awake since before the light came gray this morning. You've taped windows and filled the tub and carried water jugs up from the truck. In the afternoon you sat at the kitchen table with Lonnie and a pot of coffee while the wind climbed. Now the wind is a long steady roar with no gaps in it, and the house creaks on its pilings, and Lonnie has been behind the back bedroom door since eight. The lights went at ten last night and haven't come back. There's one lantern on the counter and the boat radio turned low beside it, reading out the same numbers.
 
 Hollis is at the sink, washing the two mugs. His sleeves are pushed up for the water.
 
-In the lantern light you see the scar on his left forearm. It runs from the wrist to halfway up, pale and smooth and a little shiny, like skin that came from somewhere else.
+In the lantern light you see the burn on his left forearm, a long shiny patch like skin that came from somewhere else.
 
 "Does it hurt?" you ask.
 
@@ -99,9 +105,9 @@ He looks down at it as if he'd forgotten it was there. "Not anymore. It pulls wh
 
 "It's starting to be." He dries the mug. He doesn't add anything, and you don't ask for more.
 
-"Mine don't show," you say. "Bay Three. Forty-one seconds with a blade over a man's throat, and my hands didn't move, and he died."
+"Mine don't show," you say. "Bay Three. I had the scalpel on a man's neck and couldn't make the cut. Forty-one seconds. He died."
 
-He nods, slowly, and hangs the towel on the oven door. "Mine's the fish house. I let go of the line. Danny came in after me, and his air ran out." He says it flat and plain, like reading it off a page. "The rest some other night."
+He nods, slowly, and hangs the towel on the oven door. "Mine's the fish house. I heard somebody behind a door and I left the hose to get him. There wasn't anybody. Danny came looking for me and never found the way out." He says it flat, like he's reading it off a page. "The rest some other night."
 
 "Some other night," you agree.
 
@@ -113,11 +119,11 @@ You stand up from the table. Your legs feel a long way off.
 
 "I want to sleep," you say. "I don't want to sleep alone. I'm asking for sleep. Nothing else."
 
-He sets the mug down. He looks at you across the kitchen for a long moment, the dish towel still in his hand.
+He sets the mug down. He looks at you across the kitchen, the dish towel still in his hand.
 
 "All right," he says. "Just sleep."
 
-His room is at the top of the stairs. It's plain: a bed, a dresser, a chair with a folded quilt on it, plywood over the window and the wind behind the plywood. He gives you a T-shirt from the dresser and turns his back while you put it on. It smells of cedar and his soap, and it comes to the middle of your thighs. You get in on the side by the wall. He sets the lantern on the dresser and turns it down low, and lies down on top of the covers beside you in his jeans.
+He sleeps at the top of the stairs. It's plain: a bed, a dresser, a chair with a folded quilt on it, plywood over the window and the wind behind the plywood. He gives you a T-shirt from the dresser and turns his back while you put it on. It smells of cedar and his soap, and it comes to the middle of your thighs. You get in on the side by the wall. He sets the lantern on the dresser and turns it down low, and lies down on top of the covers beside you in his jeans.
 
 "Under," you say. "You'll freeze. Under."
 
@@ -131,7 +137,7 @@ You lie on your side facing the wall, and after a minute he moves up behind you,
 
 The wind roars. The house shifts and settles. You lie there and listen to it and wait for the count to start in your head, the way it starts every night.
 
-It doesn't start.
+It doesn't start. There's only the wind, and his breathing, and the slow tick of the house.
 
 "I can't sleep with my hands," you say, into the dark. "I lie there and I feel them."
 
@@ -141,7 +147,13 @@ You give them to him. He folds both your hands inside one of his, against your s
 
 He holds your hands. After a while you stop feeling them as hands. They're just warm.
 
-You're almost gone when you turn your head on the pillow. You mean to say good night. His face is right there in the dark, and you don't say anything, and he doesn't either. He leans in and kisses you, once, soft, at the corner of your mouth, and then properly, slow and sleepy and a little off where you're both half-turned. It's barely a kiss. His hand comes up off your hands and finds your jaw and holds it there, and he kisses you again, a little deeper, and you make a small sound you didn't plan on, and he smiles against your mouth and stops.
+You're almost gone when you turn your head on the pillow. You mean to say good night. His face is right there in the dark.
+
+"Can I?" he whispers.
+
+"Yes."
+
+He leans in and kisses you, once, soft, at the corner of your mouth, and then properly, slow and sleepy and a little off where you're both half-turned. It's barely a kiss. His hand comes up off your hands and finds your jaw. He kisses you again, a little deeper. You make a small sound you didn't plan on, and he smiles against your mouth and stops.
 
 "Sleep," he says. "I'm not going anywhere."
 
@@ -163,7 +175,7 @@ The lantern in the kitchen is guttering. In its light you see what he's looking 
 
 The back bedroom door is standing open. The bed inside is empty, the quilt thrown back. And the back door to the outside is open too, wide, swinging a little on its hinges in no wind at all.
 
-By the back door, on its hook, his orange jump bag hangs where it has hung for six years, with a red zip tie through both zipper pulls. Hollis is standing in front of it, very still, with his flashlight in his hand.
+Hollis is standing at the back door with his flashlight in his hand, not moving. On the hook in front of him is his orange jump bag, the red zip tie still on it after six years.
 
 From two lots down, across the water, there's a long low groan of metal, and then nothing.`,
   choices: [
