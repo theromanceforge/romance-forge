@@ -86,7 +86,7 @@ When we stopped, I stayed close. He didn't let go of my wrist.
 
 "Rafa saw too. And probably half the bullpen." He almost smiled. "Bench is a small town, Boss. Small town, no secrets."
 
-Down the tunnel a door banged open and somebody shouted his name. "Gare! Court's in session! Get in here!" Kangaroo court: the players' fake trial after a win, where they fine each other for anything dumb.
+Down the tunnel a door banged open and somebody shouted his name. "Gare! Court's in session! Get in here!" Kangaroo court: the clubhouse's fake trial after a win, where the guys fine each other for anything dumb.
 
 He looked toward the voice, then back at me. He didn't let go of my wrist. He was waiting to see what I'd want him to say when he walked in there.`,
   textHot: `Phoenix, Saturday, a one-run game, and I'd stopped sitting on my hands.
@@ -157,7 +157,7 @@ He didn't. Not for a long minute. Not until the clubhouse door banged open down 
 
 "GARE! Kangaroo court! You're fined for the step! Blocking traffic!"
 
-Kangaroo court: the players' fake trial after a win, where they fine each other for anything dumb.
+Kangaroo court: the clubhouse's fake trial after a win, where the guys fine each other for anything dumb.
 
 He put his forehead against mine. Breathed.
 
