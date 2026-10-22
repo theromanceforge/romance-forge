@@ -38,7 +38,7 @@ You run it. Sit him up, forward, Hollis behind him, blood pouring out over your 
 
 Hollis puts it in your hand. You tear it open. Scalpel. Hook. Tube.
 
-You don't need to ask for light. There's light. Two headlamps, his and yours, both pointed down at the same throat, so the patch of skin under them is white as a sheet, every gray hair of stubble, every pore. The front of the neck is whole.
+You don't need to ask for light. There's light. Two headlamps, his and yours, both pointed down at the same throat, so the patch of skin under them is white as a sheet, every gray hair of stubble, every pore. The neck, at least, is untouched.
 
 You find the Adam's apple. You slide down. The soft dent. The membrane under your fingertip, between the two rings of cartilage, the width of the end of your finger.
 
@@ -117,7 +117,7 @@ You run it. Sit him up, forward, Hollis behind him, blood pouring out over your 
 
 Hollis puts it in your hand, and his fingers close over yours around it for one second, hard, before he lets go. You tear it open. Scalpel. Hook. Tube.
 
-You don't need to ask for light. There's light. Two headlamps, his and yours, both pointed down at the same throat, so the patch of skin under them is white as a sheet, every gray hair of stubble, every pore. The front of the neck is whole.
+You don't need to ask for light. There's light. Two headlamps, his and yours, both pointed down at the same throat, so the patch of skin under them is white as a sheet, every gray hair of stubble, every pore. The neck, at least, is untouched.
 
 You find the Adam's apple. You slide down. The soft dent. The membrane under your fingertip, between the two rings of cartilage, the width of the end of your finger.
 

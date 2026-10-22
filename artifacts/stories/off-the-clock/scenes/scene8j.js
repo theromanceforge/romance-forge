@@ -30,7 +30,7 @@ Hollis has the bag open. The zip tie is gone, snapped, somewhere in the water. T
 
 You go to the head. He stays at the leg, kneeling in the slide of the water with one hand flat on the tourniquet like it might crawl off. You hear him breathing. You see, at the edge of the light, his face turn toward Lonnie's, and turn back to the leg, and turn toward Lonnie's again.
 
-The face is broken in the middle. The nose flat. The jaw off to one side. Blood in the mouth and the beard, and the tide coming in under his head and going out again.
+His face has given way in the middle. The nose flat. The jaw off to one side. Blood in the mouth and the beard, and the tide coming in under his head and going out again.
 
 You run it in order.
 
@@ -42,7 +42,7 @@ He lays him back and goes straight back to the leg. "You're all right, Lonnie," 
 
 Lonnie's right hand comes up off the boards and finds Hollis's sleeve and holds on.
 
-Fingers behind the angles of the jaw. Lift. It comes forward in pieces. You feel the pieces move separately, and Lonnie's eyes open and find the light and squint. No air.
+You get your fingers behind the hinge of his jaw. Lift. It comes forward in pieces. You feel the pieces move separately, and Lonnie's eyes open and find the light and squint. No air.
 
 The mask from the bag. You fit it and squeeze, and the air hisses out around the broken cheeks and the flat nose. No seal. Again. The same hiss. His chest doesn't move.
 
@@ -62,7 +62,7 @@ His face turns toward Lonnie's again.
 
 He looks at the leg.
 
-The front of the neck is whole. The skin is wet, and the tide comes in under the back of the head and lifts the gray hair and lays it down. You find the Adam's apple with your fingertip and slide down. The soft dent. The firm ring below it. Between them, under your fingertip, the membrane, exactly where it always is.
+Nothing's wrong with the front of his neck. The skin is wet, and the tide comes in under the back of the head and lifts the gray hair and lays it down. You find the Adam's apple with your fingertip and slide down. The soft dent. The firm ring below it. Between them, under your fingertip, the membrane, exactly where it always is.
 
 Your hands are steady.
 
@@ -99,7 +99,7 @@ For half a second his eyes come up to yours across Lonnie's body, and hold, and 
 
 You go to the head. He stays at the leg, kneeling in the slide of the water with one hand flat on the tourniquet like it might crawl off. You hear him breathing. You see, at the edge of the light, his face turn toward Lonnie's, and turn back to the leg, and turn toward Lonnie's again.
 
-The face is broken in the middle. The nose flat. The jaw off to one side. Blood in the mouth and the beard, and the tide coming in under his head and going out again.
+His face has given way in the middle. The nose flat. The jaw off to one side. Blood in the mouth and the beard, and the tide coming in under his head and going out again.
 
 You run it in order.
 
@@ -111,7 +111,7 @@ He lays him back and goes straight back to the leg. "You're all right, Lonnie," 
 
 Lonnie's right hand comes up off the boards and finds Hollis's sleeve and holds on.
 
-Fingers behind the angles of the jaw. Lift. It comes forward in pieces. You feel the pieces move separately, and Lonnie's eyes open and find the light and squint. No air.
+You get your fingers behind the hinge of his jaw. Lift. It comes forward in pieces. You feel the pieces move separately, and Lonnie's eyes open and find the light and squint. No air.
 
 The mask from the bag. You fit it and squeeze, and the air hisses out around the broken cheeks and the flat nose. No seal. Again. The same hiss. His chest doesn't move.
 
@@ -131,7 +131,7 @@ His face turns toward Lonnie's again.
 
 He looks at the leg. Without looking up he says, low, "Your hands are good. I can see them from here," and you know he's only saying what he sees.
 
-The front of the neck is whole. The skin is wet, and the tide comes in under the back of the head and lifts the gray hair and lays it down. You find the Adam's apple with your fingertip and slide down. The soft dent. The firm ring below it. Between them, under your fingertip, the membrane, exactly where it always is.
+Nothing's wrong with the front of his neck. The skin is wet, and the tide comes in under the back of the head and lifts the gray hair and lays it down. You find the Adam's apple with your fingertip and slide down. The soft dent. The firm ring below it. Between them, under your fingertip, the membrane, exactly where it always is.
 
 Your hands are steady. You can hear him breathing at the leg, slow now, matching his breath to yours on purpose.
 

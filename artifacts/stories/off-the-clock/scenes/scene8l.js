@@ -16,7 +16,7 @@ The sound catches and goes on.
 
 You both get under the beam and lift, and he drags Lonnie clear by the belt, and the beam drops back with a crack.
 
-The leg is black with blood below the knee. Hollis has the bag open, the zip tie snapped. Tourniquet high on the thigh. The rod turned, turned again. Lonnie jerks, and the dark spreading in the water slows and stops. Marker. Watch. T 0312.
+From the knee down the leg is dark with blood. Hollis has the bag open, the zip tie snapped. Tourniquet high on the thigh. The rod turned, turned again. Lonnie jerks, and the dark spreading in the water slows and stops. Marker. Watch. T 0312.
 
 You're at the head. He kneels across from you. He puts two fingers on the inside of Lonnie's wrist and holds them. "Fast," he says. "Thin. It's there."
 
@@ -24,7 +24,7 @@ You're at the head. He kneels across from you. He puts two fingers on the inside
 
 "Lonnie. Lonnie, it's me. She's here. You lie still for her."
 
-The face is broken in the middle. Your light finds it all: the flat nose, the jaw off to one side, the blood in the mouth and the beard.
+The nose and cheeks are flattened in. Your light finds it all: the flat nose, the jaw off to one side, the blood in the mouth and the beard.
 
 You run it in order. Sit up, forward: Hollis lifts him and blood pours over your wrists. Sweep: two fingers, clots, a tooth. Lay him back. Fingers behind the angles of the jaw, lift, and the jaw comes forward in pieces and his eyes open into your light. No air. The mask: fit it, squeeze, and it hisses out the broken cheeks. No seal. Again. His chest doesn't move.
 
@@ -32,7 +32,7 @@ You run it in order. Sit up, forward: Hollis lifts him and blood pours over your
 
 Yellowed pouch in your hands. You read the date in your own headlamp because you always read the date. Four years out. You tear it open anyway. Scalpel. Hook. Tube, laid out on the flap.
 
-The front of the neck is whole. You put your fingertip on the Adam's apple.
+The front of his neck is unhurt. You put your fingertip on the Adam's apple.
 
 Your headlamp goes out.
 
@@ -101,7 +101,7 @@ The sound catches and goes on.
 
 You both get under the beam and lift, and he drags Lonnie clear by the belt, and the beam drops back with a crack.
 
-The leg is black with blood below the knee. Hollis has the bag open, the zip tie snapped. Tourniquet high on the thigh. The rod turned, turned again. Lonnie jerks, and the dark spreading in the water slows and stops. Marker. Watch. T 0312.
+From the knee down the leg is dark with blood. Hollis has the bag open, the zip tie snapped. Tourniquet high on the thigh. The rod turned, turned again. Lonnie jerks, and the dark spreading in the water slows and stops. Marker. Watch. T 0312.
 
 You're at the head. He kneels across from you, close enough that his knee is pressed to the top of your knee across Lonnie's shoulder. He puts two fingers on the inside of Lonnie's wrist and holds them. "Fast," he says. "Thin. It's there."
 
@@ -109,7 +109,7 @@ You're at the head. He kneels across from you, close enough that his knee is pre
 
 "Lonnie. Lonnie, it's me. She's here. You lie still for her."
 
-The face is broken in the middle. Your light finds it all: the flat nose, the jaw off to one side, the blood in the mouth and the beard.
+The nose and cheeks are flattened in. Your light finds it all: the flat nose, the jaw off to one side, the blood in the mouth and the beard.
 
 You run it in order. Sit up, forward: Hollis lifts him and blood pours over your wrists. Sweep: two fingers, clots, a tooth. Lay him back. Fingers behind the angles of the jaw, lift, and the jaw comes forward in pieces and his eyes open into your light. No air. The mask: fit it, squeeze, and it hisses out the broken cheeks. No seal. Again. His chest doesn't move.
 
@@ -117,7 +117,7 @@ You run it in order. Sit up, forward: Hollis lifts him and blood pours over your
 
 Yellowed pouch in your hands. You read the date in your own headlamp because you always read the date. Four years out. You tear it open anyway. Scalpel. Hook. Tube, laid out on the flap.
 
-The front of the neck is whole. You put your fingertip on the Adam's apple.
+The front of his neck is unhurt. You put your fingertip on the Adam's apple.
 
 Your headlamp goes out.
 

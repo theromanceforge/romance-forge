@@ -22,7 +22,7 @@ The leg is black with blood below the knee. It's coming up into the water in a s
 
 Then you're at the head, and Hollis comes round and kneels across from you, the light in his hand.
 
-The face is broken in the middle. The nose is flat. The jaw hangs wrong, off to one side. There's blood in the mouth and blood in the beard, and the sound comes again.
+The middle of his face is caved in. The nose is flat. The jaw hangs wrong, off to one side. There's blood in the mouth and blood in the beard, and the sound comes again.
 
 You run it in order.
 
@@ -32,7 +32,7 @@ Hollis gets an arm behind his shoulders and lifts, and blood pours out over your
 
 "Lay him back."
 
-Fingers behind the angles of the jaw. Lift. It comes up in pieces. You feel them move separately under your fingertips, three pieces where there should be one, and Lonnie's eyes come open and look straight up into the light. No air.
+Fingers hooked behind the jaw. Lift. It comes up in pieces. You feel them move separately under your fingertips, three pieces where there should be one, and Lonnie's eyes come open and look straight up into the light. No air.
 
 "Mask," you say.
 
@@ -103,7 +103,7 @@ The leg is black with blood below the knee. It's coming up into the water in a s
 
 Then you're at the head, and Hollis comes round and kneels across from you, the light in his hand. His free hand touches the back of your neck, once, warm through the wet hair, and goes to Lonnie's shoulder.
 
-The face is broken in the middle. The nose is flat. The jaw hangs wrong, off to one side. There's blood in the mouth and blood in the beard, and the sound comes again.
+The middle of his face is caved in. The nose is flat. The jaw hangs wrong, off to one side. There's blood in the mouth and blood in the beard, and the sound comes again.
 
 You run it in order.
 
@@ -113,7 +113,7 @@ Hollis gets an arm behind his shoulders and lifts, and blood pours out over your
 
 "Lay him back."
 
-Fingers behind the angles of the jaw. Lift. It comes up in pieces. You feel them move separately under your fingertips, three pieces where there should be one, and Lonnie's eyes come open and look straight up into the light. No air.
+Fingers hooked behind the jaw. Lift. It comes up in pieces. You feel them move separately under your fingertips, three pieces where there should be one, and Lonnie's eyes come open and look straight up into the light. No air.
 
 "Mask," you say.
 

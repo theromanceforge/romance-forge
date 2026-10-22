@@ -22,7 +22,7 @@ The sound catches and goes on.
 
 You lift the beam together. It comes up off the leg and he drags Lonnie clear, and it drops back.
 
-The leg is black with blood below the knee. Hollis has the bag open, the zip tie snapped and gone. Tourniquet high on the thigh. Rod turned. Turned again. Lonnie jerks under your hands, and the dark coming up in the water slows and stops. Marker, watch, square capitals on the strap: T 0312.
+Below the knee it's all soaked black. Hollis has the bag open, the zip tie snapped and gone. Tourniquet high on the thigh. Rod turned. Turned again. Lonnie jerks under your hands, and the dark coming up in the water slows and stops. Marker, watch, square capitals on the strap: T 0312.
 
 The hiss at the top of the trees gets louder.
 
@@ -36,7 +36,7 @@ You both look up at the same time.
 
 You go to the head. He kneels across from you with the light, and the water around your knees has started, very faintly, to move in one direction, back toward the sound.
 
-The face is broken in the middle. The nose flat, the jaw hanging sideways, blood in the mouth. The sound again.
+The center of his face is crushed. The nose flat, the jaw hanging sideways, blood in the mouth. The sound again.
 
 You run it in order, fast. Sit up, forward: Hollis lifts him, blood pours out over your wrists. Sweep: two fingers, clots and a tooth. Lay him back. Fingers behind the angles of the jaw and lift, and it comes forward in pieces, and his eyes open into the light. No air. The mask: fit it, squeeze, and the air hisses out the broken cheeks. No seal. Again. Nothing. His chest doesn't move.
 
@@ -46,7 +46,7 @@ A gust comes across the lot and flattens the water and slaps the tin over your h
 
 He puts it in your hands. You read the date because you always read the date. Four years out. You tear it open, and the wrapper goes, and you lay them out on the flap. Scalpel. Hook. Tube.
 
-The front of the neck is whole. You find the Adam's apple. You slide down to the soft dent, and under your fingertip there's the membrane between the two rings of cartilage, where it always is.
+His throat is clean, not a mark on it. You find the Adam's apple. You slide down to the soft dent, and under your fingertip there's the membrane between the two rings of cartilage, where it always is.
 
 You hold the skin taut. You pick up the scalpel. You bring it down and lay the point on the skin.
 
@@ -103,7 +103,7 @@ The sound catches and goes on.
 
 You lift the beam together, his shoulder jammed against yours, his breath hot at your temple. It comes up off the leg and he drags Lonnie clear, and it drops back.
 
-The leg is black with blood below the knee. Hollis has the bag open, the zip tie snapped and gone. Tourniquet high on the thigh. Rod turned. Turned again. Lonnie jerks under your hands, and the dark coming up in the water slows and stops. Marker, watch, square capitals on the strap: T 0312.
+Below the knee it's all soaked black. Hollis has the bag open, the zip tie snapped and gone. Tourniquet high on the thigh. Rod turned. Turned again. Lonnie jerks under your hands, and the dark coming up in the water slows and stops. Marker, watch, square capitals on the strap: T 0312.
 
 The hiss at the top of the trees gets louder.
 
@@ -117,7 +117,7 @@ You both look up at the same time.
 
 You go to the head. He kneels across from you with the light, and the water around your knees has started, very faintly, to move in one direction, back toward the sound.
 
-The face is broken in the middle. The nose flat, the jaw hanging sideways, blood in the mouth. The sound again.
+The center of his face is crushed. The nose flat, the jaw hanging sideways, blood in the mouth. The sound again.
 
 You run it in order, fast. Sit up, forward: Hollis lifts him, blood pours out over your wrists. Sweep: two fingers, clots and a tooth. Lay him back. Fingers behind the angles of the jaw and lift, and it comes forward in pieces, and his eyes open into the light. No air. The mask: fit it, squeeze, and the air hisses out the broken cheeks. No seal. Again. Nothing. His chest doesn't move.
 
@@ -127,7 +127,7 @@ A gust comes across the lot and flattens the water and slaps the tin over your h
 
 He puts it in your hands. You read the date because you always read the date. Four years out. You tear it open, and the wrapper goes, and you lay them out on the flap. Scalpel. Hook. Tube.
 
-The front of the neck is whole. You find the Adam's apple. You slide down to the soft dent, and under your fingertip there's the membrane between the two rings of cartilage, where it always is.
+His throat is clean, not a mark on it. You find the Adam's apple. You slide down to the soft dent, and under your fingertip there's the membrane between the two rings of cartilage, where it always is.
 
 You hold the skin taut. You pick up the scalpel. You bring it down and lay the point on the skin.
 

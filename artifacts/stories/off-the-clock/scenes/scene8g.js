@@ -137,7 +137,7 @@ Hollis lifts him. Blood pours. Two fingers in. Sweep. Clots, a tooth, a sliver o
 
 "Lay him back."
 
-Fingers behind the angles of the jaw. Lift. Three pieces. Lonnie's eyes go wide and he makes a sound.
+Your fingers go behind the corners of his jaw. Lift. Three pieces. Lonnie's eyes go wide and he makes a sound.
 
 "I know, Lonnie. I know."
 

@@ -24,7 +24,7 @@ Hollis makes a sound you've never heard from him, low in his chest, and the flas
 
 He gets under it beside you. His hands are on the wood, and you can see them in his own light, shaking so hard the beam judders before it moves. "On three," you say, because he hasn't. "One, two, three." You lift. It comes up off the leg, and he drags Lonnie clear by the belt with one hand, and you both let go, and it drops with a crack.
 
-The leg is black with blood below the knee.
+Below the knee he's black and wet with it.
 
 Hollis snaps the zip tie on the bag. He gets the tourniquet out. He gets it round the thigh, and then his hands won't do the buckle. They're shaking too hard. You watch him try once, twice.
 
@@ -50,7 +50,7 @@ You go to the head. Your hands are steady. You notice it the way you'd notice we
 
 Lonnie's eyes follow you.
 
-The face is broken in the middle. The nose flat. The jaw hanging to one side. Blood in the mouth and in the beard. He's trying to talk again. You put your hand on his forehead.
+His face is broken across the middle, flat where it should rise. The nose flat. The jaw hanging to one side. Blood in the mouth and in the beard. He's trying to talk again. You put your hand on his forehead.
 
 "Don't talk," you say. "I know. Don't talk. I'm going to help you breathe." Under your palm his skin is cold and wet and his forehead is the only part of his face that's still the right shape.
 
@@ -62,7 +62,7 @@ He does it. He gets behind Lonnie and lifts him, and blood pours out over your w
 
 "Lay him back."
 
-Fingers behind the angles of the jaw. Lift. It comes forward in pieces, three pieces where there should be one. Lonnie's eyes squeeze shut. No air.
+Fingertips behind the angles of the jaw. Lift. It comes forward in pieces, three pieces where there should be one. Lonnie's eyes squeeze shut. No air.
 
 "Mask."
 
@@ -84,7 +84,7 @@ Lonnie opens his eyes again and finds you. He tries for the word. It comes out m
 
 "I know," you say. "I'm right here."
 
-The front of the neck is whole. You find the Adam's apple. You slide down. The soft dent. The firm ring under it. Between them, under your fingertip, the membrane. Right where it always is.
+The neck is fine. Whole skin, nothing broken. You find the Adam's apple. You slide down. The soft dent. The firm ring under it. Between them, under your fingertip, the membrane. Right where it always is.
 
 You pick up the scalpel. You hold the skin taut between your thumb and finger.
 
@@ -113,7 +113,7 @@ Hollis makes a sound you've never heard from him, low in his chest, and the flas
 
 He gets under it beside you. His hands are on the wood, and you can see them in his own light, shaking so hard the beam judders before it moves. "On three," you say, because he hasn't. "One, two, three." You lift. It comes up off the leg, and he drags Lonnie clear by the belt with one hand, and you both let go, and it drops with a crack.
 
-The leg is black with blood below the knee.
+Below the knee he's black and wet with it.
 
 Hollis snaps the zip tie on the bag. He gets the tourniquet out. He gets it round the thigh, and then his hands won't do the buckle. They're shaking too hard. You watch him try once, twice.
 
@@ -139,7 +139,7 @@ You go to the head. Your hands are steady. You notice it the way you'd notice we
 
 Lonnie's eyes follow you.
 
-The face is broken in the middle. The nose flat. The jaw hanging to one side. Blood in the mouth and in the beard. He's trying to talk again. You put your hand on his forehead.
+His face is broken across the middle, flat where it should rise. The nose flat. The jaw hanging to one side. Blood in the mouth and in the beard. He's trying to talk again. You put your hand on his forehead.
 
 "Don't talk," you say. "I know. Don't talk. I'm going to help you breathe." Under your palm his skin is cold and wet and his forehead is the only part of his face that's still the right shape.
 
@@ -151,7 +151,7 @@ He does it. He gets behind Lonnie and lifts him, and blood pours out over your w
 
 "Lay him back."
 
-Fingers behind the angles of the jaw. Lift. It comes forward in pieces, three pieces where there should be one. Lonnie's eyes squeeze shut. No air.
+Fingertips behind the angles of the jaw. Lift. It comes forward in pieces, three pieces where there should be one. Lonnie's eyes squeeze shut. No air.
 
 "Mask."
 
@@ -175,7 +175,7 @@ Lonnie opens his eyes again and finds you. He tries for the word. It comes out m
 
 "I know," you say. "I'm right here."
 
-The front of the neck is whole. You find the Adam's apple. You slide down. The soft dent. The firm ring under it. Between them, under your fingertip, the membrane. Right where it always is.
+The neck is fine. Whole skin, nothing broken. You find the Adam's apple. You slide down. The soft dent. The firm ring under it. Between them, under your fingertip, the membrane. Right where it always is.
 
 You pick up the scalpel. You hold the skin taut between your thumb and finger.
 

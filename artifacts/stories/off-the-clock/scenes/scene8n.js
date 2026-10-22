@@ -22,7 +22,7 @@ You don't look at him. His hand closes on your shoulder, hard, and lets go.
 
 He takes the pry bar out of your hand and gets the end of it under the edge of the tin, and leans. The tin groans and lifts an inch. You get your hands under it. Two inches. It's sharp and it's cutting into your palms and you hold it. "Now," you say, and he drops the bar and grabs Lonnie's belt and drags, and the leg comes out from under, and you let go, and the tin comes down on the empty boards with a sound like a car door.
 
-The leg is black with blood below the knee.
+Below the knee, everything is blood.
 
 That part is easy. The orange bag is on Hollis's back, and he swings it down and snaps the zip tie, and you have the tourniquet out of it before he's finished. High on the thigh. Rod in. Turn. Turn again. Lonnie jerks under you, and the dark coming up in the water slows and stops. Hollis is holding the light on it. You find the marker in the side pocket and look at his wrist for the time, and write it on the strap: T 0312.
 
@@ -32,19 +32,19 @@ Hollis looks at the strap, then at you. Your palms are bleeding from the edge of
 
 You go to the head. He kneels across from you with the light.
 
-The face is broken in the middle. The nose flat. The jaw off to one side. Blood in the mouth and the beard. His eyes are open, and they roll toward the light and find Hollis.
+The middle of the face is gone soft and wrong. The nose flat. The jaw off to one side. Blood in the mouth and the beard. His eyes are open, and they roll toward the light and find Hollis.
 
 "Hey, Lonnie," Hollis says. His voice is almost ordinary. "Hey. Look at you, out on your porch in a hurricane. Look at you."
 
 Lonnie's hand moves on the boards. Hollis takes it.
 
-You run it in order. Sit him up, forward: Hollis lifts him, and blood pours over your wrists. Sweep: two fingers, clots and a tooth. Lay him back. Fingers behind the angles of the jaw. Lift. It comes forward in three pieces under your fingertips. No air. The mask: fit it, squeeze, and it hisses out the broken cheeks. No seal. Again. Nothing. His chest doesn't move.
+You run it in order. Sit him up, forward: Hollis lifts him, and blood pours over your wrists. Sweep: two fingers, clots and a tooth. Lay him back. Your fingers find the back corners of the jaw. Lift. It comes forward in three pieces under your fingertips. No air. The mask: fit it, squeeze, and it hisses out the broken cheeks. No seal. Again. Nothing. His chest doesn't move.
 
 "Kit."
 
 Hollis puts the yellowed pouch in your hands. You read the date in his light. Four years out. You tear it open, and it goes, and you lay them out on the flap. Scalpel. Hook. Tube.
 
-The front of the neck is whole. You put your fingertip on the Adam's apple.
+At least the neck is whole. You put your fingertip on the Adam's apple.
 
 Your hand stops.
 
@@ -97,7 +97,7 @@ You don't look at him. His hand closes on your shoulder, hard, his fingers diggi
 
 He takes the pry bar out of your hand and gets the end of it under the edge of the tin, and leans. The tin groans and lifts an inch. You get your hands under it beside his, your forearm against his forearm, the heat of him the only warm thing on the porch. Two inches. It's sharp and it's cutting into your palms and you hold it. "Now," you say, and he drops the bar and grabs Lonnie's belt and drags, and the leg comes out from under, and you let go, and the tin comes down on the empty boards with a sound like a car door.
 
-The leg is black with blood below the knee.
+Below the knee, everything is blood.
 
 That part is easy. The orange bag is on Hollis's back, and he swings it down and snaps the zip tie, and you have the tourniquet out of it before he's finished. High on the thigh. Rod in. Turn. Turn again. Lonnie jerks under you, and the dark coming up in the water slows and stops. Hollis is holding the light on it. You find the marker in the side pocket and look at his wrist for the time, and write it on the strap: T 0312.
 
@@ -107,19 +107,19 @@ Hollis looks at the strap, then at you. Your palms are bleeding from the edge of
 
 You go to the head. He kneels across from you with the light. For a second, before anything, he reaches across and turns your bleeding hand over in his and looks at the palm, and his jaw goes tight, and he lets it go.
 
-The face is broken in the middle. The nose flat. The jaw off to one side. Blood in the mouth and the beard. His eyes are open, and they roll toward the light and find Hollis.
+The middle of the face is gone soft and wrong. The nose flat. The jaw off to one side. Blood in the mouth and the beard. His eyes are open, and they roll toward the light and find Hollis.
 
 "Hey, Lonnie," Hollis says. His voice is almost ordinary. "Hey. Look at you, out on your porch in a hurricane. Look at you."
 
 Lonnie's hand moves on the boards. Hollis takes it.
 
-You run it in order. Sit him up, forward: Hollis lifts him, and blood pours over your wrists. Sweep: two fingers, clots and a tooth. Lay him back. Fingers behind the angles of the jaw. Lift. It comes forward in three pieces under your fingertips. No air. The mask: fit it, squeeze, and it hisses out the broken cheeks. No seal. Again. Nothing. His chest doesn't move.
+You run it in order. Sit him up, forward: Hollis lifts him, and blood pours over your wrists. Sweep: two fingers, clots and a tooth. Lay him back. Your fingers find the back corners of the jaw. Lift. It comes forward in three pieces under your fingertips. No air. The mask: fit it, squeeze, and it hisses out the broken cheeks. No seal. Again. Nothing. His chest doesn't move.
 
 "Kit."
 
 Hollis puts the yellowed pouch in your hands. You read the date in his light. Four years out. You tear it open, and it goes, and you lay them out on the flap. Scalpel. Hook. Tube.
 
-The front of the neck is whole. You put your fingertip on the Adam's apple.
+At least the neck is whole. You put your fingertip on the Adam's apple.
 
 Your hand stops.
 

@@ -26,7 +26,7 @@ It's barely talking. His face is broken in the middle, the nose flat and the jaw
 
 The beam is across his left leg below the knee. You get under one end, and Hollis gets under it beside you, and you lift together, and he drags Lonnie out from under by the belt. The beam comes down on bare boards. The tin over your heads shudders and holds.
 
-The leg is black with blood below the knee.
+Under the knee the leg is black with it.
 
 Hollis snaps the zip tie on the bag. Tourniquet high on the thigh. Rod turned, turned again. Lonnie's body jerks and he swears, thick and mangled, and the dark spreading on the wet boards slows and stops. Marker from the side pocket. A look at his watch in his own headlamp. Square capitals on the strap: T 0312.
 
@@ -42,7 +42,7 @@ You run it in order.
 
 Sit up and forward. There's barely room under the tin. Hollis gets an arm behind Lonnie's shoulders and lifts him as far as he'll go, and blood pours out over your wrists. Two fingers in. Sweep. Clots, a tooth. Lay him back.
 
-Fingers behind the angles of the jaw. Lift. It comes forward in pieces under your fingertips, and Lonnie makes a sound that goes straight through your hands. No air.
+Fingers behind the jaw, both sides. Lift. It comes forward in pieces under your fingertips, and Lonnie makes a sound that goes straight through your hands. No air.
 
 The mask. You fit it and squeeze, and it hisses out through the broken cheeks. No seal. Again. Nothing.
 
@@ -50,7 +50,7 @@ The mask. You fit it and squeeze, and it hisses out through the broken cheeks. N
 
 The yellowed pouch from Hollis's hand to yours. You read the date in your headlamp because you always read the date. Four years out. You tear it open anyway, and lay them out on the flap on Lonnie's chest. Scalpel. Hook. Tube.
 
-The front of the neck is whole. You find the Adam's apple. You slide down. The soft dent. The firm ring below. Between them, under your fingertip, the membrane.
+His neck hasn't been touched. You find the Adam's apple. You slide down. The soft dent. The firm ring below. Between them, under your fingertip, the membrane.
 
 You pick up the scalpel. You hold the skin taut.
 
@@ -119,7 +119,7 @@ It's barely talking. His face is broken in the middle, the nose flat and the jaw
 
 The beam is across his left leg below the knee. You get under one end, and Hollis gets under it beside you, and you lift together, and he drags Lonnie out from under by the belt. The beam comes down on bare boards. The tin over your heads shudders and holds.
 
-The leg is black with blood below the knee.
+Under the knee the leg is black with it.
 
 Hollis snaps the zip tie on the bag. Tourniquet high on the thigh. Rod turned, turned again. Lonnie's body jerks and he swears, thick and mangled, and the dark spreading on the wet boards slows and stops. Marker from the side pocket. A look at his watch in his own headlamp. Square capitals on the strap: T 0312.
 
@@ -135,7 +135,7 @@ You run it in order.
 
 Sit up and forward. There's barely room under the tin. Hollis gets an arm behind Lonnie's shoulders and lifts him as far as he'll go, and blood pours out over your wrists. Two fingers in. Sweep. Clots, a tooth. Lay him back.
 
-Fingers behind the angles of the jaw. Lift. It comes forward in pieces under your fingertips, and Lonnie makes a sound that goes straight through your hands. No air.
+Fingers behind the jaw, both sides. Lift. It comes forward in pieces under your fingertips, and Lonnie makes a sound that goes straight through your hands. No air.
 
 The mask. You fit it and squeeze, and it hisses out through the broken cheeks. No seal. Again. Nothing.
 
@@ -143,7 +143,7 @@ The mask. You fit it and squeeze, and it hisses out through the broken cheeks. N
 
 The yellowed pouch from Hollis's hand to yours. You read the date in your headlamp because you always read the date. Four years out. You tear it open anyway, and lay them out on the flap on Lonnie's chest. Scalpel. Hook. Tube.
 
-The front of the neck is whole. You find the Adam's apple. You slide down. The soft dent. The firm ring below. Between them, under your fingertip, the membrane.
+His neck hasn't been touched. You find the Adam's apple. You slide down. The soft dent. The firm ring below. Between them, under your fingertip, the membrane.
 
 You pick up the scalpel. You hold the skin taut.
 

@@ -38,7 +38,7 @@ You see it go. In Hollis's light the pink drains out of his face all at once, th
 
 You press a thumbnail into the nail bed of his finger and let go. It stays white. You count to three in your head and it's still white.
 
-The leg is black with blood below the knee. You know what that means, the beam coming off. It was holding the leg shut. Now it isn't.
+The leg is soaked dark from the knee down. You know what that means, the beam coming off. It was holding the leg shut. Now it isn't.
 
 "Tourniquet," you say. "Now."
 
@@ -50,7 +50,7 @@ Hollis has the bag open. The zip tie goes. Tourniquet round the thigh, high, his
 
 You're already at the head.
 
-The face is broken in the middle. The nose flat. The jaw hanging sideways. Blood in the mouth and the beard, and under the blood, the gray. The blue at the lips.
+His face is smashed through the middle. The nose flat. The jaw hanging sideways. Blood in the mouth and the beard, and under the blood, the gray. The blue at the lips.
 
 You run it in order, fast, and your voice comes out level and plain.
 
@@ -76,7 +76,7 @@ Hollis holds the light there. It's steady. You don't look at him. You look at th
 
 The gray has gone down his neck now, past the collar of his undershirt. His chest gives one small hitch under your forearm, and nothing comes of it. The water slides up an inch over the boards, under his shoulders, and slides away.
 
-The front of the neck is whole. Under the gray skin you find the Adam's apple. You slide down. The soft dent. The firm ring below it. Between them, the membrane, under your fingertip, exactly where it always is.
+The skin over his throat is whole. Under the gray skin you find the Adam's apple. You slide down. The soft dent. The firm ring below it. Between them, the membrane, under your fingertip, exactly where it always is.
 
 Your hands are fast and steady, and they're yours.
 
@@ -117,7 +117,7 @@ You see it go. In Hollis's light the pink drains out of his face all at once, th
 
 You press a thumbnail into the nail bed of his finger and let go. It stays white. You count to three in your head and it's still white.
 
-The leg is black with blood below the knee. You know what that means, the beam coming off. It was holding the leg shut. Now it isn't.
+The leg is soaked dark from the knee down. You know what that means, the beam coming off. It was holding the leg shut. Now it isn't.
 
 "Tourniquet," you say. "Now."
 
@@ -131,7 +131,7 @@ He touches your face. One quick pass of his knuckles along your jaw, wet and col
 
 You're already at the head.
 
-The face is broken in the middle. The nose flat. The jaw hanging sideways. Blood in the mouth and the beard, and under the blood, the gray. The blue at the lips.
+His face is smashed through the middle. The nose flat. The jaw hanging sideways. Blood in the mouth and the beard, and under the blood, the gray. The blue at the lips.
 
 You run it in order, fast, and your voice comes out level and plain.
 
@@ -157,7 +157,7 @@ Hollis holds the light there. It's steady. He says, low, "You're quick. I've nev
 
 The gray has gone down his neck now, past the collar of his undershirt. His chest gives one small hitch under your forearm, and nothing comes of it. The water slides up an inch over the boards, under his shoulders, and slides away.
 
-The front of the neck is whole. Under the gray skin you find the Adam's apple. You slide down. The soft dent. The firm ring below it. Between them, the membrane, under your fingertip, exactly where it always is.
+The skin over his throat is whole. Under the gray skin you find the Adam's apple. You slide down. The soft dent. The firm ring below it. Between them, the membrane, under your fingertip, exactly where it always is.
 
 Your hands are fast and steady, and they're yours. You can feel him watching them.
 
