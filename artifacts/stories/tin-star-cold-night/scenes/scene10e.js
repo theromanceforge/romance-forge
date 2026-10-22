@@ -2,7 +2,7 @@ export default {
   id: "scene10e",
   layer: 10,
   title: "Chinook",
-  text: `The marshal rode back down the coulee with his ruled paper still blank, and on the seventh of February nobody walked into the grand-jury room at Helena under her name. They stayed at the cabin, and kept the door barred, and waited for the winter to let go.
+  text: `The marshal rode back down the coulee with his ruled paper still blank. On the seventh of February nobody walked into the grand-jury room at Helena under her name. They stayed at the cabin, and kept the door barred, and waited for the winter to let go.
 
 It let go on the first night of March.
 
@@ -18,7 +18,7 @@ She put her hand up against the log wall. The chinking was wet.
 
 By morning the air coming in under the door was soft as May. The snow on the roof went off in great sliding rushes that shook the whole cabin. When Gideon unbarred the door and pulled it open, the light came in yellow, and the wind with it, warm and wet and smelling of mud and sage and something else under them, something rank and sweet that she did not want to name.
 
-She went out and stood on the sill. She was twenty-six, and she had lived through most of a winter in that one room, and she had forgotten what the world looked like when it was not white.
+She went out and stood on the sill. She was twenty-six, and she had lived through most of a winter in that one room. She had forgotten what the world looked like when it was not white.
 
 It looked like ruin. The drifts were sagging and gray and pocked with holes, and water ran in every hollow, brown and fast, and out of the melting snow all down the coulee, as far as she could see, the dead cattle were coming up. They had drifted down into the coulee in the January storms and died against the cutbank, piled, and frozen where they fell, and the snow had covered them. Now the chinook was uncovering them one by one. Red backs. White faces. Horns. Legs stuck up stiff as fence posts. Hundreds of them. They lay along the creek bottom in a long dark tangle like driftwood after a flood, and the birds had already found them.
 
@@ -50,8 +50,8 @@ She thought about Abner Coyle, forty-four, in the ground. She thought about Jory
 
 "No." She leaned her head against his shoulder, against the rough warm wool of his coat. "Yes."
 
-He put his arm round her, there in the back of the car in front of anybody, and held her. Outside the window the chinook was eating the snow off the whole country, mile after mile, uncovering everything that had died under it, and the train went west into the warm wind with the two of them in it, toward the mountains and the country beyond them.`,
-  textHot: `The marshal rode back down the coulee with his ruled paper still blank, and on the seventh of February nobody walked into the grand-jury room at Helena under her name. They stayed at the cabin, and kept the door barred, and waited for the winter to let go.
+He put his arm round her, there in the back of the car in front of anybody, and held her. Outside the window the chinook was eating the snow off the whole country, mile after mile, uncovering everything that had died under it. The train went west into the warm wind with the two of them in it, toward the mountains and the country beyond them.`,
+  textHot: `The marshal rode back down the coulee with his ruled paper still blank. On the seventh of February nobody walked into the grand-jury room at Helena under her name. They stayed at the cabin, and kept the door barred, and waited for the winter to let go.
 
 It let go on the first night of March.
 
@@ -63,11 +63,11 @@ Gideon was already awake beside her. She could feel it in the stillness of him, 
 
 "Chinook," he said. He was thirty-five, and she had never heard his voice sound like that, rough and close to afraid of its own hope. "Listen to it. That's the wind come over the mountains. Warm."
 
-She put her hand up against the log wall. The chinking was wet. She took her hand back and put it on his chest instead, and felt his heart going, quick, and he bent his head and kissed her, slow and warm, while the water ran off the eaves, and she pressed close against him until her whole body hummed with it.
+She put her hand up against the log wall. The chinking was wet. She took her hand back and put it on his chest instead, and felt his heart going, quick. He bent his head and kissed her, slow and warm, while the water ran off the eaves. She pressed close against him until her whole body hummed with it.
 
 By morning the air coming in under the door was soft as May. The snow on the roof went off in great sliding rushes that shook the whole cabin. When Gideon unbarred the door and pulled it open, the light came in yellow, and the wind with it, warm and wet and smelling of mud and sage and something else under them, something rank and sweet that she did not want to name.
 
-She went out and stood on the sill. She was twenty-six, and she had lived through most of a winter in that one room, and she had forgotten what the world looked like when it was not white.
+She went out and stood on the sill. She was twenty-six, and she had lived through most of a winter in that one room. She had forgotten what the world looked like when it was not white.
 
 It looked like ruin. The drifts were sagging and gray and pocked with holes, and water ran in every hollow, brown and fast, and out of the melting snow all down the coulee, as far as she could see, the dead cattle were coming up. They had drifted down into the coulee in the January storms and died against the cutbank, piled, and frozen where they fell, and the snow had covered them. Now the chinook was uncovering them one by one. Red backs. White faces. Horns. Legs stuck up stiff as fence posts. Hundreds of them. They lay along the creek bottom in a long dark tangle like driftwood after a flood, and the birds had already found them.
 
@@ -99,6 +99,6 @@ She thought about Abner Coyle, forty-four, in the ground. She thought about Jory
 
 "No." She leaned her head against his shoulder, against the rough warm wool of his coat. "Yes."
 
-He put his arm round her, there in the back of the car in front of anybody, and held her. She turned her face up and he kissed her temple, and then her mouth, briefly, his lips dry and warm, and the heat of it settled low in her and stayed. Outside the window the chinook was eating the snow off the whole country, mile after mile, uncovering everything that had died under it, and the train went west into the warm wind with the two of them in it, toward the mountains and the country beyond them.`,
+He put his arm round her, there in the back of the car in front of anybody, and held her. She turned her face up and he kissed her temple, and then her mouth, briefly, his lips dry and warm. The heat of it settled low in her and stayed. Outside the window the chinook was eating the snow off the whole country, mile after mile, uncovering everything that had died under it. The train went west into the warm wind with the two of them in it, toward the mountains and the country beyond them.`,
   choices: []
 };

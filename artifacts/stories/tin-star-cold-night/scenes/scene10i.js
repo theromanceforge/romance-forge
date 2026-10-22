@@ -6,7 +6,7 @@ export default {
 
 She had watched him go from the parlor window. She had stood behind the lace curtain with her hands at her sides and watched a man on horseback go down the hill road at a walk, and across the trestle, and up the far slope into the white, without once looking back. When he was gone she had let the curtain fall.
 
-Now it was ten o'clock, and the house was quiet, and she sat at the dressing table in the room that had been made ready for her on the eighteenth of December and never slept in.
+Now it was ten o'clock, and the house was quiet. She sat at the dressing table in the room that had been made ready for her on the eighteenth of December and never slept in.
 
 It was a beautiful room. It had a carpet from Philadelphia and a coal grate with a brass fender and a bed with a white crocheted spread, turned down. Somebody had laid a fire and drawn a bath and put out a nightgown of fine lawn on the chair, folded, with a sprig of dried lavender on it. There were silver-backed brushes on the dressing table, and a cut-glass bottle of scent, and her own face in the oval glass above them, lit by two candles. She was twenty-six. She looked older. She looked like somebody's wife.
 
@@ -30,7 +30,7 @@ It was there. Short and heavy and warm from her skin, held flat against the insi
 
 She did not take it out. She smoothed the stocking up over it again, and the garter, and let her skirt fall, and sat with her hands in her lap.
 
-She knew what she was going to do. Not tonight. Not this week, perhaps. But she had sat at his table and she had stood in his study, and she had watched him wind his watch at the foot of the stairs at a quarter to ten, the way he must do every night, and seen him slide the small brass key to the study back onto the chain with it. She had counted his steps on the stairs. Eleven. She had heard his door shut at the end of the hall, and the bolt go. She had seen where the housekeeper hung the ring of house keys in the pantry, on a nail behind the flour bin. There was a grand jury sitting in Helena on the seventh of February, and a judge there who owed nobody anything, and she was inside this house now, where everything she needed was, and he had let her in himself.
+She knew what she was going to do. Not tonight. Not this week, perhaps. But she had sat at his table and she had stood in his study. She had watched him wind his watch at the foot of the stairs at a quarter to ten, the way he must do every night, and seen him slide the small brass key to the study back onto the chain with it. She had counted his steps on the stairs. Eleven. She had heard his door shut at the end of the hall, and the bolt go. She had seen where the housekeeper hung the ring of house keys in the pantry, on a nail behind the flour bin. There was a grand jury sitting in Helena on the seventh of February, and a judge there who owed nobody anything. She was inside this house now, where everything she needed was, and he had let her in himself.
 
 She was patient too. He had taught her that, if nothing else.
 
@@ -42,12 +42,12 @@ She blew out one candle. In the glass, half her face went dark.
 
 Downstairs the clock in the hall struck eleven, slow and soft, through the floor. She sat and listened to every stroke, and to the house settling after, board by board, and to a man's slow tread on the landing, pausing outside her door, and going on.
 
-She did not move until it was gone. Then she got up and turned the key in her own lock, and sat down in the chair by the grate with her feet on the brass fender, and her hand resting on her knee above the place where the little gun lay warm against her skin, and watched the fire, and waited.`,
+She did not move until it was gone. Then she got up and turned the key in her own lock, and sat down in the chair by the grate with her feet on the brass fender. Her hand resting on her knee above the place where the little gun lay warm against her skin, and watched the fire, and waited.`,
   textHot: `Lyman Stroud's house on the hill took her back as though she had stepped out for an hour, and by dark Gideon Pruett had ridden out of Lodestone a free man.
 
 She had watched him go from the parlor window. She had stood behind the lace curtain with her hands at her sides and watched a man on horseback go down the hill road at a walk, and across the trestle, and up the far slope into the white, without once looking back. When he was gone she had let the curtain fall.
 
-Now it was ten o'clock, and the house was quiet, and she sat at the dressing table in the room that had been made ready for her on the eighteenth of December and never slept in.
+Now it was ten o'clock, and the house was quiet. She sat at the dressing table in the room that had been made ready for her on the eighteenth of December and never slept in.
 
 It was a beautiful room. It had a carpet from Philadelphia and a coal grate with a brass fender and a bed with a white crocheted spread, turned down. Somebody had laid a fire and drawn a bath and put out a nightgown of fine lawn on the chair, folded, with a sprig of dried lavender on it. There were silver-backed brushes on the dressing table, and a cut-glass bottle of scent, and her own face in the oval glass above them, lit by two candles. She was twenty-six. She looked older. She looked like somebody's wife.
 
@@ -71,7 +71,7 @@ It was there. Short and heavy and warm from her skin, held flat against the insi
 
 She did not take it out. She smoothed the stocking up over it again, and the garter, and let her skirt fall, and sat with her hands in her lap.
 
-She knew what she was going to do. Not tonight. Not this week, perhaps. But she had sat at his table and she had stood in his study, and she had watched him wind his watch at the foot of the stairs at a quarter to ten, the way he must do every night, and seen him slide the small brass key to the study back onto the chain with it. She had counted his steps on the stairs. Eleven. She had heard his door shut at the end of the hall, and the bolt go. She had seen where the housekeeper hung the ring of house keys in the pantry, on a nail behind the flour bin. There was a grand jury sitting in Helena on the seventh of February, and a judge there who owed nobody anything, and she was inside this house now, where everything she needed was, and he had let her in himself.
+She knew what she was going to do. Not tonight. Not this week, perhaps. But she had sat at his table and she had stood in his study. She had watched him wind his watch at the foot of the stairs at a quarter to ten, the way he must do every night, and seen him slide the small brass key to the study back onto the chain with it. She had counted his steps on the stairs. Eleven. She had heard his door shut at the end of the hall, and the bolt go. She had seen where the housekeeper hung the ring of house keys in the pantry, on a nail behind the flour bin. There was a grand jury sitting in Helena on the seventh of February, and a judge there who owed nobody anything. She was inside this house now, where everything she needed was, and he had let her in himself.
 
 She was patient too. He had taught her that, if nothing else.
 
@@ -83,6 +83,6 @@ She blew out one candle. In the glass, half her face went dark.
 
 Downstairs the clock in the hall struck eleven, slow and soft, through the floor. She sat and listened to every stroke, and to the house settling after, board by board, and to a man's slow tread on the landing, pausing outside her door, and going on.
 
-She did not move until it was gone. Then she got up and turned the key in her own lock, and sat down in the chair by the grate with her feet on the brass fender, and her hand resting on her knee above the place where the little gun lay warm against her skin, and watched the fire, and waited.`,
+She did not move until it was gone. Then she got up and turned the key in her own lock, and sat down in the chair by the grate with her feet on the brass fender. Her hand resting on her knee above the place where the little gun lay warm against her skin, and watched the fire, and waited.`,
   choices: []
 };

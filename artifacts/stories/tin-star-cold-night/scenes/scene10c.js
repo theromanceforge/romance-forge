@@ -50,7 +50,7 @@ At the bottom of the steps Signe stopped in front of them, buttoning her coat.
 
 "Good night, Gideon," she said. She looked at [player_name]. "Good night." She said the name, the real one, carefully, as if trying it out. Then she went off down Second Street in the snow.
 
-They took a room at the Lodestar Hotel because there was nowhere else to go that night, and nobody behind the desk said anything at all about two names on one line. It was on the second floor at the back, with an iron bed and a washstand and a window that looked out over the roofs to the white hills.
+They took a room at the Lodestar Hotel because there was nowhere else to go that night. Nobody behind the desk said anything at all about two names on one line. It was on the second floor at the back, with an iron bed and a washstand and a window that looked out over the roofs to the white hills.
 
 Gideon shut the door and stood with his back to it.
 
@@ -111,7 +111,7 @@ At the bottom of the steps Signe stopped in front of them, buttoning her coat.
 
 "Good night, Gideon," she said. She looked at [player_name]. "Good night." She said the name, the real one, carefully, as if trying it out. Then she went off down Second Street in the snow.
 
-They took a room at the Lodestar Hotel because there was nowhere else to go that night, and nobody behind the desk said anything at all about two names on one line. It had an iron bed and a window that looked out over the roofs to the white hills.
+They took a room at the Lodestar Hotel because there was nowhere else to go that night. Nobody behind the desk said anything at all about two names on one line. It had an iron bed and a window that looked out over the roofs to the white hills.
 
 Gideon shut the door and stood with his back to it.
 
@@ -129,12 +129,12 @@ He came. She put her hands flat on his chest and felt his heart going under them
 
 He kissed her then, very slowly, and she reached behind him and turned the lamp down low.
 
-He undressed her the way he did everything, carefully, without hurry, button by button, his breath catching each time his knuckles brushed her skin. She was shaking, and not from cold. When the last of it fell away he stood and looked at her in the low light, and the look alone went through her like heat off a stove. Then she was pulling at his shirt, and his skin was hot and rough under her palms, and they were in the iron bed with the quilts kicked back.
+He undressed her the way he did everything, carefully, without hurry, button by button, his breath catching each time his knuckles brushed her skin. She was shaking, and not from cold. When the last of it fell away he stood and looked at her in the low light. The look alone went through her like heat off a stove. Then she was pulling at his shirt, and his skin was hot and rough under her palms. They were in the iron bed with the quilts kicked back.
 
-He touched her as though he were learning a country, his mouth following his hands down over her collarbone and her ribs and the soft of her belly, and she arched up into every inch of it. When he came over her she pulled him down, her hands spread on his back, and said his name, and he said hers, the real one, against her mouth, and asked her once more with his eyes, and she answered by drawing him in.
+He touched her as though he were learning a country, his mouth following his hands down over her collarbone and her ribs and the soft of her belly. She arched up into every inch of it. When he came over her she pulled him down, her hands spread on his back, and said his name. He said hers, the real one, against her mouth, and asked her once more with his eyes, and she answered by drawing him in.
 
-It was not quick. It was a long slow climbing, the bed creaking, his weight and her heartbeat, until the heat gathered low in her and broke, and she cried out into his shoulder, and felt him follow her, shuddering, her name in his mouth.
+It was not quick. It was a long slow climbing, the bed creaking, his weight and her heartbeat, until the heat gathered low in her and broke. She cried out into his shoulder, and felt him follow her, shuddering, her name in his mouth.
 
-Afterward she lay with her cheek on his chest and listened to his heart slow, and nobody in the whole town was hunting anyone at all.`,
+Afterward she lay with her cheek on his chest and listened to his heart slow. Nobody in the whole town was hunting anyone at all.`,
   choices: []
 };

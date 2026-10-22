@@ -16,7 +16,7 @@ The adjutant came back in at half past twelve, buttoning his coat, a tired offic
 
 "Raise your right hand, ma'am," he said.
 
-She stood and raised it. He swore her on a Bible from the shelf, and she said *I do*, and he signed below her name and wrote his rank and the date and *Fort Assinniboine, M.T.*, and pressed the post seal into a blob of red wax beside it. Then he folded the six sheets together, and slid them into a long brown envelope, and wrote on the front in large square letters: *The Hon. Hiram Blessing, Judge, District Court, Helena.*
+She stood and raised it. He swore her on a Bible from the shelf, and she said *I do*. He signed below her name and wrote his rank and the date and *Fort Assinniboine, M.T.*, and pressed the post seal into a blob of red wax beside it. Then he folded the six sheets together, and slid them into a long brown envelope, and wrote on the front in large square letters: *The Hon. Hiram Blessing, Judge, District Court, Helena.*
 
 "The mail goes out to Benton at six," he said. "From there it goes on the government's bag. Nobody between here and Helena will open it but the judge."
 
@@ -48,7 +48,7 @@ The letter found them in May, on a little ranch on the Frenchman River where a b
 
 She read it twice. Then she read the small print under it, all of it, standing very still. The sheriff of the county had sworn that the circular against her stood and would stand until she gave herself up to his jail. Mr. Stroud's counsel had told the court that a woman who ran to the Queen's country had reasons of her own for running. Judge Blessing, sixty-three, had said the court would weigh her statement as it found it. Abner Coyle, the paper said, had been forty-four, and had kept the bank's books for nine years.
 
-Gideon came up from the corrals wiping his hands and stood beside her, and she gave him the paper, and he read it, and handed it back.
+Gideon came up from the corrals wiping his hands and stood beside her. She gave him the paper, and he read it, and handed it back.
 
 "They can't make you come," he said. "Not from here."
 
@@ -75,7 +75,7 @@ The adjutant came back in at half past twelve, buttoning his coat, a tired offic
 
 "Raise your right hand, ma'am," he said.
 
-She stood and raised it. He swore her on a Bible from the shelf, and she said *I do*, and he signed below her name and wrote his rank and the date and *Fort Assinniboine, M.T.*, and pressed the post seal into a blob of red wax beside it. Then he folded the six sheets together, and slid them into a long brown envelope, and wrote on the front in large square letters: *The Hon. Hiram Blessing, Judge, District Court, Helena.*
+She stood and raised it. He swore her on a Bible from the shelf, and she said *I do*. He signed below her name and wrote his rank and the date and *Fort Assinniboine, M.T.*, and pressed the post seal into a blob of red wax beside it. Then he folded the six sheets together, and slid them into a long brown envelope, and wrote on the front in large square letters: *The Hon. Hiram Blessing, Judge, District Court, Helena.*
 
 "The mail goes out to Benton at six," he said. "From there it goes on the government's bag. Nobody between here and Helena will open it but the judge."
 
@@ -107,7 +107,7 @@ The letter found them in May, on a little ranch on the Frenchman River where a b
 
 She read it twice. Then she read the small print under it, all of it, standing very still. The sheriff of the county had sworn that the circular against her stood and would stand until she gave herself up to his jail. Mr. Stroud's counsel had told the court that a woman who ran to the Queen's country had reasons of her own for running. Judge Blessing, sixty-three, had said the court would weigh her statement as it found it. Abner Coyle, the paper said, had been forty-four, and had kept the bank's books for nine years.
 
-Gideon came up from the corrals wiping his hands and stood beside her, and she gave him the paper, and he read it, and handed it back.
+Gideon came up from the corrals wiping his hands and stood beside her. She gave him the paper, and he read it, and handed it back.
 
 "They can't make you come," he said. "Not from here."
 
@@ -119,6 +119,6 @@ Gideon came up from the corrals wiping his hands and stood beside her, and she g
 
 She looked down at the river. Somewhere a long way south of it, past the boundary and the Milk River and the fort and three hundred miles of greening grass, a man of forty-seven was sitting in a jail cell in Helena because of six sheets of foolscap in her own handwriting. She would never see his face again, or the town, or the trestle, or the cabin on the creek. That was the price. It was paid.
 
-Gideon put his arm round her waist and drew her back against him. She leaned into him in the doorway of the cook shack, and he bent and kissed the side of her face, and then, when she turned to him, her mouth, slow and sure, his hand spread warm on her ribs through her calico. Her whole body softened into him. The paper crackled in her fist between them. She kissed him back with the river going by below and the green prairie running away on every side, and let it be enough.`,
+Gideon put his arm round her waist and drew her back against him. She leaned into him in the doorway of the cook shack, and he bent and kissed the side of her face. Then, when she turned to him, her mouth, slow and sure, his hand spread warm on her ribs through her calico. Her whole body softened into him. The paper crackled in her fist between them. She kissed him back with the river going by below and the green prairie running away on every side, and let it be enough.`,
   choices: []
 };

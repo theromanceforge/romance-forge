@@ -34,7 +34,7 @@ He took off his spectacles and folded them.
 
 Outside, the sun had come out for the first time in a week. It lay on the snow of Main Street so bright that she had to stand on the courthouse steps with her hand over her eyes. Wagons went by, and a man selling papers was shouting the name *Stroud* as though it were any name, and two women on the far boardwalk stopped and looked at her and put their heads together. She let them look.
 
-Gideon came out behind her, and stopped, and stood beside her on the step. A clerk from the telegraph office had caught him in the hall and put a yellow envelope in his hand, and he was holding it now, unopened, turning it over.
+Gideon came out behind her, and stopped, and stood beside her on the step. A clerk from the telegraph office had caught him in the hall and put a yellow envelope in his hand. He was holding it now, unopened, turning it over.
 
 "Open it," she said.
 
@@ -56,14 +56,14 @@ He looked down Main Street at the sun on the snow, at the people going by who di
 
 She laughed. It came out of her before she could stop it, out loud on the courthouse steps in front of half of Helena, and she did not try to stop it.
 
-He put his hat on. Then he held out his arm, crooked, the way a man does on a Sunday, and she put her gloved hand through it, and they went down the steps together into the bright street, in plain daylight, where anyone at all could see.`,
+He put his hat on. Then he held out his arm, crooked, the way a man does on a Sunday, and she put her gloved hand through it. They went down the steps together into the bright street, in plain daylight, where anyone at all could see.`,
   textHot: `On the ninth of February the grand jury at Helena returned a true bill against Lyman Stroud for the murder of Abner Coyle, and by noon the walnut box stood on the clerk's table in Judge Blessing's courtroom with a paper tag tied to its brass handle.
 
 The tag said *Exhibit C* in the clerk's upright hand. Beside the box lay a narrow book bound in black cloth, worn brown at the corners, with its own tag: *Exhibit D*. The courtroom was full to the back wall and smelled of wet overcoats and coal smoke, and every man in it who could see the clerk's table was looking at those two things and not at her.
 
 [player_name] sat in the front row with her gloved hands folded in her lap. She was twenty-six. She had been on her feet in the jury room for most of two days, and her voice was still rough from it.
 
-Gideon sat beside her. He was thirty-five, in a borrowed black coat that pulled across the shoulders, his hat on his knees. He had not let go of the brim since they came in. His knee rested against hers under the bench, and she could feel the warmth of it through her skirt, and she held still so it would stay.
+Gideon sat beside her. He was thirty-five, in a borrowed black coat that pulled across the shoulders, his hat on his knees. He had not let go of the brim since they came in. His knee rested against hers under the bench. She could feel the warmth of it through her skirt, and she held still so it would stay.
 
 "All rise."
 
@@ -89,7 +89,7 @@ He took off his spectacles and folded them.
 
 Outside, the sun had come out for the first time in a week. It lay on the snow of Main Street so bright that she had to stand on the courthouse steps with her hand over her eyes. A man selling papers was shouting the name *Stroud* as though it were any name, and two women on the far boardwalk stopped and looked at her and put their heads together. She let them look.
 
-Gideon came out behind her, and stopped, and stood beside her on the step. A clerk from the telegraph office had caught him in the hall and put a yellow envelope in his hand, and he was holding it now, unopened, turning it over.
+Gideon came out behind her, and stopped, and stood beside her on the step. A clerk from the telegraph office had caught him in the hall and put a yellow envelope in his hand. He was holding it now, unopened, turning it over.
 
 "Open it," she said.
 
@@ -111,6 +111,6 @@ He looked down Main Street at the sun on the snow, at the mountains standing up 
 
 She laughed. It came out of her before she could stop it, out loud on the courthouse steps in front of half of Helena. Then he took her face in his two bare hands, there on the steps, and kissed her, slow and sure, in front of the paper seller and the two women and anybody else who cared to look. The cold went out of her entirely. She rose up on her toes into it with her hands fisted in his borrowed coat, and when he lifted his head she was breathing like she had run the length of the gulch.
 
-He put his hat on. Then he held out his arm, crooked, the way a man does on a Sunday, and she put her gloved hand through it, and they went down the steps together into the bright street, in plain daylight, where anyone at all could see.`,
+He put his hat on. Then he held out his arm, crooked, the way a man does on a Sunday, and she put her gloved hand through it. They went down the steps together into the bright street, in plain daylight, where anyone at all could see.`,
   choices: []
 };

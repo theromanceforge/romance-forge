@@ -6,7 +6,7 @@ export default {
 
 It stood alone in the middle of nothing. The prairie ran away from it on every side, flat and blank to the edge of the sky, the snow crusted hard and shining and printed only by the wind, and in all that white the mound was the one thing a man had made. It was round and low, the height of a wagon bed, built of sods stacked and banked and frozen solid, and out of the top of it rose a post of black iron, square, a little taller than Gideon, with a cap on it like a church steeple. The wind had scoured the snow off the north face of it and packed it deep on the south.
 
-[player_name] stopped at the foot of the rise and could not make her legs go on for a moment. She was twenty-six. Three days ago she had thought she had never walked so far in her life, and she had walked twice as far since. Her face was raw where the wool rubbed it and her lips were split, and there was a hollow ache under her ribs that had nothing to do with hunger, though she was hungry too.
+[player_name] stopped at the foot of the rise and could not make her legs go on for a moment. She was twenty-six. Three days ago she had thought she had never walked so far in her life, and she had walked twice as far since. Her face was raw where the wool rubbed it and her lips were split. There was a hollow ache under her ribs that had nothing to do with hunger, though she was hungry too.
 
 Gideon stopped beside her. He was thirty-five, and he looked fifty, gaunt and black-bearded, with frost in his eyebrows and his eyes gone narrow against the glare. He did not say anything. He stood with his hand on her back, and they looked at the iron post together.
 
@@ -18,7 +18,7 @@ Gideon stopped beside her. He was thirty-five, and he looked fifty, gaunt and bl
 
 "No." He was quiet. "I expect it doesn't need to be."
 
-They went down the last of the slope together, slowly, the crust creaking under the webs, and stood at the foot of the mound. Up close the iron was pitted with rust under its black paint, and there were raised letters cast into the face of it, rimed with frost. She pulled off her mitten and brushed the frost away with her bare fingers until she could read them.
+They went down the last of the slope together, slowly, the crust creaking under the webs, and stood at the foot of the mound. Up close the iron was pitted with rust under its black paint. There were raised letters cast into the face of it, rimed with frost. She pulled off her mitten and brushed the frost away with her bare fingers until she could read them.
 
 *CONVENTION OF LONDON. 1818.*
 
@@ -61,7 +61,7 @@ Then she turned her back on it, and they went on.`,
 
 It stood alone in the middle of nothing. The prairie ran away from it on every side, flat and blank to the edge of the sky, the snow crusted hard and shining and printed only by the wind, and in all that white the mound was the one thing a man had made. It was round and low, the height of a wagon bed, built of sods stacked and banked and frozen solid, and out of the top of it rose a post of black iron, square, a little taller than Gideon, with a cap on it like a church steeple. The wind had scoured the snow off the north face of it and packed it deep on the south.
 
-[player_name] stopped at the foot of the rise and could not make her legs go on for a moment. She was twenty-six. Three days ago she had thought she had never walked so far in her life, and she had walked twice as far since. Her face was raw where the wool rubbed it and her lips were split, and there was a hollow ache under her ribs that had nothing to do with hunger, though she was hungry too.
+[player_name] stopped at the foot of the rise and could not make her legs go on for a moment. She was twenty-six. Three days ago she had thought she had never walked so far in her life, and she had walked twice as far since. Her face was raw where the wool rubbed it and her lips were split. There was a hollow ache under her ribs that had nothing to do with hunger, though she was hungry too.
 
 Gideon stopped beside her. He was thirty-five, and he looked fifty, gaunt and black-bearded, with frost in his eyebrows and his eyes gone narrow against the glare. He did not say anything. He stood with his hand on her back, and they looked at the iron post together.
 
@@ -73,7 +73,7 @@ Gideon stopped beside her. He was thirty-five, and he looked fifty, gaunt and bl
 
 "No." He was quiet. "I expect it doesn't need to be."
 
-They went down the last of the slope together, slowly, the crust creaking under the webs, and stood at the foot of the mound. Up close the iron was pitted with rust under its black paint, and there were raised letters cast into the face of it, rimed with frost. She pulled off her mitten and brushed the frost away with her bare fingers until she could read them.
+They went down the last of the slope together, slowly, the crust creaking under the webs, and stood at the foot of the mound. Up close the iron was pitted with rust under its black paint. There were raised letters cast into the face of it, rimed with frost. She pulled off her mitten and brushed the frost away with her bare fingers until she could read them.
 
 *CONVENTION OF LONDON. 1818.*
 
@@ -105,7 +105,7 @@ She looked at him a long moment in the glare off the snow, this gaunt frozen man
 
 "Write it down that I'm your wife," she said. "Mrs. Hale. I've been called somebody's wife by a man who bought me. I'd rather be called it by a man I'd walk three days with. When we get somewhere with a stove and a bottle of ink, I'll write down what I saw in Lodestone, all of it, and send it south to the judge in Helena with my own name at the bottom. Let them read it there. But up here I'll be Mrs. Hale."
 
-He did not answer. He took off his mitten, and drew her hand out of her mitten, and held it against his mouth, his breath hot on her cold knuckles. Then he pulled her in against him, webs and all, clumsy, and kissed her split lips so gently that it hurt and she did not care. She pressed into him with her whole length, coat to coat, and felt his heart going under all that wool, and the warmth of his mouth went down through her to the soles of her frozen feet. When he let her go his eyes were wet, and the wet froze on his lashes.
+He did not answer. He took off his mitten, and drew her hand out of her mitten, and held it against his mouth, his breath hot on her cold knuckles. Then he pulled her in against him, webs and all, clumsy, and kissed her split lips so gently that it hurt and she did not care. She pressed into him with her whole length, coat to coat, and felt his heart going under all that wool. The warmth of his mouth went down through her to the soles of her frozen feet. When he let her go his eyes were wet, and the wet froze on his lashes.
 
 They walked round the mound together, hand in hand, on the north side of it, where the wind had scoured the snow off, and stood in the Queen's country. It felt exactly the same under her feet. The same wind. The same cold. The same white going on forever, north, to the edge of the sky.
 

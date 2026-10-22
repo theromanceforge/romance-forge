@@ -24,7 +24,7 @@ He came to the table then and read it standing, his hat against his leg. [player
 
 "Signe—"
 
-"Don't." She looked at the letters cut in the corner of the table, not at him. "Lyman Stroud is sitting in the jail at Helena waiting for his trial in May. He's forty-seven years old and he's never spent a night in a cell in his life, and he'll spend every night there until they've done with him. Judge Blessing, sixty-three and nobody's man, says there was never any marriage. The grand jury says you never cashed any draft. The whole county knows now what was done at that trestle and who did the lying afterward." She drew a breath. "Jory was twenty-four. He was going to put cattle on this place. Stroud wanted the water. That's all it ever was, the water."
+"Don't." She looked at the letters cut in the corner of the table, not at him. "Lyman Stroud is sitting in the jail at Helena waiting for his trial in May. He's forty-seven years old and he's never spent a night in a cell in his life. He'll spend every night there until they've done with him. Judge Blessing, sixty-three and nobody's man, says there was never any marriage. The grand jury says you never cashed any draft. The whole county knows now what was done at that trestle and who did the lying afterward." She drew a breath. "Jory was twenty-four. He was going to put cattle on this place. Stroud wanted the water. That's all it ever was, the water."
 
 Nobody said anything. The creek went on below the bench.
 
@@ -34,7 +34,7 @@ There was a pen in her coat, and a little bottle of ink. She set them on the pla
 
 Gideon signed first. He wrote slowly, bearing down, the way a man writes who does not do it often, and his name came out large and plain. Then he held the pen out to [player_name].
 
-She took it. She looked at the line below his, and wrote her name there, her own, the one her father had given her, with no Stroud anywhere near it. The nib scratched loud in the quiet. When she lifted it, the ink stood wet and black on the paper beside his, and she looked at the two names together for a long moment before she set the pen down.
+She took it. She looked at the line below his, and wrote her name there, her own, the one her father had given her, with no Stroud anywhere near it. The nib scratched loud in the quiet. When she lifted it, the ink stood wet and black on the paper beside his. She looked at the two names together for a long moment before she set the pen down.
 
 Signe signed last, at the bottom, *S. Lund*, quick and hard. She blew on the ink. Then she folded the paper in three and handed it across the table, not to Gideon, but to her.
 
@@ -52,7 +52,7 @@ They heard her horse go off down the bench, and then only the creek.
 
 "The roof can wait an hour."
 
-She put the lease inside her coat, flat against her ribs, and took his hand off the table and held it, and turned toward the door. Outside the light lay long and gold across the bench and the hay meadow and the water, and the creek ran loud and brown and full, the way water runs when the winter is finally over. They went out into it together, and stood on the sill of a house that was theirs for a dollar a year, and watched the meadowlark go up out of the grass.`,
+She put the lease inside her coat, flat against her ribs, and took his hand off the table and held it, and turned toward the door. Outside the light lay long and gold across the bench and the hay meadow and the water. The creek ran loud and brown and full, the way water runs when the winter is finally over. They went out into it together, and stood on the sill of a house that was theirs for a dollar a year, and watched the meadowlark go up out of the grass.`,
   textHot: `Her sworn deposition went down to Helena that winter, and the grand jury did the rest. In the third week of April, with the snow gone off the south slopes, Signe Lund met them at her brother's old place on the creek with a paper folded in her coat.
 
 The cabin stood on a bench above the water, one room of squared cottonwood logs with the bark still on the outside, a stone chimney at one end and a door that faced the morning. Inside there was a bunk frame with no ticking, a shelf with two tin plates on it, a stove gone red with rust, and a table. The table was the best thing in the room. It was made of three wide planks of pine, planed smooth and pegged, not nailed, and somebody had rubbed it with tallow until it shone. In one corner of it, small, cut with a knife point, were the letters *J. L. 1883*.
@@ -75,7 +75,7 @@ He came to the table then and read it standing, his hat against his leg. [player
 
 "Signe—"
 
-"Don't." She looked at the letters cut in the corner of the table, not at him. "Lyman Stroud is sitting in the jail at Helena waiting for his trial in May. He's forty-seven years old and he's never spent a night in a cell in his life, and he'll spend every night there until they've done with him. Judge Blessing, sixty-three and nobody's man, says there was never any marriage. The grand jury says you never cashed any draft. The whole county knows now what was done at that trestle and who did the lying afterward." She drew a breath. "Jory was twenty-four. He was going to put cattle on this place. Stroud wanted the water. That's all it ever was, the water."
+"Don't." She looked at the letters cut in the corner of the table, not at him. "Lyman Stroud is sitting in the jail at Helena waiting for his trial in May. He's forty-seven years old and he's never spent a night in a cell in his life. He'll spend every night there until they've done with him. Judge Blessing, sixty-three and nobody's man, says there was never any marriage. The grand jury says you never cashed any draft. The whole county knows now what was done at that trestle and who did the lying afterward." She drew a breath. "Jory was twenty-four. He was going to put cattle on this place. Stroud wanted the water. That's all it ever was, the water."
 
 Nobody said anything. The creek went on below the bench.
 
@@ -85,7 +85,7 @@ There was a pen in her coat, and a little bottle of ink. She set them on the pla
 
 Gideon signed first. He wrote slowly, bearing down, the way a man writes who does not do it often, and his name came out large and plain. Then he held the pen out to [player_name].
 
-She took it. She looked at the line below his, and wrote her name there, her own, the one her father had given her, with no Stroud anywhere near it. The nib scratched loud in the quiet. When she lifted it, the ink stood wet and black on the paper beside his, and she looked at the two names together for a long moment before she set the pen down.
+She took it. She looked at the line below his, and wrote her name there, her own, the one her father had given her, with no Stroud anywhere near it. The nib scratched loud in the quiet. When she lifted it, the ink stood wet and black on the paper beside his. She looked at the two names together for a long moment before she set the pen down.
 
 Signe signed last, at the bottom, *S. Lund*, quick and hard. She blew on the ink. Then she folded the paper in three and handed it across the table, not to Gideon, but to her.
 
@@ -103,6 +103,6 @@ They heard her horse go off down the bench, and then only the creek.
 
 "The roof can wait an hour."
 
-She put the lease inside her coat, flat against her ribs, and took his hand off the table and held it, and turned toward the door. Outside the light lay long and gold across the bench and the hay meadow and the water, and the creek ran loud and brown and full, the way water runs when the winter is finally over. On the sill he stopped her with a hand at her waist and turned her round, and she went into his arms as easily as stepping through a door. He kissed her slowly, the sun warm on her face and his mouth warmer, his palm spread at the small of her back and drawing her in until there was no air between them at all. Her whole body loosened against him, from her shoulders to her knees, like ice going out of a creek. When he lifted his head she kept her eyes shut a moment longer. Then they stood together on the sill of a house that was theirs for a dollar a year, and watched the meadowlark go up out of the grass.`,
+She put the lease inside her coat, flat against her ribs, and took his hand off the table and held it, and turned toward the door. Outside the light lay long and gold across the bench and the hay meadow and the water. The creek ran loud and brown and full, the way water runs when the winter is finally over. On the sill he stopped her with a hand at her waist and turned her round. She went into his arms as easily as stepping through a door. He kissed her slowly, the sun warm on her face and his mouth warmer, his palm spread at the small of her back and drawing her in until there was no air between them at all. Her whole body loosened against him, from her shoulders to her knees, like ice going out of a creek. When he lifted his head she kept her eyes shut a moment longer. Then they stood together on the sill of a house that was theirs for a dollar a year, and watched the meadowlark go up out of the grass.`,
   choices: []
 };
