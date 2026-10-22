@@ -71,10 +71,16 @@ export function abs(base, path = '') {
 
 /** Landscape 1280x720 share art: the story's opening scene illustration. */
 // Real-JPEG copy of the reader's scene1.png (JPEG bytes under a .png name; left as-is for page weight).
-export const storyShareImage = (id) => `/art/${id}/scene1.jpg`;
+import { existsSync } from 'node:fs';
+export const storyShareImage = (id) => {
+  const own = `/art/${id}/scene1.jpg`;
+  // Stories without scene art yet share the landing image (never a 404 og:image).
+  return existsSync(join(root, 'public', own)) ? own : LANDING_IMAGE;
+};
 
 /** Alt text matching the reader's own scene-art alt ("Illustration: <scene title>"). */
 export function storyShareAlt(story) {
+  if (storyShareImage(story.id) === LANDING_IMAGE) return `${story.title} — ${SITE_NAME}`;
   try {
     const src = readFileSync(join(root, 'artifacts/stories', story.id, 'scenes/scene1.js'), 'utf8');
     const m = src.match(/^\s*title:\s*(["'])(.*?)\1,?\s*$/m);

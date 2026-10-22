@@ -19,18 +19,25 @@ const BLURB = {
     'Ashmere Collegium hums with old wards and older secrets. Tonight you stand your trial before the whole cliff, and the man they send for you does not look away.',
   'the-soft-alibi':
     'Crownspire is all glass and good manners. The wine is open, the hour is late, and the man across the hall needs you to remember tonight exactly his way.',
+  // From the PREMISE.md logline (not yet Scribe-final).
+  'tin-star-cold-night':
+    "Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.",
 };
 const SHORT = {
   'until-the-quiet-breaks': 'Fifteen years gone. One letter. A town in the rain, and the man who stayed.',
   'the-living-key': "The wards are singing wrong—and the handler they send for you won't look away.",
   'what-the-sister-kept': 'Seven years of fog. A detective who already knows your name.',
   'the-soft-alibi': 'A late knock. An open bottle. A neighbor who needs your version of tonight.',
+  // TODO(Scribe): placeholder.
+  'tin-star-cold-night': 'A murder handbill with your face. A disgraced marshal. A blizzard coming.',
 };
 const HOOK = {
   'until-the-quiet-breaks': 'Somerton rain. John Shaw still waiting. A quiet that wants to break— on your terms.',
   'the-living-key': 'Ashmere Collegium. Cassian Rook. The wards are singing wrong.',
   'what-the-sister-kept': 'Harborwick fog. William Akers at the door. A secret seven years deep.',
   'the-soft-alibi': 'Crownspire glass. Nolan Greer across the hall. A story he needs you to tell his way.',
+  // TODO(Scribe): placeholder.
+  'tin-star-cold-night': 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and the glass falling.',
 };
 
 let mod;

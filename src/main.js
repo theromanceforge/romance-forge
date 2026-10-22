@@ -148,6 +148,32 @@ function storyCoverPath(storyId) {
   return assetUrl(`/brand/cover-${id}.png`);
 }
 
+/** Cover for a CATALOG entry; '' when the story has no cover art yet (render the placeholder). */
+function coverSrcFor(entry) {
+  if (!entry) return storyCoverPath(DEFAULT_STORY_ID);
+  if (typeof entry.coverSrc === 'string') return entry.coverSrc;
+  return storyCoverPath(entry.id);
+}
+
+/** False when a story ships without scene illustrations (reader renders no art frame). */
+function hasSceneArt(storyId) {
+  const entry = CATALOG.find((c) => c.id === storyId);
+  return !entry || entry.sceneArt !== false;
+}
+
+/** Branded ink-and-ember cover stand-in (no image request) for stories without cover art. */
+function coverPlaceholderHtml(entry) {
+  return `<div
+            class="start-dock-cover start-dock-cover--placeholder"
+            role="img"
+            aria-label="${escapeHtml(entry.coverAlt || entry.title)}"
+            data-testid="story-cover-fallback"
+          >
+            <img class="cover-placeholder-mark" src="${assetUrl('/brand/logo-heart-anvil.png')}" alt="" width="64" height="64" aria-hidden="true" />
+            <span class="cover-placeholder-title" aria-hidden="true">${escapeHtml(entry.title)}</span>
+          </div>`;
+}
+
 function persistGuestProgress(partial = {}) {
   const sceneId = partial.sceneId ?? state.sceneId;
   const path = partial.path ?? state.path;
@@ -323,7 +349,7 @@ function handleGuestPageHide() {
 /** Closing line on the ending screen when a story has no `endingLine` of its own. */
 const DEFAULT_ENDING_LINE = 'Your story ends here — for now.';
 
-/** @type {{ id: string, title: string, blurb: string, blurbShort: string, available: boolean, accentSrc?: string, coverSrc: string, coverAlt: string, hook: string, pull: string, chips: string[], badge: string, endingLine?: string, whatIf?: Array<{ sceneId: string, choiceIndex?: number, target?: string, tease?: string }> }} */
+/** @type {{ id: string, title: string, blurb: string, blurbShort: string, available: boolean, accentSrc?: string, coverSrc: string, sceneArt?: boolean, coverAlt: string, hook: string, pull: string, chips: string[], badge: string, endingLine?: string, whatIf?: Array<{ sceneId: string, choiceIndex?: number, target?: string, tease?: string }> }} */
 const CATALOG = [
   {
     id: 'until-the-quiet-breaks',
@@ -389,6 +415,27 @@ const CATALOG = [
     pull: 'Wine on marble. Unused perfume. The softest alibi money can buy.',
     chips: ['Crownspire', 'Nolan Greer', '10 endings'],
     badge: '10 endings · Warm & Hot / Glass-tower romance',
+  },
+  {
+    id: 'tin-star-cold-night',
+    title: 'Tin Star, Cold Night',
+    // Blurb: adapted from the PREMISE.md logline (second person, like the other cards).
+    blurb:
+      "Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.",
+    /** Phone one-liner (<640px) shown instead of the full blurb. */
+    // TODO(Scribe): placeholder blurbShort / hook / pull / chips / coverAlt, built only from PREMISE.md facts.
+    blurbShort: 'A murder handbill with your face. A disgraced marshal. A blizzard coming.',
+    available: true,
+    // No cover or scene art yet (Forge Artist). Empty coverSrc = branded CSS
+    // ink-and-ember placeholder on card + start dock; sceneArt:false = reader
+    // renders no art frame; share page falls back to the landing image.
+    coverSrc: '',
+    coverAlt: 'Tin Star, Cold Night — Romance Forge',
+    sceneArt: false,
+    hook: 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and the glass falling.',
+    pull: 'Wanted for murder. Five hundred dollars. The county isn\'t particular.',
+    chips: ['Montana Territory', 'Gideon Pruett', '10 endings'],
+    badge: '10 endings · Warm & Hot / Western romance',
   },
 ];
 
@@ -678,7 +725,7 @@ function submitEndingReview() {
 function renderLanding() {
   const spice = state.spice;
   const entry = catalogEntry(state.storyId);
-  const coverSrc = entry.coverSrc || storyCoverPath(entry.id);
+  const coverSrc = coverSrcFor(entry);
   // Quiet Breaks scene1 art remains a known public asset for tests/branding.
   // '/art/until-the-quiet-breaks/scene1.png'
   const current = activeStory();
@@ -750,7 +797,7 @@ function renderLanding() {
               const artSrc = c.coverSrc || c.accentSrc;
               const art = artSrc
                 ? `<img class="story-card-cover" src="${escapeHtml(artSrc)}" alt="" width="320" height="480" loading="lazy" />`
-                : `<span class="story-card-placeholder" aria-hidden="true">✦</span>`;
+                : `<span class="story-card-placeholder story-card-placeholder--ember" aria-hidden="true" data-testid="card-cover-fallback"></span>`;
               return `
               <button
                 type="button"
@@ -815,14 +862,18 @@ function renderLanding() {
       <section class="live-catalog" aria-labelledby="story-heading" data-testid="start-reading">
         ${pickerHtml}
         <div class="start-dock" data-testid="start-dock">
-          <img
+          ${
+            coverSrc
+              ? `<img
             class="start-dock-cover"
             src="${escapeHtml(coverSrc)}"
             alt="${escapeHtml(entry.coverAlt || entry.title)}"
             width="1024"
             height="1536"
             data-testid="story-cover"
-          />
+          />`
+              : coverPlaceholderHtml(entry)
+          }
           <div class="start-dock-body">
             <h1 id="story-heading" class="cover-title">${escapeHtml(entry.title)}</h1>
             <p class="cover-hook">${escapeHtml(entry.hook || '')}</p>
@@ -1023,7 +1074,8 @@ function renderReader() {
   const artAlt = scene.title
     ? `Illustration: ${scene.title}`
     : 'Story illustration';
-  const artHtml = `
+  // Stories without scene art (CATALOG sceneArt:false) render no frame at all.
+  const artHtml = !hasSceneArt(state.storyId || DEFAULT_STORY_ID) ? '' : `
         <figure class="scene-art" data-testid="scene-art" data-art-src="${escapeHtml(artSrc)}" hidden>
           <img
             class="scene-art-img"
@@ -1099,7 +1151,7 @@ function bindSceneArt() {
   const img = app.querySelector('[data-testid="scene-art-img"]');
   if (!figure || !img) return;
 
-  const coverSrc = storyCoverPath(state.storyId || DEFAULT_STORY_ID);
+  const coverSrc = coverSrcFor(catalogEntry(state.storyId || DEFAULT_STORY_ID));
 
   const reveal = () => {
     figure.hidden = false;
@@ -1112,6 +1164,11 @@ function bindSceneArt() {
     if (img.dataset.artFallback === '1') {
       // Cover itself failed — still reveal the figure (never blank-hide).
       reveal();
+      return;
+    }
+    if (!coverSrc) {
+      // No scene art and no cover: drop the frame entirely (no empty box).
+      figure.remove();
       return;
     }
     img.dataset.artFallback = '1';

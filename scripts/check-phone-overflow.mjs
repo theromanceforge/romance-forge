@@ -21,7 +21,7 @@
 import { pathToFileURL } from 'node:url';
 
 const base = (process.argv[2] || 'http://127.0.0.1:4188/romance-forge/').replace(/\/?$/, '/');
-const STORY_IDS = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi'];
+const STORY_IDS = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi', 'tin-star-cold-night'];
 const SIZES = [
   [390, 844],
   [360, 780],
@@ -89,7 +89,7 @@ for (const [width, height] of SIZES) {
         (r.offenders.length ? `\n      ${r.offenders.slice(0, 10).join('\n      ')}` : ''),
     );
   };
-  for (const storyId of ['the-soft-alibi', 'the-living-key']) {
+  for (const storyId of ['the-soft-alibi', 'the-living-key', 'tin-star-cold-night']) {
     await page.goto(base, { waitUntil: 'networkidle' });
     await page.evaluate(() => localStorage.clear());
     await page.goto(base, { waitUntil: 'networkidle' });
