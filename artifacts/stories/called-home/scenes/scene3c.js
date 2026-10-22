@@ -52,15 +52,15 @@ Garrity was quiet.
 
 "Talk about what."
 
-"You moved to London for a year when you were twenty-two and lived over a laundromat," he said. "Your first big show, the ceiling was so low you hung everything yourself. You don't use follow spots and you'll tell anybody who asks they're lazy. You did a run in Mexico City where the generator died and you lit the encore with the crowd's phones. He told that one a lot. He'd make everybody hold their phones up in the clubhouse."
+"You lived over a laundromat in London for a year," he said. "On your first big show, you hung every light yourself. You think follow spots are lazy. And in Mexico City the generator died, so you lit the encore with the crowd's phones. He told that one a lot."
 
 I stayed where I was on the step.
 
-"That's what lamplighting is," Garrity said. "The ninth inning at home. When the crowd holds up the phones. You've seen it?"
+"That's why the crowd holds up their phones in the ninth here," Garrity said. "He started it the next season. They call it lamplighting."
 
 "I haven't been to a game in thirteen years."
 
-"He started it the year after Mexico City."
+"I know," he said. "He told us that too."
 
 The sprinklers ticked over to the outfield. Somewhere above us a vendor was testing a soft-serve machine, a long grinding moan.
 

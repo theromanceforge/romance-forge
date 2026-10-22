@@ -9,7 +9,7 @@ Fist, thumb over. Hold. Flat hand down. Two fingers to the temple. His I'm-fine 
 By four in the morning I'd decided the problem was that every sign I knew already belonged to somebody. His were the infield's. Mine were my crew's. Thirteen years of hand signals in the dark, and not one of them had ever been for just one person.
 
 
-Monday, three-thirty, batting practice. I came down to the field early and stood at the low rail by the visitors' dugout with my coffee, like any owner trying to look like she knew what she was looking at.
+Monday, three-thirty, batting practice. I came down to the field early and stood at the low rail by the visitors' dugout with my coffee. I looked like any owner trying to look like she knew what she was looking at.
 
 He was at the cage, waiting his turn, bat on his shoulder. He saw me and walked over without hurrying, the way he walks everywhere, as if the ground has been negotiated with in advance.
 
@@ -55,7 +55,7 @@ He laughed, short. "You made a sign without a meaning."
 
 "It's how this one works." I picked my coffee back up. My hand was not entirely steady and I didn't like that he could see it. "You asked me to surprise you."
 
-He looked at my wrist, then at his own. The keypad. Then he did it back. Two fingers, twice, on the band.
+He looked at my wrist, then at his own. The keypad. Then he answered. Two fingers, twice, on the band.
 
 Tap, tap.
 
@@ -85,7 +85,7 @@ He nodded, slow, like he was filing it away somewhere he kept things. Behind him
 
 He walked back to the cage. At the door he turned around, looking for me, and found me without effort. He tapped his wrist. Twice.
 
-I didn't know what it meant when he did it either. That was the strange part. It meant something already. I could feel it meaning something, the way you feel a cue coming before the stage manager calls it, a tightening in the room, everybody leaning toward the same moment.
+I didn't know what it meant when he did it either. That was the strange part. It meant something already. I could feel it meaning something, the way you feel a cue coming before the stage manager calls it. A tightening in the room, everybody leaning toward the same moment.
 
 
 That night, from the rail, I watched him catch nine innings.
@@ -96,17 +96,17 @@ In the fifth, after he blocked a ball in the dirt, he gave the bench the two fin
 
 I was watching for it.
 
-Nobody else saw. I checked the dugout rail, every face on it, the way I check a crew before a cue. They were watching the hitter. The cameraman in the well beside the dugout was pointed at the mound. It had happened in the open, in front of forty thousand people, and it belonged to two of us.
+Nobody else saw. I checked the dugout rail, every face on it, the way I check a crew before a cue. They were watching the hitter. The cameraman in the well beside the dugout was pointed at the mound. It had happened in the open, in front of thirty thousand people, and it belonged to two of us.
 
 I sat with my hands in my lap and didn't answer. Not with the dugout right there. Not with the cameras on the rail.
 
 But my fingers were already on my wrist, under the cuff of my jacket, and I had to make them stop.`,
-  textHot: `I spent the night with the napkin. Not sleeping. Lying on top of the covers in the Denver dark, rerunning the diner: his fist copying mine, thumb over, the way he'd hold it in a mitt. Every sign I'd ever used belonged to a crew. Every sign he used belonged to an infield. I wanted one that didn't belong to anybody.
+  textHot: `I spent the night with the napkin. Not sleeping. Lying on top of the covers in the Denver dark. Rerunning the diner. His fist copying mine, thumb over, the way he'd hold it in a mitt. Every sign I'd ever used belonged to a crew. Every sign he used belonged to an infield. I wanted one that didn't belong to anybody.
 
-By dawn I hadn't found it. I'd found a lot of other things to think about instead, most of them involving his hands, and I got up and stood in a cold shower until they went away. They didn't go away.
+By dawn I hadn't found it. I'd found a lot of other things to think about instead, most of them involving his hands. I got up and stood in a cold shower until they went away. They didn't go away.
 
 
-The visitors' tunnel in Denver is long and bright and painted a cheerful blue that nobody in it ever feels. At three-fifteen on Monday it was empty except for a stack of ball buckets and him, sitting on a folding chair outside the clubhouse door, strapping on his shin guards.
+The visitors' tunnel in Denver is long and bright and painted a cheerful blue that nobody in it ever feels. At three-fifteen on Monday it was empty except for a stack of ball buckets and him. He sat on a folding chair outside the clubhouse door, strapping on his shin guards.
 
 He looked up. He'd heard me coming. "Early, Boss."
 
@@ -128,15 +128,15 @@ I looked at it. At his wrist above it, the tendons, the thick band of the strap 
 
 I reached out and tapped it. Two fingers. Twice. Right on the strap, where the band met his pulse.
 
-He went very still.
+His breath caught.
 
-I hadn't planned it. My hand had done it by itself, the way it reaches for a fader in the dark. And now my fingers were on his wrist and I could feel the beat under them, and it was fast, faster than mine, and getting faster.
+I hadn't planned it. My hand had done it by itself, the way it reaches for a fader in the dark. And now my fingers were on his wrist and I could feel the beat under them. It was fast, faster than mine, and getting faster.
 
 "What's it mean?" he said. Quiet.
 
 "I don't know yet."
 
-I left my fingers there. He let me. His eyes were on my face, not on my hand, and I could see him reading me the way he reads a hitter, working out what I wanted, and getting closer to it than I liked.
+I left my fingers there. He let me. His eyes were on my face, not on my hand. I could see him reading me the way he reads a hitter, working out what I wanted, and getting closer to it than I liked.
 
 "You made a sign," he said, "and you don't know what it means."
 
@@ -146,7 +146,7 @@ I left my fingers there. He let me. His eyes were on my face, not on my hand, an
 
 "It's how this one works."
 
-He turned his hand over under mine. Slowly. Palm up. Now my fingertips were resting on the soft inside of his wrist, just above the strap, where the skin was thin and warm and I could feel every beat of him.
+He turned his hand over under mine. Slowly. Palm up. Now my fingertips rested on the soft inside of his wrist, just above the strap. The skin there was thin and warm and I could feel every beat of him.
 
 "Do it again," he said.
 
@@ -166,7 +166,7 @@ The attendant went by. "Hey, Gare."
 
 The whistling faded. The tunnel was empty again. He hadn't stepped back.
 
-The fluorescent tubes overhead buzzed, flat and white, the least romantic light ever invented. It didn't matter. I could see every eyelash on him. I could see a pulse going in his neck that matched the one I'd felt in his wrist, and a flush coming up out of his collar that a man in his line of work would have blamed on the shin guards.
+The fluorescent tubes overhead buzzed, flat and white, the least romantic light ever invented. It didn't matter. I could see every eyelash on him. I could see a pulse going in his neck that matched the one in his wrist. A flush was coming up out of his collar, that a man in his line of work would have blamed on the shin guards.
 
 "You're red," I said.
 
@@ -174,7 +174,7 @@ The fluorescent tubes overhead buzzed, flat and white, the least romantic light 
 
 "You've had them on for two minutes."
 
-"They heat up fast." Deadpan. Not one muscle moving in his face. I bit the inside of my lip so hard it stung.
+"They heat up fast." Deadpan. Not one muscle moving in his face. I had to stare at the ball buckets to keep my face straight.
 
 "First inning," he said. "I'll be looking."
 
@@ -187,13 +187,13 @@ I was there. In the folding chair by the dugout, nine innings, jacket on against
 
 I didn't sign. Not with the bench six feet away and a camera on a pole in the photographers' well. I kept my hands folded on my knee and watched him.
 
-In the sixth a ball nicked off a bat and hit him on the shoulder and went down on one knee and came back up and gave the bench two fingers to the mask. Fine. And then, turning back toward the plate, so quickly it might have been an itch, he touched his own wrist. Two fingers. Twice.
+In the sixth a foul tip cracked off the bat and hit him in the shoulder. He went down on one knee, came back up, and gave the bench two fingers to the mask. Fine. And then, turning back toward the plate, so quickly it might have been an itch, he touched his own wrist. Two fingers. Twice.
 
 My skin went hot from my collar to my hairline.
 
-I sat on my hands. Literally. I put both my hands under my thighs on that folding chair and sat on them, because every nerve in my fingers wanted to answer him in front of thirty thousand people, and I didn't know what it would say.`,
+I sat on my hands. Literally. I put both my hands under my thighs on that folding chair and sat on them. Every nerve in my fingers wanted to answer him in front of thirty thousand people, and I didn't know what it would say.`,
   choices: [
-    { id: "scene5m", text: "Use it in front of the whole dugout", textHot: "Use it in front of the whole dugout, where he has to answer" },
-    { id: "scene5n", text: "Save it for when no one's watching", textHot: "Save it for when you can put it on his skin with no one watching" }
+    { id: "scene5m", text: "Use it in front of the whole dugout", textHot: "Use it in front of the dugout, where he has to answer" },
+    { id: "scene5n", text: "Save it for when no one's watching", textHot: "Save it for his skin, when no one is watching" }
   ]
 };

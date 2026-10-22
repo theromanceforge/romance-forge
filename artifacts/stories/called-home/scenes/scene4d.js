@@ -6,7 +6,7 @@ export default {
 
 "That's normal."
 
-"It's not normal for me. I learn rooms. I walk into an arena I've never seen and in twenty minutes I know where the power is, where the rigging points are, who's going to cause trouble at load-out. Twenty minutes." I put my glass down. "I spent the first eighteen years of my life at your ballpark and I can't tell you why a man runs to first base instead of third."
+"It's not normal for me. I learn rooms. I walk into an arena I've never seen. In twenty minutes I know where the power is, where the rigging points are, who's going to cause trouble at load-out. Twenty minutes." I put my glass down. "I spent the first eighteen years of my life at your ballpark. I can't tell you why a man runs to first base instead of third."
 
 "Because it's there."
 
@@ -20,7 +20,7 @@ export default {
 
 I thought about Pike's text. No rush. "By Phoenix."
 
-Garrity laughed out loud. It was the first time I'd heard it, a real laugh, low and surprised, and three ballplayers at the window tables turned to look and turned quickly back.
+Garrity laughed out loud. I'd never heard it before. A real laugh, low and surprised. Three ballplayers at the window tables turned to look and turned quickly back.
 
 "You can't learn baseball by Phoenix."
 
@@ -28,7 +28,7 @@ Garrity laughed out loud. It was the first time I'd heard it, a real laugh, low 
 
 He looked at me sideways. "Bet you what?"
 
-"If I can't explain a game to you by the time we land in Phoenix—a real game, inning by inning—I buy the whole clubhouse dinner. Somewhere good. Not pizza."
+"If I can't explain a game to you by the time we land in Phoenix, I buy the whole clubhouse dinner. A real game, inning by inning. Somewhere good. Not pizza."
 
 "That's forty guys and a coaching staff."
 
@@ -72,7 +72,7 @@ So he did. He did it with bar nuts. A peanut was a runner on first, an almond on
 
 "Explain it again."
 
-He explained it again. Same nuts, different words. I didn't get it. He explained it a third time, using the cocktail straws as foul lines, and somewhere in the middle of the fourth explanation I realized I'd understood it on the second one and was making him do it anyway, because I liked watching his hands move the peanuts around with such seriousness.
+He explained it again. Same nuts, different words. I didn't get it. He explained it a third time, using the cocktail straws as foul lines. Somewhere in the middle of the fourth, I realized I'd understood it on the second one. I was making him do it anyway, because I liked watching his hands move the peanuts around with such seriousness.
 
 He realized it about two seconds after I did.
 
@@ -84,7 +84,7 @@ He realized it about two seconds after I did.
 
 "Do it once more. For the sake of thoroughness."
 
-He looked at me for a long moment. Then he lined the nuts back up, very slowly, and explained the infield fly rule a fifth time, in a deadpan so perfect the bartender stopped wiping glasses to listen.
+He looked at me. Then he lined the nuts back up, very slowly. He explained the infield fly rule a fifth time, in a deadpan so perfect the bartender stopped wiping glasses to listen.
 
 "I said as many times as you ask," he said, when he'd finished. "That's the deal."
 
@@ -106,13 +106,13 @@ His face did the thing it did when the numbers came up, a small careful closing.
 
 "Is that part of the bet?"
 
-"It's part of the lesson." He stood, slowly, and put money down for both drinks before I could object. "One game and a plane, Boss. You're going to lose."
+"It's part of the lesson." He stood, slowly, and put money down for both of us. I didn't get to object. "One game and a plane, Boss. You're going to lose."
 
 "I never lose a bet."
 
 "You've never bet against baseball."
 
-He went. Halfway across the lobby he stopped, turned around, and pointed at me, and then at the bar nuts, and held up a fist, and then, after a beat, a single raised finger. I'd seen him do it to the infield all night after every play.
+He went. Halfway across the lobby he stopped and turned around. He pointed at me, then at the bar nuts. He held up a fist, and then, after a beat, a single raised finger. I'd seen him do it to the infield all night after every play.
 
 One out.
 
@@ -141,7 +141,7 @@ He laughed. Out loud, low and short, and it went through me like a kick drum thr
 
 "Bet me."
 
-He turned on the stool to face me. Knees out. One of them, the good one, slid against the side of my thigh because there was nowhere else for it to go, and he left it there.
+He turned on the stool to face me. Knees out. One of them, the good one, slid against the side of my thigh. There was nowhere else for it to go. He left it there.
 
 "What are we betting?"
 
@@ -178,7 +178,7 @@ My palm kept the shape of his for a while. I put it around my glass to give it s
 
 "Again."
 
-He did it again. I watched his hands, not the nuts. The scar on his thumb. The way he set each nut down like it mattered where it landed, a quarter-inch adjustment, the same small precise turn of the wrist I'd seen him use to steal a strike. Patient. Exact. I thought about what else those hands might be exact about and my face went hot in the dim light and I was grateful, for the first time, for that terrible downlight.
+He did it again. I watched his hands, not the nuts. The scar on his thumb. The way he set each nut down like it mattered where it landed, a quarter-inch adjustment. It was the same small turn of the wrist I'd seen him use to make a borderline pitch look like a strike. Patient. Exact. I thought about what else those hands might be exact about. Heat climbed my neck, and I was grateful, for the first time, for that terrible downlight.
 
 "Again," I said.
 
@@ -186,7 +186,7 @@ He looked at me.
 
 "I got it on the almond," I admitted. "I just like watching you move the peanuts."
 
-That landed. I saw it land. His hand stopped on the napkin and he went very still, and the noise of the wedding party was suddenly a long way off.
+That landed. I saw it land. His hand stopped on the napkin. The noise of the wedding party was suddenly a long way off.
 
 "You can ask as many times as you want," he said. Low. "That's the deal. You ask, I explain. All the way to Phoenix."
 
@@ -196,7 +196,7 @@ That landed. I saw it land. His hand stopped on the napkin and he went very stil
 
 He held my eyes. The knee against my thigh pressed in, very slightly, and stayed. I could feel my pulse in the side of my leg where he was touching it. Ridiculous. A leg. I'd had men's hands everywhere in my life and none of it had felt like that knee.
 
-Behind the bar a TV ran our highlights with the sound off. On it he dropped to block a ball and came up with dirt across his chest, and the caption under him said GARY. He didn't look up. I did, and then looked back at the real one, close enough to touch, his jaw tight, waiting to see what I'd do with my face.
+Behind the bar a TV ran our highlights with the sound off. On it he dropped to block a ball and came up with dirt across his chest, and the caption under him said GARY. He didn't look up. I did. Then I looked back at the real one, close enough to touch, his jaw tight, waiting to see what I'd do with my face.
 
 A bridesmaid stumbled into my stool and apologized to him, not me. He nodded at her without taking his eyes off mine.
 
@@ -208,13 +208,13 @@ A bridesmaid stumbled into my stool and apologized to him, not me. He nodded at 
 
 "Tonight I go upstairs." He stood, slowly, and the knee left my thigh, and the air there went cold. He put money on the bar for both of us. "Before I lose a bet I didn't make."
 
-He crossed the lobby. At the elevator he turned around and held up one finger to me. Not two. One.
+He crossed the lobby. At the elevator he turned around and held up one finger to me. Just one.
 
 I'd seen him give that one to the infield after every play. One out.
 
 I had no idea what he was counting. I sat there and burned about it till last call.`,
   choices: [
-    { id: "scene5g", text: "Raise the stakes: winner picks dinner in Phoenix", textHot: "Raise the stakes: winner picks dinner in Phoenix, and what comes after" },
-    { id: "scene5h", text: "Make the bet about his contract, then try to take it back", textHot: "Make the bet about his contract, then try to take it back before he answers" }
+    { id: "scene5g", text: "Raise the stakes: winner picks dinner in Phoenix", textHot: "Raise the stakes: winner picks dinner, and what comes after" },
+    { id: "scene5h", text: "Bet his contract, then try to take it back", textHot: "Bet his contract, then try to take it back before he answers" }
   ]
 };

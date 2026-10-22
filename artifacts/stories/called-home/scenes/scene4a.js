@@ -2,7 +2,7 @@ export default {
   id: "scene4a",
   layer: 4,
   title: "The Numbers Talk",
-  text: `The hotel breakfast room in Denver opened at six. At six-oh-four there were two people in it: a cook flipping nothing on a griddle, and Garrity, at a corner table with a bowl of oatmeal and a tablet propped against the sugar.
+  text: `The hotel breakfast room in Denver opened at six. At six-oh-four there were two people in it. A cook was flipping nothing on a griddle. Garrity sat at a corner table with a bowl of oatmeal and a tablet propped against the sugar.
 
 I'd barely slept. Annie's printouts had kept me company. I had them folded in my jacket like a summons.
 
@@ -22,7 +22,7 @@ He didn't ask which ones. He turned the tablet around. Same heat map Annie had t
 
 I sat.
 
-The breakfast room was lit by a skylight and a row of track heads aimed at a buffet that wasn't out yet, so all the good light was landing on empty steam trays and none on us. It made him look gray. It probably made me look worse.
+The breakfast room was lit by a skylight and a row of track heads aimed at a buffet that wasn't out yet. All the good light was landing on empty steam trays and none on us. It made him look gray. It probably made me look worse.
 
 "They're not wrong, Boss," he said. "The numbers. I know what you're about to say, and it's fine. They're not wrong."
 
@@ -36,13 +36,13 @@ The breakfast room was lit by a skylight and a row of track heads aimed at a buf
 
 "Pike fit it on one number."
 
-Something in his face went quiet. Not angry. The look of a man checking where a runner was. "Yeah," he said. "He would."
+His face went quiet. It was the look of a man checking where a runner was. "Yeah," he said. "He would."
 
 "Have you met him?"
 
 "Couple times." He picked his coffee up. Didn't drink it. "He's polite."
 
-That was it. He gave me nothing else, and I knew enough about people who stop talking to know that the thing they've stopped short of is usually the thing.
+That was it. He gave me nothing else. I know enough about people who stop talking to know that the thing they've stopped short of is usually the thing.
 
 "Can I ask you something real?"
 
@@ -66,7 +66,7 @@ He looked out the window. Across the street a parking garage was waking up, head
 
 "That's closer." The corner of his mouth went up. "You'll understand it by Phoenix. It's not hard. A hundred and ten. Everything else is people arguing about what's fair."
 
-The buffet came out. Eggs, potatoes, a tray of bacon under a heat lamp that finally gave the room some warmth, a flat orange glow that made the steam look like stage fog. Two relievers wandered in in flip-flops, saw me, saw him, and wandered out again with a pastry each, very quickly.
+The buffet came out. Eggs, potatoes, a tray of bacon under a heat lamp. The lamp finally gave the room some warmth, a flat orange glow that made the steam look like stage fog. Two relievers wandered in in flip-flops, saw me, saw him, and wandered out again with a pastry each, very quickly.
 
 "You've ruined their morning," he said.
 
@@ -80,7 +80,7 @@ The buffet came out. Eggs, potatoes, a tray of bacon under a heat lamp that fina
 
 "I didn't say slow."
 
-"You were thinking it," he said, and limped—no, didn't limp, he would've hated that word—walked out, the long careful walk of a man doing arithmetic with every step.
+"You were thinking it," he said. Then he limped—no, he would've hated that word. He walked out, the long careful walk of a man doing arithmetic with every step.
 
 I sat there with my folded printouts and his empty bowl.
 
@@ -125,7 +125,7 @@ His face changed. Very slightly. A shutter coming down. "Yeah," he said. "It wou
 
 "He's polite," Garrity said, and nothing else, and it was the most carefully nothing thing anyone had said to me all week.
 
-He stepped past me to the water cooler. His arm brushed mine. Bare skin to bare skin, a second, his warm and damp, and I felt it go up the inside of my arm like a dimmer coming up on a slow count. He filled a paper cup. Drank. Filled it again and handed it to me without asking.
+He stepped past me to the water cooler. His arm brushed mine. Bare skin to bare skin, a second, his warm and damp. I felt it go up the inside of my arm like a dimmer coming up on a slow count. He filled a paper cup. Drank. Filled it again and handed it to me without asking.
 
 I drank it. I don't know why. It was something to do with my mouth.
 
@@ -133,7 +133,7 @@ He watched me drink it. Watched my throat, I think, for one swallow, and then fo
 
 "Why don't you take days off?" I said.
 
-"Because I'd keep taking them." He leaned back against the mirror, arms folded, and in the glass behind him I could see the back of his head and my own shoulder, very close. "And in September I'd be at a hundred and four and I'd know which Tuesday I skipped."
+"Because I'd keep taking them." He leaned back against the mirror, arms folded. In the glass behind him I could see the back of his head and my own shoulder, very close. "And in September I'd be at a hundred and four and I'd know which Tuesday I skipped."
 
 "That's not a reason. That's a superstition."
 
@@ -155,7 +155,7 @@ The air in that room was suddenly too small. I could hear the treadmill belt tic
 
 "Probably." The smile, finally, small and crooked. "You'll get the contract by Phoenix. One number. Everything else is people arguing about fair."
 
-He pushed off the mirror. For a second we were face to face, eight inches, his towel nearly touching my jacket, and I watched his eyes drop to my mouth and come straight back up, fast, as if he'd touched a hot pan.
+He pushed off the mirror. For a second we were face to face, eight inches, his towel nearly touching my jacket. I watched his eyes drop to my mouth and come straight back up, fast, as if he'd touched a hot pan.
 
 "Video at nine," he said, roughly. "Thanks for telling me. Most of them don't. They just stop making eye contact."
 
@@ -163,13 +163,13 @@ He pushed off the mirror. For a second we were face to face, eight inches, his t
 
 "Yeah," he said. "I noticed." He scrubbed the towel over his hair, hard, like he was trying to rub something out of it. "Keep doing it. Somebody should."
 
-He went. He took the two stairs out of the gym the careful way, one foot then the other onto each, and didn't look back, and I stood in that backlit glass box with a paper cup in my hand and my arm still humming where his had touched it.
+He went. He took the two stairs out of the gym the careful way, one foot then the other onto each, and didn't look back. I stood in that backlit glass box with a paper cup in my hand and my arm still humming where his had touched it.
 
 My phone buzzed in my pocket. A text from a number I didn't have saved. Looking forward to your thoughts after Denver. No rush. — RP.
 
 Six-twenty in the morning. No rush.`,
   choices: [
-    { id: "scene5a", text: "Promise him a fair look, not a verdict", textHot: "Promise him a fair look, not a verdict, and hold his eyes while you do" },
-    { id: "scene5b", text: "Tell him the numbers say he's done", textHot: "Tell him the numbers say he's done, and stand close enough to take what he says back" }
+    { id: "scene5a", text: "Promise him a fair look, not a verdict", textHot: "Promise him a fair look, and hold his eyes" },
+    { id: "scene5b", text: "Tell him the numbers say he's done", textHot: "Tell him he's done, and stand close enough to hear it land" }
   ]
 };
