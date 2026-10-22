@@ -36,7 +36,7 @@ He sits up. The quilt falls down around his waist. His hair is flat on one side 
 
 He takes it. He holds it on his knees with both hands and looks at it.
 
-Then he eats it. Slowly, at first, then not slowly at all, and you sit down on the deck boards with your back against the rail and your own coffee and watch him do it, which is a thing he's done to you every day for five days, and now you know why he does it. It's very satisfying. He eats every bite and runs the fork through the last of the preserves.
+Then he eats it. Slowly, at first, then not slowly at all. You sit down on the deck boards with your back against the rail and your own coffee and watch him do it. He's done that to you every day for five days, and now you know why. It's very satisfying. He eats every bite and runs the fork through the last of the preserves.
 
 "The first one burned," you tell him.
 

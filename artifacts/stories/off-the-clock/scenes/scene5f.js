@@ -60,7 +60,7 @@ He doesn't holler at you. He comes Saturday at nine, after the order's been on t
 
 You pack. It takes eight minutes.
 
-His house is on the sound side, three miles down. You've never been. It's old and tall on its pilings, the cedar shakes gone silver, a screened porch on the water. In the hall a brass barometer with the needle at thirty point oh. A jar of sea glass on the kitchen sill. A cast-iron pan on the back burner that looks like it came with the house.
+He lives three miles down, on the sound side. You've never been. It's old and tall on its pilings, the cedar shakes gone silver, a screened porch on the water. In the hall a brass barometer with the needle at thirty point oh. A row of sea glass along the sill over the sink. A cast-iron pan on the back burner that looks like it came with the house.
 
 And in the kitchen, at the table, with a can of Sun Drop and a deck of cards laid out in solitaire, Lonnie.
 
@@ -145,7 +145,7 @@ He's very close. The swing is narrow, and he's sitting up now, his arm along the
 
 You lean back half of it.
 
-His arm doesn't move, and neither do you. There's a strip of air between your shoulders and his sleeve so thin you can feel the heat across it, and his breathing goes uneven, and you turn your head and he's looking down at you from very close, and his eyes go to your mouth and stay.
+His arm doesn't move, and neither do you. There's a strip of air between your shoulders and his sleeve so thin you can feel the heat across it. His breathing goes uneven. You turn your head, and he's looking down at you from very close, and his eyes go to your mouth and stay.
 
 "[player_name]," he says, low. It's the first time he's used your first name.
 
@@ -169,7 +169,7 @@ He doesn't holler. He comes Saturday at nine, after the order's been on the radi
 
 You pack with him standing in the bedroom doorway, not looking at the bed.
 
-His house is on the sound side, old and tall on its pilings, cedar gone silver. A barometer in the hall at thirty point oh. Sea glass on the kitchen sill. A cast-iron pan that looks like it came with the house.
+His house is on the sound side, old and tall on its pilings, cedar gone silver. A barometer by the stairs, needle at thirty point oh. A row of sea glass along the sill over the sink. A cast-iron pan that looks like it came with the house.
 
 And at the kitchen table with a can of Sun Drop and a game of solitaire, Lonnie.
 

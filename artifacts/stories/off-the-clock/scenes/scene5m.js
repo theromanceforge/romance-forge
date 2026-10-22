@@ -86,7 +86,7 @@ Lonnie is on the porch in his rocker with his boat radio on the rail beside him,
 
 "Then get your radio."
 
-"I ain't going." Lonnie doesn't look at him. He looks past Hollis, down the steps, at you by the truck. His eyes stay on you a long moment. Then they go back to Hollis, and something in the old man's face gives a little and then sets again. "She told you."
+"I ain't going." Lonnie doesn't look at him. He looks past Hollis, down the steps, at you by the truck. His eyes stay on you. Then they go back to Hollis, and something in the old man's face gives a little and then sets again. "She told you."
 
 Hollis doesn't answer that.
 
@@ -169,7 +169,7 @@ Lonnie is in his rocker on the porch with his boat radio on the rail, turned up 
 
 "Then get your radio."
 
-"I ain't going." Lonnie looks past him, at you by the truck, a long moment. Then back at Hollis. "She told you."
+"I ain't going." Lonnie looks past him, at you by the truck. Then back at Hollis. "She told you."
 
 Hollis doesn't answer.
 

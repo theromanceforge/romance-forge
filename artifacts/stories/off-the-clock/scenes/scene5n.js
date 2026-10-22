@@ -4,7 +4,7 @@ export default {
   title: "Kept",
   text: `You keep it.
 
-You hand him the next screw, and the one after that, and when the window's done and the sheet is flush and Lonnie's porch has gone dim behind it, you carry the empty coffee can back to the truck and don't say a word.
+You hand him the next screw, and the one after that. When the window's done, the sheet is flush and Lonnie's porch has gone dim behind it. You carry the empty coffee can back to the truck and don't say a word.
 
 He knows. You can tell he knows by how carefully he doesn't ask. He loads the drill case into the bed and slams the tailgate and stands with one hand on it, looking past you at Lonnie, who's still on the porch with his pots, humming.
 
@@ -26,7 +26,7 @@ He drives you back up the island with the radio on low, the weather, the same vo
 
 "Lonnie does. Every Thursday since 1980. He's the best liar in Dare County with a hand of cards and the worst everywhere else." He drives. "So are you, I think."
 
-He doesn't push it. He drops you at the Sandpiper and says, "Supper's at six, I'll bring it," and at six he brings it, a pot of oyster stew, milk and butter and black pepper and oysters shucked that morning, with a sleeve of saltines, and he eats standing at your counter and you eat sitting at the island, and every few minutes he looks at you the way he looked at Lonnie's sagging porch roof, measuring where the weight's sitting.
+He doesn't push it. He drops you at the Sandpiper and says, "Supper's at six, I'll bring it." At six he brings it: a pot of oyster stew, milk and butter and black pepper and oysters shucked that morning, with a sleeve of saltines. He eats standing at your counter. You eat sitting at the island. Every few minutes he looks at you the way he looked at Lonnie's sagging porch roof, measuring where the weight's sitting.
 
 You don't tell him.
 

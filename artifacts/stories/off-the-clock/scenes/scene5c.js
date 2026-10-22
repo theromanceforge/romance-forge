@@ -4,7 +4,7 @@ export default {
   title: "Eleven Minutes",
   text: `"What's eleven minutes?"
 
-You ask it at the table, after. He cooked the shrimp with the andouille and the onion and the rice all in one pan, red with tomato and smoky from the sausage, and you ate two plates of it, and he did the dishes and then, because you asked him to, sat down across from you with a glass of water he isn't drinking.
+You ask it at the table, after. He cooked the shrimp with the andouille and the onion and the rice all in one pan, red with tomato and smoky from the sausage. You ate two plates of it. He did the dishes. Then, because you asked him to, he sat down across from you with a glass of water he isn't drinking.
 
 He turns the glass a quarter turn on the table. You realize it's what you did, Wednesday, at his counter, and you wonder if he knows he's doing it.
 

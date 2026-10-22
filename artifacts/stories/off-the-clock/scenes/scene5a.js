@@ -28,7 +28,7 @@ You stand at his elbow and watch him not stir it. It's very hard. Your hand keep
 
 "I know." He moves the spoon to the far side of the stove, out of your reach. "Leave it anyway."
 
-You eat at the island with the radio low. The muddle is red and peppery and falls apart on the spoon, the fish soft, the egg yolks just set, and you have two bowls, and he watches you have the second one and then looks at the radio like it said something interesting.
+You eat at the island with the radio low. The muddle is red and peppery and falls apart on the spoon, the fish soft, the egg yolks just set. You have two bowls. He watches you have the second one, and then looks at the radio like it said something interesting.
 
 The radio doesn't say anything interesting until he's drying the pot. Then it reads out a new advisory, and he turns it up.
 
@@ -94,7 +94,7 @@ He goes downstairs. You hear him on the landline, the old wall phone in the kitc
 
 You stand at the window. Lonnie's out on his porch now, a small figure in a cap, doing something to the boat lift with a wrench. He looks up at Hollis's house. You're almost sure he waves.
 
-It's Lonnie's house. Lonnie's life. A man of sixty-seven who's ridden out every storm for sixty years has a right to decide where he'll be when this one comes.
+It's Lonnie's house. Lonnie's life. An old man who's ridden out every storm for sixty years has a right to decide where he'll be when this one comes.
 
 Two lots down, in a house that took four feet of water once already, the porch roof sags in the middle. Downstairs, Hollis hasn't taken his hand off the phone.`,
   textHot: `You don't ask.
@@ -183,7 +183,7 @@ He's on the kitchen wall phone, dialing a number he doesn't have to look up, say
 
 Out the window, Lonnie's on his porch with a wrench at the boat lift. He looks up at Hollis's house. You're almost sure he waves.
 
-It's Lonnie's house and Lonnie's life. A man of sixty-seven who's ridden out every storm for sixty years has a right to decide where he'll be for this one.
+It's Lonnie's house and Lonnie's life. An old man who's ridden out every storm for sixty years has a right to decide where he'll be for this one.
 
 Two lots down, in a house that took four feet of water once already, the porch roof sags in the middle. Downstairs, Hollis hasn't taken his hand off the phone.`,
   choices: [

@@ -92,7 +92,7 @@ You pack. He drives you down the island and past his own house, and two lots on,
 
 Lonnie is on his roof.
 
-He's up at the peak on a ladder, a man of sixty-seven in rubber boots and a GASKINS cap, with a roll of roofing nails in his apron and a hammer, nailing down a sheet of tin over the sagging porch. The wind is pulling at his shirt. The ladder moves when he moves.
+He's up at the peak on a ladder, an old man in rubber boots and a GASKINS cap, with a roll of roofing nails in his apron and a hammer, nailing down a sheet of tin over the sagging porch. The wind is pulling at his shirt. The ladder moves when he moves.
 
 Hollis is out of the truck before it's stopped rocking.
 

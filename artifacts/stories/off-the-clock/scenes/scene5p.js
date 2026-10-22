@@ -10,25 +10,13 @@ You can't feel his old fire coat through it. You think you can anyway: the weigh
 
 Hollis stays where he is for a second. Then he puts the towel over his shoulder and sits down on the floor across the narrow hall from you, his back against the wall under the barometer, his knees up. His boots are about a foot from your socks.
 
-"He was forty-six," you say. "He roofed houses. He had a sister. He came off a motorcycle on Capital Boulevard at one-thirty on a Tuesday morning and hit a light pole face-first."
+"He came in with his face broken, and the only way left to get him air was to cut," you say. "I had the blade on his throat. My hand didn't go. Forty-one seconds, and then Priya took it out of my fingers and made the cut, and he died anyway."
 
-You tell it the way you'd present it. It's the only way you know how to get it out in order. Forty-six-year-old male, unhelmeted, high-speed motorcycle versus fixed object. Arrived by ambulance, neck collar, backboard, not responding. Face crushed. Airway full of blood. Two tries at a breathing tube, couldn't see the cords. Anesthesia stuck in the OR. Couldn't get a mask to seal. Oxygen in the seventies and falling.
+The barometer ticks above his head.
 
-"And then you cut," you say. "That's the rule. Can't intubate, can't oxygenate, you cut. There's a membrane in the front of the neck, between two cartilages, and you go through it and put a tube in. I teach it. I've done it four times on real people. I could find that membrane in the dark."
-
-Hollis doesn't say anything. He's watching you. Not your hands. Your face.
-
-"I had a number ten blade," you say. "I had my finger on the membrane. I had the blade on the skin." You stop. The barometer ticks above his head. "And my hand didn't go."
-
-The house creaks somewhere, a long settling sound, wood and wind.
-
-"Forty-one seconds. There's a camera in the bay. Risk management made me watch it with a timestamp. Priya said my name twice. Then she took the scalpel out of my hand and made the cut. She's thirty. She's a senior resident. She got the tube in, and he had a pulse for a while, and then he didn't."
+"Nobody can tell me if those seconds mattered," you say. "Not the peer review. Not anybody."
 
 You're not crying. You thought you might. You're just very cold, sitting on his floor.
-
-"Nobody knows if it mattered," you say. "He'd lost a lot of blood before he got to us. His face was in pieces. He might have died anyway. The peer review will decide if I met the standard of care, and they'll decide something, and it won't be the answer to that. Nobody has that answer. So I'm on leave, and I don't eat, and I sat in Lonnie's chair for three hours because it was easier than sitting with this."
-
-You stop. That's the end of it. You've never told it all in one piece to anybody, not to Rowe, not to the hospital's therapist, not to your mother.
 
 Hollis sits across from you with his forearms on his knees, his flannel cuffs buttoned, his hands hanging loose between them. He doesn't say it's not your fault. He doesn't say you did everything you could.
 
@@ -48,7 +36,19 @@ He nods slowly. He looks at the floor between your feet and his.
 
 "For what?"
 
-"For going first." He lifts his head. "Mine's longer. And it's worse in the middle. I'll tell it. Not tonight, and not in this hall." He looks up at the barometer, at the needle. "But I'll tell it. I want you to know I saw you go first."
+"For going first." He lifts his head. "Mine's worse in the middle. I'll tell it. Not tonight, and not in this hall." He looks up at the barometer, at the needle. "But I'll tell it. I want you to know I saw you go first."
+
+He gets up after a while, knees cracking, and goes to the kitchen. You hear the kettle. He comes back with two mugs of tea and a sleeve of saltines under his arm. He sits back down in the same place, the same foot away, and sets the saltines on the floor between you like a dare.
+
+You eat one. He eats one. You eat four more.
+
+"There," he says. "That's supper."
+
+"That's not supper."
+
+"It is tonight."
+
+The barometer needle has dropped a hair since you sat down. You both look at it, and neither of you says so.
 
 He drives you home at ten. At the bottom of your stairs he says, "Come Saturday. Bring everything you've got. I'll come get you at nine."
 
@@ -82,42 +82,28 @@ Lonnie opens the door long enough to say, "Doc," and "Don't let him make you wor
 
 All afternoon the sky lowers. By five it's gone the color of a bruise over the mainland, and the sound has turned dark and choppy, whitecaps marching up toward the house in rows. At six the first real gust comes.
 
-You're on the screened porch. You hear it before you feel it, a long rising hiss across the marsh, and then the marsh grass in front of the house lies down flat all at once, the whole field of it, silver side up, and the screen in front of you bellies in toward your face and holds, humming, and behind you, in the kitchen doorway, Hollis stops in the middle of a sentence and doesn't finish it, and doesn't come one step closer.`,
+You're on the screened porch. You hear it before you feel it, a long rising hiss across the marsh. Then the marsh grass in front of the house lies down flat all at once, the whole field of it, silver side up. The screen in front of you bellies in toward your face and holds, humming. Behind you, in the kitchen doorway, Hollis stops in the middle of a sentence. He doesn't finish it, and he doesn't come one step closer.`,
   textHot: `You sit down on the floor of his hall with your back against the closet door.
 
 You can't feel his old fire coat through it. You think you can anyway: the weight of it at the back, the stiff dark cuffs. He's by the barometer with the dish towel. He doesn't tell you to move.
 
 "His name was Curtis Mabry," you say.
 
-He puts the towel over his shoulder and sits down on the floor across the narrow hall, his back to the wall under the barometer, knees up. His boots are a foot from your socks. The hall's so narrow that if either of you straightened a leg it'd be against the other.
+Hollis stays where he is for a second. Then he puts the towel over his shoulder and sits down on the floor across the narrow hall from you, his back against the wall under the barometer, his knees up. His boots are about a foot from your socks.
 
-Neither of you straightens a leg.
+"He came in with his face broken, and the only way left to get him air was to cut," you say. "I had the blade on his throat. My hand didn't go. Forty-one seconds, and then Priya took it out of my fingers and made the cut, and he died anyway."
 
-"Forty-six. He roofed houses. He had a sister. He came off a motorcycle on Capital Boulevard at one-thirty on a Tuesday morning and hit a light pole face-first."
+The barometer ticks above his head.
 
-You tell it the way you'd present it. It's the only way it comes out in order. Unhelmeted, high-speed, motorcycle versus fixed object. Collared, boarded, not responding. Face in pieces. Airway full of blood. Two tries at a tube, no view. Anesthesia stuck in the OR. No mask seal. Oxygen in the seventies and falling.
+"Nobody can tell me if those seconds mattered," you say. "Not the peer review. Not anybody."
 
-"And then you cut. Can't intubate, can't oxygenate, you cut. There's a membrane in the front of the neck. I teach it. I've done it four times on real people. I could find that membrane in the dark."
+You're not crying. You thought you might. You're just very cold, sitting on his floor.
 
-He's watching your face. Not your hands. Your mouth, while you say it.
-
-"I had a number ten blade. I had my finger on the membrane. I had the blade on the skin." The barometer ticks over his head. "And my hand didn't go."
-
-The house creaks, wood and wind.
-
-"Forty-one seconds. There's a camera in the bay. Priya said my name twice. Then she took the scalpel out of my hand and made the cut. She's thirty. She got the tube in, and he had a pulse for a while, and then he didn't."
-
-You're very cold, sitting on his floor.
-
-"Nobody knows if it mattered. He might have died anyway. The peer review will decide something, and it won't be that. So I'm on leave, and I don't eat, and I sat in Lonnie's chair for three hours because it was easier than this."
-
-That's the end of it. You've never told it in one piece to anybody.
-
-He doesn't say it's not your fault.
+He doesn't say it's not your fault. He doesn't say you did everything you could.
 
 "What did Priya do after?" he asks.
 
-"Threw up in the staff bathroom. Washed her face. Finished the shift. Eleven more hours."
+"Threw up in the staff bathroom. Washed her face. Finished the shift. Eleven more hours. She did a spinal tap at five a.m. and got it on the first stick."
 
 "You talk to her?"
 
@@ -125,7 +111,7 @@ He doesn't say it's not your fault.
 
 He nods slowly, looking at the strip of floor between your feet and his. Then he looks up, and his eyes are very dark and very steady on you, and he leans forward with his forearms on his knees, cuffs buttoned, and the hall gets smaller.
 
-"Thank you for going first," he says, low. "Mine's longer, and it's worse in the middle. I'll tell it. Not tonight, and not in this hall." He's close enough now that you can feel his breath when he talks. "You stopped shaking about halfway through. Right around Priya's name. I watched it happen."
+"Thank you for going first," he says, low. "Mine's worse in the middle. I'll tell it. Not tonight, and not in this hall." He's close enough now that you can feel his breath when he talks. "You stopped shaking about halfway through. Right around Priya's name. I watched it happen."
 
 You can't say anything.
 
@@ -133,13 +119,33 @@ You can't say anything.
 
 It's all right. You sit there, a foot apart on his hall floor, not touching, until the barometer ticks again.
 
+He gets up after a while, knees cracking, and goes to the kitchen. You hear the kettle. He comes back with two mugs of tea and a sleeve of saltines under his arm. He sits back down in the same place, the same foot away, and sets the saltines on the floor between you like a dare.
+
+You eat one. He eats one. You eat four more.
+
+"There," he says. "That's supper."
+
+"That's not supper."
+
+"It is tonight."
+
+The barometer needle has dropped a hair since you sat down. You both look at it, and neither of you says so.
+
 He drives you home at ten. "Come Saturday. Bring everything. I'll get you at nine. That's what I want."
 
 Friday at noon, at the office, you ask him to open the safe. He doesn't ask why. He crouches at the dial with his back to you, sets your phone on the desk, and goes out to the porch and shuts the screen door.
 
-Fifty-three messages. You open only Priya's thread and type one line. I told somebody. All of it. You send it, put the phone back on the top shelf yourself, and spin the dial.
+Fifty-three messages. You open only Priya's thread and type one line. I told somebody. All of it. You send it. It buzzes before you can let go of it.
 
-On the porch he's in Lonnie's rocker. "Done," you say. He looks up at you for a long moment, at your face, and whatever he sees there makes him look away fast, out at the sound, his throat moving.
+Priya: ok
+
+Priya: ok. proud of you. eat something
+
+You put the phone back on the top shelf yourself, face down, and spin the dial. Your hand is steady on it. You notice that.
+
+On the porch he's in Lonnie's rocker. "Done," you say. He looks up at your face, and whatever he sees there makes him look away fast, out at the sound, his throat moving.
+
+"Good," he says, to the water.
 
 Saturday at nine his house smells like coffee and bacon. He's at the kitchen wall phone with a yellow legal pad, a list of names in block capitals, half crossed off. "This is Hollis Tillett with Gaskins Island Rentals. Dare County has ordered all visitors to evacuate as of eight a.m. Your house is shuttered. I'll call you when the bridge opens." He crosses off a name.
 
@@ -151,7 +157,7 @@ Lonnie opens the door long enough to say, "Doc. Don't let him make you work that
 
 All afternoon the sky lowers. By five it's the color of a bruise over the mainland, whitecaps marching up the sound in rows. At six the first real gust comes.
 
-You're on the screened porch. You hear it before you feel it, a long rising hiss across the marsh, and then the grass in front of the house lies down flat all at once, silver side up, and the screen bellies in toward your face and holds, humming, and behind you in the kitchen doorway Hollis stops in the middle of a sentence, and you hear his breath go out, and you hear him not come one step closer.`,
+You're on the screened porch. You hear it before you feel it, a long rising hiss across the marsh. Then the grass in front of the house lies down flat all at once, silver side up. The screen bellies in toward your face and holds, humming. Behind you in the kitchen doorway Hollis stops in the middle of a sentence. You hear his breath go out, and you hear him not come one step closer.`,
   choices: [
     { id: "scene6d", text: "Let him hold you while the first bands come in", textHot: "Let him hold you while the first bands come in" },
     { id: "scene6j", text: "Tell him you need to sleep alone tonight", textHot: "Tell him you need to sleep alone tonight" }

@@ -67,7 +67,7 @@ He's at the bottom of your stairs at eight with the engine running. He comes up 
 
 You pack in a hurry. On the drive down, the Shoal Market's two gas pumps have black trash bags pulled over the nozzles and duct-taped at the bottom, and a hand-lettered sign: OUT. GOD BLESS. At the public boat ramp there's a line of pickups backing trailers down into the water one after another, pulling skiffs and bay boats out and hauling them away inland, dripping.
 
-His house is tall and silver-shingled on its pilings, cedar gone the color of driftwood. Inside it's small and plain and warm. A brass barometer in the hall. A jar of sea glass on the kitchen sill. And at the end of the hall, a door half open, a radio going low behind it, and Lonnie on a narrow bed with his left foot up on two pillows and a bag of frozen butter beans draped over it.
+His house is tall and silver-shingled on its pilings, cedar gone the color of driftwood. Inside it's small and plain and warm. A brass barometer by the door. Sea glass in a mason jar over the sink. And at the end of the hall, a door half open, a radio going low behind it, and Lonnie on a narrow bed with his left foot up on two pillows and a bag of frozen butter beans draped over it.
 
 "Doc," he says. "They got you too."
 
@@ -151,7 +151,7 @@ He comes up your stairs two at a time at eight.
 
 On the drive the Shoal Market's gas pumps have black trash bags taped over the nozzles. OUT. GOD BLESS. At the boat ramp, pickups back trailers into the water one after another, hauling skiffs out and away inland, dripping.
 
-His house is tall and silver on its pilings. A brass barometer in the hall. Sea glass on the kitchen sill. At the end of the hall a door half open, a radio low, and Lonnie on a narrow bed with his foot up on two pillows under a bag of frozen butter beans.
+His house is tall and silver on its pilings. A brass barometer by the door. Sea glass in a mason jar over the sink. At the end of the hall a door half open, a radio low, and Lonnie on a narrow bed with his foot up on two pillows under a bag of frozen butter beans.
 
 "Doc. They got you too."
 

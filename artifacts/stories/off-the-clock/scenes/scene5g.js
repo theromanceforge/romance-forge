@@ -98,7 +98,7 @@ Hollis comes out onto the porch. He stands over the rocker. He doesn't say anyth
 
 Hollis goes back inside. He shuts the door very quietly behind him.
 
-At two he takes you to his house. It's on the sound side, three miles down, old and tall on its pilings, the cedar shakes gone silver. A brass barometer in the hall at thirty point oh. A jar of sea glass on the kitchen sill. A cast-iron pan on the back burner. The spare room upstairs is small and white, and from its window you can see, two lots down, a low gray house with a screened porch whose roof sags in the middle.
+At two he takes you to his house. It's on the sound side, three miles down, old and tall on its pilings, the cedar shakes gone silver. In the hall the barometer reads thirty point oh. Over the sink, a jar of sea glass catches the gray light. A cast-iron pan on the back burner. The spare room upstairs is small and white, and from its window you can see, two lots down, a low gray house with a screened porch whose roof sags in the middle.
 
 At six the light comes on in Lonnie's kitchen. Hollis is standing on his own porch watching it, with his hands in his pockets, and he doesn't come in when you call him for supper.
 
@@ -195,7 +195,7 @@ Hollis comes out and stands over the rocker a long time.
 
 Hollis goes back in and shuts the door very quietly.
 
-At two he takes you to his house, old and tall on its pilings on the sound side, the cedar gone silver. A barometer in the hall at thirty point oh. Sea glass on the kitchen sill. The spare room upstairs is small and white, and from its window you can see a low gray house two lots down with a sagging porch roof.
+At two he takes you to his house, old and tall on its pilings on the sound side, the cedar gone silver. In the hall the barometer reads thirty point oh. Over the sink, a jar of sea glass catches the gray light. The spare room upstairs is small and white, and from its window you can see a low gray house two lots down with a sagging porch roof.
 
 At six the light comes on in Lonnie's kitchen. Hollis is on his own porch watching it, hands in his pockets, and doesn't come in when you call him for supper.
 

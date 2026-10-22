@@ -62,7 +62,7 @@ At the door he says, "Lock it tonight."
 
 "Lock it anyway." He stands in the doorway a second longer than the sentence needs. His eyes go to your hand on the knob, the one he held, and stay there, and he doesn't reach for it. Then he goes down the stairs.
 
-Friday the hurricane watch goes up at eleven. You hear it on your own phone, a long tone, and you read it standing at the counter and put the phone in a drawer. At noon there's a plate on the step with a card under the rim, block capitals pressed hard.
+The watch goes up Friday at eleven. You hear it on your own phone, a long tone, and you read it standing at the counter and put the phone in a drawer. At noon there's a plate on the step with a card under the rim, block capitals pressed hard.
 
 WATCH IS UP. I'M AT LONNIE'S. HE WON'T LISTEN. EAT THIS. —H.
 
@@ -90,7 +90,7 @@ The truck comes at seven-thirty. He gets out and sees the orange card in your ha
 
 You've never been to his house. It's on the sound side, three miles down, tall and silver-shingled on its pilings. You don't go in. He drives past it, two lots farther, and pulls into a sandy yard in front of a low gray house patched in three colors of siding, with a dock out back and a boat on a lift.
 
-The sound has gone strange. The northeast wind has been blowing all night, and it's pushed the water out of this side of the sound, so the marsh grass stands up out of bare mud and the end of Lonnie's dock is sitting over wet sand, the pilings black and barnacled all the way down. The boat on the lift hangs in the air over nothing.
+The sound has gone strange. The northeast wind has been blowing all night, and it's pushed the water out of this side of the sound. The marsh grass stands up out of bare mud. The end of Lonnie's dock sits over wet sand, the pilings black and barnacled all the way down. The boat on the lift hangs in the air over nothing.
 
 Lonnie is out at the end of the dock in rubber boots, doubling the lines on the lift.
 
@@ -167,7 +167,7 @@ At the door he says, "Lock it tonight."
 
 You lock it. You stand with your back against the door and your hand flat on your own stomach.
 
-Friday the hurricane watch goes up at eleven. At noon there's a plate on the step with a card under the rim.
+The watch goes up Friday at eleven. At noon there's a plate on the step with a card under the rim.
 
 WATCH IS UP. I'M AT LONNIE'S. HE WON'T LISTEN. EAT THIS. —H.
 

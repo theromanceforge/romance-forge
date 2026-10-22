@@ -142,7 +142,7 @@ You don't move. He doesn't. In the black you can hear him breathing, and it isn'
 
 "Hold the bottom corner," he says, rough.
 
-You do the rest together. He cuts on sawhorses under the house, and you hold corners, and he drives screws with you right there at his shoulder, and the house goes dark a room at a time. The bedroom. The bathroom. The long ocean wall, three sheets end to end, until the only light is at the edges and the bare bulb over the stove. Every time he reaches past you for a screw you feel the heat of his arm through his sleeve, an inch off. He never once touches you. By the fifth window you're both doing it on purpose, the inch, and he knows you know, and when you hand him the last screw he looks at your mouth instead of your hand and drops it, and it rolls under the bed, and neither of you goes after it for a long moment.
+You do the rest together. He cuts on sawhorses under the house, and you hold corners, and he drives screws with you right there at his shoulder, and the house goes dark a room at a time. The bedroom. The bathroom. The long ocean wall, three sheets end to end, until the only light is at the edges and the bare bulb over the stove. Every time he reaches past you for a screw you feel the heat of his arm through his sleeve, an inch off. He never once touches you. By the fifth window you're both doing it on purpose, the inch, and he knows you know. When you hand him the last screw he looks at your mouth instead of your hand and drops it. It rolls under the bed. Neither of you goes after it.
 
 "That's eight," he says at six.
 
