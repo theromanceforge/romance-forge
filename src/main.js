@@ -419,11 +419,9 @@ const CATALOG = [
   {
     id: 'tin-star-cold-night',
     title: 'Tin Star, Cold Night',
-    // Blurb: adapted from the PREMISE.md logline (second person, like the other cards).
     blurb:
       "Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.",
     /** Phone one-liner (<640px) shown instead of the full blurb. */
-    // TODO(Scribe): placeholder blurbShort / hook / pull / chips / coverAlt, built only from PREMISE.md facts.
     blurbShort: 'A murder handbill with your face. A disgraced marshal. A blizzard coming.',
     available: true,
     // No cover or scene art yet (Forge Artist). Empty coverSrc = branded CSS
@@ -432,7 +430,7 @@ const CATALOG = [
     coverSrc: '',
     coverAlt: 'Tin Star, Cold Night — Romance Forge',
     sceneArt: false,
-    hook: 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and the glass falling.',
+    hook: 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and a blizzard coming in.',
     pull: 'Wanted for murder. Five hundred dollars. The county isn\'t particular.',
     chips: ['Montana Territory', 'Gideon Pruett', '10 endings'],
     badge: '10 endings · Warm & Hot / Western romance',
