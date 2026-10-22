@@ -157,9 +157,9 @@ She turned her face up. His mouth hovered over hers. She let her lips brush his,
           "textHot": "Wear the holding-chain wire while elevator-bank reunion heat still owns you"
       },
       {
-          "id": "scene8d",
-          "text": "Burn the night-truth after the chase ends",
-          "textHot": "Burn the night-truth while reunion still leaves you aching for his mouth"
+          "id": "scene8p",
+          "text": "Go up to the glass lounge with him and ask for the truth instead of a promise",
+          "textHot": "Go up to the glass lounge with your hand still in his and ask for the truth instead of a promise"
       }
   ]
 };

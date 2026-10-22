@@ -26,12 +26,12 @@ Nolan's hips brushed hers. "Both leave Vivienne contested." Wind sheer. Wine-rin
       {
           "id": "scene10c",
           "text": "Leave Crownspire free—Nolan respects the door",
-          "textHot": "Leave free with his unfinished heat still aching between your thighs"
+          "textHot": "Leave free with his heat still aching between your thighs"
       },
       {
-          "id": "scene10j",
-          "text": "Stay for bittersweet glass and the unfinished hall promise",
-          "textHot": "Stay for bittersweet glass, his mouth still unfinished on yours"
+          "id": "scene10d",
+          "text": "Stay across the hall and let him go",
+          "textHot": "Stay across the hall and let him go, though your body still wants him every morning"
       }
   ]
 };

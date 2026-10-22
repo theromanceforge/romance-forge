@@ -25,13 +25,13 @@ She arched in place, fine and furious.
   choices: [
       {
           "id": "scene9a",
-          "text": "Testify as cover — stand fully with Nolan at your back",
-          "textHot": "Stand as cover wet under inquiry lights with his stare owning your pulse"
+          "text": "Stand up for him in the hearing and be his cover, with him at your back",
+          "textHot": "Stand up for him in the hearing with his eyes on you and your pulse giving you away"
       },
       {
           "id": "scene9e",
-          "text": "Name one thread of Vivienne's fate — no more",
-          "textHot": "Name one fate thread unfinished and filthy under oath pressure"
+          "text": "Tell them the one thing you know about Vivienne, and nothing more",
+          "textHot": "Tell them the one thing you know about Vivienne while his stare burns down your spine"
       }
   ]
 };
