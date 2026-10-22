@@ -46,6 +46,8 @@ You reach across the table. You don't take his hand. You put yours flat on the e
 
 "Thank you," you say.
 
+"Mine's forty-one seconds," you say. "Bay Three. A man named Curtis Mabry, a blade over his throat, and my hands not moving. You should have that, now I've got yours."
+
 He looks at your hand on the envelope for a long time.
 
 Then he gets up, and comes around the table, and crouches down beside your chair so his face is level with yours. He's close. You can see the lantern in his eyes and the exhaustion in the lines beside them, and something else, careful and steady and wide open.
@@ -106,6 +108,8 @@ He takes his finger away.
 You put your hand flat on the envelope, next to where his finger was, and leave it there.
 
 "Thank you," you say.
+
+"Mine's forty-one seconds," you say. "Bay Three. A man named Curtis Mabry, a blade over his throat, and my hands not moving. You should have that, now I've got yours."
 
 He looks at your hand a long time. Then he comes around the table and crouches beside your chair, so his face is level with yours, close enough that you can see the lantern in his eyes and the exhaustion in the lines beside them.
 

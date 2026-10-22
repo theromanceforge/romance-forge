@@ -12,6 +12,12 @@ He comes in at five, soaked through.
 
 "You slept," he says, dripping on the mat.
 
+He peels off the wet flannel at the sink and wrings it out into the drain. Under it his T-shirt is soaked through, and on his left forearm, wrist to halfway up, there's a burn scar, pale and grafted smooth, gone pink with cold.
+
+"Does the cold get into it?" you ask.
+
+"A little." He holds the arm under the warm tap a second. "Goes away."
+
 "Three hours."
 
 "Good." He keeps looking at you, dripping. "Good."
@@ -72,6 +78,10 @@ It goes like that. Upstairs, with the lantern turned low and the wind holding th
 
 Afterward you lie in the dark with his arm across your waist. Outside the house shudders and holds, shudders and holds.
 
+"In Bay Three my hands wouldn't move for forty-one seconds," you say into the dark. "Over a man's throat. He died."
+
+"I let go of the line in the fish house," he says. "Danny came in after me." He finds your hand on the quilt and holds it.
+
 "That was better," he says.
 
 "That was a lot better."
@@ -100,6 +110,12 @@ The light at the edge of the plywood is gray. The wind on the sound side is a tr
 He comes in at five, soaked.
 
 "You slept," he says, dripping on the mat, and looks at you a moment longer than he needs to.
+
+He peels off the wet flannel at the sink and wrings it out into the drain. Under it his T-shirt is soaked through, and on his left forearm, wrist to halfway up, there's a burn scar, pale and grafted smooth, gone pink with cold.
+
+"Does the cold get into it?" you ask.
+
+"A little." He holds the arm under the warm tap a second. "Goes away."
 
 Supper is canned soup and grilled cheese in the cast iron. Lonnie eats two sandwiches and tells you about a man named Burrus who rode out a storm in 1944 tied to his own chimney. At half past seven he takes the boat radio into the back bedroom and calls through the shut door, "Wake me if the house floats."
 
@@ -156,6 +172,10 @@ He laughs against your mouth and reaches for the drawer, and rolls on the condom
 He gives you more, slow and deep, the old bed creaking under the both of you. You learn that he likes your nails on his back. He learns you like it when he stops all the way and makes you ask. You do. He starts again. When he comes he says your name into your neck and holds on to you hard.
 
 "That was better," he says afterward, into your hair.
+
+"In Bay Three my hands wouldn't move for forty-one seconds," you say into the dark. "Over a man's throat. He died."
+
+"I let go of the line in the fish house," he says. "Danny came in after me." He finds your hand on the quilt and holds it.
 
 "A lot better."
 

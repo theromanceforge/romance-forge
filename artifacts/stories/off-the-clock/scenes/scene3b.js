@@ -172,6 +172,6 @@ The coat smells like cold air and salt and woodsmoke, and like him. You pull it 
 He stands there with his hands in his pockets, close enough that you'd only have to lean back, like a man who'll stand there until morning.`,
   choices: [
     { id: "scene4c", text: "Let him walk you home and sit up until you sleep", textHot: "Keep his coat on and let him sit up outside your door until you sleep" },
-    { id: "scene4d", text: "Tell him he is not your keeper", textHot: "Stand up in his coat and tell him he is not your keeper" }
+    { id: "scene4d", text: "Tell him to stop managing you", textHot: "Stand up in his coat and tell him to stop managing you" }
   ]
 };

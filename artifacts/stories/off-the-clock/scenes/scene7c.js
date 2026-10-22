@@ -8,6 +8,12 @@ He comes out with the coat over his arm.
 
 It's heavy canvas, dark tan gone brown at the cuffs and collar, with two wide bands of reflective tape around the sleeves and the hem, scuffed dull. It smells, even from across the porch, like old smoke. He lays it on the daybed beside you and sits down at the other end of the bed with it between you.
 
+When he smooths the coat flat his sleeve rides up, and you see the scar on his left forearm, pale and grafted from the wrist to halfway up.
+
+"Was that the same night?" you ask.
+
+"Same night." He pulls the sleeve down over it without hurry. "They did the graft in Greenville."
+
 "You asked," he says.
 
 "You don't have to."
@@ -74,6 +80,12 @@ At the bottom of the stairs the back bedroom door stands open. The little lamp o
   textHot: `The screened porch is on the north side of the house, out of the worst of the wind, and at two in the afternoon it's the only place left with daylight. The screens bow in and out with the gusts. Rain comes through them as a fine cold mist. Past the marsh the sound has gone slate gray, all whitecaps.
 
 He comes out with the coat over his arm: heavy canvas, tan gone brown at the cuffs, two bands of reflective tape around the sleeves scuffed dull. Even from across the porch it smells like old smoke. He lays it on the daybed between you and sits at the other end.
+
+When he smooths the coat flat his sleeve rides up, and you see the scar on his left forearm, pale and grafted from the wrist to halfway up.
+
+"Was that the same night?" you ask.
+
+"Same night." He pulls the sleeve down over it without hurry. "They did the graft in Greenville."
 
 "I've told this to a state investigator and a counselor in Greenville," he says. "Never to anybody I wanted to keep."
 

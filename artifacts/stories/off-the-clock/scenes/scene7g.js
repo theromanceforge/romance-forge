@@ -74,6 +74,10 @@ When it stops he keeps his forehead against yours, very gently, on the sore spot
 
 He doesn't take you back through his room. He sits down on the top step again and pulls you down beside him, and puts his arm around you, and you sit with your head on his shoulder and your hand on his knee and the little light on the floor at your feet. You can feel his heart slow down through his side. You doze, and wake, and doze.
 
+"I let go of a hose line once," he says into your hair. "Danny came in after me, and didn't come out."
+
+"I froze once," you say. "Forty-one seconds over a man's throat in Bay Three." He doesn't say anything. His arm tightens.
+
 At three the wind stops.
 
 All at once. Just stops. The house goes quiet around you, every board, and in the silence you can hear the drip from the eaves and his breath catch.
@@ -142,6 +146,10 @@ He breaks it off. He keeps his forehead on yours, gently, on the sore spot.
 "No. I'm saying it anyway." He laughs, shaky. "Your pulse is going. Right here." His thumb moves on your jaw. "I'm keeping that. For when I've got time to do it justice."
 
 He sits down on the top step and pulls you down beside him, and you sit with your head on his shoulder and his arm around you and his hand spread on your hip, and your hand on his thigh, and neither of you moves them. Every so often he turns his head and kisses your hair.
+
+"I let go of a hose line once," he says into your hair. "Danny came in after me, and didn't come out."
+
+"I froze once," you say. "Forty-one seconds over a man's throat in Bay Three." He doesn't say anything. His arm tightens.
 
 "Why the stairs?" you ask.
 

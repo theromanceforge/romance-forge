@@ -45,7 +45,7 @@ From L6 to L8 every node belongs to one group, and arrows never cross groups. A 
 Rules on **every** path:
 
 - **Lonnie** appears in both L2 scenes, so every path knows him before L5. He calls her *Doc* every time.
-- **Bay Three** and **the fish house** are both told in full by the end of L7. L6/L7 scenes write the confession history-neutral: *whatever Lonnie told you, you hadn't heard it from him*.
+- **Bay Three** and **the fish house**: every path has at least the **gist** of both by the end of L7 (Bay Three: forty-one seconds with the blade over Curtis Mabry's throat, and he died; the fish house: Hollis let go of the line, Danny came in after him and his air ran out). Full tellings live where the beat calls for them (4b, 4g, 5c, 5p, 7c, 7e, 7h); every other L7 scene carries one or two plain lines of gist, history-neutral: *whatever Lonnie told you, you hadn't heard it from him*. No lore dumps.
 - **Lonnie choice:** the eight odd L5 nodes (`5a`, `5c` … `5o`) each offer "back Lonnie's right to stay" (→ LH) against "help Hollis bring him in" (→ K or N). The even L5 nodes have Lonnie already at Hollis's, and each beat gives one line on how he got there.
 - **The injury (all groups):** around 3:05 a.m., in the eye, Lonnie goes out on his own porch to check his boat lift and the porch roof comes down. K/N: he slipped out of the back bedroom; they find his door open. LH: they see his flashlight go out from Hollis's window. Same porch, same beam, same tin.
 - **The airway, every L8 scene:** sit him up and forward, two-finger sweep, jaw thrust (the jaw moves in pieces), bag-valve mask (no seal on a broken face). Then the knife. The jump bag's sterile dates expired four years ago. Tourniquet time in marker: **T 0312**.
@@ -81,7 +81,7 @@ Rules on **every** path:
 ### scene3b — Midnight Dock (from 2a)
 *Lonnie, mommucking Hollis on purpose, tells her the safe combination is the registration number painted on his boat. She opens it at eleven and reads email on the soundside dock. Hollis finds her there, quietly furious, and puts his coat on her shoulders anyway.*
 - **→ scene4c** — Let him walk you home and sit up until you sleep
-- **→ scene4d** — Tell him he is not your keeper
+- **→ scene4d** — Tell him to stop managing you
 
 ### scene3c — Standard of Care (from 2b)
 *Peer review is November 2. Priya’s texts. An envelope in Priya's handwriting: Curtis Mabry's sister left a letter at the ED desk, risk management said to hold it, and Priya mailed it anyway. Panic attack on the cottage floor. Hollis arrives with supper.*

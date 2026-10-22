@@ -8,6 +8,8 @@ It's been rising since dark, a howl and then a deeper howl, and somewhere past n
 
 You're in the front room, on the old sofa, with the lantern turned low on the bookcase. Lonnie went into the back bedroom at eight. Hollis has been in and out all evening, up to the landing window, down to the hall barometer, out to the kitchen and back, and at ten he comes into the front room and stops in the middle of the braided rug.
 
+Through the doorway you can see the back door, and beside it, on its hook, the orange jump bag he hasn't opened in six years, a red zip tie through the zipper.
+
 He stands there. He doesn't sit down.
 
 "Hollis?"
@@ -80,6 +82,8 @@ His hands stop shaking. You don't notice when. You only notice they're quiet in 
 
 He laughs, barely, a breath through his nose. He doesn't lift his head.
 
+"I froze once," you say into his hair. "Forty-one seconds with a blade over a man's throat, in Bay Three, and he died anyway. I know what it is when your body won't listen."
+
 You don't go upstairs. Neither of you mentions it. You pull the quilt off the back of the sofa and put it over both of you, and you stay on the floor, in your clothes, his head on your shoulder and then yours on his, and at some point you both sleep.
 
 The quiet wakes you.
@@ -96,6 +100,8 @@ The back bedroom door is open. Inside, Lonnie's bed has been made, the quilt pul
 Somewhere past nine it found a pitch you haven't heard before: a low, steady, rushing roar with crackles riding on top where the rain hits the plywood. It doesn't gust anymore. It pours past the house like a river with no bottom.
 
 You're on the old sofa in the front room, lantern low on the bookcase. Lonnie went into the back bedroom at eight. Hollis has been in and out all evening, landing window, hall barometer, kitchen, and at ten he comes in and stops in the middle of the braided rug and doesn't sit down.
+
+Through the doorway you can see the back door, and beside it, on its hook, the orange jump bag he hasn't opened in six years, a red zip tie through the zipper.
 
 His head is turned toward the boarded window, listening, the way you'd listen for a voice in another room. His hands are shaking hard at his sides.
 
@@ -140,6 +146,8 @@ His hands quiet in your lap. Warm now. One of them turns over and holds on to yo
 "I haven't done that in three years," he says.
 
 "It's the loudest storm in sixty years."
+
+"I froze once," you say into his hair. "Forty-one seconds with a blade over a man's throat, in Bay Three, and he died anyway. I know what it is when your body won't listen."
 
 A breath through his nose, almost a laugh. He lifts his head and looks at you from very close, and you see him come all the way back into his own face.
 

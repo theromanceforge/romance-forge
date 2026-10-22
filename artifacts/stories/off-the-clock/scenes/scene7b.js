@@ -42,6 +42,12 @@ The windup clock on his dresser has hands that glow a faint green. Four minutes 
 
 He's sitting on a kitchen chair in the hall, under his grandfather's barometer, with a flashlight in his lap pointed up at it. Elbows on his knees, chin on his fists, he's looking at the needle the way you've looked at a monitor at four in the morning. As if looking hard enough would keep it where it is.
 
+His sleeves are shoved to the elbow. In the flashlight's backwash the scar on his left forearm shows pale, wrist to halfway up, the skin grafted smooth.
+
+"Does the damp get into it?" you ask.
+
+"Some." He doesn't pull the sleeve down. "Not enough to notice tonight."
+
 You come down the stairs. He hears you on the third step and turns.
 
 "Hey," he says. "You slept."
@@ -71,6 +77,12 @@ He leaves the flashlight standing on its end on the chair, pointed at the ceilin
 It's slow. Everything about it is slow. The wind is so loud that you can't hear each other unless your mouths are against each other's ears, so you talk that way, in whispers, his lips at your temple, yours at the hinge of his jaw. He undresses you like he's got all night, one button at a time. You undress him the same. When you laugh he feels it before he hears it. When he asks you something, he asks it against your ear, and you answer the same way, your mouth so close you feel his skin warm under your lips.
 
 Afterward you lie tangled in his quilt with your back against his chest and his arm across you, and you sleep again, and so does he.
+
+"I left the line," he says against your hair, just before you sleep. "In the fish house. Danny came looking for me and his air ran out."
+
+"I froze," you say. "Forty-one seconds, in Bay Three. The man died anyway."
+
+His arm tightens across you, and stays.
 
 The quiet wakes you both.
 
@@ -105,6 +117,12 @@ He's not in the room.
 
 There's a light at the bottom of the stairs. He's on a kitchen chair in the hall under his grandfather's barometer, a flashlight in his lap pointed up at it, chin on his fists, looking at the needle the way you've looked at a monitor at four in the morning.
 
+His sleeves are shoved to the elbow. In the flashlight's backwash the scar on his left forearm shows pale, wrist to halfway up, the skin grafted smooth.
+
+"Does the damp get into it?" you ask.
+
+"Some." He doesn't pull the sleeve down. "Not enough to notice tonight."
+
 He hears you on the third step. "You slept."
 
 "How long?"
@@ -128,6 +146,12 @@ He's slow. He's slow on purpose, and he tells you so, his lips at your temple: "
 When he finally rolls on a condom and comes into you, he does it by inches, and stops, and stays still with his forehead on yours while the house shudders around you both. You can feel his heart against your breasts. Then he moves, long and slow and deep. His mouth stays at your ear the whole time, telling you what he can feel. How tight you've got hold of his shoulders. How you go quiet right before you make a sound.
 
 You come with your face pressed into his neck. He holds still for you through it, and then lets go himself with a long breath against your hair.
+
+"I left the line," he says against your hair, just before you sleep. "In the fish house. Danny came looking for me and his air ran out."
+
+"I froze," you say. "Forty-one seconds, in Bay Three. The man died anyway."
+
+His arm tightens across you, and stays.
 
 Afterward you sleep with your back against his chest and his arm across you.
 

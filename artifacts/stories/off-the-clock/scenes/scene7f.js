@@ -6,6 +6,12 @@ export default {
 
 At eight o'clock the black needle is at twenty-nine point one. He sets the brass one on top of it.
 
+He's rolled his sleeves to set it, and as his fingers turn the knob you see the scar on his left forearm, wrist to halfway up, pale and grafted smooth.
+
+"Is that from the fish house?" you ask.
+
+"Yes." He lets the knob go. "Long time ago."
+
 "Two-hour shifts," he says. "You take ten to midnight. I'll take midnight to two. Whoever's on writes it down every half hour." He hands you a pencil and a feed-store notepad. "If it drops more than a tenth in half an hour, you wake me."
 
 "What happens if it does?"
@@ -13,6 +19,8 @@ At eight o'clock the black needle is at twenty-nine point one. He sets the brass
 "Nothing happens. I just want to know."
 
 He's brought a kitchen chair into the hall and set it under the barometer, and a lantern on the floor beside it, and a mug for coffee, and the quilt off the back of the sofa. Lonnie watches all this from the back bedroom doorway with a toothbrush in his mouth.
+
+On its hook by the back door hangs the orange jump bag, a red zip tie through the zipper. He sees you look at it. "Six years," he says. "I swore I'd never open it again."
 
 "You going to sit and watch it?" Lonnie says, around the toothbrush.
 
@@ -70,6 +78,10 @@ Upstairs the storm is enormous outside the walls, and between the two of you it'
 
 Afterward you lie with your cheek on his chest and listen to his heart slow down.
 
+"I let go of the line once," he says, much later, to the ceiling. "Danny came in after me. That's the whole of it, really."
+
+"I froze once," you say. "Forty-one seconds over a man's throat. That's the whole of mine."
+
 "Two o'clock," he says, much later. "I should look."
 
 "I'll come."
@@ -89,9 +101,17 @@ The back bedroom door is open. And on the kitchen table, under the salt shaker w
 
 At eight the black needle is at twenty-nine point one. He sets the brass one on top of it.
 
+He's rolled his sleeves to set it, and as his fingers turn the knob you see the scar on his left forearm, wrist to halfway up, pale and grafted smooth.
+
+"Is that from the fish house?" you ask.
+
+"Yes." He lets the knob go. "Long time ago."
+
 "Two-hour shifts. You take ten to midnight. Write it down every half hour. If it drops more than a tenth in half an hour, wake me."
 
 He's set a kitchen chair under the barometer with a lantern on the floor beside it and the quilt off the sofa. Lonnie watches from the back bedroom doorway with a toothbrush in his mouth.
+
+On its hook by the back door hangs the orange jump bag, a red zip tie through the zipper. He sees you look at it. "Six years," he says. "I swore I'd never open it again."
 
 "Your granddaddy used to do that," he says around it. "Drove your grandmother out of her mind. Doc, you make him go to bed at two." The door shuts.
 
@@ -136,6 +156,10 @@ Your fingers have twitched against his shoulder, the way he said. You laugh. The
 There's not much talking. There's his mouth on yours and his fingers moving in you until you're arching under him, and then the condom from the drawer, and then him, slow, settling into you inch by inch with his forehead on yours. He moves the way the needle fell all night, steady and patient, and you hold on to his back and let him. Once he says your name. Once you say his. The rest is breath and the wind and the old bed taking your weight and his. When you come, he holds you through it with his mouth against your temple, and when he follows he does it almost silently, his whole body going taut and shaking against you.
 
 Afterward you lie with your cheek on his chest and listen to his heart slow.
+
+"I let go of the line once," he says, much later, to the ceiling. "Danny came in after me. That's the whole of it, really."
+
+"I froze once," you say. "Forty-one seconds over a man's throat. That's the whole of mine."
 
 "Two o'clock," he says, much later. "I should look."
 

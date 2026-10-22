@@ -24,9 +24,17 @@ He's sitting in the chair by the door with a paperback open on his knee. He's no
 
 Supper is cold chicken and the last of the bread, by lantern, with the generator thudding under the house. Lonnie talks the whole time. Storms he's ridden out. The one in 1962 his father talked about, the one that took the dunes. This one's a pup, he says.
 
+By the back door his old orange jump bag hangs on its hook, a red zip tie through both zipper pulls, where it has hung untouched for six years.
+
 At eight he takes his plate to the sink. "Doc," he says. "Hollis, I'm going to bed and I don't want to hear about it." He goes down the hall. The back bedroom door shuts, and his radio comes on.
 
 You and Hollis do the dishes. You wash. He dries. Neither of you says anything for a long time.
+
+He has his sleeves pushed to the elbow for the dishwater, and in the lantern light you see the scar on his left forearm, wrist to halfway up, pale and smooth where the skin was grafted.
+
+"Does it still hurt?" you ask.
+
+"Itches when it rains." He dries a plate. "So it's been itching since yesterday."
 
 "I slept," you say.
 
@@ -82,6 +90,10 @@ You tell him.
 
 Afterward you lie with your head on his chest and his hand moving slowly up and down your back. The quilt is half on the floor. The lantern has burned lower. Downstairs Lonnie's radio has gone quiet, or the wind has gotten loud enough to cover it. You're warm all the way through for the first time in five weeks.
 
+"Forty-one seconds," you say into his chest after a while. "That's how long my hands wouldn't move over Curtis Mabry's throat."
+
+"I let go of a hose line to chase a voice that was only a radio," he says. "Danny came in after me." His hand doesn't stop on your back.
+
 You sleep again. You don't mean to.
 
 When you wake, it's because of the quiet.
@@ -111,7 +123,15 @@ You're in his bed. He's in the chair by the door with a paperback open on his kn
 
 Supper is cold chicken and the last of the bread, by lantern. Lonnie talks the whole time about storms that make this one look like a pup. At eight he takes his plate to the sink, says, "Doc," and "Hollis, I'm going to bed and I don't want to hear about it," and goes down the hall. The back bedroom door shuts. His radio comes on behind it.
 
+By the back door his old orange jump bag hangs on its hook, a red zip tie through both zipper pulls, where it has hung untouched for six years.
+
 You wash. Hollis dries. For a long time neither of you says anything.
+
+He has his sleeves pushed to the elbow, and in the lantern light you see the scar on his left forearm, wrist to halfway up, pale and smooth where the skin was grafted.
+
+"Does it still hurt?" you ask.
+
+"Itches when it rains." He dries a plate. "So it's been itching since yesterday."
 
 "I slept," you say. "I'm saying it out loud so we both know."
 
@@ -172,6 +192,10 @@ You tell him harder.
 He laughs once, breathless, and does what you asked. The iron frame knocks against the wall. Neither of you cares. When you come, it's with his name in your mouth and his forehead pressed to yours, and he follows you a minute later, saying yours.
 
 Afterward you lie on his chest, his hand moving up and down your back. The quilt is on the floor. The lantern has burned low.
+
+"Forty-one seconds," you say into his chest after a while. "That's how long my hands wouldn't move over Curtis Mabry's throat."
+
+"I let go of a hose line to chase a voice that was only a radio," he says. "Danny came in after me." His hand doesn't stop on your back.
 
 "Out loud," he says into your hair. "I didn't know it could be like that."
 
