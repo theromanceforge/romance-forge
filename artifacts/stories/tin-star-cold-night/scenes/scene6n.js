@@ -38,7 +38,7 @@ The quiet went on until the stove ticked twice.
 
 She hadn't known she was holding her breath until she let it go.
 
-"A week after," he said, "a draft turned up. You know about that. Two hundred dollars on Stroud's bank, made out to me, endorsed with my name. Abner Coyle, the cashier, stood up in the Odd Fellows hall and swore to it." He looked at her. "Word for word, if you want it. He said, *Marshal Pruett came to my window on an afternoon in August and presented the draft and endorsed it in my presence with the bank's pen, and I counted out ten double eagles to him, and he put them in his vest and said, Obliged, Abner.* He said it like a man reading off a card. He'd had it by heart a long time before he said it."
+"A week after," he said, "a draft turned up. You know about that. Two hundred dollars on Stroud's bank, made out to me, endorsed with my name. Abner Coyle, the cashier, stood up in the Odd Fellows hall and swore to it." He looked at her. "Word for word, if you want it. He said, *Marshal Pruett came to my window on an afternoon in August and presented the draft and endorsed it in my presence with the bank's pen, and I counted out ten double eagles to him. He put them in his vest and said, Obliged, Abner.* He said it like a man reading off a card. He'd had it by heart a long time before he said it."
 
 "Did you?"
 
@@ -57,7 +57,7 @@ She sat with that. It was not what she had expected. She had expected him to be 
 "Signe Lund. She'd be thirty-one now. She still keeps the boardinghouse by the depot." Something moved in his face. "When I walk down Front Street she crosses to the other side. When she can't cross, she spits. I don't blame her."
 
 The fire burned down. The wind went on. Gideon sat on the crate with his hands open on his knees, emptied out, as if he had set something heavy down at last and didn't yet know whether he'd be allowed to leave it there. She sat with the robe around her and the whole of his August in the room between them, the fire and the keys and the trestle, and a pencil stub in the pocket of the coat hanging on the peg.`,
-  textHot: `Her hand lay flat on his chest, over his shirt, and his own hand held it there, and he told it like that, with her hand on him and his on hers. She kept it there the whole time, and felt every word go through him before it came out.
+  textHot: `Her hand lay flat on his chest, over his shirt, and his own hand held it there. He told it like that, with her hand on him and his on hers. She kept it there the whole time, and felt every word go through him before it came out.
 
 "Jory Lund," Gideon said. "Twenty-four. Homestead on a creek south of town, the kind of water a cattleman wants. A sister in town who kept a boardinghouse."
 
@@ -69,7 +69,7 @@ She was twenty-six. She kept still and let him feel her keeping still, so he wou
 
 "That was the summer of the night riders. Committees hanging men off cottonwoods all over the territory. I told myself a cell was the safest place for him." His voice was even. His body wasn't. She felt the tremor start in him, faint, like a horse shivering under a saddle. "Third night, the livery caught fire."
 
-He was thirty-five, and he told the fire as if he were standing in it. The pounding on the jail door. Front Street. The sky orange. Thirty-some horses screaming inside. She felt the heat of it in him, truly, a warmth coming up through his shirt under her palm as if his body remembered the flames, and his heart going faster and faster as he told it, until she could feel each pulse knock against her hand. She didn't move. She let her hand ride his heartbeat and kept her eyes on his face, and she saw the orange light in it, two years gone, and the smoke, and the man running.
+He was thirty-five, and he told the fire as if he were standing in it. The pounding on the jail door. Front Street. The sky orange. Thirty-some horses screaming inside. She felt the heat of it in him, truly, a warmth coming up through his shirt under her palm as if his body remembered the flames. His heart going faster and faster as he told it, until she could feel each pulse knock against her hand. She didn't move. She let her hand ride his heartbeat and kept her eyes on his face. She saw the orange light in it, two years gone, and the smoke, and the man running.
 
 "I gave Lon Ashby the keys. I said nobody comes in or out. And I ran."
 
@@ -101,15 +101,15 @@ That much. She felt the edge of it under her hand, in the way his breath caught.
 
 She lifted her head. His face was very close, gray and wrung out in the stove light, and his eyes were wet, and he didn't look away from her.
 
-She had wanted him innocent. She had braced for him guilty. He was both, laid open in front of her, and she found she wanted him more for it, not less, and the wanting frightened her, and she held his hand tighter.
+She had wanted him innocent. She had braced for him guilty. He was both, laid open in front of her, and she found she wanted him more for it, not less. The wanting frightened her, and she held his hand tighter.
 
 "His sister," she said softly.
 
 "Signe Lund. Thirty-one now. Still keeps the boardinghouse by the depot. She spits when I pass." His thumb moved over her knuckles. "I don't blame her."
 
-The fire sank. The wind went on. He sat with her hand caught in his and his whole August in the room, and she felt how emptied he was, how light, as if he'd set down something he'd carried two years and didn't know yet whether she'd let him leave it there. His pencil stub stuck out of the coat on the peg. She kept her fingers laced in his and felt his pulse slowing, slowly, against hers.`,
+The fire sank. The wind went on. He sat with her hand caught in his and his whole August in the room. She felt how emptied he was, how light, as if he'd set down something he'd carried two years and didn't know yet whether she'd let him leave it there. His pencil stub stuck out of the coat on the peg. She kept her fingers laced in his and felt his pulse slowing, slowly, against hers.`,
   choices: [
-    { id: "scene7l", text: "Ask about the sister in Lodestone who still spits his name", textHot: "Keep your fingers laced in his and ask about the sister in Lodestone who still spits his name" },
-    { id: "scene7m", text: "Write it down after all, his and hers on one page", textHot: "Bring the pencil and paper back to the bunk and write it down after all, his and yours on one page, sitting close" }
+    { id: "scene7l", text: "Ask about the sister in Lodestone who still spits his name", textHot: "Keep your fingers in his and ask about the sister who spits his name" },
+    { id: "scene7m", text: "Write it down after all, his and hers on one page", textHot: "Bring the paper to the bunk and write it all down together" }
   ]
 };

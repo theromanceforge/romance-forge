@@ -8,7 +8,7 @@ The wind took half of it. She said it again, louder, with the snow coming sidewa
 
 Gideon's face changed.
 
-She had seen it do a good many things in three weeks: go flat and careful, go patient, go shut like a ledger. She had never seen this. It was as if something in him had been braced against a weight for a long time and the weight had shifted, not off him, but onto both of them, and he didn't yet know whether to be glad.
+She had seen it do a good many things in three weeks: go flat and careful, go patient, go shut like a ledger. She had never seen this. It was as if something in him had been braced against a weight for a long time and the weight had shifted, not off him, but onto both of them. He didn't yet know whether to be glad.
 
 "Say that once more," he said.
 
@@ -60,14 +60,14 @@ The line camp showed at last under the hoodoos, a hump of white with a stovepipe
 
 "No." He turned around. His face had that look again, the shifted weight. "Not if you can help it."
 
-The first night of the storm came down black against the window. The wind found the chinking. She sat on the edge of the bunk with her hands around a cup of coffee and her decision sitting in her like a coal, warm and a little frightening, and Gideon sat on the crate by the door, looking at her as if he were seeing her for the first time and didn't want to miss any of it. Somewhere down the creek Kimbrough was in the widow's house, and he would come up this way when the weather let him, and call her by the name she meant to lose.`,
+The first night of the storm came down black against the window. The wind found the chinking. She sat on the edge of the bunk with her hands around a cup of coffee and her decision sitting in her like a coal, warm and a little frightening. Gideon sat on the crate by the door, looking at her as if he were seeing her for the first time and didn't want to miss any of it. Somewhere down the creek Kimbrough was in the widow's house. He would come up this way when the weather let him, and call her by the name she meant to lose.`,
   textHot: `"I'm going to stand up in court," [player_name] said, "and say what I saw. As nobody's wife."
 
 The wind took half of it. She said it again with her gloved hands flat on the front of his coat and her face turned up into the snow, and this time she felt it reach him. She felt it through his coat, under her palms. His breath stopped. His chest went still and then rose, hard.
 
 His face changed.
 
-She had never seen it do this. Something in him that had been braced a long time shifted, and she watched it in his eyes, in the way his mouth opened and didn't speak. She was twenty-six, shaking with cold, and she had never in her life said a thing that made a man look at her like that.
+She had never seen it do this. Something in him that had been braced a long time shifted. She watched it in his eyes, in the way his mouth opened and didn't speak. She was twenty-six, shaking with cold, and she had never in her life said a thing that made a man look at her like that.
 
 "Say it again," he said, low.
 
@@ -105,7 +105,7 @@ They rode. Seven miles up the coulee in the thickening storm, the last of it on 
 
 The cabin came out of the white. He dug the door out. Stove, rope, shed. She stood over the iron with her hands out, and the feeling came back into them, burning, and she gasped with it.
 
-He came up behind her. He didn't touch her. He stood close enough that she felt the heat of him down her whole back, and she leaned back an inch into it, and he let her.
+He came up behind her. He didn't touch her. He stood close enough that she felt the heat of him down her whole back. She leaned back an inch into it, and he let her.
 
 "That was true," he said, near her ear. "What you said on the ridge."
 
@@ -117,9 +117,9 @@ She turned around in the small space between him and the stove, and the heat hit
 
 "I'm not his wife," she said.
 
-"Not if you can help it." He didn't move. Her hand didn't move. The first night of the storm came down black on the window, and the wind found the chinking, and they stood a breath apart by the roaring stove, her fingers almost at his mouth, and somewhere down the creek Kimbrough waited to come up this way and call her by the name she meant to lose.`,
+"Not if you can help it." He didn't move. Her hand didn't move. The first night of the storm came down black on the window, and the wind found the chinking. They stood a breath apart by the roaring stove, her fingers almost at his mouth. Somewhere down the creek Kimbrough waited to come up this way and call her by the name she meant to lose.`,
   choices: [
-    { id: "scene7j", text: "Go to the window when Kimbrough calls your name", textHot: "Go to the frosted window with Gideon at your back when Kimbrough calls your name" },
-    { id: "scene7p", text: "Ask him to teach you how a grand jury listens", textHot: "Lay your hand on his chest and ask him to teach you how a grand jury listens" }
+    { id: "scene7j", text: "Go to the window when Kimbrough calls your name", textHot: "Go to the window with Gideon at your back" },
+    { id: "scene7p", text: "Ask him to teach you how a grand jury listens", textHot: "Hand on his chest, ask him how a grand jury listens" }
   ]
 };

@@ -52,7 +52,7 @@ She didn't answer. She didn't need to. He was telling her the truth with no poli
 
 He sat down again. For a while nobody spoke. The lantern burned low and blue on its nail. The wood along the wall was lower than when they'd come in, and he looked at it once, counting, and then didn't say the number.
 
-Toward morning the window went from black to the gray of old pewter. Day two of the storm, and it showed no sign of lifting. Snow had drifted in under the door in a thin white tongue, and Gideon pushed it back out with his boot and laid a sack along the crack.
+Toward morning the window went from black to the gray of old pewter. Day two of the storm, and it showed no sign of lifting. Snow had drifted in under the door in a thin white tongue. Gideon pushed it back out with his boot and laid a sack along the crack.
 
 "Bligh will have called it a robbery," he said, out of nowhere. "A cashier found in the snow with his pockets turned out. That's how I'd have papered it, if I were Bligh and frightened."
 
@@ -68,7 +68,7 @@ The derringer was close by. She could feel where it was in the room the way she 
 
 "Coyle's oath made it look bought." His jaw moved. "There's a difference, and I've had two years to learn it. Nobody in Lodestone has had to."
 
-The light came up slow and gray behind the frost. She sat with her hands in her lap and the name of a dead man in the room, and the little gun Lyman had given her with a ribbon on it waiting within reach, and Gideon on the crate with his forearms on his knees, waiting for whatever she meant to ask him next.`,
+The light came up slow and gray behind the frost. She sat with her hands in her lap and the name of a dead man in the room. The little gun Lyman had given her with a ribbon on it waiting within reach. Gideon on the crate with his forearms on his knees, waiting for whatever she meant to ask him next.`,
   textHot: `When she stopped talking, her whole body was shaking, small and fine, the way it shook after cold, though the stove was hot and Gideon was close enough that she could feel the heat off his shoulder.
 
 He didn't move. She felt him not move.
@@ -105,7 +105,7 @@ His hand stayed. She turned hers over beneath it so they were palm to palm, and 
 
 It went into her like heat into frozen fingers. Slow, then all at once, and it hurt. The thing she'd run from and the thing that had ruined him were the same thing. Prove one and the other came up out of the ground with it.
 
-She felt it in her chest first, a pressure under the breastbone, and then lower, a warmth she didn't want to name with a dead man's name still in the room. She was tied to him now by something heavier than wanting. Her body didn't seem to care which knot it was. It only leaned.
+She felt it in her chest first, a pressure under the breastbone. Then lower, a warmth she didn't want to name with a dead man's name still in the room. She was tied to him now by something heavier than wanting. Her body didn't seem to care which knot it was. It only leaned.
 
 "That's part of why you came out on the ice," she said.
 
@@ -115,9 +115,9 @@ She felt it in her chest first, a pressure under the breastbone, and then lower,
 
 "Good."
 
-They sat. His hand stayed on hers. The lantern burned down blue, and the wind leaned on the wall behind her and drew back, and her heartbeat slowed by degrees until it matched the slow tick of the stove. Once his thumb moved again, over the inside of her wrist, and her breath caught and he heard it and didn't move his thumb away.
+They sat. His hand stayed on hers. The lantern burned down blue, and the wind leaned on the wall behind her and drew back. Her heartbeat slowed by degrees until it matched the slow tick of the stove. Once his thumb moved again, over the inside of her wrist, and her breath caught and he heard it and didn't move his thumb away.
 
-The window went gray. Day two of the storm, and no sign of it breaking. Snow had crept under the door in a white tongue. He let go of her to push it back with his boot, and the cold came into her palm where his had been, and she closed her fingers on it.
+The window went gray. Day two of the storm, and no sign of it breaking. Snow had crept under the door in a white tongue. He let go of her to push it back with his boot. The cold came into her palm where his had been, and she closed her fingers on it.
 
 She thought of the study on the evening of the wedding. Lyman lifting a small gun out of a walnut box with a white ribbon tied on the grip. *A woman alone in this country ought to have one.* She had felt grateful. Her skin crawled now with the memory of being grateful.
 
@@ -131,9 +131,9 @@ The derringer was in reach. She could feel where it was in the room as surely as
 
 "Made it look bought." He sat back down beside her, close, his knee against hers through her skirt. "That's not the same, and nobody in Lodestone has had to learn the difference."
 
-She felt his knee there. She didn't move hers. The gray came up behind the frost, and the little gun with the ribbon on it lay within reach, and a dead man's name was in the room, and Gideon sat against her, warm, waiting for what she would ask him next.`,
+She felt his knee there. She didn't move hers. The gray came up behind the frost, and the little gun with the ribbon on it lay within reach, and a dead man's name was in the room. Gideon sat against her, warm, waiting for what she would ask him next.`,
   choices: [
-    { id: "scene7a", text: "Lay your derringer on the table under the lamp", textHot: "Take the derringer out where he can see it and lay it on the table under the lamp" },
-    { id: "scene7l", text: "Ask him who else Coyle's oath put in the ground", textHot: "Keep your knee against his and ask him who else Coyle's oath put in the ground" }
+    { id: "scene7a", text: "Lay your derringer on the table under the lamp", textHot: "Lay the derringer on the table under the lamp" },
+    { id: "scene7l", text: "Ask him who else Coyle's oath put in the ground", textHot: "Keep your knee to his and ask who else Coyle's oath buried" }
   ]
 };

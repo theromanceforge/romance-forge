@@ -66,14 +66,14 @@ At the bottom of the second sheet, below her last line, there was room. She had 
 
 She looked down at the page in the lantern light, her own hand all the way down it, plain and small. It was out of her head now. If they took her tomorrow, if they took her home to the house on the hill and shut the door, it would still be here, in pencil, saying what she saw.
 
-The derringer was in her stocking where it had ridden for three weeks. She could feel its weight against her calf. Lyman had given it to her with a white ribbon on the grip, the evening of the wedding, and she had never once thought to wonder why a cased gun has a twin.
+The derringer was in her stocking where it had ridden for three weeks. She could feel its weight against her calf. Lyman had given it to her with a white ribbon on the grip, the evening of the wedding. She had never once thought to wonder why a cased gun has a twin.
 
 Gideon held the lantern steady. The pencil lay across the bottom of the second sheet. The space under her last line waited, white, and he waited with it.`,
-  textHot: `Two days later, in Lodestone, in a tack room over the City Livery with a horse blanket nailed across the window, [player_name] sat at the harness bench with a clean sheet of ledger paper under her hand, and Gideon sat so close beside her on the bench that his shoulder pressed hers every time he breathed.
+  textHot: `Two days later, in Lodestone, in a tack room over the City Livery with a horse blanket nailed across the window, [player_name] sat at the harness bench with a clean sheet of ledger paper under her hand. Gideon sat so close beside her on the bench that his shoulder pressed hers every time he breathed.
 
 She wrote the date. *Lodestone, Montana Territory. January 10th, 1887.*
 
-She had begun this once already, at the line camp, by lantern light, and he had stopped her four lines in with his hand flat over the page. Not here, he'd said. A statement written in a line camp burns with the line camp. So they had come to the last place in the county anyone would look.
+She had begun this once already, at the line camp, by lantern light. He had stopped her four lines in with his hand flat over the page. Not here, he'd said. A statement written in a line camp burns with the line camp. So they had come to the last place in the county anyone would look.
 
 Before light on the ninth they had left the camp. At first light, from the coulee rim above the O-Bar, they'd seen Kimbrough's black horse at the widow's rail and a lantern searching the bunkhouse. He'd come at dawn, right on Gideon's reckoning. Every rider he had was out on the creeks. Nobody was watching the road to town. They'd ridden south through the storm to Lodgepole, found the wire down and a plow train bound east, and spent thirty hours in its caboose bucking drifts, pressed together on a bench by the red stove while the engines screamed. The liveryman owed Gideon thirty-one horses. He had handed over the key without a word.
 
@@ -83,7 +83,7 @@ Gideon knew about the kitchen door by now. They had talked of nothing else in th
 
 "Start plain," he said. His breath touched her ear. "Your name. Your age."
 
-She was twenty-six. Her hand shook as she wet the pencil, and he saw it, and laid his hand over the top of the page to hold it flat for her, his fingers spread a half inch from hers. Gideon was thirty-five, and she could feel the warmth of his hand across that half inch as if it were touching her.
+She was twenty-six. Her hand shook as she wet the pencil. He saw it, and laid his hand over the top of the page to hold it flat for her, his fingers spread a half inch from hers. Gideon was thirty-five, and she could feel the warmth of his hand across that half inch as if it were touching her.
 
 *I, [player_name], aged twenty-six years, lately of St. Louis, being married or said to be married to Lyman Stroud of this city on the eighteenth day of December last, do state the following of my own knowledge.*
 
@@ -91,7 +91,7 @@ She was twenty-six. Her hand shook as she wet the pencil, and he saw it, and lai
 
 She wrote the supper. The back hall. The thin man at the yard door, wet coat, red hands, steel spectacles fogging, ink on his cuffs. Mr. Stroud taking him down the hall.
 
-She wrote the landing window, and her hand slowed, and she felt her whole body go back to that night: the cold glass under her palm, her hair down, her stockinged feet on the boards. Her breath went short. Gideon felt it. He didn't speak. He only leaned his shoulder harder into hers, steady, and stayed there, and she leaned back against him and kept writing.
+She wrote the landing window, and her hand slowed. She felt her whole body go back to that night: the cold glass under her palm, her hair down, her stockinged feet on the boards. Her breath went short. Gideon felt it. He didn't speak. He only leaned his shoulder harder into hers, steady, and stayed there, and she leaned back against him and kept writing.
 
 *I saw a lantern carried low behind the carriage house. A fur collar. I did not see a face. I saw a thin man fall. I heard a small flat crack. I did not see who held the gun, and I will not say I did.*
 
@@ -107,7 +107,7 @@ He turned his head and looked at her, so close she could see the lantern in his 
 
 She wrote that she ran. She wrote the seventeen double eagles, plain. He made a low sound beside her, half surprise and half respect, and she felt it through his shoulder.
 
-Two sheets, close-written. She read it aloud to him in a whisper, with his shoulder warm against hers and his hand flat on the bench beside the page, and the wind working at the blanket over the window. When she finished, her voice had gone rough, and his hand had moved, and the side of his little finger lay against the side of hers on the bench.
+Two sheets, close-written. She read it aloud to him in a whisper, with his shoulder warm against hers and his hand flat on the bench beside the page, and the wind working at the blanket over the window. When she finished, her voice had gone rough, and his hand had moved. The side of his little finger lay against the side of hers on the bench.
 
 She didn't move her hand. He didn't move his.
 
@@ -123,9 +123,9 @@ She felt him draw breath at that, and let it out slow, against her hair.
 
 The derringer lay in her stocking against her calf, where it had ridden for three weeks, warm from her skin. Lyman had tied a white ribbon on its grip the evening of the wedding. She had never once wondered why a cased gun has a twin.
 
-The pencil lay across the bottom of the page. The empty space under her last line waited, and Gideon's shoulder stayed against hers, and his finger stayed against hers, warm in the cold room, and the town slept around them in the snow.`,
+The pencil lay across the bottom of the page. The empty space under her last line waited, and Gideon's shoulder stayed against hers. His finger stayed against hers, warm in the cold room, and the town slept around them in the snow.`,
   choices: [
-    { id: "scene7a", text: "Describe the derringer for the page, engraving and all", textHot: "Draw the derringer warm out of your stocking and describe it for the page, engraving and all, with his shoulder against yours" },
-    { id: "scene7m", text: "Sign it, and let him sign beneath you", textHot: "Sign your name with his hand steadying the page, then put the pencil in his fingers so he can sign beneath you" }
+    { id: "scene7a", text: "Describe the derringer for the page, engraving and all", textHot: "Draw the derringer from your stocking and describe it for the page" },
+    { id: "scene7m", text: "Sign it, and let him sign beneath you", textHot: "Sign your name, then put the pencil in his fingers" }
   ]
 };

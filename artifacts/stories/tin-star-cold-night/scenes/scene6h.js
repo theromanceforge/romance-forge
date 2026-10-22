@@ -4,13 +4,13 @@ export default {
   title: "Tracks Around the Cabin",
   text: `[player_name] lifted the bar out of its brackets an inch at a time so it wouldn't knock, and set it against the wall, and Gideon slept on.
 
-She looked back at him once from the door. He lay with his face turned to the stove, one arm under his head, and the lines had gone out of his face the way they only did when he was asleep. He was thirty-five, and she had not seen him sleep more than an hour together since the O-Bar. She wasn't going to wake him for this.
+She looked back at him once from the door. He lay with his face turned to the stove, one arm under his head. The lines had gone out of his face the way they only did when he was asleep. He was thirty-five, and she had not seen him sleep more than an hour together since the O-Bar. She wasn't going to wake him for this.
 
 She was twenty-six, and she could hold a rope.
 
 She tied on at the staple, the bowline he'd shown her, and slipped out and pulled the door to behind her.
 
-It was first light on the second day of the storm, and the storm had changed. The wind had dropped from a scream to a long steady pour, and the snow came down more than sideways now, so that she could see ten yards, then twenty, gray shapes coming out of the gray: the shed, the cutbank, the hoodoos standing up over the camp like old men in blankets. It was the most she had seen of the place since they came.
+It was first light on the second day of the storm, and the storm had changed. The wind had dropped from a scream to a long steady pour. The snow came down more than sideways now, so that she could see ten yards, then twenty, gray shapes coming out of the gray: the shed, the cutbank, the hoodoos standing up over the camp like old men in blankets. It was the most she had seen of the place since they came.
 
 She went along the rope toward the woodpile under the eaves, half buried in the drift, and stopped.
 
@@ -36,20 +36,20 @@ She turned the glove over. It could be his. It could be a glove his riders wore,
 
 She went back along the rope with an armload of wood against her chest and the glove inside her coat, and the snow filling the tracks behind her, softly, so that by noon there would be nothing to see.
 
-Inside, Gideon hadn't moved. The stove had burned low. She put the wood down without a sound and fed the fire, and the iron began to tick, and he sighed in his sleep and turned his face away from the heat.
+Inside, Gideon hadn't moved. The stove had burned low. She put the wood down without a sound and fed the fire, and the iron began to tick. He sighed in his sleep and turned his face away from the heat.
 
 She stood over him with the glove in her hands.
 
-He would wake soon. He would see the glove, and his face would do what it did, go flat and careful, and he would count the cartridges and look at the window and say something short. She knew all of that. She knew it the way she knew the walk of the woman who had married Lyman Stroud, from the inside.
+He would wake soon. He would see the glove, and his face would do what it did, go flat and careful. He would count the cartridges and look at the window and say something short. She knew all of that. She knew it the way she knew the walk of the woman who had married Lyman Stroud, from the inside.
 
 What she knew, and he didn't yet, was that someone had walked around them twice in the night while both of them were inside this one room, and had stood a long time at the window looking in, and had gone. Not attacked. Gone. Which meant whoever it was had seen what he came to see, and had gone to tell someone, or to wait.
 
 She looked at the bar standing against the wall where she'd left it. She looked at the box of .44 cartridges on the shelf above the bunk. She looked at the woodbox, and the dark crack behind it where the cutbank showed, raw earth, where Gideon had told her an old trapper had dug a hole into the bank years ago and nobody had used it since.
 
-The fire ticked. The snow came down outside, filling the tracks. Gideon slept on, and the glove with a living man's initials lay cold in her two hands, and she stood in the middle of the floor and was the only one in the room who knew.`,
+The fire ticked. The snow came down outside, filling the tracks. Gideon slept on, and the glove with a living man's initials lay cold in her two hands. She stood in the middle of the floor and was the only one in the room who knew.`,
   textHot: `[player_name] lifted the bar an inch at a time, holding her breath, and set it against the wall, and Gideon slept on.
 
-She looked back at him from the door. His face was turned to the stove, slack and unguarded in sleep, the hard lines gone out of it. He was thirty-five, and she had never seen him look like this, and it went into her chest and stayed there, an ache she didn't want to name. She was twenty-six, and she had made up her mind not to wake him.
+She looked back at him from the door. His face was turned to the stove, slack and unguarded in sleep, the hard lines gone out of it. He was thirty-five, and she had never seen him look like this. It went into her chest and stayed there, an ache she didn't want to name. She was twenty-six, and she had made up her mind not to wake him.
 
 She tied on and slipped out.
 
@@ -97,9 +97,9 @@ But for this one moment, she knew something he didn't. Someone had walked around
 
 She looked at the bar against the wall. At the box of .44s on the shelf. At the woodbox, and the black crack behind it where the cutbank showed raw, the old trapper's hole he'd told her about.
 
-The fire ticked. Outside the tracks were going soft under new snow. He slept, his face open in the stove light, and the frozen glove lay in her hands, and she stood in the middle of the one room, alone with what she knew, her skin still crawling with the feel of being watched.`,
+The fire ticked. Outside the tracks were going soft under new snow. He slept, his face open in the stove light, and the frozen glove lay in her hands. She stood in the middle of the one room, alone with what she knew, her skin still crawling with the feel of being watched.`,
   choices: [
-    { id: "scene7g", text: "Bar the door and lay the cartridges out in rows", textHot: "Drop the bar into its brackets, kneel by the bunk, and lay the cartridges out in rows where he'll see them when he wakes" },
-    { id: "scene7h", text: "Start digging through the old trapper's hole behind the woodbox", textHot: "Pull the woodbox away from the cutbank with your shoulder and start digging into the old trapper's hole" }
+    { id: "scene7g", text: "Bar the door and lay the cartridges out in rows", textHot: "Drop the bar and lay the cartridges out where he'll see them" },
+    { id: "scene7h", text: "Start digging through the old trapper's hole behind the woodbox", textHot: "Shoulder the woodbox aside and dig into the old trapper's hole" }
   ]
 };

@@ -8,7 +8,7 @@ Gideon had the rope around his waist before [player_name] could say anything. He
 
 He came back bent double, dragging a man by the collar of his coat.
 
-They got him inside between them and kicked the door shut and dropped the bar. The man lay on the floor by the stove in a heap of snow and buffalo coat. His hat was gone. His face was gray-white across the cheekbones and the tip of his nose, and his eyelashes were frozen together, and his hands, when Gideon pulled the gloves off them, were the color of tallow to the second knuckle.
+They got him inside between them and kicked the door shut and dropped the bar. The man lay on the floor by the stove in a heap of snow and buffalo coat. His hat was gone. His face was gray-white across the cheekbones and the tip of his nose. His eyelashes were frozen together, and his hands, when Gideon pulled the gloves off them, were the color of tallow to the second knuckle.
 
 "Hob," Gideon said.
 
@@ -22,7 +22,7 @@ They got him inside between them and kicked the door shut and dropped the bar. T
 
 "He said Kimbrough's name and then he said mine. Then he stopped saying anything." Gideon looked at the frozen hands. "Put a pan of snow on the stove. Not hot. Cool as you'd wash a cut in. We thaw them slow or he loses them."
 
-She did it. Her own hands were shaking. Hob, whatever else he was, was twenty-eight years old by his own boast at the widow's table and might lose his fingers on the floor of a line camp, and she found she didn't want that, even now, even knowing who paid him.
+She did it. Her own hands were shaking. Hob, whatever else he was, was twenty-eight years old by his own boast at the widow's table and might lose his fingers on the floor of a line camp. She found she didn't want that, even now, even knowing who paid him.
 
 They worked over him an hour. Gideon cut his boots off. His feet were bad, but not so bad as the hands. The color began to come back into his cheeks in hard red patches, and with it, the pain, and he came to himself shouting. Gideon, thirty-five and strong from two winters of line work, held him down by the shoulders and talked to him low, the way he talked to the horses.
 
@@ -38,7 +38,7 @@ He took her in for a long moment. He was shaking so hard his teeth clicked.
 
 "I'm lying." Hob shut his eyes. "Where am I going to go?"
 
-The day came on, the second day of the storm, gray and roaring. The wind never dropped. Hob drifted in and out. When he was awake he watched her, and when he was asleep she watched him, and Gideon sat on the crate between them with the Winchester across his knees and watched them both.
+The day came on, the second day of the storm, gray and roaring. The wind never dropped. Hob drifted in and out. When he was awake he watched her, and when he was asleep she watched him. Gideon sat on the crate between them with the Winchester across his knees and watched them both.
 
 The cabin had been small before. It was very small now. There was one bunk, one robe, one stove, and a man on the floor between the stove and the door who had ridden here to bring her back to Lyman Stroud for a thousand dollars. Every time she crossed the room she had to step over his legs. Every time he groaned she felt it in her stomach. His breathing filled the place.
 
@@ -68,8 +68,8 @@ In the afternoon she sat on the bunk with her back to the wall and Gideon came a
 
 By dark Hob's hands had gone from tallow to an angry swollen red, with blisters coming at the fingertips. He held them up in front of his face and looked at them as if they belonged to somebody else. Gideon fed the stove. The wind went on and on.
 
-[player_name] sat on the bunk with the robe around her shoulders and looked at the man on the floor. His hands were going to need tending through the night, cool cloths, a careful hand. His mouth was going to want something to say, sooner or later, and he knew things she needed. Gideon sat on the crate by the door with red eyes and the rifle across his knees, and she could see what the day had cost him. The man who had come to fetch her lay six feet from her, awake now, watching her in the stove light, and waiting to see which of them would come near him first.`,
-  textHot: `The bar came up out of the brackets with both of them heaving under it, and the door slammed inward full of snow, and [player_name] felt the cold hit her like a dropped bucket of water.
+[player_name] sat on the bunk with the robe around her shoulders and looked at the man on the floor. His hands were going to need tending through the night, cool cloths, a careful hand. His mouth was going to want something to say, sooner or later, and he knew things she needed. Gideon sat on the crate by the door with red eyes and the rifle across his knees. She could see what the day had cost him. The man who had come to fetch her lay six feet from her, awake now, watching her in the stove light, and waiting to see which of them would come near him first.`,
+  textHot: `The bar came up out of the brackets with both of them heaving under it. The door slammed inward full of snow, and [player_name] felt the cold hit her like a dropped bucket of water.
 
 Gideon tied on at the waist and went out on the rope with the Colt in his coat. She held the door with her shoulder and counted with her heart in her mouth. Sixty, and he was gone. Ninety, a shout. A hundred and forty, two jerks on the line, and she leaned out into the white and hauled until her palms burned.
 
@@ -87,9 +87,9 @@ She was twenty-six, and she knew the face. Her body knew it first, a crawl of sk
 
 "Pan of snow," he said. "Cool, not hot. We thaw those hands slow or he loses them."
 
-She set the pan on the stove with shaking hands. Hob was twenty-eight, he'd bragged once over the widow's biscuits, and he had ridden out to bring her back to Lyman for money, and she still didn't want him to lose his fingers on this floor. She felt that in her chest, a stubborn soft place she couldn't harden.
+She set the pan on the stove with shaking hands. Hob was twenty-eight, he'd bragged once over the widow's biscuits, and he had ridden out to bring her back to Lyman for money. She still didn't want him to lose his fingers on this floor. She felt that in her chest, a stubborn soft place she couldn't harden.
 
-They worked over him an hour, kneeling side by side on the planks. Gideon cut the boots off. She held the frozen hands in the cool water while Gideon held the man's shoulders, and the color came back, and the pain with it, and Hob came awake shouting. Gideon talked him down low and even, thirty-five years of patience in his voice, and she knelt beside Gideon with her arm against his and felt his voice through her own body, steady as a floor.
+They worked over him an hour, kneeling side by side on the planks. Gideon cut the boots off. She held the frozen hands in the cool water while Gideon held the man's shoulders. The color came back, and the pain with it, and Hob came awake shouting. Gideon talked him down low and even, thirty-five years of patience in his voice. She knelt beside Gideon with her arm against his and felt his voice through her own body, steady as a floor.
 
 Hob's eyes opened. Found Gideon. Then found her.
 
@@ -105,7 +105,7 @@ Gideon sat on the crate between them with the rifle across his knees. When Hob l
 
 "Enough. Every creek." Hob laughed and it hurt him. "Kimbrough's not patient. The man paying him's less so."
 
-In the afternoon she sat on the bunk against the wall, and Gideon came and sat at the foot of it, close, his back to the room, his voice too low to carry.
+In the afternoon she sat on the bunk against the wall. Gideon came and sat at the foot of it, close, his back to the room, his voice too low to carry.
 
 "He's seen you," he said. "If he walks out of here, Kimbrough knows."
 
@@ -115,13 +115,13 @@ In the afternoon she sat on the bunk against the wall, and Gideon came and sat a
 
 She looked down at the top of his head, the hair flattened from his hat, the gray at the temple. She wanted to put her fingers in it. With a stranger in the room, it felt like something that couldn't be done, and that made her want it more. She let her knee rest against his shoulder through the robe instead. He went still. He didn't move away.
 
-The pressure of his shoulder against her knee was the only warm thing in the cabin that belonged to her. She held it. She felt his breathing through it, slow, worn out. She felt him lean, very slightly, back into her. Across the room, Hob watched them both from the floor with his swollen hands held against his chest.
+The pressure of his shoulder against her knee was the one thing in the cabin that belonged to her. She held it. She felt his breathing through it, slow, worn out. She felt him lean, very slightly, back into her. Across the room, Hob watched them both from the floor with his swollen hands held against his chest.
 
 By dark the hands were red and blistering. Hob held them up and stared at them.
 
 She sat with the robe around her and Gideon's shoulder warm against her knee. His eyes were closing in spite of him. The man on the floor needed cool cloths through the night, someone kneeling close to him to change them. And he knew things. He was awake now, watching her in the stove light, waiting for whoever would come near him first.`,
   choices: [
-    { id: "scene7e", text: "Tend the rider's frozen hands and ask him who sent him", textHot: "Kneel by the rider, take his blistered hands in yours, and ask him who sent him" },
-    { id: "scene7f", text: "Sleep, and leave Gideon to sit up with the rider", textHot: "Lie down against the wall with your knee still at Gideon's shoulder and sleep, and leave him to sit up with the rider" }
+    { id: "scene7e", text: "Tend the rider's frozen hands and ask him who sent him", textHot: "Take the rider's blistered hands in yours and ask who sent him" },
+    { id: "scene7f", text: "Sleep, and leave Gideon to sit up with the rider", textHot: "Sleep with your knee at Gideon's shoulder and leave him the watch" }
   ]
 };

@@ -4,7 +4,7 @@ export default {
   title: "Her Side of the Room",
   text: `When it was done, [player_name] took a dead coal out of the ash pan and drew a line across the floor.
 
-She did it on her knees, from the leg of the stove to the foot of the door, black on the gray planks, and Gideon watched her do it from where he sat and didn't say a word until she was finished and had wiped her fingers on her skirt.
+She did it on her knees, from the leg of the stove to the foot of the door, black on the gray planks. Gideon watched her do it from where he sat and didn't say a word until she was finished and had wiped her fingers on her skirt.
 
 "That's yours," she said, pointing at the side with the door and the woodpile and the crate. "This is mine." The bunk, the window, the corner with the robe.
 
@@ -32,7 +32,7 @@ She sat back on her heels. She was twenty-six, and she had never drawn a line in
 
 "Then I won't ask."
 
-That was the thing about him, she thought. He said a thing and then he did it, and the doing was so plain that it made a woman feel foolish for having drawn the line in the first place. She didn't feel foolish. She made herself not.
+That was the thing about him, she thought. He said a thing and then he did it. The doing was so plain that it made a woman feel foolish for having drawn the line in the first place. She didn't feel foolish. She made herself not.
 
 The wind worked at the eaves. Snow came past the window in long gray streamers.
 
@@ -74,7 +74,7 @@ She looked at him across the black line on the floor. His face had shut, not har
 
 "No." That came fast. "Not that. Something else." He looked at the line. "Something I did do."
 
-It sat in her. She had told him she'd been bought. He had nearly told her the same, and stopped, and she found she wasn't angry about the stopping. She understood it too well. There was a price to saying a thing like that out loud, and he had come right up to the edge of paying it, and stepped back.
+It sat in her. She had told him she'd been bought. He had nearly told her the same, and stopped, and she found she wasn't angry about the stopping. She understood it too well. There was a price to saying a thing like that out loud. He had come right up to the edge of paying it, and stepped back.
 
 "All right," she said. "Leave it."
 
@@ -82,14 +82,14 @@ It sat in her. She had told him she'd been bought. He had nearly told her the sa
 
 The light came on gray toward full morning, the second day of the storm. The line lay black across the planks between them, smudged a little at the stove end where he'd leaned to feed it. He kept to his side. He kept to it so carefully that she could see the care in the way he sat, his boots drawn in, his shoulders turned a little away.
 
-She looked at the stove, sitting on the line, warm on both sides. She looked at the empty half of the crate by his knee. The forty dollars sat in the room with them now, a half-said thing, and the line she had drawn held, and she sat on her side of it with the needle stopped in her fingers and the cold at her back.`,
-  textHot: `When it was done, [player_name] knelt on the planks with a dead coal from the ash pan and drew a line across the floor from the stove leg to the door, and she felt Gideon watch every inch of it.
+She looked at the stove, sitting on the line, warm on both sides. She looked at the empty half of the crate by his knee. The forty dollars sat in the room with them now, a half-said thing, and the line she had drawn held. She sat on her side of it with the needle stopped in her fingers and the cold at her back.`,
+  textHot: `When it was done, [player_name] knelt on the planks with a dead coal from the ash pan and drew a line across the floor from the stove leg to the door. She felt Gideon watch every inch of it.
 
 She felt his eyes on her back, on her shoulders bent over the coal, on her knees on the boards. She kept drawing. Her hand was steady. The rest of her wasn't.
 
 "That side's yours," she said, and sat back on her heels. "This is mine."
 
-She was twenty-six. Her heart was going hard, and she didn't know if it was from fear of him or from the opposite of fear, and she had drawn the line because she couldn't tell.
+She was twenty-six. Her heart was going hard, and she didn't know if it was from fear of him or from the opposite of fear. She had drawn the line because she couldn't tell.
 
 Gideon was thirty-five. He looked at the black mark on the floor, and then at her, kneeling, and something moved behind his face and was put away.
 
@@ -99,13 +99,13 @@ Gideon was thirty-five. He looked at the black mark on the floor, and then at he
 
 "I know." His voice was low. "I'll keep to it."
 
-He did. He reached across to feed the stove without letting his boot cross, and she watched the long reach of his arm, the shirt pulling across his back, and felt it in her own shoulders as if she'd made the reach herself.
+He did. He reached across to feed the stove without letting his boot cross. She watched the long reach of his arm, the shirt pulling across his back, and felt it in her own shoulders as if she'd made the reach herself.
 
 The wind leaned on the eaves.
 
 He cleaned the Winchester on his knees on his side. She mended a cuff on hers, and the needle went in and out, and she watched his hands over it. His hands on the steel, slow, sure, oiling each part with a rag. She couldn't keep her eyes off them. She had drawn a line on the floor and her body hadn't been told. It kept leaning toward his side. It kept measuring the distance, four feet, five, from her knee to his.
 
-Once he looked up and caught her watching. He didn't look away. She held it, and for the length of a breath the whole room narrowed to that look across the coal mark. She felt it in her face, then lower, a slow heat climbing her ribs under the shirtwaist. He was the one who looked down first. She saw his hand tighten on the rag. She bent to her cuff and drove the needle in crooked and had to pull the stitch out, and her fingers were clumsy with it, and she knew he had heard the thread rasp and knew why.
+Once he looked up and caught her watching. He didn't look away. She held it, and for the length of a breath the whole room narrowed to that look across the coal mark. She felt it in her face, then lower, a slow heat climbing her ribs under the shirtwaist. He was the one who looked down first. She saw his hand tighten on the rag. She bent to her cuff and drove the needle in crooked and had to pull the stitch out. Her fingers were clumsy with it, and she knew he had heard the thread rasp and knew why.
 
 "I married a man for money," she said to the needle.
 
@@ -127,7 +127,7 @@ He set the rifle bolt down on the sack.
 
 He stopped.
 
-She felt the stop go through her. It was sudden as a slap of cold air. His hand froze on the rag. His eyes went to the rifle and held there, and she saw his jaw lock, and the color go out of his face and come back darker.
+She felt the stop go through her. It was sudden as a slap of cold air. His hand froze on the rag. His eyes went to the rifle and held there. She saw his jaw lock, and the color go out of his face and come back darker.
 
 "Forty a month," she said softly.
 
@@ -151,11 +151,11 @@ She stayed on her side.
 
 Full gray morning came up behind the frost, the second day of the storm. The line lay between them, smudged at the stove where he'd leaned. He kept to his side so carefully she could see it in the way he sat, boots drawn in, shoulders turned a little from her, as if even his breath were trying not to cross.
 
-She lay down on the bunk after a while, on her side, facing the room, the robe pulled to her shoulder. From there she could see him at the edge of the lamplight, the line of his back, the dark hair at his collar. She could hear him breathe. Every small sound he made reached her across the floor, and she lay and took them in through her skin, the creak of the crate, the click of the rifle's lever, his long slow breath out through his nose.
+She lay down on the bunk after a while, on her side, facing the room, the robe pulled to her shoulder. From there she could see him at the edge of the lamplight, the line of his back, the dark hair at his collar. She could hear him breathe. Every small sound he made reached her across the floor. She lay and took them in through her skin, the creak of the crate, the click of the rifle's lever, his long slow breath out through his nose.
 
-Her skin knew exactly how far away he was. It hummed with the distance. The stove sat on the line, warm on both sides, and beside his knee the crate stood half empty, and the forty dollars hung half-said in the air between them, and her needle lay where she had dropped it on the robe.`,
+Her skin knew exactly how far away he was. It hummed with the distance. The stove sat on the line, warm on both sides, and beside his knee the crate stood half empty. The forty dollars hung half-said in the air between them, and her needle lay where she had dropped it on the robe.`,
   choices: [
-    { id: "scene7b", text: "Ask him to finish the story about the forty dollars", textHot: "Hold his eyes across the line and ask him to finish the story about the forty dollars" },
-    { id: "scene7d", text: "Cross the room and sit on his side of the stove", textHot: "Step over the coal line and sit down on his side of the stove, close enough to feel his heat" }
+    { id: "scene7b", text: "Ask him to finish the story about the forty dollars", textHot: "Hold his eyes and ask him to finish the forty-dollar story" },
+    { id: "scene7d", text: "Cross the room and sit on his side of the stove", textHot: "Step over the coal line and sit down on his side" }
   ]
 };

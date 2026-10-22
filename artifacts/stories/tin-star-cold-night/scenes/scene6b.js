@@ -12,7 +12,7 @@ Gideon got up. He fed the stove two sticks and stood with his hand on the pipe a
 
 The hem swung. He caught the weight of it.
 
-She watched him feel it. He didn't look down. He held the coat out from his body by the collar in one hand, the way her father used to hold a sack of meal on the store scale to judge it before he weighed it, and the hem hung heavy and still, and nothing about it was buttons.
+She watched him feel it. He didn't look down. He held the coat out from his body by the collar in one hand, the way her father used to hold a sack of meal on the store scale to judge it before he weighed it. The hem hung heavy and still, and nothing about it was buttons.
 
 He held it a breath longer than he needed to.
 
@@ -40,9 +40,9 @@ Gideon looked up. He was thirty-five, and his face in the gray light had the pat
 
 "I asked once." He said it without any heat at all. "You answered."
 
-That was worse than shouting. She felt it go into her, a cold thin blade, and stay. He had given her something true, more than once. She had given him a small smooth lie, and he had put it in his pocket with the others, and now he would always know she could do it.
+That was worse than shouting. She felt it go into her, a cold thin blade, and stay. He had given her something true, more than once. She had given him a small smooth lie. He had put it in his pocket with the others, and now he would always know she could do it.
 
-The window went from gray to white. Day two of the storm. Somewhere south of them Kimbrough's riders were waiting for the wind to drop, and somewhere east, in a brick bank, a safe stood seventeen coins lighter than it had on the eighteenth of December.
+The window went from gray to white. Day two of the storm. Somewhere south of them Kimbrough's riders were waiting for the wind to drop. Somewhere east, in a brick bank, a safe stood seventeen coins lighter than it had on the eighteenth of December.
 
 "It's his," she said. "In the hem. From his safe. You knew that."
 
@@ -62,22 +62,22 @@ She sat with that. It was true, and she hated that it was true.
 
 "I know what his money weighs." He set the stick down. "I've held some."
 
-She looked at him. He didn't look away, and he didn't explain, and his face shut on whatever was behind it the way the widow's had shut on her mail.
+She looked at him. He didn't look away, and he didn't explain. His face shut on whatever was behind it the way the widow's had shut on her mail.
 
 So he had his own hem. She saw it now. A weight carried somewhere he didn't let anybody see, and a way of holding still around it. He hadn't asked about the coins because he didn't want to be asked.
 
-The stove ticked. Her coat hung on the rail with the hem turned to the fire, heavy, steaming a little, and every coin in it was Lyman's. Gideon sat by the door with the shavings at his feet and his knife closed in his hand. Between them the lie she had told still sat in the room, and under it, something of his, and she could feel both of them like a draft along the floor.`,
+The stove ticked. Her coat hung on the rail with the hem turned to the fire, heavy, steaming a little, and every coin in it was Lyman's. Gideon sat by the door with the shavings at his feet and his knife closed in his hand. Between them the lie she had told still sat in the room, and under it, something of his. She could feel both of them like a draft along the floor.`,
   textHot: `Her answer came out small and easy, and she felt Gideon take it without a word, the way a hand takes a coin it already knows is light.
 
 He nodded. Only that. And her face went hot, slowly, from the collar up.
 
-She was twenty-six and a practiced liar, and her body had never minded before. It minded now. Her stomach had gone tight under her shirtwaist, and her hands wanted to do something, anything, and she kept them folded in her lap and made them stay.
+She was twenty-six and a practiced liar, and her body had never minded before. It minded now. Her stomach had gone tight under her shirtwaist, and her hands wanted to do something, anything. She kept them folded in her lap and made them stay.
 
 He got up and fed the stove. Then he went to the rail and lifted her coat down by the collar to turn it.
 
 The hem swung against his leg. He caught the weight.
 
-She felt it as if he'd caught her by the waist. He stood holding the coat out from his body in one hand, judging it, the way a man judges a sack of oats by heft, and he didn't look down at it, and he didn't look at her. The hem hung dead still. Seventeen double eagles do not sway like buttons.
+She felt it as if he'd caught her by the waist. He stood holding the coat out from his body in one hand, judging it, the way a man judges a sack of oats by heft. He didn't look down at it, and he didn't look at her. The hem hung dead still. Seventeen double eagles do not sway like buttons.
 
 He held it one breath too long.
 
@@ -107,7 +107,7 @@ He looked up. He was thirty-five, and his face was as plain and patient as a clo
 
 It went into her like a splinter, small and deep. She felt it under her breastbone every time she breathed.
 
-He didn't look at her again for a long while. She watched him anyway. She watched the side of his face in the stove light, the jaw set, the frost scar on his fingertips when he spread his hands to the heat, and she felt the watching in her own body, a slow ache in her chest that wanted to be a reach. Every time he shifted on the crate she felt it in her shoulders. Every time he breathed out long through his nose she felt her own breath go short to match.
+He didn't look at her again for a long while. She watched him anyway. She watched the side of his face in the stove light, the jaw set, the frost scar on his fingertips when he spread his hands to the heat. She felt the watching in her own body, a slow ache in her chest that wanted to be a reach. Every time he shifted on the crate she felt it in her shoulders. Every time he breathed out long through his nose she felt her own breath go short to match.
 
 The window went from gray to white. The second day of the storm, and she was sitting six feet from a man who knew she would lie to him, with her face burning and her hands shut tight.
 
@@ -131,7 +131,7 @@ The heat in her face went somewhere else. It went down, slow, into her chest, an
 
 She didn't. She sat with her hands in her lap, aching to move, and her coat steaming on the rail with the gold in it, and him by the door with the pine curls at his feet and his knife shut in his fist. The lie sat in the room between them. Under it, something of his. She could feel both, a draft along the floor and a heat along her skin, and nothing she could do would settle them.`,
   choices: [
-    { id: "scene7b", text: "Ask what Stroud's money bought from him in '84", textHot: "Look him in the face and ask what Stroud's money bought from him in '84" },
-    { id: "scene7i", text: "Slit the hem and pour the coins out on the table", textHot: "Take the coat off the rail, slit the hem, and pour the coins out on the table under his eyes" }
+    { id: "scene7b", text: "Ask what Stroud's money bought from him in '84", textHot: "Look at him and ask what Stroud's money bought in '84" },
+    { id: "scene7i", text: "Slit the hem and pour the coins out on the table", textHot: "Slit the hem and pour the coins out before him" }
   ]
 };

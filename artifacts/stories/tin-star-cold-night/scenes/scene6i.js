@@ -6,11 +6,11 @@ export default {
 
 Then the flame found it.
 
-It went up fast, the way good paper does. The printed border of vines curled and blackened. She watched the words go: CERTIFICATE OF MARRIAGE, Territory of Montana, and under it the place where she had written her own name in Lyman's parlor with the nib catching. She watched Lyman's name go, square and black. She watched Kimbrough's name go on the witness line, and the blank line under it where the sheriff should have signed and hadn't, and last of all Doak's big leaning signature at the bottom, the capitals bracing back against a wind, until the fire took those too and there was nothing on the coals but a black leaf with gray writing still ghosted on it.
+It went up fast, the way good paper does. The printed border of vines curled and blackened. She watched the words go: CERTIFICATE OF MARRIAGE, Territory of Montana, and under it the place where she had written her own name in Lyman's parlor with the nib catching. She watched Lyman's name go, square and black. She watched Kimbrough's name go on the witness line. The blank line under it where the sheriff should have signed and hadn't, and last of all Doak's big leaning signature at the bottom, the capitals bracing back against a wind, until the fire took those too and there was nothing on the coals but a black leaf with gray writing still ghosted on it.
 
 The leaf lifted in the draft, broke, and fell in pieces.
 
-She shut the stove door. Her hand was shaking. She was sitting on the floor in her shift with her shirtwaist open and the empty stays on the boards beside her, and the cabin smelled of scorched paper, and she was nobody's wife on paper anywhere in the world.
+She shut the stove door. Her hand was shaking. She was sitting on the floor in her shift with her shirtwaist open and the empty stays on the boards beside her. The cabin smelled of scorched paper, and she was nobody's wife on paper anywhere in the world.
 
 Behind her, Gideon had turned around on the crate. She didn't know when. He was looking at the stove door, not at her.
 
@@ -20,7 +20,7 @@ Behind her, Gideon had turned around on the crate. She didn't know when. He was 
 
 "I wasn't going to." He sat with his forearms on his knees. He was thirty-five, and she had learned his face well enough by now to see that he was sorry and not sorry, both, and keeping both to himself.
 
-She picked up the stays and put them on over her shift. She hooked the busk shut from the bottom up. There was nothing between the bone and her ribs now but cotton, and the stays sat strange on her, too light, as if something had been cut out of them. She did up every button of her shirtwaist.
+She picked up the stays and put them on over her shift. She hooked the busk shut from the bottom up. There was nothing between the bone and her ribs now but cotton. The stays sat strange on her, too light, as if something had been cut out of them. She did up every button of her shirtwaist.
 
 "Tell me," she said. "You've been holding it in your teeth since I opened the door."
 
@@ -52,11 +52,11 @@ She looked at him. He was standing by the stove with the firelight on one side o
 
 She laughed. It came out wet, and she pressed the heel of her hand against her eyes, and when she took it away he was sitting on the bunk beside her, not touching, close enough that she felt the warmth off his shoulder.
 
-The wind leaned on the wall. The storm had come on in earnest now, the first day of it going dark early, and the window had gone from gray to blue to black while she sat there.
+The wind leaned on the wall. The storm had come on in earnest now, the first day of it going dark early. The window had gone from gray to blue to black while she sat there.
 
 She turned her head. He was right there.
 
-She didn't plan it. She kissed him. It was short and it was clumsy, her mouth landing half on his, and she drew back at once with her face burning. He didn't move. He looked at her a long moment in the stove light, and then he put one hand along the side of her face, very lightly, and kissed her back, slower, the way a man puts his weight on ice he isn't sure of.
+She didn't plan it. She kissed him. It was short and it was clumsy, her mouth landing half on his, and she drew back at once with her face burning. He didn't move. He looked at her a long moment in the stove light. Then he put one hand along the side of her face, very lightly, and kissed her back, slower, the way a man puts his weight on ice he isn't sure of.
 
 When he drew away, he kept his hand where it was.
 
@@ -69,13 +69,13 @@ When he drew away, he kept his hand where it was.
 She sat with her mouth warm and her heart going and the smell of scorched paper still in the room. Nobody's wife. Kimbrough could still swear. Doak's name was ash. And over the woodbox, wedged in the rafters where she had seen Gideon look once when they came in and then carefully never look again, a rusted coffee can sat in the shadows with something in it he hadn't told her about.`,
   textHot: `The certificate caught at the corner, and [player_name] felt the heat bloom up the paper toward her fingers before she saw the flame.
 
-She held on one breath longer than she should have. The heat bit her fingertips. Then she let go, and the paper dropped onto the coals and went up all at once, bright and fast, and the light of it washed over her bare arms and her face.
+She held on one breath longer than she should have. The heat bit her fingertips. Then she let go, and the paper dropped onto the coals and went up all at once, bright and fast. The light of it washed over her bare arms and her face.
 
 She watched it burn with her whole body. Her own name, in her own blotted hand, curling black. Lyman's name. Kimbrough's. The empty line. Doak's big leaning signature last of all, the letters going gray on the black and then going. She felt each one leave her as if it had been pinned to her skin and someone were pulling the pins out one by one, a small sharp release with every name.
 
 The ash lifted in the draft and broke.
 
-She shut the stove door. She was sitting on the floor in her shift with her shirtwaist open, her bare arms prickling in the heat, and her ribs felt strange, light, unwatched, and the cabin smelled of scorched paper. She was twenty-six years old and no paper anywhere in the world said she belonged to anyone.
+She shut the stove door. She was sitting on the floor in her shift with her shirtwaist open, her bare arms prickling in the heat. Her ribs felt strange, light, unwatched, and the cabin smelled of scorched paper. She was twenty-six years old and no paper anywhere in the world said she belonged to anyone.
 
 Gideon had turned on the crate. She felt it before she looked. She felt his eyes on her the way she felt the stove, on her shoulders, her open collar, the shift.
 
@@ -115,7 +115,7 @@ She kissed him.
 
 It was clumsy. Her mouth landed half on his and her nose bumped his cheek and she pulled back at once with her face on fire. He didn't move. He looked at her in the stove light, at her mouth, and she watched his eyes go dark. Then he lifted his hand and laid it along her jaw, so lightly she could barely feel it, and leaned in and kissed her back.
 
-Slow. Careful. His mouth warm and dry and certain. She felt it all through her, down her arms to her fingertips, down her spine, into her belly where the paper's weight had been. She made a small sound. His fingers slid back into her hair. She opened her mouth under his and felt his breath catch, and his other hand came to rest at her waist, over the stays, warm through the cotton, the first thing to touch her there since the paper.
+Slow. Careful. His mouth warm and dry and certain. She felt it all through her, down her arms to her fingertips, down her spine, into her belly where the paper's weight had been. She made a small sound. His fingers slid back into her hair. She opened her mouth under his and felt his breath catch. His other hand came to rest at her waist, over the stays, warm through the cotton, the first thing to touch her there since the paper.
 
 He drew back. His forehead stayed against hers.
 
@@ -125,11 +125,11 @@ He drew back. His forehead stayed against hers.
 
 "Then I'll keep it."
 
-His hand stayed at her waist. She felt it through the stays, every finger. Her lips were swollen. Her heart pounded against the bone. The storm's first night had come down black behind the window while they sat, and the smell of scorched paper hung in the warm room, and she was nobody's wife, and she wanted his hand to stay exactly where it was.
+His hand stayed at her waist. She felt it through the stays, every finger. Her lips were swollen. Her heart pounded against the bone. The storm's first night had come down black behind the window while they sat, and the smell of scorched paper hung in the warm room. She was nobody's wife, and she wanted his hand to stay exactly where it was.
 
 Over the woodbox, wedged in the rafters, the rusted coffee can sat in the dark where she'd seen him glance once and never again.`,
   choices: [
-    { id: "scene7i", text: "Ask him what you are in law now that it's ash", textHot: "Keep his hand at your waist and ask him what you are in law now that it's ash" },
-    { id: "scene7k", text: "Climb for the coffee can wedged in the rafters", textHot: "Get up on the bunk rail, reach past him into the rafters, and bring down the coffee can" }
+    { id: "scene7i", text: "Ask him what you are in law now that it's ash", textHot: "Keep his hand at your waist and ask what you are now it's ash" },
+    { id: "scene7k", text: "Climb for the coffee can wedged in the rafters", textHot: "Reach past him into the rafters and bring down the coffee can" }
   ]
 };

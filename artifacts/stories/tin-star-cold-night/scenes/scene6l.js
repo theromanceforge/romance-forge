@@ -20,7 +20,7 @@ He said it plainly, helpfully, the way he said everything. She watched his back.
 
 And she saw it.
 
-She hadn't thought of it until that moment. She had been thinking about herself: the cold, the miles, the name she'd make up. But there was a man in the snow behind Lyman's carriage house who had been somebody once, and she was the only one who had seen him go down. And there was a draft on Stroud's bank with Gideon's name forged on the back, and a cashier who had sworn to it, and whatever the truth of that night had been, it was tied up with the truth of the other. If she went north with no name, she took her eyes with her. Whatever she'd seen would go into a lumber camp in the Queen's country and stay there.
+She hadn't thought of it until that moment. She had been thinking about herself: the cold, the miles, the name she'd make up. But there was a man in the snow behind Lyman's carriage house who had been somebody once. She was the only one who had seen him go down. And there was a draft on Stroud's bank with Gideon's name forged on the back, and a cashier who had sworn to it, and whatever the truth of that night had been, it was tied up with the truth of the other. If she went north with no name, she took her eyes with her. Whatever she'd seen would go into a lumber camp in the Queen's country and stay there.
 
 And Gideon's name would stay where it was. In the gutter in Lodestone, with people spitting on it.
 
@@ -46,7 +46,7 @@ It would cost him everything he had left to want. She could see that in the set 
 
 "We need to move," he said. "Seven miles up the creek yet, and it's getting worse."
 
-They rode. The storm thickened as they climbed, until the coulee walls went soft and then went away, and the last miles were on foot, leading the horses through snow to the thigh, the rope between his saddle horn and her wrist. She thought about the Milk River the whole way. She thought about the boundary mounds she had seen drawn on a map once in St. Louis, a row of little dots across nothing. She thought about Gideon riding back south alone.
+They rode. The storm thickened as they climbed, until the coulee walls went soft and then went away. The last miles were on foot, leading the horses through snow to the thigh, the rope between his saddle horn and her wrist. She thought about the Milk River the whole way. She thought about the boundary mounds she had seen drawn on a map once in St. Louis, a row of little dots across nothing. She thought about Gideon riding back south alone.
 
 The line camp came out of the white under the hoodoos. He shoveled the door free with his arms. He lit the stove and strung the rope to the shed and counted the wood along the wall out loud, forty sticks, three days, as if counting could make a thing come out even.
 
@@ -63,7 +63,7 @@ His heart was going under her palms. She felt it jump when she touched him and t
 
 "Not his. Not Gage. Not my father's," she said. "I'll be nobody's anything. I'll go north and take a name on the train and never answer to it twice."
 
-She was twenty-six. She had been sold and bought and papered, and every name had come with a price, and she wanted to be free of all of them so badly she could feel the want in her teeth.
+She was twenty-six. She had been sold and bought and papered, and every name had come with a price. She wanted to be free of all of them so badly she could feel the want in her teeth.
 
 Gideon was thirty-five. He stood with her hands inside his coat and looked down at her through the snow.
 
@@ -75,7 +75,7 @@ She felt the words in his chest before she heard them.
 
 His voice was even and helpful. But under her palms his heart did something that didn't match his voice. It lurched and went heavy, and she felt it, and she understood it before she understood anything else.
 
-If she went north with no name, she took what she'd seen with her. The man in the snow. Whatever that night had been, it was tied to the draft with Gideon's forged name on it, and she was the only one who'd been at the window. Her eyes were the only key. If she carried them over the line, his name stayed in the gutter in Lodestone for good.
+If she went north with no name, she took what she'd seen with her. The man in the snow. Whatever that night had been, it was tied to the draft with Gideon's forged name on it. She was the only one who'd been at the window. Her eyes were the only key. If she carried them over the line, his name stayed in the gutter in Lodestone for good.
 
 "You'd stay dirty," she said.
 
@@ -89,7 +89,7 @@ He was quiet. She felt his breath go in, long, and out.
 
 Her hands stayed inside his coat. She couldn't take them away. She stood in the snow with her palms against his heart and felt how much it cost him to say it, and to let her go anyway. It went into her like cold water. She still wanted to run. She wanted it with her whole body. And now she knew what her running would weigh on him.
 
-The snow came down on them. She felt it settle on her hair and her shoulders and melt where her cheek was hot. Her fingers had begun to warm against his shirt, slowly, the feeling coming back into them in small sharp pricks, and with the feeling came the rest of him: the rise of his ribs, the flat hard muscle under the flannel, the heat of a body that had been out in this cold as long as hers and still burned. She spread her fingers. He drew a breath that shook. She knew then that he wanted her hands there as much as she wanted to keep them there, and that he would never in his life ask her to leave them, and she felt that knowledge go all the way down through her and stay.
+The snow came down on them. She felt it settle on her hair and her shoulders and melt where her cheek was hot. Her fingers had begun to warm against his shirt, slowly, the feeling coming back into them in small sharp pricks, and with the feeling came the rest of him: the rise of his ribs, the flat hard muscle under the flannel, the heat of a body that had been out in this cold as long as hers and still burned. She spread her fingers. He drew a breath that shook. She knew then that he wanted her hands there as much as she wanted to keep them there, and that he would never in his life ask her to leave them. She felt that knowledge go all the way down through her and stay.
 
 He took her wrists, gently, and drew her hands out of his coat. The cold hit them at once. He held them a moment longer in his gloves, and then let go.
 
@@ -99,7 +99,7 @@ They rode. Then they walked, leading the horses through snow to the thigh, the r
 
 The line camp came out of the white. Stove, rope, shed. He counted the wood aloud. Forty.
 
-She stood at the stove while her hands came back, and they burned, and she pressed them against her own ribs and remembered the feel of his heart under them. The Milk River was somewhere north past all that white. She had no idea how far. She didn't ask. Her mouth didn't want to make the question yet.
+She stood at the stove while her hands came back, and they burned. She pressed them against her own ribs and remembered the feel of his heart under them. The Milk River was somewhere north past all that white. She had no idea how far. She didn't ask. Her mouth didn't want to make the question yet.
 
 He stood by the woodbox. Behind it, low in the raw cutbank, a dark crack showed through the stacked wood.
 
@@ -113,9 +113,9 @@ She wanted to cross the floor and put her hands back where they'd been. She want
 
 "It will."
 
-The first night of the storm came black against the window. He stood by the woodbox with the trapper's hole behind him and the miles between them, and he waited, not asking, while her hands burned against her ribs.`,
+The first night of the storm came black against the window. He stood by the woodbox with the trapper's hole behind him and the miles between them. He waited, not asking, while her hands burned against her ribs.`,
   choices: [
-    { id: "scene7h", text: "Help him open the old trapper's hole behind the woodbox", textHot: "Kneel beside him at the woodbox and help him dig open the old trapper's hole, shoulder to shoulder" },
-    { id: "scene7o", text: "Ask how far it is to the Milk River on webs", textHot: "Come close enough to feel his warmth and ask how far it is to the Milk River on webs" }
+    { id: "scene7h", text: "Help him open the old trapper's hole behind the woodbox", textHot: "Kneel beside him and dig open the old trapper's hole" },
+    { id: "scene7o", text: "Ask how far it is to the Milk River on webs", textHot: "Come close and ask how far the Milk River is on snowshoes" }
   ]
 };
