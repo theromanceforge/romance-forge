@@ -66,12 +66,12 @@ He took the spectacles off again and laid them folded on the blotter between the
 
 "Then he is braver than most who sit on that bench, and you will both have to live with what brave costs." He picked up his pen. "Two o'clock. Get something hot inside you. You look as though you have come a long way in the cold."
 
-She went out past the clerk and down the corridor and round the corner, and Gideon was on his feet before she reached the oak bench, his hat in his hands, watching her face for the answer.`,
+She went out past the clerk and down the corridor and round the corner. Gideon was on his feet before she reached the oak bench, his hat in his hands, watching her face for the answer.`,
   textHot: `On the morning of February 7th the grand jury sat for the first time that term in the courthouse at Helena, and [player_name] sat outside its door with Gideon beside her.
 
 The bench was oak, worn pale down the middle by thirty years of people waiting on it. At the far end a stove the size of a hogshead roared behind an iron fender, and every man who came in from the street stopped there and held out his hands before he went anywhere else. The door across from her was varnished dark, with a brass knob worn yellow and a painted card tacked at eye level: GRAND JURY. NO ADMITTANCE.
 
-She was twenty-six. She had pinned her hair as flat as it would go and worn the plainest thing she owned, and still she felt every eye in the corridor slide over her and stop. The only place on her that was warm was her left side, where Gideon's shoulder pressed against hers through two layers of wool, and she kept still so it would stay there.
+She was twenty-six. She had pinned her hair as flat as it would go and worn the plainest thing she owned, and still she felt every eye in the corridor slide over her and stop. The only place on her that was warm was her left side, where Gideon's shoulder pressed against hers through two layers of wool. She kept still so it would stay there.
 
 Gideon sat with his hat on his knees and his hands folded on the crown. He was thirty-five, and in that hall full of clerks and men in good boots he looked like exactly what he was, a ranch hand who had once been something else. She knew the hands on that hat. She knew the weight of them on her back in the dark, and thinking of it here sent a slow heat climbing under her collar.
 
@@ -131,9 +131,9 @@ He took the spectacles off again and laid them folded on the blotter between the
 
 "Then you will both have to live with what brave costs." He picked up his pen. "Two o'clock. Get something hot inside you. You look as though you have come a long way in the cold."
 
-She went out past the clerk and down the corridor and round the corner, and Gideon was on his feet before she reached the oak bench. She walked straight into him. His arms came round her in front of the clerks and the stove and the varnished door, and she pressed her face into his coat and breathed him in, wool and smoke and the cold he had brought in off the street, until her knees steadied.`,
+She went out past the clerk and down the corridor and round the corner. Gideon was on his feet before she reached the oak bench. She walked straight into him. His arms came round her in front of the clerks and the stove and the varnished door. She pressed her face into his coat and breathed him in, wool and smoke and the cold he had brought in off the street, until her knees steadied.`,
   choices: [
-    { id: "scene10a", text: "Swear to the carriage house and let Gideon answer for himself", textHot: "Lace your fingers through his on the oak bench, then swear to the carriage house and let Gideon answer for himself" },
-    { id: "scene10g", text: "Swear to all of it, his forty dollars a month included", textHot: "Kiss his knuckles where he holds his hat, then go in and swear to all of it, his forty dollars a month included" }
+    { id: "scene10a", text: "Swear to the carriage house and let Gideon answer for himself", textHot: "Swear to the carriage house and let Gideon answer for himself" },
+    { id: "scene10g", text: "Swear to all of it, his forty dollars a month included", textHot: "Kiss his knuckles, then swear to all of it, his forty dollars too" }
   ]
 };

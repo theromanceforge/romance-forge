@@ -14,7 +14,7 @@ The curtains were drawn, but not all the way. A crack of gray light from the sno
 
 She lifted the lid of the box.
 
-It was not locked. It opened toward her without a sound, and the gray light fell into it, and she saw green velvet, two beds cut deep into it side by side, each one the exact shape of a short, heavy, double-barreled pistol.
+It was not locked. It opened toward her without a sound, and the gray light fell into it. She saw green velvet, two beds cut deep into it side by side, each one the exact shape of a short, heavy, double-barreled pistol.
 
 One bed was empty.
 
@@ -22,7 +22,7 @@ In the other lay No. 1.
 
 She did not touch it at first. She bent over it with her hands on the edge of the desk. It lay exactly as it had been made to lie, nickel and dark rubber grips, the barrels stacked one above the other, pivoted at the top. Even in that gray light she could see that it was not clean. There was a dull smudge along the top barrel, dark, and a gray crust of burned powder around the muzzle.
 
-She took it out of the velvet. It was heavier than its size. She turned it in the crack of light and found the little stamped figure on the frame, *No. 1*, and her thumb found the latch, and she rocked the barrels up on their pivot.
+She took it out of the velvet. It was heavier than its size. She turned it in the crack of light and found the little stamped figure on the frame, *No. 1*. Her thumb found the latch, and she rocked the barrels up on their pivot.
 
 Two brass rims looked up at her. The lower was a live cartridge, its rim bright and smooth. The upper rim had a small dent struck in it, off center. She pried at it with her fingernail and it came out into her palm, a short fat brass case, light and empty, blackened at its mouth. She lifted it to her face. It smelled of burned powder, old and sour.
 
@@ -73,7 +73,7 @@ The curtains were drawn, but not all the way. A crack of gray light from the sno
 
 She lifted the lid of the box.
 
-It was not locked. It opened toward her without a sound, and the gray light fell into it, and she saw green velvet, two beds cut deep into it side by side, each one the exact shape of a short, heavy, double-barreled pistol.
+It was not locked. It opened toward her without a sound, and the gray light fell into it. She saw green velvet, two beds cut deep into it side by side, each one the exact shape of a short, heavy, double-barreled pistol.
 
 One bed was empty.
 
@@ -81,7 +81,7 @@ In the other lay No. 1.
 
 She did not touch it at first. She bent over it with her hands on the edge of the desk. It lay exactly as it had been made to lie, nickel and dark rubber grips, the barrels stacked one above the other, pivoted at the top. Even in that gray light she could see that it was not clean. There was a dull smudge along the top barrel, dark, and a gray crust of burned powder around the muzzle.
 
-She took it out of the velvet. It was heavier than its size. She turned it in the crack of light and found the little stamped figure on the frame, *No. 1*, and her thumb found the latch, and she rocked the barrels up on their pivot.
+She took it out of the velvet. It was heavier than its size. She turned it in the crack of light and found the little stamped figure on the frame, *No. 1*. Her thumb found the latch, and she rocked the barrels up on their pivot.
 
 Two brass rims looked up at her. The lower was a live cartridge, its rim bright and smooth. The upper rim had a small dent struck in it, off center. She pried at it with her fingernail and it came out into her palm, a short fat brass case, blackened at its mouth. She lifted it to her face. It smelled of burned powder, old and sour.
 
@@ -121,7 +121,7 @@ She looked at it for a long moment. Then she closed the lid, and lifted the whol
 
 Upstairs, the clock struck the quarter.`,
   choices: [
-    { id: "scene10a", text: "Carry the case and the stub book straight to the judge", textHot: "Hold the case and the stub book against your racing heart and carry them straight to the judge" },
-    { id: "scene10h", text: "Put the case in Gideon's hands and take the eastbound alone", textHot: "Put the case in Gideon's hands, let your fingers linger on his, and take the eastbound alone" }
+    { id: "scene10a", text: "Carry the case and the stub book straight to the judge", textHot: "Carry the case and the stub book straight to the judge" },
+    { id: "scene10h", text: "Put the case in Gideon's hands and take the eastbound alone", textHot: "Put the case in Gideon's hands and take the eastbound alone" }
   ]
 };

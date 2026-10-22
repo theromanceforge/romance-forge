@@ -6,7 +6,7 @@ export default {
 
 The jail was in the back of the courthouse, down six stone steps from the yard, a long low room with a whitewashed ceiling and four cells along one wall, each one strap iron riveted in a lattice, each door with a padlock hasp and a lock box the size of a brick. There was a desk at the front by the stove, and a coal scuttle, and a chair with a broken rung mended with wire. The stove was red on one side. By the time the heat got to the far end of the room it was nothing, and her breath went ahead of her in clouds.
 
-Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door, and they rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her for a long moment and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
+Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door. They rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her for a long moment and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
 
 She had not answered. He had stood aside. She was twenty-six, and she had never been inside a jail in her life.
 
@@ -24,7 +24,7 @@ Behind her the key ring rang once. Ashby had stopped halfway down the row and wa
 
 "I know that too."
 
-He looked at her through the lattice. Then he looked past her at the man with the keys, and then up and around at the cell he stood in, the whitewashed walls, the bunk, the window with its frost, and something went across his face that she had not seen there before.
+He looked at her through the lattice. Then he looked past her at the man with the keys. Then up and around at the cell he stood in, the whitewashed walls, the bunk, the window with its frost, and something went across his face that she had not seen there before.
 
 "This is the one," he said. "This cell. They put me in the one they took him out of."
 
@@ -63,7 +63,7 @@ Ashby shut the outer door behind her, and she heard the short key turn.`,
 
 The jail was in the back of the courthouse, down six stone steps from the yard, a long low room with a whitewashed ceiling and four cells along one wall, each one strap iron riveted in a lattice, each door with a padlock hasp and a lock box the size of a brick. There was a desk at the front by the stove, and a coal scuttle, and a chair with a broken rung mended with wire. The stove was red on one side. By the time the heat got to the far end of the room it was nothing, and her breath went ahead of her in clouds.
 
-Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door, and they rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her for a long moment and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
+Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door. They rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her for a long moment and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
 
 She had not answered. He had stood aside. She was twenty-six, and she had never been inside a jail in her life.
 
@@ -81,7 +81,7 @@ Behind her the key ring rang once. Ashby had stopped halfway down the row and wa
 
 "I know that too."
 
-He looked at her through the lattice. Then he looked past her at the man with the keys, and then up and around at the cell he stood in, the whitewashed walls, the bunk, the window with its frost, and something went across his face that she had not seen there before.
+He looked at her through the lattice. Then he looked past her at the man with the keys. Then up and around at the cell he stood in, the whitewashed walls, the bunk, the window with its frost, and something went across his face that she had not seen there before.
 
 "This is the one," he said. "This cell. They put me in the one they took him out of."
 
@@ -117,7 +117,7 @@ She went back up the row ahead of the keys, past the three empty cells with thei
 
 Ashby shut the outer door behind her, and she heard the short key turn.`,
   choices: [
-    { id: "scene10i", text: "Go to Stroud's door and offer yourself for the key", textHot: "Go to Stroud's door with Gideon's kiss still burning in your palm and offer yourself for the key" },
-    { id: "scene10g", text: "Walk into the courthouse and swear to everything with him in irons", textHot: "Walk into the courthouse and swear to everything with him in irons, your hand still warm from his" }
+    { id: "scene10i", text: "Go to Stroud's door and offer yourself for the key", textHot: "Go to Stroud's door and offer yourself for the key" },
+    { id: "scene10g", text: "Walk into the courthouse and swear to everything with him in irons", textHot: "Walk into the courthouse and swear to everything, him in irons" }
   ]
 };

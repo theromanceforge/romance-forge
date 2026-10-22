@@ -8,7 +8,7 @@ There were three of them, buffalo, heavy as wet sand, the hair worn smooth along
 
 The cutter was red, with a curved dash and brass rails, and the seat was buttoned leather. The driver had got down and gone to the horse's head and stood there with his back to them, holding the bridle, looking at nothing. Out past him, in the white, horsemen sat their saddles at a distance, too far to hear. She did not look at them. She looked at the dash, and at her own two hands in her lap on top of the robe, and at the man beside her.
 
-He was forty-seven. He wore a sealskin cap and a long coat of black broadcloth with a deep fur collar turned up, and his face above the collar was shaved close and pink with cold. His gloves were gray doeskin. He sat easily, one arm along the back of the seat behind her, not touching her, the way a man sits in his own parlor.
+He was forty-seven. He wore a sealskin cap and a long coat of black broadcloth with a deep fur collar turned up. His face above the collar was shaved close and pink with cold. His gloves were gray doeskin. He sat easily, one arm along the back of the seat behind her, not touching her, the way a man sits in his own parlor.
 
 "You're thin," he said.
 
@@ -42,7 +42,7 @@ She did not touch it.
 
 She broke the wax with her thumbnail. Inside was a single sheet of heavy bond, closely written in a clerk's round hand, with two blank lines at the bottom for signatures and a third for a witness. She read it once, slowly, with the cold making her eyes water.
 
-It said that she and Gideon Pruett would leave the Territory of Montana by the first of April and not return. That neither of them would speak or write to any person, in any court or out of it, concerning the evening of the eighteenth of December last. That in consideration of this, no charge would be laid against her or against him by any officer of the county, and the paper now out on her would be withdrawn. That her father's note held by the Stockmen's Bank would be marked paid in full.
+It said that she and Gideon Pruett would leave the Territory of Montana by the first of April and not return. That neither of them would speak or write to any person, in any court or out of it, concerning the evening of the eighteenth of December last. That in consideration of this, no charge would be laid against her or against him by any officer of the county. The paper now out on her would be withdrawn. That her father's note held by the Stockmen's Bank would be marked paid in full.
 
 "Your father's a decent man," Stroud said. "He shouldn't have to lose his store over this."
 
@@ -61,7 +61,7 @@ The soapstone ticked as it cooled. Out in the white, one of the horsemen shifted
 "Hollis is cold," Stroud said. "And so are you. Fold that up and put it in your pocket, and tell me where we're going."`,
   textHot: `Lyman Stroud had come for her himself, as soon as the snow would carry a cutter, and now [player_name] sat beside him under his own robes.
 
-There were three of them, buffalo, heavy as wet sand, the hair worn smooth along the edges where hands had pulled them up a hundred winters. They smelled of cold hide, cigar and camphor. Under them, at her feet, a soapstone the size of a family Bible gave off a slow dry heat that came up through the soles of her shoes. She had not been warm through in a long time. Her body knew it before she did, and leaned toward the stone, and she hated it for that. The heat she wanted was not this one. It was a stove gone to coals and a man's chest under her cheek, and his heartbeat slow against her ear, and her skin remembered it so plainly that she pressed her knees together under the robe.
+There were three of them, buffalo, heavy as wet sand, the hair worn smooth along the edges where hands had pulled them up a hundred winters. They smelled of cold hide, cigar and camphor. Under them, at her feet, a soapstone the size of a family Bible gave off a slow dry heat that came up through the soles of her shoes. She had not been warm through in a long time. Her body knew it before she did, and leaned toward the stone, and she hated it for that. The heat she wanted was not this one. It was a stove gone to coals and a man's chest under her cheek, and his heartbeat slow against her ear. Her skin remembered it so plainly that she pressed her knees together under the robe.
 
 The cutter was red, with a curved dash and brass rails, and the seat was buttoned leather. The driver had got down and gone to the horse's head and stood there with his back to them, holding the bridle, looking at nothing. Out past him, in the white, horsemen sat their saddles at a distance, too far to hear. She did not look at them. She looked at the dash, and at her own two hands in her lap on top of the robe, and at the man beside her.
 
@@ -99,7 +99,7 @@ She did not touch it.
 
 She broke the wax with her thumbnail. Inside was a single sheet of heavy bond, closely written in a clerk's round hand, with two blank lines at the bottom for signatures and a third for a witness. She read it once, slowly, with the cold making her eyes water.
 
-It said that she and Gideon Pruett would leave the Territory of Montana by the first of April and not return. That neither of them would speak or write to any person, in any court or out of it, concerning the evening of the eighteenth of December last. That in consideration of this, no charge would be laid against her or against him by any officer of the county, and the paper now out on her would be withdrawn. That her father's note held by the Stockmen's Bank would be marked paid in full.
+It said that she and Gideon Pruett would leave the Territory of Montana by the first of April and not return. That neither of them would speak or write to any person, in any court or out of it, concerning the evening of the eighteenth of December last. That in consideration of this, no charge would be laid against her or against him by any officer of the county. The paper now out on her would be withdrawn. That her father's note held by the Stockmen's Bank would be marked paid in full.
 
 "Your father's a decent man," Stroud said. "He shouldn't have to lose his store over this."
 
@@ -117,7 +117,7 @@ The soapstone ticked as it cooled. Out in the white, one of the horsemen shifted
 
 "Hollis is cold," Stroud said. "And so are you. Fold that up and put it in your pocket, and tell me where we're going."`,
   choices: [
-    { id: "scene10i", text: "Ride home under Stroud's robes so Gideon walks free", textHot: "Ride home under Stroud's robes so Gideon walks free, holding the feel of Gideon's hands on you like a coal you won't let go out" },
-    { id: "scene10j", text: "Sign Stroud's paper for both their lives and leave the territory", textHot: "Sign Stroud's paper for both their lives and leave the territory with Gideon's body warm against yours" }
+    { id: "scene10i", text: "Ride home under Stroud's robes so Gideon walks free", textHot: "Ride home under Stroud's robes so Gideon walks free" },
+    { id: "scene10j", text: "Sign Stroud's paper to save you both, and leave the territory", textHot: "Sign Stroud's paper to save you both, and leave with Gideon" }
   ]
 };

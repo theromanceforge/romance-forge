@@ -4,7 +4,7 @@ export default {
   title: "The Marshal at the Door",
   text: `The marshal came up the coulee on Judge Blessing's order, and by the time the coffee boiled he had the summons out on the table.
 
-It lay on the bare planks between the tin cups, a single long sheet folded in three and opened flat, the creases standing up in little ridges. The paper was heavy and good, better than anything else in that cabin, and it had been carried a long way inside a man's coat and was warm from him and a little damp at one edge. Most of it was printed. The rest was filled in with a clerk's black ink, very upright. At the foot, a round seal had been pressed into the paper hard enough to raise it, so that the lamplight caught the edges of the letters: THE DISTRICT COURT OF THE TERRITORY OF MONTANA.
+It lay on the bare planks between the tin cups, a single long sheet folded in three and opened flat, the creases standing up in little ridges. The paper was heavy and good, better than anything else in that cabin. It had been carried a long way inside a man's coat and was warm from him and a little damp at one edge. Most of it was printed. The rest was filled in with a clerk's black ink, very upright. At the foot, a round seal had been pressed into the paper hard enough to raise it, so that the lamplight caught the edges of the letters: THE DISTRICT COURT OF THE TERRITORY OF MONTANA.
 
 [player_name] sat across from it and did not touch it. She was twenty-six years old and she had never been handed a paper by the law that wasn't a reward on her head.
 
@@ -59,7 +59,7 @@ Quarles finished his coffee and set the cup down upside down on the planks, a co
 "Take your time, ma'am," he said. "It's a long way down, and I'd as soon do it in daylight. But I've got till the coffee's gone cold."`,
   textHot: `The marshal came up the coulee on Judge Blessing's order, and by the time the coffee boiled he had the summons out on the table.
 
-It lay on the bare planks between the tin cups, a single long sheet folded in three and opened flat, the creases standing up in little ridges. The paper was heavy and good, better than anything else in that cabin, and it had been carried a long way inside a man's coat and was warm from him and a little damp at one edge. Most of it was printed. The rest was filled in with a clerk's black ink, very upright. At the foot, a round seal had been pressed into the paper hard enough to raise it, so that the lamplight caught the edges of the letters: THE DISTRICT COURT OF THE TERRITORY OF MONTANA.
+It lay on the bare planks between the tin cups, a single long sheet folded in three and opened flat, the creases standing up in little ridges. The paper was heavy and good, better than anything else in that cabin. It had been carried a long way inside a man's coat and was warm from him and a little damp at one edge. Most of it was printed. The rest was filled in with a clerk's black ink, very upright. At the foot, a round seal had been pressed into the paper hard enough to raise it, so that the lamplight caught the edges of the letters: THE DISTRICT COURT OF THE TERRITORY OF MONTANA.
 
 [player_name] sat across from it and did not touch it. She was twenty-six years old and she had never been handed a paper by the law that wasn't a reward on her head.
 
@@ -69,7 +69,7 @@ The man who had brought it sat on the stump at the end of the table with his coa
 
 Gideon had looked at him a long moment, and then at the empty white behind him, and then stood aside.
 
-Now Gideon stood with his back to the stove and his arms folded, and watched the marshal drink his coffee. He was thirty-five, and he had the look he always had in front of a lawman, careful and still, every part of him listening. She looked at his forearms crossed on his chest, the sleeves shoved back, and her body remembered the weight of them around her in the dark under the robe, so plainly that heat rose up her chest and into her face, and she bent her head over the cups so the marshal would not see it.
+Now Gideon stood with his back to the stove and his arms folded, and watched the marshal drink his coffee. He was thirty-five, and he had the look he always had in front of a lawman, careful and still, every part of him listening. She looked at his forearms crossed on his chest, the sleeves shoved back. Her body remembered the weight of them around her in the dark under the robe, so plainly that heat rose up her chest and into her face. She bent her head over the cups so the marshal would not see it.
 
 "You'd better read it, ma'am," Quarles said. "I'll read it out to you if you'd rather. Some folks like to hear it said."
 
@@ -113,7 +113,7 @@ Quarles finished his coffee and set the cup down upside down on the planks, a co
 
 "Take your time, ma'am," he said. "It's a long way down, and I'd as soon do it in daylight. But I've got till the coffee's gone cold."`,
   choices: [
-    { id: "scene10b", text: "Swear your deposition to the marshal at the cabin table", textHot: "Swear your deposition to the marshal at the cabin table, with Gideon's hand warm on your shoulder" },
-    { id: "scene10e", text: "Send the marshal back down the coulee empty-handed", textHot: "Send the marshal back down the coulee empty-handed and bar the door behind him, with Gideon close at your back" }
+    { id: "scene10b", text: "Swear your deposition to the marshal at the cabin table", textHot: "Swear your statement to the marshal with Gideon's hand on your shoulder" },
+    { id: "scene10e", text: "Send the marshal back down the coulee empty-handed", textHot: "Send the marshal away empty-handed and bar the door behind him" }
   ]
 };
