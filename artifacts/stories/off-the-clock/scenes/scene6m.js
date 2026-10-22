@@ -2,9 +2,9 @@ export default {
   id: "scene6m",
   layer: 6,
   title: "Lonnie Said No",
-  text: `He's left one window unboarded. Out of the whole house, every other pane screwed over with plywood, it's the little one in the upstairs bathroom, over the tub, facing the sound. He taped a big X across it with silver duct tape this afternoon and said it was too small to bother with. Then he dragged a kitchen chair up the stairs and set it in the tub, and he's been standing on the bath mat beside that chair for most of an hour, looking out.
+  text: `He's left one window unboarded. Out of the whole house, every other pane screwed over with plywood, it's the little one in the upstairs bathroom, over the tub, facing the sound. He taped a big X across it with silver duct tape this afternoon and said it was too small to bother with. Then he dragged a kitchen chair up the stairs and set it in the tub. He's been standing on the bath mat beside that chair for most of an hour, looking out.
 
-From it you can see two lots down. Lonnie's house. A low gray shape against the lighter gray of the water, and in the kitchen window a lantern, yellow, steady, moving now and then when Lonnie carries it from room to room.
+From it you can see two lots down. Lonnie's house. A low gray shape against the lighter gray of the water. In the kitchen window, a lantern. Yellow, steady, moving now and then when Lonnie carries it from room to room.
 
 "Sit down," you say from the doorway.
 
@@ -14,7 +14,7 @@ From it you can see two lots down. Lonnie's house. A low gray shape against the 
 
 "I said I'm fine."
 
-The wind comes across the sound in a long rising sheet and hits the house, and the little window flexes in its frame, and the tape X hums. Hollis puts his palm flat against the glass. His sleeves are pushed to the elbow, the way they were the first night he cooked for you, and in the light from the hall you can see the pale grafted skin of his left forearm, wrist to halfway up.
+The wind comes across the sound in a long rising sheet and hits the house, and the little window flexes in its frame, and the tape X hums. Hollis puts his palm flat against the glass. His sleeves are pushed to the elbow, the way they were the first night he cooked for you. In the hall light you can see the pale grafted skin of his left forearm, wrist to halfway up.
 
 "I should have put him in the truck," he says.
 
@@ -68,7 +68,7 @@ His breath comes out of him hard. You can see his chest going. You're angry too,
 
 He kisses you.
 
-Or he means to. He moves just as the wind hits the window behind him, and his head turns toward the sound of it, a half inch, a reflex he's had for twenty years, and his mouth lands at the corner of yours and mostly on your cheek, rough with stubble, and you've already moved too, up and toward him, and your nose hits his cheekbone hard enough to make your eyes water.
+Or he means to. He moves just as the wind hits the window behind him. His head turns toward the sound, a half inch, a reflex he's had for twenty years. His mouth lands at the corner of yours and mostly on your cheek, rough with stubble. You've already moved too, up and toward him. Your nose hits his cheekbone hard enough to make your eyes water.
 
 He pulls back. "Damn it."
 
@@ -86,7 +86,7 @@ You're both breathing hard. Neither of you has stepped back. His hand has come u
 
 "So am I."
 
-"Good," he says, and does it again, and this time he keeps his eyes on you and his head still, and gets it right. It's fast and it's hard and it doesn't last, a few seconds, his mouth on yours and both your hearts going, and his hand at your jaw, and the doorframe digging into your back. Then he lets you go and steps back as far as the little room allows, which is to the edge of the tub.
+"Good," he says, and does it again, and this time he keeps his eyes on you and his head still, and gets it right. It's fast and hard and it doesn't last. A few seconds. His mouth on yours, both your hearts going, his hand at your jaw, the doorframe digging into your back. Then he lets you go and steps back as far as the little room allows, which is to the edge of the tub.
 
 "That was a bad time to do that," he says.
 
@@ -96,18 +96,18 @@ You're both breathing hard. Neither of you has stepped back. His hand has come u
 
 "I didn't ask you to be."
 
-He looks at you a long moment. Then he turns back to the window, and after a second you come and stand beside him, close, your shoulder against his arm. The tape X hums. Your cheek stings where his stubble went across it, and your nose aches, and you can feel your pulse still going in your lip.
+He looks at you. Then he turns back to the window, and after a second you come and stand beside him, close, your shoulder against his arm. The tape X hums. Your cheek stings where his stubble went across it, and your nose aches, and you can feel your pulse still going in your lip.
 
 Two lots down, in Lonnie's kitchen window, the yellow lantern stops moving and settles, low, on what must be the kitchen table.`,
-  textHot: `He's left one window unboarded: the little one in the upstairs bathroom, over the tub, facing the sound. He taped a silver duct-tape X across it this afternoon and said it was too small to bother with, and he's been standing on the bath mat beside it for most of an hour.
+  textHot: `He's left one window unboarded: the little one in the upstairs bathroom, over the tub, facing the sound. He taped a silver duct-tape X across it this afternoon and said it was too small to bother with. He's been standing on the bath mat beside it for most of an hour.
 
-From it you can see two lots down. Lonnie's house, a low gray shape against the lighter gray of the water, and in the kitchen window a lantern, yellow, moving now and then as Lonnie carries it from room to room.
+From it you can see two lots down. Lonnie's house, a low gray shape against the lighter gray of the water. In the kitchen window, a lantern. Yellow, moving now and then as Lonnie carries it from room to room.
 
 "Sit down," you say from the doorway.
 
 "I'm fine."
 
-The wind comes across the sound in a long sheet and the window flexes, and the tape hums. He puts his palm flat on the glass. His sleeves are pushed to the elbow, and in the hall light you can see the grafted skin of his left forearm, pale and smooth from wrist to halfway up, and the muscle under it standing out where he's pressing.
+The wind comes across the sound in a long sheet and the window flexes, and the tape hums. He puts his palm flat on the glass. His sleeves are pushed to the elbow. In the hall light you can see the grafted skin of his left forearm, pale and smooth from wrist to halfway up. The muscle under it stands out where he's pressing.
 
 "I should have put him in the truck," he says. "I've hauled bigger men than Lonnie down ladders. I stood in his yard and let him talk me out of it."
 
@@ -135,7 +135,7 @@ The window bows. You both look at the yellow light, which wavers and holds.
 
 "Not tonight. Not you."
 
-You're angry too. Your face is hot and your hands are shaking with it, and he's close enough that you can feel the heat coming off him and smell the salt and sweat on his shirt from the last trip down to check the truck.
+You're angry too. Your face is hot and your hands are shaking with it. He's close enough that you can feel the heat coming off him. Salt and sweat on his shirt from the last trip down to check the truck.
 
 For a second neither of you says anything. The tape X hums behind him. Downstairs in the kitchen the weather radio reads its bulletin again, too faint to make out the words, only the rise and fall of the voice.
 
@@ -145,7 +145,7 @@ For a second neither of you says anything. The tape X hums behind him. Downstair
 
 He kisses you.
 
-He means to. The wind hits the window behind him just as he moves and his head turns toward the sound, half an inch, a reflex twenty years old, and his mouth lands at the corner of yours and mostly on your cheek, stubble scraping, and you've already come up toward him and your nose hits his cheekbone hard enough to make your eyes water.
+He means to. The wind hits the window behind him just as he moves. His head turns toward the sound, half an inch, a reflex twenty years old. His mouth lands at the corner of yours and mostly on your cheek, stubble scraping. You've already come up toward him. Your nose hits his cheekbone hard enough to make your eyes water.
 
 "Damn it."
 
@@ -165,7 +165,7 @@ Neither of you steps back. His hand is at your face, his thumb on your cheekbone
 
 "Good," he says, and this time he keeps his head still and his eyes on yours until the last second, and gets it right.
 
-It's fast and hard. His mouth opens yours and you let it, and his hand slides back into your hair and closes there, not pulling, holding, and the doorframe is against your spine and he's against the whole front of you, and you grab two fistfuls of his shirt and kiss him back as angry as he is. You feel him make a sound against your mouth. You feel his other hand flat on the doorframe beside your head, gripping the wood instead of you.
+It's fast and hard. His mouth opens yours and you let it. His hand slides back into your hair and closes there and holds. The doorframe is against your spine and he's against the whole front of you. You grab two fistfuls of his shirt and kiss him back as angry as he is. You feel him make a sound against your mouth. You feel his other hand flat on the doorframe beside your head, gripping the wood instead of you.
 
 Then he lets you go. He steps back to the edge of the tub, which is as far as the room allows, and stands there breathing.
 

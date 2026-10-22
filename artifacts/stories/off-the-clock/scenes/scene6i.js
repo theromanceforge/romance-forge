@@ -2,7 +2,7 @@ export default {
   id: "scene6i",
   layer: 6,
   title: "Spades",
-  text: `Lonnie deals like a man stacking firewood, fast, square, one card at a time to each of you around the table, and he doesn't look at his hands while he does it. He looks at you.
+  text: `Lonnie deals like a man stacking firewood. Fast, square, one card at a time around the table. He doesn't look at his hands while he does it. He looks at you.
 
 "Spades," he says. "You know it?"
 
@@ -12,7 +12,7 @@ export default {
 
 Hollis, across from you, picks up his cards without comment.
 
-The power is still on, but Hollis has lit the candles anyway, two of them in saucers on the kitchen table, because he says when it goes it goes all at once and he'd rather not hunt for matches in the dark. Rain comes over the roof in waves. Every few minutes the house leans a little on its pilings and the candle flames lean with it and then stand back up. On the counter the weather radio is turned down to a mutter.
+The power is still on, but Hollis has lit two candles anyway, in saucers on the kitchen table. When it goes, he says, it goes all at once. He'd rather not hunt for matches in the dark. Rain comes over the roof in waves. Every few minutes the house leans a little on its pilings and the candle flames lean with it and then stand back up. On the counter the weather radio is turned down to a mutter.
 
 "Here's all you need," Lonnie says. "Spades beat everything. A low spade beats a high heart. You follow the suit that's led if you've got it. If you don't, you can cut it with a spade, or throw off junk. Every time all three of us lay down a card, that's a book." He taps the table. "Before we play you tell me how many books you'll take. That's your bid. Take what you said, you get paid. Come up short, you get set back, and I write it down where everybody can see."
 
@@ -36,7 +36,7 @@ Lonnie writes it on the back of a feed-store receipt with a pencil stub. He writ
 
 Hollis lays down the first card, the king of clubs, and doesn't rise to it.
 
-You lose the first hand by one. You win the second. By the third you've stopped watching your own cards and started watching theirs, what falls when, who's out of hearts, and Lonnie notices it before Hollis does. He sits back in his chair with his cards against his chest.
+You lose the first hand by one. You win the second. By the third you've stopped watching your own cards and started watching theirs. What falls when. Who's out of hearts. Lonnie notices before Hollis does. He sits back in his chair with his cards against his chest.
 
 "Look at her," he says. "Hollis. Look at her counting."
 
@@ -52,17 +52,23 @@ Hollis looks at the book, and then at Lonnie, and says, "You're cutting me on pu
 
 "Every man for himself," Lonnie says. "I told you that at the start."
 
-He needles you both all night. He tells you Hollis eats standing up at the sink like a horse at a trough and Hollis says, "I sit down," and Lonnie says, "When company's here." He asks you what a doctor makes in Raleigh and when you tell him, roughly, he whistles and says he's in the wrong line of work and has been for fifty years. He bids nil on a hand, which means he says he'll take no books at all, and Hollis groans out loud, and Lonnie lays down his cards one at a time like he's dropping coins into a church plate and takes nothing, not a single book, and writes a hundred points in his own column with a flourish.
+He needles you both all night. He tells you Hollis eats standing up at the sink like a horse at a trough.
+
+"I sit down," Hollis says.
+
+"When company's here," Lonnie says.
+
+He asks what a doctor makes in Raleigh. When you tell him, roughly, he whistles. He's in the wrong line of work, he says, and has been for fifty years. He bids nil on a hand, which means he swears he'll take no books at all. Hollis groans out loud. Lonnie lays his cards down one at a time like coins into a church plate. He takes nothing, not a single book, and writes a hundred points in his own column with a flourish.
 
 "How," you say.
 
 "Patience," Lonnie says. "And a man across the table who can't stand to lose a trick he could win."
 
-At a quarter to ten the lights go. The refrigerator stops humming and the radio clicks over to its batteries and the kitchen shrinks down to the two candles and the three of you inside their circle. Nobody moves. Outside a long gust goes over, and the house takes it.
+At a quarter to ten the lights go. The refrigerator stops humming. The radio clicks over to its batteries. The kitchen shrinks down to two candles and the three of you inside their circle. Nobody moves. Outside a long gust goes over, and the house takes it.
 
 "Well," Lonnie says, in the dark. "That's that."
 
-He plays out the hand anyway. He takes the last book with the two of spades, the lowest card in the deck that can still beat everything else, and holds it up for you to see in the candlelight before he lays it down.
+He plays out the hand anyway. He takes the last book with the two of spades, the lowest card that can still beat everything else. He holds it up for you to see in the candlelight before he lays it down.
 
 Then he pushes his chair back.
 
@@ -92,7 +98,7 @@ Hollis gathers the cards. He does it slowly, squaring them on the table, turning
 
 The name comes and sits there. He doesn't pick it back up, and you don't either.
 
-The wind gets in under the plywood on the window over the sink and makes a sound like somebody blowing across a bottle. The candle nearest you gutters and recovers. You're aware of the width of the table, which isn't much, and of the fact that you haven't looked away from him since Lonnie left, and that he hasn't either.
+The wind gets in under the plywood on the window over the sink and makes a sound like somebody blowing across a bottle. The candle nearest you gutters and recovers. You're aware of the width of the table, which isn't much. You haven't looked away from him since Lonnie left. He hasn't either.
 
 "You should sleep," he says.
 
@@ -100,8 +106,8 @@ The wind gets in under the plywood on the window over the sink and makes a sound
 
 Neither of you gets up. He reaches out and moves the deck an inch to the left, square with the table edge, and takes his hand back.
 
-Between you on the table the receipt lies face up where Lonnie left it, in the candlelight, DOC at the top of the winning column, and next to it the two of spades, by itself.`,
-  textHot: `Lonnie deals like a man stacking firewood, fast and square, one card at a time to each of you, and he doesn't look at his hands while he does it. He looks at you.
+Between you on the table the receipt lies face up where Lonnie left it. DOC at the top of the winning column. Next to it, the two of spades, by itself.`,
+  textHot: `Lonnie deals like a man stacking firewood. Fast and square, one card at a time to each of you. He doesn't look at his hands while he does it. He looks at you.
 
 "Spades. You know it?"
 
@@ -127,17 +133,17 @@ Lonnie writes it on the back of a feed-store receipt with a pencil stub. DOC at 
 
 "He always says four," Lonnie tells you. "He'd bid four on a hand of grocery coupons."
 
-You lose the first hand by one. By the third you've stopped watching your own cards and started watching theirs, who's out of hearts, what's left, and Lonnie sits back in his chair with his cards against his chest.
+You lose the first hand by one. By the third you've stopped watching your own cards and started watching theirs. Who's out of hearts. What's left. Lonnie sits back in his chair with his cards against his chest.
 
 "Hollis. Look at her counting."
 
 "I see her," Hollis says. He doesn't look up from his hand when he says it, and then he does, and keeps looking.
 
-Lonnie needles you both all night. He tells you Hollis eats standing at the sink like a horse at a trough. He bids nil, which means he swears he'll take no books at all, and lays down his cards one at a time like coins in a church plate and takes nothing, and writes a hundred points in his own column with a flourish.
+Lonnie needles you both all night. He tells you Hollis eats standing at the sink like a horse at a trough. He bids nil, which means he swears he'll take no books at all. He lays his cards down one at a time like coins in a church plate and takes nothing. Then he writes a hundred points in his own column with a flourish.
 
 "Patience," he says. "And a man across the table who can't stand to lose a trick he could win."
 
-At a quarter to ten the lights go. The refrigerator stops humming and the kitchen shrinks to the two candles and the three of you inside their circle. Lonnie plays out the hand anyway and takes the last book with the two of spades, and holds it up for you to see before he lays it down.
+At a quarter to ten the lights go. The refrigerator stops humming and the kitchen shrinks to the two candles and the three of you inside their circle. Lonnie plays out the hand anyway. He takes the last book with the two of spades and holds it up for you to see before he lays it down.
 
 "I'm done," he says. He adds up the receipt with his lips moving and turns it around. DOC is ahead. H is a long way third. "Hollis. You know where I am."
 
@@ -151,7 +157,7 @@ His flashlight beam goes down the hall ahead of him. The back bedroom door shuts
 
 Then it's the two of you and the candles.
 
-Hollis gathers the cards, slowly, squaring them, turning the odd one right way up. When he comes to the two of spades he sets it apart, face up, beside the receipt. His cuffs are buttoned at the wrists. His hands are big and careful and there's an old white nick across one knuckle, and you've been watching them all night, lay a card, take a book, rub the edge of the table with his thumb when Lonnie got under his skin.
+Hollis gathers the cards, slowly, squaring them, turning the odd one right way up. When he comes to the two of spades he sets it apart, face up, beside the receipt. His cuffs are buttoned at the wrists. His hands are big and careful, an old white nick across one knuckle. You've been watching them all night. Lay a card. Take a book. Rub the table edge with his thumb when Lonnie got under his skin.
 
 "You were watching my hands," he says.
 
@@ -179,13 +185,13 @@ The heat of it goes down through you and settles low, and you sit with it, and y
 
 "We sit."
 
-So you sit. The candle nearest you burns down a quarter inch. He watches you the whole time, openly now, the way he never does in daylight, your mouth and your hands and your throat when you swallow, and you watch him back, and the wind goes over the house and the house takes it. Once he reaches across and moves the deck a little to the left, square with the table edge, and his fingers stop an inch from yours on the wood, and stay there, and then he takes his hand back and folds his arms.
+So you sit. The candle nearest you burns down a quarter inch. He watches you the whole time, openly now, the way he never does in daylight. Your mouth. Your hands. Your throat when you swallow. You watch him back. The wind goes over the house and the house takes it. Once he reaches across and squares the deck with the table edge. His fingers stop an inch from yours on the wood. They stay there. Then he takes his hand back and folds his arms.
 
 "You're good at that," you say. "Stopping."
 
 "I'm practicing," he says. "I'll be worse at it tomorrow."
 
-Between you on the table the receipt lies face up in the candlelight, DOC at the top of the winning column, and next to it the two of spades, by itself.`,
+Between you on the table the receipt lies face up in the candlelight. DOC at the top of the winning column. Next to it, the two of spades, by itself.`,
   choices: [
     { id: "scene7i", text: "Go to Hollis's room and ask for nothing but sleep", textHot: "Go to Hollis's room and ask for nothing but sleep" },
     { id: "scene7j", text: "Stay up with Hollis at the window as the gusts climb", textHot: "Stay up with Hollis at the window as the gusts climb" }

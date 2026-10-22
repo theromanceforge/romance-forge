@@ -2,9 +2,9 @@ export default {
   id: "scene6j",
   layer: 6,
   title: "Stairwell",
-  text: `His stairs were built for a smaller man in a drier century. They go up from the end of the kitchen in one steep run, sixteen treads, boxed in by beadboard on both sides, with a single handrail of bare pine worn dark and smooth where hands have gone up and down it for sixty years. Two people can't pass on them. You learned that this afternoon carrying towels up while he carried a sheet of plywood down, and you had to back all the way to the bottom.
+  text: `His stairs were built for a smaller man in a drier century. They go up from the end of the kitchen in one steep run. Sixteen treads, boxed in by beadboard. A single handrail of bare pine, worn dark and smooth by sixty years of hands. Two people can't pass on them. You learned that this afternoon carrying towels up while he carried a sheet of plywood down, and you had to back all the way to the bottom.
 
-At ten the power goes. You're upstairs. The light in the spare room dies and the window unit groans to a stop, and for a second the only light anywhere is the lightning, which comes in white around the edges of the plywood and makes the whole room jump.
+At ten the power goes. You're upstairs. The light in the spare room dies. The window unit groans to a stop. For a second the only light is lightning, white around the edges of the plywood, and the whole room jumps.
 
 "Stay where you are," he calls from below. "I'll bring a light."
 
@@ -12,13 +12,13 @@ You don't stay where you are. You've been in that room since supper with your ha
 
 Halfway, he comes up.
 
-He has a camping lantern, the battery kind, and he's holding it low, by his hip, so that the light comes up from under and fills the narrow box of the stairwell and throws your two shadows enormous on the ceiling. He stops three treads below you. That puts his eyes level with yours.
+He has a battery lantern and he's holding it low, by his hip. The light comes up from under and fills the narrow stairwell. It throws your two shadows enormous on the ceiling. He stops three treads below you. That puts his eyes level with yours.
 
 "I said stay put."
 
 "I heard you."
 
-He almost smiles. The wind hits the side of the house, a long shove, and the whole stairwell creaks around you like the hull of a boat, and you take hold of the rail with both hands.
+He almost smiles. The wind hits the side of the house, a long shove. The whole stairwell creaks like the hull of a boat. You take hold of the rail with both hands.
 
 "It does that," he says. "It's done it for every storm since 1962. It'll do it all night."
 
@@ -28,7 +28,7 @@ He almost smiles. The wind hits the side of the house, a long shove, and the who
 
 "I know that too."
 
-He doesn't reach for you. He sets the lantern down on the tread between his feet, so the light is lower still, and puts one hand on the rail below yours, not touching, and the other flat on the beadboard wall. You can see the lantern light in his eyes. You can see a scrape across the back of his knuckles from the plywood and a fleck of white paint on his jaw.
+He doesn't reach for you. He sets the lantern down on the tread between his feet, so the light is lower still. One hand goes to the rail below yours, not touching. The other goes flat on the beadboard. You can see the lantern light in his eyes. You can see a scrape across the back of his knuckles from the plywood and a fleck of white paint on his jaw.
 
 "Come down to the kitchen," he says. "I'll make you something hot. Lonnie's asleep. It's warmer down there."
 
@@ -46,13 +46,13 @@ You look at him. Your throat has gone tight and your eyes sting, and you let the
 
 "Not this week," he says. "That's different."
 
-The wind comes again. This time the lantern on the step slides an inch toward the edge of the tread, and he catches it with his foot without looking, and doesn't take his eyes off you.
+The wind comes again. This time the lantern slides an inch toward the edge of the tread. He catches it with his foot without looking. His eyes don't leave you.
 
-You come down one step. Your hands let go of the rail and take you there. Now he's two treads below and his face is closer, tipped up a little, and you can hear him breathing, and he's gone very still the way he goes still when he's listening for something in a house.
+You come down one step. Your hands let go of the rail and take you there. Now he's two treads below, his face tipped up a little. You can hear him breathing. He's gone quiet, the way he does when he's listening for something in a house.
 
 He doesn't move. He's waiting. You know that if you came down one more step he'd be right there.
 
-You lean in. He does too, a fraction, and stops. You're so close you can feel the warmth of his face against yours, and smell the cut pine on him, and you see his eyes drop to your mouth and stay there.
+You lean in. He does too, a fraction, and stops. You're close enough to feel the warmth of his face and smell the cut pine on him. His eyes drop to your mouth and stay there.
 
 Your hand is shaking on the rail. You can feel it in the wood.
 
@@ -82,10 +82,10 @@ The wind drops for a moment. In the lull you can hear, from the back of the hous
 
 "I've done it before."
 
-He picks up the lantern and goes down backward, one tread at a time, one hand on the rail, the light swinging in slow arcs across the beadboard, and keeps his eyes on you the whole way, and you come down after him, one step, then the next.
+He picks up the lantern and goes down backward, one tread at a time, one hand on the rail. The light swings in slow arcs across the beadboard. He keeps his eyes on you the whole way. You come down after him, one step, then the next.
 
-At the bottom he stops and holds the lantern up for you, and at the top of the stairwell, on the ceiling, your shadow and his are still close together, almost touching, swaying in the swinging light.`,
-  textHot: `His stairs were built for a smaller man in a drier century. Sixteen treads in one steep run from the end of the kitchen, boxed in by beadboard on both sides, with a single pine handrail worn dark where hands have gone up and down it for sixty years. Two people can't pass on them. You found that out this afternoon carrying towels up while he carried plywood down, and you backed all the way to the bottom with him following, step for step, a sheet of plywood and a foot of air between you.
+At the bottom he holds the lantern up for you. On the stairwell ceiling your shadow and his are still close together. Almost touching. Swaying in the light.`,
+  textHot: `His stairs were built for a smaller man in a drier century. Sixteen treads in one steep run from the end of the kitchen, boxed in by beadboard. A single pine handrail, worn dark by sixty years of hands. Two people can't pass on them. You found that out this afternoon, carrying towels up while he carried plywood down. You backed all the way to the bottom with him following step for step. A sheet of plywood and a foot of air between you.
 
 At ten the power goes. You're upstairs. The window unit groans to a stop and the only light is lightning, white around the edges of the plywood.
 
@@ -95,19 +95,19 @@ You don't. You've sat in that room since supper listening to the house, and you 
 
 Halfway, he comes up.
 
-He's carrying a battery lantern low by his hip, so the light fills the narrow box of the stairwell from underneath and throws your shadows huge across the ceiling. He stops three treads below you. That puts his eyes level with yours.
+He's carrying a battery lantern low by his hip. The light fills the stairwell from underneath and throws your shadows huge across the ceiling. He stops three treads below you. That puts his eyes level with yours.
 
 "I said stay put."
 
 "I heard you."
 
-The wind shoves the house, and the stairwell creaks around you like the hull of a boat, and you grab the rail with both hands.
+The wind shoves the house. The stairwell creaks around you like the hull of a boat. You grab the rail with both hands.
 
 "Your hands are shaking," he says.
 
 "I know."
 
-He sets the lantern on the tread between his feet. One of his hands goes to the rail below yours, not touching. The other goes flat on the wall beside your hip. He's wearing a gray T-shirt under an unbuttoned flannel, the cuffs buttoned at his wrists, and the lantern light comes up under his jaw and catches a fleck of white paint there, and the pulse beside it, going hard.
+He sets the lantern on the tread between his feet. One of his hands goes to the rail below yours, not touching. The other goes flat on the wall beside your hip. Gray T-shirt, flannel hanging open. The lantern light comes up under his jaw and catches a fleck of white paint there. The pulse beside it is going hard.
 
 "Come down to the kitchen," he says. "I'll make you something hot."
 
@@ -115,15 +115,17 @@ He sets the lantern on the tread between his feet. One of his hands goes to the 
 
 "You're halfway down a flight of stairs in the dark."
 
-You come down one step. Your hands let go of the rail and take you there. Now he's two treads below and his face is tipped up to yours, close enough that you can feel his breath on your chin, and he's gone very still, the way he goes still listening for something in a house.
+You come down one step. Your hands let go of the rail and take you there. Now he's two treads below, his face tipped up to yours. You can feel his breath on your chin. He's gone quiet, the way he does when he's listening for something in a house.
 
 "Hollis."
 
 "I'm right here."
 
-Lightning goes off outside, and for a white instant the whole stairwell is lit, every knot in the beadboard, the gray in his stubble, his mouth. Then it's lantern light again, and the thunder comes up through the treads into the soles of your feet, and he hasn't looked away from you once.
+Lightning goes off outside. For a white instant the whole stairwell is lit: every knot in the beadboard, the gray in his stubble, his mouth. Then it's lantern light again. The thunder comes up through the treads into the soles of your feet. He hasn't looked away from you once.
 
-You lean in. He does too, a fraction, and stops, and his eyes drop to your mouth and stay there, and you hear the breath go out of him. Your forehead is almost against his. You can smell cut pine and coffee and the rain in his hair. His hand on the wall has moved; the side of it is against your hip now, through your shirt, warm, not holding, and you're aware of nothing in the world but that hand.
+You lean in. He does too, a fraction, and stops. His eyes drop to your mouth and stay there. You hear the breath go out of him.
+
+Your forehead is almost against his. Cut pine, coffee, rain in his hair. His hand on the wall has moved. The side of it rests against your hip through your shirt, warm, not holding. Nothing in the world exists but that hand.
 
 Your fingers are shaking on the rail. You can feel it in the wood.
 
@@ -155,9 +157,9 @@ The wind drops. In the lull, from the back of the house, behind his shut door, L
 
 "Kitchen," Hollis says. "Something hot. You can sit on the counter and tell me how badly I'm making it."
 
-He picks up the lantern and goes down backward, one tread at a time, one hand on the rail, the light swinging slow across the beadboard. He keeps his eyes on you the whole way. You come down after him with your hand on the rail where his was, and the wood is still warm.
+He picks up the lantern and goes down backward, one tread at a time. The light swings slow across the beadboard. He keeps his eyes on you the whole way. You come down after him with your hand on the rail where his was, and the wood is still warm.
 
-At the bottom he stops and holds the lantern up for you, and on the ceiling of the stairwell your two shadows are leaning together, almost touching, swaying with the swinging light.`,
+At the bottom he holds the lantern up for you. On the stairwell ceiling your two shadows lean together. Almost touching. Swaying with the light.`,
   choices: [
     { id: "scene7j", text: "Stay downstairs with him by the windows", textHot: "Stay downstairs with him by the windows" },
     { id: "scene7k", text: "Tell him the rules are off, his and yours", textHot: "Tell him the rules are off, his and yours" }

@@ -2,11 +2,11 @@ export default {
   id: "scene6o",
   layer: 6,
   title: "The Landline",
-  text: `The phone on his kitchen wall is older than you are. It's beige, with a rotary dial and a cord that was coiled once and has been stretched out over the years into long loose loops, so it reaches all the way to the stove. Hollis has been on it every half hour since six.
+  text: `The phone on his kitchen wall is older than you are. It's beige, with a rotary dial. The cord was coiled once. Years of stretching have pulled it into long loose loops that reach all the way to the stove. Hollis has been on it every half hour since six.
 
-He calls. He lets it ring. Lonnie answers, or doesn't, and if he does they say four or five sentences to each other, and Hollis hangs up and writes the time on the back of an envelope stuck to the refrigerator. There are eight times on it now.
+He calls. He lets it ring. Lonnie answers, or doesn't. If he does, they say four or five sentences to each other. Then Hollis hangs up and writes the time on the back of an envelope stuck to the refrigerator. There are eight times on it now.
 
-At a quarter to ten he dials again. You're at the table with a mug of tea you've stopped drinking. The power went an hour ago and the kitchen's lit by the lantern on the counter, and through the wall you can hear the wind working at the plywood, steady, like somebody leaning on a door.
+At a quarter to ten he dials again. You're at the table with a mug of tea you've stopped drinking. The power went an hour ago. The kitchen's lit by the lantern on the counter. Through the wall you can hear the wind working at the plywood, steady, like somebody leaning on a door.
 
 It rings five times.
 
@@ -34,7 +34,7 @@ You can tell from across the room that there's no dial tone. There's no sound at
 
 "Line's down," he says. He says it the way you'd read a blood pressure off a cuff. "Pole on Shoal Road, probably. They always go."
 
-He stands with the dead receiver against his ear a while longer, as though Lonnie might come back on, and then he lowers it and holds it at his side, and the long cord sways down to the floor and back up.
+He keeps the dead receiver against his ear a while longer, as though Lonnie might come back on. Then he lowers it to his side. The long cord sways down to the floor and back up.
 
 Then he puts his free hand flat on the wall beside the phone and leans on it, and his head goes down.
 
@@ -42,7 +42,7 @@ It's not loud. You've heard grown men break in hallways, in family rooms with th
 
 You get up. You cross the kitchen. You don't ask him anything, and you don't say his name. You put your arms around him from the side, around his ribs, and your face against his shoulder blade, and hold on.
 
-He goes rigid. For a second you think he'll pull away. Then the breath goes out of him all at once and he turns, half around, into you, and his forehead comes down onto the top of your head and stays there. He's shaking. You can feel it through his whole body.
+He goes rigid. For a second you think he'll pull away. Then the breath goes out of him all at once. He turns half around, into you. His forehead comes down onto the top of your head and stays there. He's shaking. You can feel it through his whole body.
 
 "I can't do it again," he says into your hair. "I can't stand there and listen to it go quiet. Not him."
 
@@ -58,13 +58,13 @@ When he lifts his head his face is wet. He doesn't wipe it. He looks at you from
 
 He kisses you.
 
-He's still got the receiver in his hand. He's forgotten it. When he brings that hand up to your face the cord comes with it, all those long loops, and swings across between you and catches your elbow, and the receiver itself knocks against your jaw, cold and hard. You both jerk back.
+He's still got the receiver in his hand. He's forgotten it. When he brings that hand up to your face, the cord comes with it, all those long loops. It swings across between you and catches your elbow. The receiver knocks against your jaw, cold and hard. You both jerk back.
 
 "Sorry," he says. "God. Sorry."
 
 "It's fine. It's—you're still holding the phone."
 
-He looks at his hand as if it belongs to somebody else. The cord is wrapped once around your forearm and once around his wrist, tying the two of you together, and the receiver is dangling against your hip.
+He looks at his hand as if it belongs to somebody else. The cord is wrapped once around your forearm and once around his wrist, tying you together. The receiver dangles against your hip.
 
 A sound comes out of him that's half a laugh and half the other thing.
 
@@ -73,7 +73,7 @@ He unwinds the cord from your arm, carefully, one loop at a time. He doesn't han
 "Thank you," he says.
 
 Behind him, against the beige wall, the dead receiver turns slowly on its long cord and knocks, once, against the baseboard.`,
-  textHot: `The phone on his kitchen wall is older than you are. Beige, rotary dial, the cord stretched over the years into long loose loops that reach all the way to the stove. Hollis has been on it every half hour since six, and every time he hangs up he writes the time on the back of an envelope stuck to the refrigerator. There are eight times on it.
+  textHot: `The phone on his kitchen wall is older than you are. Beige, rotary dial, the cord stretched over the years into long loose loops that reach all the way to the stove. Hollis has been on it every half hour since six. Every time he hangs up, he writes the time on the back of an envelope stuck to the refrigerator. There are eight times on it.
 
 At a quarter to ten he dials again. The power went an hour ago. The kitchen is lantern light, and through the wall the wind works at the plywood like somebody leaning on a door.
 
@@ -93,7 +93,7 @@ A loud crackle on the line, like a branch breaking. Then nothing.
 
 "Lonnie?" He jiggles the hook, hard, three times. Listens. You can tell from across the room there's no dial tone. "Line's down," he says, flat. "Pole on Shoal Road. They always go."
 
-He keeps the dead receiver at his ear a while longer. Then he lowers it to his side, and the long cord sways down to the floor and back up, and he puts his free hand flat on the wall beside the phone and leans on it, and his head goes down.
+He keeps the dead receiver at his ear a while longer. Then he lowers it to his side. The long cord sways down to the floor and back up. He puts his free hand flat on the wall beside the phone and leans on it, and his head goes down.
 
 It isn't loud. His shoulders go up and stay up. His breath catches, and catches again, and the hand on the wall closes into a fist against the paint.
 
@@ -111,7 +111,7 @@ When he lifts his head his face is wet. He doesn't wipe it. He looks at you from
 
 He kisses you.
 
-He's still holding the receiver. When that hand comes up to your face the cord comes with it and swings across between you and the receiver knocks your jaw, cold and hard, and you both jerk back.
+He's still holding the receiver. When that hand comes up to your face, the cord comes with it. The receiver swings across and knocks your jaw, cold and hard. You both jerk back.
 
 "God. Sorry."
 
@@ -119,9 +119,9 @@ He's still holding the receiver. When that hand comes up to your face the cord c
 
 He looks at his hand like it belongs to somebody else. The cord has gone once around your forearm and once around his wrist, and the receiver hangs against your hip. A sound comes out of him that's half a laugh.
 
-He unwinds it from your arm one loop at a time, slowly, his fingers on the inside of your wrist, your elbow, and his eyes stay on your face the whole time. Then he lets the receiver drop and swing against the wall.
+He unwinds it from your arm one loop at a time, slowly. His fingers on the inside of your wrist, your elbow. His eyes stay on your face the whole time. Then he lets the receiver drop and swing against the wall.
 
-Both his hands come to your face, empty now. He kisses you again and nothing gets in the way. It's slow, then not slow. It tastes like salt. He backs you one step into the edge of the counter and you go, and his hands slide down your neck to your shoulders and hold on there, hard. You get your hands in the back of his shirt. He makes a low sound into your mouth and kisses you deeper, and you feel his whole body lean into yours, heavy and warm and still shaking a little.
+Both his hands come to your face, empty now. He kisses you again and nothing gets in the way. It's slow, then not slow. It tastes like salt. He backs you one step into the edge of the counter and you go, and his hands slide down your neck to your shoulders and hold on there, hard. You get your hands in the back of his shirt. He makes a low sound into your mouth and kisses you deeper. His whole body leans into yours, heavy and warm and still shaking a little.
 
 When he stops, he doesn't go far. His forehead stays against yours and his eyes stay shut.
 

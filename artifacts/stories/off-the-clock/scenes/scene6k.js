@@ -2,21 +2,21 @@ export default {
   id: "scene6k",
   layer: 6,
   title: "Counting Gusts",
-  text: `The gusts come in sets, the way waves do. You've worked that out by half past eight. A long one, then two short ones close behind it, then a gap, and in the gap the rain lets up just enough that you can hear the gutters running.
+  text: `The gusts come in sets, the way waves do. You've worked that out by half past eight. A long one, then two short ones close behind it, then a gap. In the gap the rain lets up just enough that you can hear the gutters running.
 
-You're sitting on the floor of his hallway with your back against the wall. It was his idea, the hallway. It's the middle of the house, he said, no windows, two walls between you and the weather on every side, and if you can't sleep you might as well not sleep somewhere sensible. He brought down the quilt from the spare room and folded it in half for you to sit on and went back to the kitchen. You can see him from here through the doorway, at the table with the tide chart, the lantern turned low.
+You're sitting on the floor of his hallway with your back against the wall. It was his idea, the hallway. It's the middle of the house, he said. No windows, two walls between you and the weather on every side. If you can't sleep, you might as well not sleep somewhere sensible. He brought down the quilt from the spare room and folded it in half for you to sit on and went back to the kitchen. You can see him from here through the doorway, at the table with the tide chart, the lantern turned low.
 
 At the far end of the hall the back bedroom door is shut. A line of light shows under it. Lonnie's radio is going behind it, very quiet, a man's voice reading numbers.
 
-You have your watch on. It's a plain steel one with a second hand, a nurse gave it to you in your first year as a resident, and you've worn it on every shift since, face turned to the inside of your wrist so you can read it with your hands busy. You're reading it now.
+You have your watch on. It's a plain steel one with a second hand. A nurse gave it to you in your first year as a resident. You've worn it on every shift since, face turned to the inside of your wrist so you can read it with your hands busy. You're reading it now.
 
-The long gust starts. You hear it come across the sound before it hits, a rising hiss, and then the house takes it and the wall at your back hums. You watch the second hand. Eight seconds. Ten. It lets go. The two short ones come, and you count those too, under your breath, one and two and three and four, the way you count chest compressions when somebody's heart has stopped, steady, out loud, so the team can hear where you are. Then the gap.
+The long gust starts. You hear it come across the sound before it hits, a rising hiss, and then the house takes it and the wall at your back hums. You watch the second hand. Eight seconds. Ten. It lets go. The two short ones come, and you count those too, under your breath. One and two and three and four. It's how you count chest compressions when somebody's heart has stopped. Steady, out loud, so the team can hear where you are. Then the gap.
 
 You don't know when you started counting. Sometime after supper. You've been doing it for an hour and you can't make yourself stop.
 
 The gap ends. Long one. You count.
 
-Somewhere in the second short gust your other hand goes to your wrist, two fingers laid in the groove beside the tendon, the way your hand has gone there ten thousand times on other people, and you're counting your own pulse against the second hand. It's fast. A hundred and twelve, give or take. You start over to be sure.
+Somewhere in the second short gust your other hand goes to your wrist. Two fingers in the groove beside the tendon, the way they've gone there ten thousand times on other people. You're counting your own pulse against the second hand. It's fast. A hundred and twelve, give or take. You start over to be sure.
 
 "What's it at?"
 
@@ -24,7 +24,7 @@ He's in the kitchen doorway. You didn't hear him get up.
 
 You take your fingers off your wrist. "What's what at?"
 
-"You were taking your pulse." He doesn't come any closer. He leans on the doorframe with his arms crossed, and his sleeves are rolled down and buttoned, and the lantern is behind him so you can't see much of his face. "I've seen enough people do it. Mostly they're not doctors."
+"You were taking your pulse." He doesn't come any closer. He leans on the doorframe with his arms crossed, sleeves rolled down and buttoned. The lantern is behind him, so you can't see much of his face. "I've seen enough people do it. Mostly they're not doctors."
 
 "It's a habit."
 
@@ -79,15 +79,15 @@ The two short gusts come. Your fingers find your wrist again before you can stop
 The gap comes, the quiet one, and in it you can hear the gutters, and Lonnie's radio, and your own breathing. Your thumb is on the buckle of the strap. You haven't undone it.
 
 He hasn't moved. Across the narrow hall his hand is still out, palm up, in the low light from the kitchen, open and steady, waiting.`,
-  textHot: `The gusts come in sets, the way waves do. A long one, then two short ones close behind it, then a gap, and in the gap the rain lets up enough that you can hear the gutters running.
+  textHot: `The gusts come in sets, the way waves do. A long one, then two short ones close behind it, then a gap. In the gap the rain lets up enough that you can hear the gutters running.
 
-You're on the floor of his hallway with your back to the wall, on the spare-room quilt he folded in half for you. The middle of the house, he said. No windows. If you can't sleep you might as well not sleep somewhere sensible. Then he went back to the kitchen table and the tide chart, and you can see him through the doorway in the low lantern light, and you've been watching him almost as long as you've been watching your watch.
+You're on the floor of his hallway with your back to the wall, on the spare-room quilt he folded in half for you. The middle of the house, he said. No windows. If you can't sleep you might as well not sleep somewhere sensible. Then he went back to the kitchen table and the tide chart. You can see him through the doorway in the low lantern light. You've been watching him almost as long as you've been watching your watch.
 
 At the far end of the hall the back bedroom door is shut, a line of light under it, Lonnie's radio murmuring behind it.
 
 The watch is plain steel with a second hand, a gift from a nurse your first year as a resident. You wear the face on the inside of your wrist so you can read it with your hands busy. You're reading it now.
 
-The long gust comes across the sound, a rising hiss, and the house takes it and the wall hums against your spine. Eight seconds. Ten. The two short ones, and you count those under your breath, one and two and three and four, the way you count chest compressions when somebody's heart has stopped, out loud, so everybody knows where you are.
+The long gust comes across the sound, a rising hiss, and the house takes it and the wall hums against your spine. Eight seconds. Ten. The two short ones, and you count those under your breath. One and two and three and four. It's how you count chest compressions when somebody's heart has stopped, out loud, so everybody knows where you are.
 
 Somewhere in the second short gust two fingers of your other hand settle in the groove beside the tendon of your wrist. Your own pulse. It's fast.
 
@@ -105,11 +105,11 @@ He comes and sits on the floor across the hall from you, back to the opposite wa
 
 "Is that the wind?"
 
-You look at him, at his face in the low light, his mouth, the unbuttoned collar where his throat goes into his shirt, and you don't answer, and he watches you not answer, and something changes in the way he's sitting.
+You look at him. His face in the low light, his mouth, the open collar where his throat goes into his shirt. You don't answer. He watches you not answer, and something changes in the way he's sitting.
 
 "That's what I thought," he says quietly.
 
-From the back bedroom comes a cough, and the creak of bedsprings, and the radio goes quieter, as if Lonnie's turned it down. Hollis's head turns toward the door and stays turned for a long second, his whole face gone still the way it does when he's listening to a house. Then he looks back at you.
+From the back bedroom comes a cough, and the creak of bedsprings, and the radio goes quieter, as if Lonnie's turned it down. Hollis's head turns toward the door and stays turned. He doesn't breathe until the bedsprings stop. Then he looks back at you.
 
 "He's fine," he says, mostly to himself.
 
@@ -133,13 +133,13 @@ Your fingers drift back toward your wrist before you can stop them. He watches t
 
 "I watched you strap it on this morning before you'd put your shoes on. You check it before you look at the sky." His hand stays out. "I want to take it off you. I'll be honest about why. One, I want you to sit in my hallway one night without keeping count of anything. Two, I'd like to be the reason your pulse is up, and know it, without that thing on your wrist telling you to worry about it."
 
-You can't look away from him. The gap comes, the quiet one, the gutters, Lonnie's radio low behind his door, and in it you can hear your own breathing and his, and his is not as even as it was.
+You can't look away from him. The gap comes. The quiet one: the gutters, Lonnie's radio low behind his door. In it you can hear your own breathing and his. His is not as even as it was.
 
 "And three?" you say.
 
 "Three is I'm not going to kiss you tonight." He says it flat and steady, his eyes on your mouth. "With Lonnie down the hall, and you sitting on my floor counting. I want to. When I do, you won't be counting anything."
 
-The heat of that lands low and stays. Your thumb finds the buckle of the strap. You don't undo it yet. You hold it there, feeling the little steel tongue under your thumb, and he watches your thumb, and the long gust starts its hiss across the sound and neither of you counts it.
+The heat of that lands low and stays. Your thumb finds the buckle of the strap. You don't undo it yet. You hold it there, the little steel tongue under your thumb. He watches your thumb. The long gust starts its hiss across the sound, and neither of you counts it.
 
 Across the narrow hall his hand is still out, palm up, open and steady in the lantern light, waiting.`,
   choices: [
