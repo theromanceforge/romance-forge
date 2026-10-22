@@ -2,9 +2,9 @@ export default {
   id: "scene8h",
   layer: 8,
   title: "Pell Confesses",
-  text: `Marcus Pell arrived at the penthouse a little after eight that night, alone, without his briefcase, and when Nolan Greer opened the door the fixer walked past him into the kitchen and sat down at the marble counter across from [player_name] as if his legs had made the decision for him.
+  text: `Marcus Pell arrived at the penthouse a little after eight that night, alone, without his briefcase. When Nolan Greer opened the door, the fixer walked past him into the kitchen. He sat down at the marble counter across from [player_name] as if his legs had made the decision for him.
 
-She had never seen him without a pen in his hand. He was about sixty, silver-haired, tailored, a man who had spent forty years arranging the world into quieter shapes. Tonight his tie was loose and there was a gray look under his tan.
+She had never seen him without a pen in his hand. Silver-haired and tailored, he had spent forty years arranging the world into quieter shapes. Tonight his tie was loose and there was a gray look under his tan.
 
 "The board has the recording," he said. "So does the prosecutor's office. I've spent the day on the phone, and for once nobody is taking my calls."
 
@@ -30,7 +30,7 @@ Nolan didn't move. His cufflink clicked once against the window frame.
 
 "Where is she?" Nolan said. His voice was very quiet.
 
-Pell looked at him for a long moment.
+Pell looked at him and didn't answer right away.
 
 "I don't know," he said. "I swear that to you. She didn't get on the plane. The money in Zurich has moved twice since, both times on her codes, both times to accounts I can't see into. Maybe she's alive and spending it. Maybe someone else has her codes. I've had people looking for months. I've found nothing I would put in front of a judge."
 
@@ -38,7 +38,7 @@ Pell looked at him for a long moment.
 
 "I told Brooks she was travelling." He spread his hands. "It was what she'd asked me to say. It was also what kept the company's name out of a homicide file. I won't pretend those were separate reasons."
 
-[player_name] sat very still. Every piece of it fit what she knew. The blank seat. The hangar. The eleven fifty-eight booking. The perfume capped on the lobby step, as if someone had meant to come back for it. And none of it told her what had happened in the eleven minutes between the lobby door and the black car.
+[player_name] didn't move. Every piece of it fit what she knew. The blank seat. The hangar. The eleven fifty-eight booking. The perfume capped on the lobby step, as if someone had meant to come back for it. And none of it told her what had happened in the eleven minutes between the lobby door and the black car.
 
 "What aren't you telling us?" she said.
 
@@ -50,7 +50,7 @@ Pell smiled faintly. It was the first honest expression she'd seen on him.
 
 "It's advice from someone who has drafted a great many sworn statements." He buttoned his jacket. "Goodnight, Nolan."
 
-He let himself out. The door clicked shut. For a long moment the kitchen was silent.
+He let himself out. The door clicked shut. The kitchen was silent.
 
 Then Nolan sat down heavily on the stool Pell had left and put his face in his hands.
 
@@ -60,10 +60,10 @@ Then Nolan sat down heavily on the stool Pell had left and put his face in his h
 
 By morning Brooks would want a statement. By morning the board would want an answer. Pell's half-truth sat between them on the marble like something that could still be shaped, softened, written down kindly or written down hard.
 
-She put her hand on Nolan's shoulder. He covered it with his own and held on, and they stayed like that in the bright kitchen while the night went on outside, both of them knowing that whatever she said next would be the version that lasted.`,
-  textHot: `Marcus Pell arrived at the penthouse a little after eight that night, alone, without his briefcase, and when Nolan Greer opened the door the fixer walked past him into the kitchen and sat down at the marble counter across from [player_name], and her stomach dropped.
+She put her hand on Nolan's shoulder. He covered it with his own and held on. They stayed like that in the bright kitchen while the night went on outside. Both of them knew that whatever she said next would be the version that lasted.`,
+  textHot: `Marcus Pell arrived at the penthouse a little after eight that night, alone, without his briefcase. When Nolan Greer opened the door, the fixer walked past him into the kitchen and sat down at the marble counter across from [player_name]. Her stomach dropped.
 
-She had never seen him without a pen in his hand. About sixty, silver-haired, tailored, a man who had spent forty years arranging the world into quieter shapes. Tonight his tie was loose and there was a gray look under his tan.
+She had never seen him without a pen in his hand. Silver-haired and tailored, he had spent forty years arranging the world into quieter shapes. Tonight his tie was loose and there was a gray look under his tan.
 
 "The board has the recording," he said. "So does the prosecutor's office. For once nobody is taking my calls."
 
@@ -97,7 +97,7 @@ Nolan's cufflink clicked once against the window frame. She felt the sound in he
 
 "I told Brooks she was travelling. It was what she'd asked me to say. It also kept the company's name out of a homicide file. I won't pretend those were separate reasons."
 
-[player_name] sat very still, her skin cold and her face hot. Every piece fit what she knew. The blank seat. The hangar. The eleven fifty-eight booking. The perfume capped on the lobby step. And none of it told her what had happened in the eleven minutes between the lobby door and the black car.
+[player_name] didn't move, her skin cold and her face hot. Every piece fit what she knew. The blank seat. The hangar. The eleven fifty-eight booking. The perfume capped on the lobby step. And none of it told her what had happened in the eleven minutes between the lobby door and the black car.
 
 "What aren't you telling us?"
 
@@ -125,7 +125,7 @@ She put her hand on his shoulder. He reached up and covered it with his own, and
 
 "I'm here," she said, barely above a whisper.
 
-They stayed like that in the bright kitchen while the night went on outside, his face against her arm, her fingers moving in his hair, both of them knowing that whatever she said next would be the version that lasted.`,
+They stayed like that in the bright kitchen while the night went on outside, his face against her arm, her fingers moving in his hair. Both of them knew that whatever she said next would be the version that lasted.`,
   choices: [
     {
       "id": "scene9g",

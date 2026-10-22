@@ -2,7 +2,7 @@ export default {
   id: "scene7l",
   layer: 7,
   title: "Break Open",
-  text: `Nolan Greer reached her door barefoot and stopped on the threshold, close enough that [player_name] could see the gray at his temples in the hall light, and they didn't move to close the gap or to shut the door.
+  text: `Nolan Greer came to her door barefoot and stopped on the threshold. In the hall light [player_name] could see the gray at his temples. Neither of them moved to close the gap, or to shut the door.
 
 "May I come in?" he said.
 
@@ -16,7 +16,7 @@ He had the same messages. It was all over his face.
 
 "Six."
 
-He looked round her kitchen as if he had never seen it, though he had stood in it twice before. The wine rings on the marble. The coat she hadn't hung up. Her shoes kicked off by the radiator. He was mid-forties, used to rooms he owned, and he stood in hers like a man waiting to be told where he was allowed to put his hands.
+He looked round her kitchen as if he had never seen it, though he had stood in it twice before. The wine rings on the marble. The coat she hadn't hung up. Her shoes kicked off by the radiator. He was used to rooms he owned. He stood in hers like a man waiting to be told where he was allowed to put his hands.
 
 "I came across the hall," he said, "because I didn't want to spend the last night before they go through my wife's closets sitting alone in my living room pretending I'm not frightened."
 
@@ -54,7 +54,7 @@ That surprised a laugh out of him, short and helpless. It changed his whole face
 
 "And you?" he said. "What does it cost you?"
 
-She thought about it honestly. Her lease. Her name in a file. Her early thirties spent being the other woman in a story the papers would tell however they liked. Brooks looking at her across an interview table and making up her mind that she was a liar or a fool.
+She thought about it honestly. Her lease. Her name in a file. Her best years spent being the other woman in a story the papers would tell however they liked. Brooks looking at her across an interview table and making up her mind that she was a liar or a fool.
 
 She made herself stop the list. It wasn't a list she had to finish tonight.
 
@@ -66,20 +66,20 @@ She crossed the kitchen to him. He didn't move. She stopped close enough to feel
 
 "Yes," he said, very low. "Please."
 
-She kissed him. It was slow and careful, the way you touch something you're afraid of breaking, and then less careful, his hand coming up to the side of her face, hers closing in the front of his shirt. When she drew back his eyes were wet and he didn't hide it.
+She kissed him. It was slow and careful, the way you touch something you're afraid of breaking. Then it was less careful, his hand coming up to the side of her face, hers closing in the front of his shirt. When she drew back his eyes were wet and he didn't hide it.
 
 "Together, then," he said.
 
 "Together."
 
-They didn't sleep. They sat at her small table with the lights low and a pot of coffee going cold, and he told her what Brooks would find in each room of his apartment, and she told him what she would say if asked about the wall between them, and none of it was rehearsed and none of it was a lie. At some point he took her hand across the table and kept it.
+They didn't sleep. They sat at her small table with the lights low and a pot of coffee going cold. He told her what Brooks would find in each room of his apartment. She told him what she would say if asked about the wall between them. None of it was rehearsed, and none of it was a lie. At some point he took her hand across the table and kept it.
 
 At half past five, the sky over the river started to gray. Out in the hall the lift chimed, faint and early. He looked toward her door.
 
 "They'll be here soon," he said.
 
 "I know." She tightened her fingers around his. "Whatever they do, they'll find us in the same room."`,
-  textHot: `Nolan Greer reached her door barefoot and stopped on the threshold, close enough that [player_name] could see the gray at his temples in the hall light and feel the heat of him through the gap, and her whole body went still and listening.
+  textHot: `Nolan Greer came to her door barefoot and stopped on the threshold. In the hall light [player_name] could see the gray at his temples. She could feel the heat of him through the gap, and her whole body held and listened.
 
 "May I come in?" he said.
 
@@ -93,7 +93,7 @@ He had the same messages. She could see it in the set of his jaw.
 
 "Six."
 
-He looked round her kitchen. The wine rings on the marble. Her coat over a chair. Her shoes kicked off by the radiator. He was mid-forties, used to rooms he owned, and he stood in hers like a man waiting to be told where he was allowed to put his hands. She felt that question land low in her belly and stay there.
+He looked round her kitchen. The wine rings on the marble. Her coat over a chair. Her shoes kicked off by the radiator. He was used to rooms he owned. He stood in hers like a man waiting to be told where he was allowed to put his hands. She felt that question land low in her belly and stay there.
 
 "I came across the hall," he said, "because I didn't want to spend the last night before they go through my wife's closets alone in my living room pretending I'm not frightened."
 
@@ -131,7 +131,7 @@ He laughed, short and helpless, and the sound went right through her.
 
 "And you?" he said. "What does it cost you?"
 
-Her lease. Her name in a file. Her early thirties spent as the other woman in a story the papers would tell however they liked. She stopped counting. Her body had already answered.
+Her lease. Her name in a file. Her best years spent as the other woman in a story the papers would tell however they liked. She stopped counting. Her body had already answered.
 
 "It costs me pretending," she said. "I'm tired of that too."
 
@@ -149,7 +149,7 @@ When he finally drew back, his breathing was ragged and his eyes were wet.
 
 "Yes," she whispered, though her body argued. "Not tonight."
 
-They didn't sleep. They sat close at her small table with the lights low and coffee going cold, his knee pressed to hers, and he told her what Brooks would find in each room of his apartment, and she told him what she would say about the wall between them, and none of it was a lie. His thumb moved slowly over her knuckles the whole time, and she felt every pass of it.
+They didn't sleep. They sat close at her small table with the lights low and coffee going cold, his knee pressed to hers. He told her what Brooks would find in each room of his apartment. She told him what she would say about the wall between them. None of it was a lie. His thumb moved slowly over her knuckles the whole time, and she felt every pass of it.
 
 At half past five, the sky over the river started to gray. Out in the hall the lift chimed, faint and early.
 

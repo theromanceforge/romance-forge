@@ -2,7 +2,7 @@ export default {
   id: "scene8k",
   layer: 8,
   title: "Broadcast",
-  text: `The story broke at seven the next morning, and by eight there were three vans parked on the curb outside Crownspire, on the same stretch of pavement where the black car had once waited eleven minutes for Vivienne Greer.
+  text: `The story broke at seven the next morning. By eight there were three vans parked on the curb outside Crownspire, on the same stretch of pavement where the black car had once waited eleven minutes for Vivienne Greer.
 
 [player_name] watched them from her window with a cup of coffee going cold in her hands. Someone had talked. A clerk, a driver, a reporter with a good source on the fortieth floor; it hardly mattered who. The headline on her phone said WIFE OF CROWNSPIRE HEIR NOT SEEN IN MONTHS, and underneath, in smaller type, BOARD SAYS SHE IS "TRAVELLING PRIVATELY."
 
@@ -18,7 +18,7 @@ She did.
 
 The lobby had been transformed. Somebody had set up a small lectern on the marble near the lifts, with the holding company's crest on the front, and a row of folding chairs that nobody sat in. Reporters stood packed in tight with their phones held up. Camera lights made the brass fittings blaze. [player_name] stood near the back, by a pillar, beside a woman from the building's management office who kept murmuring apologies to nobody.
 
-At eleven exactly, Aldous Crane walked out of the lift. He was in his sixties, broad and white-haired, and he had the calm, heavy face of a man who had read many statements in his life. Marcus Pell came behind him, and then Nolan, in a dark suit, his face pale and set.
+At eleven exactly, Aldous Crane walked out of the lift. He was broad and white-haired, with the calm, heavy face of a man who had read many statements in his life. Marcus Pell came behind him, and then Nolan, in a dark suit, his face pale and set.
 
 Crane read from a single sheet.
 
@@ -46,7 +46,7 @@ Crane's face did not change at all, which was somehow worse than anger. He said 
 
 Pell did not follow. He stood a moment by the lectern, buttoning his coat, and his eyes travelled the crowd until they found [player_name] by her pillar. He held her gaze for a second, unsmiling, and gave her the smallest nod, the nod of a man noting a name for later. Then he turned and went out through the side door into the gray, and a cold feeling settled at the base of her spine and stayed there.
 
-The reporters surged forward. Building security moved in to hold them back. [player_name] stayed by her pillar and watched Nolan stand there in the glare, alone, while thirty phones filmed him, and felt something in her chest go tight and proud and afraid at once.
+The reporters surged forward. Building security moved in to hold them back. [player_name] stayed by her pillar and watched Nolan stand there in the glare, alone, while thirty phones filmed him, and felt her chest go tight.
 
 Twenty minutes later the lobby emptied. She found him in the service corridor behind the mail room, sitting on an upturned crate with his tie loosened.
 
@@ -74,10 +74,10 @@ Nolan didn't answer. He ended the call and sat looking at the wall.
 
 [player_name] knew that look. It was the same look he'd worn at the hangar, at the glass, at every place this had taken them. He wanted to go. He wanted to run down the one man who had stood at the desk on the night the second seat stayed blank.
 
-And she felt the pull of something else, too: of the tower above them, of the quiet morning that would follow all this noise, of the life that could not go on as it had.
+And she felt the pull of something else, too. The tower above them. The quiet morning that would follow all this noise. The life that could not go on as it had.
 
 Outside, through the service door's narrow window, the last of the vans pulled away from the curb.`,
-  textHot: `The story broke at seven the next morning, and by eight there were three vans parked on the curb outside Crownspire, on the same stretch of pavement where the black car had once waited eleven minutes for Vivienne Greer.
+  textHot: `The story broke at seven the next morning. By eight there were three vans parked on the curb outside Crownspire, on the same stretch of pavement where the black car had once waited eleven minutes for Vivienne Greer.
 
 [player_name] watched them from her window with coffee going cold between her palms. Someone had talked. The headline on her phone said WIFE OF CROWNSPIRE HEIR NOT SEEN IN MONTHS, and underneath, BOARD SAYS SHE IS "TRAVELLING PRIVATELY." Her stomach turned slowly over.
 
@@ -153,7 +153,7 @@ Nolan ended the call without answering.
 
 She felt it before she saw it, the way his body changed against hers: every muscle gathering, his thigh tensing, as if he were already halfway to the door. He wanted to run down the one man who had stood at the desk on the night the second seat stayed blank.
 
-And under her palm she felt the other pull too, the one that wanted the noise over, the tower quiet, the dawn, a life that could not go on the way it had.
+And under her palm she felt the other pull too. It wanted the noise over and the tower quiet. It wanted the dawn, and a life that could not go on the way it had.
 
 Through the service door's narrow window, the last of the vans pulled away from the curb.`,
   choices: [

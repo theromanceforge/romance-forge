@@ -2,13 +2,13 @@ export default {
   id: "scene8i",
   layer: 8,
   title: "Holding-Chain Wire",
-  text: `At ten the next morning, with Detective Imani Brooks's wire taped flat under her blouse and Nolan Greer's voice still in her ear from the lift, [player_name] knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
+  text: `At ten the next morning [player_name] had Detective Imani Brooks's wire taped flat under her blouse and Nolan Greer's voice still in her ear from the lift. She knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
 
-The wire was small. A flat gray disc no bigger than a coin, taped below her collarbone, and a thinner strip along her ribs that Brooks had pressed into place herself in the back of an unmarked car at half past nine. One-party consent, Brooks had said. You're allowed to record anything said to you. Just keep him talking. Don't lead him. Don't touch your chest.
+The wire was small. A flat gray disc no bigger than a coin, taped below her collarbone. A thinner strip along her ribs, which Brooks had pressed into place herself in the back of an unmarked car at half past nine. One-party consent, Brooks had said. You're allowed to record anything said to you. Just keep him talking. Don't lead him. Don't touch your chest.
 
-She had not wanted to do this. She had told Nolan so, and he had not argued. He had only said, in the lift on the way up, that he would be in his own office two floors above, and that if she came out and wanted to go straight home without saying a word, he would understand.
+She had not wanted to do this. She had told Nolan so, and he had not argued. In the lift on the way up he had only said that he would be in his own office two floors above. If she came out and wanted to go straight home without saying a word, he would understand.
 
-Pell's office was all walnut and leather and a wide view of the river. He was about sixty, silver-haired, beautifully dressed, and he stood up from behind his desk when she came in as if she were a client.
+Pell's office was all walnut and leather and a wide view of the river. Pell, silver-haired and beautifully dressed, stood up from behind his desk when she came in, as if she were a client.
 
 "Miss," he said. "To what do I owe this?"
 
@@ -16,7 +16,7 @@ Pell's office was all walnut and leather and a wide view of the river. He was ab
 
 It was the truth. That was what Brooks had told her: say only true things, and let him fill the gaps.
 
-Pell studied her for a long moment. Then he gestured to the leather chair across from him, and she sat.
+Pell studied her. Then he gestured to the leather chair across from him, and she sat.
 
 "What happens to you," he said, sitting too, "depends on what you say next, and to whom. You're a private person who lives across the hall from a man whose wife is absent. You have no obligations to anyone. A sensible woman in your place would say very little."
 
@@ -62,9 +62,9 @@ She turned.
 
 "Whatever you think you know about Vivienne," Pell said, "the board does not know where she is. That's the one thing I'll tell you for free. Nobody in this building has her."
 
-She went out. She walked down the corridor and into the lift and pressed the button for the ground floor, and only when the doors closed did she put her hand flat against her chest, over the disc, and feel how wet the tape had gone with sweat.
+She went out. She walked down the corridor and into the lift and pressed the button for the ground floor. Only when the doors closed did she put her hand flat against her chest, over the disc. The tape had gone wet with sweat.
 
-In the back of the unmarked car, Brooks took off her headphones. She was about forty, plain-suited, with tired, sharp eyes.
+In the back of the unmarked car, Brooks took off her headphones and rubbed her tired, sharp eyes.
 
 "He named the board," Brooks said. "Crane. The minutes. The payments. The driver." She shook her head slowly. "That's the holding company, not just Pell."
 
@@ -74,16 +74,16 @@ In the back of the unmarked car, Brooks took off her headphones. She was about f
 
 Her phone buzzed. Nolan: Are you all right? I'm in the lobby.
 
-She looked out of the car window at Crownspire's glass doors, and saw him standing just inside them, very still, watching the street for her. Everything the wire had caught was sitting in Brooks's lap now, a board's worth of quiet turned into evidence, and none of it told her where his wife had gone.
+She looked out of the car window at Crownspire's glass doors, and saw him standing just inside them, not moving, watching the street for her. Everything the wire had caught was sitting in Brooks's lap now, a board's worth of quiet turned into evidence, and none of it told her where his wife had gone.
 
 She opened the car door and got out into the cold.`,
-  textHot: `At ten the next morning, with Detective Imani Brooks's wire taped flat under her blouse and Nolan Greer's voice still warm in her ear from the lift, [player_name] knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
+  textHot: `At ten the next morning [player_name] had Detective Imani Brooks's wire taped flat under her blouse and Nolan Greer's voice still warm in her ear from the lift. She knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
 
 The wire was small. A flat gray disc taped below her collarbone, a thinner strip along her ribs that Brooks had pressed into place in the back of an unmarked car at half past nine. Every breath she took, she felt the tape pull at her skin, a constant tiny tug that made her hyperaware of her own body. Keep him talking, Brooks had said. Don't touch your chest.
 
 She had not wanted to do this. She had told Nolan so. In the lift he had stood very close and said he would be two floors up, and that if she came out and wanted to go straight home without a word, he would understand. His hand had brushed hers once when the doors opened, and she still felt it.
 
-Pell's office was walnut and leather and a wide view of the river. About sixty, silver-haired, beautifully dressed, he stood when she came in as if she were a client.
+Pell's office was walnut and leather and a wide view of the river. Silver-haired and beautifully dressed, he stood when she came in, as if she were a client.
 
 "Miss. To what do I owe this?"
 
@@ -131,7 +131,7 @@ She stood. Her knees were water. She made them hold.
 
 At the door he said, "Miss. Whatever you think you know about Vivienne, the board doesn't know where she is. Nobody in this building has her."
 
-She walked to the lift. Only when the doors closed did she press her palm flat over the disc and feel how soaked the tape had gone, her skin hot and slick beneath it, her heartbeat thudding against her hand.
+She walked to the lift. Only when the doors closed did she press her palm flat over the disc. The tape had soaked through, her skin hot and slick beneath it, her heartbeat thudding against her hand.
 
 In the back of the unmarked car Brooks took off her headphones. About forty, plain-suited, sharp-eyed.
 
@@ -145,7 +145,7 @@ Brooks peeled the tape away, quick and practical, and [player_name] gasped at th
 
 Her phone buzzed. Nolan: Are you all right? I'm in the lobby.
 
-She looked out at Crownspire's glass doors and saw him just inside, very still, watching the street for her, and a rush of warmth went through her whole body so fast it made her dizzy. Everything the wire had caught sat in Brooks's lap now, a board's worth of quiet turned into evidence, and none of it told her where his wife had gone.
+She looked out at Crownspire's glass doors and saw him just inside, not moving, watching the street for her. A rush of warmth went through her whole body so fast it made her dizzy. Everything the wire had caught sat in Brooks's lap now, a board's worth of quiet turned into evidence, and none of it told her where his wife had gone.
 
 She buttoned her blouse over the reddened skin, opened the car door, and got out into the cold, already walking toward him.`,
   choices: [

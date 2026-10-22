@@ -2,9 +2,9 @@ export default {
   id: "scene8j",
   layer: 8,
   title: "Made",
-  text: `On Wednesday afternoon [player_name] walked into Marcus Pell's office with Detective Imani Brooks's recorder in the inside pocket of her jacket, and knew within a minute that something was wrong, because Pell did not stand up.
+  text: `On Wednesday afternoon [player_name] walked into Marcus Pell's office with Detective Imani Brooks's recorder in the inside pocket of her jacket. Within a minute she knew something was wrong, because Pell did not stand up.
 
-He sat behind his walnut desk with his hands folded and watched her cross the room. About sixty, silver-haired, immaculate. On the desk in front of him lay a small black wand, the length of a pen, with a single light on its tip.
+He sat behind his walnut desk with his hands folded and watched her cross the room. Silver-haired, immaculate. On the desk in front of him lay a small black wand, the length of a pen, with a single light on its tip.
 
 "Sit down, miss," he said. "Please."
 
@@ -24,7 +24,7 @@ She thought about running. The door was twelve feet away. She thought about lyin
 
 She took the recorder out and put it on his desk.
 
-Pell looked at it for a long moment. Then he pressed the button on the side, and the little red light went out.
+Pell looked at it. Then he pressed the button on the side, and the little red light went out.
 
 "Brooks?" he said.
 
@@ -62,7 +62,7 @@ Pell looked at him with something close to pity. "You're under review yourself. 
 
 "Then I'll do it from no position."
 
-For a long moment nobody spoke. The river glittered outside the tall window. Somewhere below, a siren rose and fell.
+Nobody spoke. The river glittered outside the tall window. Somewhere below, a siren rose and fell. Pell turned the dead wand over once in his fingers and set it down square to the edge of the blotter, the way he set everything down.
 
 Pell lifted the dead recorder and held it out to her.
 
@@ -77,9 +77,9 @@ Nolan put his hand under her elbow, light and steady, and walked her out. They w
 "Don't be." He was staring at the floor numbers counting down. "You did what I was too frightened to do."
 
 The lift reached the lobby. Through the glass doors the afternoon had gone gray and cold. The black car that had once waited for Vivienne was nowhere in sight. Instead there was only the street, and the long evening ahead of them, and the knowledge that by four o'clock every man on the board would know her face.`,
-  textHot: `On Wednesday afternoon [player_name] walked into Marcus Pell's office with Detective Imani Brooks's recorder in the inside pocket of her jacket, and knew within a minute that something was wrong, because Pell did not stand up, and every hair on her arms lifted.
+  textHot: `On Wednesday afternoon [player_name] walked into Marcus Pell's office with Detective Imani Brooks's recorder in the inside pocket of her jacket. Within a minute she knew something was wrong, because Pell did not stand up. Every hair on her arms lifted.
 
-He sat behind his walnut desk with his hands folded and watched her cross the room. About sixty, silver-haired, immaculate. On the desk lay a small black wand the length of a pen, with a single light on its tip.
+He sat behind his walnut desk with his hands folded and watched her cross the room. Silver-haired, immaculate. On the desk lay a small black wand the length of a pen, with a single light on its tip.
 
 "Sit down, miss. Please."
 
@@ -141,7 +141,7 @@ Pell held the dead recorder out to her. "Take it back to Brooks. Tell her you we
 
 She took it. It was warm from her own body. She stood, and her legs held, barely.
 
-Nolan put his hand under her elbow and walked her out. In the lift, as the doors closed, she let out a breath that shook all the way down, and he turned and put both hands on her shoulders, warm and heavy, and looked into her face.
+Nolan put his hand under her elbow and walked her out. In the lift, as the doors closed, she let out a breath that shook all the way down. He turned and put both hands on her shoulders, warm and heavy, and looked into her face.
 
 "Are you hurt?" he said roughly.
 

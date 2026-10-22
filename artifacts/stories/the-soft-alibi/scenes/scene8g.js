@@ -2,13 +2,13 @@ export default {
   id: "scene8g",
   layer: 8,
   title: "Catch the Handler",
-  text: `By the time the man from the plane desk came back to hangar nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes, and her feet had gone numb on the cold concrete.
+  text: `By the time the man from the plane desk came back to hangar nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes. Her feet had gone numb on the cold concrete.
 
 He came in through the side door with a small torch and a ring of keys, humming under his breath. He was older than she had pictured, close to retirement, a soft-bellied man in a padded jacket with reading glasses pushed up on his forehead. He went straight to the steps of the jet, climbed them, and reached inside the door for the flight log in its plastic sleeve.
 
 Nolan switched on the hangar lights.
 
-The man froze on the top step with the log in his hand. The big lamps came up one bank at a time, loud and white, until the whole hangar was lit: the jet sleek and silent, its engines covered, the painted lines on the floor, the two of them standing by the nose wheel.
+The man froze on the top step with the log in his hand. The big lamps came up one bank at a time, loud and white. The whole hangar was lit: the jet sleek and silent, its engines covered, the painted lines on the floor, the two of them standing by the nose wheel.
 
 "I wouldn't," Nolan said quietly, as the man's hand moved toward his pocket. "There's nothing in here worth running for."
 
@@ -22,7 +22,7 @@ The jet had been sitting in this hangar since February, paid for every month, ne
 
 "You booked her flights," she said.
 
-"I book everyone's flights, miss. That's the job." He took his glasses off and wiped them on his jacket, a nervous, habitual gesture. "Mrs. Greer's office set up the account two years ago. Monthly hold on this aircraft. Standing booking, code GM-0417, eleven fifty-eight at night, any date she called in. She called in once. Then she didn't come."
+"I book everyone's flights, miss. That's the job." He took his glasses off and wiped them on his jacket, a nervous, habitual gesture. "Mrs. Greer's office set up the account two years ago. Monthly hold on this aircraft. Standing booking under her badge, GM-0417, eleven fifty-eight at night, any date she called in. She called in once. Then she didn't come."
 
 "Who told you to write confirm second seat blank?"
 
@@ -40,7 +40,7 @@ He didn't confirm it. He didn't deny it. He looked at the floor.
 
 "She rang the desk at nine. Said she'd be here by eleven thirty. I had the jet fuelled, crew on standby." He spread his hands. "She never came. At one in the morning a man rang from the same office and told me to stand the crew down and keep the hold running. Said it was a family matter. Said there'd be a bonus in my retirement fund for keeping the paperwork tidy." He looked up at Nolan. "There was. A good one."
 
-Nolan's cufflink clicked once, sharp, against the metal of the log's clip. Then he went still.
+Nolan's cufflink clicked once, sharp, against the metal of the log's clip. Then nothing.
 
 "You never saw her," [player_name] said.
 
@@ -62,12 +62,12 @@ Nolan closed his eyes for a second.
 
 The headlights came on, steady and unhurried, until the long silver car pulled up outside the open hangar door and stopped. The engine idled. Nobody got out yet.
 
-[player_name] stood beside the nose of the jet with the cold coming up through her shoes and the flight log in Nolan's hand, and felt the shape of what was coming before it arrived. Marcus Pell, about sixty, polished and patient, would step out of that car with a pen and a quieter version of tonight already drafted in his head: one that kept the handler's pension safe and the holding company's name out of it and sealed whatever could be sealed. And Detective Imani Brooks, wherever she was tonight, would want every word the old man had just said, on the record, with the woman across the hall standing up to say she heard it.
+[player_name] stood beside the nose of the jet with the cold coming up through her shoes and the flight log in Nolan's hand, and felt the shape of what was coming before it arrived. Marcus Pell, polished and patient, would step out of that car with a pen. He would have a quieter version of tonight already drafted in his head, one that kept the handler's pension safe and the holding company's name out of it and sealed whatever could be sealed. And Detective Imani Brooks, wherever she was tonight, would want every word the old man had just said, on the record, with the woman across the hall standing up to say she heard it.
 
 Nolan moved half a step closer to her, so that his shoulder was at hers. He didn't say anything. He didn't need to.
 
 The car door opened.`,
-  textHot: `By the time the man from the plane desk came back to hangar nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes, close enough that she could feel his body heat down one side of her and the cold of the concrete creeping up through her shoes on the other.
+  textHot: `By the time the man from the plane desk came back to hangar nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes. She could feel his body heat down one side of her. The cold of the concrete crept up through her shoes.
 
 He came in through the side door with a small torch and a ring of keys, humming under his breath. Older than she had pictured, close to retirement, soft-bellied in a padded jacket with reading glasses pushed up on his forehead. He climbed the steps of the jet and reached inside for the flight log in its plastic sleeve.
 
@@ -87,7 +87,7 @@ The jet had sat here since February, paid for every month, never flown. One name
 
 "You booked her flights," she said.
 
-"I book everyone's flights, miss. That's the job." He wiped his glasses on his jacket. "Mrs. Greer's office set up the account two years ago. Monthly hold on this aircraft. Standing booking, code GM-0417, eleven fifty-eight at night, any date she called in. She called in once. Then she didn't come."
+"I book everyone's flights, miss. That's the job." He wiped his glasses on his jacket. "Mrs. Greer's office set up the account two years ago. Monthly hold on this aircraft. Standing booking under her badge, GM-0417, eleven fifty-eight at night, any date she called in. She called in once. Then she didn't come."
 
 "Who told you to write confirm second seat blank?"
 
@@ -123,7 +123,7 @@ Nolan closed his eyes. "Pell."
 
 The long silver car rolled up outside the open door and stopped. The engine idled. Nobody got out.
 
-She stood by the jet's nose with the cold soaking into her feet and the heat of Nolan's back still under her palm, and felt it all arrive in her body before it arrived in the hangar. Marcus Pell, about sixty, polished and patient, would step out with a pen and a quieter version of tonight already drafted, one that kept the old man's pension safe and the company's name out of it. And Detective Imani Brooks would want every word the old man had just said on the record, with the woman across the hall standing up to swear she heard it.
+She stood by the jet's nose with the cold soaking into her feet and the heat of Nolan's back still under her palm. She felt it all arrive in her body before it arrived in the hangar. Marcus Pell, polished and patient, would step out with a pen and a quieter version of tonight already drafted. It would keep the old man's pension safe and the company's name out of it. And Detective Imani Brooks would want every word the old man had just said on the record, with the woman across the hall standing up to swear she heard it.
 
 Nolan turned his head and looked down at her, and his eyes went to her mouth and away again. He moved half a step closer, so his shoulder pressed hers, warm and solid. Her breath went short.
 
