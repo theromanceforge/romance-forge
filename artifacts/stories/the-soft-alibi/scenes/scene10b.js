@@ -12,7 +12,7 @@ Brooks had read it twice at the steel table downtown, pen tapping. Then she look
 
 "I sleep with them on when he's not there," [player_name] said.
 
-Brooks had held her gaze a long moment. Then she initialed the page and slid it into the folder. [player_name] walked out into a bright, cold afternoon with her knees shaking. The forty minutes stayed folded inside her like a letter she had not yet sent.
+Brooks had held her gaze. Then she initialed the page and slid it into the folder. [player_name] walked out into a bright, cold afternoon with her knees shaking. The forty minutes stayed folded inside her like a letter she had not yet sent.
 
 That was March. It was October now, and she and Nolan Greer were rebuilding.
 
@@ -62,7 +62,7 @@ She took his hand and led him out of her kitchen, through her front door, into t
 
 "Here," she said. "This is where she was standing."
 
-Nolan went very still. His hand tightened around hers.
+Nolan didn't move. His hand tightened around hers.
 
 Down the shaft, faint and silver, the elevator began to rise.`,
   textHot: `Forty minutes. That was what [player_name] had left out of the statement she signed for Detective Imani Brooks. It lived in her body now the way the first night with Nolan Greer once had. It was a pressure under her sternum, a flinch at the elevator chime, a heat that wouldn't settle on guilt or want.
@@ -83,7 +83,7 @@ She pulled her sweater over her head. He crossed the kitchen in three steps and 
 
 "Can I?" he asked.
 
-"Yes."
+"Yes. Don't make me wait."
 
 He lifted her onto the counter. The stone was cold against the backs of her thighs. He kissed her like the rebuild was something he could do with his mouth. His hands spread over her ribs. His thumbs brushed the undersides of her breasts, and she arched into him, wanting. He took his time. He unhooked her bra, lowered his head and closed his lips around one nipple. He sucked until she gasped and knotted her fingers in his hair.
 

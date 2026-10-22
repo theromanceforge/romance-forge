@@ -48,7 +48,7 @@ He closed his eyes for a second. When he opened them he looked older.
 
 They stood in the hallway. The lift chimed below and went on down.
 
-She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet, Vivienne's name in type. She had carried them for days without knowing what to do with them. Brooks wanted everything. Here was something that was not everything but was bigger than any statement: proof of how a woman could be made to vanish on paper, by a method, quietly, with everyone saying travelling.
+She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet, Vivienne's name in type. She had carried them for days without knowing what to do with them. Brooks wanted everything. Here was something bigger than any statement, even if it wasn't everything. It was proof of how a woman could be made to vanish on paper, by a method, quietly, with everyone saying travelling.
 
 She could say that out loud. Lay it out where Brooks and the board couldn't look away from it, and let it burn whatever it burned.
 
@@ -111,7 +111,7 @@ He came close. He stopped a hand's width away, and she could feel the warmth of 
 
 "Can I touch you?" he asked quietly. "You're shaking."
 
-"Yes."
+"Yes. Please."
 
 He laid his hands along her face, cool against her hot cheeks, and she shut her eyes and leaned into them. His thumbs moved slowly along her cheekbones. She could smell coffee and soap on his wrists. Her breathing began to slow under his palms, by degrees, until she could feel her own pulse settling in her lips.
 

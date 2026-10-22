@@ -18,7 +18,7 @@ She stood up. Her legs were steady, which surprised her. She went out of the stu
 
 "Sensible." He lifted his cup an inch, a small salute. "Write carefully, miss. Detective Brooks reads very closely."
 
-She didn't answer. She went out of the penthouse door and across the corridor, twelve steps of carpet between his door and hers, and let herself in, and locked the door behind her, and stood in her own small hallway with her back against the wood and her eyes closed.
+She didn't answer. She went out of the penthouse door and across the corridor, twelve steps of carpet between his door and hers. She let herself in and locked the door behind her, and stood in her own small hallway with her back against the wood and her eyes closed.
 
 Her apartment was very quiet. It smelled of her own soap and the dying lilies on the windowsill. The wine rings on her little table were from a different night, a better one. She sat down at that table and took out a notebook from the drawer and opened it to a clean page.
 
@@ -143,9 +143,9 @@ She looked at his mouth.
 
 "Can I come round to you?" she asked.
 
-"Yes."
+"I've been hoping you would."
 
-She got up and came round the little table and stood between his knees, and he put his arms round her waist and pressed his face against her stomach, and she held his head there with both hands in his hair. She felt his breath through her blouse, warm and uneven. She felt how tightly he held on. They didn't move toward anything more. This was enough to make her eyes sting.
+She got up and came round the little table and stood between his knees. He put his arms round her waist and pressed his face against her stomach, and she held his head there with both hands in his hair. She felt his breath through her blouse, warm and uneven. She felt how tightly he held on. They didn't move toward anything more. This was enough to make her eyes sting.
 
 The room grew dark around them. Across the hall, through his door and hers, his phone rang in the empty penthouse, and rang, and stopped.
 

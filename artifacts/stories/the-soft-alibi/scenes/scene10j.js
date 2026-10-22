@@ -42,7 +42,7 @@ She thought about it. "Because when we finally cross," she said, "I want there t
 
 In the spring, Brooks called to say the Milan lead was dead. In the summer, the board extended its inquiry. In the fall, the Zurich account moved again. There was one withdrawal, a small amount, from a machine in a country Vivienne had never been known to visit. Brooks didn't know what it meant. Nobody did.
 
-The promise held. It frayed at the edges some nights. His hand would find hers on the window ledge and stay there too long. Once her head tipped onto his shoulder, and they both stood very still until she lifted it again. But it held.
+The promise held. It frayed at the edges some nights. His hand would find hers on the window ledge and stay there too long. Once her head tipped onto his shoulder, and neither of them moved until she lifted it again. But it held.
 
 Tonight it was October again. The fourteenth. A year.
 
@@ -66,14 +66,14 @@ Down the shaft, soft and silver, the private elevator chimed.
 
 The hall held its breath around them. The glasses were in her hands, empty. The bottle was in his, unopened. Behind them, twelve steps of carpet ran back toward his door and hers, both closed, both waiting.
 
-[player_name] looked at him for a long moment. Then she set the glasses down on the window ledge, very carefully, side by side.
+[player_name] looked at him. Then she set the glasses down on the window ledge, very carefully, side by side.
 
 "Ask me properly," she said.`,
   textHot: `The promise was simple: no doors.
 
 Not his, not hers. Nobody would cross the other's threshold until it was over. Detective Imani Brooks might close the file. The holding board might close its inquiry into Nolan Greer. Vivienne might walk into the lobby and sign Rhea Quinn's slate. Until something finished, the doors stayed shut.
 
-Nothing finished. Vivienne stayed four stories at once. A possible sighting in Milan fell apart. A Zurich account moved, went still, moved again. A handler's log showed one passenger too few. An inland apartment had been rented in cash months before the fourteenth and left spotless, as if someone had rehearsed.
+Nothing finished. Vivienne stayed four stories at once. A possible sighting in Milan fell apart. A Zurich account moved, went quiet, moved again. A handler's log showed one passenger too few. An inland apartment had been rented in cash months before the fourteenth and left spotless, as if someone had rehearsed.
 
 Willing. Paid. Dead. Staged. [player_name] carried all four under her ribs. She had stopped expecting any of them to be the only one.
 
@@ -95,7 +95,7 @@ They stood there for an hour, mouths and hands, fully clothed. Every time his ha
 
 "No doors," she agreed. Then, because she was cruel and wanted him to suffer as much as she did, she added, "The promise didn't say anything about the hall."
 
-He went very still. Then he laughed, low and helpless, and dropped his forehead against hers.
+He didn't move. Then he laughed, low and helpless, and dropped his forehead against hers.
 
 After that the hall became theirs in a way it had never been.
 

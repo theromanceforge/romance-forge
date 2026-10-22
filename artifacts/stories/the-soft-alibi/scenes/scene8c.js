@@ -10,7 +10,7 @@ She had carried it since the night she saw it. She had carried it through Brooks
 
 "The car," she said. "The night Vivienne went. A black car at the curb. It idled too long."
 
-Nolan went very still.
+Nolan didn't move.
 
 "How long?"
 
@@ -38,7 +38,7 @@ The bars of light lay across his face. She watched his eyes go wet and not spill
 
 She breathed out. "I make it the last time I saw her. That's all I'm sure of."
 
-He was quiet for a long moment. Then he reached — slowly, giving her time — and put his hand over hers on the sheet. His palm was warm. His fingers shook once, then didn't.
+He was quiet. Then he reached — slowly, giving her time — and put his hand over hers on the sheet. His palm was warm. His fingers shook once, then didn't.
 
 "Thank you," Nolan said.
 

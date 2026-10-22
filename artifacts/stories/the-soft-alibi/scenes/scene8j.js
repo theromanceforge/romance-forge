@@ -121,7 +121,7 @@ Cold sweat ran down her spine under the silk. She pressed her palms flat on her 
 
 "It's a description. I'm the man who tells you how the weather works."
 
-The door opened without a knock and Nolan Greer came in. He had clearly run; his tie was crooked, his chest rising fast. He looked at her, at the dead recorder, at Pell, and his cufflinks clicked once, hard, and the sight of him went through her like heat through cold hands.
+The door opened without a knock and Nolan Greer came in. He had clearly run; his tie was crooked, his chest rising fast. He looked at her, at the dead recorder, at Pell, and his cufflinks clicked once, hard, and the sight of him hit her low and warm.
 
 "Marcus. What have you done?"
 

@@ -2,11 +2,11 @@ export default {
   id: "scene7j",
   layer: 7,
   title: "Pell's Listening Wire",
-  text: `At three that afternoon, [player_name] took the lift to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat, and her own heartbeat so loud she was sure it would be on the tape.
+  text: `At three that afternoon, [player_name] took the lift to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat. Her own heartbeat was so loud she was sure it would be on the tape.
 
 Marcus Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have.
 
-Pell's office was all walnut and leather and gray river light. He rose from behind his desk, about sixty, silver-haired, beautifully tailored, and came round to shake her hand. His grip was dry and brief.
+Pell's office was all walnut and leather and gray river light. He rose from behind his desk, silver-haired and beautifully tailored, and came round to shake her hand. His grip was dry and brief.
 
 "Miss," he said. "What a pleasant surprise. Sit, please. Coffee?"
 
@@ -79,7 +79,7 @@ And behind that door, tonight, was the man she had been keeping her own last hou
 
 Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have, and the skin between her shoulder blades went damp.
 
-The office was walnut and leather and gray river light. Pell rose, about sixty, silver-haired, beautifully tailored, and shook her hand with a dry, brief grip. She felt the touch of it on her palm long afterward.
+The office was walnut and leather and gray river light. Pell rose, silver-haired and beautifully tailored, and shook her hand with a dry, brief grip. She felt the touch of it on her palm long afterward.
 
 "Miss. What a pleasant surprise. Sit, please."
 
@@ -139,11 +139,11 @@ The small bag on Vivienne's shoulder. The little bottle capped at the top of the
 
 The lift carried her up. The doors opened onto the twelve steps of carpet. His door was closed, a line of light under it.
 
-She stood in the corridor and her whole body leaned toward that line of light. She knew exactly how it would go: his hand at the small of her back, his mouth at her temple, her coat on his floor, and at last the dark and the sheets and his breath close in it, and somewhere in all that, if she let herself, the truth she had been holding behind her teeth for months. The want of it was so strong her eyes stung.
+She stood in the corridor and her whole body leaned toward that line of light. She knew exactly how it would go: his hand at the small of her back, his mouth at her temple, her coat on his floor, and at last the dark and the sheets and his breath close in it. Somewhere in all that, if she let herself, the truth she had been holding behind her teeth for months. The want of it was so strong her eyes stung.
 
 And against that, the cool weight in her pocket: Wednesday, Pell smiling across his walnut desk, and maybe this time he would say something real.
 
-She put her palm flat on her own door, then turned and looked at his, and stood there in the hum of the corridor with her pulse beating everywhere at once.`,
+She put her palm flat on her own door, then turned and looked at his, and stood there in the hum of the corridor with her pulse beating everywhere.`,
   choices: [
     {
       "id": "scene8j",

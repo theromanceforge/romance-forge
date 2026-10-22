@@ -14,7 +14,7 @@ They had come up the service stairs from the basement an hour before, forty floo
 
 So she had unlocked hers.
 
-Now he was here, in her small bright kitchen-living room with its secondhand rug and the wine rings on the table, and the storm was outside the window and in the phone in his pocket, which buzzed every few minutes until at last he switched it off.
+Now he was here, in her small bright kitchen-living room with its secondhand rug and the wine rings on the table. The storm was outside the window and in the phone in his pocket, which buzzed every few minutes until at last he switched it off.
 
 "Pell," he said. "And the board. And Pell again. I don't want to hear any of them tonight."
 
@@ -34,7 +34,7 @@ The silence was enormous. Outside, very faintly, she could hear the noise of the
 
 "Pell has a flat on the river. The board would have put me in a hotel." He smiled faintly. "I'd rather be here."
 
-They sat for a while without speaking. The building creaked in the wind the way tall buildings do. Once the lift chimed out in the corridor and they both went still, listening, until footsteps passed and a door closed somewhere down the hall.
+They sat without speaking. The building creaked in the wind the way tall buildings do. Once the lift chimed out in the corridor and they both stopped talking, listening, until footsteps passed and a door closed somewhere down the hall.
 
 "Do you think they'll find out you're here?" she asked.
 
@@ -44,7 +44,7 @@ She thought about it honestly. "A week ago it would have. Now I think I'm too ti
 
 He laughed, a short surprised sound, and it eased something between them.
 
-She made them something to eat out of what was in her fridge: eggs, toast, the end of a block of cheese. He ate as though he hadn't eaten in days, sitting at her little table with the wine rings, and she watched him and thought how strange it was to see Nolan Greer, who owned a penthouse and a jet that had not flown since February, mopping up egg with a piece of toast in her kitchen.
+She made them something to eat out of what was in her fridge: eggs, toast, the end of a block of cheese. He ate as though he hadn't eaten in days, sitting at her little table with the wine rings. She watched him and thought how strange it was to see Nolan Greer, who owned a penthouse and a jet that had not flown since February, mopping up egg with a piece of toast in her kitchen.
 
 Afterward he washed the plates without being asked. She dried. Their hands touched passing a plate and stayed there a moment longer than they needed to. Then the plate went into the cupboard, and the moment closed, and she found she was smiling at the cupboard door.
 
@@ -99,7 +99,7 @@ The silence was enormous. Far below, faintly, the murmur of the crowd, like the 
 
 "Pell has a flat on the river. The board would have put me in a hotel." He smiled faintly. "I'd rather be here."
 
-The building creaked in the wind. Once the lift chimed in the corridor and they both went still, and she realized she had stopped breathing until footsteps passed and a door closed down the hall.
+The building creaked in the wind. Once the lift chimed in the corridor and they both froze, and she realized she had stopped breathing until footsteps passed and a door closed down the hall.
 
 "Does it frighten you, me being here?" he asked.
 
@@ -123,13 +123,13 @@ She came and stood beside him. She could see their reflections in the dark glass
 
 "We don't have to hide forever. Only tonight."
 
-He turned from the glass to face her. He was very close. She could feel the heat coming off him and her own breath going short.
+He turned from the glass to face her. He was very close. He was warm that close, and her own breath went short.
 
 "I want to kiss you," he said quietly. "May I?"
 
 "Yes."
 
-He bent his head and kissed her slowly, one hand coming up to cradle her jaw, the other resting at her waist. Her lips parted under his and a soft sound left her before she could stop it. Her hands went flat on his chest, then curled into his shirt, and she pressed up into him until she could feel the whole long length of his body against hers, warm and solid and trembling a little, the way she was.
+He bent his head and kissed her slowly, one hand coming up to cradle her jaw, the other resting at her waist. Her lips parted under his and a soft sound left her before she could stop it. Her hands went flat on his chest, then curled into his shirt. She pressed up into him until she could feel the whole long length of his body against hers, warm and solid and trembling a little, the way she was.
 
 When they broke apart he rested his forehead against hers. His breath was uneven on her mouth.
 

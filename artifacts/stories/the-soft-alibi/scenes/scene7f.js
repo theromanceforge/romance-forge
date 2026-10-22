@@ -36,13 +36,13 @@ He hesitated. "She wants you to go into Pell's office wearing a wire. Not a reco
 
 "I know." He came round the counter and stood beside her stool, not touching her. "So does he. That's the point."
 
-The lift chimed faintly out in the corridor, and they both went still until it passed.
+The lift chimed faintly out in the corridor, and neither of them spoke until it passed.
 
-She thought about Pell. About sixty, silver-haired, a man who smiled when he threatened you. She thought about the thirty-eighth floor, the walnut desk, the leather chair, and a strip of tape against her skin while he looked at her across the blotter.
+She thought about Pell. Silver-haired, a man who smiled when he threatened you. She thought about the thirty-eighth floor, the walnut desk, the leather chair, and a strip of tape against her skin while he looked at her across the blotter.
 
 "And what do you want?" she asked.
 
-Nolan looked down at the marble for a while before he answered.
+Nolan looked down at the marble before he answered.
 
 "I want this to stop," he said finally. "I want to know where she is. I want you safe." He laughed, without humor. "None of those agree with each other."
 
@@ -62,7 +62,7 @@ They looked at each other across the counter. She could see the whole shape of i
 
 [player_name] got up and went to the window. Far below, the black cars came and went at the curb outside Crownspire, just as one had on the night Vivienne left. She pressed her palm against the cold glass.
 
-Brooks's idea was sharp and dangerous. She would walk into Pell's office tomorrow with tape on her ribs and her heart going like a drum, and whatever he said would be caught, and whatever he did to her afterward would be done to a woman who had chosen it.
+Brooks's idea was sharp and dangerous. She would walk into Pell's office tomorrow with tape on her ribs and her heart going like a drum. Whatever he said would be caught, and whatever he did to her afterward would be done to a woman who had chosen it.
 
 Pell's offer was smaller and warmer. He would sit at this counter tonight and tell them something true, and afterward they would have to weigh how much of it they believed.
 
@@ -135,7 +135,7 @@ She turned. He was very near. His eyes went to her mouth and back.
 
 "Can I kiss you?" he asked. "Just for a minute. Before any of them get here."
 
-"Yes."
+"One minute," she said, and pulled him down to her.
 
 He kissed her slowly, one hand at her waist, the other at the back of her head, and she rose onto her toes into it. The fear in her didn't go away. It went hot instead, all the way down, and she held a fistful of his shirt and kissed him back until her breath was ragged and the cold of the glass had gone from her palm.
 
@@ -143,7 +143,7 @@ He drew back only far enough to rest his forehead on hers. They breathed togethe
 
 "Ask Pell for a time," she whispered. "And ask Brooks for one too. Give me an hour to know which of them gets me."
 
-He nodded against her forehead. He took up the phone with one hand and kept the other at her waist while he typed, and she stood inside the circle of his arm with her lips still tingling, while the night came down over the river and somewhere in the building, somewhere she couldn't see, a stranger was listening to her laugh.`,
+He nodded against her forehead. He took up the phone with one hand and kept the other at her waist while he typed. She stood inside the circle of his arm with her lips still tingling. The night came down over the river, and somewhere in the building, somewhere she couldn't see, a stranger was listening to her laugh.`,
   choices: [
     {
       "id": "scene8h",

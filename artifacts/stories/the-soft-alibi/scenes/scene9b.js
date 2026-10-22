@@ -2,7 +2,7 @@ export default {
   id: "scene9b",
   layer: 9,
   title: "Mercy Rewrite",
-  text: `The statement form came from Detective Brooks's office by courier on Saturday morning, in a brown envelope: four lined pages, a case number at the top, and a box at the bottom of the last page where [player_name] would sign her name and swear that every word above it was true.
+  text: `The statement form came from Detective Brooks's office by courier on Saturday morning, in a brown envelope. Four lined pages, a case number at the top, and a box at the bottom of the last page where [player_name] would sign her name and swear that every word above it was true.
 
 She sat at her own kitchen table with it all afternoon. Nolan sat across from her and didn't speak unless she spoke first. He had brought coffee from the place on the corner and a bag of pastries that sat unopened between them. The wine rings on her table were from another night. The light moved slowly across the floor.
 
@@ -56,7 +56,7 @@ He looked down at their hands. "The woman from the Ledger is still waiting for m
 
 She looked at the four pages. Three of them were full of her careful, true handwriting. The fourth had one line on it and a box for her name.
 
-She thought of what it would be like to sign it. To walk downtown on Monday and hand it to Brooks and watch her read it twice and look up and say, you slept through the night. To say yes. To walk out into the cold with her knees shaking, the forty minutes still folded inside her, and come home to him, and let the two of them heal around that one sealed night for as long as it took.
+She thought of what it would be like to sign it. To walk downtown on Monday and hand it to Brooks and watch her read it twice and look up and say, you slept through the night. To say yes. To walk out into the cold with her knees shaking, the forty minutes still folded inside her. To come home to him, and let the two of them heal around that one sealed night for as long as it took.
 
 And she thought of the other thing. A Sunday paper on every doormat in Crownspire. Mrs. Adler on the nineteenth floor turning to face the lift wall. The whole building looking at her and knowing. No more folds.
 
@@ -67,7 +67,7 @@ Nolan held her hand and waited.
 Outside, the afternoon light went gold and then gray. The coffee had gone cold in its paper cups. Down in the street a car door shut, and someone laughed, and the sound came up faint through the glass.
 
 [player_name] took up the pencil again and held it over the box at the bottom of the page.`,
-  textHot: `The statement form came from Detective Brooks's office by courier on Saturday morning: four lined pages, a case number, and a box at the bottom where [player_name] would sign and swear every word above it was true.
+  textHot: `The statement form came from Detective Brooks's office by courier on Saturday morning. Four lined pages, a case number, and a box at the bottom where [player_name] would sign and swear every word above it was true.
 
 She sat at her kitchen table with it all afternoon, in an old soft sweater with the sleeves pushed up, her bare feet hooked around the chair legs because the floor was cold. Nolan sat across from her, his knee touching hers under the small table, and didn't speak unless she spoke first. The light moved slowly across the floor.
 
@@ -111,9 +111,9 @@ A laugh broke out of her, damp and shaky.
 
 "Can I come and sit with you?" he asked.
 
-"Yes."
+"Sit. Stay."
 
-He came round the table and knelt by her chair and put his arms around her waist, and she bent forward over him and pressed her face into his hair. He smelled of coffee and soap. She felt his breath warm through her blouse, his hands spread wide on her back, holding. Her shoulders shook once and then went still. For a long time they said nothing, and her body slowly unknotted against his.
+He came round the table and knelt by her chair and put his arms around her waist, and she bent forward over him and pressed her face into his hair. He smelled of coffee and soap. She felt his breath warm through her blouse, his hands spread wide on her back, holding. Her shoulders shook once and then stopped. For a long time they said nothing, and her body slowly unknotted against his.
 
 "The woman from the Ledger is still waiting for my call," he said at last, against her ribs. She'd print every minute of it, and every page of Halden Row, and the whole building would know by Sunday. No folds. Just all of it, and us standing in it together. I'd stand in it with you."
 
@@ -127,7 +127,7 @@ Nolan's hands moved slowly up and down her back, as if he were memorizing it. Sh
 
 "Can I kiss you here?" he murmured, his mouth at her side.
 
-"Yes."
+"Yes. Don't stop there."
 
 He kissed the side of her ribs through her blouse, once, softly, and looked up at her, and the warmth of it spread under her skin long after his mouth had gone.
 

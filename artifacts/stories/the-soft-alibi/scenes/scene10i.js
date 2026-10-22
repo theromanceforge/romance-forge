@@ -10,7 +10,7 @@ The old silent-partner file went first. It was thirty years of paper, yellowed a
 
 [player_name] sat in the leather chair behind him with her knees pulled up and watched.
 
-The last thing was a letter. It was one page of cream stock, folded in thirds. Nolan held it a long moment. Then he handed it back to her instead of to the fire.
+The last thing was a letter. It was one page of cream stock, folded in thirds. Nolan held it. Then he handed it back to her instead of to the fire.
 
 "It's yours to burn," he said.
 
@@ -62,7 +62,7 @@ Love, it turned out, could survive a reseal. It just came out the other side thi
 
 On the fourteenth of October, one year to the night, she did not go across the hall.
 
-She stayed in her own apartment with the lights on. A glass of wine was leaving a ring on the marble, and the city threw its light up against the glass. She did not know if he would come. She was not sure she wanted him to. At ten past three, unable to sleep, she got up and went to the door. She looked through the peephole, the way she had a year ago.
+She stayed in her own apartment with the lights on. A glass of wine sweated on the marble, and the city threw its light up against the glass. She did not know if he would come. She was not sure she wanted him to. At ten past three, unable to sleep, she got up and went to the door. She looked through the peephole, the way she had a year ago.
 
 The hall was empty.
 
@@ -72,7 +72,7 @@ She held her breath. The doors slid open. No one stepped out. It was only the ca
 
 And across the hall, Nolan's door opened.
 
-He stood in the frame in the dark, barefoot, in a T-shirt. He wasn't looking at the elevator. He was looking at her door, straight at the tiny glass eye, as if he knew exactly who stood behind it.
+He stood in the frame in the dark, barefoot, in a T-shirt. He wasn't looking at the elevator. He was looking at her door, right at the peephole, as if he knew exactly who stood behind it.
 
 He didn't knock. He didn't cross. He just stood there, waiting, the way she had once waited for him.
 
@@ -91,7 +91,7 @@ She knelt there watching the page curl and blacken, her face hot, her hands cold
 
 "Can I hold you?" he asked.
 
-"Yes."
+"I've been waiting all night for you to ask."
 
 His arms came round her. She turned into him. "Can I kiss you?"
 
@@ -105,7 +105,7 @@ Then she was on her back on the rug with his weight over her. The heat of the fl
 
 "Can I taste you?" he asked against her hip.
 
-"Yes."
+"Yes. Please."
 
 When he put his mouth on her, she arched and gripped the rug. He licked her with long, patient strokes until she was trembling and wet and aching. The smell of burned paper and her own arousal mixed in the warm air.
 

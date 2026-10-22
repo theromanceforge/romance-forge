@@ -133,7 +133,7 @@ A car engine went past along the perimeter road, slow, and didn't stop. She held
 
 Her mouth had gone dry. Her thighs ached from standing braced and still. Every small sound in the hangar, a tick of cooling metal, the hum of the security lights, went through her like a touch.
 
-Her body pulled hard toward staying: switch off the light, wait in the dark beside that sleeping jet with his warmth at her side, and catch the one man who had sat at this desk the night the second seat was confirmed blank. The danger of it lit her up from her scalp to her knees.
+Her body pulled hard toward staying. Switch off the light, wait in the dark beside that sleeping jet with his warmth at her side, and catch the one man who had sat at this desk the night the second seat was confirmed blank. The danger of it lit her up from her scalp to her knees.
 
 And under that ran Brooks's calm voice, a cleaner way, a room with a recorder in it, the safety of daylight.
 
@@ -143,7 +143,7 @@ In the dark he turned to her. She felt rather than saw him there, the heat of hi
 
 "Can I hold you?" he asked, very low. "For a second. You're shaking."
 
-"Yes."
+"Yes. Don't let go yet."
 
 He drew her against him and wrapped his coat around them both. She pressed her face into the warm hollow under his jaw and felt his heart thudding as hard as hers, felt the shiver go out of her slowly as his hands moved up and down her back. She breathed fuel and cold air and him.
 

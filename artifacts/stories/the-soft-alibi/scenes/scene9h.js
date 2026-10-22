@@ -79,7 +79,7 @@ Below them the city was waking. A delivery van crawled along the embankment. A f
 
 "For a while." She turned her cold cup in her hands. "Then I met you, and the light became something I watched you by. Your car pulling in. Your windows going dark. I've spent a year lying in bed listening for a key across the hall with my whole body awake. I've lied to a detective for you. I know the sound your cufflinks make when you're frightened." Her voice shook. "I don't know who I am in this building anymore except the woman across the hall."
 
-He took it without flinching. Tired, stripped of his public polish, he stood beside her and let her say it. She could feel the heat coming off him through her thin sleeve, and she hated how much she wanted to lean into it.
+He took it without flinching. Tired, stripped of his public polish, he stood beside her and let her say it. His warmth came through her thin sleeve, and she hated how much she wanted to lean into it.
 
 "You don't owe me staying," he said at last. "I want you to hear that. Walk out of this building and never come back, and I'll carry your boxes down myself."
 

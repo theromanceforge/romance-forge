@@ -2,9 +2,9 @@ export default {
   id: "scene9c",
   layer: 9,
   title: "Open Crownspire",
-  text: `At eleven on a bright September morning, [player_name] stood in the Crownspire lobby in front of two television cameras, a row of phones held up like candles, and every resident who had come down to watch, and opened her mouth to say the thing the building had spent months not saying.
+  text: `At eleven on a bright September morning, [player_name] stood in the Crownspire lobby in front of two television cameras, a row of phones held up like candles, and every resident who had come down to watch. She opened her mouth to say the thing the building had spent months not saying.
 
-She had asked for it herself. She had rung Detective Imani Brooks at seven and said she wanted to give her statement in public, here, where it had happened, and Brooks had been quiet for a long moment and then said, "I'll be there. Don't let anyone talk you out of it." Nolan had rung the woman from the Ledger, and the woman from the Ledger had rung everyone else.
+She had asked for it herself. She had rung Detective Imani Brooks at seven and said she wanted to give her statement in public, here, where it had happened. Brooks had been quiet, and then said, "I'll be there. Don't let anyone talk you out of it." Nolan had rung the woman from the Ledger, and the woman from the Ledger had rung everyone else.
 
 Now Brooks stood a little to one side of her, by the fountain, with her notebook closed. Rhea Quinn stood behind the front desk with both hands flat on the marble. Marcus Pell was not there. His absence was the loudest thing in the room.
 
@@ -18,7 +18,7 @@ She told it plainly. The camel coat. The small bag. The perfume on her wrists at
 
 Then she told them what she had learned since. That from the very first day the board had called it travelling. That the family jet in Hangar nine had not flown since February. That money had moved to Zurich in Vivienne's name while nobody saw her. That Vivienne's calendar had gone from weekly to monthly to nothing, and nobody whose job it was to notice had asked why. That she had given Detective Brooks every page and every name she had, this morning, and would swear to all of it.
 
-She didn't say what any of it meant. She didn't know. She said only what she had seen and what she had read, and that for months everyone in this building had been told that Vivienne Greer was travelling, and that she, [player_name], no longer believed it.
+She didn't say what any of it meant. She didn't know. She said only what she had seen and what she had read. For months everyone in this building had been told that Vivienne Greer was travelling, and that she, [player_name], no longer believed it.
 
 When she stopped, her hands were shaking. She hadn't noticed until then.
 
@@ -42,13 +42,13 @@ Rhea had the service lift held open. In it, as the doors slid shut on the noise,
 
 The lift climbed. Thirty floors. Thirty-five. Forty.
 
-They came out onto the twelve steps of carpet, his door and hers. It was very still up here after the lobby. The noise below felt like weather in another city. Her phone began to buzz in her pocket and kept buzzing, call after call, and she didn't take it out. Down the hall somebody's door opened a crack and closed again. The ceiling light hummed over the carpet, over the place where his door and hers faced each other, the way they always had.
+They came out onto the twelve steps of carpet, his door and hers. It was quiet up here after the lobby. The noise below felt like weather in another city. Her phone began to buzz in her pocket and kept buzzing, call after call, and she didn't take it out. Down the hall somebody's door opened a crack and closed again. The ceiling light hummed over the carpet, over the place where his door and hers faced each other, the way they always had.
 
 He stood looking at her in the corridor. She could see he was shaking a little too.
 
 "Can I hold you?" he asked.
 
-"Yes."
+"I wish you would."
 
 He held her. Right there between his door and hers, in the hush of the fortieth floor, with his chin on her hair and her face against his shirt. She felt his heart going hard and fast and slowly, slowly calming.
 
@@ -56,14 +56,14 @@ He held her. Right there between his door and hers, in the hush of the fortieth 
 
 He didn't answer at once.
 
-She could feel it in him, and in herself. The whole city would want them now: reporters, lawyers, the board, Brooks's endless file. They could make a life inside that noise, a small private one, just the hall and his door and hers, nothing true said downstairs and nothing false said up here. And under that she could feel the other ache: the noise going on for a year, two, three, and they would have to stand at the far end of this corridor by the tall window and make each other a promise for when it was over, and wait.
+She could feel it in him, and in herself. The whole city would want them now: reporters, lawyers, the board, Brooks's endless file. They could make a life inside that noise, a small private one, just the hall and his door and hers, nothing true said downstairs and nothing false said up here. And under that she could feel the other ache. The noise could go on for a year, two, three. They would have to stand at the far end of this corridor by the tall window and make each other a promise for when it was over, and wait.
 
 She pressed closer, and he held on.
 
 Down below, faint through forty floors of concrete and glass, the lobby was still roaring.`,
-  textHot: `At eleven on a bright September morning, [player_name] stood in the Crownspire lobby in front of two television cameras, a row of phones held up like candles, and every resident who had come down to watch, and opened her mouth to say the thing the building had spent months not saying.
+  textHot: `At eleven on a bright September morning, [player_name] stood in the Crownspire lobby in front of two television cameras, a row of phones held up like candles, and every resident who had come down to watch. She opened her mouth to say the thing the building had spent months not saying.
 
-She had asked for it herself. She had rung Detective Imani Brooks at seven and said she wanted to give her statement in public, here, where it had happened. Brooks had been quiet a long moment and then said, "I'll be there. Don't let anyone talk you out of it." Nolan had rung the woman from the Ledger, and she had rung everyone else.
+She had asked for it herself. She had rung Detective Imani Brooks at seven and said she wanted to give her statement in public, here, where it had happened. Brooks had been quiet and then said, "I'll be there. Don't let anyone talk you out of it." Nolan had rung the woman from the Ledger, and she had rung everyone else.
 
 Now Brooks stood by the fountain, notebook closed. Rhea Quinn stood behind the desk with both hands flat on the marble. Marcus Pell was not there, and his absence pressed on her like a hand.
 
@@ -91,7 +91,7 @@ Nolan came to stand beside her and put his hand at the small of her back, warm a
 
 Passing the desk, Rhea Quinn looked up and said, very quietly, "Good." Just that. [player_name] felt it go through her like warmth through cold hands, and her eyes stung.
 
-Rhea had the service lift held. As the doors slid shut on the noise, [player_name] sagged against the mirrored wall and let out a breath that shook all the way down to her knees.
+Rhea had the service lift held. As the doors slid shut on the noise, [player_name] sagged against the mirrored wall and let out a breath she seemed to have been holding since seven.
 
 "You did it," Nolan said.
 
@@ -101,13 +101,13 @@ Rhea had the service lift held. As the doors slid shut on the noise, [player_nam
 
 Thirty floors. Thirty-five. Forty.
 
-They came out onto the twelve steps of carpet. It was very still up here. The noise below felt like weather in another city. Her phone began to buzz in her pocket and kept buzzing, call after call, and she didn't take it out. Down the hall somebody's door opened a crack and closed again. The ceiling light hummed over the carpet, over the place where his door and hers faced each other, the way they always had.
+They came out onto the twelve steps of carpet. It was quiet up here. The noise below felt like weather in another city. Her phone began to buzz in her pocket and kept buzzing, call after call, and she didn't take it out. Down the hall somebody's door opened a crack and closed again. The ceiling light hummed over the carpet, over the place where his door and hers faced each other, the way they always had.
 
 He was shaking a little too. She could see it in his hands.
 
 "Can I kiss you?" he asked. His voice was rough.
 
-"Yes."
+"Yes. Now."
 
 He kissed her between his door and hers, slowly at first and then deeper, his hands framing her face, and the shaking in both of them turned to heat. She pressed up against him, fingers in his hair, and felt the adrenaline of the lobby melt down through her into something warm and heavy and slow. When he lifted his head she was breathless and her lips were tingling.
 
@@ -119,7 +119,7 @@ He wrapped her in his arms, chin on her hair, and she pressed her face into his 
 
 "What now?" she whispered.
 
-She could feel the answer moving in both their bodies. The city would want them now: reporters, lawyers, the board, Brooks's endless file. Part of her leaned toward a life made inside that noise, small and private: the hall and his door and hers, nothing true said downstairs and nothing false up here, his body warm against hers every night. Under that, an ache she could feel already in her chest: the noise going on for a year, two, three, and the two of them at the tall window at the far end of this corridor, making each other a promise for when it was over, and waiting.
+She could feel the answer moving in both their bodies. The city would want them now: reporters, lawyers, the board, Brooks's endless file. Part of her leaned toward a life made inside that noise, small and private: the hall and his door and hers, nothing true said downstairs and nothing false up here, his body warm against hers every night. Under that was an ache she could feel already in her chest. The noise going on for a year, two, three. The two of them at the tall window at the far end of this corridor, making each other a promise for when it was over, and waiting.
 
 She pressed closer, and he held on.
 

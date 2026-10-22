@@ -2,7 +2,7 @@ export default {
   id: "scene9f",
   layer: 9,
   title: "Handler Escapes",
-  text: `Nolan Greer went after the plane-desk handler at ten o'clock that night, in his own car, with a thermos of coffee and a road map he hadn't opened in twenty years, and [player_name] stood at her window across the hall and watched his tail lights turn out of the street and vanish toward the river.
+  text: `Nolan Greer went after the plane-desk handler at ten o'clock that night, in his own car, with a thermos of coffee and a road map he hadn't opened in twenty years. [player_name] stood at her window across the hall and watched his tail lights turn out of the street and vanish toward the river.
 
 He had told her where he was going before he went. That was the one promise she had asked for, and he'd kept it. The handler's sister had a cottage on the coast road, two hours north. Brooks's people had been there once and found nobody. Nolan thought they'd gone too early. He thought the man would wait until the police had come and gone, and then run to the one place they had already crossed off.
 
@@ -52,7 +52,7 @@ And she could see what it would cost. Weeks of him gone at night and back at daw
 
 "There's something else," he said. "The woman at the Ledger rang me last night too. While I was sitting in the lay-by. She's going to run the story on Sunday whether we talk to her or not. Crownspire. Vivienne. Us."
 
-[player_name] sat very still.
+[player_name] sat without moving.
 
 "She asked if we wanted to give our side."
 
@@ -69,7 +69,7 @@ Nolan reached across and put his cold hand over hers.
 "Whatever you want," he said. "I mean it."
 
 Outside, the morning was bright and ordinary. A delivery van pulled up at the curb, where the black car had once waited, and a man got out with a parcel and whistled his way into the lobby.`,
-  textHot: `Nolan Greer went after the plane-desk handler at ten o'clock that night, in his own car, with a thermos of coffee and a road map he hadn't opened in twenty years, and [player_name] stood at her window across the hall and watched his tail lights turn out of the street toward the river, her palm flat and cold against the glass.
+  textHot: `Nolan Greer went after the plane-desk handler at ten o'clock that night, in his own car, with a thermos of coffee and a road map he hadn't opened in twenty years. [player_name] stood at her window across the hall and watched his tail lights turn out of the street toward the river, her palm flat and cold against the glass.
 
 He had told her where he was going. That was the one promise she'd asked for. The handler's sister had a cottage on the coast road, two hours north. Brooks's people had been once and found nobody. Nolan thought they'd gone too early.
 
@@ -95,7 +95,7 @@ A long silence. Gulls.
 
 "I'll come home. For a few hours."
 
-She didn't sleep. Twice she lay down on top of her bed in her clothes and twice got up again, her skin too alert, every sound in the building going through her: the lift, a pipe knocking, a door down the hall. She sat at her kitchen table with her phone face up beside a cold cup of tea, every nerve stretched thin, and watched the light come up over the river. At half past eight: the lift, footsteps on the carpet, his key. Then a soft knock on her door.
+She didn't sleep. Twice she lay down on top of her bed in her clothes and twice got up again. Her skin was too alert, every sound in the building going through her: the lift, a pipe knocking, a door down the hall. She sat at her kitchen table with her phone face up beside a cold cup of tea, every nerve stretched thin, and watched the light come up over the river. At half past eight: the lift, footsteps on the carpet, his key. Then a soft knock on her door.
 
 He looked terrible. Unshaven, gray under the eyes, coat creased from the car seat. He stood on her mat.
 
@@ -115,7 +115,7 @@ She made him toast. He ate it without tasting it, his knee pressed against hers 
 
 "Maybe not." His eyes held hers. "I want to keep going. His brother's flat. The marina where he kept a boat. I could find him in a week. Two."
 
-She could feel the need in him, the restlessness humming under his skin after months of being told to sit still. She could also feel what it would cost: weeks of him gone at night and back at dawn, gray and silent, and her across the hall with her phone face up, her whole body waiting for it to ring.
+She could feel the need in him, the restlessness humming under his skin after months of being told to sit still. She could also feel what it would cost. Weeks of him gone at night and back at dawn, gray and silent, and her across the hall with her phone face up, her whole body waiting for it to ring.
 
 "And the Ledger rang me," he said. "While I sat in the lay-by. She's running the story Sunday whether we talk to her or not. Crownspire. Vivienne. Us."
 

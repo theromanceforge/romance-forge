@@ -68,7 +68,7 @@ Nolan considered her. Behind him, the penthouse glass held Crownspire's whole gl
 
 It was the best thing he had ever said to her, and the most frightening. She understood she would carry it the way she carried the card. Privately, in a drawer, in the dark, where only the hall could hear.
 
-She took the last six steps slowly. He waited, hands open at his sides, not reaching, letting her set the distance. When she stopped in front of him, the space between them was the width of a held breath. His gaze went to her mouth and stayed. Hers dropped to his. For a long moment the hall held still around them. This was the other thing they had learned. Wanting could be a kind of truth too, given long enough in the light.
+She took the last six steps slowly. He waited, hands open at his sides, not reaching, letting her set the distance. When she stopped in front of him, the space between them was the width of a held breath. His gaze went to her mouth and stayed. Hers dropped to his. The hall held still around them. This was the other thing they had learned. Wanting could be a kind of truth too, given long enough in the light.
 
 Downstairs, the lobby kept its story. Up here, the hall kept theirs.
 

@@ -34,7 +34,7 @@ She wanted to crack the building open from inside. Board. Press. Brooks. Everyth
 
 "I keep thinking about the perfume," she said. "You said she always sprayed it at the door."
 
-"Like a period at the end of a sentence," Nolan said.
+"Like a full stop nobody's allowed to argue with," Nolan said.
 
 "People don't punctuate an abduction."
 
@@ -105,7 +105,7 @@ She wanted to crack the building open from inside. Board, press, Brooks — ever
 
 "People don't punctuate an abduction."
 
-He went still behind her. She felt the stillness run the length of his body, chest to thigh. Then a long, unsteady breath against her shoulder.
+He stopped behind her. She felt the stillness run the length of his body, chest to thigh. Then a long, unsteady breath against her shoulder.
 
 "You think she left," Nolan said.
 

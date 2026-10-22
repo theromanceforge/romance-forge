@@ -56,7 +56,7 @@ She rose. At the door she paused and looked back.
 
 Then she was gone. Her brisk footsteps faded toward the elevator. The chime sounded, and the car took her down.
 
-[player_name] stood very still in her kitchen. Then she walked to her door and opened it.
+[player_name] stood without moving in her kitchen. Then she walked to her door and opened it.
 
 Nolan was there. He was unshaven, still in last night's coat, his eyes red-rimmed. He looked like a man who had driven all night toward one ending and arrived at another. For a moment nobody spoke.
 

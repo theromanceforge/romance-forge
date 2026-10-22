@@ -2,11 +2,11 @@ export default {
   id: "scene9a",
   layer: 9,
   title: "Stand as Cover",
-  text: `On Friday morning, the day Lieutenant Rasmussen had wanted his name, [player_name] walked out of the lift into the Crownspire lobby with Nolan Greer beside her, and did not let go of his arm.
+  text: `On Friday morning, the day Lieutenant Rasmussen had wanted his name, [player_name] walked out of the lift into the Crownspire lobby with Nolan Greer beside her. She did not let go of his arm.
 
 It was just after nine. The lobby was full in the way it was full on weekdays: residents going out to work, a courier at the desk, a woman with a dog. And by the fountain, in her gray coat, Detective Imani Brooks, with a tall man in a dark suit beside her who could only be Rasmussen. He had a heavy, patient face and a folder under his arm.
 
-People noticed. She felt it go through the lobby like a draft: heads turning, a conversation stopping, the courier glancing up. Rhea Quinn, behind the front desk, went very still. Over by the post boxes, Marcus Pell lowered his phone.
+People noticed. She felt it go through the lobby like a draft: heads turning, a conversation stopping, the courier glancing up. Rhea Quinn, behind the front desk, stopped what she was doing. Over by the post boxes, Marcus Pell lowered his phone.
 
 Nolan's arm was rigid under her hand.
 
@@ -40,7 +40,7 @@ Brooks's mouth did something she had never seen it do before. It almost smiled.
 
 "Noted," Brooks said. She turned to Rasmussen. "I told you. She's not cover. She's a witness who's tired of being treated like one."
 
-Rasmussen looked at Nolan for a long moment, then at [player_name], then at the folder under his arm.
+Rasmussen looked at Nolan, then at [player_name], then at the folder under his arm.
 
 "Monday," he said. "Downtown. Both of you, separately, on the record. Bring a lawyer if you want one." He tucked the folder tighter. "I'd advise you not to bring Mr. Pell's."
 
@@ -60,7 +60,7 @@ Pell came across the marble. He stopped in front of them and looked at [player_n
 
 Pell looked at him for a moment as if he had never seen him before. Then he nodded, once, and went to the lifts.
 
-Rhea Quinn caught her eye across the lobby. For a second the concierge's careful face slipped, and what showed underneath was something [player_name] had not expected: relief, plain and tired, as if Rhea had been waiting a long time for somebody to say anything true out loud in this room.
+Rhea Quinn caught her eye across the lobby. For a second the concierge's careful face slipped, and what showed underneath was something [player_name] had not expected. It was relief, plain and tired, as if Rhea had been waiting a long time for somebody to say anything true out loud in this room.
 
 [player_name] realized her legs were trembling. Nolan felt it. He turned her gently by the elbow and walked her to the brass bench by the post boxes, the one nobody ever used, and sat down with her on it.
 
@@ -72,18 +72,18 @@ He took her hand in both of his. His fingers were cold. Hers were colder.
 
 "Whatever happens Monday," he said, "I'm not leaving your side."
 
-She looked around the lobby. The ceiling cameras turned their small black eyes. Rhea's pencil moved. Somewhere above them, the board was already being called.
+She looked around the lobby. The ceiling cameras watched. Rhea's pencil moved. Somewhere above them, the board was already being called.
 
-It came to her that she had just made a promise, out loud, in the most public room she knew. And she could feel it pulling at her already. Part of her wanted to keep everything else between the two of them: a private hall, a closed door, and an agreement that nothing true would be spoken in the lobby and nothing false would be spoken across the twelve steps. Under that ran something colder and more final: going back up to his study and taking every page Pell had ever drafted, every hotel hold and margin note, and burning whatever could still be hidden, so that Monday would find only the two of them and what they had said here.
+It came to her that she had just made a promise, out loud, in the most public room she knew. And she could feel it pulling at her already. Part of her wanted to keep everything else between the two of them. A private hall, a closed door, and an agreement that nothing true would be spoken in the lobby and nothing false would be spoken across the twelve steps. Under that ran something colder and more final. Go back up to his study, take every page Pell had ever drafted, every hotel hold and margin note, and burn whatever could still be hidden. Then Monday would find only the two of them and what they had said here.
 
 He rubbed his thumb slowly over the back of her hand.
 
 The fountain went on splashing. Outside, a black car drew up at the curb and waited, and nobody got in.`,
-  textHot: `On Friday morning, the day Lieutenant Rasmussen had wanted his name, [player_name] walked out of the lift into the Crownspire lobby with Nolan Greer beside her, and did not let go of his arm.
+  textHot: `On Friday morning, the day Lieutenant Rasmussen had wanted his name, [player_name] walked out of the lift into the Crownspire lobby with Nolan Greer beside her. She did not let go of his arm.
 
 Just after nine. Residents going out to work, a courier at the desk, a woman with a dog. And by the fountain, in her gray coat, Detective Imani Brooks, with a tall man in a dark suit who could only be Rasmussen, heavy-faced, a folder under his arm.
 
-She felt the lobby notice. Heads turning, a conversation stopping. Rhea Quinn went very still behind the desk. Over by the post boxes Marcus Pell lowered his phone. The attention landed on her skin like heat from a lamp, and her pulse went loud and fast in her ears.
+She felt the lobby notice. Heads turning, a conversation stopping. Rhea Quinn stopped moving behind the desk. Over by the post boxes Marcus Pell lowered his phone. The attention landed on her skin like heat from a lamp, and her pulse went loud and fast in her ears.
 
 Nolan's arm was rigid under her hand. She felt the tension running all through him.
 
@@ -131,7 +131,7 @@ Pell came across the marble. "That was brave," he said. "And very unwise. The bo
 
 Pell looked at him as if he had never seen him before, nodded once, and went to the lifts.
 
-Across the lobby Rhea Quinn's careful face slipped for a second, and what showed underneath was relief, plain and tired, as if she had waited a long time for somebody to say something true out loud in this room. [player_name] felt her own eyes prickle in answer, and a hot ache rise behind her breastbone that she had to breathe through slowly, one long breath at a time, before she trusted herself to move.
+Across the lobby Rhea Quinn's careful face slipped for a second. What showed underneath was relief, plain and tired, as if she had waited a long time for somebody to say something true out loud in this room. [player_name] felt her own eyes prickle in answer. A hot ache rose behind her breastbone, and she had to breathe through it slowly before she trusted herself to move.
 
 Her legs gave a little. Nolan felt it and caught her elbow and steered her to the brass bench by the post boxes, and sat with her, his thigh pressed warm along hers.
 
@@ -143,13 +143,13 @@ He took her hand in both of his. His fingers were cold. Hers were colder. He cha
 
 "Can I kiss you?" he asked quietly. "Here. Where they can see."
 
-Her breath caught. "Yes."
+Her breath caught. "Let them look."
 
 He leaned in and kissed her, gentle and unhurried, one hand at her jaw, in the middle of the Crownspire lobby under the turning cameras. She felt the whole building's gaze on the back of her neck and didn't care. Heat spread through her chest and down her arms into her hands, and when he drew back her lips were tingling and her eyes stung.
 
 "Whatever happens Monday," he said against her temple, "I'm not leaving your side."
 
-She had made a promise out loud in the most public room she knew. Now she could feel it working in her body. Part of her leaned toward the private hall: his door, her door, and a pact between them that nothing true would be said in the lobby and nothing false across the twelve steps. Under that, colder, another part wanted to go up to his study tonight with every page Pell had ever drafted, light the fire nobody ever lit, and burn whatever could still be hidden, so that Monday would find only the two of them and what they had said here.
+She had made a promise out loud in the most public room she knew. Now she could feel it working in her body. Part of her leaned toward the private hall: his door, her door, and a pact between them that nothing true would be said in the lobby and nothing false across the twelve steps. Under that, colder, another part wanted to go up to his study tonight with every page Pell had ever drafted. Light the fire nobody ever lit. Burn whatever could still be hidden, so that Monday would find only the two of them and what they had said here.
 
 He rubbed his thumb slowly over the back of her hand.
 

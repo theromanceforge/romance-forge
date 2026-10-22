@@ -20,11 +20,11 @@ At the back of the file, still sealed, lay a long envelope with a V on the front
 
 "Who was this?" she asked.
 
-Nolan came and looked over her shoulder. For a while he said nothing at all.
+Nolan came and looked over her shoulder. He said nothing at all.
 
 "My father's first wife," he said. "Before my mother. She went travelling, they always said. I was very young. Nobody ever said where." He touched the blacked-out line. "She sent Christmas cards for a few years. Then she didn't."
 
-The room went very still.
+The room went quiet.
 
 "This is how they do it," [player_name] said slowly. "This is a method. A woman becomes a silent partner in a company nobody's heard of. Money goes abroad in her name. Hotels are booked. Someone writes Delivered in a margin. And she's gone, and everyone says she's travelling, and nobody ever asks again."
 
@@ -60,7 +60,7 @@ She thought about Vivienne's side letter, the one in her own sharp slanted handw
 
 Nolan put his hand over hers on the page. His palm was warm. She turned her hand and held on.
 
-She could feel what the file wanted from her. One part of it pulled hard toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was, so that nobody could ever use it again without being seen. Under that ran the quieter pull, the one Pell would be counting on: go down to his office, sit in his client chair, and bargain for something smaller and safer, with this room still standing around her when it was done.
+She could feel what the file wanted from her. One part of it pulled hard toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was, so that nobody could ever use it again without being seen. Under that ran the quieter pull, the one Pell would be counting on. Go down to his office, sit in his client chair, and bargain for something smaller and safer, with this room still standing around her when it was done.
 
 Nolan's thumb moved once across her knuckles.
 
@@ -91,7 +91,7 @@ Nolan came and looked over her shoulder. She felt the heat of him at her back, h
 
 "My father's first wife," he said. "Before my mother. She went travelling, they always said. I was very young. She sent Christmas cards for a few years. Then she didn't."
 
-The room went very still. Her heart was pounding.
+The room went quiet. Her heart was pounding.
 
 "This is a method," she said slowly. "A woman becomes a silent partner in a company nobody's heard of. Money goes abroad in her name. Hotels get booked. Someone writes Delivered. And everyone says she's travelling, and nobody asks again."
 
@@ -107,7 +107,7 @@ He sat on the edge of the desk beside her, close enough that his thigh touched h
 
 "I know."
 
-Her stomach turned slowly. She thought of the black car at the curb, the eleven minutes, the woman in the camel coat walking past it, and the thought arrived whole and sick: this had been done before, in this family, and it had worked.
+Her stomach turned slowly. She thought of the black car at the curb, the eleven minutes, the woman in the camel coat walking past it. The thought arrived whole and sick: this had been done before, in this family, and it had worked.
 
 She held the old page up to the lamp. A few letters showed through the ink, a capital M. Some woman who had been somebody's wife and then had become a line in a margin. Her eyes stung.
 
@@ -119,7 +119,7 @@ Nolan turned to her. His eyes were wet.
 
 "Can I hold you?" he said.
 
-"Yes."
+"Please."
 
 He drew her up out of the chair and into his arms, and she pressed her face into his shoulder and felt him shaking. She held him as hard as he held her. His hand moved up her spine and cradled the back of her head.
 
@@ -129,7 +129,7 @@ When he lifted his face, his mouth was very close.
 
 "May I?"
 
-"Yes."
+She nodded against him. "Yes. Go on."
 
 He kissed her slowly, carefully, and she kissed him back, her fingers tight in his shirt. Heat spread through her, low and steady, beneath the grief. It wasn't the kind of kiss that wanted to go further tonight. It was the kind that said I'm here, and she felt it all the way down to her knees.
 

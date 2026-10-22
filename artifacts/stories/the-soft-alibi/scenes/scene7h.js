@@ -139,7 +139,7 @@ She came round the island to him. She didn't know she was going to until she was
 
 "Yes."
 
-He kissed her slowly, his hand coming up to her jaw. She tasted the coffee he'd been drinking and felt the hard edge of the marble at the backs of her thighs as he pressed in, gentle, and her hands slid up his bare forearms to his elbows and held on. When he drew back, his breath was uneven against her mouth.
+He kissed her slowly, his hand coming up to her jaw. She tasted the coffee he'd been drinking and felt the hard edge of the marble at the backs of her thighs as he pressed in, gentle. Her hands slid up his bare forearms to his elbows and held on. When he drew back, his breath was uneven against her mouth.
 
 "I'll stand behind whatever you want done with it," he said. "That's the one thing I'm sure of."
 

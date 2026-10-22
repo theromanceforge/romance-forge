@@ -2,7 +2,7 @@ export default {
   id: "scene7c",
   layer: 7,
   title: "Second Address",
-  text: `The envelope had been in the building's lost-mail drawer since last summer, and Rhea Quinn gave it to [player_name] at seven in the morning without a word, sliding it across the front desk under a copy of the residents' newsletter.
+  text: `The envelope had been in the building's lost-mail drawer since last summer. Rhea Quinn gave it to [player_name] at seven in the morning without a word, sliding it across the front desk under a copy of the residents' newsletter.
 
 It was addressed to Mrs. V. Greer, at Crownspire, in a printed label. It had been opened once and taped shut again. The return address in the corner said: Billing Office, Fourteen Calloway Mews.
 
@@ -74,10 +74,10 @@ He turned her hand over and held it, and his thumb moved once across her palm.
 
 "The map will still be here tonight," he said. "So will I."
 
-She sat with the invoice under their joined hands and felt both pulls at once. One went outward, inland, along the rail lines to a quiet building with a nurse on call and a name left off a bill: spread the city out on his dining table and draw a circle much bigger than Crownspire. The other went inward, to the dark of his bedroom tonight and the thing she'd been carrying since the bus pulled away, said aloud at last before the map could make it smaller.
+She sat with the invoice under their joined hands and felt both pulls at once. One went outward, inland, along the rail lines to a quiet building with a nurse on call and a name left off a bill. Spread the city out on his dining table and draw a circle much bigger than Crownspire. The other went inward, to the dark of his bedroom tonight and the thing she'd been carrying since the bus pulled away, said aloud at last before the map could make it smaller.
 
 Outside, a train went by on the far bank, heading inland, and she watched it until it was gone.`,
-  textHot: `The envelope had been in the building's lost-mail drawer since last summer, and Rhea Quinn gave it to [player_name] at seven in the morning without a word, sliding it across the front desk under a copy of the residents' newsletter.
+  textHot: `The envelope had been in the building's lost-mail drawer since last summer. Rhea Quinn gave it to [player_name] at seven in the morning without a word, sliding it across the front desk under a copy of the residents' newsletter.
 
 Addressed to Mrs. V. Greer, at Crownspire. Opened once and taped shut again. The return address: Billing Office, Fourteen Calloway Mews.
 
@@ -139,7 +139,7 @@ He turned her hand over and stroked his thumb slowly across her palm, and the to
 
 "Can I come and hold you?" he asked.
 
-"Yes."
+"I'd like that."
 
 He came round the island and stood behind her stool and wrapped his arms around her from behind, his chin on her shoulder, his chest warm against her back. She leaned back into him and closed her eyes. His stubble scraped her cheek. She felt his heart beating against her shoulder blade, and his breath at her ear, and her body softened into his by slow degrees until she was barely holding herself up.
 

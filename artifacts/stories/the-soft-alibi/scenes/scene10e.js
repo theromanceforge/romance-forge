@@ -71,7 +71,7 @@ Marcus Pell's eleven generous pages of hush money had become Exhibit 14. The wor
 
 She had not let herself see him in six months, though his door was twelve steps from hers. And the night before she took the stand, at eleven, she crossed the twelve steps and knocked.
 
-He opened the door in shirtsleeves, no cufflinks, a glass in his hand. He looked at her for a long moment.
+He opened the door in shirtsleeves, no cufflinks, a glass in his hand. He looked at her.
 
 "Tomorrow," he said.
 

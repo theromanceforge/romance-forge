@@ -2,7 +2,7 @@ export default {
   id: "scene9e",
   layer: 9,
   title: "One Fate Thread",
-  text: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans, carrying a bottle of wine she said she had been given and would never drink, and sat down at the little table with the wine rings as if she had been coming for years.
+  text: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans. She carried a bottle of wine she said she had been given and would never drink, and sat down at the little table with the wine rings as if she had been coming for years.
 
 "I'm not here," she said. "Officially. I'm off until Tuesday."
 
@@ -32,7 +32,7 @@ Brooks waited.
 
 "I think she meant to go somewhere," [player_name] said slowly. "On her own. Wherever she ended up, I think the first step was hers." She stopped. "That's all. That's the only thread I'd swear to. I don't know where it goes after the pavement."
 
-Brooks was silent for a long moment. Then she nodded, once.
+Brooks was silent. Then she nodded, once.
 
 "Thank you," she said. "That's more than anyone else has been willing to say out loud."
 
@@ -67,7 +67,7 @@ She got up to let him in. He stood in the doorway in a gray sweater with his han
 "One thing." She stepped back to let him past. "Only one."
 
 He came in and sat where Brooks had sat, and she sat across from him, and for a moment they just looked at each other over the wine rings. She already knew she would tell him what she'd said. She didn't yet know what he would say back.`,
-  textHot: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans, carrying a bottle of wine she said she'd been given and would never drink, and sat down at the little table with the wine rings as if she'd been coming for years.
+  textHot: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans. She carried a bottle of wine she said she'd been given and would never drink, and sat down at the little table with the wine rings as if she'd been coming for years.
 
 "I'm not here," she said. "Officially. I'm off until Tuesday."
 
@@ -107,7 +107,7 @@ She poured an inch of wine into each glass. "Here's my problem. There's a woman 
 
 When she'd gone, [player_name] sat with the untouched wine, her skin hot and her stomach hollow. She pressed her wrists together in her lap. She half smelled jasmine on them, though there was nothing there but her own skin and the faint salt of nerves. Her pulse jumped under her thumb.
 
-The Ledger pulled at her like a cold wind through an open door: her thread printed plain on every doormat in Crownspire, her face burning every time she crossed the lobby, and nothing hidden anywhere ever again. Pell's safe pulled back at her, heavy and warm: three signatures, the thread sealed, and quiet.
+The Ledger pulled at her like a cold wind through an open door. Her thread printed plain on every doormat in Crownspire, her face burning every time she crossed the lobby, and nothing hidden anywhere ever again. Pell's safe pulled back at her, heavy and warm: three signatures, the thread sealed, and quiet.
 
 Then, across the hall, a door. Footsteps on the carpet. A soft knock.
 
@@ -115,9 +115,9 @@ She let him in. He took one look at her face, and whatever he had been about to 
 
 "Can I hold you?"
 
-"Yes."
+"Yes," she said, already moving into him.
 
-He wrapped her up right there in the doorway, the door still open behind her and the corridor light falling across them both, and she pressed her face against his neck and breathed him in, soap and warm skin, and felt the shaking she hadn't known was in her start to come out. His hands moved slowly up and down her back. She held on with both fists in his sweater.
+He wrapped her up right there in the doorway, the door still open behind her and the corridor light falling across them both. She pressed her face against his neck and breathed him in, soap and warm skin, and felt the shaking she hadn't known was in her start to come out. His hands moved slowly up and down her back. She held on with both fists in his sweater.
 
 "Brooks was here," she said into his collar. "I told her what I think happened. The one thing."
 

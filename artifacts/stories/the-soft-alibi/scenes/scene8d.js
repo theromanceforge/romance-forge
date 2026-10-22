@@ -121,7 +121,7 @@ She caught his wrist. She didn't push it away. She held it there, pressed agains
 
 "No," Nolan said. "I won't."
 
-The word went straight between her legs. She was slick and swollen and furious about it. Her thighs pressed together and it didn't help. His thumb moved once, a slow arc under the curve of her breast, and her knees went loose.
+The word went straight between her legs. She was slick and swollen and furious about it. Her thighs pressed together and it didn't help. His thumb moved once, a slow arc under the curve of her breast, and her legs nearly gave.
 
 He leaned in. His mouth hovered at her temple. She felt his breath move her hair. She turned her face toward him until his lips brushed the corner of hers, not a kiss, just contact, warm and dry and devastating.
 

@@ -91,7 +91,7 @@ She straddled him and unbuttoned her own blouse while he watched. Slowly. His ha
 
 She rode his hand first. His fingers pushed inside her, thick and slow, his thumb circling her clit while she rocked against him. Her forehead dropped to his, and their breath mixed. He watched her face the whole time, the way he always did, reading her like terms he meant to honor. When she came it was sudden and shuddering. She clamped down on his fingers so hard he groaned.
 
-Then she opened his trousers and sank down onto his cock, and they both went still.
+Then she opened his trousers and sank down onto his cock, and for a breath neither of them moved.
 
 "This," she said, shaking. "This is what I signed for."
 

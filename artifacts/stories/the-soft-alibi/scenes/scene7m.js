@@ -2,9 +2,9 @@ export default {
   id: "scene7m",
   layer: 7,
   title: "Raid Consequence",
-  text: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish, and by two in the afternoon [player_name] had been sitting in it for an hour with her coat still on, because she couldn't seem to get warm.
+  text: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish, and by two in the afternoon [player_name] had been sitting in it for an hour with her coat still on. She couldn't seem to get warm.
 
-That morning the police had raided Hangar nine. She had been there. She had walked the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes of paper out to their vans, and she had said, when a young constable with a notebook asked her, exactly what Marcus Pell had told her to say. That Mrs. Greer was travelling. That the jet was grounded for maintenance. That she was a neighbor, here as a friend, and knew nothing else.
+That morning the police had raided Hangar nine. She had been there. She had walked the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes of paper out to their vans. She had said, when a young constable with a notebook asked her, exactly what Marcus Pell had told her to say. That Mrs. Greer was travelling. That the jet was grounded for maintenance. That she was a neighbor, here as a friend, and knew nothing else.
 
 The story had held. Nobody had arrested anybody. The vans had driven away.
 
@@ -103,11 +103,11 @@ When she'd gone, [player_name] put her hands flat on the laminate to stop them s
 
 "Can I take your hands?" Nolan asked.
 
-"Yes."
+She held them out. "Take them."
 
 He reached across and folded both of hers inside his. His palms were hot. He rubbed her cold fingers slowly between them, one by one, and the warmth came back into them with a tingling ache that made her bite her lip.
 
-For a while they sat like that and didn't speak. She watched his hands working on hers, the faint white scar across one knuckle, the dark hair on his wrist under the cuff, and felt something in her chest loosen that had been clenched since dawn. Her breathing slowed to match his.
+They sat like that and didn't speak. She watched his hands working on hers, the faint white scar across one knuckle, the dark hair on his wrist under the cuff, and felt something in her chest loosen that had been clenched since dawn. Her breathing slowed to match his.
 
 Ten minutes later Pell came down, with no lawyers and no folders, and didn't sit.
 

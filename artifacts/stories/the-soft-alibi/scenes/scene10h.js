@@ -28,7 +28,7 @@ Detective Imani Brooks came by once. She came not with a badge but with a paper 
 
 "People read that column," Brooks said. "Some of them called me. A landlord three hundred miles inland, for one. Last year he rented a furnished apartment to a woman who paid a year in advance, in cash, under a maiden name. Tall. Dark hair. Very particular about her perfume." She let that sit. "The apartment's empty now. Cleaned out," Brooks said. "But the lease was signed four months before the fourteenth."
 
-Nolan went very still beside [player_name].
+Nolan didn't move beside [player_name].
 
 "Staged," [player_name] said.
 
@@ -131,7 +131,7 @@ Then he stood and pushed into her from behind, one hand flat beside hers on the 
 
 She came again with his name loud enough to carry. He followed with a groan into her shoulder, hips stuttering. He held her against the glass until they both stopped shaking.
 
-Afterward they lay on the floor under the window in a tangle of black silk and his shirt. Somewhere below, a lit window went dark, and another came on.
+Afterward they lay on the rug by the glass in a tangle of black silk and his shirt. Somewhere below, a lit window went dark, and another came on.
 
 "There'll be a next column," he said.
 

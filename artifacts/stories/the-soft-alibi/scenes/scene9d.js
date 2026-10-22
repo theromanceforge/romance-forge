@@ -2,7 +2,7 @@ export default {
   id: "scene9d",
   layer: 9,
   title: "Pell's Quiet Deal",
-  text: `Marcus Pell's deal was ready on Tuesday. He had it brought up to his office on the thirty-eighth floor in a gray folder, eleven pages, bound with a black clip, and he laid it on the walnut desk between [player_name] and Nolan Greer as if he were serving a meal he had cooked himself.
+  text: `Marcus Pell's deal was ready on Tuesday. He had it brought up to his office on the thirty-eighth floor in a gray folder, eleven pages, bound with a black clip. He laid it on the walnut desk between [player_name] and Nolan Greer as if he were serving a meal he had cooked himself.
 
 "Take your time," he said. "Read every word. I'd think less of you if you didn't."
 
@@ -40,7 +40,7 @@ Nolan had said nothing for a long time. He was looking at the second page, at th
 
 "And Vivienne?" he said.
 
-Pell's face went still.
+Pell's face closed, like a door on a well-oiled hinge.
 
 "Wherever Vivienne is," he said, "this keeps her there. Whether she chose it or not." He paused. "I won't pretend that's a small thing."
 
@@ -68,12 +68,12 @@ Nolan let out a long breath. He reached over and closed the folder, gently, as i
 
 She looked at the gray folder on the walnut. It was so neat. So reasonable. So exactly what she had been afraid of since the first night she saw a car wait eleven minutes at a curb.
 
-Part of her wanted to take it right now, carry it downtown in her bag, and put it on Brooks's desk without a word, and let Brooks see exactly what the holding company would pay to stop her looking. Under that, slower and quieter and more tempting than she liked, sat the wish to sign it and be done, and let the rain wash the whole of Crownspire clean for ten years.
+Part of her wanted to take it right now and carry it downtown in her bag. Put it on Brooks's desk without a word. Let Brooks see exactly what the holding company would pay to stop her looking. Under that, slower and quieter and more tempting than she liked, sat the wish to sign it and be done, and let the rain wash the whole of Crownspire clean for ten years.
 
 Nolan reached across and took her hand. His fingers were cold from the room.
 
 The rain went on running down the glass, and the clock on Pell's shelf ticked toward Thursday.`,
-  textHot: `Marcus Pell's deal was ready on Tuesday. He had it brought up to his office on the thirty-eighth floor in a gray folder, eleven pages under a black clip, and laid it on the walnut desk between [player_name] and Nolan Greer as if serving a meal he had cooked himself.
+  textHot: `Marcus Pell's deal was ready on Tuesday. He had it brought up to his office on the thirty-eighth floor in a gray folder, eleven pages under a black clip. He laid it on the walnut desk between [player_name] and Nolan Greer as if serving a meal he had cooked himself.
 
 "Take your time. Read every word. I'd think less of you if you didn't."
 
@@ -107,11 +107,11 @@ Nolan was looking at the line that said Calloway Mews.
 
 "And Vivienne?"
 
-Pell's face went still. "Wherever Vivienne is, this keeps her there. Whether she chose it or not. I won't pretend that's a small thing."
+Pell's face closed, like a door on a well-oiled hinge. "Wherever Vivienne is, this keeps her there. Whether she chose it or not. I won't pretend that's a small thing."
 
 The clock ticked. A shiver went down [player_name]'s arms.
 
-She looked down at Nolan's hand on the arm of his chair, the scar on his knuckle, the faint tremor in his fingers he was trying to hide, and wanted badly to lay her own hand over it. She kept still. Pell was watching. Her palms were damp against her skirt.
+She looked down at Nolan's hand on the arm of his chair, the scar on his knuckle, the faint tremor in his fingers he was trying to hide. She wanted badly to lay her own hand over it. She kept still. Pell was watching. Her palms were damp against her skirt.
 
 She thought about everything the eleven pages had cost to gather: the cold hangar, the recorder against her hip, Rhea's envelope, the nights she hadn't slept. Brooks at her steel desk downtown, reaching for her reading glasses.
 
@@ -127,15 +127,15 @@ Nolan let out a long breath and closed the folder gently, as if it might wake.
 
 "Can I touch you?" he asked. "You've been holding yourself like glass for an hour."
 
-"Yes."
+"Please. Hold me together."
 
-He turned his chair and drew her hands into his lap and held them, and then lifted one and pressed his lips to the inside of her wrist, where her pulse was racing. She felt it go through her whole arm, warm, and her breath caught. He held her wrist against his mouth a long moment, eyes closed, and the tension in her shoulders began, slowly, to give. Rain ticked on the glass. She could feel his breath on her skin and the slight roughness of his jaw, and the heat climbing her arm settled warm and low beneath her ribs, where for an hour there had been only cold.
+He turned his chair and drew her hands into his lap and held them, and then lifted one and pressed his lips to the inside of her wrist, where her pulse was racing. She felt it go through her whole arm, warm, and her breath caught. He held her wrist against his mouth, eyes closed, and the tension in her shoulders began, slowly, to give. Rain ticked on the glass. She could feel his breath on her skin and the slight roughness of his jaw. The heat climbing her arm settled warm and low beneath her ribs, where for an hour there had been only cold.
 
 "I won't tell you what to do," he murmured against her skin. "Whatever it is, I'm in it. Signed or not."
 
 She looked at the gray folder on the walnut, so neat, so reasonable, so exactly what she'd feared since the first night she saw a car wait eleven minutes at a curb.
 
-Her body answered before her mind did. One pull was hot and sharp, running up her spine: carry it downtown in her bag right now and set it on Brooks's desk without a word, and let Brooks see what the holding company would pay to stop her looking. Under it, slower and heavier and more tempting than she liked, ran the wish to sign and be done, his lips on her wrist, ten years of rain washing Crownspire clean.
+Her body answered before her mind did. One pull was hot and sharp, running up her spine. Carry it downtown in her bag right now and set it on Brooks's desk without a word. Let Brooks see what the holding company would pay to stop her looking. Under it, slower and heavier and more tempting than she liked, ran the wish to sign and be done, his lips on her wrist, ten years of rain washing Crownspire clean.
 
 The rain went on running down the glass, and the clock on Pell's shelf ticked toward Thursday.`,
   choices: [

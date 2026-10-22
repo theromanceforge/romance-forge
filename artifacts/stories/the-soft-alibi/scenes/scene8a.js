@@ -95,7 +95,7 @@ She set her fingertip on the embossed seal. The ridges pressed into her skin. Be
 
 "Stand next to me when you name it," Nolan said at her ear. His breath stirred her hair. "In front of the board. All of it. I want you at my back while they argue over what it means — not off softening the edges for kindness."
 
-Her nipples drew tight at the nearness of his mouth. She pushed her thighs together and felt the slick of her own wanting.
+Her nipples drew tight at the nearness of his mouth. She pushed her thighs together and felt how wet she already was.
 
 "You think I'd sand it?"
 

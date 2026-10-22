@@ -32,7 +32,7 @@ She had imagined this moment a hundred ways since the glass dawn when she knew. 
 
 "Can I kiss you goodbye?" she asked.
 
-"Yes."
+"You don't have to ask," he said. "Yes."
 
 She kissed him once. Not long. Long enough.
 
@@ -46,7 +46,7 @@ The woman in the background of the fourth photograph was turned three-quarters f
 
 The caption named her as someone else. A patron. A widow. A stranger.
 
-[player_name] sat very still while the receptionist called a name that wasn't hers.
+[player_name] didn't move while the receptionist called a name that wasn't hers.
 
 Staged. The word arrived by itself, cold and bright. Not dead in a hangar. Not paid into silence by her husband. Not simply tired of the marriage, or not only that. Staged. Every thinning mark on Rhea's slate had been a scene. Every unused bottle of perfume had been a prop. And [player_name], across the hall, had been the understudy who walked onstage without ever knowing there was a script.
 
@@ -117,7 +117,7 @@ Her body wanted to argue. It wanted his coat in her fists and her face against h
 
 "Can I kiss you goodbye?" she asked.
 
-"Yes," he said.
+"You never had to ask," he said. "Yes."
 
 She kissed him once, closed the trunk herself and drove.
 
