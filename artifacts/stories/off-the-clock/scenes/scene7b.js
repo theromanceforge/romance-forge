@@ -20,9 +20,9 @@ You had. You'd stood at his counter and watched yourself do it and not been able
 
 "Then it'll keep."
 
-Down the hall the back bedroom door is shut and Lonnie's radio is going, low. He went in at seven with a thermos of coffee he swore he wouldn't drink and told you both he'd be asleep before the bulletin. The wind has been building since four. It doesn't gust anymore so much as lean, a steady weight against the sound side of the house, and the plywood creaks under it like a ship's timbers.
+Down the hall the back bedroom door is shut and Lonnie's radio is going, low. He went in at seven with a thermos of coffee he swore he wouldn't drink. He'd be asleep before the bulletin, he told you both. The wind has been building since four. It doesn't gust anymore so much as lean, a steady weight against the sound side of the house, and the plywood creaks under it like a ship's timbers.
 
-He walks you up the stairs. His room, not the spare room. He turns down the quilt and you get in with your clothes on and he pulls it up to your chin the way you'd tuck in a patient who's going to be there a while.
+He walks you up the stairs. His room, not the spare room. He turns down the quilt. You get in with your clothes on, and he pulls it up to your chin the way you'd tuck in a patient who's going to be there a while.
 
 "Stay," you say.
 
@@ -40,7 +40,7 @@ He's not in the room.
 
 The windup clock on his dresser has hands that glow a faint green. Four minutes past twelve. You get up and go to the door and out onto the landing, and there's a light below you, small and yellow, in the hall at the bottom of the stairs.
 
-He's sitting on a kitchen chair in the hall, under his grandfather's barometer, with a flashlight in his lap pointed up at it. He's got his elbows on his knees and his chin on his fists, and he's looking at the needle the way you've looked at a monitor at four in the morning, as if looking hard enough would keep it where it is.
+He's sitting on a kitchen chair in the hall, under his grandfather's barometer, with a flashlight in his lap pointed up at it. Elbows on his knees, chin on his fists, he's looking at the needle the way you've looked at a monitor at four in the morning. As if looking hard enough would keep it where it is.
 
 You come down the stairs. He hears you on the third step and turns.
 
@@ -125,7 +125,9 @@ He's slow. He's slow on purpose, and he tells you so, his lips at your temple: "
 
 "You're shaking," he says against your ear. "Right here." His thumb moves. "This is the shake I wanted."
 
-When he finally rolls on a condom and comes into you, he does it by inches, and stops, and stays still with his forehead on yours while the house shudders around you both. You can feel his heart against your breasts. Then he moves, long and slow and deep, his mouth at your ear the whole time telling you what he can feel, how tight you've got hold of his shoulders, how you go quiet right before you make a sound, and you come with your face pressed into his neck, and he holds still for you through it, and then lets go himself with a long breath against your hair.
+When he finally rolls on a condom and comes into you, he does it by inches, and stops, and stays still with his forehead on yours while the house shudders around you both. You can feel his heart against your breasts. Then he moves, long and slow and deep. His mouth stays at your ear the whole time, telling you what he can feel. How tight you've got hold of his shoulders. How you go quiet right before you make a sound.
+
+You come with your face pressed into his neck. He holds still for you through it, and then lets go himself with a long breath against your hair.
 
 Afterward you sleep with your back against his chest and his arm across you.
 

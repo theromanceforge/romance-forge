@@ -68,7 +68,7 @@ He breathes in.
 
 He breathes out, long, all the way. His forehead comes down onto your shoulder. You keep counting, softer now, and his breathing follows yours, slower, deeper, until you're not leading it anymore and it's just the two of you breathing on the floor of his front room while the wind goes by like a river.
 
-His hands stop shaking. You don't notice when. You only notice they've gone still in yours, and warm.
+His hands stop shaking. You don't notice when. You only notice they're quiet in yours, and warm.
 
 "I'm sorry," he says, a long time later.
 
@@ -135,7 +135,7 @@ Somewhere in the fourth round he starts talking, low.
 
 He breathes out all the way, and his forehead comes down onto your shoulder. You turn your face into his hair. You keep counting, softer, your lips against his temple, until you're not leading anymore and it's the two of you breathing together on the floor while the wind goes by.
 
-His hands go still in your lap. Warm now. One of them turns over and holds on to yours.
+His hands quiet in your lap. Warm now. One of them turns over and holds on to yours.
 
 "I haven't done that in three years," he says.
 
@@ -159,7 +159,7 @@ A breath through his nose, almost a laugh. He lifts his head and looks at you fr
 
 "Then I'll count again. I'm good for all night. I've done whole shifts of it."
 
-He looks at you a long moment, and his hand tightens once on yours. "I believe you," he says.
+He looks at you, and his hand tightens once on yours. "I believe you," he says.
 
 You pull the quilt off the back of the sofa and put it over both of you, and you stay on the floor in your clothes. He lies down on the rug and you lie down with him, your back to his chest, and his arm comes over you and pulls you in tight, his face in your neck, his whole long body curled around yours. You can feel his heart against your shoulder blade, slow now. You can feel him breathe in the smell of your hair, once, deliberately, and let it out. Neither of you does anything more than that. You fall asleep with his hand spread flat over your heart, as if he's counting it.
 

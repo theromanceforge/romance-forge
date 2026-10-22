@@ -105,7 +105,7 @@ The flashlight stops. Points at the porch floor. Holds.
 
 "In this wind?"
 
-"In any wind. He's sixty-seven and he's never once waited on the weather."
+"In any wind. He's never once waited on the weather."
 
 You can feel him go still beside you, the whole length of him gone tight, his weight forward on his knees.
 

@@ -60,9 +60,13 @@ He looks at it.
 
 "Come upstairs," you say. "It'll fall without us."
 
-He takes your hand.
+"You're sure," he says.
 
-Upstairs the storm is enormous outside the walls, and between the two of you it's quiet: no laughing, no talking much, his mouth on yours and your hands slow on each other in the low light. He undresses you like he's handling something he's afraid of dropping. You pull him down to you. Once he says your name, and once you say his, and the rest of it is breath, and the wind, and the old bed taking your weight and his.
+"I slept. You watched me do it."
+
+That gets a breath out of him, almost a laugh. He takes your hand.
+
+Upstairs the storm is enormous outside the walls, and between the two of you it's quiet: no laughing, no talking much, his mouth on yours and your hands slow on each other in the low light. He undresses you one button at a time, his hands not quite steady. You pull him down to you. Once he says your name, and once you say his, and the rest of it is breath, and the wind, and the old bed taking your weight and his.
 
 Afterward you lie with your cheek on his chest and listen to his heart slow down.
 
@@ -70,7 +74,7 @@ Afterward you lie with your cheek on his chest and listen to his heart slow down
 
 "I'll come."
 
-You go down together in the dark with the lantern. The needle is at 28.31. He writes it on the pad. At half past two it's 28.24, and the wind is a scream, and the whole house is groaning, and you sit on the stair with your shoulder against his knee.
+You go down together in the dark with the lantern. The needle is at 28.31. He writes it on the pad. At half past two it's 28.24. The wind is a scream and the whole house is groaning. You sit on the stair with your shoulder against his knee.
 
 At five to three the black needle stops.
 
@@ -117,13 +121,17 @@ The wind roars past the house without stopping. You stand. The quilt falls aroun
 
 He takes it.
 
-Upstairs the storm is enormous outside the walls, and between the two of you it's quiet. He undresses you slowly in the low light, as if he's handling something he's afraid of dropping, and you pull his shirt over his head and put your palms flat on his chest and feel how hard his heart is going under them.
+Upstairs the storm is enormous outside the walls, and between the two of you it's quiet. He undresses you slowly in the low light, his hands not quite steady. You pull his shirt over his head and put your palms flat on his chest. His heart is going hard under them.
 
 "You're sure," he says.
 
 "I slept. You watched me do it."
 
-That gets a breath out of him, almost a laugh. He lays you down. He kisses his way down your throat and over your breasts, unhurried, and when his hand slides between your legs he goes slowly, watching your face in the lantern light, and murmurs, "There. You did the thing with your hand again," and you realize your fingers have twitched against his shoulder, the way he said, and you laugh, and then you stop laughing.
+That gets a breath out of him, almost a laugh. He lays you down. He kisses his way down your throat and over your breasts, unhurried, When his hand slides between your legs he goes slowly, watching your face in the lantern light.
+
+"There," he murmurs. "You did the thing with your hand again."
+
+Your fingers have twitched against his shoulder, the way he said. You laugh. Then you stop laughing.
 
 There's not much talking. There's his mouth on yours and his fingers moving in you until you're arching under him, and then the condom from the drawer, and then him, slow, settling into you inch by inch with his forehead on yours. He moves the way the needle fell all night, steady and patient, and you hold on to his back and let him. Once he says your name. Once you say his. The rest is breath and the wind and the old bed taking your weight and his. When you come, he holds you through it with his mouth against your temple, and when he follows he does it almost silently, his whole body going taut and shaking against you.
 
@@ -133,7 +141,7 @@ Afterward you lie with your cheek on his chest and listen to his heart slow.
 
 "I'll come."
 
-You go down together. 28.31. At half past two, 28.24, and the wind is a scream and the house groans and you sit on the stair against his knee, and his hand finds the back of your neck again.
+You go down together. 28.31. At half past two, 28.24. The wind is a scream and the house groans. You sit on the stair against his knee, and his hand finds the back of your neck again.
 
 At five to three the black needle stops.
 

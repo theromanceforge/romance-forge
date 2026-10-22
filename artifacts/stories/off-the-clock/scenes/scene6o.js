@@ -103,7 +103,7 @@ He goes rigid. Then the breath leaves him all at once and he turns into you, and
 
 "I can't listen to it go quiet again," he says into your hair. "Not him."
 
-"He's in his chair," you say. "With his lamp. Being mad at you."
+"He's in his chair," you say. "With his lantern. Being mad at you."
 
 Something that's almost a laugh shakes through him. "Being mad at me," he says. "Yeah."
 

@@ -2,7 +2,7 @@ export default {
   id: "scene7c",
   layer: 7,
   title: "The Fish House",
-  text: `The screened porch is on the north side of the house, out of the worst of the wind, and at two in the afternoon it's the only place left with daylight. The screens bow in and out with the gusts, and the rain comes through them as a fine cold mist, and out past the marsh the sound has gone the color of slate, all whitecaps.
+  text: `The screened porch is on the north side of the house, out of the worst of the wind, and at two in the afternoon it's the only place left with daylight. The screens bow in and out with the gusts. The rain comes through them as a fine cold mist. Out past the marsh the sound has gone the color of slate, all whitecaps.
 
 He comes out with the coat over his arm.
 
@@ -54,7 +54,13 @@ You lie down along the daybed with your head near his knee, and he unfolds the c
 
 You sleep. You sleep through the rest of the gray afternoon, through the wind climbing, through him getting up once and coming back. When you wake it's dusk and the porch is nearly dark and he's still there, in the same place, with his hand back on your shoulder.
 
-That night, upstairs, with the wind a solid roar and Lonnie's door shut downstairs, it's gentle. He's careful with you and you're careful with him. You go slow. You keep stopping just to look at each other in the lantern light, and he says your name once like a question, and you answer it.
+That night, upstairs, with the wind a solid roar and Lonnie's door shut downstairs, he stops with his hand on the top button of your shirt.
+
+"Yes?" he says.
+
+"Yes."
+
+It's gentle. He's careful with you and you're careful with him. You go slow. You keep stopping just to look at each other in the lantern light, and he says your name once like a question, and you answer it.
 
 You fall asleep with your face against his neck.
 
@@ -97,7 +103,13 @@ You lie down along the daybed with your head by his knee, and he lays the coat o
 
 You sleep through the gray afternoon. When you wake it's dusk, and he hasn't moved, and his hand is still there.
 
-That night, upstairs, with the wind a solid roar and Lonnie's door shut downstairs, he undresses you slowly by lantern light, and you can see him looking at every part of you as it comes uncovered as if he's being careful not to miss any.
+That night, upstairs, with the wind a solid roar and Lonnie's door shut downstairs, he puts his fingers on the top button of your shirt and waits.
+
+"Yes?"
+
+"Yes," you say. "Go slow."
+
+He undresses you by lantern light. He looks at every part of you as it comes uncovered, careful not to miss any.
 
 "You're watching me like a chart," you say.
 
@@ -107,7 +119,7 @@ That night, upstairs, with the wind a solid roar and Lonnie's door shut downstai
 
 "I'll learn the rest of them," he says, and kisses his way up the inside of your thigh, slowly, and you put your hand in his hair and forget what you were going to say.
 
-It's gentle. He's gentle with you and you're gentle back. He uses his mouth on you until you're shaking, and keeps going softly through it, his hands holding your hips, and only comes up over you when you pull at his shoulders. He rolls on a condom. When he comes into you he goes still, and looks at you, and you look back, and neither of you moves for a long moment while the house shudders around you.
+It's gentle. He's gentle with you and you're gentle back. He uses his mouth on you until you're shaking, and keeps going softly through it, his hands holding your hips, and only comes up over you when you pull at his shoulders. He rolls on a condom. When he comes into you he stops and looks at you. You look back. Neither of you moves.
 
 "All right?" he says.
 

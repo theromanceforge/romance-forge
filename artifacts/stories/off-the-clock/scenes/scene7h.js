@@ -6,7 +6,7 @@ export default {
 
 "You asked," he says. "Last night."
 
-He sits down across from you. The wind is a steady roar now, no gaps in it, and the house creaks around the two of you like it's being slowly wrung out. Lonnie's been behind the back bedroom door since eight. The power's been out since nine. It's you and him and the lantern, and the envelope.
+He sits down across from you. The wind is a steady roar now, no gaps in it, and the house creaks around the two of you like it's being slowly wrung out. Lonnie's been behind the back bedroom door since eight. The power's been out since ten last night. It's you and him and the lantern, and the envelope.
 
 "I keep it in with the matches," he says. "So I see it every time I light the stove."
 
@@ -79,7 +79,7 @@ He goes to the back door for the big flashlight, the one that hangs on a nail be
 
 "You asked," he says. "Last night."
 
-He sits across from you. The wind is a roar with no gaps in it, and the house creaks like it's being slowly wrung out. Lonnie has been behind the back bedroom door since eight, the power out since nine.
+He sits across from you. The wind is a roar with no gaps in it, and the house creaks like it's being slowly wrung out. Lonnie has been behind the back bedroom door since eight, the power out since ten last night.
 
 "I keep it with the matches so I see it every time I light the stove. I'm not going to read it to you. I'm going to tell you. That's just so you know it's real."
 
@@ -117,7 +117,7 @@ His hand comes to the side of your face. He waits one more second, looking at yo
 
 "Again," you say.
 
-He kisses you again, and this time it isn't short. His mouth opens yours, slow, and his hand slides back into your hair, and you turn in the chair toward him and put both hands on his face and feel the stubble rasp under your palms. He makes a low sound. He comes up off his heels onto his knees on the kitchen floor so he can get closer, and you lean down into him, and the chair creaks, and his arm goes around your waist and pulls you to the edge of the seat until you're half off it, against him, your knees on either side of his ribs.
+He kisses you again, and this time it isn't short. His mouth opens yours, slow, and his hand slides back into your hair, and you turn in the chair toward him and put both hands on his face and feel the stubble rasp under your palms. He makes a low sound. He comes up off his heels onto his knees on the kitchen floor to get closer. You lean down into him. The chair creaks. His arm goes around your waist and pulls you to the edge of the seat until you're half off it, against him, your knees on either side of his ribs.
 
 He stops. He holds you there, breathing hard, his face in your neck.
 
@@ -125,7 +125,7 @@ He stops. He holds you there, breathing hard, his face in your neck.
 
 "I want you too."
 
-"Not tonight. Not after I've just told you that. I don't want you ever wondering if it was the story." He lifts his head. "You've got a vein in your neck going like a hummingbird. I can feel it under my mouth. I'm going to remember that."
+"Not tonight. Not after I've just told you that. I don't want you ever wondering if it was the story." He lifts his head. "You've got a vein in your neck going like a hummingbird. I could feel it under my mouth."
 
 You laugh, shaky. He kisses the place, once, and lets you settle back into the chair, and stays on his knees on the floor with his arms around your waist and his head in your lap. You put your hand in his hair. You stay like that a long while, the wind roaring, his breath warm through your shirt.
 

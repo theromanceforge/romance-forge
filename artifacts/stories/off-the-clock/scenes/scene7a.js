@@ -22,7 +22,9 @@ He's sitting in the chair by the door with a paperback open on his knee. He's no
 
 "He'll try."
 
-Supper is cold chicken and the last of the bread, eaten at his kitchen table by lantern, with the generator going under the house. Lonnie eats with you and talks the whole time about storms he's ridden out, and the one in 1962 that took the dunes, and how this one's a pup by comparison. At eight he takes his plate to the sink, says, "Doc," and "Hollis, I'm going to bed and I don't want to hear about it," and goes down the hall, and the back bedroom door shuts. You hear his radio go on.
+Supper is cold chicken and the last of the bread, by lantern, with the generator thudding under the house. Lonnie talks the whole time. Storms he's ridden out. The one in 1962 his father talked about, the one that took the dunes. This one's a pup, he says.
+
+At eight he takes his plate to the sink. "Doc," he says. "Hollis, I'm going to bed and I don't want to hear about it." He goes down the hall. The back bedroom door shuts, and his radio comes on.
 
 You and Hollis do the dishes. You wash. He dries. Neither of you says anything for a long time.
 
@@ -32,15 +34,15 @@ He sets down a plate. "I know you did."
 
 "I'm saying it out loud. So we both know I did."
 
-He looks at you. Then he folds the dish towel in thirds and lays it over the edge of the sink, very carefully, and when he looks back at you his face has gone quiet and serious, the way it gets when he's about to say something he means.
+He looks at you. Then he folds the dish towel in thirds and lays it over the edge of the sink, very carefully. When he looks back, he isn't smiling.
 
-"Then I'll say mine out loud too," he says. "I want to take you upstairs. I've wanted to since last night. If you say no I'll make us tea and we'll sit up and that's fine. I mean it."
+"Then I'll say mine out loud too," he says. "I want to take you upstairs. I've wanted to since last night. If you say no, I'll make us tea and we'll sit up. That's fine. I mean it."
 
 "I'm not saying no."
 
 "Okay." He lets out a breath. "Okay."
 
-His room is at the top of the stairs. He brings the lantern up and sets it on the dresser and turns it low, and the light makes the boarded window and the slanted ceiling close in around the bed like the inside of a tent. Downstairs the radio murmurs behind the back bedroom door. The wind holds its long note.
+His room is at the top of the stairs. He sets the lantern on the dresser and turns it low. The boarded window and the slanted ceiling close in around the bed like the inside of a tent. Downstairs the radio murmurs behind the back bedroom door. The wind holds its long note.
 
 You stand at the foot of the bed. He stands beside you. Neither of you does anything.
 
@@ -52,9 +54,17 @@ You stand at the foot of the bed. He stands beside you. Neither of you does anyt
 
 You laugh. It surprises you how easily it comes out. "Kiss me," you say. "That's a start."
 
-He does. It goes better than last night. Then he puts his hand at your waist under the hem of your shirt, his palm flat and warm on your skin, and stops, and says, "Is this all right?" and you say, "Yes. Higher," and he laughs against your mouth, startled, and does what you said.
+He does. It goes better than last night. Then his hand finds your waist under the hem of your shirt, palm flat and warm, and stops.
 
-It goes like that. Out loud. You've never done it out loud before. You've done it in the dark with men who guessed, mostly wrong, and you let them, because saying anything felt like grading their work. He doesn't guess. He asks. When he gets something wrong you tell him, and he says, "Like this?" and you say, "Slower," and he goes slower, and doesn't seem to mind being told at all. When you get his belt stuck, he says, "It sticks, here," and does it himself, and you both laugh. When his elbow comes down on a fistful of your hair and you yelp, he lifts it so fast he nearly falls off the bed, and then you're both laughing too hard to do anything for a while, lying side by side in the lantern light with the wind holding its note.
+"Is this all right?"
+
+"Yes. Higher."
+
+He laughs against your mouth, startled, and does what you said.
+
+It goes like that. Out loud. You've never done it out loud before. You've done it in the dark with men who guessed, mostly wrong. You let them, because saying anything felt like grading their work. He doesn't guess. He asks. When he gets something wrong you tell him. "Like this?" he says, and you say, "Slower," and he goes slower and doesn't seem to mind being told at all.
+
+Your fingers get his belt stuck. "It sticks, here," he says, and does it himself, and you both laugh. Then his elbow comes down on a fistful of your hair and you yelp. He lifts it so fast he nearly falls off the bed. For a while you're both laughing too hard to do anything, side by side in the lantern light, the wind holding its note.
 
 "Sorry," he says.
 
@@ -99,13 +109,13 @@ You're in his bed. He's in the chair by the door with a paperback open on his kn
 
 "Went down a few times. Lonnie wanted lunch, and then he wanted to tell me how to tie down the boat lift." He closes the book. "He's in the back with his radio. Says he's sleeping through the whole thing."
 
-Supper is cold chicken and the last of the bread, by lantern, Lonnie talking the whole time about storms that make this one look like a pup. At eight he takes his plate to the sink, says, "Doc," and "Hollis, I'm going to bed and I don't want to hear about it," and goes down the hall. The back bedroom door shuts. His radio comes on behind it.
+Supper is cold chicken and the last of the bread, by lantern. Lonnie talks the whole time about storms that make this one look like a pup. At eight he takes his plate to the sink, says, "Doc," and "Hollis, I'm going to bed and I don't want to hear about it," and goes down the hall. The back bedroom door shuts. His radio comes on behind it.
 
 You wash. Hollis dries. For a long time neither of you says anything.
 
 "I slept," you say. "I'm saying it out loud so we both know."
 
-He folds the dish towel in thirds and lays it over the edge of the sink, slowly, and when he looks at you his face has gone quiet and serious.
+He folds the dish towel in thirds and lays it over the edge of the sink, slowly. When he looks at you, he isn't smiling.
 
 "Then I'll say mine," he says. "I want to take you upstairs. I've wanted to since last night. If you say no, I'll make tea and we'll sit up."
 
@@ -125,9 +135,13 @@ He laughs against your mouth, startled, and goes higher, his palm sliding up ove
 
 "Tell me," he says.
 
-So you do. You've never done this out loud. You've done it with men who guessed, and you let them, and you never said a word. He doesn't guess. He pulls your shirt over your head and looks at you in the lantern light for a long moment without touching you, and says, "You've got freckles all the way down. I didn't know that," and then bends and kisses them, one at a time, down your collarbone, and you hear yourself say, "Lower," and he says, "Here?" with his mouth on the top of your breast, and you say, "Yes," and he takes your nipple in his mouth and you stop being able to give directions for a while.
+So you do. You've never done this out loud. You've done it with men who guessed, and you let them, and you never said a word. He doesn't guess. He pulls your shirt over your head and looks at you in the lantern light without touching you.
 
-His belt sticks when you go for it. "It does that," he says, and does it himself, and you both laugh. He gets a condom out of the dresser drawer and drops it and says a word you've never heard him use, and you laugh harder. Then his elbow comes down on a fistful of your hair and you yelp, and he lifts it so fast he nearly goes off the side of the bed, and for a minute you're both laughing too hard to do anything, lying side by side in the low gold light, his hand on your bare hip.
+"You've got freckles all the way down," he says. "I didn't know that."
+
+He bends and kisses them, one at a time, down your collarbone. You hear yourself say, "Lower," and he says, "Here?" with his mouth on the top of your breast, and you say, "Yes," and he takes your nipple in his mouth, and you stop being able to give directions for a while.
+
+His belt sticks when you go for it. "It does that," he says, and does it himself, and you both laugh. He gets a condom out of the dresser drawer, drops it, and says a word you've never heard him use. You laugh harder. Then his elbow comes down on a fistful of your hair and you yelp. He lifts it so fast he nearly goes off the side of the bed. For a minute you're both laughing too hard to do anything, side by side in the low gold light, his hand on your bare hip.
 
 "Sorry," he says.
 
@@ -147,7 +161,15 @@ He keeps doing it until you're arching off the bed with your hand fisted in the 
 
 "Tell me anyway."
 
-He pushes into you slowly, so slowly, watching your face, and you tell him. You tell him to wait, and he waits, shaking a little with it. You tell him now, and he moves. You tell him harder and he says, "You're sure," and you say, "Hollis," and he laughs once, breathless, and does what you asked. The iron frame knocks against the wall. Neither of you cares. When you come, it's with his name in your mouth and his forehead pressed to yours, and he follows you a minute later, saying yours.
+He pushes into you slowly, so slowly, watching your face, and you tell him. You tell him to wait, and he waits, shaking a little with it. You tell him now, and he moves.
+
+You tell him harder.
+
+"You're sure," he says.
+
+"Hollis."
+
+He laughs once, breathless, and does what you asked. The iron frame knocks against the wall. Neither of you cares. When you come, it's with his name in your mouth and his forehead pressed to yours, and he follows you a minute later, saying yours.
 
 Afterward you lie on his chest, his hand moving up and down your back. The quilt is on the floor. The lantern has burned low.
 

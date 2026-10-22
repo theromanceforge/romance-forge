@@ -6,7 +6,7 @@ export default {
 
 At a quarter to midnight you get out of bed and stand in front of it.
 
-The wind is enormous now. It's been building since dark, and it doesn't come in gusts anymore. It leans on the house, a steady weight, and the house leans back, and every few minutes a harder blow comes through that makes the window plywood boom like a drum. Downstairs, an hour ago, you heard Lonnie's door shut and his radio go on. Then the power went, and the radio kept going on its batteries, low, and then even that disappeared under the wind.
+The wind is enormous now. It's been building since dark, and it doesn't come in gusts anymore. It leans on the house, a steady weight, and the house leans back, and every few minutes a harder blow comes through that makes the window plywood boom like a drum. Downstairs, an hour ago, you heard Lonnie's door shut and his radio go on. It ran on its batteries, low, for a while. Then even that disappeared under the wind.
 
 You put your finger under the hook. It's cold. You lift it out of the eye, and it swings down and taps once against the frame.
 
@@ -87,7 +87,7 @@ The back bedroom door is open. And just inside it, on the braided rug, Lonnie's 
 
 At a quarter to midnight you get out of bed and stand in front of it.
 
-The wind doesn't gust anymore. It leans, a steady weight, and the house leans back, and every few minutes a harder blow makes the window plywood boom like a drum. An hour ago you heard Lonnie's door shut downstairs and his radio go on. Then the power went, and the wind swallowed even the radio.
+The wind doesn't gust anymore. It leans, a steady weight, and the house leans back, and every few minutes a harder blow makes the window plywood boom like a drum. An hour ago you heard Lonnie's door shut downstairs and his radio go on. Then the wind swallowed even the radio.
 
 You put your finger under the hook. Cold brass. You lift it out of the eye and it swings down and taps once against the frame.
 
@@ -101,7 +101,7 @@ He turns his head at the door.
 
 "I opened it," you say.
 
-He looks past you at his dark room, and the narrow door standing open at the far end of it, and back at you, and you watch his face go very still and then very open.
+He looks past you at his dark room, and the narrow door standing open at the far end of it, and back at you, and you watch his whole face open.
 
 "You did," he says.
 
@@ -139,7 +139,7 @@ He breaks it off. He keeps his forehead on yours, gently, on the sore spot.
 
 "You're sure."
 
-"No. I'm saying it anyway." He laughs, shaky. "You're shaking. Right here." His thumb moves on your jaw. "I'm keeping that. For when I've got time to do it justice."
+"No. I'm saying it anyway." He laughs, shaky. "Your pulse is going. Right here." His thumb moves on your jaw. "I'm keeping that. For when I've got time to do it justice."
 
 He sits down on the top step and pulls you down beside him, and you sit with your head on his shoulder and his arm around you and his hand spread on your hip, and your hand on his thigh, and neither of you moves them. Every so often he turns his head and kisses your hair.
 
@@ -151,7 +151,7 @@ He sits down on the top step and pulls you down beside him, and you sit with you
 
 "Tomorrow I'm going to feed you breakfast, and then I'm going to take you back up these stairs and not come down till supper." He kisses your hair again. "Unless the bridge washes out."
 
- You can feel his heart slow down against your side, and yours with it. You doze, and wake, and doze.
+You can feel his heart slow down against your side, and yours with it. You doze, and wake, and doze.
 
 At three the wind stops.
 

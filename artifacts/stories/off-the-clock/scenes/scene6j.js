@@ -105,7 +105,7 @@ He's carrying a battery lantern low by his hip. The light fills the stairwell fr
 
 "I heard you."
 
-The wind shoves the house. The stairwell creaks around you like a dock taking a heavy step. You grab the rail with both hands.
+The wind shoves the house. The stairwell creaks around you like a boat straining at its lines. You grab the rail with both hands.
 
 "Your hands are shaking," he says.
 

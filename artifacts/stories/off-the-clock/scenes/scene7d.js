@@ -2,9 +2,9 @@ export default {
   id: "scene7d",
   layer: 7,
   title: "Again, Slower",
-  text: `You nap in his bed in the middle of the afternoon, which you have not done since you were sick with flu in your second year of residency, and you sleep so hard that when you wake you don't know which house you're in.
+  text: `You nap in his bed in the middle of the afternoon. You haven't done that since the flu in your second year of residency. You sleep so hard that when you wake you don't know which house you're in.
 
-The light through the edge of the plywood is gray. The house is full of sound: wind on the sound side like a train that never finishes passing, rain in sheets, and closer, under that, the steady thump of a hammer. You lie and listen to the hammer. Six strokes, a pause, six more. He's out there checking the plywood, screw by screw, the way he said he would, in weather you'd have told any patient to stay inside from.
+The light through the edge of the plywood is gray. The house is full of sound: wind on the sound side like a train that never finishes passing, rain in sheets, and closer, under that, the whine of a drill. You lie and listen to it. Six screws, a pause, six more. He's out there checking the plywood, screw by screw, the way he said he would, in weather you'd have told any patient to stay inside from.
 
 You get up and go to the landing window, the one with a hand-sized gap he left at the top of the board, and look down. He's on the ground below in a yellow rain jacket, bent into the wind, a cordless drill in one hand. As you watch, he backs off a step, looks up at the house, and sees you. He lifts the drill an inch, like a wave. Then he goes back to work.
 
@@ -14,7 +14,7 @@ He comes in at five, soaked through.
 
 "Three hours."
 
-"Good." He looks at you for a moment longer than he needs to. "Good."
+"Good." He keeps looking at you, dripping. "Good."
 
 Supper is canned soup heated on the gas ring and grilled cheese in the cast iron, and Lonnie eats two sandwiches and tells you about a man named Burrus who rode out a storm in 1944 tied to his own chimney. At half past seven he goes into the back bedroom with the boat radio and shuts the door, and calls through it, "Wake me if the house floats."
 
@@ -95,7 +95,7 @@ You're dressed and down the stairs behind him in a minute. The back bedroom door
 His beam goes out across the wet dark, across the empty lot between, and stops two lots down on Lonnie's house, on the sound side, where the long tin roof of the screened porch lies folded down onto the deck like a dropped hand of cards.`,
   textHot: `You nap in his bed in the middle of the afternoon and sleep so hard that when you wake you don't know which house you're in.
 
-The light at the edge of the plywood is gray. The wind on the sound side is a train that never finishes passing, and under it there's the thump of a hammer, six strokes, a pause, six more. You go to the landing window, where he left a hand-sized gap at the top of the board, and look down. He's on the ground in a yellow rain jacket, bent into the wind with a drill in his hand. He backs off a step, looks up at the house, and sees you, and lifts the drill an inch.
+The light at the edge of the plywood is gray. The wind on the sound side is a train that never finishes passing, and under it there's the whine of a drill. Six screws, a pause, six more. You go to the landing window, where he left a hand-sized gap at the top of the board, and look down. He's on the ground in a yellow rain jacket, bent into the wind with a drill in his hand. He backs off a step, looks up at the house, and sees you, and lifts the drill an inch.
 
 He comes in at five, soaked.
 
@@ -141,7 +141,7 @@ He comes up and lies beside you, his breath ragged.
 
 "Not yet."
 
-"Okay." He kisses your shoulder instead, and only that, slowly, for a long time, until your hand goes looking for him. He's hard and hot in your palm and he makes a low sound and holds very still and lets you, his forehead pressed to yours.
+"Okay." He kisses your shoulder instead, and only that, slowly, for a long time, until your hand goes looking for him. He's hard and hot in your palm and he makes a low sound and doesn't move, and lets you, his forehead pressed to yours.
 
 "Now," you say.
 
@@ -149,7 +149,11 @@ He comes up and lies beside you, his breath ragged.
 
 "Hollis. I'm sure."
 
-He laughs against your mouth and reaches for the drawer, and rolls on the condom with his eyes on you. When he pushes into you he asks one more time, low, "All right?" and you say, "Yes. More," and he gives you more, slow and deep, the old bed creaking under the both of you, the wind holding the house in its fist. You learn that he likes your nails on his back. He learns you like it when he stops all the way and makes you ask. You do. He starts again. When he comes he says your name into your neck and holds on to you hard.
+He laughs against your mouth and reaches for the drawer, and rolls on the condom with his eyes on you. When he pushes into you he asks one more time, low. "All right?"
+
+"Yes. More."
+
+He gives you more, slow and deep, the old bed creaking under the both of you. You learn that he likes your nails on his back. He learns you like it when he stops all the way and makes you ask. You do. He starts again. When he comes he says your name into your neck and holds on to you hard.
 
 "That was better," he says afterward, into your hair.
 
