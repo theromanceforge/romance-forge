@@ -6,7 +6,7 @@ export default {
 
 He nodded once. That was all. He didn't ask another question, and [player_name] sat with the lie gone easy out of her and felt it settle in the room like dust after a door slams.
 
-She was twenty-six and had told better ones. She had told Lyman at supper that she was happy. She had told the widow her name was Gage. This one had been nothing, a dozen words, and it sat worse than any of them.
+She had told better ones. She had told Lyman at supper that she was happy. She had told the widow her name was Gage. This one had been nothing, a dozen words, and it sat worse than any of them.
 
 Gideon got up. He fed the stove two sticks and stood with his hand on the pipe a moment, feeling the heat. Then he went to the rail where her coat hung drying and took it down by the collar to turn the wet side to the fire.
 
@@ -28,7 +28,7 @@ The handbill called her a murderess and a thief. One of those was a lie.
 
 "You weighed it," she said.
 
-Gideon looked up. He was thirty-five, and his face in the gray light had the patience of a fence post, which she had once mistaken for gentleness.
+Gideon looked up. His face in the gray light had the patience of a fence post, which she had once mistaken for gentleness.
 
 "I turned your coat," he said.
 
@@ -71,7 +71,7 @@ The stove ticked. Her coat hung on the rail with the hem turned to the fire, hea
 
 He nodded. Only that. And her face went hot, slowly, from the collar up.
 
-She was twenty-six and a practiced liar, and her body had never minded before. It minded now. Her stomach had gone tight under her shirtwaist, and her hands wanted to do something, anything. She kept them folded in her lap and made them stay.
+She was a practiced liar, and her body had never minded before. It minded now. Her stomach had gone tight under her shirtwaist, and her hands wanted to do something, anything. She kept them folded in her lap and made them stay.
 
 He got up and fed the stove. Then he went to the rail and lifted her coat down by the collar to turn it.
 
@@ -93,7 +93,7 @@ She thought of the safe. The iron door open. The coins sliding into her palm, co
 
 "You weighed it," she said. Her voice came out rough.
 
-He looked up. He was thirty-five, and his face was as plain and patient as a closed door.
+He looked up. His face was as plain and patient as a closed door.
 
 "I turned your coat."
 

@@ -22,7 +22,7 @@ And Gideon. *Pruett don't signify.*
 
 "You're not frightened."
 
-"I'm frightened." He was thirty-five, and he said it as plainly as he'd say the time. "I've been frightened since I put your face in the stove. That's not what this is." He turned his hands over and looked at the palms. "It's the last part."
+"I'm frightened." He said it as plainly as he'd say the time. "I've been frightened since I put your face in the stove. That's not what this is." He turned his hands over and looked at the palms. "It's the last part."
 
 She went back to it. *Do him like the Swede.*
 
@@ -56,7 +56,7 @@ The stove ticked. The wind went on and on outside, but it had changed its note. 
 
 She looked down at her own hands. They were steady. She was surprised by that.
 
-She was twenty-six years old, and an hour ago she had thought she knew what she was running from. A husband. A handbill. A cold house on a hill. Now she knew more. She was running from a box with a velvet hollow in it, and a man with a rope, and a circle of money that ran through a bank and a stock association and a creek, and closed. And Gideon was inside that circle with her, marked down as nothing, as a man who could be done like the Swede and nobody would ask.
+An hour ago she had thought she knew what she was running from. A husband. A handbill. A cold house on a hill. Now she knew more. She was running from a box with a velvet hollow in it, and a man with a rope, and a circle of money that ran through a bank and a stock association and a creek, and closed. And Gideon was inside that circle with her, marked down as nothing, as a man who could be done like the Swede and nobody would ask.
 
 She got up and went to him and sat down on the floor at his knee. She didn't know what else to do. He put his hand on her hair, lightly, and left it there.
 
@@ -69,7 +69,7 @@ The man those words had come with wasn't going to give them anything more tonigh
 
 She sat on the bunk edge with her hands jammed between her knees. They were cold. Her feet were cold. The cold had started in her belly when she first heard *unmarked* and spread outward from there, and the stove couldn't touch it.
 
-Unmarked. She was twenty-six, and she had known for weeks that Lyman paid more for her alive. She hadn't known how it would feel in her body to hear it said like that, like a buyer's note on a mare. Her skin crawled under her shirtwaist, every inch of it, as if someone had run a hand down her to check her for blemishes.
+Unmarked. She had known for weeks that Lyman paid more for her alive. She hadn't known how it would feel in her body to hear it said like that, like a buyer's note on a mare. Her skin crawled under her shirtwaist, every inch of it, as if someone had run a hand down her to check her for blemishes.
 
 The little gun. Back in its box. She felt it against her calf in her stocking, warm, the one warm thing on her. *He wants it back.* Why should a man with a bank care where one small gun slept?
 
@@ -79,7 +79,7 @@ The little gun. Back in its box. She felt it against her calf in her stocking, w
 
 "He'll kill you."
 
-"If it's handy." He was thirty-five, and he said it like a man reading weather. "That's worse than hate. Hate would mean he thought about me."
+"If it's handy." He said it like a man reading weather. "That's worse than hate. Hate would mean he thought about me."
 
 "You're not afraid."
 
@@ -115,7 +115,7 @@ The wind changed outside. It came in gusts now, with gaps between, and in each g
 
 She couldn't sit on the bunk any longer. Her body got up without her. She crossed the floor and went down on her knees beside the crate and laid her cheek against his knee.
 
-He went still. Then his hand came down on her hair. Light at first. Then heavier, warm, the whole palm, cupping the back of her head. She felt the heat of it go through her scalp and down into her shoulders, and the shaking began to come apart.
+He didn't move. Then his hand came down on her hair. Light at first. Then heavier, warm, the whole palm, cupping the back of her head. She felt the heat of it go through her scalp and down into her shoulders, and the shaking began to come apart.
 
 She shut her eyes. His knee was hard under her cheek, the wool of his trousers rough and smelling of woodsmoke and horse. His fingers moved in her hair, slowly, not stroking, only holding on. She felt his pulse in the heel of his hand where it lay against her temple. It was going fast. Faster than his voice had let on.
 

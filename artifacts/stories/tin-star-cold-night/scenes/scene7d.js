@@ -22,11 +22,11 @@ Her hand stayed where it was. She found she wanted it there. His heart went on u
 
 "Tell me why," he said. "Not so I can argue. So I know."
 
-She thought about it. She was twenty-six, and she had spent her whole life saying what would keep the peace. It took her a moment to find the true thing under all of that.
+She thought about it. She had spent her whole life saying what would keep the peace. It took her a moment to find the true thing under all of that.
 
 "Because of the cold," she said. "And the dark, and one bunk, and men on the creek. If it happened now, I'd never know if it was you I wanted or only something warm to hold on to till morning." She looked at her hand on his shirt. "I've had one man take me because it was arranged. I don't want the next thing to be arranged by the weather."
 
-He was quiet a long moment.
+He was quiet.
 
 "That's fair," he said. "That's more than fair."
 
@@ -93,7 +93,7 @@ Out in the shed a horse stamped and blew and went quiet. The stove ticked. Gray 
 
 "Tell me why," he said. "Not so I can talk you out of it."
 
-She was twenty-six, and every reason she'd ever given a man had been the one that kept the peace. It took her a moment to find the true one. It sat under her breastbone, warm and frightened.
+Every reason she'd ever given a man had been the one that kept the peace. It took her a moment to find the true one. It sat under her breastbone, warm and frightened.
 
 "Because it's cold and dark and there's one bunk and men on the creek," she said. "If it happened now, I'd never know if it was you my body wanted or only heat to get through the night." She looked at her hand on him. "I was given away once across a desk. I don't want the next time to be given away by the weather."
 

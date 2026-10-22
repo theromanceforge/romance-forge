@@ -30,7 +30,7 @@ Gideon said nothing.
 
 "Don't guess," he said. "Say what you saw and stop there. A guess is the first thing a lawyer pulls on."
 
-She sat with the robe around her shoulders, twenty-six years old and cold to the bone. The cold came in at her back where it gapped. She had carried the gun on her thigh for three weeks as if it were the whole story, as if whoever found it on her would find the killing too. And all that time there had been another just like it, lying in green velvet in a house where a man had died.
+She sat with the robe around her shoulders, cold to the bone. The cold came in at her back where it gapped. She had carried the gun on her thigh for three weeks as if it were the whole story, as if whoever found it on her would find the killing too. And all that time there had been another just like it, lying in green velvet in a house where a man had died.
 
 "The shot," Gideon said. "What did it sound like?"
 
@@ -44,7 +44,7 @@ She sat with the robe around her shoulders, twenty-six years old and cold to the
 
 She made herself think of it as a room and not as a nightmare. "Lyman. Me. The cook and the maid. A sheriff with a red face. Bligh, they called him. A man in a long coat who signed the paper as a witness." She stopped. "And a dozen more at supper I never learned the names of."
 
-"Kimbrough signed your paper," Gideon said. He was thirty-five and had worn a star, and he said the name flat, like a word on a bill. "Any man at that supper could have walked into the study for a cigar and come out with something in his pocket. I'd like that to be wrong. I can't make it wrong from up here."
+"Kimbrough signed your paper," Gideon said. He had worn a star, and he said the name flat, like a word on a bill. "Any man at that supper could have walked into the study for a cigar and come out with something in his pocket. I'd like that to be wrong. I can't make it wrong from up here."
 
 She looked at the little gun in his palm. No. 2. Somebody had owned No. 1 that night. She had thought, all this time, that she was the only person in the territory who had a reason to be afraid of a derringer. She wasn't.
 
@@ -83,7 +83,7 @@ She didn't move it. The ropes held them tipped together, and the stove light lay
 
 "Somewhere somebody put it," he said. "That's all I know for sure."
 
-He held the little gun out on his open palm between them. She leaned in to look, and the stove light lay along the nickel, and her cheek came near his shoulder. She could feel the warmth off him there. She was twenty-six, and cold, and he was thirty-five and warm, and her body knew that before her mind could take up the gun.
+He held the little gun out on his open palm between them. She leaned in to look, and the stove light lay along the nickel, and her cheek came near his shoulder. She could feel the warmth off him there. Cold, and he was warm, and her body knew that before her mind could take up the gun.
 
 "A pair like this goes in a case," he said. "Two beds cut in velvet. Numbered so a man can tell them apart in the dark. Where was the case when he gave you this?"
 

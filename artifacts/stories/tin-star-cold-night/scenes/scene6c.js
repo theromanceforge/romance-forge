@@ -6,9 +6,9 @@ export default {
 
 Not Mrs. Gage. Her own name, the one on the handbill, low, as if it were a question he had been carrying a long way and had only now set down. [player_name] heard it and didn't answer, because there was no answer to it except the one her body was already giving.
 
-She was twenty-six. She had been kissed before, once, by a clerk in her father's store who had tasted of cloves and apologized after. Lyman had kissed her hand at the altar and her cheek at the supper table, dry, a man stamping a document. They had nothing to do with this.
+She had been kissed before, once, by a clerk in her father's store who had tasted of cloves and apologized after. Lyman had kissed her hand at the altar and her cheek at the supper table, dry, a man stamping a document. They had nothing to do with this.
 
-Gideon was thirty-five. He moved slowly, the way he did everything, giving her time to stop him. She didn't stop him.
+He moved slowly, the way he did everything, giving her time to stop him. She didn't stop him.
 
 His mouth found hers. It was warm and dry and careful, and then it wasn't careful. She heard herself breathe in, sharp, and put her hand flat against his chest, not pushing, only to feel it there, the heart going hard under the flannel.
 
@@ -44,7 +44,7 @@ He turned his head and kissed the inside of her wrist, where her pulse was, and 
 
 Beyond the wall, in the shed, one of the horses screamed.
 
-It came through the wall high and tearing, the sound a horse makes when something is very wrong, and the other horse took it up. Gideon went still against her. His whole body changed, in an instant, from a man holding a woman to a man listening.
+It came through the wall high and tearing, the sound a horse makes when something is very wrong, and the other horse took it up. Gideon froze against her. His whole body changed, in an instant, from a man holding a woman to a man listening.
 
 The horse screamed again.
 
@@ -60,12 +60,12 @@ She lay there with her mouth stinging and her heart still pounding and the robe 
 
 "Maybe." He pulled on the other boot. "Bar it behind me."
 
-The horse screamed a third time, thinner. The rope to the shed would be humming in the wind. Gideon stood up with his coat in his hand. The place where he had lain was going cold beside her, and her lips still felt his. She lay on the bunk with the robe pushed down and her hand already lifting off the fur toward the back of his shirt.`,
+The horse screamed a third time, thinner. The rope to the shed would be humming in the wind. Gideon stood up with his coat in his hand. The place where he had lain was going cold beside her, and her lips still felt his. He was going out there alone, into the dark and the screaming. She lay on the bunk with the robe pushed down and her hand already lifting off the fur toward the back of his shirt.`,
   textHot: `Gideon said her name, her real one, low and rough, and [player_name] felt it go into her like a hand laid flat on her belly.
 
 She didn't answer. Her body answered. It leaned.
 
-She was twenty-six, and she had never been kissed in a way that counted. A store clerk once, tasting of cloves. Lyman's dry mouth on her cheek at the supper table, a man initialing a contract. Gideon was thirty-five, and he came to her slow, giving her every chance to turn her face away, and every slow inch of it went through her skin like heat through a cold room.
+She had never been kissed in a way that counted. A store clerk once, tasting of cloves. Lyman's dry mouth on her cheek at the supper table, a man initialing a contract. Gideon came to her slow, giving her every chance to turn her face away, and every slow inch of it went through her skin like heat through a cold room.
 
 His mouth touched hers.
 

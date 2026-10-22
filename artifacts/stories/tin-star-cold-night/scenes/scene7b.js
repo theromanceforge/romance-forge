@@ -14,9 +14,9 @@ He said it to the stove, not to her. He was sitting with his forearms on his kne
 
 "Because the city paid seventy-five, and forty on top of it was the difference between a cot behind the jail and a room with a window and a stove of my own. Because every man before me had taken it and nothing had happened to any of them. Because I told myself a man can take money and still not be bought, so long as he doesn't let it tell him what to do." His mouth went thin. "That's the thing every bought man tells himself. I'd heard drunks say it in my own jail and despised them."
 
-She was twenty-six, and she sat on the edge of the bunk with her hands folded hard in her lap. She didn't say anything, because nothing she could think of was true enough.
+She sat on the edge of the bunk with her hands folded hard in her lap. She didn't say anything, because nothing she could think of was true enough.
 
-"Then the summer of '84," Gideon said. "Stroud swore out a complaint against a homesteader on the creek south of town. Jory Lund. Two hides with the brands cut out and a man who'd seen him near Stroud's range. I read the complaint and I knew it was thin. A grand jury would have laughed. I arrested him anyway." He was thirty-five, and he said it without dropping his eyes. "I told myself it was to keep him safe. There were night riders in the county that month, and a cell is safer than a claim shack. Maybe that was even true. But I can't swear to you that forty dollars a month didn't make Stroud's complaint read a little thicker than it was. I've had two years to look at it, and I still can't swear that."
+"Then the summer of '84," Gideon said. "Stroud swore out a complaint against a homesteader on the creek south of town. Jory Lund. Two hides with the brands cut out and a man who'd seen him near Stroud's range. I read the complaint and I knew it was thin. A grand jury would have laughed. I arrested him anyway." He said it without dropping his eyes. "I told myself it was to keep him safe. There were night riders in the county that month, and a cell is safer than a claim shack. Maybe that was even true. But I can't swear to you that forty dollars a month didn't make Stroud's complaint read a little thicker than it was. I've had two years to look at it, and I still can't swear that."
 
 "And the draft? The two hundred?"
 
@@ -69,7 +69,7 @@ The wood along the wall was lower than yesterday. The light in the window was as
 
 "The stock growers paid it. Through Stroud's bank. First of every month, an envelope at Coyle's window with my name on it in a clerk's hand. Every city marshal in Lodestone drew it, before me and after. A retainer, they called it, to watch the pens and the cattle cars." His thumb rubbed the scarred tip of his finger. "It was a bribe that wiped its boots at the door. I knew it the first month. I took it fourteen months."
 
-Her hands went cold in her lap. She pressed them together between her knees. She was twenty-six, and she'd heard men in her father's store explain away every kind of money. She had never once wanted so badly to hear an explanation work.
+Her hands went cold in her lap. She pressed them together between her knees. She'd heard men in her father's store explain away every kind of money. She had never once wanted so badly to hear an explanation work.
 
 "Why?"
 
@@ -77,7 +77,7 @@ Her hands went cold in her lap. She pressed them together between her knees. She
 
 The stove ticked. The second day of the storm leaned on the wall. Her heart was going hard and uneven and she let it.
 
-"Then August," he said. "Stroud swore out a complaint on a homesteader south of town. Jory Lund. Two cut hides and a man who'd seen him near Stroud's range. Thin. I read it and knew it was thin. I locked him up anyway." He was thirty-five, and he didn't drop his eyes from hers. "I told myself a cell was safer than a claim shack with night riders out. Maybe so. But I can't swear forty dollars a month didn't make that paper read thicker. Two years I've looked at it. I still can't."
+"Then August," he said. "Stroud swore out a complaint on a homesteader south of town. Jory Lund. Two cut hides and a man who'd seen him near Stroud's range. Thin. I read it and knew it was thin. I locked him up anyway." He didn't drop his eyes from hers. "I told myself a cell was safer than a claim shack with night riders out. Maybe so. But I can't swear forty dollars a month didn't make that paper read thicker. Two years I've looked at it. I still can't."
 
 "The two hundred?"
 

@@ -22,7 +22,7 @@ Gideon took two pairs of webs down from the nails under the eaves. Long ones, be
 
 "Where are we walking to?"
 
-He was quiet a moment. He was thirty-five, and she had learned that his quiet meant arithmetic.
+He was quiet a moment. She had learned that his quiet meant arithmetic.
 
 "Nine miles down the creek to the ranch, if the widow's still there and alone. Twelve more south to the Lodgepole siding. Twenty-one miles on webs in new snow. That's two days for a man who knows how, and three for a woman who's learning, and four if the wind comes back." He looked up at her. "North's worse. There's no siding at the end of it, only more snow."
 
@@ -30,7 +30,7 @@ He was quiet a moment. He was thirty-five, and she had learned that his quiet me
 
 "Two days with no horse, and nothing to carry but what's on our backs." He set the web down. "Kimbrough knows how far a man walks in a day. So does every rider he's got. They'll know where to look for us the way you'd know where to look for a dropped stitch."
 
-She was twenty-six, and three days ago she would have said she'd never be glad of anything Lyman had taught her. But he had taught her to count, in a way. Count what you have, and count what it costs, and don't lie to yourself about any of it. She counted now. Two pairs of webs. One rifle and one Colt and one little gun with a ribbon. A sack of flour gone half to nothing, the end of the sowbelly, the coffee. The buffalo robe, too heavy to carry far. Her coat, his coat.
+Three days ago she would have said she'd never be glad of anything Lyman had taught her. But he had taught her to count, in a way. Count what you have, and count what it costs, and don't lie to yourself about any of it. She counted now. Two pairs of webs. One rifle and one Colt and one little gun with a ribbon. A sack of flour gone half to nothing, the end of the sowbelly, the coffee. The buffalo robe, too heavy to carry far. Her coat, his coat.
 
 No horse.
 
@@ -79,13 +79,13 @@ He took two pairs of webs down from the nails under the eaves and laid them by t
 
 "I've never walked on those."
 
-"By noon you will." He was thirty-five and she could see every one of the years in his face this morning. "Slide your feet, don't lift them. Keep them wide. Lean forward. If you fall, roll onto the frames and push up. Don't fight the snow. It'll win."
+"By noon you will." She could see every hard year in his face this morning. "Slide your feet, don't lift them. Keep them wide. Lean forward. If you fall, roll onto the frames and push up. Don't fight the snow. It'll win."
 
 "Where to?"
 
 Arithmetic went across his face. "Nine miles to the ranch. Twelve more to the Lodgepole siding. Two days for a man who knows how, three for a woman learning, four if the wind comes back. North's worse. No siding at the end of it." He set the web down. "And every rider Kimbrough has knows to the mile how far a man walks in a day."
 
-She was twenty-six, and she counted what they had the way her father counted shelves. Two pairs of webs. A rifle, a Colt, a little gun warm against her calf. Half a sack of flour. The end of the sowbelly. The coffee. No horse. Her chest went tight with it and stayed tight.
+She counted what they had the way her father counted shelves. Two pairs of webs. A rifle, a Colt, a little gun warm against her calf. Half a sack of flour. The end of the sowbelly. The coffee. No horse. Her chest went tight with it and stayed tight.
 
 "Teach me now," she said. "While it's still."
 

@@ -10,9 +10,9 @@ The hem knocked against her shins. Delphine Ostrander watched it swing and then 
 
 "I didn't ask you for it."
 
-"No. I'm asking you for something." She was twenty-six, and she had never asked a woman twice her age for anything harder. "When Kimbrough comes, I need you to say you don't know where I went. I need you to swear it."
+"No. I'm asking you for something." She had never asked a woman twice her age for anything harder. "When Kimbrough comes, I need you to say you don't know where I went. I need you to swear it."
 
-The widow looked at her a long moment. She was sixty-one, and her face had been weathered by forty winters on this creek, and [player_name] watched something in it go shut, quietly, like a door drawn to by a draft.
+The widow studied her. She was sixty-one, and her face had been weathered by forty winters on this creek, and [player_name] watched something in it go shut, quietly, like a door drawn to by a draft.
 
 "Swear on what?"
 
@@ -24,7 +24,7 @@ Delphine went to the shelf by the clock and took down a Bible with a cracked spi
 
 "Don't." The widow put the sewing box up on the shelf beside the Bible. "Go on. You'll want the dark."
 
-Gideon held the door. He didn't look at the widow and he didn't look at [player_name]. He was thirty-five, and he had the face of a man who has watched a horse trade go a way he wouldn't have gone, and isn't going to say so in front of the seller.
+Gideon held the door. He didn't look at the widow and he didn't look at [player_name]. He had the face of a man who has watched a horse trade go a way he wouldn't have gone, and isn't going to say so in front of the seller.
 
 They went out past the haystacks with no lantern. The gold rode against her shins at every step of the mare, a dull weight in the dark. She had money. Seventeen double eagles. Train fare to anywhere, a horse, a guide, ten days of grub, a room with a lock on the door. She kept saying it over to herself in the cold, and it kept not feeling like enough.
 
@@ -89,11 +89,11 @@ She buttoned it to the collar in front of them both.
 
 Delphine Ostrander, sixty-one and straight-backed by the stove, said nothing at all. [player_name] felt the silence on her skin like the draft under the door.
 
-"I need you to swear you don't know where I went." She was twenty-six, and her voice shook, and she let it. "When Kimbrough comes."
+"I need you to swear you don't know where I went." Her voice shook, and she let it. "When Kimbrough comes."
 
 The widow looked at her. [player_name] watched her face close, not angrily, only finally, the way a gate swings shut in wind. Delphine took a cracked Bible off the shelf, put her lye-red hand on it, and said, "I don't know where you went. I'll say so to Kimbrough. That's sworn." Then she put the Bible back.
 
-Gideon held the door. He was thirty-five, and he didn't meet [player_name]'s eyes. She felt that too, a small cold place opening behind her breastbone.
+Gideon held the door. He didn't meet [player_name]'s eyes. She felt that too, a small cold place opening behind her breastbone.
 
 They went out past the haystacks with no lantern.
 
@@ -133,7 +133,7 @@ The certificate slid out of the lining into her hand, warm, its edge stained pin
 
 He held a tin back over his shoulder. "Mutton tallow."
 
-She dipped two fingers in it and drew them along the raw stripe under her arm. The grease was cold. It burned, and then it soothed, and she sat in her shift with her arm lifted and her fingers slow on her own skin, breathing through it. The stove heat on her face, and his back three feet away. She could see his hands on his knees. They were shut.
+She dipped two fingers in it and drew them along the raw stripe under her arm. The grease was cold. It burned, and then it soothed, and she sat in her shift with her arm lifted and her fingers slow on her own skin, breathing through it, and the stove heat on her face, and his back three feet away. She could see his hands on his knees. They were shut.
 
 "Is it bad?" he said, very low.
 

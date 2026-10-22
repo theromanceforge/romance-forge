@@ -12,13 +12,13 @@ She did it on her knees, from the leg of the stove to the foot of the door, blac
 
 "I mean it."
 
-"I can see you mean it." He looked at the line, then at her. He was thirty-five, and his face showed nothing she could take hold of. "Is it the stove you want on your side, or just off mine?"
+"I can see you mean it." He looked at the line, then at her. His face showed nothing she could take hold of. "Is it the stove you want on your side, or just off mine?"
 
 "The stove sits on the line. We share the stove."
 
 "That's fair."
 
-She sat back on her heels. She was twenty-six, and she had never drawn a line in her life that a man respected. Her father had sold her across one. Lyman had bought her across it. She found her hands were shaking a little and pressed them flat on her thighs.
+She sat back on her heels. She had never drawn a line in her life that a man respected. Her father had sold her across one. Lyman had bought her across it. She found her hands were shaking a little and pressed them flat on her thighs.
 
 "It isn't about you," she said.
 
@@ -89,9 +89,9 @@ She felt his eyes on her back, on her shoulders bent over the coal, on her knees
 
 "That side's yours," she said, and sat back on her heels. "This is mine."
 
-She was twenty-six. Her heart was going hard, and she didn't know if it was from fear of him or from the opposite of fear. She had drawn the line because she couldn't tell.
+Her heart was going hard, and she didn't know if it was from fear of him or from the opposite of fear. She had drawn the line because she couldn't tell.
 
-Gideon was thirty-five. He looked at the black mark on the floor, and then at her, kneeling, and something moved behind his face and was put away.
+He looked at the black mark on the floor, and then at her, kneeling, and something moved behind his face and was put away.
 
 "All right," he said.
 

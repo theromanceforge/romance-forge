@@ -12,11 +12,11 @@ They led the horses back off the crest into a stand of jack pine, out of the win
 
 "Not down a coulee in a storm with four men at the bottom." He pulled his gloves back on. "When we get to the house, you go where I put you and nowhere else."
 
-He was thirty-five and had been a marshal once, and he said it the way a marshal would. She was twenty-six and nobody's deputy, and she nodded anyway.
+He had been a marshal once, and he said it the way a marshal would. She was nobody's deputy, and she nodded anyway.
 
 They went down.
 
-It was two miles, and the snow came thicker every quarter of it. She lost the ranch inside of a hundred yards and after that there was nothing but Gideon's back, gray. The hiss of the frames, and her own breath loud inside her muffler. Her thighs burned. The webs wanted to cross. Once she went down on her knees in a drift to the waist and he hauled her up by the collar without stopping and they went on.
+It was two miles, and the snow came thicker every quarter of it. She lost the ranch inside of a hundred yards and after that there was nothing but Gideon's back, gray, and the hiss of the frames, and her own breath loud inside her muffler. Her thighs burned. The webs wanted to cross. Once she went down on her knees in a drift to the waist and he hauled her up by the collar without stopping and they went on.
 
 The haystacks came out of the white first, then the barn. A lantern moved in the bunkhouse window, from one end to the other and back. Somebody was turning over bunks.
 
@@ -83,7 +83,7 @@ He laced the web on. Rawhide, stiff with cold. He worked bare-handed, quick, and
 
 "Walk wide," he said, looking up at her. "Lift from the knee."
 
-He was thirty-five, and his face was raw with the wind. She was twenty-six, and she had never had a man kneel at her feet for any reason she liked before.
+His face was raw with the wind. She had never had a man kneel at her feet for any reason she liked before.
 
 They left the horses tied in the jack pine and went down.
 
@@ -105,7 +105,7 @@ The barrel lid came off without a sound. She pushed her arm into the flour. It c
 
 "Mr. Stroud wants the paper more than the woman," Kimbrough said in the kitchen. "I'd like you to understand that, Mrs. Ostrander."
 
-Her hand went still in the dark.
+Her hand stopped in the dark.
 
 "A woman can go anywhere," he said. "A paper says where she belongs."
 

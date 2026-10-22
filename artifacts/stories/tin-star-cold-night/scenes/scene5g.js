@@ -60,9 +60,9 @@ He reached over to the table. She tensed without meaning to, and he saw it and s
 
 She held it in her lap. It was warm from the table, from the room, from her own hands before.
 
-He lay down on the floor by the stove with his saddle for a pillow and his back to her. He was thirty-five, and he slept like a man paying back a debt. The Winchester stayed in the corner. The Colt stayed on its nail. He was asleep in the time it took her to count to sixty, truly asleep this time. She watched his shoulders go loose and heard his breathing deepen into a long slow pull with a catch at the end of it. He had warned her he snored. He'd been kind to himself.
+He lay down on the floor by the stove with his saddle for a pillow and his back to her. He slept like a man paying back a debt. The Winchester stayed in the corner. The Colt stayed on its nail. He was asleep in the time it took her to count to sixty, truly asleep this time. She watched his shoulders go loose and heard his breathing deepen into a long slow pull with a catch at the end of it. He had warned her he snored. He'd been kind to himself.
 
-She sat up with the gun, twenty-six and wide awake. She fed the stove twice. She listened to the wind.
+She sat up with the gun, wide awake. She fed the stove twice. She listened to the wind.
 
 Before he slept he had said, Anything comes to that door, you wake me. Don't open it. Wake me.
 
@@ -97,7 +97,7 @@ Her whole body was cold now, colder than on the trail, a cold that came from ins
 
 He reached out and took both her hands off her thighs and held them.
 
-His were warm. Hers were ice. He closed his fingers around them and held them still on his knee. She felt the trembling go out of her hands into his and stop there, as if he had taken it. She was twenty-six, and she had carried that lantern behind her eyes alone for three weeks. Now someone else was holding the other end of it.
+His were warm. Hers were ice. He closed his fingers around them and held them still on his knee. She felt the trembling go out of her hands into his and stop there, as if he had taken it. She had carried that lantern behind her eyes alone for three weeks. Now someone else was holding the other end of it.
 
 "Which hand had the lantern?" he said, very low.
 
@@ -123,7 +123,7 @@ After a long time he reached past her to the table. She felt him do it. He took 
 
 "Keep it," he said against her hair. "I'm going to sleep. I want somebody awake in this room with a gun, and I want it to be you."
 
-He was thirty-five, and she knew he hadn't slept since Christmas, near enough. He lay down on the planks by the stove with his back to her. His Winchester stayed in the corner, his Colt on its nail. She sat on the floor beside him with the gun in her lap and watched sleep take him. His shoulders loosened. His breathing went deep and long with a small catch at the end.
+She knew he hadn't slept since Christmas, near enough. He lay down on the planks by the stove with his back to her. His Winchester stayed in the corner, his Colt on its nail. She sat on the floor beside him with the gun in her lap and watched sleep take him. His shoulders loosened. His breathing went deep and long with a small catch at the end.
 
 She wanted to lie down along his back. She wanted to put her hand on his hip and feel him breathe. She sat with her knees drawn up and the derringer warm in her hands and let herself want it, and fed the stove, and didn't move.
 

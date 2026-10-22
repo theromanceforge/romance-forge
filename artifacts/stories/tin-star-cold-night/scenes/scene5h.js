@@ -18,7 +18,7 @@ She waited.
 
 "His name was Jory Lund. Twenty-four. He had a quarter section on a creek east of town, good water, and a sister in Lodestone who kept a boardinghouse by the depot. In the summer of '84 the big outfits were losing calves. Some of it was rustlers. Most of it was weather and wolves and men who couldn't count their own stock. The association hired men to find the rustlers. They found a good many. Some of them were even rustlers."
 
-He said it without any bitterness at all. That was worse. He was thirty-five, and he told it like a man reading out his own sentence.
+He said it without any bitterness at all. That was worse. He told it like a man reading out his own sentence.
 
 "Lyman Stroud swore out a complaint that Jory had his brand on two of the bank's calves. The evidence was a hide in a ditch and a hired man who'd say anything for a dollar. I knew it was thin. I arrested him anyway." He looked at the stove door. "I told myself a cell was the safest place in the county for a man the association had a name for. I'd seen what happened to the ones they caught outside."
 
@@ -62,7 +62,7 @@ His voice hadn't changed. He hadn't moved. He sat against the bunk with his hand
 
 "I told you about the cell," he said. "I told you about the keys. I'd like to know why your coat clinks."
 
-She had the gun in her lap. She had the gold in her hem. She had a story ready, a small and plausible one, that came up into her mouth as easily as breathing. She was twenty-six, and she had been a good liar since a dry-goods counter in St. Louis, and better since.
+She had the gun in her lap. She had the gold in her hem. She had a story ready, a small and plausible one, that came up into her mouth as easily as breathing. She had been a good liar since a dry-goods counter in St. Louis, and better since.
 
 The light grew. The stove needed wood. He waited on the floor, unarmed, after giving her the one thing nobody else had heard. The hem of her coat lay heavy across her shoes.`,
   textHot: `[player_name] kept the derringer in her lap and her thumb on the hammer. She watched the man asleep on the floor at her feet until her eyes burned.
@@ -107,9 +107,9 @@ The hammer was at half-cock. She didn't remember easing it down. Her thumb lay a
 
 "Because you've held a gun on me all day. I'd like you to know who you're holding it on."
 
-He talked through the rest of the night whenever her head began to drop. Smaller things. The horses. A winter in the Judith when the snow came to the eaves. She stopped hearing the words and heard only his voice, low, close, and her body loosened to it in spite of her, inch by inch. Her knees, which she had held pressed tight together all night, came apart a little. Her back curved. She was twenty-six, and she had never sat up a whole night listening to a man's voice in the dark. It was doing things to her she had no names for.
+He talked through the rest of the night whenever her head began to drop. Smaller things. The horses. A winter in the Judith when the snow came to the eaves. She stopped hearing the words and heard only his voice, low, close, and her body loosened to it in spite of her, inch by inch. Her knees, which she had held pressed tight together all night, came apart a little. Her back curved. She had never sat up a whole night listening to a man's voice in the dark. It was doing things to her she had no names for.
 
-Gideon was thirty-five, and he never once moved toward her. That was what undid her most. He sat on the floor with his hands open and his rifle in the corner and talked her through the dark, and every time she shifted, his eyes followed, and his body didn't.
+Gideon never once moved toward her. That was what undid her most. He sat on the floor with his hands open and his rifle in the corner and talked her through the dark, and every time she shifted, his eyes followed, and his body didn't.
 
 The window went gray. Her eyes were raw and her mouth was dry. Her whole body hummed with a tiredness that had gone past sleep into something bright and thin.
 

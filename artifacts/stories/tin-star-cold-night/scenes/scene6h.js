@@ -4,9 +4,9 @@ export default {
   title: "Tracks Around the Cabin",
   text: `[player_name] lifted the bar out of its brackets an inch at a time so it wouldn't knock, and set it against the wall, and Gideon slept on.
 
-She looked back at him once from the door. He lay with his face turned to the stove, one arm under his head. The lines had gone out of his face the way they only did when he was asleep. He was thirty-five, and she had not seen him sleep more than an hour together since the O-Bar. She wasn't going to wake him for this.
+She looked back at him once from the door. He lay with his face turned to the stove, one arm under his head. The lines had gone out of his face the way they only did when he was asleep. She had not seen him sleep more than an hour together since the O-Bar. She wasn't going to wake him for this.
 
-She was twenty-six, and she could hold a rope.
+She could hold a rope.
 
 She tied on at the staple, the bowline he'd shown her, and slipped out and pulled the door to behind her.
 
@@ -24,7 +24,7 @@ She untied her waist rope from the staple, retied it with all the slack she had,
 
 They went all the way around. Past the back wall, where the cabin was dug into the cutbank and the drift ran up to the eaves. Past the shed, at a distance, wide, as if whoever made them had wanted to see the shed door without being near it. Back around to the creek side. And then, she saw, around again. Two sets of the same tracks, one laid over the other, the second fresher. Somebody had walked a ring around them in the dark, twice, and stood at their window between.
 
-She stood very still in the falling snow with her heart going.
+She stood in the falling snow with her heart going.
 
 At the creek side, where the tracks went back out the way they'd come, something dark stuck up out of the drift. She waded to it. It was a glove. A man's buckskin gauntlet, fringed at the cuff, frozen stiff with the fingers curled, standing up out of the snow as if a hand were still in it. It had been dropped and stepped on and the snow had blown over it and set.
 
@@ -49,7 +49,7 @@ She looked at the bar standing against the wall where she'd left it. She looked 
 The fire ticked. The snow came down outside, filling the tracks. Gideon slept on, and the glove with a living man's initials lay cold in her two hands. She stood in the middle of the floor and was the only one in the room who knew.`,
   textHot: `[player_name] lifted the bar an inch at a time, holding her breath, and set it against the wall, and Gideon slept on.
 
-She looked back at him from the door. His face was turned to the stove, slack and unguarded in sleep, the hard lines gone out of it. He was thirty-five, and she had never seen him look like this. It went into her chest and stayed there, an ache she didn't want to name. She was twenty-six, and she had made up her mind not to wake him.
+She looked back at him from the door. His face was turned to the stove, slack and unguarded in sleep, the hard lines gone out of it. She had never seen him look like this. It went into her chest and stayed there, an ache she didn't want to name. She had made up her mind not to wake him.
 
 She tied on and slipped out.
 
@@ -97,7 +97,7 @@ But for this one moment, she knew something he didn't. Someone had walked around
 
 She looked at the bar against the wall. At the box of .44s on the shelf. At the woodbox, and the black crack behind it where the cutbank showed raw, the old trapper's hole he'd told her about.
 
-The fire ticked. Outside the tracks were going soft under new snow. He slept, his face open in the stove light, and the frozen glove lay in her hands. She stood in the middle of the one room, alone with what she knew, her skin still crawling with the feel of being watched.`,
+The fire ticked. Outside the tracks were going soft under new snow. He slept, his face open in the stove light, and the frozen glove lay in her hands. She stood in the middle of the one room, alone with what she knew, her skin still crawling with the feel of being watched. She wanted him awake. She wanted him to sleep one minute more.`,
   choices: [
     { id: "scene7g", text: "Bar the door and lay the cartridges out in rows", textHot: "Drop the bar and lay the cartridges out where he'll see them" },
     { id: "scene7h", text: "Start digging through the old trapper's hole behind the woodbox", textHot: "Shoulder the woodbox aside and dig into the old trapper's hole" }

@@ -6,9 +6,9 @@ export default {
 
 It was easier that way. With her eyes shut there was no room, no stove, no wall of split wood going down day by day. There was only what her fingers told her: the rough of his jaw where he had not shaved since the storm came in, the hard bone of his cheek, the place at his temple where his hair was cut close and soft as a horse's muzzle. The warmth of his skin. The stove-light was red through her eyelids and she let it be red.
 
-He was very still under her palms. She could feel him not moving, the way you feel a held breath.
+He didn't move under her palms. She could feel him not moving, the way you feel a held breath.
 
-[player_name] was twenty-six years old and she had never kissed a man first. She did it now. She leaned in with her eyes still shut and found his mouth by the warmth of it and kissed him, carefully, as if he might break, and then not carefully at all.
+[player_name] had never kissed a man first. She did it now. She leaned in with her eyes still shut and found his mouth by the warmth of it and kissed him, carefully, as if he might break, and then not carefully at all.
 
 He made a sound low in his chest. His hands came up, slowly, and settled on her waist, light as if she were something he'd been told not to touch, and stayed there. He kissed her back. It was not hurried. It was a long kiss, and it asked her a question at every turn, and she answered every one.
 
@@ -20,7 +20,7 @@ He made a sound that was not quite a laugh. His breath was warm on her chin. "I 
 
 "Now you know."
 
-She opened her eyes. He was looking at her as if he had come in out of a long cold and was not yet sure the room was real. He was thirty-five, and there was gray in the stubble along his jaw that she had not noticed before. His eyes were wet at the corners, and he did not seem to know it.
+She opened her eyes. He was looking at her as if he had come in out of a long cold and was not yet sure the room was real. There was gray in the stubble along his jaw that she had not noticed before. His eyes were wet at the corners, and he did not seem to know it.
 
 "I want to say the rest of it plainly," she said. "So there's nothing left that anybody has to guess at. Not you. Not me."
 
@@ -28,7 +28,7 @@ She opened her eyes. He was looking at her as if he had come in out of a long co
 
 "I want to go to bed with you." Her voice shook a little and she did not let that stop it. "Now, here, in a room with no clock in it. I've thought about it with a clear head, and I'm warm, and I'm not hurt, and I'm not frightened of you. I'm frightened of plenty, but not that. This is the one thing in the whole of this I get to want for myself, and I want it."
 
-He was quiet. His hands on her waist had gone very still.
+He was quiet. His hands on her waist had stopped.
 
 "You're sure," he said. It was not a question so much as a man setting a thing down carefully so that he could look at it.
 
@@ -48,7 +48,7 @@ He was slow. She had not known a man could be so slow and so sure at the same ti
 
 The bunk was narrow and the ropes complained under them, and the robe was heavy and smelled of smoke and old fur. She had thought she would be shy. She was, for a breath, and then she wasn't, because he kept looking at her face, only her face, as if everything he needed to know was there, and every time he asked her something without words she found she already knew the answer.
 
-It hurt a little, at first, and he stopped, and waited, with his weight on his arms and his face above hers, until she put her hand on the back of his head and drew him down. After that it did not hurt. After that it was warm, and close, and strange. Then not strange at all, the two of them moving together under the heavy robe in the stove-light as if they had been working out how to do it for a long time and had only now got it right.
+It hurt a little, at first, and he stopped, and waited, with his weight on his arms and his face above hers, until she put her hand on the back of his head and drew him down. After that it did not hurt. After that it was warm, and close, and strange, and then not strange at all, the two of them moving together under the heavy robe in the stove-light as if they had been working out how to do it for a long time and had only now got it right.
 
 She held on to him. She said his name. She had not known she would say it like that.
 
@@ -71,9 +71,9 @@ The stove ticked. Somewhere out past the logs the cold went on doing what it did
 
 It was easier blind. With her eyes shut there was no room and no wall of wood going down, only what her fingertips told her: the rasp of his jaw unshaven since the storm came in, the hard ridge of his cheekbone, the short soft hair at his temple, like a horse's muzzle. The heat of his skin. The stove-light was red through her lids and she let it stay red.
 
-He held perfectly still under her palms. She could feel the stillness, the way you feel someone hold a breath.
+He didn't move under her palms. She could feel the stillness, the way you feel someone hold a breath.
 
-[player_name] was twenty-six and had never kissed a man first. She did now. She leaned in with her eyes shut and found his mouth by its warmth and kissed him, carefully, as though he might crack, and then not carefully at all.
+[player_name] had never kissed a man first. She did now. She leaned in with her eyes shut and found his mouth by its warmth and kissed him, carefully, as though he might crack, and then not carefully at all.
 
 A sound came up out of his chest, low and rough. His hands rose slowly and settled on her waist, so light she could hardly feel them, as if she were a thing he'd been forbidden. Then his fingers spread and pressed and she felt each one through her clothes. He kissed her back. Long, unhurried, his mouth asking her something at every turn. She answered every time, and with every answer the heat climbed higher in her, up from her belly into her chest and her face until her skin felt too tight to hold it.
 
@@ -85,7 +85,7 @@ He made a sound that wasn't quite a laugh, warm against her chin. "I was."
 
 "Now you know."
 
-She opened her eyes. He looked at her like a man come in from a long cold who isn't sure yet the room is real. He was thirty-five, and there was gray in the stubble along his jaw she hadn't seen before. His eyes were wet at the corners and he didn't seem to know it.
+She opened her eyes. He looked at her like a man come in from a long cold who isn't sure yet the room is real. There was gray in the stubble along his jaw she hadn't seen before. His eyes were wet at the corners and he didn't seem to know it.
 
 "I want to say the rest plainly," she said. "So nobody has to guess. Not you. Not me."
 
@@ -93,7 +93,7 @@ She opened her eyes. He looked at her like a man come in from a long cold who is
 
 "I want to go to bed with you." Her voice shook, and she didn't let that stop her. "Now, here, in a room with no clock in it. I've thought it through with a clear head. I'm warm, I'm not hurt, and I'm not afraid of you. I'm afraid of plenty, but not that. This is the one thing in all of it I get to want for myself, and I want it. I want you."
 
-His hands on her waist went very still.
+His hands on her waist stopped.
 
 "You're sure."
 

@@ -10,7 +10,7 @@ She was thirty-one. She wore a gray dress with the sleeves pushed up and a long 
 
 "I didn't open that door for you," she said to him. Then, to [player_name]: "I opened it for you. I've read your description on the post office wall for a month. Five hundred dollars, dead or alive, on the say-so of Orrin Bligh, fifty-four and never sober after noon." Her mouth moved. "I know what Orrin Bligh's say-so is worth."
 
-[player_name] was twenty-six. She had stood in a good many kitchens in her life. She had never stood in one where the woman of the house looked at her the way Signe Lund looked at her now, as though she were something that had come to the door half frozen and might yet die on the floor.
+[player_name] had stood in a good many kitchens in her life. She had never stood in one where the woman of the house looked at her the way Signe Lund looked at her now, as though she were something that had come to the door half frozen and might yet die on the floor.
 
 "Thank you," she said.
 
@@ -18,9 +18,9 @@ She was thirty-one. She wore a gray dress with the sleeves pushed up and a long 
 
 They sat. Signe did not. She went to the range and moved the coffeepot onto the hot plate and stood with her back to them, her hands flat on the rail of the range.
 
-"I'll say this once," she said to the wall. "You've got a bed here tonight, because I'll not have a woman put out in this. I'll not have her taken from my house by Bligh's men, not if I have to stand in the door with the stove poker." She turned round. "But you. You'll tell me about that morning. All of it. You were there, and you've never said a word to me in two years and a half, not one, and I've had to hear it from every drunk in the Lodestar who wasn't."
+"I'll say this once," she said to the wall. "You've got a bed here tonight, because I'll not have a woman put out in this. I'll not have her taken from my house by Bligh's men, not if I have to stand in the door with the stove poker." She turned round. "But you. You'll tell me about that morning. All of it. You were there, and you've never said a word to me in two years and a half, not one, and I've had to hear it from every drunk in the Cattleman's who wasn't."
 
-Gideon put both hands on the scrubbed table. He was thirty-five, and he looked older than that in the lamplight.
+Gideon put both hands on the scrubbed table. He looked older than that in the lamplight.
 
 "I was at the livery fire most of that night," he said. "When it was out, I went back to the jail, and the door was standing open, and the end cell was empty. I took a lantern and went down along the creek toward the trestle. It was getting light. The willows were white with frost." He stopped. "He was on the bank under the trestle, Signe, laid out on the gravel with somebody's coat over his face. And Orrin Bligh was out in the creek on his knees, sick as a dog, with the water running round him."
 
@@ -65,7 +65,7 @@ She was thirty-one. She wore a gray dress with the sleeves pushed up and a long 
 
 "I didn't open that door for you," she said to him. Then, to [player_name]: "I opened it for you. I've read your description on the post office wall for a month. Five hundred dollars, dead or alive, on the say-so of Orrin Bligh, fifty-four and never sober after noon." Her mouth moved. "I know what Orrin Bligh's say-so is worth."
 
-[player_name] was twenty-six. She had never been looked at the way Signe Lund looked at her now, as though she were something that had come to the door half frozen and might yet die on the floor.
+[player_name] had never been looked at the way Signe Lund looked at her now, as though she were something that had come to the door half frozen and might yet die on the floor.
 
 "Thank you," she said.
 
@@ -73,9 +73,9 @@ She was thirty-one. She wore a gray dress with the sleeves pushed up and a long 
 
 They sat on the bench along the wall, close, because it was the only seat near the range. Gideon's thigh lay against hers from hip to knee. The warmth of it went into her slowly through her wet skirt, and she did not move away. Signe did not sit. She went to the range and moved the coffeepot onto the hot plate and stood with her back to them, her hands flat on the rail of the range.
 
-"I'll say this once," she said to the wall. "You've got a bed here tonight, because I'll not have a woman put out in this. I'll not have her taken from my house by Bligh's men, not if I have to stand in the door with the stove poker." She turned round. "But you. You'll tell me about that morning. All of it. You were there, and you've never said a word to me in two years and a half, not one, and I've had to hear it from every drunk in the Lodestar who wasn't."
+"I'll say this once," she said to the wall. "You've got a bed here tonight, because I'll not have a woman put out in this. I'll not have her taken from my house by Bligh's men, not if I have to stand in the door with the stove poker." She turned round. "But you. You'll tell me about that morning. All of it. You were there, and you've never said a word to me in two years and a half, not one, and I've had to hear it from every drunk in the Cattleman's who wasn't."
 
-Gideon put both hands on the scrubbed table. He was thirty-five, and he looked older than that in the lamplight.
+Gideon put both hands on the scrubbed table. He looked older than that in the lamplight.
 
 "I was at the livery fire most of that night," he said. "When it was out, I went back to the jail, and the door was standing open, and the end cell was empty. I took a lantern and went down along the creek toward the trestle. It was getting light. The willows were white with frost." He stopped. "He was on the bank under the trestle, Signe, laid out on the gravel with somebody's coat over his face. And Orrin Bligh was out in the creek on his knees, sick as a dog, with the water running round him."
 

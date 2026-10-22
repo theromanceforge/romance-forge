@@ -10,7 +10,7 @@ Gideon blew out the lantern. "Oil," he said into the dark. "Half a can. No sense
 
 "Then no sense burning it to watch me not."
 
-She heard him lay his coat on the planks by the stove and his saddle blanket over it. She heard him sit. The stove door showed a red seam around its edge, and by that light she could make out the shape of him, sitting up with his back to the woodpile and the Winchester across his knees, and the shape didn't lie down. He was thirty-five, the widow had told her once, and he sat like an older man, with all of it in his shoulders. She was twenty-six and had never shared a room with a man who wasn't kin.
+She heard him lay his coat on the planks by the stove and his saddle blanket over it. She heard him sit. The stove door showed a red seam around its edge, and by that light she could make out the shape of him, sitting up with his back to the woodpile and the Winchester across his knees, and the shape didn't lie down. He sat like an older man, with all of it in his shoulders. She had never shared a room with a man who wasn't kin.
 
 The robe was heavy as a man on top of her. The fur side was warm. The hide side, where it hung over the edge of the bunk, had already gone stiff with cold. She lay on her back and looked at nothing, and her body slowly stopped shaking, piece by piece, her calves first and her jaw last.
 
@@ -83,7 +83,7 @@ Gideon blew out the lantern.
 
 She heard him lay his coat on the planks by the stove. She heard the rifle settle across his knees. By the red seam around the stove door she could see his shape, sitting up against the woodpile, three steps from her feet.
 
-The fur began to work. The trembling went out of her calves first, then her knees, then her belly, slow, like a hand smoothing it out of her. Warmth gathered under the robe until her skin was flushed with it. She was twenty-six years old, and she lay in the dark in a stranger's bunk and felt her whole body come back, and every inch of it knew where he was.
+The fur began to work. The trembling went out of her calves first, then her knees, then her belly, slow, like a hand smoothing it out of her. Warmth gathered under the robe until her skin was flushed with it. She lay in the dark in a stranger's bunk and felt her whole body come back, and every inch of it knew where he was.
 
 He was on the floor. She was in the fur. She thought about that for a long time.
 
@@ -93,7 +93,7 @@ He got up. She heard the bar lift and drop. His hand went around the door frame,
 
 "Habit."
 
-He fed the stove. The light came up and showed her his face, tired and set, thirty-five and looking it, and then the door closed on it. She kept his face in her eyes after the light was gone. Her own face was hot under the robe. She turned it into the fur in case the light came again.
+He fed the stove. The light came up and showed her his face, tired and set, and then the door closed on it. She kept his face in her eyes after the light was gone. Her own face was hot under the robe. She turned it into the fur in case the light came again.
 
 She counted the sticks. She counted the times he rose. Each time, he touched the bar, and touched the window frame, and sat back down against the wood, and each time she felt the cold off the floor coming up into him through a coat and a blanket. Her own warmth under the robe felt like a theft.
 
@@ -137,7 +137,7 @@ She threw back the robe. The cold hit her like a slap all down her front, throug
 
 The voice came again. It had stopped being words. It went up, and broke.
 
-She stood shaking by the window with her body cold everywhere the robe had been. The warm place in the bunk going cold behind her, and Gideon's hand on the bar. The stove roared. The gray at the window didn't brighten. Out in the snow the man called once more, and then didn't.`,
+She stood shaking by the window with her body cold everywhere the robe had been, and the warm place in the bunk going cold behind her, and Gideon's hand on the bar. The stove roared. The gray at the window didn't brighten. Out in the snow the man called once more, and then didn't.`,
   choices: [
     { id: "scene6e", text: "Lift the bar and haul the stranger in", textHot: "Put your shoulder to the bar beside his and haul the stranger in" },
     { id: "scene6f", text: "Let Gideon go out alone toward the voice", textHot: "Let him go out alone, and keep your hand where his was" }

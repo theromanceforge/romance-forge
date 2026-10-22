@@ -52,11 +52,11 @@ She put her own finger on the dotted line beside his. There was nothing there. A
 
 "It's not a wall. It's a line on a map that the law happens to stop at."
 
-She was twenty-six, and she sat on the cold floor with her finger on the edge of a country, and for the first time the word north was not a wish. It was a column of figures. Miles, and days, and hay, and money, and faces on handbills, and a frozen river and a hundred-foot coulee and an army sergeant's wife. She could add them. She didn't like the sum.
+She sat on the cold floor with her finger on the edge of a country, and for the first time the word north was not a wish. It was a column of figures. Miles, and days, and hay, and money, and faces on handbills, and a frozen river and a hundred-foot coulee and an army sergeant's wife. She could add them. She didn't like the sum.
 
 "It costs a great deal," she said.
 
-"It does." He was thirty-five, and he looked at the map, not at her, as if the map were safer. "It costs everything we haven't got and some we have. I won't pretend it doesn't. But it can be done. Men have done it. Men with less."
+"It does." He looked at the map, not at her, as if the map were safer. "It costs everything we haven't got and some we have. I won't pretend it doesn't. But it can be done. Men have done it. Men with less."
 
 "Have you?"
 
@@ -115,17 +115,17 @@ She laid her finger on the dots beside his. Their fingertips were a quarter inch
 
 "It's a line the law happens to stop at."
 
-She was twenty-six, and she sat with her shoulder against his and her finger on the edge of a country, and north stopped being a wish. It turned in her into a column of figures, and she felt each one land in her body. The miles in her thighs. The cold in her feet. The hay, the money, the faces, in the pit of her stomach. The frozen river and the hundred-foot coulee and the sergeant's wife. She added it. She didn't like the sum.
+She sat with her shoulder against his and her finger on the edge of a country, and north stopped being a wish. It turned in her into a column of figures, and she felt each one land in her body. The miles in her thighs. The cold in her feet. The hay, the money, the faces, in the pit of her stomach. The frozen river and the hundred-foot coulee and the sergeant's wife. She added it. She didn't like the sum.
 
 "It costs a great deal."
 
-"Everything we haven't got, and some of what we have." He was thirty-five, and he looked at the map instead of her, as if it were safer. "But it can be done. Men with less have done it."
+"Everything we haven't got, and some of what we have." He looked at the map instead of her, as if it were safer. "But it can be done. Men with less have done it."
 
 "Have you?"
 
 "No." A long breath. She felt it go out of him against her side. "I've thought of it. I never had a reason good enough."
 
-She couldn't answer that. Her eyes had gone hot. She turned her face toward his shoulder instead and pressed her cheek against the wool, and felt him go still. Then felt his head tip, very slightly, until his jaw rested against her hair.
+She couldn't answer that. Her eyes had gone hot. She turned her face toward his shoulder instead and pressed her cheek against the wool, and felt him stop breathing. Then felt his head tip, very slightly, until his jaw rested against her hair.
 
 The wind went on outside, and the window was black. The empty saddlebag hung on the crate. The map lay warm across their laps with its worn creases and its blue thread at the top. His finger and hers rested on a row of dots that was the end of Lyman Stroud's reach, a quarter inch apart, and neither of them closed it. The price of three hundred miles lay written all over the paper in a government man's brown ink, waiting to be paid.`,
   choices: [

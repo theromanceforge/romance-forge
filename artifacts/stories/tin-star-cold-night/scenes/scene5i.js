@@ -10,11 +10,11 @@ Delphine Ostrander didn't touch them. She was sixty-one years old and had buried
 
 "Count them," she said. "Out loud. I won't have it said I took more than I was given."
 
-[player_name] counted. She stacked them as she went, five and five and five and two, the way her father had stacked silver on his counter in St. Louis so a customer could see what he was paying. Her voice was steady. She was twenty-six, and she had been counting other people's money since she could see over the counter.
+[player_name] counted. She stacked them as she went, five and five and five and two, the way her father had stacked silver on his counter in St. Louis so a customer could see what he was paying. Her voice was steady. She had been counting other people's money since she could see over the counter.
 
 "Three hundred and forty dollars."
 
-Gideon stood inside the door with his hat in his hand and snow going to water on his shoulders. He was thirty-five, and he had said his piece about the gold already, out by the horses. He wasn't a man to say a thing twice.
+Gideon stood inside the door with his hat in his hand and snow going to water on his shoulders. He had said his piece about the gold already, out by the horses. He wasn't a man to say a thing twice.
 
 "Against the note," she said. "Write it down. I don't want it to be a present."
 
@@ -40,7 +40,7 @@ They went out past the haystacks without a lantern. They were over the first rid
 
 Her coat flapped at her knees. Without the gold, the hem had no weight to it at all, and the wind got under it and lifted it. She had nothing. Not a dollar. Not the price of a stamp. Every mile north cost money, Gideon had said, and she had just put every mile she owned in a baking-powder tin behind a widow's lard.
 
-Nine miles up the creek they came to the sandstone rocks. The cabin under them, a square of logs drifted to the eaves on the north side. Gideon dug the door out with a shovel he took off the wall of the shed. Inside it smelled of mice and old smoke. One room. A sheet-iron stove, a bunk strung with rope, a buffalo robe rolled on the bunk and tied with twine. He had a fire going before she got her gloves off.
+Nine miles up the creek they came to the sandstone rocks, and the cabin under them, a square of logs drifted to the eaves on the north side. Gideon dug the door out with a shovel he took off the wall of the shed. Inside it smelled of mice and old smoke. One room. A sheet-iron stove, a bunk strung with rope, a buffalo robe rolled on the bunk and tied with twine. He had a fire going before she got her gloves off.
 
 He strung a rope from the door to the shed and came back with snow to his knees and counted the wood by the stove where she could hear it. Forty sticks.
 
@@ -81,9 +81,9 @@ She sat with the stays across her knees and the needle in her fingers. Three sid
 
 She let it go. The roll thumped on the widow's oilcloth. LODESTONE STOCKMEN'S BANK ran along it in black. She cut the end stitches and tipped it, and the coins came out over her fingers one after another and lay heaped in the lamplight. Her hands felt light and strange without them, as if they had been holding something for three weeks and only now let go.
 
-She was twenty-six years old, and she was giving away every dollar she had.
+She was giving away every dollar she had.
 
-Gideon stood inside the door. She didn't look at him and felt him anyway, the way she felt the stove on one side of her face. He was thirty-five and soaked through at the shoulders, and his eyes were on her hands. Every coin she stacked, she felt his look go down with it.
+Gideon stood inside the door. She didn't look at him and felt him anyway, the way she felt the stove on one side of her face. He was soaked through at the shoulders, and his eyes were on her hands. Every coin she stacked, she felt his look go down with it.
 
 "Count it out loud," said Delphine Ostrander, sixty-one and straight as a post by the stove. "I won't be said to have taken more."
 

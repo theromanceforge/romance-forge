@@ -8,11 +8,11 @@ She had the gold in her lap, coins and bank canvas together, and her fingers wer
 
 "Say that again," he said.
 
-"I'm not running north. I thought I would. I had it all laid out, the Missouri and the Milk River and the boundary. But every mile north is a mile of him winning." She was twenty-six, and she heard her voice steady as she went. "I'll take his gold back to his own bank and put it on the counter. And then I'll stand up wherever they'll let me stand, in front of a judge he doesn't own, and say what I saw from that window. And I want to be close enough to see him hear it."
+"I'm not running north. I thought I would. I had it all laid out, the Missouri and the Milk River and the boundary. But every mile north is a mile of him winning." She heard her voice steady as she went. "I'll take his gold back to his own bank and put it on the counter. And then I'll stand up wherever they'll let me stand, in front of a judge he doesn't own, and say what I saw from that window. And I want to be close enough to see him hear it."
 
 The stove ticked. The wind worked at the door.
 
-Gideon was thirty-five, and she had watched him take a good many things without his face moving. This moved it. She saw it go through him like a crack through ice: surprise, and then something under the surprise that looked almost like grief, and then something that was not grief at all.
+She had watched him take a good many things without his face moving. This moved it. She saw it go through him like a crack through ice: surprise, and then something under the surprise that looked almost like grief, and then something that was not grief at all.
 
 "You understand what you're walking into," he said.
 
@@ -56,7 +56,7 @@ She got up and came around the table. She hadn't told her feet to. They went. Sh
 
 She bent and kissed him.
 
-He was very still for a heartbeat, his face tipped up to hers. Then his hand came up to the side of her face and he kissed her back, slowly, carefully, the way he did everything, and then not carefully at all. She put her hands on his shoulders. He stood up off the crate without breaking it, so that she was looking up at him now. His arm came around her waist and held her close against him, and she felt his heart going through his shirt as hard as hers.
+He didn't move for a heartbeat, his face tipped up to hers. Then his hand came up to the side of her face and he kissed her back, slowly, carefully, the way he did everything, and then not carefully at all. She put her hands on his shoulders. He stood up off the crate without breaking it, so that she was looking up at him now. His arm came around her waist and held her close against him, and she felt his heart going through his shirt as hard as hers.
 
 When it ended, she didn't step back.
 
@@ -79,9 +79,9 @@ She felt the words go out of her and into him. She watched them land. His breath
 
 "Say it again," Gideon said, very low.
 
-"I'm going back. To Lodestone. With his gold in one hand and what I saw in the other." She was twenty-six, and her heart was going so hard she felt it in her lips. "I'm done running. Every mile north is a mile of him winning."
+"I'm going back. To Lodestone. With his gold in one hand and what I saw in the other." Her heart was going so hard she felt it in her lips. "I'm done running. Every mile north is a mile of him winning."
 
-He was thirty-five, and his face had gone still in a way she was learning to read. Then it moved. Surprise first, and something under it like grief. Then something that wasn't grief at all, something that came up into his eyes and made her skin go warm all over.
+His face had closed in a way she was learning to read. Then it moved. Surprise first, and something under it like grief. Then something that wasn't grief at all, something that came up into his eyes and made her skin go warm all over.
 
 "You know what that means," he said. "A town he owns. A lawyer who'll call you a thief and a liar. Newspapers asking why a bride runs. Maybe irons. And the law says a wife can't speak against her husband."
 
@@ -115,7 +115,7 @@ She turned her hand over on the table, palm up. He looked at it. Then he laid hi
 
 She stood up. She didn't think about it. Her body simply rose and came around the table, her hand still in his, until she stood over him where he sat on the crate. He tipped his face up to her, open, and she bent and kissed him.
 
-He went still for one heartbeat. Then his free hand came up to her jaw and he kissed her back, slow. Then deeper, and a sound left him that she felt in her own chest. He stood without letting go of her mouth. His arm came around her waist and drew her against him, all of her against all of him. She felt his heart hammering through his shirt into her breastbone, and her own answering.
+For one heartbeat he didn't move. Then his free hand came up to her jaw and he kissed her back, slow. Then deeper, and a sound left him that she felt in her own chest. He stood without letting go of her mouth. His arm came around her waist and drew her against him, all of her against all of him. She felt his heart hammering through his shirt into her breastbone, and her own answering.
 
 She slid her hands up his chest to his shoulders and held on. His hand spread on the small of her back over her shirtwaist and pressed her closer. She arched into it without meaning to, and he groaned into her mouth. His fingers moved, slowly, along her spine, up and down, and every place they passed went hot. Her knees went loose. She had promised a courtroom and she was kissing him like a woman who had promised nothing but this.
 

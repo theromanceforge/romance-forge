@@ -12,7 +12,7 @@ She pushed it across the boards to his side and took her hand away and sat down 
 
 The coins shifted inside the canvas with a small sound and settled.
 
-Gideon looked at it. He left it lying. He was thirty-five, and he had a way of looking at a thing on a table as if it had been brought into evidence, all of it at once and no part first. The stove ticked. The keyhole was packed white.
+Gideon looked at it. He left it lying. He had a way of looking at a thing on a table as if it had been brought into evidence, all of it at once and no part first. The stove ticked. The keyhole was packed white.
 
 "Stroud," he said.
 
@@ -30,7 +30,7 @@ So that was the answer to the question she'd been chewing all evening. Facing ou
 
 "I said I'd mend it in the morning."
 
-"You sat on that crate and drank your coffee and let me wonder." She was twenty-six, and she had sat across tables from men who knew more than they said her whole life, and she had thought this one was different. "You were waiting to see what I'd do."
+"You sat on that crate and drank your coffee and let me wonder." She had sat across tables from men who knew more than they said her whole life, and she had thought this one was different. "You were waiting to see what I'd do."
 
 "Yes."
 
@@ -68,22 +68,22 @@ She looked at the canvas. At the black stencil. At his hand, flat on the table b
 
 She laughed. It came out of her short and surprised and a little wild. He looked at her as if he'd never heard the sound before, and maybe he hadn't.
 
-The stove ticked down. She thought of the Milk River, frozen white from bank to bank. She thought of Lyman's face across the supper table, pleasant, patient, counting. She thought of a courtroom, and a man in a good coat at the front of it. Her own voice saying what she'd seen while he had to sit and listen.
+The stove ticked down. She thought of the Milk River, frozen white from bank to bank. She thought of Lyman's face across the supper table, pleasant, patient, counting. She thought of a courtroom, and a man in a good coat at the front of it, and her own voice saying what she'd seen while he had to sit and listen.
 
 "What do you want from him?" she said.
 
 "My name. I'd like it back clean." He picked up the canvas at last and turned it in his hands and set it down again on her side. "What do you want?"
 
-She sat with the gold on her side of the table and Gideon on his. The one name between them, and found she knew the answer, and found she was afraid of it.`,
+She sat with the gold on her side of the table and Gideon on his, and the one name between them, and found she knew the answer, and found she was afraid of it.`,
   textHot: `[player_name] knelt on the floor by the crate with the canvas in her hands and laid it across his knee, stenciled side up, and took her hands away.
 
 LODESTONE STOCKMEN'S BANK, black on yellow, on the worn wool over his thigh.
 
-The gold in it shifted with his breathing. She felt the warmth coming off his leg a hand's width from her fingers. She was twenty-six, and she was kneeling at a man's feet in a scorched skirt in a one-room cabin. Her heart was going so hard she could feel it at her temples.
+The gold in it shifted with his breathing. She felt the warmth coming off his leg a hand's width from her fingers. She was kneeling at a man's feet in a scorched skirt in a one-room cabin. Her heart was going so hard she could feel it at her temples.
 
 She waited for him to say it.
 
-Gideon was thirty-five, and he looked at the canvas on his knee for a long time. Then he looked at her.
+Gideon looked at the canvas on his knee for a long time. Then he looked at her.
 
 "Stroud," he said.
 
@@ -119,7 +119,7 @@ She stayed on her knees and listened with her whole body. A man in his jail. Mas
 
 She put her hand over his on the canvas.
 
-His skin was warm and rough. Under her palm, his fingers went still, then turned, slowly, until his hand was under hers, palm to palm. The gold pressed up through the canvas into the backs of his knuckles. She felt his pulse in the heel of his hand. It was going as fast as hers.
+His skin was warm and rough. Under her palm, his fingers stopped, then turned, slowly, until his hand was under hers, palm to palm. The gold pressed up through the canvas into the backs of his knuckles. She felt his pulse in the heel of his hand. It was going as fast as hers.
 
 "He bought me," she said. "My father's note."
 

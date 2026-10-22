@@ -10,7 +10,7 @@ And on the hill above the town, the big square house with its tall windows and i
 
 [player_name] stopped. Gideon stopped beside her.
 
-She was twenty-six. She had driven into that town in a hired sleigh in the middle of December with a trunk and a hatbox and her father's debts. She had left it the same night in the dark without the trunk. She had not seen it in daylight since. It looked smaller than she remembered, and meaner, and somehow more dangerous for being so small, the way a man looks more dangerous with his hands in his pockets.
+She had driven into that town in a hired sleigh in the middle of December with a trunk and a hatbox and her father's debts. She had left it the same night in the dark without the trunk. She had not seen it in daylight since. It looked smaller than she remembered, and meaner, and somehow more dangerous for being so small, the way a man looks more dangerous with his hands in his pockets.
 
 "There it is," she said.
 
@@ -26,7 +26,7 @@ She did. It crossed the creek just east of town, a long black spider of timbers 
 
 "I'm sorry."
 
-"It's only timber." He said it the way a man says a thing he has said to himself many times without believing it. "Listen to me. I want you to understand something before we go a step further. Down there, I'm not a man with a past. I'm the past. Everybody in that town knows my face. The hostler at the livery. The barkeep at the Lodestar. Every clerk in Stroud's store. The women who hang wash on Second Street. They've looked at my face on the street for years, first with a star on my shirt and then knowing what they think I did with it. I'm thirty-five, and that town has hated me for every day since the trestle. A hat brim won't hide me. A beard wouldn't. They'll know me by how I walk."
+"It's only timber." He said it the way a man says a thing he has said to himself many times without believing it. "Listen to me. I want you to understand something before we go a step further. Down there, I'm not a man with a past. I'm the past. Everybody in that town knows my face. The hostler at the livery. The barkeep at the Cattleman's. Every clerk in Stroud's store. The women who hang wash on Second Street. They've looked at my face on the street for years, first with a star on my shirt and then knowing what they think I did with it. I'm thirty-five, and that town has hated me for every day since the trestle. A hat brim won't hide me. A beard wouldn't. They'll know me by how I walk."
 
 "Then we'll go in after dark."
 
@@ -52,7 +52,7 @@ The man stood looking for a long time. Then he laid the saw down very carefully 
 
 "He knew you," she said. "From here."
 
-"Henning Dahl. Fifty, near enough, and cuts ice for the hotel." Gideon's voice was very quiet. "Did Jory's haying the summer Jory was twenty-four. He was at the trestle the morning after, with the rest of them. He'll be at the Lodestar inside of twenty minutes."
+"Henning Dahl. Fifty, near enough, and cuts ice for the hotel." Gideon's voice was very quiet. "Did Jory's haying the summer Jory was twenty-four. He was at the trestle the morning after, with the rest of them. He'll be at the Cattleman's inside of twenty minutes."
 
 She watched the little dark figure go across the snow toward the first houses. Smaller and smaller. The sawn block lay on the ice behind him, half free, and the sledge stood where he had left it.
 
@@ -73,13 +73,13 @@ And on the hill above it all, the big square house with its tall windows and its
 
 [player_name] stopped. Gideon stopped beside her, close enough that his sleeve brushed hers.
 
-She was twenty-six. She had come into that town in a hired sleigh in the middle of December with a trunk and a hatbox and her father's debts, and left it the same night in the dark without the trunk. She hadn't seen it by daylight since. It looked smaller than she remembered, and meaner, and more dangerous for being small, the way a man looks more dangerous with his hands in his pockets. Her whole body knew it before her mind did. Her shoulders drew up, and her stomach went hard and small under her ribs, and the skin along her arms prickled under her sleeves.
+She had come into that town in a hired sleigh in the middle of December with a trunk and a hatbox and her father's debts, and left it the same night in the dark without the trunk. She hadn't seen it by daylight since. It looked smaller than she remembered, and meaner, and more dangerous for being small, the way a man looks more dangerous with his hands in his pockets. Her whole body knew it before her mind did. Her shoulders drew up, and her stomach went hard and small under her ribs, and the skin along her arms prickled under her sleeves.
 
 "There it is," she said.
 
 "There it is."
 
-He said nothing more for a while. She watched his face go still and shut, like a man walking into a room where he owes everyone.
+He said nothing more for a while. She watched his face shut, like a man walking into a room where he owed everyone.
 
 "You see the trestle," he said at last.
 
@@ -89,7 +89,7 @@ She did. It crossed the creek just east of town, a long black spider of timber c
 
 She put her hand on his arm, on the coat, and felt the muscle under it tight as a fence wire.
 
-"It's only timber," he said, the way a man says a thing he's told himself a thousand times without believing. "Listen. Before we go another step. Down there I'm not a man with a past. I'm the past. The hostler at the livery knows my face. The barkeep at the Lodestar. Every clerk in Stroud's store. The women hanging wash on Second Street. They've looked at me for years, first with a star on my shirt and then knowing what they think I did with it. I'm thirty-five, and that town has hated me every day since the trestle. A hat brim won't hide me. They'll know me by my walk."
+"It's only timber," he said, the way a man says a thing he's told himself a thousand times without believing. "Listen. Before we go another step. Down there I'm not a man with a past. I'm the past. The hostler at the livery knows my face. The barkeep at the Cattleman's. Every clerk in Stroud's store. The women hanging wash on Second Street. They've looked at me for years, first with a star on my shirt and then knowing what they think I did with it. I'm thirty-five, and that town has hated me every day since the trestle. A hat brim won't hide me. They'll know me by my walk."
 
 "Then we go in after dark."
 
@@ -115,7 +115,7 @@ The man looked a long time. Then he laid the saw down on the ice carefully, as i
 
 "He knew you," she said. "From here."
 
-"Henning Dahl. Fifty, near enough, and cuts ice for the hotel." Very quiet. "Did Jory's haying the summer Jory was twenty-four. Was at the trestle the morning after with the rest of them. He'll be at the Lodestar inside twenty minutes."
+"Henning Dahl. Fifty, near enough, and cuts ice for the hotel." Very quiet. "Did Jory's haying the summer Jory was twenty-four. Was at the trestle the morning after with the rest of them. He'll be at the Cattleman's inside twenty minutes."
 
 The little figure went across the snow toward the first houses, smaller and smaller. The half-sawn block lay on the ice behind him.
 

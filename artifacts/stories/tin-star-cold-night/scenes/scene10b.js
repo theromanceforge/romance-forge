@@ -6,13 +6,13 @@ export default {
 
 The cabin stood on a bench above the water, one room of squared cottonwood logs with the bark still on the outside, a stone chimney at one end and a door that faced the morning. Inside there was a bunk frame with no ticking, a shelf with two tin plates on it, a stove gone red with rust, and a table. The table was the best thing in the room. It was made of three wide planks of pine, planed smooth and pegged, not nailed, and somebody had rubbed it with tallow until it shone. In one corner of it, small, cut with a knife point, were the letters *J. L. 1883*.
 
-[player_name] stood with her fingertips on those letters. She was twenty-six. Through the open door behind her she could hear the creek, loud with snowmelt, going over the stones below the bench, and the wind moving in the dry grass, and a meadowlark somewhere, the first she had heard since autumn.
+[player_name] stood with her fingertips on those letters. Through the open door behind her she could hear the creek, loud with snowmelt, going over the stones below the bench, and the wind moving in the dry grass, and a meadowlark somewhere, the first she had heard since autumn.
 
 Signe stood on the other side of the table in a brown riding skirt and a man's sheepskin coat. She was thirty-one, and the wind had put color in her square pale face. She did not sit. She took the paper out of her coat and unfolded it and laid it flat on the planks, and smoothed it with the side of her hand.
 
 "I had the lawyer in Benton draw it," she said. "He thinks I've lost my mind."
 
-Gideon stood by the door with his hat in his hand. He was thirty-five. He had not come any further into the room than the doorsill since they arrived, as though the floor were not his to walk on.
+Gideon stood by the door with his hat in his hand. He had not come any further into the room than the doorsill since they arrived, as though the floor were not his to walk on.
 
 "Read it," Signe said to him. "You're the one who'll have to keep to it."
 
@@ -34,7 +34,7 @@ There was a pen in her coat, and a little bottle of ink. She set them on the pla
 
 Gideon signed first. He wrote slowly, bearing down, the way a man writes who does not do it often, and his name came out large and plain. Then he held the pen out to [player_name].
 
-She took it. She looked at the line below his, and wrote her name there, her own, the one her father had given her, with no Stroud anywhere near it. The nib scratched loud in the quiet. When she lifted it, the ink stood wet and black on the paper beside his. She looked at the two names together for a long moment before she set the pen down.
+She took it. She looked at the line below his, and wrote her name there, her own, the one her father had given her, with no Stroud anywhere near it. The nib scratched loud in the quiet. When she lifted it, the ink stood wet and black on the paper beside his. She looked at the two names together before she set the pen down.
 
 Signe signed last, at the bottom, *S. Lund*, quick and hard. She blew on the ink. Then she folded the paper in three and handed it across the table, not to Gideon, but to her.
 
@@ -57,13 +57,13 @@ She put the lease inside her coat, flat against her ribs, and took his hand off 
 
 The cabin stood on a bench above the water, one room of squared cottonwood logs with the bark still on the outside, a stone chimney at one end and a door that faced the morning. Inside there was a bunk frame with no ticking, a shelf with two tin plates on it, a stove gone red with rust, and a table. The table was the best thing in the room. It was made of three wide planks of pine, planed smooth and pegged, not nailed, and somebody had rubbed it with tallow until it shone. In one corner of it, small, cut with a knife point, were the letters *J. L. 1883*.
 
-[player_name] stood with her fingertips on those letters. She was twenty-six. Through the open door behind her she could hear the creek, loud with snowmelt, going over the stones below the bench, and the wind moving in the dry grass, and a meadowlark somewhere, the first she had heard since autumn.
+[player_name] stood with her fingertips on those letters. Through the open door behind her she could hear the creek, loud with snowmelt, going over the stones below the bench, and the wind moving in the dry grass, and a meadowlark somewhere, the first she had heard since autumn.
 
 Signe stood on the other side of the table in a brown riding skirt and a man's sheepskin coat. She was thirty-one, and the wind had put color in her square pale face. She did not sit. She took the paper out of her coat and unfolded it and laid it flat on the planks, and smoothed it with the side of her hand.
 
 "I had the lawyer in Benton draw it," she said. "He thinks I've lost my mind."
 
-Gideon stood by the door with his hat in his hand. He was thirty-five. He had not come any further into the room than the doorsill since they arrived, as though the floor were not his to walk on.
+Gideon stood by the door with his hat in his hand. He had not come any further into the room than the doorsill since they arrived, as though the floor were not his to walk on.
 
 "Read it," Signe said to him. "You're the one who'll have to keep to it."
 
@@ -85,7 +85,7 @@ There was a pen in her coat, and a little bottle of ink. She set them on the pla
 
 Gideon signed first. He wrote slowly, bearing down, the way a man writes who does not do it often, and his name came out large and plain. Then he held the pen out to [player_name].
 
-She took it. She looked at the line below his, and wrote her name there, her own, the one her father had given her, with no Stroud anywhere near it. The nib scratched loud in the quiet. When she lifted it, the ink stood wet and black on the paper beside his. She looked at the two names together for a long moment before she set the pen down.
+She took it. She looked at the line below his, and wrote her name there, her own, the one her father had given her, with no Stroud anywhere near it. The nib scratched loud in the quiet. When she lifted it, the ink stood wet and black on the paper beside his. She looked at the two names together before she set the pen down.
 
 Signe signed last, at the bottom, *S. Lund*, quick and hard. She blew on the ink. Then she folded the paper in three and handed it across the table, not to Gideon, but to her.
 

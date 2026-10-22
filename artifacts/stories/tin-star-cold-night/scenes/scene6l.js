@@ -4,11 +4,11 @@ export default {
   title: "No Name at All",
   text: `"I don't want a name," [player_name] said. "Not his. Not Gage. Not my father's. I want no name anywhere that the law can find and write on a paper and send a man after."
 
-She said it into the wind on the ridge, with the snow coming sideways through the jack pine, and she meant every word of it. She was twenty-six. She had been a daughter sold to settle a note, and a bride bought with the same note torn up, and a murderess on a handbill. Every name anybody had ever given her had come with a price on it.
+She said it into the wind on the ridge, with the snow coming sideways through the jack pine, and she meant every word of it. She had been a daughter sold to settle a note, and a bride bought with the same note torn up, and a murderess on a handbill. Every name anybody had ever given her had come with a price on it.
 
 "I'll be nobody's anything," she said. "I'll go north and keep going. I'll cook in a lumber camp in the Queen's country under a name I make up on the train. Let him wave whatever paper he likes at an empty chair."
 
-Gideon didn't answer at once. He was thirty-five, and he had a way of letting a thing sit until he had looked at all of it. He looked at her now, in the gray light with the snow on her shoulders, and she watched him look.
+Gideon didn't answer at once. He had a way of letting a thing sit until he had looked at all of it. He looked at her now, in the gray light with the snow on her shoulders, and she watched him look.
 
 "All right," he said.
 
@@ -57,15 +57,15 @@ Gideon was looking at the woodbox. Behind it, where the cutbank showed through, 
 She looked at the crack. She looked at him.
 
 The first night of the storm came down against the window. She had said what she wanted, and she still wanted it, and now she knew what it would cost the man standing in front of the woodbox with his hands at his sides. He didn't say a word about it. He stood there in the stove light with the dark crack in the bank behind him, and asked nothing of her at all.`,
-  textHot: `[player_name] slid her cold hands inside his open coat, flat against his shirt, and felt him go still under them, and said into the snow, "I don't want any name the law can find."
+  textHot: `[player_name] slid her cold hands inside his open coat, flat against his shirt, and felt him stop under them, and said into the snow, "I don't want any name the law can find."
 
 His heart was going under her palms. She felt it jump when she touched him and then settle, fast and hard.
 
 "Not his. Not Gage. Not my father's," she said. "I'll be nobody's anything. I'll go north and take a name on the train and never answer to it twice."
 
-She was twenty-six. She had been sold and bought and papered, and every name had come with a price. She wanted to be free of all of them so badly she could feel the want in her teeth.
+She had been sold and bought and papered, and every name had come with a price. She wanted to be free of all of them so badly she could feel the want in her teeth.
 
-Gideon was thirty-five. He stood with her hands inside his coat and looked down at her through the snow.
+He stood with her hands inside his coat and looked down at her through the snow.
 
 "All right," he said.
 
@@ -105,7 +105,7 @@ He stood by the woodbox. Behind it, low in the raw cutbank, a dark crack showed 
 
 "Trapper's hole," he said. "Runs back into the bank. Only other door we've got."
 
-She looked at the hole. Then at him. He was standing very still in the stove light with his hands at his sides, and she understood his stillness now. He went still when he was holding something heavy and didn't want her to see him strain.
+She looked at the hole. Then at him. He was standing without moving in the stove light with his hands at his sides, and she understood his stillness now. He went still when he was holding something heavy and didn't want her to see him strain.
 
 She wanted to cross the floor and put her hands back where they'd been. She wanted to feel his heart again and know it was going that hard because of her. Her palms ached with it. She kept them pressed to her own ribs instead, and felt her own heart going under them, just as hard.
 

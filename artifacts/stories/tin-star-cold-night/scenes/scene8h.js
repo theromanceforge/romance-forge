@@ -4,9 +4,9 @@ export default {
   title: "Bligh Is Afraid",
   text: `"Orrin Bligh," Gideon said.
 
-He spoke to the stove. He was crouched in front of it with the door open, feeding in split pine one stick at a time. The firelight came up red under his jaw and made his face older than it was. He was thirty-five. In that light he could have been fifty.
+He spoke to the stove. He was crouched in front of it with the door open, feeding in split pine one stick at a time. The firelight came up red under his jaw and made his face older than it was. In that light he could have been fifty.
 
-[player_name] sat on the bunk with her feet drawn up under her skirt and waited. She was twenty-six, and she had learned that he came to hard things slowly and from the side.
+[player_name] sat on the bunk with her feet drawn up under her skirt and waited. She had learned that he came to hard things slowly and from the side.
 
 "I'll tell you two things," he said. "One I saw with my own eyes, and one I pieced together. You can weigh them how you like." He shut the stove door and latched it and stayed crouched there with his forearms on his knees. "Abner Coyle was found dead on the morning of the nineteenth of December, in the snow behind the Stockmen's Bank, by the back door where the cashier lets himself in. He was forty-four, shot once, his watch and his pocketbook gone. The coroner held his inquest in the Odd Fellows hall that afternoon. The sheriff stood up and swore he'd found the body himself at first light, lying just where it fell, and that robbers had done it. Six men on the jury owed money to the bank. They were back in a quarter of an hour."
 
@@ -44,7 +44,7 @@ He did not answer right away. He got up, slowly, the way a man gets up when his 
 
 She did not move.
 
-"He had his knife in his hand still," Gideon said. "Open. A big clasp knife with a bone handle. He'd gone up on the trestle in the dark and cut that rope and let him down. Then come down the bank and laid him out and put his own coat over him. Then he'd gone into the creek and couldn't stop. He didn't hear me come. When he saw me, he looked like a man who's been caught stealing."
+"He had his knife in his hand still," Gideon said. "Open. A big clasp knife with a bone handle. He'd gone up on the trestle in the dark and cut that rope and let him down, and then come down the bank and laid him out and put his own coat over him. Then he'd gone into the creek and couldn't stop. He didn't hear me come. When he saw me, he looked like a man who's been caught stealing."
 
 "Why did he cut him down?"
 
@@ -69,9 +69,9 @@ Gideon looked down at his hands, open on his knees. "He's the weakest board in S
 The fire had caught the new wood. The light inside the stove grate went from red to yellow. She looked across at Gideon on the end of the bunk, at the line of his shoulders and his hands. She thought she understood now why he had said the name to the stove.`,
   textHot: `"Orrin Bligh," Gideon said.
 
-He spoke to the stove. He was crouched before it with the door open, feeding in split pine a stick at a time. The firelight came up red under his jaw and carved his face older than it was. He was thirty-five. In that light he might have been fifty.
+He spoke to the stove. He was crouched before it with the door open, feeding in split pine a stick at a time. The firelight came up red under his jaw and carved his face older than it was. In that light he might have been fifty.
 
-[player_name] sat on the bunk with her feet tucked under her skirt and the robe round her shoulders, and watched the firelight move in his hair where it curled over his collar, and waited. She was twenty-six, and she had learned that he came at hard things slowly and from the side, and that if she kept still he would get there.
+[player_name] sat on the bunk with her feet tucked under her skirt and the robe round her shoulders, and watched the firelight move in his hair where it curled over his collar, and waited. She had learned that he came at hard things slowly and from the side, and that if she kept still he would get there.
 
 "Two things," he said. "One I saw with my own eyes. One I pieced together." He latched the stove and stayed crouched, forearms on his knees. "Abner Coyle was found dead the morning of the nineteenth of December in the snow behind the Stockmen's Bank, by the back door where the cashier lets himself in. He was forty-four, shot once, his watch and his pocketbook gone. The coroner sat his inquest in the Odd Fellows hall that afternoon. The sheriff stood up and swore he'd found the body himself at first light, lying where it fell, and that robbers had done it. Six men on that jury owed the bank. They were back in a quarter hour."
 
@@ -127,7 +127,7 @@ She reached out from the robe and put her hand flat between his shoulder blades.
 
 "About the sled, the liveryman, drunk. And me. About the trestle, me. Bligh knows I know. He's never once looked me in the face since. When I lost the star he said nothing for me or against me. He looked at the wall."
 
-She thought of a man in a creek at dawn with a bone-handled knife, sick into the water. The same man in a hall full of debtors with his right hand raised.
+She thought of a man in a creek at dawn with a bone-handled knife, sick into the water, and the same man in a hall full of debtors with his right hand raised.
 
 "He's the one who'll talk."
 

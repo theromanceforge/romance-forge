@@ -16,9 +16,9 @@ He was sitting on the crate with his hands loose between his knees. He said it t
 
 He held up a second finger.
 
-"A wife can't give evidence against her husband. Not without his say-so. It's in the statutes, black and white. If Stroud were ever charged with anything, anything at all. His wife stood up to say what she saw, the judge would sit her down before she got her name out. It doesn't matter what she saw or how plain. She's not a witness. She's furniture."
+"A wife can't give evidence against her husband. Not without his say-so. It's in the statutes, black and white. If Stroud were ever charged with anything, anything at all, and his wife stood up to say what she saw, the judge would sit her down before she got her name out. It doesn't matter what she saw or how plain. She's not a witness. She's furniture."
 
-[player_name] felt that one go into her and stay. She was twenty-six. She had sat in her father's parlor while men talked over her head about the note. She had thought she knew what it was to be furniture.
+[player_name] felt that one go into her and stay. She had sat in her father's parlor while men talked over her head about the note. She had thought she knew what it was to be furniture.
 
 "I could still speak," she said. "If they put me on trial. For the man in the snow."
 
@@ -42,7 +42,7 @@ Gideon was nodding slowly.
 
 "A tent preacher. Out of Dakota. No church in Montana." He scratched at the stubble on his jaw. "The marriage statute says a wedding wants a minister settled over a congregation in this territory, or a judge, or a justice. Doak's none of those. On the face of it, he had no more right to marry you than I do."
 
-She sat very still.
+She didn't move.
 
 "Then I'm not married."
 
@@ -70,7 +70,7 @@ She was quiet a long time. Then she lifted her head.
 
 "Then I'll be a thief," she said. "If that's the price of being able to say what I saw. I'll be a thief and a witness, and he can have the gold back."
 
-Something moved across Gideon's face, quick and unguarded. He was thirty-five, and she had seen that look on him only once or twice, as if somebody had handed him something he'd stopped hoping to be handed.
+Something moved across Gideon's face, quick and unguarded. She had seen that look on him only once or twice, as if somebody had handed him something he'd stopped hoping to be handed.
 
 "Don't promise his money back yet," he said. He leaned forward. "Nobody knows what a judge will end up calling you. I won't pretend I do."
 
@@ -91,7 +91,7 @@ A second finger.
 
 "A wife can't give evidence against her husband without his leave. If Stroud ever stood charged, and his wife got up to say what she saw, the judge would sit her down before she'd said her name. She's not a witness. She's a chair in his parlor."
 
-She felt that one go down through her chest and settle in her belly, cold and heavy. She was twenty-six. She had sat in her father's parlor while men discussed the note over her head. She'd thought she knew already what it was to be a chair.
+She felt that one go down through her chest and settle in her belly, cold and heavy. She had sat in her father's parlor while men discussed the note over her head. She'd thought she knew already what it was to be a chair.
 
 "At my own trial I could speak."
 
@@ -139,7 +139,7 @@ She lifted her head. The cold in her belly had turned. She could feel it turning
 
 "Then I'll be a thief," she said. "If that's what it costs to say what I saw out loud. A thief and a witness."
 
-His face changed. He was thirty-five, and she watched it go through him, quick and naked, the look of a man handed a thing he'd quit hoping for. He leaned toward her an inch. His hands stayed on his knees, open. She saw his fingers move once, as if they wanted to reach, and then go still by his own will.
+His face changed. She watched it go through him, quick and naked, the look of a man handed a thing he'd quit hoping for. He leaned toward her an inch. His hands stayed on his knees, open. She saw his fingers move once, as if they wanted to reach, and then stop by his own will.
 
 She felt that stillness more than she'd have felt a touch. It went straight through her and gathered low, warm, aching.
 

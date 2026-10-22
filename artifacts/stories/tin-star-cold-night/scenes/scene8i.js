@@ -2,13 +2,13 @@ export default {
   id: "scene8i",
   layer: 8,
   title: "Gray Light",
-  text: `The window went from black to the color of pewter so slowly that [player_name] could not have said when it changed. She only knew that at some point she could see the shape of the frame, and then the frost on the inside of the glass. Then the frost turning gray, each feather of it separate, like a print of a fern pressed in a book.
+  text: `The window went from black to the color of pewter so slowly that [player_name] could not have said when it changed. She only knew that at some point she could see the shape of the frame, and then the frost on the inside of the glass, and then the frost turning gray, each feather of it separate, like a print of a fern pressed in a book.
 
 She had not slept. She did not think he had.
 
 They lay in the narrow bunk under the robe with the ropes creaking under them every time one of them breathed too deep. She lay on her side with her back to the logs and her face against his shoulder. His arm was under her and around her. His hand was spread open on the small of her back as if he were holding her in place on the edge of a cliff. The stove had gone down to a low red mutter. The cold had come in along the floor and up the walls in the night. It lay over the robe now like a second blanket, and under the robe it could not get at them.
 
-She was twenty-six years old. She had imagined a morning like this more times than she would admit, and in none of those imaginings had she been afraid.
+She had imagined a morning like this more times than she would admit, and in none of those imaginings had she been afraid.
 
 She was afraid now. Not of him. Of the light.
 
@@ -22,7 +22,7 @@ In the dark it had been only the two of them. No names. No dates. Nothing on the
 
 "So have I."
 
-He shifted a little, so that he could look down at her, and she tipped her face up. In the gray light he looked tired and unguarded and lighter than his years, the lines at his eyes softened, his hair standing up on one side where it had been pressed against the ticking. He was thirty-five. She had thought she knew his face. She had not known it like this, with nothing held back in it at all.
+He shifted a little, so that he could look down at her, and she tipped her face up. In the gray light he looked tired and unguarded and lighter than his years, the lines at his eyes softened, his hair standing up on one side where it had been pressed against the ticking. She had thought she knew his face. She had not known it like this, with nothing held back in it at all.
 
 "I keep waiting for it to be a mistake," he said.
 
@@ -81,13 +81,13 @@ He drew the robe up over her bare shoulder where it had slipped, and tucked it u
 "A while longer," she said.
 
 "A while longer," he agreed, and neither of them moved.`,
-  textHot: `The window went from black to pewter so slowly that [player_name] couldn't have said when it turned. She only knew that at some point she could make out the frame, and then the frost feathers on the inside of the glass. Then each feather going gray and separate, like ferns pressed in a book.
+  textHot: `The window went from black to pewter so slowly that [player_name] couldn't have said when it turned. She only knew that at some point she could make out the frame, and then the frost feathers on the inside of the glass, and then each feather going gray and separate, like ferns pressed in a book.
 
 She hadn't slept. She didn't think he had.
 
 They lay in the narrow bunk under the robe with nothing between them, skin to skin from shoulder to ankle. The ropes creaked whenever one of them breathed too deep. She lay on her side against the logs with her face in the hollow of his shoulder and one leg thrown over his. His arm was under her and round her. His hand lay spread on the small of her back, warm and heavy, as if he were holding her on the edge of something steep. The stove had sunk to a red mutter. The cold had crept in along the floor all night and lay over the robe like a second blanket, and under the robe it could not reach them. Under the robe it was hot, close, damp where they touched, and smelled of the two of them.
 
-She was twenty-six. She had pictured a morning like this more times than she'd ever admit, and in none of those pictures had she been afraid.
+She had pictured a morning like this more times than she'd ever admit, and in none of those pictures had she been afraid.
 
 She was afraid now. Not of him. Of the light.
 
@@ -101,7 +101,7 @@ In the dark there had been no names and no dates and nothing past the logs. Now 
 
 "So have I."
 
-He shifted so he could look down at her, and his thigh moved under hers. Her whole body answered it, a slow warm pull low in her belly that made her catch her breath. In the gray light he looked tired and wide open, the lines at his eyes gone soft, his hair standing up where the ticking had pressed it. He was thirty-five. She'd thought she knew that face. She hadn't known it with nothing held back.
+He shifted so he could look down at her, and his thigh moved under hers. Her whole body answered it, a slow warm pull low in her belly that made her catch her breath. In the gray light he looked tired and wide open, the lines at his eyes gone soft, his hair standing up where the ticking had pressed it. She'd thought she knew that face. She hadn't known it with nothing held back.
 
 "I keep waiting for it to be a mistake," he said.
 

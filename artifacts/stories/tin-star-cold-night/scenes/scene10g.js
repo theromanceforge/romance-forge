@@ -4,7 +4,7 @@ export default {
   title: "The Gate in Spring",
   text: `In February Gideon told the grand jury at Helena about the forty dollars himself, every envelope of it, and in March he stood up in the district court and pleaded guilty to taking it. Judge Blessing, sixty-three, gave him a year in the territorial penitentiary at Deer Lodge, and said from the bench that it was the least the law allowed and the most it was owed.
 
-[player_name] was twenty-six that March. She sat in the second row and watched the bailiff put the irons back on his wrists. Gideon was thirty-five. He turned once at the side door and looked for her, and found her, and nodded, as if he were going out to see to a horse. Then the door shut.
+That March, [player_name] sat in the second row and watched the bailiff put the irons back on his wrists. He turned once at the side door and looked for her, and found her, and nodded, as if he were going out to see to a horse. Then the door shut.
 
 The grand jury had returned its true bill against Lyman Stroud, forty-seven, the week before. She had read it in the Helena paper with her own name in it. Murder, in the first degree. By April, Stroud's lawyers had him out on bail of twenty-five thousand dollars, which he paid in gold out of his own bank. He went home to Lodestone on the cars and sat down in his own house on the hill. His trial was set for the fall term. In the fall his lawyers asked for more time, and got it. It was set again for spring.
 
@@ -51,7 +51,7 @@ Stroud was still in his house on the hill. Her father was still in two rooms ove
 They turned together and walked down the muddy road toward town, not touching anywhere but their two hands, with the gate behind them and the cottonwoods ahead going green, and a long way still to go.`,
   textHot: `In February Gideon told the grand jury at Helena about the forty dollars himself, every envelope of it, and in March he stood up in the district court and pleaded guilty to taking it. Judge Blessing, sixty-three, gave him a year in the territorial penitentiary at Deer Lodge, and said from the bench that it was the least the law allowed and the most it was owed.
 
-[player_name] was twenty-six that March. She sat in the second row and watched the bailiff put the irons back on his wrists. Gideon was thirty-five. He turned once at the side door and looked for her, and found her, and nodded, as if he were going out to see to a horse. Then the door shut.
+That March, [player_name] sat in the second row and watched the bailiff put the irons back on his wrists. He turned once at the side door and looked for her, and found her, and nodded, as if he were going out to see to a horse. Then the door shut.
 
 The grand jury had returned its true bill against Lyman Stroud, forty-seven, the week before. She had read it in the Helena paper with her own name in it. Murder, in the first degree. By April, Stroud's lawyers had him out on bail of twenty-five thousand dollars, which he paid in gold out of his own bank. He went home to Lodestone on the cars and sat down in his own house on the hill. His trial was set for the fall term. In the fall his lawyers asked for more time, and got it. It was set again for spring.
 

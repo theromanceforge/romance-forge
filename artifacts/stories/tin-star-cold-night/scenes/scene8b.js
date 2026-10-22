@@ -24,7 +24,7 @@ She did not take it.
 
 "You can't know that."
 
-"I'm thirty-five, and I've known Stroud long enough. He doesn't want you shot at. He wants you back without a mark on you." He laid the rifle across her arms, and she had to close her hands on it or let it fall in the snow. Then he unbuckled the gun belt with the Colt in it and hung that over her shoulder, too. The weight of it pulled at her coat. "There's twelve in the tube," he said. "Keep it dry."
+"I've known Stroud long enough. He doesn't want you shot at. He wants you back without a mark on you." He laid the rifle across her arms, and she had to close her hands on it or let it fall in the snow. Then he unbuckled the gun belt with the Colt in it and hung that over her shoulder, too. The weight of it pulled at her coat. "There's twelve in the tube," he said. "Keep it dry."
 
 "Gideon."
 
@@ -62,7 +62,7 @@ She stood a long time in the snow with the Winchester in her arms and the Colt p
 
 The smoke went up from the pipe behind her, thin and straight in the windless air. The tracks went away down the creek, three sets of hoof marks and the scuffed place where Gideon had stood with his hands held out, and past the creek the land fell away toward the railroad and Lodestone, a long day's ride off, where Orrin Bligh, fifty-four, kept the keys to a cell she had heard about and never seen.
 
-She was twenty-six. She had a rifle with twelve in the tube, a revolver, a stove, and the split wood along the wall. She had a name she would not answer to and a man who had given himself up so that she could go on not answering to it.
+She had a rifle with twelve in the tube, a revolver, a stove, and the split wood along the wall. She had a name she would not answer to and a man who had given himself up so that she could go on not answering to it.
 
 She went inside. She put the Winchester on the pegs over the door where he kept it and laid the Colt on the table and stood looking at the two of them. Her hands had begun to shake now that there was nothing to hold. She put them flat on the table to stop it.
 
@@ -89,7 +89,7 @@ She didn't take it.
 
 "You can't know that."
 
-"I'm thirty-five, and I've known Stroud long enough. He wants you back without a mark on you." He laid the rifle across her arms so she had to close her hands on it or drop it. Then he unbuckled his gun belt and hung it over her shoulder, and the weight of the Colt dragged at her coat. The leather was warm from his hips, and she felt that warmth against her side like a hand. "Twelve in the tube. Keep it dry."
+"I've known Stroud long enough. He wants you back without a mark on you." He laid the rifle across her arms so she had to close her hands on it or drop it. Then he unbuckled his gun belt and hung it over her shoulder, and the weight of the Colt dragged at her coat. The leather was warm from his hips, and she felt that warmth against her side like a hand. "Twelve in the tube. Keep it dry."
 
 "Gideon."
 
@@ -127,7 +127,7 @@ She stood a long time in the snow with the Winchester in her arms and his belt a
 
 Behind her the smoke went up thin and straight. In front of her the tracks went away down the creek, three sets of hoof marks and the trampled place where he had stood with his hands held out, and beyond the creek the land fell toward the railroad and Lodestone, a long day off, where Orrin Bligh, fifty-four, kept the keys to a cell she had heard of and never seen.
 
-She was twenty-six. She had a rifle with twelve in the tube, a revolver, a stove, and the split wood along the wall. She had a name she wouldn't answer to, and a man who had given himself up so that she could go on not answering.
+She had a rifle with twelve in the tube, a revolver, a stove, and the split wood along the wall. She had a name she wouldn't answer to, and a man who had given himself up so that she could go on not answering.
 
 She went in. She set the Winchester on the pegs over the door where he kept it and laid his belt on the table, and then she didn't let go of it. She stood with her fingers on the worn leather where it had ridden against him. Her hands began to shake now that they had nothing else to hold. She pressed them flat to the warm leather to make them stop.
 

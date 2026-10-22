@@ -46,7 +46,7 @@ She did. A square of loose planks by the foot of the bunk, where some trapper lo
 
 "I heard you." She picked up a row of cartridges and held them in her fist. "I'm still saying no."
 
-He looked at her. She looked back. He was thirty-five, and she was twenty-six, and for a moment there was no storm and no riders in the world, only the two of them in a cold room with neither of them giving an inch.
+He looked at her. She looked back. For a moment there was no storm and no riders in the world, only the two of them in a cold room with neither of them giving an inch.
 
 The first shot came.
 
@@ -67,7 +67,7 @@ The smoke stung her eyes. Outside, in the gap between two gusts, a horse blew, c
 The light was going. In a quarter hour it would be too dark to shoot by, and too dark to see who was coming down off the cutbank in the dusk. Gideon stood at the window with his rifle and his steady breathing. The cartridges were warming in her fists. The root hole lay under its planks by the bunk, and the stovepipe ticked where the bullet had gone through. The tall man on the black horse stood on the rim against the last of the light with his bare hand held against his coat, and waited.`,
   textHot: `By the time the light began to fail, every gun in the cabin was loaded, and [player_name] had the spare cartridges lined up on the buffalo robe in rows of ten.
 
-She'd touched every one of them. Forty-four brass cases for the rifle and the Colt, cold and slick and heavier than they looked. She'd stood each one on its end with her own fingers until her fingertips smelled of brass and grease. Two in the derringer, and no more of that size anywhere she knew of. She was twenty-six and her hands were steady. She hadn't expected them to be.
+She'd touched every one of them. Forty-four brass cases for the rifle and the Colt, cold and slick and heavier than they looked. She'd stood each one on its end with her own fingers until her fingertips smelled of brass and grease. Two in the derringer, and no more of that size anywhere she knew of. Her hands were steady. She hadn't expected them to be.
 
 Gideon sat on the crate at the window with the Winchester across his thighs and one eye to a hole he'd scraped in the frost.
 
@@ -107,7 +107,7 @@ The square of loose boards at the foot of the bunk. The old potato pit lined wit
 
 "I know." She picked up a row of cartridges and closed her fist on them, hard, until the brass bit her palm. "No."
 
-He looked at her. He was thirty-five, and she watched him want to argue and watched him not. Something hot went through her at that, fierce and steadying, low in her belly. For a breath there were no riders, only his eyes on hers in the failing light.
+He looked at her. She watched him want to argue and watched him not. Something hot went through her at that, fierce and steadying, low in her belly. For a breath there were no riders, only his eyes on hers in the failing light.
 
 The first shot.
 

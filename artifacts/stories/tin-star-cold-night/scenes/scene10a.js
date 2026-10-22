@@ -6,9 +6,9 @@ export default {
 
 The tag said *Exhibit C* in the clerk's upright hand. Beside the box lay a narrow book bound in black cloth, worn brown at the corners, with its own tag: *Exhibit D*. The courtroom was full to the back wall and smelled of wet overcoats and coal smoke, and every man in it who could see the clerk's table was looking at those two things and not at her.
 
-[player_name] sat in the front row with her gloved hands folded in her lap. She was twenty-six. She had been on her feet in the jury room for most of two days, and her voice was still rough from it.
+[player_name] sat in the front row with her gloved hands folded in her lap. She had been on her feet in the jury room for most of two days, and her voice was still rough from it.
 
-Gideon sat beside her. He was thirty-five, in a borrowed black coat that pulled across the shoulders, his hat on his knees. He had not let go of the brim since they came in.
+Gideon sat beside her. He sat in a borrowed black coat that pulled across the shoulders, his hat on his knees. He had not let go of the brim since they came in.
 
 "All rise."
 
@@ -61,9 +61,9 @@ He put his hat on. Then he held out his arm, crooked, the way a man does on a Su
 
 The tag said *Exhibit C* in the clerk's upright hand. Beside the box lay a narrow book bound in black cloth, worn brown at the corners, with its own tag: *Exhibit D*. The courtroom was full to the back wall and smelled of wet overcoats and coal smoke, and every man in it who could see the clerk's table was looking at those two things and not at her.
 
-[player_name] sat in the front row with her gloved hands folded in her lap. She was twenty-six. She had been on her feet in the jury room for most of two days, and her voice was still rough from it.
+[player_name] sat in the front row with her gloved hands folded in her lap. She had been on her feet in the jury room for most of two days, and her voice was still rough from it.
 
-Gideon sat beside her. He was thirty-five, in a borrowed black coat that pulled across the shoulders, his hat on his knees. He had not let go of the brim since they came in. His knee rested against hers under the bench. She could feel the warmth of it through her skirt, and she held still so it would stay.
+Gideon sat beside her. He sat in a borrowed black coat that pulled across the shoulders, his hat on his knees. He had not let go of the brim since they came in. His knee rested against hers under the bench. She could feel the warmth of it through her skirt, and she held still so it would stay.
 
 "All rise."
 

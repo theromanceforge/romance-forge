@@ -10,7 +10,7 @@ He saw it too. He stood holding the coat by the collar, the torn hem hanging, an
 
 Then he folded the hem up over itself, hid the tear in the fold, and hung the coat back on the rail with the dry side out. He fed the stove. He didn't look at her.
 
-She sat very still in the robe.
+She sat without moving in the robe.
 
 Seventeen double eagles, rolled tight in the bank's own canvas and sewn into the hem of a borrowed coat. LODESTONE STOCKMEN'S BANK, stenciled on the canvas in black. She had sewn it in the dark of a stage station by feel, cursing the needle. She could not remember now whether the stencil faced in or out.
 
@@ -131,7 +131,7 @@ He looked at her mouth when he said it. Then at her eyes. Then he waited.
 
 He leaned forward to put another stick in the stove, and it brought him close, his shoulder at her knee. She felt the heat off his body through her skirt. She put her hand out without meaning to and it landed on his shoulder, on the flannel, and stayed.
 
-He went still under it. He didn't turn his head. She felt the muscle under her palm, warm and hard, and the slow rise of his breathing. Her own breath went shallow and high in her chest.
+He didn't move under it. He didn't turn his head. She felt the muscle under her palm, warm and hard, and the slow rise of his breathing. Her own breath went shallow and high in her chest.
 
 "I can pay," she said. Her voice wasn't steady.
 
@@ -145,7 +145,7 @@ He didn't reach after it. He sat back on the crate and looked at the fire. She s
 
 The coat hung on the rail with its fold turned to the wall. The gold in it could buy a horse and a guide and ten days of grub. The man she meant to buy them from was a foot away with the warmth of her palm still on his shoulder. He had read her husband's name on a handbill. He had never seen the bank's canvas in her hem until tonight. He had seen it now, and he knew what it made her. He might be waiting for her to lay it on the table herself, to see what she was when she was cornered.
 
-The wind packed the keyhole white. Across the table the coat waited on its rail, and so did he.`,
+The wind packed the keyhole white. On its rail the coat waited, and so did he.`,
   choices: [
     { id: "scene5o", text: "Offer him half the gold to take you north", textHot: "Slit the hem and count half the gold into his hand" },
     { id: "scene5p", text: "Push the bank canvas across and wait for him to say the name", textHot: "Lay the bank canvas on his knee and wait for the name" }

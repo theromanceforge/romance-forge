@@ -18,7 +18,7 @@ She gave it over. Delphine laid it against the inside of the stays, on the left 
 
 "Arms up."
 
-She put her arms up. The widow fitted the stays around her ribs and hooked the busk shut down the front, one hook at a time. Then went around behind her and took up the laces.
+She put her arms up. The widow fitted the stays around her ribs and hooked the busk shut down the front, one hook at a time, and then went around behind her and took up the laces.
 
 "Breathe out."
 
@@ -125,7 +125,7 @@ She put her shirtwaist on. Her fingers fumbled the buttons. Every breath now met
 
 When she lifted her coat off the chair, the hem swung and clinked.
 
-She had carried that weight so long she'd stopped hearing it. Now it was loud in the hot room. It hung off the coat and dragged at her arms. She thought of how it had felt that night in the study, cold coins sliding into her palm from the safe, one after another. Her heart going so hard she could feel it in her teeth.
+She had carried that weight so long she'd stopped hearing it. Now it was loud in the hot room. It hung off the coat and dragged at her arms. She thought of how it had felt that night in the study, cold coins sliding into her palm from the safe, one after another, and her heart going so hard she could feel it in her teeth.
 
 The widow's eyes went to it.
 
@@ -153,7 +153,7 @@ He looked at the coat. She watched him add it up and say nothing about where it 
 
 "It's his. He's the one calling the note."
 
-He crossed the kitchen to take the coat from her. His fingers closed on the collar, over hers, and stayed there. She felt the heat of his hand on her knuckles and the weight of the gold dragging at the hem between them. The paper pressing her ribs every time she breathed, which was faster now.
+He crossed the kitchen to take the coat from her. His fingers closed on the collar, over hers, and stayed there. She felt the heat of his hand on her knuckles and the weight of the gold dragging at the hem between them, and the paper pressing her ribs every time she breathed, which was faster now.
 
 He didn't take the coat. He held it with her.
 

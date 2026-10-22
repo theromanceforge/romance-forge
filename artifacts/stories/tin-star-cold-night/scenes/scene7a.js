@@ -8,9 +8,9 @@ They had ridden for town, and come the last of the way in the caboose of a plow 
 
 She took the derringer out of her stocking and laid it on the table under the lamp.
 
-It looked like nothing there. A toy with a bird's-head grip, two barrels one above the other, short as her palm. The white ribbon was still tied on, gone gray at the edges from three weeks against her leg. She was twenty-six, and she had carried it so long she'd stopped feeling it as a gun. Now it lay in the light and she felt it again, all of it, the evening it was given, the hand that gave it.
+It looked like nothing there. A toy with a bird's-head grip, two barrels one above the other, short as her palm. The white ribbon was still tied on, gone gray at the edges from three weeks against her leg. She had carried it so long she'd stopped feeling it as a gun. Now it lay in the light and she felt it again, all of it, the evening it was given, the hand that gave it.
 
-Gideon didn't touch it at first. He was thirty-five, and he had handled more guns than she'd handled spoons. He sat on the upturned feed box and looked at this one the way he'd look at a track in the snow.
+Gideon didn't touch it at first. He had handled more guns than she'd handled spoons. He sat on the upturned feed box and looked at this one the way he'd look at a track in the snow.
 
 "May I?"
 
@@ -65,9 +65,9 @@ They had ridden for town and come the last of the way in a plow-train caboose ou
 
 She put her foot up on the feed box, drew her skirt to the knee, and slid the derringer out of her stocking.
 
-It came out warm. Three weeks against her calf had made it take her heat, and when she set it on the table under the lamp the steel was the temperature of her own body, and that undid her a little. A gun shouldn't feel like skin. She was twenty-six, and she had carried it so long it had stopped being a gun and become a place on her leg.
+It came out warm. Three weeks against her calf had made it take her heat, and when she set it on the table under the lamp the steel was the temperature of her own body, and that undid her a little. A gun shouldn't feel like skin. She had carried it so long it had stopped being a gun and become a place on her leg.
 
-Gideon had watched her take it out. She'd seen him watch, his eyes going to her knee and the dark wool and then, carefully, back to her face. He was thirty-five and he didn't pretend he hadn't looked. He only waited until she'd let the skirt fall.
+Gideon had watched her take it out. She'd seen him watch, his eyes going to her knee and the dark wool and then, carefully, back to her face. He didn't pretend he hadn't looked. He only waited until she'd let the skirt fall.
 
 "May I?"
 

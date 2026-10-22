@@ -6,7 +6,7 @@ export default {
 
 [player_name] lay on her side with her knees drawn up and her cheek against frozen earth, and listened. There was nothing to see. She had shut her eyes at first and then opened them and found no difference, and after that she left them open out of stubbornness. Above her, a foot or so above her head, the world went on without her. She could feel it more than hear it: a tremor in the ground, a thud, a voice that came down to her flattened and brown, as if it had been wrapped in sacking.
 
-She was twenty-six years old, and she had never in her life been so still.
+She had never in her life been so still.
 
 Gideon had said, Don't come out. Not for shooting, not for shouting, not for me. Wait for dark and then wait some more. She had said yes because his face had told her there was no time for anything but yes, and now she lay in the earth with the word sitting in her mouth like a stone.
 
@@ -38,13 +38,13 @@ Boots walked over her. Right over her. She felt each step come down through the 
 
 Nobody answered. The boots above her moved off.
 
-She heard them get Gideon up. She heard a rope, the hiss of it running through a man's hands. Gideon's breath catch once, sharply, and then nothing more out of him. She heard Ashby say, "Walk or get dragged, I don't care which," and she heard the horses start and something heavy go along the ground behind them, a long scraping sound that went on and on and grew fainter.
+She heard them get Gideon up. She heard a rope, the hiss of it running through a man's hands, and Gideon's breath catch once, sharply, and then nothing more out of him. She heard Ashby say, "Walk or get dragged, I don't care which," and she heard the horses start and something heavy go along the ground behind them, a long scraping sound that went on and on and grew fainter.
 
 Then there was only the wind.
 
 She lay in the dark. She did not know how long. Long enough for the cold to come up out of the ground and into her hips and shoulders and settle there. Long enough for her feet to go from aching to nothing. She counted to a thousand, slowly, and lost her place, and started over. Wait for dark, Gideon had said, and then wait some more.
 
-She had his voice now and would not lose it: a man of thirty-one or so, by the sound, easy and well fed, with the keys to that cell in his pocket and Jory Lund's name in his mouth like a joke he had told before. Jory Lund had been twenty-four when he went out of that cell. Gideon was thirty-five, and when Ashby said the name he had stopped answering altogether.
+She had his voice now and would not lose it: a man of thirty-one or so, by the sound, easy and well fed, with the keys to that cell in his pocket and Jory Lund's name in his mouth like a joke he had told before. Jory Lund had been twenty-four when he went out of that cell. When Ashby said the name he had stopped answering altogether.
 
 At last she moved. Her joints had gone stiff as cold harness. She pushed against the dark above her and it gave, and cold air came in, clean and sharp. She came up out of the earth on her hands and knees into a night lit only by snow.
 
@@ -63,7 +63,7 @@ It was on her. The smoke-and-horse smell of his coat, from the last moment befor
 
 There was nothing to see. Above her, a foot or so over her head, the world went on. It came to her as a tremor in the ground, a thud, a voice flattened and brown as if wrapped in sacking.
 
-She was twenty-six, and she had never been so still in her life.
+She had never been so still in her life.
 
 Don't come out, he'd said. Not for shooting, not for shouting, not for me. Wait for dark and then wait longer. She'd said yes because his face left no room for anything else, and now the word lay in her mouth like a stone.
 
@@ -85,7 +85,7 @@ Ashby, the laughing one. Someone called him Deputy and he answered. He said Sher
 
 Boots walked over her.
 
-She felt every step come down through the dirt into her cheekbone and her ribs. She held her breath until her chest burned. Dirt sifted into her hair. The boots stopped. A man breathed right above her, and she knew that one step to the left, or a kick at the ground. She'd be hauled up into the light by her coat, and everything Gideon had just done for her would go for nothing. Every muscle in her went hard and stayed hard, her thighs locked, her fists locked, the small of her back aching.
+She felt every step come down through the dirt into her cheekbone and her ribs. She held her breath until her chest burned. Dirt sifted into her hair. The boots stopped. A man breathed right above her, and she knew that one step to the left, or a kick at the ground, and she'd be hauled up into the light by her coat, and everything Gideon had just done for her would go for nothing. Every muscle in her went hard and stayed hard, her thighs locked, her fists locked, the small of her back aching.
 
 "Where's the woman?" Not Ashby.
 
@@ -103,7 +103,7 @@ Then only wind.
 
 She lay in the dark a long time. Long enough for the cold to come up out of the ground into her hips and settle. Long enough for her feet to go from aching to gone. She counted to a thousand and lost her place and began again, and every time she lost it she found his hands instead, the warmth of them, his palm on her face. She held on to that until it was the only part of her that was warm at all.
 
-She had Ashby's voice now and wouldn't lose it: thirty-one or so by the sound, easy, well fed, with the keys in his pocket and Jory Lund's name in his mouth like an old joke. Jory Lund had been twenty-four when he went out of that cell. Gideon was thirty-five, and at that name he had stopped answering.
+She had Ashby's voice now and wouldn't lose it: thirty-one or so by the sound, easy, well fed, with the keys in his pocket and Jory Lund's name in his mouth like an old joke. Jory Lund had been twenty-four when he went out of that cell. At that name he had stopped answering.
 
 At last she moved. Her joints had gone stiff as frozen harness. She pushed against the dark above her and it gave, and cold air poured in clean and sharp. She came up out of the earth on her hands and knees into a night lit only by snow.
 

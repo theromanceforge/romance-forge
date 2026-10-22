@@ -10,9 +10,9 @@ He said it the way a man reads a name off a headboard. Not loud. Not surprised.
 
 "You know him."
 
-"I knew him. Cashier at the Stockmen's Bank, nine years at the same window. He took the deposits from the city when I was marshal, and I'd stand at his counter once a month and watch him count." Gideon rubbed his thumb across his jaw. He was thirty-five, and the lantern light made him look older, all the lines going down. "If that was him in the snow behind Stroud's carriage house, then the man who ruined me is dead, and you're the one who saw it."
+"I knew him. Cashier at the Stockmen's Bank, nine years at the same window. He took the deposits from the city when I was marshal, and I'd stand at his counter once a month and watch him count." Gideon rubbed his thumb across his jaw. The lantern light made him look older, all the lines going down. "If that was him in the snow behind Stroud's carriage house, then the man who ruined me is dead, and you're the one who saw it."
 
-She sat very still. She was twenty-six, and she had spent three weeks thinking of the man in the snow as nobody, a shape that fell. Now he had a name and a window and a way of counting.
+She sat very still. She had spent three weeks thinking of the man in the snow as nobody, a shape that fell. Now he had a name and a window and a way of counting.
 
 "Tell me what he did," she said. "To you."
 
@@ -68,7 +68,7 @@ The derringer was close by. She could feel where it was in the room the way she 
 
 "Coyle's oath made it look bought." His jaw moved. "There's a difference, and I've had two years to learn it. Nobody in Lodestone has had to."
 
-The light came up slow and gray behind the frost. She sat with her hands in her lap and the name of a dead man in the room. The little gun Lyman had given her with a ribbon on it waiting within reach. Gideon on the crate with his forearms on his knees, waiting for whatever she meant to ask him next.`,
+The light came up slow and gray behind the frost. She sat with her hands in her lap and the name of a dead man in the room, and the little gun Lyman had given her with a ribbon on it waiting within reach, and Gideon on the crate with his forearms on his knees, waiting for whatever she meant to ask him next.`,
   textHot: `When she stopped talking, her whole body was shaking, small and fine, the way it shook after cold, though the stove was hot and Gideon was close enough that she could feel the heat off his shoulder.
 
 He didn't move. She felt him not move.
@@ -79,9 +79,9 @@ The name went through her skin before it reached her head. She felt it land in t
 
 "You knew him."
 
-"Nine years at the same window at Stroud's bank. I'd stand at his counter once a month and watch him count." His voice had gone very quiet. He was thirty-five, and she could hear every one of those years in it. "If that was him in the snow, then the man who ruined me is dead, and you saw him go down."
+"Nine years at the same window at Stroud's bank. I'd stand at his counter once a month and watch him count." His voice had gone very quiet. She could hear every hard year in it. "If that was him in the snow, then the man who ruined me is dead, and you saw him go down."
 
-She was twenty-six. She pressed her palms flat on her knees to stop them shaking and felt the shake go up into her elbows instead.
+She pressed her palms flat on her knees to stop them shaking and felt the shake go up into her elbows instead.
 
 "Tell me what he did."
 
@@ -95,7 +95,7 @@ She looked at his mouth when he said it. She couldn't help it. Then his eyes.
 
 "Somebody walked Coyle out behind the carriage house," she said.
 
-"And you watched." His hand came up and closed over both of hers on her knee, warm and rough, and her shaking went still under it the way a horse goes still under a palm. "You didn't see a face. You didn't see who held the gun. Hold onto that. It's what will make them believe the rest."
+"And you watched." His hand came up and closed over both of hers on her knee, warm and rough, and her shaking eased under it the way a horse settles under a palm. "You didn't see a face. You didn't see who held the gun. Hold onto that. It's what will make them believe the rest."
 
 His hand stayed. She turned hers over beneath it so they were palm to palm, and felt his pulse in the heel of his hand, going hard.
 

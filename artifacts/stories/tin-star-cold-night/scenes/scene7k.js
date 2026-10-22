@@ -143,7 +143,7 @@ She took him into her herself. Slowly. Watching his face. It burned and stretche
 
 Then she moved.
 
-It built slow. She found it, the angle, the rhythm, and his hands on her hips helped her find it, and his eyes never left her face. Heat coiled low and tight and climbed. She heard her own breath going short and high. He sat up under her and wrapped her in his arms and put his mouth against her shoulder, and she clung to him and rocked. It broke over her all at once, shuddering. She cried out against his hair and felt him follow her, his arms locked around her, his breath tearing.
+It built slow. She found it, the angle, the rhythm, and his hands on her hips helped her find it, and his eyes never left her face. Heat coiled low and tight and climbed. She heard her own breath going short and high. He sat up under her and wrapped her in his arms and put his mouth against her shoulder, and she clung to him and rocked, and it broke over her all at once, shuddering, and she cried out against his hair and felt him follow her, his arms locked around her, his breath tearing.
 
 They lay tangled under the robe afterward. Her cheek on his chest. His hand in her hair. Her body felt loose and heavy and entirely her own, humming in every inch.
 

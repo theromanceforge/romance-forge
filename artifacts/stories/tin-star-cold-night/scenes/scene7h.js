@@ -6,7 +6,7 @@ export default {
 
 [player_name] knelt in the gap where the woodbox had stood, with the stove poker in both hands, and drove it into the crack in the cutbank and levered, and drove it in again. Beside her Gideon worked the short-handled shovel from the shed. Neither of them talked much. The cabin was full of the sound of iron on frozen dirt and their breathing and the stove.
 
-The hole had been dug by somebody a long time ago, a trapper with more patience than sense. Then left for the bank to take back. The first two feet were packed and frozen hard as brick. Behind that the earth went softer and drier, sandy. The poker went in to the hilt, and cold air breathed out of the crack against her face. Old air. It smelled of dust and stone and, faintly, of some animal that had denned there once and gone.
+The hole had been dug by somebody a long time ago, a trapper with more patience than sense, and then left for the bank to take back. The first two feet were packed and frozen hard as brick. Behind that the earth went softer and drier, sandy. The poker went in to the hilt, and cold air breathed out of the crack against her face. Old air. It smelled of dust and stone and, faintly, of some animal that had denned there once and gone.
 
 "It goes back," she said.
 
@@ -14,9 +14,9 @@ The hole had been dug by somebody a long time ago, a trapper with more patience 
 
 "That's comforting."
 
-"I thought you'd like to know." He was thirty-five, and he could still say a thing like that with a straight face in a cabin nine miles up a frozen creek, and she found that she was grateful for it.
+"I thought you'd like to know." He could still say a thing like that with a straight face in a cabin nine miles up a frozen creek, and she found that she was grateful for it.
 
-They dug. The pile of earth behind them grew. Her shoulders ached and then burned and then went past burning into a kind of dull heat. She was twenty-six and had kneaded bread every day of her life, and none of it had prepared her for frozen sandstone.
+They dug. The pile of earth behind them grew. Her shoulders ached and then burned and then went past burning into a kind of dull heat. She had kneaded bread every day of her life, and none of it had prepared her for frozen sandstone.
 
 When the hole was wide enough for a man's shoulders, Gideon sat back on his heels and wiped his face with his sleeve and left a stripe of dirt across it.
 
@@ -71,9 +71,9 @@ He put his arm in to the shoulder. "Runs in and turns. Comes out in the draw beh
 
 "That's a comfort."
 
-"I thought you'd want to know." He was thirty-five and could say that with a straight face nine miles up a frozen creek, and the dry warmth of it went into her like a swallow of whiskey.
+"I thought you'd want to know." He could say that with a straight face nine miles up a frozen creek, and the dry warmth of it went into her like a swallow of whiskey.
 
-They dug. Her arms burned, then went past burning into a deep heavy heat. Sweat ran down her spine under her shirtwaist and went cold at the small of her back. She was twenty-six and had kneaded bread every morning of her life, and her body had never been asked for anything like this.
+They dug. Her arms burned, then went past burning into a deep heavy heat. Sweat ran down her spine under her shirtwaist and went cold at the small of her back. She had kneaded bread every morning of her life, and her body had never been asked for anything like this.
 
 When the hole was wide enough for a man's shoulders, Gideon sat back on his heels and dragged his sleeve across his face, leaving a stripe of dirt. She wanted to wipe it off with her thumb. Her hand lifted. She let it fall.
 
@@ -117,7 +117,7 @@ She sat in the snow and fought the bindings onto her overshoes with fingers that
 
 A horse whinnied somewhere behind the bank. Another answered.
 
-He turned and drew her in by the coat, and for a moment she was against him, her whole front pressed to the wool. She felt his heart going hard through all of it. Then he stepped back. The wind came between them like water. She had no stove now, no walls, no robe. Her sweat was turning to ice under her shirtwaist. She looked once at the black hole in the bank. Then at him, his breath white, his eyes on the draw ahead, measuring the gray against what little they had left.`,
+He turned and drew her in by the coat, and for a moment she was against him, her whole front pressed to the wool. She felt his heart going hard through all of it. Then he stepped back. The wind came between them like water. She had no stove now, no walls, no robe. Her sweat was turning to ice under her shirtwaist. She looked once at the black hole in the bank, and then at him, his breath white, his eyes on the draw ahead, measuring the gray against what little they had left.`,
   choices: [
     { id: "scene8c", text: "Crawl back into the root hole while he leads them off", textHot: "Kiss him once, then crawl back into the hole while he leads them off" },
     { id: "scene8d", text: "Stay at his shoulder down the draw", textHot: "Grip the back of his coat and stay at his shoulder down the draw" }

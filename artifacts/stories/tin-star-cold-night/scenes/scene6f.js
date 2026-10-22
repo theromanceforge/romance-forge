@@ -6,7 +6,7 @@ export default {
 
 She stood with her palm flat on the door where his had been. The rope to the shed ran out through the gap at the bottom of the frame, and she had watched it all this while. For a long time it had moved: a twitch, a drag, the slack going out and coming back as he worked along it. Then it had stopped moving. It lay across the sill now, white with blown snow, and did nothing at all.
 
-She was twenty-six. She had never in her life been so frightened by a thing lying still.
+She had never in her life been so frightened by a thing lying still.
 
 "Gideon," she said to the door, which was foolish.
 
@@ -46,7 +46,7 @@ There was blood in his hair above the left ear, frozen. She didn't know how long
 
 Something in him heard that. He laughed, or something like it, and put a hand on the wall and pushed, and between them he came up onto his feet.
 
-She looked once at the bay. Gideon was thirty-five, and she had seen him talk to that horse in the dark like a man talking to an old friend. He didn't look back at it.
+She looked once at the bay. She had seen him talk to that horse in the dark like a man talking to an old friend. He didn't look back at it.
 
 She untied her waist rope from the shed post, where she'd made it fast coming in, and tied it around his waist instead, and tied herself on behind, and they went back along the line.
 
@@ -63,7 +63,7 @@ One horse, now. The widow's mare, half mad with fear in a shed with a dead bay. 
 She knelt beside him and pulled off her frozen gloves with her teeth. Her own fingers were white at the tips. His coat was stiff with ice. The stove was roaring. The robe lay on the bunk, and his eyes found hers, slow. She knelt there with her dead hands in her lap and the man who had walked into the white for her lying shaking on the floor, and the mare screaming thinly through the wall.`,
   textHot: `[player_name] stood at the door with her hand flat on the plank where his had been and counted to three hundred twice. The rope lying across the sill stopped moving, and her whole body went cold from the inside out.
 
-She was twenty-six. She had been frightened many ways in three weeks. She had never been frightened like this, her heart slamming so hard her vision jumped with it, her palm pressed to the door so hard the grain marked her skin.
+She had been frightened many ways in three weeks. She had never been frightened like this, her heart slamming so hard her vision jumped with it, her palm pressed to the door so hard the grain marked her skin.
 
 The rope lay still. White on the sill.
 
@@ -89,7 +89,7 @@ He didn't look up. His face was gray. There was frozen blood in his hair above h
 
 "In a minute."
 
-"Now." She got under his arm. He was thirty-five years of bone and muscle and dead weight, and she heaved. Her back screamed, and he came up partway and slid down. She heaved again. "Help me or I'll take your horse and leave you."
+"Now." She got under his arm. He was a grown man's worth of bone and muscle and dead weight, and she heaved. Her back screamed, and he came up partway and slid down. She heaved again. "Help me or I'll take your horse and leave you."
 
 He laughed, or something like it. His hand found the wall. Between them, he stood.
 

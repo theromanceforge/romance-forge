@@ -8,7 +8,7 @@ The wood was cold and very smooth, rubbed to a shine by years of somebody's palm
 
 Somewhere above her a clock struck three, slow and soft, through the floor. She stood with her hand flat on the lid and counted the strokes and waited for anything else. A board ticked as the house settled in the cold. Nothing else.
 
-[player_name] was twenty-six, and she had never in her life gone into a room where she had no right to be. Her heart was going so hard she could feel it in the ends of her fingers on the wood.
+[player_name] had never in her life gone into a room where she had no right to be. Her heart was going so hard she could feel it in the ends of her fingers on the wood.
 
 The curtains were drawn, but not all the way. A crack of gray light from the snow outside lay across the desk, and when her eyes had taken it in she could make out shapes: the green blotter, the inkstand, a cigar box, the big leather chair pushed back at an angle as if a man had just got up out of it. Under the window, low and square and black, stood a small iron safe on casters, with gilt lettering across its door she could not read.
 
@@ -26,7 +26,7 @@ She took it out of the velvet. It was heavier than its size. She turned it in th
 
 Two brass rims looked up at her. The lower was a live cartridge, its rim bright and smooth. The upper rim had a small dent struck in it, off center. She pried at it with her fingernail and it came out into her palm, a short fat brass case, light and empty, blackened at its mouth. She lifted it to her face. It smelled of burned powder, old and sour.
 
-She stood very still in the dark with that small empty thing in her hand.
+She stood in the dark with that small empty thing in her hand.
 
 Somebody had fired this pistol, and put it back in its velvet bed without cleaning it, and closed the lid on it, and gone up to bed. That was all it said. It did not say whose hand. It did not say when. It said only that it had been fired once and put away dirty, by a man who did not expect anyone else to lift that lid.
 
@@ -36,7 +36,7 @@ Then she put her hand inside her coat, and took out the other one.
 
 It had been with her so long she knew its weight with her eyes shut. She laid it in the empty bed. It went down into the green velvet as if the velvet had been waiting for it, every curve of it fitted, the grip and the trigger guard and the stacked barrels, and lay there beside its mate, the two of them gleaming dull in the crack of light, a pair again. *No. 1. No. 2.*
 
-She looked at them a long moment. Then she lifted the little lid of the cartridge well at the front of the case. Inside, among a dozen loose brass rounds and a short cleaning rod, lay a key. It was not the case key. It was long and heavy, with a square bit and a ring of iron, and it was too big for anything on that desk.
+She looked at them. Then she lifted the little lid of the cartridge well at the front of the case. Inside, among a dozen loose brass rounds and a short cleaning rod, lay a key. It was not the case key. It was long and heavy, with a square bit and a ring of iron, and it was too big for anything on that desk.
 
 She looked at the safe under the window.
 
@@ -54,11 +54,11 @@ Abner Coyle had been the bank's cashier, a careful man of forty-four who wrote i
 
 She closed the book and held it against her chest with both arms.
 
-Gideon was thirty-five years old, and for two years and more every man in Lodestone had called him a thief for two hundred dollars he had never touched. Here it was. In pencil, in a dead man's hand.
+For two years and more every man in Lodestone had called him a thief for two hundred dollars he had never touched. Here it was. In pencil, in a dead man's hand.
 
 She shut the safe door and turned the key, and put it back in the cartridge well where she had found it, and stood up. The walnut box lay open on the desk with the two pistols side by side in their green beds.
 
-She looked at it for a long moment. Then she closed the lid, and lifted the whole box off the desk, and held it under one arm with the black book under the other, and stood in the dark of Lyman Stroud's study with the weight of both of them against her ribs.
+She looked at it. Then she closed the lid, and lifted the whole box off the desk, and held it under one arm with the black book under the other, and stood in the dark of Lyman Stroud's study with the weight of both of them against her ribs.
 
 Upstairs, the clock struck the quarter.`,
   textHot: `She stood in Lyman Stroud's study in the dark, with the house asleep over her head and the walnut box on the desk under her hand.
@@ -67,7 +67,7 @@ The wood was cold and very smooth, rubbed to a shine by years of somebody's palm
 
 Somewhere above her a clock struck three, slow and soft, through the floor. She stood with her hand flat on the lid and counted the strokes and waited for anything else. Nothing else.
 
-[player_name] was twenty-six, and she had never in her life gone into a room where she had no right to be. Her heart was going so hard she could feel it in the ends of her fingers on the wood, and in her wrists, and low in her belly, a hot quick pulse that would not slow. Her skin under the wool was damp and burning, though the room was cold enough to show her breath.
+[player_name] had never in her life gone into a room where she had no right to be. Her heart was going so hard she could feel it in the ends of her fingers on the wood, and in her wrists, and low in her belly, a hot quick pulse that would not slow. Her skin under the wool was damp and burning, though the room was cold enough to show her breath.
 
 The curtains were drawn, but not all the way. A crack of gray light from the snow outside lay across the desk, and when her eyes had taken it in she could make out shapes: the big leather chair pushed back at an angle as if a man had just got up out of it. Under the window, low and square and black, stood a small iron safe on casters, with gilt lettering across its door she could not read.
 
@@ -85,7 +85,7 @@ She took it out of the velvet. It was heavier than its size. She turned it in th
 
 Two brass rims looked up at her. The lower was a live cartridge, its rim bright and smooth. The upper rim had a small dent struck in it, off center. She pried at it with her fingernail and it came out into her palm, a short fat brass case, blackened at its mouth. She lifted it to her face. It smelled of burned powder, old and sour.
 
-She stood very still in the dark with that small empty thing in her hand.
+She stood in the dark with that small empty thing in her hand.
 
 Somebody had fired this pistol, and put it back in its velvet bed without cleaning it, and closed the lid on it, and gone up to bed. That was all it said. It did not say whose hand. It said only that it had been fired once and put away dirty, by a man who did not expect anyone else to lift that lid.
 
@@ -95,7 +95,7 @@ Then she put her hand inside her coat, and took out the other one.
 
 It had been with her so long she knew its weight with her eyes shut. It was warm from her body. When she drew it out the cold air touched the place where it had been, and she shivered from her ribs to her knees. She laid it in the empty bed. It went down into the green velvet as if the velvet had been waiting for it, every curve of it fitted, and lay there beside its mate, the two of them gleaming dull in the crack of light, a pair again. *No. 1. No. 2.*
 
-She looked at them a long moment. Then she lifted the little lid of the cartridge well at the front of the case. Inside, among a dozen loose brass rounds and a short cleaning rod, lay a key. It was not the case key. It was long and heavy, with a square bit and a ring of iron, and it was too big for anything on that desk.
+She looked at them. Then she lifted the little lid of the cartridge well at the front of the case. Inside, among a dozen loose brass rounds and a short cleaning rod, lay a key. It was not the case key. It was long and heavy, with a square bit and a ring of iron, and it was too big for anything on that desk.
 
 She looked at the safe under the window.
 
@@ -113,11 +113,11 @@ Abner Coyle had been the bank's cashier, a careful man of forty-four who wrote i
 
 She closed the book and held it against her chest with both arms, hard, and felt her own heart hammering under it. She thought of his hands, the scarred knuckles, and a heat went through her so strong and plain that she had to lean on the desk until her knees steadied.
 
-Gideon was thirty-five years old, and for two years and more every man in Lodestone had called him a thief for two hundred dollars he had never touched. Here it was. In pencil, in a dead man's hand.
+For two years and more every man in Lodestone had called him a thief for two hundred dollars he had never touched. Here it was. In pencil, in a dead man's hand.
 
 She shut the safe door and turned the key, and put it back in the cartridge well where she had found it, and stood up. The walnut box lay open on the desk with the two pistols side by side in their green beds.
 
-She looked at it for a long moment. Then she closed the lid, and lifted the whole box off the desk, and held it under one arm with the black book under the other, and stood in the dark of Lyman Stroud's study with the weight of both of them against her ribs.
+She looked at it. Then she closed the lid, and lifted the whole box off the desk, and held it under one arm with the black book under the other, and stood in the dark of Lyman Stroud's study with the weight of both of them against her ribs.
 
 Upstairs, the clock struck the quarter.`,
   choices: [

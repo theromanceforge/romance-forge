@@ -8,11 +8,11 @@ There were three of them, buffalo, heavy as wet sand, the hair worn smooth along
 
 The cutter was red, with a curved dash and brass rails, and the seat was buttoned leather. The driver had got down and gone to the horse's head and stood there with his back to them, holding the bridle, looking at nothing. Out past him, in the white, horsemen sat their saddles at a distance, too far to hear. She did not look at them. She looked at the dash, and at her own two hands in her lap on top of the robe, and at the man beside her.
 
-He was forty-seven. He wore a sealskin cap and a long coat of black broadcloth with a deep fur collar turned up. His face above the collar was shaved close and pink with cold. His gloves were gray doeskin. He sat easily, one arm along the back of the seat behind her, not touching her, the way a man sits in his own parlor.
+He wore a sealskin cap and a long coat of black broadcloth with a deep fur collar turned up. His face above the collar was shaved close and pink with cold. His gloves were gray doeskin. He sat easily, one arm along the back of the seat behind her, not touching her, the way a man sits in his own parlor.
 
 "You're thin," he said.
 
-She was twenty-six years old and she had stood in front of a parlor full of his friends and promised this man her life. She did not answer.
+She had stood in front of a parlor full of his friends and promised this man her life. She did not answer.
 
 "I'll say what I came to say, and then Hollis will drive us home, and there'll be a fire laid and a bath drawn, and nobody in that house will ask you a single question. I've seen to that." He looked out at the white, not at her. "I want you home. I want the little gun back in its box, where it belongs, with its mate. And when you're home and the gun is home, Mr. Pruett walks away. Wherever he likes. Back to his cows. I won't lift a finger and neither will anyone who draws pay from me."
 
@@ -65,11 +65,11 @@ There were three of them, buffalo, heavy as wet sand, the hair worn smooth along
 
 The cutter was red, with a curved dash and brass rails, and the seat was buttoned leather. The driver had got down and gone to the horse's head and stood there with his back to them, holding the bridle, looking at nothing. Out past him, in the white, horsemen sat their saddles at a distance, too far to hear. She did not look at them. She looked at the dash, and at her own two hands in her lap on top of the robe, and at the man beside her.
 
-He was forty-seven. He wore a sealskin cap and black broadcloth with a deep fur collar turned up, his face above it shaved close and pink with cold. His gloves were gray doeskin. He sat easily, one arm along the back of the seat behind her, not touching her, the way a man sits in his own parlor.
+He wore a sealskin cap and black broadcloth with a deep fur collar turned up, his face above it shaved close and pink with cold. His gloves were gray doeskin. He sat easily, one arm along the back of the seat behind her, not touching her, the way a man sits in his own parlor.
 
 "You're thin," he said.
 
-She was twenty-six years old and she had stood in front of a parlor full of his friends and promised this man her life. She did not answer.
+She had stood in front of a parlor full of his friends and promised this man her life. She did not answer.
 
 "I'll say what I came to say, and then Hollis will drive us home, and there'll be a fire laid and a bath drawn, and nobody in that house will ask you a single question. I've seen to that." He looked out at the white, not at her. "I want you home. I want the little gun back in its box, where it belongs, with its mate. And when you're home and the gun is home, Mr. Pruett walks away. Wherever he likes. Back to his cows. I won't lift a finger and neither will anyone who draws pay from me."
 

@@ -6,9 +6,9 @@ export default {
 
 It stood alone in the middle of nothing. The prairie ran away from it on every side, flat and blank to the edge of the sky, the snow crusted hard and shining and printed only by the wind, and in all that white the mound was the one thing a man had made. It was round and low, the height of a wagon bed, built of sods stacked and banked and frozen solid, and out of the top of it rose a post of black iron, square, a little taller than Gideon, with a cap on it like a church steeple. The wind had scoured the snow off the north face of it and packed it deep on the south.
 
-[player_name] stopped at the foot of the rise and could not make her legs go on for a moment. She was twenty-six. Three days ago she had thought she had never walked so far in her life, and she had walked twice as far since. Her face was raw where the wool rubbed it and her lips were split. There was a hollow ache under her ribs that had nothing to do with hunger, though she was hungry too.
+[player_name] stopped at the foot of the rise and could not make her legs go on for a moment. Three days ago she had thought she had never walked so far in her life, and she had walked twice as far since. Her face was raw where the wool rubbed it and her lips were split. There was a hollow ache under her ribs that had nothing to do with hunger, though she was hungry too.
 
-Gideon stopped beside her. He was thirty-five, and he looked fifty, gaunt and black-bearded, with frost in his eyebrows and his eyes gone narrow against the glare. He did not say anything. He stood with his hand on her back, and they looked at the iron post together.
+Gideon stopped beside her. He looked fifty, gaunt and black-bearded, with frost in his eyebrows and his eyes gone narrow against the glare. He did not say anything. He stood with his hand on her back, and they looked at the iron post together.
 
 "That's it?" she said.
 
@@ -61,9 +61,9 @@ Then she turned her back on it, and they went on.`,
 
 It stood alone in the middle of nothing. The prairie ran away from it on every side, flat and blank to the edge of the sky, the snow crusted hard and shining and printed only by the wind, and in all that white the mound was the one thing a man had made. It was round and low, the height of a wagon bed, built of sods stacked and banked and frozen solid, and out of the top of it rose a post of black iron, square, a little taller than Gideon, with a cap on it like a church steeple. The wind had scoured the snow off the north face of it and packed it deep on the south.
 
-[player_name] stopped at the foot of the rise and could not make her legs go on for a moment. She was twenty-six. Three days ago she had thought she had never walked so far in her life, and she had walked twice as far since. Her face was raw where the wool rubbed it and her lips were split. There was a hollow ache under her ribs that had nothing to do with hunger, though she was hungry too.
+[player_name] stopped at the foot of the rise and could not make her legs go on for a moment. Three days ago she had thought she had never walked so far in her life, and she had walked twice as far since. Her face was raw where the wool rubbed it and her lips were split. There was a hollow ache under her ribs that had nothing to do with hunger, though she was hungry too.
 
-Gideon stopped beside her. He was thirty-five, and he looked fifty, gaunt and black-bearded, with frost in his eyebrows and his eyes gone narrow against the glare. He did not say anything. He stood with his hand on her back, and they looked at the iron post together.
+Gideon stopped beside her. He looked fifty, gaunt and black-bearded, with frost in his eyebrows and his eyes gone narrow against the glare. He did not say anything. He stood with his hand on her back, and they looked at the iron post together.
 
 "That's it?" she said.
 

@@ -6,7 +6,7 @@ export default {
 
 It had turned cold again at sundown. The chinook had come through at the start of the month and taken the snow off the hills and uncovered the dead cattle in every coulee. Then the wind had swung round into the north, and now everything the thaw had softened was frozen hard again, ruts and puddles and the gray slush along the rails, all of it glazed and shining under a hard white moon. There was no depot at Lodgepole. There was a water tank on stilts, and a section house with one lit window, and a platform of six planks laid on the frozen ground beside the track. The wind came straight down the line out of the north with nothing to stop it.
 
-[player_name] stood on the planks with her collar up and her hands in her sleeves. She was twenty-six. Behind her, a long way off over the white hills to the east, a faint glow showed where Lodestone was, and the house on the hill above it, with every window lit.
+[player_name] stood on the planks with her collar up and her hands in her sleeves. Behind her, a long way off over the white hills to the east, a faint glow showed where Lodestone was, and the house on the hill above it, with every window lit.
 
 The circulars had come down on the first of March. All of them, all at once, every post office wall and depot and saloon door in the county, as if a hand had swept them off. Her name was not wanted by anybody now. Gideon's name was not wanted. The paper on her father's store had been marked paid in full and mailed to St. Louis with a polite letter from the cashier who had replaced the one who was dead.
 
@@ -14,7 +14,7 @@ In return, they would leave the territory by the first of April and not come bac
 
 Abner Coyle was in the ground, forty-four years old, and the inquest had said robbers. Jory Lund was in the ground, twenty-four years old, under a pine board on the hill east of town, and nobody had ever said anything at all. Lyman Stroud was forty-seven and sitting by his fire tonight, and would sit by it for thirty years more. Nobody would ever come to his door about the two of them. She had signed for that. She had signed it with her own hand, in her best handwriting, because a man's life had been the price of not signing.
 
-Gideon stood a little way down the planks with his back to the wind. He was thirty-five. He had said very little in three days. He had said very little since he signed. He stood looking down the track to the west, where the rails ran off silver under the moon into the dark, and his hand was inside his coat.
+Gideon stood a little way down the planks with his back to the wind. He had said very little in three days. He had said very little since he signed. He stood looking down the track to the west, where the rails ran off silver under the moon into the dark, and his hand was inside his coat.
 
 She went and stood beside him.
 
@@ -52,12 +52,12 @@ The train came in with a long roar and a hiss of steam that went up white into t
 
 She looked back from the vestibule. The platform slid away, and the water tank, and the section house with its one lit window. For a moment she could see the little star lying in the snow by the end of the planks, catching the moon. Then the dark took it.
 
-Gideon's arm came round her from behind. She leaned back against him, and they stood together in the cold rocking vestibule with the wind tearing past, and watched the glow of Lodestone sink behind the white hills, until there was nothing behind them at all but the cold night, and the moon. The long silver rails running back the way they had come.`,
+Gideon's arm came round her from behind. She leaned back against him, and they stood together in the cold rocking vestibule with the wind tearing past, and watched the glow of Lodestone sink behind the white hills, until there was nothing behind them at all but the cold night, and the moon, and the long silver rails running back the way they had come.`,
   textHot: `She signed Lyman Stroud's paper at his own desk with his own pen, and three days later Gideon signed it below her. On the last night of March they waited for the westbound at Lodgepole siding with everything they owned in two carpetbags.
 
 It had turned cold again at sundown. The chinook had come through at the start of the month and taken the snow off the hills and uncovered the dead cattle in every coulee. Then the wind had swung round into the north, and now everything the thaw had softened was frozen hard again, ruts and puddles and the gray slush along the rails, all of it glazed and shining under a hard white moon. There was no depot at Lodgepole. There was a water tank on stilts, and a section house with one lit window, and a platform of six planks laid on the frozen ground beside the track. The wind came straight down the line out of the north with nothing to stop it.
 
-[player_name] stood on the planks with her collar up and her hands in her sleeves. She was twenty-six. Behind her, a long way off over the white hills to the east, a faint glow showed where Lodestone was, and the house on the hill above it, with every window lit.
+[player_name] stood on the planks with her collar up and her hands in her sleeves. Behind her, a long way off over the white hills to the east, a faint glow showed where Lodestone was, and the house on the hill above it, with every window lit.
 
 The circulars had come down on the first of March. All of them, all at once, every post office wall and depot and saloon door in the county, as if a hand had swept them off. Her name was not wanted by anybody now. Gideon's name was not wanted. The paper on her father's store had been marked paid in full and mailed to St. Louis with a polite letter from the cashier who had replaced the one who was dead.
 
@@ -65,7 +65,7 @@ In return, they would leave the territory by the first of April and not come bac
 
 Abner Coyle was in the ground, forty-four years old, and the inquest had said robbers. Jory Lund was in the ground, twenty-four years old, under a pine board on the hill east of town, and nobody had ever said anything at all. Lyman Stroud was forty-seven and sitting by his fire tonight, and would sit by it for thirty years more. Nobody would ever come to his door about the two of them. She had signed for that. She had signed it with her own hand, in her best handwriting, because a man's life had been the price of not signing.
 
-Gideon stood a little way down the planks with his back to the wind. He was thirty-five. He had said very little in three days. He had said very little since he signed. He stood looking down the track to the west, where the rails ran off silver under the moon into the dark, and his hand was inside his coat.
+Gideon stood a little way down the planks with his back to the wind. He had said very little in three days. He had said very little since he signed. He stood looking down the track to the west, where the rails ran off silver under the moon into the dark, and his hand was inside his coat.
 
 She went and stood beside him.
 
@@ -103,6 +103,6 @@ The train came in with a long roar and a hiss of steam that went up white into t
 
 She looked back from the vestibule. The platform slid away, and the water tank, and the section house with its one lit window. For a moment she could see the little star lying in the snow by the end of the planks, catching the moon. Then the dark took it.
 
-Gideon's arm came round her from behind. She turned in it and put her cold hands up inside his coat, against his shirt, against the heat of him. He bent his head and kissed her, slow and deep, his mouth warm and tasting of the cold. She held on to him with the whole length of her body while the car swayed under them. Something that had been clenched in her for three days let go all at once. She shook against him, and he held her until it stopped. Then she leaned back against him, and they stood together in the cold rocking vestibule with the wind tearing past, and watched the glow of Lodestone sink behind the white hills, until there was nothing behind them at all but the cold night, and the moon. The long silver rails running back the way they had come.`,
+Gideon's arm came round her from behind. She turned in it and put her cold hands up inside his coat, against his shirt, against the heat of him. He bent his head and kissed her, slow and deep, his mouth warm and tasting of the cold. She held on to him with the whole length of her body while the car swayed under them. Something that had been clenched in her for three days let go all at once. She shook against him, and he held her until it stopped. Then she leaned back against him, and they stood together in the cold rocking vestibule with the wind tearing past, and watched the glow of Lodestone sink behind the white hills, until there was nothing behind them at all but the cold night, and the moon, and the long silver rails running back the way they had come.`,
   choices: []
 };

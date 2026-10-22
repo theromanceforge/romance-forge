@@ -6,15 +6,15 @@ export default {
 
 It lay on the bare planks between the tin cups, a single long sheet folded in three and opened flat, the creases standing up in little ridges. The paper was heavy and good, better than anything else in that cabin. It had been carried a long way inside a man's coat and was warm from him and a little damp at one edge. Most of it was printed. The rest was filled in with a clerk's black ink, very upright. At the foot, a round seal had been pressed into the paper hard enough to raise it, so that the lamplight caught the edges of the letters: THE DISTRICT COURT OF THE TERRITORY OF MONTANA.
 
-[player_name] sat across from it and did not touch it. She was twenty-six years old and she had never been handed a paper by the law that wasn't a reward on her head.
+[player_name] sat across from it and did not touch it. She had never been handed a paper by the law that wasn't a reward on her head.
 
 The man who had brought it sat on the stump at the end of the table with his coat open and his hat on his knee. He was forty, lean and long-faced, with a dark mustache that had been white with frost when Gideon opened the door to him, and was now melting, so that every so often he wiped it with the side of his finger and flicked the water at the stove, where it spat. He wore a plain wool suit under a blanket coat and a badge on his vest, a federal shield, small and very bright.
 
 "Tobias Quarles," he had said in the doorway, holding up both hands, the reins of his horse looped on one wrist. "Deputy United States Marshal, out of Helena. I'm here on a paper from Judge Blessing, and I'd take it kindly if nobody shot me before I had the chance to read it out."
 
-Gideon had looked at him a long moment, and then at the empty white behind him, and then stood aside.
+Gideon had looked at him, and then at the empty white behind him, and then stood aside.
 
-Now Gideon stood with his back to the stove and his arms folded, and watched the marshal drink his coffee. He was thirty-five, and he had the look he always had in front of a lawman, careful and still, every part of him listening.
+Now Gideon stood with his back to the stove and his arms folded, and watched the marshal drink his coffee. He had the look he always had in front of a lawman, careful and still, every part of him listening.
 
 "You'd better read it, ma'am," Quarles said. "I'll read it out to you if you'd rather. Some folks like to hear it said."
 
@@ -22,7 +22,7 @@ She pulled the paper toward her across the planks.
 
 It said that [player_name], otherwise styled Mrs. Lyman Stroud, was commanded to appear in person before the grand jury of the district court, at the courthouse in Helena, on Monday, the seventh day of February, at ten o'clock in the forenoon, then and there to testify and give evidence touching matters within the knowledge of the jury. It said that she should not depart without leave of the court. It said *Hereof fail not*. It was signed in a broad old hand, *Hiram Blessing, Judge*, and witnessed by the clerk.
 
-She read it twice. Her name looked strange in a stranger's ink. Beside it, his name looked stranger. Lyman Stroud was forty-seven, and nobody had ever served him a paper in his life.
+She read it twice. Her name looked strange in a stranger's ink. Beside it, his name looked stranger. Lyman Nobody had ever served him a paper in his life.
 
 "There's no warrant," Gideon said.
 
@@ -61,15 +61,15 @@ Quarles finished his coffee and set the cup down upside down on the planks, a co
 
 It lay on the bare planks between the tin cups, a single long sheet folded in three and opened flat, the creases standing up in little ridges. The paper was heavy and good, better than anything else in that cabin. It had been carried a long way inside a man's coat and was warm from him and a little damp at one edge. Most of it was printed. The rest was filled in with a clerk's black ink, very upright. At the foot, a round seal had been pressed into the paper hard enough to raise it, so that the lamplight caught the edges of the letters: THE DISTRICT COURT OF THE TERRITORY OF MONTANA.
 
-[player_name] sat across from it and did not touch it. She was twenty-six years old and she had never been handed a paper by the law that wasn't a reward on her head.
+[player_name] sat across from it and did not touch it. She had never been handed a paper by the law that wasn't a reward on her head.
 
 The man who had brought it sat on the stump at the end of the table with his coat open and his hat on his knee. He was forty, lean and long-faced, with a dark mustache that had been white with frost when Gideon opened the door to him, and was now melting, so that every so often he wiped it with the side of his finger and flicked the water at the stove, where it spat. He wore a plain wool suit under a blanket coat and a badge on his vest, a federal shield, small and very bright.
 
 "Tobias Quarles," he had said in the doorway, holding up both hands, the reins of his horse looped on one wrist. "Deputy United States Marshal, out of Helena. I'm here on a paper from Judge Blessing, and I'd take it kindly if nobody shot me before I had the chance to read it out."
 
-Gideon had looked at him a long moment, and then at the empty white behind him, and then stood aside.
+Gideon had looked at him, and then at the empty white behind him, and then stood aside.
 
-Now Gideon stood with his back to the stove and his arms folded, and watched the marshal drink his coffee. He was thirty-five, and he had the look he always had in front of a lawman, careful and still, every part of him listening. She looked at his forearms crossed on his chest, the sleeves shoved back. Her body remembered the weight of them around her in the dark under the robe, so plainly that heat rose up her chest and into her face. She bent her head over the cups so the marshal would not see it.
+Now Gideon stood with his back to the stove and his arms folded, and watched the marshal drink his coffee. He had the look he always had in front of a lawman, careful and still, every part of him listening. She looked at his forearms crossed on his chest, the sleeves shoved back. Her body remembered the weight of them around her in the dark under the robe, so plainly that heat rose up her chest and into her face. She bent her head over the cups so the marshal would not see it.
 
 "You'd better read it, ma'am," Quarles said. "I'll read it out to you if you'd rather. Some folks like to hear it said."
 
@@ -77,7 +77,7 @@ She pulled the paper toward her across the planks.
 
 It said that [player_name], otherwise styled Mrs. Lyman Stroud, was commanded to appear in person before the grand jury of the district court, at the courthouse in Helena, on Monday, the seventh day of February, at ten o'clock in the forenoon, then and there to testify and give evidence touching matters within the knowledge of the jury. It said that she should not depart without leave of the court. It said *Hereof fail not*. It was signed in a broad old hand, *Hiram Blessing, Judge*, and witnessed by the clerk.
 
-She read it twice. Her name looked strange in a stranger's ink. Beside it, his name looked stranger. Lyman Stroud was forty-seven, and nobody had ever served him a paper in his life.
+She read it twice. Her name looked strange in a stranger's ink. Beside it, his name looked stranger. Lyman Nobody had ever served him a paper in his life.
 
 "There's no warrant," Gideon said.
 

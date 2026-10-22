@@ -8,13 +8,13 @@ It was nickel over brass, five points, one of them bent a little out of true, an
 
 [player_name] sat on the bunk with the buffalo robe around her shoulders. Gideon sat on the edge beside her in his shirt, his elbows on his knees, his head down, looking at the floor between his boots. The stove ticked. Outside, the wind went over the roof in long slow passes like a hand smoothing a sheet.
 
-She was twenty-six. She had owned a great many things in her life that other people had given her, and she had run away from most of them. A trunk. A ring. A name. She had never once held a thing in her hand and known exactly what it was for.
+She had owned a great many things in her life that other people had given her, and she had run away from most of them. A trunk. A ring. A name. She had never once held a thing in her hand and known exactly what it was for.
 
 She knew now.
 
 "Turn round," she said.
 
-He raised his eyes to her. He was thirty-five, and he had the face of a man who has been expecting a blow for a long time and is not sure, now that it has not come, what to do with his hands.
+He raised his eyes to her. He had the face of a man who has been expecting a blow for a long time and is not sure, now that it has not come, what to do with his hands.
 
 "What for?"
 
@@ -24,7 +24,7 @@ He shifted on the edge of the bunk, and the ropes creaked. He turned so that he 
 
 She held up the star between them.
 
-He went very still.
+He stared at it.
 
 "I don't—" he started.
 
@@ -79,13 +79,13 @@ Nickel over brass, five points, one bent a little out of true, stamped deep acro
 
 [player_name] sat on the bunk with the buffalo robe round her shoulders. Gideon sat on the edge beside her in his shirt, elbows on his knees, head down, looking at the floor between his boots. The stove ticked. The wind went over the roof in long slow passes like a hand smoothing a sheet.
 
-She was twenty-six. She'd owned a great many things other people had given her and run from most of them. A trunk. A ring. A name. She had never once held a thing in her hand and known exactly what it was for.
+She'd owned a great many things other people had given her and run from most of them. A trunk. A ring. A name. She had never once held a thing in her hand and known exactly what it was for.
 
 She knew now.
 
 "Turn round," she said.
 
-He raised his eyes to her. He was thirty-five, and he had the face of a man who has braced for a blow so long that now it hasn't come he doesn't know what to do with his hands.
+He raised his eyes to her. He had the face of a man who has braced for a blow so long that now it hasn't come he doesn't know what to do with his hands.
 
 "What for?"
 
@@ -93,7 +93,7 @@ He raised his eyes to her. He was thirty-five, and he had the face of a man who 
 
 He shifted, and the ropes creaked, and he turned sideways on the bunk to face her with one knee drawn up on the robe, so near that his knee pressed her hip through the fur. His shirt was gray flannel worn thin at the elbows, open at the collar. There was a darn over the left pocket in thread that didn't match, the clumsy careful darn of a man who'd sewn it himself by lamplight. The sight of it made her chest ache.
 
-She held up the star between them. He went very still.
+She held up the star between them. He stared at it.
 
 "I don't—"
 
@@ -107,7 +107,7 @@ She took hold of his shirt over the left side of his chest, just above the darn.
 
 "I'm not them."
 
-She pushed the pin through the flannel. Her fingers shook and she had to try twice. The backs of her fingers lay against his chest through the thin cloth while she did it. She felt the heat of his skin and the rise of his breath. The slow flush that went up through her own body from the soles of her feet to her face. The point went through. She drew it out and closed the catch. The star sat a little crooked on his chest, the bent point toward his shoulder, catching the stove-light.
+She pushed the pin through the flannel. Her fingers shook and she had to try twice. The backs of her fingers lay against his chest through the thin cloth while she did it. She felt the heat of his skin and the rise of his breath, and the slow flush that went up through her own body from the soles of her feet to her face. The point went through. She drew it out and closed the catch. The star sat a little crooked on his chest, the bent point toward his shoulder, catching the stove-light.
 
 She straightened it with one fingertip.
 

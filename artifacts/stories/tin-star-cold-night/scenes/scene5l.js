@@ -12,7 +12,7 @@ He went back once to lead the horses down off the crest into a stand of jack pin
 
 "Then we go on up the creek, and you'll never know." He put the glass to his eye. "That's the cost of lying here."
 
-He was thirty-five and had spent two winters riding line for the widow. He lay in the snow the way he did everything, without fuss, as if it were only another place to be. She was twenty-six. She had never in her life lain on a mountain in a blizzard watching a house for a sign. She found that her body didn't know how to be still for it. Her feet kept moving in her boots. Her hands kept closing.
+He had spent two winters riding line for the widow. He lay in the snow the way he did everything, without fuss, as if it were only another place to be. She had never in her life lain on a mountain in a blizzard watching a house for a sign. She found that her body didn't know how to be still for it. Her feet kept moving in her boots. Her hands kept closing.
 
 The snow came on. It blew in long slants out of the northwest and filled the hollow below. The O-Bar came and went inside it like a thing seen through moving water. The barn went. The bunkhouse came back, then went. Once she saw a man cross the yard from the bunkhouse to the barn with a lantern, though it was full light by then. She knew by the lantern that they were looking in dark places.
 
@@ -73,7 +73,7 @@ He went back once to tie the horses in the jack pine. When he came back he had t
 
 The blanket made a small dark room in the storm. It smelled of horse and wool and him. His arm was against hers from shoulder to wrist. His hip was against hers. When he breathed, she felt it.
 
-She was twenty-six, and she had never lain this close to a man in her life, not even her husband, whom she had left before he came upstairs. Gideon was thirty-five. He lay as still as a fence rail with the spyglass to his eye. She lay as still as she could and felt every inch of where they touched.
+She had never lain this close to a man in her life, not even her husband, whom she had left before he came upstairs. He lay as still as a fence rail with the spyglass to his eye. She lay as still as she could and felt every inch of where they touched.
 
 "We'll give it till the snow shuts it out," he said.
 
@@ -83,7 +83,7 @@ The cold came in through her knees and her belly, slow. Her feet went first, the
 
 She let herself go into it. His warmth went into her through two coats, through her shirtwaist, into the skin under her ribs where the paper had been. The shaking eased. She lay with her face turned toward his shoulder and her breath going in and out against the wool of his coat. The storm roared over the top of the blanket and couldn't find them.
 
-Time went strange under the blanket. She didn't know if it was an hour or three. She knew the rise and fall of his ribs against her arm. The slow thaw in her fingers where he had pulled her glove off and tucked her hand inside his coat against his shirt. The scratch of the wool on her cheek, and the smell of him, horse and smoke and cold. Her body had stopped asking where it was. It had only one question, and it asked it over and over, every time he breathed.
+Time went strange under the blanket. She didn't know if it was an hour or three. She knew the rise and fall of his ribs against her arm, and the slow thaw in her fingers where he had pulled her glove off and tucked her hand inside his coat against his shirt, and the scratch of the wool on her cheek, and the smell of him, horse and smoke and cold. Her body had stopped asking where it was. It had only one question, and it asked it over and over, every time he breathed.
 
 "She could hand it to him herself," she said into his coat. "The widow. For her note."
 

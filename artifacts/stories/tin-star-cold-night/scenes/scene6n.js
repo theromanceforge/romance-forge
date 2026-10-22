@@ -12,9 +12,9 @@ The stove ticked. Wind pushed at the door and let it go.
 
 "You arrested him anyway."
 
-"I arrested him anyway." He didn't flinch from it. He was thirty-five, and he said it as if he had said it to himself so many times the words had worn smooth. "That was the summer of the night riders. You'll have heard. Stockmen's committees riding at night, hanging men off cottonwoods with a card pinned on them. Thirty, forty men that summer, up and down the territory. Some of them were thieves. Some of them weren't. I told myself if Jory was in my jail, he was safe. Nobody takes a man out of a city jail. I told myself a cell was the kindest place for him."
+"I arrested him anyway." He didn't flinch from it. He said it as if he had said it to himself so many times the words had worn smooth. "That was the summer of the night riders. You'll have heard. Stockmen's committees riding at night, hanging men off cottonwoods with a card pinned on them. Thirty, forty men that summer, up and down the territory. Some of them were thieves. Some of them weren't. I told myself if Jory was in my jail, he was safe. Nobody takes a man out of a city jail. I told myself a cell was the kindest place for him."
 
-She sat on the bunk with the robe around her shoulders. She was twenty-six, and she had stood in her father's store and watched men tell themselves things.
+She sat on the bunk with the robe around her shoulders. She had stood in her father's store and watched men tell themselves things.
 
 "The third night he was in, the livery caught fire," Gideon said. "Middle of the night. Somebody came pounding on the jail door shouting it. The City Livery, on Front Street, with thirty-some horses inside and the hay going up like paper. You could see it from the jail steps. The whole sky was orange."
 
@@ -65,11 +65,11 @@ She felt his breath go in, long, under her palm.
 
 "August of '84, Stroud swore Jory was running off his calves. Two hides, brands cut out. A man who said he saw. That was all. I knew it was thin." She felt him go tight. "I arrested him anyway."
 
-She was twenty-six. She kept still and let him feel her keeping still, so he would know she wasn't pulling away.
+She kept still and let him feel her keeping still, so he would know she wasn't pulling away.
 
 "That was the summer of the night riders. Committees hanging men off cottonwoods all over the territory. I told myself a cell was the safest place for him." His voice was even. His body wasn't. She felt the tremor start in him, faint, like a horse shivering under a saddle. "Third night, the livery caught fire."
 
-He was thirty-five, and he told the fire as if he were standing in it. The pounding on the jail door. Front Street. The sky orange. Thirty-some horses screaming inside. She felt the heat of it in him, truly, a warmth coming up through his shirt under her palm as if his body remembered the flames. His heart going faster and faster as he told it, until she could feel each pulse knock against her hand. She didn't move. She let her hand ride his heartbeat and kept her eyes on his face. She saw the orange light in it, two years gone, and the smoke, and the man running.
+He told the fire as if he were standing in it. The pounding on the jail door. Front Street. The sky orange. Thirty-some horses screaming inside. She felt the heat of it in him, truly, a warmth coming up through his shirt under her palm as if his body remembered the flames. His heart going faster and faster as he told it, until she could feel each pulse knock against her hand. She didn't move. She let her hand ride his heartbeat and kept her eyes on his face. She saw the orange light in it, two years gone, and the smoke, and the man running.
 
 "I gave Lon Ashby the keys. I said nobody comes in or out. And I ran."
 
@@ -107,7 +107,7 @@ She had wanted him innocent. She had braced for him guilty. He was both, laid op
 
 "Signe Lund. Thirty-one now. Still keeps the boardinghouse by the depot. She spits when I pass." His thumb moved over her knuckles. "I don't blame her."
 
-The fire sank. The wind went on. He sat with her hand caught in his and his whole August in the room. She felt how emptied he was, how light, as if he'd set down something he'd carried two years and didn't know yet whether she'd let him leave it there. His pencil stub stuck out of the coat on the peg. She kept her fingers laced in his and felt his pulse slowing, slowly, against hers.`,
+The fire sank. The wind went on. He sat with her hand caught in his and his whole August in the room. She felt how emptied he was, how light, as if he'd set down something he'd carried two years and didn't know yet whether she'd let him leave it there. His pencil stub stuck out of the coat on the peg. She kept her fingers laced in his and felt his pulse slow against hers. She wanted the rest of it, and she meant to ask.`,
   choices: [
     { id: "scene7l", text: "Ask about the sister in Lodestone who still spits his name", textHot: "Keep your fingers in his and ask about the sister who spits his name" },
     { id: "scene7m", text: "Write it down after all, his and hers on one page", textHot: "Bring the paper to the bunk and write it all down together" }

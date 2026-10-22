@@ -34,7 +34,7 @@ They struck Lodgepole Creek above the ranch in the early afternoon and turned up
 
 The line camp was a single room cut back into the bank, its rear wall raw earth. One bunk strung with rope. A sheet-iron stove. A coffee can wedged in the rafters, which he looked at once and not again. He had the stove going before she could feel her hands.
 
-He counted out loud while she thawed. That was the first thing she learned about him in that room: he counted where she could hear it. She was twenty-six and had kept her father's store ledgers for years, and she knew a counting man when she heard one. Gideon, at thirty-five, counted like a man who had once come up short.
+He counted out loud while she thawed. That was the first thing she learned about him in that room: he counted where she could hear it. She had kept her father's store ledgers for years, and she knew a counting man when she heard one. Gideon counted like a man who had once come up short.
 
 "Forty sticks along the wall. Three days. Hay in the shed for two horses, four days, less if they eat for the cold. Coal oil, half a can." He shook the lantern and listened to it. "Snow for water, all we want."
 
@@ -91,7 +91,7 @@ Gideon's hand found the small of her back. It stayed there all the way out throu
 
 The black horse in the pen screamed after the mare as they rode out.
 
-He took them east across the flats and into a dry wash. The snow came on. By full light it was everything: in her lashes, in her collar, packed into the creases of her gloves. Her thighs went numb, and then her knees, and the cold climbed into her belly and lay there like a stone. She watched his back. She was twenty-six years old, and she had never in her life wanted so badly to put her face against a man's coat and stop.
+He took them east across the flats and into a dry wash. The snow came on. By full light it was everything: in her lashes, in her collar, packed into the creases of her gloves. Her thighs went numb, and then her knees, and the cold climbed into her belly and lay there like a stone. She watched his back. She had never in her life wanted so badly to put her face against a man's coat and stop.
 
 They struck the creek in the afternoon. The last miles were on foot, his rope tied from his saddle horn to her wrist, and every time he checked the rope she felt the small tug of it in her arm and knew he was there.
 
@@ -109,7 +109,7 @@ The heat of him came through the flannel into her palms. She felt his ribs. She 
 
 "So you'll know what we've got."
 
-She knew what she had. She had his heart under her hand. Gideon was thirty-five, and there was gray coming in at his temples that she hadn't seen until now, a foot from her eyes, with the frost melting out of it.
+She knew what she had. She had his heart under her hand. There was gray coming in at his temples that she hadn't seen until now, a foot from her eyes, with the frost melting out of it.
 
 He took his hands away from the coat first. She left hers there a breath longer, then drew them out, and the cold room touched her palms at once.
 

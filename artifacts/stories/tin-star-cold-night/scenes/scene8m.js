@@ -12,7 +12,7 @@ They had kept to the tack room over the City Livery until the line opened. Now t
 
 She put her finger on the place where the string crossed. He tied it off over her fingertip, drew her finger out, and pulled the knot tight. Then he passed the string crosswise and tied that too.
 
-She was twenty-six, and she had sealed letters before, to her father in St. Louis, with a cheap wafer and a lick. This was different. He held the stick of wax in the candle flame until it dripped, and let the red drops fall on every knot and on every seam where the oilcloth folded under, and pressed each one flat with the butt of his pocketknife before it set. The smell of hot wax filled the little room, sweet and thick, over the smell of horses coming up through the floorboards.
+She had sealed letters before, to her father in St. Louis, with a cheap wafer and a lick. This was different. He held the stick of wax in the candle flame until it dripped, and let the red drops fall on every knot and on every seam where the oilcloth folded under, and pressed each one flat with the butt of his pocketknife before it set. The smell of hot wax filled the little room, sweet and thick, over the smell of horses coming up through the floorboards.
 
 When he was done he turned it over in his hands. It was a small, stiff, ugly package, red-blotched and tied like a parcel of meat.
 
@@ -35,7 +35,7 @@ She looked at the word Personal for a moment, then underlined it twice.
 
 They went down the back stairs and out through the livery, past the long row of stalls and the smell of hay and the steaming horses, and stopped at the big front doors. The street outside was full of sun. It was so cold the air glittered.
 
-"I can't go in with you," Gideon said. He was thirty-five, and every man on Front Street had known his face for years. "Kettering would know me before I got the door shut."
+"I can't go in with you," Gideon said. Every man on Front Street had known his face for years. "Kettering would know me before I got the door shut."
 
 "I know."
 
@@ -45,7 +45,7 @@ She held the package against her coat. The wax seals pressed into her palm throu
 
 Kettering's drugstore was across the street and three doors down. She crossed in the sun, with the snow squeaking under her boots and her veil down, and nobody looked at her twice. A bell rang over the door when she pushed it open. Inside it was warm and smelled of camphor and licorice, and jars of colored water in the front window threw red and green light across the floor.
 
-The post office was a corner at the back, behind a wooden grille with a row of pigeonholes over it. The postmaster stood behind the grille in a gray alpaca coat and sleeve protectors. He was a stooped, pink, careful man of sixty or so, with spectacles pushed up on his forehead. He looked at the package she pushed under the grille for a long moment without touching it.
+The post office was a corner at the back, behind a wooden grille with a row of pigeonholes over it. The postmaster stood behind the grille in a gray alpaca coat and sleeve protectors. He was a stooped, pink, careful man of sixty or so, with spectacles pushed up on his forehead. He looked at the package she pushed under the grille without touching it.
 
 "Registered," she said. "Please."
 
@@ -86,7 +86,7 @@ They had kept to the tack room over the City Livery until the line opened. Now t
 
 She laid her fingertip where the string crossed. He tied the knot over it, and to do it his hands closed round hers, warm and rough. His breath stirred the hair at her temple. She felt the warmth of that small closeness spread out from her fingertip through her whole hand and up her arm. He drew her finger out slowly and pulled the knot tight. Then he tied it crosswise.
 
-She was twenty-six and she'd sealed letters before, to her father in St. Louis, with a cheap wafer and a lick. Not like this. He held the wax in the candle flame until it dripped, and let red drops fall on every knot and every seam, and pressed each flat with the butt of his pocketknife before it set. The smell of hot wax filled the little room. She watched the muscles move in his forearm where his sleeve was rolled, and the small sure turns of his wrist, and found her mouth had gone dry.
+She'd sealed letters before, to her father in St. Louis, with a cheap wafer and a lick. Not like this. He held the wax in the candle flame until it dripped, and let red drops fall on every knot and every seam, and pressed each flat with the butt of his pocketknife before it set. The smell of hot wax filled the little room. She watched the muscles move in his forearm where his sleeve was rolled, and the small sure turns of his wrist, and found her mouth had gone dry.
 
 When he was done he turned the package over: small, stiff, ugly, red-blotched and tied like a parcel of meat.
 
@@ -109,7 +109,7 @@ She underlined Personal twice.
 
 They went down through the livery to the big front doors. The street was full of sun, and the air glittered with cold.
 
-"I can't go in with you," he said. He was thirty-five, and every man on Front Street had known his face for years. "Kettering would know me before the door shut."
+"I can't go in with you," he said. Every man on Front Street had known his face for years. "Kettering would know me before the door shut."
 
 "I know."
 
@@ -119,7 +119,7 @@ She looked up at him through the veil. His face was very near. In the dim of the
 
 Kettering's was three doors down on the far side. She crossed in the sun with the snow squeaking under her boots, and nobody looked twice. A bell rang over the door. Inside it was warm and smelled of camphor and licorice, and jars of colored water in the front window threw red and green light across the floor.
 
-The post office was a corner at the back behind a wooden grille, with a row of pigeonholes. The postmaster stood behind it in a gray alpaca coat and sleeve protectors, a stooped, pink, careful man of sixty or so, spectacles on his forehead. He looked at the package she pushed under the grille a long moment without touching it.
+The post office was a corner at the back behind a wooden grille, with a row of pigeonholes. The postmaster stood behind it in a gray alpaca coat and sleeve protectors, a stooped, pink, careful man of sixty or so, spectacles on his forehead. He looked at the package she pushed under the grille without touching it.
 
 "Registered," she said. "Please."
 

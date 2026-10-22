@@ -10,7 +10,7 @@ The sound went through the logs and the floor and up through [player_name]'s kne
 
 She held up five on her flat palm. He took them without looking, the way a man takes coins from a counter, and thumbed them one after another through the gate in the side of the Winchester. Each one went in with a small hard click. She counted the clicks. Five. Then he had the rifle up again and his cheek down on the stock, and she was already lining up five more in her palm.
 
-She was twenty-six years old, and she was learning fast how warm brass got in a closed hand, and how a man's breathing went slow and flat just before he squeezed. Gideon's breathing went slow and flat. The rifle cracked. A shot came back and thumped into the logs a foot left of the window, and dry chinking sifted down onto her hair.
+She was learning fast how warm brass got in a closed hand, and how a man's breathing went slow and flat just before he squeezed. Gideon's breathing went slow and flat. The rifle cracked. A shot came back and thumped into the logs a foot left of the window, and dry chinking sifted down onto her hair.
 
 "They're spreading out," he said. "Two in the willows. One up top. One working round toward the shed."
 
@@ -28,7 +28,7 @@ Five more. Click, click, click, click, click.
 
 Her fingers had stopped feeling the cold. They were slick with the grease off the cartridges, and they shook only when she was not using them, so she kept using them. She stood a row of ten on the sill by his elbow where he could reach it himself. She laid the box of Colt shells open on the robe.
 
-Gideon was thirty-five, and he had done this before. She could see it in the way he did not hurry. Every time he fired he stepped half a pace sideways, to the other edge of the window, so that a man who aimed at his flash found only logs. Every time he loaded he dropped below the sill. He did not talk except for the one word. He did not look at her, and that was its own kind of tenderness, she understood. He was trusting her to be where she was.
+Gideon had done this before. She could see it in the way he did not hurry. Every time he fired he stepped half a pace sideways, to the other edge of the window, so that a man who aimed at his flash found only logs. Every time he loaded he dropped below the sill. He did not talk except for the one word. He did not look at her, and that was its own kind of tenderness, she understood. He was trusting her to be where she was.
 
 Something changed outside.
 
@@ -91,7 +91,7 @@ The sound came up through the floorboards into [player_name]'s knees where she k
 
 She held up five on her open palm. His fingers brushed hers as he took them, warm and quick and rough, and that small touch went up her arm and into her chest and stayed there. He thumbed the cartridges through the gate in the side of the Winchester, one, two, three, four, five, each with a hard little click, and she counted the clicks with her heart. Then the rifle was up again and his cheek was on the stock, and she was already laying five more across her palm.
 
-She was twenty-six, and she was learning a man by his breathing. It went slow and flat before he squeezed. It went short when he dropped below the sill to load. She could feel it through the leather of his chaps where her shoulder pressed his thigh. She kept her shoulder there, because the heat of him was the one steady thing in the room. His breath went flat. The rifle cracked. A shot came back and thumped into the logs a foot left of the window and sifted dry chinking down into her hair.
+She was learning a man by his breathing. It went slow and flat before he squeezed. It went short when he dropped below the sill to load. She could feel it through the leather of his chaps where her shoulder pressed his thigh. She kept her shoulder there, because the heat of him was the one steady thing in the room. His breath went flat. The rifle cracked. A shot came back and thumped into the logs a foot left of the window and sifted dry chinking down into her hair.
 
 "They're spreading," he said. "Two in the willows. One up top. One working round toward the shed."
 
@@ -109,7 +109,7 @@ Click, click, click, click, click.
 
 Her fingers had stopped knowing the cold. They were greasy from the cartridges and they shook only when they were empty, so she kept them full. She stood ten in a row on the sill by his elbow. She laid the Colt shells open on the robe. Every time he came down to load, his hip pressed her shoulder and his breath stirred her hair, and every time he rose again she felt the place where he had been go cold, and she leaned after it.
 
-He was thirty-five and he had done this before. He didn't hurry. After each shot he stepped half a pace to the other edge of the window, so a man aiming at his flash found only logs. He didn't look at her once. She understood that as a kind of trust. It made her hot all through, a flush up from her belly into her face that had nothing to do with the stove.
+He had done this before. He didn't hurry. After each shot he stepped half a pace to the other edge of the window, so a man aiming at his flash found only logs. He didn't look at her once. She understood that as a kind of trust. It made her hot all through, a flush up from her belly into her face that had nothing to do with the stove.
 
 The firing from the willows stopped.
 

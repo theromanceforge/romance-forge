@@ -8,11 +8,11 @@ Gideon looked at the robe and then at her. He didn't argue. That surprised her m
 
 He stood by the stove first until his trousers stopped steaming, turning like a man on a spit, while she lay under the fur with her face to the wall and listened. Then he pulled off his boots and set them by the iron with the tops folded down so the heat could get in. He put a split stick on the coals. He went to the door and lifted the bar and dropped it, and touched it again, as if once weren't enough. Then he blew out the lantern.
 
-The ropes groaned when he sat. They groaned again when he lay down, on the outside edge, with his back to her and his face to the room. He was thirty-five, and he lay like a man nailed to the edge of a plank.
+The ropes groaned when he sat. They groaned again when he lay down, on the outside edge, with his back to her and his face to the room. He lay like a man nailed to the edge of a plank.
 
 Neither of them moved.
 
-A rope bunk sags in the middle. She had not thought about that until now. It took no time at all for the slope of it to roll her back toward him, slowly, an inch and then another, until her shoulder blades came to rest against his back and stopped there. She felt him go still. She felt herself go still.
+A rope bunk sags in the middle. She had not thought about that until now. It took no time at all for the slope of it to roll her back toward him, slowly, an inch and then another, until her shoulder blades came to rest against his back and stopped there. She felt him go still. She stopped too.
 
 "The ropes," she said.
 
@@ -50,11 +50,11 @@ She didn't answer him. She didn't need to. Her body had been answering since the
 
 She thought he might get up then and go back to the floor. He didn't. He lay with his back to her, between her and the door, and after a while his breathing changed and she knew he had stopped holding it so carefully. Not sleep. Something nearer to rest.
 
-She lay awake a long time after. She listened to the stove go soft and to the wind change its note. She felt the small movement of his back when a horse kicked the shed wall. The way he listened to it and then let it go. She was twenty-six. She had never lain beside a man before. Not like this. Not at all, if she was honest. Lyman had never come upstairs.
+She lay awake a long time after. She listened to the stove go soft and to the wind change its note. She felt the small movement of his back when a horse kicked the shed wall, and the way he listened to it and then let it go. She had never lain beside a man before. Not like this. Not at all, if she was honest. Lyman had never come upstairs.
 
 She had known for three weeks what that might be worth in a courtroom. She hadn't known what it was worth to her until now, lying in a line shack with a man she'd met over a cookstove, learning how much heat one back could hold. It made her want to laugh. It made her want to weep. She did neither. She lay still and listened to him breathe.
 
-Somewhere toward morning, Gideon did sleep. She felt it come. His shoulder went heavy against hers, and his breathing went long and loose, and he made a small sound, not quite a snore. She lay very still so as not to wake him.
+Somewhere toward morning, Gideon did sleep. She felt it come. His shoulder went heavy against hers, and his breathing went long and loose, and he made a small sound, not quite a snore. She kept still so as not to wake him.
 
 The window went from black to the gray of wet ashes. The stove had burned low. She could see the woodpile along the wall, and how much lower it was than last night. She thought of what he'd said when they came in. More under the drift, he'd said. We'll dig for it.
 
@@ -77,7 +77,7 @@ She stopped breathing. So did he.
 
 Then the cold she had let in under the robe found her legs. She shivered hard all down her front, and the shiver went into his back. She felt him feel it.
 
-He had lain down with his back to her, on the outside edge, his face to the room and the door. She was against him from her shoulders to her hips. Through her shirtwaist and his flannel she felt the heat of him, a long wall of it. The hard line of his shoulder blade under her own.
+He had lain down with his back to her, on the outside edge, his face to the room and the door. She was against him from her shoulders to her hips. Through her shirtwaist and his flannel she felt the heat of him, a long wall of it, and the hard line of his shoulder blade under her own.
 
 "The ropes," she said.
 
@@ -85,9 +85,9 @@ He had lain down with his back to her, on the outside edge, his face to the room
 
 She didn't move away. Neither did he.
 
-The heat came. It came out of him into her and out of her into him. The robe held it all in, and in a few minutes her feet stopped aching. In a few more she was warm all through. Her skin flushed under her clothes. Her knees, drawn up, rested against the backs of his thighs. She was twenty-six, and she had never lain beside a man in her life. The whole of her body was awake to it, every place he touched her and every place he didn't.
+The heat came. It came out of him into her and out of her into him. The robe held it all in, and in a few minutes her feet stopped aching. In a few more she was warm all through. Her skin flushed under her clothes. Her knees, drawn up, rested against the backs of his thighs. She had never lain beside a man in her life. The whole of her body was awake to it, every place he touched her and every place he didn't.
 
-He was thirty-five. He lay like a man made of wood. She could feel the effort in him. His breath was too even, counted out.
+He lay like a man made of wood. She could feel the effort in him. His breath was too even, counted out.
 
 "You're not asleep," he said.
 
@@ -115,7 +115,7 @@ It went into her low, under her belly, and spread. One word. He didn't turn over
 
 "I know you know."
 
-The stove ticked down. She could feel her own pulse in the palm that lay on him. His under it, and after a while she couldn't tell which was which. Her breasts were pressed against her own forearm, tight under the cotton, and each time he breathed in, his back came a fraction closer and touched her knuckles. She felt that touch all the way through her. She had thought cold was the worst thing a body could feel. Wanting a man who lay a quarter-inch away and would not turn was worse, and sweeter, and she didn't want it to stop.
+The stove ticked down. She could feel her own pulse in the palm that lay on him, and his under it, and after a while she couldn't tell which was which. Her breasts were pressed against her own forearm, tight under the cotton, and each time he breathed in, his back came a fraction closer and touched her knuckles. She felt that touch all the way through her. She had thought cold was the worst thing a body could feel. Wanting a man who lay a quarter-inch away and would not turn was worse, and sweeter, and she didn't want it to stop.
 
 Once, deep in the night, he reached back without turning and found her wrist, and held it, and let it go. Her wrist burned where his fingers had been. She lay awake a long while after that and didn't mind.
 

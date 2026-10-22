@@ -24,7 +24,7 @@ He wasn't asleep. She knew that before Gideon crouched and touched his cheek wit
 
 "Hours," Gideon said. "He came in out of it sometime in the night and got down in the hay with the horses for the warmth, and it wasn't enough."
 
-She stood with her hand on the mare's shoulder. The mare was warm. The dead man was not. She was twenty-six years old, and she had seen one man die before, at fifty yards, in the dark, and she had run from it. This one was close enough to touch, and she made herself look.
+She stood with her hand on the mare's shoulder. The mare was warm. The dead man was not. She had seen one man die before, at fifty yards, in the dark, and she had run from it. This one was close enough to touch, and she made herself look.
 
 He was not old, thirty or a little more, with a red mustache gone white with frost. His gloves were good ones. There was a rifle in a scabbard propped against the wall beside him, and a pair of webs.
 
@@ -58,7 +58,7 @@ Gideon put his arms around her.
 
 He didn't ask. He only did it, and drew her back against the mare's warm side, so that she was between the horse and him, and held her there. The mare shifted and blew and didn't move away. Her heat came through [player_name]'s coat at the back, and Gideon's came through at the front, and the shaking began, slowly, to ease.
 
-He was thirty-five, and he held her as if he'd been wanting to for a long time and had given himself permission only because of the dead man in the corner.
+He held her as if he'd been wanting to for a long time and had given himself permission only because of the dead man in the corner.
 
 She lifted her face. She wasn't sure afterward which of them moved.
 
@@ -75,7 +75,7 @@ Behind him the dead man sat in the hay with the frost on his eyebrows. The folde
 
 He looked back once. Nodded. Went out.
 
-She followed the rope into first light on the storm's second day, which was no light at all. White air. Wind leaning on her like a man's weight. Her gloves on the iced rope, her eyes on his back three feet ahead. The line between them tugging at her waist with every step he took, so that she felt him moving even when she couldn't see him.
+She followed the rope into first light on the storm's second day, which was no light at all. White air. Wind leaning on her like a man's weight. Her gloves on the iced rope, her eyes on his back three feet ahead, and the line between them tugging at her waist with every step he took, so that she felt him moving even when she couldn't see him.
 
 Forty steps. The shed.
 
@@ -93,7 +93,7 @@ Gideon crouched and touched the man's cheek with the back of his glove.
 
 "Hours," he said. "Came in for the horses' warmth. Not enough."
 
-She was twenty-six. She had seen a man go down at fifty yards in the dark and run from it. This one was close enough to touch, and she made herself look, and her legs went weak under her. She put her hand on the mare's warm shoulder to hold herself up.
+She had seen a man go down at fifty yards in the dark and run from it. This one was close enough to touch, and she made herself look, and her legs went weak under her. She put her hand on the mare's warm shoulder to hold herself up.
 
 "Clem Haskins," Gideon said. "Thirty-three. Rode for Kimbrough since fall." His voice was flat. "Walked here on those webs. In this."
 
@@ -111,15 +111,15 @@ She looked at her own. They were shaking too. Then all of her was. It came up ou
 
 Gideon put his arms around her.
 
-He drew her back against the mare's side and held her there between the horse and himself. The mare's heat came through her coat at her back, broad and steady, and his came through at the front. She was pressed between them, held, and every part of her that had been shaking began to go still and warm.
+He drew her back against the mare's side and held her there between the horse and himself. The mare's heat came through her coat at her back, broad and steady, and his came through at the front. She was pressed between them, held, and every part of her that had been shaking began to quiet and warm.
 
-He was thirty-five. He held her as if he had wanted to for a long time and had only now let himself.
+He held her as if he had wanted to for a long time and had only now let himself.
 
 She lifted her face. His was right there.
 
 His mouth was cold. Then it was warm. Then she stopped knowing anything but it. He kissed her slowly, and she made a small sound against his lips and kissed him back hard, her gloved fists tight in the front of his coat, pulling him closer. The mare's breath went over them both in a warm cloud that smelled of hay. His body pressed hers back against the horse. She felt the whole length of him, chest and belly and thighs, through two coats, and the solid warm living animal at her back. She was caught between the two warm things in the frozen world and wanted nothing else.
 
-His glove came off. His bare hand slid up under the edge of her muffler to the side of her face, warm and rough, and held her jaw while he kissed her. She shivered, not from cold. His thumb moved along her cheekbone. She opened her mouth under his and felt him go still for a heartbeat and then groan, very low, into her.
+His glove came off. His bare hand slid up under the edge of her muffler to the side of her face, warm and rough, and held her jaw while he kissed her. She shivered, not from cold. His thumb moved along her cheekbone. She opened her mouth under his and felt him stop for a heartbeat and then groan, very low, into her.
 
 It didn't last long. When he drew back, he kept his forehead on hers. His breath came hard. So did hers. Her lips stung in the cold.
 

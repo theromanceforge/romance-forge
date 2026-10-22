@@ -10,13 +10,13 @@ Bligh had set his lantern on the top rail of a chute and turned the wick down un
 
 He was fifty-four. He was a big man gone heavy and soft, with a broad red face and a gray mustache stained yellow under the nose, and small eyes that kept moving to the edge of the light and back. When she came close enough she smelled the whiskey on him, sweet and sharp on the cold air, and saw the flask in his mitten.
 
-She was twenty-six, and she had seen her own name on his circulars for a month. MRS. LYMAN STROUD. WANTED FOR MURDER. $500. She had thought she would be afraid of him. She was not. He looked like a man who had not slept in a long time.
+She had seen her own name on his circulars for a month. MRS. LYMAN STROUD. WANTED FOR MURDER. $500. She had thought she would be afraid of him. She was not. He looked like a man who had not slept in a long time.
 
 "You came," Bligh said. His voice was hoarse. "I didn't think you would."
 
 "You sent for us," Gideon said.
 
-He was thirty-five. He stood at her shoulder in the edge of the light with his hands empty at his sides, the way a man stands who wants the other man to see his hands.
+He stood at her shoulder in the edge of the light with his hands empty at his sides, the way a man stands who wants the other man to see his hands.
 
 Bligh took a pull at the flask, and wiped his mustache with the back of his mitten, and looked at the lantern.
 
@@ -67,13 +67,13 @@ Bligh had set his lantern on the top rail of a chute and turned the wick down un
 
 He was fifty-four. He was a big man gone heavy and soft, with a broad red face and a gray mustache stained yellow under the nose, and small eyes that kept moving to the edge of the light and back. When she came close enough she smelled the whiskey on him, sweet and sharp on the cold air, and saw the flask in his mitten.
 
-She was twenty-six, and she had seen her own name on his circulars for a month. MRS. LYMAN STROUD. WANTED FOR MURDER. $500. He looked like a man who had not slept in a long time.
+She had seen her own name on his circulars for a month. MRS. LYMAN STROUD. WANTED FOR MURDER. $500. He looked like a man who had not slept in a long time.
 
 "You came," Bligh said. His voice was hoarse. "I didn't think you would."
 
 "You sent for us," Gideon said.
 
-He was thirty-five. He stood at her shoulder in the edge of the light with his hands empty at his sides, the way a man stands who wants the other man to see his hands. His arm touched hers through both their coats. In that whole field of dead cattle, nothing else was warm. She leaned her weight on it a little, and felt him lean back.
+He stood at her shoulder in the edge of the light with his hands empty at his sides, the way a man stands who wants the other man to see his hands. His arm touched hers through both their coats. In that whole field of dead cattle, nothing else was warm. She leaned her weight on it a little, and felt him lean back.
 
 Bligh took a pull at the flask, and looked at the lantern.
 

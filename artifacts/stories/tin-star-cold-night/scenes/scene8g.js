@@ -8,7 +8,7 @@ They had come down to Lodestone with a question, and now they stood in the alley
 
 The alley ran behind the hill lots, between board fences and ash heaps gone white, and nothing had broken a track down it since the storm but a dog. Gideon had brought her in from the lower end, past the backs of three dark houses, walking in the dog's prints, and stopped where the carriage house threw a square of black across the snow. From there, through a gap between the carriage house and the iron fence, she could see the east side of the big house, and the ground-floor window of the study, and the lamp burning in it.
 
-She was twenty-six. She had stood inside that window in silk on the afternoon of her wedding and watched Lyman Stroud, forty-seven, open a walnut box toward himself, so that only he could see inside at first, and then turn it to her.
+She had stood inside that window in silk on the afternoon of her wedding and watched Lyman Stroud, forty-seven, open a walnut box toward himself, so that only he could see inside at first, and then turn it to her.
 
 "He's still up," she said.
 
@@ -16,7 +16,7 @@ She was twenty-six. She had stood inside that window in silk on the afternoon of
 
 "How do you know all that?"
 
-"Fourteen months I walked this alley every night at eleven with a lantern, rattling doors. It was the job. Mr. Stroud liked to see the lantern go by. Said it let him sleep." He was thirty-five, and there was something flat and old in the way he said it. "I knew every bolt on this hill."
+"Fourteen months I walked this alley every night at eleven with a lantern, rattling doors. It was the job. Mr. Stroud liked to see the lantern go by. Said it let him sleep." There was something flat and old in the way he said it. "I knew every bolt on this hill."
 
 "Then tell me," she said. "How does a man get into that study at night?"
 
@@ -52,7 +52,7 @@ She felt the cold come up through the soles of her boots.
 
 "It's yours. And every day it stays empty, it's a question on his desk he can't answer without you." He looked at her steadily. "That's why he wants you back alive and unmarked. Not for love. He wants you to walk into that study and set that little gun down in its bed with your own hand, and then he wants you to be his wife, who can't say a word against him in any court in the territory."
 
-Up at the house, the shadow crossed the blind again and stopped. It stood there a long moment, a man's shape, not moving, as if he were looking out. Then it moved off. The lamp burned on.
+Up at the house, the shadow crossed the blind again and stopped. It stood there, a man's shape, not moving, as if he were looking out. Then it moved off. The lamp burned on.
 
 She pressed herself back against the boards of the carriage house without meaning to. The wood was so cold it burned through her coat.
 
@@ -77,7 +77,7 @@ They had come down to Lodestone with a question, and now they stood in the alley
 
 Nothing had broken a track down the alley since the storm but a dog. Gideon brought her in from the lower end, past the backs of three dark houses, stepping in the dog's prints. She stepped in his, so close behind him that her breath froze on the back of his collar. He stopped where the carriage house threw a square of black across the snow. She came up against his back and stayed there a moment, her cheek against his coat, before she moved to his side. Through a gap between the carriage house and the iron fence she could see the east side of the big house, and the study window, and the lamp burning low.
 
-She was twenty-six. On the afternoon of her wedding she had stood inside that window in silk and watched Lyman Stroud, forty-seven, open a walnut box toward himself so that only he could see in, and then turn it to her.
+On the afternoon of her wedding she had stood inside that window in silk and watched Lyman Stroud, forty-seven, open a walnut box toward himself so that only he could see in, and then turn it to her.
 
 "He's still up," she whispered.
 
@@ -85,7 +85,7 @@ She was twenty-six. On the afternoon of her wedding she had stood inside that wi
 
 "How do you know?"
 
-"Fourteen months I walked this alley at eleven every night with a lantern, rattling doors. Mr. Stroud liked to see the lantern go by. Said it let him sleep." He was thirty-five, and his voice was flat and old with it. "I knew every bolt on this hill."
+"Fourteen months I walked this alley at eleven every night with a lantern, rattling doors. Mr. Stroud liked to see the lantern go by. Said it let him sleep." His voice was flat and old with it. "I knew every bolt on this hill."
 
 "Then tell me how a man gets into that study at night."
 

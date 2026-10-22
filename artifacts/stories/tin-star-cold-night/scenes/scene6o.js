@@ -8,11 +8,11 @@ She said it standing by the table with her hands flat on the boards, the way she
 
 "Say what you're asking," he said. "All of it."
 
-"I'm asking you to ride north with me. Not to Lodgepole and a westbound. North. Over the Missouri and through the breaks and across the Milk and on to the boundary, and over it." She was twenty-six, and she heard her voice come out level, and was proud of it. "And I'm asking you not to turn around when we get there."
+"I'm asking you to ride north with me. Not to Lodgepole and a westbound. North. Over the Missouri and through the breaks and across the Milk and on to the boundary, and over it." She heard her voice come out level, and was proud of it. "And I'm asking you not to turn around when we get there."
 
 He took his time answering.
 
-He was thirty-five. She could see him adding it up, the way he added up wood and lantern oil and miles. A horse for her. Grub for ten days, more. The river ice in February, which might hold and might not. The breaks, which were a maze of gullies and cutbanks where a man could ride in circles till he died. And past all of that, a country where nobody knew his name, for good or ill.
+She could see him adding it up, the way he added up wood and lantern oil and miles. A horse for her. Grub for ten days, more. The river ice in February, which might hold and might not. The breaks, which were a maze of gullies and cutbanks where a man could ride in circles till he died. And past all of that, a country where nobody knew his name, for good or ill.
 
 "There's a name in Lodestone I'd be leaving," he said.
 
@@ -52,7 +52,7 @@ He put his hand flat against her cheek. His palm was rough and warm, and she fel
 
 She kissed him.
 
-She went up on her toes to do it, and her mouth found his, and for a moment he was so still she was afraid. Then his other hand came up to the back of her head and he kissed her back, slowly, deeply, the way a man drinks when he's been a long time thirsty and is afraid to spill any. She held onto the front of his shirt. The room went away. There was only the warmth of him, and his mouth, and the stove's heat on her side. The wind outside that had nothing to do with them.
+She went up on her toes to do it, and her mouth found his, and for a moment he was so still she was afraid. Then his other hand came up to the back of her head and he kissed her back, slowly, deeply, the way a man drinks when he's been a long time thirsty and is afraid to spill any. She held onto the front of his shirt. The room went away. There was only the warmth of him, and his mouth, and the stove's heat on her side, and the wind outside that had nothing to do with them.
 
 When he drew back, he didn't go far.
 
@@ -81,7 +81,7 @@ The door shuddered in the wind. The storm had only begun. The saddlebag hung on 
 
 She felt his fingers tighten around hers when she said *with you*. Only that, a small hard squeeze. It went up her arm and lodged under her breastbone.
 
-She was twenty-six. Gideon was thirty-five, and he looked down at their joined hands for a long time, and she felt him add it up through his palm. The horse. The grub. The river ice. The breaks. And past all of it a country where his name meant nothing.
+He looked down at their joined hands for a long time, and she felt him add it up through his palm. The horse. The grub. The river ice. The breaks. And past all of it a country where his name meant nothing.
 
 "I'd be leaving a name in Lodestone," he said.
 
@@ -91,7 +91,7 @@ She was twenty-six. Gideon was thirty-five, and he looked down at their joined h
 
 "I know." Her voice shook. "I'm asking you to leave it. For me. I'm asking for me, over the thing you've wanted for two years."
 
-His hand went still in hers. She felt her own pulse in her palm against his, fast, frightened. The quiet went on, and her face began to burn, and she thought she had been wrong about every look.
+His hand stopped in hers. She felt her own pulse in her palm against his, fast, frightened. The quiet went on, and her face began to burn, and she thought she had been wrong about every look.
 
 Then he stood and drew her up with him by the hand, and she was standing against him with her head tipped back. His face was open in a way she had never seen.
 

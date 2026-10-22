@@ -14,7 +14,7 @@ export default {
 
 The lamp hissed softly. Outside the wind leaned on the logs and let go.
 
-She was twenty-six years old and she had stood up before a preacher on the eighteenth of December in a gray silk dress her father had paid for with money he did not have.
+She had stood up before a preacher on the eighteenth of December in a gray silk dress her father had paid for with money he did not have.
 
 "How does a court come to say it never was?"
 
@@ -38,7 +38,7 @@ Gideon nodded slowly. "A traveling preacher out of Dakota, one night in Lodeston
 
 "Where would that be?"
 
-"A stranger in Lodestone sleeps two places. The Lodestar, which is Stroud's, and Signe Lund's boardinghouse on Second Street, which is not." His mouth tightened. "Signe's thirty-one and keeps a register. She keeps it the way her mother kept it in Christiania, every name and every town and every trade, in ink. She'll not tear out a page for any man alive. If Doak slept at Signe's, he wrote himself down in her book."
+"A stranger in Lodestone sleeps two places. The Cattleman's, which is Stroud's, and Signe Lund's boardinghouse on Second Street, which is not." His mouth tightened. "Signe's thirty-one and keeps a register. She keeps it the way her mother kept it in Christiania, every name and every town and every trade, in ink. She'll not tear out a page for any man alive. If Doak slept at Signe's, he wrote himself down in her book."
 
 "I'd bet on Signe's," he said. Stroud wouldn't want a preacher in his own hotel the night before his wedding, drinking at his bar, telling the clerk his business."
 
@@ -54,7 +54,7 @@ She looked at him.
 
 "And the witness." He set his finger on the table. "There were two lines for witnesses on that form. Kimbrough signed one, thirty-nine and pleased with himself. The other stayed empty. I'd wager it was meant for Orrin Bligh. A sheriff's name on a wedding certificate is good for a man who wants the town to know who stands with him. Bligh never put pen to it. There was a line on that form with no name on it, and Bligh, fifty-four and scared of his own shadow, knows why."
 
-She sat very still.
+She didn't move.
 
 "That's three," she said.
 
@@ -76,7 +76,7 @@ She turned her ring finger with her thumb, though there was no ring on it.
 
 The lamp burned white between them. She thought of a ledger in a boardinghouse on Second Street, open on a desk under a window, and a narrow man in a frayed stock dipping a pen and writing his own name and his own town in a hand she would know.
 
-He was thirty-five, and he had just laid her freedom out on a plank table in three plain pieces, and none of them was in this room.
+He had just laid her freedom out on a plank table in three plain pieces, and none of them was in this room.
 
 "It's in Lodestone," she said.
 
@@ -93,7 +93,7 @@ He was thirty-five, and he had just laid her freedom out on a plank table in thr
 
 The lamp hissed. Outside the wind leaned on the logs and let go.
 
-She was twenty-six, and on the eighteenth of December she had stood up before a preacher in gray silk her father had paid for with money he didn't have. She could still feel the weight of that silk on her shoulders, and the cold of the ring going over her knuckle, and her skin crawled at both. She pressed her knee harder against Gideon's without meaning to. His hand came down under the table and rested on it, warm through her skirt, and stayed.
+On the eighteenth of December she had stood up before a preacher in gray silk her father had paid for with money he didn't have. She could still feel the weight of that silk on her shoulders, and the cold of the ring going over her knuckle, and her skin crawled at both. She pressed her knee harder against Gideon's without meaning to. His hand came down under the table and rested on it, warm through her skirt, and stayed.
 
 "How does a court come to say it never was?"
 
@@ -113,7 +113,7 @@ He nodded slowly. "A traveling preacher out of Dakota, one night in Lodestone, g
 
 "Where would that be?"
 
-"A stranger in Lodestone sleeps two places. The Lodestar, which is Stroud's. And Signe Lund's on Second Street, which isn't." His mouth went tight. "Signe's thirty-one and keeps a register the way her mother kept it in Christiania, every name and town and trade in ink, and she'll not tear a page out for any man alive. I'd bet on Signe's."
+"A stranger in Lodestone sleeps two places. The Cattleman's, which is Stroud's. And Signe Lund's on Second Street, which isn't." His mouth went tight. "Signe's thirty-one and keeps a register the way her mother kept it in Christiania, every name and town and trade in ink, and she'll not tear a page out for any man alive. I'd bet on Signe's."
 
 His thumb moved on her knee as he talked, slow, back and forth, and she was not sure he knew he was doing it. She knew. She felt each pass of it all the way up the inside of her leg.
 
@@ -149,7 +149,7 @@ She turned her bare ring finger with her thumb.
 
 She thought of a ledger lying open on a desk in a boardinghouse on Second Street, and a narrow man in a frayed stock dipping a pen and writing his own name and his own town.
 
-He was thirty-five, and he had just laid her freedom on a plank table in three plain pieces, and not one of them was in this room. The only thing in this room was him. His shoulder against hers. His breath. The heat coming off him through his shirt into her arm. Her own heat answering it until her face burned and she had to look at the lamp.
+He had just laid her freedom on a plank table in three plain pieces, and not one of them was in this room. The only thing in this room was him. His shoulder against hers. His breath. The heat coming off him through his shirt into her arm, and her own heat answering it until her face burned and she had to look at the lamp.
 
 "It's in Lodestone," she said.
 

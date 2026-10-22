@@ -12,7 +12,7 @@ The voice came up the slope to the cabin as plain as if he'd been standing at th
 
 Gideon was at her shoulder with the Winchester. He didn't tell her to get back from the glass. He only stood close enough that she could feel him there, and waited to see what she would do.
 
-She was twenty-six years old, and she had been running from that voice for twenty-three days. She thought of the parlor. The lilies. Royal Kimbrough, thirty-nine, taking off his gloves, one finger at a time, to sign his name under hers as witness. *I do so witness.*
+She had been running from that voice for twenty-three days. She thought of the parlor. The lilies. Royal Kimbrough, thirty-nine, taking off his gloves, one finger at a time, to sign his name under hers as witness. *I do so witness.*
 
 She put her mouth to the gap in the frame where the chinking had dried and fallen out.
 
@@ -32,7 +32,7 @@ The paper. Not the gold. She noted that, cold, the way she'd note a wrong figure
 
 "Pruett walks." Kimbrough said it easily. "You come down, you bring me the paper, and Pruett goes wherever he likes. Down to the Lodgepole siding and onto any train he fancies. Helena. Chicago. China. My word on it, and Mr. Stroud's. I've got no quarrel with Gideon Pruett." A pause, just long enough. "We're old acquaintances, him and me. Isn't that so, Marshal?"
 
-Gideon said nothing. She felt him go still beside her, so still she couldn't hear him breathe.
+Gideon said nothing. She felt him stop beside her, so completely she couldn't hear him breathe.
 
 "And if I don't come down?" she called.
 
@@ -40,7 +40,7 @@ Gideon said nothing. She felt him go still beside her, so still she couldn't hea
 
 She looked at Gideon.
 
-He was thirty-five, and his face had gone flat and careful, every line of it closed. But his eyes weren't closed. His eyes were on her, and in them she saw that he had already done the arithmetic, the wood and the cartridges and the three men in the willows, and that it came out to a number he didn't want her to see.
+His face had gone flat and careful, every line of it closed. But his eyes weren't closed. His eyes were on her, and in them she saw that he had already done the arithmetic, the wood and the cartridges and the three men in the willows, and that it came out to a number he didn't want her to see.
 
 "Don't," he said quietly. "Whatever you're thinking. Don't."
 
@@ -77,7 +77,7 @@ The voice came up the slope as if he stood at the door. It went into her ears an
 
 Gideon came up behind her. She didn't hear him. She felt him, the heat of his body at her back, a hand's width away, and then closer, his chest just touching her shoulder blades. He didn't speak. He held the Winchester down along his leg and stood there, and she leaned back the smallest amount until she felt him take her weight.
 
-She was twenty-six, and she had run from that voice for twenty-three days.
+She had run from that voice for twenty-three days.
 
 She put her mouth to the gap in the logs where the chinking had fallen out. Cold air came through it against her lips.
 
@@ -97,13 +97,13 @@ The paper. Not the gold. Her mind caught on it, cold and clear, even while her s
 
 "Pruett walks. You come down with the paper, he goes where he likes. The Lodgepole siding and any train he fancies. My word on it, and Mr. Stroud's." A pause, timed like a card laid down. "We're old acquaintances, him and me. Isn't that so, Marshal?"
 
-Behind her Gideon went still. She felt it all down her back, every muscle in him locking at once, and his breath stopping against her hair.
+Behind her Gideon froze. She felt it all down her back, every muscle in him locking at once, and his breath stopping against her hair.
 
 "And if I stay?"
 
 "Then I wait." Pleasant. Unhurried. "I've got men and horses and a fire in the willows. You've got a little wood and a man who'll get very cold on your account. I'd hate that on your conscience. I'd hate for anything to come to Pruett because of you." He let it hang in the dry air. "It's a long night up here, ma'am. Longer than you know."
 
-She turned her head. Gideon's face was right there over her shoulder, flat, closed, every line shut. But his eyes weren't shut. She saw the arithmetic in them, the wood and the brass and three men in the willows. The sum he didn't want her to read.
+She turned her head. Gideon's face was right there over her shoulder, flat, closed, every line shut. But his eyes weren't shut. She saw the arithmetic in them, the wood and the brass and three men in the willows, and the sum he didn't want her to read.
 
 "Don't," he said, so low only she could hear. His breath was warm on her ear. "Whatever's in your head. Don't."
 
@@ -113,7 +113,7 @@ She turned her head. Gideon's face was right there over her shoulder, flat, clos
 
 "And if it's cheaper this time?"
 
-"Then I ride to a train while you ride down to Lodestone with your wrists tied to a saddle horn." He was thirty-five, and she felt his whole chest go tight against her back as he said it. "I'd sooner freeze in here with you."
+"Then I ride to a train while you ride down to Lodestone with your wrists tied to a saddle horn." She felt his whole chest go tight against her back as he said it. "I'd sooner freeze in here with you."
 
 Her hands were shaking. She pressed them flat against the logs. The cold of the wood bit her palms, and behind her his heat soaked into her back, and she stood caught between the two.
 

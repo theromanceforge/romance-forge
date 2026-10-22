@@ -58,13 +58,13 @@ She put her hand on his chest. Under the wool his heart was going steady.
 
 She heard it. She held still with her palm on his heart and let it come into her.
 
-She was twenty-six. Three days ago she had been grateful for every wall in this cabin. Now the walls were only a place to be found.
+Three days ago she had been grateful for every wall in this cabin. Now the walls were only a place to be found.
 
 He bent his head and kissed her, once, in the doorway, with the cold pouring in around them and the sun on both their faces. It was short and his lips were cold and the inside of his mouth was warm. He drew back no more than an inch.
 
 "We can't stay," he said. "Not long. A day at most. Staying's a thing we do on purpose now."
 
-The cottonwood cracked again down by the creek. Far off, past the bend, so faint she couldn't be sure, a crow called. The sundogs had faded to two pale smudges. The crust glittered all the way down to the frozen water. He was thirty-five, and he stood in the doorway with his hand over hers on his heart. The whole white country lay open in front of them, clean and hard and readable, every direction open, and every direction a place where someone could follow.`,
+The cottonwood cracked again down by the creek. Far off, past the bend, so faint she couldn't be sure, a crow called. The sundogs had faded to two pale smudges. The crust glittered all the way down to the frozen water. He stood in the doorway with his hand over hers on his heart. The whole white country lay open in front of them, clean and hard and readable, every direction open, and every direction a place where someone could follow.`,
   textHot: `The silence woke her.
 
 [player_name] lay in the dark under the buffalo robe and felt the wrongness before she could name it. Her whole body had braced against the wind for three days, every muscle set against that long leaning roar, and now the roar was gone and her body didn't know what to do with itself. Her ears rang with the quiet.
@@ -115,7 +115,7 @@ She slid one hand out of the robe and laid it on his chest. The cold bit her fin
 
 "It's both." He pressed her hand flat with his own. "In the storm nobody could get at us. Now every track we make sits on that crust a week like ink. Every man who's been sitting out the weather is pulling his boots on."
 
-She was twenty-six, and three days ago she had been grateful for every wall. Now her skin prickled with being seen, as if the whole bright country were looking at her through the open door.
+Three days ago she had been grateful for every wall. Now her skin prickled with being seen, as if the whole bright country were looking at her through the open door.
 
 He bent and kissed her.
 
@@ -125,7 +125,7 @@ He drew back no more than an inch. His breath and hers made one cloud.
 
 "We can't stay," he said. "A day at the most. Staying is something we'd have to mean now."
 
-The cottonwood cracked again by the creek. Far off, past the bend, a crow called, or she thought so. The sundogs had gone to pale smudges. He was thirty-five, and his hand was warm at the small of her back, and hers was on his heart. The white country lay open below them, glittering, readable, every direction clear and every direction a place where someone could follow.`,
+The cottonwood cracked again by the creek. Far off, past the bend, a crow called, or she thought so. The sundogs had gone to pale smudges. His hand was warm at the small of her back, and hers was on his heart. The white country lay open below them, glittering, readable, every direction clear and every direction a place where someone could follow.`,
   choices: [
     { id: "scene8e", text: "Ride for Lodgepole siding and take the first train to Lodestone", textHot: "Hold his mittened hand and ride for the train to Lodestone" },
     { id: "scene8k", text: "Turn north with the sun on your right shoulder", textHot: "Kiss him in the doorway, then turn north" }

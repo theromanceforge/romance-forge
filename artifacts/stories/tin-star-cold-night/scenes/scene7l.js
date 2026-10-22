@@ -12,7 +12,7 @@ The coffee began to tick in the pot. He watched it.
 
 "She came to the jail the morning after," he said. "Early. Before they'd cut him down. Somebody'd run to tell her and she came in her apron with flour on her arms and stood in the door of my office and looked at the empty cell. She didn't cry. She didn't shout. She looked at the cell and then she looked at me and she said, *You told me he'd be safe in here. You told me that to my face on Thursday.*"
 
-He was thirty-five, and he said it without any change in his voice, but his hands had stopped moving on his knees.
+He said it without any change in his voice, but his hands had stopped moving on his knees.
 
 "Had you?"
 
@@ -30,7 +30,7 @@ He was thirty-five, and he said it without any change in his voice, but his hand
 
 The coffee was bitter. She drank it anyway, for something to do with her mouth that wasn't speaking.
 
-She was twenty-six, and she had spent three weeks thinking of the killing she saw as hers. Her burden, her danger, her secret to carry or set down. Now she saw how far back it ran. Behind Coyle in the snow was a forged draft. Behind the draft was a man under a trestle. And behind that man was a woman in an apron with flour on her arms, sitting in the dirt.
+She had spent three weeks thinking of the killing she saw as hers. Her burden, her danger, her secret to carry or set down. Now she saw how far back it ran. Behind Coyle in the snow was a forged draft. Behind the draft was a man under a trestle. And behind that man was a woman in an apron with flour on her arms, sitting in the dirt.
 
 "If you clear your name," she said slowly, "you clear his."
 
@@ -40,7 +40,7 @@ She was twenty-six, and she had spent three weeks thinking of the killing she sa
 
 "She'd want names. She'd want the men who stood under that trestle with lanterns." His jaw moved. "I've got a few. I've never had the proof to say them out loud."
 
-The wind leaned on the wall and let go. In the gray light she could see the pale stripe on his left hand where a glove had worn through. The line between his eyes that never quite smoothed out. The way he sat, braced, as if waiting for something to be thrown at him.
+The wind leaned on the wall and let go. In the gray light she could see the pale stripe on his left hand where a glove had worn through, and the line between his eyes that never quite smoothed out, and the way he sat, braced, as if waiting for something to be thrown at him.
 
 "Clearing it means going back," she said. "Doesn't it. Standing in front of her."
 
@@ -48,7 +48,7 @@ The wind leaned on the wall and let go. In the gray light she could see the pale
 
 She set the cup down on the crate. The grounds had settled to the bottom, black.
 
-Outside, the gray was growing. The woodpile along the wall had a bare stretch at the end of it now, plank floor showing. She sat on the bunk with the robe around her and the taste of thin coffee in her mouth and the whole long chain of it in the room with them, from a sister in an apron to a cashier in the snow. Gideon across from her with his hands open on his knees, telling her the one thing he was most afraid of, as if she were someone it was safe to tell it to.`,
+Outside, the gray was growing. The woodpile along the wall had a bare stretch at the end of it now, plank floor showing. She sat on the bunk with the robe around her and the taste of thin coffee in her mouth and the whole long chain of it in the room with them, from a sister in an apron to a cashier in the snow, and Gideon across from her with his hands open on his knees, telling her the one thing he was most afraid of, as if she were someone it was safe to tell it to.`,
   textHot: `Gideon ground the coffee at first light, the box mill squeaking between his knees, and when the pot was on the stove he said, "Jory had a sister."
 
 [player_name] sat up on the bunk with the robe round her shoulders. Her body was stiff with the night and warm under the fur. The cold of the cabin found her face and her bare hands at once. The window had gone the gray of dishwater. In daylight the storm seemed smaller. Only wind.
@@ -57,7 +57,7 @@ Outside, the gray was growing. The woodpile along the wall had a bare stretch at
 
 The pot began to tick. He poured, and held the cup out to her without looking, and she took it, and his fingers brushed hers on the tin. The heat of the cup went into her palms and up her wrists. She held it close against her chest and felt it there.
 
-"She came to the jail the morning after. Before they'd cut him down. Apron, flour to the elbows. She stood in my office door and looked at the empty cell." He was thirty-five, and his voice didn't change, but she saw his hands go still on his knees. "She said, *You told me he'd be safe in there. You told me that to my face on Thursday.*"
+"She came to the jail the morning after. Before they'd cut him down. Apron, flour to the elbows. She stood in my office door and looked at the empty cell." His voice didn't change, but she saw his hands stop on his knees. "She said, *You told me he'd be safe in there. You told me that to my face on Thursday.*"
 
 "Had you?"
 
@@ -75,7 +75,7 @@ The coffee burned her tongue. She drank it anyway. She needed the heat going dow
 
 [player_name] felt it settle in her, heavy and cold, under the warmth of the coffee.
 
-She was twenty-six, and for three weeks she had thought of the killing behind the carriage house as hers. Her danger. Her secret. Now she felt how far back it reached, a chain going down into the dark, link by link: a cashier in the snow, a forged draft, a man under a trestle, a woman in an apron sitting in the dirt.
+For three weeks she had thought of the killing behind the carriage house as hers. Her danger. Her secret. Now she felt how far back it reached, a chain going down into the dark, link by link: a cashier in the snow, a forged draft, a man under a trestle, a woman in an apron sitting in the dirt.
 
 She put her cup down. She got up off the bunk with the robe still round her and crossed the cold floor in her stocking feet. The boards bit her soles, and she sat down on the end of the crate beside him, close, her hip against his.
 
@@ -89,7 +89,7 @@ He didn't look at her. She felt him breathe out.
 
 "The men under the trestle with lanterns." His jaw set. "I have a few. Never the proof to say them aloud."
 
-His hands lay open on his knees. She looked at them. The pale stripe across the left where a glove had worn through. The two scarred fingertips. They were very still, and she knew now what that stillness cost him.
+His hands lay open on his knees. She looked at them. The pale stripe across the left where a glove had worn through. The two scarred fingertips. They didn't move, and she knew now what that cost him.
 
 She laid her own hand on his wrist.
 

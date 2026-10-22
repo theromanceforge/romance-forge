@@ -38,7 +38,7 @@ They had not moved. They sat their horses and looked at Hob lying in the snow an
 
 She stood there with the empty derringer in her hand. The barrels were warm. There was a smell of burnt powder, faint and sweet, and a ringing in her ears.
 
-She was twenty-six years old, and she had just shot a man who had once blushed when she thanked him.
+She had just shot a man who had once blushed when she thanked him.
 
 Gideon came to her. He did not take the derringer from her. He put his hand over hers, over the gun and her fingers both, and held them, and looked into her face. His own face was scraped raw along one cheek and there was snow in his eyebrows and his hat was gone.
 
@@ -60,7 +60,7 @@ Hob Gentry was making a sound in the snow, a thin high sound like wind in a stov
 
 She had nothing to say to that. Gideon pulled the red muffler off Hob and wadded it hard against the hole, and Hob screamed, and Gideon held it there.
 
-"Listen to me," Gideon said to her, without looking up. He was thirty-five and he sounded it, every year. "When anybody asks you, and they will, that shot was mine. You hear? It was my gun and my shot."
+"Listen to me," Gideon said to her, without looking up. He sounded old. "When anybody asks you, and they will, that shot was mine. You hear? It was my gun and my shot."
 
 She looked down at the little derringer with its white ribbon. The ribbon had a fleck of powder on it, gray on white, and the engraving on the side plate caught what light there was.
 
@@ -101,7 +101,7 @@ They sat their horses and looked at Hob, and at Gideon, and at her. One of them 
 
 She stood holding the empty derringer. The barrels were warm. A faint sweet smell of burnt powder hung in the cold, and her ears rang.
 
-She was twenty-six years old, and she had just shot a man who had once blushed when she thanked him. Her knees were water. Her whole body was shaking now, from the soles of her feet up, in long hard shudders she couldn't stop.
+She had just shot a man who had once blushed when she thanked him. Her knees were water. Her whole body was shaking now, from the soles of her feet up, in long hard shudders she couldn't stop.
 
 Gideon came to her. He didn't take the gun. He put his hand over hers, over the derringer and her fingers both, and held on. Then he pulled her in against him, hard, rifle and all, and she pressed her face into his coat and felt him shaking too. His cheek was scraped raw. There was snow in his eyebrows and his hat was gone. His breath was hot and ragged in her hair.
 
@@ -123,7 +123,7 @@ Hob was making a thin high sound in the snow like wind in a stovepipe. Gideon le
 
 She had no answer. Gideon pulled the red muffler loose and wadded it against the hole, and Hob screamed, and Gideon held it.
 
-"Listen to me," Gideon said, not looking up. He was thirty-five and he sounded every year of it. "When anybody asks, and they will, that shot was mine. Hear me? My gun and my shot."
+"Listen to me," Gideon said, not looking up. He sounded old and bone-tired. "When anybody asks, and they will, that shot was mine. Hear me? My gun and my shot."
 
 She looked down at the derringer in her fist. There was a fleck of powder on the white ribbon, gray on white, and the engraving on the side plate caught what light there was.
 

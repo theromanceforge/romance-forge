@@ -8,13 +8,13 @@ Gideon had been reaching for another stick of wood. He stopped with it in his ha
 
 "Go on."
 
-"I'd gone down the back hall. The parlor was hot, and Lyman's guests were talking about cattle prices, and I wanted one minute where nobody was looking at me in that dress." She was twenty-six, and the dress had been ivory faille, and she had hated it from the first fitting. "The back hall runs past the kitchen. The yard door opened while I was standing there and a man came in out of the snow."
+"I'd gone down the back hall. The parlor was hot, and Lyman's guests were talking about cattle prices, and I wanted one minute where nobody was looking at me in that dress." The dress had been ivory faille, and she had hated it from the first fitting. "The back hall runs past the kitchen. The yard door opened while I was standing there and a man came in out of the snow."
 
 "What time?"
 
 "After the soup. Before the cake. The sheriff hadn't left yet. I heard him laughing in the parlor."
 
-Gideon put the stick in the stove and shut the door on it and sat down on the crate. He was thirty-five, and he sat the way she had seen him sit only once before, in the bunkhouse with the certificate under the lamp: forearms on his knees, still, all of him listening.
+Gideon put the stick in the stove and shut the door on it and sat down on the crate. He sat the way she had seen him sit only once before, in the bunkhouse with the certificate under the lamp: forearms on his knees, still, all of him listening.
 
 "Tell me what he looked like," he said. "Slow. Don't tell me what you think. Tell me what you saw."
 
@@ -75,7 +75,7 @@ The fire had burned down to a red bed, and the drift outside had climbed past th
 
 His forehead didn't move against hers. She felt him listening with his whole body.
 
-She was twenty-six, and she had stood in Lyman's back hall in ivory faille that night with her ribs aching from the lacing. The memory came up into her as if it lived in her skin. Gideon was thirty-five, and she could feel the tension in him through that one small place where they touched.
+She had stood in Lyman's back hall in ivory faille that night with her ribs aching from the lacing. The memory came up into her as if it lived in her skin. She could feel the tension in him through that one small place where they touched.
 
 "Thin," she said. "Narrow shoulders. A brown overcoat too big for him, wet on top. No gloves. Red hands. He asked the cook for Mr. Stroud, and he said please."
 
@@ -103,7 +103,7 @@ She opened her eyes. His were open too, an inch away, and they were not looking 
 
 "Then don't. Not ever." He drew back a little, enough to see her. His hand came up and rested along her jaw, his thumb under her ear, and she felt her pulse leap up against it. "Coyle never went out without gloves in his life. Something sent him out of his house in a hurry."
 
-She sat very still under his hand. Her heart was going hard and her skin was hot where his palm lay, and in her head two things came together and locked, the thin man at the door and the dark shape folding into the snow.
+She didn't move under his hand. Her heart was going hard and her skin was hot where his palm lay, and in her head two things came together and locked, the thin man at the door and the dark shape folding into the snow.
 
 "Then the man who swore against you is dead," she said.
 
@@ -125,7 +125,7 @@ The thought went through her like cold water. She had been so busy that night wi
 
 "I know every word. I've had two years." He looked at the pencil in his coat on the peg, and back at her mouth, and then her eyes. "But I'd rather you set down what you just told me first, and let me put my name under yours."
 
-The stove had burned to coals. He sat close enough that his knee touched hers through her skirt, and he didn't move it. She didn't move hers. The dead man had a name now, and it hung in the warm air between their two faces.`,
+The stove had burned to coals. He sat close enough that his knee touched hers through her skirt, and he didn't move it. She didn't move hers. The dead man had a name now, and it hung in the warm air between their two faces. She reached past him for the pencil.`,
   choices: [
     { id: "scene6m", text: "Write it all down and have him sign beneath you", textHot: "Write it all down against his shoulder and have him sign under you" },
     { id: "scene6n", text: "Ask him what Coyle swore to, word for word", textHot: "Hold his hand while he tells you what Coyle swore to" }

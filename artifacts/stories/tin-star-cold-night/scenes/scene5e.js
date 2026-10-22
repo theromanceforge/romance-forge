@@ -46,7 +46,7 @@ She didn't get to a hundred.
 
 She slept the whole night through. She didn't know it until she woke, and when she woke she didn't know where she was. There was gray at the window. There was fur against her cheek. The stove had burned low, and the cold had crept in close over the robe. Her right arm was outside the fur, hanging over the edge of the bunk, and her hand was in his hair.
 
-She lay very still.
+She didn't move.
 
 He was asleep. She could tell. He had slid down a little against the post, and his head had tipped back onto the edge of the bunk beside her pillow. The Winchester lay across his lap with one hand loose on the stock. His face was turned toward her. Thirty-five, the widow had said. Asleep, he looked like someone else: younger, and plainer, and very tired. There was a cut healing on his lower lip from the cold. There were gray hairs at his temple. She could see them now in the dawn, a hand's width from her eyes. She could feel the rest under her fingers, thick and coarse and warm at the roots, a little damp where the snow had melted in it last night and never quite dried.
 
@@ -83,7 +83,7 @@ Her thigh felt bare where it had ridden for three weeks. Tender. She pressed her
 
 The word went into her and stayed.
 
-He shifted against the post, and the bunk moved, and she felt it in her hip. His head was so near her hand. She told herself she would only lay her arm along the edge of the bunk, outside the robe, so it would be near. She did. The cold took her forearm at once. She left it there, a foot from his hair, and closed her eyes on that. She was twenty-six, and she had not slept a whole night since December. She had slept in pieces, in her clothes, with her hand on her leg. She intended to do it again. She meant to lie awake and listen.
+He shifted against the post, and the bunk moved, and she felt it in her hip. His head was so near her hand. She told herself she would only lay her arm along the edge of the bunk, outside the robe, so it would be near. She did. The cold took her forearm at once. She left it there, a foot from his hair, and closed her eyes on that. She had not slept a whole night since December. She had slept in pieces, in her clothes, with her hand on her leg. She intended to do it again. She meant to lie awake and listen.
 
 She listened to him. His breathing was slow, even, a foot from her mouth. She listened to the stove. Her body was heavy and warm in the fur, every muscle aching from the ride. The ache began to melt the way frost goes off a window when the stove gets going, from the edges in. Her shoulders went. Her hands. The backs of her knees. She thought, I'll count his breaths to a hundred.
 
@@ -95,7 +95,7 @@ She didn't move. She didn't breathe. She lay with her cheek on the fur and felt 
 
 The cold had come over the robe while she slept. She felt it on her shoulder and the rim of her ear. Everywhere else she was warm, and her hand in his hair was warmest of all, as if all the heat left in the room had gathered there.
 
-He was asleep. His head had tipped back against the edge of the bunk beside her pillow, his face turned toward her, a hand's width from her eyes. Gideon was thirty-five, and asleep he looked it and didn't: lines at his eyes, gray at the temple, a split on his lower lip from the cold, and his mouth gone soft. The rifle lay across his lap with his fingers slack on the stock.
+He was asleep. His head had tipped back against the edge of the bunk beside her pillow, his face turned toward her, a hand's width from her eyes. Asleep, he looked both younger and older than his years: lines at his eyes, gray at the temple, a split on his lower lip from the cold, and his mouth gone soft. The rifle lay across his lap with his fingers slack on the stock.
 
 She felt his breath on her wrist.
 
@@ -107,7 +107,7 @@ She had slept. All night. With the gun out of reach and her hand in a man's hair
 
 She wanted to slide her fingers down to his temple. She wanted to touch the split on his lip. She kept her hand exactly where it was and felt the wanting fill her up, warm and heavy, from her chest to her knees.
 
-A horse stamped in the shed. The shed rope hummed. Last night he'd said he would go out to them at first light. She should sleep on, and she'd said she could hold a rope as well as he could.
+A horse stamped in the shed. The shed rope hummed. Last night he'd said he would go out to them at first light, and she should sleep on, and she'd said she could hold a rope as well as he could.
 
 His breathing changed under her wrist. Shorter. His fingers moved on the rifle stock.
 

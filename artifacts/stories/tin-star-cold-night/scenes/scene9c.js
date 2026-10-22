@@ -10,9 +10,9 @@ The river was a road here, flat and wide and swept nearly bare by the wind, the 
 
 "Lashing's gone," he said.
 
-She looked. The rawhide that held her toe under the crossbar had worn through where it rubbed on the frame. The shoe had been slopping loose at every step for the last mile. She had felt it and thought it was her own legs giving out. She was twenty-six, and she had never walked so far in her life, and her legs were giving out. Her face felt stiff as a pan of frozen lard under the wool he had wound round it. She could not feel the end of her nose at all.
+She looked. The rawhide that held her toe under the crossbar had worn through where it rubbed on the frame. The shoe had been slopping loose at every step for the last mile. She had felt it and thought it was her own legs giving out. She had never walked so far in her life, and her legs were giving out. Her face felt stiff as a pan of frozen lard under the wool he had wound round it. She could not feel the end of her nose at all.
 
-He pulled off his right mitten with his teeth and held it under his arm. From inside his coat he took a coil of babiche, thin rawhide gone stiff as wire, and put the end of it in his mouth to soften. He was thirty-five. Frost stood white in his beard and along his eyebrows. The skin over his cheekbones was a bad waxy color that she did not like. He worked fast, bare-handed, threading the strip through the webbing and round the frame and back, and every few turns he stopped and shoved the hand inside his coat against his belly and held it there, his jaw set, until the fingers would bend again.
+He pulled off his right mitten with his teeth and held it under his arm. From inside his coat he took a coil of babiche, thin rawhide gone stiff as wire, and put the end of it in his mouth to soften. Frost stood white in his beard and along his eyebrows. The skin over his cheekbones was a bad waxy color that she did not like. He worked fast, bare-handed, threading the strip through the webbing and round the frame and back, and every few turns he stopped and shoved the hand inside his coat against his belly and held it there, his jaw set, until the fingers would bend again.
 
 "Let me."
 
@@ -59,9 +59,9 @@ The river was a road here, flat and wide and swept nearly bare by the wind, the 
 
 "Lashing's gone," he said.
 
-She looked. The rawhide that held her toe under the crossbar had worn through where it rubbed on the frame. The shoe had been slopping loose at every step for the last mile. She had felt it and thought it was her own legs giving out. She was twenty-six, and she had never walked so far in her life, and her legs were giving out. Her face felt stiff as a pan of frozen lard under the wool he had wound round it. She could not feel the end of her nose at all.
+She looked. The rawhide that held her toe under the crossbar had worn through where it rubbed on the frame. The shoe had been slopping loose at every step for the last mile. She had felt it and thought it was her own legs giving out. She had never walked so far in her life, and her legs were giving out. Her face felt stiff as a pan of frozen lard under the wool he had wound round it. She could not feel the end of her nose at all.
 
-He pulled off his right mitten with his teeth and held it under his arm. From inside his coat he took a coil of babiche, thin rawhide gone stiff as wire, and put the end of it in his mouth to soften. He was thirty-five. Frost stood white in his beard and along his eyebrows. The skin over his cheekbones was a bad waxy color that she did not like. He worked fast, bare-handed, threading the strip through the webbing and round the frame and back, and every few turns he stopped and shoved the hand inside his coat against his belly and held it there, his jaw set, until the fingers would bend again.
+He pulled off his right mitten with his teeth and held it under his arm. From inside his coat he took a coil of babiche, thin rawhide gone stiff as wire, and put the end of it in his mouth to soften. Frost stood white in his beard and along his eyebrows. The skin over his cheekbones was a bad waxy color that she did not like. He worked fast, bare-handed, threading the strip through the webbing and round the frame and back, and every few turns he stopped and shoved the hand inside his coat against his belly and held it there, his jaw set, until the fingers would bend again.
 
 "Let me."
 

@@ -10,7 +10,7 @@ She rode behind Gideon on the mare from the O-Bar. They went at a walk, because 
 
 The sun stood on her right shoulder. She kept it there.
 
-She was twenty-six years old and she had never seen country like this, so wide and so empty and so white that it made her eyes ache to look at it. Gideon had rubbed lampblack under her eyes with his thumb before they set out, the way the cavalry did against the glare. She could feel it there, greasy and cold, a mark on her face she would have been ashamed of in a parlor and was glad of now.
+She had never seen country like this, so wide and so empty and so white that it made her eyes ache to look at it. Gideon had rubbed lampblack under her eyes with his thumb before they set out, the way the cavalry did against the glare. She could feel it there, greasy and cold, a mark on her face she would have been ashamed of in a parlor and was glad of now.
 
 The dead cattle began about two miles out.
 
@@ -22,7 +22,7 @@ They lay in the coulees where the storm had driven them, piled against the cutba
 
 They rode on. There was no sound but the creak of the saddles and the crunch of the horses' hooves through the crust and, once, far off, a sharp crack like a rifle shot that made her flinch. A cottonwood splitting in the cold, Gideon said. She had not known trees could do that.
 
-By noon they had come down off the high ground into a long shallow valley with a frozen creek wandering through it and willows along the banks like a gray smoke. The trail they were following ran down the valley to a crossing, where the banks came close together and the willows thinned out. Then up the far side toward the breaks of the Missouri, which lay somewhere ahead in the blue distance like a row of broken teeth.
+By noon they had come down off the high ground into a long shallow valley with a frozen creek wandering through it and willows along the banks like a gray smoke. The trail they were following ran down the valley to a crossing, where the banks came close together and the willows thinned out, and then up the far side toward the breaks of the Missouri, which lay somewhere ahead in the blue distance like a row of broken teeth.
 
 Gideon reined in on the slope above the crossing. She came up beside him and stopped.
 
@@ -40,17 +40,17 @@ She knew him at once, at three hundred yards. She would have known him at a mile
 
 Lyman Stroud, forty-seven years old. Her husband, in the eyes of the county.
 
-He had been looking at them for some while, she understood. He did not wave. He did not call out. He only lifted one hand, slowly, palm out, the way a man signals a train to stop. Then let it fall back to his side.
+He had been looking at them for some while, she understood. He did not wave. He did not call out. He only lifted one hand, slowly, palm out, the way a man signals a train to stop, and then let it fall back to his side.
 
 "How did he know?" Her voice came out very small.
 
-"He didn't know. He reasoned." Gideon's eyes did not leave the crossing. He was thirty-five, and she had seen him frightened once or twice before, but never like this, gone flat and gray and completely calm. "There's only one trail north out of this country that a cutter can use, and this is it. He's been on it since the wind dropped. He's had all morning to sit in the sun and wait."
+"He didn't know. He reasoned." Gideon's eyes did not leave the crossing. She had seen him frightened once or twice before, but never like this, gone flat and gray and completely calm. "There's only one trail north out of this country that a cutter can use, and this is it. He's been on it since the wind dropped. He's had all morning to sit in the sun and wait."
 
 "For us."
 
 "For you."
 
-She looked at the cutter. She looked at the willows that hemmed it, thick and gray and tangled. At the creek ice beyond, smooth as glass and the color of skimmed milk. At the two riders on the far bank. At the man in the fur collar standing perfectly still in the snow beside his black lacquered sleigh.
+She looked at the cutter. She looked at the willows that hemmed it, thick and gray and tangled, and at the creek ice beyond, smooth as glass and the color of skimmed milk, and at the two riders on the far bank, and at the man in the fur collar standing motionless in the snow beside his black lacquered sleigh.
 
 He had not moved. He would not move, she understood. He would stand there all day if he had to. He had never once in his life hurried toward anything, because everything he wanted had always come to him in the end.
 
@@ -69,7 +69,7 @@ She rode behind Gideon on the mare from the O-Bar. They went at a walk, because 
 
 The sun stood on her right shoulder. She kept it there.
 
-She was twenty-six and had never seen country like it, so wide and white and empty it made her eyes ache. Before they set out Gideon had rubbed lampblack under her eyes with his thumb against the glare, slowly, holding her chin in his other hand. She could still feel exactly where his thumb had gone, two greasy cold marks on her cheekbones that burned warmer than the rest of her face. She watched his back all morning. The set of his shoulders under the buffalo coat. The way he turned his head to read the country. Every time he looked back to see that she was there, her stomach turned over, slow and warm, like the first swallow of whiskey.
+She had never seen country like it, so wide and white and empty it made her eyes ache. Before they set out Gideon had rubbed lampblack under her eyes with his thumb against the glare, slowly, holding her chin in his other hand. She could still feel exactly where his thumb had gone, two greasy cold marks on her cheekbones that burned warmer than the rest of her face. She watched his back all morning. The set of his shoulders under the buffalo coat. The way he turned his head to read the country. Every time he looked back to see that she was there, her stomach turned over, slow and warm, like the first swallow of whiskey.
 
 The dead cattle began two miles out.
 
@@ -81,7 +81,7 @@ They lay in the coulees where the storm had driven them, piled against the cutba
 
 No sound but saddles creaking and hooves crunching through crust, and once, far off, a crack like a rifle that made her flinch so hard the mare sidestepped. Gideon dropped back beside her and put his gloved hand on her knee, just for a moment. The weight of it went up her thigh and into her belly and stayed. "Cottonwood," he said. "Splitting in the cold." Then he rode ahead again, and she could feel the place on her knee for a mile.
 
-By noon they'd come down off the high ground into a long shallow valley with a frozen creek wandering through it and willows along the banks like gray smoke. The trail ran down the valley to a crossing where the banks pinched close and the willows thinned. Then climbed the far side toward the breaks of the Missouri, somewhere ahead in the blue like a row of broken teeth.
+By noon they'd come down off the high ground into a long shallow valley with a frozen creek wandering through it and willows along the banks like gray smoke. The trail ran down the valley to a crossing where the banks pinched close and the willows thinned, and then climbed the far side toward the breaks of the Missouri, somewhere ahead in the blue like a row of broken teeth.
 
 Gideon reined in on the slope above the crossing. She came up beside him, close, her knee against his.
 
@@ -105,13 +105,13 @@ He'd been watching them some while, she understood. He didn't wave. He didn't ca
 
 "How did he know?" It came out very small.
 
-"He didn't know. He reasoned." Gideon's eyes never left the crossing. He was thirty-five, and she'd seen him frightened before, but never like this, gone flat and gray and entirely calm. "One trail north out of this country that a cutter can use, and this is it. He's been on it since the wind dropped. He's had all morning to sit in the sun and wait."
+"He didn't know. He reasoned." Gideon's eyes never left the crossing. She'd seen him frightened before, but never like this, gone flat and gray and entirely calm. "One trail north out of this country that a cutter can use, and this is it. He's been on it since the wind dropped. He's had all morning to sit in the sun and wait."
 
 "For us."
 
 "For you."
 
-She looked at the cutter, at the gray tangled willows hemming it, at the creek ice beyond, smooth as glass and the color of skimmed milk, at the two riders on the far bank. At the man in the fur collar standing perfectly still beside his black sleigh. He wouldn't move. He'd stand there all day. He had never in his life hurried toward anything, because everything he wanted had always come to him in the end.
+She looked at the cutter, at the gray tangled willows hemming it, at the creek ice beyond, smooth as glass and the color of skimmed milk, at the two riders on the far bank, and at the man in the fur collar standing beside his black sleigh. He wouldn't move. He'd stand there all day. He had never in his life hurried toward anything, because everything he wanted had always come to him in the end.
 
 She turned her hand over under Gideon's and gripped his fingers, hard, through two layers of leather, and felt him grip back.
 

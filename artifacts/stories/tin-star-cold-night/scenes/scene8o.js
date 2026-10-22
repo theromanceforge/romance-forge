@@ -36,7 +36,7 @@ The frost glittered on the cottonwoods. Somewhere along the creek a limb cracked
 
 She stood with her hand on his back and her forehead resting against his shoulder. She did not say anything, because nothing she could say would make any of it smaller.
 
-She was twenty-six, and she understood, standing there in the cold flood from the open door, what she had not understood before. North was freedom for her. Every mile of it was a mile further from Lyman Stroud, forty-seven, and his paper and his patient voice. But for Gideon every mile north was a mile further from the only three things he had left that were worth anything, a grave and a grudge and a name. He would be leaving them in the worst possible hands, which were the town's.
+She understood, standing there in the cold flood from the open door, what she had not understood before. North was freedom for her. Every mile of it was a mile further from Lyman Stroud, forty-seven, and his paper and his patient voice. But for Gideon every mile north was a mile further from the only three things he had left that were worth anything, a grave and a grudge and a name. He would be leaving them in the worst possible hands, which were the town's.
 
 "Then why would you go at all?" she said softly.
 
@@ -55,7 +55,7 @@ Gideon had the door open. He leaned in it with his shoulder on the jamb, coat on
 
 No wind. No sound at all. She had forgotten what no sound was.
 
-She came up behind him with the blanket round her and stood close, so close the front of the blanket touched his back, and looked out past his arm. He was warm. Even through his coat she could feel it. She leaned the last inch until her body rested along his, and felt him go still and then ease back against her.
+She came up behind him with the blanket round her and stood close, so close the front of the blanket touched his back, and looked out past his arm. He was warm. Even through his coat she could feel it. She leaned the last inch until her body rested along his, and felt him hold his breath and then ease back against her.
 
 "You asked what I'd leave behind," he said, not turning.
 
@@ -85,7 +85,7 @@ He lifted his own hand and laid it over hers, and held it flat against his shirt
 
 She stood with her hand trapped warm under his against his heart and her forehead on his shoulder, and said nothing, because nothing she could say would make any of it smaller.
 
-She was twenty-six, and standing there in the cold flood from the door she understood what she hadn't before. North was freedom for her. Every mile of it was a mile further from Lyman Stroud, forty-seven, and his paper and his patient voice. But every mile north for Gideon was a mile further from the only three things he had left worth anything, a grave and a grudge and a name. He'd be leaving them in the worst hands there were, which were the town's.
+Standing there in the cold flood from the door she understood what she hadn't before. North was freedom for her. Every mile of it was a mile further from Lyman Stroud, forty-seven, and his paper and his patient voice. But every mile north for Gideon was a mile further from the only three things he had left worth anything, a grave and a grudge and a name. He'd be leaving them in the worst hands there were, which were the town's.
 
 "Then why would you go at all?" she said softly.
 

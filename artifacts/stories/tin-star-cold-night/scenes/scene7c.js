@@ -145,9 +145,9 @@ He came into her slowly. It stung, and then it didn't, and then it was only full
 
 "Move," she told him. "Please."
 
-He moved. Slow and deep. She felt each stroke all the way up through her belly into her chest, and the heat built and built in a place low and center, gathering. She wrapped her legs around him to keep him close and found the rhythm and met it. His hand slid under her head. His breath was ragged in her ear. She dug her fingers into his back and felt the muscles working and couldn't get close enough.
+He moved. Slow and deep. She felt each stroke all the way up through her belly into her chest, and the heat built and built in a place low and center, gathering, and she wrapped her legs around him to keep him close and found the rhythm and met it. His hand slid under her head. His breath was ragged in her ear. She dug her fingers into his back and felt the muscles working and couldn't get close enough.
 
-It took her by surprise. It came up through her like a wave lifting a boat, and broke. She cried out and clung to him while her whole body clenched and loosened and shook. She felt him follow her with a sound torn out of his chest, and then go still, heavy, his face in her hair.
+It took her by surprise. It came up through her like a wave lifting a boat, and broke, and she cried out and clung to him while her whole body clenched and loosened and shook, and she felt him follow her with a sound torn out of his chest, and then go still, heavy, his face in her hair.
 
 They lay tangled under the half-fallen robe. Her skin was damp and burning. Her heart was slamming. His was too, against her ribs, slowly easing.
 

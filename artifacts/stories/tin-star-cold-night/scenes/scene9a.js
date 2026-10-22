@@ -6,9 +6,9 @@ export default {
 
 The bench was oak, worn pale down the middle by thirty years of people waiting on it. The corridor smelled of floor oil, coal smoke and wet wool. At the far end a stove the size of a hogshead roared behind an iron fender, and every man who came in from the street stopped there and held out his hands before he went anywhere else. The door across from her was varnished dark, with a brass knob worn yellow and a painted card tacked at eye level: GRAND JURY. NO ADMITTANCE.
 
-She was twenty-six. She had pinned her hair as flat as it would go and worn the plainest thing she owned, and still she felt every eye in the corridor slide over her and stop.
+She had pinned her hair as flat as it would go and worn the plainest thing she owned, and still she felt every eye in the corridor slide over her and stop.
 
-Gideon sat with his hat on his knees and his hands folded on the crown. He was thirty-five, and in that hall full of clerks and men in good boots he looked like exactly what he was, a ranch hand who had once been something else.
+Gideon sat with his hat on his knees and his hands folded on the crown. In that hall full of clerks and men in good boots he looked like exactly what he was, a ranch hand who had once been something else.
 
 "They'll call you first," he said, very low. "Before me. So there's a thing I want said plain, to you, before I say it to them, and not in there with a roomful of strangers watching your face."
 
@@ -71,9 +71,9 @@ She went out past the clerk and down the corridor and round the corner. Gideon w
 
 The bench was oak, worn pale down the middle by thirty years of people waiting on it. At the far end a stove the size of a hogshead roared behind an iron fender, and every man who came in from the street stopped there and held out his hands before he went anywhere else. The door across from her was varnished dark, with a brass knob worn yellow and a painted card tacked at eye level: GRAND JURY. NO ADMITTANCE.
 
-She was twenty-six. She had pinned her hair as flat as it would go and worn the plainest thing she owned, and still she felt every eye in the corridor slide over her and stop. The only place on her that was warm was her left side, where Gideon's shoulder pressed against hers through two layers of wool. She kept still so it would stay there.
+She had pinned her hair as flat as it would go and worn the plainest thing she owned, and still she felt every eye in the corridor slide over her and stop. The only place on her that was warm was her left side, where Gideon's shoulder pressed against hers through two layers of wool. She kept still so it would stay there.
 
-Gideon sat with his hat on his knees and his hands folded on the crown. He was thirty-five, and in that hall full of clerks and men in good boots he looked like exactly what he was, a ranch hand who had once been something else. She knew the hands on that hat. She knew the weight of them on her back in the dark, and thinking of it here sent a slow heat climbing under her collar.
+Gideon sat with his hat on his knees and his hands folded on the crown. In that hall full of clerks and men in good boots he looked like exactly what he was, a ranch hand who had once been something else. She knew the hands on that hat. She knew the weight of them on her back in the dark, and thinking of it here sent a slow heat climbing under her collar.
 
 "They'll call you first," he said, very low. "Before me. So there's a thing I want said plain, to you, before I say it to them, and not in there with a roomful of strangers watching your face."
 

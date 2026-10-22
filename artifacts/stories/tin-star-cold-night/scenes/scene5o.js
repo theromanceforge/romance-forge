@@ -12,9 +12,9 @@ She worked two fingers into the tear and drew out the roll of canvas. It came fr
 
 "I believe you."
 
-"Count them anyway." She was twenty-six and a dry-goods man's daughter, and nobody had ever done honest business with her without counting. "Then listen to me."
+"Count them anyway." She was a dry-goods man's daughter, and nobody had ever done honest business with her without counting. "Then listen to me."
 
-He leaned forward and looked at the coins without touching them. He was thirty-five, and the stove light showed every line the wind had put in his face.
+He leaned forward and looked at the coins without touching them. The stove light showed every line the wind had put in his face.
 
 She drew them toward her one at a time with her fingertip and made two stacks. Eight in one. Eight in the other. The last coin she held up between her thumb and finger.
 
@@ -50,7 +50,7 @@ The stove ticked. Snow had packed the keyhole white. She looked at the coins on 
 
 "And I saw a man shot. From a window. Behind the carriage house. Before my husband came upstairs."
 
-His face didn't change, but she saw his hand go still on the table.
+His face didn't change, but she saw his hand stop on the table.
 
 "That's why alive," he said quietly.
 
@@ -79,7 +79,7 @@ He handed it over handle first. Their fingers touched on the bone grip. She felt
 
 The canvas came out heavy into her lap. She untied it and tipped it, and the double eagles poured out into the hollow of her skirt between her knees, and lay there in a gleaming heap, warm from the stove, pressing the wool down against her thighs.
 
-She was twenty-six. She had never in her life sat in front of a man with a lapful of gold. Gideon was thirty-five, and she felt his eyes go to it, to her lap, and then lift away, quickly, to her face.
+She had never in her life sat in front of a man with a lapful of gold. She felt his eyes go to it, to her lap, and then lift away, quickly, to her face.
 
 "Hold out your hand," she said.
 

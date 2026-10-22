@@ -10,9 +10,9 @@ Gideon didn't move from the stove. The heat stood off the iron behind him, and h
 
 "I can't say it plainer." She was sitting on the edge of the bunk with her feet wrapped in his flannel shirt and her hands in her lap. "Lyman ruined you. I'm Lyman's wife. You pulled me out of a creek and brought me up here and you've been kind to me every minute, and I'd like to know whether you'd have done it for a cook named Gage who belonged to nobody."
 
-She was twenty-six. She had married a man for a torn-up note, with her eyes open. She had promised herself on the landing that night that she would never again let a man be kind to her without knowing what the kindness cost.
+She had married a man for a torn-up note, with her eyes open. She had promised herself on the landing that night that she would never again let a man be kind to her without knowing what the kindness cost.
 
-Gideon was thirty-five, and he had told her already that he didn't know. She watched him decline to say it again.
+Gideon had told her already that he didn't know. She watched him decline to say it again.
 
 He came away from the stove instead. He took the crate and set it down in front of the bunk and sat on it, so that his face was level with hers and not above it, and put his forearms on his knees.
 
@@ -36,7 +36,7 @@ She had heard men say many things to her. Lyman had told her she was the finest 
 
 "I know it is."
 
-She put her hand out. She didn't plan it. She laid her fingers along his jaw, where the stubble was coming in rough. He went still the way he had gone still when she said Lyman's name, only it was a different stillness. She could feel his pulse under her fingertips, just below his ear. It was going fast.
+She put her hand out. She didn't plan it. She laid her fingers along his jaw, where the stubble was coming in rough. He stopped the way he had when she said Lyman's name, only it was a different stillness. She could feel his pulse under her fingertips, just below his ear. It was going fast.
 
 He leaned in, or she did. Afterward she couldn't say which.
 
@@ -69,7 +69,7 @@ She hadn't known she would. Her hands knew before she did. They came up off the 
 
 "Am I your revenge?" she said. "Say it plain."
 
-She was twenty-six, and her voice shook. She felt the question in her own chest like a stone she'd swallowed. Gideon was thirty-five, and she felt him go still between her palms, not pulling away, only stopping, the way a horse stops under a hand.
+Her voice shook. She felt the question in her own chest like a stone she'd swallowed. She felt him stop between her palms, not pulling away, the way a horse stops under a hand.
 
 "Yes," he said.
 
@@ -97,7 +97,7 @@ He kissed her once more, hard, as if he couldn't help it. Then he drew back an i
 
 Her mouth stung. Her lips felt swollen and bare. Her heart was going so hard she could feel it in her fingertips where they lay in his hair, in her knees, in the soles of her feet inside his flannel shirt. Every part of her that the creek had numbed was awake now and loud, and all of it wanted him back.
 
-She didn't move away. She stayed with her forehead against his and felt the heat come off his skin. His breath on her lips, and the robe slipping on her shoulders. Three weeks she had lived inside her own body like a woman in a rented room, touching nothing, wanting nothing. Now she was all at once in every inch of it, and every inch was asking for the same thing.
+She didn't move away. She stayed with her forehead against his and felt the heat come off his skin, and his breath on her lips, and the robe slipping on her shoulders. Three weeks she had lived inside her own body like a woman in a rented room, touching nothing, wanting nothing. Now she was all at once in every inch of it, and every inch was asking for the same thing.
 
 "Then work it out," she said against his mouth.
 

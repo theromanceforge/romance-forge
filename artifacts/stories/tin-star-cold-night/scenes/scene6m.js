@@ -20,7 +20,7 @@ Now the town lay around them under the snow, the brick bank two streets over, Ly
 
 Gideon knew about the kitchen door by now. He had a name for the man who had come in out of the snow. They had talked of little else in the caboose.
 
-"Start where you started," he said. He was sitting on an upturned bucket across the harness bench from her, holding the lantern a little high so her hand didn't shadow the page. He was thirty-five, and his face in that light was all angles and patience. "Your name. Where you're from. Your age. Plain."
+"Start where you started," he said. He was sitting on an upturned bucket across the harness bench from her, holding the lantern a little high so her hand didn't shadow the page. His face in that light was all angles and patience. "Your name. Where you're from. Your age. Plain."
 
 She wet the pencil.
 
@@ -48,7 +48,7 @@ She stopped. Her hand was cramped. Her eyes were stinging.
 
 "Then I won't. Not even on paper."
 
-He looked at her a long moment across the lantern. He didn't say anything. He didn't need to.
+He looked at her across the lantern. He didn't say anything. He didn't need to.
 
 She wrote that she ran. She wrote that she took seventeen double eagles from her husband's safe, or the safe of the man said to be her husband, and that she had them yet. She didn't soften it.
 
@@ -83,7 +83,7 @@ Gideon knew about the kitchen door by now. They had talked of nothing else in th
 
 "Start plain," he said. His breath touched her ear. "Your name. Your age."
 
-She was twenty-six. Her hand shook as she wet the pencil. He saw it, and laid his hand over the top of the page to hold it flat for her, his fingers spread a half inch from hers. Gideon was thirty-five, and she could feel the warmth of his hand across that half inch as if it were touching her.
+Her hand shook as she wet the pencil. He saw it, and laid his hand over the top of the page to hold it flat for her, his fingers spread a half inch from hers. She could feel the warmth of his hand across that half inch as if it were touching her.
 
 *I, [player_name], aged twenty-six years, lately of St. Louis, being married or said to be married to Lyman Stroud of this city on the eighteenth day of December last, do state the following of my own knowledge.*
 
@@ -123,7 +123,7 @@ She felt him draw breath at that, and let it out slow, against her hair.
 
 The derringer lay in her stocking against her calf, where it had ridden for three weeks, warm from her skin. Lyman had tied a white ribbon on its grip the evening of the wedding. She had never once wondered why a cased gun has a twin.
 
-The pencil lay across the bottom of the page. The empty space under her last line waited, and Gideon's shoulder stayed against hers. His finger stayed against hers, warm in the cold room, and the town slept around them in the snow.`,
+The pencil lay across the bottom of the page. The empty space under her last line waited, and Gideon's shoulder stayed against hers. His finger stayed against hers, warm in the cold room, and the town slept around them in the snow. She wet the pencil again and set its point under her name.`,
   choices: [
     { id: "scene7a", text: "Describe the derringer for the page, engraving and all", textHot: "Draw the derringer from your stocking and describe it for the page" },
     { id: "scene7m", text: "Sign it, and let him sign beneath you", textHot: "Sign your name, then put the pencil in his fingers" }

@@ -14,7 +14,7 @@ He was sitting on the crate across from her with his forearms on his knees and h
 
 "Ranchers. Merchants. A saloonkeeper, likely. A man who runs a feed store." He spread his hands. "Men with notes at a bank. Men who've been waiting all winter to see whether their cattle are alive. Every one of them will know Lyman Stroud's name before you say it. Half of them will owe him money. None of them will want to be the one who put him in the dock and then had to walk past him on Front Street."
 
-She sat with that. She was twenty-six. She had stood in front of men who owed her father money, and men her father owed. She knew the look on a man's face when the truth would cost him.
+She sat with that. She had stood in front of men who owed her father money, and men her father owed. She knew the look on a man's face when the truth would cost him.
 
 "Then how does anyone ever get indicted?"
 
@@ -26,7 +26,7 @@ She sat with that. She was twenty-six. She had stood in front of men who owed he
 
 "That's hard."
 
-"It's the hardest thing there is." He was thirty-five, and he said it like a man who'd watched good witnesses ruin themselves by talking one sentence too long. "Silence after the truth is worth more than any speech."
+"It's the hardest thing there is." He said it like a man who'd watched good witnesses ruin themselves by talking one sentence too long. "Silence after the truth is worth more than any speech."
 
 He sat back.
 
@@ -77,7 +77,7 @@ He'd pulled the crate round to face the bunk, so close that when he sat, his kne
 
 "Ranchers. A feed-store man. A saloonkeeper. Men with notes at a bank, waiting to see if their cattle lived." He spread his hands, and one of them came to rest on his own knee an inch from hers. "Every one knows Stroud's name. Half owe him. None of them wants to be the one who put him in the dock and then passed him on Front Street."
 
-She was twenty-six, and she knew that look on a man's face, the look of a truth that would cost him. Her stomach knotted.
+She knew that look on a man's face, the look of a truth that would cost him. Her stomach knotted.
 
 "Then how does anybody get indicted?"
 
@@ -89,7 +89,7 @@ She was twenty-six, and she knew that look on a man's face, the look of a truth 
 
 "Stop."
 
-"You don't say *but it was his coat*. You let the silence say it." He was thirty-five, and she could see in his face every witness he'd watched talk one sentence too long. "Silence after the truth outweighs any speech."
+"You don't say *but it was his coat*. You let the silence say it." She could see in his face every witness he'd watched talk one sentence too long. "Silence after the truth outweighs any speech."
 
 "Ask me," she said. "Like one of them."
 

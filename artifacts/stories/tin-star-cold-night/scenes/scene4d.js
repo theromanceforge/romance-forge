@@ -66,7 +66,7 @@ The wind came up the coulee and struck the cabin, and the stovepipe rattled in i
 
 He closed his eyes. He meant it. She watched his shoulders let go, and his hands lie open on his knees, and his face lose its guard a little at a time. She had never seen him without it.
 
-Last night he had told her about a cell and a fire and a check for two hundred dollars. She had sat across the table and weighed every word of it like flour on a scale. A man could tell a story. Any man could. But a man who was lying about a cell he'd left open didn't walk six miles in front of a loaded gun with his rifle out of reach. Then go to sleep in front of it. He would have wanted it back. He would have argued for it. Gideon had told her how it worked and let her keep it.
+Last night he had told her about a cell and a fire and a check for two hundred dollars. She had sat across the table and weighed every word of it like flour on a scale. A man could tell a story. Any man could. But a man who was lying about a cell he'd left open didn't walk six miles in front of a loaded gun with his rifle out of reach, and then go to sleep in front of it. He would have wanted it back. He would have argued for it. Gideon had told her how it worked and let her keep it.
 
 She looked at the gun in her lap. She looked at the man asleep on the floor, the rifle out of his reach, the Colt on a nail across the room. She thought of a lantern going out in the snow behind a carriage house, and of how long she'd carried that alone.
 

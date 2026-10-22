@@ -8,7 +8,7 @@ It came out louder than she meant. In the small room it sounded like something d
 
 Gideon had read it on the handbill. He had read it twice, and buttoned it inside his shirt. She knew that. It didn't matter. She had not said it aloud in three weeks, not once, not even to herself in the dark, and now it was out in the room between them, and it was hers.
 
-He went still. Not the way a man goes still when he's surprised. The way a man goes still when someone has touched a sore place he thought he had covered.
+He went still. It wasn't surprise. It was a man flinching inward when someone has touched a sore place he thought he had covered.
 
 "Thank you," he said.
 
@@ -30,7 +30,7 @@ He turned around.
 
 He didn't add anything to it. He didn't ask her to believe him. He stood with his back to the stove and let the word sit. She had heard men in her father's store swear to a bill they hadn't paid. They always said more than one word.
 
-She looked at him. She thought of the handbill buttoned inside his shirt. She thought of him lying flat on the creek ice with a rope, and of five miles in the dark with his arm around her, and of the name she had just said, and how he'd gone still at it.
+She looked at him. She thought of the handbill buttoned inside his shirt. She thought of him lying flat on the creek ice with a rope, and of five miles in the dark with his arm around her, and of the name she had just said, and how he'd stopped at it.
 
 "So he ruined you," she said.
 
@@ -85,7 +85,7 @@ She felt the name leave her. It went out of her chest like a held breath, and he
 
 He had read it on a handbill. She knew that. She watched his eyes take it anyway, as if he were hearing it for the first time from the only voice that counted.
 
-He went still. His hand on her side went still with him, not lifting, only stopping. She felt the stop in her own skin.
+He went still. His hand on her side stopped with him, not lifting, only stopping. She felt the stop in her own skin.
 
 "Thank you," he said.
 

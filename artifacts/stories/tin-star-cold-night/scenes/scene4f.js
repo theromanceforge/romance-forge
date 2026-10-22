@@ -111,7 +111,7 @@ Four horses at the hitch rail. A gray. A bay. A big black. A sorrel.
 
 "The black's Kimbrough's," he said. "He didn't wait."
 
-The kitchen door opened below. A man in a long coat came out on the step and turned his face up to the ridge. Her whole body went still. Gideon's arm came across her back and pressed her flat into the snow. She felt the weight of it from her shoulder blade to her hip.
+The kitchen door opened below. A man in a long coat came out on the step and turned his face up to the ridge. Her whole body locked. Gideon's arm came across her back and pressed her flat into the snow. She felt the weight of it from her shoulder blade to her hip.
 
 "He can't see us," Gideon said.
 

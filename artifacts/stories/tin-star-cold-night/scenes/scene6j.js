@@ -10,7 +10,7 @@ She stood and put the stays on over her shift and hooked the busk from the botto
 
 "Done," she said.
 
-Gideon turned on the crate. He was thirty-five, and he looked at her standing there in her shift and stays with her shirtwaist over her arm. Then he looked carefully at her face and kept his eyes there.
+Gideon turned on the crate. He looked at her standing there in her shift and stays with her shirtwaist over her arm. Then he looked carefully at her face and kept his eyes there.
 
 "You'll feel it every time you breathe," he said.
 
@@ -22,7 +22,7 @@ Gideon turned on the crate. He was thirty-five, and he looked at her standing th
 
 He didn't smile. "That's what I'm afraid of."
 
-She sat down on the bunk. She was twenty-six. For three weeks she had kept that paper hidden somewhere outside herself, in a valise, in a lining, in a place she could leave behind if she had to run. Now there was nothing to leave. Wherever she went, it went. Whoever caught her caught it.
+She sat down on the bunk. For three weeks she had kept that paper hidden somewhere outside herself, in a valise, in a lining, in a place she could leave behind if she had to run. Now there was nothing to leave. Wherever she went, it went. Whoever caught her caught it.
 
 "Tell me what you're thinking," she said. "All of it. You've got the face."
 
@@ -54,7 +54,7 @@ A voice. Far off, from down the creek, carried on what was left of the wind. A m
 
 "Mrs. Stroud."
 
-She went still on the bunk.
+She went rigid on the bunk.
 
 "Mrs. Stroud. I know you're up here." A long pause. He was in no hurry. "Nobody wants you hurt. Your husband wants you home. Come out and we'll ride down easy, and Pruett can go where he likes."
 
@@ -71,11 +71,11 @@ She ran her thumb down the seam. Small and hard and close. Only a blade would op
 
 She stood and put the stays on over her shift. The paper settled under her left arm, cold for a breath, then warm, a stiff straight edge laid against her ribs. She hooked the busk and reached behind her for the laces and drew them in, and with every pull the edge pressed closer, until she felt it with every breath, a second skin with her husband's name on it.
 
-She was twenty-six. Her face was hot. She knew without looking that Gideon's back was still turned and that he had heard every hook close.
+Her face was hot. She knew without looking that Gideon's back was still turned and that he had heard every hook close.
 
 "Done," she said.
 
-He turned. He was thirty-five, and his eyes went to her once, the whole of her standing there in her shift and stays, and stopped on her left side where the paper was. She felt the look land there like a palm. Then he brought his eyes up to her face and held them there, carefully.
+He turned. His eyes went to her once, the whole of her standing there in her shift and stays, and stopped on her left side where the paper was. She felt the look land there like a palm. Then he brought his eyes up to her face and held them there, carefully.
 
 "You'll feel it every breath," he said. His voice had roughened.
 
@@ -95,7 +95,7 @@ The second day came gray and howling.
 
 The paper rode with her through all of it. When she bent to the stove, it pressed. When she reached up for the coffee, it pressed. When he passed close behind her in the narrow room and his coat brushed her back, she felt it press, as if the paper itself flinched. It was like a stranger's hand on her all day. And every time it pressed, she felt the other thing too, the thing it was pressing against: her own skin, alive and hot, wanting a different hand.
 
-He mended her coat. She watched his fingers with the needle, the scarred tips, the small patient stitches, and thought of those fingers drawing her laces tight. Then of them drawing the laces loose, and her breath went short and the paper pressed hard against her ribs as if it had heard her think it. She turned to the stove so he wouldn't see her face. Her skin stayed hot. It stayed hot a long while, all down her left side, where the paper lay against her and where she could feel her own pulse knocking under it like someone asking to be let out. She burned the biscuits. He ate them and said they were fine. She felt his eyes on her when she wasn't looking, a warmth on the side of her face, and when she turned they were on the fire.
+He mended her coat. She watched his fingers with the needle, the scarred tips, the small patient stitches, and thought of those fingers drawing her laces tight, and then of them drawing the laces loose, and her breath went short and the paper pressed hard against her ribs as if it had heard her think it. She turned to the stove so he wouldn't see her face. Her skin stayed hot. It stayed hot a long while, all down her left side, where the paper lay against her and where she could feel her own pulse knocking under it like someone asking to be let out. She burned the biscuits. He ate them and said they were fine. She felt his eyes on her when she wasn't looking, a warmth on the side of her face, and when she turned they were on the fire.
 
 In the afternoon the wind dropped.
 

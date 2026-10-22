@@ -38,7 +38,7 @@ She didn't, at first.
 
 "Women crop it for fever. Every town has one or two walking around in the spring with it growing back. Nobody looks twice."
 
-She was twenty-six, and she had never had her hair shorter than her shoulders. She sat.
+She had never had her hair shorter than her shoulders. She sat.
 
 He took the pins out first. He did it slowly, and dropped each one in the tin cup on the table, and she counted them going in without meaning to: eleven. Her hair came down past her shoulders. She hadn't had it all the way down in daylight since the night she ran.
 
@@ -58,7 +58,7 @@ The shears stopped.
 
 "No," he said. "That's not all of why."
 
-He came around to the front to even the sides, and crouched, so his face was level with hers. He was thirty-five. She had thought him older, in the bunkhouse. Up close, with snow water still in his hair, he wasn't. He lifted a lock at her temple between two fingers and looked at it, measuring. The blades came in under it cold against her skin.
+He came around to the front to even the sides, and crouched, so his face was level with hers. She had thought him older, in the bunkhouse. Up close, with snow water still in his hair, he wasn't. He lifted a lock at her temple between two fingers and looked at it, measuring. The blades came in under it cold against her skin.
 
 She looked at his mouth. She didn't mean to. He looked up from the lock of hair and saw her doing it.
 
@@ -101,7 +101,7 @@ In the cabin, after the stove was lit, he took sheep shears out of his saddlebag
 
 "Off the widow's barn wall," he said. "Your hair's on every handbill in the territory. Done up. Curled. Sit."
 
-She sat on the crate by the stove. She was twenty-six. She had worn her hair long since she could remember, and it had been pinned up for her wedding by a woman Lyman paid. She felt the pins now all over her scalp like small cold teeth.
+She sat on the crate by the stove. She had worn her hair long since she could remember, and it had been pinned up for her wedding by a woman Lyman paid. She felt the pins now all over her scalp like small cold teeth.
 
 He took them out. Each one. His fingers went into her hair to find them. She felt each one slide free and the weight of her hair settle a little lower each time. Her scalp prickled where his fingertips had been. Eleven pins. When the last came out, her hair fell down her back, and he let out a slow breath behind her.
 
@@ -109,7 +109,7 @@ He took them out. Each one. His fingers went into her hair to find them. She fel
 
 The first cut was loud and close to her ear. She felt the weight go off one side of her head. It was the strangest feeling. Something that had pulled at her all her life was suddenly gone, and the place it had been was cool and light and bare.
 
-He worked from behind. He was thirty-five, and steady, and careful as a man threading a needle. His knee pressed the small of her back to keep her still. His left hand cupped the back of her head while the right worked the shears. His palm was warm against her skull, and she found herself leaning back into it. He didn't tell her to stop.
+He worked from behind. Steady, and careful as a man threading a needle. His knee pressed the small of her back to keep her still. His left hand cupped the back of her head while the right worked the shears. His palm was warm against her skull, and she found herself leaning back into it. He didn't tell her to stop.
 
 Cool air touched the skin behind her ears. Then his breath did. She shivered, and it wasn't from cold.
 

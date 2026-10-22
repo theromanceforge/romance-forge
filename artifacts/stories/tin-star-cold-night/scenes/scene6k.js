@@ -12,9 +12,9 @@ She had seen it do a good many things in three weeks: go flat and careful, go pa
 
 "Say that once more," he said.
 
-"I'm not going north. I'm not going to hide in the Queen's country with a new name and wait for the snow to melt over what happened behind his carriage house. I'm going to Helena, or wherever a judge sits that he doesn't own, and I'm going to say it in front of people." She was twenty-six and shaking with cold, and her voice didn't shake at all. "And when his lawyer stands up and says she's Mrs. Stroud, she can't speak against her husband, I want to be able to say I'm not. So tell me how a woman stops being a man's wife in court. You were a lawman. You must know something."
+"I'm not going north. I'm not going to hide in the Queen's country with a new name and wait for the snow to melt over what happened behind his carriage house. I'm going to Helena, or wherever a judge sits that he doesn't own, and I'm going to say it in front of people." She was shaking with cold, and her voice didn't shake at all. "And when his lawyer stands up and says she's Mrs. Stroud, she can't speak against her husband, I want to be able to say I'm not. So tell me how a woman stops being a man's wife in court. You were a lawman. You must know something."
 
-He was thirty-five, and he was quiet a long moment. Snow gathered on his hat brim.
+He didn't answer right away. Snow gathered on his hat brim.
 
 "I know a little," he said. "Not as much as you'll need. You'll need a lawyer who isn't afraid of him, and there aren't many."
 
@@ -63,17 +63,17 @@ The line camp showed at last under the hoodoos, a hump of white with a stovepipe
 The first night of the storm came down black against the window. The wind found the chinking. She sat on the edge of the bunk with her hands around a cup of coffee and her decision sitting in her like a coal, warm and a little frightening. Gideon sat on the crate by the door, looking at her as if he were seeing her for the first time and didn't want to miss any of it. Somewhere down the creek Kimbrough was in the widow's house. He would come up this way when the weather let him, and call her by the name she meant to lose.`,
   textHot: `"I'm going to stand up in court," [player_name] said, "and say what I saw. As nobody's wife."
 
-The wind took half of it. She said it again with her gloved hands flat on the front of his coat and her face turned up into the snow, and this time she felt it reach him. She felt it through his coat, under her palms. His breath stopped. His chest went still and then rose, hard.
+The wind took half of it. She said it again with her gloved hands flat on the front of his coat and her face turned up into the snow, and this time she felt it reach him. She felt it through his coat, under her palms. His breath stopped. His chest stopped and then rose, hard.
 
 His face changed.
 
-She had never seen it do this. Something in him that had been braced a long time shifted. She watched it in his eyes, in the way his mouth opened and didn't speak. She was twenty-six, shaking with cold, and she had never in her life said a thing that made a man look at her like that.
+She had never seen it do this. Something in him that had been braced a long time shifted. She watched it in his eyes, in the way his mouth opened and didn't speak. She was shaking with cold, and she had never in her life said a thing that made a man look at her like that.
 
 "Say it again," he said, low.
 
 "I'm not going to hide. I'm going to a judge he doesn't own and say it out loud. And when his lawyer says I'm Mrs. Stroud, I want to say I'm not." Her hands tightened in his coat. "Tell me how. How does a woman stop being a man's wife in court?"
 
-Gideon was thirty-five. He covered her gloved hands on his chest with his own and held them there, and she felt his heart going under them.
+He covered her gloved hands on his chest with his own and held them there, and she felt his heart going under them.
 
 "The preacher," he said. "If Doak had no church in this territory, he had no right to marry you. That's one."
 

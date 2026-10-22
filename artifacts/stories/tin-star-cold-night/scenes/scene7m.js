@@ -36,11 +36,11 @@ She looked at it for a long time.
 
 "I've been on there with you since I put your face in the stove." He said it quietly. "Now it's in writing."
 
-She was twenty-six, and she had signed one other paper in her life that mattered. A marriage certificate, in Lyman's parlor, with Kimbrough's pen. She had signed that one with her eyes on the floor. She signed this one with her eyes open, and a man beside her who had put his own name under hers knowing exactly what it would cost him.
+She had signed one other paper in her life that mattered. A marriage certificate, in Lyman's parlor, with Kimbrough's pen. She had signed that one with her eyes on the floor. She signed this one with her eyes open, and a man beside her who had put his own name under hers knowing exactly what it would cost him.
 
 She turned her head and looked at him.
 
-He was thirty-five, and tired, and the lamp found the gray at his temple and the lines that went down from his eyes. He was looking at the page. Then he felt her looking and turned, and their faces were very close.
+Tired, and the lamp found the gray at his temple and the lines that went down from his eyes. He was looking at the page. Then he felt her looking and turned, and their faces were very close.
 
 She didn't think about it. She leaned in and kissed him.
 
@@ -54,7 +54,7 @@ It was brief. His mouth was warm and surprised and then not surprised, and his h
 
 "The justice. In the morning."
 
-"The justice will swear it, and he'll keep his mouth shut, I think. It's after that." He tapped the paper. "Express goes from the depot. The agent boards at the Lodestar, and the Lodestar's Stroud's. If he takes a fancy to look inside an envelope addressed to a district judge, it's in Stroud's study by noon. The mail's slower, but the mail is federal, and a man who opens it goes to Deer Lodge for it. Wrapped in oilcloth, sealed, it could sit in a sack for a week and come out whole." He rubbed his eyes. "And all of that waits on the line being open, and the plows getting through, and the snow quitting."
+"The justice will swear it, and he'll keep his mouth shut, I think. It's after that." He tapped the paper. "Express goes from the depot. The agent boards at the Cattleman's, and the Cattleman's is Stroud's. If he takes a fancy to look inside an envelope addressed to a district judge, it's in Stroud's study by noon. The mail's slower, but the mail is federal, and a man who opens it goes to Deer Lodge for it. Wrapped in oilcloth, sealed, it could sit in a sack for a week and come out whole." He rubbed his eyes. "And all of that waits on the line being open, and the plows getting through, and the snow quitting."
 
 "It hasn't quit."
 
@@ -91,7 +91,7 @@ He signed beneath his lines. Then, at the very foot of the sheet, under her name
 
 Their names, one over the other, in the same gray lead.
 
-She looked at them and her eyes stung. She was twenty-six. The only other paper she had ever signed that mattered, she had signed in Lyman's parlor with her eyes on the carpet and Kimbrough's pen in her hand. Her body remembered it, the cold fingers, the dread. This was the opposite. Her whole body was warm.
+She looked at them and her eyes stung. The only other paper she had ever signed that mattered, she had signed in Lyman's parlor with her eyes on the carpet and Kimbrough's pen in her hand. Her body remembered it, the cold fingers, the dread. This was the opposite. Her whole body was warm.
 
 "You're on it now," she said. "With me."
 
@@ -115,7 +115,7 @@ He let her go slowly. She watched the lawman come back into his face, careful an
 
 "The justice. In the morning."
 
-"He'll swear it and keep quiet. It's after." He touched the page. "Express goes from the depot, and the agent boards at the Lodestar, and the Lodestar is Stroud's. One curious look in an envelope to a district judge and it's on Stroud's desk by noon. The mail is slow. But it's federal, and a man who opens it goes to Deer Lodge. Oilcloth, sealed, it could ride in a sack a week and come out whole." He breathed out. "And all of it waits on the line, and the plows, and the snow quitting."
+"He'll swear it and keep quiet. It's after." He touched the page. "Express goes from the depot, and the agent boards at the Cattleman's, and the Cattleman's is Stroud's. One curious look in an envelope to a district judge and it's on Stroud's desk by noon. The mail is slow. But it's federal, and a man who opens it goes to Deer Lodge. Oilcloth, sealed, it could ride in a sack a week and come out whole." He breathed out. "And all of it waits on the line, and the plows, and the snow quitting."
 
 "It hasn't quit."
 

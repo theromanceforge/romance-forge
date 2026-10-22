@@ -6,13 +6,13 @@ export default {
 
 The jail was in the back of the courthouse, down six stone steps from the yard, a long low room with a whitewashed ceiling and four cells along one wall, each one strap iron riveted in a lattice, each door with a padlock hasp and a lock box the size of a brick. There was a desk at the front by the stove, and a coal scuttle, and a chair with a broken rung mended with wire. The stove was red on one side. By the time the heat got to the far end of the room it was nothing, and her breath went ahead of her in clouds.
 
-Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door. They rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her for a long moment and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
+Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door. They rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her hard and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
 
-She had not answered. He had stood aside. She was twenty-six, and she had never been inside a jail in her life.
+She had not answered. He had stood aside. She had never been inside a jail in her life.
 
 Three of the cells were empty, their bunks stripped to the slats. In the fourth, at the end, under a little barred window set high in the wall with a crust of frost on the inside of the glass, Gideon sat on the edge of a plank bunk with a gray army blanket round his shoulders. He stood up when he saw her.
 
-He was thirty-five. He had not shaved in days, and the stubble was coming in gray at the jaw. He came to the bars and put his hands on them, one high and one low on the lattice, and she put her hands over his. His knuckles were cold as the iron.
+He had not shaved in days, and the stubble was coming in gray at the jaw. He came to the bars and put his hands on them, one high and one low on the lattice, and she put her hands over his. His knuckles were cold as the iron.
 
 "You shouldn't have come," he said.
 
@@ -24,7 +24,7 @@ Behind her the key ring rang once. Ashby had stopped halfway down the row and wa
 
 "I know that too."
 
-He looked at her through the lattice. Then he looked past her at the man with the keys. Then up and around at the cell he stood in, the whitewashed walls, the bunk, the window with its frost, and something went across his face that she had not seen there before.
+He looked at her through the lattice. Then he looked past her at the man with the keys, and then up and around at the cell he stood in, the whitewashed walls, the bunk, the window with its frost, and something went across his face that she had not seen there before.
 
 "This is the one," he said. "This cell. They put me in the one they took him out of."
 
@@ -63,13 +63,13 @@ Ashby shut the outer door behind her, and she heard the short key turn.`,
 
 The jail was in the back of the courthouse, down six stone steps from the yard, a long low room with a whitewashed ceiling and four cells along one wall, each one strap iron riveted in a lattice, each door with a padlock hasp and a lock box the size of a brick. There was a desk at the front by the stove, and a coal scuttle, and a chair with a broken rung mended with wire. The stove was red on one side. By the time the heat got to the far end of the room it was nothing, and her breath went ahead of her in clouds.
 
-Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door. They rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her for a long moment and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
+Ashby's keys were on a ring as big around as a saucer, iron, rubbed bright where his hand had carried it. There were four long keys on it and a short one for the outer door. They rang against each other at every step he took behind her. He was thirty-one, broad and fair, with a red face and a heavy blond mustache, and a deputy's star on his vest. When he had opened the door to her in the yard he had looked at her hard and then said, loud, as if there were a crowd behind her to hear him, "Well. Come in, then, and see your Judas."
 
-She had not answered. He had stood aside. She was twenty-six, and she had never been inside a jail in her life.
+She had not answered. He had stood aside. She had never been inside a jail in her life.
 
 Three of the cells were empty, their bunks stripped to the slats. In the fourth, at the end, under a little barred window set high in the wall with a crust of frost on the inside of the glass, Gideon sat on the edge of a plank bunk with a gray army blanket round his shoulders. He stood up when he saw her.
 
-He was thirty-five. He had not shaved in days, and the stubble was coming in gray at the jaw. He came to the bars and put his hands on them, one high and one low on the lattice, and she put her hands over his. His knuckles were cold as the iron. She pressed closer, until the strap iron bit into her coat and her forehead nearly touched the lattice, and through the gaps she could feel the warmth of his breath on her mouth. Her whole body strained toward that little warmth. The bars let her have nothing else.
+He had not shaved in days, and the stubble was coming in gray at the jaw. He came to the bars and put his hands on them, one high and one low on the lattice, and she put her hands over his. His knuckles were cold as the iron. She pressed closer, until the strap iron bit into her coat and her forehead nearly touched the lattice, and through the gaps she could feel the warmth of his breath on her mouth. Her whole body strained toward that little warmth. The bars let her have nothing else.
 
 "You shouldn't have come," he said.
 
@@ -81,7 +81,7 @@ Behind her the key ring rang once. Ashby had stopped halfway down the row and wa
 
 "I know that too."
 
-He looked at her through the lattice. Then he looked past her at the man with the keys. Then up and around at the cell he stood in, the whitewashed walls, the bunk, the window with its frost, and something went across his face that she had not seen there before.
+He looked at her through the lattice. Then he looked past her at the man with the keys, and then up and around at the cell he stood in, the whitewashed walls, the bunk, the window with its frost, and something went across his face that she had not seen there before.
 
 "This is the one," he said. "This cell. They put me in the one they took him out of."
 
