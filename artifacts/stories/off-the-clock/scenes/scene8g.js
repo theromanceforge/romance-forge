@@ -32,7 +32,11 @@ You crawl in under the edge with him. It's close in there, low, the tin a foot o
 
 "On three," he says. "Up and toward me. One. Two. Three."
 
-You lift. It's the heaviest thing you've ever lifted. It comes up an inch, two inches, and the tin above you groans and shifts, and Lonnie makes a sound, and Hollis says through his teeth, "Hold it, hold it," and gets one hand free and grabs Lonnie by the belt and drags him, and Lonnie's leg comes clear, and you both let the beam go and it comes down on the bare boards with a crack that you feel in your knees, and the tin settles an inch and holds.
+You lift. It's the heaviest thing you've ever lifted. It comes up an inch, two inches. The tin above you groans and shifts. Lonnie makes a sound.
+
+"Hold it," Hollis says through his teeth. "Hold it."
+
+He gets one hand free, grabs Lonnie by the belt, and drags. Lonnie's leg comes clear. You both let the beam go. It comes down on the bare boards with a crack you feel in your knees, and the tin settles an inch and holds.
 
 You drag Lonnie the rest of the way out by his shoulders onto open deck.
 
@@ -44,7 +48,7 @@ Hollis has the bag open. You hear the zip tie snap. His hands don't fumble. They
 
 You're already at the head.
 
-You run it in order. You've run it in order a thousand times, in bays and in hallways and once in a parking lot, and you run it now on a wet porch in the eye of a hurricane, and your voice comes out the way it always comes out, level, plain, so the crew knows where you are.
+You run it in order. You've run it in order a thousand times, in bays and hallways and once in a parking lot. You run it now on a wet porch in the eye of a hurricane. Your voice comes out the way it always does, level and plain, so the crew knows where you are.
 
 "Sit him up. Forward."
 
@@ -70,7 +74,7 @@ You put your fingers on the front of the neck. It's whole. The ridge of the Adam
 
 Your hands are steady. You look at them in the light, and they're yours, and they're steady.
 
-You pick up the scalpel. You hold the skin taut between thumb and finger. You lay the blade on the skin over the soft place, and your hand keeps moving.`,
+You pick up the scalpel. You hold the skin taut between thumb and finger. You lay the blade on the skin over the soft place. Your hand doesn't wait to be told.`,
   textHot: `You go together, at a walk.
 
 He doesn't run, so you don't. The orange bag is over his shoulder and the flashlight in one hand, and at the bottom of the outside stairs he reaches back for you with the other. You take it. His palm is hot and dry and his grip is careful, the way he'd hold something he means to carry a long way.
@@ -105,7 +109,11 @@ You crawl under together. The tin is a foot over your head, wet and cold and tic
 
 He breathes out through his nose, almost a laugh. "On three. Up and toward me. One. Two. Three."
 
-You lift. It comes up an inch, two, and the tin groans, and Lonnie makes a sound, and Hollis says through his teeth, "Hold it, hold it," and gets a hand free and grabs Lonnie's belt and drags, and the leg comes clear, and you both let go. The beam cracks down on bare boards. The tin settles an inch and holds.
+You lift. It comes up an inch, two. The tin groans. Lonnie makes a sound.
+
+"Hold it," Hollis says through his teeth. "Hold it."
+
+He gets a hand free, grabs Lonnie's belt, and drags. The leg comes clear, and you both let go. The beam cracks down on bare boards. The tin settles an inch and holds.
 
 You drag Lonnie the rest of the way out by the shoulders. Hollis's hand lands on your back, quick, running down your spine and off. "You hurt?"
 
@@ -157,7 +165,7 @@ The front of the neck is whole. The ridge of the Adam's apple. Slide down. The s
 
 Your hands are steady. They're yours.
 
-You pick up the scalpel. You hold the skin taut between thumb and finger. You lay the blade on the skin over the soft place, and your hand keeps moving.`,
+You pick up the scalpel. You hold the skin taut between thumb and finger. You lay the blade on the skin over the soft place. Your hand doesn't wait to be told.`,
   choices: [
     { id: "scene9a", text: "Ask Hollis to count, and cut on his count", textHot: "Ask Hollis to count, and cut on his count" },
     { id: "scene9b", text: "Shut everything out, Hollis too, and cut", textHot: "Shut everything out, Hollis too, and cut" }

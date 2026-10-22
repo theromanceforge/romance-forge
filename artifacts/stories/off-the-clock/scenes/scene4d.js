@@ -1,12 +1,12 @@
 export default {
   id: "scene4d",
   layer: 4,
-  title: "Not Your Keeper",
+  title: "Stop Managing Me",
   text: `You stand up. The coat stays on your shoulders, which ruins the effect a little, and you don't care.
 
-"You're not my keeper."
+"Stop managing me."
 
-"Never said I was."
+"Didn't know I was."
 
 "You took my phone. You wrote me a list. You come up my stairs at seven in the morning and tell me when to walk." You're louder than you mean to be, and the sound carries out over the black water and nothing out there answers it. "You're the man who checks the ice makers. That's what you are. You don't know anything about me."
 
@@ -73,9 +73,9 @@ You miss the list. You'd never in your life tell him so, and you miss it. Breakf
 The rental office is a mile up the road. He'll be there till seven; you know his hours now the way you used to know the shift schedule. The tin is still warm under your palms. Whatever's in it smells of onion and black pepper, and it's the only thing he's said to you in two days.`,
   textHot: `You stand up. The coat stays on your shoulders, which ruins the effect a little, and you don't care. You turn around, and he's closer than you thought, close enough that you have to tip your head back to look at him.
 
-"You're not my keeper."
+"Stop managing me."
 
-"Never said I was."
+"Didn't know I was."
 
 "You took my phone. You wrote me a list. You come up my stairs at seven in the morning and tell me when to walk." You're louder than you mean to be, and the sound goes out over the black water and nothing answers it. "You're the man who checks the ice makers. You don't know anything about me."
 

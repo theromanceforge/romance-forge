@@ -90,10 +90,10 @@ You pick up the scalpel. You hold the skin taut between your thumb and finger.
 
 Across from you, Hollis is shaking all over, and the light in his two hands is still.
 
-You lay the blade on the skin over the membrane, and your hands keep moving.`,
+You lay the blade on the skin over the membrane. Your hands are steady. You cut.`,
   textHot: `You saw it go, so you're there in two minutes.
 
-Two lots. Out his back door and down the stairs and across the water in the yard, Hollis ahead with the flashlight and the orange bag, you right behind, your hand fisted in the back of his shirt so you won't lose him in the dark. The air is warm and still. There are stars overhead in a ragged ring, and the only sound in the whole world is your boots in the water and his.
+Two lots. Out his back door, down the stairs, across the water in the yard. Hollis is ahead with the flashlight and the orange bag. You're right behind, your hand fisted in the back of his shirt so you won't lose him in the dark. The air is warm and still. There are stars overhead in a ragged ring, and the only sound in the whole world is your boots in the water and his.
 
 From his window, all night, you watched Lonnie's flashlight move behind the screens. Now Hollis's light finds that porch, and he stops so short you nearly walk into him.
 
@@ -181,7 +181,7 @@ You pick up the scalpel. You hold the skin taut between your thumb and finger.
 
 Across from you, Hollis is shaking all over, and the light in his two hands is still.
 
-You lay the blade on the skin over the membrane, and your hands keep moving.`,
+You lay the blade on the skin over the membrane. Your hands are steady. You cut.`,
   choices: [
     { id: "scene9a", text: "Make Hollis crew: the bag and the count are his", textHot: "Make Hollis crew: the bag and the count are his" },
     { id: "scene9c", text: "Let Hollis be his family. Take everything else yourself", textHot: "Let Hollis be his family. Take everything else yourself" }

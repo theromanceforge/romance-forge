@@ -4,9 +4,9 @@ export default {
   title: "Race the Wind",
   text: `The weather radio in the side pocket of the bag is talking the whole way across the lot.
 
-Hollis turned it on at the back door without thinking, the way he'd turn on a truck radio, and now it bounces against his hip as you both run, and the flat electronic voice comes out of the mesh in pieces between your splashing footsteps. EYE of Hurricane Celeste... over PELICAN Shoal... the BACK side of the eyewall... expected within the NEXT... twenty MINUTES...
+Hollis turned it on at the back door without thinking, the way he'd turn on a truck radio. Now it bounces against his hip as you both run. The flat electronic voice comes out of the mesh in pieces between your splashing footsteps. EYE of Hurricane Celeste... over PELICAN Shoal... the BACK side of the eyewall... expected within the NEXT... twenty MINUTES...
 
-Neither of you is steady. You know it. He knows it. He's still breathing the way he was breathing an hour ago, high and fast, and you're barely awake, and the yard is black water to your shins, and overhead the stars in the hole of the eye are already fewer than they were when you came out the door.
+Neither of you is steady. You know it. He knows it. He's still breathing the way he was an hour ago, high and fast. You're barely awake. The yard is black water to your shins. Overhead, the stars in the hole of the eye are already fewer than when you came out the door.
 
 "Twenty minutes," he says, running. "It said twenty."
 
@@ -99,7 +99,7 @@ Overhead the stars in the hole of the eye are already fewer than they were when 
 
 His light finds Lonnie's porch.
 
-The tin roof is down across the deck, a post with it. Lonnie is on his back under the low edge, the post across his left leg below the knee, his face turned up into the beam: broken in the middle, jaw hanging crooked, blood in his mouth, a wet, sucking pull of breath and a stop.
+The tin roof is down across the deck, a post with it. Lonnie is on his back under the low edge, the post across his left leg below the knee. His face is turned up into the beam, broken in the middle, jaw hanging crooked, blood in his mouth. A wet, sucking pull of breath, and a stop.
 
 Hollis stops dead at the edge of the boards. You feel it through his hand before you see it. His fingers go slack in yours.
 

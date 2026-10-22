@@ -16,7 +16,7 @@ He opens it. He looks at you, and at the coat, and doesn't say anything.
 
 He waits.
 
-"I said you weren't my keeper. You acted like somebody making sure I ate, and I said it like an insult, and then I let you leave food on the step for two days like you were the help."
+"I told you to stop managing me. You acted like somebody making sure I ate, and I said it like an insult, and then I let you leave food on the step for two days like you were the help."
 
 "I'm the property manager," he says. "Leaving food on the step's about the size of it."
 
@@ -28,7 +28,7 @@ He waits.
 
 His jaw goes tight. He comes out onto the porch and pulls the door shut behind him, and leans on the rail with his arms folded, and looks at the road instead of you.
 
-"You were right, though," he says. "That's the problem. You were right. I'm not your keeper. I've got no business taking a grown woman's phone. I've got no business sitting in anybody's hall. I did it because it was what I had to do with my hands, and you called it what it was." He shakes his head. "Don't apologize for being right."
+"You were right, though," he says. "That's the problem. You were right. I was managing you. I've got no business taking a grown woman's phone. I've got no business sitting in anybody's hall. I did it because it was what I had to do with my hands, and you called it what it was." He shakes his head. "Don't apologize for being right."
 
 "I'm apologizing for how I said it."
 
@@ -123,7 +123,7 @@ You stand on the porch a long time before you knock. He opens the door and looks
 
 He waits.
 
-"I said you weren't my keeper. You never acted like you were. You acted like somebody making sure I ate, and I said it like an insult, and then I let you leave food on the step for two days like you were the help."
+"I told you to stop managing me. You weren't. You acted like somebody making sure I ate, and I said it like an insult, and then I let you leave food on the step for two days like you were the help."
 
 "I'm the property manager. Leaving food on the step's about the size of it."
 

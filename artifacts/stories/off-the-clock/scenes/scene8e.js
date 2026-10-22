@@ -26,7 +26,7 @@ Lonnie comes over onto his back, and your headlamp lands on his face.
 
 It's Curtis Mabry's face.
 
-You know it isn't. You know exactly whose face it is. It's Lonnie's, sixty-seven years old, a waterman's face, a face that's called you Doc every day for a week. But the middle of it is pushed in and sideways, the nose flat, the jaw hanging off to one side, the mouth full of blood, and in the white beam of the headlamp it is the face that came into Bay Three five weeks ago off a motorcycle, exactly that face, the same wrongness in the same places, and your whole body goes cold.
+You know it isn't. You know exactly whose face it is. It's Lonnie's, a waterman's face, a face that's called you Doc every day for a week. But the middle of it is pushed in and sideways, the nose flat, the jaw hanging off to one side, the mouth full of blood. In the white beam of the headlamp it is the face that came into Bay Three five weeks ago off a motorcycle. Exactly that face, the same wrongness in the same places. Your whole body goes cold.
 
 Hollis is saying Lonnie's name, over and over, low. "Lonnie. Lonnie, it's me. It's Hollis. We've got you." Lonnie's open hand on the boards closes, slowly, and opens again.
 
@@ -111,7 +111,7 @@ Lonnie comes over onto his back, and your headlamp lands on his face.
 
 It's Curtis Mabry's face.
 
-You know it isn't. You know exactly whose it is: Lonnie's, sixty-seven years of weather on it, the face that's called you Doc every day for a week. But the middle of it is pushed in and sideways, the nose flat, the jaw hanging, the mouth full of blood, and in the white beam it is the face that came into Bay Three five weeks ago off a motorcycle, the same wrongness in the same places. Your whole body goes cold, from the scalp down, as if somebody has opened a door behind you onto winter.
+You know it isn't. You know exactly whose it is: Lonnie's, a lifetime of weather on it, the face that's called you Doc every day for a week. But the middle of it is pushed in and sideways, the nose flat, the jaw hanging, the mouth full of blood. In the white beam it is the face that came into Bay Three five weeks ago off a motorcycle. The same wrongness in the same places. Your whole body goes cold, from the scalp down, as if somebody has opened a door behind you onto winter.
 
 "Lonnie," Hollis is saying, low. "It's me. We've got you." Lonnie's open hand on the boards closes, slowly, and opens again. Then Hollis looks at you. "What is it?"
 

@@ -68,7 +68,7 @@ Your hands are steady.
 
 The water comes in. Goes out. It doesn't touch them.
 
-You pick up the scalpel and hold the skin taut between your thumb and finger. You lay the blade on the skin over the membrane, and your hands keep moving.`,
+You pick up the scalpel and hold the skin taut between your thumb and finger. You find the membrane again with the blade, and you press.`,
   textHot: `You get your boots on. Both of them, laced, double-knotted, standing in his kitchen in the dark with your heart going so hard you can feel it in your teeth. Then you follow him.
 
 He has the orange bag over his shoulder and the flashlight in his hand, and he goes out the back door and down the stairs and straight across the lot toward the sound, and you stay one step behind him the whole way. Twice he reaches back without looking, and both times your hand is there, and he grips it hard and lets go. The water in the yard is over your ankles. Warm. It smells of marsh mud and diesel and torn grass. Overhead, stars in a ragged hole in the clouds, and no wind at all.
@@ -137,9 +137,9 @@ Your hands are steady. You can hear him breathing at the leg, slow now, matching
 
 The water comes in. Goes out. It doesn't touch them.
 
-You pick up the scalpel and hold the skin taut between your thumb and finger. You lay the blade on the skin over the membrane, and your hands keep moving.`,
+You pick up the scalpel and hold the skin taut between your thumb and finger. You find the membrane again with the blade, and you press.`,
   choices: [
     { id: "scene9b", text: "Cut without waiting for anyone's count", textHot: "Cut without waiting for anyone's count" },
-    { id: "scene9c", text: "Send Hollis to Lonnie's head where Lonnie can see him, and work alone", textHot: "Send Hollis to Lonnie's head where Lonnie can see him, and work alone" }
+    { id: "scene9c", text: "Send Hollis to Lonnie's head and work alone", textHot: "Send Hollis to Lonnie's head and work alone" }
   ]
 };

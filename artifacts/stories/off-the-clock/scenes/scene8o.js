@@ -80,7 +80,7 @@ The front of the neck is whole. Under the gray skin you find the Adam's apple. Y
 
 Your hands are fast and steady, and they're yours.
 
-You pick up the scalpel. You hold the skin taut. You lay the blade on the skin over the membrane, and your hands keep moving.`,
+You pick up the scalpel. You hold the skin taut. You lay the blade over the membrane, and you breathe out, and you don't stop.`,
   textHot: `You go together.
 
 He takes the orange bag down off its hook by the back door and gets it over his shoulder, and you go out with him, down the stairs and into the yard. The water is warm and shin-deep. Overhead there are stars in a ragged ring of cloud, and no wind at all. It's so quiet you can hear the water drip off the eaves of every house on the road.
@@ -161,7 +161,7 @@ The front of the neck is whole. Under the gray skin you find the Adam's apple. Y
 
 Your hands are fast and steady, and they're yours. You can feel him watching them.
 
-You pick up the scalpel. You hold the skin taut. You lay the blade on the skin over the membrane, and your hands keep moving.`,
+You pick up the scalpel. You hold the skin taut. You lay the blade over the membrane, and you breathe out, and you don't stop.`,
   choices: [
     { id: "scene9a", text: "Let Hollis count you in", textHot: "Let Hollis count you in" },
     { id: "scene9b", text: "Cut on your own count", textHot: "Cut on your own count" }

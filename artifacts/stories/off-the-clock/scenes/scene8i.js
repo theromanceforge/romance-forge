@@ -64,7 +64,7 @@ Lonnie's chest jerks under your forearm. The sound. Nothing goes in. You feel ho
 
 "Five."
 
-All week that orange bag hung on its hook by his back door, and every time you walked past it you looked away. Your hands, a throat, a light, and nobody else in the room. You came to Rodanthe to get a week away from exactly this.
+Since Sunday that orange bag has hung on its hook by his back door, and every time you walked past it you looked away. Your hands, a throat, a light, and nobody else in the room. You came to Pelican Shoal to get away from exactly this.
 
 "Six. Seven."
 
@@ -72,7 +72,7 @@ There is no room here. There's a porch roof on the sound side, and the eye, and 
 
 "Eight."
 
-Bay Three. Curtis Mabry's throat, and the big round light, and your hand stopped. Forty-one seconds, and then Priya taking the blade out of your hand. You've never known whether they mattered, those seconds, and you don't know now.
+Bay Three. Curtis Mabry's throat under your glove, and your hand stopped. Forty-one seconds. Then Priya's fingers closing over yours and taking the blade, as gently as if it were a pen.
 
 "Nine. Ten."
 
@@ -145,7 +145,7 @@ Lonnie's chest jerks under your forearm. The sound. Nothing goes in. You feel ho
 
 "Five."
 
-All week that orange bag hung on its hook by his back door, and every time you walked past it you looked away. Your hands, a throat, a light, and nobody else in the room. You came to Rodanthe to get a week away from exactly this.
+Since Sunday that orange bag has hung on its hook by his back door, and every time you walked past it you looked away. Your hands, a throat, a light, and nobody else in the room. You came to Pelican Shoal to get away from exactly this.
 
 "Six. Seven."
 
@@ -153,7 +153,7 @@ There is no room here. There's a porch roof on the sound side, and the eye, and 
 
 "Eight."
 
-Bay Three. Curtis Mabry's throat, and the big round light, and your hand stopped. Forty-one seconds, and then Priya taking the blade out of your hand. You've never known whether they mattered, those seconds, and you don't know now.
+Bay Three. Curtis Mabry's throat under your glove, and your hand stopped. Forty-one seconds. Then Priya's fingers closing over yours and taking the blade, as gently as if it were a pen.
 
 "Nine. Ten."
 

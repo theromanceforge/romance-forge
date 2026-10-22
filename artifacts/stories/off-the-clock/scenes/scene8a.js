@@ -182,6 +182,6 @@ Your hands are fine.
 You hold the skin taut between your thumb and finger, and you bring the blade down, and you lay it on Lonnie's throat over the soft place, and your hand keeps moving.`,
   choices: [
     { id: "scene9a", text: "Make him crew: he takes the bag and the count", textHot: "Make him crew: he takes the bag and the count" },
-    { id: "scene9c", text: "Let him kneel at Lonnie's head and talk to him. You take everything else", textHot: "Let him kneel at Lonnie's head and talk to him. You take everything else" }
+    { id: "scene9c", text: "Put him at Lonnie's head to talk him through. Take the rest", textHot: "Put him at Lonnie's head to talk him through. Take the rest" }
   ]
 };

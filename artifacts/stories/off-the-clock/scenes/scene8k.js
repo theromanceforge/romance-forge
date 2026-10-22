@@ -4,7 +4,7 @@ export default {
   title: "Wind Returning",
   text: `You wait.
 
-You stand at his back door with your hand on the knob, and he stands beside you with the orange bag on his shoulder, and the gusts come and go across the yard in hard flat slaps that bend the cedar over and let it go. Every one of them sounds like the last. Then another comes.
+You stand at his back door with your hand on the knob. He stands beside you with the orange bag on his shoulder. The gusts come and go across the yard in hard flat slaps that bend the cedar over and let it go. Every one of them sounds like the last. Then another comes.
 
 "It's the edge of the eye," he says. "It'll settle."
 
@@ -85,7 +85,7 @@ The point on the skin. The dimple. The rain coming in, and the hiss at the top o
 "Thirteen," you say.`,
   textHot: `You wait.
 
-You stand at his back door with your hand on the knob, and he stands beside you with the orange bag on his shoulder and his arm against yours, the whole length of it, warm through both sleeves, and the gusts come and go across the yard in hard flat slaps that bend the cedar over and let it go. Every one of them sounds like the last. Then another comes.
+You stand at his back door with your hand on the knob. He stands beside you with the orange bag on his shoulder and his arm against yours, the whole length of it, warm through both sleeves. The gusts come and go across the yard in hard flat slaps that bend the cedar over and let it go. Every one of them sounds like the last. Then another comes.
 
 "It's the edge of the eye," he says. "It'll settle."
 

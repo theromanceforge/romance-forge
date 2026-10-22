@@ -4,7 +4,7 @@ export default {
   title: "Two Headlamps",
   text: `There are two headlamps on the hook by the back door, and you're both wearing one by the time you hit the bottom of the stairs.
 
-You run. He runs. You stay on his hip the whole way, close enough that your shoulder knocks his arm when one of you stumbles, and the two beams jolt out ahead of you side by side across the black water in the yard, two white circles that keep finding each other and losing each other and finding each other again. He has the orange bag. It bangs against his back with every stride.
+You run. He runs. You stay on his hip the whole way, close enough that your shoulder knocks his arm when one of you stumbles. The two beams jolt out ahead of you across the black water in the yard, two white circles that keep finding each other and losing each other and finding each other again. He has the orange bag. It bangs against his back with every stride.
 
 The eye is warm and wet and dead still. Stars overhead in a ragged hole. Your own breath sawing.
 
@@ -83,7 +83,7 @@ The two beams on one throat. The blade resting on the skin. Your hand, on the ha
 "Twelve," you say.`,
   textHot: `There are two headlamps on the hook by the back door. He pulls one over your head himself, thumbs settling the strap behind your ears, quick and sure, and then his own, and you're both wearing one by the time you hit the bottom of the stairs.
 
-You run. He runs. You stay on his hip the whole way, his hand on the small of your back for the first stretch where the yard is deepest, close enough that your shoulder knocks his arm when one of you stumbles, and the two beams jolt out ahead of you side by side across the black water in the yard, two white circles that keep finding each other and losing each other and finding each other again. He has the orange bag. It bangs against his back with every stride.
+You run. He runs. You stay on his hip the whole way. His hand is on the small of your back for the first stretch, where the yard is deepest. Your shoulder knocks his arm when one of you stumbles. The two beams jolt out ahead of you across the black water, two white circles that keep finding each other and losing each other and finding each other again. He has the orange bag. It bangs against his back with every stride.
 
 The eye is warm and wet and dead still. Stars overhead in a ragged hole. Your own breath sawing, and his beside it, the two in the same rhythm.
 

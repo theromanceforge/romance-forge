@@ -64,7 +64,7 @@ Don't you ever. You ran ahead of him into the dark, the way Danny went in after 
 
 "Six. Seven."
 
-In Bay Three it was the same. The ridge of the cartilage under your fingertip, and your hand gone still, and forty-one seconds on the clock, and you still don't know what those seconds cost.
+In Bay Three it was the same ridge under your fingertip. The monitor alarm going and going. Your hand stopped, and the second hand on the wall ticked off forty-one.
 
 "Eight."
 
@@ -139,7 +139,7 @@ Don't you ever. You ran ahead of him into the dark, the way Danny went in after 
 
 "Six. Seven."
 
-In Bay Three it was the same. The ridge of the cartilage under your fingertip, and your hand gone still, and forty-one seconds on the clock, and you still don't know what those seconds cost.
+In Bay Three it was the same ridge under your fingertip. The monitor alarm going and going. Your hand stopped, and the second hand on the wall ticked off forty-one.
 
 "Eight."
 

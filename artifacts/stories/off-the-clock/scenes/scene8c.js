@@ -2,7 +2,7 @@ export default {
   id: "scene8c",
   layer: 8,
   title: "The Count",
-  text: `You're not awake yet. That's the trouble. Your body is up and running across a flooded yard in the dark, and your legs are doing it, and your lungs are burning with it, and the rest of you is still somewhere back in the warm, a step behind, trying to catch up.
+  text: `You're not awake yet. That's the trouble. Your body is up and running across a flooded yard in the dark. Your legs are doing it. Your lungs are burning with it. The rest of you is still back in the warm, a step behind, trying to catch up.
 
 Hollis is ahead of you with the flashlight and the orange bag. He looks back every few strides to see that you're there. You are. You're there.
 

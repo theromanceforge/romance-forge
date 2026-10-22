@@ -192,6 +192,6 @@ Your hands are steady. You notice it the way you'd notice the weather. They're s
 You bring the blade down, and it touches the skin over the soft place, and your hand goes on moving, down and in.`,
   choices: [
     { id: "scene9b", text: "Keep Hollis on the leg and stop looking at him", textHot: "Keep Hollis on the leg and stop looking at him" },
-    { id: "scene9c", text: "Let Hollis be the one holding Lonnie's hand. Do the rest yourself", textHot: "Let Hollis be the one holding Lonnie's hand. Do the rest yourself" }
+    { id: "scene9c", text: "Let Hollis hold Lonnie's hand. Do the rest yourself", textHot: "Let Hollis hold Lonnie's hand. Do the rest yourself" }
   ]
 };

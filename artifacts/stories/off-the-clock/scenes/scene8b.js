@@ -2,11 +2,11 @@ export default {
   id: "scene8b",
   layer: 8,
   title: "Headlamp",
-  text: `Hollis comes over the edge of Lonnie's lot at a dead run with the flashlight swinging and the orange bag banging against his hip, yelling your name into the dark like he's been yelling it the whole way across, and then his light finds you on your knees on the deck, and finds what you're kneeling beside, and he stops yelling.
+  text: `Hollis comes over the edge of Lonnie's lot at a dead run, the flashlight swinging, the orange bag banging against his hip. He's yelling your name into the dark like he's yelled it the whole way across. Then his light finds you on your knees on the deck, and finds what you're kneeling beside, and he stops yelling.
 
 He doesn't say anything at all. His breath is sawing in and out of him. You watch his light go to Lonnie's face and stay there one second too long, and you watch his mouth open, and close. Then something in his face shuts, the way a man shuts a gate behind him, and he comes up onto the boards and kneels down across from you in the water.
 
-You got here maybe a minute ahead of him. You don't remember the run. You remember the headlamp you grabbed off the hook by the back door, and its beam jolting ahead of you over the wet sand and wrack, and the porch roof down on the deck when the beam found it, the long tin folded off its posts onto the boards. And Lonnie, half under the edge of it, on his back, with a beam across his left leg and his face turned up into your light.
+You got here maybe a minute ahead of him. You don't remember the run. You remember the headlamp you grabbed off the hook by the back door. Its beam jolting ahead of you over wet sand and wrack. The porch roof down on the deck when the beam found it, the long tin folded off its posts onto the boards. And Lonnie, half under the edge of it, on his back, with a beam across his left leg and his face turned up into your light.
 
 His face is broken. The middle of it has been pushed in and sideways. The jaw hangs wrong. He's breathing through it, if you can call it that: a thick, wet, bubbling pull, a stop, another.
 
@@ -40,7 +40,7 @@ You hold the skin taut between your left thumb and finger. You bring the blade d
 
 And your hands stop.
 
-The blade is on his throat and your fingers are on his throat and none of them will move, the way they wouldn't move in Bay Three, and you can see the blade and the skin and your own knuckles in the two beams of light and you are telling your hand to go and your hand is a thing on the end of your arm that belongs to somebody else.
+The blade is on his throat and your fingers are on his throat, and none of them will move. They wouldn't move in Bay Three either. You can see the blade and the skin and your own knuckles in the two beams of light. You are telling your hand to go. Your hand is a thing on the end of your arm that belongs to somebody else.
 
 You hear yourself counting. You didn't start to. You've been doing it the whole time, under your breath, the way you count in a bay so the team can hear where you are.
 
