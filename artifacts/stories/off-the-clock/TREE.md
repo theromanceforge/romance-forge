@@ -110,7 +110,7 @@ Rules on **every** path:
 - **→ scene5e** — Make him breakfast for once
 - **→ scene5f** — Ask who ever sat up outside his door
 
-### scene4d — Not Your Keeper
+### scene4d — Stop Managing Me
 *A real fight, and he leaves. Food keeps arriving. The hurricane watch goes up, and she misses the rules more than she'll say.*
 - **→ scene5g** — Walk to the rental office and apologize
 - **→ scene5h** — Eat what he leaves and say nothing
@@ -216,16 +216,16 @@ Rules on **every** path:
 
 | ID | Group | Type | Title | Beat | Choice A | Choice B |
 |----|-------|------|-------|------|----------|----------|
-| `scene8a` | K | Steady | The Seal | Hollis breaks the seal he hasn't touched in six years. She reads the sterile date out loud and opens it anyway. Her hands are fine. Hollis is shaking. | → `scene9a` — Make him crew: he takes the bag and the count | → `scene9c` — Let him kneel at Lonnie's head and talk to him. You take everything else |
+| `scene8a` | K | Steady | The Seal | Hollis breaks the seal he hasn't touched in six years. She reads the sterile date out loud and opens it anyway. Her hands are fine. Hollis is shaking. | → `scene9a` — Make him crew: he takes the bag and the count | → `scene9c` — Put him at Lonnie's head to talk him through. Take the rest |
 | `scene8b` | K | Frozen | Headlamp | Hollis catches up yelling her name, then says nothing at all and kneels. He holds the light on the throat. She finds the landmarks and her hands stop. Her count is at nine. | → `scene9f` — Put the scalpel in his hand and tell him where | → `scene9h` — Tell him you're fine and keep the blade |
 | `scene8c` | K | Frozen | The Count | She hears herself counting out loud. Past twenty, and her hands haven't moved. | → `scene9e` — Say it: "I'm freezing" | → `scene9d` — Keep quiet and count until your hands come back |
-| `scene8d` | K | Steady | Back Wall Rising | Maybe twenty minutes of eye left. Hollis wants to carry him first; she says airway first, and her hands agree. | → `scene9b` — Keep Hollis on the leg and stop looking at him | → `scene9c` — Let Hollis be the one holding Lonnie's hand. Do the rest yourself |
+| `scene8d` | K | Steady | Back Wall Rising | Maybe twenty minutes of eye left. Hollis wants to carry him first; she says airway first, and her hands agree. | → `scene9b` — Keep Hollis on the leg and stop looking at him | → `scene9c` — Let Hollis hold Lonnie's hand. Do the rest yourself |
 | `scene8e` | K | Frozen | Face Up | Hollis gets there ten seconds behind her, white, and grabs her sleeve like he's checking she's real. Lonnie is face-down under the edge of the porch roof. When they roll him, the face that comes up looks like Curtis Mabry's, and her hands stop. | → `scene9e` — Tell Hollis what you're seeing | → `scene9g` — Step back and let Hollis take it |
 | `scene8f` | K | Frozen | Race the Wind | They get there with the back wall already on the radio. No time, and her hands won't go. Hollis reaches for the blade. | → `scene9g` — Hand him the lead before you lose more time | → `scene9h` — Wave him off and keep the blade |
 | `scene8g` | N | Steady | Under the Porch | They lift the beam together. Hollis gets the tourniquet on and writes the time. She runs the airway in order, and her hands are steady. | → `scene9a` — Ask Hollis to count, and cut on his count | → `scene9b` — Shut everything out, Hollis too, and cut |
 | `scene8h` | N | Frozen | Two Headlamps | Two beams on one throat. The blade is on the skin and her hands won't push. | → `scene9e` — Say "I'm freezing" and let him answer | → `scene9h` — Swear to him you're fine |
 | `scene8i` | N | Frozen | Broken Seal | The expired cric kit in her hands, and her fingers won't tear the wrapper. Hollis kneels across from her. | → `scene9f` — Talk him through it: your voice, his hands | → `scene9d` — Shake your head at him and wait for your hands |
-| `scene8j` | N | Steady | Sound Side | Lonnie under the porch roof with the tide coming over the porch boards. Her hands are moving. Hollis has the leg and keeps glancing at Lonnie's face. | → `scene9b` — Cut without waiting for anyone's count | → `scene9c` — Send Hollis to Lonnie's head where Lonnie can see him, and work alone |
+| `scene8j` | N | Steady | Sound Side | Lonnie under the porch roof with the tide coming over the porch boards. Her hands are moving. Hollis has the leg and keeps glancing at Lonnie's face. | → `scene9b` — Cut without waiting for anyone's count | → `scene9c` — Send Hollis to Lonnie's head and work alone |
 | `scene8k` | N | Frozen | Wind Returning | They waited for the gusts to drop, and the back wall is coming early. Her hands stop with the blade on the skin. | → `scene9g` — Let him take over | → `scene9d` — Keep it from him and wait it out |
 | `scene8l` | N | Frozen | Headlamp Dies | Her headlamp dies mid-landmark. Hollis's beam is the only light. She finds the membrane by feel, and then her hands stop. | → `scene9f` — Tell him where to cut, by feel | → `scene9h` — Tell him you've got it when you don't |
 | `scene8m` | LH | Steady | Lonnie's Porch | They saw it go, so they're there in two minutes. Lonnie is awake and choking on blood. "Doc." Her hands are steady. Hollis's aren't. | → `scene9a` — Make Hollis crew: the bag and the count are his | → `scene9c` — Let Hollis be his family. Take everything else yourself |
