@@ -32,7 +32,7 @@ Nolan didn't move. His cufflink clicked once against the window frame.
 
 Pell looked at him for a long moment.
 
-"I don't know," he said. "I swear that to you. She didn't get on the plane. The money in Zurich has moved twice since, both times on her codes, both times to accounts I can't see into. That might mean she's alive and spending it. It might mean someone else has her codes. I've had people looking for months. I've found nothing I would put in front of a judge."
+"I don't know," he said. "I swear that to you. She didn't get on the plane. The money in Zurich has moved twice since, both times on her codes, both times to accounts I can't see into. Maybe she's alive and spending it. Maybe someone else has her codes. I've had people looking for months. I've found nothing I would put in front of a judge."
 
 "You told Brooks none of this."
 
@@ -91,7 +91,7 @@ Nolan's cufflink clicked once against the window frame. She felt the sound in he
 
 "Where is she?" Nolan said, very quietly.
 
-"I don't know. I swear that to you. She didn't get on the plane. The money in Zurich has moved twice since, both times on her codes, to accounts I can't see into. That might mean she's alive. It might mean someone else has her codes. I've found nothing I'd put in front of a judge."
+"I don't know. I swear that to you. She didn't get on the plane. The money in Zurich has moved twice since, both times on her codes, to accounts I can't see into. Maybe she's alive. Maybe someone else has her codes. I've found nothing I'd put in front of a judge."
 
 "You told Brooks none of this."
 

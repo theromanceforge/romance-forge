@@ -8,15 +8,15 @@ export default {
 
 "What does it cost?" [player_name] asked.
 
-"A seal." Pell turned the blotter toward her. "You keep what you saw behind your teeth. In exchange, I keep the holding board from deciding you were the reason Nolan's wife left. Or didn't."
+"A seal." Pell turned the blotter toward her. "You keep what you saw behind your teeth. In exchange, I keep the holding board from deciding you were the reason Nolan's wife left, true or not."
 
-She looked at Nolan. He didn't look back. His jaw was set, and his cufflink sat still for once. He had promised not to choose for her, and he was keeping it so hard it looked like pain.
+She looked at Nolan. He didn't look back. His jaw was set, and his cufflink sat still for once. He had promised to leave this one to her, and he was keeping it so hard it looked like pain.
 
-Soft meant pliable. Pell had always known that. He had built a whole price list on it.
+Pell had always known which people bent. He had built a whole price list on it.
 
 "And after?" she asked.
 
-Pell smiled. "After the seal, you stand beside him. Fully. Every hearing, every camera. Soft as cover keeps the board looking at the pair of you instead of the books."
+Pell smiled. "After the seal, you stand beside him. Fully. Every hearing, every camera. Cover keeps the board looking at the pair of you instead of the books."
 
 The words landed like coins on glass. She thought of the plane-desk note that read *confirm second seat blank*. She thought of the museum stub in the packed bag, the paperback, the silk. A woman who packs a paperback means to sit somewhere and read. Pell wanted all of that folded away behind her smile at a hearing table.
 
@@ -48,7 +48,7 @@ She wrote nothing. She set her palm flat on the empty space instead.
 
 Pell's eyebrows rose a quarter inch. It was the most surprise she had ever seen on him.
 
-"Fine," Pell said. "But you decide before the board meets."
+"Fine," Pell said. "But I want your answer before the board meets."
 
 "Friday," Nolan said quietly from the window. It was the first word he had spoken.
 
@@ -62,7 +62,7 @@ Cover would put her face next to his on every camera. If he fell, she fell in th
 
 He turned. His eyes were tired and very steady. "Anything."
 
-"If I stand next to you in every room, will you hate me for what that costs?"
+"Standing next to you in every room will cost you. Will you hate me for it?"
 
 He crossed the room. He didn't touch her. He crouched beside the chair until their faces were level, and Pell became furniture.
 
@@ -76,7 +76,7 @@ Up close she could see a nick on his jaw from shaving, a fleck of dried blood ju
 
 She wanted to put her forehead against his. She wanted Pell gone. She wanted the blotter burned and the board dissolved and the city quiet enough to hear his breath.
 
-Pell cleared his throat. "Touching. Decide."
+Pell tapped the blotter with one finger. "Touching. The board meets at nine."
 
 Her fingers curled against the cream paper. Her pulse beat in the tips of her fingers against Pell's expensive blank.
 
@@ -87,13 +87,13 @@ Nolan stayed crouched beside her. Close enough to kiss, if she leaned an inch. S
 
 "What does it cost?" she asked. Her voice came out lower than she meant. Want always thickened her consonants.
 
-"A seal." Pell turned the blotter. "Teeth closed. In exchange, the board stops deciding you were why Nolan's wife left. Or didn't."
+"A seal." Pell turned the blotter. "Teeth closed. In exchange, the board stops deciding you were why Nolan's wife left, true or not."
 
-She looked at Nolan. He didn't look back. His jaw was locked, cufflink still. He had promised not to choose for her, and the promise hit her like a hand between her legs — pressure without finish.
+She looked at Nolan. He didn't look back. His jaw was locked, cufflink still. He had promised to leave this one to her, and the promise hit her like a hand between her legs — pressure without finish.
 
 "And after?" she asked.
 
-Pell smiled. "You stand beside him. Fully. Every hearing, every camera. Soft as cover keeps the board staring at the pair of you instead of the books."
+Pell smiled. "You stand beside him. Fully. Every hearing, every camera. Cover keeps the board staring at the pair of you instead of the books."
 
 The words landed under her skin. She thought of *confirm second seat blank*, of silk and a paperback and a museum stub. A woman who packs silk means to be touched somewhere. Pell wanted all of it folded away behind her smile at a hearing table. Her thighs pressed together once under the desk, private.
 
@@ -115,7 +115,7 @@ She pulled the blotter closer. Cream paper, expensive as skin. A line for her na
 
 "My terms," she said. "I seal what I saw. What comes after is mine. Not yours."
 
-Pell's eyebrows rose. She almost smiled. She almost came from the power of refusing him.
+Pell's eyebrows rose. A smile tugged at her mouth. The power of refusing him went through her like a hot wire, straight down between her legs.
 
 "Fine," Pell said. "Before the board meets."
 
@@ -125,9 +125,9 @@ Pell set the pen down parallel to the blotter's edge, the way a man lays a scalp
 
 She looked at his back, the jacket line, the scar she knew by tongue. She thought of twelve steps, step nine, cold concrete, his mouth. Cover would put her face beside his on every camera. Under that, something quieter tugged — one true sentence about Vivienne, said once, then silence — and the tug lived low, where wanting him lived.
 
-"If I stand next to you in every room," she asked Nolan, "will you hate me for what it costs?"
+"Standing next to you in every room will cost you," she said to Nolan. "Will you hate me for it?"
 
-He crossed the room. He crouched until their faces were level. Pell became furniture. She smelled Nolan's cologne and almost leaned into it with her mouth open.
+He crossed the room. He crouched until their faces were level. Pell became furniture. She smelled Nolan's cologne and nearly leaned into it with her mouth open.
 
 "I'd hate the cameras," Nolan said. "Never you."
 
@@ -143,7 +143,7 @@ Nolan's knee came to rest against the outside of her thigh. Not hidden. Not offe
 
 Her cunt ached at *later*. The promise inside it. The threat of it never coming if she chose wrong.
 
-Pell cleared his throat. "Decide."
+Pell tapped the blotter. "The board meets at nine."
 
 Her fingers curled on cream paper. Pulse in her fingertips, pulse between her legs. Nolan stayed crouched, close enough to kiss if she leaned an inch. She didn't lean. His thumb stayed pressed hard to her wrist, counting her pulse. She spread her knees a fraction under the desk so his thigh met hers fully. She bit the inside of her cheek hard to keep the sound in.`,
   choices: [

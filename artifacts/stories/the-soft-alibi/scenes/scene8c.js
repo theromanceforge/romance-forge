@@ -52,7 +52,7 @@ She didn't feel clean. She had thought confession would feel like rinsing. It fe
 
 "What do we do with it?" Nolan asked.
 
-She wanted to take it into Crownspire's glass. Board. Prosecutor. Every silence Greer Meridian had sold for years, cracked open on the word of the woman across the street. The urge sat hot in her throat. Her hand, resting on his chest, already wanted to edit — leave out the eleven minutes, leave out the bus. Keep only what Brooks could use without building a case on a sidewalk.
+She wanted to take it into Crownspire's glass. Board. Prosecutor. Every silence Greer Meridian had sold for years, cracked open on the word of the woman across the street. The urge sat hot behind her teeth. Her hand, resting on his chest, already wanted to edit — leave out the eleven minutes, leave out the bus. Keep only what Brooks could use without building a case on a sidewalk.
 
 "I don't know," she said.
 
@@ -74,14 +74,14 @@ She turned her hand under his so their palms met. She didn't tell him what the p
 
 The radiator ticked. Somewhere below, a taxi leaned on its horn and gave up. She lay against him and thought of the bus passing, the car gone, the bottle capped on the steps like a period. She thought of the paperback in the packed bag. You don't pack a book for a weekend you mean to die in.
 
-Or maybe you do. Maybe you pack it so whoever finds the bag thinks you meant to come back.
+Unless you pack it so whoever finds the bag thinks you meant to come back.
 
 She lifted her head. His face was inches away, striped by the blinds, eyes still wet. She wanted to kiss him so badly her lips hurt.
 
-She didn't. Not yet. She held his gaze, mouth almost on his. She felt his heart against her palm, still too fast. She matched her breathing to it one careful second at a time.`,
+She didn't. Not yet. She held his gaze, mouth a breath from his. She felt his heart against her palm, still too fast. She matched her breathing to it one careful second at a time.`,
   textHot: `His bedroom was dark except for the city through the blinds, laying pale bars across the sheets and across her bare hip. [player_name] lay facing Nolan Greer with her knee against his thigh and her pulse still loud from the last hour. His skin was warm. Hers was damp at the backs of her knees, at the small of her back, between her legs where he had stopped on purpose.
 
-"Tell me," Nolan said. He didn't move his hand from her waist. He didn't move it lower either.
+"Tell me," Nolan said. He didn't move his hand from her waist. He didn't move it lower.
 
 She had carried it since the night she saw it. Through Brooks's badge, the gray recorder taped to her ribs, hangar nine with its covered lens. It had lived under her breastbone like a swallowed stone, and right now, naked and wanting, she felt it press against every breath.
 
@@ -103,7 +103,7 @@ She waited for anger. Her whole body braced for it, belly tight, thighs pressed 
 
 Instead he pulled her in until her forehead found his collarbone. "Thank you," Nolan said into her hair.
 
-The thanks went through her like heat through glass. Her throat closed. Her cunt clenched around nothing, absurd and helpless, because being believed felt more intimate than being touched.
+The thanks went through her like heat through glass. Her eyes stung. Her cunt clenched around nothing, absurd and helpless, because being believed felt more intimate than being touched.
 
 "I should have said it before the raid," she whispered against his skin.
 
@@ -129,7 +129,7 @@ She believed him. That was the terrible part. Believing him left her nobody to h
 
 Nolan was quiet. His hand stayed where it was, warm on her skin, while his breathing slowed and caught. "Every night for a month," Nolan said. "Then I stopped letting myself. It hurt less to think someone took her."
 
-The honesty made her ache in a new place, under her ribs, and lower. She slid her palm flat on his chest and felt his heart slam against it. She wanted to tell him the paperback meant something. She didn't know what it meant. She only knew her body wanted to comfort him with skin, and her mind wanted to keep the stone where it was a little longer.
+The honesty made her ache in a new place, under her ribs, and lower. She slid her palm flat on his chest and felt his heart slam against it. She wanted to tell him the paperback mattered. She couldn't say how. She only knew her body wanted to comfort him with skin, and her mind wanted to keep the stone where it was a little longer.
 
 She shifted her hips. His fingers tightened on her ass, then held still. A question. Her answer was the slow press of her thigh over his, opening herself against his leg, wet and shameless.
 
@@ -139,7 +139,7 @@ She shifted her hips. His fingers tightened on her ass, then held still. A quest
 
 "You go tight when you think about Brooks." His thumb drew one slow line along the crease of her thigh, close and not close enough. "And soft when you think about me."
 
-She laughed, shaky. Her clit throbbed with every heartbeat. She thought of the bus passing, the car gone, the bottle capped like a period. She thought of the paperback in the packed bag. You don't pack a book for a weekend you mean to die in. Or maybe you do, so whoever finds the bag thinks you meant to come back.
+She laughed, shaky. Her clit throbbed with every heartbeat. She thought of the bus passing, the car gone, the bottle capped like a period. She thought of the paperback in the packed bag. You don't pack a book for a weekend you mean to die in. Unless you pack it so whoever finds the bag thinks you meant to come back.
 
 The radiator ticked. A taxi leaned on its horn below and gave up.
 

@@ -30,7 +30,7 @@ She washed her hands. Then she washed them again. The soap smelled like lemon. H
 
 She looked at him. He was so tired. The scar on his jaw looked paler in her kitchen light. He had been hunting the truth about his own wife for a year. She had just burned three pages of it in front of him.
 
-"I don't know," she said again. She hated the words. "I burned it because I couldn't stand it existing somewhere I couldn't control. Not because I've decided what to do with it."
+"I don't know," she said again. She hated the words. "I burned it because I couldn't stand it existing somewhere I couldn't control. Not because I know yet what to do with it."
 
 Nolan nodded slowly. He came one step into the kitchen, then stopped, as if the smoke had drawn a line on the floor.
 
@@ -40,7 +40,7 @@ Her stomach dropped. "A handler."
 
 "Maybe the one who drove the car." He took his hands out of his pockets. They weren't steady. "He's still in the city. I can find him. But if I go after him, I go tonight, before Pell hears and warns him off. Let me go tonight. Leave your lamp on and your door cracked, and I'll knock when I'm back. I need to know you'll be here."
 
-Her throat tightened. The ash had barely cleared the drain. Already her mouth wanted to say the burned pages out loud anyway — in Crownspire's glass, to anyone who would listen. As if fire had only made the words lighter to carry.
+Her eyes burned. The ash had barely cleared the drain. Already her mouth wanted to say the burned pages out loud anyway — in Crownspire's glass, to anyone who would listen. As if fire had only made the words lighter to carry.
 
 "You'd chase a stranger with a foreign radio through back streets," she said. "Alone."
 
@@ -68,7 +68,7 @@ A flake of ash floated onto the windowsill and stuck there. She crushed it with 
 
 "Your coat's by the door," she said.
 
-"I know," Nolan said. He didn't move toward it. His fingers flexed once under hers. She felt him wanting to stay, the want running straight up her arm. She held his hand harder against her ribs so neither of them could pretend it was only hers.`,
+"I know," Nolan said. He didn't move toward it. His fingers flexed once under hers. She felt him wanting to stay, the want running straight up her arm. She held his hand harder against her ribs so they both had to admit the want was shared.`,
   textHot: `She wrote it all down first, sitting at her kitchen table in nothing but Nolan's shirt, the cotton cool against her bare thighs. [player_name] filled three pages with the night Vivienne left. The black car. The eleven minutes. The small bag. The perfume capped on the steps. The bus that erased the rest.
 
 Then she carried the pages to the sink and struck a match.
@@ -101,7 +101,7 @@ Her stomach dropped. Heat and dread knotted low in her belly until she couldn't 
 
 "A handler," she said.
 
-"Maybe the one who drove the car." He took his hands out of his pockets. They weren't steady. "He's still in the city. If I go, I go tonight, before Pell warns him off. Leave the lamp on. Crack the door. I'll knock when I'm back. I need to know you'll be here."
+"Maybe the one who drove the car." He took his hands out of his pockets. They weren't steady. "He's still in the city. Going means going tonight, before Pell warns him off. Leave the lamp on. Crack the door. I'll knock when I'm back. I need to know you'll be here."
 
 Gray ash still clung to her damp wrists. Her mouth wanted the burned pages spoken anyway — into Crownspire glass, to anyone who'd listen — as if fire had made the words lighter, not gone. Waiting across the hall in his shirt, wet and empty, sounded like a different kind of burning.
 
@@ -109,7 +109,7 @@ He crossed the kitchen. He stopped close enough that she felt the warmth coming 
 
 "Do you hate me?" she asked.
 
-"I hate that you needed fire." His knuckles brushed her jaw, then her throat, slow. Her breath stuttered. "I don't hate you. I couldn't."
+"I hate that you needed fire." His knuckles brushed her jaw, then the soft hollow below her ear, slow and careful. Her breath stuttered. "I don't hate you. I couldn't."
 
 He set two fingers against her sternum, over the shirt, right where the truth still lived. Then he let them drift down a single inch. Her nipple hardened under the cotton beside his hand. She arched into it before she could stop herself.
 
@@ -117,7 +117,7 @@ He set two fingers against her sternum, over the shirt, right where the truth st
 
 She caught his wrist. She didn't push it away. She held it there, pressed against her, his pulse ticking against her fingers, her own heart slamming under his palm.
 
-"If you go," she said, "you won't finish this."
+"Go now," she said, "and this waits."
 
 "No," Nolan said. "I won't."
 

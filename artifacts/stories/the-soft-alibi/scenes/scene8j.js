@@ -66,7 +66,7 @@ For a long moment nobody spoke. The river glittered outside the tall window. Som
 
 Pell lifted the dead recorder and held it out to her.
 
-"Take it back to Brooks," he said. "Tell her it failed. Tell her you were made. She'll know what that means for you. Then go home and lock your door, and wait to hear from the board." He glanced at Nolan. "Or from me."
+"Take it back to Brooks," he said. "Tell her it failed. Tell her you were made. She'll know what that means for you. Then go home and lock your door, and wait to hear from the board." He glanced at Nolan. "Possibly from me."
 
 [player_name] took the recorder. It was warm from her own body. She stood up, and her legs held, barely.
 
