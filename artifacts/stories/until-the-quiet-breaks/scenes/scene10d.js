@@ -20,7 +20,7 @@ The room had a radiator that knocked, a window over the alley, and a bed that wa
 
 Willow Lane kept its wet boxwood and its woodsmoke. Henry kept to his chair by the fire. Clara kept sketching. Sometimes she left a drawing under [player_name]'s door, folded once. Never a summons. Just proof that Clara still thought she was worth the charcoal.
 
-John poured her coffee when she came into the diner, the same as any customer. His gold eyes held want and refusal in the same glance. He didn't offer her the cracked stool by the register like it was hers. She didn't put her shoulder to the blue door when it stuck.
+John poured her coffee when she came into the diner, the same as any customer. His grey eyes held want and refusal in the same glance. He didn't offer her the cracked stool by the register like it was hers. She didn't put her shoulder to the blue door when it stuck.
 
 "You're staying in town," he said one morning, wiping the same stretch of steel twice. Not a question.
 

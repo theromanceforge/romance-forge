@@ -44,7 +44,7 @@ A branch dripped cold onto her collar. She shivered, and John's other hand found
 
 From the house, Clara laughed once, surprised and strained, then went quiet. The sound tightened [player_name]'s chest. Clara had forced paper into the open; she deserved not to be blindsided by whatever came next.
 
-"A council has to happen tonight," [player_name] said, testing the shape of it. Call her out here. Three of us under this hedge if we have to. The order of speaking. What Henry doesn't get to soft-pedal. What you need written down so you stop guessing at your own life."
+"A council has to happen tonight," [player_name] said, testing the shape of it. "Call her out here. Three of us under this hedge if we have to. The order of speaking. What Henry doesn't get to soft-pedal. What you need written down so you stop guessing at your own life."
 
 "And if we don't," John said, his forehead finally tipping to hers, "I kiss you until the boxwood knows our names, and we walk back inside with our mouths honest even if the ledgers aren't finished.
 

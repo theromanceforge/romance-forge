@@ -103,7 +103,7 @@ He picked up the badge off the table and turned it over in his fingers.
 
 "And if not tonight?"
 
-"Then it's Ellison's raid on the warehouse row before the week's out. Shoot-or-don't calls in the dark, radio crackle, the whole thing. You come in with me as the family witness and let the pressure test us, and if we walk out still standing next to each other, you call it earned." He set the badge back down. "I can see that's what you want. I don't need it earned. "Anger doesn't cancel us. Wanting doesn't cancel the raid."
+"Then it's Ellison's raid on the warehouse row before the week's out. Shoot-or-don't calls in the dark, radio crackle, the whole thing. You come in with me as the family witness and let the pressure test us, and if we walk out still standing next to each other, you call it earned." He set the badge back down. "I can see that's what you want. I don't need it earned. Anger doesn't cancel us. Wanting doesn't cancel the raid."
 
 She looked at him. His shirt was soaked through at the shoulders. His jaw was tight. His hand was still shaking a little.
 

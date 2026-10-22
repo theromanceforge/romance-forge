@@ -19,7 +19,7 @@ Halfway up the hill their hands brushed. Neither pulled away. The second brush b
 
 At the gate John stopped. Rain beaded on his lashes.
 
-"I can't go first," he said. "He'll look at me and remember I'm still the boy he protected. "He'll soften the truth for my sake again and call it love. He's called it love for fifteen years while I lived inside a sentence that never fit."
+"I can't go first," he said. "He'll look at me and remember I'm still the boy he protected. He'll soften the truth for my sake again and call it love. He's called it love for fifteen years while I lived inside a sentence that never fit."
 
 He turned to face her. The burn scar showed pale when he flexed his hand on the gatepost. "You go first. Then he has to face the woman he sent away. He can't tidy you into ambition while you're standing in his front room smelling of rain and refusal. I'll follow your lead. I won't leave you alone in there. But I'm done getting the truth secondhand. Whatever he says, I want to watch his face while he says it."
 

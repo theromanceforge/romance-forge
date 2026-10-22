@@ -101,7 +101,7 @@ The second draft smoothed it over. The third made her ambition's costume. She ha
 
 He did. His mouth on her pulse, sucking hard enough to mark while she tried to name Voss's payments in order. Teeth. Tongue. His thigh pressed tighter against hers. She gasped a number, and he groaned as if it were filthy.
 
-"Justice," [player_name] managed, fingers twisted in his shirt, papers crumpling under her other hand. "I want your shape of it before copies. Don't fuck the vocabulary out of me before I finish these margins."
+"Justice," [player_name] managed, fingers twisted in his shirt, papers crumpling under her other hand. "I want your shape of it before copies. Don't fuck the vocabulary out of me before I finish these pages."
 
 "Then finish fast." John pulled back enough to see her face, his mouth wet from her neck. His thumb found her nipple through shirt and bra, a cruel, precise circle, and her hips jerked.
 

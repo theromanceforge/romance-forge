@@ -99,7 +99,7 @@ The camera kept working. Engine still off. Will's jaw was set, his want shoved s
 
 Her hand found his thigh without permission from her better angels. Higher. Will hissed and caught her wrist. Not stopping. Pacing. He pressed her palm once against the hard length of him through his jeans, then set her hand back in her own lap.
 
-"Careful," he murmured. "Touch me now and I'll forget which fire we're supposed to put out first. His eyes went to the alley. "I want to kick the soft costume off and stop him. You'd rather we watch, I know: I document every second, and then I take you somewhere that isn't this block and finish what I started." His forehead tipped to hers for one breath. "I'm asking you while you're still shaking, because that's when people tell the truth about what they want to save."
+"Careful," he murmured. "Touch me now and I'll forget which fire we're supposed to put out first." His eyes went to the alley. "I want to kick the soft costume off and stop him. You'd rather we watch, I know: I document every second, and then I take you somewhere that isn't this block and finish what I started." His forehead tipped to hers for one breath. "I'm asking you while you're still shaking, because that's when people tell the truth about what they want to save."
 
 Owen's silhouette jerked back from the bin, done or nearly done. Will bared his teeth in something like a smile, no comfort in it, while the rain silvered the glass.
 

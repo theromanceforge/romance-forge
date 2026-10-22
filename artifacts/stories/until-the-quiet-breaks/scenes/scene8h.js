@@ -93,8 +93,6 @@ Henry set his mug down. The ceramic clicked on the wood.
 
 "Then decide," he said quietly, "before that clock invents another hour of weather. This table doesn't care how any of us feel. It only cares what gets said at it, and in what order."
 
-Somewhere out past the boxwood, a freight train sounded in the yard, long and low. The fire settled in the grate.
-
 [player_name] thought of the platform. Of the ticket. Of the train she'd taken, and the one she hadn't taken since. Forgiving Henry would mean letting mercy into this kitchen while John stood beside her, still furious. Refusing would mean walking out into the rain with John and leaving Henry alone at this table with what he'd done.
 
 Nothing she said tonight would erase Voss, or shut the door on grace for good.

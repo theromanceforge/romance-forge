@@ -97,7 +97,7 @@ She rode him hard, her boots still on. Rain needled the window. Down on the stre
 
 He got his thumb on her clit while she moved, relentless, and she came shaking, crying out into his shoulder. He followed with a groan, holding her through it, his forehead pressed to her collarbone.
 
-For a long time they stayed like that on the edge of the bed, breathing. The sweat cooled on her back. The pharmacy sign across the street buzzed and flickered and steadied. Somewhere down the block a car door shut, and an engine started, and faded.
+For a long time they stayed like that on the edge of the bed, breathing. The sweat cooled on her back.
 
 Eventually he lifted her off him, gently, and steadied her on her feet. He didn't take her boots off. He left them on, like a question.
 

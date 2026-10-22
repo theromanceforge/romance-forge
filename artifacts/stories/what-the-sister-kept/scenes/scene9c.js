@@ -55,7 +55,7 @@ She turned the laptop toward the cameras. On the screen: scanned shipping logs f
 
 "My sister saved these seven years ago," she said. "The man who signed them is a city clerk. My stepfather, Owen Vale, was paid to move the trucks. I saw Owen on the pier the night she disappeared, and I kept it out of my statement. I'm done keeping it."
 
-The questions came hard. Was Hale under arrest? Were the remains upriver Renny's? Was the detective beside her sleeping with her?
+The questions came hard. Was Hale under arrest? Were the remains upriver Renny's? Was the detective at her side sleeping with the witness?
 
 "The remains haven't been identified," Will said into the microphones. "The medical examiner hasn't named anyone. Don't do it for her."
 

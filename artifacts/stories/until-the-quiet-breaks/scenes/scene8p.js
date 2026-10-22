@@ -69,7 +69,7 @@ John set the crowbar down on the shed's sill, very carefully, as if it might go 
 
 "You stopped yourself. I just said your name."
 
-The rain kept coming. Up at the house, a shadow crossed the kitchen window and was gone. Somewhere down Willow Lane a car door shut, and an engine turned over and pulled away slowly into the wet.
+The rain kept coming. Somewhere down Willow Lane a car door shut, and an engine turned over and pulled away slowly into the wet.
 
 John let out a long breath and crowded her back against the warped siding of the shed, out of the kitchen's line of sight, his scraped knuckles bracketing her hips on the wet boards.
 
@@ -93,13 +93,13 @@ He didn't go further. She could feel him decide not to. He held her against the 
 
 He eased back an inch. The rain had soaked them both through. His thumb rested on her pulse at her wrist, and she could feel his own heartbeat in it.
 
-"Here's what I want," he said. "I want to go in there. Wash my hands at the sink. Sit down at that table and help Clara put every page face-up, and answer every hard question she asks without Henry's permission. And after, when it's done, I want you behind a door with a lock that holds."
+"Here's what I want," he said. "I want to go in there. Wash my hands at the sink. Sit down at that table, put every page face-up, and answer every hard question without Henry's permission. And after, when it's done, I want you behind a door with a lock that holds."
 
 "And if I don't go in."
 
 He didn't flinch. "Then I walk you down to the station. No ticket in my pocket. No speech. My coat around you on the platform until you know if you're staying or going. I'll stand there with you till the train comes, and I won't decide it for you." He swallowed. "However it lands, I want you after."
 
-She took in the wreckage like evidence. Oil rainbows in the mud. The crooked door. His scraped knuckles. His heat. The kitchen light in the house, and Clara's shadow moving inside it, steady. Henry's absence. Voss thinned but not gone. A gutter on the shed had pulled loose and was pouring a silver rope of water into the mud beside the door.
+She took in the wreckage like evidence. Oil rainbows in the mud. The crooked door. His scraped knuckles. The kitchen light in the house, and Clara's shadow moving inside it, steady. Henry's absence. Voss thinned but not gone. A gutter on the shed had pulled loose and was pouring a silver rope of water into the mud beside the door.
 
 "Cleaning is living with witnesses," she said slowly. "That's what I want. The station is you needing air."
 

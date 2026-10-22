@@ -18,7 +18,7 @@ Clara's mouth twitched. Half a smile, half a warning. "Good. That's the only gra
 
 Henry nodded. Tears stood without falling. "I wrote you out of the accident's uglier facts because I loved this family badly. Love without truth is just a quieter violence. I see that now. Late. Ugly. Mine."
 
-John exhaled like a man setting down a weight he had carried since he was twenty. He turned to [player_name], his gold eyes tired and fierce. "We reopen Willow for Sundays. Not as a shrine to silence. As a house where the Shaw name can sit without costumes. The diner stays ours. Clara's and mine, and yours, if you want the cracked stool on the days you cook. Henry gets a plate and a chore list. He doesn't get the keys."
+John exhaled like a man setting down a weight he had carried since he was twenty. He turned to [player_name], his grey eyes tired and fierce. "We reopen Willow for Sundays. Not as a shrine to silence. As a house where the Shaw name can sit without costumes. The diner stays ours. Clara's and mine, and yours, if you want the cracked stool on the days you cook. Henry gets a plate and a chore list. He doesn't get the keys."
 
 Want moved through [player_name] like heat under rain. She stepped into John's space until their foreheads touched. Woodsmoke braided with the ghost of the fryer on his collar.
 

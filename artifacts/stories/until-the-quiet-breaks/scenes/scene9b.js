@@ -103,7 +103,7 @@ She bit her lip hard. "John."
 
 He stepped back, slowly, and let his hand fall away.
 
-For a minute she just stood in the shadow of the pass-through with her pulse in her ears. The fryer ticked. The man in the booth turned a page of his newspaper. Out on the sidewalk somebody's umbrella blew inside out, and they swore, and fought it back into shape, and walked on.
+For a minute she just stood in the shadow of the pass-through with her pulse in her ears. The fryer ticked. The man in the booth turned a page of his newspaper.
 
 John picked up the rag again and wiped the counter he'd already wiped.
 

@@ -51,7 +51,7 @@ She sat cross-legged in his shirt with the pages fanned across the mattress. Rai
 
 [player_name] tasted copper and toner. "Your father went through the ice," she said, steadier than she felt. "Henry drank whiskey and called it tea. Voss circled. Henry asked me to leave. I said yes. Ambition as the cover. The papers came out. Now it's on me. And some of these drafts I want to save for Henry's living confession."
 
-John climbed onto the bed without minding the pages. His knees bracketed her hips. His cock pressed a thick line against her stomach through denim, and his hand slid under the shirt to span her ribs. "Keep going," he said into her hair. "Read the whole burn while I'm hard against you. Don't save him anything." He felt her resist and only held her closer. Delaying his mouth doesn't delay what you decided when you laid the ledger on my quilt."
+John climbed onto the bed without minding the pages. His knees bracketed her hips. His cock pressed a thick line against her stomach through denim, and his hand slid under the shirt to span her ribs. "Keep going," he said into her hair. "Read the whole burn while I'm hard against you. Don't save him anything." He felt her resist and only held her closer. "Delaying my mouth doesn't delay what you decided when you laid the ledger on my quilt."
 
 She sorted stacks with shaking hands. Voss and amounts. Henry's drafts about the girl who wanted more. John's palm found her breast, his thumb brushing her nipple until she bit her lip.
 

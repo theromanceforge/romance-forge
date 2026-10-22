@@ -34,7 +34,7 @@ Rain thickened on the stairwell glass. Outside, a van replayed [player_name]'s s
 
 "Taped blinds would put us over the narrative," [player_name] said carefully. "For a night or three. I've never once put us first."
 
-"The pier's a vow that isn't a vow," Will said. Truth as the only ring I know how to offer a woman who just bought my badge with her mouth in front of strangers." His voice dropped. "Cho won't move faster because you went public. I'd still rather meet the dawn on anniversary planks, proposing honesty like a dare."
+"The pier's a vow that isn't a vow," Will said. "Truth as the only ring I know how to offer a woman who just bought my badge with her mouth in front of strangers." His voice dropped. "Cho won't move faster because you went public. I'd still rather meet the dawn on anniversary planks, proposing honesty like a dare."
 
 City Hall's garage mouth held harbor fog like a held breath. She'd gone public without inventing a funeral for Renny, and bought Will a pocket of oxygen. Now they had to decide how love outlived the cost she'd called down on purpose.`,
   textHot: `She went public to protect Will, and the flashbulbs hit [player_name] like cold rain.

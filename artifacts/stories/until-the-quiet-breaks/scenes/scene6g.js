@@ -117,8 +117,6 @@ Henry looked at it a long time. His eyes shone.
 
 "I've drawn this room a hundred times," Clara said. "Every version had the fire out, and Uncle in that chair, and everybody looking at the floor instead of each other." She closed the book. "Not this one. This one I'm keeping. I'm going to pin it up in the diner next to the register, where he has to look at it every time he comes in for coffee."
 
-The rain kept on outside. Wet boxwood dripped from the eaves. Somewhere in the kitchen a tap was running slowly, the way it always had, because nobody had fixed the washer in years.
-
 "You'll get one word from me," [player_name] told Henry. "I'm not telling you in advance what it is. After that, you get whatever daylight we decide on. You don't get to read anything about how I feel for John as proof I've already pardoned you."
 
 Henry nodded slowly. He didn't argue.

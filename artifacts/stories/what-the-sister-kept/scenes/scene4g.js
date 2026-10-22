@@ -127,7 +127,7 @@ She got close fast. He felt it. He held her right there, at the edge, his finger
 
 She fumbled her jeans closed. Her hands weren't working right. He caught her wrist, kissed the pulse there, and guided her palm to the hard line of him under the wool, just for a second, so she understood what holding back was costing him too. Then he let her go.
 
-They sat there. The windshield had gone white with fog. Somewhere out in the lot a car door slammed, and an engine started and pulled away.
+They sat there. The windshield had gone white with fog.
 
 She thought about Owen then. His name was right there behind her teeth. She could say it now and watch what Will did with it. She didn't. Owen stayed a silhouette she hadn't spent tonight.
 

@@ -10,7 +10,7 @@ John stood next to her under the thin overhang with his hands in his coat pocket
 
 "You're not leaving as fiction," he said, low. "You're not staying as penance. So what are we?"
 
-"Trying," [player_name] said. She took the ticket out and held it where he could see it. "With a back door. Not a threat. A mercy. In case honesty isn't enough some season, I want an exit that isn't another seven years of nobody saying anything."
+"Trying," [player_name] said. She took the ticket out and held it where he could see it. "With a back door. Not a threat. A mercy. In case honesty isn't enough some season, I want an exit that isn't another fifteen years of nobody saying anything."
 
 "And tonight?"
 
@@ -38,8 +38,6 @@ She walked out into it. The rain was cold and soft and it got into her collar ri
 
 "I can live with a door left open," he said. "I've been living with one since you left. The difference is you're telling me about it this time."
 
-A porter rattled past with an empty cart. The vending machine under the overhang hummed. Ordinary station noise, trying to make the night small. She didn't let it.
-
 They waited out the delay under the overhang, forehead to forehead, sharing the cold. Nobody promised forever. Nobody needed to.
 
 The train finally sighed in at twelve-twenty. John carried her small bag. She kept the ticket in her hand instead of her pocket the whole ride, where she could see it. Not to run. Just as proof the door was real.
@@ -56,7 +54,7 @@ John locked the door and turned around and just looked at her.
 
 She did. Morning came gray, with freight far off and his arm heavy over her waist and the smell of bread from the bakery downstairs starting up at five. She lay still and listened to him breathe and didn't feel like running anywhere at all. That surprised her more than anything.
 
-They had coffee from a machine in the lobby that wasn't the diner's and still tasted like something they'd picked together. They walked the town's one main street. They bought a paper they didn't read. At a bench by the river, John asked her about the seven years, the real version, and she told him some of it, and he didn't try to fix any of it.
+They had coffee from a machine in the lobby that wasn't the diner's and still tasted like something they'd picked together. They walked the town's one main street. They bought a paper they didn't read. At a bench by the river, John asked her about the fifteen years, the real version, and she told him some of it, and he didn't try to fix any of it.
 
 Around noon [player_name] texted Clara: Trying. Back door open. Back by Friday shift.
 
@@ -81,7 +79,7 @@ She didn't say what. She didn't have to.
 John read it and smiled the hurt-true smile [player_name] loved, and his hand brushed her knuckles under the counter while the first customers shook rain off their coats. The town could talk about them however it wanted. It didn't get to own their timetable.
 
 The quiet had broken into something that could travel.`,
-  textHot: `The 11:40 came in, sighed, and left without her.
+  textHot: `By the time they reached the station, what she'd said upstairs in the flat had become a bent ticket. The 11:40 came in, sighed, and left without her.
 
 [player_name] stood on the platform with the bent ticket in one hand and John Shaw's sleeve in the other and watched its red lights shrink down the track. The rails went quiet. Rain kept running off the edge of the overhang in a thin silver sheet.
 

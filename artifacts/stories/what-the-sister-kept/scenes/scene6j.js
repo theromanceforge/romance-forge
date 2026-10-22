@@ -101,7 +101,7 @@ He didn't take anything for himself. He drew his hand back, did up her button wi
 
 For a minute the car held only the heater and their breathing. The windshield cleared in two widening ovals from the defrost. A cat crossed the wet road under somebody's porch light. Will wiped his fingers on a handkerchief and folded it into his coat.
 
-"Sink trap," he said finally, the detective back in his voice. "That's where I'd go. "He dropped something down it before he burned the phone. A SIM, if he was smart, and he's smart. If we pull that trap with a warrant tomorrow, the lab gets a chain of texts and maybe a clerk at the end of it. Ellison gets her hard evidence. Owen knows we're coming the second the plumber knocks."
+"Sink trap," he said finally, the detective back in his voice. "That's where I'd go. He dropped something down it before he burned the phone. A SIM, if he was smart, and he's smart. If we pull that trap with a warrant tomorrow, the lab gets a chain of texts and maybe a clerk at the end of it. Ellison gets her hard evidence. Owen knows we're coming the second the plumber knocks."
 
 She waited.
 

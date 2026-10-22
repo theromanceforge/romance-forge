@@ -81,7 +81,7 @@ He kissed her slowly. Then not slowly. His thigh pressed between hers, and his h
 
 He pressed one more kiss under her ear, slow enough to make her knees weak, and stepped back. They stood in the dark hall a moment, getting their breath. She smoothed her sweater. He ran a hand through his hair and laughed once under his breath.
 
-A floorboard creaked somewhere below. The radiator ticked. Down at the end of the hall, the window showed rain on the slate roof next door and a streetlight blurred by water.
+A floorboard creaked somewhere below.
 
 "Ready?" he asked.
 

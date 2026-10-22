@@ -107,7 +107,7 @@ He pulled the phone out with his free hand and held it between them, the screen 
 
 She pressed her thighs together once, deliberately, and felt how ready she was. Slick, furious, rain-cold skin over heat with his name on it. Her lips tingled where his breath had been. The kiss hadn't happened, and it was the loudest thing on the pier.
 
-A gull screamed somewhere out over the water. The evidence stake down the boards had bled its ink in the rain until the tag was unreadable.
+The evidence stake down the boards had bled its ink in the rain until the tag was unreadable.
 
 "Last chance to be smart," he murmured. "Smart takes the call. Stupid takes me. I've been both."
 

@@ -89,7 +89,7 @@ She locked the back, pulled on her coat, and went out toward Mae's porch light. 
 
 John checked the back bolt and slid into the booth. "I'm still angry. I'm still glad. Those can sit in the same booth overnight." He nodded at her coat on the hook by the pass. "The letter. Read it aloud. So I hear Henry's careful voice in this room and decide what I ask him tomorrow with my own ears."
 
-She read. Weather. The blue door sticking. the margins. The silence large enough to walk into. When a line landed hard, his hand slid under the table and gripped her thigh above the knee. Hard enough to bruise. Not climbing higher. Anchoring, as if her body were the only true thing in the paragraph.
+She read. Weather. The blue door sticking. The silence large enough to walk into. When a line landed hard, his hand slid under the table and gripped her thigh above the knee. Hard enough to bruise. Not climbing higher. Anchoring, as if her body were the only true thing in the paragraph.
 
 When she finished, he exhaled as if he had been underwater with her. His thumb stroked once along the inner seam of her jeans and stopped.
 

@@ -46,7 +46,7 @@ She wiped rain from her lashes and tasted salt that might have been the channel 
 
 A warehouse door slammed inland, and the sound ran along the water like festival music ending mid-song. [player_name] squared her shoulders against pier wind and against Will's gravity. Owen Vale was no longer only a kept silhouette; Cho had made him a timing problem with soft edges that still cut. She had refused Will's mouth. She couldn't refuse the night she'd kept.
 
-They left the ferry slip without touching. Will matched her pace inland along the chain-link, notebook tucked away. A distant radio played something too cheerful for unidentified bone. [player_name] kept her arms folded so she wouldn't reach for him out of leftover want.
+They left the ferry slip without touching. Will matched her pace inland along the chain-link, notebook tucked away. [player_name] kept her arms folded so she wouldn't reach for him out of leftover want.
 
 "Solis," she said once, testing the teeth of the hint. "Ellison used the name like a leash."
 

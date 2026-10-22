@@ -14,7 +14,7 @@ Rain still needled the slate roofs. The blue door still stuck. John still put hi
 
 "Stronger, or more afraid?" she asked. Honesty between the two of them was the rule, even when honesty with Somerton had limits.
 
-His jaw flexed. His gold eyes held hers. "Both. I'm not Henry. I'm not pretending the sealed page is mercy dressed as love. I'm admitting we chose a soft rebuild instead of a burning one. If that makes me a coward some mornings, at least I'm a coward who tells you so."
+His jaw flexed. His grey eyes held hers. "Both. I'm not Henry. I'm not pretending the sealed page is mercy dressed as love. I'm admitting we chose a soft rebuild instead of a burning one. If that makes me a coward some mornings, at least I'm a coward who tells you so."
 
 She crossed to him. Wet boxwood clung to her coat from the walk up Willow Lane. Woodsmoke ghosted from his shirt. Fifteen years ago, silence had been a decision she made alone to protect him. Now silence was partial, named, shared. A joint architecture. It still scared her. It also let her sleep with his arm across her waist, without waking in a panic about full daylight.
 
@@ -49,7 +49,7 @@ John's laugh was low and broken and fond. "Sounds like a vow for cowards who are
 
 "One page," she said. "Sealed. The rest we say out loud."
 
-John set the pot back on the burner. He didn't answer right away. He looked at her the way he'd looked at the cracked stool for seven years, like something he'd learned to live with leaning.
+John set the pot back on the burner. He didn't answer right away. He looked at her the way he'd looked at the cracked stool for fifteen years, like something he'd learned to live with leaning.
 
 "Which page?" he asked.
 

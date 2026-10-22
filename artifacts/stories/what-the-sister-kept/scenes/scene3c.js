@@ -51,7 +51,7 @@ She couldn't breathe in that room anymore. She stood, walked out past him, and p
 
 The kitchen had one buzzing bulb and a sink full of yesterday's mugs. She filled a glass at the cold tap and didn't drink it. She set it in the sink and stood there with her palms flat on the cool steel.
 
-Will leaned in the kitchen doorway with his notebook shut in his fist. Rain worked the window over the sink. Neither of them said anything for a long minute. The refrigerator hummed. Somewhere below, a neighbor's television laughed at nothing.
+Will leaned in the kitchen doorway with his notebook shut in his fist. Rain worked the window over the sink. Neither of them said anything for a long minute.
 
 When she turned around, he was closer than she expected. Out here the air was only rain, coffee, and him. She leaned back against the counter and felt the shaking in her hands turn into something else.
 

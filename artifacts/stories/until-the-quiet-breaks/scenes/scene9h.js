@@ -48,7 +48,7 @@ The conductor's call grew nearer. Freight shifted in the yard. Wet concrete shon
 
 "Wherever you end up tonight," John murmured, "I'm still the man who listened for your train. A ticket doesn't change that. A walk home without me wouldn't change it. It only changes how the quiet breaks."
 
-A porter rattled a cart past. Somewhere behind them, a couple argued quietly about umbrellas. Ordinary station noise tried to make the night small. She would have to trust him not to chase the lie back onto her shoulders. She would have to trust herself not to fold into his want just because it was warm. Nothing on this platform came without something irreversible.
+She would have to trust him not to chase the lie back onto her shoulders. She would have to trust herself not to fold into his want just because it was warm. Nothing on this platform came without something irreversible.
 
 John waited without crowding her ticket hand. Rain beaded on his lashes. He was the man who stayed, who rebuilt, who never stopped listening for a train. [player_name] loved him enough to board. She loved him enough not to. The light down the track brightened, and the rain kept stitching the rails.`,
   textHot: `The station platform was empty except for the two of them and a vending machine humming under the overhang. Rain ran off the edge of the roof in a thin silver sheet. Down the yard, freight cars clanked and settled. The board above the ticket window said the 11:40 was on time.

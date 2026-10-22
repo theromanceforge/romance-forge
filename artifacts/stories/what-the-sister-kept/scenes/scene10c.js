@@ -26,8 +26,6 @@ They stopped at a diner near the station because neither of them had eaten. Will
 
 "Keep it," she said. "Somebody should have a record of the last normal thing."
 
-Outside, the fog had started to lift off the water. A gull stood on a piling and complained at nobody.
-
 At the station the departure board flickered. Will took her hand, squeezed once, and let go. The letting go was the vow. Commuters passed without knowing they were walking through the end of something that had never been simple enough for a headline.
 
 "I loved you in the middle of a murder file," he said quietly. "I'll love you while you leave it. That's not a leash. It's a fact I'm adult enough to hold without making it your problem. Open what you can, wherever you land. I'll try to open Solis when the calendar isn't a weapon. If we cross again later, let it be honest. No hiding. No half-measures."
@@ -103,9 +101,9 @@ She kissed him, softly. Salt on both their mouths. Then he squeezed her hand onc
 
 "Go," he said, with a small smile that didn't cut. "Before I forget how to be respectable about this."
 
-She boarded and found a window seat. The train pulled out. Will stayed on the platform with his hands in his coat pockets until he was a dark shape she couldn't make out anymore.
+She boarded and found a window seat. The train pulled out. Will stayed on the platform with his hands in his coat pockets until he was a dark shape she couldn't make out anymore. Her body still hummed from the night before, tender and sore in a way she didn't regret at all.
 
-Harborwick thinned behind her. Warehouses, then marsh, then flat gray fields under a lightening sky. Her body still hummed from the night before, tender and sore in a way she didn't regret at all.
+Harborwick thinned behind her. Warehouses, then marsh, then flat gray fields under a lightening sky.
 
 Somewhere past the state line she opened the box on the seat beside her and looked at what she'd kept. Her sister's hoodie. A festival photo. The pencil map, in a plastic sleeve. She closed the box again and rested her hand on the lid.
 

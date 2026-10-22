@@ -30,7 +30,7 @@ Rain began again, fine as needlepoint. [player_name] looked at the red door and 
 
 "Inside, we might find a clerk's ghost or an empty room that still smells like fear," she said. "I'd rather know. Reconstructing might build Cho a story that keeps hope open while still cracking Owen. I get that. It isn't enough tonight."
 
-"Nothing in there confirms the remains are Renny," Will said. I won't let you bury hope under a threshold smear because rust looked like a sentence." His pen tapped the notebook. "Your sister. Your map. I've said what I'd do."
+"Nothing in there confirms the remains are Renny," Will said. "I won't let you bury hope under a threshold smear because rust looked like a sentence." His pen tapped the notebook. "Your sister. Your map. I've said what I'd do."
 
 A generator coughed once somewhere deeper in the row and died. Seven years ago, she had accepted Owen's lullaby on a pier while Renny pointed at steel and fear. Tonight the steel was real under her palm through Will's offered glove. Ellison would want a warrant narrative by breakfast. Cho would want fluids and fibers, not sisters inventing funerals from penny-colored smears.
 

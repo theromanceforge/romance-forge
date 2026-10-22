@@ -53,7 +53,7 @@ Will stood beside her and answered the questions about the case. He didn't answe
 
 When it was over, an old woman in a yellow raincoat came up and took [player_name]'s hand in both of hers and said she'd worked the fish-auction kiosk that summer and had always wondered. Then she walked away down the pier without giving her name.
 
-The reporters packed up. The neighbors drifted off. The rain eased to mist. Somebody's dog barked at a gull.
+The reporters packed up. The neighbors drifted off. The rain eased to mist.
 
 [player_name] stood at the railing and looked out at the gray water for a long time. Will didn't hurry her. He stood a foot away with his hands in his coat pockets and let the quiet be quiet.
 
@@ -69,7 +69,7 @@ They walked back up the pier toward the street. His knuckles brushed hers, and t
 
 The case was closed.
 
-At the corner she stopped and looked at him. His scar was pale in the mist. Whatever the case had left on him, the bruises and the stitches and the nights without sleep, he still wore it carefully, and she touched his temple with two fingers as if she could check. "Still hurts?" she asked. "Less than it did," he said. His charm had been scraped down to something plainer and better.
+At the corner she stopped and looked at him. His scar was pale in the mist. Whatever the case had left on him, the bad nights and the sleep he hadn't had, he still wore it carefully. She touched his jaw with two fingers as if she could check. "Still hurts?" she asked. "Less than it did," he said. His charm had been scraped down to something plainer and better.
 
 "Apartment," she said.
 
