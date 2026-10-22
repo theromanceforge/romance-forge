@@ -16,7 +16,7 @@ He went still. Not the way a man goes still when he's surprised. The way a man g
 
 "I knew what the county printed. That's not the same as you saying it." He turned to the stove and put in a stick of wood, and took a long time about it. "Now I'll tell you something, since we're saying names."
 
-She held the robe close. Her feet throbbed inside his flannel shirt. The skirts on the stove rail had stopped steaming, and he took them down without being asked and laid them on the end of the bunk, and turned his back while she put them on under the robe. She did it fast. The wool was hot and stiff from the stove and smelled scorched at the hem. She buttoned her shirtwaist to the collar.
+She held the robe close. Her feet throbbed inside his flannel shirt. The skirts on the stove rail had stopped steaming. He took them down without being asked and laid them on the end of the bunk, and turned his back while she put them on under the robe. She did it fast. The wool was hot and stiff from the stove and smelled scorched at the hem. She buttoned her shirtwaist to the collar.
 
 "All right," she said.
 
@@ -74,7 +74,7 @@ He took that without flinching. That was what undid her. He didn't look away and
 
 She sat on the edge of the bunk in her scorched skirt with her feet wrapped in his shirt. There was something else she hadn't told him. A man had come to the back door during the wedding supper, before any of it. She had seen him in the lamplight, a thin man, wet with snow, asking for Lyman. She'd thought nothing of it then. She thought of it now, with the man's face clear in her mind, his spectacles fogged from the cold.
 
-The stove ticked. The woodpile outside was going under. Gideon stood with his back to the heat and waited, and she sat with the face of a dead man and a question she wanted answered, and only one night to spend them in.`,
+The stove ticked. The woodpile outside was going under. Gideon stood with his back to the heat and waited. She sat with the face of a dead man and a question she wanted answered, and only one night to spend them in.`,
   textHot: `[player_name] turned under his hand, and his palm slid from between her shoulder blades to her side as she came around, and stayed there, warm through the shift.
 
 His face was an inch from hers.
@@ -99,7 +99,7 @@ He took his hand away. The place it had been went cold at once, and she felt tha
 
 He sat back down on the edge of the bunk. Closer than before. His thigh lay along the robe a hand from hers.
 
-She could feel the heat of him across that hand's width. Her skirt was hot from the stove and her skin was hotter under it, and her feet had come all the way back, stinging, alive. Everything in her had come back. That was the trouble. On the ice she had felt nothing. Now she felt the ropes of the bunk under her, and the scorched wool on her knees, and the exact distance to his leg, and every breath he took.
+She could feel the heat of him across that hand's width. Her skirt was hot from the stove and her skin was hotter under it, and her feet had come all the way back, stinging, alive. Everything in her had come back. That was the trouble. On the ice she had felt nothing. Now she felt the ropes of the bunk under her, and the scorched wool on her knees. She felt the exact distance to his leg, and every breath he took.
 
 "I was marshal in Lodestone," he said. "Two years ago a check turned up on the Stockmen's Bank. Two hundred dollars. My name on it. Stroud's cashier swore I cashed it. A man was dead I was meant to keep alive. That check said I'd been paid for it. They took my star."
 
@@ -117,7 +117,7 @@ She felt that word go into her and settle, not like proof, like weight.
 
 "It's not my bunk. And you're not sitting on it for him."
 
-Her breath came short. She looked at his mouth. The stove light lay along his jaw, and she could see where the cold had chapped his lower lip, and she wanted to touch it with her thumb so badly her hand opened on the robe.
+Her breath came short. She looked at his mouth. The stove light lay along his jaw, and she could see where the cold had chapped his lower lip. She wanted to touch it with her thumb so badly her hand opened on the robe.
 
 "I saw a man shot behind Lyman's carriage house," she said. "On my wedding night. I didn't shoot him. I saw it from a window."
 
@@ -148,6 +148,6 @@ She had said her husband's name, and the room hadn't fallen in. Gideon was still
 The stove ticked. The woodpile outside was going under. Her forehead still felt the shape of his, and her mouth still felt the inch, and a dead man's face waited behind her eyes.`,
   choices: [
     { id: "scene5m", text: "Ask him plainly if you're his revenge", textHot: "Take his face in your hands and ask him plainly if you're his revenge" },
-    { id: "scene5n", text: "Describe the dead man for him, the way he looked at the kitchen door", textHot: "Close your eyes against his and tell him the dead man's face, spectacles and all" }
+    { id: "scene5n", text: "Describe the dead man for him, the way he looked at the kitchen door", textHot: "Rest your brow on his and tell him the dead man's face" }
   ]
 };

@@ -52,7 +52,7 @@ She thought of Lyman's study. She had been in it once, for an hour, with the saf
 
 He put it in his vest pocket and buttoned the flap.
 
-They rode out of the O-Bar with the snow thickening, the widow's mare behind his horse, the creek on their left under its crust. The rock spires up the creek came and went in the white. By the fifth mile the wind was in their faces and the horses had their heads down. By the eighth he was walking, breaking trail, leading both animals, and she rode with her chin in her collar and watched the gray hump of his back.
+They rode out of the O-Bar with the snow thickening, the widow's mare behind his horse, the creek on their left under its crust. The rock spires up the creek came and went in the white. By the fifth mile the wind was in their faces and the horses had their heads down. By the eighth he was walking, breaking trail, leading both animals. She rode with her chin in her collar and watched the gray hump of his back.
 
 The line camp was one room dug into a cutbank. He had the stove lit before her feet were out of the stirrups. He strung a rope from the door to the shed, and when he came in from the horses with snow to his knees, he barred the door and stood with his back against it.
 
@@ -87,7 +87,7 @@ She let her skirt fall.
 
 He turned back. She laid the gun in his open palm.
 
-It was warm. She saw him feel that. His fingers didn't close. He held it flat a moment longer than he needed to, nickel and old ivory, and his eyes came up to hers, and she felt the heat of her own body lying there in his hand.
+It was warm. She saw him feel that. His fingers didn't close. He held it flat a moment longer than he needed to, nickel and old ivory. His eyes came up to hers, and she felt the heat of her own body lying there in his hand.
 
 "It's warm," he said.
 
@@ -119,7 +119,7 @@ She felt cold settle into the bare place on her thigh.
 
 They rode up the creek into thickening snow. By the eighth mile he was on foot, leading both horses, and she rode behind with her face in her collar. She watched his back. Her right thigh kept reaching for the weight that wasn't there. Each time it did, she thought of the gun riding warm against his chest instead, and something in her went soft and frightened at once.
 
-The line camp was one room in a cutbank. Stove, robe, one bunk strung with rope. He lit the stove, strung a rope to the shed, saw to the horses, and came in white to the knees. He barred the door. Cold came off him in a wave when he passed the bunk, and she felt her skin draw tight under her sleeves and stay that way until he reached the stove.
+The line camp was one room in a cutbank. Stove, robe, one bunk strung with rope. He lit the stove, strung a rope to the shed, saw to the horses, and came in white to the knees. He barred the door. Cold came off him in a wave when he passed the bunk. She felt her skin draw tight under her sleeves and stay that way until he reached the stove.
 
 They ate sowbelly from the pan with their fingers, and he opened a can of tomatoes with his knife and handed it to her first. She drank the cold red juice and felt it go all the way down, sharp and sweet, and handed it back. His fingers touched hers on the tin. Neither of them pulled away fast. She watched him drink from the side her mouth had been on, and her lips tingled as though they had felt it.
 
@@ -141,7 +141,7 @@ She lay down. The ropes gave under her hip. The robe was warm against her cheek,
 
 No. 2 shone on the shelf. Somewhere a No. 1 lay in its own velvet bed, or didn't. The wind hit the door. He didn't close his eyes, and she lay looking at the back of his head and felt the warmth of the robe settle into her, and kept her own eyes open too.`,
   choices: [
-    { id: "scene5e", text: "Let him keep the gun and lie down within his reach", textHot: "Leave the gun on his shelf and turn toward him under the robe, close enough to touch" },
+    { id: "scene5e", text: "Let him keep the gun and lie down within his reach", textHot: "Leave the gun on his shelf and turn toward him" },
     { id: "scene5f", text: "Ask him where the other gun of the pair would be", textHot: "Sit up in the robe and ask him where its twin is sleeping tonight" }
   ]
 };

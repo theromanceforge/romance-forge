@@ -18,7 +18,7 @@ She gave it over. Delphine laid it against the inside of the stays, on the left 
 
 "Arms up."
 
-She put her arms up. The widow fitted the stays around her ribs and hooked the busk shut down the front, one hook at a time, and then went around behind her and took up the laces.
+She put her arms up. The widow fitted the stays around her ribs and hooked the busk shut down the front, one hook at a time. Then went around behind her and took up the laces.
 
 "Breathe out."
 
@@ -92,12 +92,12 @@ Gideon looked at the coat. Then he looked at [player_name]. He didn't ask what w
 
 The widow said nothing. She picked up the scissors and the spool and put them away in the sewing box, one and then the other, and shut the lid.
 
-The certificate pressed against her ribs, under the bone. The coat hung heavy in her arms. Gideon stood at the door with the cold coming in around him, and the widow stood by the stove with her mail unanswered, and the lamp hissed between them.`,
+The certificate pressed against her ribs, under the bone. The coat hung heavy in her arms. Gideon stood at the door with the cold coming in around him. The widow stood by the stove with her mail unanswered, and the lamp hissed between them.`,
   textHot: `The laces drew tight behind her, and [player_name] felt the certificate press flat against her ribs, a stiff straight edge between two whalebones, cold for one breath and then warm.
 
 "Breathe out," Delphine Ostrander said.
 
-She breathed out. The laces pulled again. The stays closed around her like two hands, and the paper with her husband's name on it lay against her skin through nothing but a shift.
+She breathed out. The laces pulled again. The stays closed around her like two hands. The paper with her husband's name on it lay against her skin through nothing but a shift.
 
 The widow's kitchen was hot. The lamp was high, the shades drawn. Out in the yard, Gideon was saddling horses in the dark. She could hear him through the wall: a bit jingling, a low word to a horse. She stood in her petticoat with her shirtwaist over a chair and her arms lifted, and each sound he made came through to her bare shoulders.
 
@@ -125,7 +125,7 @@ She put her shirtwaist on. Her fingers fumbled the buttons. Every breath now met
 
 When she lifted her coat off the chair, the hem swung and clinked.
 
-She had carried that weight so long she'd stopped hearing it. Now it was loud in the hot room. It hung off the coat and dragged at her arms, and she thought of how it had felt that night in the study, cold coins sliding into her palm from the safe, one after another, and her heart going so hard she could feel it in her teeth.
+She had carried that weight so long she'd stopped hearing it. Now it was loud in the hot room. It hung off the coat and dragged at her arms. She thought of how it had felt that night in the study, cold coins sliding into her palm from the safe, one after another. Her heart going so hard she could feel it in her teeth.
 
 The widow's eyes went to it.
 
@@ -133,7 +133,7 @@ The widow's eyes went to it.
 
 "Three hundred and forty dollars." Delphine's mouth went thin. "That isn't eleven hundred. It's more than I'll see from anybody else by March. I'm not asking for it. I'd think less of you for paying, maybe. Maybe more."
 
-The door opened. Cold rolled in across the floor and over her ankles, and Gideon came in with it, white on the shoulders, and the kitchen went small around him.
+The door opened. Cold rolled in across the floor and over her ankles. Gideon came in with it, white on the shoulders, and the kitchen went small around him.
 
 He looked at her. He looked once, and she felt it go down her body and stop, the way a hand stops on a gate. He was seeing that she'd been unlaced and laced again. He was seeing her stand straighter than she had at supper, held in by bone and thread and paper. Heat came up from under the stays into her face and she let it come.
 
@@ -153,7 +153,7 @@ He looked at the coat. She watched him add it up and say nothing about where it 
 
 "It's his. He's the one calling the note."
 
-He crossed the kitchen to take the coat from her. His fingers closed on the collar, over hers, and stayed there. She felt the heat of his hand on her knuckles and the weight of the gold dragging at the hem between them, and the paper pressing her ribs every time she breathed, which was faster now.
+He crossed the kitchen to take the coat from her. His fingers closed on the collar, over hers, and stayed there. She felt the heat of his hand on her knuckles and the weight of the gold dragging at the hem between them. The paper pressing her ribs every time she breathed, which was faster now.
 
 He didn't take the coat. He held it with her.
 
@@ -163,7 +163,7 @@ Delphine watched the two of them over the lamp and didn't look away. [player_nam
 
 The widow shut her sewing box. The lamp hissed. The stays held her tight, and his hand was still on hers, and every breath she drew pushed the certificate against her side like a second heartbeat.`,
   choices: [
-    { id: "scene5i", text: "Leave the widow the seventeen double eagles against her note", textHot: "Open the hem at the widow's table and pour the gold out under his eyes" },
+    { id: "scene5i", text: "Leave the widow the seventeen double eagles against her note", textHot: "Open the hem and pour the gold out before him" },
     { id: "scene5j", text: "Keep the gold and make the widow swear to silence", textHot: "Keep the gold heavy against your legs and make the widow swear to silence" }
   ]
 };

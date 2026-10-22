@@ -8,7 +8,7 @@ He put his shoulder to it. It gave a hand's width and stopped. Snow hissed in th
 
 "Well," he said. "That's done."
 
-[player_name] stood in the dark and couldn't feel her face. Nine miles up the creek in the blowing snow, with the coulee walls going by on both sides like the sides of a grave, and the last two miles on foot because the horses couldn't see. Now the horses were in the lean-to shed, with a rope strung from the shed post to the cabin door so a man could find his way out to them blind. Now there was a roof.
+[player_name] stood in the dark and couldn't feel her face. Nine miles up the creek in the blowing snow, with the coulee walls going by on both sides like the sides of a grave. The last two miles on foot because the horses couldn't see. Now the horses were in the lean-to shed, with a rope strung from the shed post to the cabin door so a man could find his way out to them blind. Now there was a roof.
 
 Gideon found a match. He shaved the head flat with his knife before he struck it. The flame showed her the room.
 
@@ -16,7 +16,7 @@ One room, built against the cutbank, so the back wall was raw earth and sandston
 
 He saw her look at the can. He didn't say anything about it.
 
-He got the stove going with shavings and a page torn from an old almanac nailed to the wall. The iron began to tick. She stood over it with her hands out and felt nothing for a long time, and then everything at once, a hot ache in every finger.
+He got the stove going with shavings and a page torn from an old almanac nailed to the wall. The iron began to tick. She stood over it with her hands out and felt nothing for a long time. Then everything at once, a hot ache in every finger.
 
 "Don't rub them," he said. "Let them come back on their own."
 
@@ -50,9 +50,9 @@ The snow in the pot sank and went gray. He threw in a handful of Arbuckles' from
 
 Outside the wind had found its voice. It came down the coulee and struck the cabin broadside and shook the stovepipe in its collar, and fine snow sifted down from the chinks in the roof poles and hissed on the iron. Through the gap in the door she could see nothing but white.
 
-The day went by without getting light. They kept the stove fed. They didn't talk much. When he went out on the rope to see to the horses, she stood by the door and counted until he came back, and he came back at two hundred and twelve with snow packed in his eyebrows, and she didn't tell him she had counted.
+The day went by without getting light. They kept the stove fed. They didn't talk much. When he went out on the rope to see to the horses, she stood by the door and counted until he came back. He came back at two hundred and twelve with snow packed in his eyebrows, and she didn't tell him she had counted.
 
-By dark the cold had changed. It came up through the floor now. It came off the earth wall at the back like breath off a cellar. The stove kept a circle of heat around itself about as wide as a wagon wheel, and outside that circle the water bucket froze over in an hour.
+By dark the cold had changed. It came up through the floor now. It came off the earth wall at the back like breath off a cellar. The stove kept a circle of heat around itself about as wide as a wagon wheel. Outside that circle the water bucket froze over in an hour.
 
 Gideon unrolled the buffalo robe and shook it out over the bunk. It was enormous, the hide side stiff and brown, the fur side deep and dark. It covered the bunk with a foot to spare on both sides.
 
@@ -87,7 +87,7 @@ He took his arm away and struck a match. He'd shaved the head flat first.
 
 One room. Earth and sandstone for a back wall. A sheet-iron stove. A window furred white. Wood stacked along one side. A bunk strung with rope, and a buffalo robe rolled at its foot. A coffee can wedged in the rafters. He glanced up at it once and away.
 
-He lit the stove. She stood over it with her hands out and nothing happened, and then her fingers began to come back, and it was like holding them in wasp nests. She bit the inside of her cheek.
+He lit the stove. She stood over it with her hands out and nothing happened. Then her fingers began to come back, and it was like holding them in wasp nests. She bit the inside of her cheek.
 
 "Don't rub them," he said.
 
@@ -109,9 +109,9 @@ His mouth moved at one corner. She felt that small thing land low in her stomach
 
 He boiled snow and threw in whole Arbuckles' beans because there was no mill, and gave her the cup first. Her fingers closed around tin too hot to hold and she held it anyway. It tasted of smoke. The heat went down into her chest and spread.
 
-She drank it standing beside him at the stove, their elbows a hand apart. When he reached past her for the pot, his sleeve brushed hers, damp wool on damp wool, and she felt it through two layers to the skin of her forearm. He said nothing. She said nothing. She stood there afterward with the cup cooling in her hands and her arm still knowing where his had been.
+She drank it standing beside him at the stove, their elbows a hand apart. When he reached past her for the pot, his sleeve brushed hers, damp wool on damp wool. She felt it through two layers to the skin of her forearm. He said nothing. She said nothing. She stood there afterward with the cup cooling in her hands and her arm still knowing where his had been.
 
-The day never got light. The wind found the coulee and leaned on the cabin and shook the stovepipe. When he went out on the rope to the horses, she stood at the door with her palm on the plank and counted, and her heart went faster with every hundred, and when he came back at two hundred and twelve, white to the eyebrows, the relief went through her so hard her knees gave a little. She put her hand on the table to hide it.
+The day never got light. The wind found the coulee and leaned on the cabin and shook the stovepipe. When he went out on the rope to the horses, she stood at the door with her palm on the plank and counted. Her heart went faster with every hundred, and when he came back at two hundred and twelve, white to the eyebrows, the relief went through her so hard her knees gave a little. She put her hand on the table to hide it.
 
 By dark the cold came up out of the floor. The stove kept a ring of warmth no wider than a wagon wheel. Outside that, the water bucket skinned over with ice.
 
@@ -139,11 +139,11 @@ Her skin went hot from her collar to her hairline. She let him see it. The lante
 
 "You'll freeze by the stove."
 
-He didn't move. He stood in the lantern light with his hands at his sides, and his eyes went to the robe and to her hand buried in it, and came back to her face and stayed. She watched him hold back the answer he wanted to give her. It showed in his jaw.
+He didn't move. He stood in the lantern light with his hands at his sides. His eyes went to the robe and to her hand buried in it, and came back to her face and stayed. She watched him hold back the answer he wanted to give her. It showed in his jaw.
 
-The lantern guttered. The wind hit the wall behind her head, and she felt it through the earth, and she felt the cold reaching for her ankles, and she felt him across the room, every inch of the distance.`,
+The lantern guttered. The wind hit the wall behind her head, and she felt it through the earth. She felt the cold reaching for her ankles, and she felt him across the room, every inch of the distance.`,
   choices: [
-    { id: "scene5c", text: "Take the bunk and leave him the floor by the stove", textHot: "Pull the robe up to your chin and leave him the floor by the stove" },
+    { id: "scene5c", text: "Take the bunk and leave him the floor by the stove", textHot: "Pull the robe to your chin and leave him the floor" },
     { id: "scene5d", text: "Pull the buffalo robe over both of you", textHot: "Lift the edge of the robe and hold it open for him" }
   ]
 };

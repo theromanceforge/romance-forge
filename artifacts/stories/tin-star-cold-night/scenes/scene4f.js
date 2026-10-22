@@ -2,9 +2,9 @@ export default {
   id: "scene4f",
   layer: 4,
   title: "The Flour Barrel",
-  text: `[player_name] pushed her arm into the widow's flour barrel up to the shoulder, and the certificate went down with her hand into the cold white dark.
+  text: `[player_name] pushed her arm into the widow's flour barrel up to the shoulder. The certificate went down with her hand into the cold white dark.
 
-The flour was packed hard below the top. She worked her fingers through it, pushing, until her knuckles touched the bottom staves. She let go of the paper there. When she drew her arm out, it was white to the shoulder, and the flour slid back over the hole and smoothed itself flat as if nothing had gone in.
+The flour was packed hard below the top. She worked her fingers through it, pushing, until her knuckles touched the bottom staves. She let go of the paper there. When she drew her arm out, it was white to the shoulder. The flour slid back over the hole and smoothed itself flat as if nothing had gone in.
 
 "Well," said a voice behind her. "That's a new way to bake."
 
@@ -22,11 +22,11 @@ She turned. Delphine Ostrander stood in the pantry door in a wrapper with a cand
 
 "I didn't say I would. I said I'd set the lamps." The widow took a rag and wiped flour off the barrel lid. "Go on. He's waiting in the yard with the horses."
 
-Gideon was waiting. He said nothing about her sleeve. He handed her up onto the widow's mare and swung onto his own horse, and they went out the back way past the haystacks without a lantern. The dead steers by the fence were humps under the snow. The creek trail ran north under the drifts.
+Gideon was waiting. He said nothing about her sleeve. He handed her up onto the widow's mare and swung onto his own horse. They went out the back way past the haystacks without a lantern. The dead steers by the fence were humps under the snow. The creek trail ran north under the drifts.
 
 They rode two hours in the dark, slow, the horses feeling for the trail under the drifts. The cold got into her boots and her gloves and her teeth.
 
-Her sleeve was still white. Every so often she brushed at it and more flour came off, pale in the starlight, and she thought of the paper lying at the bottom of the barrel under all that weight. She had carried it three weeks. She had slept with it sewn into a valise under her bed. Now it was behind her and falling farther with every step the mare took, and she kept wanting to turn in the saddle to look back at a ranch she couldn't see. Toward dawn the trail climbed out of the creek bottom and up the side of the coulee to a bare ridge, and Gideon stopped there and got down.
+Her sleeve was still white. Every so often she brushed at it and more flour came off, pale in the starlight. She thought of the paper lying at the bottom of the barrel under all that weight. She had carried it three weeks. She had slept with it sewn into a valise under her bed. Now it was behind her and falling farther with every step the mare took. She kept wanting to turn in the saddle to look back at a ranch she couldn't see. Toward dawn the trail climbed out of the creek bottom and up the side of the coulee to a bare ridge, and Gideon stopped there and got down.
 
 "Wait," he said.
 
@@ -76,7 +76,7 @@ Gideon didn't lower the glass. "There are four men in that house."
 
 "It's a piece of paper. I'd rather lie up here and watch for two lamps. Lose the paper. Keep you."
 
-The wind came over the ridge and blew snow in their faces. Below them the O-Bar was going white and soft, the barn gone first, then the bunkhouse. The house still showed. Its east window was still dark. Gideon lay in the snow beside her with the spyglass in his fist, and the webs were tied behind his saddle, and the light was coming up gray and slow behind the storm.`,
+The wind came over the ridge and blew snow in their faces. Below them the O-Bar was going white and soft, the barn gone first, then the bunkhouse. The house still showed. Its east window was still dark. Gideon lay in the snow beside her with the spyglass in his fist. The webs were tied behind his saddle, and the light was coming up gray and slow behind the storm.`,
   textHot: `The flour took her arm to the shoulder, cold and soft and dense as packed snow, and [player_name] felt the certificate slide out of her fingers at the bottom of the barrel.
 
 She held her hand there a moment. Her fingertips touched wood. The paper lay under them, and above it a whole barrel of white closed in around her arm, pressing at her elbow, at the inside of her wrist. Then she drew out. Flour slid off her skin in a fine dry hiss and filled the hole behind her.
@@ -111,7 +111,7 @@ Four horses at the hitch rail. A gray. A bay. A big black. A sorrel.
 
 "The black's Kimbrough's," he said. "He didn't wait."
 
-The kitchen door opened below. A man in a long coat came out on the step and turned his face up to the ridge. Her whole body went still. Gideon's arm came across her back and pressed her flat into the snow, and she felt the weight of it from her shoulder blade to her hip.
+The kitchen door opened below. A man in a long coat came out on the step and turned his face up to the ridge. Her whole body went still. Gideon's arm came across her back and pressed her flat into the snow. She felt the weight of it from her shoulder blade to her hip.
 
 "He can't see us," Gideon said.
 
@@ -143,9 +143,9 @@ The paper was down there. Her husband's name on it, and hers, and the old preach
 
 "It's paper." His eyes held hers. "I'd rather lie up here and watch for two lamps. Lose the paper. Keep you."
 
-The snow came thicker. The barn went first, then the bunkhouse. The east window of the house was still dark. He lay beside her with his shoulder against hers, and the webs were tied behind his saddle, and she could still feel his fingers on the inside of her wrist.`,
+The snow came thicker. The barn went first, then the bunkhouse. The east window of the house was still dark. He lay beside her with his shoulder against hers, and the webs were tied behind his saddle. She could still feel his fingers on the inside of her wrist.`,
   choices: [
-    { id: "scene5k", text: "Strap on the webs and go back down for the certificate", textHot: "Let him lace the webs onto your boots and go down into the storm at his side" },
-    { id: "scene5l", text: "Let the paper go and keep watch from the ridge", textHot: "Stay flat in the snow beside him and watch the east window for two lamps" }
+    { id: "scene5k", text: "Strap on the webs and go back down for the certificate", textHot: "Let him lace your snowshoes and go down at his side" },
+    { id: "scene5l", text: "Let the paper go and keep watch from the ridge", textHot: "Lie flat beside him and watch the window for two lamps" }
   ]
 };

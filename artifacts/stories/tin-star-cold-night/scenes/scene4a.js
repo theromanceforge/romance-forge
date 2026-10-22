@@ -131,7 +131,7 @@ Pettibone read it, and his hands began to shake.
 
 "Before I send it," he said, "you should know. Every message over this key, I copy for Mr. Stroud. The Lodestone operator walks it to the bank each morning. It was that or my key. Since the summer of '84."
 
-She felt Gideon take that. He was standing behind her in the narrow room, so close her shoulder blades touched his coat, and she felt him go rigid from his chest to his belt.
+She felt Gideon take that. He was standing behind her in the narrow room, so close her shoulder blades touched his coat. She felt him go rigid from his chest to his belt.
 
 "He reads it by noon," she said.
 
@@ -169,7 +169,7 @@ Gideon let out a breath. He stood, and drew her up with him, and didn't let go o
 
 "Your life," he said. His voice was rough. "Your name. I'd rather it was mine."
 
-The black horse stamped in the pen. The tracks were going white. Her arm still burned where his hand had held it, and her mouth still felt the place on his jaw it hadn't touched, and Pettibone's fingers waited on the key.`,
+The black horse stamped in the pen. The tracks were going white. Her arm still burned where his hand had held it. Her mouth still felt the place on his jaw it hadn't touched, and Pettibone's fingers waited on the key.`,
   choices: [
     { id: "scene5a", text: "Sign the wire with your own name and your husband's", textHot: "Take the pencil from under his hand and write your name beside your husband's" },
     { id: "scene5b", text: "Let Gideon sign it alone", textHot: "Close his fingers back around the pencil and let him sign alone" }

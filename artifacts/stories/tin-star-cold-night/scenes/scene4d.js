@@ -4,7 +4,7 @@ export default {
   title: "Walk Ahead of Me",
   text: `"You've got it on half-cock," Gideon said, without turning around.
 
-[player_name] nearly dropped the reins. They were six miles up the coulee. He was walking ten feet in front of the widow's mare, breaking trail through snow to his knees and leading his own horse, and he hadn't looked back once since the O-Bar. Her right hand was inside her coat with the derringer in it, and the derringer was pointed at the middle of his back.
+[player_name] nearly dropped the reins. They were six miles up the coulee. He was walking ten feet in front of the widow's mare, breaking trail through snow to his knees and leading his own horse. He hadn't looked back once since the O-Bar. Her right hand was inside her coat with the derringer in it, and the derringer was pointed at the middle of his back.
 
 "How do you know?"
 
@@ -66,14 +66,14 @@ The wind came up the coulee and struck the cabin, and the stovepipe rattled in i
 
 He closed his eyes. He meant it. She watched his shoulders let go, and his hands lie open on his knees, and his face lose its guard a little at a time. She had never seen him without it.
 
-Last night he had told her about a cell and a fire and a check for two hundred dollars, and she had sat across the table and weighed every word of it like flour on a scale. A man could tell a story. Any man could. But a man who was lying about a cell he'd left open didn't walk six miles in front of a loaded gun with his rifle out of reach, and then go to sleep in front of it. He would have wanted it back. He would have argued for it. Gideon had told her how it worked and let her keep it.
+Last night he had told her about a cell and a fire and a check for two hundred dollars. She had sat across the table and weighed every word of it like flour on a scale. A man could tell a story. Any man could. But a man who was lying about a cell he'd left open didn't walk six miles in front of a loaded gun with his rifle out of reach. Then go to sleep in front of it. He would have wanted it back. He would have argued for it. Gideon had told her how it worked and let her keep it.
 
 She looked at the gun in her lap. She looked at the man asleep on the floor, the rifle out of his reach, the Colt on a nail across the room. She thought of a lantern going out in the snow behind a carriage house, and of how long she'd carried that alone.
 
 The stove ticked. The wood along the wall was enough for three days. The hammer sat on half-cock under her thumb, and he was breathing slow and even, and the night had a long way still to go.`,
   textHot: `[player_name] held the derringer inside her coat with her thumb on the hammer, and every step the mare took jarred the little gun against her ribs.
 
-Six miles up the coulee. Ten feet ahead, Gideon broke trail through snow to his knees, leading his horse, and his back was a dark shape she had looked at so long her eyes ached. Her arm had gone stiff from holding the gun on it. Her thighs were sore from the saddle. The cold had worked into her wrists until the gun felt like part of her hand.
+Six miles up the coulee. Ten feet ahead, Gideon broke trail through snow to his knees, leading his horse. His back was a dark shape she had looked at so long her eyes ached. Her arm had gone stiff from holding the gun on it. Her thighs were sore from the saddle. The cold had worked into her wrists until the gun felt like part of her hand.
 
 "You've got it on half-cock," he said, without turning.
 
@@ -101,11 +101,11 @@ She drew the gun out of her coat. She set her thumb on the hammer and pulled it 
 
 The click went out flat across the snow.
 
-He stopped dead. His horse stopped behind him. He stood with the reins in his fist and his back to her, and she watched his shoulders draw up and then, slowly, come down again. He didn't turn.
+He stopped dead. His horse stopped behind him. He stood with the reins in his fist and his back to her. She watched his shoulders draw up and then, slowly, come down again. He didn't turn.
 
 "Now I know," he said. "You'd do it."
 
-Her heart was slamming. Her mouth was dry. She had never pointed anything at anyone in her life and meant it, and she found her whole body alive with it, hot and shaking from her scalp to her heels.
+Her heart was slamming. Her mouth was dry. She had never pointed anything at anyone in her life and meant it. She found her whole body alive with it, hot and shaking from her scalp to her heels.
 
 "Let it down easy," he said. "Thumb on the hammer. Squeeze. Ease it."
 
@@ -129,17 +129,17 @@ A laugh came up in her and stopped at her teeth. She held the gun on her knee in
 
 He closed his eyes.
 
-She watched it happen. His jaw loosened. His hands lay open on his knees, palms up. The guard went off his face a piece at a time, and what was under it was younger and more tired than she'd thought, and she felt that look at him the way she'd feel a hand set flat on her breastbone.
+She watched it happen. His jaw loosened. His hands lay open on his knees, palms up. The guard went off his face a piece at a time, and what was under it was younger and more tired than she'd thought. She felt that look at him the way she'd feel a hand set flat on her breastbone.
 
 She wanted to touch his hair, where the snow had melted in it. She knew exactly how it would feel, cold and wet on her fingertips. Her hand moved on the gun.
 
-Last night he had told her about a cell, and a fire, and a check with his name on it, and she had weighed every word like flour on a scale. Now her body weighed him instead. It weighed the open hands and the slow breathing and the rifle in the corner, and her body believed him before her head did. She felt that belief settle in her belly, warm and heavy, and it frightened her more than the gun ever had.
+Last night he had told her about a cell, and a fire, and a check with his name on it. She had weighed every word like flour on a scale. Now her body weighed him instead. It weighed the open hands and the slow breathing and the rifle in the corner, and her body believed him before her head did. She felt that belief settle in her belly, warm and heavy, and it frightened her more than the gun ever had.
 
 The wind struck the cabin. The stovepipe rattled. The shed rope sang outside.
 
-She sat with the derringer warm in her lap and her thumb on the hammer, and the man she'd held it on all day slept on the floor at her feet without a weapon in reach. The lantern in the snow behind the carriage house was still lit somewhere behind her eyes. She had carried it alone three weeks. The stove ticked, and his breathing went slow and deep, and her body leaned toward him on the crate an inch, and then another.`,
+She sat with the derringer warm in her lap and her thumb on the hammer. The man she'd held it on all day slept on the floor at her feet without a weapon in reach. The lantern in the snow behind the carriage house was still lit somewhere behind her eyes. She had carried it alone three weeks. The stove ticked, and his breathing went slow and deep, and her body leaned toward him on the crate an inch, and then another.`,
   choices: [
-    { id: "scene5g", text: "Lower the derringer and tell him about the carriage house", textHot: "Lay the derringer on the table, kneel down by him, and tell him what you saw behind the carriage house" },
-    { id: "scene5h", text: "Keep the derringer in your lap until morning", textHot: "Keep the gun warm in your lap and watch him sleep until the window goes gray" }
+    { id: "scene5g", text: "Lower the derringer and tell him about the carriage house", textHot: "Lay the gun down, kneel by him, and tell him what you saw" },
+    { id: "scene5h", text: "Keep the derringer in your lap until morning", textHot: "Keep the gun in your lap and watch him sleep till dawn" }
   ]
 };

@@ -2,7 +2,7 @@ export default {
   id: "scene4h",
   layer: 4,
   title: "Double Eagles",
-  text: `Gideon lifted her coat off the stove rail to turn the wet side to the heat, and the hem gave way with a soft rip, and something yellow showed through the tear.
+  text: `Gideon lifted her coat off the stove rail to turn the wet side to the heat. The hem gave way with a soft rip, and something yellow showed through the tear.
 
 [player_name] saw it from the bunk. A wedge of canvas, and in the gap at its edge, the curved rim of a coin catching the stove light.
 
@@ -72,11 +72,11 @@ He looked at her a long time.
 
 "I believe you," he said. Nothing else.
 
-The coat steamed on the rail. Between its folds, behind the fold he had made, the gold sat in its canvas, and the canvas had a name stenciled on it, and she still couldn't remember which way the letters faced. She thought of what north would cost. A horse. A guide. A man who knew the breaks and wasn't afraid of the cold. She knew one. He was sitting on a crate six feet away pretending he had seen nothing.
+The coat steamed on the rail. Between its folds, behind the fold he had made, the gold sat in its canvas. The canvas had a name stenciled on it, and she still couldn't remember which way the letters faced. She thought of what north would cost. A horse. A guide. A man who knew the breaks and wasn't afraid of the cold. She knew one. He was sitting on a crate six feet away pretending he had seen nothing.
 
 He had read her husband's name on a handbill. He had told her Lodestone had one bank. What he hadn't seen, until tonight, was the bank's own canvas sewn into her coat, and what that made her. A witness didn't carry a banker's gold. A thief did. He might be waiting for her to put it on the table herself, so he would know what she was when she was cornered.
 
-The wind threw snow against the frost on the window. The woodpile outside was half under. The coat hung with its torn hem turned to the wall, and the gold in it was heavy enough to buy a way out, and she sat on the bunk with her cup gone cold in her hands, looking at the man who might take it.`,
+The wind threw snow against the frost on the window. The woodpile outside was half under. The coat hung with its torn hem turned to the wall, and the gold in it was heavy enough to buy a way out. She sat on the bunk with her cup gone cold in her hands, looking at the man who might take it.`,
   textHot: `The hem tore in his hands with a soft sound, and [player_name] felt it in her stomach before she saw the gold.
 
 He had lifted her coat off the stove rail to turn it. Now he stood holding it by the collar, and a gleam showed through the rip, the curved edge of a coin in the stove light, and a wedge of canvas.
@@ -85,7 +85,7 @@ She went cold from the scalp down. Her hands closed in the fur of the robe.
 
 He looked at it for one breath. Then he folded the hem up over the tear, smoothed it with his palm, and hung the coat back on the rail, torn side to the wall. He fed the stove. He didn't look at her.
 
-Her heart was hammering. She could feel it in her wrists, in the backs of her knees, in her teeth. Seventeen double eagles in the bank's own canvas, LODESTONE STOCKMEN'S BANK stenciled black, and she couldn't remember whether she had sewn the letters facing in or out.
+Her heart was hammering. She could feel it in her wrists, in the backs of her knees, in her teeth. Seventeen double eagles in the bank's own canvas, LODESTONE STOCKMEN'S BANK stenciled black. She couldn't remember whether she had sewn the letters facing in or out.
 
 His back gave her nothing. She wanted, absurdly, to put her palm flat between his shoulders and feel for the answer through his shirt.
 
@@ -99,7 +99,7 @@ He turned. His face was plain and patient, a man seeing someone through a night.
 
 "A banker," he said. "I won't push."
 
-He poured coffee and gave her the cup, and their fingers met on the tin. His were warm. Hers weren't. He didn't let go right away. He closed his hand around hers on the cup and held it there, warming her fingers between his palm and the hot tin, and she felt the heat soak into her knuckles and climb her wrist.
+He poured coffee and gave her the cup, and their fingers met on the tin. His were warm. Hers weren't. He didn't let go right away. He closed his hand around hers on the cup and held it there, warming her fingers between his palm and the hot tin. She felt the heat soak into her knuckles and climb her wrist.
 
 "You're still cold," he said.
 
@@ -109,7 +109,7 @@ He poured coffee and gave her the cup, and their fingers met on the tin. His wer
 
 He let go. She wanted him not to.
 
-She drank. The coffee was bitter and scalding and she held it in her mouth before she let it go down, to feel something besides his hand. It didn't work. Her knuckles still held the shape of his palm. Under the robe her whole body had gone warm from the creek cold to this, all at once, and it hadn't decided yet what it wanted to do with the warmth.
+She drank. The coffee was bitter and scalding and she held it in her mouth before she let it go down, to feel something besides his hand. It didn't work. Her knuckles still held the shape of his palm. Under the robe her whole body had gone warm from the creek cold to this, all at once. It hadn't decided yet what it wanted to do with the warmth.
 
 He sat on the crate by the stove, near enough that his knee was a foot from hers. She watched him over the cup. She knew how to watch men. She had watched Lyman count guests and silver and her. She watched Gideon and saw nothing counting at all, and her body didn't know what to do with that. It kept leaning toward him anyway.
 
@@ -131,7 +131,7 @@ He looked at her mouth when he said it. Then at her eyes. Then he waited.
 
 He leaned forward to put another stick in the stove, and it brought him close, his shoulder at her knee. She felt the heat off his body through her skirt. She put her hand out without meaning to and it landed on his shoulder, on the flannel, and stayed.
 
-He went still under it. He didn't turn his head. She felt the muscle under her palm, warm and hard, and the slow rise of his breathing, and her own breath went shallow and high in her chest.
+He went still under it. He didn't turn his head. She felt the muscle under her palm, warm and hard, and the slow rise of his breathing. Her own breath went shallow and high in her chest.
 
 "I can pay," she said. Her voice wasn't steady.
 
@@ -141,13 +141,13 @@ He turned his head then. His face was very near her hand, her wrist, the inside 
 
 She took her hand back. It burned.
 
-He didn't reach after it. He sat back on the crate and looked at the fire, and she saw his jaw work, and saw his hand open and close once on his knee. So it had cost him too. She held that knowledge close, warm, under the robe.
+He didn't reach after it. He sat back on the crate and looked at the fire. She saw his jaw work, and saw his hand open and close once on his knee. So it had cost him too. She held that close under the robe.
 
-The coat hung on the rail with its fold turned to the wall. The gold in it could buy a horse and a guide and ten days of grub, and the man she meant to buy them from was a foot away with the warmth of her palm still on his shoulder. He had read her husband's name on a handbill. He had never seen the bank's canvas in her hem until tonight, and what it made her. He might be waiting for her to lay it on the table herself, to see what she was when she was cornered.
+The coat hung on the rail with its fold turned to the wall. The gold in it could buy a horse and a guide and ten days of grub. The man she meant to buy them from was a foot away with the warmth of her palm still on his shoulder. He had read her husband's name on a handbill. He had never seen the bank's canvas in her hem until tonight. He had seen it now, and he knew what it made her. He might be waiting for her to lay it on the table herself, to see what she was when she was cornered.
 
-The wind packed the keyhole white. Her hand still felt his shoulder.`,
+The wind packed the keyhole white. Across the table the coat waited on its rail, and so did he.`,
   choices: [
-    { id: "scene5o", text: "Offer him half the gold to take you north", textHot: "Slit the hem in front of him and count half the gold into his warm hand" },
-    { id: "scene5p", text: "Push the bank canvas across the table and wait for him to say the name", textHot: "Lay the stenciled canvas on his knee and wait for him to say the name" }
+    { id: "scene5o", text: "Offer him half the gold to take you north", textHot: "Slit the hem and count half the gold into his hand" },
+    { id: "scene5p", text: "Push the bank canvas across and wait for him to say the name", textHot: "Lay the bank canvas on his knee and wait for the name" }
   ]
 };
