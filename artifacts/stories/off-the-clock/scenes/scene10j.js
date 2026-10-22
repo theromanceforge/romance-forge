@@ -18,7 +18,7 @@ Hollis is in the driver's seat with a bag of drive-through biscuits. He hands yo
 
 He nods. He doesn't say anything else about it, then or later. He eats his biscuit. Then you both go inside to see Lonnie.
 
-He's on the third floor, in a room with a window that looks out at a parking deck, and he hates it. He's sitting up in a wheelchair by the window with the stump of his left leg wrapped in an elastic bandage, and his face still swollen around the plates in his cheek, and he's been waiting for you for an hour and says so.
+He's on the third floor, in a room with a window that looks out at a parking deck, and he hates it. He's sitting up in a wheelchair by the window, the stump of his left leg wrapped in an elastic bandage, his face still swollen around the plates in his cheek. He's been waiting for you for an hour and says so.
 
 "Doc," he says. "Hollis. Sit down. I've got orders."
 
@@ -78,7 +78,7 @@ He's tan. He's let his hair grow. He's been humming since Georgia.
 
 He thinks about it honestly, the way he thinks about everything. "No," he says. "You're here. The engine's running. We've got coffee."
 
-You lean your head back on the gunwale. The sky is a long, empty blue. Somewhere up north there's a hospital with your name scraped off a parking space, and an island with a new porch going up on a lot where an old one fell, and a man in Norfolk learning to walk on one leg so he can come down to the dock in April and inspect his boat.
+You lean your head back on the gunwale. The sky is a long, empty blue. Somewhere up north there's a hospital with your name scraped off a parking space. There's an island with a new porch going up on a lot where an old one fell. There's a man in Norfolk learning to walk on one leg, so he can come down to the dock in April and inspect his boat.
 
 Hollis throttles back. There's a marker ahead, green, with an osprey nest on top of it, and a fish hawk standing in the nest watching you come.
 
@@ -101,7 +101,7 @@ Hollis is in the driver's seat with a bag of drive-through biscuits. He hands yo
 
 He nods. He doesn't say anything else about it, then or later. He eats his biscuit. Then you both go inside to see Lonnie.
 
-He's on the third floor, in a room with a window that looks out at a parking deck, and he hates it. He's sitting up in a wheelchair by the window with the stump of his left leg wrapped in an elastic bandage, and his face still swollen around the plates in his cheek, and he's been waiting for you for an hour and says so.
+He's on the third floor, in a room with a window that looks out at a parking deck, and he hates it. He's sitting up in a wheelchair by the window, the stump of his left leg wrapped in an elastic bandage, his face still swollen around the plates in his cheek. He's been waiting for you for an hour and says so.
 
 "Doc," he says. "Hollis. Sit down. I've got orders."
 
@@ -153,11 +153,11 @@ One night in a creek off the channel in Georgia, with the anchor holding and no 
 
 "I want you. Here. Is that all right?"
 
-"There's no room in here," he says, and you can hear him smiling.
+"Yes," he says. You can hear him smiling. "There's no room in here, though."
 
 "We'll figure it out."
 
-You figure it out. It takes some doing. He hits his head on the hatch frame and swears, and you laugh so hard the boat rocks, and he says, "Hold still, Doctor," and kisses you to make you stop. Then the laughing turns into something else. He asks before he touches you, and you tell him yes, and where, and he takes his time in the dark with the water knocking on the hull an inch from your ear. When you take him in you both go very still, and he says, "You good?" and you say, "Yes. Move," and he does.
+You figure it out. It takes some doing. He hits his head on the hatch frame and swears, and you laugh so hard the boat rocks, and he says, "Hold still, Doctor," and kisses you to make you stop. Then the laughing turns into something else. He asks before he touches you, and you tell him yes, and where, and he takes his time in the dark with the water knocking on the hull an inch from your ear. When you take him in, you both stop breathing for a second. He says, "You good?" and you say, "Yes. Move," and he does.
 
 Afterward you lie tangled together with the stars in the hatch, and he says, "I like this boat," and you say, "Tell Lonnie," and he says, "Never."
 
@@ -175,7 +175,7 @@ He's tan. He's let his hair grow. He's been humming since Georgia.
 
 He thinks about it honestly, the way he thinks about everything. "No," he says. "You're here. The engine's running. We've got coffee."
 
-You lean your head back on the gunwale. The sky is a long, empty blue. Somewhere up north there's a hospital with your name scraped off a parking space, and an island with a new porch going up on a lot where an old one fell, and a man in Norfolk learning to walk on one leg so he can come down to the dock in April and inspect his boat.
+You lean your head back on the gunwale. The sky is a long, empty blue. Somewhere up north there's a hospital with your name scraped off a parking space. There's an island with a new porch going up on a lot where an old one fell. There's a man in Norfolk learning to walk on one leg, so he can come down to the dock in April and inspect his boat.
 
 Hollis throttles back. There's a marker ahead, green, with an osprey nest on top of it, and a fish hawk standing in the nest watching you come.
 

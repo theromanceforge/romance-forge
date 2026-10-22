@@ -28,9 +28,9 @@ Hollis carries his end of it too. Some nights he sits up. Some nights he goes ou
 
 You kept the boat.
 
-Lonnie left a will, in a coffee can in the kitchen of his ruined house, in block capitals on a sheet of legal paper. Hollis found it in November going through what was left. It left the rental company to Hollis, and the boat to Hollis, and his reading glasses and a box of fishing lures to you, by name. DOC GETS THE LURES. SHE'LL NEED SOMETHING TO DO.
+Lonnie left a will, in a coffee can in the kitchen of his ruined house, printed on a sheet of legal paper. Hollis found it in November going through what was left. It left the rental company to Hollis, and the boat to Hollis, and his reading glasses and a box of fishing lures to you, by name. DOC GETS THE LURES. SHE'LL NEED SOMETHING TO DO.
 
-The boat had a crack in the hull from the storm. Hollis spent the winter on it. You spent your days off with him in the yard, sanding, in his old sweatshirts, with the radio on, and in March you put her back in the water at the public ramp with half the fire company standing around drinking coffee and telling you both what you'd done wrong.
+The boat had a crack in the hull from the storm. Hollis spent the winter on it. You spent your days off with him in the yard, sanding, in his old sweatshirts, with the radio on. In March you put her back in the water at the public ramp. Half the fire company stood around drinking coffee and telling you both what you'd done wrong.
 
 Her name is still on the stern. Lonnie painted it there thirty years ago: MISS ADA, for his mother. You didn't change it.
 
@@ -103,9 +103,9 @@ You don't stop. It's quiet and it's long. When it comes for him he pulls you dow
 
 You kept the boat.
 
-Lonnie left a will, in a coffee can in the kitchen of his ruined house, in block capitals on a sheet of legal paper. Hollis found it in November going through what was left. It left the rental company to Hollis, and the boat to Hollis, and his reading glasses and a box of fishing lures to you, by name. DOC GETS THE LURES. SHE'LL NEED SOMETHING TO DO.
+Lonnie left a will, in a coffee can in the kitchen of his ruined house, printed on a sheet of legal paper. Hollis found it in November going through what was left. It left the rental company to Hollis, and the boat to Hollis, and his reading glasses and a box of fishing lures to you, by name. DOC GETS THE LURES. SHE'LL NEED SOMETHING TO DO.
 
-The boat had a crack in the hull from the storm. Hollis spent the winter on it. You spent your days off with him in the yard, sanding, in his old sweatshirts, with the radio on, and in March you put her back in the water at the public ramp with half the fire company standing around drinking coffee and telling you both what you'd done wrong.
+The boat had a crack in the hull from the storm. Hollis spent the winter on it. You spent your days off with him in the yard, sanding, in his old sweatshirts, with the radio on. In March you put her back in the water at the public ramp. Half the fire company stood around drinking coffee and telling you both what you'd done wrong.
 
 Her name is still on the stern. Lonnie painted it there thirty years ago: MISS ADA, for his mother. You didn't change it.
 

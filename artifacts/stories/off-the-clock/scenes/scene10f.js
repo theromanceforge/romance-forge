@@ -62,7 +62,7 @@ Lonnie's on his porch with a blanket over his knees and the radio on. Hollis is 
 
 "I know what it is," Lonnie says. "I'm saying it's coming."
 
-The shrimp hiss. The front comes in over the water, slow, and the first cold breath of it lifts the hair off your neck, and Hollis looks up from the grill and finds you on the steps and holds out a skewer, and you get up and go and take it from his hand.`,
+The shrimp hiss. The front comes in over the water, slow. The first cold breath of it lifts the hair off your neck. Hollis looks up from the grill and finds you on the steps, and holds out a skewer. You get up and go and take it from his hand.`,
   textHot: `You give up your medical license in February.
 
 You do it on purpose, in a letter to the medical board, two paragraphs long, that took you three weeks to write and four minutes to mail. You sat in the truck outside the post office afterward with your hands on your knees, waiting for them to do something. They didn't. They just lay there, two ordinary hands, a little chapped from the cold.
@@ -111,7 +111,7 @@ He doesn't need to anymore. You eat. You eat three meals a day without anyone te
 
 He went back to the fire company this fall. He doesn't talk about the porch much. Once, in bed, in the dark, he said, "I didn't know my hands would still do that," and you said, "I did," and he didn't say anything for a long time, and then he put his face against your neck.
 
-The first time you tell him you want him in the middle of a Sunday afternoon, with the rentals all turned over and Lonnie at the VFW for his card game, he looks up from the sink like you've handed him a winning ticket.
+The first time you tell him you want him in the middle of a Sunday afternoon, the rentals are all turned over and Lonnie is at the VFW for his card game. He looks up from the sink like you've handed him a winning ticket.
 
 "Now?"
 
@@ -135,6 +135,6 @@ Lonnie's on his porch with a blanket over his knees and the radio on. Hollis is 
 
 "I know what it is," Lonnie says. "I'm saying it's coming."
 
-The shrimp hiss. The front comes in over the water, slow, and the first cold breath of it lifts the hair off your neck, and Hollis looks up from the grill and finds you on the steps and holds out a skewer, and you get up and go and take it from his hand.`,
+The shrimp hiss. The front comes in over the water, slow. The first cold breath of it lifts the hair off your neck. Hollis looks up from the grill and finds you on the steps, and holds out a skewer. You get up and go and take it from his hand.`,
   choices: []
 };

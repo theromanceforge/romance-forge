@@ -38,7 +38,7 @@ He stands at the front with his arms folded and talks the way he talks, short an
 
 He says the words exactly as you said them on the porch. You didn't know he remembered them exactly. You feel the back of your neck go hot.
 
-Then you pair them off at the plastic necks. One of them is the voice. One of them is the hands. The voice isn't allowed to touch anything. You walk between the tables listening. Some of the voices are too fast and some are too quiet, and one of the residents, a tall young woman from Charlotte, freezes for real halfway through, with the plastic scalpel in her hand, and her partner, a gray-haired volunteer from the north end, says, "Look at me. Tell me where," and she does, and he cuts, and she starts to cry, and nobody in the room laughs.
+Then you pair them off at the plastic necks. One of them is the voice. One of them is the hands. The voice isn't allowed to touch anything. You walk between the tables listening. Some of the voices are too fast and some are too quiet. One of the residents, a tall young woman from Charlotte, freezes for real halfway through with the plastic scalpel in her hand. Her partner, a gray-haired volunteer from the north end, says, "Look at me. Tell me where," and she does, and he cuts, and she starts to cry, and nobody in the room laughs.
 
 At the break, Lonnie raises his hand.
 
@@ -70,7 +70,7 @@ You look at the plastic necks on the tables, twenty-two of them, scarred with pr
 
 "I want," you say.
 
-Lonnie gets himself upright. He comes down the aisle between the empty chairs on the leg, slow, the cane tapping, and stops at the whiteboard, and picks up the marker, and underneath your corrected timeline, in block capitals, he writes: T 0312.`,
+Lonnie gets himself upright. He comes down the aisle between the empty chairs on the leg, slow, the cane tapping. He stops at the whiteboard and picks up the marker. Underneath your corrected timeline he writes: T 0312.`,
   textHot: `The night before the first class, you can't sleep.
 
 You lie in his bed with the window cracked and the sound moving out there, running the slides in your head. He's awake too. You can tell by his breathing.
@@ -89,7 +89,7 @@ He rolls toward you. "Say it plain, Doctor."
 
 He takes his time, which is the opposite of distracting and exactly what you need. He kisses you like the class doesn't exist. His hands learn your back again, the length of it. When you try to hurry he slows you down, and when you tell him "please," he says, "Please what," and makes you say it, and you're laughing when you say it, and then you aren't.
 
-You get on top of him. You want to see his face. He lets you set the pace and watches you the whole time, his hands steady on your hips, and when you come he says, "There you are," quiet, like he's found something he put down.
+You get on top of him. You want to see his face. He lets you set the pace, his hands steady on your hips, and when you come he says, "There you are," quiet, like he's found something he put down.
 
 Afterward you sleep. Both of you, all night.
 
@@ -131,7 +131,7 @@ He stands at the front with his arms folded and talks the way he talks, short an
 
 He says the words exactly as you said them on the porch. You didn't know he remembered them exactly. You feel the back of your neck go hot.
 
-Then you pair them off at the plastic necks. One of them is the voice. One of them is the hands. The voice isn't allowed to touch anything. You walk between the tables listening. Some of the voices are too fast and some are too quiet, and one of the residents, a tall young woman from Charlotte, freezes for real halfway through, with the plastic scalpel in her hand, and her partner, a gray-haired volunteer from the north end, says, "Look at me. Tell me where," and she does, and he cuts, and she starts to cry, and nobody in the room laughs.
+Then you pair them off at the plastic necks. One of them is the voice. One of them is the hands. The voice isn't allowed to touch anything. You walk between the tables listening. Some of the voices are too fast and some are too quiet. One of the residents, a tall young woman from Charlotte, freezes for real halfway through with the plastic scalpel in her hand. Her partner, a gray-haired volunteer from the north end, says, "Look at me. Tell me where," and she does, and he cuts, and she starts to cry, and nobody in the room laughs.
 
 At the break, Lonnie raises his hand.
 
@@ -161,6 +161,6 @@ You look at the plastic necks on the tables, twenty-two of them, scarred with pr
 
 "I want," you say.
 
-Lonnie gets himself upright. He comes down the aisle between the empty chairs on the leg, slow, the cane tapping, and stops at the whiteboard, and picks up the marker, and underneath your corrected timeline, in block capitals, he writes: T 0312.`,
+Lonnie gets himself upright. He comes down the aisle between the empty chairs on the leg, slow, the cane tapping. He stops at the whiteboard and picks up the marker. Underneath your corrected timeline he writes: T 0312.`,
   choices: []
 };

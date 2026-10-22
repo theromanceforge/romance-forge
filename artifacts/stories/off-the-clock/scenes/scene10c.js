@@ -10,7 +10,7 @@ You read it standing at your mailbox in the lobby in Raleigh, in scrubs, at the 
 
 On Friday the 17th you drive down after your shift.
 
-You haven't been back since October. You left the day the bridge opened, Thursday the 29th, with your car packed and your hands on the wheel and his house getting smaller in the mirror until the road curved and it was gone. The peer review met on November 2. You sat at the long table on the third floor and answered everything. They cleared you on Bay Three in December, on the standard of care, and nobody could say whether forty-one seconds had changed anything for Curtis Mabry. You went back to work in January. Days, then nights. You're good at it again. Most shifts, you're very good.
+You haven't been back since October. You left the day the bridge opened, Thursday the 29th. Your car was packed. His house got smaller in the mirror until the road curved and it was gone. The peer review met on November 2. You sat at the long table on the third floor and answered everything. They cleared you on Bay Three in December, on the standard of care, and nobody could say whether forty-one seconds had changed anything for Curtis Mabry. You went back to work in January. Days, then nights. You're good at it again. Most shifts, you're very good.
 
 Nobody on that review board asked you about a porch on the sound side of Pelican Shoal. There was no reason they would.
 
@@ -84,7 +84,7 @@ He stands at the driver's door with one hand on the roof. He looks at you the wa
 
 You get in. You roll the window down. He steps back.
 
-On the passenger seat, when you look over at the first stoplight in town, there's a paper sack folded shut at the top with a piece of masking tape across it, and on the tape, in block capitals: FLOUNDER. COLD IS FINE.`,
+On the passenger seat, when you look over at the first stoplight in town, there's a paper sack folded shut at the top with a piece of masking tape across it, and on the tape, in his square print: FLOUNDER. COLD IS FINE.`,
   textHot: `He writes in April. One page, block capitals, folded in thirds.
 
 THE COMPANY IS TAKING HIS ASHES OUT ON THE SOUND SATURDAY THE 18TH. HIS BOAT. 7 AM. YOU DON'T HAVE TO COME. I WANTED YOU TO KNOW THE DAY. —H.
@@ -93,7 +93,7 @@ You read it standing at your mailbox in the lobby in Raleigh, in scrubs, at the 
 
 On Friday the 17th you drive down after your shift.
 
-You haven't been back since October. You left the day the bridge opened, Thursday the 29th, with your car packed and your hands on the wheel and his house getting smaller in the mirror until the road curved and it was gone. The peer review met on November 2. You sat at the long table on the third floor and answered everything. They cleared you on Bay Three in December, on the standard of care, and nobody could say whether forty-one seconds had changed anything for Curtis Mabry. You went back to work in January. Days, then nights. You're good at it again. Most shifts, you're very good.
+You haven't been back since October. You left the day the bridge opened, Thursday the 29th. Your car was packed. His house got smaller in the mirror until the road curved and it was gone. The peer review met on November 2. You sat at the long table on the third floor and answered everything. They cleared you on Bay Three in December, on the standard of care, and nobody could say whether forty-one seconds had changed anything for Curtis Mabry. You went back to work in January. Days, then nights. You're good at it again. Most shifts, you're very good.
 
 Nobody on that review board asked you about a porch on the sound side of Pelican Shoal. There was no reason they would.
 
@@ -179,6 +179,6 @@ He bends down. It's slow and it tastes of salt and coffee, and his hand comes up
 
 You get in. You roll the window down. He steps back.
 
-On the passenger seat, when you look over at the first stoplight in town, there's a paper sack folded shut at the top with a piece of masking tape across it, and on the tape, in block capitals: FLOUNDER. COLD IS FINE.`,
+On the passenger seat, when you look over at the first stoplight in town, there's a paper sack folded shut at the top with a piece of masking tape across it, and on the tape, in his square print: FLOUNDER. COLD IS FINE.`,
   choices: []
 };

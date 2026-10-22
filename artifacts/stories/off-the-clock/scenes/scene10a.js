@@ -4,11 +4,11 @@ export default {
   title: "Storm Doctor",
   text: `The clinic used to be a bait shop.
 
-You can still smell it on hot days, under the bleach, a faint ghost of squid and two-stroke oil coming up out of the floorboards. The county leased it to you for a dollar a year in January, after the commissioners had a meeting about it that went until nearly midnight and ended with an old woman from the north end standing up and saying, "She opened Lonnie Gaskins's throat on his own porch in the eye of a hurricane, and you're arguing about the parking." There are two exam rooms, a supply closet that used to be the walk-in cooler, and a sign over the door that Hollis painted himself, in block capitals: PELICAN SHOAL CLINIC. WALK-INS WELCOME. NO FISH.
+You can still smell it on hot days, under the bleach, a faint ghost of squid and two-stroke oil coming up out of the floorboards. The county leased it to you for a dollar a year in January. The commissioners' meeting about it went until nearly midnight. It ended with an old woman from the north end standing up and saying, "She opened Lonnie Gaskins's throat on his own porch in the eye of a hurricane, and you're arguing about the parking." There are two exam rooms, a supply closet that used to be the walk-in cooler, and a sign over the door that Hollis painted himself: PELICAN SHOAL CLINIC. WALK-INS WELCOME. NO FISH.
 
 You didn't go back to Raleigh.
 
-You drove up for the peer review on November 2, and sat at the long table in the room on the third floor, and answered every question about Bay Three as plainly as you could. You told them about the forty-one seconds. You said the word freeze out loud in that room, to people who weren't Hollis. Then you drove back down the island with the window open, and you got out at Hollis's and stood in the yard, and he came out onto the porch with a dish towel over his shoulder and didn't ask you anything.
+You drove up for the peer review on November 2, and sat at the long table in the room on the third floor, and answered every question about Bay Three as plainly as you could. You told them about the forty-one seconds. You said the word freeze out loud in that room, to people who weren't Hollis. Then you drove back down the island with the window open. You got out at Hollis's and stood in the yard. He came out onto the porch with a dish towel over his shoulder and didn't ask you anything.
 
 "I'm staying," you said.
 
@@ -16,7 +16,7 @@ You drove up for the peer review on November 2, and sat at the long table in the
 
 The review cleared you in December, on the standard of care. Rowe's letter said it in three paragraphs. It didn't say anything about whether those seconds mattered, because nobody can. You read it once and put it in the drawer with the county's letter.
 
-You run the clinic three days a week, and the other two you're the county's EMS medical director, which mostly means signing protocols at the kitchen table and driving the island in the clinic's old truck to sit in on the fire company's training nights. You teach them airways on a plastic neck. You tell them what the membrane feels like under a fingertip. You don't tell them about the porch unless they ask, and they always ask.
+You run the clinic three days a week. The other two you're the county's EMS medical director. Mostly that means signing protocols at the kitchen table, and driving the island in the clinic's old truck to sit in on the fire company's training nights. You teach them airways on a plastic neck. You tell them what the membrane feels like under a fingertip. You don't tell them about the porch unless they ask, and they always ask.
 
 Hollis answers the pager again.
 
@@ -24,7 +24,7 @@ He went back to the fire company in February. He didn't announce it. One night t
 
 Most mornings, the cast iron is on the stove before you're awake.
 
-The sound of it going down on the burner. The smell of butter, then onions, then eggs. You come downstairs in his old flannel and he's at the stove in his socks with the radio on low, the boat radio, which Lonnie gave him back in the spring because he said he couldn't stand the man's voice on it anymore. Hollis puts a plate in front of you. Eggs, toast, the tomatoes he grows in buckets on the porch. He doesn't sit down until you've started.
+The sound of it going down on the burner. The smell of butter, then onions, then eggs. You come downstairs in his old flannel. He's at the stove in his socks with the radio on low. It's the boat radio. Lonnie gave it back to him in the spring and said he couldn't stand the man's voice on it anymore. Hollis puts a plate in front of you. Eggs, toast, the tomatoes he grows in buckets on the porch. He doesn't sit down until you've started.
 
 "Eat," he says. "You've got Mr. Etheridge's blood pressure at eight and Lonnie after lunch."
 
@@ -36,7 +36,7 @@ You eat. You've eaten breakfast every day since October. You keep a tally in you
 
 Thursdays are for Lonnie.
 
-He comes in at two, every week, in the passenger seat of his cousin's truck, and makes a production of getting out of it. The left leg is gone below the knee. The surgeon in Greenville took it four days after the storm, and the tourniquet that saved his life is in a ziplock bag in the clinic's supply closet, because Lonnie refused to let them throw it away. He wanted it framed. You talked him down to the bag.
+He comes in at two, every week, in the passenger seat of his cousin's truck, and makes a production of getting out of it. The left leg is gone below the knee. The surgeon in Greenville took it four days after the storm. The tourniquet that saved his life is in a ziplock bag in the clinic's supply closet, because Lonnie refused to let them throw it away. He wanted it framed. You talked him down to the bag.
 
 He sits on the exam table and lets you unroll the liner and look at the stump. It's healing well. It's pink and clean and the scar is flat. You check the skin for pressure spots where the socket rubs. You check his pulses. You ask him how far he walked this week and he lies about it, and you write down the lie and then the real number, which you got from Hollis.
 
@@ -67,11 +67,11 @@ You're already sitting up. You're already reaching for your jeans.
 He looks at you across the bed, in the green light. Then he reaches over and hands you your boots.`,
   textHot: `The clinic used to be a bait shop.
 
-You can still smell it on hot days, under the bleach, a faint ghost of squid and two-stroke oil coming up out of the floorboards. The county leased it to you for a dollar a year in January, after the commissioners had a meeting about it that went until nearly midnight and ended with an old woman from the north end standing up and saying, "She opened Lonnie Gaskins's throat on his own porch in the eye of a hurricane, and you're arguing about the parking." There are two exam rooms, a supply closet that used to be the walk-in cooler, and a sign over the door that Hollis painted himself, in block capitals: PELICAN SHOAL CLINIC. WALK-INS WELCOME. NO FISH.
+You can still smell it on hot days, under the bleach, a faint ghost of squid and two-stroke oil coming up out of the floorboards. The county leased it to you for a dollar a year in January. The commissioners' meeting about it went until nearly midnight. It ended with an old woman from the north end standing up and saying, "She opened Lonnie Gaskins's throat on his own porch in the eye of a hurricane, and you're arguing about the parking." There are two exam rooms, a supply closet that used to be the walk-in cooler, and a sign over the door that Hollis painted himself: PELICAN SHOAL CLINIC. WALK-INS WELCOME. NO FISH.
 
 You didn't go back to Raleigh.
 
-You drove up for the peer review on November 2, and sat at the long table in the room on the third floor, and answered every question about Bay Three as plainly as you could. You told them about the forty-one seconds. You said the word freeze out loud in that room, to people who weren't Hollis. Then you drove back down the island with the window open, and you got out at Hollis's and stood in the yard, and he came out onto the porch with a dish towel over his shoulder and didn't ask you anything.
+You drove up for the peer review on November 2, and sat at the long table in the room on the third floor, and answered every question about Bay Three as plainly as you could. You told them about the forty-one seconds. You said the word freeze out loud in that room, to people who weren't Hollis. Then you drove back down the island with the window open. You got out at Hollis's and stood in the yard. He came out onto the porch with a dish towel over his shoulder and didn't ask you anything.
 
 "I'm staying," you said.
 
@@ -79,7 +79,7 @@ You drove up for the peer review on November 2, and sat at the long table in the
 
 The review cleared you in December, on the standard of care. Rowe's letter said it in three paragraphs. It didn't say anything about whether those seconds mattered, because nobody can. You read it once and put it in the drawer with the county's letter.
 
-You run the clinic three days a week, and the other two you're the county's EMS medical director, which mostly means signing protocols at the kitchen table and driving the island in the clinic's old truck to sit in on the fire company's training nights. You teach them airways on a plastic neck. You tell them what the membrane feels like under a fingertip. You don't tell them about the porch unless they ask, and they always ask.
+You run the clinic three days a week. The other two you're the county's EMS medical director. Mostly that means signing protocols at the kitchen table, and driving the island in the clinic's old truck to sit in on the fire company's training nights. You teach them airways on a plastic neck. You tell them what the membrane feels like under a fingertip. You don't tell them about the porch unless they ask, and they always ask.
 
 Hollis answers the pager again.
 
@@ -87,7 +87,7 @@ He went back to the fire company in February. He didn't announce it. One night t
 
 Most mornings, the cast iron is on the stove before you're awake.
 
-The sound of it going down on the burner. The smell of butter, then onions, then eggs. You come downstairs in his old flannel and he's at the stove in his socks with the radio on low, the boat radio, which Lonnie gave him back in the spring because he said he couldn't stand the man's voice on it anymore. Hollis puts a plate in front of you. Eggs, toast, the tomatoes he grows in buckets on the porch. He doesn't sit down until you've started.
+The sound of it going down on the burner. The smell of butter, then onions, then eggs. You come downstairs in his old flannel. He's at the stove in his socks with the radio on low. It's the boat radio. Lonnie gave it back to him in the spring and said he couldn't stand the man's voice on it anymore. Hollis puts a plate in front of you. Eggs, toast, the tomatoes he grows in buckets on the porch. He doesn't sit down until you've started.
 
 "Eat," he says. "You've got Mr. Etheridge's blood pressure at eight and Lonnie after lunch."
 
@@ -99,7 +99,7 @@ You eat. All of it, and the extra toast.
 
 Thursdays are for Lonnie.
 
-He comes in at two, every week, in the passenger seat of his cousin's truck, and makes a production of getting out of it. The left leg is gone below the knee. The surgeon in Greenville took it four days after the storm, and the tourniquet that saved his life is in a ziplock bag in the clinic's supply closet, because Lonnie refused to let them throw it away. He wanted it framed. You talked him down to the bag.
+He comes in at two, every week, in the passenger seat of his cousin's truck, and makes a production of getting out of it. The left leg is gone below the knee. The surgeon in Greenville took it four days after the storm. The tourniquet that saved his life is in a ziplock bag in the clinic's supply closet, because Lonnie refused to let them throw it away. He wanted it framed. You talked him down to the bag.
 
 He sits on the exam table and lets you unroll the liner and look at the stump. It's healing well. It's pink and clean and the scar is flat. You check the skin for pressure spots where the socket rubs. You check his pulses. You ask him how far he walked this week and he lies about it, and you write down the lie and then the real number, which you got from Hollis.
 

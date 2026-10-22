@@ -4,7 +4,7 @@ export default {
   title: "October Again",
   text: `You book it in August, at two in the morning, after a night shift.
 
-The website for Gaskins Island Rentals hasn't changed. The same blurry photos, the same misspelling of "oceanfront." The Sandpiper is still there, still all glass on the ocean side, still listed at off-season rates from the middle of October. You click the week. You type your name. Your hands are perfectly steady, and you sit there looking at the confirmation screen for a long time before you close the laptop.
+The website for Gaskins Island Rentals hasn't changed. The same blurry photos, the same misspelling of "oceanfront." The Sandpiper is still there, still all glass on the ocean side, still listed at off-season rates from the middle of October. You click the week. You type your name. Your hands are perfectly steady, and you sit there looking at the confirmation screen a while before you close the laptop.
 
 The confirmation email comes from an address you know. It's signed with the company name and nothing else.
 
@@ -54,7 +54,7 @@ He leans back against the rail. He folds his arms.
 
 "Lonnie," he says.
 
-He tells you. Lonnie does the bookings now. He sits at the kitchen table in Hollis's house with the laptop and his reading glasses, every morning, with the new leg propped up on a chair, and in August he saw your name come through at two in the morning, and he didn't say anything for a week. Then one night at supper he got up from the table, without his cane, and walked across the kitchen on the leg, all the way across, and stood over Hollis and put the confirmation down in front of him.
+He tells you. Lonnie does the bookings now. Every morning he sits at the kitchen table in Hollis's house with the laptop and his reading glasses, the new leg propped up on a chair. In August he saw your name come through at two in the morning. He didn't say anything for a week. Then one night at supper he got up from the table, without his cane, and walked across the kitchen on the leg, all the way across, and stood over Hollis and put the confirmation down in front of him.
 
 "He said, 'Doc's coming in October,'" Hollis says. "'Get the eggs.'"
 
@@ -76,14 +76,14 @@ When you're done he takes the plate. He doesn't go.
 
 "Is that all right?"
 
-He thinks about it. He looks at you over the rail, steady and plain, the way he used to.
+He thinks about it. He looks at you over the rail, the way he used to.
 
 "I'm here," he says. "You're here. I made eggs."
 
 He sets the skillet back on the burner. He cracks two more eggs into it, one-handed, and they hit the hot iron and spit, and he looks at you over his shoulder and waits to see if you'll stay for them.`,
   textHot: `You book it in August, at two in the morning, after a night shift.
 
-The website for Gaskins Island Rentals hasn't changed. The same blurry photos, the same misspelling of "oceanfront." The Sandpiper is still there, still all glass on the ocean side, still listed at off-season rates from the middle of October. You click the week. You type your name. Your hands are perfectly steady, and you sit there looking at the confirmation screen for a long time before you close the laptop.
+The website for Gaskins Island Rentals hasn't changed. The same blurry photos, the same misspelling of "oceanfront." The Sandpiper is still there, still all glass on the ocean side, still listed at off-season rates from the middle of October. You click the week. You type your name. Your hands are perfectly steady, and you sit there looking at the confirmation screen a while before you close the laptop.
 
 The confirmation email comes from an address you know. It's signed with the company name and nothing else.
 
@@ -133,7 +133,7 @@ He leans back against the rail. He folds his arms.
 
 "Lonnie," he says.
 
-He tells you. Lonnie does the bookings now. He sits at the kitchen table in Hollis's house with the laptop and his reading glasses, every morning, with the new leg propped up on a chair, and in August he saw your name come through at two in the morning, and he didn't say anything for a week. Then one night at supper he got up from the table, without his cane, and walked across the kitchen on the leg, all the way across, and stood over Hollis and put the confirmation down in front of him.
+He tells you. Lonnie does the bookings now. Every morning he sits at the kitchen table in Hollis's house with the laptop and his reading glasses, the new leg propped up on a chair. In August he saw your name come through at two in the morning. He didn't say anything for a week. Then one night at supper he got up from the table, without his cane, and walked across the kitchen on the leg, all the way across, and stood over Hollis and put the confirmation down in front of him.
 
 "He said, 'Doc's coming in October,'" Hollis says. "'Get the eggs.'"
 
@@ -155,7 +155,7 @@ When you're done he takes the plate. He doesn't go.
 
 "Is that all right?"
 
-He thinks about it. He looks at you over the rail, steady and plain, the way he used to.
+He thinks about it. He looks at you over the rail, the way he used to.
 
 "I'm here," he says. "You're here. I made eggs."
 

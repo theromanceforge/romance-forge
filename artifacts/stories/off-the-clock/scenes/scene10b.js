@@ -68,7 +68,7 @@ You go back up to Raleigh on Sunday nights, late, with the windows down and Holl
 
 Monday morning your shift starts at seven.
 
-Hollis is up before you. You hear the cast iron go down on the burner. You come out of the bedroom with your badge in your hand, and he hands you a plate, and you sit at the little table by the fire escape with the tomato plants and eat it all, and when you're done he takes the plate and gives you your keys.
+Hollis is up before you. You hear the cast iron go down on the burner. You come out of the bedroom with your badge in your hand, and he hands you a plate. You sit at the little table by the fire escape with the tomato plants and eat it all. When you're done he takes the plate and gives you your keys.
 
 "Seven tonight," he says.
 
@@ -151,7 +151,7 @@ You go back up to Raleigh on Sunday nights, late, with the windows down and Holl
 
 Monday morning your shift starts at seven.
 
-Hollis is up before you. You hear the cast iron go down on the burner. You come out of the bedroom with your badge in your hand, and he hands you a plate, and you sit at the little table by the fire escape with the tomato plants and eat it all, and when you're done he takes the plate and gives you your keys.
+Hollis is up before you. You hear the cast iron go down on the burner. You come out of the bedroom with your badge in your hand, and he hands you a plate. You sit at the little table by the fire escape with the tomato plants and eat it all. When you're done he takes the plate and gives you your keys.
 
 "Seven tonight," he says.
 
