@@ -125,6 +125,25 @@ describe('Off the Clock preview gate — ?preview=off-the-clock', () => {
     expect(entry.hook).toBe('The Outer Banks in October. Hollis Tillett in your kitchen. Your phone in his pocket.');
     expect(entry.pull).toBe('Eat that, and you get it back Sunday.');
     expect(entry.badge).toBe('10 endings · Warm & Hot / Beach-town romance');
+    expect(entry.coverAlt).toMatch(/^Off the Clock — a woman and a man .*porch/);
+  });
+});
+
+describe('Off the Clock Coming-soon card vs live card', () => {
+  it('gate off: only the Coming-soon card', async () => {
+    const mod = await loadApp('');
+    mod.setState({ view: 'landing' });
+    expect(document.querySelectorAll('[data-testid="soon-off-the-clock"]').length).toBe(1);
+    expect($(`[data-testid="story-${ID}"]`)).toBeNull();
+  });
+  it('gate on: shows once, as the live card (no Coming-soon card)', async () => {
+    const mod = await loadApp(`?preview=${ID}`);
+    mod.setState({ view: 'landing' });
+    expect(document.querySelectorAll(`[data-story-id="${ID}"]`).length).toBe(1);
+    expect($(`[data-testid="story-${ID}"]`)).toBeTruthy();
+    expect($('[data-testid="soon-off-the-clock"]')).toBeNull();
+    expect(mod.COMING_SOON.map((c) => c.id)).not.toContain(ID);
+    expect($('[data-testid="soon-called-home"]')).toBeTruthy();
   });
 });
 

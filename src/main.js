@@ -435,7 +435,7 @@ const CATALOG = [
     available: true,
     accentSrc: assetUrl('/brand/cover-off-the-clock-square.png'),
     coverSrc: assetUrl('/brand/cover-off-the-clock.png'),
-    coverAlt: 'Off the Clock — Romance Forge',
+    coverAlt: 'Off the Clock — a woman and a man close together on the porch of a weathered beach cottage, gray sea behind them, a lamp lit inside',
     // Only scene1 has art: frame on scene1, none elsewhere (no 404s).
     sceneArt: ['scene1'],
     // Share-page OG image (when ungated): the square cover.
@@ -498,6 +498,10 @@ const COMING_SOON = [
     heroAlt: 'Off the Clock — storm-gray sea and a lit kitchen window',
   },
 ];
+// A teaser whose story is live in CATALOG (e.g. unlocked via ?preview=) drops its Coming-soon card.
+for (let i = COMING_SOON.length - 1; i >= 0; i -= 1) {
+  if (CATALOG.some((c) => c.id === COMING_SOON[i].id)) COMING_SOON.splice(i, 1);
+}
 
 function renderLeadHeroHtml() {
   const lead = COMING_SOON.find((c) => c.lead);
