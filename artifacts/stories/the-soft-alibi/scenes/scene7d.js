@@ -38,15 +38,15 @@ The kitchen was quiet. The fridge hummed. Far below, a car horn sounded and stop
 
 They looked at each other across the marble. Six inches of air. Then a foot, as she came round the end of the island without quite meaning to. Then nothing at all.
 
-He didn't touch her. He stood very still, his hands at his sides, and waited.
+He didn't touch her. He kept his hands at his sides and waited.
 
 "I've missed you," she said. "I've missed you while you were standing right in front of me."
 
 "Can I kiss you?" he asked. His voice was not steady.
 
-"Yes."
+"I was about to ask you the same thing."
 
-He kissed her. It was nothing like careful. His hand came up to her face, and hers went into his shirt, and the printouts slid off the edge of the island and scattered across the floor, and nobody looked down. She kissed him the way she'd been wanting to for days, and felt him shaking a little under her hands, and understood that the distance had been costing him exactly what it had been costing her.
+He kissed her. It was nothing like careful. His hand came up to her face, and hers went into his shirt. The printouts slid off the edge of the island and scattered across the floor, and nobody looked down. She kissed him the way she'd been wanting to for days. She felt him shaking a little under her hands and understood that the distance had been costing him exactly what it had been costing her.
 
 When they broke apart he kept his forehead against hers. They were both breathing hard.
 
@@ -64,15 +64,15 @@ Ten till two. Alone. Until Sunday.
 
 Nolan checked his watch. "He'll have been there an hour."
 
-She thought about it. The cold hangar, the sleeping jet, a frightened man at a desk with a pencil and a log, and the two of them stepping out of the dark to ask him the one question nobody else had asked. Her pulse quickened just thinking about it.
+She thought about it. The cold hangar, the sleeping jet, a frightened man at a desk with a pencil and a log. The two of them stepping out of the dark to ask him the one question nobody else had asked. Her pulse quickened just thinking about it.
 
-And she thought about the other thing: staying here, in the tower, where everything she had seen had happened. Asking Rhea to let them up to the observation deck tonight, after it closed, and standing at the top of Crownspire looking down at the curb where the black car had waited, and saying out loud that this building was the only map she trusted.
+And she thought about the other thing: staying here, in the tower, where everything she had seen had happened. Asking Rhea to let them up to the observation deck tonight, after it closed. Standing at the top of Crownspire, looking down at the curb where the black car had waited, and saying out loud that this building was the only map she trusted.
 
 Nolan came and stood beside her at the island. His shoulder touched hers, and stayed.
 
 "I'll go wherever you go," he said. "I'd just like to go there together for once."
 
-She put her hand flat on the roster and felt the warmth of the paper under her palm, and the warmth of him beside her, and the night outside waiting to see which way they'd turn.`,
+She put her hand flat on the roster and felt the warmth of the paper under her palm. He was warm beside her, and the night outside was waiting to see which way they'd turn.`,
   textHot: `That evening the printouts covered half of Nolan Greer's marble island, and [player_name] had been standing over them for an hour pretending she was reading.
 
 Rhea Quinn had sent them up at six, in a plain envelope with no note. A staff roster from Hangar nine, photocopied crooked. One name circled in pencil: the night man on the plane desk. He was working alone this week, ten till two, every night until Sunday.
@@ -109,9 +109,9 @@ He didn't touch her. His hands stayed at his sides, his chest rising fast.
 
 "Can I kiss you?" His voice was not steady.
 
-"Yes."
+"You'd better."
 
-It was nothing like careful. His hand came up to her jaw and hers fisted in his shirt, and the printouts slid off the marble and scattered across the floor. She kissed him the way she'd been starving to for days, open-mouthed, and felt him shaking under her hands. He backed her against the island and she felt its cool edge at the small of her back and the hard, hot length of him against her front, and a sound came out of her she didn't recognize.
+It was nothing like careful. His hand came up to her jaw and hers fisted in his shirt, and the printouts slid off the marble and scattered across the floor. She kissed him the way she'd been starving to for days, open-mouthed, and felt him shaking under her hands. He backed her against the island. She felt its cool edge at the small of her back and the hard, hot length of him against her front, and a sound came out of her she didn't recognize.
 
 "Tell me what you want," he said against her mouth.
 
@@ -119,9 +119,9 @@ It was nothing like careful. His hand came up to her jaw and hers fisted in his 
 
 "Here?" His fingers found the hem of her blouse.
 
-"Yes."
+She took his wrist and drew his hand underneath. "Yes. There."
 
-His palm slid up under the silk, over her bare ribs, slow, and she arched into it. His thumb brushed the underside of her breast and her knees went loose. He held her up with his other arm and kissed her neck below her ear, and she clung to his shoulders with her eyes shut and her pulse beating everywhere at once.
+His palm went on up under the silk, over her bare ribs, slow, and she arched into it. His thumb brushed the underside of her breast and her knees went loose. He held her up with his other arm and kissed her neck below her ear, and she clung to his shoulders with her eyes shut and her pulse beating everywhere.
 
 Then his phone buzzed on the marble, once, twice, and they both froze.
 
@@ -133,7 +133,7 @@ He didn't look at it. He rested his forehead against hers, breathing hard, his h
 
 He drew his hand out slowly and smoothed her blouse down, and kissed the corner of her mouth.
 
-She bent and gathered the printouts, because someone had to. Her hands were unsteady. They were warm from the underfloor heating. She squared them on the marble, the circled name on top.
+She bent and gathered the printouts, because someone had to. Her hands were unsteady. The pages were warm from the underfloor heating. She squared them on the marble, the circled name on top.
 
 Ten till two. Alone. Until Sunday.
 
@@ -141,7 +141,7 @@ Her lips felt swollen. The silk of her blouse lay against her ribs where his pal
 
 "He'll have been there an hour," Nolan said.
 
-Her body was still lit, every nerve awake, and the thought of the cold hangar and a frightened man at a desk, the two of them stepping out of the dark, sent the heat in her straight into her racing pulse. And under it, slower, heavier, the pull of the tower: Rhea letting them up to the observation deck after it closed, the city spread under the glass, his arms round her from behind, and this building, where everything she'd seen had happened, the only map she trusted.
+Her body was still lit, every nerve awake. The thought of the cold hangar, a frightened man at a desk, the two of them stepping out of the dark, kicked her pulse higher. And under it, slower and heavier, was the pull of the tower. Rhea letting them up to the observation deck after it closed. The city spread under the glass, his arms round her from behind. This building, where everything she'd seen had happened, the only map she trusted.
 
 Nolan stood beside her. His shoulder touched hers and stayed.
 

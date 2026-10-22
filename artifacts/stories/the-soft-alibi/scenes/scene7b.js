@@ -2,9 +2,9 @@ export default {
   id: "scene7b",
   layer: 7,
   title: "The Gap in Her Story",
-  text: `It was after one in the morning when [player_name] lay down beside Nolan Greer in the dark of his bedroom, still in her clothes, and let him pull the blanket up over them both.
+  text: `It was after one in the morning. [player_name] lay down beside Nolan Greer in the dark of his bedroom, still in her clothes, and let him pull the blanket up over them both.
 
-No lamp was on. The city came through the blinds in pale bars that lay across the sheets and across his arm, and somewhere far down in the building a lift hummed and stopped. She lay on her side, facing him. He lay on his back with his eyes open, looking at the ceiling.
+No lamp was on. The city came through the blinds in pale bars across the sheets and his arm. Somewhere far down in the building a lift hummed and stopped. She lay on her side, facing him. He lay on his back with his eyes open, looking at the ceiling.
 
 "You don't have to sleep," he said. "I just didn't want you on your own tonight."
 
@@ -12,9 +12,9 @@ No lamp was on. The city came through the blinds in pale bars that lay across th
 
 She could feel the warmth of him under the blanket, a few inches away. She didn't close the gap. She wasn't sure yet whether she wanted to.
 
-She had come across the hall at midnight with her coat over her nightclothes because she couldn't bear her own walls any longer. He had opened the door before she knocked, as if he'd been standing behind it. He hadn't asked why. He had only stepped back to let her in, and put the kettle on, and when the tea went cold untouched he had switched off the kitchen light and led her down the hall by the hand.
+She had come across the hall at midnight with her coat over her nightclothes because she couldn't bear her own walls any longer. He had opened the door before she knocked, as if he'd been standing behind it. He hadn't asked why. He had stepped back to let her in and put the kettle on. When the tea went cold untouched, he had switched off the kitchen light and led her down the hall by the hand.
 
-For a while they lay there and listened to the building. The heating ticked in the walls. Rain began, very lightly, against the glass.
+They lay there and listened to the building. The heating ticked in the walls. Rain began, very lightly, against the glass.
 
 "Brooks rang me this afternoon," he said at last. "She says the district attorney may issue a subpoena for your statement. A formal one. Under oath."
 
@@ -28,7 +28,7 @@ Her stomach went cold.
 
 "You've told her most of it." He said it gently, without accusation. "You've told me most of it too. I can hear where the rest of it is. There's a place in the story where you always go quiet."
 
-She lay very still.
+She didn't answer.
 
 He was right. There was a place. She knew exactly where it was: the moment after the woman in the camel coat walked past the black car. The moment when a bus came along the street between them and blocked her view, and she stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had turned instead and pressed the lift button and gone upstairs. She had gone to bed. She had slept.
 
@@ -44,17 +44,17 @@ She reached across the gap then and found his hand on the sheet. His fingers clo
 
 "Can I come closer?" she asked.
 
-"Yes."
+"Please." He lifted his arm to make room.
 
 She moved in against his side and put her head on his shoulder. His arm came round her. His shirt smelled of soap and rain. She felt his heart under her cheek, slow and steady, and the breath go out of him in a long sigh.
 
-After a while he turned his head and his mouth was very near her hair.
+Later he turned his head and his mouth was very near her hair.
 
-"May I kiss you?" he said.
+"I'd like to kiss you," he said. "If you'll let me."
 
-"Yes."
+"I'll let you."
 
-He kissed her forehead first, and then, when she tipped her face up, her mouth, slow and careful, the way you touch something you're afraid of startling. She kissed him back. Her hand rested on his chest and stayed there. It was a long, quiet kiss, and when it ended they didn't reach for anything more. He just held her, and she let him.
+He kissed her forehead first. Then, when she tipped her face up, he kissed her mouth, slow and careful, the way you touch something you're afraid of startling. She kissed him back. Her hand rested on his chest and stayed there. It was a long, quiet kiss, and when it ended they didn't reach for anything more. He just held her, and she let him.
 
 The rain went on against the glass.
 
@@ -64,7 +64,7 @@ She thought of the bus. Red, its windows lit, its brakes sighing at the stop. Sh
 
 She could tell him now. Here, in the dark, with his arm around her and nobody listening. She could feel the words gathered in her chest, ready. It would be such a small thing to say, and it would change the way he looked at her forever.
 
-And under that, colder, ran the other pull: to get up before dawn and go back across the hall, and write it all down at her own kitchen table, every minute of it, and then strike a match and watch the pages curl in her sink until there was nothing left for any oath to find.
+And under that, colder, ran the other pull. Get up before dawn and go back across the hall. Write it all down at her own kitchen table, every minute of it. Then strike a match and watch the pages curl in her sink until there was nothing left for any oath to find.
 
 Nolan's breathing slowed. His hand moved once on her back and was still.
 
@@ -75,7 +75,7 @@ Nolan's breathing slowed. His hand moved once on her back and was still.
 "Not until you do."
 
 She lay in the bars of city light with her cheek on his chest, his heartbeat under her ear and the night-truth sitting heavy behind her breastbone, and listened to the rain.`,
-  textHot: `It was after one in the morning when [player_name] lay down beside Nolan Greer in the dark of his bedroom, still in her clothes, and let him pull the blanket up over them both.
+  textHot: `It was after one in the morning. [player_name] lay down beside Nolan Greer in the dark of his bedroom, still in her clothes, and let him pull the blanket up over them both.
 
 No lamp was on. The city came through the blinds in pale bars across the sheets and across his bare forearm. She lay on her side, facing him. He lay on his back, eyes open.
 
@@ -95,7 +95,7 @@ Cold went through her stomach and down into her thighs.
 
 "You've told her most of it." Gently. "Me too. There's a place in the story where you always go quiet."
 
-She lay very still. Her pulse was suddenly loud in her ears.
+She held her breath. Her pulse was suddenly loud in her ears.
 
 There was a place. The moment after the woman in the camel coat walked past the black car, when a bus pulled in between them and blocked her view, and she stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had pressed the lift button and gone upstairs to bed.
 
@@ -107,13 +107,13 @@ She reached across the gap and found his hand. His fingers closed round hers at 
 
 "Can I come closer?"
 
-"Yes."
+"Come here." He was already lifting the blanket.
 
 She moved in against him. His arm came round her and pulled her close, and she felt the whole warm length of him through her clothes, his heart under her cheek, the breath going out of him.
 
-"May I kiss you?" he said into her hair.
+"I want to kiss you," he said into her hair. "Tell me if that's wrong."
 
-"Yes."
+"It isn't wrong."
 
 He kissed her forehead, then her mouth when she tipped it up, slow, and then less slow. Her lips parted and a small sound left her. His hand spread at the small of her back, then slid down over the curve of her hip and stopped there.
 
@@ -125,11 +125,11 @@ He kissed her deeper, and his palm moved along her thigh over her skirt, unhurri
 
 "Here?" he whispered.
 
-"Yes."
+She pressed up into his palm. "There. Yes."
 
-His touch through the cloth was light and slow, and her hips rocked up to meet it before she could think. She gasped against his mouth. For a while there was only that: his hand, his mouth, the rain, her breath going ragged.
+His touch through the cloth was light and slow, and her hips rocked up to meet it before she could think. She gasped against his mouth. There was only that: his hand, his mouth, the rain, her breath going ragged.
 
-Then the bus came back into her mind, red and lit, brakes sighing, the pavement empty when it pulled away, and her whole body went still. The heat drained out of her face so fast she felt dizzy.
+Then the bus came back into her mind, red and lit, brakes sighing, the pavement empty when it pulled away, and her whole body locked. The heat drained out of her face so fast she felt dizzy.
 
 He felt it at once. His hand stopped. It stayed where it was, warm and unmoving, and then drew back to her hip.
 
@@ -139,11 +139,11 @@ He felt it at once. His hand stopped. It stayed where it was, warm and unmoving,
 
 "Don't be." He kissed her temple. "I'd rather have all of you later than half of you now."
 
-She lay against him, trembling, aching where his hand had been, her face hot. Her thighs were pressed together. Her breasts felt tight and heavy under her blouse, and every breath she took dragged the cotton across them. He kept his hand at her hip, still and warm, and she could feel that he was hard against her and that he was not going to do anything about it, and somehow that made her want to cry. The want hadn't gone. It sat there under her skin, beating, tangled up with the thing she hadn't said.
+She lay against him, trembling, aching where his hand had been, her face hot. Her thighs were pressed together. Her breasts felt tight and heavy under her blouse, and every breath she took dragged the cotton across them. He kept his hand at her hip, warm and unmoving. She could feel that he was hard against her, and that he was not going to do anything about it, and somehow that made her want to cry. The want hadn't gone. It sat there under her skin, beating, tangled up with the thing she hadn't said.
 
 She could tell him now, here in the dark with his arm around her and nobody listening. The words were gathered in her chest, close enough to taste. It would be such a small thing to say, and it would change how he looked at her forever.
 
-And under that, colder, the other pull: rise before dawn, cross the hall, write every minute of it at her own kitchen table, then strike a match and watch the pages curl black in her sink until nothing was left for any oath to find.
+And under that, colder, the other pull. Rise before dawn and cross the hall. Write every minute of it at her own kitchen table. Then strike a match and watch the pages curl black in her sink until nothing was left for any oath to find.
 
 "I can hear you thinking," he murmured.
 
@@ -153,7 +153,7 @@ And under that, colder, the other pull: rise before dawn, cross the hall, write 
 
 His fingers began to stroke her hair, slowly, from the crown down to the nape, over and over. Her eyes stung and she let them close.
 
-She lay in the bars of city light with her cheek on his chest and her body still humming, his heartbeat under her ear and the night-truth heavy behind her breastbone, and listened to the rain.`,
+She lay in the bars of city light with her cheek on his chest and her body still humming. His heartbeat was under her ear, the night-truth heavy behind her breastbone, and she listened to the rain.`,
   choices: [
     {
       "id": "scene8c",
