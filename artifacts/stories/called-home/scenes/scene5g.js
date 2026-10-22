@@ -4,13 +4,13 @@ export default {
   title: "Dinner in Phoenix",
   text: `I won the bet at thirty-one thousand feet over the Four Corners.
 
-Wednesday's getaway game in Denver had gone nine innings, a 6–5 loss, and on the charter afterward I walked back to row nine with a notebook and sat on the armrest across the aisle from him and called it back to him. Inning by inning. Who batted, what happened, why. When the second baseman shifted three steps and why. Why Buck had pulled the starter in the sixth when he looked fine (the pitch count, a hundred and four, and the lineup coming around a third time). Why the runner on second didn't go on the fly ball to shallow right (too shallow; he'd have been thrown out by twenty feet).
+Wednesday's getaway game in Denver had gone nine innings, a 6–5 loss. On the charter afterward I walked back to row nine with a notebook. I sat on the armrest across the aisle from him and called the game back to him. Inning by inning. Who batted, what happened, why. When the second baseman shifted three steps and why. Why Buck had pulled the starter in the sixth when he looked fine. The pitch count was a hundred and four, and the other lineup was coming around a third time. Why the runner on second didn't go on the fly ball to shallow right (too shallow; he'd have been thrown out by twenty feet).
 
 I got one thing wrong. I said a ball in the eighth had bounced over the fence and it hadn't. Garrity let it go.
 
 When I was done, the rows around us had gone quiet. A reliever across the aisle had taken his headphones off.
 
-Garrity looked at me for a long moment. Then he leaned out into the aisle and called up toward the front of the plane, not loudly, "Buck."
+Garrity didn't say anything. Then he leaned out into the aisle and called up toward the front of the plane, not loudly, "Buck."
 
 Buck lifted his cap off his face in 1C.
 
@@ -27,9 +27,9 @@ Buck looked at me, down the aisle, for a long time. Then he said, "Huh," and put
 
 I picked a taco truck.
 
-It was parked in a gravel lot a mile from the hotel, under a single sodium light on a pole and a string of red chili lights somebody had zip-tied to the awning. A generator hummed. There were four plastic tables and a cooler of Mexican sodas, and at midnight on Friday it had a line of twelve people: nurses off a shift, two college guys in fraternity shirts. A couple in their sixties sharing a horchata. And us.
+It was parked in a gravel lot a mile from the hotel. It sat under a single sodium light on a pole and a string of red chili lights somebody had zip-tied to the awning. A generator hummed. There were four plastic tables and a cooler of Mexican sodas. At midnight on Friday it had a line of twelve people: nurses off a shift, two college guys in fraternity shirts. A couple in their sixties sharing a horchata. And us.
 
-It was a hundred degrees. The asphalt beyond the gravel still breathed heat. Garrity stood in line in a baseball cap pulled low and a plain gray T-shirt, and nobody looked twice at him, and he seemed to like that more than anything.
+It was a hundred degrees. The asphalt beyond the gravel still breathed heat. Garrity stood in line in a baseball cap pulled low and a plain gray T-shirt. Nobody looked twice at him, and he seemed to like that more than anything.
 
 "This is your dinner," he said. "You won a bet and you picked a truck."
 
@@ -45,7 +45,7 @@ The woman in the truck called his order by the name he'd given her, which was Re
 
 "Nobody west of the Mississippi knows who I am. It's the best part of the road."
 
-We ate at a red plastic table that wobbled. Carne asada, al pastor, a salsa so hot it made him cough and take his cap off and wipe his eyes with the back of his wrist. The chili lights over the awning threw a warm red wash across him, from the side and slightly above. The sodium light behind made a hard orange rim along his shoulders. Two sources, two colors. It was a ridiculous rig. It looked like a music video.
+We ate at a red plastic table that wobbled. Carne asada, al pastor, a salsa so hot it made him cough. He took his cap off and wiped his eyes with the back of his wrist. The chili lights over the awning threw a warm red wash across him, from the side and slightly above. The sodium light behind made a hard orange rim along his shoulders. Two sources, two colors. It was a ridiculous rig. It looked like a music video.
 
 "You're doing it again," he said.
 
@@ -57,7 +57,7 @@ We ate at a red plastic table that wobbled. Carne asada, al pastor, a salsa so h
 
 He stopped chewing.
 
-I hadn't meant to say it. It had come out in the voice I use for telling an artist they look good from the booth, and it wasn't that voice at all by the time it landed.
+I hadn't meant to say it. It had come out in my booth voice, the one for telling an artist they look good. It wasn't that voice at all by the time it landed.
 
 He set his taco down on the paper plate. Wiped his hands on a napkin, slowly, one finger at a time. Then he reached across that wobbling plastic table and put his hand flat against my cheek.
 
@@ -67,11 +67,15 @@ He set his taco down on the paper plate. Wiped his hands on a napkin, slowly, on
 
 "Anything."
 
+"This," I said. "Yes?"
+
+"Yes."
+
 The generator hummed. Down the line the couple in their sixties was laughing about something.
 
 I leaned across the table. It wobbled. He caught it with his other hand, steadied it, and met me in the middle, and kissed me.
 
-He tasted of lime and salt and fire from the salsa. It was slow and warm and tender, a little clumsy because of the table, his thumb moving once along my cheekbone. I put my hand over his wrist and held it there and kissed him back, and the red light was on my closed eyelids, and for a few seconds Phoenix went away.
+He tasted of lime and salt and fire from the salsa. It was slow and warm and tender, a little clumsy because of the table, his thumb moving once along my cheekbone. I put my hand over his wrist and held it there and kissed him back. The red light was on my closed eyelids. For a few seconds Phoenix went away.
 
 Then a flash went off.
 
@@ -90,7 +94,7 @@ He was already typing. I could see his thumbs moving.
 Garrity looked at me across the table. His face was very calm. He wasn't going to tell me what to do. I could see that. He'd let me decide this one the same way he'd let me pick the dinner.`,
   textHot: `I won it on the charter, in the dark, with my knees against his.
 
-Somewhere over the desert I squeezed into the empty seat beside him in row nine, opened a notebook, and called Wednesday's loss back to him from the first pitch to the last. Who hit. Who pitched. Why the infield moved. Why Buck went to the bullpen in the sixth with the starter cruising: a hundred and four pitches, and the top of the order coming up for a third look. Why the runner on second held on the shallow fly.
+Somewhere over the desert I squeezed into the empty seat beside him in row nine. I opened a notebook and called Wednesday's loss back to him from the first pitch to the last. Who hit. Who pitched. Why the infield moved. Why Buck went to the bullpen in the sixth with the starter cruising. A hundred and four pitches, and their best hitters coming up for a third look. Why the runner on second held on the shallow fly.
 
 Garrity didn't interrupt. He sat sideways in his seat, facing me, his knee pressed against mine in the narrow space, and listened like it was music.
 
@@ -112,7 +116,7 @@ Buck looked back at me for a long beat. "Huh," he said. The cap went back down.
 
 "No," he said. "That's the next one."
 
-He didn't move his knee for the rest of the flight. Neither did I. Somewhere over the Arizona line the cabin lights dimmed and he fell asleep sitting up, and his head tipped an inch toward my shoulder and stopped, as if even unconscious he knew where the line was.
+He didn't move his knee for the rest of the flight. Neither did I. Somewhere over the Arizona line the cabin lights dimmed and he fell asleep sitting up. His head tipped an inch toward my shoulder and stopped, as if even unconscious he knew where the line was.
 
 
 I picked a taco truck in a gravel lot a mile from the hotel.
@@ -121,13 +125,13 @@ Midnight Friday. A generator thumping. One sodium light on a pole and a string o
 
 He wore a ballcap pulled low and a plain T-shirt and nobody looked at him twice. He liked that. I could see it in his shoulders.
 
-We ate at a red table that rocked whenever either of us leaned on it. Al pastor, carne asada, a green salsa so hot that his eyes watered and he had to take off his cap and drag his forearm across his face.
+We ate at a red table that rocked whenever either of us leaned on it. Al pastor, carne asada, a green salsa so hot that his eyes watered. He had to take off his cap and drag his forearm across his face.
 
 The old couple at the next table had been watching us since we sat down. The woman leaned over and said, to me, in a voice like gravel and honey, "He's a keeper, that one. My Hector cried at salsa too, the first time." Her husband raised his horchata to Garrity in sympathy. Garrity raised his soda back, eyes streaming, absolutely dignified.
 
 "Forty-one years," the woman added, apropos of nothing, and went back to her horchata.
 
-I watched him wipe his face. The red bulbs lit him from one side and the sodium from behind, a hot orange rim along his neck and shoulders, everything else in deep warm shadow. Like a stage at the end of the night, after the house lights, when only the work lights are on.
+I watched him wipe his face. The red bulbs lit him from one side and the sodium from behind. A hot orange rim along his neck and shoulders; everything else in deep warm shadow. Like a stage at the end of the night, after the house lights, when only the work lights are on.
 
 "You're staring," he said.
 
@@ -137,13 +141,17 @@ I watched him wipe his face. The red bulbs lit him from one side and the sodium 
 
 "Two sources fighting each other. The red's oversaturated." I licked salsa off my thumb. "You look incredible."
 
-He went still. His eyes dropped to my mouth, to my thumb, and stayed there for a second too long, and something in his face went dark and deliberate.
+He stopped wiping. His eyes dropped to my mouth, to my thumb, and stayed there a second too long. Something in his face went dark and deliberate.
 
 He wiped his fingers on a napkin. Slowly. One at a time. Then he leaned his elbows on the plastic table, which tipped toward him, and said, "Come here."
 
+"Yes?" I said.
+
+"Yes. Come here."
+
 I came. The table rocked. He caught it with one hand and caught the back of my neck with the other and kissed me.
 
-Not gently. Not this time. Lime and salt and the burn of chili on his tongue, and his hand firm at my nape, and the table tilting under my forearms so I had to grab his shirt to keep my balance. He kissed me open. He kissed me like he'd been waiting through a whole charter flight and a whole series and a whole hot week to do it, which he had. I made a noise against his mouth that I'd have been embarrassed by anywhere else, and he answered it with his teeth on my lower lip, and the heat of the night and the heat of him ran together until I couldn't tell where the air stopped and he started.
+Not gently. Not this time. Lime and salt and the burn of chili on his tongue. His hand firm at my nape. The table tilting under my forearms so I had to grab his shirt to keep my balance. He kissed me open. He kissed me like he'd been waiting through a whole charter flight and a whole hot week to do it, which he had. I made a noise against his mouth that I'd have been embarrassed by anywhere else. He answered it with his teeth on my lower lip. The heat of the night and the heat of him ran together until I couldn't tell where the air stopped and he started.
 
 His thumb moved along the side of my neck. Up and down. Like he was memorizing the pulse there.
 

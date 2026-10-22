@@ -17,7 +17,7 @@ He thought about it. "They ache in a particular spot. Inside, under the cap. Lik
 "More than the radio." He tipped his seat back. "Ask me in Phoenix. It's monsoon season."
 
 
-Saturday in Phoenix he came into the dugout at four-thirty and rubbed his left knee once with the heel of his hand. Just once. I was at the rail of the visiting owner's seats, which in this ballpark sat right over the third-base dugout, and he looked up at me and pointed at the knee and then at the roof.
+Saturday in Phoenix he came into the dugout at four-thirty and rubbed his left knee once with the heel of his hand. Just once. I was at the rail of the visiting owner's seats, which in this ballpark sat right over the third-base dugout. He looked up at me and pointed at the knee and then at the roof.
 
 The sky outside was white with heat. The forecast on my phone said clear. A hundred and nine.
 
@@ -31,9 +31,9 @@ The traveling secretary found me in the concourse. "Buses are held at the loadin
 
 So I went back to the field.
 
-It was strange in there. Forty thousand seats, most of them empty now, people clustered in the concourses waiting it out. The field lights were half down. The roof groaned under the wind. The grounds crew had covered the mound and the plate and left, and the dugouts were dark except for a single caged bulb at the end of each.
+It was strange in there. Forty thousand seats, most of them empty now, people clustered in the concourses waiting it out. The field lights were half down. The roof groaned under the wind. The grounds crew had covered the mound and the plate and left. The dugouts were dark except for a single caged bulb at the end of each.
 
-He was sitting on the bench of the visitors' dugout, alone, still in his uniform pants and an undershirt, with his legs out on the step and a towel draped over his left knee.
+He was sitting alone on the bench of the visitors' dugout, still in his uniform pants and an undershirt. His legs were out on the step and a towel draped over his left knee.
 
 "Six hours," I said.
 
@@ -55,7 +55,7 @@ The wind hit the roof again. A long shudder ran through the steel overhead, and 
 
 "I don't know what you want," he said. "So I just tell you."
 
-The bulb at the end of the dugout threw a low yellow light along the concrete floor, and on the wall beside us the shadows of the bat rack stood in a row like a picket fence. The rest was dark. I couldn't see his face very well. I could see the line of his shoulder and his hand on his knee, on the towel, the thumb moving.
+The bulb at the end of the dugout threw a low yellow light along the concrete floor. On the wall beside us the shadows of the bat rack stood in a row like a picket fence. The rest was dark. I couldn't see his face very well. I could see the line of his shoulder and his hand on his knee, on the towel, the thumb moving.
 
 "Does it hurt?" I said.
 
@@ -71,9 +71,13 @@ The roof shuddered. Neither of us looked up.
 
 "Boss," he said, very low. "If you're going to—"
 
+"Can I?" I said.
+
+"Yes."
+
 I kissed him.
 
-It was quiet. It was nothing like the storm. His mouth was warm even though his hand was cold, and he kissed me back carefully, like I was something that might bruise, and his free hand came up to the side of my neck and rested there. Not holding. Just there. Asking. I leaned into it, and it stopped asking.
+It was quiet. It was nothing like the storm. His mouth was warm even though his hand was cold. He kissed me back carefully, like I was something that might bruise. His free hand came up to the side of my neck and rested there. Not holding. Just there. Asking. I leaned into it, and it stopped asking.
 
 When we came apart he didn't let go of my hand.
 
@@ -81,7 +85,7 @@ That's when I saw the red light.
 
 On the far side of the dugout, mounted on a short pole by the photographers' well, there was a broadcast camera. The kind that sits in every dugout for close-ups of the manager chewing gum. It was pointed at the field. Mostly. Its little red tally light was on. Glowing. Recording.
 
-Garrity followed my eyes and went very still.
+Garrity followed my eyes. His hand tightened on mine.
 
 "Is that live?" I said.
 
@@ -102,7 +106,7 @@ He didn't let go. He waited to see if I would.`,
 
 "What do your knees tell you before a storm?"
 
-He'd stared at me across the aisle like I'd asked to see his tax returns. Then he'd answered. A thumb pressing in, under the kneecap, about six hours early. His father's knees did it too, on an apple farm in Michigan; the old man would feel it at lunch and go out and cover the young trees.
+He'd stared at me across the aisle like I'd asked to see his tax returns. Then he'd answered. A thumb pressing in, under the kneecap, about six hours early. His father's knees did it too, on an apple farm in Michigan. The old man would feel it at lunch and go out and cover the young trees.
 
 "Are they ever wrong?"
 
@@ -111,7 +115,7 @@ He'd stared at me across the aisle like I'd asked to see his tax returns. Then h
 
 I saw.
 
-Saturday, four-thirty, the visitors' dugout. I was at the rail above it, in the owner's seats, and he came out to stretch and stopped halfway down the steps and pressed the heel of his hand into his left knee. Then he looked up at me and pointed at the knee, and then at the roof. The sky outside the glass panels was a hard white blank and my phone said clear, a hundred and nine.
+Saturday, four-thirty, the visitors' dugout. I was at the rail above it, in the owner's seats. He came out to stretch and stopped halfway down the steps and pressed the heel of his hand into his left knee. Then he looked up at me and pointed at the knee, and then at the roof. The sky outside the glass panels was a hard white blank and my phone said clear, a hundred and nine.
 
 At seven he did it again. He didn't look up that time. He didn't have to.
 
@@ -121,7 +125,7 @@ Buses held at the dock. Nobody leaves. An hour, maybe three.
 
 I went back down to the field.
 
-Half the bank lights were off. The plate and mound were tarped. The visitors' dugout was dark but for one caged bulb at the far end, throwing a long yellow stripe across the concrete, and in the stripe he was sitting alone on the bench in uniform pants and a damp undershirt, his left leg out straight, a towel over that knee.
+Half the bank lights were off. The plate and mound were tarped. The visitors' dugout was dark but for one caged bulb at the far end, throwing a long yellow stripe across the concrete. In the stripe he sat alone on the bench in uniform pants and a damp undershirt, his left leg out straight, a towel over that knee.
 
 "You called it," I said.
 
@@ -141,7 +145,7 @@ He turned his head. In that one stripe of yellow I could make out his mouth and 
 
 "You'd see it anyway," he said. "You've been looking all week."
 
-I didn't deny it. There didn't seem to be any point. The storm had taken the outside world away and left the two of us in a concrete box with one bad light, and lying felt like too much work.
+I didn't deny it. There didn't seem to be any point. The storm had taken the outside world away and left the two of us in a concrete box with one bad light. Lying felt like too much work.
 
 "Does it hurt?" I said.
 
@@ -149,7 +153,7 @@ I didn't deny it. There didn't seem to be any point. The storm had taken the out
 
 No joke. He looked at me when he said it, straight on, and let me see it. I thought that was probably the most naked thing he'd ever done in front of anyone.
 
-I reached over and laid my hand on his thigh, just above the towel. Not on the knee. Above it, where the muscle was. He went still. Under my palm he was warm and solid and I felt him take a breath and hold it.
+I reached over and laid my hand on his thigh, just above the towel. Not on the knee. Above it, where the muscle was. Under my palm he was warm and solid and I felt him take a breath and hold it.
 
 "Boss."
 
@@ -163,9 +167,9 @@ I leaned in. I stopped an inch away. I waited.
 
 He closed the inch.
 
-Slow, at first. His mouth warm and unhurried, tasting a little of salt, a little of the orange Gatorade they keep in the dugout. His hand came up and cupped the side of my neck, thumb under my jaw, and he tilted my head, adjusting, finding the angle like he was framing a pitch, and then the kiss went deep and I stopped knowing where the storm was.
+Slow, at first. His mouth warm and unhurried, tasting a little of salt, a little of the orange Gatorade they keep in the dugout. His hand came up and cupped the side of my neck, thumb under my jaw, He tilted my head, adjusting, finding the angle the way he set up for a pitch. Then the kiss went deep and I stopped knowing where the storm was.
 
-My hand on his thigh tightened. His other hand covered it, pressed it down against him, held it there. I felt his muscle jump under my palm. I made a sound into his mouth and he answered it with his own, low, and turned toward me on the bench so that my knee was between his and I was half in his lap and the bulb at the end of the dugout swung a little on its chain from the wind and everything moved.
+My hand on his thigh tightened. His other hand covered it, pressed it down against him, held it there. I felt his muscle jump under my palm. I made a sound into his mouth and he answered it with his own, low. He turned toward me on the bench, and my knee was between his, and I was half in his lap. The bulb at the end of the dugout swung a little on its chain from the wind and everything moved.
 
 He broke it first. Not far. His forehead against my temple, breathing hard.
 
@@ -195,7 +199,7 @@ He felt me see it. His hand on my neck didn't move.
 
 "Maybe."
 
-The roof roared. The red light glowed, steady and patient. My hand was still on his thigh with his hand over it, and his mouth was an inch from mine, and neither of us had made the first move away from each other or from the lens.`,
+The roof roared. The red light glowed, steady and patient. My hand was still on his thigh with his hand over it. His mouth was an inch from mine. Neither of us had made the first move away from each other or from the lens.`,
   choices: [
     { id: "scene6n", text: "Let the camera keep whatever it caught", textHot: "Let the camera keep whatever it caught, and kiss him again" },
     { id: "scene6g", text: "Step back and tell him you can't, not yet", textHot: "Step back and tell him you can't, not yet, with his taste still on your mouth" }

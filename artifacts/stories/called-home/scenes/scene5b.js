@@ -4,7 +4,7 @@ export default {
   title: "What the Numbers Say",
   text: `Annie had sent me the Phoenix update Thursday morning. Denver's last two games: no hits, one runner thrown out, two not. She'd put the line in bold this time: 75 / 110.
 
-I read it in the hotel coffee shop with the blinds drawn against a sun that was already, at nine a.m., a hundred and one. I read it four times. Then I went to the ballpark and watched him catch nine innings under a closed roof in air-conditioning so cold the fans wore hoodies in July, and I watched him get up from the crouch in the seventh like a man climbing out of a trench.
+I read it in the hotel coffee shop with the blinds drawn. At nine a.m. the sun was already a hundred and one. I read it four times. Then I went to the ballpark and watched him catch nine innings under a closed roof in air-conditioning so cold the fans wore hoodies in July. I watched him get up from the crouch in the seventh like a man climbing out of a trench.
 
 We lost. He went oh-for-four. A runner stole second on him standing up.
 
@@ -12,7 +12,7 @@ My phone buzzed in the eighth. Saw the steal. Tough night for him. — RP. Pike 
 
 After the game I went down to the visitors' tunnel. I told myself it was business.
 
-It's a long gray hallway under the stands, wide enough for a golf cart, lit by fluorescent tubes that buzz like they're thinking about something. Ballplayers came past me in flip-flops with their gear bags, and then they thinned, and then it was just me, leaning on the cinderblock outside the clubhouse door, and him, coming out last with his hair wet and his bag over his shoulder.
+It's a long gray hallway under the stands, wide enough for a golf cart, lit by fluorescent tubes that buzz like they're thinking about something. Ballplayers came past me in flip-flops with their gear bags. Then they thinned. Then it was just me, leaning on the cinderblock outside the clubhouse door, and him, coming out last with his hair wet and his bag over his shoulder.
 
 He stopped when he saw me.
 
@@ -40,19 +40,19 @@ He didn't move. The fluorescent tube over his head flickered once.
 
 "I didn't say finished. I said the numbers—"
 
-"I know what the numbers say. I've known what they say since March. I read them before Annie does, every Sunday, sitting on the edge of a hotel bed at six in the morning with ice on both knees." He took a step toward me. "You know what they don't say? That the left-hander didn't walk anybody tonight. That the shortstop's hitting again. That Rafa—"
+"I know what the numbers say. I've known what they say since March. I read them before Annie does. Every Sunday, sitting on the edge of a hotel bed at six in the morning with ice on both knees." He took a step toward me. "You know what they don't say? That the left-hander didn't walk anybody tonight. That the shortstop's hitting again. That Rafa—"
 
 He stopped.
 
 "Who's Rafa?"
 
-"The backup. Twenty-four. He's good. He's going to be great." He said it fast and flat, like he was getting rid of it. "He sits next to me every game and asks me what I'd call, and I tell him, and he writes it down. That's not in your numbers either. You want to know what I'm worth, go ask him."
+"The backup. He's a kid. He's good. He's going to be great." He said it fast and flat, like he was getting rid of it. "He sits next to me every game and asks me what I'd call, and I tell him, and he writes it down. That's not in your numbers either. You want to know what I'm worth, go ask him."
 
 "I'm not your enemy."
 
 "No," he said. "You're my boss. That's worse. An enemy I could fight."
 
-He was close now. Close enough that I could see a red mark on his collarbone where the chest protector had rubbed all night, and a muscle going in his cheek, and the gray of his eyes gone almost black in that bad light.
+He was close now. Close enough to see a red mark on his collarbone where the chest protector had rubbed all night. A muscle was going in his cheek. The gray of his eyes gone almost black in that bad light.
 
 "Then fight me," I said. "Tell me why I'm wrong."
 
@@ -64,7 +64,7 @@ He was close now. Close enough that I could see a red mark on his collarbone whe
 
 The tube buzzed. Somewhere down the tunnel a door slammed.
 
-I don't know who moved first. I've thought about it and I honestly don't. I know I had his shirt in my fist. I know his bag hit the floor. I know that one second we were two people shouting in a hallway and the next his mouth was on mine and it was angry, it was all the argument we hadn't finished, and I kissed him back just as hard.
+I don't know who moved first. I've thought about it and I honestly don't. I know I had his shirt in my fist. I know he stopped an inch away and said, "Yes?" and I said, "Yes." I know his bag hit the floor. Then his mouth was on mine, and it was angry. It was all the argument we hadn't finished, and I kissed him back just as hard.
 
 It didn't last long. It didn't have to. When he pulled back he kept his hand flat on the cinderblock beside my head, breathing like he'd run the bases.
 
@@ -86,16 +86,16 @@ My hands were shaking. I put them in my pockets. My mouth felt bruised, not from
 
 "Boss," he said quietly. "What do you want this to be? Because I'm not doing half of something. And I'm not doing it while my name's on your desk."
 
-I didn't have an answer. I had his taste on my mouth and Annie's bold line in my head, and those two things didn't belong in the same tunnel, and they were both mine to deal with.`,
+I didn't have an answer. I had his taste on my mouth and Annie's bold line in my head. Those two things didn't belong in the same tunnel. They were both mine to deal with.`,
   textHot: `Thursday in Phoenix, I watched him for nine innings and said it to him in the tenth minute after the last out.
 
-The game first. The roof was shut against a hundred and eight degrees, and inside it was so cold the ushers wore fleeces. He caught all nine. Went hitless. In the sixth a runner took second off him without a throw, and the guy in the seat behind me said "Gary's done" to his buddy in a voice like he was reading a weather report.
+The game first. The roof was shut against a hundred and eight degrees, and inside it was so cold the ushers wore fleeces. He caught all nine. Went hitless. In the sixth a runner stole second on him without a throw. The guy in the seat behind me said "Gary's done" to his buddy in a voice like he was reading a weather report.
 
 I didn't turn around. I wrote it down.
 
 Annie's sheet that morning had said what it always said, in bold now: 75 / 110. Below it she'd added one line. Honest answer: on numbers alone, I'd sit him.
 
-So I went to the visitors' tunnel after the game, and waited by the clubhouse door, and when he came out last with his hair wet and a bag on his shoulder, I said it.
+So I went to the visitors' tunnel after the game and waited by the clubhouse door. When he came out last with his hair wet and a bag on his shoulder, I said it.
 
 "I've looked. Like I promised. On paper, the numbers say you're done."
 
@@ -119,7 +119,7 @@ The tunnel was long and gray and lit by tubes that buzzed in a bad key. He stood
 
 "On paper—"
 
-"I know what's on the paper!" It came out loud. It bounced off the cinderblock. He dropped his voice, but not his eyes. "I've read that paper every Sunday for two years sitting on a hotel bed with ice on my knees. I know my throw. I know my bat. You know what's not on it? The left-hander didn't walk a man tonight. Rafa—the backup, the twenty-four-year-old—sits next to me every game with a notebook and writes down what I'd call. He's going to be great, and he's going to be great partly because of me. Put that in a column."
+"I know what's on the paper!" It came out loud. It bounced off the cinderblock. He dropped his voice, but not his eyes. "I've read that paper every Sunday for two years sitting on a hotel bed with ice on my knees. I know my throw. I know my bat. You know what's not on it? The left-hander didn't walk a man tonight. Rafa—the backup, the kid—sits next to me every game with a notebook and writes down what I'd call. He's going to be great, and he's going to be great partly because of me. Put that in a column."
 
 "Then fight for it," I said. "Make the case. Stop telling me I'm wrong and tell me why."
 
@@ -135,11 +135,15 @@ He looked at my mouth. He didn't hide it. He looked at it for a long second, and
 
 "I just did."
 
+"Then is that a yes?"
+
+"Yes."
+
 His bag hit the floor.
 
-He kissed me like he was still arguing. His hand on my jaw, tilting my face up, his mouth hard and hungry and furious, and I gave it right back. I had a fistful of his shirt. I pulled. He came, and the cinderblock was cold against my shoulder blades and he was hot everywhere else, his whole length against me, chest and stomach and thighs, and the hand on my jaw slid round to the back of my neck and held on.
+He kissed me like he was still arguing. His hand on my jaw, tilting my face up, his mouth hard and hungry and furious, and I gave it right back. I had a fistful of his shirt. I pulled. He came. The cinderblock was cold against my shoulder blades and he was hot everywhere else, his whole length against me, chest and stomach and thighs. The hand on my jaw slid round to the back of my neck and held on.
 
-I bit his lip. Not hard. He made a sound I felt in my knees and kissed me deeper, slower, the anger going out of it and something worse coming in, something that wanted.
+I bit his lip. Not hard. He made a sound I felt in my knees and kissed me deeper, slower. The anger went out of it, and something worse came in, something that wanted.
 
 It was the wanting that stopped him.
 
@@ -157,25 +161,25 @@ He pulled back an inch. His forehead dropped to mine. His breath was ragged and 
 
 I looked down. I was. I didn't let go.
 
-A cart rattled somewhere at the far end of the tunnel. He straightened and stepped back and picked up his bag, all one motion, and by the time a clubhouse attendant came wheeling a bin of wet towels past us, Garrity was a respectable four feet away reading a fire-safety poster like it was scripture.
+A cart rattled somewhere at the far end of the tunnel. He straightened, stepped back and picked up his bag, all one motion. By the time a clubhouse attendant came wheeling a bin of wet towels past us, Garrity was a respectable four feet away reading a fire-safety poster like it was scripture.
 
 The attendant whistled past. The tunnel was empty again.
 
 He didn't come back to me. He stayed where he was, and that said more than the kiss had.
 
-He lifted his hand, slowly, and with his thumb touched the corner of my mouth, where his lip had caught it. A small, precise motion, the way he'd turn a glove a quarter-inch to keep a strike. He looked at the spot like he was checking his work.
+He lifted his hand, slowly, and with his thumb touched the corner of my mouth, where his lip had caught it. A small, precise motion, the way he'd turn a glove a quarter-inch to make a close pitch look like a strike. He looked at the spot like he was checking his work.
 
 "You're going to be red there tomorrow," he said.
 
 "I'll tell people I bit it."
 
-"You bit mine," he said. And for a second the corner of his mouth went up, and then he remembered the poster and the numbers and where we were, and it went away.
+"You bit mine," he said. For a second his mouth tipped up at one corner. Then he remembered the poster and the numbers and where we were, and it went away.
 
 "I'm not doing half of something," he said. Quietly. "And I'm not doing anything while my name's sitting on your desk. You need to tell me which this is."
 
 My mouth was swollen. My back was cold where the wall had been, and the front of me was still burning. And on paper, in bold, it still said seventy-five.`,
   choices: [
     { id: "scene6e", text: "Tell him the numbers don't get a vote on this", textHot: "Tell him the numbers don't get a vote on this, and prove it" },
-    { id: "scene6k", text: "Tell him that can't happen again while his contract is on your desk", textHot: "Tell him that can't happen again while his contract is on your desk, even if you want it to" }
+    { id: "scene6k", text: "Tell him that can't happen again while his contract is on your desk", textHot: "Tell him it can't happen again while his contract is on your desk, even if you want it to" }
   ]
 };

@@ -4,9 +4,9 @@ export default {
   title: "Walked Out",
   text: `I walked out of that bar in Denver with my coat over my arm and didn't look back. He didn't follow me. I'd have been furious if he had. I was a little furious that he didn't.
 
-For three days we were careful with each other, the way you're careful carrying something hot across a room. In Phoenix he caught Thursday's game and Friday's, and I watched from the owner's seats over the third-base dugout, and when he came off the field he'd look up, and I'd look back, and that was all.
+For three days we were careful with each other, the way you're careful carrying something hot across a room. In Phoenix he caught Thursday's game and Friday's. I watched from the owner's seats over the third-base dugout. When he came off the field he'd look up, and I'd look back, and that was all.
 
-Friday night after a win, the relievers went out to a bar in an old brick firehouse four blocks from the hotel, and Annie made me go again. "Twice is a habit," she said. "Habits are how they decide you're real." The place had a pressed-tin ceiling painted copper and a row of Edison bulbs along the bar, all filament and amber, the kind of light that makes everyone look like they're in an ad for whiskey. I hate Edison bulbs. They're all mood and no throw.
+Friday night after a win, the relievers went out to a bar in an old brick firehouse four blocks from the hotel. Annie made me go again. "Twice is a habit," she said. "Habits are how they decide you're real." The place had a pressed-tin ceiling painted copper and a row of Edison bulbs along the bar, all filament and amber. It was the kind of light that makes everyone look like they're in an ad for whiskey. I hate Edison bulbs. They're all mood and no throw.
 
 He came in at eleven. He sat at the far end of the bar. I didn't go over.
 
@@ -55,13 +55,17 @@ The sodium light buzzed. The lightning went on and off over the mountains. He wa
 
 He came.
 
-I don't know if I kissed him or he kissed me. We met in the middle, under that ugly orange lamp, in a hundred degrees, and he tasted like club soda and lime and the night, and his hands came up on either side of my face and held it like something fragile. Then less like something fragile. I had his shirt in both my fists. He made a sound against my mouth that I felt all the way down.
+"Yes?" he said.
+
+"Yes."
+
+I don't know if I kissed him or he kissed me. We met in the middle, under that ugly orange lamp, in a hundred degrees. He tasted like club soda and lime and the night. His hands came up on either side of my face and held it like something fragile. Then less like something fragile. I had his shirt in both my fists. He made a sound against my mouth that I felt all the way down.
 
 A flash went off.
 
 White and hard, from across the street. Then again. Then again, fast, a motor-drive whir.
 
-We broke apart. Across the four lanes of empty road, in the doorway of a closed pawn shop, there was a man with a long-lensed camera, the kind newspaper photographers use, lowering it now, raising a hand. Not apologetic. Just letting us know he'd got it.
+We broke apart. Across the four lanes of empty road, in the doorway of a closed pawn shop, stood a man with a long-lensed camera, the kind newspaper photographers use. He lowered it and raised a hand. Not apologetic. Just letting us know he'd got it.
 
 "Who is that?"
 
@@ -92,7 +96,7 @@ Garrity's hand had found mine at some point. I don't know when. It was still the
 
 Three careful days after that. Phoenix. Nods across a dugout rail, looks I held a beat too long and then broke.
 
-Friday night Annie dragged me to a bar again, an old firehouse with a copper ceiling and a row of bare Edison bulbs over the bar, every filament glowing like a coil in a toaster. They throw nothing. They're all atmosphere and no light. Everybody under them looked like they were posing for a liquor ad.
+Friday night Annie dragged me to a bar again. An old firehouse with a copper ceiling and a row of bare Edison bulbs over the bar, every filament glowing like a coil in a toaster. They throw nothing. They're all atmosphere and no light. Everybody under them looked like they were posing for a liquor ad.
 
 He came in late. He came straight to my stool.
 
@@ -125,7 +129,7 @@ I stopped under a streetlight. Sodium, orange, buzzing, moths throwing themselve
 
 "Of watching you walk away," he said, "and standing there letting you."
 
-The lightning flickered. The lamp buzzed. He stayed at the edge of the light, half his face orange, half in the dark, and the half I could see was looking at me like I was the only lit thing for miles.
+The lightning flickered. The lamp buzzed. He stayed at the edge of the light, half his face orange, half in the dark. He looked at me like I was the only lit thing for miles.
 
 "You're dripping," I said.
 
@@ -135,17 +139,21 @@ The lightning flickered. The lamp buzzed. He stayed at the edge of the light, ha
 
 "I walked fast." He wiped his forehead with his wrist. "Catchers don't run. We relocate."
 
-I laughed. I didn't want to. It came out of me anyway, too loud on the empty street, and his face changed when he heard it, softened and then sharpened, like a man who'd been waiting all week for a particular sound and had finally caught it.
+I laughed. I didn't want to. It came out of me anyway, too loud on the empty street. His face changed when he heard it. It softened and then sharpened, like a man who'd been waiting all week for a particular sound and had finally caught it.
 
 "Come here," I said.
 
-He stepped into the light and I grabbed his shirt and pulled.
+He stepped into the light. "Yes?" he said.
 
-It wasn't gentle. Neither of us wanted it gentle. His mouth came down on mine hot and open and I pushed up into it, and his hands came up and cradled my head and tilted it and he kissed me deep, slow, then not slow, and I heard myself make a sound I've never made in public.
+"Yes."
 
-The heat was everywhere. In the air, coming off the sidewalk, coming off him. His shirt was damp under my fists. I could taste salt on his lip. I let go of his shirt and put my hands on his sides instead, flat, and felt him shudder, and pulled him closer by the hips until his whole body was against mine under that buzzing orange light.
+I grabbed his shirt and pulled.
 
-He walked me back two steps. My shoulders found the steel light pole, warm from the day, and he braced one forearm on it above my head and leaned in and kissed my neck, under my ear, and I grabbed a fistful of the back of his shirt and held on.
+It wasn't gentle. Neither of us wanted it gentle. His mouth came down on mine hot and open and I pushed up into it. His hands came up and cradled my head and tilted it. He kissed me deep, slow, then not slow. I heard myself make a sound I've never made in public.
+
+The heat was everywhere. In the air, coming off the sidewalk, coming off him. His shirt was damp under my fists. I could taste salt on his lip. I let go of his shirt and put my hands on his sides instead, flat. I felt him shudder. I pulled him closer by the hips until his whole body was against mine under that buzzing orange light.
+
+He walked me back two steps. My shoulders found the steel light pole, warm from the day. He braced one forearm on it above my head and leaned in and kissed my neck, under my ear. I grabbed a fistful of the back of his shirt and held on.
 
 "Tell me to stop," he said against my throat.
 
@@ -155,7 +163,7 @@ A flash.
 
 White, then white again, then the fast mechanical whir of a camera on motor drive.
 
-He went still against me. I opened my eyes. Across four lanes of empty street, in the doorway of a pawn shop with its grates down, a man was lowering a camera with a long lens. He lifted one hand. Not sorry. Just letting us know he'd got it.
+He stopped against me. I opened my eyes. Across four lanes of empty street stood a pawn shop with its grates down. In the doorway a man was lowering a camera with a long lens. He lifted one hand. Not sorry. Just letting us know he'd got it.
 
 Garrity turned his head and looked. He didn't move his arm off the pole. He didn't step back from me. His body was still covering most of mine.
 
@@ -175,7 +183,7 @@ Garrity turned his head and looked. He didn't move his arm off the pole. He didn
 
 The man was walking away up the block, unhurried. The lightning flickered behind him.
 
-My heart was pounding so hard I could feel it against Garrity's chest. His arm stayed braced above my head. His other hand had dropped to my waist and stayed there, warm through my shirt, and it wasn't pulling me in and it wasn't letting me go.
+My heart was pounding so hard I could feel it against Garrity's chest. His arm stayed braced above my head. His other hand had dropped to my waist and stayed there, warm through my shirt. It wasn't pulling me in and it wasn't letting me go.
 
 He looked down at me. Waiting. He'd let me decide which way to turn my face.`,
   choices: [

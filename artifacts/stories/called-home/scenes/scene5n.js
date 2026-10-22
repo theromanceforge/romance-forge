@@ -4,13 +4,13 @@ export default {
   title: "Saved Sign",
   text: `I kept it for four days.
 
-Denver, the rest of that series: hands in my lap. The flight to Phoenix: hands around a paper cup of airline coffee. Thursday and Friday under the closed roof in Phoenix, sitting in the owner's seats behind the plate, watching him look up after every half inning and find me and find nothing, and go back down the steps without any sign of minding.
+Denver, the rest of that series: hands in my lap. The flight to Phoenix: hands around a paper cup of airline coffee. Thursday and Friday under the closed roof in Phoenix, sitting in the owner's seats behind the plate. I watched him look up after every half inning and find me and find nothing. He'd go back down the steps without any sign of minding.
 
 I minded. My wrist itched with it.
 
-Friday night we lost in eleven. By the time the bus got back to the hotel it was past midnight and I couldn't sit still in my room, so I went back.
+Friday night we lost in eleven. By the time the bus got back to the hotel it was past midnight. I couldn't sit still in my room, so I went back.
 
-That's not quite right. I didn't go back on purpose. I went down to the lobby for a bottle of water and he was there, still in his travel clothes, talking to a man in a grounds-crew polo who'd come over from the ballpark to drop off a bag somebody had left on the bus. I heard the man say "Yeah, we're out there till two, mowing," and I heard Garrity say "Any chance," and the man looked at me over his shoulder, and then back at Garrity, and grinned.
+That's not quite right. I didn't go back on purpose. I went down to the lobby for a bottle of water and he was there, still in his travel clothes. He was talking to a man in a grounds-crew polo who'd come over from the ballpark to drop off a bag somebody had left on the bus. I heard the man say "Yeah, we're out there till two, mowing," and I heard Garrity say "Any chance." The man looked at me over his shoulder, then back at Garrity, and grinned.
 
 "Gate C," the man said. "Twenty minutes. Don't touch the mound."
 
@@ -44,11 +44,11 @@ On the way down the steps the grounds-crew man came by on a utility cart, slowed
 
 "Your pitcher dug a hole in it," Hector told me, as if I were a judge. "A hole. Like a dog." And he drove off toward the outfield, shaking his head, and I laughed until I had to hold the dugout rail.
 
-We walked out onto the field. The grass was springy and damp under my shoes. He walked me past the on-deck circle, past the chalk lines that had been run over all game and were half gone, to the plate. Home plate in the middle of an empty stadium, in the white glare of the work lights, with the dirt raked around it in neat circles by somebody who'd done it ten thousand times.
+We walked out onto the field. The grass was springy and damp under my shoes. He walked me past the on-deck circle, past the chalk lines that had been run over all game and were half gone, to the plate. Home plate in the middle of an empty stadium, in the white glare of the work lights. The dirt was raked around it in neat circles by somebody who'd done it ten thousand times.
 
 "Every night," he said, "I squat right here. Nine innings. A hundred and fifty times a night I go down and come back up." He said it the way somebody else would say they took the stairs. "Fourteen years of that. You'd think I'd be sick of the view."
 
-I stood on the plate. Just stood there, on the white rubber, and looked out at the mound and the empty stands and the outfield wall under the dark scoreboard, and tried to picture it full.
+I stood on the plate. Just stood there, on the white rubber, and looked out at the mound and the empty stands and the dark scoreboard. I tried to picture it full.
 
 "What's it look like? From here. With everybody."
 
@@ -58,7 +58,7 @@ I stood on the plate. Just stood there, on the white rubber, and looked out at t
 
 "Some nights I look up." He was very close. "Lately I look up."
 
-The mowers droned. One of the work lights buzzed. In that hard white light I could see everything on his face: the tiredness, a little scar through his left eyebrow I'd never noticed, a nick from shaving, and something under all of it that wasn't tired at all.
+The mowers droned. One of the work lights buzzed. In that hard white light I could see everything on his face. The tiredness. A little scar through his left eyebrow I'd never noticed. A nick from shaving. And something under all of it that wasn't tired at all.
 
 He took my left hand and turned it over. He didn't tap my wrist. He just held it, his thumb resting on the inside of it, where the skin is thin.
 
@@ -71,6 +71,10 @@ He took my left hand and turned it over. He didn't tap my wrist. He just held it
 "Because I still don't know what I'd be saying."
 
 "Do you want to know?"
+
+"Can I?" I said. "First?"
+
+"Yes."
 
 I kissed him.
 
@@ -87,7 +91,7 @@ He'd stopped looking for it by Phoenix. Not stopped looking at me. He looked up 
 
 Friday we lost in eleven. On the bus back he sat two rows ahead of me with his cap over his eyes and didn't sleep. I could tell from the way his foot moved. Rafa, next to him, tried twice to talk about the eleventh-inning slider and got grunts both times and gave up and put his earbuds in.
 
-I'd been the one to set that slider up, in a way. Not the pitch. Never the pitch. But I'd been sitting behind the plate in the owner's seats with my hands folded while he looked up at me in the ninth and the tenth and the eleventh, and every time he went back down into his crouch without anything from me. I didn't think it had cost us the game. I thought it had cost him something, and he'd paid it without a word, and that was worse.
+I'd been the one to set that slider up, in a way. Not the pitch. Never the pitch. But I'd been sitting behind the plate in the owner's seats with my hands folded. He looked up at me in the ninth and the tenth and the eleventh. Every time he went back down into his crouch without anything from me. I didn't think it had cost us the game. I thought it had cost him something, and he'd paid it without a word, and that was worse.
 
 In the hotel lobby a man in a grounds-crew polo was handing a forgotten duffel to the night clerk. Garrity stopped beside him. They knew each other: the man ran the visiting-side grounds at the Phoenix park and had for twenty years. I heard "out there till two, edging the infield." I heard Garrity, very low, ask something. The man glanced past him at me. Then he grinned the slow grin of a man who has been asked for strange favors by ballplayers for two decades.
 
@@ -95,9 +99,9 @@ In the hotel lobby a man in a grounds-crew polo was handing a forgotten duffel t
 
 At one in the morning, with the roof closed, that ballpark was a cathedral somebody had forgotten to lock.
 
-Dark stands rising into dark. The great curved roof a shadow over everything. On the field, a line of portable work lights on tripods down the third-base line, raw halogen, flat and white, with hard-edged shadows running off everything they touched. A single mower turned slow circles in deep center. The air was cold from the conditioning and smelled of cut grass.
+Dark stands rising into dark. The great curved roof a shadow over everything. On the field, a line of portable work lights on tripods down the third-base line, raw halogen, flat and white. Hard-edged shadows ran off everything they touched. A single mower turned slow circles in deep center. The air was cold from the conditioning and smelled of cut grass.
 
-The groundskeeper, whose name was Hector, let us in through a side tunnel and pointed at the mound with two fingers, then at his own eyes, then at us. Garrity put both hands up. Hector drove off in a cart toward the outfield without another word.
+The groundskeeper, whose name was Hector, let us in through a side tunnel. He pointed at the mound with two fingers, then at his own eyes, then at us. Garrity put both hands up. Hector drove off in a cart toward the outfield without another word.
 
 "Rate it," he said beside me.
 
@@ -115,7 +119,7 @@ He looked at me. "What?"
 
 "Show me. I've watched you go down a hundred and fifty times a night all week. I want to see it from here."
 
-He laughed under his breath and went down into his crouch, easy, the way you'd sit in a chair you'd had for fourteen years, and looked up at me from there, his forearms on his knees.
+He laughed under his breath and went down into his crouch, easy, the way you'd sit in a chair you'd had for fourteen years. He looked up at me from there, his forearms on his knees.
 
 That did something to me I wasn't ready for. Him down there at my knees, looking up at me in the white light with his whole steady attention, waiting.
 
@@ -127,9 +131,13 @@ He got up slowly. Close. Very close. His chest an inch from mine.
 
 "No."
 
+"Yes?" I said.
+
+"Yes."
+
 I kissed him.
 
-There on home plate under the hard light, my hands in his shirt, pulling him down to me. He kissed me back like I'd lit a fuse. His hand went to my jaw and his other arm around my back, lifting me against him so I was half on my toes on the plate. I could feel him everywhere, his chest, his thighs, the heat coming off him into the cold air, and how much he wanted me, plainly, through his jeans. I didn't pull away from it. I pressed closer. He groaned against my mouth and said my name, just "Boss," rough, like it was the only word he had left.
+There on home plate under the hard light, my hands in his shirt, pulling him down to me. He kissed me back like I'd lit a fuse. His hand went to my jaw, his other arm around my back. He lifted me against him so I was half on my toes on the plate. I could feel him everywhere: his chest, his thighs, the heat coming off him into the cold air. And how much he wanted me, plainly, through his jeans. I didn't pull away from it. I pressed closer. He groaned against my mouth and said my name, just "Boss," rough, like it was the only word he had left.
 
 "Okay?" he got out.
 

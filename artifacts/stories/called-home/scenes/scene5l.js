@@ -6,7 +6,7 @@ export default {
 
 "Anything else," I said. "Talk about anything else."
 
-He looked at me for a second, and then something in his shoulders let go. "Okay," he said. "Worst hotel you've ever stayed in."
+He looked at me. Then something in his shoulders let go. "Okay," he said. "Worst hotel you've ever stayed in."
 
 I didn't even have to think. "Brussels. A converted convent. They'd left the crucifixes up. Every room had a single bulb on a cord over the bed and the bulb was green. Not a green shade. A green bulb. I lay there for four nights looking like a corpse in a fish tank."
 
@@ -24,7 +24,7 @@ I didn't even have to think. "Brussels. A converted convent. They'd left the cru
 
 "Yours had former nuns. Gerald was current."
 
-We went on like that until the bartender started flipping chairs onto tables. Worst hotels became worst load-ins became worst bus rides, and he told me about Tennessee and the minor leagues, eight years of buses before he ever saw a big-league clubhouse, and I told him about my first tour, nineteen years old, sleeping on a pile of cable in the back of a box truck between Lyon and Marseille.
+We went on like that until the bartender started flipping chairs onto tables. Worst hotels became worst load-ins became worst bus rides. He told me about Tennessee and the minor leagues, eight years of buses before he ever saw a big-league clubhouse. I told him about my first tour at nineteen, sleeping on a pile of cable in the back of a box truck between Lyon and Marseille.
 
 He told me about the orchard.
 
@@ -38,14 +38,14 @@ His family grew apples in Michigan, north of Grand Rapids. A hundred and forty a
 
 I thought about him in September, in some hotel room with a bad overhead light, looking at a photo of apples on his phone. I didn't say anything. I think I didn't need to.
 
-At last call we walked back to the team hotel together through the cold Denver night, and in the elevator we stood a careful foot apart, and he got off at seven and said "Night, Boss," and I rode on up alone and sat on the bed with my coat still on.
+At last call we walked back to the team hotel together through the cold Denver night. In the elevator we stood a careful foot apart. He got off at seven and said "Night, Boss," and I rode on up alone and sat on the bed with my coat still on.
 
 That was Monday.
 
 It kept going after that. Not the hard thing. The anything-else. On the charter we argued about whether Lisbon or Seattle had the better rain. In Phoenix, in a hallway, about pancakes versus waffles. He was for pancakes and he was wrong. On the bus to the ballpark Friday he leaned across the aisle and said, apropos of nothing, "Gerald would've liked Phoenix. Warm. Lots of ceilings," and the reliever next to him looked at us both like we'd lost our minds. Every time I saw him we picked up the conversation where we'd left it, as if somebody had hit pause.
 
 
-Saturday night in Phoenix we lost, and I took the hotel's parking-garage elevator up because I'd gone out to sit in the rental car with the air-conditioning on just to be alone somewhere cold. It's a concrete box with a steel door and one flickering fluorescent panel in the ceiling, the kind of elevator nobody decorates because nobody's supposed to see it.
+Saturday night in Phoenix we lost. I took the hotel's parking-garage elevator up, because I'd gone out to sit in the rental car with the air-conditioning on just to be alone somewhere cold. It's a concrete box with a steel door and one flickering fluorescent panel in the ceiling. It's the kind of elevator nobody decorates because nobody's supposed to see it.
 
 He got on at the garage's second level, coming back from the same thing, apparently. A rental car with the air on. We looked at each other.
 
@@ -63,7 +63,7 @@ The door rumbled shut. The elevator lurched and started up, slow, groaning.
 
 "Waffles are just pancakes with anxiety."
 
-I laughed. I couldn't help it. It came out of me too loud for that small concrete box, and he smiled at the floor, and the fluorescent panel flickered over us, on and off, on and off, a bad strobe.
+I laughed. I couldn't help it. It came out of me too loud for that small concrete box. He smiled at the floor. The fluorescent panel flickered over us, on and off, on and off, a bad strobe.
 
 "You know what I like about you?" I said.
 
@@ -73,11 +73,15 @@ He looked up.
 
 "Gerald was a good listener."
 
-The light flickered. He was standing very still, looking at me with that patient, catcher's attention, the whole of him focused on one point. I stepped across the elevator.
+The light flickered. He was standing there, looking at me with that patient, catcher's attention, the whole of him focused on one point. I stepped across the elevator.
+
+"Yes?" I said.
+
+"Yes."
 
 He met me halfway.
 
-It was soft at first. A question. Then not. His hand came up to my cheek and I put mine on his chest, and he kissed me like a man finally saying the thing under all the other things. The elevator groaned upward. The light stuttered. Somewhere above us cables hummed.
+It was soft at first. A question. Then not. His hand came up to my cheek and I put mine on his chest. He kissed me like a man finally saying the thing under all the other things. The elevator groaned upward. The light stuttered. Somewhere above us cables hummed.
 
 The car slowed. The floor indicator, an old orange number on a black panel, ticked toward lobby.
 
@@ -90,7 +94,7 @@ The elevator stopped. The steel door began to grind open on the bright, empty lo
 
 "Anything else," I said. "Tell me anything else."
 
-Under the table his knee was still against mine. He didn't move it. He looked at me for a long moment and then said, "Worst hotel."
+Under the table his knee was still against mine. He didn't move it. He looked at me. Then he said, "Worst hotel."
 
 "Brussels," I said. "An old convent. One bare green bulb over every bed. Green. I looked dead for four nights."
 
@@ -106,7 +110,7 @@ Under the table his knee was still against mine. He didn't move it. He looked at
 
 I laughed so hard a reliever at the pool table missed his shot.
 
-We went on until they flipped the chairs up. Load-ins and bus rides. Eight years of minor-league buses before he ever saw a big clubhouse. My first tour, nineteen, sleeping on a coil of cable in the back of a box truck between Lyon and Marseille.
+We went on until they flipped the chairs up. Load-ins and bus rides. Eight years of minor-league buses before he ever saw a big clubhouse. My first tour, at nineteen, sleeping on a coil of cable in the back of a box truck between Lyon and Marseille.
 
 Then the orchard. Michigan, north of Grand Rapids. A hundred and forty acres of apples. Honeycrisp, Northern Spy, two rows of some old russet his grandmother loved that nobody bought.
 
@@ -116,16 +120,16 @@ Then the orchard. Michigan, north of Grand Rapids. A hundred and forty acres of 
 
 "Every September. He sends me a picture of the first bushel. I've got eleven of them."
 
-He told me that with his knee against mine and his eyes on the table. I didn't touch him. I wanted to. My hand lay on the table an inch from his and I could feel the heat of his fingers across that inch like a stove I wasn't allowed to put my hand on.
+He told me that with his knee against mine and his eyes on the table. I didn't touch him. I wanted to. My hand lay on the table an inch from his. I could feel the heat of his fingers across that inch like a stove I wasn't allowed to put my hand on.
 
 We walked back through cold Denver air without touching. In the elevator, a foot apart. He got off at seven and said "Night, Boss" and the door closed and I leaned back against the wall and let my knees shake.
 
 
 After that we didn't stop talking. Not the hard thing. Everything else. Lisbon rain against Seattle rain on the charter. Waffles against pancakes on the bus. He was for pancakes. He was wrong. Every time we passed each other it was as if somebody had un-paused us.
 
-And under all of it, something else was running, the way a dimmer can sit at three percent for an hour so the audience never sees the light come up. Friday in the owner's seats I watched him crouch and caught myself counting his breaths. That night I lay in bed with the air conditioner roaring and thought about his knee against mine in that Denver booth until I had to get up and stand at the window with my forehead on the glass. It was a hundred degrees outside at two in the morning. The glass was the coolest thing in the room. It didn't help.
+And under all of it, something else was running. It was the way a dimmer can sit at three percent for an hour so the audience never sees the light come up. Friday in the owner's seats I watched him crouch and caught myself counting his breaths. That night I lay in bed with the air conditioner roaring and thought about his knee against mine in that Denver booth. Finally I had to get up and stand at the window with my forehead on the glass. It was a hundred degrees outside at two in the morning. The glass was the coolest thing in the room. It didn't help.
 
-Saturday in Phoenix after a loss, I went down to sit in my rental car in the hotel garage with the engine running and the air on full, just to be somewhere cold and alone. Coming back up I took the garage elevator: a concrete box, a steel door, one fluorescent panel in the ceiling that stuttered.
+Saturday in Phoenix we lost. I went down to sit in my rental car in the hotel garage with the air on full, just to be somewhere cold and alone. Coming back up I took the garage elevator: a concrete box, a steel door, one fluorescent panel in the ceiling that stuttered.
 
 It stopped at P2. The door ground open. He was standing there with his rental keys in his hand.
 
@@ -159,9 +163,13 @@ He was standing close. The box was small. I could smell him: sweat and sunscreen
 
 "Right now?" His voice dropped. "Not sure anymore."
 
+"Yes?" I said.
+
+"Yes."
+
 I stepped in. He was already moving.
 
-His mouth was cool from the car and then it wasn't. He kissed me hard and slow at the same time, a big hand flat at the small of my back pulling me in, and I went up on my toes into him with both hands on his face, feeling the rasp of his jaw against my palms. The light stuttered above us. The cables groaned. He walked me back until my shoulders touched the steel wall and it was cold through my shirt and he was hot against the front of me, all of him, and I felt exactly how much he wanted this and made a sound into his mouth that made him groan back.
+His mouth was cool from the car and then it wasn't. He kissed me hard and slow at the same time, a big hand flat at the small of my back pulling me in. I went up on my toes into him with both hands on his face, feeling the rasp of his jaw against my palms. The light stuttered above us. The cables groaned. He walked me back until my shoulders touched the steel wall. It was cold through my shirt and he was hot against the front of me, all of him. I felt exactly how much he wanted this. I made a sound into his mouth that made him groan back.
 
 "Okay?" he said against my lips.
 

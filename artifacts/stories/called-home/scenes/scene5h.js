@@ -12,7 +12,7 @@ In Denver, at the bar, after the bar nuts, I'd leaned on my elbow and said, "Let
 
 The words were out before I heard them. A bet on his contract. A bet on thirteen million dollars and the last year of a man's career, made on a bar stool with a peanut in my hand.
 
-He went completely still.
+He didn't move.
 
 "Take it back," I said immediately. "No. That's not—I didn't mean—take it back."
 
@@ -25,7 +25,7 @@ He put money on the bar for both drinks and stood up. "Night, Boss," he said, ve
 
 He didn't speak to me for two days.
 
-Not rudely. He was perfectly polite. He said "Boss" when we passed in the hotel lobby. He nodded at me from the dugout. On the charter to Phoenix he sat in row nine with his headphones on and his eyes shut, and when I walked past to the bathroom his eyes stayed shut. In Phoenix on Thursday he caught nine innings and came off the field without once looking up at the owner's seats. No two fingers to the mask. No anything.
+Not rudely. He was perfectly polite. He said "Boss" when we passed in the hotel lobby. He nodded at me from the dugout. On the charter to Phoenix he sat in row nine with his headphones on and his eyes shut. When I walked past to the bathroom his eyes stayed shut. In Phoenix on Thursday he caught nine innings and came off the field without once looking up at the owner's seats. No two fingers to the mask. No anything.
 
 I hadn't known how much I'd been living on those looks until they stopped.
 
@@ -37,7 +37,7 @@ Annie noticed by the fifth inning Thursday. She sat down next to me with a hot d
 
 I didn't laugh. She looked at me sideways and stopped eating.
 
-Friday after the game I went looking for him. I found him in the hotel stairwell on the ninth floor, of all places, sitting on the landing with his back against the cinderblock and his legs out, earbuds in, eyes closed. The emergency lights in a stairwell are always the same: a caged fixture on each landing, cold blue-white, and a red EXIT sign that makes the whole stair look like a submarine at battle stations.
+Friday after the game I went looking for him. I found him in the hotel stairwell on the ninth floor, of all places. He was sitting on the landing with his back against the cinderblock and his legs out, earbuds in, eyes closed. The emergency lights in a stairwell are always the same. A caged fixture on each landing, cold blue-white. A red EXIT sign that makes the whole stair look like a submarine at battle stations.
 
 "The elevators are fine," I said.
 
@@ -57,7 +57,7 @@ I stood on the step below the landing, so our eyes were nearly level.
 
 "Why'd you make it?"
 
-"Because I'd had two mezcals and I wanted to impress you, and I'm used to being the person in the room who gets to make the big call, and I made a big call about something that wasn't a game." I made myself keep looking at him. "Your contract isn't a bar bet. I know that. I knew it then. It came out anyway."
+"Because I'd had two mezcals and I wanted to impress you. I'm used to being the person in the room who makes the big call. I made a big call about something that wasn't a game." I made myself keep looking at him. "Your contract isn't a bar bet. I know that. I knew it then. It came out anyway."
 
 He was quiet a long time. The EXIT sign hummed.
 
@@ -71,13 +71,13 @@ That landed like a slap.
 
 "I know you don't. That's why it stung."
 
-I came up onto the landing. Close. He didn't move. I knelt down in front of him on the cold concrete so I could see his face properly in that awful light, and his face was tired and hurt and trying not to be.
+I came up onto the landing. Close. He didn't move. I knelt down in front of him on the cold concrete so I could see his face properly in that awful light. His face was tired and hurt and trying not to be.
 
 "I'm sorry," I said again. Quieter.
 
 I put my hand on his knee. The good one. He looked at it.
 
-And I leaned in. I didn't decide to. It was the most natural thing in the world, to close that last bit of distance and say sorry the way I'd been wanting to say everything for a week.
+And I leaned in. I didn't decide to. It was the most natural thing in the world. Close the last bit of distance. Say sorry the way I'd been wanting to say everything for a week.
 
 He stopped me an inch away. Not with his hand. With his voice.
 
@@ -89,15 +89,15 @@ I froze. His breath was on my mouth.
 
 I sat back on my heels. My face was burning. My hand was still on his knee, and I took it away.
 
-He didn't look angry. He looked sad, and a little stunned at himself, like a man who'd just watched a pitch he'd wanted go by for a strike because it wasn't the right one.
+He didn't look angry. He looked sad, and a little stunned at himself, like a batter who'd let a pitch he wanted go by because it wasn't the right one.
 
 "Okay," I said. My voice came out wrong.
 
 "Okay," he said.
 
-The stairwell was very quiet. Somewhere far below, a door banged, and footsteps started up toward us, slow, heavy, somebody's room service waiter or a ballplayer who didn't trust elevators either.
+The stairwell was very quiet. Somewhere far below, a door banged. Footsteps started up toward us, slow and heavy. Somebody's room service waiter or a ballplayer who didn't trust elevators either.
 
-I had about four flights to decide what I was going to say to him, and how far back I was going to stand when I said it.`,
+I had about four flights to decide what I was going to say to him. And how far back I was going to stand when I said it.`,
   textHot: `The bet I made in Denver had been fine. Dinner for the clubhouse, or he admits I learned it. Then I had a second mezcal, and his knee was against mine, and I wanted to be someone who raised.
 
 "Double it," I'd said. "I lose, I keep my hands off your option. Whatever Annie and Buck do, I sign it without reading it."
@@ -110,18 +110,18 @@ I watched it land on him. His knee left mine. The heat went out of the space bet
 
 "I'm unsaying it."
 
-He paid for both drinks and stood, and said "Night, Boss" in a voice so pleasant it scared me, and walked to the elevator without once turning around.
+He paid for both drinks and stood. He said "Night, Boss" in a voice so pleasant it scared me. Then he walked to the elevator without once turning around.
 
 
 Two days of that voice.
 
-Perfectly civil. "Boss" in the lobby. A nod from the dugout. Headphones and closed eyes on the charter. Thursday in Phoenix he caught all nine and never looked toward the owner's seats once, and I sat there with my hands in my lap and felt every inning of not being looked at like a sunburn.
+Perfectly civil. "Boss" in the lobby. A nod from the dugout. Headphones and closed eyes on the charter. Thursday in Phoenix he caught all nine and never looked toward the owner's seats once. I sat there with my hands in my lap and felt every inning of not being looked at like a sunburn.
 
 Thursday night I typed a text to him four times. I'm sorry. Deleted. That was stupid. Deleted. Can we talk. Deleted. I sent the fourth one, which was just: Boss. It was the only word that was ours.
 
 The phone said Read at 11:52. Nothing came back.
 
-I lay on the hotel bed with the air conditioner roaring and the phone face-down on my sternum, and I could feel my pulse against the back of it, and every time the elevator dinged down the hall my whole body went tight, as if he might be coming, as if I'd want him to be. I did want him to be. I didn't sleep.
+I lay on the hotel bed with the air conditioner roaring and the phone face-down on my sternum. I could feel my pulse against the back of it. Every time the elevator dinged down the hall my whole body went tight, as if he might be coming, as if I'd want him to be. I did want him to be. I didn't sleep.
 
 Friday after the game I found him in the hotel stairwell between nine and ten, sitting on the landing, back to the cinderblock, earbuds in. Stairwell light: one caged blue-white bulb and the red bleed of an exit sign. It made him look like a photograph of himself.
 
@@ -143,7 +143,7 @@ I flinched. He saw it.
 
 "Like I'm a coin," he said. "Something somebody with a vote can toss for fun. I can take that from him. I couldn't take it from you." He looked away. "I didn't like how much I couldn't."
 
-I came up onto the landing. Knelt in front of him on the cold concrete. Close enough to feel the warmth coming off him. He'd showered; his hair was still damp at the temples and he smelled of hotel soap and something under it that was just him, and I'd spent two days missing it without admitting I knew what it was.
+I came up onto the landing. Knelt in front of him on the cold concrete. Close enough to feel the warmth coming off him. He'd showered; his hair was still damp at the temples and he smelled of hotel soap and something under it that was just him. I'd spent two days missing it without admitting I knew what it was.
 
 "I'm sorry," I said again. Softer.
 
@@ -153,7 +153,7 @@ I put my hands on his knees. Both of them. Lightly. He looked down at them and h
 
 "Let me—"
 
-I leaned in. His face was right there, tired and wounded and close. I could see the flecks of darker gray in his eyes. I could see his lips part. I could feel his breath on my mouth, quick and uneven, and I knew he wanted it, I could feel how much in the muscles under my hands, and I closed the last inch—
+I leaned in. His face was right there, tired and wounded and close. I could see the flecks of darker gray in his eyes. I could see his lips part. I could feel his breath on my mouth, quick and uneven. I knew he wanted it. I could feel how much in the muscles under my hands. I closed the last inch—
 
 "Not like that."
 
@@ -163,13 +163,13 @@ I stopped.
 
 "Not like that," he said again. His voice was shaking. "Not as an apology. If you ever kiss me, it's because you want me. Not because you owe me."
 
-I stayed exactly where I was. An inch. His breath, my breath. My hands on his knees and his thighs like iron under them, the effort it was costing him to stay still running through his whole body. I could have closed it. He wouldn't have stopped me twice. That was the worst part. I could see in his face that if I did it anyway, he'd let me, and he'd hate us both a little afterward.
+I stayed exactly where I was. An inch. His breath, my breath. My hands on his knees, his thighs like iron under them. The effort it was costing him to stay still running through his whole body. I could have closed it. He wouldn't have stopped me twice. That was the worst part. I could see in his face that if I did it anyway, he'd let me, and he'd hate us both a little afterward.
 
 I sat back on my heels.
 
 My hands came off his knees. The places they'd been went cold. My mouth was aching. My whole body was aching, honestly, everywhere, in a way that had nothing to do with apologies.
 
-He let his head fall back against the cinderblock and shut his eyes and exhaled, long and ragged, like a man who'd just watched the best pitch of his life go by because he'd decided not to swing.
+He let his head fall back against the cinderblock and shut his eyes and exhaled, long and ragged. He looked like a man who'd just watched the best pitch of his life go by because he'd decided not to swing.
 
 "That," he said, eyes still shut, "was the hardest thing I've done all year."
 

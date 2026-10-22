@@ -2,7 +2,7 @@ export default {
   id: "scene5e",
   layer: 5,
   title: "His Apology",
-  text: `He found me Friday afternoon in the Phoenix hotel's business center, which was a windowless room with two computers and a printer that had been dying since the nineties. I was printing Annie's numbers because I think better on paper. The printer was thinking about it.
+  text: `He found me Friday afternoon in the Phoenix hotel's business center. It was a windowless room with two computers and a printer that had been dying since the nineties. I was printing Annie's numbers because I think better on paper. The printer was thinking about it.
 
 He knocked on the open door. "Boss."
 
@@ -24,7 +24,7 @@ The printer pushed out a page. Neither of us looked at it.
 
 The printer pushed out another page.
 
-I didn't say anything. I couldn't. Something had come up into my throat and it was sitting there, too big to get words around, and I knew if I opened my mouth what came out wouldn't be words.
+I didn't say anything. I couldn't. Something had come up into my throat and it was sitting there, too big to get words around. I knew if I opened my mouth what came out wouldn't be words.
 
 He waited. He's good at waiting. He waited longer than anybody I've ever known.
 
@@ -35,15 +35,15 @@ I picked up my pages and walked past him into the hall and kept walking, and did
 
 That night we lost on a walk-off.
 
-That's when the home team wins it in their last at-bat and the game simply ends, mid-celebration, and your team walks off the field into the dugout with their heads down while the other team jumps on each other at home plate. This one was a ball over the left-field wall in the bottom of the tenth. Garrity had called the pitch. I saw him stand up from the crouch and watch it go, and then turn around and walk off the field without looking at anyone.
+That's when the home team wins it in their last at-bat and the game simply ends, mid-celebration. Your team walks off the field into the dugout with their heads down while the other team jumps on each other at home plate. This one was a ball over the left-field wall in the bottom of the tenth. Garrity had called the pitch. I saw him stand up from the crouch and watch it go, and then turn around and walk off the field without looking at anyone.
 
-He'd been at it four hours. I'd counted the crouches until I lost track somewhere in the eighth, and in the tenth he'd come off the field after the top half and given the bench two fingers to the mask without anyone asking him, which I'd learned meant he wasn't.
+He'd been at it four hours. I'd counted the crouches until I lost track somewhere in the eighth. In the tenth he'd come off the field after the top half and given the bench two fingers to the mask without anyone asking. I'd learned that meant he wasn't.
 
 The home crowd lost its mind. I sat in the visiting owner's seats through all of it, the fireworks, the music, the hugging, and watched our dugout empty down the tunnel.
 
 The team bus left from the parking garage under the stadium. I took the stairs down early, because I wanted to be on before anybody, and on the second level down I found him.
 
-He was alone between two support columns, sitting on the concrete curb of a parking space with his bag beside him, elbows on his knees, waiting for the bus that wasn't there yet. The garage lights were orange sodium, the ugliest light ever made. They turn everyone's skin the color of a cough drop and flatten every shadow. Under them he looked about fifty.
+He was alone between two support columns, sitting on the concrete curb of a parking space. His bag was beside him, elbows on his knees, waiting for the bus that wasn't there yet. The garage lights were orange sodium, the ugliest light ever made. They turn everyone's skin the color of a cough drop and flatten every shadow. Under them he looked about fifty.
 
 He heard my steps and looked up. Didn't get up.
 
@@ -71,11 +71,15 @@ A car alarm went off two levels up, whooped six times, and quit. Somebody up the
 
 "Can I try something?"
 
-He looked at me for a long moment. "Yeah."
+He looked at me. "Yeah."
+
+"Can I kiss you?"
+
+"Yes."
 
 I kissed him.
 
-It wasn't sure of itself. I didn't mean it to be. It was a question, light, my mouth on his barely, waiting to see. He held very still for one breath. Then his hand came up and touched my cheek, just his fingertips, and he answered it, slow and careful, like he was telling me something he'd been afraid to say out loud.
+It wasn't sure of itself. I didn't mean it to be. It was a question, light, my mouth on his barely, waiting to see. He didn't move for one breath. Then his hand came up and touched my cheek, just his fingertips. He answered it, slow and careful, like he was telling me something he'd been afraid to say out loud.
 
 When we stopped, he kept his fingertips where they were.
 
@@ -89,7 +93,7 @@ When we stopped, he kept his fingertips where they were.
 
 Headlights swept down the ramp. The first team bus, rumbling in on its air brakes, and behind it the sound of men's voices, tired and loud, coming down the stairwell.
 
-He dropped his hand. We both stood up. In twenty seconds the whole team would be standing in this orange light watching us get on a bus, and I had no idea what my face looked like.`,
+He dropped his hand. We both stood up. In twenty seconds the whole team would be standing in this orange light watching us get on a bus. I had no idea what my face looked like.`,
   textHot: `He apologized at three in the afternoon, in the hotel gym, with a towel around his neck and nobody else in the room.
 
 I'd gone down to walk on a treadmill because the sidewalks outside were a hundred and eleven and I needed to move. He was finishing on the bike. He got off when he saw me, and came over, and stood beside my treadmill while I walked nowhere.
@@ -102,14 +106,14 @@ I hit stop. The belt slowed under me.
 
 The belt stopped. I stood on it.
 
-I couldn't speak. My throat had closed around something too big. I looked at him and he looked at me, and he waited a long time, the way he waits behind the plate, and I gave him nothing.
+I couldn't speak. My throat had closed around something too big. I looked at him and he looked at me. He waited a long time, the way he waits behind the plate, and I gave him nothing.
 
 "Okay," he said, gently, finally. And went.
 
 
-The game that night ended on one swing. Bottom of the tenth, tie score, a ball he'd called sailing over the left-field fence, and the home team pouring out of their dugout to pile on each other at the plate while ours walked off. A walk-off, they call it, because that's all you can do after one.
+The game that night ended on one swing. Bottom of the tenth, tie score, a ball he'd called sailing over the left-field fence. The home team poured out of their dugout to pile on each other at the plate while ours walked off. A walk-off, they call it, because that's all you can do after one.
 
-I'd watched him all night instead of the game. The sweat dark down the back of his jersey by the fourth. The way he rolled his neck between hitters. In the ninth he'd come off the field and dropped onto the bench and pressed both palms against his eyes for a second, and I'd felt that in my own chest, the weight of it.
+I'd watched him all night instead of the game. The sweat dark down the back of his jersey by the fourth. The way he rolled his neck between hitters. In the ninth he'd come off the field and dropped onto the bench and pressed both palms against his eyes for a second. I'd felt that in my own chest, the weight of it.
 
 He stood up out of the crouch and watched it go and then turned and walked into the dugout without looking at anybody.
 
@@ -145,7 +149,9 @@ This. I didn't say it.
 
 His eyes went to my mouth. Came back up. "Yeah."
 
-So I asked.
+So I asked. "Can I kiss you?"
+
+"Yes."
 
 I put my hand on his jaw, over the stubble, and turned his face to me, and kissed him slow. Just my lips on his, barely, testing. Asking.
 
@@ -153,9 +159,9 @@ He didn't move for one long breath. I felt him hold it.
 
 Then he let it go against my mouth and answered.
 
-His hand came up and wrapped around my wrist, the one at his jaw, and held it there, his thumb on the inside of it, right on my pulse. He opened his mouth under mine and kissed me back, deep and slow and unbearably careful, like he was reading the question twice to be sure he had it right. I could taste salt. I could feel his heart, I swear, through the thumb on my wrist.
+His hand came up and wrapped around my wrist, the one at his jaw. He held it there, his thumb on the inside of it, right on my pulse. He opened his mouth under mine and kissed me back, deep and slow and unbearably careful. It was like he was reading the question twice to be sure he had it right. I could taste salt. I could feel his heart, I swear, through the thumb on my wrist.
 
-I shifted on the curb, toward him, and my knee went over his thigh, and his other hand came down on it and held my leg there against him, warm, his fingers spread wide. I made a sound. I couldn't help it. He made one back, low in his chest, and the kiss changed, went hungrier, and his teeth caught my lower lip and let it go.
+I shifted on the curb, toward him, and my knee went over his thigh. His other hand came down on it and held my leg there against him, warm, his fingers spread wide. I made a sound. I couldn't help it. He made one back, low in his chest, and the kiss changed, went hungrier, and his teeth caught my lower lip and let it go.
 
 Up the ramp, somebody's car horn played a fight song. Fans, leaving happy.
 
@@ -173,7 +179,7 @@ He laughed, very quietly, against my cheek.
 
 Then the low growl of a diesel on the ramp and headlights sweeping across the pillars. The first bus. And behind it, voices, a lot of them, coming down the stairwell.
 
-He took his hand off my knee. I took my knee off his leg. We were two people on a curb, a foot apart, when the headlights found us, and my mouth was burning, and I knew in about thirty seconds forty men were going to look at my face.`,
+He took his hand off my knee. I took my knee off his leg. We were two people on a curb, a foot apart, when the headlights found us. My mouth was burning. In about thirty seconds forty men were going to look at my face.`,
   choices: [
     { id: "scene6o", text: "Tell Buck and Annie before anyone else can", textHot: "Tell Buck and Annie before anyone else can, and stop hiding him" },
     { id: "scene6b", text: "Keep it between the two of you", textHot: "Keep it between the two of you, behind closed doors" }

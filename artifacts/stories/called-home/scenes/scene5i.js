@@ -2,11 +2,11 @@ export default {
   id: "scene5i",
   layer: 5,
   title: "Play It",
-  text: `It took me until Phoenix to say it.
+  text: `I meant to ask in Denver. It took me until Phoenix to say it.
 
 Three days of carrying the question around. Through Denver's last game and the charter and the white-hot walk across the Phoenix tarmac at midnight. He didn't bring it up. He'd said he wouldn't, and he didn't, and every time I saw him I looked at the left pocket of whatever he was wearing.
 
-Thursday afternoon, before the first game in Phoenix, I found him in the empty visitors' clubhouse. Not inside. At the door. I'd sent a clubhouse attendant in to get him, because the clubhouse is the one place on earth an owner shouldn't walk into uninvited, and my father had taught me that before he taught me to read.
+Thursday afternoon, before the first game in Phoenix, I found him in the empty visitors' clubhouse. Not inside. At the door. I'd sent a clubhouse attendant in to get him. The clubhouse is the one place on earth an owner shouldn't walk into uninvited. My father had taught me that before he taught me to read.
 
 He came out in his undershirt and shower slides and stood in the concrete hallway.
 
@@ -14,7 +14,7 @@ He came out in his undershirt and shower slides and stood in the concrete hallwa
 
 "Play it," I said.
 
-He didn't ask what. He looked at me for a moment, and then he went back inside, and came out with his phone.
+He didn't ask what. He looked at me. Then he went back inside and came out with his phone.
 
 There was a bench along the hallway wall, the metal kind, bolted down. He sat on one end of it. I sat on the other. He opened the phone, found it, and held it out to me across the gap between us. On the screen was a gray bar with a white triangle. A filename that was just a date and a time. April 16. 10:47 PM. Two minutes and fifty-one seconds.
 
@@ -61,9 +61,9 @@ He stood. "You okay?"
 
 That night we won by four. I didn't see any of it.
 
-I sat in the owner's seats and watched the field the way you watch a screensaver. I know he hit a ball off the wall in the sixth, because the crowd around me groaned and a Lamps fan two seats down, in a navy cap a long way from home, said "Gary, you dog," with real affection. I know that in the ninth he came off the field and looked up at me, and I lifted my hand, and he nodded once. That was all. Neither of us had anything to sign.
+I sat in the owner's seats and watched the field the way you watch a screensaver. I know he hit a ball off the wall in the sixth, because the crowd around me groaned. A Lamps fan two seats down, in a navy cap a long way from home, said "Gary, you dog," with real affection. I know that in the ninth he came off the field and looked up at me, and I lifted my hand, and he nodded once. That was all. Neither of us had anything to sign.
 
-At twelve-thirty I was in the hotel hallway on the twelfth floor outside the ice machine with an empty bucket I'd brought as an excuse, and I knew his room was 1214 because the traveling secretary taped the rooming list beside the elevators like a summer camp.
+At twelve-thirty I was in the hotel hallway on the twelfth floor, outside the ice machine. I had an empty bucket I'd brought as an excuse. I knew his room was 1214 because the traveling secretary taped the rooming list beside the elevators like a summer camp.
 
 I didn't knock. I didn't have to. His door opened while I was standing in front of it trying to decide. He was in a T-shirt with a bucket of his own.
 
@@ -73,7 +73,7 @@ We looked at each other's buckets.
 
 "Ice," I agreed.
 
-The hallway light was a row of sconces, cheap amber glass, every one of them a little different color because nobody ever replaces them at the same time. It made the corridor look like a run of old stage lamps nobody had focused. He stood in the warmest one.
+The hallway light was a row of sconces, cheap amber glass. Every one of them a little different color because nobody ever replaces them at the same time. It made the corridor look like a run of old stage lamps nobody had focused. He stood in the warmest one.
 
 "You want to talk about it?" he said.
 
@@ -85,7 +85,11 @@ The hallway light was a row of sconces, cheap amber glass, every one of them a l
 
 He set his bucket down on the carpet. I set mine down.
 
-I kissed him there in the doorway. Not carefully. I'd been careful all day and I was done with it. I put my hands flat on his chest and pushed up onto my toes and kissed him like I was finally saying something out loud. He made a sound, low, surprised, and then his arms came around me and held on, hard, and he kissed me back like he'd been waiting for permission for a very long time and wasn't going to waste it.
+"Can I?" I said.
+
+"Yes."
+
+I kissed him there in the doorway. Not carefully. I'd been careful all day and I was done with it. I put my hands flat on his chest and pushed up onto my toes and kissed him like I was finally saying something out loud. He made a sound, low, surprised. Then his arms came around me and held on, hard. He kissed me back like he'd been waiting for permission for a very long time and wasn't going to waste it.
 
 His door swung shut behind him on its slow hinge. He was in the hall with me. Neither of us had a key in our hand.
 
@@ -97,10 +101,10 @@ When we stopped, he kept his forehead against mine.
 
 "Good."
 
-Down the hall the elevator dinged. Somebody laughed. It sounded like two of our relievers coming back late from somewhere, loud and happy, the way men walk down a hotel hallway when they think nobody's listening.
+Down the hall the elevator dinged. Somebody laughed. It sounded like two of our relievers coming back late from somewhere, loud and happy. It was the way men walk down a hotel hallway when they think nobody's listening.
 
 He didn't let go. He looked at me, waiting, in that crooked amber light, to see whether I'd step back before they rounded the corner.`,
-  textHot: `I asked on Thursday. Three days late and a thousand miles south.
+  textHot: `I meant to ask in Denver. It took me until Phoenix to say it. Three days late and six hundred miles south.
 
 I'd carried it from Denver like a stone in my shoe. The question, and the answer I didn't have. He never raised it. Every time I saw him, I looked at his pocket.
 
@@ -110,7 +114,7 @@ He came out in an undershirt and slides. Saw my face.
 
 "Play it," I said.
 
-He went back in without a word and came out with his phone and sat down on the steel bench bolted to the cinderblock. I sat at the other end. He woke the screen, found it, turned it toward me.
+He went back in without a word and came out with his phone. He sat down on the steel bench bolted to the cinderblock. I sat at the other end. He woke the screen, found it, turned it toward me.
 
 A gray bar. A white triangle. April 16, 10:47 PM. 2:51.
 
@@ -141,14 +145,14 @@ Someone called him for batting practice. "Go," I said. He went.
 
 The game that night was a blur of cold air and noise. We won by four. I watched him the whole time and couldn't have told you the score in any inning.
 
-What I watched: the slow way he lowered himself into the crouch, the right leg sliding out wide. The flex of his forearm when he snapped a throw back to the mound. In the seventh he took off his helmet to wipe his face and stood bareheaded at the plate for a few seconds under the big lights, sweat-dark hair, jaw set, and something low in my stomach turned over, slow and heavy, and stayed turned.
+What I watched: the slow way he lowered himself into the crouch, the right leg sliding out wide. The flex of his forearm when he snapped a throw back to the mound. In the seventh he took off his helmet to wipe his face and stood bareheaded at the plate for a few seconds under the big lights. Sweat-dark hair, jaw set. Something low in my stomach turned over, slow and heavy, and stayed turned.
 
 In the ninth he came off the field and looked up at my seat. I didn't sign anything. I just looked back. He held it a beat longer than he ever had, and then he went down the steps.
 
 
 Twelve-forty. Twelfth floor. An ice bucket in my hand that I had no intention of filling.
 
-The hallway sconces were amber glass, mismatched, each one a slightly different warmth, so the corridor ran gold to orange to a dull bronze like a row of old lamps nobody had ever focused. His door was the third one from the end. It opened as I got there. He was in a gray T-shirt and sweats with an ice bucket of his own.
+The hallway sconces were amber glass, mismatched, each one a slightly different warmth. The corridor ran gold to orange to a dull bronze like a row of old lamps nobody had ever focused. His door was the third one from the end. It opened as I got there. He was in a gray T-shirt and sweats with an ice bucket of his own.
 
 We stood there holding buckets.
 
@@ -166,11 +170,15 @@ His eyes went over my face. "You want to talk?"
 
 He set his bucket down on the carpet, very carefully, the way he'd set a ball down. I dropped mine.
 
+"Yes?" I said.
+
+"Yes."
+
 Then I had two fistfuls of his T-shirt and I was pulling him down and his mouth was on mine.
 
-He made a sound, half surprise and half something rougher, and his arms closed around me and lifted me onto my toes, and I kissed him like I'd been holding my breath for three days, because I had. Hard. Deep. My back hit the doorframe. His hand went flat on the frame above my head and his other arm stayed locked around my waist, pulling me into him, and I felt the whole long heat of him against me through two thin shirts.
+He made a sound, half surprise and half something rougher. His arms closed around me and lifted me onto my toes. I kissed him like I'd been holding my breath for three days, because I had. Hard. Deep. My back hit the doorframe. His hand went flat on the frame above my head. His other arm stayed locked around my waist, pulling me into him. I felt the whole long heat of him against me through two thin shirts.
 
-His mouth opened mine. He tasted of toothpaste. I laughed into his mouth at that, I couldn't help it, and he smiled against my lips and then stopped smiling and kissed me slower, deeper, like he wanted to learn the shape of it.
+His mouth opened mine. He tasted of toothpaste. I laughed into his mouth at that; I couldn't help it. He smiled against my lips, then stopped smiling and kissed me slower, deeper, like he wanted to learn the shape of it.
 
 I slid my hands up under the hem of his shirt. Just to his waist. His skin was hot. He shuddered, all of him, and pressed his forehead hard against mine.
 
@@ -180,7 +188,7 @@ I slid my hands up under the hem of his shirt. Just to his waist. His skin was h
 
 "What do I call you?"
 
-I didn't answer. I kissed him again instead. His hand came off the doorframe and cupped my jaw, his thumb under my chin, and tilted my head back, and his mouth went to my throat, slow, open, and my knees actually went, and his arm took my weight like it was nothing.
+I didn't answer. I kissed him again instead. His hand came off the doorframe and cupped my jaw, his thumb under my chin, and tilted my head back. His mouth went to my throat, slow, open. My knees actually went, and his arm took my weight like it was nothing.
 
 Behind him his door clicked shut on its slow closer. Neither of us had a key in hand. Neither of us cared.
 
@@ -188,7 +196,7 @@ The elevator dinged down the hall.
 
 Voices. Two of them, loud and cheerful, our relievers coming back from somewhere with a pizza box and no sense of volume.
 
-He lifted his head. Didn't let go. His hand was still on my jaw and his breath was coming hard, and my hands were still under his shirt, flat against his ribs, feeling his heart slam.
+He lifted his head. Didn't let go. His hand was still on my jaw and his breath was coming hard. My hands were still under his shirt, flat against his ribs, feeling his heart slam.
 
 "Boss," he said again, quieter, a question in it this time. The voices were getting closer. Thirty feet. Twenty.
 

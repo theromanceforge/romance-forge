@@ -170,7 +170,7 @@ He waited.
 
 He went down the hall. I watched him go. Then I closed the door and stood with my back against it, my palm still warm. I listened to his steps until the elevator took them.`,
   choices: [
-    { id: "scene5i", text: "Ask him to play you the voice memo", textHot: "Ask him to play you the voice memo, right now" },
+    { id: "scene5i", text: "Ask him to play you the voice memo", textHot: "Ask him to play you the voice memo" },
     { id: "scene5j", text: "Ask him to keep it until you're ready", textHot: "Ask him to hold on to it until you're ready" }
   ]
 };
