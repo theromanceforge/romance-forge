@@ -73,7 +73,7 @@ It came out of the wind from up the creek, a long hoarse sound, a word pulled ap
 She was on her feet with the derringer. Gideon didn't stir. He lay on his side on the planks with one arm under his head and his face gone slack and young, the first real sleep she had seen on him, and the shout came again through the wall.
 
 She looked at the bar on the door. She looked at him. The gun was warm in her hand, and the shouting was getting fainter, and he had trusted her with all of it.`,
-  textHot: `[player_name] laid the derringer on the table, and the click of it on the boards went through her like a dropped plate, and she got down on her knees beside him on the floor.
+  textHot: `[player_name] laid the derringer on the table, and the click of it on the boards went through her like a dropped plate. She got down on her knees beside him on the floor.
 
 The planks were cold through her skirt. She felt them in both kneecaps. He was so near she could hear his breath, slow and even, and she didn't know if he slept.
 
@@ -97,7 +97,7 @@ Her whole body was cold now, colder than on the trail, a cold that came from ins
 
 He reached out and took both her hands off her thighs and held them.
 
-His were warm. Hers were ice. He closed his fingers around them and held them still on his knee, and she felt the trembling go out of her hands into his and stop there, as if he had taken it. She was twenty-six, and she had carried that lantern behind her eyes alone for three weeks. Now someone else was holding the other end of it.
+His were warm. Hers were ice. He closed his fingers around them and held them still on his knee. She felt the trembling go out of her hands into his and stop there, as if he had taken it. She was twenty-six, and she had carried that lantern behind her eyes alone for three weeks. Now someone else was holding the other end of it.
 
 "Which hand had the lantern?" he said, very low.
 
@@ -113,11 +113,11 @@ His thumb moved over her knuckles, once, slow.
 
 "Then don't give him one. A woman who says I didn't see is worth ten who swear they did."
 
-She leaned forward without meaning to. Her forehead came down against his shoulder, against the warm flannel, and stayed there. He let it. He didn't put his arms around her. He kept her hands in his on his knee and let her lean, and she breathed in the smell of him, woodsmoke and wool and skin, and felt her body warm by slow degrees from the place her forehead touched him outward.
+She leaned forward without meaning to. Her forehead came down against his shoulder, against the warm flannel, and stayed there. He let it. He didn't put his arms around her. He kept her hands in his on his knee and let her lean. She breathed in the smell of him, woodsmoke and wool and skin, and felt her body warm by slow degrees from the place her forehead touched him outward.
 
 She could feel his heart. It wasn't slow anymore.
 
-Her own had climbed to meet it. She knew she ought to sit up. She didn't. Her cheek had found the hollow below his collarbone, where the flannel was soft from washing, and his breath stirred the short hairs at her temple. The cold went out of her fingers into his, and the warmth came back into them slowly, the way water creeps into dry bread. Nothing in her wanted to be anywhere else. That frightened her more than the telling had.
+Her own had climbed to meet it. She knew she ought to sit up. She didn't. Her cheek had found the hollow below his collarbone, where the flannel was soft from washing. His breath stirred the short hairs at her temple. The cold went out of her fingers into his, and the warmth came back into them slowly, the way water creeps into dry bread. Nothing in her wanted to be anywhere else. That frightened her more than the telling had.
 
 After a long time he reached past her to the table. She felt him do it. He took the derringer and put it into her hands, grip first, and closed her fingers on it with his.
 
@@ -127,7 +127,7 @@ He was thirty-five, and she knew he hadn't slept since Christmas, near enough. H
 
 She wanted to lie down along his back. She wanted to put her hand on his hip and feel him breathe. She sat with her knees drawn up and the derringer warm in her hands and let herself want it, and fed the stove, and didn't move.
 
-Her knees ached from the planks. She shifted onto one hip, and her skirt pulled tight across her thigh, and she sat like that through the dark, close enough to feel the warmth coming off his back and not touching it.
+Her knees ached from the planks. She shifted onto one hip, and her skirt pulled tight across her thigh. She sat like that through the dark, close enough to feel the warmth coming off his back and not touching it.
 
 Before he slept he had said, Anything at that door, you wake me. Don't open it.
 
@@ -139,7 +139,7 @@ She was on her feet. Gideon didn't stir. He lay on his side with his face gone s
 
 She stood with the gun warm in her hand and her body pulled two directions at once, toward the sleeping man on the floor and toward the barred door, and the voice outside was getting fainter.`,
   choices: [
-    { id: "scene6e", text: "Wake him and unbar the door to the shouting", textHot: "Kneel and wake him with your hand on his shoulder, then put your weight beside his on the bar" },
-    { id: "scene6h", text: "Let him sleep and go out alone to find who's shouting", textHot: "Let him sleep, pull on your coat over the gun, and go out alone toward the shouting" }
+    { id: "scene6e", text: "Wake him and unbar the door to the shouting", textHot: "Wake him with a hand on his shoulder and lift the bar together" },
+    { id: "scene6h", text: "Let him sleep and go out alone to find who's shouting", textHot: "Let him sleep and go out alone toward the shouting" }
   ]
 };

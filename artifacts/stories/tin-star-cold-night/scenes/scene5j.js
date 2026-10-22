@@ -34,7 +34,7 @@ They were over the first ridge before light. Gideon reined in at the top and loo
 
 "She swore."
 
-"She swore she doesn't know where you went." He turned his horse up the creek. "She knows exactly where you went. She'll keep to the letter of it till Kimbrough gets her alone with that note in his pocket, and then she'll find a way to say it that doesn't break her oath. Noon. Maybe sooner."
+"She swore she doesn't know where you went." He turned his horse up the creek. "She knows exactly where you went. She'll keep to the letter of it till Kimbrough gets her alone with that note in his pocket. Then she'll find a way to say it that doesn't break her oath. Noon. Maybe sooner."
 
 "You don't know her."
 
@@ -78,10 +78,10 @@ She took it. She dressed the raw place with two fingers and the cold grease stun
 
 She looked at the paper. Her husband's name. Her own. Kimbrough's. The blank line where the sheriff should have signed. The old preacher's leaning hand.
 
-The stove was red at the seams. The widow's needles were in her coat pocket with the linen thread. The gold sat heavy in her hem on the end of the bunk, and somewhere nine miles down the creek, a woman with her hand on a Bible was counting the hours to noon.
+The stove was red at the seams. The widow's needles were in her coat pocket with the linen thread. The gold sat heavy in her hem on the end of the bunk. Somewhere nine miles down the creek, a woman with her hand on a Bible was counting the hours to noon.
 
 She held the certificate over her knee, warm from her skin, stained at the edge. Gideon kept his back to her. The fire ticked in the stove, and the paper waited in her hand for her to make up her mind what kind of wife she was.`,
-  textHot: `[player_name] put her coat on with the gold still in it, and the weight of it swung down against her shins and stayed there, cold through her skirt, a second set of knees.
+  textHot: `[player_name] put her coat on with the gold still in it. The weight of it swung down against her shins and stayed there, cold through her skirt, a second set of knees.
 
 She buttoned it to the collar in front of them both.
 
@@ -109,7 +109,7 @@ At the top of the first ridge Gideon reined in and looked back into the dark.
 
 They rode faster.
 
-The stays were the trouble. At a walk the whalebone held her. At a trot it worked against her, and the certificate's stiff edge, which had sat so neatly in the widow's lamplight, began to saw at the skin under her left arm. A mile. Two. By the time the snow came at gray light, she could feel the place, hot and raw and particular, a line of fire laid along her ribs. She rode with it. She held her arm a little out from her side and didn't say anything, and the snow thickened, and the coulee walls went away, and there was only the rope from his saddle to her wrist and the ache in her thighs and that bright line of pain keeping her awake.
+The stays were the trouble. At a walk the whalebone held her. At a trot it worked against her, and the certificate's stiff edge, which had sat so neatly in the widow's lamplight, began to saw at the skin under her left arm. A mile. Two. By the time the snow came at gray light, she could feel the place, hot and raw and particular, a line of fire laid along her ribs. She rode with it. She held her arm a little out from her side and didn't say anything, and the snow thickened, and the coulee walls went away. There was only the rope from his saddle to her wrist and the ache in her thighs and that bright line of pain keeping her awake.
 
 Nine miles. The cabin came out of the storm under the sandstone, drifted to the eaves. He dug the door out, got the stove roaring, strung the rope, counted the wood aloud. Forty.
 
@@ -133,7 +133,7 @@ The certificate slid out of the lining into her hand, warm, its edge stained pin
 
 He held a tin back over his shoulder. "Mutton tallow."
 
-She dipped two fingers in it and drew them along the raw stripe under her arm. The grease was cold. It burned, and then it soothed, and she sat in her shift with her arm lifted and her fingers slow on her own skin, breathing through it, and the stove heat on her face, and his back three feet away. She could see his hands on his knees. They were shut.
+She dipped two fingers in it and drew them along the raw stripe under her arm. The grease was cold. It burned, and then it soothed, and she sat in her shift with her arm lifted and her fingers slow on her own skin, breathing through it. The stove heat on her face, and his back three feet away. She could see his hands on his knees. They were shut.
 
 "Is it bad?" he said, very low.
 
@@ -153,11 +153,11 @@ She lowered her arm. The skin there felt tender and alive, and the rest of her f
 
 "I told you once today. You kept the gold."
 
-She held the certificate up to the stove light. Her husband's name. Her own. The paper was warm from her body and marked with her blood, and she felt it in her hand like something alive, light as a leaf and heavier than the gold.
+She held the certificate up to the stove light. Her husband's name. Her own. The paper was warm from her body and marked with her blood. She felt it in her hand like something alive, light as a leaf and heavier than the gold.
 
-Her skin was bare to the room under the shift. His back was turned. The stove was red at the seams, and the widow's needles were in her coat pocket, and the place along her ribs where the paper had ridden all day ached in time with her pulse, waiting to learn whether anything would ride there again.`,
+Her skin was bare to the room under the shift. His back was turned. The stove was red at the seams, and the widow's needles were in her coat pocket. The place along her ribs where the paper had ridden all day ached in time with her pulse, waiting to learn whether anything would ride there again.`,
   choices: [
-    { id: "scene6i", text: "Burn it so nobody can make you Mrs. Stroud with it", textHot: "Hold it to the open stove with your own bare hand so nobody can make you Mrs. Stroud with it" },
-    { id: "scene6j", text: "Keep it where only a knife will reach it", textHot: "Sew it back in against your skin and lace the stays tight, where only a knife will reach it" }
+    { id: "scene6i", text: "Burn it so nobody can make you Mrs. Stroud with it", textHot: "Hold it to the stove so no one can make you Mrs. Stroud with it" },
+    { id: "scene6j", text: "Keep it where only a knife will reach it", textHot: "Sew it back in against your skin, where only a knife can reach it" }
   ]
 };

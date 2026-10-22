@@ -32,7 +32,7 @@ She shut her eyes. The back hall came up out of the dark at once, lamplit, smell
 
 She opened her eyes. Gideon had not moved at all.
 
-"Lyman came back himself," she said. "He didn't send anybody. He stood in the kitchen doorway and said, *You might have written,* very pleasant, and the thin man stood up so fast he knocked the chair. Then Lyman took him down the back hall toward the study, and I went back into the parlor before anyone missed me. I thought he was somebody from the bank with a paper to sign. I thought nothing of it."
+"Lyman came back himself," she said. "He didn't send anybody. He stood in the kitchen doorway and said, *You might have written,* very pleasant. The thin man stood up so fast he knocked the chair. Then Lyman took him down the back hall toward the study, and I went back into the parlor before anyone missed me. I thought he was somebody from the bank with a paper to sign. I thought nothing of it."
 
 "And the man in the snow."
 
@@ -40,7 +40,7 @@ She opened her eyes. Gideon had not moved at all.
 
 "Good," Gideon said. "Don't ever swear to more than that."
 
-He got up. He went to the window and stood with his back to her, looking at the frost, and she saw his shoulders go up and down once, slowly.
+He got up. He went to the window and stood with his back to her, looking at the frost. She saw his shoulders go up and down once, slowly.
 
 "Abner Coyle," he said.
 
@@ -68,14 +68,14 @@ She thought of the thin man stamping the snow off on the mat because he'd been t
 
 "I could tell you the words. I've had two years to learn them." He looked at the pencil stub in the pocket of his coat on the peg, and then at her. "But I'd sooner you put down what you just told me while it's clear, and let me put my name under it."
 
-The fire had burned down to a red bed, and the drift outside had climbed past the sill. He sat on the crate with his hands open on his knees, and the dead man's face hung in the room between them, spectacles and ink and all, with a name on it now.`,
-  textHot: `[player_name] leaned in until her forehead touched his again, and shut her eyes, and the room went dark and warm and close, and she could feel his breath on her mouth while she told him.
+The fire had burned down to a red bed, and the drift outside had climbed past the sill. He sat on the crate with his hands open on his knees. The dead man's face hung in the room between them, spectacles and ink and all, with a name on it now.`,
+  textHot: `[player_name] leaned in until her forehead touched his again, and shut her eyes. The room went dark and warm and close, and she could feel his breath on her mouth while she told him.
 
 "There was a man at the kitchen door," she said. "During the supper."
 
 His forehead didn't move against hers. She felt him listening with his whole body.
 
-She was twenty-six, and she had stood in Lyman's back hall in ivory faille that night with her ribs aching from the lacing, and the memory came up into her as if it lived in her skin. Gideon was thirty-five, and she could feel the tension in him through that one small place where they touched.
+She was twenty-six, and she had stood in Lyman's back hall in ivory faille that night with her ribs aching from the lacing. The memory came up into her as if it lived in her skin. Gideon was thirty-five, and she could feel the tension in him through that one small place where they touched.
 
 "Thin," she said. "Narrow shoulders. A brown overcoat too big for him, wet on top. No gloves. Red hands. He asked the cook for Mr. Stroud, and he said please."
 
@@ -115,11 +115,11 @@ She felt that too, in her body, a strange warm click like a buckle closing. What
 
 "I know you don't. Hold onto that."
 
-He took his hand from her face. The cold came in behind it, and her skin went after the warmth, and she had to keep her hands folded in her lap to stop them following.
+He took his hand from her face. The cold came in behind it, and her skin went after the warmth. She had to keep her hands folded in her lap to stop them following.
 
-She thought of Coyle stamping snow off on the mat. His bare eyes. The chair going over. She had walked past him in her wedding dress and thought he was nobody, and he had died, maybe, an hour later, fifty yards from her window, while she stood there in her stockings with her hair down.
+She thought of Coyle stamping snow off on the mat. His bare eyes. The chair going over. She had walked past him in her wedding dress and thought he was nobody. He had died, maybe, an hour later, fifty yards from her window, while she stood there in her stockings with her hair down.
 
-The thought went through her like cold water. She had been so busy that night with her own body, the lacing, the pins, the long wait for a husband's step on the stair, that a man's death had been only a shape at the edge of it. Her whole body shivered once, from the scalp down, and Gideon saw it. He reached for the robe and drew it up over her shoulders, and his hands rested there a moment, warm through the fur, and then let go.
+The thought went through her like cold water. She had been so busy that night with her own body, the lacing, the pins, the long wait for a husband's step on the stair, that a man's death had been only a shape at the edge of it. Her whole body shivered once, from the scalp down, and Gideon saw it. He reached for the robe and drew it up over her shoulders. His hands rested there a moment, warm through the fur, and then let go.
 
 "What did he swear to?" she said. "Word for word."
 
@@ -127,7 +127,7 @@ The thought went through her like cold water. She had been so busy that night wi
 
 The stove had burned to coals. He sat close enough that his knee touched hers through her skirt, and he didn't move it. She didn't move hers. The dead man had a name now, and it hung in the warm air between their two faces.`,
   choices: [
-    { id: "scene6m", text: "Write it all down and have him sign beneath you", textHot: "Write it all down with his shoulder warm against yours and have him sign beneath you" },
-    { id: "scene6n", text: "Ask him what Coyle swore to, word for word", textHot: "Take his hand off his knee and hold it while he tells you what Coyle swore to, word for word" }
+    { id: "scene6m", text: "Write it all down and have him sign beneath you", textHot: "Write it all down against his shoulder and have him sign under you" },
+    { id: "scene6n", text: "Ask him what Coyle swore to, word for word", textHot: "Hold his hand while he tells you what Coyle swore to" }
   ]
 };

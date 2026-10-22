@@ -30,7 +30,7 @@ The wind came down the coulee. The stovepipe shook in its collar.
 
 "Second night he was in. Midnight or after. Somebody came running, the livery's going, the whole block will go. There were forty horses in that barn and a lumber yard next to it. I went. Every man in town went. I left a man at the jail with the keys and the door locked and told him not to open it for God himself." He was quiet for a moment. "We saved thirty-one horses. The lumber yard didn't catch. I came back at first light with my hands burned and my eyebrows gone, and the cell was open, and Jory wasn't in it."
 
-She waited for the rest. He didn't give it. She understood after a while that there was a place in the story he wouldn't walk her past, a word he wouldn't say, and he was standing on the near side of it with his hands in his pockets.
+She waited for the rest. He didn't give it. She understood after a while that there was a place in the story he wouldn't walk her past, a word he wouldn't say. He was standing on the near side of it with his hands in his pockets.
 
 "They found him," he said finally. "Down at the creek. In the morning."
 
@@ -64,8 +64,8 @@ His voice hadn't changed. He hadn't moved. He sat against the bunk with his hand
 
 She had the gun in her lap. She had the gold in her hem. She had a story ready, a small and plausible one, that came up into her mouth as easily as breathing. She was twenty-six, and she had been a good liar since a dry-goods counter in St. Louis, and better since.
 
-The light grew. The stove needed wood. He waited on the floor, unarmed, after giving her the one thing nobody else had heard, and the hem of her coat lay heavy across her shoes.`,
-  textHot: `[player_name] kept the derringer in her lap, and her thumb on the hammer, and her eyes on the man asleep on the floor at her feet until her eyes burned.
+The light grew. The stove needed wood. He waited on the floor, unarmed, after giving her the one thing nobody else had heard. The hem of her coat lay heavy across her shoes.`,
+  textHot: `[player_name] kept the derringer in her lap and her thumb on the hammer. She watched the man asleep on the floor at her feet until her eyes burned.
 
 He wasn't asleep for long. An hour, maybe. Then his eyes opened and found her in the red light of the stove door, exactly where he'd left her, and something moved at the corner of his mouth.
 
@@ -91,7 +91,7 @@ The wind hit the cabin. She felt it through the crate, through the bones of her 
 
 "I went to the fire. Every man did. I left somebody at the jail with the keys and told him not to open it for God. We saved thirty-one horses. I came back at first light with my hands burned, and the cell was open."
 
-He stopped. She waited. She watched his hands. They lay open on his knees, and she saw the old shine of burn scar across the backs of them, faint in the stove light, and she wanted to put her fingers on it so badly that her hand moved on the gun.
+He stopped. She waited. She watched his hands. They lay open on his knees, and she saw the old shine of burn scar across the backs of them, faint in the stove light. She wanted to put her fingers on it so badly that her hand moved on the gun.
 
 "They found him at the creek," he said. "In the morning."
 
@@ -107,11 +107,11 @@ The hammer was at half-cock. She didn't remember easing it down. Her thumb lay a
 
 "Because you've held a gun on me all day. I'd like you to know who you're holding it on."
 
-He talked through the rest of the night whenever her head began to drop. Smaller things. The horses. A winter in the Judith when the snow came to the eaves. She stopped hearing the words and heard only his voice, low, close, and her body loosened to it in spite of her, inch by inch. Her knees, which she had held pressed tight together all night, came apart a little. Her back curved. She was twenty-six, and she had never sat up a whole night listening to a man's voice in the dark, and it was doing things to her she had no names for.
+He talked through the rest of the night whenever her head began to drop. Smaller things. The horses. A winter in the Judith when the snow came to the eaves. She stopped hearing the words and heard only his voice, low, close, and her body loosened to it in spite of her, inch by inch. Her knees, which she had held pressed tight together all night, came apart a little. Her back curved. She was twenty-six, and she had never sat up a whole night listening to a man's voice in the dark. It was doing things to her she had no names for.
 
 Gideon was thirty-five, and he never once moved toward her. That was what undid her most. He sat on the floor with his hands open and his rifle in the corner and talked her through the dark, and every time she shifted, his eyes followed, and his body didn't.
 
-The window went gray. Her eyes were raw and her mouth was dry, and her whole body hummed with a tiredness that had gone past sleep into something bright and thin.
+The window went gray. Her eyes were raw and her mouth was dry. Her whole body hummed with a tiredness that had gone past sleep into something bright and thin.
 
 She drew her coat closer over her knees against the floor's cold. The hem swung against the crate leg and clinked.
 
@@ -130,6 +130,6 @@ Her mouth had a lie ready in it, small and easy, and she could feel it on her to
 The stove needed wood. The light was coming. The gold lay heavy across her shoes, and the gun lay warm across her thighs, and he waited.`,
   choices: [
     { id: "scene6b", text: "Tell him the clinking is only buttons", textHot: "Meet his eyes and tell him the clinking is only buttons" },
-    { id: "scene6d", text: "Put the gun away and keep to your own side of the room", textHot: "Slip the gun back under your stocking and pull your knees in on your own side of the room" }
+    { id: "scene6d", text: "Put the gun away and keep to your own side of the room", textHot: "Slip the gun back in your stocking and keep to your side" }
   ]
 };

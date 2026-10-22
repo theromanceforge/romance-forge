@@ -4,9 +4,9 @@ export default {
   title: "Gold for the Widow",
   text: `[player_name] took the widow's scissors out of the sewing box, laid her coat across the kitchen table, and cut the hem open along the fold.
 
-The gold came out in a roll of canvas as long as her hand, stitched shut at both ends. LODESTONE STOCKMEN'S BANK ran along it in black stencil. She snipped the end stitches and tipped the roll, and the double eagles slid out over each other onto the oilcloth and lay in the lamplight, a heap that looked smaller than it weighed.
+The gold came out in a roll of canvas as long as her hand, stitched shut at both ends. LODESTONE STOCKMEN'S BANK ran along it in black stencil. She snipped the end stitches and tipped the roll. The double eagles slid out over each other onto the oilcloth and lay in the lamplight, a heap that looked smaller than it weighed.
 
-Delphine Ostrander didn't touch them. She was sixty-one years old and had buried a husband and two hundred head of cattle, and she stood by the stove with her hands folded under her apron and looked at the coins as if they might be lead under the paint.
+Delphine Ostrander didn't touch them. She was sixty-one years old and had buried a husband and two hundred head of cattle. She stood by the stove with her hands folded under her apron and looked at the coins as if they might be lead under the paint.
 
 "Count them," she said. "Out loud. I won't have it said I took more than I was given."
 
@@ -14,7 +14,7 @@ Delphine Ostrander didn't touch them. She was sixty-one years old and had buried
 
 "Three hundred and forty dollars."
 
-Gideon stood inside the door with his hat in his hand and snow going to water on his shoulders. He was thirty-five, and he had said his piece about the gold already, out by the horses, and he wasn't a man to say a thing twice.
+Gideon stood inside the door with his hat in his hand and snow going to water on his shoulders. He was thirty-five, and he had said his piece about the gold already, out by the horses. He wasn't a man to say a thing twice.
 
 "Against the note," she said. "Write it down. I don't want it to be a present."
 
@@ -40,7 +40,7 @@ They went out past the haystacks without a lantern. They were over the first rid
 
 Her coat flapped at her knees. Without the gold, the hem had no weight to it at all, and the wind got under it and lifted it. She had nothing. Not a dollar. Not the price of a stamp. Every mile north cost money, Gideon had said, and she had just put every mile she owned in a baking-powder tin behind a widow's lard.
 
-Nine miles up the creek they came to the sandstone rocks, and the cabin under them, a square of logs drifted to the eaves on the north side. Gideon dug the door out with a shovel he took off the wall of the shed. Inside it smelled of mice and old smoke. One room. A sheet-iron stove, a bunk strung with rope, a buffalo robe rolled on the bunk and tied with twine. He had a fire going before she got her gloves off.
+Nine miles up the creek they came to the sandstone rocks. The cabin under them, a square of logs drifted to the eaves on the north side. Gideon dug the door out with a shovel he took off the wall of the shed. Inside it smelled of mice and old smoke. One room. A sheet-iron stove, a bunk strung with rope, a buffalo robe rolled on the bunk and tied with twine. He had a fire going before she got her gloves off.
 
 He strung a rope from the door to the shed and came back with snow to his knees and counted the wood by the stove where she could hear it. Forty sticks.
 
@@ -77,9 +77,9 @@ She looked at the paper. Doak's big leaning hand. Kimbrough's name. Her own, a l
 "Then you keep the thing he wants most, against your skin, in a cabin nine miles from his men." He didn't turn. "I'm not telling you. I don't know the answer. I'm telling you what's on both sides of it."
 
 She sat with the stays across her knees and the needle in her fingers. Three sides were sewn. The top lay open under her thumb, the paper's edge showing cream against the lining. The stove door stood open a hand's width, red inside, and Gideon kept his back to her and waited.`,
-  textHot: `The scissors went through the hem with a dry snick, and the gold slid out against [player_name]'s palm before it reached the table, cold through the canvas, heavier than anything that size had a right to be.
+  textHot: `The scissors went through the hem with a dry snick. The gold slid out against [player_name]'s palm before it reached the table, cold through the canvas, heavier than anything that size had a right to be.
 
-She let it go. The roll thumped on the widow's oilcloth. LODESTONE STOCKMEN'S BANK ran along it in black. She cut the end stitches and tipped it, and the coins came out over her fingers one after another and lay heaped in the lamplight, and her hands felt light and strange without them, as if they had been holding something for three weeks and only now let go.
+She let it go. The roll thumped on the widow's oilcloth. LODESTONE STOCKMEN'S BANK ran along it in black. She cut the end stitches and tipped it, and the coins came out over her fingers one after another and lay heaped in the lamplight. Her hands felt light and strange without them, as if they had been holding something for three weeks and only now let go.
 
 She was twenty-six years old, and she was giving away every dollar she had.
 
@@ -95,7 +95,7 @@ Gideon stood inside the door. She didn't look at him and felt him anyway, the wa
 
 The widow wrote it on the back of a feed bill, slow and square, dated it the ninth of January, and held it out. "Put that in with the other one. Two papers off his bank. You'll be the best-documented woman in Montana."
 
-[player_name] unbuttoned the top of her shirtwaist and slid the receipt in. It went down cold over her collarbone and settled crossways on the edge of the certificate under her arm, paper on paper against her ribs, and she buttoned up again with Gideon watching her fingers at the buttons and her face going warm.
+[player_name] unbuttoned the top of her shirtwaist and slid the receipt in. It went down cold over her collarbone and settled crossways on the edge of the certificate under her arm, paper on paper against her ribs. She buttoned up again with Gideon watching her fingers at the buttons and her face going warm.
 
 The widow swept the coins into a baking-powder tin and pushed it onto the top shelf behind the lard.
 
@@ -103,9 +103,9 @@ The widow swept the coins into a baking-powder tin and pushed it onto the top sh
 
 They rode out past the haystacks in the dark.
 
-The cold came at once. It got under her coat, and the coat's hem, with nothing in it now, blew up around her knees and let the wind at her legs. She felt every pin in her stays. Every jolt of the mare drove one of them a little deeper into the lining and a little nearer her skin. By gray light, one had pricked through. She rode with it, a bright small sting under her left arm at every step, and didn't say anything. Ahead of her Gideon's back was a dark shape in the snow, and she kept her eyes on it and let the sting be something to feel that wasn't the cold.
+The cold came at once. It got under her coat, and the coat's hem, with nothing in it now, blew up around her knees and let the wind at her legs. She felt every pin in her stays. Every jolt of the mare drove one of them a little deeper into the lining and a little nearer her skin. By gray light, one had pricked through. She rode with it, a bright small sting under her left arm at every step, and didn't say anything. Ahead of her Gideon's back was a dark shape in the snow. She kept her eyes on it and let the sting be something to feel that wasn't the cold.
 
-Nine miles. The snow thickened until the coulee walls went away. By the time the sandstone rocks came out of the white, she couldn't feel her feet, and her thighs ached from the saddle in a long dull way that went up into the small of her back.
+Nine miles. The snow thickened until the coulee walls went away. By the time the sandstone rocks came out of the white, she couldn't feel her feet. Her thighs ached from the saddle in a long dull way that went up into the small of her back.
 
 He dug the cabin door out of the drift and got a fire going in the sheet-iron stove before she had her gloves off. One room. A rope bunk. A buffalo robe tied with twine. He strung a rope to the shed, came back white to the knees, and counted the wood by the stove out loud. Forty.
 
@@ -119,11 +119,11 @@ He dug the cabin door out of the drift and got a fire going in the sheet-iron st
 
 He turned on the crate and faced the stove.
 
-She unbuttoned her shirtwaist to the waist. The heat of the stove came across the room and found the skin at her collarbone. She unhooked the busk from the bottom, hook by hook, and the stays let go of her ribs all at once and her whole body breathed out into the room. She slid them free and laid them across her knees. Under her left arm, where the pin had been at her for six hours, a small red mark stood on her skin through the thin shift. She touched it. It stung, and she liked the sting, because it was hers and she knew where it came from.
+She unbuttoned her shirtwaist to the waist. The heat of the stove came across the room and found the skin at her collarbone. She unhooked the busk from the bottom, hook by hook. The stays let go of her ribs all at once and her whole body breathed out into the room. She slid them free and laid them across her knees. Under her left arm, where the pin had been at her for six hours, a small red mark stood on her skin through the thin shift. She touched it. It stung, and she liked the sting, because it was hers and she knew where it came from.
 
 The certificate lay in the lining, held by one pin. She threaded the widow's needle.
 
-She sewed it close. Down one side, across the bottom, up the other. The needle went in and out of the cotton and she felt each stitch in her fingertips and listened to him breathe by the stove. He was very quiet. She knew he was listening to the needle. She knew he knew she was in her shift six feet behind him, and she felt that knowledge on her bare shoulders like the stove heat, and her stitches went on small and even anyway.
+She sewed it close. Down one side, across the bottom, up the other. The needle went in and out of the cotton and she felt each stitch in her fingertips and listened to him breathe by the stove. He was very quiet. She knew he was listening to the needle. She knew he knew she was in her shift six feet behind him. She felt that knowledge on her bare shoulders like the stove heat, and her stitches went on small and even anyway.
 
 "Before you close it," he said to the fire.
 
@@ -137,7 +137,7 @@ She stopped.
 
 She sat in her shift with the stays across her knees, the red light warm on her ankles, three sides sewn. The top of the lining lay open under her thumb. The paper's edge showed against the cotton. The stove door stood open, and his back stayed turned, and her skin waited in the warm room to see what her hands would do.`,
   choices: [
-    { id: "scene6i", text: "Feed the certificate to the stove", textHot: "Open the stove door wide and feed the certificate in while he turns to watch you" },
-    { id: "scene6j", text: "Sew the last stitch shut over it", textHot: "Sew the last stitch shut over it and lace the stays back on with his back still turned" }
+    { id: "scene6i", text: "Feed the certificate to the stove", textHot: "Feed the certificate to the stove while he watches" },
+    { id: "scene6j", text: "Sew the last stitch shut over it", textHot: "Sew it shut and lace your stays while his back is turned" }
   ]
 };

@@ -6,7 +6,7 @@ export default {
 
 Gideon watched her do it. He didn't get up from the crate.
 
-She worked two fingers into the tear and drew out the roll of canvas. It came free with a soft scrape. She didn't look at the stencil and didn't turn it so he could read it; she untied the cord at one end and tipped the roll, and the double eagles slid out across the boards of the table and lay in the lamplight.
+She worked two fingers into the tear and drew out the roll of canvas. It came free with a soft scrape. She didn't look at the stencil and didn't turn it so he could read it. She untied the cord at one end and tipped the roll. The double eagles slid out across the boards of the table and lay in the lamplight.
 
 "Seventeen double eagles," she said. "Twenty dollars each. You can count them."
 
@@ -42,7 +42,7 @@ He looked up at her.
 
 "The truth," he said. "Where it came from. What you saw. Why there's a murder handbill with your face on it, and why your husband wants you back alive. All of it, in order, and the parts you don't like most of all." He flattened his hand on the table. "You don't have to tell me tonight. But I'm not walking anybody to Canada blind."
 
-The stove ticked. Snow had packed the keyhole white. She looked at the coins on her side of the table and at the one on his, and she thought of all the men she knew who would have swept the stack into their hats and called it a bargain.
+The stove ticked. Snow had packed the keyhole white. She looked at the coins on her side of the table and at the one on his. She thought of all the men she knew who would have swept the stack into their hats and called it a bargain.
 
 "It came out of my husband's safe," she said. "The night I left him. I took it with the lamp turned down, as much as my two hands would hold. The handbill calls me a thief. That part's true."
 
@@ -72,7 +72,7 @@ She gathered the sixteen coins and the empty canvas into her lap. Her hands were
 
 "If you tell me all of it, I'll take you wherever you've got the nerve to go." He leaned back against the wall and didn't say where he thought that was.
 
-The wind threw itself against the door. The coat lay on the table with its hem open. The gold was warm in her lap from her own hands, and the one coin he'd kept rode in his vest pocket over his heart, and he sat across from her in the lamplight, waiting for her to say which way she had the nerve for.`,
+The wind threw itself against the door. The coat lay on the table with its hem open. The gold was warm in her lap from her own hands, and the one coin he'd kept rode in his vest pocket over his heart. He sat across from her in the lamplight, waiting for her to say which way she had the nerve for.`,
   textHot: `[player_name] took her coat off the rail, sat down on the bunk across from him with it over her knees, and slit the rest of the hem open with his own pocketknife, which she had to ask him for.
 
 He handed it over handle first. Their fingers touched on the bone grip. She felt that touch go up her wrist and didn't look at him.
@@ -123,11 +123,11 @@ His hand closed on the coin.
 
 "And you'd carry that over the line and never set it down." He said it gently. "I'm not holding it against you. I'm only learning it."
 
-She looked down at the gold in her lap, glinting in the folds of her skirt. Her thighs ached under the weight. Her hands lay open beside it on the wool, and she found she wanted, very much, to take his hand and put it back on hers, palm to palm, and feel that warmth again without anything between.
+She looked down at the gold in her lap, glinting in the folds of her skirt. Her thighs ached under the weight. Her hands lay open beside it on the wool. She found she wanted, very much, to take his hand and put it back on hers, palm to palm, and feel that warmth again without anything between.
 
 She didn't. She sat and let the wanting be in her, warm and plain, like the stove.
 
-He was watching her hands. She saw it. His eyes went to her open palms on her skirt and stayed there, and his jaw moved, and she knew he was thinking of the same thing she was: the nine small touches, coin by coin, her fingertips on the heel of his hand. Her breath went shallow. The cabin was too small for this. One room, one lamp, one bunk with a robe on it behind her, and the storm shutting the door on all of it. She felt the bunk at her back as plainly as if it had spoken. She kept her eyes on his face and her hands where they were, open, and let him look.
+He was watching her hands. She saw it. His eyes went to her open palms on her skirt and stayed there, and his jaw moved. She knew he was thinking of the same thing she was: the nine small touches, coin by coin, her fingertips on the heel of his hand. Her breath went shallow. The cabin was too small for this. One room, one lamp, one bunk with a robe on it behind her, and the storm shutting the door on all of it. She felt the bunk at her back as plainly as if it had spoken. She kept her eyes on his face and her hands where they were, open, and let him look.
 
 "If I tell you all of it," she said, "will you take me north?"
 
@@ -135,9 +135,9 @@ He was watching her hands. She saw it. His eyes went to her open palms on her sk
 
 She felt that coin go into his pocket as if it were a part of her he'd kept.
 
-The door creaked under the wind. The gold lay heavy and warm in her lap. He sat a yard away with his empty hand open on his knee, and she could still feel the shape of his palm under her fingertips, and he waited for her answer.`,
+The door creaked under the wind. The gold lay heavy and warm in her lap. He sat a yard away with his empty hand open on his knee. She could still feel the shape of his palm under her fingertips, and he waited for her answer.`,
   choices: [
-    { id: "scene6o", text: "Swear to ride north with him the day the snow stops", textHot: "Put your hand in his open palm and swear to ride north with him the day the snow stops" },
-    { id: "scene6p", text: "Tell him the gold goes back to Lodestone with your testimony", textHot: "Pour the gold back into the canvas and tell him it goes to Lodestone with your testimony" }
+    { id: "scene6o", text: "Swear to ride north with him the day the snow stops", textHot: "Put your hand in his and swear to ride north when the snow stops" },
+    { id: "scene6p", text: "Tell him the gold goes back to Lodestone with your testimony", textHot: "Pour the gold back and tell him it goes to Lodestone with you" }
   ]
 };

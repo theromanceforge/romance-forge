@@ -16,7 +16,7 @@ He was thirty-five and had been a marshal once, and he said it the way a marshal
 
 They went down.
 
-It was two miles, and the snow came thicker every quarter of it. She lost the ranch inside of a hundred yards and after that there was nothing but Gideon's back, gray, and the hiss of the frames, and her own breath loud inside her muffler. Her thighs burned. The webs wanted to cross. Once she went down on her knees in a drift to the waist and he hauled her up by the collar without stopping and they went on.
+It was two miles, and the snow came thicker every quarter of it. She lost the ranch inside of a hundred yards and after that there was nothing but Gideon's back, gray. The hiss of the frames, and her own breath loud inside her muffler. Her thighs burned. The webs wanted to cross. Once she went down on her knees in a drift to the waist and he hauled her up by the collar without stopping and they went on.
 
 The haystacks came out of the white first, then the barn. A lantern moved in the bunkhouse window, from one end to the other and back. Somebody was turning over bunks.
 
@@ -50,13 +50,13 @@ Her fingers stopped.
 
 "Something she carried off. You'd know it if you saw it. Mr. Stroud would be grateful, and so would the bank." A cup set down. "A woman can go anywhere. A paper says where she belongs."
 
-Her fingertips touched an edge. Stiff, folded. She closed her hand on it and drew her arm up slowly through the flour, and the certificate came out white and dusted and whole, and she held it against her coat.
+Her fingertips touched an edge. Stiff, folded. She closed her hand on it and drew her arm up slowly through the flour. The certificate came out white and dusted and whole, and she held it against her coat.
 
 She smoothed the flour flat over the hole with her palm. She set the lid back on. She went out across the boards the way she had come, and in the kitchen Kimbrough said something about the barn, and a chair scraped.
 
 Gideon was a shape in the lean-to door. He took one look at the white on her sleeve and put her boots in her hands and knelt to the webs.
 
-They went out behind the corral. A door opened at the house behind them and lantern light fell yellow across the snow, ten yards to their left, and they stood flat against the back of a haystack with the snow piling on their hats and didn't breathe. A man walked to the privy and back. The door shut.
+They went out behind the corral. A door opened at the house behind them and lantern light fell yellow across the snow, ten yards to their left. They stood flat against the back of a haystack with the snow piling on their hats and didn't breathe. A man walked to the privy and back. The door shut.
 
 Going up was worse than coming down. Two miles of it, uphill in the webs, in snow that had filled their own tracks before they reached them. Her legs went to rope. Twice he stopped and let her lean on him until her breath came back, and both times he said nothing and she was grateful for it.
 
@@ -79,7 +79,7 @@ She leaned against the mare and took the certificate out of her coat and looked 
 She stood in the jack pine with the snow coming down through the boughs, holding the paper her husband wanted more than he wanted her. Her legs were shaking. Her sleeve was white to the shoulder for the second time in a night. Gideon waited across the mare, and below them, two miles down in the storm, Kimbrough was walking out to search a barn for a woman who was already gone.`,
   textHot: `Gideon knelt in the snow in front of her and took her boot in his hands, and [player_name] felt his grip through the leather all the way up into her knee.
 
-He laced the web on. Rawhide, stiff with cold. He worked bare-handed, quick, and each time he drew a knot tight she felt the pull of it across her instep. Then the other foot. He set her boot into the frame and held her ankle there a moment, steadying it, and she put a hand on his shoulder to keep her balance and left it there longer than balance needed.
+He laced the web on. Rawhide, stiff with cold. He worked bare-handed, quick, and each time he drew a knot tight she felt the pull of it across her instep. Then the other foot. He set her boot into the frame and held her ankle there a moment, steadying it. She put a hand on his shoulder to keep her balance and left it there longer than balance needed.
 
 "Walk wide," he said, looking up at her. "Lift from the knee."
 
@@ -87,13 +87,13 @@ He was thirty-five, and his face was raw with the wind. She was twenty-six, and 
 
 They left the horses tied in the jack pine and went down.
 
-Two miles. The snow came so thick she lost everything but the gray shape of his back. Her thighs started to burn inside the first half mile and didn't stop. The webs hissed. Her breath was loud in her muffler, and her heart was loud under her coat, and she fixed her eyes on his shoulders and matched him step for step because there was nothing else in the world to match.
+Two miles. The snow came so thick she lost everything but the gray shape of his back. Her thighs started to burn inside the first half mile and didn't stop. The webs hissed. Her breath was loud in her muffler, and her heart was loud under her coat. She fixed her eyes on his shoulders and matched him step for step because there was nothing else in the world to match.
 
 Once she went down to the waist in a drift. His hand found her collar and hauled her up against him, chest to chest, for one breath. She felt his heart going under the coats as hard as hers. Then he set her on her feet and went on.
 
 The haystacks came out of the white. A lantern swung in the bunkhouse window. He took her behind the stacks and along the corral to the lean-to on the north side of the house and lifted the peg out of the door.
 
-"Pantry's on the left," he said against her ear, and his breath was the only warm thing on her face. "I'm right here."
+"Pantry's on the left," he said against her ear, and his breath was warm on her frozen face. "I'm right here."
 
 She went in stocking-footed with her boots in her hand. The boards were so cold they hurt.
 
@@ -109,7 +109,7 @@ Her hand went still in the dark.
 
 "A woman can go anywhere," he said. "A paper says where she belongs."
 
-Something cold went down her back that had nothing to do with the boards. She swept again, and her fingertips found the edge, and she closed her hand on it and drew it up, slow, the flour sliding off her skin in a long whisper. She held the certificate against her heart under her coat. It was so cold it burned through her shirtwaist.
+Something cold went down her back that had nothing to do with the boards. She swept again, and her fingertips found the edge. She closed her hand on it and drew it up, slow, the flour sliding off her skin in a long whisper. She held the certificate against her heart under her coat. It was so cold it burned through her shirtwaist.
 
 She smoothed the flour. She set the lid back. She went out.
 
@@ -119,7 +119,7 @@ Behind the corral, a door opened and lantern light fell across the snow. He pull
 
 The door shut. He lifted off her. Her back stayed hot where he'd been.
 
-The climb was two miles of fire in her legs. Twice she stopped and leaned her forehead against his back, and twice he stood still and let her, his hand reaching back to close on her wrist, and she felt his pulse in his fingers, quick, steady.
+The climb was two miles of fire in her legs. Twice she stopped and leaned her forehead against his back, and twice he stood still and let her, his hand reaching back to close on her wrist. She felt his pulse in his fingers, quick, steady.
 
 At the horses, she leaned on the mare and took the paper out. Flour in the creases. Kimbrough's hand on the witness line.
 
@@ -131,9 +131,9 @@ At the horses, she leaned on the mare and took the paper out. Flour in the creas
 
 "Depends what you mean to do with yourself."
 
-She looked up at him. Her thighs were shaking. Her arm was white to the shoulder and her mouth was cold, and his was a foot away, and she held her husband's paper flat against his coat between them, and felt his heart going under it.`,
+She looked up at him. Her thighs were shaking. Her arm was white to the shoulder and her mouth was cold, and his was a foot away. She held her husband's paper flat against his coat between them, and felt his heart going under it.`,
   choices: [
-    { id: "scene6k", text: "Tell Gideon you'll stand up in court as nobody's wife", textHot: "Keep the paper pressed to his chest and tell him you'll stand up in court as nobody's wife" },
-    { id: "scene6l", text: "Tell Gideon you want no name the law can find", textHot: "Slide your cold hands inside his coat and tell him you want no name the law can find" }
+    { id: "scene6k", text: "Tell Gideon you'll stand up in court as nobody's wife", textHot: "Tell him you'll stand up in court as nobody's wife" },
+    { id: "scene6l", text: "Tell Gideon you want no name the law can find", textHot: "Slide your hands inside his coat and say you want no name at all" }
   ]
 };

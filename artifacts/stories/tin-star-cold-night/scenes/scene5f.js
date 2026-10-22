@@ -18,7 +18,7 @@ Gideon didn't turn around at once. He sat on the crate with the Winchester acros
 
 She closed her eyes. It came back easier than she wanted it to.
 
-The afternoon of the wedding. Lyman's study, the curtains open on snow, the Hall's safe in the corner shut tight. He'd sent the maid out. On the desk was a flat dark box with a brass plate on the lid, and he'd opened it toward himself so she saw only the lid at first. Then he'd lifted out a little gun with a white ribbon already tied on the grip, and turned the box a quarter turn while he did it, and she had seen inside.
+The afternoon of the wedding. Lyman's study, the curtains open on snow, the Hall's safe in the corner shut tight. He'd sent the maid out. On the desk was a flat dark box with a brass plate on the lid. He'd opened it toward himself so she saw only the lid at first. Then he'd lifted out a little gun with a white ribbon already tied on the grip, and turned the box a quarter turn while he did it, and she had seen inside.
 
 Green velvet. Two shapes pressed into it. One empty now. One not.
 
@@ -50,7 +50,7 @@ She looked at the little gun in his palm. No. 2. Somebody had owned No. 1 that n
 
 Out in the shed, a horse screamed.
 
-It wasn't a whinny. It was the high, ripping sound a horse makes when something is wrong, and the other horse took it up, and the sound came through the wall and the wind together.
+It wasn't a whinny. It was the high, ripping sound a horse makes when something is wrong. The other horse took it up, and the sound came through the wall and the wind together.
 
 Gideon was on his feet with the lantern before the second scream. He set the derringer back on the shelf by her. "That's the bay. He's kicked the boards before. I'll take the lantern out and look."
 
@@ -64,14 +64,14 @@ He stopped with his hand on the bar.
 
 "Sit down," she said. "Let me tell you his face while I still have it."
 
-The horse screamed again. Gideon stood between the door and the bunk with the lantern unlit in one hand, and the bar under the other, and she saw him want both things at once: the horses, and the face.
+The horse screamed again. Gideon stood between the door and the bunk with the lantern unlit in one hand. The bar was under the other. She saw him want both things at once: the horses, and the face.
 
 "The bay first," he said. "Then the face."
 
 "The bay will scream whether you're there or not."
 
-The lantern swung a little in his hand. The wood stood along the wall, thirty-odd sticks, and the oil in the lantern was half gone, and the derringer lay on the shelf at her elbow, warm from his palm.`,
-  textHot: `[player_name] sat up in the robe, and the fur slid off her shoulders, and the cold of the room took her through her shirtwaist like a hand laid flat on her back.
+The lantern swung a little in his hand. The wood stood along the wall, thirty-odd sticks, and the oil in the lantern was half gone. The derringer lay on the shelf at her elbow, warm from his palm.`,
+  textHot: `[player_name] sat up in the robe, and the fur slid off her shoulders. The cold of the room took her through her shirtwaist like a hand laid flat on her back.
 
 "Where's its twin sleeping tonight?" she said.
 
@@ -79,7 +79,7 @@ Gideon turned on the crate. His eyes went to her shoulders, bare to the cold, an
 
 She let them. Her knee came to rest against his thigh through the robe.
 
-She didn't move it. The ropes held them tipped together, and the stove light lay across the both of them, and for a moment she forgot what she had asked. Her knee was warm where it touched him. The rest of her was cold. All the feeling she had seemed to have gone into that one place, the size of a palm, where the fur pressed her against his leg.
+She didn't move it. The ropes held them tipped together, and the stove light lay across the both of them. For a moment she forgot what she had asked. Her knee was warm where it touched him. The rest of her was cold. All the feeling she had seemed to have gone into that one place, the size of a palm, where the fur pressed her against his leg.
 
 "Somewhere somebody put it," he said. "That's all I know for sure."
 
@@ -139,9 +139,9 @@ The horse screamed again. He stood between her and the door with the lantern in 
 
 "The bay will scream whether you're there or not."
 
-The lantern swung in his fist. The cold had come back into the place on her knee where his hand had been, and she pressed her own palm there, and the derringer lay on the shelf at her shoulder, still warm from his.`,
+The lantern swung in his fist. The cold had come back into the place on her knee where his hand had been, and she pressed her own palm there. The derringer lay on the shelf at her shoulder, still warm from his.`,
   choices: [
-    { id: "scene6a", text: "Describe the dead man so he can say who it was", textHot: "Pull him back down beside you on the bunk and describe the dead man so he can say who it was" },
-    { id: "scene6f", text: "Let him take the lantern out to the horses alone", textHot: "Let him take the lantern out to the horses alone, and keep your hand on the place his left" }
+    { id: "scene6a", text: "Describe the dead man so he can say who it was", textHot: "Pull him back down and describe the dead man to him" },
+    { id: "scene6f", text: "Let him take the lantern out to the horses alone", textHot: "Let him take the lantern out alone, and keep your hand where his was" }
   ]
 };

@@ -8,7 +8,7 @@ The point was blunt. She wrote on the empty line in the small upright hand a St.
 
 Pettibone read it. He looked at her once, the way a teller looks at a note he knows will not be honored, and laid two fingers on the key.
 
-The key began to talk. It was a dry, quick sound, a cricket in a cupboard, and the rag under the sounder arm turned the answer into a soft tapping like a fingernail on cloth. She watched his hand. She had never seen her name leave a room without her. It went out under that old man's fingers, letter by letter, into the wire strung along the tracks, and somewhere past the mountains another man in shirtsleeves was writing it down.
+The key began to talk. It was a dry, quick sound, a cricket in a cupboard. The rag under the sounder arm turned the answer into a soft tapping like a fingernail on cloth. She watched his hand. She had never seen her name leave a room without her. It went out under that old man's fingers, letter by letter, into the wire strung along the tracks. Somewhere past the mountains another man in shirtsleeves was writing it down.
 
 Gideon stood at the window with his back to the room and watched the section house. He said nothing about the name.
 
@@ -24,13 +24,13 @@ Across the tracks a second lamp came on, and a door banged.
 
 "Now," Gideon said.
 
-They went out the back of the depot. The horses behind the coal shed were white to the hocks. As she swung up, the big black in the stock pen lifted its head and called after the mare, a long ringing sound in the dark, and she heard the section house door open on it.
+They went out the back of the depot. The horses behind the coal shed were white to the hocks. As she swung up, the big black in the stock pen lifted its head and called after the mare, a long ringing sound in the dark. She heard the section house door open on it.
 
 Gideon didn't take the wagon road. He took them east across the flats at a trot, into a dry wash, and up it, the banks closing in on both sides. "Kimbrough rides for the O-Bar at first light," he said. "I'd like to be behind a hill when he does."
 
 By full light the snow had stopped being weather and become the world. There was no sky, no ground, only the mare's ears and the dark shape of his back. Twice he got down to lead. Once he stopped dead, and she saw why: a steer standing in the wash with its head down and its eyes frozen shut, alive, waiting. They went around it. Neither of them spoke of it.
 
-They struck Lodgepole Creek above the ranch in the early afternoon and turned up it. Nine miles. The coulee walls came up gray on both hands and went away again in the blowing white, and the last of it was on foot, his rope tied from his saddle horn to her wrist.
+They struck Lodgepole Creek above the ranch in the early afternoon and turned up it. Nine miles. The coulee walls came up gray on both hands and went away again in the blowing white. The last of it was on foot, his rope tied from his saddle horn to her wrist.
 
 The line camp was a single room cut back into the bank, its rear wall raw earth. One bunk strung with rope. A sheet-iron stove. A coffee can wedged in the rafters, which he looked at once and not again. He had the stove going before she could feel her hands.
 
@@ -60,7 +60,7 @@ She held the cup and didn't drink. After was the study, and the safe standing op
 
 She looked at the stove door, at the red line around it.
 
-There had been a man at the kitchen door during the wedding supper. She hadn't thought of him for three weeks, and she had thought of him all morning on the mare: a thin man in the lamplight, wet with snow, asking for Lyman. Spectacles. Cuffs gone gray with ink. She had looked at him across the hall over a plate of oysters and thought him a clerk with bad manners.
+There had been a man at the kitchen door during the wedding supper. She hadn't thought of him for three weeks. She had thought of him all morning on the mare: a thin man in the lamplight, wet with snow, asking for Lyman. Spectacles. Cuffs gone gray with ink. She had looked at him across the hall over a plate of oysters and thought him a clerk with bad manners.
 
 She could give Gideon that face. It was the one thing she had that wasn't a shadow.
 
@@ -70,16 +70,16 @@ Gideon tore the flyleaf out of the almanac on the wall. He took a stub of pencil
 
 "Wood for three days," he said, as if she had asked again. "Light for less."
 
-The lantern burned small and blue. The wind came down the coulee and hit the wall behind her, and she felt it through the earth. He waited with his forearms on his knees, and the paper lay white on the crate, and her name was already in Helena and on its way to Lodestone in another man's hand.`,
+The lantern burned small and blue. The wind came down the coulee and hit the wall behind her, and she felt it through the earth. He waited with his forearms on his knees, and the paper lay white on the crate. Her name was already in Helena and on its way to Lodestone in another man's hand.`,
   textHot: `Her fingers closed on the pencil under his, and for a moment both their hands were on it.
 
-His were cold. Hers were colder. She felt the calluses along his palm and the two smooth fingertips where the frost had taken the skin once, and then he let go, and the pencil was hers.
+His were cold. Hers were colder. She felt the calluses along his palm and the two smooth fingertips where the frost had taken the skin once. Then he let go, and the pencil was hers.
 
 She bent over the desk. Her back ached from twelve miles in the saddle, and the ache went down into her hips when she leaned. She wrote on the empty line, small and upright: [player_name] STROUD, WIFE OF L. STROUD, LODESTONE. Her hand cramped on the last letters. She made it finish them.
 
 Pettibone read it and laid two fingers on the key.
 
-The key ticked under his hand, quick and dry. She felt each click in her teeth. Her name was going out of the room, letter by letter, along the wire, and she stood there with her knees shaking under her skirt and felt as if something were being drawn out of her on a thread.
+The key ticked under his hand, quick and dry. She felt each click in her teeth. Her name was going out of the room, letter by letter, along the wire. She stood there with her knees shaking under her skirt and felt as if something were being drawn out of her on a thread.
 
 Gideon was at the window behind her. She could feel exactly where he stood. Every time the key stopped, she heard him breathe.
 
@@ -87,7 +87,7 @@ Pettibone finished and copied the message into a ledger in a careful clerk's han
 
 Across the tracks a door banged.
 
-Gideon's hand found the small of her back. It stayed there all the way out through the depot's back room and into the snow, a flat warm weight through her coat, and she leaned into it without meaning to and felt it press back.
+Gideon's hand found the small of her back. It stayed there all the way out through the depot's back room and into the snow, a flat warm weight through her coat. She leaned into it without meaning to and felt it press back.
 
 The black horse in the pen screamed after the mare as they rode out.
 
@@ -113,7 +113,7 @@ She knew what she had. She had his heart under her hand. Gideon was thirty-five,
 
 He took his hands away from the coat first. She left hers there a breath longer, then drew them out, and the cold room touched her palms at once.
 
-Later she sat on the bunk in the buffalo robe with her skirt steaming on the rail, and he sat on the crate with his knees almost touching the robe, and asked her.
+Later she sat on the bunk in the buffalo robe with her skirt steaming on the rail. He sat on the crate with his knees almost touching the robe, and asked her.
 
 "You signed it. Now you're a witness. A judge will want the window, the hour, the distance. What you saw and what you didn't. What you did after."
 
@@ -133,9 +133,9 @@ He tore the flyleaf from the almanac on the wall and squared a pencil stub with 
 
 "Wood for three days," he said. "Light for less."
 
-The lantern burned blue. Her hands were warm inside his. Her name was in Helena, and on its way to Lodestone in another man's hand, and the blank paper waited on the crate with the pencil laid across it.`,
+The lantern burned blue. Her hands were warm inside his. Her name was in Helena, and on its way to Lodestone in another man's hand. The blank paper waited on the crate with the pencil laid across it.`,
   choices: [
-    { id: "scene6a", text: "Tell him the dead man's face, down to the ink on his cuffs", textHot: "Keep your hands in his and give him the dead man's face, down to the ink on the cuffs" },
-    { id: "scene6b", text: "Tell him about the carriage house and nothing about the safe", textHot: "Tell him the carriage house with his hands around yours, and keep the safe to yourself" }
+    { id: "scene6a", text: "Tell him the dead man's face, down to the ink on his cuffs", textHot: "Keep your hands in his and give him the dead man's face" },
+    { id: "scene6b", text: "Tell him about the carriage house and nothing about the safe", textHot: "Tell him about the carriage house, and keep the safe to yourself" }
   ]
 };

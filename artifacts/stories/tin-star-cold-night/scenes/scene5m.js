@@ -10,7 +10,7 @@ Gideon didn't move from the stove. The heat stood off the iron behind him, and h
 
 "I can't say it plainer." She was sitting on the edge of the bunk with her feet wrapped in his flannel shirt and her hands in her lap. "Lyman ruined you. I'm Lyman's wife. You pulled me out of a creek and brought me up here and you've been kind to me every minute, and I'd like to know whether you'd have done it for a cook named Gage who belonged to nobody."
 
-She was twenty-six. She had married a man for a torn-up note, with her eyes open, and she had promised herself on the landing that night that she would never again let a man be kind to her without knowing what the kindness cost.
+She was twenty-six. She had married a man for a torn-up note, with her eyes open. She had promised herself on the landing that night that she would never again let a man be kind to her without knowing what the kindness cost.
 
 Gideon was thirty-five, and he had told her already that he didn't know. She watched him decline to say it again.
 
@@ -36,11 +36,11 @@ She had heard men say many things to her. Lyman had told her she was the finest 
 
 "I know it is."
 
-She put her hand out. She didn't plan it. She laid her fingers along his jaw, where the stubble was coming in rough, and he went still the way he had gone still when she said Lyman's name, only it was a different stillness. She could feel his pulse under her fingertips, just below his ear. It was going fast.
+She put her hand out. She didn't plan it. She laid her fingers along his jaw, where the stubble was coming in rough. He went still the way he had gone still when she said Lyman's name, only it was a different stillness. She could feel his pulse under her fingertips, just below his ear. It was going fast.
 
 He leaned in, or she did. Afterward she couldn't say which.
 
-His mouth was dry and warm and chapped from the cold, and he kissed her the way he had lain down on the creek ice, slowly, testing what would hold. She held still under it. Then she didn't. Her hand went from his jaw into his hair, and she heard herself make a small sound, and his hand came up and closed on her wrist.
+His mouth was dry and warm and chapped from the cold. He kissed her the way he had lain down on the creek ice, slowly, testing what would hold. She held still under it. Then she didn't. Her hand went from his jaw into his hair, and she heard herself make a small sound. His hand came up and closed on her wrist.
 
 He drew back. Not far. An inch.
 
@@ -52,7 +52,7 @@ She sat with her hand still in his hair and his fingers around her wrist and her
 
 "I mean to." He let go of her wrist, slowly, and sat back on the crate, and she took her hand back into her lap. "You asked me plain. That's the plainest I've got."
 
-The kiss sat in the room between them. She could still feel it on her lips, and it changed nothing and everything, and she was angry at it and glad of it in the same breath.
+The kiss sat in the room between them. She could still feel it on her lips. It hadn't changed a thing she could name. She was angry at it and glad of it in the same breath.
 
 She looked at the stove. At the frost on the window. At the pencil stub sticking out of the breast pocket of his coat on the peg, where he kept the tally book he counted the widow's cattle in.
 
@@ -62,10 +62,10 @@ She looked at the stove. At the frost on the window. At the pencil stub sticking
 
 "And I'd like to know what I'm being used for." She made herself hold his eyes. "All of it. Your August. Not the half you told me."
 
-He sat a long time without answering. Outside, the wind leaned on the door and drew back and leaned again. The woodpile was going under. He had kissed her, and stopped, and told her why, and he was still sitting on the crate with his hands open on his knees as if waiting to be told which of the two things she wanted from him first.`,
+He sat a long time without answering. Outside, the wind leaned on the door and drew back and leaned again. The woodpile was going under. He had kissed her, and stopped, and told her why. He was still sitting on the crate with his hands open on his knees as if waiting to be told which of the two things she wanted from him first.`,
   textHot: `[player_name] took his face in both her hands.
 
-She hadn't known she would. Her hands knew before she did. They came up off the robe and found his jaw on both sides, rough with three days' growth, warm from the stove, and held it, and his eyes came up to hers and stayed.
+She hadn't known she would. Her hands knew before she did. They came up off the robe and found his jaw on both sides, rough with three days' growth, warm from the stove, and held it. His eyes came up to hers and stayed.
 
 "Am I your revenge?" she said. "Say it plain."
 
@@ -97,13 +97,13 @@ He kissed her once more, hard, as if he couldn't help it. Then he drew back an i
 
 Her mouth stung. Her lips felt swollen and bare. Her heart was going so hard she could feel it in her fingertips where they lay in his hair, in her knees, in the soles of her feet inside his flannel shirt. Every part of her that the creek had numbed was awake now and loud, and all of it wanted him back.
 
-She didn't move away. She stayed with her forehead against his and felt the heat come off his skin, and his breath on her lips, and the robe slipping on her shoulders. Three weeks she had lived inside her own body like a woman in a rented room, touching nothing, wanting nothing. Now she was all at once in every inch of it, and every inch was asking for the same thing.
+She didn't move away. She stayed with her forehead against his and felt the heat come off his skin. His breath on her lips, and the robe slipping on her shoulders. Three weeks she had lived inside her own body like a woman in a rented room, touching nothing, wanting nothing. Now she was all at once in every inch of it, and every inch was asking for the same thing.
 
 "Then work it out," she said against his mouth.
 
 "I mean to."
 
-He took her wrist down from his hair, slowly, and held it a moment between them. His thumb moved once over the inside of it, where her pulse was racing, and she felt that single stroke go all the way down her arm and into her belly. Then he set her hand in her own lap and sat back on the crate.
+He took her wrist down from his hair, slowly, and held it a moment between them. His thumb moved once over the inside of it, where her pulse was racing. She felt that single stroke go all the way down her arm and into her belly. Then he set her hand in her own lap and sat back on the crate.
 
 The cold came in between them. She didn't want it. Her skin went looking for him and found air.
 
@@ -121,9 +121,9 @@ His coat hung on the peg. A pencil stub stuck out of the breast pocket, where he
 
 "And I want your August first." Her voice came out low and not steady. "All of it."
 
-He didn't answer right away. His chest was still rising too fast. So was hers. The wind leaned on the door, and the stove ticked, and they sat a yard apart with the kiss still on both their mouths, waiting to see which of them would speak first.`,
+He didn't answer right away. His chest was still rising too fast. So was hers. The wind leaned on the door, and the stove ticked. They sat a yard apart with the kiss still on both their mouths, waiting to see which of them would speak first.`,
   choices: [
-    { id: "scene6m", text: "Get the pencil and write down what you saw while he holds the lamp", textHot: "Sit close in the lamplight and write down what you saw, with his hand steadying the page" },
-    { id: "scene6n", text: "Make him tell all of '84 before you say another word", textHot: "Lay your hand flat on his chest and make him tell all of '84 before you say another word" }
+    { id: "scene6m", text: "Get the pencil and write down what you saw while he holds the lamp", textHot: "Sit close and write down what you saw while he steadies the page" },
+    { id: "scene6n", text: "Make him tell all of '84 before you say another word", textHot: "Lay your hand on his chest and make him tell you all of '84" }
   ]
 };

@@ -18,7 +18,7 @@ Gideon looked at it. He left it lying. He was thirty-five, and he had a way of l
 
 Just that. Not a question.
 
-She had been ready to say it. She had the name in her mouth like a stone, and he'd taken it out before she could, and she sat with her mouth a little open and nothing to put in it.
+She had been ready to say it. She had the name in her mouth like a stone, and he'd taken it out before she could. She sat with her mouth a little open and nothing to put in it.
 
 "You knew," she said.
 
@@ -56,7 +56,7 @@ She had heard it said in the bunkhouse, behind his back, the way hands talk. *Pr
 
 "Good."
 
-She looked at the canvas. At the black stencil. At his hand, flat on the table beside it. The name was out in the room now, said by both of them, or by him for both of them, and she found that it didn't weigh what she'd thought. It weighed less. It was only a man's name, and two people at a table had it in common.
+She looked at the canvas. At the black stencil. At his hand, flat on the table beside it. The name was out in the room now, said by both of them, or by him for both of them. She found that it didn't weigh what she'd thought. It weighed less. It was only a man's name, and two people at a table had it in common.
 
 "He bought me," she said. "My father's note. Nine thousand dollars. I knew what I was doing."
 
@@ -66,20 +66,20 @@ She looked at the canvas. At the black stencil. At his hand, flat on the table b
 
 "No. You took his money and ran. I didn't take it, and I stayed." Something like humor came into his face and went out again. "I can't say which of us had the better winter."
 
-She laughed. It came out of her short and surprised and a little wild, and he looked at her as if he'd never heard the sound before, and maybe he hadn't.
+She laughed. It came out of her short and surprised and a little wild. He looked at her as if he'd never heard the sound before, and maybe he hadn't.
 
-The stove ticked down. She thought of the Milk River, frozen white from bank to bank. She thought of Lyman's face across the supper table, pleasant, patient, counting. She thought of a courtroom, and a man in a good coat at the front of it, and her own voice saying what she'd seen while he had to sit and listen.
+The stove ticked down. She thought of the Milk River, frozen white from bank to bank. She thought of Lyman's face across the supper table, pleasant, patient, counting. She thought of a courtroom, and a man in a good coat at the front of it. Her own voice saying what she'd seen while he had to sit and listen.
 
 "What do you want from him?" she said.
 
 "My name. I'd like it back clean." He picked up the canvas at last and turned it in his hands and set it down again on her side. "What do you want?"
 
-She sat with the gold on her side of the table and Gideon on his, and the one name between them, and found she knew the answer, and found she was afraid of it.`,
+She sat with the gold on her side of the table and Gideon on his. The one name between them, and found she knew the answer, and found she was afraid of it.`,
   textHot: `[player_name] knelt on the floor by the crate with the canvas in her hands and laid it across his knee, stenciled side up, and took her hands away.
 
 LODESTONE STOCKMEN'S BANK, black on yellow, on the worn wool over his thigh.
 
-The gold in it shifted with his breathing. She felt the warmth coming off his leg a hand's width from her fingers. She was twenty-six, and she was kneeling at a man's feet in a scorched skirt in a one-room cabin, and her heart was going so hard she could feel it at her temples.
+The gold in it shifted with his breathing. She felt the warmth coming off his leg a hand's width from her fingers. She was twenty-six, and she was kneeling at a man's feet in a scorched skirt in a one-room cabin. Her heart was going so hard she could feel it at her temples.
 
 She waited for him to say it.
 
@@ -107,7 +107,7 @@ She saw that go home. His jaw tightened. His hand opened on his other knee and c
 
 His voice had dropped on the last of it. She felt the drop low in her belly.
 
-She stayed where she was. The floor was hard under her knees and the boards were cold, and her skirt had pulled tight across her thighs when she knelt, and she was close enough to him now to smell the coffee on his breath and the wool of his shirt and the lye soap the widow made. The lamp was behind her. It threw her shadow up across his chest. She watched her own shadow lie on him and felt it as if it were her hands.
+She stayed where she was. The floor was hard under her knees and the boards were cold, and her skirt had pulled tight across her thighs when she knelt. She was close enough to him now to smell the coffee on his breath and the wool of his shirt and the lye soap the widow made. The lamp was behind her. It threw her shadow up across his chest. She watched her own shadow lie on him and felt it as if it were her hands.
 
 "I was city marshal in Lodestone," he said. "Till August of '84."
 
@@ -131,21 +131,21 @@ His skin was warm and rough. Under her palm, his fingers went still, then turned
 
 She laughed. It surprised her, a short wild sound in the small room, and she felt it shake through her and loosen something under her ribs. He looked at her as if he'd never heard her laugh, and she saw his eyes go to her mouth and stay.
 
-They didn't move closer. She knelt with her hand in his on the bank's canvas, on his thigh, and felt the heat of him through the wool under their joined hands, and her whole body leaned toward him without going anywhere. She thought he'd kiss her. She thought she'd let him. He only looked, and breathed, and his thumb went on moving across her knuckles, slow, as though he were learning the shape of them for later.
+They didn't move closer. She knelt with her hand in his on the bank's canvas, on his thigh, and felt the heat of him through the wool under their joined hands. Her whole body leaned toward him without going anywhere. She thought he'd kiss her. She thought she'd let him. He only looked, and breathed, and his thumb went on moving across her knuckles, slow, as though he were learning the shape of them for later.
 
 "You sat on what you knew," she said. Her voice wasn't steady.
 
 "I did. You've got a right to be angry."
 
-"I am." She didn't take her hand back. She was angry and she was warm, all through, both at once, and her body held the two of them together without any trouble at all. Her fingers tightened in his. His tightened back. "What do you want from him?"
+"I am." She didn't take her hand back. She was angry and she was warm, all through, both at once. Her body held the two of them together without any trouble at all. Her fingers tightened in his. His tightened back. "What do you want from him?"
 
 "My name. Clean." His fingers tightened on hers. "What do you want?"
 
 She thought of the Milk River, white from bank to bank. She thought of Lyman's pleasant face at the head of his table. She thought of a courtroom, and her own voice in it, and Lyman made to sit still and listen.
 
-The stove ticked. She knelt at his knee with her hand in his and his name and hers and her husband's all said now, all out in the warm room, and she found she knew what she wanted, and the knowing went through her like heat.`,
+The stove ticked. She knelt at his knee with her hand in his and his name and hers and her husband's all said now, all out in the warm room. She found she knew what she wanted, and the knowing went through her like heat.`,
   choices: [
-    { id: "scene6o", text: "Tell him you mean to be past the Milk River by February", textHot: "Keep your hand in his and tell him you mean to be past the Milk River by February" },
-    { id: "scene6p", text: "Tell him you want to see Stroud's face when you say it in court", textHot: "Lean in close and tell him you want to see Stroud's face when you say it in court" }
+    { id: "scene6o", text: "Tell him you mean to be past the Milk River by February", textHot: "Tell him you mean to be past the Milk River by February" },
+    { id: "scene6p", text: "Tell him you want to see Stroud's face when you say it in court", textHot: "Lean in and say you want to see Stroud's face in court" }
   ]
 };
