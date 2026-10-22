@@ -46,7 +46,7 @@ He's grayer. He's thinner in the face. He's wearing a fire company T-shirt you d
 
 "Sit down," he says. "These are almost ready."
 
-You sit at the little table on the deck. He puts a plate in front of you. Eggs, onions, toast from the grill with black marks on it. He doesn't sit down. He stands there with the spatula and watches you start, and you start, and it's exactly as good as you remember, and your eyes sting.
+You sit at the little table on the deck. He sets a plate down in front of you. Eggs, onions, toast from the grill with black marks on it. He doesn't sit down. He stands there with the spatula and watches you start, and you start, and it's exactly as good as you remember, and your eyes sting.
 
 "How did you know?" you say.
 
@@ -125,7 +125,7 @@ He's grayer. He's thinner in the face. He's wearing a fire company T-shirt you d
 
 "Sit down," he says. "These are almost ready."
 
-You sit at the little table on the deck. He puts a plate in front of you. Eggs, onions, toast from the grill with black marks on it. He doesn't sit down. He stands there with the spatula and watches you start, and you start, and it's exactly as good as you remember, and your eyes sting.
+You sit at the little table on the deck. He sets a plate down in front of you. Eggs, onions, toast from the grill with black marks on it. He doesn't sit down. He stands there with the spatula and watches you start, and you start, and it's exactly as good as you remember, and your eyes sting.
 
 "How did you know?" you say.
 
