@@ -103,7 +103,7 @@ Somewhere a vent kicked on and blew cool air across [player_name]'s damp spine. 
 
 Neither noun stuck as a decision. Both stuck as sensation. Soft alibi had returned to want like a fever returning to a body that had only pretended to recover. Printouts slid to the floor in a slow fan. Neither of them bent to save the briefing.
 
-"Decide before I forget how to stop," Nolan said into her mouth's corner. "Glass only — or hangar chase with your taste still on my hand."
+"Tell me to stop and I'll stop," Nolan said into the corner of her mouth.
 
 She held his wrist where it owned her chest and shook, undecided, gloriously ruined mid-briefing. Friday sat somewhere outside the glass, irrelevant for one more unfinished breath.
 

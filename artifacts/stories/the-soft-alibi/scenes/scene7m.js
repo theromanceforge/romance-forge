@@ -2,104 +2,144 @@ export default {
   id: "scene7m",
   layer: 7,
   title: "Raid Consequence",
-  text: `Raid consequence arrived after soft held.
+  text: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish, and by two in the afternoon [player_name] had been sitting in it for an hour with her coat still on, because she couldn't seem to get warm.
 
-[player_name] had walked hangar nine with Nolan Greer as cover — soft story held through the breach the way Marcus Pell had asked. Raid maps had still lived on a Crownspire table then. Jet idle since February. Manifest V. GREER. Blank second seat. Desk messages half-read. Boot sounds survived. Soft had not broken in fuel air. Soft had held.
+That morning the police had raided Hangar nine. She had been there. She had walked the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes of paper out to their vans, and she had said, when a young constable with a notebook asked her, exactly what Marcus Pell had told her to say. That Mrs. Greer was travelling. That the jet was grounded for maintenance. That she was a neighbor, here as a friend, and knew nothing else.
 
-Now fluorescent consequence found them in a Crownspire service lounge that smelled like coffee and fear. Detective Imani Brooks's homicide interest rose without a corpse on the table. Rhea Quinn's ash had pointed here. Lieutenant Rasmussen still wanted a name by Friday. Soft held through the raid had bought minutes, not mercy.
+The story had held. Nobody had arrested anybody. The vans had driven away.
 
-"Soft held keeps the board breathing for an hour," Nolan said, mid-forties bruised by pressure if not by spectacle, cufflinks dull. "Soft dropped would have spent us into public storm already. Holding was not innocence. Holding was a choice with hangar cold still on our coats."
+She felt sick. All the way back in the car she had watched the airfield fence slide past and heard her own voice saying travelling, over and over, calm and pleasant, the voice of a woman who had rehearsed. She had not known she could sound like that. She was not sure she liked knowing it now.
 
-[player_name] tasted fuel on the back of her tongue. Soft alibi had fingerprints on raid air. Halden Row lease. GM-0417. Zurich. Delivered. Silence as deliverable. Calloway support-housing. Sealed V. Small bag. Capped perfume. Board letterhead. All of it louder after a breach soft had refused to shatter.
+Nolan sat across from her at the scratched laminate table, his tie loosened, staring at a paper cup he hadn't drunk from. Rhea Quinn had brought them down here through the loading bay to keep them out of the lobby, where two reporters had already turned up asking questions. Rhea had gone back upstairs. The door was shut. A strip light buzzed overhead.
 
-"Answer for the raid at the inquiry," Nolan said quietly. "Walk into sworn questions with soft still on your mouth as cover that held. Or hide across the hall while the story breaks — twelve steps, your door, my door. Soft spent in private while lobby and board invent the public version."
+"You did well," Nolan said quietly. "Pell will be pleased."
 
-Across the hall waited with colder sheets and clearer conscience she no longer believed. Here, soft asked whether pliable evidence still fit after she had worn it into hangar nine on purpose.
+"I lied to a policeman."
 
-Brooks would prefer sworn soft. Pell would prefer sealed soft. Nolan wanted her soft and choosing him anyway. Soft unfinished between inquiry answer and hallway hide, pulse loud, fate contested, raid still cold in her sleeves.
+"You told him what I told you was true." His mouth twisted. "What I've been telling myself for months."
 
-[player_name] looked at his mouth, at the service lounge glass, at her own hands that had touched plane-desk plastic while soft held. Answer — or hide. Soft still had not picked which consequence got to own the next hour of a story she had kept intact through fuel and fear.
+"Do you still believe it?"
 
-Holding soft through the raid had felt like walking a thin metal beam over fuel stains while Nolan's silence braced her from behind. Soft had kept Brooks's name out of her mouth in the hangar as Pell wanted. Soft had kept her hands steady on plane-desk plastic. Soft had not screamed when the boot sounded. Soft held. Soft paid for holding with consequence fluorescent and polite as a knife.
+He didn't answer.
 
-Now in the lounge [player_name] watched Rhea pass the glass corridor without looking in, brass key flashing like a small guilty sun. Soft understood building loyalty as weather prediction again. Soft asked Nolan whether inquiry would eat the hold and turn cover into confession. Soft asked whether hiding across the hall would turn the hold into rumor with better sheets. He said both eats were real. Soft hated the menu and still had to order.
+The door opened and Detective Imani Brooks came in, alone, her coat damp from the rain. She looked at the two of them, and the cold coffee, and the strip light, and sat down at the end of the table without being asked.
 
-She catalogued her coat sleeves for hangar grit and found a gray fleck that might have been ash memory or real dust. Soft laughed once without music. Soft put the fleck on the table between them like exhibit A of having been somewhere money preferred blank. Answer at inquiry meant carrying that fleck into sworn light. Hide across the hall meant washing it off in her sink while the story broke without her face attached. Soft unfinished between those cleansings.
+"Travelling," she said. "Grounded for maintenance." She took out her notebook but didn't open it. "My constable wrote it all down very neatly. I read it in the car."
 
-Nolan's hand found hers on the table, public enough for the lounge camera dome, private enough to shake her. Soft squeezed back. Soft thought of step nine and first kiss and how far soft had walked past kisses into logistics and fuel. Soft still loved him. Soft still feared becoming Rasmussen's Friday name after doing the brave soft thing. Soft looked at inquiry's door and the hallway's door and did not step.
+[player_name] looked at the table.
 
-Pell texted a single word: held? Soft showed Nolan. Soft typed nothing back yet. Soft let the question sit like a third person in the lounge. Held was true. Held was not finished. Held still required a next noun — answer or hide — before soft could claim the raid as anything but a cold coat smell and a pulse.
+"I'm not here to charge anyone," Brooks said. "I'm here to tell you what we found. Which is nothing. No body. No blood. No luggage. A jet that hasn't moved since February and a plane desk that's been wiped very clean." She paused. "Too clean. Somebody went through that booth with a cloth before we got there. Somebody knew we were coming."
 
-Soft asked for the lounge door to stay closed while they decided. Nolan nodded to Rhea through glass once — a silent request — and somehow the corridor emptied. Soft marveled at money's small weather controls and hated needing them.
+Nolan's cufflinks clicked once against the table.
 
-Answer at inquiry meant soft walking into questions about why cover held, who told soft to hold. What soft saw on a plane desk when blank seats stared back. Hide across the hall meant soft letting the story break with her face unattached while Nolan's nearness reattached every private hour. Soft weighed both and found no light option.
+"Pell," he said.
 
-She stood. Soft coat still cold at the cuffs. Soft looked at Nolan until looking hurt. Soft almost said inquiry. Soft almost said hallway. Soft said nothing and let the almost be audible in the way her hand tightened on his.
+"I didn't say that." Brooks looked at [player_name]. "But I'll say this. You stood in that hangar this morning and gave my officer a story you didn't believe. I could see it in your hands. That's going to cost you, sooner or later. Better you set the price than somebody else."
 
-Soft took one more breath measured against the room's hum. Insufficient for courage. Exactly sufficient for honesty about not being ready to speak yet.
+She stood up and put the notebook away.
 
-She bit her lip until she tasted copper and resolve braided. Soft still withheld the noun. Soft still belonged to an unfinished hour that refused cheap endings.`,
-  textHot: `Raid consequence hit [player_name] as leftover hangar cold on her nipples and leftover soft heat between her legs.
+"Lieutenant Rasmussen is waiting on a name for Friday," she said at the door. "He's not getting yours from me. But he's not a patient man."
 
-She had held. Soft story through the breach. Pell's asked-for cover. Nolan at her back in fuel air. Jet idle. V. GREER. Blank seat. Desk half-read. Boot survived. Soft not broken. Soft held — and holding had left her soaked and shaking in a Crownspire service lounge under fluorescent consequence.
+When she had gone the room was very quiet.
 
-Brooks colder without corpse. Rhea's ash. Rasmussen Friday. Soft minutes bought, not mercy.
+[player_name] put her hands flat on the laminate to stop them shaking. Nolan reached across and laid his own over them. His palm was warm, and she held still under it.
 
-"Holding was not innocence," Nolan said, dull cufflinks, body close enough that soft felt hangar memory in his coat. "Holding was a choice. Soft dropped would be storm already. Soft held still has to pick the next teeth."
+Ten minutes later, Pell came down. He brought no lawyers and no folders, only his phone, and he didn't sit.
 
-[player_name] tasted fuel and his cologne. Soft fingerprints on raid air. Known map loud: Halden Row, GM-0417, Zurich, Delivered, silence-as-deliverable, Calloway, sealed V, small bag, capped perfume, board letterhead. Soft recited while her cunt ached from adrenaline and nearness braided.
+"The board has convened a conduct review. Thursday, ten o'clock, fortieth floor. Aldous Crane is chairing. They want you both." He looked at [player_name]. "You'll be asked about this morning. I'd advise you to say exactly what you said in the hangar."
 
-"Answer for the raid at the inquiry," Nolan murmured, mouth almost on hers, "soft still on your tongue as cover that held. Or hide across the hall while the story breaks — twelve steps, doors, private spend while lobby invents us."
+Nolan didn't move. "What else?"
 
-Soft unfinished between sworn answer and hallway hide. Soft wanting his thigh. Soft wanting not to become Rasmussen's easy name after doing the brave soft thing in hangar dark.
+"The press have the raid. It'll be on every channel by six. There are vans on the street already." Pell put his phone away. "I'd stay out of the lobby tonight. Both of you."
 
-She pulled his hand under her coat to her waist, then lower, proving how holding had wrecked her. Nolan hissed. Soft hissed back.
+He went out. The door closed behind him with a soft hiss.
 
-"Pick," Nolan said, fingers pressing once over her skirt seam. "Inquiry teeth — or across-the-hall dark while I finish what fuel started. Soft held. Soft still has to spend the hold."
+[player_name] sat there with Nolan's hand over hers and felt the day settle on her shoulders like a wet coat.
 
-Fluorescent light. Coffee smell. Soft shaking on his hand, raid cold in her sleeves, fate open, sentence unsaid.
+She thought of Thursday. A long table on the fortieth floor, Crane at the head of it, and a chair at the end for her, where she would sit and be asked whether she had lied this morning. She could feel already how her face would burn.
 
-Holding soft through the raid had felt like walking a beam over fuel. Nolan's silence braced her hips from behind. Her cunt hummed traitorously at danger. Soft kept Brooks unnamed in hangar air. Soft kept hands steady on desk plastic. Soft swallowed boot-fear. Soft held. Soft paid with fluorescent consequence that licked her nipples through her blouse like a rude god.
+She thought of the evening. Vans on the street, cameras at the doors, her small apartment upstairs with its secondhand rug and its lock, twelve steps across the hall from his.
 
-Rhea passed the glass without looking, brass key flashing; soft clenched anyway. Soft asked if inquiry would eat the hold into confession and if hallway hide would turn hold into rumor with better sheets and his mouth. He said both eats were real and put his thigh between hers under the table where the camera dome might guess. Soft hated the menu and ground on it.
+"I don't want to hide," she said.
 
-Hangar grit on her sleeve became exhibit A between them. Soft laughed without music. Answer meant fleck into sworn light with soft still wet from adrenaline. Hide meant washing fleck in her sink while story broke and Nolan fucked the hold out of her in private dark. Soft unfinished between cleansings, rubbing his knee.
+"Nor do I." He turned her hand over under his and held it. "But I don't want you on every front page by morning."
 
-His hand on hers shook her; soft squeezed; soft remembered step nine; soft loved; soft feared Friday name after brave soft. Soft stared at inquiry door and hallway door and stayed seated on wanting.
+The strip light buzzed. Somewhere above them, the building's lifts went up and down, carrying people who did not know yet what had happened at Hangar nine.
 
-Pell's text: held? Soft showed Nolan, then put his hand under the table against her heat to prove held was not calm. Soft typed nothing. Soft let held sit as third person. Held true. Held unfinished. Held needing answer or hide before soft could claim the raid as more than cold coat and throbbing pulse.
+She looked at their joined hands on the scratched table. She could feel the pull of Thursday, of standing up in that long room and answering for what she had said. And under it, stronger tonight, the pull of her own front door, and the lock, and the man across the table, and one more evening when nobody could reach them.`,
+  textHot: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish, and by two in the afternoon [player_name] had been sitting in it for an hour with her coat on, because she couldn't seem to get warm. Her fingers were still white at the tips.
 
-She mouthed inquiry, then hallway, testing both on her tongue against his fingers' pressure. Soft almost came from the test. Soft stopped herself because climax before choice felt like theft from the morning. Soft shook, unfinished, fluorescent, raid-cold, deciding.
+That morning the police had raided Hangar nine. She had been there, walking the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes out to their vans. When a young constable with a notebook asked her, she had said exactly what Marcus Pell had told her to say. Mrs. Greer was travelling. The jet was grounded for maintenance. She was a neighbor, here as a friend, and knew nothing else.
 
-Soft asked for the door closed. Nolan nodded at Rhea. Corridor emptied. Soft hated money weather and used it anyway. Then she climbed into his lap in the lounge chair like consequence had a dress code and she was done obeying it. Soft coat cold at cuffs; soft cunt hot on his thigh.
+The story had held. The vans had driven away.
 
-Inquiry meant questions about why cover held, who ordered hold, what soft saw when blank seats stared. Soft answering while wet under oath light in imagination. Hallway hide meant story breaking unattached while Nolan reattached every private hour with his mouth. Soft weighed both grinding.
+Her stomach churned. She could still taste the lie, metallic, at the back of her tongue. All the way back in the car she had heard her own voice saying travelling, calm and pleasant, and felt her skin crawl under her clothes as if it wanted to get away from her. She had pressed her knees together hard and stared at the fence sliding past and not trusted herself to speak.
 
-She stood only to sit harder. Soft looked until looking hurt. Soft mouthed inquiry, mouthed hallway, said nothing, tightened her hand on his cock over wool to make the almost audible. Soft unfinished, raid-cold, fluorescent, deciding on his body.
+Nolan sat across the scratched laminate table, tie loosened, staring at a paper cup he hadn't touched. Rhea Quinn had brought them down through the loading bay to keep them out of the lobby, where reporters were already asking questions. A strip light buzzed overhead.
 
-Soft took one more breath measured against his pulse. Insufficient for climax. Exactly sufficient for honesty about not being ready to speak the noun while shaking on the edge.
+"You did well," he said quietly. "Pell will be pleased."
 
-She bit her lip until she tasted copper and want braided. Soft still withheld. Soft still dripped. Soft still belonged to an unfinished hour that refused cheap endings.
+"I lied to a policeman."
 
-Soft climbed off his lap only far enough to straddle one thigh still. Coat open. Blouse askew. Fluorescent light making soft look like evidence she was tired of hiding. Soft put his palm flat on her stomach, then lower, guiding without shame.
+"You told him what I've been telling myself for months."
 
-"Inquiry," she tested, and her hips jerked.
+"Do you still believe it?"
 
-"Hallway," she tested, and her eyes wet.
+He didn't answer.
 
-Nolan kissed each word off her mouth without letting either stick as decision. Soft cursed him lovingly. Soft held soft through a raid and still had to spend the hold on teeth or dark. Soft unfinished in the lounge with raid cold in her cuffs and want loud under Rhea's distant weather control. Friday leaning on glass. Fate open. Sentence unsaid while she shook on his thigh like a held note.
+The door opened and Detective Imani Brooks came in alone, her coat damp from the rain. She sat at the end of the table without being asked.
 
-She crossed her arms only to uncross them and grab his collar. Soft did not want armor. Soft wanted a noun she could survive saying while wet. Soft had held. Soft was still holding. Soft needed the next hold to have a door.`,
+"Travelling," she said. "Grounded for maintenance. My constable wrote it all down very neatly." She didn't open her notebook. "We found nothing. No body. No luggage. A jet that hasn't moved since February and a plane desk wiped very clean. Too clean. Somebody went through that booth with a cloth before we got there."
+
+Nolan's cufflinks clicked once against the table.
+
+"Pell," he said.
+
+"I didn't say that." Brooks looked at [player_name]. "But you gave my officer a story you didn't believe. I could see it in your hands. Sooner or later that costs you. Better you set the price than somebody else."
+
+At the door she added, "Lieutenant Rasmussen is waiting on a name for Friday. He's not a patient man."
+
+When she'd gone, [player_name] put her hands flat on the laminate to stop them shaking. They shook anyway, and the tremor ran up her arms into her shoulders.
+
+"Can I take your hands?" Nolan asked.
+
+"Yes."
+
+He reached across and folded both of hers inside his. His palms were hot. He rubbed her cold fingers slowly between them, one by one, and the warmth came back into them with a tingling ache that made her bite her lip.
+
+For a while they sat like that and didn't speak. She watched his hands working on hers, the faint white scar across one knuckle, the dark hair on his wrist under the cuff, and felt something in her chest loosen that had been clenched since dawn. Her breathing slowed to match his.
+
+Ten minutes later Pell came down, with no lawyers and no folders, and didn't sit.
+
+"The board has convened a conduct review. Thursday at ten, fortieth floor. Aldous Crane is chairing. They want you both. You'll be asked about this morning. I'd advise you to say exactly what you said in the hangar." He put his phone away. "And the press have the raid. It'll be on every channel by six. Vans on the street already. I'd stay out of the lobby tonight."
+
+The door closed behind him with a soft hiss. Nolan's grip on her hands had tightened while Pell talked; she could feel the bones of his fingers pressing hers, and she pressed back until it almost hurt.
+
+She sat with her hands still held in his and felt the day settle on her like a wet coat.
+
+Thursday. A long table, Crane at the head, a chair at the end for her where she'd be asked whether she had lied. She could feel already how her face would burn, the heat crawling from her collar to her hairline under all those eyes.
+
+And tonight. Vans and cameras below, her small apartment above with its secondhand rug and its lock, twelve steps across the hall from his.
+
+"I don't want to hide," she said.
+
+"Nor do I." His thumbs stroked the insides of her wrists, where her pulse was jumping. "But I don't want you on every front page by morning."
+
+She looked down at their hands. Her fingers were warm now, and the warmth had spread, into her palms, up her arms, low into her belly where the fear had been sitting all day.
+
+The pull of Thursday was there, standing up in that long room and answering for what she'd said. And under it, stronger tonight, her whole body leaning toward her own front door and the lock, and the man holding her hands, and one more evening when nobody could reach them.
+
+The strip light buzzed. Above them, the lifts went up and down, carrying people who did not yet know what had happened at Hangar nine.`,
   choices: [
-      {
-          "id": "scene8n",
-          "text": "Answer for the raid at the inquiry",
-          "textHot": "Answer for the raid with heat still unfinished"
-      },
-      {
-          "id": "scene8o",
-          "text": "Hide across the hall while the story breaks",
-          "textHot": "Hide across the hall, his mouth still unfinished on yours"
-      }
+    {
+      "id": "scene8n",
+      "text": "Go before the board on Thursday and answer for what you said in the hangar",
+      "textHot": "Go before the board on Thursday, your face already burning, and answer for what you said in the hangar"
+    },
+    {
+      "id": "scene8o",
+      "text": "Slip upstairs with him tonight and hide behind your own door while the story breaks",
+      "textHot": "Slip upstairs with him tonight, his hands still warm on yours, and hide behind your own door while the story breaks"
+    }
   ]
 };

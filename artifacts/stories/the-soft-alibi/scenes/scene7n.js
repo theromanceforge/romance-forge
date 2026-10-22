@@ -38,7 +38,7 @@ Pell's cards waited on the cooler like a dare. Going loud would put a face — h
 
 Something inland tugged anyway. Fourteen Calloway Mews sat past the ring road with its support-housing paperwork and the upstairs light Nolan had once driven past and not stopped for. She had never been there. She wanted to know what waited behind that door. Almost as much as she wanted never to find out whether Vivienne was still alive to answer it.
 
-"Will going loud protect me?" she asked Nolan, low enough that Pell had to pretend not to listen. "Or just decorate your fall?"
+"Will going loud protect me," she asked Nolan, low enough that Pell had to pretend not to listen, "or only make your fall prettier?"
 
 "I don't know," Nolan said.
 

@@ -2,158 +2,158 @@ export default {
   id: "scene7f",
   layer: 7,
   title: "Leaked Recording",
-  text: `The recording had already left the building.
+  text: `By six the next evening, the recording had left the building.
 
-[player_name] heard her own voice — or Nolan's, or both braided — play once from Nolan Greer's phone before he killed the speaker. Soft alibi half-caught. Traveling language half-exposed. Someone had pressed send toward a prosecutor and a holding board at the same time.
+Nolan Greer played it once for her in the penthouse kitchen, from his phone, standing at the marble counter with the city going dark beyond the glass. It was only forty seconds long. Her own voice came first, low and tired, saying something about a black car at the curb. Then his, saying the word travelling as if it tasted wrong. Then a laugh that she recognized, after a second, as hers. Then nothing.
 
-"Marcus thinks he can still shape it," Nolan said. Mid-forties, cufflinks clicking once despite himself. "Brooks will treat the leak as gift or trap depending on which minute you ask her. Soft still means we choose how the board hears us. Soft does not mean private anymore."
+He switched it off.
 
-They stood in the penthouse kitchen with wine rings like exhibits on the marble. Across twelve steps, her door waited. Downstairs, Rhea's ash had already taught the building what fire did to paper. Friday still belonged to Rasmussen.
+"It went to the board's legal office at two," he said. "And to the district attorney's office at two-oh-one. From an address nobody can trace."
 
-"Who sent it?" [player_name] asked.
+[player_name] sat down on one of the tall stools because her legs had stopped wanting to hold her. The wine rings from three nights ago were still on the marble. She put her finger on one and traced it round.
 
-"If I knew, someone would already be unemployed," Nolan said. "Or worse. Pell's office. A board aide. A gray recorder that was never supposed to leave a drawer. Take your pick of nightmares."
+"Who recorded us?"
 
-She thought of Brooks offering her that gray box for Pell's office — one-party consent, a smile. She had not taken it. Someone else might have invented a twin.
+"Somebody with a phone in a room we thought was empty." His jaw was tight, and the cufflinks on his wrists clicked once against the counter. "Pell's office. A board aide. A cleaner who was paid. It doesn't much matter now. It's out."
 
-The leak carried enough to rhyme with Halden Row. With Zurich on Vivienne's authorization through Pell's login. With hotel holds Nolan signed. With GM-0417 at eleven fifty-eight. Not enough to settle leave, pay, death, or staging. Enough to spend soft into public teeth.
+"What does it prove?"
 
-"Let Pell confess partially," Nolan said, voice low. "Hangar teeth. Fixer mouth. He gives the board a controlled burn and keeps the worst folders closed. Or you wear the holding-chain wire deeper — listening that incriminates the chain above him, soft as jewelry and twice as sharp."
+"Nothing," he said. "That's what frightens me. It proves nothing and it suggests everything. Two people talking about my wife's last night in voices that sound like they're hiding something."
 
-[player_name] paced once. "Partial confession protects him."
+She thought about where they had been sitting when they said those things. Here, probably, at this counter, late, with a bottle open and the lights low, believing the room was theirs. She looked around the kitchen now as if it belonged to someone else: the steel fridge, the shelf of cookbooks nobody used, the vent above the hob. Any of it could have been listening.
 
-"Partial confession may protect you," Nolan said. "Deeper wire may protect the truth. I have stopped pretending those are the same kindness."
+She thought about the forty seconds. The black car. The word travelling. The laugh. She could hear exactly how a stranger would hear it: a neighbor and a husband, sharing a joke about a missing woman.
 
-Greer Meridian's gospel hummed under the leak: the silence is the deliverable. Playback had just taught silence a new enemy. The sealed V still sat unopened upstairs in the drawer logic of his life. Calloway's support-housing note still sat inland. The small bag and capped perfume still sat in her withheld hour.
+"Brooks will have it by morning," she said.
 
-"Brooks will subpoena the file by morning if the board panics," [player_name] said.
+"Brooks has it already. She called an hour ago." He put the phone face down on the marble, carefully, as if it might still be listening. "She wants to see you tomorrow. She says she's not angry. She says she has an idea."
 
-"Yes," Nolan said. "Panic is why Pell will offer teeth. Panic is why a deeper wire looks holy and suicidal at once."
+"What kind of idea?"
 
-He did not touch her. The almost was worse. Soft alibi had a waveform now. Hope and dread shared the kitchen like co-authors who hated each other.
+He hesitated. "She wants you to go into Pell's office wearing a wire. Not a recorder in your pocket this time. A proper one, taped under your clothes. She thinks Pell knows who made the recording, and why, and she thinks he'll talk to you because he thinks you're frightened."
 
-[player_name] looked at his mouth, at the dark phone, at the wine rings. Pell's controlled burn — or wire deeper into the holding chain. Neither boxed Vivienne. Both spent whatever privacy they had left.
+"I am frightened."
 
-Nolan waited with the dead speaker between them and the leak already outrunning the building.
+"I know." He came round the counter and stood beside her stool, not touching her. "So does he. That's the point."
 
-Nolan set the phone face-down as if it could still listen. "The board meets at seven if this clip spreads. Pell will offer a partial before six if we let him. A deeper wire means you walk into rooms I cannot enter with you."
+The lift chimed faintly out in the corridor, and they both went still until it passed.
 
-[player_name] braced both hands on the island. "You sound like you are already grieving a version of me."
+She thought about Pell. About sixty, silver-haired, a man who smiled when he threatened you. She thought about the thirty-eighth floor, the walnut desk, the leather chair, and a strip of tape against her skin while he looked at her across the blotter.
 
-"I am grieving privacy," Nolan said. "You are still here. That is the only mercy I trust tonight."
+"And what do you want?" she asked.
 
-She replayed the leaked fragment in her head — a laugh that was hers, a sentence of his about traveling that aged wrong. A pause that sounded like a kiss swallowed for the microphone. Soft alibi had always been theater for two. Playback made it theater for strangers.
+Nolan looked down at the marble for a while before he answered.
 
-"If Pell confesses," she said, "he will confess like a man selling silence by the ounce."
+"I want this to stop," he said finally. "I want to know where she is. I want you safe." He laughed, without humor. "None of those agree with each other."
 
-"If you wire deeper," Nolan said, "you will hear how many ounces the chain still holds. Including mine. Including Greer Meridian's favorite hymn."
+His phone buzzed on the marble. He turned it over and read the screen, and something changed in his face.
 
-Rain ticked the glass. City light laid the wine rings in gold. [player_name] thought of Brooks smiling over a gray recorder and wondered whether kindness had always been a recruitment speech.
+"Pell," he said. "He wants to come up. Tonight. Alone." He read it again. "He says he wants to explain the recording. He says he'll tell us what he knows about the hangar."
 
-"I did not take her box," [player_name] said.
+"Why now?"
 
-"Someone took something," Nolan said. "The leak has your breath in it. That is enough to spend us."
+"Because the board is frightened, and when the board is frightened Marcus gets generous." Nolan set the phone down. "He'll tell us part of it. Enough to make us grateful. Enough to keep the worst of it buried."
 
-He finally touched her wrist, brief, almost formal. The contact rearranged her breathing anyway.
+"Part is more than we have."
 
-"Pell's teeth or deeper wire," he said. "I follow either. I will not invent your courage for you while the speaker is still warm."
+"Yes."
 
-The holding board's emergency channel lit Nolan's second screen once and went dark. Panic had a user interface now.
+They looked at each other across the counter. She could see the whole shape of it in his face: the hope and the distrust, the long tiredness of a man who had been told half-truths about his own wife for months.
 
-[player_name] laughed once, ugly. Soft alibi as push notification. She wanted to throw the phone through the glass and also crawl into Nolan's shirt until Friday ended.
+[player_name] got up and went to the window. Far below, the black cars came and went at the curb outside Crownspire, just as one had on the night Vivienne left. She pressed her palm against the cold glass.
 
-Partial Pell meant hangar language offered like a bone — enough meat to distract, enough missing to keep Delivered untranslated. Deeper wire meant she would hear the hymn sung by men who thought she was still only a neighbor.
+Brooks's idea was sharp and dangerous. She would walk into Pell's office tomorrow with tape on her ribs and her heart going like a drum, and whatever he said would be caught, and whatever he did to her afterward would be done to a woman who had chosen it.
 
-She asked for water. He poured. Neither drank. Ritual for people who had run out of safer rituals.
+Pell's offer was smaller and warmer. He would sit at this counter tonight and tell them something true, and afterward they would have to weigh how much of it they believed.
 
-Across the hall the twelve steps waited like a spine. Soft could retreat there after choosing and pretend the leak was weather. Soft could not unread her own breath on a stranger's drive.
+Behind her, Nolan came and stood close. She felt the warmth of him at her back before he spoke.
 
-Nolan's hand hovered, then settled on the counter an inch from hers. Almost. Always almost. Pell's teeth or chain wire. The speaker stayed warm in imagination. She still had not picked which burn got her name.`,
-  textHot: `The recording left the building, and [player_name]'s body answered before her mind finished the damage.
+"Whatever you want," he said, "I'll be here. In the room or outside it."
 
-Nolan killed the speaker after one pass of braided voice — hers, his, soft caught mid-breath. Playback heat went straight between her legs. Shame and want, same mouth.
+She turned. He held out his hand, and she took it, and his thumb moved once across her knuckles, steadying.
 
-"Marcus still thinks he can shape it," Nolan said, close enough that cologne cut the panic. His cufflink tick ran through her like a finger. "Brooks will call it gift or trap. Soft is not private. Soft is waveform."
+"Ask Pell for a time," she said. "And ask Brooks for one too. Give me an hour to know which of them gets me."
 
-[player_name]'s back found the fridge. Cold stainless. The man close. "Who sent it?"
+He nodded and took up the phone again. She stood holding his other hand while he typed, and the night came down over the river, and somewhere in the building, somewhere she couldn't see, a stranger was listening to her laugh.`,
+  textHot: `By six the next evening, the recording had left the building.
 
-"Nightmares for hire," Nolan said. He braced a hand beside her head. "Pell's office. Board aide. A gray twin of the recorder Brooks offered you. Pick one while I can still feel you shaking."
+Nolan Greer played it once for her in the penthouse kitchen, standing at the marble counter with the city going dark beyond the glass. Forty seconds. Her own voice first, low and tired, saying something about a black car at the curb. Then his, saying travelling as if it tasted wrong. Then a laugh she recognized, after a second, as hers.
 
-She was wet. The leak should not have done that. Pressure always did. Halden Row, Zurich, GM-0417, hotel holds, silence-as-deliverable — all of it while his thigh slotted between hers and her cunt clenched around unfinished consequence.
+He switched it off. Her skin had gone hot all over, as if someone had walked in on her undressed.
 
-"Pell confesses partially," Nolan murmured against her ear, thumb counting ribs. "Hangar teeth. Fixer mouth. Or you wear the holding-chain wire deeper under silk. Both leave you soaked. Neither boxes my wife."
+"It went to the board's legal office at two," he said. "And the district attorney's office a minute later. From an address nobody can trace."
 
-[player_name] fisted his shirt. "Partial protects him."
+[player_name] sat down on a tall stool because her knees had stopped holding her. The wine rings from three nights ago were still on the marble. She traced one with a fingertip that would not stay steady.
 
-"Deeper wire may protect truth," Nolan said. He rocked once, deliberate, showing her how hard panic made him. "I stopped confusing those kindnesses."
+"Who recorded us?"
 
-Small bag. Capped perfume. Calloway euphemism. Sealed V. Soft had a soundtrack now and a man grinding patience against her.
+"Somebody with a phone in a room we thought was empty." His cufflinks clicked once against the counter. "Pell's office. A board aide. A paid cleaner. It's out."
 
-"Brooks subpoenas by morning if they panic," she gasped.
+"What does it prove?"
 
-"Yes," Nolan said. He kissed the corner of her mouth and refused the rest. "Choose the burn — Pell's controlled teeth, or wire into the chain while your body still votes for my hands."
+"Nothing. It proves nothing and suggests everything. Two people talking about my wife's last night in voices that sound like they're hiding something."
 
-Fridge hum. Dead phone. Want loud. Soft unfinished against him, leak already ahead of every door in Crownspire.
+She could hear exactly how a stranger would hear it: a neighbor and a husband, sharing a joke about a missing woman. Her stomach turned over slowly.
 
-Phone face-down. His chest close. [player_name] gripped the island until her knuckles ached and her hips still tipped toward him. "Board at seven. Pell by six. Deeper wire means rooms without me," Nolan said.
+She thought of where they must have been sitting when they said it. Here, probably, at this counter, late, a bottle open and the lights low, her bare feet hooked on the rung of this same stool, believing the room was theirs. Now the kitchen looked back at her like a stranger: the steel fridge, the shelf of unread cookbooks, the vent above the hob. Any of it could have been listening. She pulled her cardigan tighter across her breasts and still felt exposed.
 
-"You are grieving me already," she accused, breathless.
+"Brooks has it already," he said. "She called. She wants to see you tomorrow. She has an idea." He hesitated. "A wire. Taped under your clothes, into Pell's office. She thinks Pell knows who made the recording, and he'll talk to you because he thinks you're frightened."
 
-"Privacy," he corrected, mouth near hers. "You are here. Mercy enough to keep me hard and terrified."
+"I am frightened."
 
-The leaked laugh — hers — replayed behind her eyes while his thigh pressed up. A swallowed-kiss pause in the audio made her clench. Soft theater for two, now for strangers. She rubbed against him once despite herself.
+"I know. So does he."
 
-"Pell sells silence by the ounce," [player_name] said.
+She pictured it: the thirty-eighth floor, the walnut desk, tape cool against her ribs while Pell looked at her across the blotter. Goosebumps rose along her arms.
 
-"Wire weighs the chain's ounces," Nolan said, thumb under her breast. "Including mine. Including the hymn about deliverable quiet."
+"And what do you want?" she asked.
 
-Rain on glass. Gold on wine rings. Brooks's smile over gray plastic. [player_name] dragged Nolan's hand between her legs over her skirt so he could feel how playback ruined her.
+"I want this to stop. I want to know where she is. I want you safe." He laughed without humor. "None of those agree."
 
-"I refused her box," she whispered.
+He came round the counter and stood beside her stool, not touching her, close enough that she could smell soap and the day's tiredness on him. She wanted to lean her head against his arm. She kept her spine straight instead, and felt the wanting sit low and warm under her ribs where the fear was.
 
-"Someone recorded your breath anyway," Nolan said, palm pressing. "Enough to spend us. Enough to make you this wet for a man who cannot stop the file."
+His phone buzzed. He read the screen and his face changed.
 
-He kissed her hard, then stopped, cruelty as care. "Pell's teeth or deeper wire. I follow. I will not invent your courage while you throb on my hand."
+"Pell. He wants to come up tonight, alone. He says he'll explain the recording. He says he'll tell us what he knows about the hangar."
 
-Soft unfinished. Leak ahead. Fridge hum like a second recorder. She held his wrist and shook, still undecided, body loud with both futures.
+"Why now?"
 
-Second screen flashed board panic and died. [player_name] ground once on Nolan's thigh because interfaces should not be allowed to do that to a body.
+"Because the board is frightened, and when the board is frightened Marcus gets generous. He'll tell us part of it. Enough to make us grateful."
 
-Ugly laugh into his collar. Soft as push notification. She wanted the phone dead and his mouth on her cunt until Friday forgot her name.
+"Part is more than we have."
 
-Partial Pell = bone with missing marrow. Deeper wire = hymn in her ear while men assumed neighbor-only. She bit his shoulder through cloth.
+"Yes."
 
-Water poured, undrunk. His fingers finally under her skirt, over cotton, pressing the leak's aftermath into slick heat.
+[player_name] went to the window. Far below, black cars came and went at the curb, as one had on the night Vivienne left. She pressed her palm to the cold glass and felt the chill run up her arm into her chest.
 
-Twelve steps across the hall like a spine she wanted to arch on. Soft could not unread her breath on a stranger's drive. Soft could come apart on his hand and still have to choose.
+Brooks's idea was sharp and dangerous, tape on her ribs and her heart going like a drum. Pell's was smaller and warmer, a half-truth at this counter tonight. Her body could feel both: the bright adrenaline of the first prickling along her spine, the heavy, tempting relief of the second loosening her shoulders.
 
-Almost-inch closed. Palm fully on her. Pell's teeth or chain wire. Speaker-warm memory. She shook on the edge and still had not named the burn.
+Behind her, Nolan came close. She felt the warmth of him at her back before he spoke, and leaned into it without meaning to.
 
-Nolan dragged her hand to his belt and held it there so she felt the leak's effect on him — hard, furious, alive. Soft alibi as shared ruin. She stroked once through wool and stopped because finishing would be theft from the morning.
+"Whatever you want," he said, low, "I'll be here. In the room or outside it."
 
-"Pell's partial will sound like mercy and taste like muzzle," [player_name] said against his mouth.
+She turned. He was very near. His eyes went to her mouth and back.
 
-"Deeper wire will sound like courage and taste like you alone in a room full of men who invent traveling," Nolan said. He kissed her until her knees dipped, then tore away. Want left throbbing. Speaker ghost warm. Soft unfinished in a way that belonged only to bodies.
+"Can I kiss you?" he asked. "Just for a minute. Before any of them get here."
 
-The wine rings under the kitchen can lights looked like little docked planets. Soft wanted to smash the glass that made them. Soft wanted Nolan to fuck her on the marble until the leak was only noise.
+"Yes."
 
-She told him about the small bag again without finishing the hour — size of a weekend, zipper loud in memory. He nodded, aching, not pressing. Soft loved him for that and hated the leak for making love feel like evidence.
+He kissed her slowly, one hand at her waist, the other at the back of her head, and she rose onto her toes into it. The fear in her didn't go away. It went hot instead, all the way down, and she held a fistful of his shirt and kissed him back until her breath was ragged and the cold of the glass had gone from her palm.
 
-Deeper wire would kiss her ribs the way Brooks's gray box had threatened to. Pell's teeth would kiss the board with practiced bloodlessness. Soft stood between kisses with soaked underwear and a dead speaker.
+He drew back only far enough to rest his forehead on hers. They breathed together, unevenly, his chest rising against hers, and she felt her pulse beating hard in her lips and her fingertips and low in her belly. His thumb moved along her ribs, once, as if counting them.
 
-His forehead against hers. Shared breath. Shared ruin. Soft whispered nothing yet. Soft let the almost be a whole climate.
+"Ask Pell for a time," she whispered. "And ask Brooks for one too. Give me an hour to know which of them gets me."
 
-Friday still existed outside the glass. Inside, soft unfinished, hand on his belt, leak already free, choice still caged behind her teeth.`,
+He nodded against her forehead. He took up the phone with one hand and kept the other at her waist while he typed, and she stood inside the circle of his arm with her lips still tingling, while the night came down over the river and somewhere in the building, somewhere she couldn't see, a stranger was listening to her laugh.`,
   choices: [
-      {
-          "id": "scene8h",
-          "text": "Let Pell confess partially — hangar teeth, fixer mouth",
-          "textHot": "Let Pell confess while his thumb still counts your ribs"
-      },
-      {
-          "id": "scene8i",
-          "text": "Wear the holding-chain wire deeper",
-          "textHot": "Wear the holding-chain wire under silk"
-      }
+    {
+      "id": "scene8h",
+      "text": "Let Pell come up tonight and tell his half of the hangar story",
+      "textHot": "Let Pell come up tonight while his thumb still remembers your ribs"
+    },
+    {
+      "id": "scene8i",
+      "text": "Go to Brooks in the morning and wear her wire into Pell's office",
+      "textHot": "Go to Brooks in the morning and let her tape the wire under your silk"
+    }
   ]
 };

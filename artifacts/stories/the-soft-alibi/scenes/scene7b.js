@@ -12,7 +12,7 @@ Nolan Greer stood in [player_name]'s apartment across the hall with the unnamed 
 
 Wine rings on her marble looked like exhibits. Somewhere below, Rhea's slate still carried thinning marks. Pell would have preferred she invent nothing. Across twelve steps, his penthouse held silent-partner paper and unused perfume she should not know, and a sealed V she had not opened.
 
-"You can speak the night-truth aloud to me," Nolan said, voice low, "read what you saw into bed and consequence. Or burn it — mercy or cowardice, you decide the noun. Neither settles Vivienne. Both spend the soft we built."
+"Tell me what you saw that night," Nolan said, voice low. "All of it, or as much as you can stand. I won't make you." He lay still beside her with his hand open on the sheet between them, palm up, not reaching, and waited for her the way he had learned to wait.
 
 Hope and dread shared the hallway carpet. GM-0417. Zurich. Halden Row. Calloway mail last summer. Delivered. Silence as deliverable. All of it ringed the gap like spectators.
 
@@ -44,7 +44,7 @@ Across the hall the penthouse waited with its two levels and closed east room. H
 
 She closed her mouth. Almost was not speak. Almost was not burn either.
 
-He nodded once, accepting the fragment without demanding the rest yet. "Small bag. Long curb idle. Cap on the perfume mid-exit. I can live inside those edges while you decide whether edges become a whole night in my bed or ash in your sink."
+He nodded once, accepting the fragment without demanding the rest yet. "Small bag. Long curb idle. Cap on the perfume mid-exit. I can live inside those edges for as long as you need."
 
 Brooks's knock lived in future tense somewhere below. Soft alibi had survived lobby circles and ash grates and badge numbers. The gap was the last private room. Spending it as speech or fire would open that room to him forever.
 
@@ -103,7 +103,7 @@ She cracked the window. Cold air licked her throat where his mouth had been hove
 
 "The bag was small," [player_name] heard herself say, then bit her tongue. Nolan froze — good hunter — hips still pressed to hers, hand still under her skirt, not advancing on the fragment like a fool.
 
-"Small bag," he repeated against her cheek, reverent and filthy. "Long idle. Perfume capped. I can fuck the edges while you decide whether edges become a whole night under me. Or ash you wash off your hands while I watch."
+"Small bag," he repeated against her cheek, reverent and filthy. "Long idle. Perfume capped. I can live inside those edges all night, for as long as you want me here."
 
 Future Brooks-knock energy buzzed the floorboards. Soft had survived public circles; the gap was last private heat. Speech would open it into his mouth. Fire would close it into a shared sin of kindness.
 
@@ -117,7 +117,7 @@ Wind sheer hummed the glass. [player_name] hopped fully onto the counter and hoo
 
 "Bed means I fuck the hour into language with you," she said. "Burn means I wash it off and let you hold an amnesiac on purpose."
 
-"I will hold either insomnia," Nolan said, grinding once so she cried out. "Amnesia is not free. Neither is this."
+"I'll stay awake with you," Nolan said, and she rocked up against him and cried out. "Forgetting isn't free. Nothing about this is."
 
 Calloway, hangar, Delivered — big maps. The gap smaller and heavier. She dragged his hand into her underwear finally and let him feel the truth her mouth would not finish naming. He cursed, gentle and filthy, fingers sliding through slick without entering, circling her clit until her head fell back.
 
