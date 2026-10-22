@@ -74,7 +74,7 @@ Nolan didn't answer. He ended the call and sat looking at the wall.
 
 [player_name] knew that look. It was the same look he'd worn at the hangar, at the glass, at every place this had taken them. He wanted to go. He wanted to run down the one man who had stood at the desk on the night the second seat stayed blank.
 
-And she felt the pull of something else, too. The tower above them. The quiet morning that would follow all this noise. The life that could not go on as it had.
+And she felt the pull of something else, too. Forty floors of quiet above them. The high glass where the river showed first light. One still hour with him there, before Crane or Brooks or anyone else came looking.
 
 Outside, through the service door's narrow window, the last of the vans pulled away from the curb.`,
   textHot: `The story broke at seven the next morning. By eight there were three vans parked on the curb outside Crownspire, on the same stretch of pavement where the black car had once waited eleven minutes for Vivienne Greer.
@@ -153,7 +153,7 @@ Nolan ended the call without answering.
 
 She felt it before she saw it, the way his body changed against hers: every muscle gathering, his thigh tensing, as if he were already halfway to the door. He wanted to run down the one man who had stood at the desk on the night the second seat stayed blank.
 
-And under her palm she felt the other pull too. It wanted the noise over and the tower quiet. It wanted the dawn, and a life that could not go on the way it had.
+And under her palm she felt the other pull too, slower and heavier. It wanted him upstairs, at the high glass, his heartbeat under her hand until the river went gray, one still hour before anyone came looking.
 
 Through the service door's narrow window, the last of the vans pulled away from the curb.`,
   choices: [

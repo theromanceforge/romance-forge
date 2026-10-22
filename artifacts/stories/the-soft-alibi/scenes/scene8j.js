@@ -4,7 +4,7 @@ export default {
   title: "Made",
   text: `On Wednesday afternoon [player_name] walked into Marcus Pell's office with Detective Imani Brooks's recorder in the inside pocket of her jacket. Within a minute she knew something was wrong, because Pell did not stand up.
 
-He sat behind his walnut desk with his hands folded and watched her cross the room. Silver-haired, immaculate. On the desk in front of him lay a small black wand, the length of a pen, with a single light on its tip.
+He sat behind his walnut desk with his hands folded and watched her cross the room. His tie pin caught the gray window light, and his blotter was squared exactly to the edge of the desk. On the desk in front of him lay a small black wand, the length of a pen, with a single light on its tip.
 
 "Sit down, miss," he said. "Please."
 
@@ -79,7 +79,7 @@ Nolan put his hand under her elbow, light and steady, and walked her out. They w
 The lift reached the lobby. Through the glass doors the afternoon had gone gray and cold. The black car that had once waited for Vivienne was nowhere in sight. Instead there was only the street, and the long evening ahead of them, and the knowledge that by four o'clock every man on the board would know her face.`,
   textHot: `On Wednesday afternoon [player_name] walked into Marcus Pell's office with Detective Imani Brooks's recorder in the inside pocket of her jacket. Within a minute she knew something was wrong, because Pell did not stand up. Every hair on her arms lifted.
 
-He sat behind his walnut desk with his hands folded and watched her cross the room. Silver-haired, immaculate. On the desk lay a small black wand the length of a pen, with a single light on its tip.
+He sat behind his walnut desk with his hands folded and watched her cross the room. His tie pin caught the gray window light; his blotter sat squared to the desk's edge. On the desk lay a small black wand the length of a pen, with a single light on its tip.
 
 "Sit down, miss. Please."
 

@@ -157,6 +157,16 @@ Word floors (prose): Layer 1 ~550; Layers 2–9 >1500; Layer 10 endings ~800–1
 
 ---
 
+## Voice (how the story is written)
+
+- **POV and tense:** close third person, past tense, locked to the heroine ([player_name]). The narration knows only what she sees, hears, remembers or feels, and never enters Nolan's, Pell's or Brooks's heads. Their inner states come through tells: Nolan's cufflinks clicking once, his scar going white, Pell moving a key an inch on the blotter, Brooks not opening her notebook.
+- **Rhythm:** plain, concrete sentences of mixed length. Paragraphs are short (one to five sentences), with frequent one-line beats ("She sat." / "Everything felt wrong."). Physical setting carries the weight: walnut, marble, wine rings, the twelve steps of carpet, the lift chime, river light. Scenes run in real time and stay in one place, or move once (office → lift → lobby). The text never summarizes earlier scenes and never lists clues as inventory.
+- **Warm vs Hot:** both fields tell the same events with the same dialogue and the same canon. Hot is told through her body: pulse, heat in the face, cold hands, sweat at the spine, breath, the weight and warmth of his touch, and arousal felt rather than named as a plan. Hot adds touch only after a spoken ask and a spoken "Yes." ("Can I hold you?" / "Yes."). Every kiss or sexual act needs that spoken consent on the page. Neither field claims a "first" kiss unless it is true on every path into the scene.
+- **Dialogue:** short lines, mostly with no dialogue tag or a plain "said". Characters talk around things. Pell is courteous and threatens by description ("It's a description."), Brooks is dry and procedural, and Nolan is quiet and honest about fear. Nobody explains the plot to someone who already knows it.
+- **Scene endings:** each scene ends on a pull felt in her body, toward one thing with another underneath it. The end is never a spoken or narrated menu. Choice labels are plain actions in second person ("Go down to Pell's office yourself and bargain with him face to face"). Hot labels add a body detail.
+- **Banned:** spoken or narrated menus ("Decide.", "You decide", "Both keep", "X or Y?" offers, "If I… If I…" or "If you…" option pairs, "Neither settles…", "two doors/two ways"). Also banned: "Soft" used as a name or noun for the heroine; meta words (unfinished, noun, invoice-as-metaphor, choosing/choice narration); repeated "almost" (no more than one per field); throat or choke imagery; recaps; "either/neither" option framing; sentences starting with "Or"; filler. Ages stay canonical (heroine early 30s, Nolan mid-40s, Pell about 60, Vivienne early 40s, Brooks about 40, Rhea 30s), and nothing may sit near minor-coded language.
+- **Length:** every field is 900–1,200 deduplicated words of real beats, hand-written.
+
 ## Build status
 
 - **PREMISE:** this file — **LOCKED** 2026-09-24 (title *The Soft Alibi* + slug `the-soft-alibi`; neighbor across the hall; Nolan finance+tech holding; Brooks MP L1–4 / homicide L5+; Vivienne four fates L10-open; MC early-30s)  
