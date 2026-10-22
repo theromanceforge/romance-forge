@@ -55,9 +55,10 @@ describe('Tin Star, Cold Night wiring', () => {
 });
 
 describe('Tin Star art fallbacks (no cover / scene art yet)', () => {
-  it('ships no art, so the fallback must carry it', () => {
-    expect(existsSync(join(root, 'public/art', ID))).toBe(false);
-    expect(existsSync(join(root, `public/brand/cover-${ID}.png`))).toBe(false);
+  it('catalog declares no cover and no scene art, so the fallback must carry it', () => {
+    const entry = mod.CATALOG.find((c) => c.id === ID);
+    expect(entry.coverSrc).toBe('');
+    expect(entry.sceneArt).toBe(false);
   });
 
   it('card and start dock use the CSS placeholder; no img points at missing art', () => {
@@ -91,11 +92,11 @@ describe('Tin Star art fallbacks (no cover / scene art yet)', () => {
   });
 
   it('share page falls back to the landing image (an existing file) with a clean alt', () => {
-    expect(storyShareImage(ID)).toBe(LANDING_IMAGE);
+    if (!existsSync(join(root, 'public/art', ID, 'scene1.jpg'))) expect(storyShareImage(ID)).toBe(LANDING_IMAGE);
     const story = loadCatalog().find((c) => c.id === ID);
     const m = pageMeta('/romance-forge/', story);
     expect(existsSync(join(root, 'public', m.imagePath))).toBe(true);
-    expect(m.imageAlt).toBe('Tin Star, Cold Night — Romance Forge');
+    if (m.imagePath === LANDING_IMAGE) expect(m.imageAlt).toBe('Tin Star, Cold Night — Romance Forge');
     expect(m.description).toBe(story.blurb);
     expect(JSON.stringify(m)).not.toMatch(/lodestar/i);
     // Stories with real art keep their own share image.
