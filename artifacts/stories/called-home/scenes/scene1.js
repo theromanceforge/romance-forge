@@ -4,11 +4,11 @@ export default {
   title: "Getaway Day",
   text: `I inherited a ball club, a river city's whole mood, and eleven pairs of drugstore reading glasses stashed in drawers all over my father's house. I'd been home thirteen days. I had found the glasses.
 
-The team found me at nine on Sunday morning, in a conference room on the fourth floor of Halloran Park, next to an office door that had been locked since April.
+The team found me at nine on Sunday morning, in a conference room on the fourth floor of Halloran Park. Next door was my father's office, locked since April.
 
 "Pike likes Sundays," Aunt Ro said in the elevator. "He thinks God's watching and approves."
 
-Russell Pike stood when I came in, which was worse than if he hadn't. Fifty-eight, silver at the temples, the easy tan of a man who owned barges and had never ridden one. He'd made his billions moving frozen things up and down the river, and he owned thirty percent of my father's team. He told me he was sorry for my loss in a voice that had been sorry for a great many losses and never once missed a meeting over one.
+Russell Pike stood when I came in, which was worse than if he hadn't. Silver at the temples, the easy tan of a man who owned barges and had never ridden one. He'd made his billions moving frozen things up and down the river, and he owned thirty percent of my father's team. He told me he was sorry for my loss in a voice that had been sorry for a great many losses and never once missed a meeting over one.
 
 I took the chair at the head of the table because it was empty and everybody was looking at it.
 
@@ -31,7 +31,7 @@ I had run a hundred and eighty shows a year for thirteen years. I could tell you
 
 First pitch was one-ten. I watched from my father's suite.
 
-It's a glass box at the level of the grass, one wall away from the home dugout, with the glass slid all the way back, so the whole first-base side breathes into it. Cut grass. Spilled beer. The bitter green smell of seed shells. Dad's reading glasses were folded on the ledge where he'd left them. Nobody had moved them. I didn't either.
+It's a glass box at the level of the grass, one wall away from the home dugout. The glass slides all the way back, so the whole first-base side breathes into it. Cut grass. Spilled beer. The bitter green smell of seed shells. Dad's reading glasses were folded on the ledge where he'd left them. Nobody had moved them. I didn't either.
 
 The sun came in flat over the third-base roof and lit everything like a daytime talk show. No shadows, no secrets, every face bleached. I hate a day game. It's a show with the house lights up.
 
@@ -39,7 +39,7 @@ Sixth inning, a runner on third, and the pitch bounced in the dirt.
 
 Even I knew that one. A ball in the dirt is the one that gets away, and the runner breaks for home on it.
 
-Garrity didn't reach. He dropped. Both knees into the dirt in front of the ball, chest square, mitt closing the gap, and the ball hit him somewhere under the chest protector and died at his feet. From the rail I heard the landing. Not the ball. Him. Two kneecaps hitting packed clay with nothing between bone and ground but plastic and spite.
+Garrity didn't reach. He dropped. Both knees into the dirt in front of the ball, chest square, mitt closing the gap. The ball hit him somewhere under the chest protector and died at his feet. From the rail I heard the landing. Not the ball. Him. Two kneecaps hitting packed clay with nothing between bone and ground but plastic and spite.
 
 The runner stopped halfway and scrambled back.
 
@@ -66,11 +66,11 @@ He'd stopped. I hadn't. My phone went one way and I went the other, and a hand c
 
 Up close he was bigger than he looked from the suite, and more tired. Dirt in the creases by his eyes. A nick on his chin. Sweat had turned the pinstripes nearly black. He'd parked himself directly under the one bulb that worked, and I'd been about to step into it.
 
-"You're in my light," I said.
+"That's the only bulb down here that works," I said. "You're hogging it."
 
-He didn't move. "Boss," he said, "you're in my dugout."
+He didn't move. "Boss," he said, "I caught nine innings for it."
 
-Technically it was a tunnel, and technically it was mine. I picked up my phone. He watched me do it with the look he'd given the dugout in the sixth, a man counting outs.
+Technically the bulb was mine. So was the tunnel. I picked up my phone. He watched me do it with the look he'd given the dugout in the sixth, a man counting outs.
 
 "Ms. Halloran." It sounded like he'd swapped in the polite word at the last second. "Sorry about the collision."
 
@@ -81,7 +81,7 @@ Technically it was a tunnel, and technically it was mine. I picked up my phone. 
 He went past me toward the clubhouse, and I heard what I'd heard from the rail. One knee, then the other, a half-beat apart on every step.
 
 
-The traveling secretary found me at the clubhouse door with a clipboard, a lanyard, and the face of a woman who'd been told to be gentle with me and resented the assignment. She handed me a stapled page.
+The traveling secretary found me at the clubhouse door with a clipboard and the face of a woman who'd been told to be gentle with me and resented the assignment. She handed me a stapled page.
 
 LAMPLIGHTERS · WESTERN TRIP
 JUL 20–22 DENVER · JUL 23–26 PHOENIX · JUL 27 OFF · JUL 28–29 SAN DIEGO · JUL 30–31 SEATTLE
@@ -92,7 +92,7 @@ BUS TO AIRFIELD 5:15 · WHEELS UP 6:00
 
 Twelve days. Four cities. Wheels up in fifty minutes.
 
-I had a packed suitcase in my trunk because I always have one. That's the job. You never know when you're leaving. My father's whole life had been a road trip I wasn't invited on, and here was the ticket, with my name typed on it.
+I had a packed suitcase in my trunk. I always do. That's the job. You never know when you're leaving. My father's whole life had been a road trip I wasn't invited on, and here was the ticket, with my name typed on it.
 
 "1A was his," she said. "It's yours if you want it. There's an open seat in row nine too."
 
@@ -105,7 +105,7 @@ On Sunday the phone rang at seven. Aunt Ro. "Board's at nine. Wear something wit
 
 The conference room on the fourth floor of Halloran Park had a window over left field and, on its far side, a door into my father's office. Locked since April. I sat with my back to it and felt it anyway, like a draft on my neck.
 
-Russell Pike ran the meeting from the vice chairman's chair as if it were the head of the table. Fifty-eight, pressed, unhurried. He'd made a billion dollars keeping things cold, and you could feel it in the handshake.
+Russell Pike ran the meeting from the vice chairman's chair as if it were the head of the table. Pressed, unhurried. He'd made a billion dollars keeping things cold, and you could feel it in the handshake.
 
 "Before we break," he said. "The catcher situation."
 
@@ -122,7 +122,7 @@ He had a sheet. Of course he had a sheet. Garrity: thirty-seven years old, seven
 I hated him cleanly, which was a relief. Grief is muddy. This was clear water. I wrote 110 on my pad and pressed hard enough to dent the page under it.
 
 
-The owner's suite is a glass room down at grass level, the front slid back to a waist-high rail, close enough to the home dugout that I could hear the manager spitting seeds in rhythm.
+The owner's suite is a glass room down at grass level, the front slid back to a waist-high rail. It sat close enough to the home dugout that I could hear the manager spitting seeds in rhythm.
 
 By the third inning the heat had found me. Three o'clock sun, no cloud, the infield the color of a rusted truck bed. My shirt stuck to the back of the chair. I stood at the rail to get air and stayed there.
 
@@ -136,7 +136,7 @@ The whole park came up out of its seats.
 
 It started in the upper deck and came down in waves, and I felt it through the floor, up through my feet into my stomach. His name was Reid. Everyone who'd ever signed his checks knew that. The city didn't care.
 
-He got up with a hand braced on one thigh, and I watched the hand. Big. Tape on two knuckles. Dirt packed in the lines. I watched it longer than an owner should. Then he turned his head and looked straight into the suite, like he'd felt my eyes on him, and something answered low under my ribs, the way a bass note hits you before you hear it.
+He got up with a hand braced on one thigh, and I watched the hand. Big. Tape on two knuckles. Dirt packed in the lines. I watched it longer than an owner should. Then he turned his head and looked straight into the suite, like he'd felt my eyes on him. Something answered low under my ribs, the way a bass note hits you before you hear it.
 
 I didn't step back. I'd like credit for that.
 
@@ -149,15 +149,15 @@ All of him. The chest protector was still buckled on and caught me across the co
 
 His hand closed around my arm above the elbow. Not gentle and not rough. Exactly enough, the grip of someone who knows what a thing weighs before he lifts it.
 
-We stayed like that half a second too long. Dirt, pine tar, a long hot afternoon. The only working bulb in that stretch of tunnel hung over his head and made a tight little pool of light, and he stood in the middle of it, and I was half in, and an old reflex in me wanted the rest.
+We stayed like that half a second too long. Dirt, pine tar, a long hot afternoon. The only working bulb in that stretch of tunnel hung over his head and made a tight little pool of light. He stood in the middle of it, and I was half in, and an old reflex in me wanted the rest.
 
-"You're in my light," I said.
+"That's the only bulb down here that works," I said. "You're hogging it."
 
-He let go of my arm. He didn't step back. "Boss," he said, "that makes two of us. You're in my dugout."
+He let go of my arm. He didn't step back. "Boss," he said, "I caught nine innings for it. You can share."
 
 His voice was lower than I'd braced for, scraped rough from nine innings of yelling at infielders. It went somewhere in me it had no business going.
 
-"This is a tunnel."
+"It's my tunnel."
 
 "It's a tunnel to my dugout." His eyes went to my hands. They were still on his chest. I took them back. "You hurt?"
 

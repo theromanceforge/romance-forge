@@ -23,7 +23,7 @@ She tapped the window between two printouts, on a strip of empty glass with the 
 "Pike would say a lot of things. Pike's never had a twenty-five-year-old left-hander cry in his office in May." She cracked an almond. "You want to see it? Go watch the bullpen at three. Not the game. The bullpen."
 
 
-The bullpen at the Denver park sits out past the outfield wall in a long concrete trough, half in shade, half in a sun so bright up here it didn't seem to come from anywhere. A mile above sea level, the air is thin enough that a fly ball carries like it has somewhere to be. Annie had told me that. She'd also told me I'd feel it climbing stairs, and I had.
+The bullpen at the Denver park sits out past the outfield wall in a long concrete trough. Half of it sat in shade, half in a sun so bright up here it didn't seem to come from anywhere. A mile above sea level, the air is thin enough that a fly ball carries like it has somewhere to be. Annie had told me that. She'd also told me I'd feel it climbing stairs, and I had.
 
 I stood behind the chain-link at the top of the bleachers like a fan who'd come early. Nobody looked twice. In Denver, I was a woman in a denim jacket holding a coffee.
 
@@ -41,14 +41,14 @@ The shoulders came down. The pitcher laughed, once, surprised out of him. Garrit
 
 Next pitch: right there. And the next. A pop like a door shutting, over and over, the mitt barely moving. The bullpen coach stopped talking. He didn't need to.
 
-I've called a few thousand shows. On a big night there are maybe a hundred light cues, and the one nobody notices is the one that matters, the slow warm wash that comes up under a singer when she's about to lose it, so gradual the house never sees it change, only feels steadier. That's the cue I'm proudest of every night. Nobody ever claps for it.
+I've called a few thousand shows. On a big night there are maybe a hundred light cues, and the one nobody notices is the one that matters. It's the slow warm wash that comes up under a singer when she's about to lose it, so gradual the house never sees it change, only feels steadier. That's the cue I'm proudest of every night. Nobody ever claps for it.
 
 He was doing that. To a person.
 
 
-Game time, he caught all nine. Went down on that knee a hundred and forty times by my count, and I counted. Threw out one runner. Didn't throw out another. Struck out twice himself, swinging, and walked back to the dugout with the face of a man who'd been told the weather.
+Game time, he caught all nine. Went down on that knee a hundred and forty times by my count, and I counted. Threw out one runner trying to steal second. Missed another. Struck out twice himself, swinging, and walked back to the dugout with the face of a man who'd been told the weather.
 
-The left-hander pitched the eighth. Three up, three down.
+The left-hander pitched the eighth. Three batters, three outs, nobody on base.
 
 In the bottom of the ninth a foul tip came off a bat and caught Garrity square in the mask. His head snapped back. The trainer started up the dugout steps. Garrity waved him down, then turned toward the bench and touched two fingers to the side of the mask.
 
@@ -111,7 +111,7 @@ He caught the whole game.
 
 From Annie's seats behind the plate I could see him the way the pitcher did: the mask, the chest, the mitt held out like an offer. I counted the times he went down on that knee. I stopped at a hundred because my face was getting hot and the counting was making it worse.
 
-Between innings he'd stand, flex the right knee twice, and drop his mask on top of his head, and every time he did it the cream road jersey pulled across his back and I learned something new about the shape of a man's shoulders. I'd lit dancers who moved less honestly.
+Between innings he'd stand, flex the right knee twice, and drop his mask on top of his head. Every time he did it the cream road jersey pulled across his back and I learned something new about the shape of a man's shoulders. I'd lit dancers who moved less honestly.
 
 In the eighth the left-hander came in and got three outs on eleven pitches. Annie said "huh," which from her was a parade.
 
@@ -131,7 +131,7 @@ After the last out she handed me a bottle of water like she was prescribing it. 
 
 "Yes, you do." She zipped her bag. "He reads every number before I do, by the way. You won't surprise him with any of it. You might surprise him by showing up."
 
-On the field the crew was dragging the infield under the lights. Garrity came out alone to fetch a mitt off the rail. He went up the dugout steps one at a time, and I watched his hand on the rail and his weight shift onto the good leg, and I thought about that low voice by the mound.
+On the field the crew was dragging the infield under the lights. Garrity came out alone to fetch a mitt off the rail. He went up the dugout steps one at a time. I watched his hand on the rail and his weight shift onto the good leg, and I thought about that low voice by the mound.
 
 I had his numbers in Annie's bag. I had the rest of him in my chest, warm and inconvenient, and no column for it.`,
   choices: [

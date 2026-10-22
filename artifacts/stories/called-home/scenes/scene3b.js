@@ -36,7 +36,7 @@ That should have been the end of it. I'd have let it be. But I'd gotten one sip 
 
 And there it was. The first one.
 
-My father, it turned out, had made soup. Every April, the first cold homestand, he'd come down to the clubhouse with a stockpot the size of a kettle drum, his mother's split pea with a ham hock, and ladle it into paper cups for forty grown men like a church lunch.
+My father, it turned out, had made soup. Every April, the first cold homestand, he'd come down to the clubhouse with a stockpot the size of a kettle drum. It was his mother's split pea with a ham hock, and he'd ladle it into paper cups for forty grown men like a church lunch.
 
 "He didn't cook," I said. "He couldn't boil an egg."
 
@@ -46,15 +46,15 @@ April. Opening homestand. I did the math without meaning to: my birthday is the 
 
 "What else?" I said. I meant it to sound bored.
 
-He told me about a walk-off from thirteen summers back, before his time, which Frank had retold so often Garrity told it like he'd been in the dugout: a ball that cleared the fence in right with two out in the ninth, and Frank climbing up on the dugout roof in a suit to conduct the crowd, and two ushers holding his ankles. I'd been in Nashville that night. The first show I ever designed, a club off Broadway with a ceiling so low I'd hung the lights myself on a ladder. He'd sent flowers. They'd been arranged in the shape of a baseball.
+He told me about a walk-off from thirteen summers back, before his time. Frank had retold it so often Garrity told it like he'd been in the dugout. A ball cleared the fence in right with two out in the ninth and won the game on the spot. Frank climbed up on the dugout roof in a suit to conduct the crowd, with two ushers holding his ankles. I'd been in Nashville that night. The first show I ever designed, a club off Broadway with a ceiling so low I'd hung the lights myself on a ladder. He'd sent flowers. They'd been arranged in the shape of a baseball.
 
-Garrity told me about Frank sitting in the ballplayers' lot for two hours with a reliever who'd blown three saves in a week, saying nothing, just eating sunflower seeds and spitting them out the window, until the man was ready to drive home.
+Garrity told me about Frank sitting in the ballplayers' lot for two hours with a reliever who'd lost three late leads in a week. He said nothing, just ate sunflower seeds and spat them out the window, until the man was ready to drive home.
 
 "When was that?"
 
 He thought. "September. Six, seven years back."
 
-That September I'd been in Tokyo, running a festival rig in a rainstorm, and I'd called him on his birthday and he'd let it ring.
+That September I'd been in Tokyo, running a festival rig in a rainstorm, and I'd called my father on his birthday and he'd let it ring.
 
 Every story had a date. Every date was somewhere I'd been without him.
 
@@ -90,7 +90,7 @@ Garrity didn't look up at the screen.
 
 "It isn't your name."
 
-He looked at me for a while, and I let him. Then he slid off the stool, put two bills under his glass, and stood there with his weight on the good leg.
+He looked at me, and I let him. Then he slid off the stool, put two bills under his glass, and stood there with his weight on the good leg.
 
 "He was proud of you," he said. "That's the one I came down here to tell you, and I didn't, because I figured you'd throw the mezcal at me."
 
@@ -102,8 +102,8 @@ Down the bar the TV moved on to golf. A man in a visor sank a putt and the ancho
 
 I watched him cross the lobby to the elevators. He didn't take the stairs. Nobody would have, after that day. But I could see it in the way he stood, the way he leaned on the call button like it owed him rent.
 
-The second mezcal came. I didn't drink it. I sat there under that terrible downlight and thought about soup I'd never eaten and a dugout roof I'd never seen, and a man who knew more about my father's year than I did about my own. I didn't know if I wanted to make him tell me more, or make him understand what it had cost me to not be there.`,
-  textHot: `The bar off the lobby in Denver was lit straight down from cans in the ceiling, a cheap, cruel light that carved a shadow under every brow. Garrity sat at the far end with his back to the corner and a club soda sweating in front of him, and he was the only man in the room the light was kind to. It found the bridge of his nose and the edge of his jaw and left the rest of him dark. Some people are built for a top light. I've met maybe four.
+The second mezcal came. I didn't drink it. I sat there under that terrible downlight and thought about soup I'd never eaten and a dugout roof I'd never seen. And a man who knew more about my father's year than I did about my own. I didn't know if I wanted to make him tell me more, or make him understand what it had cost me to not be there.`,
+  textHot: `The bar off the lobby in Denver was lit straight down from cans in the ceiling, a cheap, cruel light that carved a shadow under every brow. Garrity sat at the far end with his back to the corner and a club soda sweating in front of him. He was the only man in the room the light was kind to. It found the bridge of his nose and the edge of his jaw and left the rest of him dark. Some people are built for a top light. I've met maybe four.
 
 I sat one stool away. Then I thought about it and moved to the next one.
 
@@ -124,7 +124,7 @@ I didn't ask. He offered it the way you'd hand someone a coat they hadn't asked 
 
 "No."
 
-He told me about a walk-off from before his own time, told so often in that clubhouse he could recite it: Frank on the dugout roof in a suit, conducting thirty thousand people with a rolled-up program, two ushers hanging on to his ankles. The night of my first show as a designer, in Nashville. He'd sent flowers arranged into a baseball. I'd thrown them in the dumpster behind the club and then gone back out at two in the morning and taken one rose out.
+He told me about a game won on the last swing, from before his own time, told so often in that clubhouse he could recite it. Frank on the dugout roof in a suit, conducting thirty thousand people with a rolled-up program, two ushers hanging on to his ankles. The night of my first show as a designer, in Nashville. He'd sent flowers arranged into a baseball. I'd thrown them in the dumpster behind the club and then gone back out at two in the morning and taken one rose out.
 
 He told me about Frank in a parked car with a reliever who'd blown three games in a week, two hours, no talking, just seeds spat out a cracked window. Six or seven Septembers ago. That September I'd been in Tokyo in the rain and called home on his birthday and listened to it ring.
 
@@ -146,7 +146,7 @@ He meant it. He went quiet and stayed that way. A TV over the bar played our hig
 
 "It isn't your name."
 
-He looked at me then for a long time. "No," he said. "It isn't."
+He looked at me then. "No," he said. "It isn't."
 
 Then, to his glass: "He was proud of you. That's what I came down here to say. I figured you'd throw the mezcal."
 
@@ -169,7 +169,7 @@ I looked at the mirror instead of him and that was a mistake, because in the mir
 
 He was watching me in the mirror too.
 
-I caught it, and he didn't look away, and neither did I, and for three floors we stood in a box of glass holding each other's eyes through a reflection, which is the most cowardly way two people can look at each other, and I've never been so warm in my life.
+I caught it, and he didn't look away, and neither did I, and for three floors we stood in a box of glass holding each other's eyes through a reflection. It's the most cowardly way two people can look at each other, and I've never been so warm in my life.
 
 "Seven," he said, when the door opened on seven. His voice was rough. "That's me."
 

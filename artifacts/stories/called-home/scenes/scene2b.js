@@ -2,7 +2,7 @@ export default {
   id: "scene2b",
   layer: 2,
   title: "Row Nine",
-  text: `The traveling secretary had been right about the brace. It was on the seat.
+  text: `The traveling secretary had been right about row nine. It was on the seat.
 
 Row nine, aisle. A black hinged thing with velcro straps, lying there like a sleeping cat. Garrity had the window. Hood up, eyes on the tarmac, a paperback face-down on his thigh.
 
@@ -127,7 +127,7 @@ Garrity looked up from the window. It took him a second to place me out of the t
 
 I sat. The armrest was a ruler's width of contested ground. Neither of us claimed it.
 
-We took off with the late sun coming in low through his window, gold on the side of his face, gold on the gray of his hoodie, and the shadow of his jaw thrown across the seatback in front of us. A side light. The most flattering angle there is, and the most honest, because it shows you every line. He had a lot of them. He'd earned all of them.
+We took off with the late sun coming in low through his window. Gold on the side of his face, gold on the gray of his hoodie, and the shadow of his jaw thrown across the seatback in front of us. A side light. The most flattering angle there is, and the most honest, because it shows you every line. He had a lot of them. He'd earned all of them.
 
 "You stare at people," he said.
 
@@ -158,7 +158,7 @@ It wasn't. A follow spot is a hard white circle that chases one person across a 
 
 "Frank talked," he said to the paperback. "That's all."
 
-I didn't believe him. I turned toward the aisle and gave him my shoulder blade, and for twenty minutes I counted exit signs and listened to two infielders argue about whether a hot dog is a sandwich. It's a sandwich. Nobody asked me.
+I didn't believe him. I turned toward the aisle and gave him my shoulder blade. For twenty minutes I counted exit signs and listened to two infielders argue about whether a hot dog is a sandwich. It's a sandwich. Nobody asked me.
 
 
 The plane dropped over Kansas.

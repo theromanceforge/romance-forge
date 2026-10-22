@@ -2,7 +2,7 @@ export default {
   id: "scene3c",
   layer: 3,
   title: "Frank Talked",
-  text: `I went to the ballpark in Denver at one in the afternoon because I couldn't sleep and because, for thirteen years, the first thing I've done in any new city is go look at the room.
+  text: `I went to the ballpark in Denver at one in the afternoon because I couldn't sleep. For thirteen years, the first thing I've done in any new city is go look at the room.
 
 A ballpark empty is a different animal. The seats ran up into a sky so blue it looked lit from behind. The grounds crew was watering the infield in long arcs. The light towers stood around the rim like a ring of unlit candles, and I walked the lower concourse with my phone out, squinting up at them, guessing their angles.
 
@@ -30,7 +30,7 @@ I didn't answer.
 
 "First thing you'd do in any building," Garrity went on, mild, watching the sprinklers. "Look up. Find the lights. Figure out who hung them and whether they were any good. He said you did it at the circus once, when you were small, and missed the elephants."
 
-I had. I'd been five. I'd spent the whole show staring up at a man on a catwalk swinging a spotlight, and when the elephants came out I'd been in the aisle, trying to get to the ladder.
+I had. I'd been five. I'd spent the whole show staring up at a man on a catwalk swinging a spotlight. When the elephants came out I'd been in the aisle, trying to get to the ladder.
 
 I had never told my father that. Somebody had, and he'd kept it.
 
@@ -54,7 +54,7 @@ Garrity was quiet.
 
 "You moved to London for a year when you were twenty-two and lived over a laundromat," he said. "Your first big show, the ceiling was so low you hung everything yourself. You don't use follow spots and you'll tell anybody who asks they're lazy. You did a run in Mexico City where the generator died and you lit the encore with the crowd's phones. He told that one a lot. He'd make everybody hold their phones up in the clubhouse."
 
-I sat very still on the step.
+I stayed where I was on the step.
 
 "That's what lamplighting is," Garrity said. "The ninth inning at home. When the crowd holds up the phones. You've seen it?"
 
@@ -93,7 +93,7 @@ I turned around on the step. He was looking at me now, straight on, the same fac
 "He wasn't alone either," he said. "I was in the ambulance."`,
   textHot: `I had his sweatshirt.
 
-That was the problem with Monday. I'd slept in it, which I'm not going to explain, and woken at eleven with the hood twisted under my cheek and the smell of cedar and soap all over the pillow, and I had to give it back.
+That was the problem with Monday. I'd slept in it, which I'm not going to explain. I'd woken at eleven with the hood twisted under my cheek and the smell of cedar and soap all over the pillow, and I had to give it back.
 
 I found him in the lobby at noon, waiting on the team bus with a coffee and a paperback, one leg stretched out in front of the bench. I held the sweatshirt out folded, like a flag at a funeral.
 
@@ -113,7 +113,7 @@ That got a laugh out of him, a real one, short and surprised, and he took the sw
 
 "Liar," he said, pleasantly, and stood up.
 
-He stood up into my space. Not on purpose; the bench was low and the bus was pulling up and the lobby was filling with ballplayers. But he came up off that bench the way he'd come up out of the crouch in the clip Annie never showed me, all in one piece, and suddenly I was looking at his collarbone and the pulse in his throat and a shaving nick under his jaw, from closer than I'd planned.
+He stood up into my space. Not on purpose; the bench was low and the bus was pulling up and the lobby was filling with ballplayers. But he came up off that bench the way he'd come up out of the crouch in the clip Annie never showed me, all in one piece. Suddenly I was looking at his collarbone and the pulse in his throat and a shaving nick under his jaw, from closer than I'd planned.
 
 He didn't step back. He looked down at me. Took his time.
 
@@ -130,7 +130,7 @@ I could hear him, though. Pages turning. The creak of the brace. Once, low, a la
 
 At a red light I turned around.
 
-He wasn't reading. He was looking at me over the top of the paperback with his chin propped on his fist, steady as a man waiting out a full count, and when I caught him he didn't do the decent thing and look away. He raised his eyebrows a quarter-inch. Yes?
+He wasn't reading. He was looking at me over the top of the paperback with his chin propped on his fist, steady as a man waiting on the last pitch of a long at-bat. When I caught him he didn't do the decent thing and look away. He raised his eyebrows a quarter-inch. Yes?
 
 I faced front. My cheek still had his fingerprint on it. I could feel it there like a stage mark taped on the floor, a little X that said stand here.
 

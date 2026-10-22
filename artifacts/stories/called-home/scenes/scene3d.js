@@ -14,7 +14,7 @@ Of course he was.
 
 "I was here first in spirit."
 
-He pushed the syrup toward the other side of the booth, which I took to mean sit. I sat. The waitress, who was sixty and had seen everything, poured me coffee without asking and called him hon.
+He pushed the syrup toward the other side of the booth, which I took to mean sit. I sat. The waitress, who had seen everything, poured me coffee without asking and called him hon.
 
 "You come here every trip?"
 
@@ -54,7 +54,7 @@ I picked up the pen. On the other half of the napkin I drew a stage, a lighting 
 
 "When I call a show," I said, "I'm in a booth at the back of the house in the dark, and I've got a headset to every light operator in the building. Standby, go. Standby, go. A hundred and forty times a night. But headsets die. So we have signs. Fist up means hold. Flat hand, palm down, means bring it down slow. Two taps on the headset, I've lost you, look at me." I drew the hand shapes the way he'd drawn his, badly. "A man on a follow spot sixty feet up a truss, I could talk to him all night without a word."
 
-Garrity looked at the napkin for a long time.
+Garrity studied the napkin.
 
 "Show me the hold one."
 
@@ -70,7 +70,7 @@ He put his up. Copied it. Then changed it, a small thing, the thumb tucked over 
 
 The waitress came by and topped us both off and looked at the napkin and said, "You two passing notes?" and went away before either of us could answer.
 
-I did the bring-it-down-slow one. He did it back. I did the I've-lost-you, two taps to my temple where the headset would be, and he did it to the side of his head, where the mask would be, and it was so close to his I'm-fine that we both stopped and looked at each other.
+I did the bring-it-down-slow one. He did it back. I did the I've-lost-you, two taps to my temple where the headset would be. He did it to the side of his head, where the mask would be, and it was so close to his I'm-fine that we both stopped and looked at each other.
 
 "Same spot," he said.
 
@@ -96,7 +96,7 @@ Hold.
 
 "I don't know yet," he said. "Surprise me."
 
-He went across the street to the hotel, a little slow on the curb, and I stood on the sidewalk with a napkin in my jacket pocket and my fist still up, which is how I discovered I'd been holding it there.`,
+He went across the street to the hotel, a little slow on the curb. I stood on the sidewalk with a napkin in my jacket pocket and my fist still up. That's how I found out I'd been holding it there.`,
   textHot: `One in the morning in Denver, and the diner across from the team hotel was the only lit thing on the block. A neon pie in the window with half its tubes dead. A counter, six booths, a waitress who called everyone hon.
 
 He was in the last booth. I'd seen him cross the street from the lobby, and I'd counted to sixty, and then I'd followed him. I'm not proud of it. I was hungry, partly.
@@ -123,7 +123,7 @@ He took a napkin out of the dispenser and a pen out of his jacket and drew a han
 
 He looked up from the napkin.
 
-I hadn't meant to say it out loud. It was one in the morning and I'd been awake for twenty hours and his hands were right there on the table, big and square and scarred, one wrapped around a coffee mug, the other holding a pen like it was a tool he respected. Tape residue on two knuckles. A thumb with a white seam across it where something had split it open years ago.
+I hadn't meant to say it out loud. It was one in the morning and I'd been awake for twenty hours, and his hands were right there on the table. Big and square and scarred, one wrapped around a coffee mug, the other holding a pen like it was a tool he respected. Tape residue on two knuckles. A thumb with a white seam across it where something had split it open years ago.
 
 "Show me yours," he said.
 
@@ -196,7 +196,7 @@ Hold.
 
 "You're good at it." A half-smile. "Better than me. Surprise me, Boss."
 
-He crossed to the hotel. I watched him take the curb on the good leg, and then I looked down at my own hand, still curled into the fist he'd fixed, thumb on top, and I didn't uncurl it until I was upstairs.`,
+He crossed to the hotel. I watched him take the curb on the good leg. Then I looked down at my own hand, still curled into the fist he'd fixed, thumb on top, and I didn't uncurl it until I was upstairs.`,
   choices: [
     { id: "scene4g", text: "Invent a sign that only means something to him", textHot: "Invent a sign that only he will understand" },
     { id: "scene4h", text: "Answer him with a sign from the seats during tomorrow's game", textHot: "Answer him from the seats tomorrow, where he can't look away" }
