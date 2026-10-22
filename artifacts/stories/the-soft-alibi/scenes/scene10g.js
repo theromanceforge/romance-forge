@@ -2,7 +2,7 @@ export default {
   id: "scene10g",
   layer: 10,
   title: "Vivienne Returned",
-  text: `At 6:12 on a Wednesday morning in late October, Rhea Quinn picked up her pen. For the first time in eleven months, she made a mark on the slate under "Greer, V."
+  text: `A little after six on a Wednesday morning in late October, Rhea Quinn lifted her pen. For the first time in eleven months, she made a mark on the slate under "Greer, V."
 
 [player_name] heard about it later from Rhea herself. Rhea told the story the way she told everything, quietly and with her hands folded on the desk. The revolving door had turned in the gray dawn. The doorman had gone pale. A woman in a camel coat had crossed the lobby as if she had simply been out for a very long walk. She was thinner than before. Her hair was shorter. She had no luggage.
 
@@ -32,7 +32,7 @@ She had told Brooks that she left the marriage on her own. She had arranged the 
 
 The handler had flown her to the coast. She had walked away from the airfield into a life under another name. She had left her passport and her phone behind precisely so no one could follow.
 
-She had come back because of a newspaper in a café a very long way from here. She had read that a man was being hunted for her murder. Her husband's neighbor was being called his accomplice. She found that she could not let either lie stand.
+She had come back because of a newspaper in a café a very long way from here. She had read that a man was being hunted for her murder. Her husband's neighbor was being called his accomplice. She found that she could not let those lies stand.
 
 "I've given the money back," Vivienne said. "Every cent. Marcus was not pleased."
 
@@ -40,7 +40,7 @@ She had come back because of a newspaper in a café a very long way from here. S
 
 Vivienne looked at her for a long time. "That I chose you," she said. "Not by name. I didn't know your name. But I knew there was someone across the hall. I saw the way his door stayed open. I thought: good. Someone will be there. He's a hard man to leave alone, and I needed to leave him."
 
-[player_name]'s throat was tight. "You left me holding your absence," she said.
+[player_name]'s eyes were stinging. "You left me holding your absence," she said.
 
 "Yes. I'm sorry for that. Truly." Vivienne set down the cup. "I didn't expect you to love him," she said. "And I certainly didn't expect him to let you."
 
@@ -52,13 +52,13 @@ There was no anger in it. There was only a strange, tired recognition, one woman
 
 She rose. At the door she paused and looked back.
 
-"He's in the hall," Vivienne said. "He's been standing there for ten minutes, trying to decide whether he's allowed to knock. I'd put him out of his misery."
+"He's in the hall," Vivienne said. "He's been standing there for ten minutes, trying to work out whether he's allowed to knock. I'd put him out of his misery."
 
 Then she was gone. Her brisk footsteps faded toward the elevator. The chime sounded, and the car took her down.
 
 [player_name] stood very still in her kitchen. Then she walked to her door and opened it.
 
-Nolan was there. He was unshaven, still in last night's coat, his eyes red-rimmed. He looked like a man who had driven all night toward one ending and arrived at another. For a moment neither of them spoke.
+Nolan was there. He was unshaven, still in last night's coat, his eyes red-rimmed. He looked like a man who had driven all night toward one ending and arrived at another. For a moment nobody spoke.
 
 "She's alive," he said. His voice cracked on it.
 
@@ -70,7 +70,7 @@ She took his wrists and brought his hands down so she could see his face.
 
 Behind him, across the hall, his door stood open. From inside came the faint sound of Vivienne's housekeeper already clearing the master bath. Bottles clinked. A drawer slid shut. The last of an old perfume was leaving the air.
 
-"Come home," Nolan said. Then he caught himself and spoke more softly, like a man learning a new language. "Or let me come to yours," he said. "Or—I don't care which door. I just don't want a hallway between us anymore."
+"Come home," Nolan said. Then he caught himself and spoke more softly, like a man learning a new language. "Let me come to yours," he said. "Any door. I just don't want a hallway between us anymore."
 
 [player_name] looked at his open door, and at hers, and at the twelve steps of carpet that had held every secret of the last year.
 
@@ -81,7 +81,7 @@ She'd left on her own. She'd thinned the calendar herself, week to month to gone
 
 She'd come back because of something she read in a café a world away. A man was being hunted for her murder, and her husband's neighbor was being called his accomplice. She found she couldn't let it stand. She'd given the money back. Every cent.
 
-"I knew there was someone across the hall," Vivienne said at the door. "I thought: good. He's a hard man to leave alone." She gave a dry smile. "I didn't expect you to love him. Or him to let you," she said. "He's in the hall, by the way. He's been standing there ten minutes."
+"I knew there was someone across the hall," Vivienne said at the door. "I thought: good. He's a hard man to leave alone." She gave a dry smile. "I didn't expect you to love him. And I didn't expect him to let you," she said. "He's in the hall, by the way. He's been standing there ten minutes."
 
 Then she was gone. The elevator chimed, and [player_name] opened her door.
 
@@ -93,13 +93,19 @@ Nolan stood there unshaven in last night's coat. His eyes were red from driving 
 
 "Eleven months I thought I'd paid for something I couldn't live with," Nolan said.
 
-She pulled him inside by his coat and kissed him.
+She pulled him inside by his coat. "Can I kiss you?"
+
+"Yes," he said. "Please."
+
+She kissed him.
 
 It wasn't gentle. It was eleven months of dread breaking open all at once. His hands were in her hair, her back against the entry wall, his mouth hungry and shaking on hers. She shoved the coat off his shoulders. He dragged her sweater over her head.
 
 They didn't make it past the hallway mirror. He lifted her against the wall, and she wrapped her legs around him and felt how hard he was through his trousers. She was already wet, already aching, already past caring about anything but getting him inside her.
 
-"Here," she gasped. "Now."
+"Can I?" he asked against her mouth, his hands braced at her hips, holding still.
+
+"Yes," she gasped. "Here. Now."
 
 He fumbled his belt open one-handed, shoved her skirt up and pulled her underwear aside. He pushed into her in one long stroke that made them both cry out. For a moment he just held there, buried deep, forehead against hers. He was breathing like he'd surfaced from underwater.
 
@@ -117,7 +123,11 @@ The penthouse was different. She felt it the moment they walked in. The air was 
 
 Nolan turned on the shower and undressed her slowly under the spray. This time it was unhurried. His soapy hands slid over her breasts, her belly, between her thighs. He touched her as if for the first time, in a room that had never let him.
 
-She knelt on the warm wet stone and took him in her mouth, water streaming down her back. She sucked him until his hand braced against the tile and his thighs shook. Then he lifted her up and turned her to face the glass. He slid into her from behind, slow and deep, his arm banded across her chest, his mouth at her ear.
+She knelt on the warm wet stone and took him in her mouth, water streaming down her back. She sucked him until his hand braced against the tile and his thighs shook. Then he lifted her up and held her face in his wet hands. "Can I have you again? Like this?"
+
+"Yes."
+
+He turned her gently toward the fogged glass. He slid into her from behind, slow and deep, his arm banded across her chest, his mouth at her ear.
 
 "Stay," he said, moving inside her. "Not across the hall. Not as anything to hide. Just stay."
 
@@ -125,12 +135,14 @@ She reached back, gripped his hip and pulled him deeper. She came with her palm 
 
 Afterward, wrapped in his robe, she stood in his doorway. She looked across at her own door, twelve steps away, still standing open.
 
-Two doors. One hall. No ghost.
+Her door. His door. One hall. No ghost.
 
-Nolan came up behind her and rested his chin on her shoulder. His hands slid inside the robe and settled warm on her bare stomach. Her body answered him instantly, shamelessly, as if it had already decided.
+Nolan came up behind her and rested his chin on her shoulder. His hands slid inside the robe and settled warm on her bare stomach. Her body answered him instantly, shamelessly, as if it had known all along.
 
-"Which door?" he murmured.
+She felt his heartbeat against her back, steady now, and the warmth of his palms, and the soft scrape of his jaw where he hadn't shaved. Her skin prickled from her shoulders to her knees.
 
-She leaned back into him and didn't answer yet.`,
+"Stay," he murmured again.
+
+She leaned back into him and let the word settle on her skin.`,
   choices: []
 };

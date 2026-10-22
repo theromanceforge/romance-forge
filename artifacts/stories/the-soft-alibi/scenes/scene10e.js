@@ -18,7 +18,7 @@ When she finished, she took the glasses off and folded them carefully.
 
 "Because I didn't see her leave alone," she said. "And because I'm tired of being the softest answer money can buy."
 
-Brooks looked at her for a long moment. Then she stood and picked up the eleven pages. "Come on," Brooks said. "We're going to need a room with a better chair."
+Brooks studied her across the desk without a word. Then she stood and gathered up the eleven pages. "Come on," Brooks said. "We're going to need a room with a better chair."
 
 It took nine months.
 
@@ -32,7 +32,7 @@ Marcus Pell was indicted in June for obstruction and witness tampering. The elev
 
 Nolan Greer was indicted in July.
 
-It was not for the flight. The grand jury could not put him on the plane, and [player_name] could not either. She had seen Vivienne in the hall, and Pell's driver, and the thick cream envelope, and Nolan's closed door. She had not seen what happened after.
+It was not for the flight. The grand jury could not put him on the plane, and [player_name] could not do it alone. She had seen Vivienne in the hall, and Pell's driver, and the thick cream envelope, and Nolan's closed door. She had not seen what happened after.
 
 What the grand jury could put on Nolan was everything the money did in the months that followed. The travel story. The altered building logs. The payments routed through the old holding structure he had once used to make a silent partner disappear from a deal. It was the same method and the same quiet. It was the same soft cover, and this time the cover had been her.
 
@@ -54,13 +54,13 @@ He didn't come toward her. He didn't say anything. He only looked at her, steadi
 
 Brooks's hand touched her elbow. "Keep walking," Brooks said.
 
-[player_name] kept walking. Past the window. Past him. Past the smell of rain and cedar that reached her for one half-second as she went by, sharp enough to close her throat.
+[player_name] kept walking. Past the window. Past him. Past the smell of rain and cedar that reached her for one half-second as she went by, sharp enough to sting her eyes.
 
 At the end of the corridor, at the top of the stairs, she stopped.
 
 She did not want to turn around. She wanted to turn around more than she had ever wanted anything.
 
-Brooks waited beside her, silent, letting her decide.`,
+Brooks waited beside her, silent, letting her take her time.`,
   textHot: `He knew.
 
 That was the thing [player_name] would remember afterward. By then the trial was a stack of transcripts and a verdict she read on her phone in a coffee shop. The night before she testified, Nolan Greer knew exactly where she was going in the morning. He opened his door to her anyway.
@@ -79,7 +79,7 @@ He opened the door in shirtsleeves, no cufflinks, a glass in his hand. He looked
 
 "Then why are you here?" Nolan asked.
 
-"Because I'm not going to lie on the stand," she said. "And I'm not going to lie tonight either. I want you. I don't forgive you. I want you anyway."
+"Because I'm not going to lie on the stand," she said. "And I'm not going to lie tonight. I want you. I don't forgive you. I want you anyway."
 
 He set the glass down very carefully on the hall table. "That's the most honest thing anyone's said to me in a year," he said.
 
@@ -87,13 +87,17 @@ He set the glass down very carefully on the hall table. "That's the most honest 
 
 He did. And this time she was the one who led.
 
+In the foyer she stopped with her hand on his chest. "Can I kiss you?"
+
+"Yes," he said.
+
 She pushed him back against his own foyer wall and kissed him hard, her hands fisting in his shirt. He let her. He let her set the pace and tear the buttons open. He let her drag her nails down his chest until he hissed. When he reached for her, she caught his wrists and pinned them back against the wall. He could have broken her grip easily and didn't. His eyes were black. He was breathing like he'd run up thirty floors.
 
 "Don't touch me until I say," she said.
 
 "Whatever you want," he said.
 
-She sank to her knees on his marble, opened his trousers and took him in her mouth. He groaned, a raw, helpless sound she'd never heard from him in all the months of soft alibis and glass-pressed nights. His head knocked back against the wall. She sucked him slow and deep, one hand wrapped around the base. Soon his thighs were trembling, and his hands were flat against the wall behind him, obeying, fingers spread. She took him to the edge and stopped. She looked up at him.
+She sank to her knees on his marble, opened his trousers and took him in her mouth. He groaned, a raw, helpless sound she'd never heard from him in all the months of cover stories and glass-pressed nights. His head knocked back against the wall. She sucked him slow and deep, one hand wrapped around the base. Soon his thighs were trembling, and his hands were flat against the wall behind him, obeying, fingers spread. She took him to the edge and stopped. She looked up at him.
 
 "Say it," she said.
 
@@ -101,13 +105,17 @@ She sank to her knees on his marble, opened his trousers and took him in her mou
 
 "That you know what I'm doing tomorrow," she said.
 
-His throat worked. "I know what you're doing tomorrow," he said.
+His jaw worked. "I know what you're doing tomorrow," he said.
 
 "And you let me in anyway," she said.
 
 "I'd let you in if you came with Brooks and a warrant," he said hoarsely. "I've never been able to keep you out."
 
-She stood, stripped off her dress and pulled him down onto the rug by the window. She climbed on top of him and sank down onto his cock inch by inch, watching his face break open. Then she rode him. The city threw its light over her breasts and her belly, and his hands were finally, finally allowed on her hips.
+She stood, stripped off her dress and pulled him down onto the rug by the window. She knelt over him, not yet touching. "Can I have you?"
+
+"Yes," he said hoarsely. "Please."
+
+She sank down onto his cock inch by inch, watching his face break open. Then she rode him. The city threw its light over her breasts and her belly, and his hands were finally, finally allowed on her hips.
 
 She fucked him hard and deliberately, grinding down, taking exactly what she wanted. When she came, she did it with her eyes open, staring down at him. She let him see all of it: the want and the fury and the goodbye. He came seconds after, her name torn out of him, his fingers digging into her hips like he could hold her there.
 

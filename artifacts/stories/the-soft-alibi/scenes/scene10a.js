@@ -16,11 +16,11 @@ The hall was twelve steps of carpet between her door and his. It was the only pl
 
 "Do you think she's happy?" [player_name] asked there one night, barefoot, holding two glasses by the stems.
 
-Nolan leaned in his doorway with his sleeves rolled and his cufflinks already off. He had stopped wearing them at home. She had never asked why, because she knew. "I think she's somewhere she chose," he said. "I think I made choosing easier than it should have been. I paid for things I'm not proud of, and I would pay for them again." He took one glass from her. "That's the whole of it," he said. "That's all I have."
+Nolan leaned in his doorway with his sleeves rolled and his cufflinks already off. He had stopped wearing them at home. She had never asked why, because she knew. "I think she's somewhere she chose," he said. "I think I made leaving easier than it should have been. I paid for things I'm not proud of, and I would pay for them again." He took one glass from her. "That's the whole of it," he said. "That's all I have."
 
 It wasn't all. It was never all. But it was more than he had given Brooks or Marcus Pell. It was more than he had given the board or the press. It was more than he had given the wife whose perfume had finally been packed into a box three weeks ago. A courier had carried it down the freight elevator and would not say where it was going.
 
-[player_name] had watched the box go. She had stood at the service door beside Rhea, the two of them saying nothing. When the courier signed the slate, he signed a name neither of them recognized. Rhea had looked at her, just once. [player_name] had understood that the concierge knew exactly what she was keeping, and had decided to keep it too.
+[player_name] had watched the box go. She had stood at the service door beside Rhea, the two of them saying nothing. When the courier signed the slate, he signed a name nobody in the building recognized. Rhea had looked at her, just once. [player_name] had understood that the concierge knew exactly what she was keeping, and was keeping it too.
 
 Then, in October, the card had come.
 
@@ -56,7 +56,7 @@ Maybe that was a gift. Maybe it was a sentence. In Crownspire, those were often 
 
 "I still do," she said.
 
-"I know." He set his glass on the hall table beside the wine ring she had left there in August. Neither of them had ever wiped it away. "Come here," he said.
+"I know." He set his glass on the hall table beside the wine ring she had left there in August. Nobody had ever wiped it away. "Come here," he said.
 
 She did not go to him. Not yet. She stood in the exact middle of the twelve steps, where her door and his were equally far, and let him look at her. Her bare feet. His borrowed shirt. The face that had learned to lie beautifully to a detective and could not lie at all to him.
 
@@ -64,11 +64,11 @@ She did not go to him. Not yet. She stood in the exact middle of the twelve step
 
 Nolan considered her. Behind him, the penthouse glass held Crownspire's whole glittering skyline. Somewhere below, the private elevator chimed like a question the building would never finish asking.
 
-"I'd have let you go," he said. "If you'd walked into the lobby in September and told Brooks everything. I'd have hated it. I'd have let you." His voice went rough. "I'm glad I never had to find out whether that's true."
+"I'd have let you go," he said. "Say you'd walked into the lobby in September and told Brooks everything. I'd have hated it. I'd have let you." His voice went rough. "I'm glad I never had to find out whether that's true."
 
 It was the best thing he had ever said to her, and the most frightening. She understood she would carry it the way she carried the card. Privately, in a drawer, in the dark, where only the hall could hear.
 
-She took the last six steps slowly. He waited, hands open at his sides, not reaching, letting her choose the distance. When she stopped in front of him, the space between them was the width of a held breath. His eyes dropped to her mouth. Hers dropped to his. Neither of them moved. This was the other thing they had learned. Wanting could be a kind of truth too, if you let it stand long enough in the light.
+She took the last six steps slowly. He waited, hands open at his sides, not reaching, letting her set the distance. When she stopped in front of him, the space between them was the width of a held breath. His gaze went to her mouth and stayed. Hers dropped to his. For a long moment the hall held still around them. This was the other thing they had learned. Wanting could be a kind of truth too, given long enough in the light.
 
 Downstairs, the lobby kept its story. Up here, the hall kept theirs.
 
@@ -81,13 +81,13 @@ Upstairs, in the twelve steps of carpet between her door and his, her body stopp
 
 "Tell me one true thing," she said tonight. She stood in the middle of the hall with two glasses of wine and nothing on under the shirt.
 
-Nolan leaned in his doorway with his sleeves shoved up his forearms, cufflinks gone. He'd stopped wearing them at home. She knew why. "I think she's somewhere she chose," he said. "I think I made choosing easy. I paid for things I'm not proud of." His eyes went down her bare legs and came back slow. "And I've been hard since I heard your door," he said.
+Nolan leaned in his doorway with his sleeves shoved up his forearms, cufflinks gone. He'd stopped wearing them at home. She knew why. "I think she's somewhere she chose," he said. "I think I made leaving easy. I paid for things I'm not proud of." His eyes went down her bare legs and came back slow. "And I've been hard since I heard your door," he said.
 
 Heat punched low in her belly. "That's two true things," she said.
 
 "You want more, come get them," Nolan said.
 
-She didn't. Not yet. She thought of the card instead. Heavy cream stock had been slid under his door in October, with a Milan boutique address embossed in the corner. It carried one line in Vivienne's slanted hand: "Keep the apartment. Keep her. Don't look." It lived in [player_name]'s nightstand now, across the hall, where he'd have to ask her for it. He never had. Some nights she read it with her thighs pressed together. She couldn't decide whether the ache it gave her was guilt or permission.
+She didn't. Not yet. She thought of the card instead. Heavy cream stock had been slid under his door in October, with a Milan boutique address embossed in the corner. It carried one line in Vivienne's slanted hand: "Keep the apartment. Keep her. Don't look." It lived in [player_name]'s nightstand now, across the hall, where he'd have to ask her for it. He never had. Some nights she read it with her thighs pressed together. She never knew whether the ache it gave her was guilt or permission.
 
 "You're thinking about the card," he said.
 
@@ -97,15 +97,23 @@ She didn't. Not yet. She thought of the card instead. Heavy cream stock had been
 
 "Then say something else," she said.
 
-His jaw worked. Behind him the penthouse glass held all of Crownspire, lit and watching. "If you'd gone into the lobby in September and given Brooks everything," he said, low, "I'd have let you. I'd have hated it. I'd have let you." He held her eyes. "I'm glad I never had to find out if that's a lie."
+His jaw worked. Behind him the penthouse glass held all of Crownspire, lit and watching. "Say you'd gone into the lobby in September and given Brooks everything," he said, low. "I'd have let you. I'd have hated it. I'd have let you." He held her eyes. "I'm glad I never had to find out if that's a lie."
 
-That one went through her like his hand between her legs. She closed the six steps, and he caught her before she finished the last one. The glasses were taken, set somewhere, gone. His mouth came down on hers hard enough that her back hit the doorframe. He tasted like wine and the long day and her. His hands pushed under the shirt and found bare hips, bare ass. He made a sound into her mouth like a man who'd been starving politely for hours.
+That one went through her like his hand between her legs. She closed the six steps, and he caught her before she finished the last one. The glasses were taken, set somewhere, gone. "Can I?" he breathed.
+
+"Yes."
+
+His mouth came down on hers hard enough that her back hit the doorframe. He tasted like wine and the long day and her. His hands pushed under the shirt and found bare hips, bare ass. He made a sound into her mouth like a man who'd been starving politely for hours.
 
 "Nothing on," he said against her lips.
 
-"Nothing false in the hall," she said.
+"Nothing false up here," she said.
 
-He laughed, rough, and went to his knees right there on the carpet. His door was open, and hers was open behind them. The private elevator hummed somewhere in the shaft. He hooked one of her legs over his shoulder. She grabbed the doorframe. The first slow drag of his tongue through her made her knees go loose. The second made her bite her own wrist so the sound wouldn't carry. He ate her like he'd been thinking about it through a board meeting: patient, thorough, filthy. Two fingers slid into her while he sucked her clit. She was grinding shamelessly against his face, wet on his chin, her heel digging into his back.
+He laughed, rough. "Can I taste you? Here, in the hall, with both doors open?"
+
+"Yes," she said, already shaking.
+
+He went to his knees right there on the carpet. His door was open, and hers was open behind them. The private elevator hummed somewhere in the shaft. He hooked one of her legs over his shoulder. She grabbed the doorframe. The first slow drag of his tongue through her made her knees go loose. The second made her bite her own wrist so the sound wouldn't carry. He ate her like he'd been thinking about it through a board meeting: patient, thorough, filthy. Two fingers slid into her while he sucked her clit. She was grinding shamelessly against his face, wet on his chin, her heel digging into his back.
 
 "Quiet," he murmured into her, not meaning it.
 
@@ -113,7 +121,11 @@ He laughed, rough, and went to his knees right there on the carpet. His door was
 
 He did the opposite. He curled his fingers, and she came with his name breaking out of her into the hall. It was loud enough for the whole floor, loud enough to cancel every careful thing she'd ever said downstairs. He held her up through it and kept licking until she shoved at his head, shaking.
 
-Then he stood, picked her up and carried her inside, and the door swung shut on the hall.
+Then he stood, lifted her and carried her inside, and the door swung shut on the hall.
+
+At the window he set her down and stood behind her, not touching yet. "Can I have you here?" he asked. "Against the glass?"
+
+"Yes. God, yes."
 
 He fucked her against the glass. That was the other ritual. Her palms were flat on the cold window, the city spread thirty floors down. His chest was hot against her back, and his cock pushed into her slowly, so slowly she felt every inch stretch her open. Crownspire's lights slid across her breasts. Anyone with a long lens could have watched. She didn't care. That was the point.
 
@@ -125,10 +137,10 @@ He stilled inside her, buried to the hilt, breath ragged against her neck. Then 
 
 After, they lay on the floor under the window, sweat cooling, his hand spread over her stomach. She listened to the elevator chime below. Some neighbor was coming home. Some story was going on without them.
 
-"Nothing true in the lobby," he murmured.
+"Nothing true downstairs," he murmured.
 
 "Nothing false in here," she said.
 
-She turned in his arms. His eyes were already going dark again. Her body, the traitor and the only honest witness either of them had left, was already answering.`,
+She turned in his arms. His eyes were already going dark again. Her body, the traitor and the only honest witness the two of them had left, was already answering.`,
   choices: []
 };

@@ -26,7 +26,7 @@ A resident with a cat carrier slowed to stare at them. [player_name] let herself
 
 At the desk, Rhea looked up once. The look said she already knew [player_name] was about to spend something. Then Rhea looked back down at her slate.
 
-"And if I stand and they decide you're guilty anyway?" she asked.
+"And when I stand and they find you guilty anyway?" she asked.
 
 "Then you're standing next to a guilty man on camera," Nolan said. "For a while. Until the truth catches up."
 
@@ -42,9 +42,9 @@ The lobby smelled like floor wax, lilies from the concierge arrangement, and som
 
 "They wouldn't," Nolan said. "Not until you open your mouth. A camera can't tell a woman shielding a man from a woman lighting him up. Only what you say next can."
 
-She almost said it. She didn't.
+The words rose to her lips and stayed there. She didn't.
 
-A concierge laughed into a phone. An elderly man in a camel overcoat shuffled past and dropped a leather glove on the marble. Nolan bent, picked it up, and handed it back without a word. The man nodded at him the way people nodded at Nolan before the papers had his name. The small courtesy undid something in her chest.
+A concierge laughed into a phone. An elderly man in a camel overcoat shuffled past and dropped a leather glove on the marble. Nolan bent, retrieved it, and handed it back without a word. The man nodded at him the way people nodded at Nolan before the papers had his name. The small courtesy undid something in her chest.
 
 She put her hand on his sleeve, brief and deniable, and felt the warmth of his arm through the wool. Then she withdrew it before the cameras could make a story of it.
 
@@ -65,7 +65,7 @@ Detective Imani Brooks still had no body. Lieutenant Rasmussen still wanted a na
 
 "Stand with me," Nolan said, his voice low enough that she had to lean in. His breath touched her ear. "Out here. In front of every lens. My name warm beside yours."
 
-The request went through her like a palm sliding down her spine. Upstairs pulled at her anyway — twelve steps, his door, the deadbolt's heavy click, his mouth on her throat before her coat hit the floor.
+The request went through her like a palm sliding down her spine. Upstairs pulled at her anyway — twelve steps, his door, the deadbolt's heavy click, his mouth on her collarbone before her coat hit the floor.
 
 The revolving glass threw her reflection back in warped panels. Flushed cheeks. Parted lips. A woman who looked like she'd just been kissed and hadn't been. She still didn't know whether Vivienne was alive. She knew exactly how wet she was.
 
@@ -77,15 +77,15 @@ Pell hadn't texted *held?* this time. She remembered it anyway. It lived under h
 
 "Wherever you call me, I'll go," Nolan said. His gaze dropped to her mouth and stayed there, heavy as a hand. "Gladly. For days."
 
-Heat rolled up her throat. She pressed her thighs together under her coat and felt the slick of her own wanting.
+Heat rolled up into her face. She pressed her thighs together under her coat and felt the slick of her own wanting.
 
 The fountain's spray drifted on a draft from the door, and a fine cold mist landed on her cheek and her lower lip. She licked it off without thinking. Nolan watched her tongue. His jaw tightened.
 
 A resident with a cat carrier slowed to stare at them. She let herself be stared at, flushed and wet under her clothes. Daylight on her face like a touch she hadn't asked for and wanted anyway.
 
-An elderly man in a camel overcoat dropped a leather glove near the fountain. Nolan bent to pick it up, and the line of his back under the coat made her mouth go dry. He handed the glove back without a word.
+An elderly man in a camel overcoat dropped a leather glove near the fountain. Nolan bent to retrieve it, and the line of his back under the coat made her mouth go dry. He handed the glove back without a word.
 
-Rhea glanced up from the desk once, then back down. The look said she knew. Being known in this building had always tangled with being wanted in it.
+Rhea glanced up from the desk once, then back down. The look said she knew. In Crownspire, being seen and being wanted had never come apart.
 
 A courier swiped through the turnstile. The beep made her think of GM-0417 at eleven fifty-eight, and the thought slid cold down her spine and pooled hot again at its base.
 
@@ -95,9 +95,9 @@ The lobby smelled of floor wax and concierge lilies. Light slid bright across th
 
 "They wouldn't," Nolan said. "A camera can't tell a woman shielding a man from a woman lighting him up. Only what you say next can."
 
-Friday leaned on the glass from outside like weather. Three days. She counted them against the warm throb low in her belly. She almost laughed at how badly her body wanted to turn a board hearing into an excuse to take him upstairs.
+Friday leaned on the glass from outside like weather. Three days. She counted them against the warm throb low in her belly. She nearly laughed at how badly her body wanted to turn a board hearing into an excuse to take him upstairs.
 
-She put her hand on his sleeve, brief and deniable. He covered her fingers with his for one stolen second, warm, and her nipples went hard against her bra so fast it almost hurt. She pulled her hand back before the cameras could make a story of it. Her palm kept the heat.
+She put her hand on his sleeve, brief and deniable. He covered her fingers with his for one stolen second, warm, and her nipples went hard against her bra so fast it ached. She pulled her hand back before the cameras could make a story of it. Her palm kept the heat.
 
 Outside, a black car idled at the curb. Her stomach clenched with old reflex. A man in a suit got in; it pulled away. Just a car. She refused to make it a sign.
 
@@ -109,9 +109,9 @@ She stepped half an inch toward Nolan, until the front of her coat brushed his, 
 
 She knew exactly what hunger with the door locked would feel like. His hands pushing her coat off her shoulders inside her front door. The wall cold at her back and him hot against her front. His knee parting hers.
 
-"If we go upstairs," she said, so quiet only he would hear, "I won't be careful."
+"Upstairs," she said, so quiet only he would hear, "I won't be careful."
 
-"I know," Nolan said. His eyes came back to hers. Dark. Steady. "That's why I'm not asking for upstairs."
+"I know," Nolan said. He met her gaze again. Dark. Steady. "That's why I'm not asking for upstairs."
 
 The admission went through her like a swallowed mouthful of wine, warm all the way down. Her hand twitched toward his again. She curled her fingers into her palm until the nails bit. The small sting was the only thing keeping her from dragging him toward the brass doors with every camera in the lobby watching.`,
   choices: [

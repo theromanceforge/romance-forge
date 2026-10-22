@@ -12,11 +12,11 @@ Brooks had read it twice at the steel table downtown, pen tapping. Then she look
 
 "I sleep with them on when he's not there," [player_name] said.
 
-Brooks had held her gaze a long moment. Then she initialed the page and slid it into the folder. [player_name] walked out into a bright, cold afternoon with her knees shaking. The forty minutes stayed folded inside her like a letter she had not decided to send.
+Brooks had held her gaze a long moment. Then she initialed the page and slid it into the folder. [player_name] walked out into a bright, cold afternoon with her knees shaking. The forty minutes stayed folded inside her like a letter she had not yet sent.
 
 That was March. It was October now, and she and Nolan Greer were rebuilding.
 
-It did not look the way she had imagined love would look when it finally stopped hiding. It looked like Nolan standing in her small kitchen across the hall, not his kitchen but hers, burning onions. At forty-six he had decided to learn to cook something without a staff. It looked like him leaving his phone face down in another room when she spoke. It looked like a Tuesday therapist with a gray cardigan and a box of tissues [player_name] refused on principle.
+It did not look the way she had imagined love would look when it finally stopped hiding. It looked like Nolan standing in her small kitchen across the hall, not his kitchen but hers, burning onions. At forty-six he had set himself to learn to cook something without a staff. It looked like him leaving his phone face down in another room when she spoke. It looked like a Tuesday therapist with a gray cardigan and a box of tissues [player_name] refused on principle.
 
 It looked like the private elevator chiming at three in the morning and her sitting bolt upright in bed. Nolan would wake beside her without a word. His hand would find the small of her back and stay there until her breath came down.
 
@@ -46,13 +46,13 @@ Paid. That was the word the envelope said. Paid to go, or paid to stay gone, or 
 
 She laughed, and it came out wet. He crossed the kitchen and took her face in his hands. He didn't kiss her. He just held her there, his thumbs on her cheekbones, his eyes searching hers as if he could read the forty minutes through them.
 
-"You're not the soft alibi anymore," he said. "You know that? You're just the woman I'm trying not to lose."
+"You're not my cover story anymore," he said. "You know that? You're just the woman I'm trying not to lose."
 
 The kitchen smelled like burned onion, his cologne and the rain on the window. Across the hall his penthouse stood mostly dark. He slept here more nights than not now, in her smaller bed, with her smaller view. Downstairs, Rhea Quinn's slate held no marks at all under Vivienne's name. Somewhere, Brooks's folder sat in a cabinet, thick and patient. The four-page statement inside it was true except for forty minutes.
 
 [player_name] looked at the clock on the stove. 2:58.
 
-She hadn't meant to stay up this late. Or maybe she had.
+She hadn't meant to stay up this late. Maybe she had.
 
 "Come with me," she said.
 
@@ -65,11 +65,11 @@ She took his hand and led him out of her kitchen, through her front door, into t
 Nolan went very still. His hand tightened around hers.
 
 Down the shaft, faint and silver, the elevator began to rise.`,
-  textHot: `Forty minutes. That was what [player_name] had left out of the statement she signed for Detective Imani Brooks. It lived in her body now the way the first night with Nolan Greer once had. It was a pressure under her sternum, a flinch at the elevator chime, a heat that wouldn't decide whether it was guilt or want.
+  textHot: `Forty minutes. That was what [player_name] had left out of the statement she signed for Detective Imani Brooks. It lived in her body now the way the first night with Nolan Greer once had. It was a pressure under her sternum, a flinch at the elevator chime, a heat that wouldn't settle on guilt or want.
 
 It was October. They were rebuilding.
 
-Rebuilding looked like Nolan in her small kitchen across the hall, forearms bare, no cufflinks. He was burning onions because at forty-six he'd decided to learn to cook without staff. It looked like a Tuesday therapist in a gray cardigan. It looked like the chime at three a.m. jerking her upright in bed. Nolan would wake beside her without a word. His big warm palm would slide to the small of her back and stay there until her breath slowed.
+Rebuilding looked like Nolan in her small kitchen across the hall, forearms bare, no cufflinks. He was burning onions because at forty-six he'd set himself to learn to cook without staff. It looked like a Tuesday therapist in a gray cardigan. It looked like the chime at three a.m. jerking her upright in bed. Nolan would wake beside her without a word. His big warm palm would slide to the small of her back and stay there until her breath slowed.
 
 And it looked like sex that was different now. Slower. Less like a secret, more like a question he kept asking with his hands.
 
@@ -79,15 +79,21 @@ Tonight he abandoned the onions and turned off the burner. He looked at her acro
 
 "Then show me," he said.
 
-She pulled her sweater over her head. He crossed the kitchen in three steps and lifted her onto the counter. The stone was cold against the backs of her thighs. He kissed her like the rebuild was something he could do with his mouth. His hands spread over her ribs. His thumbs brushed the undersides of her breasts, and she arched into him, wanting. He took his time. He unhooked her bra, lowered his head and closed his lips around one nipple. He sucked until she gasped and knotted her fingers in his hair.
+She pulled her sweater over her head. He crossed the kitchen in three steps and stopped with his hands an inch from her waist.
 
-"I'm not asking," he murmured against her skin, moving to the other breast. "Whatever it is. I want you to know that."
+"Can I?" he asked.
+
+"Yes."
+
+He lifted her onto the counter. The stone was cold against the backs of her thighs. He kissed her like the rebuild was something he could do with his mouth. His hands spread over her ribs. His thumbs brushed the undersides of her breasts, and she arched into him, wanting. He took his time. He unhooked her bra, lowered his head and closed his lips around one nipple. He sucked until she gasped and knotted her fingers in his hair.
+
+"I'm not asking," he murmured against her skin, moving to the other breast. "Whatever it is. I need you to hear that."
 
 "I know," she said.
 
 "But if you ever want to put it down—" His tongue circled, slow. "I'd rather carry it with you," he said.
 
-She almost told him then, with his mouth on her. Ten past three on the fourteenth. The elevator. Vivienne in a camel raincoat in the hall, one of Marcus Pell's drivers behind her with a single leather bag. A thick cream envelope in her gloved hand. Nolan's door closed. Vivienne turning to look straight at [player_name]'s peephole, straight at her, and lifting the envelope an inch like a toast. Paid. Then the chime, and she was gone.
+The words rose in her then, with his mouth on her. Ten past three on the fourteenth. The elevator. Vivienne in a camel raincoat in the hall, one of Marcus Pell's drivers behind her with a single leather bag. A thick cream envelope in her gloved hand. Nolan's door closed. Vivienne turning to look straight at [player_name]'s peephole, straight at her, and lifting the envelope an inch like a toast. Paid. Then the chime, and she was gone.
 
 She hadn't told Brooks, because the envelope might hang around Nolan's neck and she hadn't been sure it belonged there. She hadn't told Nolan, because she was afraid of his face when he heard it.
 
@@ -97,9 +103,11 @@ He let her. He stood between her spread knees while she opened his trousers. She
 
 "Christ," he said, low. "All that, and you're this wet."
 
-"Rebuild me," she whispered.
+"Can I have you here?" he asked, his forehead on hers. "Like this?"
 
-He pushed into her in one long slide. She cried out and wrapped her legs around his hips. He didn't fuck her hard. He fucked her deep, with slow, rolling thrusts that seated him all the way inside her every time. One hand was braced on the cabinet beside her head. The other spread at the base of her spine, holding her open to him. Every stroke dragged over the place that made her shake. She held onto his shoulders and watched his face, and he watched hers. It was almost unbearable to be seen like that while the forty minutes sat between them.
+"Yes," she whispered. "Rebuild me."
+
+He pushed into her in one long slide. She cried out and wrapped her legs around his hips. He didn't fuck her hard. He fucked her deep, with slow, rolling thrusts that seated him all the way inside her every time. One hand was braced on the cabinet beside her head. The other spread at the base of her spine, holding her open to him. Every stroke dragged over the place that made her shake. She held onto his shoulders and watched his face, and he watched hers. It was close to unbearable to be seen like that while the forty minutes sat between them.
 
 "Stay with me," he said. "Right here."
 
@@ -107,9 +115,9 @@ She did. She came with her forehead pressed to his, clenching around him in long
 
 They stayed like that a long time, joined, sweat cooling. The kitchen smelled of burned onion and sex and rain.
 
-"You're not the soft alibi anymore," he said finally, into her hair. "You're just the woman I'm trying not to lose."
+"You're not my cover story anymore," he said finally, into her hair. "You're just the woman I'm trying not to lose."
 
-Her throat closed. Across the hall his penthouse stood dark. He slept here most nights now, in her smaller bed. Downstairs, Rhea Quinn's slate had no marks under Vivienne's name at all.
+Her eyes stung, and she pressed her face into his shoulder until it passed. Across the hall his penthouse stood dark. He slept here most nights now, in her smaller bed. Downstairs, Rhea Quinn's slate had no marks under Vivienne's name at all.
 
 [player_name] looked past his shoulder at the clock on the stove. 2:58.
 

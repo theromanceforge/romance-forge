@@ -14,7 +14,7 @@ Pell smiled his thin attorney's smile. "It protects me second," he said.
 
 The terms were simple, in the way expensive things are simple. [player_name] had given Detective Imani Brooks a statement that was true and incomplete, and she would never add to it. Nolan would never be asked to explain the old holding structure or the payments that had moved through it after the fourteenth. Pell would keep the plane-desk handler's memory selective and his retirement comfortable. In exchange, nobody would go to prison and nobody would lose the tower. [player_name] and Nolan would be allowed to love each other in public, within parameters.
 
-Parameters. That was Pell's word. It meant her phone was his to audit. It meant any journalist who called her was referred to his office. It meant a quarterly meeting on the forty-first floor. There Pell asked polite questions about who she'd spoken to and what she'd said. He wrote her answers in a leather notebook she was not allowed to read.
+Parameters. That was Pell's word. Her phone was his to audit. Any journalist who called her was referred to his office. There was a quarterly meeting on the forty-first floor. There Pell asked polite questions about who she'd spoken to and what she'd said. He wrote her answers in a leather notebook she was not allowed to read.
 
 It meant a gray sedan parked on the street below Crownspire some nights, engine running, not quite hidden.
 
@@ -79,6 +79,10 @@ She did.
 
 She walked him backward out of the kitchen and into his living room with her hand flat on his chest. She pushed him down onto the leather sofa facing the windows. The whole city was out there. Somewhere down on the street the sedan was idling. She wanted it to see nothing and report nothing. She wanted it to have nothing but a lit window thirty floors up and no idea what was happening behind it.
 
+She stood over him a moment. "Can I?" she asked.
+
+"Yes," he said. "Whatever you want. Yes."
+
 She straddled him and unbuttoned her own blouse while he watched. Slowly. His hands came up to her waist, and she let them stay. When the silk fell open, he leaned forward and pressed his mouth to the top of her breast, then lower. He dragged his teeth gently over her nipple through the lace. She gasped and ground down against the hard ridge of him in his trousers.
 
 "Supervised," she breathed.
@@ -105,7 +109,7 @@ One Saturday in spring, Brooks called on a personal line. There was a Zurich acc
 
 Paid. The word sat in [player_name]'s chest for weeks. Paid to go. Paid to stay gone. Paid by the same money that paid for the sedan.
 
-It was a costly peace. She chose it anyway.
+It was a costly peace. She kept it anyway, and held it to its terms.
 
 Some nights, after a quarterly meeting, she came home angry and spent it on him in the best way. She pinned him to the bed and made him wait. She made him ask. She made the man who had bought silence all his life beg out loud for the one thing he couldn't pay for. He always begged. He never once seemed sorry.
 

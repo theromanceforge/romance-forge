@@ -40,7 +40,7 @@ Nolan watched her finger. "Testing?"
 
 "It feels like standing still with a deadline." She turned her head to look at him. "That's worse."
 
-He lifted his hand and covered hers on the steel. His palm was warm, his fingers callused at the tips in a way she had memorized. She almost kissed him. She stopped an inch short because the inch felt like the only honest thing left in the building.
+He lifted his hand and covered hers on the steel. His palm was warm, his fingers callused at the tips in a way she had memorized. She leaned close enough to kiss him, and didn't. She stopped an inch short because the inch felt like the only honest thing left in the building.
 
 "I keep asking you for more," Nolan said.
 
@@ -54,7 +54,7 @@ Down the corridor, the night doorman's radio played something low and brassy, a 
 
 "Where were you tonight?" she asked. "Before here."
 
-"Driving," Nolan said. "Past the hangar. Past Pell's building. Past a gas station where I bought coffee I didn't drink." He almost smiled. "I kept turning toward the river. Toward this."
+"Driving," Nolan said. "Past the hangar. Past Pell's building. Past a gas station where I bought coffee I didn't drink." A smile ghosted at the corner of his mouth. "I kept turning toward the river. Toward this."
 
 "Toward the elevators."
 
@@ -72,15 +72,15 @@ She thought of Brooks alone in this lobby, giving her the ultimatum with nobody 
 
 "And if I can't?"
 
-"Then you say so before anyone tapes anything to your skin." His thumb moved across her knuckles. "I'd rather lose the chain than lose you to it."
+"Then you say so before anyone tapes anything to your skin." He turned her hand over and held it. "I'd rather lose the chain than lose you to it."
 
 She took her hand back long enough to unbutton her wet coat. Rain had soaked through at the shoulders. Nolan reached over without asking and turned up the collar of her blouse where it had folded under, his knuckles brushing her neck. It was such a small, domestic thing. It made her eyes sting.
 
-The rain picked up outside, ticking against the revolving door. The lights hummed. Her reflection in the glass looked tired and stubborn and very awake.
+The rain quickened outside, ticking against the revolving door. The lights hummed. Her reflection in the glass looked tired and stubborn and very awake.
 
 She told him she was scared of the wire because she could still feel the tape pulling at her skin. A ghost itch along her ribs whenever a man lowered his voice. He listened like her fear was information she was allowed to keep. He didn't try to talk her out of it.
 
-Then she turned her hand over under his so their palms met, and held on. She stood in the elevator bank with him while the building slept around them. Mouth almost on his. The rain writing soft lines down the glass behind their reflections.`,
+Then she turned her hand over under his so their palms met, and held on. She stood in the elevator bank with him while the building slept around them. Mouth an inch from his. The rain writing soft lines down the glass behind their reflections.`,
   textHot: `The chase ended where it had started: Crownspire's elevator bank, after hours, lights humming overhead. [player_name] came through the revolving door with rain soaking through her coat to her blouse. She found Nolan Greer leaning against the brushed steel between cars two and three. The sight of him hit her low and hard, a tug behind her navel. As if her body had been running toward this wall all week.
 
 "You found me," Nolan said.
