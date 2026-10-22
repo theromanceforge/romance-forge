@@ -59,7 +59,7 @@ Rules that hold on **every** path:
 
 ## Layer 1
 
-### scene1 — Getaway Day (~550w)
+### scene1 — Getaway Day (900–1200w)
 *Sunday, July 19, the last game of the first home series after the All-Star break. That morning: her first board meeting (Pike likes Sundays), and Pike's quiet math on "the catcher situation": bench him or move him before the August 3 deadline, before 110 games caught guarantees next year. That afternoon, from her father's suite beside the dugout, she watches Garrity block a ball in the dirt on knees she can hear from the rail, and the city chants GA-RY! GA-RY! at a man whose name is Reid. After the last out she walks into the tunnel and into him. Light, dugout, Boss. The traveling secretary hands her an itinerary: twelve days, four cities, wheels up an hour after the game.*
 - **→ scene2a** — Fly with the team and take your father's seat
 - **→ scene2b** — Fly with the team and take the empty seat next to Garrity

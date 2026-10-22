@@ -331,7 +331,8 @@ Supporting names are also collision-checked: Russell Pike, Rosemary "Ro" Hallora
 - [x] Voice: first person, past, banter-driven; the four first-person rules; distinct from Off the Clock  
 - [x] Catcher (locked)  
 - [x] Names: Nora Halloran / Reid Garrity (locked)  
-- [ ] CEO confirm: her prior career (touring lighting designer), Bellwater / Lamplighters / Halloran Park, road-trip cities
+- [x] Her prior career: touring concert lighting designer (**locked by CEO, Oct 10, 2026**)  
+- [ ] CEO confirm: Bellwater / Lamplighters / Halloran Park, road-trip cities
 
 ---
 
