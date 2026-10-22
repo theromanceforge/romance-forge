@@ -56,7 +56,7 @@ You don't sleep much. You put the coat over the quilt at two in the morning beca
 
 Friday the plate at eight is grits and two fried eggs and a slice of tomato, and you eat about half of it. At noon there's a new card under the chowder lid.
 
-YOU ATE HALF. EAT THE OTHER HALF. THEN TELL ME I'M NOT YOUR KEEPER. —H.
+SAW THE PLATE. FINISH IT. YOU CAN FIRE ME AFTER. —H.
 
 You laugh out loud in the empty kitchen. It's the first time you've laughed since Raleigh. It comes out wrong, too high, and then it doesn't stop for a while, and you have to sit down on the kitchen floor.
 
@@ -127,7 +127,7 @@ At two in the morning you put the coat over the quilt because the house is cold.
 
 Friday at eight, grits, two fried eggs and a slice of tomato. You eat about half. At noon there's a card under the chowder lid.
 
-YOU ATE HALF. EAT THE OTHER HALF. THEN TELL ME I'M NOT YOUR KEEPER. —H.
+SAW THE PLATE. FINISH IT. YOU CAN FIRE ME AFTER. —H.
 
 You laugh out loud in the empty kitchen. It comes out too high, and then it doesn't stop, and you have to sit down on the kitchen floor.
 
