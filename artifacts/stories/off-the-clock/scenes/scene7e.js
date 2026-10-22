@@ -52,11 +52,11 @@ You count. You keep counting. You do it the way you'd do it in a trauma bay, ste
 
 Somewhere in the fourth or fifth round he starts talking, low, to the rug.
 
-"I heard somebody calling. In the back. So I let go of the line." His breath hitches and you count it back into line. "It was a radio. Just a radio. I went out a back door and I was nine minutes getting round to the front, and Danny came in after me. He let go of the line to come find me."
+"I heard somebody calling. So I let go of the line." His breath hitches, and you count it back into line. "It was a radio. Danny came in after me."
 
 "Out. Two. Three."
 
-"His alarm went." His voice cracks. "The pack has an alarm. If you stop moving, it screams. So they can find you. I heard it from outside. Through the wall. I was standing in the yard and I could hear it going and I couldn't find the door I came out of."
+"His alarm went," he says, and his voice cracks. "I could hear it through the wall."
 
 You don't stop counting. You keep your voice the same.
 
@@ -82,7 +82,7 @@ His hands stop shaking. You don't notice when. You only notice they're quiet in 
 
 He laughs, barely, a breath through his nose. He doesn't lift his head.
 
-"I froze once," you say into his hair. "Forty-one seconds with a blade over a man's throat, in Bay Three, and he died anyway. I know what it is when your body won't listen."
+"I froze once," you say into his hair. "Bay Three. I know what it is when your body won't listen."
 
 You don't go upstairs. Neither of you mentions it. You pull the quilt off the back of the sofa and put it over both of you, and you stay on the floor, in your clothes, his head on your shoulder and then yours on his, and at some point you both sleep.
 
@@ -94,7 +94,7 @@ The roar has stopped. All at once. You sit up in the dark. The lantern has burne
 
 He's up and has the lantern turned high before you're on your feet. He goes to the hall. You follow.
 
-The back bedroom door is open. Inside, Lonnie's bed has been made, the quilt pulled up square and tucked under the pillow the way a man makes a bed he means to come back to, and on the bedpost where his cap has hung all evening there's nothing.`,
+Lonnie's room is empty, the door wide. Inside, Lonnie's bed has been made, the quilt pulled up square and tucked under the pillow the way a man makes a bed he means to come back to, and on the bedpost where his cap has hung all evening there's nothing.`,
   textHot: `By ten the wind has a new sound in it.
 
 Somewhere past nine it found a pitch you haven't heard before: a low, steady, rushing roar with crackles riding on top where the rain hits the plywood. It doesn't gust anymore. It pours past the house like a river with no bottom.
@@ -131,11 +131,11 @@ You count, steady and plain and out loud. He follows badly, then less badly. His
 
 Somewhere in the fourth round he starts talking, low.
 
-"I heard somebody calling in the back. So I let go of the line. It was a radio. I went out a back door, nine minutes getting round, and Danny came in after me." The breath hitches and you count it back. "His alarm went. The pack screams if you stop moving, so they can find you. I could hear it through the wall from the yard. I couldn't find the door I came out of."
+"I heard somebody calling. So I let go of the line." His breath hitches, and you count it back into line. "It was a radio. Danny came in after me."
 
 "In. Two. Three. Four."
 
-"It went on a long time. Then it stopped."
+"His alarm went," he says, and his voice cracks. "I could hear it through the wall."
 
 "Out."
 
@@ -147,7 +147,7 @@ His hands quiet in your lap. Warm now. One of them turns over and holds on to yo
 
 "It's the loudest storm in sixty years."
 
-"I froze once," you say into his hair. "Forty-one seconds with a blade over a man's throat, in Bay Three, and he died anyway. I know what it is when your body won't listen."
+"I froze once," you say into his hair. "Bay Three. I know what it is when your body won't listen."
 
 A breath through his nose, almost a laugh. He lifts his head and looks at you from very close, and you see him come all the way back into his own face.
 
@@ -179,7 +179,7 @@ The roar has stopped all at once. The lantern has burned down to a blue bead. Ra
 
 He's up with the lantern turned high before you're on your feet. You follow him into the hall.
 
-The back bedroom door is open. Inside, Lonnie's bed has been made, the quilt pulled up square and tucked under the pillow the way a man makes a bed he means to come back to, and on the bedpost where his cap has hung all evening there's nothing.`,
+Lonnie's room is empty, the door wide. Inside, Lonnie's bed has been made, the quilt pulled up square and tucked under the pillow the way a man makes a bed he means to come back to, and on the bedpost where his cap has hung all evening there's nothing.`,
   choices: [
     { id: "scene8e", text: "Get to Lonnie's ahead of him", textHot: "Get to Lonnie's ahead of him" },
     { id: "scene8f", text: "Pull him out the door before either of you is steady", textHot: "Pull him out the door before either of you is steady" }

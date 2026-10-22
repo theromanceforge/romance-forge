@@ -20,33 +20,27 @@ When he smooths the coat flat his sleeve rides up, and you see the scar on his l
 
 "I know I don't." He looks at the coat. "I want to. I've told it to a state investigator and a counselor in Greenville. I've never told it to anybody I wanted to keep."
 
-So he tells it.
+So he tells it, and it's short.
 
-January, six years ago. Two in the morning. The fish house at the end of Pound Net Road, old wood and an ice plant, burning in the back where nobody could see it from the road. Lonnie had four men on the truck when he should have had eight. One on the pump. Lonnie in the yard. Two to go in with the hose.
-
-"Me and Danny," he says. "We went in on the line. You keep hold of it. That's the rule. The hose is how you find your way back out, and it's how your partner finds you. You stay on it and you stay together."
-
-He's quiet a moment.
-
-"About a minute in, I heard somebody calling. Back past the ice plant. A man's voice. Calling out, the way you call out when you're lost. I thought somebody was in there. A night man, or somebody sleeping it off. I told Danny I'd heard it, and I don't know if he heard me say so, and I let go of the line and went to find him."
+"Six years ago. A fish house fire. I heard a voice in the back and let go of the line to find it. It was a radio." He looks down at his own hands. "Danny came in after me. He didn't come out."
 
 The screens bow in. Mist settles on your face.
 
-"There wasn't anybody. It was a radio. A little radio on a shelf in the back office, somebody had left it on, and the voice I heard was a man reading the marine weather." He says it very evenly. "I found it, and I found a door, and I went out the door. I was outside, around the back, for about nine minutes before I got myself turned round to the front. I thought Danny would be out already. I thought he'd stay on the line."
-
-"He came looking for you."
-
-"He came looking for me. His air bottle had eleven minutes in it." Hollis looks down at his own hands. "They found him about twenty feet off the line, in the back, near that office. The radio was still on."
-
 You don't say anything. You don't reach for him. You sit with it.
 
-"The state wrote a report. It's got three names in it. Lonnie's is first, under not enough men and nobody standing at the door to go in after us. Mine's second. Left the hoseline without telling his partner. Danny's is last." He breathes out. "Lonnie's never read it. He thinks his name should be first and he's right, and I can't stand that he's right, because I'm the one let go of the line."
+He runs his thumb along the scuffed tape on one sleeve of the coat, back and forth, like he's trying to rub it clean.
+
+"I kept this," he says. "I kept the bag. I don't know why I kept either one."
+
+"Yes, you do."
+
+He almost laughs. "Yes. I do."
 
 The wind comes in a long howl around the corner of the house and the porch roof creaks above you.
 
 "Now you," he says. "If you want."
 
-You tell him Bay Three.
+"Bay Three," you say. "My hands stopped over a man's throat for forty-one seconds, and somebody else made the cut, and he died anyway. Nobody can tell me if it was the seconds."
 
 You tell it the way he told his, straight through, no stopping to make it easier. Curtis Mabry. Forty-six, a roofer, off a motorcycle with his face broken so badly nobody could get a breathing tube past it. You, with the blade over the front of his throat, where you'd make the cut to put the tube straight in. And your hands not moving. Forty-one seconds, by the clock on the wall. Priya taking the blade out of your fingers and making the cut herself. Curtis's heart stopping on the table anyway. And nobody, then or now, able to tell you whether those seconds mattered.
 
@@ -59,6 +53,18 @@ He doesn't tell you it wasn't your fault. He doesn't say anything at all for a l
 You lie down along the daybed with your head near his knee, and he unfolds the coat and lays it over you. It's heavy. It smells like smoke and the cedar of his closet. He rests one hand on your shoulder through the canvas.
 
 You sleep. You sleep through the rest of the gray afternoon, through the wind climbing, through him getting up once and coming back. When you wake it's dusk and the porch is nearly dark and he's still there, in the same place, with his hand back on your shoulder.
+
+Lonnie has supper going when you come in: corned beef hash out of a can, in the iron skillet, and a pot of coffee strong enough to stand a spoon in. He looks at the two of you, and at the coat over Hollis's arm, and doesn't say a word about it.
+
+"Doc," he says. "Sit down. You eat like a bird."
+
+You sit down. Hollis takes the coat back to the hall closet. You hear him stand there with the door open before he shuts it.
+
+Lonnie puts a second spoonful of hash on your plate without asking. "He tell you?"
+
+"Some."
+
+"Good," Lonnie says, and nothing else, and passes you the ketchup.
 
 That night, upstairs, with the wind a solid roar and Lonnie's door shut downstairs, he stops with his hand on the top button of your shirt.
 
@@ -89,23 +95,27 @@ When he smooths the coat flat his sleeve rides up, and you see the scar on his l
 
 "I've told this to a state investigator and a counselor in Greenville," he says. "Never to anybody I wanted to keep."
 
-January, six years ago, two in the morning. The fish house at the end of Pound Net Road burning in the back, where nobody could see it from the road. Lonnie with four men on the truck when he needed eight. Two to go in with the hose.
-
-"Me and Danny. You keep hold of the line. It's how you find your way out and how your partner finds you." He looks at the coat. "About a minute in I heard somebody calling, back past the ice plant. A man's voice. I thought somebody was trapped. I told Danny, and I don't know if he heard me, and I let go of the line."
+"Six years ago. A fish house fire. I heard a voice in the back and let go of the line to find it. It was a radio." He looks down at his own hands. "Danny came in after me. He didn't come out."
 
 The screens bow in. Mist settles on your face.
 
-"It was a radio. Somebody'd left one on in the back office, a man reading the marine weather. I found it and I found a door and I went out it, and I was nine minutes getting round to the front. I thought Danny would stay on the line." His voice doesn't change. "His air bottle had eleven minutes in it. They found him twenty feet off the hose, near that office. The radio was still on."
+You don't say anything. You don't reach for him. You sit with it.
 
-You don't reach for him. You sit with it.
+He runs his thumb along the scuffed tape on one sleeve of the coat, back and forth, like he's trying to rub it clean.
 
-"There's a report. Three names. Lonnie's first, for being short and having nobody at the door to come in after us. Mine second, for letting go of the line. Danny's last. Lonnie's never read it. He thinks his name ought to be first, and he's right, and I can't stand that he's right."
+"I kept this," he says. "I kept the bag. I don't know why I kept either one."
 
-The wind howls around the corner of the house.
+"Yes, you do."
+
+He almost laughs. "Yes. I do."
+
+The wind comes in a long howl around the corner of the house and the porch roof creaks above you.
 
 "Now you," he says. "If you want."
 
-You tell him Bay Three, straight through. Curtis Mabry, forty-six, a roofer off a motorcycle with his face broken past where any breathing tube could go. You with the blade over the front of his throat, ready to cut and put the tube straight in. Your hands not moving. Forty-one seconds by the wall clock. Priya taking the blade from your fingers. His heart stopping anyway. And nobody, then or now, able to tell you whether those seconds mattered.
+"Bay Three," you say. "My hands stopped over a man's throat for forty-one seconds, and somebody else made the cut, and he died anyway. Nobody can tell me if it was the seconds."
+
+"I watched the clock the whole time," you say. "I can tell you exactly where the second hand was."
 
 He doesn't say it wasn't your fault. He doesn't say anything for a long time.
 
@@ -114,6 +124,18 @@ He doesn't say it wasn't your fault. He doesn't say anything for a long time.
 You lie down along the daybed with your head by his knee, and he lays the coat over you. It's heavy, and smells of smoke and the cedar of his closet. His hand rests on your shoulder through the canvas.
 
 You sleep through the gray afternoon. When you wake it's dusk, and he hasn't moved, and his hand is still there.
+
+Lonnie has supper going when you come in: corned beef hash out of a can, in the iron skillet, and a pot of coffee strong enough to stand a spoon in. He looks at the two of you, and at the coat over Hollis's arm, and doesn't say a word about it.
+
+"Doc," he says. "Sit down. You eat like a bird."
+
+You sit down. Hollis takes the coat back to the hall closet. You hear him stand there with the door open before he shuts it.
+
+Lonnie puts a second spoonful of hash on your plate without asking. "He tell you?"
+
+"Some."
+
+"Good," Lonnie says, and nothing else, and passes you the ketchup.
 
 That night, upstairs, with the wind a solid roar and Lonnie's door shut downstairs, he puts his fingers on the top button of your shirt and waits.
 

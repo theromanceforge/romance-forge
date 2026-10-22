@@ -14,41 +14,35 @@ He sits down across from you. The wind is a steady roar now, no gaps in it, and 
 
 "I'm not going to read it to you. I'm going to tell you. That's just so you know it's real."
 
-So he tells you.
+So he tells you, and it's short.
 
-"Danny Oakes. We were born four months apart on this island and he was the first person I ever knew who wasn't family. He was louder than me. Funnier. He could make Lonnie laugh at a funeral, and he did once, and Lonnie never forgave him. He was going to marry a woman from Manteo the next spring. He'd bought the ring. He showed it to me in the truck on the way to the fire."
+"Danny Oakes. My oldest friend. Six years ago, a fish house fire. I heard somebody calling in the back, and I left the line to go find them. It was a radio. Danny came in after me, and he didn't come out."
 
-He looks at the envelope. He doesn't touch it.
+He puts one finger on the envelope. "He'd bought a ring. He showed it to me in the truck on the way. Lonnie's name is in here too, and Lonnie's never read it."
 
-"January. Two in the morning. The fish house at the end of Pound Net Road. Lonnie had four men when he needed eight, so there was nobody at the door to come in after us if we got in trouble. You're supposed to have that. Two in, two out. He didn't have the two out. Danny and me went in on the hose."
+He takes his finger away.
 
-"The line," you say.
+Outside something loose goes banging down the road, end over end, and is gone. Neither of you looks toward the sound.
 
-"The line. You keep hold of it. It's the way out, and it's how your partner knows where you are." He breathes in, and out. "About a minute in I heard a man calling. In the back, past the ice plant. Calling the way you'd call if you were lost in there. I said, 'Somebody's in there,' and I let go of the line and went."
+"Does Lonnie know you've read his part?" you ask.
 
-You don't move.
+"No." He turns his mug a quarter turn on the table. "I keep meaning to tell him. Then he does something like stay in his own house through a hurricane, and I think, not tonight. He's got enough."
 
-"It was a radio. A little radio on a shelf in the office in the back. Somebody'd left it on and it was reading out the marine forecast. That was the voice." His mouth does something that isn't a smile. "I stood there and looked at it. Then the ceiling started coming in, and I found a door and went out it. I was outside, round the back, nine minutes, working my way back to the front through the junk in the yard. I kept thinking Danny would be out by the truck. I kept thinking he'd stayed on the line."
+"So do you."
 
-"He came after you."
+"I've got you at my table," he says. "And a lantern, and a drawer full of matches. That's not nothing."
 
-"He came after me. He let go of the line to find me. His air bottle had eleven minutes in it." He looks up at you. "They found him in the back. Near that office. The radio was still going."
-
-The wind leans on the house. The lantern flame bends and rights itself.
-
-"The state came down. They wrote this." He puts one finger on the envelope. "Three names. Lonnie's first, for being short. Mine second, for letting go of the line without telling my partner. Danny's last. Lonnie's never read it. I've read it so many times I could tell you where the page breaks are."
-
-He takes his finger off the envelope.
-
-"There," he says. "All of it." "I never told anybody all of it at once."
+"There," he says. "I never said it all at once before."
 
 You reach across the table. You don't take his hand. You put yours flat on the envelope, next to where his finger was, and leave it there.
 
 "Thank you," you say.
 
-"Mine's forty-one seconds," you say. "Bay Three. A man named Curtis Mabry, a blade over his throat, and my hands not moving. You should have that, now I've got yours."
+"Mine's Bay Three," you say. "Forty-one seconds, and my hands wouldn't move. You should have that, now I've got yours."
 
-He looks at your hand on the envelope for a long time.
+He doesn't tell you it's not on you. He nods, once, like you've handed him something heavy and he means to carry it.
+
+He looks at your hand on the envelope for a long time, and then at your face, like he's checking it's still you.
 
 Then he gets up, and comes around the table, and crouches down beside your chair so his face is level with yours. He's close. You can see the lantern in his eyes and the exhaustion in the lines beside them, and something else, careful and steady and wide open.
 
@@ -68,7 +62,25 @@ He puts his hand on the side of your face. He waits one more second, looking at 
 
 You stay like that, him crouched by your chair and your hand still on the envelope, while the wind roars. Then he gets up and puts the envelope back in the drawer with the matches, and closes it, and doesn't look at it again.
 
-You sit up together at the kitchen table until past two. You don't go upstairs. You talk about nothing, about Danny's terrible jokes, about the woman from Manteo, about the worst hospital cafeteria in Raleigh. He holds your hand across the table the whole time.
+You sit up together at the kitchen table until past two. You don't go upstairs.
+
+"Tell me something good about him," you say. "Not the fire. Him."
+
+Hollis thinks about it. "He couldn't whistle. Thirty-one years old and he never could. He'd stand on the dock trying, all spit and no sound, and the gulls came anyway, out of pity."
+
+You laugh. It surprises you both.
+
+"He'd have liked you," he says. "He'd have hated that you count everything. He'd have counted wrong on purpose to make you crazy."
+
+"One, two, seven."
+
+"Like that. Exactly like that." He smiles, a real one, the first tonight. "The woman from Manteo married a pharmacist. She sends Lonnie a card every Christmas, and he keeps them in his Bible."
+
+"Do you read them?"
+
+"Every year. Standing up at his counter, so I can put them back fast."
+
+The wind roars. The lantern burns down a quarter inch. Somewhere past one he reaches across the table for your hand, and keeps it, and you talk about the worst hospital cafeteria in Raleigh like it matters more than anything.
 
 At three the wind stops.
 
@@ -85,31 +97,33 @@ He sits across from you. The wind is a roar with no gaps in it, and the house cr
 
 "I keep it with the matches so I see it every time I light the stove. I'm not going to read it to you. I'm going to tell you. That's just so you know it's real."
 
-So he tells you.
+So he tells you, and it's short.
 
-"Danny Oakes. Born four months after me, on this island. Louder than me, funnier. He made Lonnie laugh at a funeral once and Lonnie never forgave him. He was going to marry a woman from Manteo that spring. Showed me the ring in the truck on the way to the fire."
+"Danny Oakes. My oldest friend. Six years ago, a fish house fire. I heard somebody calling in the back, and I left the line to go find them. It was a radio. Danny came in after me, and he didn't come out."
 
-He doesn't touch the envelope.
-
-"January, two in the morning, the fish house at the end of Pound Net Road. Lonnie had four men when he needed eight, so nobody at the door to come in after us. Danny and me went in on the hose. You keep hold of it. It's the way out, and it's how your partner knows where you are." A breath. "About a minute in I heard a man calling, back past the ice plant. I said somebody's in there, and I let go of the line and went."
-
-You don't move.
-
-"It was a radio on a shelf in the back office, reading the marine forecast. I stood there and looked at it. The ceiling started coming in and I found a door and went out. Nine minutes round the back through the junk in the yard. I kept thinking Danny had stayed on the line."
-
-"He came after you."
-
-"His air bottle had eleven minutes in it. They found him near that office. The radio was still going." He lays one finger on the envelope. "Three names. Lonnie's first, for being short. Mine second, for letting go of the line. Danny's last. I could tell you where the page breaks are."
+He puts one finger on the envelope. "He'd bought a ring. He showed it to me in the truck on the way. Lonnie's name is in here too, and Lonnie's never read it."
 
 He takes his finger away.
 
-"There," he says. "All of it. I never told anybody all of it at once."
+Outside something loose goes banging down the road, end over end, and is gone. Neither of you looks toward the sound.
+
+"Does Lonnie know you've read his part?" you ask.
+
+"No." He turns his mug a quarter turn on the table. "I keep meaning to tell him. Then he does something like stay in his own house through a hurricane, and I think, not tonight. He's got enough."
+
+"So do you."
+
+"I've got you at my table," he says. "And a lantern, and a drawer full of matches. That's not nothing."
+
+"There," he says. "I never said it all at once before."
 
 You put your hand flat on the envelope, next to where his finger was, and leave it there.
 
 "Thank you," you say.
 
-"Mine's forty-one seconds," you say. "Bay Three. A man named Curtis Mabry, a blade over his throat, and my hands not moving. You should have that, now I've got yours."
+"Mine's Bay Three," you say. "Forty-one seconds, and my hands wouldn't move. You should have that, now I've got yours."
+
+He doesn't tell you it's not on you. He nods, once, like you've handed him something heavy and he means to carry it.
 
 He looks at your hand a long time. Then he comes around the table and crouches beside your chair, so his face is level with yours, close enough that you can see the lantern in his eyes and the exhaustion in the lines beside them.
 
@@ -135,7 +149,25 @@ You laugh, shaky. He kisses the place, once, and lets you settle back into the c
 
 Then he gets up and puts the envelope back in the drawer with the matches and shuts it.
 
-You sit up together at the table until past two, talking about nothing, Danny's terrible jokes, the woman from Manteo, the worst hospital cafeteria in Raleigh, his hand in yours across the table the whole time. Twice he lifts your hand and kisses your knuckles without stopping what he's saying.
+You sit up together at the kitchen table until past two. You don't go upstairs.
+
+"Tell me something good about him," you say. "Not the fire. Him."
+
+Hollis thinks about it. "He couldn't whistle. Thirty-one years old and he never could. He'd stand on the dock trying, all spit and no sound, and the gulls came anyway, out of pity."
+
+You laugh. It surprises you both.
+
+"He'd have liked you," he says. "He'd have hated that you count everything. He'd have counted wrong on purpose to make you crazy."
+
+"One, two, seven."
+
+"Like that. Exactly like that." He smiles, a real one, the first tonight. "The woman from Manteo married a pharmacist. She sends Lonnie a card every Christmas, and he keeps them in his Bible."
+
+"Do you read them?"
+
+"Every year. Standing up at his counter, so I can put them back fast."
+
+The wind roars. The lantern burns down a quarter inch. Somewhere past one he reaches across the table for your hand, and keeps it, and you talk about the worst hospital cafeteria in Raleigh like it matters more than anything.
 
 At three the wind stops, sudden as a slammed door. The lantern hisses. Water drips off the eaves.
 

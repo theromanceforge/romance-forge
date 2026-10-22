@@ -32,7 +32,7 @@ He looks past you, at his dark room behind you, and the narrow door standing ope
 
 "You did," he says.
 
-He stands up. He's on the top step and you're on the landing, and when he stands his head comes up fast, and you've already stepped forward to meet him, and your forehead and his meet with a crack you feel all the way down to your back teeth.
+He stands up. He's on the top step and you're on the landing. When he stands his head comes up fast, and you've already stepped forward to meet him. Your forehead and his meet with a crack you feel all the way down to your back teeth.
 
 "Ow," you say. "God—"
 
@@ -86,7 +86,7 @@ All at once. Just stops. The house goes quiet around you, every board, and in th
 
 He picks up the little light. You go down the stairs together, him first, his hand back toward you. At the bottom he swings the light down the hall.
 
-The back bedroom door is open. And just inside it, on the braided rug, Lonnie's slippers sit side by side with their heels together, empty.`,
+Down the hall, Lonnie's door is open. And just inside it, on the braided rug, Lonnie's slippers sit side by side with their heels together, empty.`,
   textHot: `The narrow door in the corner of the spare room has no knob. It has a brass hook and eye, set high, on your side, and the hook has been in the eye every minute you've been in this house.
 
 At a quarter to midnight you get out of bed and stand in front of it.
@@ -131,7 +131,7 @@ You laugh, quietly, the way you laugh in a hospital hallway at three in the morn
 
 He holds still. You put your hands flat on his chest and feel his heart slamming under the thermal. You come up on your toes, carefully, and he lowers his head, and this time nothing hits anything.
 
-It's clumsy for a second, both of you feeling for it in the dark. Then it isn't. His mouth opens yours and his hands slide back into your hair and hold on, and you make a small sound and he answers it low in his chest. You grab two fistfuls of his shirt. He walks you back one step until your shoulders touch the wall beside his door, and leans into you, the whole warm length of him, and you feel how much he wants you, hard against your belly through two layers of cotton, and he doesn't pretend you can't.
+It's clumsy for a second, both of you feeling for it in the dark. Then it isn't. His mouth opens yours and his hands slide back into your hair and hold on, and you make a small sound and he answers it low in his chest. You grab two fistfuls of his shirt. He walks you back one step until your shoulders touch the wall beside his door, and leans into you, the whole warm length of him. You feel how much he wants you, hard against your belly through two layers of cotton. He doesn't pretend you can't.
 
 He breaks it off. He keeps his forehead on yours, gently, on the sore spot.
 
@@ -169,7 +169,7 @@ All at once. The house goes quiet around you, every board, and in the silence th
 
 He picks up the little light. You go down the stairs together, him first, his hand reaching back for yours. At the bottom he swings the light down the hall.
 
-The back bedroom door is open. Just inside it, on the braided rug, Lonnie's slippers sit side by side with their heels together, empty.`,
+Down the hall, Lonnie's door is open. Just inside it, on the braided rug, Lonnie's slippers sit side by side with their heels together, empty.`,
   choices: [
     { id: "scene8g", text: "Go into the eye with him", textHot: "Go into the eye with him" },
     { id: "scene8h", text: "Grab both headlamps and go at a run", textHot: "Grab both headlamps and go at a run" }

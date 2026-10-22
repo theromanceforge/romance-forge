@@ -42,7 +42,7 @@ It goes quiet. The wind fills the quiet. Neither of you has said a word about la
 
 "I want."
 
-"Okay." He stands. You stand. The table is between you, and you both go around the same end of it at the same moment and meet at the corner, and he puts his hand on your face, and you go up on your toes, and you both turn your heads the same way. Your noses mash together. His teeth catch your lip. You make a sound like a stepped-on cat.
+"Okay." He stands. You stand. The table is between you. You both go around the same end of it at the same moment and meet at the corner. He puts his hand on your face, and you go up on your toes, and you both turn your heads the same way. Your noses mash together. His teeth catch your lip. You make a sound like a stepped-on cat.
 
 He pulls back. You look at each other.
 

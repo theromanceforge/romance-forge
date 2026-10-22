@@ -96,7 +96,7 @@ You watch it. It sits there, at the bottom of the dial, not moving, and above yo
 
 He stands up. He turns to go down the hall, and stops.
 
-The back bedroom door is open. And on the kitchen table, under the salt shaker where you'll both see it, there's a page torn out of the feed-store pad with three words on it in pencil, in a slanted, old-fashioned hand: GONE SEE BOAT.`,
+The door to the back bedroom is standing open. And on the kitchen table, under the salt shaker where you'll both see it, there's a page torn out of the feed-store pad with three words on it in pencil, in a slanted, old-fashioned hand: GONE SEE BOAT.`,
   textHot: `The barometer hangs in the hall at the bottom of the stairs: a brass case the size of a dinner plate, a white face with spidery numbers, two needles. The black one moves with the weather. The brass one he sets by hand with a little knob in the middle of the glass, so you can see how far the black one has gone since you last looked.
 
 At eight the black needle is at twenty-nine point one. He sets the brass one on top of it.
@@ -175,7 +175,7 @@ It sits at the bottom of the dial, and above you the wind stops with it, all at 
 
 He turns toward the hall, and stops.
 
-The back bedroom door is open. On the kitchen table, under the salt shaker where you'll both see it, there's a page torn from the feed-store pad with three words on it in pencil, in a slanted, old-fashioned hand: GONE SEE BOAT.`,
+The door to the back bedroom is standing open. On the kitchen table, under the salt shaker where you'll both see it, there's a page torn from the feed-store pad with three words on it in pencil, in a slanted, old-fashioned hand: GONE SEE BOAT.`,
   choices: [
     { id: "scene8f", text: "Race the back wall to Lonnie's", textHot: "Race the back wall to Lonnie's" },
     { id: "scene8a", text: "Make Hollis bring the bag he swore he'd never open", textHot: "Make Hollis bring the bag he swore he'd never open" }

@@ -108,7 +108,7 @@ He pulls on his jeans and shirt in the dark. You find your clothes by feel. You 
 
 At the bottom of the stairs he stops so suddenly you walk into his back.
 
-At the far end of the hall, the back bedroom door is standing open. The lantern light goes down the hall ahead of you and into the little room, across the braided rug and the empty bed with its quilt thrown back, and onto the pillow, where Lonnie's boat radio lies on its side, still on, a man's voice reading out wind speeds to nobody.`,
+At the far end of the hall, the back bedroom door is standing open. The lantern light goes down the hall ahead of you and into the little room, across the braided rug and the empty bed with its quilt thrown back. On the pillow Lonnie's boat radio lies on its side, still on, a man's voice reading out wind speeds to nobody.`,
   textHot: `You sleep through most of the afternoon, and when you wake the light is wrong.
 
 It's after five. The only daylight in his room is a gray line along the edge of the plywood, gone the color of dishwater. While you slept the wind lost its gaps. It's one long sound now, rising and falling and never stopping, and the whole house hums under it like a held note.
@@ -213,7 +213,7 @@ Hollis is already sitting up.
 
 You dress in the dark. You follow the lantern down the stairs. At the bottom he stops so suddenly you walk into his back.
 
-At the end of the hall the back bedroom door is standing open. The lantern light runs ahead of you into the little room, across the braided rug and the empty bed with its quilt thrown back, and onto the pillow, where Lonnie's boat radio lies on its side, still on, a man's voice reading out wind speeds to nobody.`,
+At the end of the hall the back bedroom door is standing open. The lantern light runs ahead of you into the little room, across the braided rug and the empty bed with its quilt thrown back. On the pillow Lonnie's boat radio lies on its side, still on, a man's voice reading out wind speeds to nobody.`,
   choices: [
     { id: "scene8a", text: "Make Hollis break the seal on his jump bag", textHot: "Make Hollis break the seal on his jump bag" },
     { id: "scene8b", text: "Grab a headlamp and run ahead of him", textHot: "Grab a headlamp and run ahead of him" }
