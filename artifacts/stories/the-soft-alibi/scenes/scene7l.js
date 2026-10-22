@@ -2,126 +2,170 @@ export default {
   id: "scene7l",
   layer: 7,
   title: "Break Open",
-  text: `Break open meant [player_name] and Nolan Greer choosing each other mid-pressure with Brooks climbing and Pell watching and Rhea's ash already spent.
+  text: `Nolan Greer reached her door barefoot and stopped on the threshold, close enough that [player_name] could see the gray at his temples in the hall light, and they didn't move to close the gap or to shut the door.
 
-They stood in the penthouse after Brooks's storm had left the hallway smelling like rain and threat. Mid-forties finance and tech holding, cufflinks raw. Early thirties across the hall, soft cover cracked into something that looked like a vow.
+"May I come in?" he said.
 
-"Break up would be cleaner for the board," Nolan said. "Break open means we spend soft into raid aftermath and inquiry hearing with our hands still on each other. Neither settles my wife. Both spend us."
+She stepped back. He came in. She shut the door behind him and stood with her shoulders against it, the brass of the lock cold through her blouse.
 
-Wine rings looked like exhibits and vows at once. Unused perfume breathed from the master bath. GM-0417, Halden Row, Zurich, Delivered, silence as deliverable, Calloway, sealed V, small bag, capped perfume, board letterhead. All of it ringed them while twelve steps waited outside the door like a spine.
+Her kitchen was small and too bright. A glass of water sat on the counter where she'd left it an hour ago. Her phone lay face down beside it, and she knew without turning it over what was on the screen, because she had read it four times. A message from Detective Imani Brooks, sent at ten past eleven: Warrant signed for the Greer apartment. We go in at six. Stay home. Below it, from an unknown number, a second message: The board has called Mr. Greer before its conduct panel on Thursday. You will be asked to attend.
 
-[player_name] felt want and law braid until leaving either unfinished hurt. Soft meant pliable; break open meant pliability pointed at choosing him anyway while Friday leaned on Rasmussen's name-hunger.
+He had the same messages. It was all over his face.
 
-"Face the raid's aftermath together," Nolan said, quieter. "Or face the inquiry hearing together. Soft stops being temporary the moment we choose each other with her climbing."
+"Six," he said.
 
-Soft unfinished between aftermath and hearing, pulse loud, fate contested, hands almost touching.
+"Six."
 
-[player_name] crossed the last inch and took his hand. Not a decision about courts yet. A decision about not letting go. Soft still had to pick which public teeth they walked into while holding on.
+He looked round her kitchen as if he had never seen it, though he had stood in it twice before. The wine rings on the marble. The coat she hadn't hung up. Her shoes kicked off by the radiator. He was mid-forties, used to rooms he owned, and he stood in hers like a man waiting to be told where he was allowed to put his hands.
 
-Nolan's scar stood pale. Soft almost kissed it. Soft asked instead, "If we do aftermath, do we still get to be soft in private?"
+"I came across the hall," he said, "because I didn't want to spend the last night before they go through my wife's closets sitting alone in my living room pretending I'm not frightened."
 
-"If we do inquiry, do we still get to be honest in public?" Nolan asked back. Soft laughed once because both questions were the same fear in different clothes.
+"Are you?"
 
-City light accused. Soft held his hand and the two futures and had not yet walked toward either door.
+"Yes."
 
-Marcus Pell would prefer they separate cleanly for optics. Soft refused clean. Soft had ash under memory and his pulse under her thumb. Raid aftermath meant hangar consequence with paired shoulders. Inquiry hearing meant sworn closeness with paired mouths. Soft wanted both kinds of pair and could buy only one walk at a time.
+She had not expected him to say it so plainly. She went to the counter and drank the water, all of it, so her hands would have something to do.
 
-She thought of elevator banks and lobby circles and ash grates and silent-partner files — every room where soft had been spent. Break open was the first room that admitted the cost was mutual.
+"They'll find the perfume," she said. "The one she left on the bathroom shelf. They'll find the bag that isn't there. They'll ask why her calendar went from every week to every month to nothing, and they'll ask me what I heard through the wall."
 
-"Say it," Nolan asked.
+"I know."
 
-Soft almost said aftermath. Soft almost said inquiry. Soft said his name instead and watched him shudder, and still the larger noun waited unspoken between their joined hands.
+"And on Thursday a panel of men in good suits will ask whether you've been sleeping with the woman across the hall."
 
-[player_name] poured water neither of them drank and watched the surface tremble when Nolan paced past. Soft break-open was not cinematic; it was kitchen-scale and shaking. Brooks had left a storm in the hall; Pell would arrive with optics; Rhea's slate would pretend not to know their hands were joined.
+"I know that too." He didn't flinch. "I'm not here to ask you to lie to any of them."
 
-Aftermath meant walking into hangar consequence with shoulders paired and soft still soft under fluorescent hangar lies. Inquiry hearing meant walking into sworn rooms with mouths paired and soft still soft under oath's ugly light. Soft wanted the pair more than the room and still had to pick the room.
+"Then what are you here for?"
 
-She listed the known facts under her breath like prayer. Halden Row. Zurich. GM-0417. Delivered. Silence deliverable. Calloway housing. Sealed V. Small bag. Capped perfume. Board line-item. Twelve steps. Kiss at nine. Soft prayer did not choose. Soft prayer only kept her from inventing a corpse to make choosing easier.
+He didn't answer right away. The refrigerator hummed. Somewhere below them, in the street, a taxi braked and moved on.
 
-Nolan stopped pacing. Soft stopped listing. Soft unfinished between aftermath and hearing with water trembling and want trembling harder.
+"To ask you something I've been afraid to ask since the night she left," he said. "Not as a man who needs a witness. Not as a man who needs a cover. Just as me." He took a breath. "I want to stop pretending we're neighbors who talk in the lift. I want to be with you. Openly. Whatever Brooks finds in the morning. Whatever the panel says on Thursday. I don't know where Vivienne is. I don't know if she left or was taken or is lying somewhere I'll never find. But I know where I want to be standing when they ask."
 
-"I am not leaving you to face either alone," Nolan said.
+She set the glass down very carefully.
 
-"Then do not leave me to invent the noun alone either," [player_name] said. Soft waited. Soft held. Soft still had not heard herself say aftermath or inquiry as the road their joined hands would walk.
+For a year she had lived twelve steps of carpet from his door. She had learned the sound of his key, the hour of his car, the click of his cufflinks when he was lying and the silence when he wasn't. She had told Brooks a softer story than the truth. She had told herself she was only being kind to a neighbor in trouble. None of that had been the whole truth.
 
-The service of wanting him under law pressure had always been soft's secret religion. Break open only made the religion public to the two of them. Soft poured the undrunk water into the sink and listened to it leave like a small fleeing thing. Nolan watched her hands. Soft watched his throat. Soft asked whether aftermath would mean hangar lights in their eyes again. Whether inquiry would mean Brooks's pen clicking like a metronome through sworn soft. He said yes to both without softening either. Soft nodded as if yes were weather. Soft took his other hand too so both their pulses touched. Soft still needed a destination for those joined pulses before Pell arrived with a face like optics and a mouth like quiet.
+"You understand what that costs you," she said. "On Thursday."
 
-Across twelve steps her apartment waited with a bed that had held their unfinished hours before. Soft could imagine aftermath ending there with hangar cold washed off in her shower while inquiry waited until morning. Soft could imagine inquiry ending there too with sworn words still bitter on her tongue and his mouth trying to sweeten them. Soft could not imagine walking into either public without him after tonight's joined hands. That was the break-open fact. Soft held it. Soft shook. Soft looked at the closed penthouse door as if it were already a hallway toward teeth, and still she had not named which teeth.
+"I understand it costs me the board. Maybe the company." His mouth twisted. "Pell will tell me I've lost my mind."
 
-Soft released one of his hands only long enough to unlock her phone, show him Brooks's last missed call, lock it again. Soft did not play the voicemail. Soft did not need to. Aftermath would answer Brooks with hangar residue on soft's coat. Inquiry would answer Brooks with soft's sworn mouth. Soft put the phone away like a live wire and took his hand back.
+"Pell is sixty and has never wanted anything he couldn't invoice."
 
-"I am frightened," [player_name] said, plain.
+That surprised a laugh out of him, short and helpless. It changed his whole face.
 
-"Good," Nolan said. "Fear means we are not performing break-open for a board slide. Fear means soft is still human." Soft nodded. Soft leaned her temple to his shoulder. Soft still withheld the noun that would make them move.`,
-  textHot: `Break-open heat meant [player_name]'s fury and want sharing a mouth with Nolan while Brooks's storm still echoed in the hall.
+"And you?" he said. "What does it cost you?"
 
-Cufflinks raw. Soft cracked. Soft throbbing. Rain-money cologne. Vivienne's perfume as third heat. Soft cover becoming vow against his chest.
+She thought about it honestly. Her lease. Her name in a file. Her early thirties spent being the other woman in a story the papers would tell however they liked. Brooks looking at her across an interview table and making up her mind that she was a liar or a fool.
 
-"Break up is cleaner for the board," Nolan said, hands already under her dress. "Break open means raid aftermath or inquiry hearing with my hands still on you. Neither boxes her. Both spend us wet."
+She made herself stop the list. It wasn't a list she had to finish tonight.
 
-Wine rings as exhibits and vows. GM-0417. Zurich. Delivered. Calloway. Sealed V. Small bag. Capped perfume. Board letterhead. Soft inventory while grinding on his thigh.
+"It costs me pretending," she said. "I'm tired of that too."
 
-"Aftermath together," Nolan murmured against her mouth, "or inquiry together. Soft stops temporary when we choose each other while she climbs."
+She crossed the kitchen to him. He didn't move. She stopped close enough to feel the warmth coming off him, and looked up.
 
-Soft unfinished between those publics, cunt clenched, fate open, hands finding each other hard.
+"Can I kiss you?" she asked.
 
-[player_name] took his hand and put it between her legs. Not court decision. Hold decision. Soft still picking which teeth while held.
+"Yes," he said, very low. "Please."
 
-"If aftermath, do we stay soft in private?" she gasped as he rubbed.
+She kissed him. It was slow and careful, the way you touch something you're afraid of breaking, and then less careful, his hand coming up to the side of her face, hers closing in the front of his shirt. When she drew back his eyes were wet and he didn't hide it.
 
-"If inquiry, do we stay honest in public?" Nolan asked, biting her lip. Soft laughed into the bite because fear wore two outfits and both made her drip.
+"Together, then," he said.
 
-City light. Soft holding his wrist on her heat and two futures and not walking yet.
+"Together."
 
-Pell would prefer clean separation optics. Soft refused clean. Soft had ash memory and his fingers exact. Aftermath meant hangar consequence with paired shoulders and paired want. Inquiry meant sworn closeness with paired mouths and no place to hide how wet soft got for truth.
+They didn't sleep. They sat at her small table with the lights low and a pot of coffee going cold, and he told her what Brooks would find in each room of his apartment, and she told him what she would say if asked about the wall between them, and none of it was rehearsed and none of it was a lie. At some point he took her hand across the table and kept it.
 
-Every prior room flashed — elevators, lobbies, ash, files — soft spent. Break open admitted the cost was mutual by making her come close on his hand without tipping over, locked at the edge as policy.
+At half past five, the sky over the river started to gray. Out in the hall the lift chimed, faint and early. He looked toward her door.
 
-"Say it," Nolan demanded, still.
+"They'll be here soon," he said.
 
-Soft almost said aftermath. Soft almost said inquiry. Soft said his name and watched him shudder, larger noun still unspoken while she shook unfinished on his unmoving fingers.
+"I know." She tightened her fingers around his. "Whatever they do, they'll find us in the same room."`,
+  textHot: `Nolan Greer reached her door barefoot and stopped on the threshold, close enough that [player_name] could see the gray at his temples in the hall light and feel the heat of him through the gap, and her whole body went still and listening.
 
-[player_name] poured water, ignored it, and put Nolan's wet fingers back where she needed them. He paced half a step and returned, kitchen-scale break-open shaking both of them. Brooks-storm in the hall still; Pell optics coming; Rhea's slate pretending not to smell sex under fear.
+"May I come in?" he said.
 
-Aftermath — hangar consequence, shoulders paired, soft under fluorescent lies. Inquiry — sworn rooms, mouths paired, soft under oath light. Soft wanted the pair more than the room and still had to pick while grinding on his knuckles.
+She stepped back. He came in. She shut the door behind him and leaned her shoulders against it, the brass lock cold through her blouse, her pulse loud in her ears.
 
-She listed known facts under breath like filthy prayer. Halden Row. Zurich. GM-0417. Delivered. Silence deliverable. Calloway. Sealed V. Small bag. Capped perfume. Board line-item. Twelve steps. Kiss at nine. Soft prayer while dripping. No corpse invented to ease it.
+Her kitchen was small and too bright. A glass of water sat on the counter where she'd left it an hour ago. Her phone lay face down beside it, and she knew what was on the screen, because she had read it four times. A message from Detective Imani Brooks, sent at ten past eleven: Warrant signed for the Greer apartment. We go in at six. Stay home. Below it, from an unknown number: The board has called Mr. Greer before its conduct panel on Thursday. You will be asked to attend.
 
-Nolan stopped. Soft stopped listing. Soft unfinished, water trembling, want louder.
+He had the same messages. She could see it in the set of his jaw.
 
-"Not alone in either room," Nolan said, fingers still.
+"Six," he said.
 
-"Not alone inventing the noun," [player_name] gasped. Soft waited, held, shook, still had not said aftermath or inquiry while her cunt clenched around his stillness like a question.
+"Six."
 
-Want under law pressure had always been soft's secret religion; break open made it public between their bodies. Soft poured water out and listened to it flee while Nolan's fingers found her again, exact, unkind with patience. Soft asked if aftermath meant hangar lights in their eyes and inquiry meant Brooks's pen metronoming through sworn soft. Soft tried not to get wet on an oath. He said yes to both and stroked once to prove honesty had a pulse. Soft took both his hands and put them on her ass, then higher, then back between her legs, pulses touching through want. Soft still needed a destination before Pell arrived wearing optics on his face and quiet on his mouth.
+He looked round her kitchen. The wine rings on the marble. Her coat over a chair. Her shoes kicked off by the radiator. He was mid-forties, used to rooms he owned, and he stood in hers like a man waiting to be told where he was allowed to put his hands. She felt that question land low in her belly and stay there.
 
-Twelve steps away her bed waited for unfinished hours. Soft imagined aftermath ending in her shower with hangar cold rinsed while his mouth worked lower. Soft imagined inquiry ending with sworn bitterness sweetened by the same mouth. Soft could not imagine either public without him after joined hands and locked edges. Break-open fact. Soft held it, shook on his stillness, stared at the door as hallway toward teeth. She still had not named which teeth while dripping on the choice.
+"I came across the hall," he said, "because I didn't want to spend the last night before they go through my wife's closets alone in my living room pretending I'm not frightened."
 
-Soft freed one hand, showed him Brooks's missed call, locked the phone, put his hand back where it belonged — between her legs, over heat. Soft did not play voicemail. Aftermath answered Brooks with hangar residue and soft's moan. Inquiry answered with soft's sworn mouth later. Soft treated the phone like a live wire and her cunt like a truer signal.
+"Are you?"
 
-"I am frightened," [player_name] said, plain, rocking.
+"Yes."
 
-"Good," Nolan said. "Fear means we are not performing for a board slide. Fear means soft is still human enough to drip." Soft nodded into his shoulder, withheld the noun, shook unfinished on his locked fingers while break-open waited for language.
+She went to the counter and drank the water, all of it, because her mouth had gone dry and her hands needed something to hold.
 
-Soft took one more breath measured against his pulse. Insufficient for climax. Exactly sufficient for honesty about not being ready to speak the noun while shaking on the edge.
+"They'll find the perfume," she said. "The one she left on the bathroom shelf. They'll ask why her calendar went from every week to every month to nothing, and they'll ask me what I heard through the wall."
 
-She bit her lip until she tasted copper and want braided. Soft still withheld. Soft still dripped. Soft still belonged to an unfinished hour that refused cheap endings.
+"I know."
 
-Soft whispered aftermath into his neck and felt him harden further; soft whispered inquiry and felt his fingers twitch. Soft hated the experiment and repeated it because soft science was the only science left. Nolan groaned. Soft swallowed the groan with an almost-kiss.
+"And on Thursday a panel of men in good suits will ask whether you've been sleeping with the woman across the hall."
 
-"Not yet," he said, meaning climax and noun both.
+"I know that too." He didn't flinch. "I'm not here to ask you to lie to any of them."
 
-"Not yet," [player_name] agreed, meaning the same braid. Soft stayed on the edge with him, break-open and unfinished. Two publics waited beyond the door like weather systems with teeth. Joined hands and locked heat refused to cheapen into a spoken pick for one more trembling minute.`,
+"Then what are you here for?"
+
+The refrigerator hummed. Down in the street a taxi braked and moved on. She could feel her heartbeat in her fingertips against the cold glass.
+
+"To ask you something I've been afraid to ask since the night she left," he said. "Not as a man who needs a witness. Not as a man who needs a cover. Just as me. I want to stop pretending we're neighbors who talk in the lift. I want to be with you. Openly. Whatever Brooks finds in the morning. Whatever the panel says. I don't know where Vivienne is. I don't know if she left or was taken. But I know where I want to be standing when they ask."
+
+She set the glass down very carefully. Her knees had gone loose.
+
+For a year she had lived twelve steps of carpet from his door. She had learned the sound of his key, the hour of his car, the click of his cufflinks when he was lying and the silence when he wasn't. She had lain awake listening to that silence with her skin too warm under the sheet. She had told Brooks a softer story than the truth.
+
+"It costs you the board," she said. "Maybe the company."
+
+"Pell will tell me I've lost my mind."
+
+"Pell is sixty and has never wanted anything he couldn't invoice."
+
+He laughed, short and helpless, and the sound went right through her.
+
+"And you?" he said. "What does it cost you?"
+
+Her lease. Her name in a file. Her early thirties spent as the other woman in a story the papers would tell however they liked. She stopped counting. Her body had already answered.
+
+"It costs me pretending," she said. "I'm tired of that too."
+
+She crossed the kitchen to him. She stopped close enough to feel the heat of his chest without touching it, and looked up, and her breath came short.
+
+"Can I kiss you?" she asked.
+
+"Yes," he said, very low. "Please."
+
+She kissed him. Slow at first, careful, and then not careful at all. His hand came up and spread along her jaw, his thumb at the corner of her mouth, and hers fisted in the front of his shirt and pulled him down to her. Her back met the edge of the counter. His other hand found her waist, warm through thin silk, and stayed there, and she arched into it without meaning to, all of her gone hot and aching. He made a low sound against her lips that she felt in her knees.
+
+When he finally drew back, his breathing was ragged and his eyes were wet.
+
+"Not tonight," he said roughly. "Not with them coming at six. I want to remember it when nobody's at the door."
+
+"Yes," she whispered, though her body argued. "Not tonight."
+
+They didn't sleep. They sat close at her small table with the lights low and coffee going cold, his knee pressed to hers, and he told her what Brooks would find in each room of his apartment, and she told him what she would say about the wall between them, and none of it was a lie. His thumb moved slowly over her knuckles the whole time, and she felt every pass of it.
+
+At half past five, the sky over the river started to gray. Out in the hall the lift chimed, faint and early.
+
+"They'll be here soon," he said.
+
+"I know." She laced her fingers tighter through his. "Whatever they do, they'll find us in the same room."`,
   choices: [
-      {
-          "id": "scene8m",
-          "text": "Face the raid's aftermath together",
-          "textHot": "Face the aftermath together, heat still unfinished"
-      },
-      {
-          "id": "scene8n",
-          "text": "Face the inquiry hearing together",
-          "textHot": "Face the inquiry with his mouth still unfinished on yours"
-      }
+    {
+      "id": "scene8m",
+      "text": "Stay at his side through the raid and whatever it leaves behind",
+      "textHot": "Stay pressed to his side through the raid and whatever it leaves behind"
+    },
+    {
+      "id": "scene8n",
+      "text": "Go with him to Thursday's hearing and face the panel together",
+      "textHot": "Go with him to Thursday's hearing, his kiss still on your mouth, and face the panel together"
+    }
   ]
 };

@@ -1,37 +1,171 @@
 export default {
   id: "scene8k",
   layer: 8,
-  title: "Board / Press Broadcast",
-  text: `Board and press broadcast meant [player_name] watched the holding chain spill into daylight—Crownspire's hush spending itself into microphones and boardroom glass. Early thirties, across-the-hall neighbor—Nolan Greer at the table edge, Detective Imani Brooks's homicide interest rising without a body. Broadcast did not force any of them.
+  title: "Broadcast",
+  text: `The story broke at seven the next morning, and by eight there were three vans parked on the curb outside Crownspire, on the same stretch of pavement where the black car had once waited eleven minutes for Vivienne Greer.
 
-"It's public," Nolan said, mid-forties holding under lights, cufflinks still for the cameras. "Soft alibi just became open secret pressure. Soft also means the handler may run while everyone watches us instead." Wind sheer against glass. Elevator chime distant. Unused perfume memory. Marcus Pell already drafting quieter language. Rhea Quinn's slate suddenly newsworthy.
+[player_name] watched them from her window with a cup of coffee going cold in her hands. Someone had talked. A clerk, a driver, a reporter with a good source on the fortieth floor; it hardly mattered who. The headline on her phone said WIFE OF CROWNSPIRE HEIR NOT SEEN IN MONTHS, and underneath, in smaller type, BOARD SAYS SHE IS "TRAVELLING PRIVATELY."
 
-[player_name] did not invent a corpse from broadcast. She did not invent willing leave. Public light only proved silence had a cost when spent—and that Vivienne's cadence could still be method or coincidence depending on which fear she fed. Soft meant pliable evidence under flashbulbs.
+At nine her phone rang. It was Nolan.
 
-Across the hall waited like refuge. Black car. Wine rings memory. Hope and dread shared the press corridor.
+"They've called a press statement for eleven," he said. "In the lobby. Aldous Crane is going to read it. They want me standing next to him."
 
-"Let the handler escape while you wait across the hall," Nolan murmured, "or take glass dawn—leave Crownspire or stay—before the broadcast finishes choosing for us. Neither settles Vivienne. Both spend the daylight."
+"Will you?"
 
-She catalogued the broadcast the way Brooks would: holding public, no forced fate, soft still claimed under noise. [player_name] felt cameras watching her mouth, and understood that daylight had already changed which soft she could still swear.`,
-  textHot: `Board and press broadcast heat began with [player_name] aching under lights while Nolan Greer's nearness turned every camera into a physical question. Early thirties, across-the-hall aching, mid-forties money close enough that cufflink stillness felt like a hand between her thighs. Vivienne's perfume memory as third heat. Soft alibi pulse; public noise made it hammer.
+"I'll stand there." His voice was very even. "Whether I keep quiet is another matter. Will you come down?"
 
-"Public," he murmured at her ear under applause-that-was-not. Rain-money cologne. Brooks without a corpse.
+She did.
 
-His hand brushed her waist. "Wait across the hall while the handler escapes—or glass dawn: leave or stay. Both leave you wet. Neither boxes my wife."
+The lobby had been transformed. Somebody had set up a small lectern on the marble near the lifts, with the holding company's crest on the front, and a row of folding chairs that nobody sat in. Reporters stood packed in tight with their phones held up. Camera lights made the brass fittings blaze. [player_name] stood near the back, by a pillar, beside a woman from the building's management office who kept murmuring apologies to nobody.
 
-She arched in place, thighs tight. The almost ached louder than microphones.
+At eleven exactly, Aldous Crane walked out of the lift. He was in his sixties, broad and white-haired, and he had the calm, heavy face of a man who had read many statements in his life. Marcus Pell came behind him, and then Nolan, in a dark suit, his face pale and set.
 
-"If I wait across the hall," she whispered, "I keep private throb and unfinished chase." A beat. "If I take glass dawn, I spend want into leave-or-stay heat with your mouth still unfinished."`,
+Crane read from a single sheet.
+
+"Mrs. Vivienne Greer is a private individual who has chosen to step back from public life for personal reasons. The board respects her privacy and asks that the press do the same. There is no indication of wrongdoing. The family is united. We will not be taking questions."
+
+The room erupted anyway.
+
+"Where is she?"
+
+"When was she last seen?"
+
+"Is it true the company jet hasn't flown since February?"
+
+That last question landed. [player_name] saw Pell's jaw tighten. Crane folded his sheet and turned toward the lift.
+
+And Nolan stepped up to the lectern.
+
+He did not raise his voice. He just put both hands on the wood and waited, and the room quieted, little by little, until all that was left was the hum of the lights.
+
+"My wife has not been seen for months," he said. "Nobody will tell me where she is. I've been told she's travelling. I don't believe it. I've asked the board for the records of her last journey, and I haven't been given them. I've spoken to the police. I'll keep speaking to them." He looked out over the cameras. "If anyone in this city has seen Vivienne, please call Detective Imani Brooks. That's all."
+
+Then he stepped back.
+
+Crane's face did not change at all, which was somehow worse than anger. He said something quietly to Pell and walked into the lift without looking at Nolan, and the doors closed on him.
+
+Pell did not follow. He stood a moment by the lectern, buttoning his coat, and his eyes travelled the crowd until they found [player_name] by her pillar. He held her gaze for a second, unsmiling, and gave her the smallest nod, the nod of a man noting a name for later. Then he turned and went out through the side door into the gray, and a cold feeling settled at the base of her spine and stayed there.
+
+The reporters surged forward. Building security moved in to hold them back. [player_name] stayed by her pillar and watched Nolan stand there in the glare, alone, while thirty phones filmed him, and felt something in her chest go tight and proud and afraid at once.
+
+Twenty minutes later the lobby emptied. She found him in the service corridor behind the mail room, sitting on an upturned crate with his tie loosened.
+
+"You said it," she said.
+
+"I said it." He laughed, a small cracked sound. "Crane will have me removed from the board by Monday. Pell will say I'm unwell."
+
+"Are you?"
+
+"I'm the best I've been in months."
+
+She sat down on the crate beside him. Their shoulders touched, and stayed touching.
+
+His phone buzzed. He looked at it, and his face changed.
+
+"It's Brooks," he said, and put her on speaker.
+
+"Nice speech," Brooks said. "Here's the cost. The plane-desk handler at Hangar nine didn't come in this morning. Not sick, not on leave. His apartment's empty and his phone's off. Somebody watched you on television and decided to get out of town."
+
+"Can you find him?"
+
+"Maybe. If somebody helps me look." Brooks paused. "Mr. Greer, I'm asking you not to go after him yourself. You hear me?"
+
+Nolan didn't answer. He ended the call and sat looking at the wall.
+
+[player_name] knew that look. It was the same look he'd worn at the hangar, at the glass, at every place this had taken them. He wanted to go. He wanted to run down the one man who had stood at the desk on the night the second seat stayed blank.
+
+And she felt the pull of something else, too: of the tower above them, of the quiet morning that would follow all this noise, of the life that could not go on as it had.
+
+Outside, through the service door's narrow window, the last of the vans pulled away from the curb.`,
+  textHot: `The story broke at seven the next morning, and by eight there were three vans parked on the curb outside Crownspire, on the same stretch of pavement where the black car had once waited eleven minutes for Vivienne Greer.
+
+[player_name] watched them from her window with coffee going cold between her palms. Someone had talked. The headline on her phone said WIFE OF CROWNSPIRE HEIR NOT SEEN IN MONTHS, and underneath, BOARD SAYS SHE IS "TRAVELLING PRIVATELY." Her stomach turned slowly over.
+
+At nine Nolan called.
+
+"They've called a press statement for eleven. In the lobby. Aldous Crane is reading it. They want me standing next to him."
+
+"Will you?"
+
+"I'll stand there." His voice was very even. "Whether I keep quiet is another matter. Will you come down?"
+
+She did. She dressed with clumsy fingers, missing a button twice, and the closer the lift carried her to the lobby the faster her heart went, until she could feel it knocking in her wrists.
+
+Somebody had set up a lectern on the marble near the lifts, with the holding company's crest on the front. Reporters stood packed in tight with phones raised. Camera lights made the brass blaze, and the heat of them reached her even by the pillar at the back, prickling along her bare arms.
+
+At eleven Aldous Crane came out of the lift: sixties, broad, white-haired, with the heavy calm face of a man who had read many statements. Marcus Pell came behind him, and then Nolan, in a dark suit, pale and set. She felt her breath stop when she saw him.
+
+Crane read from a single sheet.
+
+"Mrs. Vivienne Greer has chosen to step back from public life for personal reasons. The board respects her privacy. There is no indication of wrongdoing. The family is united. We will not be taking questions."
+
+The room erupted anyway.
+
+"Where is she?"
+
+"Is it true the company jet hasn't flown since February?"
+
+Pell's jaw tightened. Crane folded his sheet and turned away.
+
+And Nolan stepped up to the lectern.
+
+He put both hands on the wood and waited until all that was left was the hum of the lights.
+
+"My wife has not been seen for months," he said. "Nobody will tell me where she is. I've been told she's travelling. I don't believe it. I've asked the board for the records of her last journey, and I haven't been given them. I've spoken to the police, and I'll keep speaking to them. Anyone who has seen Vivienne, please call Detective Imani Brooks."
+
+Then he stepped back.
+
+Crane's face did not change at all, which was worse than anger. He murmured to Pell and walked into the lift without looking at Nolan.
+
+Pell stayed. Buttoning his coat, he let his eyes travel the crowd until they found her by the pillar, and held her gaze, unsmiling, with the smallest nod, a man noting a name for later. Cold ran straight down her spine and gathered there, and the skin along her arms crawled long after he had slipped out the side door into the gray.
+
+[player_name] stood by her pillar with her nails biting into her palms, watching Nolan alone in the glare while thirty phones filmed him. Her chest went tight and hot. She wanted to cross that marble and stand beside him so badly her legs actually moved before she stopped them.
+
+Twenty minutes later she found him in the service corridor behind the mail room, sitting on an upturned crate with his tie loosened and his hands hanging between his knees.
+
+"You said it."
+
+"I said it." A small cracked laugh. "Crane will have me off the board by Monday. Pell will say I'm unwell."
+
+"Are you?"
+
+"I'm the best I've been in months."
+
+She sat down on the crate beside him. Their shoulders touched, then their thighs, and the warmth of him soaked through her skirt.
+
+"Can I put my arm around you?" he said quietly. "Nobody's filming back here."
+
+"Yes."
+
+His arm came round her waist, heavy and sure, and she let her head drop against his shoulder. She could feel the tremor still running through him, the adrenaline of the lectern only now letting go. She put her palm flat on his chest and felt his heart slam under it, and slowly, slowly, the two of them breathed it down together.
+
+His phone buzzed. He looked at it, and the arm round her tightened.
+
+"Brooks," he said, and put her on speaker.
+
+"Nice speech. Here's the cost. The plane-desk handler at Hangar nine didn't come in this morning. Apartment's empty, phone's off. Somebody watched you on television and decided to get out of town."
+
+"Can you find him?"
+
+"Maybe. Mr. Greer, I'm asking you not to go after him yourself. You hear me?"
+
+Nolan ended the call without answering.
+
+She felt it before she saw it, the way his body changed against hers: every muscle gathering, his thigh tensing, as if he were already halfway to the door. He wanted to run down the one man who had stood at the desk on the night the second seat stayed blank.
+
+And under her palm she felt the other pull too, the one that wanted the noise over, the tower quiet, the dawn, a life that could not go on the way it had.
+
+Through the service door's narrow window, the last of the vans pulled away from the curb.`,
   choices: [
-      {
-          "id": "scene9f",
-          "text": "Let the handler escape — wait across the hall while Nolan hunts",
-          "textHot": "Wait across the hall wet for the chase under broadcast noise"
-      },
-      {
-          "id": "scene9h",
-          "text": "Take glass dawn — leave Crownspire or stay",
-          "textHot": "Take glass dawn unfinished with cameras still tasting your pulse"
-      }
+    {
+      "id": "scene9f",
+      "text": "Let Nolan hunt the handler while you wait across the hall for word",
+      "textHot": "Let Nolan's gathered body go after the handler while you wait across the hall, your palm still remembering his heartbeat"
+    },
+    {
+      "id": "scene9h",
+      "text": "Keep him with you through the night and meet the dawn at the glass",
+      "textHot": "Keep his arm round your waist through the night and meet the dawn at the glass"
+    }
   ]
 };
