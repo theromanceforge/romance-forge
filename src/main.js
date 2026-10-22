@@ -349,7 +349,7 @@ function handleGuestPageHide() {
 /** Closing line on the ending screen when a story has no `endingLine` of its own. */
 const DEFAULT_ENDING_LINE = 'Your story ends here — for now.';
 
-/** @type {{ id: string, title: string, blurb: string, blurbShort: string, available: boolean, accentSrc?: string, coverSrc: string, sceneArt?: boolean, coverAlt: string, hook: string, pull: string, chips: string[], badge: string, endingLine?: string, whatIf?: Array<{ sceneId: string, choiceIndex?: number, target?: string, tease?: string }> }} */
+/** @type {{ id: string, title: string, blurb: string, blurbShort: string, available: boolean, preview?: boolean, accentSrc?: string, coverSrc: string, sceneArt?: boolean, shareImage?: string, coverAlt: string, hook: string, pull: string, chips: string[], badge: string, endingLine?: string, whatIf?: Array<{ sceneId: string, choiceIndex?: number, target?: string, tease?: string }> }} */
 const CATALOG = [
   {
     id: 'until-the-quiet-breaks',
@@ -419,23 +419,53 @@ const CATALOG = [
   {
     id: 'tin-star-cold-night',
     title: 'Tin Star, Cold Night',
+    // GATED: preview:true keeps it out of the public catalog and share pages.
+    // Visible/playable only with ?preview=tin-star-cold-night (see previewIds()).
+    preview: true,
     blurb:
       "Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.",
     /** Phone one-liner (<640px) shown instead of the full blurb. */
     blurbShort: 'A murder handbill with your face. A disgraced marshal. A blizzard coming.',
     available: true,
-    // No cover or scene art yet (Forge Artist). Empty coverSrc = branded CSS
-    // ink-and-ember placeholder on card + start dock; sceneArt:false = reader
-    // renders no art frame; share page falls back to the landing image.
-    coverSrc: '',
+    accentSrc: assetUrl('/brand/cover-tin-star-cold-night-square.png'),
+    coverSrc: assetUrl('/brand/cover-tin-star-cold-night.png'),
     coverAlt: 'Tin Star, Cold Night — Romance Forge',
+    // Only scene1 has art and sceneArt is per-story, so the reader shows no art
+    // frame (avoids 404s on scenes 2+). public/art/tin-star-cold-night/scene1.png ships unused for now.
     sceneArt: false,
+    // Share-page OG image (when ungated): the square cover.
+    shareImage: '/brand/cover-tin-star-cold-night-square.png',
     hook: 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and a blizzard coming in.',
     pull: 'Wanted for murder. Five hundred dollars. The county isn\'t particular.',
     chips: ['Montana Territory', 'Gideon Pruett', '10 endings'],
     badge: '10 endings · Warm & Hot / Western romance',
   },
 ];
+
+/**
+ * Preview gate: stories with `preview: true` are dropped from CATALOG (picker,
+ * start dock, saves, share pages) unless named in ?preview=<id>[,<id>]. The
+ * switch persists for the tab (sessionStorage) so in-app navigation keeps it;
+ * ?preview=off clears it.
+ */
+const PREVIEW_KEY = 'romanceForge.preview';
+function previewIds() {
+  const ids = new Set();
+  try {
+    const q = new URLSearchParams(location.search).get('preview');
+    if (q === 'off' || q === '') sessionStorage.removeItem(PREVIEW_KEY);
+    else if (q) sessionStorage.setItem(PREVIEW_KEY, q);
+    const v = sessionStorage.getItem(PREVIEW_KEY) || '';
+    for (const id of v.split(',')) if (id.trim()) ids.add(id.trim());
+  } catch {
+    /* ignore */
+  }
+  return ids;
+}
+const PREVIEW_IDS = previewIds();
+for (let i = CATALOG.length - 1; i >= 0; i -= 1) {
+  if (CATALOG[i].preview && !PREVIEW_IDS.has(CATALOG[i].id)) CATALOG.splice(i, 1);
+}
 
 /**
  * Coming-soon teasers. Deliberately NOT in CATALOG:

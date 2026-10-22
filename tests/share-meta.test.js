@@ -2,12 +2,12 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import shareMeta, { loadCatalog, imageType, imageSize, storyShareAlt, storyShareImage } from '../scripts/share-meta.mjs';
+import shareMeta, { loadCatalog, imageType, imageSize, storyShareAlt } from '../scripts/share-meta.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = '/romance-forge/';
 const SITE = 'https://theromanceforge.github.io/romance-forge/';
-const STORY_IDS = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi', 'tin-star-cold-night'];
+const STORY_IDS = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi'];
 
 /** Run the plugin's generateBundle on the real index.html shell. */
 function generate() {
@@ -67,8 +67,7 @@ describe('share previews (OG + Twitter)', () => {
     expect(meta(html, 'og:description')).toBe(story.blurb);
     expect(meta(html, 'twitter:description')).toBe(story.blurb);
     expect(meta(html, 'og:url')).toBe(`${SITE}${id}/`);
-    // Stories without scene art yet fall back to the landing image (tin-star-wiring.test.js).
-    const img = `${SITE}${storyShareImage(id).replace(/^\//, '')}`;
+    const img = `${SITE}art/${id}/scene1.jpg`;
     expect(meta(html, 'og:image')).toBe(img);
     expect(meta(html, 'twitter:image')).toBe(img);
     expect(meta(html, 'twitter:card')).toBe('summary_large_image');
@@ -76,13 +75,11 @@ describe('share previews (OG + Twitter)', () => {
     expect(meta(html, 'og:image:height')).toBe('720');
     expect(meta(html, 'og:image:type')).toBe('image/jpeg');
     expect(meta(html, 'og:image:alt')).toBe(storyShareAlt(story));
+    expect(meta(html, 'og:image:alt')).toMatch(/^Illustration: \S/);
     expect(meta(html, 'twitter:image:alt')).toBe(meta(html, 'og:image:alt'));
-    if (existsSync(join(root, 'public/art', id, 'scene1.jpg'))) {
-      expect(meta(html, 'og:image:alt')).toMatch(/^Illustration: \S/);
-      // share copy is byte-identical to the reader's scene1.png, which stays untouched
-      const shareBytes = readFileSync(join(root, 'public/art', id, 'scene1.jpg'));
-      expect(shareBytes.equals(readFileSync(join(root, 'public/art', id, 'scene1.png')))).toBe(true);
-    }
+    // share copy is byte-identical to the reader's scene1.png, which stays untouched
+    const shareBytes = readFileSync(join(root, 'public/art', id, 'scene1.jpg'));
+    expect(shareBytes.equals(readFileSync(join(root, 'public/art', id, 'scene1.png')))).toBe(true);
     expect(html).not.toContain('scene1.png');
     // same app shell: app root + module script still present
     expect(html).toContain('<div id="app"></div>');
