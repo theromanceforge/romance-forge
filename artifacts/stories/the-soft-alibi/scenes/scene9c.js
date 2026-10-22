@@ -50,13 +50,13 @@ He stood looking at her in the corridor. She could see he was shaking a little t
 
 "Yes."
 
-He held her. Right there between their two doors, in the hush of the fortieth floor, with his chin on her hair and her face against his shirt. She felt his heart going hard and fast and slowly, slowly calming.
+He held her. Right there between his door and hers, in the hush of the fortieth floor, with his chin on her hair and her face against his shirt. She felt his heart going hard and fast and slowly, slowly calming.
 
 "What now?" she said into his shirt.
 
 He didn't answer at once.
 
-She could feel it in him, and in herself. The whole city would want them now: reporters, lawyers, the board, Brooks's endless file. They could make a life inside that noise, a small private one, just the hall and the two doors, nothing true said downstairs and nothing false said up here. And under that she could feel the other ache: the noise going on for a year, two, three, and they would have to stand at the far end of this corridor by the tall window and make each other a promise for when it was over, and wait.
+She could feel it in him, and in herself. The whole city would want them now: reporters, lawyers, the board, Brooks's endless file. They could make a life inside that noise, a small private one, just the hall and his door and hers, nothing true said downstairs and nothing false said up here. And under that she could feel the other ache: the noise going on for a year, two, three, and they would have to stand at the far end of this corridor by the tall window and make each other a promise for when it was over, and wait.
 
 She pressed closer, and he held on.
 
@@ -109,7 +109,7 @@ He was shaking a little too. She could see it in his hands.
 
 "Yes."
 
-He kissed her between their two doors, slowly at first and then deeper, his hands framing her face, and the shaking in both of them turned to heat. She pressed up against him, fingers in his hair, and felt the adrenaline of the lobby melt down through her into something warm and heavy and slow. When he lifted his head she was breathless and her lips were tingling.
+He kissed her between his door and hers, slowly at first and then deeper, his hands framing her face, and the shaking in both of them turned to heat. She pressed up against him, fingers in his hair, and felt the adrenaline of the lobby melt down through her into something warm and heavy and slow. When he lifted his head she was breathless and her lips were tingling.
 
 "Let me hold you," he said. "Just hold you."
 
@@ -119,7 +119,7 @@ He wrapped her in his arms, chin on her hair, and she pressed her face into his 
 
 "What now?" she whispered.
 
-She could feel the answer moving in both their bodies. The city would want them now: reporters, lawyers, the board, Brooks's endless file. Part of her leaned toward a life made inside that noise, small and private: the hall and the two doors, nothing true said downstairs and nothing false up here, his body warm against hers every night. Under that, an ache she could feel already in her chest: the noise going on for a year, two, three, and the two of them at the tall window at the far end of this corridor, making each other a promise for when it was over, and waiting.
+She could feel the answer moving in both their bodies. The city would want them now: reporters, lawyers, the board, Brooks's endless file. Part of her leaned toward a life made inside that noise, small and private: the hall and his door and hers, nothing true said downstairs and nothing false up here, his body warm against hers every night. Under that, an ache she could feel already in her chest: the noise going on for a year, two, three, and the two of them at the tall window at the far end of this corridor, making each other a promise for when it was over, and waiting.
 
 She pressed closer, and he held on.
 

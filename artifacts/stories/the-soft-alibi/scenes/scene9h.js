@@ -30,7 +30,7 @@ He took that without flinching. He looked tired, stripped of most of the polish 
 
 "And if I stay?"
 
-"Then you stay in your own home. On your own terms. Not as my witness. Not as my cover." His voice was very even. "Even if it means you stay and I'm only the man across the hall. Even if it means you stop opening the door when I knock."
+"Then you stay in your own home. On your own terms. Not as my witness. Not as my cover." His voice was very even. "I'll take being only the man across the hall. I'll take you not opening the door when I knock."
 
 She looked at him then. He was watching the river, not her, his jaw set. She could see what saying it had cost him.
 
@@ -54,7 +54,7 @@ She thought about Vivienne, who had also once stood at windows in this building 
 
 She held his eyes. Then she looked back out at the river, at the ferry and the bridges and the light spreading across the water. Her own faint reflection hung in the glass: a woman in yesterday's clothes, holding a cold cup of coffee.
 
-Behind her, down the long hallway, two doors stood twelve steps apart, hers and his, both closed. In the street far below, a taxi pulled up to the curb outside the lobby and waited, engine running, for nobody in particular.
+Behind her, down the long hallway, her door and his stood twelve steps apart, both closed. In the street far below, a taxi pulled up to the curb outside the lobby and waited, engine running, for nobody in particular.
 
 She set the cup down on the sill and stood very straight in the new light. The whole building was at her back. The whole open morning was in front of her.`,
   textHot: `When the sky over the river finally went from black to gray, [player_name] was standing at the glass high in Crownspire with Nolan Greer close at her shoulder. She understood, with a calm that made her skin go cold and then hot, that she could not go on living the way she had been living.
@@ -109,7 +109,7 @@ She thought about Vivienne, who had once stood at windows in this building too. 
 
 She held his eyes until her pulse was loud in her ears. Then she made herself look back at the river, at the bridges, at her own faint reflection in the glass: a woman in yesterday's clothes, flushed, holding a cold cup.
 
-Behind her, down the long hallway, two doors stood twelve steps apart, hers and his, both closed. In the street far below a taxi pulled up outside the lobby and waited, engine running.
+Behind her, down the long hallway, her door and his stood twelve steps apart, both closed. In the street far below a taxi pulled up outside the lobby and waited, engine running.
 
 She set the cup down on the sill. Her hands were trembling. She pressed them flat against the cool glass to still them. She stood there, very straight, the heat of him at her shoulder and the whole open morning in front of her.`,
   choices: [
