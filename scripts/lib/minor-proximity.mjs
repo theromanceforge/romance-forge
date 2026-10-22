@@ -223,7 +223,7 @@ export const EVIDENCE_MARKERS = {
     // Renny's letter / envelope only when clearly hers (bare "letter" can be Owen's prison mail, a cover letter…)
     String.raw`\b(?:Renny's|Irene's|her sister's|your sister's|my sister's|a sister's) (?:cream )?(?:letter|envelope)s?\b|\bthe cream (?:envelope|letter|page)\b|\bcream envelope\b`,
     // Renny's (possible) remains
-    String.raw`\b(?:the |upriver |partial |unidentified |river )?remains\b|(?<!\bin (?:her|his|my|their|your|our) )\bbones?\b|\bflyers?\b|\bskeleton\b|\bthe body\b(?! (?:of (?:work|evidence)|language|heat))`,
+    String.raw`\b(?:the |upriver |partial |unidentified |river )?remains\b|(?<!\bin (?:her|his|my|their|your|our) |\bprocedural )\bbones\b(?! of (?:her|his|my|their|your|our) hands?\b)|\b(?:on|unidentified|name|names|naming|named|christens?|upriver|lab) bone\b|\bflyers?\b|\bskeleton\b|\bthe body\b(?! (?:of (?:work|evidence)|language|heat))`,
   ].join("|"), "i"),
 };
 /**

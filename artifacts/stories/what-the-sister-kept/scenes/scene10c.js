@@ -26,7 +26,7 @@ They stopped at a diner near the station because neither of them had eaten. Will
 
 "Keep it," she said. "Somebody should have a record of the last normal thing."
 
-She wrote a city on a paper napkin, no street, and slid it across the counter. "That's where I'll be by spring. The street comes later, when I'm ready to hear a doorbell." Will read it twice and tucked it behind the receipt without asking for more. The not asking told her she'd been right to write it down.
+She wrote a city on a paper napkin, no street, and slid it across the counter. "That's where I'll be by spring. The street comes later, when I'm ready to hear a doorbell." Will read it twice and tucked it behind the receipt without asking for more.
 
 At the station the departure board flickered. Will took her hand, squeezed once, and let go. The letting go was the vow. Commuters passed without knowing they were walking through the end of something that had never been simple enough for a headline.
 

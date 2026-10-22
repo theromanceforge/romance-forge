@@ -249,10 +249,14 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
     expect(minorProximityHits(sk, 't', 'text', `${memory}\n\n${heat}`)).toHaveLength(1);
     expect(minorProximityHits(sk, 't', 'text', `${memory}\n\nRain.\n\n${heat}`)).toHaveLength(0);
     // widened markers: singular bone, flyer(s), and sixteen in QB
-    expect(minorProximityHits(sk, 't', 'text', `Cho still had bone and no name.\n\n${heat}`)).toHaveLength(1);
+    expect(minorProximityHits(sk, 't', 'text', `Cho still had unidentified bone and no name.\n\n${heat}`)).toHaveLength(1);
     expect(minorProximityHits(sk, 't', 'textHot', `The flyers curled on the pole.\n\n${heat}`)).toHaveLength(1);
     expect(minorProximityHits(sk, 't', 'text', `A flyer curled on the pole.\n\n${heat}`)).toHaveLength(1);
     expect(minorProximityHits('until-the-quiet-breaks', 't', 'text', `She remembered being sixteen in that booth.\n\n${heat}`)).toHaveLength(1);
+    // anatomy 'bone' is not Renny's remains
+    for (const anat of ['His thumb stroked her hip bone.', 'His thumb traced the bones of her hand.', 'It was a vow with procedural bones.', 'Bone-honest.', 'Her fingers around the warm bone of it.']) {
+      expect(minorProximityHits(sk, 't', 'textHot', `${anat}\n\n${heat}`), anat).toHaveLength(0);
+    }
     expect(minorProximityHits(sk, 't', 'text', `${memory} ${heat}`)).toHaveLength(1);
     expect(minorProximityHits(sk, 't', 'textHot', `${memory}\n\nRain.\n\n${heat}`)).toHaveLength(0);
     const named = 'Will said Renny was still unconfirmed.';
@@ -379,7 +383,7 @@ describe('minor-proximity hard check (all stories, Warm + Hot)', () => {
       const sk = 'what-the-sister-kept';
       const ev = (f, t) => minorProximityHits(sk, 't', f, t).filter((h) => h.rule === 'evidence');
       const heat = 'His thumb dragged across her nipple and she gasped.';
-      for (const obj of ['She held the journal.', 'The USB stick sat in the laptop.', 'The lockbox was open.', 'The cream envelope was in her pocket.', 'The cream letter lay on the pillow.', 'Cho still had the remains.', 'The bones were in the lab.', 'Cho had bone and no name.']) {
+      for (const obj of ['She held the journal.', 'The USB stick sat in the laptop.', 'The lockbox was open.', 'The cream envelope was in her pocket.', 'The cream letter lay on the pillow.', 'Cho still had the remains.', 'The bones were in the lab.', 'Cho had unidentified bone and no name.']) {
         expect(ev('textHot', `${obj}\n\n${heat}`), obj).toHaveLength(1);
         expect(ev('textHot', `${obj}\n\nRain.\n\nThe kettle clicked.\n\n${heat}`), obj).toHaveLength(0);
         expect(ev('text', `${obj}\n\n${heat}`), obj).toHaveLength(1);

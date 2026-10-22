@@ -73,7 +73,7 @@ She reached the lobby. Will looked up, eyes hunting, scar nick at the eyebrow, w
 
 "Bathroom," [player_name] lied.
 
-Will stepped into her space until her back found mailboxes and his thigh found the seam of hers. He did not kiss her. He breathed her. "Bathroom. Your pulse is doing something pornographic for soap and water." His hand settled at her hip, thumb stroking the ridge of it, then sliding under her shirt to bare skin as if the lobby were private and the tip were already a third person between them. "Car. Soft net briefing. Now, before I drag you back into that stairwell to finish what you started while I decide whether I am jealous of a phone call."
+Will stepped into her space until her back found mailboxes and his thigh found the seam of hers. He did not kiss her. He breathed her. "Bathroom. Your pulse is doing something pornographic for soap and water." His hand settled at her hip, thumb stroking the bone, then sliding under her shirt to bare skin as if the lobby were private and the tip were already a third person between them. "Car. Soft net briefing. Now, before I drag you back into that stairwell to finish what you started while I decide whether I am jealous of a phone call."
 
 They drove through harbor fog. Will talked procedure in a voice that could have talked her out of her jeans, while his free hand rested high on her thigh, not asking, claiming heat through denim. She was wet from guilt and from him. He laughed at a dark joke about patience being a kinder knife, and the sound went straight to her clit.
 

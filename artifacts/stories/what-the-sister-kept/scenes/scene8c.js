@@ -12,7 +12,7 @@ When Captain Ellison had nearly named his old partner two nights ago, Will had t
 
 Dr. Lila Cho's remains upriver still waited in careful language: an age range that could fit; a charm that could match; lab ID pending. Pending was pending, whatever the bones looked like. The letter might not care about science.
 
-Worry hummed under the lamp anyway: Will's knuckles pale against the pillowcase, the tired set of his mouth, the badge on the dresser.
+She worried about him anyway: Will's knuckles pale against the pillowcase, the tired set of his mouth, the badge on the dresser.
 
 [player_name] picked up the page. The cracked window let in salt and diesel. Downstairs a radiator knocked. She read. If you are reading this, something went wrong and Owen is still explaining. Renny named Warehouse C, clerk initials M.H., sealed crates under foghorn cover. Plainer than the journal, crueler for the plainness. Then the line that made [player_name]'s vision tunnel: I saw him move a girl once. Not me. Someone quieter. If I disappear, don't let him tell you I ran. Ask William Akers if he still works Harborwick. Badges can be wrong, but silence is worse.
 

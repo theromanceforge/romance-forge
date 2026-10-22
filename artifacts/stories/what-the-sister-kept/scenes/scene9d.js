@@ -65,7 +65,7 @@ The foghorn rolled inland again, low enough to shake the rail. She tasted hersel
 
 "I want the rebuild," she whispered. "The page healing slow. I need you to hear that before you take anything else out of my mouth."
 
-"Then you'll have me slower." His laugh was wrecked. "My mouth between your legs in a room that still smells like rain, teaching you that healing can be filthy. I'd still rather the first door that locks, and the seal." His thumb pressed once at her hip through the skirt and lifted away; he could still hear Ellison's warning. "I stay, whatever you say."
+"Then you'll have me slower." His laugh was wrecked. "My mouth between your legs in a room that still smells like rain, teaching you that healing can be filthy. I'd still rather the first door that locks, and the seal." His thumb pressed once at her hip bone through the skirt and lifted away; he could still hear Ellison's warning. "I stay, whatever you say."
 
 Somewhere under his ribs the Solis ash shifted without spilling. Her blouse did nothing to hide what his attention had done to her. Will's reseal promised bittersweet reburial as bed-climate, want spent as antidote to the cost, his body refusing to let sealed become another seven-year cowardice. What she wanted kept insisting otherwise: healing around incompleteness, Will's mouth teaching her sealed could be honesty's indoor twin, love that itched and still stayed.
 

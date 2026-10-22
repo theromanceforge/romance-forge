@@ -8,7 +8,7 @@ Dr. Lila Cho's lab language had finally hardened. The upriver remains were Renny
 
 Will's notebook rested shut in his coat pocket for once. His eyes were raw from sleep he hadn't taken. The charm he usually wore like armor had banked low into something close to gentle. He didn't joke. He didn't armor the morning with a threat shaped like humor. He looked at [player_name] as if the truth hadn't ruined anything between them. It had finally given what they had a place that didn't taste like betrayal.
 
-"We bury her properly," he said. It wasn't a question. It was a vow with procedure in it. "A public statement. No sealed drawer for the sister. No charm left as rumor. You speak if you want to. I speak if you need the badge to carry weight you shouldn't have to lift alone."
+"We bury her properly," he said. It wasn't a question. It was a vow with procedural bones. "A public statement. No sealed drawer for the sister. No charm left as rumor. You speak if you want to. I speak if you need the badge to carry weight you shouldn't have to lift alone."
 
 [player_name]'s mid-twenties hands did not shake until she let them. Renny's old hoodie was folded in a bag at her feet—vanilla ghost and river wind still living in the cotton. The silver bracelet with its missing tooth sat on her wrist now, gap filled by honesty if not by metal. "I kept Owen off the statement because I thought protection was love," she said. "It wasn't. It was fear wearing sisterhood's perfume. Today I say her name without sandbagging the pier."
 

@@ -26,7 +26,7 @@ Will's mouth tried for a smile and gave up. He crouched in front of her chair so
 
 The boards, Will beside her, a promise that refused to close because closing would invent comfort. Then the picture he hadn't asked for: Harborwick without him, an apartment inland, the bracelet's empty link, case noise without his cracked-knuckle patience, cold as a city that had already failed her sister once. It scared her how much of her wanted that one. Science still wouldn't baptize bone for the sake of a slip.
 
-"Take the pier promise," Will said quietly, his knuckles finding her wrist, "and I come back when I can, with a cuff or an empty pier road. We stand on the boards and say the hard sentences without pretending the hunt finished what seven years started. That's what I want." His thumb pressed her knuckles once. "Stay cold without me and you keep the city and cut the badge out. I hunt alone. You rebuild alone. I'd survive it. I wouldn't much like who I'd be."
+"Take the pier promise," Will said quietly, his knuckles finding her wrist, "and I come back when I can, with a cuff or an empty pier road. We stand on the boards and say the hard sentences without pretending the hunt finished what seven years started. That's what I want." His thumb traced the bones of her hand. "Stay cold without me and you keep the city and cut the badge out. I hunt alone. You rebuild alone. I'd survive it. I wouldn't much like who I'd be."
 
 Rain thickened against the bay glass. Will rubbed his thumb over the gauze as if it itched. "I'm going to be furious out there. At Owen. At Hale. At the side door. At myself, mostly. None of that cancels us. Wanting you doesn't cancel the cost of the fog."
 

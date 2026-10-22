@@ -89,7 +89,7 @@ Will closed the notebook slowly. [player_name]'s broken-off sentence hung betwee
 
 "You're mid-something," Ellison said. "Family witness. You're leaning like this is a date with a case number. I will not have another Akers special. Not after Nina Solis. Outside."
 
-Will's eyes held hers: apology, filthy promise, a vow that Ellison had only interrupted, not ended. Then the charm shuttered into blank professionalism so fast it was frightening. Interest still showed in the set of his shoulders, in the way he didn't adjust his jacket quite fast enough. His palm went to his ribs when Ellison said special, as if the Solis raid still lived under the rib. He didn't explain.
+Will's eyes held hers: apology, filthy promise, a vow that Ellison had only interrupted, not ended. Then the charm shuttered into blank professionalism so fast it was frightening. Interest still showed in the set of his shoulders, in the way he didn't adjust his jacket quite fast enough. His palm went to his ribs when Ellison said special, as if the Solis raid still lived under the bone. He didn't explain.
 
 "Stay," he told her, low enough to stroke her clit without a touch. "Don't finish that sentence for anyone else. That mouth is mine for the truth when we get the room back."
 

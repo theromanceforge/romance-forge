@@ -24,7 +24,7 @@ A tech in a gown nodded from the doorway. Imaging spat progress onto a screen: f
 
 Will's pen scratched. Rain freckled the high lab window. A foghorn rolled inland. [player_name] thought of Owen's dryer-sheet kitchen, the alley flare, Ellison's hunger for clearance, the gap in a silver bracelet like a missing tooth. The SIM dish winked under the strip light.
 
-The tech left them alone with the screen's glow. Will walked the perimeter of the table the way he walked interview rooms, counting exits, counting lies. [player_name] watched his shoulders under charcoal that still held alley rain. Hope was a stupid animal to bring into a forensics bay, and it came anyway: the scar catching the light, the tired set of his mouth, the way he treated a nano-SIM like it might bite and might finally tell the truth.
+The tech left them alone with the screen's glow. Will walked the perimeter of the table the way he walked interview rooms, counting exits, counting lies. [player_name] watched his shoulders under charcoal that still held alley rain. She watched him work anyway. The scar catching the light, the tired set of his mouth. The way he treated a nano-SIM like it might bite and might finally tell the truth.
 
 "Walk me through what Owen rinses when he panics," Will said. Not a quiz. Full dig put her eyes on the same grease he loved.
 

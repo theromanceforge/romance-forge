@@ -10,7 +10,7 @@ Pre-dawn still held the warehouse east of the old fish auction in a soft fist of
 
 Cold-storage row breathed machine-low. Condensation beaded on steel. A bleach ghost. Diesel. Blood-rust on a threshold deeper in. Tonight they were inside the mouth Renny had pointed at. Cho's language still ruled the upriver remains: unidentified, pending, consistent with. Entry didn't christen bone. Entry only asked what the dark still held.
 
-[player_name] tasted salt. Awareness of him pressed in even here, soap and sleeplessness when Will's coat brushed hers in the narrow bay. Trust currently smelled like cold metal and Will's refusal to let her walk first.
+[player_name] tasted salt. Even here she couldn't stop noticing him, soap and sleeplessness when Will's coat brushed hers in the narrow bay. Trust currently smelled like cold metal and Will's refusal to let her walk first.
 
 They found the clerk's ghost before they found the clerk: a folding table with harbor invoices half shredded, a city routing stamp that didn't match Owen Vale's butter-porch story, and the initials Renny had carried like a dare, scratched into the wood as if someone had been nervous enough to doodle a confession. A cigarette butt, not a pier-tourist brand. Footprints in the dust since the last rain. A side office with a dead monitor and a shredder basket still warm under [player_name]'s gloved knuckle.
 

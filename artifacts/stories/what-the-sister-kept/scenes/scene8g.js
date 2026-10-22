@@ -12,7 +12,7 @@ Will didn't give her a hallway rhyme. His old partner showed only in the way he 
 
 Nobody had moved the charm past like. Steel on wrists didn't name bone. Steel only asked what a municipal mouth knew about teenagers who pointed at warehouses.
 
-[player_name] stepped out when Will nodded. Fatigue pressed stupidly under the pressure: soap and sleeplessness when his coat brushed hers as he angled the clerk toward the folding table.
+[player_name] stepped out when Will nodded. He was close in the narrow room: soap and sleeplessness when his coat brushed hers as he angled the clerk toward the folding table.
 
 "Name," Will said. Notebook out now. Spine cracking.
 

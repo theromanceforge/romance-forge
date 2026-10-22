@@ -4,7 +4,7 @@
  * Prints hit counts per story (Warm/Hot, explicit/heat rule) for every story dir
  * under <repoRoot>/artifacts/stories. Read-only.
  * Heat and evidence rules check ±1 paragraph in both Warm and Hot; markers include
- * 'sixteen' (both stories) and WSK 'bone'/'bones', 'flyer'/'flyers'.
+ * 'sixteen' (both stories) and WSK 'bones' (not anatomy: 'bones of her hand', 'procedural bones'), remains-context 'bone' ('on bone', 'unidentified bone', 'name bone'…; not 'hip bone', 'the bone', 'Bone-honest'), 'flyer'/'flyers'.
  */
 import fs from "node:fs";
 import path from "node:path";

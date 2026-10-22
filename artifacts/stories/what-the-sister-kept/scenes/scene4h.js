@@ -49,7 +49,7 @@ Rain thickened. The truck was gone; its ghost remained in Marta's shoulders. [pl
 Outside, pier fog pressed the trailer windows. Inside: fryer oil and fear and a notebook open to a half-written line. [player_name] drew a breath that tasted like sugar and consequence. Staying would mean owning his brutality by tempering it. She kept looking at the door anyway, and at the witness she'd be leaving half-heard. The notebook spine cracked when he shifted. He waited, mouth curved, saying nothing.`,
   textHot: `[player_name] caught Will's wrist before he reached the counter.
 
-She didn't squeeze. She just held on, her cold fingers around the warm weight of it, and felt him go still under her hand. Marta saw it from the doorway. Her cigarette stopped halfway to her mouth.
+She didn't squeeze. She just held on, her cold fingers around the warm bone of it, and felt him go still under her hand. Marta saw it from the doorway. Her cigarette stopped halfway to her mouth.
 
 "Let me," [player_name] said. "Five minutes."
 

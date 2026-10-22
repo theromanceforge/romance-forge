@@ -67,7 +67,7 @@ His right hand left the wheel and settled, warm and heavy, just above her knee. 
 
 "If I give her everything," [player_name] whispered, "do I stay in the room when Cho calls? I need that. I won't become a folder."
 
-"I fight to keep you in the room whatever she gets." Blunt as a ledger. "Keep the card and I become the man who helped you stonewall a captain. I'd do it anyway. My charm doesn't survive that audit clean. Neither does this." He squeezed her knee. Claim, warning, promise. "I'm not a clean-hands detective. I'm Harborwick cold case with a sealed silence and a smile that opens people. You should be afraid of me."
+"I fight to keep you in the room whatever she gets." Bone-honest. "Keep the card and I become the man who helped you stonewall a captain. I'd do it anyway. My charm doesn't survive that audit clean. Neither does this." He squeezed her knee. Claim, warning, promise. "I'm not a clean-hands detective. I'm Harborwick cold case with a sealed silence and a smile that opens people. You should be afraid of me."
 
 She could feel her heartbeat in her clit, absurd and undeniable, every rain-hit on the roof a metronome for how badly she wanted him to slide that hand higher. Giving Ellison everything would mean climbing the stairs with wet jeans and an honest mouth while Will's want stayed banked behind professional eyes.
 

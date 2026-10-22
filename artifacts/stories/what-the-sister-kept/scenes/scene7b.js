@@ -10,7 +10,7 @@ Will stood in the kitchen doorway with rain still darkening his hair. His eyes h
 
 [player_name] swallowed. Renny had been sixteen when she vanished. Seven years later, all [player_name] had left was a hoodie that still smelled faintly of vanilla, a bracelet with one charm missing, and this envelope she'd told herself was mercy.
 
-Dependence hummed, unwanted: Will's cracked knuckles pale against the doorframe, the tired set of his shoulders, the way he watched her. She resented how badly she wanted to lean on him.
+She leaned on him more than she wanted to: Will's cracked knuckles pale against the doorframe, the tired set of his shoulders, the way he watched her. She resented how badly she wanted to lean on him.
 
 "Only if," [player_name] said. Her voice held. Barely. "Renny wrote only if. I don't know if the if has happened. If Cho confirms. If Owen burns. If the chain Renny named in the journal has already—" She stopped. She wouldn't invent a corpse because paper was dramatic. Will had taught her that refusal like a sacrament. "I told myself it was one scrap that isn't evidence yet. That was half a lie. I was afraid of what she kept for me."
 
