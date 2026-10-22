@@ -42,7 +42,7 @@ She pulled the robe tighter. Her heart was going hard and slow.
 
 "Sixty days," she said.
 
-"For you. Six months for me, and a fine I couldn't pay. But that's the least of it." He rubbed his hands together slowly. "It isn't the jail. It's what it does to you on the stand. A woman who stands up in Helena and swears what she saw from a window on the eighteenth of December, and the next witness is a man who swears she spent the storm in a line camp with Gideon Pruett, in one room with one bed. That's all it takes. They'll stop hearing a word you said about the window. They'll be looking at you and thinking about the bed."
+"For you. Six months for me, and a fine I couldn't pay. But that's the least of it." He rubbed his hands together slowly. "It isn't the jail. It's what it does to you on the stand. A woman who stands up in Helena and swears what she saw from a window on the eighteenth of December. The next witness is a man who swears she spent the storm in a line camp with Gideon Pruett, in one room with one bed. That's all it takes. They'll stop hearing a word you said about the window. They'll be looking at you and thinking about the bed."
 
 "Even if I'm no wife of his."
 
@@ -75,7 +75,7 @@ Gideon got up and came and sat beside her on the edge of the bunk, close, and di
 
 "There's a section in the code. A hundred and forty-six. I can say it word for word. I had to learn it when I wore the star, because the Methodist ladies wanted it enforced against the cribs down by the tracks, and the council wanted it enforced against nobody, and I was the one stood between them."
 
-[player_name] sat on the bunk with the buffalo robe pulled round her shoulders and her knees drawn up under it, holding it shut at her collarbone with one fist. It was heavy and smelled of smoke and old fur and, faintly, of him. She watched the firelight on his forearms where the sleeves were pushed up, and the long muscles of his back moving under the shirt as he leaned to the stove, and felt the warmth of looking at him gather in her chest and sit there, uneasy, beside what he was saying.
+[player_name] sat on the bunk with the buffalo robe pulled round her shoulders and her knees drawn up under it, holding it shut at her collarbone with one fist. It was heavy and smelled of smoke and old fur and, faintly, of him. She watched the firelight on his forearms where the sleeves were pushed up. The long muscles of his back moving under the shirt as he leaned to the stove, and felt the warmth of looking at him gather in her chest and sit there, uneasy, beside what he was saying.
 
 "Say it, then."
 
@@ -111,7 +111,7 @@ She pulled the robe tighter. Her heart went hard and slow, and she was aware of 
 
 "Sixty days," she said.
 
-"For you. Six months for me, and a fine I couldn't pay. That's the least of it." He rubbed his palms slowly together. "It's what it does to you on the stand. A woman swears in Helena to what she saw from a window on the eighteenth of December, and the next witness swears she spent the storm in a line camp with Gideon Pruett in one room with one bed. That's all. They'll stop hearing a word about the window. They'll look at you and think about the bed."
+"For you. Six months for me, and a fine I couldn't pay. That's the least of it." He rubbed his palms slowly together. "It's what it does to you on the stand. A woman swears in Helena to what she saw from a window on the eighteenth of December. The next witness swears she spent the storm in a line camp with Gideon Pruett in one room with one bed. That's all. They'll stop hearing a word about the window. They'll look at you and think about the bed."
 
 "Even if I'm no wife of his."
 
@@ -133,7 +133,7 @@ She looked at the robe in her fist. At the bunk under her. At his coat over hers
 
 She was twenty-six. When she ran, she'd thought the worst he could do was drag her back. She hadn't understood he could reach her in any room, through any door she shut, simply by counting.
 
-Gideon got up and came and sat beside her on the edge of the bunk, close, and didn't touch her. The ropes creaked and sank under them both and tipped her toward him, and her shoulder came to rest against his arm, and she left it there. Through the robe and his shirt she could feel the heat of him, steady as the stove, and it went into her slowly and loosened her shoulders and her jaw and the fist at her collar. She let go of the robe with one hand. It slipped a little off her shoulder, and the cold touched her skin there, and then his hand came up and drew it back into place, and his fingers stayed on her shoulder, warm, over the fur.
+Gideon got up and came and sat beside her on the edge of the bunk, close, and didn't touch her. The ropes creaked and sank under them both and tipped her toward him. Her shoulder came to rest against his arm, and she left it there. Through the robe and his shirt she could feel the heat of him, steady as the stove. It went into her slowly and loosened her shoulders and her jaw and the fist at her collar. She let go of the robe with one hand. It slipped a little off her shoulder, and the cold touched her skin there. Then his hand came up and drew it back into place, and his fingers stayed on her shoulder, warm, over the fur.
 
 She turned her head and laid her cheek against his hand.
 
@@ -141,7 +141,7 @@ She turned her head and laid her cheek against his hand.
 
 "No," he said, very low. "Nor am I."`,
   choices: [
-    { id: "scene9b", text: "Send word to Stroud that you'll talk terms", textHot: "Hold his face in your hands and kiss him as if the whole jury were watching, then send word to Stroud that you'll talk terms" },
-    { id: "scene9f", text: "Go after the proof you were never his wife", textHot: "Let the robe fall from your shoulders into his hands and go after the proof you were never Stroud's wife" }
+    { id: "scene9b", text: "Send word to Stroud that you'll talk terms", textHot: "Kiss him like the jury's watching, then tell Stroud you'll talk terms" },
+    { id: "scene9f", text: "Go after the proof you were never his wife", textHot: "Let the robe fall and go after proof you were never Stroud's wife" }
   ]
 };

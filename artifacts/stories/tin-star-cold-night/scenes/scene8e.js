@@ -4,9 +4,9 @@ export default {
   title: "Lodestone Depot",
   text: `On the morning of January 13th the first train in four days stood at the Lodestone platform with a rotary plow still coupled ahead of its engine, and half the town had walked down to the depot to look at it. It had been cutting its way east from Lodgepole siding since before light.
 
-They had come down to Lodestone for this. [player_name] stood at the end of the platform with a borrowed shawl over her hat and her face turned toward the tracks, and Gideon stood beside her with his collar up and his hat brim pulled low, and neither of them looked at the crowd, which was the surest way she knew to keep the crowd from looking at them.
+They had come down to Lodestone for this. [player_name] stood at the end of the platform with a borrowed shawl over her hat and her face turned toward the tracks. Gideon stood beside her with his collar up and his hat brim pulled low, and neither of them looked at the crowd, which was the surest way she knew to keep the crowd from looking at them.
 
-The cold was a living thing. It was forty below at sunrise, the stationmaster had said to someone, and it had not warmed since. The air hurt to breathe. Every sound carried, a boot heel on the frozen planks, a dog barking clear across town. The plow had thrown up walls of snow higher than a man on both sides of the track, and the engine stood steaming between them like a horse in a stall, black and huge and ticking with heat.
+The cold was a living thing. It was forty below at sunrise, the stationmaster had said to someone, and it had not warmed since. The air hurt to breathe. Every sound carried, a boot heel on the frozen planks, a dog barking clear across town. The plow had thrown up walls of snow higher than a man on both sides of the track. The engine stood steaming between them like a horse in a stall, black and huge and ticking with heat.
 
 She was twenty-six years old and she had not been this near so many people since the night she ran.
 
@@ -26,16 +26,15 @@ She did not look round. She looked at the depot instead, which was new and paint
 
 "His wife's brother clerks at the bank. He buys on credit at the Stroud Mercantile and never sees a bill. He eats his dinner at the Lodestar Hotel every night on a meal ticket nobody ever sees him buy." He was quiet a moment. "When I wore the star, I used to come in here in the evening and watch him take down the day's messages. Every one he wrote out twice. One for the man it was for, and one that went up the hill."
 
-The hill was behind the town. She did not have to turn to see it. Stroud's house sat at the top of it with its tall windows and its iron fence and its carriage house, and Lyman Stroud, forty-seven years old, sat somewhere inside it, and the wire ran down from the depot to every corner of the territory and back up to him.
+The hill was behind the town. She did not have to turn to see it. Stroud's house sat at the top of it with its tall windows and its iron fence and its carriage house, and Lyman Stroud, forty-seven years old, sat somewhere inside it. The wire ran down from the depot to every corner of the territory and back up to him.
 
-The engine let off steam with a great hiss, and people on the platform stepped back, laughing, and the white cloud rolled over them and froze on her shawl in a fine crust.
+The engine let off steam with a great hiss, and people on the platform stepped back, laughing. The white cloud rolled over them and froze on her shawl in a fine crust.
 
 When it cleared, Gideon had moved to the bulletin board beside the depot door.
 
 She went and stood beside him, as if they were any two travelers reading the timetable. The board held the westbound and eastbound schedules, both crossed through in red pencil and marked DELAYED, and a notice of a sheriff's sale, and an advertisement for Hostetter's Bitters, and a sheet of good white paper, tacked up fresh that morning. The tacks were bright. The paper had the creases of an envelope.
 
-DISTRICT COURT, HELENA, M.T.
-NOTICE OF THE SITTING OF THE GRAND JURY.
+DISTRICT COURT, HELENA, M.T. NOTICE OF THE SITTING OF THE GRAND JURY.
 
 Below that, in a clerk's round hand, it said that the grand jury would convene at the courthouse in Helena on the first Monday of February, the Honorable Hiram Blessing presiding, and that any person having knowledge of a public offense committed within the district might appear before the jury and be heard.
 
@@ -47,7 +46,7 @@ Below that, in a clerk's round hand, it said that the grand jury would convene a
 
 "That's what it says."
 
-She stood looking at the words. They were very plain. They were the plainest words she had seen in three weeks, plainer than anything anybody had said to her in a room, and they were tacked to a board in the open where anyone could read them, the drummer and the cowhand and the woman with the market basket. Helena was a day west on the cars. The westbound was due out at noon if the line held.
+She stood looking at the words. They were very plain. They were the plainest words she had seen in three weeks, plainer than anything anybody had said to her in a room. They were tacked to a board in the open where anyone could read them, the drummer and the cowhand and the woman with the market basket. Helena was a day west on the cars. The westbound was due out at noon if the line held.
 
 "Look at the window," Gideon said.
 
@@ -68,9 +67,9 @@ She felt Gideon's hand find hers in the fold of her skirt, out of sight, and hol
 Up the hill, in one of the tall windows of the house, a curtain moved.`,
   textHot: `On the morning of January 13th the first train in four days stood at the Lodestone platform with a rotary plow still coupled ahead of its engine, and half the town had walked down to the depot to see it. It had been cutting its way east from Lodgepole siding since before light.
 
-They had come down to Lodestone for this. [player_name] stood at the far end of the platform with a borrowed shawl over her hat, and Gideon stood so near behind her that she could feel the front of his coat against her shoulder blades every time she breathed in. Neither of them looked at the crowd. It was the surest way she knew to keep the crowd from looking back.
+They had come down to Lodestone for this. [player_name] stood at the far end of the platform with a borrowed shawl over her hat. Gideon stood so near behind her that she could feel the front of his coat against her shoulder blades every time she breathed in. Neither of them looked at the crowd. It was the surest way she knew to keep the crowd from looking back.
 
-The cold had teeth. Forty below at sunrise, the stationmaster told someone, and not a degree warmer since. Breathing hurt. Every sound carried, a boot heel on frozen planks, a dog clear across town. The plow had thrown up walls of snow taller than a man along both sides of the track, and the engine stood steaming between them, black and enormous and ticking with heat.
+The cold had teeth. Forty below at sunrise, the stationmaster told someone, and not a degree warmer since. Breathing hurt. Every sound carried, a boot heel on frozen planks, a dog clear across town. The plow had thrown up walls of snow taller than a man along both sides of the track. The engine stood steaming between them, black and enormous and ticking with heat.
 
 She was twenty-six, and she hadn't stood among so many people since the night she ran. Her skin knew it. Every nerve she had was turned outward toward the crowd, except the strip down her back where he stood, which was turned toward him.
 
@@ -92,14 +91,13 @@ She looked at the depot instead. It was new and painted the color of dried musta
 
 She didn't turn to look at the hill. She could feel it there behind the town, Stroud's house at the top with its tall windows and its iron fence and its carriage house, and Lyman Stroud, forty-seven, somewhere inside, with the wire running down to the depot and out to every corner of the territory and back to him.
 
-The engine let off steam with a great hiss. People stepped back laughing. The white cloud rolled over them, and in it, for the space of three heartbeats, nobody could see anybody, and Gideon's arm came round her waist from behind and pulled her back against him, hard, and his mouth touched the edge of her ear through the shawl. Then the cloud thinned and froze on her shawl in a fine crust, and his arm was gone, and her whole body was hot under her clothes and her knees felt loose.
+The engine let off steam with a great hiss. People stepped back laughing. The white cloud rolled over them, and in it, for the space of three heartbeats, nobody could see anybody. Gideon's arm came round her waist from behind and pulled her back against him, hard. His mouth touched the edge of her ear through the shawl. Then the cloud thinned and froze on her shawl in a fine crust, and his arm was gone. Her whole body was hot under her clothes and her knees felt loose.
 
 He had moved to the bulletin board beside the depot door. She went and stood at his elbow like any two travelers reading the timetable.
 
 Both schedules were struck through in red pencil and marked DELAYED. There was a sheriff's sale, and an advertisement for Hostetter's Bitters, and a sheet of good white paper tacked up fresh that morning with bright tacks, still creased from its envelope.
 
-DISTRICT COURT, HELENA, M.T.
-NOTICE OF THE SITTING OF THE GRAND JURY.
+DISTRICT COURT, HELENA, M.T. NOTICE OF THE SITTING OF THE GRAND JURY.
 
 In a clerk's round hand it said the grand jury would convene at the courthouse in Helena on the first Monday of February, the Honorable Hiram Blessing presiding, and that any person having knowledge of a public offense committed within the district might appear and be heard.
 
@@ -111,7 +109,7 @@ In a clerk's round hand it said the grand jury would convene at the courthouse i
 
 "That's what it says."
 
-The words were very plain. They were the plainest words she'd seen in three weeks, and they were tacked to a board in the open where the drummer and the cowhand and the woman with the market basket could all read them. Helena was a day west on the cars. The westbound was to make up at noon if the line held.
+The words were very plain. They were the plainest words she'd seen in three weeks. They were tacked to a board in the open where the drummer and the cowhand and the woman with the market basket could all read them. Helena was a day west on the cars. The westbound was to make up at noon if the line held.
 
 "Watch the window," Gideon said.
 
@@ -129,7 +127,7 @@ His hand found hers in the fold of her skirt, out of sight, and laced through he
 
 Up the hill, in one of the tall windows of the house, a curtain moved.`,
   choices: [
-    { id: "scene9a", text: "Buy two tickets on the westbound to Helena", textHot: "Keep your hand in his under your shawl and buy two tickets on the westbound to Helena" },
-    { id: "scene9h", text: "Wire the judge and wait at the cabin for his answer", textHot: "Wire the judge, then go back up to the cabin with him and wait for an answer behind a barred door" }
+    { id: "scene9a", text: "Buy two tickets on the westbound to Helena", textHot: "Keep your hand in his and buy two tickets to Helena" },
+    { id: "scene9h", text: "Wire the judge and wait at the cabin for his answer", textHot: "Wire the judge, then wait for his answer at the cabin" }
   ]
 };

@@ -38,7 +38,7 @@ Gideon nodded slowly. "A traveling preacher out of Dakota, one night in Lodeston
 
 "Where would that be?"
 
-"A stranger in Lodestone sleeps two places. The Lodestar, which is Stroud's, and Signe Lund's boardinghouse on Second Street, which is not." His mouth tightened. "Signe's thirty-one and keeps a register. She keeps it the way her mother kept it in Christiania, every name and every town and every trade, in ink, and she'll not tear out a page for any man alive. If Doak slept at Signe's, he wrote himself down in her book."
+"A stranger in Lodestone sleeps two places. The Lodestar, which is Stroud's, and Signe Lund's boardinghouse on Second Street, which is not." His mouth tightened. "Signe's thirty-one and keeps a register. She keeps it the way her mother kept it in Christiania, every name and every town and every trade, in ink. She'll not tear out a page for any man alive. If Doak slept at Signe's, he wrote himself down in her book."
 
 "I'd bet on Signe's," he said. Stroud wouldn't want a preacher in his own hotel the night before his wedding, drinking at his bar, telling the clerk his business."
 
@@ -81,7 +81,7 @@ He was thirty-five, and he had just laid her freedom out on a plank table in thr
 "It's in Lodestone," she said.
 
 "Two of them are. The register and the recorder's book." He reached across and took the cup out of her hands, since she had stopped holding it properly, and set it aside. "And the judge who'd have to read them is in Helena."`,
-  textHot: `Gideon took the lamp down off its nail and set it on the table between them and turned the wick up until the flame stood white. Then he sat, not across from her this time, but on the bench at her side, and she felt the plank give under his weight and tip her an inch toward him, and she let it.
+  textHot: `Gideon took the lamp down off its nail and set it on the table between them and turned the wick up until the flame stood white. Then he sat, not across from her this time, but on the bench at her side. She felt the plank give under his weight and tip her an inch toward him, and she let it.
 
 "A divorce ends a marriage," he said. "A court says, you were his wife and now you're not. That takes a cause, and a year's residence, and a hearing with Stroud's lawyer on his feet calling you the one that deserted. And you'd be his wife every day up to the decree, including every day in that courtroom."
 
@@ -93,7 +93,7 @@ He was thirty-five, and he had just laid her freedom out on a plank table in thr
 
 The lamp hissed. Outside the wind leaned on the logs and let go.
 
-She was twenty-six, and on the eighteenth of December she had stood up before a preacher in gray silk her father had paid for with money he didn't have. She could still feel the weight of that silk on her shoulders, and the cold of the ring going over her knuckle, and her skin crawled at both. She pressed her knee harder against Gideon's without meaning to, and his hand came down under the table and rested on it, warm through her skirt, and stayed.
+She was twenty-six, and on the eighteenth of December she had stood up before a preacher in gray silk her father had paid for with money he didn't have. She could still feel the weight of that silk on her shoulders, and the cold of the ring going over her knuckle, and her skin crawled at both. She pressed her knee harder against Gideon's without meaning to. His hand came down under the table and rested on it, warm through her skirt, and stayed.
 
 "How does a court come to say it never was?"
 
@@ -149,13 +149,13 @@ She turned her bare ring finger with her thumb.
 
 She thought of a ledger lying open on a desk in a boardinghouse on Second Street, and a narrow man in a frayed stock dipping a pen and writing his own name and his own town.
 
-He was thirty-five, and he had just laid her freedom on a plank table in three plain pieces, and not one of them was in this room. The only thing in this room was him. His shoulder against hers. His breath. The heat coming off him through his shirt into her arm, and her own heat answering it until her face burned and she had to look at the lamp.
+He was thirty-five, and he had just laid her freedom on a plank table in three plain pieces, and not one of them was in this room. The only thing in this room was him. His shoulder against hers. His breath. The heat coming off him through his shirt into her arm. Her own heat answering it until her face burned and she had to look at the lamp.
 
 "It's in Lodestone," she said.
 
 "Two of them are. The register and the recorder's book." He lifted her hand and turned it over and looked at her palm in the lamplight, the lye-red knuckles, the callus from the axe, and then he pressed his mouth to the center of it, briefly, and set it down. "And the judge who'd have to read them is in Helena."`,
   choices: [
-    { id: "scene9a", text: "Go to Helena and swear before the judge", textHot: "Take his hands across the lamplit table and tell him you'll go to Helena and swear before the judge with him at your back" },
-    { id: "scene9e", text: "Go to Lodestone for the register the preacher signed", textHot: "Kiss the inside of his wrist where his pulse runs, then go to Lodestone for the register the preacher signed" }
+    { id: "scene9a", text: "Go to Helena and swear before the judge", textHot: "Take his hands and tell him you'll swear before the judge in Helena" },
+    { id: "scene9e", text: "Go to Lodestone for the register the preacher signed", textHot: "Kiss his wrist, then go to Lodestone for the preacher's register" }
   ]
 };

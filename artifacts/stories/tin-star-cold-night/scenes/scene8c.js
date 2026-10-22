@@ -12,7 +12,7 @@ Gideon had said, Don't come out. Not for shooting, not for shouting, not for me.
 
 A shot. Then two together, close, and something hard struck the ground near her and a little dirt sifted down onto her cheek. She did not brush it off. She pressed her hand over her mouth and breathed through her fingers.
 
-Horses. More than two. The ground carried their weight to her in long shudders, and she could hear the creak of saddle leather and a man's voice calling out, high and excited, and another answering him. Then a sound she had not heard before and knew at once: a body falling hard on frozen ground, and a man's breath going out of him in a grunt.
+Horses. More than two. The ground carried their weight to her in long shudders. She could hear the creak of saddle leather and a man's voice calling out, high and excited, and another answering him. Then a sound she had not heard before and knew at once: a body falling hard on frozen ground, and a man's breath going out of him in a grunt.
 
 Then Gideon's voice. She knew it through all that earth the way she would have known his step on a stair.
 
@@ -24,9 +24,9 @@ Somebody laughed. It was not a pleasant laugh. It went up at the end, light and 
 
 "Ashby," Gideon said, and that was all he said, but she heard what was in it.
 
-Ashby, the laughing one. Somebody called him Deputy, and he answered to it, and he said Sheriff Bligh would be pleased, and Bligh would want to see this for himself.
+Ashby, the laughing one. Somebody called him Deputy, and he answered to it. He said Sheriff Bligh would be pleased, and Bligh would want to see this for himself.
 
-Boots walked over her. Right over her. She felt each step come down through the dirt and into the bones of her face, and she held her breath until her chest ached, and a little more earth came loose and settled in her hair. The boots stopped. She heard a man breathing directly above her, and she understood that if he took one more step to the left, or knelt, or kicked at the ground, he would find her, and she would be dragged up into the light by her coat, and everything Gideon had just done would be for nothing.
+Boots walked over her. Right over her. She felt each step come down through the dirt and into the bones of her face. She held her breath until her chest ached, and a little more earth came loose and settled in her hair. The boots stopped. She heard a man breathing directly above her. She understood that if he took one more step to the left, or knelt, or kicked at the ground, he would find her. She would be dragged up into the light by her coat, and everything Gideon had just done would be for nothing.
 
 "Where's the woman?" a voice said, not Ashby's.
 
@@ -38,7 +38,7 @@ Boots walked over her. Right over her. She felt each step come down through the 
 
 Nobody answered. The boots above her moved off.
 
-She heard them get Gideon up. She heard a rope, the hiss of it running through a man's hands, and Gideon's breath catch once, sharply, and then nothing more out of him. She heard Ashby say, "Walk or get dragged, I don't care which," and she heard the horses start and something heavy go along the ground behind them, a long scraping sound that went on and on and grew fainter.
+She heard them get Gideon up. She heard a rope, the hiss of it running through a man's hands. Gideon's breath catch once, sharply, and then nothing more out of him. She heard Ashby say, "Walk or get dragged, I don't care which," and she heard the horses start and something heavy go along the ground behind them, a long scraping sound that went on and on and grew fainter.
 
 Then there was only the wind.
 
@@ -46,7 +46,7 @@ She lay in the dark. She did not know how long. Long enough for the cold to come
 
 She had his voice now and would not lose it: a man of thirty-one or so, by the sound, easy and well fed, with the keys to that cell in his pocket and Jory Lund's name in his mouth like a joke he had told before. Jory Lund had been twenty-four when he went out of that cell. Gideon was thirty-five, and when Ashby said the name he had stopped answering altogether.
 
-At last she moved. Her joints had gone stiff as cold harness. She pushed against the dark above her and it gave, and cold air came in, clean and sharp, and she came up out of the earth on her hands and knees into a night lit only by snow.
+At last she moved. Her joints had gone stiff as cold harness. She pushed against the dark above her and it gave, and cold air came in, clean and sharp. She came up out of the earth on her hands and knees into a night lit only by snow.
 
 Nobody was there.
 
@@ -56,20 +56,20 @@ The furrow went down the coulee, toward Lodestone.
 
 Farther out, she could see other tracks, horses fanning off in pairs, north and east and west, the way men ride when they are hunting something they mean to find. Every rider Stroud owned would be out on that snow by morning, looking for a woman on a good horse on the way to the Milk River.
 
-She stood up. Her legs nearly folded and then held. She brushed the dirt out of her hair with fingers she could not feel, and she looked at the long furrow going south, and she put her hand flat against the place over her heart where the cold had not yet gotten in.`,
+She stood up. Her legs nearly folded and then held. She brushed the dirt out of her hair with fingers she could not feel, and she looked at the long furrow going south. She put her hand flat against the place over her heart where the cold had not yet gotten in.`,
   textHot: `The dark smelled of cold dirt and mice, and under that, faintly, of him.
 
-It was on her. The smoke-and-horse smell of his coat, from the last moment before she went down, was in her hair and on her collar, and [player_name] lay on her side in the frozen earth with her knees drawn up and breathed it in through her nose, slow and careful, the only warm thing in the world. Her lips still remembered his skin, and they burned with it while the rest of her went numb.
+It was on her. The smoke-and-horse smell of his coat, from the last moment before she went down, was in her hair and on her collar, and [player_name] lay on her side in the frozen earth with her knees drawn up and breathed it in through her nose, slow and careful. It was the last of him she had. Her lips still remembered his skin, and they burned with it while the rest of her went numb.
 
-There was nothing to see. Above her, a foot or so over her head, the world went on, and it came to her as a tremor in the ground, a thud, a voice flattened and brown as if wrapped in sacking.
+There was nothing to see. Above her, a foot or so over her head, the world went on. It came to her as a tremor in the ground, a thud, a voice flattened and brown as if wrapped in sacking.
 
 She was twenty-six, and she had never been so still in her life.
 
 Don't come out, he'd said. Not for shooting, not for shouting, not for me. Wait for dark and then wait longer. She'd said yes because his face left no room for anything else, and now the word lay in her mouth like a stone.
 
-A shot. Two more, close together, and something struck the ground near her and dirt trickled onto her cheek. She pressed her hand over her mouth and breathed through her fingers, and her heart went so hard against the frozen ground that she was afraid they'd feel it up there.
+A shot. Two more, close together, and something struck the ground near her and dirt trickled onto her cheek. She pressed her hand over her mouth and breathed through her fingers. Her heart went so hard against the frozen ground that she was afraid they'd feel it up there.
 
-Horses. More than two. The earth carried their weight to her in long shudders, through her hip and shoulder and the length of her thigh. Saddle leather creaking. A man calling out high and excited, another answering. Then the sound of a body going down hard on frozen ground, and a grunt as the breath went out of it, and her own body flinched as if it had been hers.
+Horses. More than two. The earth carried their weight to her in long shudders, through her hip and shoulder and the length of her thigh. Saddle leather creaking. A man calling out high and excited, another answering. Then the sound of a body going down hard on frozen ground, and a grunt as the breath went out of it. Her own body flinched as if it had been hers.
 
 Then his voice. She knew it through all that earth the way she would have known his weight settling on a mattress beside her.
 
@@ -85,7 +85,7 @@ Ashby, the laughing one. Someone called him Deputy and he answered. He said Sher
 
 Boots walked over her.
 
-She felt every step come down through the dirt into her cheekbone and her ribs. She held her breath until her chest burned. Dirt sifted into her hair. The boots stopped. A man breathed right above her, and she knew that one step to the left, or a kick at the ground, and she'd be hauled up into the light by her coat, and everything Gideon had just done for her would go for nothing. Every muscle in her went hard and stayed hard, her thighs locked, her fists locked, the small of her back aching.
+She felt every step come down through the dirt into her cheekbone and her ribs. She held her breath until her chest burned. Dirt sifted into her hair. The boots stopped. A man breathed right above her, and she knew that one step to the left, or a kick at the ground. She'd be hauled up into the light by her coat, and everything Gideon had just done for her would go for nothing. Every muscle in her went hard and stayed hard, her thighs locked, her fists locked, the small of her back aching.
 
 "Where's the woman?" Not Ashby.
 
@@ -97,15 +97,15 @@ She felt every step come down through the dirt into her cheekbone and her ribs. 
 
 Nobody answered. The boots moved off, and her whole body went loose and shaking.
 
-They got him up. A rope hissed through a man's hands, and Gideon's breath caught once, sharp, and she bit down on the heel of her own hand to keep from making a sound. "Walk or get dragged," Ashby said. "I ain't particular." The horses started, and something heavy went along the ground behind them, a long scraping that went on and on and thinned out to nothing.
+They got him up. A rope hissed through a man's hands, and Gideon's breath caught once, sharp. She bit down on the heel of her own hand to keep from making a sound. "Walk or get dragged," Ashby said. "I ain't particular." The horses started, and something heavy went along the ground behind them, a long scraping that went on and on and thinned out to nothing.
 
 Then only wind.
 
-She lay in the dark a long time. Long enough for the cold to come up out of the ground into her hips and settle. Long enough for her feet to go from aching to gone. She counted to a thousand and lost her place and began again, and every time she lost it she found his hands instead, the warmth of them, his palm on her face, and she held on to that until it was the only part of her that was warm at all.
+She lay in the dark a long time. Long enough for the cold to come up out of the ground into her hips and settle. Long enough for her feet to go from aching to gone. She counted to a thousand and lost her place and began again, and every time she lost it she found his hands instead, the warmth of them, his palm on her face. She held on to that until it was the only part of her that was warm at all.
 
 She had Ashby's voice now and wouldn't lose it: thirty-one or so by the sound, easy, well fed, with the keys in his pocket and Jory Lund's name in his mouth like an old joke. Jory Lund had been twenty-four when he went out of that cell. Gideon was thirty-five, and at that name he had stopped answering.
 
-At last she moved. Her joints had gone stiff as frozen harness. She pushed against the dark above her and it gave, and cold air poured in clean and sharp, and she came up out of the earth on her hands and knees into a night lit only by snow.
+At last she moved. Her joints had gone stiff as frozen harness. She pushed against the dark above her and it gave, and cold air poured in clean and sharp. She came up out of the earth on her hands and knees into a night lit only by snow.
 
 No one.
 
@@ -115,9 +115,9 @@ The furrow went down the coulee, toward Lodestone.
 
 Farther out, other tracks fanned off in pairs, north and east and west, the way men ride when they mean to find what they're hunting. Every rider Stroud owned would be out on that snow by morning looking for a woman on a good horse bound for the Milk River.
 
-She stood. Her knees buckled and held. She knelt again by the furrow and laid her bare hand in it, where the snow had been pressed smooth by the weight of him, and it was only cold now, and she kept her hand there anyway until it hurt.`,
+She stood. Her knees buckled and held. She knelt again by the furrow and laid her bare hand in it, where the snow had been pressed smooth by the weight of him. It was only cold now, and she kept her hand there anyway until it hurt.`,
   choices: [
-    { id: "scene9d", text: "Follow the drag marks down the coulee", textHot: "Put your bare palm in the furrow his body made, then follow the drag marks down the coulee" },
-    { id: "scene9f", text: "Go for the gun case in Stroud's study while every rider is out hunting", textHot: "Walk into Lodestone with the taste of earth in your mouth and go for the gun case in Stroud's study while every rider is out hunting" }
+    { id: "scene9d", text: "Follow the drag marks down the coulee", textHot: "Put your palm in the furrow his body made, then follow the drag marks" },
+    { id: "scene9f", text: "Go for the gun case in Stroud's study while his riders hunt", textHot: "Walk into Lodestone and go for Stroud's gun case while his riders hunt" }
   ]
 };

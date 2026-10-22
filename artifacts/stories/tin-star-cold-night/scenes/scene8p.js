@@ -4,7 +4,7 @@ export default {
   title: "Pin It On",
   text: `The star lay in her palm, and it was warmer than she expected.
 
-It was nickel over brass, five points, one of them bent a little out of true, and stamped deep across the middle with the two words CITY MARSHAL, and under them, smaller, LODESTONE, M.T. That was all it was. A piece of stamped metal that a town council had bought by the dozen from a catalog in Chicago and pinned on a man and then stopped believing in. She had held it long enough now that it had taken the heat of her hand, and the points pressed small dents in her skin when she closed her fingers.
+It was nickel over brass, five points, one of them bent a little out of true, and stamped deep across the middle with the two words CITY MARSHAL, and under them, smaller, LODESTONE, M.T. That was all it was. A piece of stamped metal that a town council had bought by the dozen from a catalog in Chicago and pinned on a man and then stopped believing in. She had held it long enough now that it had taken the heat of her hand. The points pressed small dents in her skin when she closed her fingers.
 
 [player_name] sat on the bunk with the buffalo robe around her shoulders. Gideon sat on the edge beside her in his shirt, his elbows on his knees, his head down, looking at the floor between his boots. The stove ticked. Outside, the wind went over the roof in long slow passes like a hand smoothing a sheet.
 
@@ -20,7 +20,7 @@ He raised his eyes to her. He was thirty-five, and he had the face of a man who 
 
 "Turn round and face me."
 
-He shifted on the edge of the bunk, and the ropes creaked, and he turned so that he was sitting sideways, facing her, one knee drawn up on the robe. His shirt was gray flannel, worn thin at the elbows, open at the collar. There was a darn over the left pocket where something had torn it once, done in thread that did not match, the clumsy careful darn of a man who had sewn it himself by lamplight.
+He shifted on the edge of the bunk, and the ropes creaked. He turned so that he was sitting sideways, facing her, one knee drawn up on the robe. His shirt was gray flannel, worn thin at the elbows, open at the collar. There was a darn over the left pocket where something had torn it once, done in thread that did not match, the clumsy careful darn of a man who had sewn it himself by lamplight.
 
 She held up the star between them.
 
@@ -38,7 +38,7 @@ She took hold of his shirt, over the left side of his chest, just above the darn
 
 "I'm not them."
 
-She pushed the pin through the flannel. Her fingers were not steady, and she had to try twice. The point went through the cloth, and she felt it scrape lightly on the shirt beneath, and she drew it back out the other side and closed the catch over it. The star sat on his chest a little crooked, the bent point toward his shoulder, catching the stove-light.
+She pushed the pin through the flannel. Her fingers were not steady, and she had to try twice. The point went through the cloth, and she felt it scrape lightly on the shirt beneath. She drew it back out the other side and closed the catch over it. The star sat on his chest a little crooked, the bent point toward his shoulder, catching the stove-light.
 
 She straightened it with one fingertip.
 
@@ -107,7 +107,7 @@ She took hold of his shirt over the left side of his chest, just above the darn.
 
 "I'm not them."
 
-She pushed the pin through the flannel. Her fingers shook and she had to try twice, and the backs of her fingers lay against his chest through the thin cloth while she did it, and she felt the heat of his skin and the rise of his breath, and the slow flush that went up through her own body from the soles of her feet to her face. The point went through. She drew it out and closed the catch. The star sat a little crooked on his chest, the bent point toward his shoulder, catching the stove-light.
+She pushed the pin through the flannel. Her fingers shook and she had to try twice. The backs of her fingers lay against his chest through the thin cloth while she did it. She felt the heat of his skin and the rise of his breath. The slow flush that went up through her own body from the soles of her feet to her face. The point went through. She drew it out and closed the catch. The star sat a little crooked on his chest, the bent point toward his shoulder, catching the stove-light.
 
 She straightened it with one fingertip.
 
@@ -129,11 +129,11 @@ He looked up from her hand to her face. His eyes were wet and he didn't hide it 
 
 "Yes, I do. I've been thinking about it for days."
 
-For a long moment he didn't move. Then he laid his own hand over hers, over the star, and pressed, so her palm was caught between his hand and his heart with the five points biting into her skin. His hand was rough and hot and shaking very slightly, and the small sharp pain of the points and the heat of him went up her arm together and settled deep in her, low and aching.
+For a long moment he didn't move. Then he laid his own hand over hers, over the star, and pressed, so her palm was caught between his hand and his heart with the five points biting into her skin. His hand was rough and hot and shaking very slightly. The small sharp pain of the points and the heat of him went up her arm together and settled deep in her, low and aching.
 
 "All right," he said. Only that.
 
-She leaned in and kissed him on the forehead, between the brows, where the lines were deepest. He shut his eyes. She stayed there, her lips against his skin, breathing him in, woodsmoke and salt, and felt him draw one long unsteady breath. Then she drew back an inch and he opened his eyes and they were very close, and she kissed his mouth, slowly, with her hand still trapped over his heart and the star between, and he kissed her back as if it were a vow, careful and certain and not hurried at all. When it ended neither of them moved away. His forehead rested on hers.
+She leaned in and kissed him on the forehead, between the brows, where the lines were deepest. He shut his eyes. She stayed there, her lips against his skin, breathing him in, woodsmoke and salt, and felt him draw one long unsteady breath. Then she drew back an inch and he opened his eyes and they were very close. She kissed his mouth, slowly, with her hand still trapped over his heart and the star between. He kissed her back as if it were a vow, careful and certain and not hurried at all. When it ended neither of them moved away. His forehead rested on hers.
 
 The wind passed over the roof. The stove ticked. She looked down at the star on the gray flannel, crooked again where her hand had pushed it, and didn't straighten it this time. It looked right crooked. It looked like something that had been through a fire and come out the far side.
 
@@ -141,7 +141,7 @@ The wind passed over the roof. The stove ticked. She looked down at the star on 
 
 "Now I'm wearing it," he said against her mouth, and he didn't let go of her hand.`,
   choices: [
-    { id: "scene9a", text: "Ride for Helena with the star on his shirt", textHot: "Kiss the star on his chest and then his mouth, and ride for Helena with the star on his shirt" },
-    { id: "scene9f", text: "Go into Lodestone after Stroud's gun case", textHot: "Feel the five points still marked in your palm and go into Lodestone after Stroud's gun case at his side" }
+    { id: "scene9a", text: "Ride for Helena with the star on his shirt", textHot: "Kiss the star, then his mouth, and ride for Helena" },
+    { id: "scene9f", text: "Go into Lodestone after Stroud's gun case", textHot: "Go into Lodestone at his side for Stroud's gun case" }
   ]
 };

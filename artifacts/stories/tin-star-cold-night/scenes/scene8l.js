@@ -10,13 +10,13 @@ And on the hill above the town, the big square house with its tall windows and i
 
 [player_name] stopped. Gideon stopped beside her.
 
-She was twenty-six. She had driven into that town in a hired sleigh in the middle of December with a trunk and a hatbox and her father's debts, and she had left it the same night in the dark without the trunk. She had not seen it in daylight since. It looked smaller than she remembered, and meaner, and somehow more dangerous for being so small, the way a man looks more dangerous with his hands in his pockets.
+She was twenty-six. She had driven into that town in a hired sleigh in the middle of December with a trunk and a hatbox and her father's debts. She had left it the same night in the dark without the trunk. She had not seen it in daylight since. It looked smaller than she remembered, and meaner, and somehow more dangerous for being so small, the way a man looks more dangerous with his hands in his pockets.
 
 "There it is," she said.
 
 "There it is."
 
-He did not say anything else for a while. He stood looking down at the town with his hands loose at his sides, and she watched his face, and saw it go still and closed, the way a man's face goes when he walks into a room where he owes everyone money.
+He did not say anything else for a while. He stood looking down at the town with his hands loose at his sides. She watched his face, and saw it close like a door on a room where he owed everyone money.
 
 "You see the trestle," he said at last.
 
@@ -48,7 +48,7 @@ Down on the creek below them, a man was cutting ice. She had not noticed him unt
 
 Gideon saw him at the same moment she did.
 
-The man stood looking for a long time. Then he laid the saw down very carefully on the ice, as if it might break, and turned, and began to walk toward town. Not running. Walking fast, the way a man walks who does not want to be seen to hurry, his head down and his elbows working. He did not look back.
+The man stood looking for a long time. Then he laid the saw down very carefully on the ice, as if it might break, and turned, and began to walk toward town. Not running. Walking fast, like a man who did not want to be seen to hurry, his head down and his elbows working. He did not look back.
 
 "He knew you," she said. "From here."
 
@@ -56,7 +56,7 @@ The man stood looking for a long time. Then he laid the saw down very carefully 
 
 She watched the little dark figure go across the snow toward the first houses. Smaller and smaller. The sawn block lay on the ice behind him, half free, and the sledge stood where he had left it.
 
-The cold was settling in now. The sun was low over the western hills and the light was going yellow and long, and their shadows lay out behind them on the crust twice their length. Two miles. They could be in that town before dark.
+The cold was settling in now. The sun was low over the western hills and the light was going yellow and long. Their shadows lay out behind them on the crust twice their length. Two miles. They could be in that town before dark.
 
 She put her hand on his arm. He did not look at her, but she felt him lean into her touch, very slightly, the way a horse leans into a hand on its shoulder.
 
@@ -111,7 +111,7 @@ Down on the creek a man was cutting ice. She hadn't seen him till now: a small d
 
 Gideon's fingers closed hard on hers.
 
-The man looked a long time. Then he laid the saw down on the ice carefully, as if it might break, and turned and walked toward town. Not running. Walking fast, head down, elbows working, the way a man walks who doesn't want to be seen hurrying. He didn't look back.
+The man looked a long time. Then he laid the saw down on the ice carefully, as if it might break, and turned and walked toward town. Not running. Walking fast, head down, elbows working. He didn't want to be seen hurrying. He didn't look back.
 
 "He knew you," she said. "From here."
 
@@ -119,9 +119,9 @@ The man looked a long time. Then he laid the saw down on the ice carefully, as i
 
 The little figure went across the snow toward the first houses, smaller and smaller. The half-sawn block lay on the ice behind him.
 
-The cold was settling. The sun hung low over the western hills, the light gone long and yellow, and their two shadows lay out behind them on the crust, joined at the hands.
+The cold was settling. The sun hung low over the western hills, the light gone long and yellow. Their two shadows lay out behind them on the crust, joined at the hands.
 
-She turned and stood in front of him so the town was at her back and he had to look at her instead of it. She put her other hand flat on his chest, inside the open front of his coat, over his shirt, and felt his heart going hard and fast under her palm, and she kept it there until she felt it begin to slow. He looked down at her. His breath was warm on her face, and hers on his, the white of it mingling between them in the still air, and for that long moment she felt the heat of him all down the front of her body through every layer they both wore.
+She turned and stood in front of him so the town was at her back and he had to look at her instead of it. She put her other hand flat on his chest, inside the open front of his coat, over his shirt, and felt his heart going hard and fast under her palm. She kept it there until she felt it begin to slow. He looked down at her. His breath was warm on her face, and hers on his, the white of it mingling between them in the still air, and for that long moment she felt the heat of him all down the front of her body through every layer they both wore.
 
 "We came down here to say what's true," she said. "We can't do it from up here."
 
@@ -129,7 +129,7 @@ She turned and stood in front of him so the town was at her back and he had to l
 
 Behind her, the first lamp came on in a window on Front Street, small and yellow, and then another.`,
   choices: [
-    { id: "scene9d", text: "Let Gideon go into town first, alone", textHot: "Kiss him hard on the frozen rise in full view of the town, then let him go into town first, alone" },
-    { id: "scene9e", text: "Knock at Signe Lund's back door", textHot: "Keep your hand in his all the way down the alley and knock at Signe Lund's back door" }
+    { id: "scene9d", text: "Let Gideon go into town first, alone", textHot: "Kiss him hard in sight of the town, then let him go in alone" },
+    { id: "scene9e", text: "Knock at Signe Lund's back door", textHot: "Keep your hand in his and knock at Signe Lund's back door" }
   ]
 };

@@ -4,7 +4,7 @@ export default {
   title: "Hands Empty",
   text: `The morning of January 11th had come up gray and windless, and by the time the three riders reined in before the cabin the sun was a pale coin behind the cloud.
 
-Royal Kimbrough sat the black horse in the middle. The two flanking him were bundled to the eyes in buffalo coats and mufflers, rifles across their saddlebows, and the horses steamed and stamped and blew. Kimbrough had his collar turned up and his hat brim down, and he looked at the cabin and the smoke going up from the pipe the way a man looks at a fence he has been told to mend.
+Royal Kimbrough sat the black horse in the middle. The two flanking him were bundled to the eyes in buffalo coats and mufflers, rifles across their saddlebows, and the horses steamed and stamped and blew. Kimbrough had his collar turned up and his hat brim down. He looked at the cabin and the smoke going up from the pipe the way a man looks at a fence he has been told to mend.
 
 He was thirty-nine. [player_name] had stood two feet from him at her wedding. She remembered he smelled of bay rum.
 
@@ -24,13 +24,13 @@ She did not take it.
 
 "You can't know that."
 
-"I'm thirty-five, and I've known Stroud long enough. He doesn't want you shot at. He wants you back without a mark on you." He laid the rifle across her arms, and she had to close her hands on it or let it fall in the snow. Then he unbuckled the gun belt with the Colt in it and hung that over her shoulder, too, and the weight of it pulled at her coat. "There's twelve in the tube," he said. "Keep it dry."
+"I'm thirty-five, and I've known Stroud long enough. He doesn't want you shot at. He wants you back without a mark on you." He laid the rifle across her arms, and she had to close her hands on it or let it fall in the snow. Then he unbuckled the gun belt with the Colt in it and hung that over her shoulder, too. The weight of it pulled at her coat. "There's twelve in the tube," he said. "Keep it dry."
 
 "Gideon."
 
 He put his bare hand against her cheek, once, quickly, and his palm was warm. Then he turned around and walked out toward the riders with his empty hands held a little away from his sides, fingers spread, so that every man there could see them.
 
-He did not hurry and he did not look back. She watched the dark shape of his back go away from her across the white, and she held the rifle against her chest so hard the cold of the barrel came through her coat, and she did not raise it.
+He did not hurry and he did not look back. She watched the dark shape of his back go away from her across the white. She held the rifle against her chest so hard the cold of the barrel came through her coat, and she did not raise it.
 
 Kimbrough watched him come. At ten yards he said, "That's close enough," and Gideon stopped.
 
@@ -40,7 +40,7 @@ Kimbrough watched him come. At ten yards he said, "That's close enough," and Gid
 
 "I'm setting the only ones that don't end with somebody dead in the snow, and you know which one of us would be first. It wouldn't be me."
 
-One of the riders laughed. Kimbrough did not. He looked past Gideon, over his shoulder, straight at her where she stood by the cabin with the rifle across her arms, and he touched his hat brim to her as politely as if they had passed on the boardwalk in front of the bank.
+One of the riders laughed. Kimbrough did not. He looked past Gideon, over his shoulder, straight at her where she stood by the cabin with the rifle across her arms. He touched his hat brim to her as politely as if they had passed on the boardwalk in front of the bank.
 
 "Morning, Mrs. Stroud," he said.
 
@@ -56,7 +56,7 @@ Kimbrough reined the black horse about.
 
 "Good day to you, ma'am," he said. "Don't wander. It's a long walk to anywhere."
 
-They went down toward the creek at a walk, the three horses in a line and Gideon on the last one, his hat a dark spot above the riders' shoulders. She watched them until the brush along the creek took them, and then she listened to them, the creak and the hoofbeats and once a voice, until there was nothing to listen to.
+They went down toward the creek at a walk, the three horses in a line and Gideon on the last one, his hat a dark spot above the riders' shoulders. She watched them until the brush along the creek took them. Then she listened to them, the creak and the hoofbeats and once a voice, until there was nothing to listen to.
 
 She stood a long time in the snow with the Winchester in her arms and the Colt pulling at her shoulder.
 
@@ -69,9 +69,9 @@ She went inside. She put the Winchester on the pegs over the door where he kept 
 Down the creek the snow lay smooth and gray, with the long line of hoof marks cut across it, going south.`,
   textHot: `The morning of January 11th came up gray and windless, and by the time the three riders reined in before the cabin the sun was only a pale coin behind cloud.
 
-Royal Kimbrough sat the black horse in the middle. The men flanking him were bundled to the eyes in buffalo coats and mufflers, rifles across their saddlebows, and their horses steamed and stamped. Kimbrough had his collar up and his hat brim down, and he regarded the cabin and its thread of smoke the way a man regards a fence he's been sent to mend.
+Royal Kimbrough sat the black horse in the middle. The men flanking him were bundled to the eyes in buffalo coats and mufflers, rifles across their saddlebows, and their horses steamed and stamped. Kimbrough had his collar up and his hat brim down. He regarded the cabin and its thread of smoke the way a man regards a fence he's been sent to mend.
 
-He was thirty-nine. [player_name] had stood two feet from him at her wedding and smelled the bay rum on him, and her skin crawled with it now across all that snow.
+He was thirty-nine. [player_name] had stood two feet from him at her wedding and smelled the bay rum on him. Her skin crawled with it now across all that snow.
 
 "Pruett," he said, without raising his voice. "You know what I come for."
 
@@ -89,13 +89,13 @@ She didn't take it.
 
 "You can't know that."
 
-"I'm thirty-five, and I've known Stroud long enough. He wants you back without a mark on you." He laid the rifle across her arms so she had to close her hands on it or drop it. Then he unbuckled his gun belt and hung it over her shoulder, and the weight of the Colt dragged at her coat, and the leather was warm from his hips, and she felt that warmth against her side like a hand. "Twelve in the tube. Keep it dry."
+"I'm thirty-five, and I've known Stroud long enough. He wants you back without a mark on you." He laid the rifle across her arms so she had to close her hands on it or drop it. Then he unbuckled his gun belt and hung it over her shoulder, and the weight of the Colt dragged at her coat. The leather was warm from his hips, and she felt that warmth against her side like a hand. "Twelve in the tube. Keep it dry."
 
 "Gideon."
 
-He put his bare palm against her cheek. It was hot, and it stayed one breath longer than it should have, and she turned her face into it before she could stop herself and felt his thumb move once across her cheekbone. Then he took his hand away and turned and walked out toward the riders with his empty hands held a little out from his sides, fingers spread, so every man there could see them.
+He put his bare palm against her cheek. It was hot, and it stayed one breath longer than it should have. She turned her face into it before she could stop herself and felt his thumb move once across her cheekbone. Then he took his hand away and turned and walked out toward the riders with his empty hands held a little out from his sides, fingers spread, so every man there could see them.
 
-He didn't hurry and he didn't look back. She watched his shoulders go away from her across the white, and she held the rifle so hard against her breastbone that the cold of the barrel came through her coat and her heart knocked against it, and she didn't raise it. Her cheek still burned where his hand had been.
+He didn't hurry and he didn't look back. She watched his shoulders go away from her across the white. She held the rifle so hard against her breastbone that the cold of the barrel came through her coat and her heart knocked against it, and she didn't raise it. Her cheek still burned where his hand had been.
 
 At ten yards Kimbrough said, "That'll do," and Gideon stopped.
 
@@ -115,7 +115,7 @@ She didn't answer to it. She hadn't in three weeks, and she wasn't going to star
 
 Lyman Stroud was forty-seven and had never once been patient about a thing he owned. She knew it and Kimbrough knew it, and he didn't care if she believed him, only that she heard. Her skin went cold under her clothes, all of it at once, from her shoulders to the backs of her knees.
 
-The rider on the left swung down and tied Gideon's wrists in front of him with a piggin string, fast and rough, and she felt each jerk of the knot in her own wrists. They put him up behind the man on the right. He sat with his bound hands on the cantle and his face to the creek, and he didn't look round. She knew why. If he looked, she would come.
+The rider on the left swung down and tied Gideon's wrists in front of him with a piggin string, fast and rough. She felt each jerk of the knot in her own wrists. They put him up behind the man on the right. He sat with his bound hands on the cantle and his face to the creek, and he didn't look round. She knew why. If he looked, she would come.
 
 Kimbrough turned the black horse.
 
@@ -129,11 +129,11 @@ Behind her the smoke went up thin and straight. In front of her the tracks went 
 
 She was twenty-six. She had a rifle with twelve in the tube, a revolver, a stove, and the split wood along the wall. She had a name she wouldn't answer to, and a man who had given himself up so that she could go on not answering.
 
-She went in. She set the Winchester on the pegs over the door where he kept it and laid his belt on the table, and then she didn't let go of it. She stood with her fingers on the worn leather where it had ridden against him, and her hands began to shake now that they had nothing else to hold, and she pressed them flat to the warm leather to make them stop.
+She went in. She set the Winchester on the pegs over the door where he kept it and laid his belt on the table, and then she didn't let go of it. She stood with her fingers on the worn leather where it had ridden against him. Her hands began to shake now that they had nothing else to hold. She pressed them flat to the warm leather to make them stop.
 
 Down the creek the snow lay smooth and gray with the long line of hoof marks cut across it, going south.`,
   choices: [
-    { id: "scene9b", text: "Wait at the cabin for the man who sent them", textHot: "Bank the stove, sleep in Gideon's blankets with his smell around you, and wait at the cabin for the man who sent them" },
-    { id: "scene9d", text: "Follow the riders' tracks down to Lodestone", textHot: "Buckle his gun belt on over your own coat, still warm from him, and follow the riders' tracks down to Lodestone" }
+    { id: "scene9b", text: "Wait at the cabin for the man who sent them", textHot: "Sleep in Gideon's blankets and wait for the man who sent them" },
+    { id: "scene9d", text: "Follow the riders' tracks down to Lodestone", textHot: "Buckle on his gun belt and follow the tracks down to Lodestone" }
   ]
 };

@@ -26,7 +26,7 @@ He was quiet a while. Up at the house, a shadow crossed behind the blind and was
 
 "Then nobody gets in."
 
-"I didn't say that." He turned his head a little toward her in the dark. "There's a side door. You can't see it from here. It's in the angle where the study wing meets the main house, and it opens on a walk that comes down past this carriage house to the alley gate. It has no bell and no knocker. It's the door Stroud uses for men he doesn't want seen at the front. Cattle buyers. The stock association's man. The county commissioners, at election time."
+"I didn't say that." He turned his head a little toward her in the dark. "There's a side door. You can't see it from here. It's in the angle where the study wing meets the main house. It opens on a walk that comes down past this carriage house to the alley gate. It has no bell and no knocker. It's the door Stroud uses for men he doesn't want seen at the front. Cattle buyers. The stock association's man. The county commissioners, at election time."
 
 "That door gets opened from inside," Gideon said. "By him. That's how a man gets into Stroud's study at night. He's let in."
 
@@ -75,7 +75,7 @@ Gideon did not answer for a long time.
 
 They had come down to Lodestone with a question, and now they stood in the alley behind Lyman Stroud's carriage house with the question in front of them, lit.
 
-Nothing had broken a track down the alley since the storm but a dog. Gideon brought her in from the lower end, past the backs of three dark houses, stepping in the dog's prints, and she stepped in his, so close behind him that her breath froze on the back of his collar. He stopped where the carriage house threw a square of black across the snow, and she came up against his back and stayed there a moment, her cheek against his coat, before she moved to his side. Through a gap between the carriage house and the iron fence she could see the east side of the big house, and the study window, and the lamp burning low.
+Nothing had broken a track down the alley since the storm but a dog. Gideon brought her in from the lower end, past the backs of three dark houses, stepping in the dog's prints. She stepped in his, so close behind him that her breath froze on the back of his collar. He stopped where the carriage house threw a square of black across the snow. She came up against his back and stayed there a moment, her cheek against his coat, before she moved to his side. Through a gap between the carriage house and the iron fence she could see the east side of the big house, and the study window, and the lamp burning low.
 
 She was twenty-six. On the afternoon of her wedding she had stood inside that window in silk and watched Lyman Stroud, forty-seven, open a walnut box toward himself so that only he could see in, and then turn it to her.
 
@@ -121,7 +121,7 @@ The cold came up through her boot soles into her bones. And still, where his han
 
 Up at the house, the shadow crossed the blind again and stopped, a man's shape, standing as if looking out. A long moment. Then it moved off. The lamp burned on.
 
-She pressed back against the carriage-house boards without meaning to. The wood was so cold it burned through her coat. Gideon stepped in with her, close, his chest to her shoulder, his arm round her, and pulled her off the cold boards and into himself, and held her there in the black square of shadow with her face turned into his coat. She could feel his heart. It was going hard. Hers went faster. Her whole body had gone hot and loose and shaking, pressed along the length of his, and she didn't know how much of it was fear.
+She pressed back against the carriage-house boards without meaning to. The wood was so cold it burned through her coat. Gideon stepped in with her, close, his chest to her shoulder, his arm round her, and pulled her off the cold boards and into himself, and held her there in the black square of shadow with her face turned into his coat. She could feel his heart. It was going hard. Hers went faster. Her whole body had gone hot and loose and shaking, pressed along the length of his. She didn't know how much of it was fear.
 
 "He can't see us," he said against her temple. "There's a lamp on his side of the glass."
 
@@ -137,7 +137,7 @@ His arm tightened round her. He didn't answer for a long time.
 
 "I know you do," he said at last, into her hair.`,
   choices: [
-    { id: "scene9f", text: "Go into Stroud's house for the cased pair", textHot: "Press yourself to Gideon's back in the black shadow of the carriage house one breath, then go into Stroud's house for the cased pair" },
-    { id: "scene9g", text: "Take what they know to Bligh and watch him sweat", textHot: "Keep his arm around you down the frozen alley and take what you know to Bligh and watch him sweat" }
+    { id: "scene9f", text: "Go into Stroud's house for the cased pair", textHot: "Press against Gideon's back, then go into Stroud's house for the guns" },
+    { id: "scene9g", text: "Take what they know to Bligh and watch him sweat", textHot: "Take what you know to Bligh with Gideon's arm around you" }
   ]
 };

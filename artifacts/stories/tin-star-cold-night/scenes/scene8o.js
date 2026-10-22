@@ -2,9 +2,9 @@ export default {
   id: "scene8o",
   layer: 8,
   title: "What North Costs Him",
-  text: `The storm broke in the night of the eleventh, and on the morning of January 12th the world came up so still and so bright that it hurt to look at.
+  text: `The storm broke in the night of the eleventh. On the morning of January 12th the world came up so still and so bright that it hurt to look at.
 
-Gideon had the door open. He stood in it with his shoulder against the jamb and his coat on and his hands in his pockets, looking out, and the cold came in past him across the floor in a slow white flood that [player_name] could see, a low mist curling over the planks where the warm air of the cabin met the dead air outside. Beyond him the snow lay smooth to the edge of the world under a sky so blue it looked painted. The cottonwoods along the creek were coated in frost to the last twig, white and glittering, as if someone had dipped them in sugar.
+Gideon had the door open. He stood in it with his shoulder against the jamb and his coat on and his hands in his pockets, looking out. The cold came in past him across the floor in a slow white flood that [player_name] could see, a low mist curling over the planks where the warm air of the cabin met the dead air outside. Beyond him the snow lay smooth to the edge of the world under a sky so blue it looked painted. The cottonwoods along the creek were coated in frost to the last twig, white and glittering, as if someone had dipped them in sugar.
 
 There was no wind. No sound at all. She had forgotten what no sound was like.
 
@@ -22,21 +22,21 @@ She waited.
 
 "You'd leave that."
 
-"I'd leave that. I'd leave him lying under it, twenty-four years old for good, with my name tied to his. As long as I'm alive and in this territory, there's a chance somebody someday stands up and says out loud what happened that night, and it comes out who held the keys and who held the rope and who paid for both, and that Jory never stole a calf in his life. Jory's name gets cleared with mine, or not at all. If I go north, it's not at all. He stays a cattle thief who got what was coming. Forever. On a pine board."
+"I'd leave that. I'd leave him lying under it, twenty-four years old for good, with my name tied to his. As long as I'm alive and in this territory, there's a chance somebody someday stands up and says out loud what happened that night. It comes out who held the keys and who held the rope and who paid for both, and that Jory never stole a calf in his life. Jory's name gets cleared with mine, or not at all. If I go north, it's not at all. He stays a cattle thief who got what was coming. Forever. On a pine board."
 
 She put her hand on his back, between his shoulders, through the coat.
 
 "And Signe," she said.
 
-"And Signe." His voice changed a little. "She's thirty-one. She's hated me every day for two and a half years, and she's never once heard me say a word about it, because I never said one. I let her hate me. I told myself it was easier for her to have somebody to hate who'd stand still and take it. If I go north, she never hears it. She dies an old woman in that boardinghouse still believing I sold her brother to the rope for money. She'll tell her lodgers so, all her life. She'll be right to, for all she knows."
+"And Signe." His voice changed a little. "She's thirty-one. She's hated me every day for two and a half years. She's never once heard me say a word about it, because I never said one. I let her hate me. I told myself it was easier for her to have somebody to hate who'd stand still and take it. If I go north, she never hears it. She dies an old woman in that boardinghouse still believing I sold her brother to the rope for money. She'll tell her lodgers so, all her life. She'll be right to, for all she knows."
 
 The frost glittered on the cottonwoods. Somewhere along the creek a limb cracked in the cold with a sound like a pistol shot, and a little puff of white went up from it and drifted down again.
 
 "And my name," Gideon said. "That's the last of it. It's not much of a name. My father farmed in Missouri, and his father before him, and none of them were anybody. But none of them was Judas. Every man in Lodestone says it to my back now. Lon Ashby says it to my face. If I go north, that's what I am, from here on, in every town south of the line where anybody's heard of Lodestone. Gideon Pruett, who took Stroud's money and let them hang a man, and then ran off to the Queen's country with Stroud's wife." A short breath, not a laugh. "That last part'll make a good story. They'll tell it in saloons for twenty years."
 
-She stood with her hand on his back and her forehead resting against his shoulder, and she did not say anything, because nothing she could say would make any of it smaller.
+She stood with her hand on his back and her forehead resting against his shoulder. She did not say anything, because nothing she could say would make any of it smaller.
 
-She was twenty-six, and she understood, standing there in the cold flood from the open door, what she had not understood before. North was freedom for her. Every mile of it was a mile further from Lyman Stroud, forty-seven, and his paper and his patient voice. But for Gideon every mile north was a mile further from the only three things he had left that were worth anything, a grave and a grudge and a name, and he would be leaving them in the worst possible hands, which were the town's.
+She was twenty-six, and she understood, standing there in the cold flood from the open door, what she had not understood before. North was freedom for her. Every mile of it was a mile further from Lyman Stroud, forty-seven, and his paper and his patient voice. But for Gideon every mile north was a mile further from the only three things he had left that were worth anything, a grave and a grudge and a name. He would be leaving them in the worst possible hands, which were the town's.
 
 "Then why would you go at all?" she said softly.
 
@@ -49,13 +49,13 @@ He did not touch her. He did not have to. She felt it all the same, the weight o
 Behind him, far to the south, past the cottonwoods and the long white slope, a thread of smoke went up from somewhere out of sight, thin and straight, from some ranch house or line camp she would never see. The world was full of people lighting their stoves on the first clear morning after the storm. One of them, a long day's ride south in Lodestone, was a woman with a running iron and a grudge, who had never heard his side.
 
 The cold came in round their feet. He did not close the door.`,
-  textHot: `The storm broke in the night of the eleventh, and on the morning of January 12th the world came up so still and bright it hurt to look at.
+  textHot: `The storm broke in the night of the eleventh. On the morning of January 12th the world came up so still and bright it hurt to look at.
 
-Gideon had the door open. He leaned in it with his shoulder on the jamb, coat on, hands in his pockets, looking out, and the cold poured in past him across the floor in a slow white flood that [player_name] could see, a low mist curling over the planks where the cabin's warm air met the dead air outside. Beyond him the snow lay smooth to the end of the world under a sky so blue it looked painted. The cottonwoods along the creek were frosted to the last twig, white and glittering, as if dipped in sugar.
+Gideon had the door open. He leaned in it with his shoulder on the jamb, coat on, hands in his pockets, looking out. The cold poured in past him across the floor in a slow white flood that [player_name] could see, a low mist curling over the planks where the cabin's warm air met the dead air outside. Beyond him the snow lay smooth to the end of the world under a sky so blue it looked painted. The cottonwoods along the creek were frosted to the last twig, white and glittering, as if dipped in sugar.
 
 No wind. No sound at all. She had forgotten what no sound was.
 
-She came up behind him with the blanket round her and stood close, so close the front of the blanket touched his back, and looked out past his arm. He was warm. Even through his coat she could feel it, and she leaned the last inch until her body rested along his, and felt him go still and then ease back against her.
+She came up behind him with the blanket round her and stood close, so close the front of the blanket touched his back, and looked out past his arm. He was warm. Even through his coat she could feel it. She leaned the last inch until her body rested along his, and felt him go still and then ease back against her.
 
 "You asked what I'd leave behind," he said, not turning.
 
@@ -85,7 +85,7 @@ He lifted his own hand and laid it over hers, and held it flat against his shirt
 
 She stood with her hand trapped warm under his against his heart and her forehead on his shoulder, and said nothing, because nothing she could say would make any of it smaller.
 
-She was twenty-six, and standing there in the cold flood from the door she understood what she hadn't before. North was freedom for her. Every mile of it was a mile further from Lyman Stroud, forty-seven, and his paper and his patient voice. But every mile north for Gideon was a mile further from the only three things he had left worth anything, a grave and a grudge and a name, and he'd be leaving them in the worst hands there were, which were the town's.
+She was twenty-six, and standing there in the cold flood from the door she understood what she hadn't before. North was freedom for her. Every mile of it was a mile further from Lyman Stroud, forty-seven, and his paper and his patient voice. But every mile north for Gideon was a mile further from the only three things he had left worth anything, a grave and a grudge and a name. He'd be leaving them in the worst hands there were, which were the town's.
 
 "Then why would you go at all?" she said softly.
 
@@ -99,7 +99,7 @@ Far to the south, past the cottonwoods and the long white slope, a thread of smo
 
 The cold came in round their feet. He didn't close the door, and she didn't step back out of his coat.`,
   choices: [
-    { id: "scene9c", text: "Go north anyway, with his name still dirty", textHot: "Lay your palm over his heart through his open coat and go north with him anyway, his name still dirty" },
-    { id: "scene9e", text: "Turn back and go to the sister who hates him", textHot: "Take his cold hand in both of yours, warm it against you, and turn back with him to the sister who hates him" }
+    { id: "scene9c", text: "Go north anyway, with his name still dirty", textHot: "Palm on his heart, go north with him, his name still dirty" },
+    { id: "scene9e", text: "Turn back and go to the sister who hates him", textHot: "Warm his hand in yours and turn back to the sister who hates him" }
   ]
 };
