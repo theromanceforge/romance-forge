@@ -265,7 +265,7 @@ export default {
 
 Layer 10: `choices: []` (both `text` and `textHot` still required).
 
-Word floors (prose): Layer 1 ~550; Layers 2–9 >1500; Layer 10 endings ~800–1200+ where earned (Hot may run leaner on bitter endings).
+Word counts (prose): every scene, endings included, runs 900–1200 words per Warm and per Hot version.
 
 ---
 
