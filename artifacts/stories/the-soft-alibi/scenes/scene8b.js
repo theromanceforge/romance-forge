@@ -2,7 +2,7 @@ export default {
   id: "scene8b",
   layer: 8,
   title: "Bargain with Pell",
-  text: `Pell's office smelled of leather polish and the cold side of money. [player_name] sat in the client chair she had sat in once with Brooks's gray recorder taped under her blouse. Today there was no recorder. Today there was only Marcus Pell, a fountain pen, and Nolan Greer standing by the window like a man who had agreed not to help.
+  text: `Pell's office smelled of leather polish and the cold side of money. [player_name] sat in the client chair across from his walnut desk with nothing hidden on her anywhere, no recorder, no tape, only her own voice. In the room with her were Marcus Pell, turning a fountain pen in his fingers, and Nolan Greer standing by the window like a man who had agreed not to help.
 
 "Let's be adults," Pell said. He uncapped the pen. "You saw things. A bag. A car. A bottle of perfume that never got opened. I can make those things quiet. Quiet costs."
 
@@ -81,7 +81,7 @@ Pell tapped the blotter with one finger. "Touching. The board meets at nine."
 Her fingers curled against the cream paper. Her pulse beat in the tips of her fingers against Pell's expensive blank.
 
 Nolan stayed crouched beside her. Close enough to kiss, if she leaned an inch. She didn't lean. She let the inch stand between them like the last honest thing in the room. His breath touched her mouth. Pell's pen ticked once against the desk, and she pressed her palm harder into the blank until the paper took the shape of her hand.`,
-  textHot: `Pell's office smelled of leather polish and the cold side of money, and [player_name] felt both as a tight pull low in her belly. She sat in the client chair where Brooks's gray recorder had once kissed her ribs. Today there was no wire. Today there was only Marcus Pell, a fountain pen, and Nolan Greer by the window, heat she could feel without touching him.
+  textHot: `Pell's office smelled of leather polish and the cold side of money, and [player_name] felt both as a tight pull low in her belly. She sat in the client chair across from his walnut desk with nothing hidden on her skin, no recorder, no tape. In the room with her were Marcus Pell, turning a fountain pen in his fingers, and Nolan Greer by the window, heat she could feel without touching him.
 
 "Let's be adults," Pell said. He uncapped the pen. "You saw things. A bag. A car. Perfume that never got opened. I can make those quiet. Quiet costs."
 

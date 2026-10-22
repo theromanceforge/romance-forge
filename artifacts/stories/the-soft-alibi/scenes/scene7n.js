@@ -8,13 +8,13 @@ Detective Imani Brooks wasn't on the panel. [player_name] felt her anyway, behin
 
 "Closeness across the hall," the lead reviewer said, polite as a blade. "Neighbor. Cooperation. The board asks whether love bought silence."
 
-Lieutenant Rasmussen wanted a name by Friday. Board stationery had already treated her like a line item. Now closeness itself had a hearing number.
+Lieutenant Rasmussen was still waiting on a name for Friday. Board stationery had already treated her like a line item. Now closeness itself had a hearing number.
 
 Nolan didn't look at her when he answered. She felt it like a hand withdrawn mid-touch.
 
 "She lives across from me," Nolan said. "That's geography. What you're asking is whether geography became cover."
 
-Pell cleared his throat. She stayed silent until spoken to, hands folded. The ghost of the gray recorder still itched against her ribs from the hour she'd carried it into Pell's office. Hangar cold still lived in her sleeves from the night she held the story through the raid.
+Pell set his cup down with a small, deliberate click. She stayed silent until spoken to, hands folded. The ghost of the gray recorder still itched against her ribs from the hour she'd carried it into Pell's office. Hangar cold still lived in her sleeves from the night she held the story through the raid.
 
 When they finally asked her about nights, she gave dates that were true and left out everything that wasn't theirs. Halden Row. The Zurich wire. GM-0417. The word *Delivered* in a margin. She kept all of it off her face. She thought of the packed bag — silk, a travel bottle, a paperback, a museum stub — and kept her hands still in her lap.
 
@@ -24,7 +24,7 @@ When they finally asked her about nights, she gave dates that were true and left
 
 They let her go after forty minutes. In the anteroom, Pell caught up to her by the water cooler. He smelled like toner and peppermint. He did not look like a man who had lost anything in that room.
 
-"Go loud," Pell said. He set two business cards on the cooler — a press contact, a board liaison. "Board and press, before they come to you. The holding burns, but on a schedule we choose. I can make the burn look like courage."
+"Go loud," Pell said. He set two business cards on the cooler — a press contact, a board liaison. "Board and press, before they come to you. The holding burns, but on a schedule we set. I can make the burn look like courage."
 
 She tasted metal. Nolan came out of the hearing room and stopped a few feet away, close enough to hear, far enough to leave the next word hers.
 
@@ -58,11 +58,11 @@ Nolan followed. His hand found the small of her back, there and gone, public eno
 
 A clock above the elevator bank read a quarter past four. Three days to Friday. She counted them the way she used to count the twelve steps between their doors, knowing exactly where the ninth one creaked.
 
-"If I go loud," she said, "you lose the board."
+"Going loud costs you the board," she said."
 
 "I lose it anyway," Nolan said. "This way I lose it next to you."
 
-She almost said she wasn't ready. A flyer for the building's spring gala curled on a nearby stand, edge catching the corridor light. She pressed the cold bottle harder against her wrist until the plastic ached, and let him see the ache instead of a noun.`,
+She came close to saying she wasn't ready. A flyer for the building's spring gala curled on a nearby stand, edge catching the corridor light. She pressed the cold bottle harder against her wrist until the plastic ached, and let him see the ache instead of a noun.`,
   textHot: `The inquiry room had no windows and too much polish, and the chair was cold through [player_name]'s skirt. She sat where Marcus Pell pointed and watched Nolan Greer take the chair under review. The scar on his jaw looked pale under fluorescent light. Her body was still tight from the raid, still humming from the hour she'd carried Brooks's gray recorder into Pell's office. The hum hadn't found anywhere to go.
 
 Detective Imani Brooks wasn't on the panel. [player_name] felt her anyway behind every question, a draft on the back of her neck.
@@ -75,7 +75,7 @@ Nolan didn't look at her when he answered. The withheld glance felt like a hand 
 
 "She lives across from me," Nolan said. "That's geography. What you're asking is whether geography became cover."
 
-His voice was even. She knew what it sounded like uneven, at two in the morning, against her throat. Her pulse ticked hard under her collar.
+His voice was even. She knew what it sounded like uneven, at two in the morning, against the side of her face. Her pulse ticked hard under her collar.
 
 When they asked her about nights, she gave dates that were true and left out everything else. Halden Row. Zurich. GM-0417. *Delivered.* She kept her face blank. She thought of the packed bag — silk, a travel bottle, a paperback, a museum stub. The silk made her skin prickle, because she knew what silk was for.
 
@@ -95,7 +95,7 @@ A clerk wheeled a cart past, water bottles sweating under plastic. She took one 
 
 Going loud would put her face on the leak that had already reached prosecutor and board. Strangers would learn how she'd soaked for him across twelve steps. Inland tugged anyway — Fourteen Calloway Mews, an upstairs light, a door she had never opened, a woman she still didn't know was alive. Her cunt pulsed once at the thought of leaving this corridor for any of it.
 
-"Will going loud protect me?" she asked him, low. "Or just decorate your fall?"
+"Will going loud protect me," she asked him, low, "or only make your fall prettier?"
 
 "I don't know," Nolan said.
 
@@ -107,11 +107,11 @@ She didn't touch Pell's cards. She ran her thumb through the condensation instea
 
 She stepped into the corridor. Nolan followed. His hand found the small of her back, there and staying this time, palm flat and warm and steady through thin cotton. Her cunt clenched. She leaned back into the touch, just slightly, under the camera dome.
 
-Back in the hearing room, someone laughed at something she couldn't hear. The sound made her flush, irrationally, as though the panel could see through the wall to the heat climbing her throat. She swallowed against it. The swallow traveled all the way down.
+Back in the hearing room, someone laughed at something she couldn't hear. The sound made her flush, irrationally, as though the panel could see through the wall to the heat climbing from her collar to her hairline. She swallowed against it. The swallow traveled all the way down.
 
 Nolan's fingers spread wider across her back, the tip of his little finger grazing the top of her waistband. One inch lower and she would stop pretending to think.
 
-"If I go loud," she said, "you lose the board."
+"Going loud costs you the board," she said."
 
 "I lose it anyway." His thumb moved once along her spine. "This way I lose it next to you."
 

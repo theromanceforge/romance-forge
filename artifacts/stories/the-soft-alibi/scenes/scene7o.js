@@ -18,7 +18,7 @@ The revolving door turned and threw her reflection back at her in warped panels.
 
 Pell hadn't texted *held?* this time. She remembered the word anyway. It sat under her skin like a second pulse.
 
-"I won't pick for you," Nolan said. "Wherever you call me, I'll go. Gladly. But I don't think you were built for only hallways. I've watched you walk into rooms that wanted you small."
+"This one is yours," Nolan said. "Wherever you call me, I'll go. Gladly. But I don't think you were built for only hallways. I've watched you walk into rooms that wanted you small."
 
 The fountain's spray drifted on a draft from the door, and a fine cold mist touched her cheek. She didn't wipe it away. Nolan watched a droplet slide toward her jaw and looked like he wanted to catch it with his thumb. He kept his hands in his pockets.
 
