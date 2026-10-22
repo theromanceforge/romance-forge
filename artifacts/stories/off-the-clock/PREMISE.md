@@ -112,7 +112,7 @@ This book has no mystery. The engine is **two frozen moments** and a storm that 
 
 **His wound, the fish house:** six years ago, off duty from the county, Hollis rode with Lonnie's volunteer company to a fish-house fire on the sound at two in the morning. The company was short. Lonnie, as captain, sent Hollis and Danny in on an interior attack with nobody staffed as a rapid intervention team. Inside, Hollis heard what he was sure was a voice behind a cold-storage door and left the hoseline to check. There was nobody. Danny left the line to find him, got turned around, and ran out of air. Danny's bottle had eleven minutes in it. Hollis was gone nine. His PASS alarm went off, but nobody outside heard it over the pump and the wind for almost four minutes. The state's line-of-duty death report listed separation from the hoseline, freelancing, a PASS alarm detected late, and no rapid intervention team. Nobody was charged. All three names are in it. Lonnie sat outside Hollis's door for a week, and neither of them has said out loud that Lonnie carries part of it. Hollis quit the county a year later. He takes her phone because he recognizes what she's doing.
 
-**Ambiguity lock (critical):** Early and middle layers must **not** settle whether she freezes again. Whether Bay Three's forty-one seconds killed Curtis Mabry is **never** settled; peer review can clear her and she still won't know. On the paths where Lonnie dies, the prose never rules on whether anyone's seconds killed him either. By the end of L7, every path has at least the gist of Hollis's fish-house story and Bay Three (a line or two where it isn't told in full); never in L1–L4. Plant early: the pager he lets ring, the burn scar on his forearm, the old fire coat in his closet, Lonnie saying *he quit for a reason*, the paramedic jump bag he kept with its seal unbroken.
+**Ambiguity lock (critical):** Early and middle layers must **not** settle whether she freezes again. Whether Bay Three's forty-one seconds killed Curtis Mabry is **never** settled; peer review can clear her and she still won't know. On the paths where Lonnie dies, the prose never rules on whether anyone's seconds killed him either. By the end of L7, every path has the gist of Hollis's fish-house story and of Bay Three, in one or two plain lines each, never a full retelling and never in L1–L4. Plant early: the pager he lets ring, the burn scar on his forearm, the old fire coat in his closet, Lonnie saying *he quit for a reason*, the paramedic jump bag he kept with its seal unbroken.
 
 ---
 
@@ -156,7 +156,7 @@ Branching intent:
 - L3–L4: follow the rules or break them; open the email or hand the phone over; ask about the pager, tell him about Bay Three, or ask Lonnie.  
 - L5: Celeste turns, visitors are ordered off, and she won't go back to Raleigh. She ends up at his house. On half the paths Lonnie refuses to leave his own: help Hollis make him come, or back Lonnie's right to decide?  
 - L6: storm night one. First kiss on most paths.  
-- L7: day eight and storm night two. The fish house and Bay Three (in full on some paths, the gist on others), sleep, and then the eye.  
+- L7: day eight and storm night two. The gist of the fish house and Bay Three, sleep, and then the eye.  
 - L8: the call, with the scalpel in her hand.  
 - L9: what her hands did, the long wait, and the helicopter.  
 - L10: endings (`choices: []`).
@@ -168,7 +168,7 @@ Branching intent:
 **The wound (specific):** see the fish house above. He left the line for a voice that wasn't there, and his best friend died looking for him. The report doesn't let him off and doesn't let Lonnie off, and he's never told Lonnie he read Lonnie's part. He kept his jump bag and never broke its seal. He will not split up from a partner, ever, for anything. No path asks him to.
 
 **Plant early (L1–4):** the pager he lets ring; the burn scar on his left forearm; the flinch at *partner*; a turnout coat in the closet he won't let her touch; "I'm not something you fix"; he takes her phone the way somebody once took his truck keys (it was Lonnie).  
-**Pay off late (L7–10):** the fish house in his own words, the jump-bag seal broken in the eye, and whether he can cover her without taking over. The romance question: can she let someone cover her, and can he cover someone again without turning her into a post he's guarding?
+**Pay off late (L7–10):** the fish house in a line or two of his own words, the jump-bag seal broken in the eye, and whether he can cover her without taking over. The romance question: can she let someone cover her, and can he cover someone again without turning her into a post he's guarding?
 
 ---
 
