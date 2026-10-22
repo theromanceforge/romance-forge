@@ -10,6 +10,8 @@ const LOADERS = {
   'what-the-sister-kept': () => import('./what-the-sister-kept.js'),
   'the-living-key': () => import('./the-living-key.js'),
   'the-soft-alibi': () => import('./the-soft-alibi.js'),
+  // Gated (CATALOG preview:true): loadable, but hidden from the public catalog.
+  'off-the-clock': () => import('./off-the-clock.js'),
 };
 
 export const STORY_IDS = Object.freeze(Object.keys(LOADERS));

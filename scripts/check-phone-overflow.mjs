@@ -7,8 +7,8 @@
  * document scrolls sideways or the page starts zoomed (visualViewport.scale≠1),
  * or any <img> renders taller than 1.3× its width (lost aspect-ratio crop).
  *
- * Pages: landing, landing with a story selected, scene 1 of The Soft Alibi and
- * The Living Key (Warm, default name), and every share page /<story-id>/.
+ * Pages: landing, landing with a story selected, scene 1 of The Soft Alibi,
+ * The Living Key and preview-gated Off the Clock (Warm, default name), and every share page /<story-id>/.
  * Event POSTs and Google ad requests are aborted, so prod analytics and ad
  * traffic stay clean when this runs against the live site.
  *
@@ -89,10 +89,13 @@ for (const [width, height] of SIZES) {
         (r.offenders.length ? `\n      ${r.offenders.slice(0, 10).join('\n      ')}` : ''),
     );
   };
-  for (const storyId of ['the-soft-alibi', 'the-living-key']) {
-    await page.goto(base, { waitUntil: 'networkidle' });
+  // Preview-gated stories (CATALOG preview:true) need ?preview=<id> to appear.
+  const PREVIEW_STORIES = ['off-the-clock'];
+  for (const storyId of ['the-soft-alibi', 'the-living-key', ...PREVIEW_STORIES]) {
+    const url = PREVIEW_STORIES.includes(storyId) ? `${base}?preview=${storyId}` : `${base}?preview=off`;
+    await page.goto(url, { waitUntil: 'networkidle' });
     await page.evaluate(() => localStorage.clear());
-    await page.goto(base, { waitUntil: 'networkidle' });
+    await page.goto(url, { waitUntil: 'networkidle' });
     if (storyId === 'the-soft-alibi') await check('landing');
     await page.click(`[data-testid="story-${storyId}"]`);
     await check(`landing, ${storyId} selected`);

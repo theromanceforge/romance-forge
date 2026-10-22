@@ -24,8 +24,16 @@ export const LANDING_DESCRIPTION =
 export const LANDING_IMAGE = '/brand/hero-branching-fire-tree.jpg';
 export const LANDING_IMAGE_ALT = 'Romance Forge — branching fire tree woodcut';
 
+/**
+ * Public CATALOG (share pages): preview-gated stories (`preview: true`) are
+ * excluded, so no /<id>/ page or OG tags exist for them until they go public.
+ */
+export function loadCatalog(mainSrc) {
+  return loadRawCatalog(mainSrc).filter((c) => !c.preview);
+}
+
 /** Parse `const CATALOG = [...]` out of src/main.js (assetUrl stubbed to identity). */
-export function loadCatalog(mainSrc = readFileSync(join(root, 'src/main.js'), 'utf8')) {
+export function loadRawCatalog(mainSrc = readFileSync(join(root, 'src/main.js'), 'utf8')) {
   const start = mainSrc.indexOf('const CATALOG = [');
   const end = mainSrc.indexOf('\n];', start);
   if (start < 0 || end < 0) throw new Error('[share-meta] CATALOG not found in src/main.js');
@@ -71,10 +79,16 @@ export function abs(base, path = '') {
 
 /** Landscape 1280x720 share art: the story's opening scene illustration. */
 // Real-JPEG copy of the reader's scene1.png (JPEG bytes under a .png name; left as-is for page weight).
-export const storyShareImage = (id) => `/art/${id}/scene1.jpg`;
+import { existsSync } from 'node:fs';
+export const storyShareImage = (id) => {
+  const own = `/art/${id}/scene1.jpg`;
+  // Stories without scene art yet share the landing image (never a 404 og:image).
+  return existsSync(join(root, 'public', own)) ? own : LANDING_IMAGE;
+};
 
 /** Alt text matching the reader's own scene-art alt ("Illustration: <scene title>"). */
 export function storyShareAlt(story) {
+  if (storyShareImage(story.id) === LANDING_IMAGE) return `${story.title} — ${SITE_NAME}`;
   try {
     const src = readFileSync(join(root, 'artifacts/stories', story.id, 'scenes/scene1.js'), 'utf8');
     const m = src.match(/^\s*title:\s*(["'])(.*?)\1,?\s*$/m);
@@ -102,9 +116,10 @@ export function pageMeta(base, story = null) {
     title: `${story.title} — ${SITE_NAME}`,
     description: story.blurb,
     url: abs(base, `${story.id}/`),
-    image: abs(base, storyShareImage(story.id)),
-    imagePath: storyShareImage(story.id),
-    imageAlt: storyShareAlt(story),
+    // Optional CATALOG `shareImage` overrides the scene1 / landing default.
+    image: abs(base, story.shareImage || storyShareImage(story.id)),
+    imagePath: story.shareImage || storyShareImage(story.id),
+    imageAlt: story.shareImage ? story.coverAlt || `${story.title} — ${SITE_NAME}` : storyShareAlt(story),
     type: 'website',
   };
 }
