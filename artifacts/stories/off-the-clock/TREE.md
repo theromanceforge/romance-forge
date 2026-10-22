@@ -237,7 +237,7 @@ Rules on **every** path:
 
 ## Layer 9 — what the hands did
 
-*(Every path that cuts uses the same technique: vertical skin incision, finger to the membrane, horizontal stab, rotate, bougie, 6.0 tube, cuff, bag, tie. They carry Lonnie on his screen door to Hollis's before the back eyewall. Then nearly eight hours (03:12–10:50) of bagging in shifts until the Coast Guard lands. Around 05:15 they try a pressure dressing in place of the tourniquet; it rebleeds and Hollis re-tightens it. The flight medic leaves the tourniquet for the surgeon. Neutral about sex and about where Lonnie spent the storm.)*
+*(Every path that cuts uses the same technique: vertical skin incision, finger to the membrane, horizontal stab, rotate, bougie, 6.0 tube, cuff, bag, tie. They carry Lonnie on his screen door to Hollis's before the back eyewall. Where Lonnie lives (9a, 9b, 9e, 9f, 9g): nearly eight hours (03:12–10:50) of bagging in shifts until the Coast Guard lands, and the flight medic leaves the tourniquet for the surgeon. In 9d they bag him on Hollis's floor until he dies at 07:20, and the helicopter comes at 10:50. In 9c he arrests in Hollis's hall as the back wall hits (time of death 03:48); in 9h they get a pulse back on the hall floor and lose it at 05:52. Where he is still alive at 05:15 (all but 9c), they try a pressure dressing in place of the tourniquet; it rebleeds and Hollis re-tightens it. No L10 ending fed by 9c or 9h (10c, 10e, 10g) mentions bagging him until the helicopter. Neutral about sex and about where Lonnie spent the storm.)*
 
 | ID | Outcome | Title | Beat | Choice A | Choice B |
 |----|---------|-------|------|----------|----------|
