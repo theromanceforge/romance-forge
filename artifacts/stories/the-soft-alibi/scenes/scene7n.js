@@ -58,7 +58,7 @@ Nolan followed. His hand found the small of her back, there and gone, public eno
 
 A clock above the elevator bank read a quarter past four. Three days to Friday. She counted them the way she used to count the twelve steps between their doors, knowing exactly where the ninth one creaked.
 
-"Going loud costs you the board," she said."
+"Going loud costs you the board," she said.
 
 "I lose it anyway," Nolan said. "This way I lose it next to you."
 
@@ -111,7 +111,7 @@ Back in the hearing room, someone laughed at something she couldn't hear. The so
 
 Nolan's fingers spread wider across her back, the tip of his little finger grazing the top of her waistband. One inch lower and she would stop pretending to think.
 
-"Going loud costs you the board," she said."
+"Going loud costs you the board," she said.
 
 "I lose it anyway." His thumb moved once along her spine. "This way I lose it next to you."
 

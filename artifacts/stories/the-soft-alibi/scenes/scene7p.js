@@ -50,7 +50,7 @@ He lifted his hand and covered hers on the steel. His palm was warm, his fingers
 
 "I could." She didn't.
 
-Down the corridor, the night doorman's radio played something low and brassy, a song from before either of them had moved into this building. Nolan tilted his head toward it. "My father used to whistle that," Nolan said. "Badly." She laughed, surprised, and the laugh echoed off the marble louder than she meant.
+Down the corridor, the night doorman's radio played something low and brassy, a song from before they had moved into this building. Nolan tilted his head toward it. "My father used to whistle that," Nolan said. "Badly." She laughed, surprised, and the laugh echoed off the marble louder than she meant.
 
 "Where were you tonight?" she asked. "Before here."
 

@@ -6,7 +6,7 @@ export default {
 
 Detective Imani Brooks hadn't found a body. Her interest kept rising anyway. Lieutenant Rasmussen still wanted a name by Friday.
 
-"Stand with me," Nolan said. He kept his voice low, his hands in his coat pockets. "In public. My name warm beside yours on every camera that finds us. Soft as a shield, if you can bear it."
+"Stand with me," Nolan said. He kept his voice low, his hands in his coat pockets. "In public. My name warm beside yours on every camera that finds us. A shield, if you can bear it."
 
 Upstairs pulled at her anyway. Twelve steps. His door, her door, the deadbolt's heavy click. A whole afternoon where the lobby could invent whatever it liked and none of it would reach the bed.
 

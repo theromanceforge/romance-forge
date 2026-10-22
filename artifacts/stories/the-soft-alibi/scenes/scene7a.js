@@ -2,138 +2,154 @@ export default {
   id: "scene7a",
   layer: 7,
   title: "Silent-Partner File",
-  text: `The silent-partner file cooled on Nolan Greer's desk like a second marriage made of paper.
+  text: `The next evening the silent-partner file lay open across Nolan Greer's desk in the study, every page squared to the edge, and [player_name] had read it so many times the words had started to swim.
 
-[player_name] stood over cream folders she had unlocked the night before and still could not put down. Halden Row LLC under Greer Meridian. Vivienne Greer, silent partner since last spring. Hangar lease. Jet. Zurich wire on her authorization through Pell's office login, same week as the first white row. Hotel holds for Zurich and Milan with Nolan's signature at the bottom of every page. Pell's margin note beside a blank calendar photocopy: Delivered. And at the back, still sealed, the long envelope marked V.
+Halden Row LLC. A company nobody had heard of, sitting quietly underneath Greer Meridian like a cellar under a house. Vivienne Greer, silent partner, since last spring. A lease on a hangar. A jet. A wire to Zurich on Vivienne's authorization, sent through the login of Marcus Pell's office in the same week her calendar first went blank. Hotel holds in Zurich and in Milan, each one signed at the bottom by Nolan himself.
 
-Detective Imani Brooks's colder interest moved through the building downstairs without needing a body. Soft alibi had fingerprints now.
+And in the margin beside a photocopy of her empty calendar, in Pell's small neat hand, a single word: Delivered.
 
-"This is how absence used to be purchased," Nolan said. Mid-forties, not clean-cut, cufflinks still for once. "Not proof she used it. Not proof she didn't. Soft still keeps you from becoming Brooks's sharpest edge. Soft also means you stop pretending paper doesn't rhyme."
+At the back of the file, still sealed, lay a long envelope with a V on the front.
 
-[player_name] lifted the side letter again. Vivienne's sharp slanted hand. Something that was hers. Something he could not walk into without knocking.
+"I signed those hotel holds," Nolan said. He stood at the window with his back to her. "I remember signing them. Pell put them in front of me with a stack of other things and said, travel arrangements for Vivienne. I didn't read them. I never read anything he gave me." He laughed shortly. "That was the point of Marcus. You didn't have to read."
 
-"You can name the old absence method publicly," Nolan said, almost kind, "and watch the holding burn. Or bargain with Pell — seal what you saw, spend soft into quieter teeth. Neither settles whether she left, got paid, died, or is staging this. Both spend us."
+"Did you know about Halden Row?"
 
-Wind pressed the glass. Somewhere Rhea Quinn chose how much slate to surrender. Somewhere a black car waited. Across the hall, [player_name]'s apartment offered colder sheets and a clearer conscience she no longer fully believed in.
+"No." He turned round. His face was gray with tiredness. "I knew there were companies under companies. There always are. I didn't know she was in one. I didn't know she'd been made a partner. She never told me." He paused. "Maybe she did, and I wasn't listening."
 
-She thought of GM-0417 at 11:58, of hangar nine idle since February, of Fourteen Calloway Mews and misdelivered mail last summer. Greer Meridian's risk office gospel lived in the file's bones: the silence is the deliverable. Pell had written Delivered like a priest and a thief at once.
+[player_name] turned a page. Behind the Halden Row agreement was a second sheet, older, yellowing at the corners. The same structure. A silent partnership in a small company under Greer Meridian. A wire to a foreign account. Hotel holds. A margin note: Delivered. The date at the top was nearly forty years ago. The partner's name had been blacked out with a marker, but not well enough; under the ink she could make out the shape of a woman's name.
 
-"If I name it," [player_name] said, "I become co-author of a method you once used on someone else."
+"Who was this?" she asked.
 
-"If you bargain with Pell," Nolan said, "you wear my cover with quieter teeth and a private knowledge Brooks does not inventory yet."
+Nolan came and looked over her shoulder. For a while he said nothing at all.
 
-The V envelope weighed nothing and refused to be light. Pell's terms: if she calls, give her this; if anyone else asks, it doesn't exist. She had not called. Existence remained a tax soft might still refuse to pay.
+"My father's first wife," he said. "Before my mother. She went travelling, they always said. I was very young. Nobody ever said where." He touched the blacked-out line. "She sent Christmas cards for a few years. Then she didn't."
 
-Nolan came one step closer. Heat without hands. "Thank you for looking," he said. "Now look at what sits between us. Public method or sealed bargain. I will not choose your mouth for you."
+The room went very still.
 
-[player_name] kept one hand on the file and one hand empty for him. She did not need a fancy name for it — unfinished was enough, paper and pulse sharing the desk.
+"This is how they do it," [player_name] said slowly. "This is a method. A woman becomes a silent partner in a company nobody's heard of. Money goes abroad in her name. Hotels are booked. Someone writes Delivered in a margin. And she's gone, and everyone says she's travelling, and nobody ever asks again."
 
-Marble under the folders held old wine rings like small planets. [player_name] traced one with a fingernail and thought of every night soft had pretended rings were only domestic.
+"It doesn't prove she's dead," Nolan said. "Not this one, not the first one."
 
-"Brooks offered me a recorder for Pell," she said. "Naming the method might make that recorder irrelevant. Bargaining might make it a betrayal I schedule."
+"It doesn't prove she's alive."
 
-Nolan's laugh was soft and unhappy. "Everything we touch becomes a scheduled betrayal or a scheduled mercy. I am asking which calendar you can wake up inside."
+"No."
 
-He told her again about the old silent partner — not dead by his instruction, gone by paperwork. Absence purchased and explained as travel until travel became a habit money trusted. Vivienne's thinning could rhyme with that method or mock it. The file refused to pick.
+He sat down on the edge of the desk beside her. His hand rested on the sealed envelope, not opening it.
 
-[player_name] listened with her throat tight. Loving him meant loving a man who knew how to make someone vanish from a record. Wanting him meant wanting that knowledge in the room with her mouth.
+"Pell's terms were that this goes to her if she ever calls," he said. "Nobody else. I gave him my word."
 
-City light laid a hard rectangle across the desk. Inside it, cream paper looked almost holy. Outside it, Crownspire kept running elevators for people who still believed marriage was only a calendar.
+"She hasn't called."
 
-"Public or Pell," Nolan said one last time. "I stay either way until you tell me to go. Soft does not get a third disguise tonight."
+"I know."
 
-[player_name] walked the length of the desk and back, counting cream folders the way some people counted rosary beads. Four folders. One box. One sealed V. A life reduced to runners and tape.
+She looked at him. At the scar on his jaw, white in the lamplight. At his hand flat on the envelope with the V on it.
 
-"Public naming means Greer Meridian answers for a method," she said. "Bargaining means Pell keeps writing Delivered on things that should have names."
+"If Brooks saw this," she said, and stopped, because she could already see it: Brooks at this desk, reading the old page, her face going still. And then the board's lawyers. And then the newspapers. And then the whole of Greer Meridian coming down in public, for a method that had been used at least twice and maybe more.
 
-Nolan poured water, forgot to drink, set the glass inside a wine ring like a bull's-eye. "I used absence once as a tool," he said. "I am not proud. I am also not naive enough to pretend Vivienne could not have learned the tool from watching me."
+"The holding would burn," Nolan said, as if he'd followed her thoughts. "All of it. My name on the hotel holds. My father's name on the old one. Pell's handwriting on both."
 
-The admission sat between them heavier than the envelope.
+"And if it doesn't burn?"
 
-Across the hall her own door waited. Soft could retreat there with quieter teeth after a Pell bargain. Soft could also walk into daylight with the method named and feel Brooks's attention turn into something like respect or something like a warrant.
+"Then Marcus finds a way to make it quiet. He'll want it sealed. He'll offer you something to keep it in this room." He looked at the file. "He's very good at that."
 
-[player_name] touched the V tape with her thumbnail and did not lift. "I need a sentence that is not strategy," she said.
+[player_name] held the old page up to the lamp. The blacked-out name showed faintly through, a few letters, a capital M at the start. Some woman who had been somebody's wife nearly forty years ago, and then had become a line in a margin.
 
-"I want you," Nolan said. "That sentence has never been strategy. It has always been the risk."
+She thought about Vivienne's side letter, the one in her own sharp slanted handwriting, tucked in the file between the hotel holds. Four lines. I'm doing this because I want to. Don't let them tell you otherwise. V. It might have been the truest thing in the folder. It might have been written for exactly this purpose.
 
-She nodded, eyes hot. Neither answer came cheap. Paper cooled. Pulse did not. The file had already changed her; the next change would be chosen with her mouth still tasting cedar and him.`,
-  textHot: `Silent-partner heat began with Nolan Greer's body angled behind [player_name] so his breath warmed her nape while paper cooled under her palms.
+"I can't stop thinking about the first one," she said. "Nobody said her name. For nearly forty years."
 
-Halden Row. Vivienne silent partner since last spring. Zurich wire. Pell login. Hotel holds he signed. Delivered in the margin. V envelope sealed. Brooks colder downstairs without a corpse. [player_name]'s cunt clenched around recognition as if ink could enter her.
+Nolan put his hand over hers on the page. His palm was warm. She turned her hand and held on.
 
-"Read what I open," Nolan murmured against her ear. His thumb counted ribs through silk. "Then choose. Name the old absence method into pressure — or bargain with Pell while soft still fits your mouth."
+She could feel what the file wanted from her. One part of it pulled hard toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was, so that nobody could ever use it again without being seen. Under that ran the quieter pull, the one Pell would be counting on: go down to his office, sit in his client chair, and bargain for something smaller and safer, with this room still standing around her when it was done.
 
-She arched. Cufflink metal kissed her wrist when she turned a page. Rain-money cologne. Vivienne's unused perfume as third heat from the bath corridor. Nipples tight for reasons that were not pure fear.
+Nolan's thumb moved once across her knuckles.
 
-"If I name it," [player_name] whispered, "I become co-author with your hands on me."
+"Whatever you do with it," he said, "I won't stand in front of you."
 
-"If you bargain," Nolan said, mouth at her jaw, "you wear quieter teeth and a private throb Brooks does not get to file."
+The lamp hummed. The sealed envelope lay under his other hand, the V facing up, waiting for a call that had never come.`,
+  textHot: `The next evening the silent-partner file lay open across Nolan Greer's desk in the study, every page squared to the edge, and [player_name] had read it so many times the words had started to swim and her eyes burned.
 
-His hips brushed hers. The almost made her ache louder than the Zurich date. GM-0417, hangar nine, Calloway, silence-as-deliverable — all of it while his thumb found the next rib down and her thighs went loose and greedy.
+Halden Row LLC, sitting under Greer Meridian like a cellar under a house. Vivienne Greer, silent partner, since last spring. A hangar lease. A jet. A wire to Zurich on Vivienne's authorization, sent through Pell's office login the week her calendar first went blank. Hotel holds in Zurich and Milan, each signed by Nolan himself.
 
-"Choose which hunger gets air," Nolan said. He did not kiss her fully. He held her at the edge of paper and mouth, unfinished in a way that belonged to mouths, not plans.
+In the margin beside a photocopy of her empty calendar, in Pell's small neat hand: Delivered.
 
-She held the V envelope and his wrist at once, wet and deciding.
+At the back, still sealed, a long envelope with a V on the front.
 
-Wine-ring planets under her palms, his breath at her neck, paper that smelled faintly of cedar and him. [player_name] pushed back into his hips once, shameless, and felt how hard reading made him.
+"I signed those hotel holds," Nolan said from the window. "Pell put them in a stack and said, travel arrangements for Vivienne. I never read anything he gave me. That was the point of Marcus."
 
-"Recorder for Pell," she managed. "Naming might kill the need. Bargaining might make the gray box a date I keep against you."
+"Did you know about Halden Row?"
 
-"Schedule me as mercy or betrayal," Nolan said into her hair. "Just do not schedule me as stranger."
+"No." He turned. His face was gray with tiredness. "I didn't know she'd been made a partner. She never told me. Maybe she did, and I wasn't listening."
 
-He spoke the old method while his hand spanned her stomach: purchased absence, travel as costume, paperwork as quiet weapon. Her body took the confession as erotic and terrible at once. Soft alibi throbbing around a history of erasures.
+[player_name] turned a page. Behind the agreement lay an older sheet, yellowing at the corners. The same structure. A silent partnership, a foreign wire, hotel holds, Delivered in the margin. Dated nearly forty years ago. The partner's name had been blacked out, but not well enough; under the ink she could see the shape of a woman's name.
 
-"I can love you knowing this," [player_name] said, shaking. "I cannot pretend soft stays innocent knowing this."
+Cold crept up her arms. She set the page down on the blotter because her fingers had begun to tremble, and pressed them flat beside it, and still she could feel the shake running up into her elbows.
 
-He pinned her gently to the desk edge with his thighs and still would not kiss her all the way. Cruel patience. File open. Mouth unfinished.
+"Who was this?"
 
-"Public or Pell," Nolan said. "I stay until you send me out. Soft gets no third mask while you are this wet for the truth."
+Nolan came and looked over her shoulder. She felt the heat of him at her back, his breath stirring her hair, and then felt him go rigid.
 
-She walked the desk length with his eyes on her ass and hated how much that steadied her. Folders. Box. V. Rosary of compromising saints.
+"My father's first wife," he said. "Before my mother. She went travelling, they always said. I was very young. She sent Christmas cards for a few years. Then she didn't."
 
-"Public naming burns the holding," [player_name] said. "Bargaining lets Pell keep scrawling Delivered on living questions."
+The room went very still. Her heart was pounding.
 
-Nolan trapped her gently against the credenza, water glass abandoned. "I used absence as a tool," he said into her mouth's edge. "Vivienne may have apprenticed herself to my worst talent. Say that while I am hard for you and tell me soft still wants in."
+"This is a method," she said slowly. "A woman becomes a silent partner in a company nobody's heard of. Money goes abroad in her name. Hotels get booked. Someone writes Delivered. And everyone says she's travelling, and nobody asks again."
 
-She ground once against him, helpless. "Soft wants in. Soft also wants not to become the next quiet page."
+"It doesn't prove she's dead."
 
-His hand slid under her blouse and spanned bare ribs again, slower, filthy-patient. Across-the-hall retreat with Pell's quieter teeth. Or daylight naming with Brooks's eyes like a second mouth on her reputation.
+"It doesn't prove she's alive."
 
-"Sentence that is not strategy," [player_name] demanded, shaking.
+He sat on the edge of the desk beside her, close enough that his thigh touched her hip. His hand rested on the sealed envelope.
 
-"I want you," Nolan said. "Risk dressed as a heartbeat."
+"Pell's terms were that this goes to her if she ever calls. Nobody else."
 
-She held the envelope and his belt and the unfinished kiss between them. Public or Pell. Cedar smell. Wet want. Soft already rewritten by paper, waiting to be rewritten again by choice.
+"She hasn't called."
 
-The city threw a rectangle of light across the sealed V as if trying to X-ray it. [player_name] let Nolan's thigh press her into the credenza until the edge bit her ass through her skirt. Pain brightened want. Want brightened fear.
+"I know."
 
-"Pell will arrive if we call him," she said, voice shredded. "Public will arrive if we call anyone else. I am tired of arrivals that are not your mouth."
+Her stomach turned slowly. She thought of the black car at the curb, the eleven minutes, the woman in the camel coat walking past it, and the thought arrived whole and sick: this had been done before, in this family, and it had worked.
 
-"Then take my mouth after you choose," Nolan said. He dragged her palm to the front of his trousers so she could feel how choosing had already wrecked him. "Name the method into the weather — or bargain soft into quieter teeth with me still this hard for your conscience."
+She held the old page up to the lamp. A few letters showed through the ink, a capital M. Some woman who had been somebody's wife and then had become a line in a margin. Her eyes stung.
 
-She stroked him once through wool, wicked and brief, then stopped because finishing would be cheating the morning. Cedar. Toner. Pulse. Soft held the envelope like a third breastbone and shook.
+Tucked between the hotel holds was Vivienne's side letter, four lines in her sharp slanted hand. I'm doing this because I want to. Don't let them tell you otherwise. V. It might have been the truest thing in the folder. It might have been written for exactly this.
 
-He kissed her finally — deep, short, a sample size that made her chase his bottom lip when he pulled away. "That was not the decision," Nolan said. "That was interest on the debt. Pay principal."
+"Nobody said her name," she whispered. "For nearly forty years."
 
-[player_name] laughed against his cheek, wet-eyed, wet elsewhere. Public method. Pell bargain. Greer Meridian silence gospel humming under both. She still had not paid. She still could taste him.
+Nolan turned to her. His eyes were wet.
 
-Outside, a river tug sounded once, low, the kind of city noise that made glass towers feel temporary. Inside, [player_name] felt permanent in the worst way — stuck to Nolan's heat and to a file that could outlive both of them.
+"Can I hold you?" he said.
 
-She hooked a finger in his waistband and held on without pulling. "If I go public with the method, I need you not to punish me with silence afterward."
+"Yes."
 
-"If you bargain with Pell, I need you not to punish me with purity," Nolan said. "Soft does not get to be a saint in my kitchen. Soft gets to be honest while I am aching."
+He drew her up out of the chair and into his arms, and she pressed her face into his shoulder and felt him shaking. She held him as hard as he held her. His hand moved up her spine and cradled the back of her head.
 
-Honesty was a high bar with her thighs open against his and the V envelope trapped between their chests like a chaperone made of paper. She kissed the scar on his jaw because she could reach it. He shuddered. What remained: name the absence method into weather, or seal soft into quieter teeth with Pell as priest. She had not spoken the election aloud. Her body kept running ads for both candidates.`,
+They stood like that a long time. She could feel his breath catching against her neck, and the warmth of his body all along hers, and the dampness on her own cheeks that she didn't wipe away. Her knees felt unsteady. She let him take some of her weight.
+
+When he lifted his face, his mouth was very close.
+
+"May I?"
+
+"Yes."
+
+He kissed her slowly, carefully, and she kissed him back, her fingers tight in his shirt. Heat spread through her, low and steady, beneath the grief. It wasn't the kind of kiss that wanted to go further tonight. It was the kind that said I'm here, and she felt it all the way down to her knees.
+
+He leaned his brow on hers, eyes shut.
+
+"Whatever you do with it," he said, "I won't stand in front of you."
+
+She stood in his arms with the file at her back and felt it pulling at her. Part of her burned toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was, so nobody could use it again without being seen. Under that, cooler, ran the pull Pell would be counting on: go down to his office, sit in his client chair, and bargain for something smaller and safer, with this room still standing when it was done.
+
+The lamp hummed. Under the lamp the sealed envelope lay with its V facing up, waiting for a call that had never come.`,
   choices: [
-      {
-          "id": "scene8a",
-          "text": "Name the old absence method into public pressure",
-          "textHot": "Name the absence method while his thumb still counts your ribs"
-      },
-      {
-          "id": "scene8b",
-          "text": "Bargain with Pell — seal soft into quieter teeth",
-          "textHot": "Bargain with Pell while his mouth still unfinished on yours"
-      }
+    {
+      "id": "scene8a",
+      "text": "Say the method out loud, where Brooks and the board can't look away from it",
+      "textHot": "Say the method out loud, with his kiss still on your mouth, where Brooks and the board can't look away"
+    },
+    {
+      "id": "scene8b",
+      "text": "Go down to Pell's office and bargain to keep the file sealed",
+      "textHot": "Go down to Pell's office, his warmth still on your skin, and bargain to keep the file sealed"
+    }
   ]
 };
