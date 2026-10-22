@@ -4,7 +4,7 @@ export default {
   title: "Lantern Supper",
   text: `The power goes at 9:52.
 
-You're at his kitchen table with a deck of cards you aren't playing, and the refrigerator stops humming mid-note, and the lamp over the sink goes out, and the whole house drops into a dark so complete you can hear the wind find every seam in the plywood. Under the floor something clicks and catches. A motor coughs twice under the house and settles into a steady chug, and one bulb comes back on in the hall, yellow and weak.
+You're at his kitchen table with a deck of cards you aren't playing. The refrigerator stops humming mid-note. The lamp over the sink goes out. The whole house drops into a dark so complete you can hear the wind find every seam in the plywood. Under the floor something clicks and catches. A motor coughs twice under the house and settles into a steady chug, and one bulb comes back on in the hall, yellow and weak.
 
 "Generator," he says, from somewhere by the stove. "It'll run the refrigerator, the well pump and that hall light. Nothing else."
 

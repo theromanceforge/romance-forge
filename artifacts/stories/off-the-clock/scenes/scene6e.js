@@ -78,6 +78,10 @@ He waits. He's good at waiting; it might be the thing he does best.
 
 He gets up. You get up. The table's between you, so he comes around it, and it takes a long time, three steps that take about a week, and then he's in front of you with the list in his hand, still, because he forgot to put it down.
 
+"Can I?" he says.
+
+"Yes."
+
 He kisses you. He's careful, and slow, and his hand comes up to your jaw, and you lean into it, and it's good, it's warm and quiet and the wind's a long way off.
 
 Then the barometer in the hall ticks.

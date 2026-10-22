@@ -20,7 +20,7 @@ Somewhere in the second short gust your other hand goes to your wrist. Two finge
 
 "What's it at?"
 
-He's in the kitchen doorway. You didn't hear him get up.
+He's in the kitchen doorway. You never heard him come down the hall.
 
 You take your fingers off your wrist. "What's what at?"
 
@@ -93,7 +93,7 @@ Somewhere in the second short gust two fingers of your other hand settle in the 
 
 "What's it at?"
 
-He's in the doorway. You didn't hear him get up.
+He's in the doorway. You never heard him come down the hall.
 
 You take your fingers away. "What's what at?"
 

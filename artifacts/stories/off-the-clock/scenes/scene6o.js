@@ -50,11 +50,15 @@ He goes rigid. For a second you think he'll pull away. Then the breath goes out 
 
 "You don't. You don't know." His voice cracks. "He was there. After. He was the one that sat with me."
 
-You hold on. You don't say anything else. The wind leans on the house. The lantern on the counter hisses. Under your cheek, through his shirt, his heart is going hard and fast and slowly, very slowly, it starts to come down.
+You hold on. You don't say anything else. The wind shoulders the house. The lantern on the counter hisses. Under your cheek, through his shirt, his heart is going hard and fast and slowly, very slowly, it starts to come down.
 
 When he lifts his head his face is wet. He doesn't wipe it. He looks at you from a few inches away, in the lantern light, like he's just now seeing who's holding him up.
 
 "Hey," you say.
+
+"Can I?" he says. His voice is wrecked.
+
+"Yes."
 
 He kisses you.
 
@@ -107,11 +111,15 @@ He goes rigid. Then the breath leaves him all at once and he turns into you, and
 
 Something that's almost a laugh shakes through him. "Being mad at me," he says. "Yeah."
 
-You hold on. The wind leans on the house. Under your cheek his heart is going hard, and slowly, very slowly, it starts to come down. You stand there long enough that the lantern hisses and dims and you don't let go to turn it up.
+You hold on. The wind shoulders the house. Under your cheek his heart is going hard, and slowly, very slowly, it starts to come down. You stand there long enough that the lantern hisses and dims and you don't let go to turn it up.
 
 When he lifts his head his face is wet. He doesn't wipe it. He looks at you from a few inches away as if he's only now seeing who's holding him up.
 
 "Hey," you say.
+
+"Can I?" he says. His voice is wrecked.
+
+"Yes."
 
 He kisses you.
 

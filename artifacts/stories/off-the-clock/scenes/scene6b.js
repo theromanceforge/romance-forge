@@ -30,7 +30,7 @@ He dries your hair the way you'd dry a dog that's come out of the sound: thoroug
 
 "So that's that. Nobody comes on, nobody goes off." He changes his grip, works the towel along the back of your neck. "Here's the plan. If water comes up over the road, we don't go out in it. We go up. Lonnie comes upstairs, you come upstairs. The upstairs bathroom's the—"
 
-You turn around on the chair and kiss him.
+You turn around on the chair. "Can I?" you say. He says "Yes" before you've finished asking, and you kiss him.
 
 It's a bad angle. You're sitting and he's standing. You have to come up off the seat, and you get mostly his chin, and the towel's still over your head so it falls down around both of you like a tent. Your nose hits his. He goes completely still.
 
@@ -89,7 +89,7 @@ You sit, and he stands behind you and puts the towel over your head and dries yo
 
 "Bridge," Hollis says, above you. His hands move to the back of your neck, under your wet hair, and stay there a second longer than drying needs. "Here's the plan. If water comes over the road, we go up, not out. Upstairs bathroom's the—"
 
-You turn on the chair and kiss him.
+You turn on the chair. "Can I?" you say, and he says "Yes" before you've finished, and you kiss him.
 
 It's a terrible angle. You come up off the seat and get mostly his chin, and the towel falls around both your heads like a tent, and your nose hits his. He goes completely still.
 

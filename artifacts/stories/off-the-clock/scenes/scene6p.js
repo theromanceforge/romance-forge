@@ -72,7 +72,7 @@ That gets him. He looks down at you, and the corner of his mouth goes, and for a
 
 "It's the first meal anybody's cooked me in this house in a long time. I don't care how it tastes."
 
-You don't know what to do with that, so you do the only thing you can think of. You come up on your toes and kiss him.
+You don't know what to do with that, so you do the only thing you can think of. You come up on your toes. "Can I?" you say, and he says, "Yes," and you kiss him.
 
 It's quick and it's clumsy. He's got the bowl in one hand and the fork in the other and doesn't know where to put either. He holds them out to the sides like a man trying not to drip paint. Then he leans down into it and kisses you back. Then he stops. He pulls back an inch and looks at you, very serious.
 
@@ -143,7 +143,7 @@ The corner of his mouth goes, and the line between his eyebrows lets go for a se
 
 "Thank you," he says. "It's the first meal anybody's cooked for me in this house in a long time. I don't care how it tastes."
 
-You come up on your toes and kiss him.
+You come up on your toes. "Can I?" you say, and he says, "Yes," and you kiss him.
 
 It's quick and clumsy. He's got the bowl in one hand and the fork in the other. He holds them out to the sides like a man trying not to drip paint, and leans down into it, and kisses you back. Then he pulls back an inch, very serious.
 

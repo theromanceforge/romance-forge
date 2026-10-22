@@ -60,6 +60,10 @@ He lifts his head.
 
 It's very dark. The only light in the room is what comes through the gap, the gray of the sky over the sound. You can barely see his face beside yours. You can feel it, though. You can feel his breath. He's turned toward you, partway. Only partway, because he's still watching the window over your shoulder. You're still watching it over his.
 
+"Can I?" you whisper.
+
+"Yes."
+
 You kiss him.
 
 You're both still half looking out at that small moving light. In the dark you've misjudged where he is by a couple of inches. Your mouth lands on the hinge of his jaw, just under his ear, in the stubble. He makes a startled sound. Then he laughs, low, right against your temple, the first time you've heard him laugh all day.
@@ -126,6 +130,10 @@ The beam moves. Back along the porch. Into the doorway, and then you see it thro
 His shoulder drops against yours and his forehead comes down onto the back of the sofa beside your elbow. You put your hand on the back of his neck. His hair is damp from the rain through the gap. His skin is hot under it. You feel him hold his breath under your palm.
 
 He lifts his head. It's so dark you can barely see him. You can feel his breath on your cheek. He's turned toward you only partway, still watching the window over your shoulder. You're still watching it over his.
+
+"Can I?" you whisper.
+
+"Yes."
 
 You kiss him.
 

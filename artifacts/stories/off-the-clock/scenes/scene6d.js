@@ -10,7 +10,7 @@ By seven o'clock you can say it along with him.
 
 "Tropical storm force winds," you say, with the box, "are OCCURRING now."
 
-Hollis doesn't laugh. He's at the kitchen table with the tide chart and a pencil, working out the time of high water against the forecast surge, and he hasn't laughed at anything today. The bridge closed at six. Lonnie went into the back bedroom at half past with a sleeve of saltines and the door is shut, and you can hear his own radio through it, the same voice, a few seconds behind, so the bulletin comes at you twice like an echo in a stairwell.
+Hollis doesn't laugh. He's at the kitchen table with the tide chart and a pencil, working out the time of high water against the forecast surge, and he hasn't laughed at anything today. The bridge closed at six. Lonnie went into the back bedroom at half past with a sleeve of saltines and shut the door. You can hear his own radio through it, the same voice a few seconds behind, so the bulletin comes at you twice like an echo in a stairwell.
 
 The last two days have had things said in them. Some of them were yours. You've been careful with each other since, the way you're careful on a dock in the dark, feeling for the boards.
 
@@ -39,6 +39,10 @@ He's behind you. You didn't hear him get up. He stands there, not touching you, 
 You stand like that through the band. It roars and then it softens, the rain thinning, the house settling back on its pilings.
 
 You turn around inside his arms.
+
+"Can I?" you say.
+
+"Yes."
 
 You kiss him too hard. You know it while you're doing it. You go up on your toes and grab two fistfuls of his shirt and put your mouth on his like you're trying to get air into him, and your teeth catch his lip, and he makes a startled sound, and you don't stop. You're kissing him the way you'd do compressions. Fast and hard and to a count. As if he'll stop breathing if you let up.
 
@@ -105,7 +109,13 @@ He puts his arms around you from behind, crossed over your collarbones, and hold
 
 You stand like that through the whole band.
 
-When it softens, you turn around inside his arms and kiss him too hard.
+When it softens, you turn around inside his arms.
+
+"Can I?" you say.
+
+"Yes."
+
+You kiss him too hard.
 
 You know it while you're doing it. You grab two fistfuls of his shirt and put your mouth on his like you're trying to get air into him, and your teeth catch his lip, and he makes a startled sound low in his chest, and you don't stop. It's compressions. Fast and hard and to a count. As if he'll stop breathing if you let up.
 
@@ -141,7 +151,7 @@ He does. Shorter. Softer. Then he puts his cheek against your temple and stays t
 
 The radio comes round. THREE hundred FIFTY miles. NORTH at ELEVEN. Lonnie's echoes it.
 
-Another band comes off the sound, louder, a deep steady roar with crackling in it, and the house leans and takes it. You feel him go still against you. You watch his face, inches from yours, go somewhere you can't follow.
+Another band comes off the sound, louder, a deep steady roar with crackling in it, and the house leans and takes it. You feel him stop breathing against you. You watch his face, inches from yours, go somewhere you can't follow.
 
 He lets go. He sits back down at the tide chart and puts both hands flat on his knees under the table edge, where he thinks you can't see them, and you can see them anyway, and they are shaking.`,
   choices: [

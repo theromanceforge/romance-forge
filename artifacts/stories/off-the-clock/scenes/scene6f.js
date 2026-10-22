@@ -6,7 +6,7 @@ export default {
 
 The spare room is at the top of the stairs on the sound side, and the wind's been working on that wall since the power went, a steady pressure with gusts on top of it like somebody leaning on a door and then throwing a shoulder into it. You lay there in a borrowed sweatshirt with your eyes open counting the gusts until the counts started to run together. Then you got up and took the quilt and came down.
 
-He's in the armchair in the front room with a flashlight in his lap, turned off. He doesn't ask. He moves the footstool with his boot so there's room on the floor between the chair and the couch, and you make a nest there out of the quilt and two cushions with your back against the couch, and he puts the flashlight on the floor between you, standing on its end, pointing at the ceiling, so it makes a little circle of light up there and enough light down here to see each other's faces.
+He's in the armchair in the front room with a flashlight in his lap, turned off. He doesn't ask. He moves the footstool with his boot so there's room on the floor between the chair and the couch. You make a nest there out of the quilt and two cushions, your back against the couch. He stands the flashlight on its end on the floor between you, pointing at the ceiling. It makes a little circle of light up there, and enough light down here to see each other's faces.
 
 "Lonnie?" you whisper.
 
@@ -30,7 +30,7 @@ You don't want to think about ninety. You think about the pilings instead: twelv
 
 The bang comes from underneath.
 
-It's enormous. Something big hits the pilings on the sound side, hard, a deep wooden crack that comes up through the floor and through the cushions and into your spine. The whole house jolts sideways. Not a lean, a jolt, like a car hit from the side, and every dish in the kitchen jumps, and something falls off a shelf in the dark and breaks, and the flashlight topples over and rolls and its beam swings wild across the wall.
+It's enormous. Something big hits the pilings on the sound side, hard, a deep wooden crack that comes up through the floor and through the cushions and into your spine. The whole house jolts sideways. Not a lean. A jolt, like a car hit from the side. Every dish in the kitchen jumps. Something falls off a shelf in the dark and breaks. The flashlight topples over and rolls, and its beam swings wild across the wall.
 
 You've got hold of him before you know you've moved.
 
@@ -38,9 +38,15 @@ You're up on your knees with both hands knotted in the front of his shirt and yo
 
 "It's all right," he says. His hands are on your back. "It's a piece of somebody's dock. It's wood. I heard it come. It hit the piling and it's gone. The house is all right."
 
-You can't stop. You're breathing in short, sharp pulls that don't go anywhere. You lift your head to say something and his face is right there, and you kiss him.
+You can't stop. You're breathing in short, sharp pulls that don't go anywhere. You lift your head to say something and his face is right there.
 
-You don't decide to. It's not a good kiss. Your mouth is shaking and you can't breathe through your nose and you have to stop almost at once to gasp, your forehead dropping against his chin, and then you do it again anyway, quick, hard, clumsy, as if he's the one solid thing in a house that just moved, and then you've stopped and you're just gasping against his collar.
+"Can I?" you get out.
+
+"Yes."
+
+You kiss him.
+
+You don't decide to. It's not a good kiss. Your mouth is shaking and you can't breathe through your nose. You have to stop almost at once to gasp, your forehead dropping against his chin. Then you do it again anyway, quick, hard, clumsy, as if he's the one solid thing in a house that just moved. Then you've stopped, and you're just gasping against his collar.
 
 "I'm sorry," you say. "I'm sorry. I'm sorry, that wasn't. I didn't mean to. That was—"
 
@@ -113,9 +119,15 @@ You're up on your knees with both fists in his shirt and your face against his c
 
 "It's a piece of somebody's dock," he says. His hands are on your back, spread wide. "I heard it come. It hit and it's gone. The house is all right."
 
-You lift your head to answer and his face is right there, and you kiss him.
+You lift your head to answer and his face is right there.
 
-It's a bad kiss. Your mouth is shaking and you can't get air through your nose, and you have to stop almost at once to gasp, your forehead dropping against his chin, and then you do it again anyway, quick and hard and clumsy, holding on to the one solid thing in a house that just moved. Then you're only gasping into his collar.
+"Can I?" you get out.
+
+"Yes."
+
+You kiss him.
+
+It's a bad kiss. Your mouth is shaking and you can't get air through your nose. You have to stop almost at once to gasp, your forehead dropping against his chin. Then you do it again anyway, quick and hard and clumsy, holding on to the one solid thing in a house that just moved. Then you're only gasping into his collar.
 
 "I'm sorry. I'm sorry, that wasn't, I didn't—"
 

@@ -66,6 +66,10 @@ His breath comes out of him hard. You can see his chest going. You're angry too,
 
 "It's his house."
 
+"I want to kiss you," he says. "Right now. Yes or no."
+
+"Yes."
+
 He kisses you.
 
 Or he means to. He moves just as the wind hits the window behind him. His head turns toward the sound, a half inch, a reflex he's had for twenty years. His mouth lands at the corner of yours and mostly on your cheek, rough with stubble. You've already moved too, up and toward him. Your nose hits his cheekbone hard enough to make your eyes water.
@@ -142,6 +146,10 @@ For a second neither of you says anything. The tape X hums behind him. Downstair
 "Say it again," he says, low. "Tell me it's his house."
 
 "It's his house."
+
+"I want to kiss you," he says. "Right now. Yes or no."
+
+"Yes."
 
 He kisses you.
 

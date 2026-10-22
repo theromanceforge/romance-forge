@@ -4,7 +4,7 @@ export default {
   title: "Behind the Door",
   text: `Lonnie snores like an outboard that won't quite start.
 
-It comes through the back bedroom door in long rattling pulls, a stop, a gasp, and then it catches again, and it's been going since a quarter to ten. The power's been out since a little after. The kitchen's lit by two candles in jelly jars on the counter and the blue ring of the gas burner under the kettle, and you and Hollis are standing at the stove whispering, because the snoring is the only thing in the house louder than the wind and neither of you wants to be the one to stop it.
+It comes through the back bedroom door in long rattling pulls, a stop, a gasp, and then it catches again, and it's been going since a quarter to ten. The power's been out since a little after. The kitchen's lit by two candles in jelly jars on the counter and the blue ring of the gas burner under the kettle. You and Hollis are standing at the stove whispering. The snoring is the only thing in the house louder than the wind, and neither of you wants to be the one to stop it.
 
 "He was like that in the bunkroom," Hollis whispers. "Every drill night. Danny used to throw boots at him."
 
@@ -54,7 +54,7 @@ Slippers on the hall floor. A cough. The back bedroom door closes. The bedspring
 
 You look at Hollis. Hollis looks at you. He's standing there with his wet hand held out in front of him, dripping tea onto his own floor.
 
-You lose it first. You bend over the counter with both hands over your face and laugh without making a sound, your whole body shaking with it, and you hear him give in a second later, a muffled wheeze into his elbow, and then he's laughing too, silently, helplessly, his forehead almost on your shoulder.
+You lose it first. You bend over the counter with both hands over your face and laugh without making a sound, your whole body shaking with it. A second later you hear him give in, a muffled wheeze into his elbow. Then he's laughing too, silently, helplessly, his forehead almost on your shoulder.
 
 "Thirty years," he gets out, in a whisper. "He's never once got up in the night. Not once."
 

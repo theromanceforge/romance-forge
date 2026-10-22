@@ -4,7 +4,7 @@ export default {
   title: "Turnout Coat",
   text: `"Second flashlight's in the hall closet," he says. "Top shelf. Left side."
 
-The power went at ten past ten. Since then you've been sitting at the kitchen table by the light of his one good flashlight while he went down the outside stairs to start the generator, and the generator ran for four minutes and choked and quit, and now he's on his back under the house in the rain with the first flashlight and a wrench, swearing at it through the floor. You can hear him. Every word. Lonnie can probably hear him too, behind the back bedroom door, but Lonnie went to bed at nine and hasn't made a sound since but a cough.
+The power went at ten past ten. Since then you've been sitting at the kitchen table by the light of his one good flashlight. He went down the outside stairs to start the generator. It ran for four minutes and choked and quit. Now he's on his back under the house in the rain with the first flashlight and a wrench, swearing at it through the floor. You can hear him. Every word. Lonnie can probably hear him too, behind the back bedroom door, but Lonnie went to bed at nine and hasn't made a sound since but a cough.
 
 So you go to the hall closet in the dark with the stub of candle from the table, in a saucer, your hand cupped around the flame.
 

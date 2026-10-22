@@ -72,7 +72,7 @@ He says something about the hose reel. You don't hear all of it. Your eyes are c
 
 "Don't be."
 
-Your head is very heavy. The wind goes over in a long pull and the house leans, and you lean with it. Then your temple is against his shoulder, against soft flannel and the warm, solid shape of him under it. He smells like sawdust and soap. You feel him go still. Then you feel him let out a breath, very slowly, so as not to move you.
+Your head is very heavy. The wind goes over in a long pull and the house leans, and you lean with it. Then your temple is against his shoulder, against soft flannel and the warm, solid shape of him under it. He smells like sawdust and soap. You feel him hold his breath. Then you feel him let out a breath, very slowly, so as not to move you.
 
 "Hollis."
 
@@ -153,7 +153,7 @@ The wind gets louder and less loud. From the back of the house there's a long, c
 
 "Don't be."
 
-The house leans in a gust and you lean with it. Then your temple is on his shoulder, against soft flannel and the warm, solid weight of him. Sawdust and soap, and his skin under it. You feel him go still. You feel him let out a breath very slowly so as not to move you. After a while his cheek comes down to rest against your hair, light, and stays there.
+The house leans in a gust and you lean with it. Then your temple is on his shoulder, against soft flannel and the warm, solid weight of him. Sawdust and soap, and his skin under it. You feel him hold his breath. You feel him let out a breath very slowly so as not to move you. After a while his cheek comes down to rest against your hair, light, and stays there.
 
 "Hollis. What time is it."
 
