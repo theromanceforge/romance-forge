@@ -2958,3 +2958,8 @@ html {
   line-height: 1.2;
   overflow-wrap: anywhere;
 }
+
+/* Hook lines: balance wrapped lines so no single word is orphaned on phones. */
+.start-dock .cover-hook {
+  text-wrap: balance;
+}

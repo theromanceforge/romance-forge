@@ -155,10 +155,15 @@ function coverSrcFor(entry) {
   return storyCoverPath(entry.id);
 }
 
-/** False when a story ships without scene illustrations (reader renders no art frame). */
-function hasSceneArt(storyId) {
+/**
+ * Whether the reader renders an art frame for a scene. CATALOG `sceneArt`:
+ * true/omitted = every scene, false = none, string[] = only those scene ids.
+ */
+function hasSceneArt(storyId, sceneId) {
   const entry = CATALOG.find((c) => c.id === storyId);
-  return !entry || entry.sceneArt !== false;
+  if (!entry || entry.sceneArt === undefined || entry.sceneArt === true) return true;
+  if (Array.isArray(entry.sceneArt)) return entry.sceneArt.includes(sceneId);
+  return entry.sceneArt !== false;
 }
 
 /** Branded ink-and-ember cover stand-in (no image request) for stories without cover art. */
@@ -349,7 +354,7 @@ function handleGuestPageHide() {
 /** Closing line on the ending screen when a story has no `endingLine` of its own. */
 const DEFAULT_ENDING_LINE = 'Your story ends here — for now.';
 
-/** @type {{ id: string, title: string, blurb: string, blurbShort: string, available: boolean, preview?: boolean, accentSrc?: string, coverSrc: string, sceneArt?: boolean, shareImage?: string, coverAlt: string, hook: string, pull: string, chips: string[], badge: string, endingLine?: string, whatIf?: Array<{ sceneId: string, choiceIndex?: number, target?: string, tease?: string }> }} */
+/** @type {{ id: string, title: string, blurb: string, blurbShort: string, available: boolean, preview?: boolean, accentSrc?: string, coverSrc: string, sceneArt?: boolean | string[], shareImage?: string, coverAlt: string, hook: string, pull: string, chips: string[], badge: string, endingLine?: string, whatIf?: Array<{ sceneId: string, choiceIndex?: number, target?: string, tease?: string }> }} */
 const CATALOG = [
   {
     id: 'until-the-quiet-breaks',
@@ -430,9 +435,8 @@ const CATALOG = [
     accentSrc: assetUrl('/brand/cover-tin-star-cold-night-square.png'),
     coverSrc: assetUrl('/brand/cover-tin-star-cold-night.png'),
     coverAlt: 'Tin Star, Cold Night — Romance Forge',
-    // Only scene1 has art and sceneArt is per-story, so the reader shows no art
-    // frame (avoids 404s on scenes 2+). public/art/tin-star-cold-night/scene1.png ships unused for now.
-    sceneArt: false,
+    // Only scene1 has art: frame on scene1, none elsewhere (no 404s).
+    sceneArt: ['scene1'],
     // Share-page OG image (when ungated): the square cover.
     shareImage: '/brand/cover-tin-star-cold-night-square.png',
     hook: 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and a blizzard coming in.',
@@ -1103,7 +1107,7 @@ function renderReader() {
     ? `Illustration: ${scene.title}`
     : 'Story illustration';
   // Stories without scene art (CATALOG sceneArt:false) render no frame at all.
-  const artHtml = !hasSceneArt(state.storyId || DEFAULT_STORY_ID) ? '' : `
+  const artHtml = !hasSceneArt(state.storyId || DEFAULT_STORY_ID, scene.id) ? '' : `
         <figure class="scene-art" data-testid="scene-art" data-art-src="${escapeHtml(artSrc)}" hidden>
           <img
             class="scene-art-img"
@@ -2359,6 +2363,7 @@ export {
   STORIES,
   CATALOG,
   COMING_SOON,
+  hasSceneArt,
   DEFAULT_ENDING_LINE,
   endingLineFor,
   activeStory,

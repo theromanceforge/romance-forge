@@ -101,11 +101,11 @@ describe('Tin Star, Cold Night preview gate — ?preview=tin-star-cold-night', (
     expect(mod.CATALOG.map((c) => c.id)).not.toContain(ID);
   });
 
-  it('plays scene1 → first choice → scene2 with no scene-art frame', async () => {
+  it('plays scene1 (with art) → first choice → scene2 (no frame)', async () => {
     const mod = await loadApp(`?preview=${ID}`);
     enterReader(mod);
     expect($('[data-testid="choice-prompt"]')).toBeTruthy();
-    expect($('[data-testid="scene-art"]')).toBeNull();
+    expect($('[data-testid="scene-art"]')).toBeTruthy();
     const btns = document.querySelectorAll('[data-action="choose"]');
     expect(btns.length).toBe(2);
     /** @type {HTMLButtonElement} */ (btns[0]).click();
@@ -118,7 +118,7 @@ describe('Tin Star, Cold Night preview gate — ?preview=tin-star-cold-night', (
     const entry = mod.CATALOG.find((c) => c.id === ID);
     for (const k of ['title', 'blurb', 'blurbShort', 'hook', 'badge', 'coverAlt']) expect(entry[k], k).toBeTruthy();
     expect(JSON.stringify(entry)).not.toMatch(/\[player_name\]/);
-    expect(entry.sceneArt).toBe(false);
+    expect(entry.sceneArt).toEqual(['scene1']);
     // Approved copy (Oct 22).
     expect(entry.blurb).toBe("Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.");
     expect(entry.blurbShort).toBe('A murder handbill with your face. A disgraced marshal. A blizzard coming.');
