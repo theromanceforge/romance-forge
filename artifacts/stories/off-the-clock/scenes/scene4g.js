@@ -28,17 +28,11 @@ You sit on the bucket. He pours you coffee from a thermos into a mug that says O
 
 "Yes."
 
-"Six years ago this January. Fish house down at the end of Pound Net Road caught at two in the morning. Old wooden building, ice plant and all, been there since my granddaddy's time. I was captain of the company then." He taps his chest, once, with two fingers. "Me. I had four on the truck, counting me. Should have had eight. One on the pump, me in the yard, two to go in. It was January, half the roster was off-island or sick or drunk, and I had four, and Hollis was one of them. He was county then. He was off duty. He come because I called him."
-
-The boat radio says something about Oregon Inlet. Lonnie reaches over and turns it down without looking.
-
-"I sent two men in with a line. Hollis and Danny Oakes. Danny was his best friend since they could walk. Thirty-one years old." He stops. "I sent them in with nobody standing outside the door. You're supposed to have somebody standing outside the door, ready to go in after. That's the rule. I didn't have anybody to put there, so I didn't put anybody there."
-
-"Hollis came out," he says. "Danny didn't."
+"Six years ago this January. Fish house fire. I was captain, and I sent Hollis and Danny Oakes in short, with nobody at the door to go in after them." He taps his chest, once, with two fingers. "Hollis came out. Danny didn't."
 
 The water slaps the pilings under the dock.
 
-"Whatever Hollis tells you about it, Doc, it wasn't him." Lonnie says it flat, like a fact he's read off a tide table. "There was a report. The state come down and wrote it all up. There's three names in that report, and the first one ought to be mine. I sent them in short."
+"Whatever Hollis tells you about it, Doc, it wasn't him. There's a state report with three names in it, and the first one ought to be mine."
 
 "Is your name first?"
 
@@ -53,6 +47,14 @@ You sit on the bucket with the terrible coffee. You know what it costs to say a 
 He picks the pliers back up.
 
 "I've told you more than he'd want," he says. "That part's mine to tell. The rest is his."
+
+After a minute he hands you the pliers and a hog ring, and shows you once, his big scarred fingers over yours. Squeeze till it closes. Not that hard. Harder than that.
+
+You get the first one on crooked. He makes you take it off and do it again.
+
+"Your hands are fine," he says, watching. "Whatever Hollis thinks. Whatever you think. I been watching people's hands all my life. Yours just need something to do."
+
+You close four more. The fifth goes on clean, and he grunts, which you understand is high praise.
 
 You hear the truck before you see it. It comes down the sand road from Hollis's house, two lots up, with plywood in the bed, and it pulls into Lonnie's yard and stops, and Hollis gets out and sees you on the bucket.
 
@@ -103,17 +105,11 @@ You sit on the bucket. He pours thermos coffee into a mug that says OREGON INLET
 
 "Yes."
 
-"Six years ago this January. Fish house at the end of Pound Net Road caught at two in the morning. Old wooden building, ice plant and all. I was captain of the company then." He taps his chest once with two fingers. "Me. I had four on the truck, counting me. Should have had eight. One on the pump, me in the yard, two to go in. Half the roster was off-island or sick or drunk, and Hollis was off duty from the county. He come because I called him."
+"Six years ago this January. Fish house fire. I was captain, and I sent Hollis and Danny Oakes in short, with nobody at the door to go in after them." He taps his chest, once, with two fingers. "Hollis came out. Danny didn't."
 
-The boat radio says something about Oregon Inlet. He turns it down without looking.
+The water slaps the pilings under the dock.
 
-"I sent two men in with a line. Hollis and Danny Oakes. Danny was his best friend since they could walk. Thirty-one years old. I sent them in with nobody standing outside the door. You're supposed to have somebody outside the door, ready to go in after. I didn't have anybody to put there."
-
-"Hollis came out," he says. "Danny didn't."
-
-The water slaps the pilings.
-
-"Whatever Hollis tells you, Doc, it wasn't him." Flat, like reading off a tide table. "The state come down and wrote a report. There's three names in it, and the first one ought to be mine. I sent them in short."
+"Whatever Hollis tells you about it, Doc, it wasn't him. There's a state report with three names in it, and the first one ought to be mine."
 
 "Is your name first?"
 
@@ -124,6 +120,14 @@ You know what it costs to say that out loud. You've heard surgeons do it at M&M,
 "I took his truck keys a year after, when he got bad. Kept them in that safe a month. So when he took your phone, I knew what he was doing. He learned it off me."
 
 He picks the pliers back up. "That part's mine to tell. The rest is his."
+
+After a minute he hands you the pliers and a hog ring, and shows you once, his big scarred fingers over yours. Squeeze till it closes. Not that hard. Harder than that.
+
+You get the first one on crooked. He makes you take it off and do it again.
+
+"Your hands are fine," he says, watching. "Whatever Hollis thinks. Whatever you think. I been watching people's hands all my life. Yours just need something to do."
+
+You close four more. The fifth goes on clean, and he grunts, which you understand is high praise.
 
 You hear the truck before you see it, coming down the sand road with plywood in the bed. It pulls into Lonnie's yard, and Hollis gets out and sees you on the bucket and stops dead.
 

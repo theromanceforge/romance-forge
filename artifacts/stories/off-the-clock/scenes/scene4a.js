@@ -93,7 +93,7 @@ He's at the sink with your bowl under the tap. He finishes rinsing it and sets i
 
 "It's the one I've got." He takes his keys off the hook. "I'll run you home."
 
-The truck smells like WD-40 and old coffee and him. Three miles of silence. When he pulls in under the Sandpiper he leaves the engine running. You sit with your hand on the door handle, very aware of the width of the bench seat and how little of it there is, and the pager on his belt is a small black thing with a clip, worn grey at the corners from years of thumbs.
+The truck smells like WD-40 and old coffee and him. Three miles of silence. When he pulls in under the Sandpiper he leaves the engine running. You sit with your hand on the door handle, very aware of the width of the bench seat and how little of it there is. The pager on his belt is a small black thing with a clip, worn grey at the corners from years of thumbs.
 
 "You were a medic," you say. "You clocked my saltines like one. You looked at my refrigerator like one."
 

@@ -34,7 +34,7 @@ He turns and walks back down the dock. Every board takes his weight. You wait fo
 
 You still have his coat on.
 
-You drive home with it on. You sit in the Sandpiper kitchen with it on and your phone at two percent, and you plug the phone in, and then you sit there and read every single thing on it until four in the morning, and it's every bit as bad as you thought.
+You drive home with it on. You sit in the Sandpiper kitchen with it on and your phone at two percent. You plug the phone in. Then you sit there and read every single thing on it until four in the morning, and it's every bit as bad as you thought.
 
 Seventy-two unread, then sixty, then forty, then none, and none of it helps.
 

@@ -4,33 +4,15 @@ export default {
   title: "Forty-One Seconds",
   text: `You tell it to the window, because the window is dark and doesn't have a face.
 
-"His name was Curtis Mabry."
+"Five weeks ago a man came into my trauma bay with his face broken, and the only way left to get him air was to cut into his throat," you say. "I had the blade on him. My hand wouldn't go. Forty-one seconds. Then somebody else made the cut, and he died anyway."
 
-Hollis puts down the bowl he was about to fill. He doesn't sit. He leans his hip against the stove and folds his arms and waits. He doesn't hurry you. The burner ticks as it cools.
-
-"Forty-six. He roofed houses. He came off a motorcycle on Capital Boulevard at one-thirty on a Tuesday morning, and he hit a light pole with his face."
-
-St. Brendan's, Bay Three. September. The medics had him on a board with a collar on, and the collar was full of blood. The whole middle of his face moved when Priya touched it, like a plate that's been broken and glued and not glued well.
-
-"I tried the tube twice. I couldn't see anything. It was all blood. Anesthesia was stuck in the OR with a ruptured aneurysm. The mask wouldn't seal. There wasn't anything left to seal it against." You hear yourself go clinical and let it. It's the only way the words come out in order. "Sats in the seventies. Then the sixties. Can't intubate, can't oxygenate. You cut. There's a procedure for it. You find the membrane in the neck, and you go through it, and you put a tube in. I've done it. I've taught it. I've done it on a mannequin with my eyes shut."
+Hollis puts down the bowl he was about to fill. He doesn't sit. He leans his hip against the stove and folds his arms and waits. The burner ticks as it cools.
 
 The kitchen clock ticks over the door. You hadn't noticed it before.
 
-"I had the scalpel on him. I had my finger on the membrane. And my hand didn't go."
+"Nobody knows if the seconds mattered," you say. "Nobody ever will. So I'm on leave, and I don't eat, and you took my phone."
 
-The blade was a number ten. You remember the weight of it. You remember the light in the bay was too white and the monitor was making the low tone it makes, the one that drops in pitch as the number drops. You remember Priya saying your name. Then saying it again, different.
-
-"Forty-one seconds," you say. "I know it's forty-one because there's a camera in the bay, and Risk showed me the video with a timestamp in the corner. You can watch your own hand not move. They pause it."
-
-You swallow.
-
-"Then my senior resident took the blade out of my hand and made the cut. Priya. She's thirty. She got the tube in. He had a pulse for a while after. Then he didn't."
-
-You stop. The clock goes on.
-
-"Nobody knows if it mattered. That's the thing nobody will say out loud. He might have died anyway. His face was in pieces. He'd lost a lot of blood before he got to us. The forty-one seconds might be the reason, or they might be forty-one seconds of nothing." You turn the water glass on the counter a quarter turn. "There's a peer review. They'll decide whether I met the standard of care. They won't decide that. Nobody can. So I'm on leave, and I don't eat, and you took my phone."
-
-That's all of it. You've never said all of it in one go before. Not to Rowe, not to Priya, not to the therapist the hospital assigned, who wore a lanyard with little cartoon hearts on it.
+You turn the water glass on the counter a quarter turn. You've never said it that plainly. Not to Rowe, not to Priya, not to the therapist the hospital assigned, who wore a lanyard with little cartoon hearts on it.
 
 Hollis hasn't moved.
 
@@ -62,7 +44,31 @@ You eat it. Your hands are shaking a little on the spoon, and he doesn't comment
 
 He drives you home at nine-thirty. In the truck he turns the radio off before it can say anything.
 
+At the bottom of the Sandpiper's stairs he leaves the engine running.
+
+"You'll sleep?" he says.
+
+"I don't know."
+
+"Leave the porch light on if you don't. I'll see it from the road."
+
+"You'll be home by then."
+
+"I drive by," he says, like it's nothing, like everybody does it. "Most nights."
+
+You don't sleep much. At two you get up for water, and the porch light is still on, because you never turned it off. At twenty past, headlights come slow along the beach road and slow down more at your drive. They don't stop. They go on.
+
 Thursday is the rules again. The walk. He walks a half step closer on the sand than he did yesterday. When a dog off its leash comes barreling down the beach at you, he puts himself between you and it without breaking stride. Then he looks embarrassed about it, because the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins.
+
+Biscuit's owner comes puffing up the beach with a leash in her hand, a woman in a Duke sweatshirt who calls Hollis "honey" and asks after Lonnie's knees. Hollis answers her in full sentences. You've never heard him use so many words in a row.
+
+"She rented the Pelican's Nest four summers," he says when she's gone. "Broke the outdoor shower every one of them."
+
+"How?"
+
+"I never found out. I've stopped asking."
+
+You laugh. It comes out rusty. He looks at you sideways, and then at the water, and he looks pleased with himself all the way back to the truck. Biscuit follows you twenty yards before she gives up and goes home.
 
 Neither of you mentions the number. You think about it while he's frying fish. You think about it on the dune walkover at the beach access, sitting in the cold. Eleven minutes. Long enough to do almost anything. Long enough for almost anything to happen.
 
@@ -73,33 +79,15 @@ At five-thirty he comes up your stairs with two grocery bags and starts unloadin
 The question about eleven minutes is sitting in your mouth like a stone. He sets out one plate, then a second, and puts the second at the far end of the counter, where a man puts a plate he isn't planning to sit down to.`,
   textHot: `You tell it to the window, because the window is dark and doesn't have a face.
 
-"His name was Curtis Mabry."
+"Five weeks ago a man came into my trauma bay with his face broken, and the only way left to get him air was to cut into his throat," you say. "I had the blade on him. My hand wouldn't go. Forty-one seconds. Then somebody else made the cut, and he died anyway."
 
-Hollis sets down the bowl he was about to fill. He doesn't sit. He leans his hip against the stove and folds his arms, and waits, and doesn't hurry you.
+Hollis puts down the bowl he was about to fill. He doesn't sit. He leans his hip against the stove and folds his arms and waits. The burner ticks as it cools.
 
-"Forty-six. He roofed houses. He came off a motorcycle on Capital Boulevard at one-thirty on a Tuesday morning and hit a light pole with his face."
+The kitchen clock ticks over the door. You hadn't noticed it before.
 
-St. Brendan's, Bay Three. September. The collar was full of blood. The middle of his face moved when Priya touched it, like a plate broken and glued and not glued well.
+"Nobody knows if the seconds mattered," you say. "Nobody ever will. So I'm on leave, and I don't eat, and you took my phone."
 
-"I tried the tube twice. I couldn't see anything. Anesthesia was stuck in the OR with a ruptured aneurysm. The mask wouldn't seal. There wasn't anything left to seal it against." You hear yourself go clinical and let it. It's the only way the words come out in order. "Sats in the seventies. Then the sixties. Can't intubate, can't oxygenate. You cut. You find the membrane in the neck and go through it. I've taught it. I've done it on a mannequin with my eyes shut."
-
-The kitchen clock ticks over the door.
-
-"I had the scalpel on him. I had my finger on the membrane. And my hand didn't go."
-
-The blade was a number ten. You remember its weight. You remember the monitor making the tone that drops in pitch as the number drops. You remember Priya saying your name, then saying it again, different.
-
-"Forty-one seconds. I know it's forty-one because there's a camera in the bay, and Risk showed me the video with a timestamp in the corner. You can watch your own hand not move. They pause it."
-
-You swallow.
-
-"Then Priya took the blade out of my hand and made the cut. She's thirty. She got the tube in. He had a pulse for a while. Then he didn't."
-
-The clock goes on.
-
-"Nobody knows if it mattered. His face was in pieces. He'd lost a lot of blood. The forty-one seconds might be the reason, or forty-one seconds of nothing." You turn the water glass a quarter turn. "There's a peer review. They'll decide if I met the standard of care. They can't decide the other thing. Nobody can. So I'm on leave, and I don't eat, and you took my phone."
-
-That's all of it. You've never said all of it at once. Not to Rowe, not to Priya, not to the hospital's therapist with cartoon hearts on her lanyard.
+You turn the water glass on the counter a quarter turn. You've never said it that plainly. Not to Rowe, not to Priya, not to the therapist the hospital assigned, who wore a lanyard with little cartoon hearts on it.
 
 You wait for it. It's not your fault. Anybody would have. You've had it from three attendings and a chaplain, and every time you want to put your fist through drywall.
 
@@ -129,7 +117,31 @@ You eat. Your hands shake on the spoon. He stays at the stove until you're done,
 
 He drives you home at nine-thirty. In the truck he turns the radio off before it can say anything, and the dark cab is very small, and you're aware of every inch of the seat between you.
 
+At the bottom of the Sandpiper's stairs he leaves the engine running.
+
+"You'll sleep?" he says.
+
+"I don't know."
+
+"Leave the porch light on if you don't. I'll see it from the road."
+
+"You'll be home by then."
+
+"I drive by," he says, like it's nothing, like everybody does it. "Most nights."
+
+You don't sleep much. At two you get up for water, and the porch light is still on, because you never turned it off. At twenty past, headlights come slow along the beach road and slow down more at your drive. They don't stop. They go on.
+
 Thursday is the rules again. On the walk he's a half step closer than yesterday. When a dog comes barreling down the beach he puts himself between you and it without breaking stride, his arm out across in front of you, close enough that you feel the warmth of it and not the arm. Then the dog turns out to be an old golden retriever named Biscuit who only wants to lean on your shins, and Hollis steps away and looks at the ocean, and his ears have gone red.
+
+Biscuit's owner comes puffing up the beach with a leash in her hand, a woman in a Duke sweatshirt who calls Hollis "honey" and asks after Lonnie's knees. Hollis answers her in full sentences. You've never heard him use so many words in a row.
+
+"She rented the Pelican's Nest four summers," he says when she's gone. "Broke the outdoor shower every one of them."
+
+"How?"
+
+"I never found out. I've stopped asking."
+
+You laugh. It comes out rusty. He looks at you sideways, and then at the water, and he looks pleased with himself all the way back to the truck. Biscuit follows you twenty yards before she gives up and goes home.
 
 Neither of you mentions the number. You think about it while he fries fish, watching his forearms. You think about it at night with the lamps off, which is new; you used to think about Bay Three. Eleven minutes. Long enough for almost anything to happen.
 
