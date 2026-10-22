@@ -46,6 +46,10 @@ You look at him. Your throat has gone tight and your eyes sting, and you let the
 
 "Not this week," he says. "That's different."
 
+"You don't know what I did every shift."
+
+"I know what you looked like the morning after one. I saw it on you the first day, standing in that kitchen with a sleeve of saltines." He shifts his weight on the narrow tread. "I've seen it in a mirror too."
+
 The wind comes again. This time the lantern slides an inch toward the edge of the tread. He catches it with his foot without looking. His eyes don't leave you.
 
 You come down one step. Your hands let go of the rail and take you there. Now he's two treads below, his face tipped up a little. You can hear him breathing. He's gone quiet, the way he does when he's listening for something in a house.
@@ -101,7 +105,7 @@ He's carrying a battery lantern low by his hip. The light fills the stairwell fr
 
 "I heard you."
 
-The wind shoves the house. The stairwell creaks around you like the hull of a boat. You grab the rail with both hands.
+The wind shoves the house. The stairwell creaks around you like a dock taking a heavy step. You grab the rail with both hands.
 
 "Your hands are shaking," he says.
 
@@ -114,6 +118,14 @@ He sets the lantern on the tread between his feet. One of his hands goes to the 
 "I'm fine."
 
 "You're halfway down a flight of stairs in the dark."
+
+"So are you."
+
+"I'm coming up. That's allowed." He tips his head at the dark above you. "I heard you walking. Window to door and back, for an hour. Fourth board from the dresser creaks, every time."
+
+"You were listening to me pace."
+
+"I was trying not to come up sooner."
 
 You come down one step. Your hands let go of the rail and take you there. Now he's two treads below, his face tipped up to yours. You can feel his breath on your chin. He's gone quiet, the way he does when he's listening for something in a house.
 

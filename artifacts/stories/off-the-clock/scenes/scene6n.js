@@ -32,6 +32,12 @@ The flashlight stops. Points at something on the floor of the porch, low. Holds.
 
 "Maybe."
 
+"He keeps a hammer on that porch rail," Hollis says. "Has for years. If he's after the hammer, he's thinking about that roof."
+
+"In this wind?"
+
+"In any wind."
+
 You can feel how still he's gone. You've seen him do it before, in the kitchen, on the dock. He goes perfectly still when he's working out how far something is and how fast he could get there. You can feel it now through your shoulder, the whole length of him gone tight beside you, his weight forward on his knees.
 
 "Don't," you say.
@@ -94,6 +100,12 @@ It moves behind his porch screens, a small white beam going the length of the po
 The wind comes across the marsh with a long tearing sound. The plywood shudders. A spray of rain comes through the gap and hits both your faces. Neither of you pulls back. Your shoulders are pressed together. His upper arm is warm and hard through two layers of flannel, and when he breathes you feel it all down your side.
 
 The flashlight stops. Points at the porch floor. Holds.
+
+"There's a hammer on that rail," Hollis whispers. "If he's after the hammer, he's thinking about the roof."
+
+"In this wind?"
+
+"In any wind. He's sixty-seven and he's never once waited on the weather."
 
 You can feel him go still beside you, the whole length of him gone tight, his weight forward on his knees.
 

@@ -127,6 +127,12 @@ He looks at you. Then he sets the flashlight on the sill and takes the bowl, and
 
 "The sausage is good."
 
+"I can fry a sausage."
+
+"I can taste that you can." He takes another bite. "Where'd you learn?"
+
+"Night shift. A nurse kept an electric skillet in the break room. Sausage biscuits at four in the morning, every Saturday, for two years."
+
 You stand at his elbow and watch him eat. He's taken his flannel off at some point in the last hour. Gray T-shirt, thermal sleeves down to his wrists. The window light lies along his jaw and the tendons of his neck as he swallows. You're watching that more than the bowl.
 
 "You're watching me eat," he says.

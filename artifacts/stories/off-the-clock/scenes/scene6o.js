@@ -103,6 +103,10 @@ He goes rigid. Then the breath leaves him all at once and he turns into you, and
 
 "I can't listen to it go quiet again," he says into your hair. "Not him."
 
+"He's in his chair," you say. "With his lamp. Being mad at you."
+
+Something that's almost a laugh shakes through him. "Being mad at me," he says. "Yeah."
+
 You hold on. The wind leans on the house. Under your cheek his heart is going hard, and slowly, very slowly, it starts to come down. You stand there long enough that the lantern hisses and dims and you don't let go to turn it up.
 
 When he lifts his head his face is wet. He doesn't wipe it. He looks at you from a few inches away as if he's only now seeing who's holding him up.
