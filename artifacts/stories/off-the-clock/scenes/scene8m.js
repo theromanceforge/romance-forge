@@ -6,7 +6,7 @@ export default {
 
 Two lots. Out his back door and down the stairs and across the water in the yard, Hollis ahead with the flashlight and the orange bag, you right behind. The air is warm and still. There are stars overhead in a ragged ring, and the only sound in the whole world is your boots in the water and his.
 
-From his window, all night, you watched Lonnie's light move behind the screens. Now Hollis's light finds that porch, and he stops so short you nearly walk into him.
+For hours you watched Lonnie's light move behind the screens. Now Hollis's light finds that porch, and he stops so short you nearly walk into him.
 
 The tin roof is down. It has come off its posts and folded onto the deck in one long slant, and the beam that held it lies across the boards. Under the low edge is Lonnie, on his back, with the beam across his left leg below the knee. His flashlight is in the water beside him, dark. His reading glasses are on the boards by his hand, one lens starred.
 
@@ -95,7 +95,7 @@ You lay the blade on the skin over the membrane. Your hands are steady. You cut.
 
 Two lots. Out his back door, down the stairs, across the water in the yard. Hollis is ahead with the flashlight and the orange bag. You're right behind, your hand fisted in the back of his shirt so you won't lose him in the dark. The air is warm and still. There are stars overhead in a ragged ring, and the only sound in the whole world is your boots in the water and his.
 
-From his window, all night, you watched Lonnie's light move behind the screens. Now Hollis's light finds that porch, and he stops so short you nearly walk into him.
+For hours you watched Lonnie's light move behind the screens. Now Hollis's light finds that porch, and he stops so short you nearly walk into him.
 
 The tin roof is down. It has come off its posts and folded onto the deck in one long slant, and the beam that held it lies across the boards. Under the low edge is Lonnie, on his back, with the beam across his left leg below the knee. His flashlight is in the water beside him, dark. His reading glasses are on the boards by his hand, one lens starred.
 

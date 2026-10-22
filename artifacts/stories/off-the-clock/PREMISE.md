@@ -112,7 +112,7 @@ This book has no mystery. The engine is **two frozen moments** and a storm that 
 
 **His wound, the fish house:** six years ago, off duty from the county, Hollis rode with Lonnie's volunteer company to a fish-house fire on the sound at two in the morning. The company was short. Lonnie, as captain, sent Hollis and Danny in on an interior attack with nobody staffed as a rapid intervention team. Inside, Hollis heard what he was sure was a voice behind a cold-storage door and left the hoseline to check. There was nobody. Danny left the line to find him, got turned around, and ran out of air. Danny's bottle had eleven minutes in it. Hollis was gone nine. His PASS alarm went off, but nobody outside heard it over the pump and the wind for almost four minutes. The state's line-of-duty death report listed separation from the hoseline, freelancing, a PASS alarm detected late, and no rapid intervention team. Nobody was charged. All three names are in it. Lonnie sat outside Hollis's door for a week, and neither of them has said out loud that Lonnie carries part of it. Hollis quit the county a year later. He takes her phone because he recognizes what she's doing.
 
-**Ambiguity lock (critical):** Early and middle layers must **not** settle whether she freezes again. Whether Bay Three's forty-one seconds killed Curtis Mabry is **never** settled; peer review can clear her and she still won't know. On the paths where Lonnie dies, the prose never rules on whether anyone's seconds killed him either. Hollis's fish-house story comes out in full by L7 on every path, never in L1–L4. Plant early: the pager he lets ring, the burn scar on his forearm, the turnout coat in his closet, Lonnie saying *he quit for a reason*, the paramedic jump bag he kept with its seal unbroken.
+**Ambiguity lock (critical):** Early and middle layers must **not** settle whether she freezes again. Whether Bay Three's forty-one seconds killed Curtis Mabry is **never** settled; peer review can clear her and she still won't know. On the paths where Lonnie dies, the prose never rules on whether anyone's seconds killed him either. By the end of L7, every path has at least the gist of Hollis's fish-house story and Bay Three (a line or two where it isn't told in full); never in L1–L4. Plant early: the pager he lets ring, the burn scar on his forearm, the old fire coat in his closet, Lonnie saying *he quit for a reason*, the paramedic jump bag he kept with its seal unbroken.
 
 ---
 
@@ -156,7 +156,7 @@ Branching intent:
 - L3–L4: follow the rules or break them; open the email or hand the phone over; ask about the pager, tell him about Bay Three, or ask Lonnie.  
 - L5: Celeste turns, visitors are ordered off, and she won't go back to Raleigh. She ends up at his house. On half the paths Lonnie refuses to leave his own: help Hollis make him come, or back Lonnie's right to decide?  
 - L6: storm night one. First kiss on most paths.  
-- L7: day eight and storm night two. The fish house in full, Bay Three in full, sleep, and then the eye.  
+- L7: day eight and storm night two. The fish house and Bay Three (in full on some paths, the gist on others), sleep, and then the eye.  
 - L8: the call, with the scalpel in her hand.  
 - L9: what her hands did, the long wait, and the helicopter.  
 - L10: endings (`choices: []`).
