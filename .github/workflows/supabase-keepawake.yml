@@ -1,0 +1,27 @@
+name: Supabase keep-awake
+
+# Free Supabase projects pause after ~7 days without API activity.
+# A read-only GET every 3 days keeps the project awake. No inserts.
+on:
+  schedule:
+    - cron: '0 12 */3 * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: GET reviews (read-only)
+        env:
+          U: ${{ secrets.VITE_SUPABASE_URL }}
+          PK: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          AK: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+        run: |
+          K="${PK:-$AK}"
+          if [ -z "$U" ] || [ -z "$K" ]; then echo "Missing Supabase secrets" >&2; exit 1; fi
+          curl -fsS -o /dev/null -w 'HTTP %{http_code}\n' \
+            "$U/rest/v1/reviews?select=stars&limit=1" \
+            -H "apikey: $K" -H "Authorization: Bearer $K"
