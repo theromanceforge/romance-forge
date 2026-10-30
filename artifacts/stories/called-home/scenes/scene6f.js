@@ -2,7 +2,7 @@ export default {
   id: "scene6f",
   layer: 6,
   title: "Terrible Lighting",
-  text: `He opened the door of 708 on Monday night and said, before hello, "I want it on the record that I warned you about the lighting."
+  text: `He opened his door on Monday night and said, before hello, "I want it on the record that I warned you about the lighting."
 
 "You did warn me."
 
@@ -56,9 +56,9 @@ He'd come away from the door. He was standing in the middle of the room in that 
 
 "Better," he said. "You know what I keep thinking about?"
 
-"The batting cage?"
+"Phoenix?"
 
-"The batting cage. The stairwell. Whatever we want to call it. Every inch we didn't go."
+"Phoenix. Wherever it was we stopped. Every inch we didn't go."
 
 My heart turned over.
 
@@ -66,7 +66,7 @@ My heart turned over.
 
 "You don't have to."
 
-"I want to. For everything that's been sideways. The bet. The cage. All the times I almost said something and didn't." I swallowed. "And then I want to ask you something."
+"I want to. For Phoenix, and everything that went sideways there. All the times I almost said something and didn't." I swallowed. "And then I want to ask you something."
 
 "Ask me now."
 
@@ -110,8 +110,8 @@ He turned his head on the pillow and looked at me in the soft light. "I'm not as
 
 My laptop was across the room in my bag. Pike's numbers were in it, the spreadsheet I'd been building since Denver, three tabs of reasons to let him go. I could feel it there from the bed the way you feel someone standing behind you in a dark theater.
 
-I didn't answer him. I put my hand flat on his chest and felt his heart, and held still, and tried to work out which of the things I was afraid of I could actually say out loud.`,
-  textHot: `"I warned you about the lighting," he said, opening the door to 708 on Monday night.
+I didn't answer him. I put my hand flat on his chest and felt his heart, and held still, and tried to work out which of the things I was afraid of I could actually say out loud. Mostly I wanted to say none of them and kiss him again.`,
+  textHot: `"I warned you about the lighting," he said, opening his door on Monday night.
 
 He had. All afternoon, by text, from the far end of the hotel.
 
@@ -143,7 +143,7 @@ When I turned around he was standing close, his face warm in it, his eyes dark.
 
 "Is that what you're doing to me?"
 
-I laughed. It came out shaky. "I owe you an apology first. Out loud. For the bet, the cage, all of it sideways."
+I laughed. It came out shaky. "I owe you an apology first. Out loud. For Phoenix, for all of it sideways."
 
 "You don't owe me—"
 
@@ -189,7 +189,7 @@ He went. He came back. I lay in the gold light and watched him cross the room, a
 
 "Everybody's is," he said, and climbed back over me, grinning, and kissed the laugh right off my mouth.
 
-He did. And then he pushed into me slow, so slow, watching my face the whole way in, and I wrapped my legs around his back and held on. He moved like a man taking his time on purpose, steady and deep, his voice rough in my ear. "There. That's it. I've got you." I came again with my nails in his back, and he followed a moment later with his face buried in my neck and a long, broken groan.
+Then he pushed into me slow, so slow, watching my face the whole way in, and I wrapped my legs around his back and held on. He moved like a man taking his time on purpose, steady and deep, his voice rough in my ear. "There. That's it. I've got you." I came again with my nails in his back, and he followed with his mouth pressed to my throat and a long, broken groan.
 
 The T-shirt had slid half off the lamp. Neither of us moved to fix it.
 
@@ -209,7 +209,7 @@ He was quiet. Then: "Seattle's Thursday. Pike'll want an answer on me by the boa
 
 Across the room my laptop sat in my bag. Pike's numbers were in it, three tabs I'd been building since Denver. I could feel them from the bed the way you feel someone standing behind you in a dark house.
 
-I put my hand flat on his chest and felt his heart slow down, and tried to work out which of the things I was afraid of I could say out loud.`,
+I put my hand flat on his chest and felt his heart slow down, and tried to work out which of the things I was afraid of I could say out loud, and wanted him to roll over and kiss me before I had to choose.`,
   choices: [
     { id: "scene7f", text: "Go back to Pike's numbers as if nothing happened", textHot: "Go back to Pike's numbers as if nothing happened, with the sheets still warm" },
     { id: "scene7a", text: "Tell him what you're afraid of before Seattle", textHot: "Tell him what you're afraid of before Seattle, still in his arms" }

@@ -54,7 +54,7 @@ Rafa paid, grumbling, and the room cheered.
 
 Rafa, sitting on the floor with his back against a locker, said, "Go on, ask her."
 
-The shortstop looked at me. He was twenty-seven and had a little girl back in Bellwater, and he was not joking now.
+The shortstop looked at me. He was not joking now.
 
 "Are you going to be fair to him?" he said. "When it's time. On the contract. Because that's what we need to know. Not the other stuff. We don't care about the other stuff. We care if the guy's going to get a fair shake, or if he's going to get a worse one because people are scared of how it looks."
 
@@ -62,7 +62,7 @@ The room was very quiet. Somebody's phone buzzed and they killed it fast.
 
 "Yes," I said. "I'm going to be fair to him. Which might not be what he wants. I'm not going to give him anything for free and I'm not going to take anything away from him to protect myself. I'm going to look at what he does. Same as I'd look at any of you."
 
-The shortstop looked at me for a long beat. Then he put the helmet back on, backward.
+The shortstop studied me a moment. Then he put the helmet back on, backward.
 
 "The court accepts the answer," he said, and banged the bat, and the room cheered like we'd won again.
 
@@ -98,7 +98,7 @@ At six the alarm went off for the day game and he groaned into the pillow. "Bus 
 
 "Then go. Use the stairs."
 
-"Nobody cares anymore," he said, and kissed my shoulder, and went out the front door and down the hall in last night's shirt, and I heard someone in the hall say, "Morning, Garrity," like it was nothing at all.`,
+"Nobody cares anymore," he said, and kissed my shoulder, and went out the front door and down the hall in last night's shirt, and I heard someone in the hall say, "Morning, Garrity," like it was nothing at all. I rolled into the warm place he'd left and wanted him back before the bus.`,
   textHot: `A clubhouse keeps nothing. Annie told me that my first week and I didn't believe her.
 
 I'd said it out loud in Phoenix, about him and me. Tell one person in a clubhouse or tell the room; it's the room by morning. By Monday everyone knew. By Tuesday, after a 6–2 win in San Diego, they were holding court.
@@ -111,7 +111,7 @@ Garrity leaned against the lockers, arms crossed, fighting a smile. We looked at
 
 "The court calls the defendants," said the shortstop, banging the bat. "Ma'am, with respect, you're the co-defendant."
 
-I stood next to Garrity. Close enough to feel the heat off his arm.
+I stood next to Garrity. Close enough to feel the heat off his arm. He didn't look at me. He didn't have to; I could feel him not looking, which was worse.
 
 "Charge one. Failure to tell the clubhouse first. We heard it from the bat boys. Twenty dollars. Each."
 
@@ -124,8 +124,6 @@ Garrity paid forty and wouldn't let me pay. They fined him five more for being a
 "I didn't know!"
 
 "You sit next to him on the bus. Five dollars."
-
-Then a reliever stood up and asked if the owner could be fined for wearing a hat of the team we'd beaten in May, and the judge looked at my hat, which was just a plain gray hat, and fined the reliever ten for wasting the court's time.
 
 "Charge three." The shortstop took off the helmet. The room got quiet. "Not a fine. A question."
 
@@ -183,7 +181,11 @@ We lay in the wreck of the sheets with the harbor lights on the ceiling.
 
 "Or," he said, "let them ask me anything. In front of the whole room. With you standing next to me."
 
-I fell asleep before I decided.`,
+He traced slow circles on my hip, and I felt the want start up again under his hand, lazy and certain.
+
+"Again," I said, "in a minute."
+
+"In a minute," he agreed, and I fell asleep before I decided anything, still wanting it.`,
   choices: [
     { id: "scene7o", text: "Let Ro hear it from you before the clubhouse leaks it", textHot: "Let Ro hear it from you before the clubhouse leaks it, tonight, from this bed" },
     { id: "scene7p", text: "Let the clubhouse ask him anything, and stand there while they do", textHot: "Let the clubhouse ask him anything, and stand there while they do, close enough to touch" }

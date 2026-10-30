@@ -48,7 +48,7 @@ Then my phone buzzed in my bag.
 
 I knew what it was before I looked. On the plane Sunday night I'd emailed Annie two lines. **Can you send me Rafa's numbers? Side by side with G's.** It was a sensible request. An owner should know her roster. That's what I'd told myself at thirty thousand feet.
 
-Annie had sent them. A tidy spreadsheet, two columns. A twenty-four-year-old and a thirty-seven-year-old, side by side.
+Annie had sent them. A tidy spreadsheet, two columns. The kid who wanted his job and the man who had it, side by side.
 
 I put the phone face down on the bench.
 
@@ -88,6 +88,10 @@ We went in separate doors. We met on his floor. The hallway was empty and long a
 
 "Every room you're in."
 
+"Can I kiss you now?" I said. "Before you make another light joke."
+
+"You'd better."
+
 I kissed him first. His skin still tasted like salt. He made a low sound and backed me into the dark room, slow, laughing a little against my mouth when I tripped over his duffel.
 
 "Rookie," he said.
@@ -102,7 +106,7 @@ At breakfast he said, out of nowhere, "Have you been in your father's office yet
 
 "No. Ro has the key."
 
-"Huh," he said, and buttered his toast, and didn't say anything else, and I looked at him across the little hotel table with Rafa's numbers in my bag.`,
+"Huh," he said, and buttered his toast, and didn't say anything else, and I looked at him across the little hotel table with Rafa's numbers in my bag, and wanted to tell him everything before he finished his toast.`,
   textHot: `The boat was called *Second Guess* and it belonged to Marty Lusk's cousin, and by noon Monday Garrity had it out past the point with the sail full and me at the tiller.
 
 "Lake Michigan," he said when I asked how he knew any of this. "Every summer till I was eighteen. My uncle's sloop, tied up past the orchard road. I learned to sail before I learned to catch."
@@ -117,7 +121,7 @@ We'd left the hotel four minutes apart. Nobody knew where we were. It felt like 
 
 Then my phone buzzed.
 
-I already knew. On the plane Sunday I'd emailed Annie two lines: **Can you send me Rafa's numbers? Next to G's.** Now they were here. Two columns. Twenty-four and thirty-seven.
+I already knew. On the plane Sunday I'd emailed Annie two lines: **Can you send me Rafa's numbers? Next to G's.** Now they were here. Two columns. The kid and the man.
 
 I put the phone face down on the bench and the secret changed shape in my hands. It wasn't ours anymore. It was mine. And he was right there, sunburned and easy, trusting me.
 
@@ -177,19 +181,19 @@ Afterward the sheets were sandy and we didn't care. He lay on his back with one 
 
 "Nobody tell Marty's cousin anything. That man's a ghost."
 
-"Every team's got one. Somebody's cousin with a boat. Somebody's uncle with a bar." He turned his head on the pillow and looked at me. "I'd like to take you out again. On the water. Somewhere nobody's got a phone up."
+"Every team's got one. Somebody's cousin with a boat. Somebody's uncle with a bar." He rolled his head toward me. "I'd like to take you out again. On the water. Somewhere nobody's got a phone up."
 
 "There's no such place."
 
 "There's Lake Michigan in October," he said. "Nobody's out there but the geese."
 
-I didn't answer. I put my hand over his on my stomach and held it, and outside the window a ship's horn went off far out on the bay, long and low.
+I didn't answer. I laced my fingers through his on my stomach and held on, and outside the window a ship's horn went off far out on the bay, long and low.
 
 At breakfast, buttering toast, he said out of nowhere, "You been in your father's office yet? Back home?"
 
 "No. Ro has the key."
 
-"Huh," he said, and that was all, and I sat across from him with Rafa's numbers in my bag and the taste of him still in my mouth.`,
+"Huh," he said, and that was all, and I sat across from him with Rafa's numbers in my bag and the taste of him still in my mouth, and wanted him back upstairs before I had to decide what to tell him.`,
   choices: [
     { id: "scene7b", text: "Tell Garrity you've asked for Rafa's numbers, and let him be angry", textHot: "Tell Garrity you've asked for Rafa's numbers, and let him be angry with you" },
     { id: "scene7c", text: "Ask him what's behind your father's office door", textHot: "Ask him what's behind your father's office door" }

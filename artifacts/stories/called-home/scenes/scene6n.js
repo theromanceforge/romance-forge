@@ -4,7 +4,7 @@ export default {
   title: "Pike Calls",
   text: `By breakfast on Monday, Phoenix was everywhere.
 
-Not the whole of it. Just enough. The two of us, close, in a place where the owner and the catcher had no reason to be close, and no question at all about who we were. A sports radio host in Bellwater had played it on air at seven and called it "the most interesting thing to happen to this franchise since they put up the new scoreboard." A kid on the internet had put music under it. My cousin in Ohio, who hadn't texted me since my wedding, texted me a single row of heart-eye faces.
+Not the whole of it. Just enough. The two of us, close, in a place where the owner and the catcher had no reason to be close, and no question at all about who we were. A sports radio host in Bellwater had played it on air at seven and called it "the most interesting thing to happen to this franchise since they put up the new scoreboard." A kid on the internet had put music under it. My cousin in Ohio, who hadn't texted me in years, sent a single row of heart-eye faces.
 
 I sat in the hotel restaurant in San Diego with a plate of eggs I wasn't eating and watched my phone light up and go dark and light up.
 
@@ -32,9 +32,9 @@ For my own protection. I put my fork down very carefully.
 
 "That's all I ask."
 
-He hung up. I sat there for a minute with the phone in my hand.
+He hung up.
 
-Then I made myself eat the eggs. Every bite. Cold. Because the woman at the next table was pretending not to look at me, and an owner who can't finish breakfast is a story too.
+I made myself eat the eggs. Every bite. Cold. Because the woman at the next table was pretending not to look at me, and an owner who can't finish breakfast is a story too.
 
 I sat there a while longer with the phone face down on the tablecloth, feeling like a kid called to the principal's office for something that wasn't against the rules.
 
@@ -64,7 +64,7 @@ He was quiet a long time. A gull landed on a piling and looked at us like we owe
 
 He nodded slowly. Then he put his hand on the bench between us, palm up, in the middle of the morning, on a dock anybody could see from the hotel windows. I looked at it. I put mine in it.
 
-"Then let's not pretend," he said. "Whatever happens next. Pike, the board, the radio. I'm not going to sneak around a hallway like I'm sixteen. I'm thirty-six. If people are going to talk about us, I'd rather it be true."
+"Then let's not pretend," he said. "Whatever happens next. Pike, the board, the radio. I'm not going to sneak around a hallway like I'm sixteen. I'm thirty-seven. If people are going to talk about us, I'd rather it be true."
 
 "That's a terrible plan."
 
@@ -86,7 +86,7 @@ Garrity read it over my shoulder.
 
 "Or I call Ro first," I said slowly. "Before Pike gets to her. Before she hears it on the radio."
 
-He kissed my shoulder and didn't tell me which. That was the thing about him. He never told me which.`,
+He kissed my shoulder and didn't tell me which. That was the thing about him. He never told me which. I wanted him to, just once, and I loved that he wouldn't.`,
   textHot: `By breakfast on Monday, Phoenix was everywhere.
 
 Enough of it. The two of us close, in a place the owner and the catcher had no reason to be close. A Bellwater radio host called it "the most interesting thing to happen to this franchise since they put up the new scoreboard." Someone put music under it. My cousin in Ohio sent a row of heart-eye faces.
@@ -121,7 +121,7 @@ A gull landed on a piling and looked at us like we owed it money.
 
 He put his hand on the bench between us, palm up, in daylight, in front of a hundred hotel windows. I put mine in it.
 
-"Then no more pretending," he said. "I'm thirty-six. I'm not sneaking down hallways. If they're going to talk about us, I want it true."
+"Then no more pretending," he said. "I'm thirty-seven. I'm not sneaking down hallways. If they're going to talk about us, I want it true."
 
 We sat there till noon. He told me about his first year in the big leagues, when a picture of him at a bar with a married weather lady ran in the Bellwater paper and he'd never even met her. "She was standing behind me. I was eating wings. My mother called me crying." He shrugged. "It blew over. Things blow over. It's the stuff that's true that doesn't."
 
@@ -159,7 +159,7 @@ Garrity read it over my shoulder, his chin on my collarbone.
 
 "Or I call Ro before Pike gets to her."
 
-He kissed my shoulder and didn't tell me which. He never told me which.`,
+He kissed my shoulder and didn't tell me which. He never told me which. I pulled his arm tighter across me and wanted him awake again before I had to decide.`,
   choices: [
     { id: "scene7n", text: "Take Pike's next call with Garrity in the room", textHot: "Take Pike's next call with Garrity in the room, close enough to touch" },
     { id: "scene7o", text: "Call Aunt Ro before Pike can", textHot: "Call Aunt Ro before Pike can, while he's still asleep beside you" }

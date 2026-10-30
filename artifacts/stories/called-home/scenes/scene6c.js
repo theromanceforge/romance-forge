@@ -6,11 +6,11 @@ export default {
 
 He came off the field after the last out with his mask in one hand, and the dugout was all noise and high fives and someone dumping a cooler of ice on the closer. I stood at the rail in the visiting owner's seats. He looked up. He always looks up.
 
-I turned my hand over, palm up, and lifted my chin a fraction of an inch toward the tunnel. *Come find me.*
+I touched two fingers to my temple. *Look at me.* Then I turned my hand over, palm up, and lifted my chin a fraction of an inch toward the tunnel. *Come find me.*
 
 He held still on the top step for one second. Then he touched the brim of his cap and went down into the dark.
 
-He found me at 11:52 in the hallway outside 1108. Showered, hair still wet, a ballcap pulled low as if that would help. A Lamplighters catcher in a ballcap in the team hotel is about as disguised as a lighthouse.
+He found me at 11:52 in the hallway outside my room. Showered, hair still wet, a ballcap pulled low as if that would help. A Lamplighters catcher in a ballcap in the team hotel is about as disguised as a lighthouse.
 
 "Nice hat," I said.
 
@@ -30,7 +30,9 @@ I opened the door. He came in. I put out the do-not-disturb sign and turned the 
 
 "I want you here. Tonight. All of it." My voice wasn't as steady as I'd planned. "Is that out loud enough?"
 
-"That'll do," he said, and crossed the room.
+"That'll do." He didn't move yet. "Come here, then?"
+
+"Yes," I said, and we met in the middle of the room.
 
 It was easy, after that, in the way that hard things are easy once you stop arguing with them. We were careful and then we weren't. We laughed at the wrong moments. He asked, low, more than once, and I answered every time, and somewhere in the middle of it the city lights through the curtain stopped being something I noticed.
 
@@ -54,7 +56,7 @@ I froze with my hand on the faucet.
 
 "It's Reid," he said, very calmly. "But close."
 
-"I'm from Bellwater! I'm from *Bellwater!* My dad took me to your first game. You threw out three guys. I've got the bobblehead. I've got two bobbleheads. Oh my God."
+"I'm from Bellwater! I'm from *Bellwater!* My dad took me to your first game. You threw out three guys trying to steal. I've got the bobblehead. I've got two bobbleheads. Oh my God."
 
 "That's very kind of you."
 
@@ -70,7 +72,7 @@ I looked at myself in the bathroom mirror and then I didn't, because I didn't wa
 
 They had a pen. I heard the scratch of it on something. I heard the young man say "Go Lamps" three times and Garrity say "Go Lamps" back, very patiently, and then the door shut.
 
-I came out. He was standing by the cart with a burger in one hand and a look on his face like he'd just picked a runner off first.
+I came out. He was standing by the cart with a burger in one hand and a look on his face like he'd just caught a runner napping off first base.
 
 "I'm shy," I said.
 
@@ -94,7 +96,7 @@ It went out of me the way a follow spot goes out: there, then gone. I lay on the
 
 "What did you sign?"
 
-"The receipt." He looked at it. "Room 1108. Which is printed on it."
+"The receipt." He looked at it. "Your room number's printed on it."
 
 Neither of us was laughing now.
 
@@ -108,22 +110,22 @@ I sat up. He held out his hand and I took it, and we sat there on the carpet wit
 
 "My father ever do this?" I said. "On the road. Room service at two and somebody at the door."
 
-He looked at me for a long moment. "Your father talked to me on a lot of buses."
+He took a while to answer. "Your father talked to me on a lot of buses."
 
 "About what?"
 
 "That's a long answer," he said. "It's two in the morning."
 
-I held his hand and thought about how many people I would have to look in the eye, starting tomorrow, and say *nothing's going on.*`,
+I held his hand and thought about how many people I would have to look in the eye, starting tomorrow, and say *nothing's going on*, and wanted, more than any of it, to keep holding his hand while I did.`,
   textHot: `Tuesday we won by three, and after the last out I stood at the rail in the visiting owner's seats and waited for him to look up.
 
 He looked up. He always does.
 
-I turned my hand over, palm up, and lifted my chin a fraction of an inch toward the tunnel. *Come find me.*
+I touched two fingers to my temple. *Look at me.* Then I turned my hand over, palm up, and lifted my chin a fraction of an inch toward the tunnel. *Come find me.*
 
 He stood still on the top step a heartbeat too long. Then he touched his cap and went down into the dark, and I felt that touch to the brim all the way through me.
 
-He knocked on 1108 at 11:52, hair still wet from the clubhouse shower, a ballcap with his own number on it pulled low.
+He knocked on my door at 11:52, hair still wet from the clubhouse shower, a ballcap with his own number on it pulled low.
 
 "That's your disguise?"
 
@@ -211,7 +213,7 @@ It went like a lamp burning out. I lay there and looked at the ceiling.
 
 "What did you sign?"
 
-He reached over and pulled the receipt off the cart. Looked at it. "The receipt. Room 1108's printed right on it."
+He reached over and pulled the receipt off the cart. Looked at it. "The receipt. Your room number's printed right on it."
 
 The room went very quiet.
 
@@ -231,7 +233,7 @@ He was quiet a long time. "Your father talked to me on a lot of buses."
 
 "Long answer," he said. "Two in the morning."
 
-I leaned my head on his shoulder and thought about all the people I would have to look in the eye tomorrow and tell, easily, that nothing was going on.`,
+I leaned my head on his shoulder and thought about all the people I would have to look in the eye tomorrow and tell, easily, that nothing was going on, and wanted him back in that bed before I had to start.`,
   choices: [
     { id: "scene7c", text: "Ask what he and your father talked about on the road", textHot: "Ask what he and your father talked about on all those buses" },
     { id: "scene7d", text: "Decide you'll lie to anyone who asks, starting now", textHot: "Decide you'll lie to anyone who asks, starting now, with his taste still on you" }

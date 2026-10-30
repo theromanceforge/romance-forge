@@ -50,7 +50,7 @@ Annie came back with two hot dogs and gave me one anyway.
 
 We lost by one. He went oh-for-four and caught every pitch.
 
-At 11:40 I was in my room on the tenth floor, and I had changed my shirt twice and turned the lamps on and off three times and then made myself sit down on the edge of the bed and stop. At 11:46 there was a knock. One knock. Soft.
+At 11:40 I was in my room on the tenth floor, and I had changed my shirt twice and turned the lamps on and off three times and then made myself sit down and stop. At 11:46 there was a knock. One knock. Soft.
 
 He came in with his hair still wet from the shower and closed the door behind him and leaned on it.
 
@@ -110,7 +110,7 @@ He felt me go stiff. "Hey. Where'd you go?"
 
 "Not from me." He was quiet a moment. "Buck's a vault, if you give him something to keep. He'd rather be trusted than find out."
 
-I lay there with that. Outside a foghorn sounded across the bay, low and far, and I thought about how many people I loved who'd rather be trusted than find out, and about the one I'd never told anything at all.`,
+I lay there with that. Outside a foghorn sounded across the bay, low and far, and I thought about how many people I loved who'd rather be trusted than find out, and about the one I'd never told anything at all. I wanted to say her name to him, right there in the fog. I didn't. Not yet.`,
   textHot: `By the seventh inning I'd been watching him squat behind the plate for two and a half hours, and I'd stopped pretending I was watching anything else.
 
 The visiting owner's seats were four rows up behind the third-base dugout. Padded chairs. A waiter with shrimp. Annie beside me with her laptop, saying things like "seventy-nine games" and "Pike sent the board a note about roster flexibility," and me nodding and watching the line of his back, the thick muscle of his thighs when he dropped into his crouch, his bare forearm when he flipped the ball back to the mound.
@@ -135,7 +135,7 @@ We lost by one. I didn't care. He went oh-for-four and caught every pitch, and i
 
 In my room I changed my shirt twice. I turned the lamps on and off. I stood in the shower with the water too hot and thought about his throat moving when he drank, and my hand drifted, and I made myself stop, because I wanted to wait for him. I wanted the whole of it to be his.
 
-I got out and dried off and sat on the edge of the bed in a T-shirt, my skin still humming, and watched the door.
+I got out and dried off and perched on the bed in a T-shirt, my skin still humming, and watched the door.
 
 He knocked at 11:46, one soft knock. Hair wet, jaw rough, eyes dark. He leaned back against my closed door and didn't come closer.
 
@@ -193,7 +193,7 @@ I thought about Annie's laptop. *Seventy-nine.* I thought about the question I h
 
 "Not from me. Buck's a vault if you give him something to keep. He'd rather be trusted than catch you."
 
-A foghorn sounded far out on the bay. I lay against him and thought about everyone I loved who'd rather be trusted than catch me, and the one I'd never told anything at all.`,
+A foghorn sounded far out on the bay. I lay against him and thought about everyone I loved who'd rather be trusted than catch me, and the one I'd never told anything at all. I wanted to say her name into his shoulder. I held it one more night.`,
   choices: [
     { id: "scene7e", text: "Trust Buck with it before Seattle", textHot: "Trust Buck with it before Seattle" },
     { id: "scene7f", text: "Keep it from everyone, even Ro", textHot: "Keep it from everyone, even Ro, and keep him in your bed" }

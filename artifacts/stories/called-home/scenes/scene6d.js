@@ -6,7 +6,7 @@ export default {
 
 Nobody tells you that. In the movies people sneak around in trench coats and kiss in the rain. In real life you stand at the front desk of a bayfront hotel at four in the afternoon and say, as casually as you can, "Could I get a second key? I keep losing mine."
 
-"Of course, Ms. Halloran." The clerk ran it through the machine. "Two keys for 1206."
+"Of course, Ms. Halloran." The clerk ran it through the machine and slid two cards across.
 
 I put one in my wallet and one in my pocket and walked away like I'd robbed a bank.
 
@@ -14,7 +14,7 @@ Tuesday's game was a long one, eleven innings, and I spent all eleven of them do
 
 Now I knew better. Buck was taking attendance.
 
-We won in the eleventh on a double into the corner. Garrity didn't catch the last two innings; Rafa did, and threw a ball into center field trying to pick a runner off, and Garrity stood at the dugout rail with his arms folded and his face very still.
+We won in the eleventh on a double into the corner. Garrity didn't catch the last two innings; Rafa did, and threw a ball into center field trying to pick a runner off, and Garrity stood at the dugout rail with his arms folded and his face giving away nothing.
 
 I waited until the last out. Then I stood up and went down the aisle toward the exit, and as I passed the end of the dugout I didn't look at him at all. I put my hand in my pocket and closed it around the second keycard. That was the whole sign. He'd never see it. It made me feel better anyway.
 
@@ -26,7 +26,7 @@ Annie caught up with me on the concourse. "You look like you've been up since Tu
 
 "I never lose anything," I said, with a hotel key in each pocket.
 
-At the hotel I took the service elevator. It smelled like linen and cleaning fluid and somebody's cold french fries. On twelve I let myself in, turned on one lamp and turned it to the wall, and sat on the edge of the bed in the soft light with my heart going too fast.
+At the hotel I took the service elevator. It smelled like linen and cleaning fluid and somebody's cold french fries. On twelve I let myself in, turned on one lamp and turned it to the wall, and sat on the bed in the soft light with my heart going too fast.
 
 At 11:20 my phone buzzed.
 
@@ -64,7 +64,11 @@ He took it. Turned it over, as if there might be instructions on the back. Put i
 
 "Then come here so I can say thank you properly."
 
-The kiss was quiet and sure, and it went on long enough that the lamp seemed to brighten. He backed me toward the bed and stopped with my knees against it and looked at me, waiting. I pulled him down by the front of his shirt. That was answer enough, and he took it as one.
+The kiss was quiet and sure, and it went on long enough that the lamp seemed to brighten. He backed me toward the bed and stopped with my knees against it and looked at me.
+
+"Still want this?"
+
+"More than the key," I said, and pulled him down by the front of his shirt.
 
 Later, the sheet half off us and the bay outside full of small lights, we planned like two people robbing a bank together.
 
@@ -92,7 +96,7 @@ I put my hand over my eyes.
 
 "I'll book you on my floor."
 
-He went still. "You can't do that."
+His finger stopped. "You can't do that."
 
 "I'm the owner. I can do anything."
 
@@ -106,10 +110,10 @@ He went still. "You can't do that."
 
 "Or," he said, slowly, "we stop making that much effort."
 
-I lay there with the keycard in his wallet across the room and a fifteen-step plan for five-thirty in the morning on my stomach, and thought that I'd been sneaking for three days and I was already tired of it.`,
+I lay there with the keycard in his wallet across the room and a fifteen-step plan for five-thirty in the morning on my stomach, and thought that I'd been sneaking for three days and I was already tired of it. What I wanted, more than sleep, was for him not to leave at five-thirty at all.`,
   textHot: `I got the second key at four in the afternoon from a desk clerk who called me Ms. Halloran and didn't blink.
 
-"Two keys for 1206."
+"Two keys, Ms. Halloran."
 
 I put one in my wallet and one in my front pocket, and through all eleven innings of Tuesday's game I could feel it there against my hip like a hand.
 
@@ -155,7 +159,7 @@ He came up over me grinning. "Itemized?"
 
 "Shut up. Get your clothes off."
 
-He did. He was hard and beautiful and he pushed into me slowly with his eyes on mine, and I wrapped my legs around his back and pulled him all the way in, and we both swore at once. He moved like he had all night. He told me, low and flat, exactly what I felt like, exactly what he was going to do next, and then did it. I came again, holding on to his shoulders, and he followed with a groan pressed into my hair.
+He did. He was hard and beautiful and he pushed into me slowly with his eyes on mine, and I locked my legs around him and pulled him all the way in, and we both swore at once. He moved like he had all night. He told me, low and flat, exactly what I felt like, exactly what he was going to do next, and then did it. I came again, holding on to his shoulders, and he followed with a groan pressed into my hair.
 
 We lay tangled in the half dark, sweat cooling, the bay all small lights outside.
 
@@ -191,7 +195,7 @@ I put my hand over his on my stomach. Outside, somewhere far out on the water, a
 
 "Five-thirty."
 
-He didn't move. Neither did I. It was midnight, and the key was in his wallet, and I was already tired of hiding, already afraid of what happened if we stopped.`,
+He didn't move. Neither did I. It was midnight, and the key was in his wallet, and I was already tired of hiding, already afraid of what happened if we stopped, and wanting him to stay past five-thirty anyway.`,
   choices: [
     { id: "scene7d", text: "Book Seattle rooms on the same floor and dare anyone to notice", textHot: "Book Seattle rooms on the same floor and dare anyone to notice" },
     { id: "scene7e", text: "Stop sneaking, and let Buck see what he sees", textHot: "Stop sneaking, and let Buck see what he sees" }

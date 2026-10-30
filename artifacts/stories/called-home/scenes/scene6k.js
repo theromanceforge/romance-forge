@@ -12,7 +12,7 @@ We'd been holding the line since Phoenix. Nothing more while his contract was on
 
 First pitch was at twelve-ten, under a sky as white and hot as a work light. I sat in the visiting owner's seats with a hat on and a bottle of water and Annie's empty chair beside me.
 
-He was catching. Eighty games today, if he finished. Thirty to go.
+He was catching. Eighty-one games today, if he got into this one. Twenty-nine to go.
 
 It was a normal game for five innings. He threw out a runner trying to steal second in the third, a throw so flat and fast it looked like it was on a wire, and the crowd groaned and I didn't clap because I was the visiting owner and you don't. In the fifth he went to the mound and said something to the pitcher that made him laugh, and I wanted very badly to know what it was.
 
@@ -34,7 +34,7 @@ The trainer came out of the dugout at a jog. Then the second trainer. Then Buck,
 
 I stood there. Every part of me wanted to go down to that field. My legs wanted to. My hands did. I'd been in this body my whole life and I'd never felt it pull so hard toward a place I couldn't go.
 
-It isn't my job. The training staff owns his body. I'd said it out loud at the first meeting in Bellwater, to the head trainer, a calm woman with gray in her braid: *I don't touch medical. That's yours.* She'd nodded like she'd been waiting her whole career for an owner to say it.
+It isn't my job. The training staff owns his body. I'd said it out loud at the first meeting in Bellwater, to the head trainer: *I don't touch medical. That's yours.* She'd nodded like she'd been waiting her whole career for an owner to say it.
 
 So I stood. And then I made myself sit down.
 
@@ -54,7 +54,7 @@ Somebody sat down in the chair next to me. Annie. She had a printout in her hand
 
 "I'm fine."
 
-She looked at me for a long moment over her glasses. Annie has a way of looking that makes you feel like a stat line she's checking for errors.
+She studied me over her glasses. Annie has a way of looking that makes you feel like a stat line she's checking for errors.
 
 "Okay," she said. She didn't believe me. She let it go.
 
@@ -70,7 +70,7 @@ I looked at Rafa crouching behind the plate in the white light. I looked at the 
 
 My phone buzzed in my lap. It was Ro. **Saw it on TV. Are you all right? Call me tonight.**
 
-I sat there with the lineup card on one knee and my phone on the other, and a line I'd drawn three days ago in Phoenix running straight down the middle of me, and nobody in the world to tell how much it hurt to hold it.`,
+I sat there with the lineup card on one knee and my phone on the other, and a line I'd drawn three days ago in Phoenix running straight down the middle of me, and nobody in the world to tell how much it hurt to hold it. The voice I wanted was his, and his was the one number I couldn't call.`,
   textHot: `The morning of getaway day I saw him in the lobby at six-fifty with a cup of coffee, his T-shirt pulled tight across his back, and I let myself look for three seconds.
 
 Three seconds is a long time if you use it right.
@@ -87,7 +87,7 @@ At the park I walked the concourse during batting practice to have something to 
 
 Annie called at eleven. "Pike's been on the phone with two board members this morning. Nothing about Garrity by name. Lots about the future."
 
-"He's at eighty today if he finishes."
+"He's at eighty-one today once he's in the game."
 
 "I know what he's at," Annie said. "So does Pike."
 
@@ -125,7 +125,7 @@ Annie sat down beside me with a printout and her glasses pushed up into her hair
 
 "Fine."
 
-She looked at me over her glasses for a long beat and let it go.
+She studied me over her glasses, and let it go.
 
 She put the paper on my knee. Tomorrow's lineup card, draft. Rafa's name in pencil in the catcher's spot.
 
@@ -137,7 +137,7 @@ She put the paper on my knee. Tomorrow's lineup card, draft. Rafa's name in penc
 
 My phone buzzed. Ro. **Saw it on TV. Are you all right? Call me tonight.**
 
-I sat there with the lineup card on one knee and my phone on the other, and the line I'd drawn in Phoenix running straight down the middle of me, and nobody in the world I could tell how badly it hurt to hold it.`,
+I sat there with the lineup card on one knee and my phone on the other, and the line I'd drawn in Phoenix running straight down the middle of me, and nobody in the world I could tell how badly it hurt to hold it. I wanted to go down those dugout steps after him so much I sat on my hands.`,
   choices: [
     { id: "scene7k", text: "Call Ro tonight and tell her about the line you're holding", textHot: "Call Ro tonight and tell her about the line you're holding, and what it costs" },
     { id: "scene7l", text: "Build his case with Annie on the charter", textHot: "Build his case with Annie on the charter, six rows in front of him" }

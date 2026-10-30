@@ -14,7 +14,7 @@ I unpacked. I repacked. I answered two emails from Pike's assistant with one sen
 
 **Off day,** he wrote back. **Catchers don't eat on off days. We graze.**
 
-**Then graze with me. Seven. Room 914. I ordered too much.**
+**Then graze with me. Seven, my room. I ordered too much.**
 
 I had not ordered anything yet. I ordered too much.
 
@@ -86,7 +86,7 @@ He leaned in and stopped halfway, and waited, the way he'd waited in Phoenix. He
 
 "You're allowed," I said. "I'm asking you to."
 
-He kissed me. It was not like Phoenix. Phoenix had been a door opening. This was walking through it and closing it behind us and knowing exactly whose room we were in. His hand came up to the back of my neck. The carpet was scratchy under my knees and I didn't care at all. Somewhere a boat horn went off on the bay, long and low, and he smiled against my mouth.
+He kissed me. Phoenix had been a door opening. This was walking through it and closing it behind us and knowing exactly whose room we were in. His hand came up to the back of my neck. The carpet was scratchy under my knees and I didn't care at all. Somewhere a boat horn went off on the bay, long and low, and he smiled against my mouth.
 
 "Even the harbor's got an opinion," he said.
 
@@ -104,7 +104,7 @@ He watched me do it. "Did you just light this?"
 
 He held out his hand. I took it.
 
-After that the night was ours, and it was slow, and it was funny. That part surprised me most. He made me laugh with his mouth on my shoulder. I made him laugh asking whether catchers' knees came with a warranty. Twice I put my palm flat on his chest to catch my breath, and both times he stopped instantly and waited, and both times I folded my fingers through his and he went on.
+After that the night was ours, and it was slow, and it was funny. That part surprised me most. He made me laugh with his mouth on my shoulder. I made him laugh asking whether catchers' knees came with a warranty. Twice I pressed a hand to his chest to catch my breath, and both times he stopped instantly and waited, and both times I folded my fingers through his and he went on.
 
 Later, with the bay black and the boats down to their mast lights, I lay with my head on his arm and listened to his heart slow down.
 
@@ -120,12 +120,12 @@ My phone buzzed on the nightstand. I meant to ignore it. It buzzed again.
 
 It was Annie. **Starting the case for keeping G. Need everything you've got by Thurs. Want Rafa's numbers alongside for contrast?**
 
-He was asleep, or pretending to be, his breathing deep and even. I lay there with the phone lit up in my hand like a cue I wasn't ready to call.`,
+He was asleep, or pretending to be, his breathing deep and even. I lay there with the phone lit up in my hand like a cue I wasn't ready to call, and wanted one more minute of being the woman who didn't answer it.`,
   textHot: `San Diego gave us a Monday with nothing on it, and by four in the afternoon I'd decided what I wanted to do with it.
 
 No game. No bus. No board call. Just the team hotel on the bay and a sky so blue it looked lit from behind, and me on the ninth floor walking from the window to the bed and back like a caged cat.
 
-**Room 914,** I texted him. **Seven. Bring an appetite.**
+**My room,** I texted him. **Seven. Bring an appetite.**
 
 Three dots. Gone. Three dots.
 
@@ -181,7 +181,11 @@ I pulled his shirt over his head. He let me. He stood still and let me look, and
 
 He undressed me like he called a game, one deliberate thing at a time, watching my face between each one for the answer. When I shivered he stopped. I laced my fingers through his and he went on.
 
-On the bed he took his time. God, he took his time. His mouth down my stomach, his hands holding my hips still while I tried to move, his voice low and dry against my skin. "Easy. I've got this one." When he finally put his mouth between my legs I grabbed the sheet in one fist and his hair in the other. He stayed there, patient and relentless, reading every sound I made like a pitcher's tell, until the room tipped over and I came with my hand over my own mouth.
+On the bed he took his time. God, he took his time. His mouth down my stomach, his hands holding my hips still while I tried to move, his voice low and dry against my skin. "Easy. I've got this one." He looked up at me from between my thighs. "Can I?"
+
+"Please. Yes."
+
+When he finally put his mouth on me I grabbed the sheet in one fist and his hair in the other. He stayed there, patient and relentless, reading every sound I made like a pitcher's tell, until the room tipped over and I came with my hand over my own mouth.
 
 He kissed my hip. "That's one."
 
@@ -189,9 +193,13 @@ He kissed my hip. "That's one."
 
 "I'm a catcher. I keep count of everything."
 
-When he moved up over me he stopped, braced on his forearms, and looked at me. Didn't ask with words. Waited. I laced my fingers through his on the pillow and pulled him down, and he pushed into me slowly, and we both stopped breathing at the same time.
+When he moved up over me he stopped, braced on his forearms, and looked at me.
 
-It was slow and then it wasn't. He talked to me through it, quiet, plain. "There. Like that. Stay with me." I wrapped my legs around him and stayed. When I came again it was with his name almost in my mouth, and I swallowed it, and bit his shoulder instead. He followed a moment later with his face in my neck and a sound like a man setting something heavy down.
+"Yes?" he said.
+
+"Yes. Now." I laced my fingers through his on the pillow and pulled him down, and he pushed into me slowly, and we both stopped breathing at the same time.
+
+It was slow and then it wasn't. He talked to me through it, quiet, plain. "There. Like that. Stay with me." I wrapped my legs around him and stayed. When I came again it was with his name almost in my mouth, and I swallowed it, and bit his shoulder instead. He came a moment after me, his face buried in my neck, and a sound like a man setting something heavy down.
 
 After, we lay in the amber light with the bay gone black outside.
 
@@ -213,7 +221,7 @@ My phone buzzed on the nightstand. Then again. Annie.
 
 **Building the case for keeping G. Want Rafa's numbers beside his for contrast? Need by Thurs.**
 
-His breathing had gone deep and slow against my back. I held the phone in the dark, its light on the ceiling like a cue I hadn't called yet.`,
+His breathing had gone deep and slow against my back. I held the phone in the dark, its light on the ceiling like a cue I hadn't called yet, and wanted to turn it face down and wake him up instead.`,
   choices: [
     { id: "scene7a", text: "Keep Annie in the dark while she builds his case", textHot: "Keep Annie in the dark while she builds his case, and keep him in your bed" },
     { id: "scene7b", text: "Ask Annie for Rafa's numbers as a starter, and don't tell Garrity", textHot: "Ask Annie for Rafa's numbers as a starter, and don't tell the man asleep beside you" }

@@ -2,13 +2,13 @@ export default {
   id: "scene6j",
   layer: 6,
   title: "The Bullpen Cart",
-  text: `By Tuesday the San Diego booth was calling it the Rail Watch, every half inning, as if they'd thought of it themselves.
+  text: `By Tuesday the San Diego booth had a name for the visiting owner at the rail, the Rail Watch, and they checked in on it every half inning.
 
 "Let's check in on the Rail Watch," the play-by-play man said in the fourth, and the director cut to me in the visiting owner's seats with a cup of lemonade halfway to my mouth. I put the cup down. I didn't touch my temple. I didn't touch anything. In the dugout Garrity sat on the bench with his chest protector on and stared at the field like it had personally insulted him.
 
 "Nothing tonight, folks," said the color man, disappointed. "Looks like they've called off the signs."
 
-We had. In plain words, in Phoenix: nothing more, not while his contract was mine to decide. No signs from the rail, no kisses, no rooms.
+We had, out loud, before we left Phoenix. No signs from the rail, no kisses, no rooms, as long as his contract sat on my desk.
 
 We won in ten. The park emptied slowly, the way parks do on a warm night when nobody wants to go home. By midnight the stands were gray and quiet and the grounds crew had the tarp half out for the morning. I'd stayed late with Annie going over the Seattle trip, and then Annie had gone, and I was walking the concourse toward the exit when I heard a small electric whine behind me.
 
@@ -106,10 +106,10 @@ I looked out at the dark field, where I'd sat at the rail for three days and tou
 
 "I don't know yet," I said.
 
-He nodded slowly, his hands loose on the wheel, inches from mine. Then he put the cart in gear and drove us, at nine miles an hour, back toward the light.`,
-  textHot: `By Tuesday the San Diego booth was calling it the Rail Watch, every half inning, and every time the camera found me I kept my hands in my lap like a guest at a recital.
+He nodded slowly, his hands loose on the wheel, inches from mine. Then he put the cart in gear and drove us, at nine miles an hour, back toward the light, and I wanted the track to be twice as long.`,
+  textHot: `By Tuesday the San Diego booth had a name for me at the rail, the Rail Watch, and every half inning when the camera found me I kept my hands in my lap like a guest at a recital.
 
-We'd agreed in Phoenix. Nothing more while his contract was mine to decide. No signs. Nothing. And every inning I didn't sign him I felt it in my fingers like a held breath.
+Phoenix had ended with a deal: nothing until his contract was off my desk. No signs. Nothing. And every inning I didn't sign him I felt it in my fingers like a held breath.
 
 In the sixth he came off the field and looked up. Just once, quick, the way you check a clock. I kept my hands still. He went down the steps. The color man said, "No sign tonight, folks, looks like the Rail Watch is on hiatus," and the crowd around me laughed, and I laughed with them, and under the laugh my whole body ached like a pulled muscle.
 

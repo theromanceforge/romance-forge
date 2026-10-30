@@ -2,15 +2,15 @@ export default {
   id: "scene6h",
   layer: 6,
   title: "Separate Floors",
-  text: `The rooming list for San Diego came out Sunday night, and I read it in bed on the charter with my reading light on and my heart doing something stupid.
+  text: `The rooming list for San Diego came out Sunday night, and I read it in my seat on the charter with the reading light on and my heart doing something stupid.
 
-**HALLORAN — 1104.**
+**HALLORAN — 11th floor.**
 
-**GARRITY — 412.**
+**GARRITY — 4th floor.**
 
 Seven floors. I had asked Annie's assistant for "anything high up, with a view," and Garrity always asked for low floors because of his knees and the fire stairs. Nobody had planned it. It just came out that way, like most of the important things in my life: a scheduling accident with a lot of floors in it.
 
-We'd agreed in Phoenix. Nothing more, not while his contract was mine to decide. We'd agreed it like adults, in plain words, and then we'd gone to our separate rooms, and I had lain awake until four.
+Phoenix had ended in an agreement: no more, as long as I was the one deciding his contract. We'd made it like adults, in plain words, and then we'd gone to our separate rooms, and I had lain awake until four.
 
 San Diego was supposed to be easier. Different city. Fresh start. Ocean air.
 
@@ -18,7 +18,7 @@ It wasn't easier.
 
 Monday, the off day, I saw him three times by accident. At breakfast, where he was eating oatmeal like a punishment. In the gym, where I walked in and walked straight back out. In the lobby at six, coming back from somewhere with sand on his ankles and a sunburn across his nose. Each time he said "Boss" and I said "Garrity," and each time it cost more.
 
-Tuesday night we won. He caught all nine, threw out a runner in the eighth, and walked off the field with a hitch in his stride that he'd hidden by the time he reached the dugout. I watched him hide it from the visiting owner's seats and had to sit on my hands.
+Tuesday night we won. He caught all nine, nailed a runner stealing second in the eighth, and walked off the field with a hitch in his stride that he'd hidden by the time he reached the dugout. I watched him hide it from the visiting owner's seats and had to sit on my hands.
 
 I took the bus back with the team. Annie sat next to me and went through the Seattle schedule, line by line, and I agreed with all of it without hearing a word.
 
@@ -68,7 +68,7 @@ He looked at me. "You saw that?"
 
 I don't know what I'd expected. That it would be easier with walls around it. That an elevator was neutral ground. It wasn't. It was the smallest room in the building, and he was in it, and I wasn't allowed to cross four feet of carpet.
 
-I thought about Phoenix. The plastic table, the phone flash, the woman who'd lowered her phone when I asked and deleted the photo while I watched. Or the old elevator in the garage, the cables groaning, his hand on my face. I didn't know which memory hit harder. Both were there in that box with us.
+I thought about Phoenix. One kiss, then the agreement, then nothing. That one kiss had followed us all the way to San Diego, and now it was in the box with us.
 
 "This is stupid," I said.
 
@@ -84,7 +84,7 @@ The elevator slowed.
 
 The bell dinged. It sounded very loud.
 
-The doors began to open. Behind them was his hallway, long and quiet, ugly carpet, a sign pointing left to 400–420. He didn't move. His hand had come out of his pocket and was resting on the brass rail, and his knuckles were white.
+The doors began to open. Behind them was his hallway, long and quiet, ugly carpet, a brass arrow pointing toward his room. He didn't move. His hand had come out of his pocket and was resting on the brass rail, and his knuckles were white.
 
 "This is me," he said.
 
@@ -99,11 +99,11 @@ He stepped out. The doors started to close. Through the narrowing gap I could se
 I put my hand out and stopped the door.
 
 It bumped against my palm and slid back open. He turned around. And I stood in the elevator with my hand on the door and the alarm starting to chirp, and seven more floors above me, and him four feet away in the hall, with Annie's printout in my other hand and Rafa's name on the second line.`,
-  textHot: `**HALLORAN — 1104. GARRITY — 412.**
+  textHot: `**HALLORAN — 11th floor. GARRITY — 4th floor.**
 
 I read the rooming list on the charter Sunday night and lay awake doing arithmetic. Seven floors. Two elevator banks. One fire stair I'd already looked up on the hotel map, and then hated myself for looking up.
 
-We'd agreed in Phoenix: nothing more while his contract was mine to decide. Plain words, adults. And then I'd lain in my bed with my whole body lit up like a switchboard and thought about his mouth until the sky went gray.
+The deal we'd made in Phoenix: no more while I held his contract in my hands. Plain words, adults. And then I'd lain in my bed with my whole body lit up like a switchboard and thought about his mouth until the sky went gray.
 
 San Diego didn't help.
 
@@ -117,7 +117,7 @@ That night I lay on top of the covers on eleven with the window open and the har
 
 Tuesday we won. He caught all nine and walked off with a hitch he'd hidden by the dugout steps. I watched him hide it and dug my nails into my palms.
 
-The lobby was full at eleven. I stood at the elevators with Annie's Seattle printout and kept my eyes on the doors. Behind me somebody laughed at the bar. A pitcher on the phone said *I know, babe, I'm sorry.* I read the first line of the printout four times. Bags out at seven. Bus at three-forty. I couldn't have told you what any of it meant.
+The lobby was full at eleven. I stood at the elevators with Annie's Seattle printout and kept my eyes on the doors. Behind me somebody laughed at the bar. A pitcher on the phone said *I know, babe, I'm sorry.* I read the first line of the printout four times. Bags at seven, bus straight after the game. I couldn't have told you what any of it meant.
 
 They opened. I got in and pressed eleven.
 
@@ -175,7 +175,7 @@ I couldn't breathe. My back was already against the wall. I hadn't noticed movin
 
 *4.*
 
-The bell dinged. The doors slid open on his hallway, long and empty, a sign pointing left to 400–420.
+The bell dinged. The doors slid open on his hallway, long and empty, the carpet ugly under the buzzing light.
 
 He didn't move. Neither did I. The doors stood open. The light buzzed.
 

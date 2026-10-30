@@ -16,7 +16,7 @@ I pulled my chair around. The columns ran off the edge of the screen. Games caug
 
 "What's the bad news first," I said.
 
-"He's thirty-six. His knees are thirty-six in catcher years, which is about a hundred and ten. He caught tonight, so he's at eighty. If he gets to a hundred and ten, his option kicks in, and you owe him eleven million dollars next year." She scrolled. "Pike thinks a hundred and ten is a cliff. Pike may be right."
+"Fifteen years behind the plate. In catcher years his knees are about a hundred and ten. He caught tonight, so he's at eighty. If he gets to a hundred and ten, his option kicks in, and you owe him eleven million dollars next year." She scrolled. "Pike thinks a hundred and ten is a cliff. Pike may be right."
 
 "And the good news."
 
@@ -84,7 +84,7 @@ He was quiet. His hand was still on my jaw.
 
 "It's going to be terrible," I agreed.
 
-He picked up the ice. He walked backward two steps, looking at me, and then he turned and went to the stairwell, and I stood in the hall full of anchors and touched my mouth like it belonged to somebody else.`,
+He picked up the ice. He walked backward two steps, looking at me, and then he turned and went to the stairwell, and I stood in the hall full of anchors and touched my mouth like it belonged to somebody else, and wanted it back on his already.`,
   textHot: `Annie's room had a deck, which is why we built the case there and not in mine.
 
 Tuesday, after the game, harbor black below, string lights buzzing over the railing. She put her laptop on the iron table and turned it to me.
@@ -95,7 +95,7 @@ The columns ran off the screen. Games caught, innings, runners thrown out, pitch
 
 "Bad news first."
 
-"Thirty-six. Eighty games after tonight. At a hundred and ten the option kicks in and you owe him eleven million next year. Pike thinks a hundred and ten is a cliff." She clicked to the second tab. "Good news. Every young arm on this staff is better throwing to him. Danny Ochoa's walks are down a third since May. That's a man sitting in the dirt talking a twenty-two-year-old out of his own head."
+"Fifteen years behind the plate. Eighty games after tonight. At a hundred and ten the option kicks in and you owe him eleven million next year. Pike thinks a hundred and ten is a cliff." She clicked to the second tab. "Good news. Every young arm on this staff is better throwing to him. Danny Ochoa's walks are down a third since May. That's a man sitting in the dirt talking a twenty-two-year-old out of his own head."
 
 I'm not a baseball person. I ran an office in Lisbon. I know what it looks like when one person is holding the whole place up and nobody's written it down.
 
@@ -135,7 +135,7 @@ He set the bucket on the carpet. He stepped in close enough that I could feel th
 
 I pulled him down by the shirt and kissed him.
 
-It started slow. It didn't stay slow. His other hand found the small of my back and pulled me in, and I made a sound into his mouth I'd never heard myself make, and he walked me back one step until my shoulders touched the wall. His whole body pressed along mine. I could feel exactly how much he wanted me, and he didn't hide it and didn't push it, just let me feel it while he kissed me like he'd been starving.
+It started slow. It didn't stay slow. His other hand spread low on my spine and drew me in, and I made a sound into his mouth I'd never heard myself make, and he walked me back one step until my shoulders touched the wall. His whole body pressed along mine. I could feel exactly how much he wanted me, and he didn't hide it and didn't push it, just let me feel it while he kissed me like he'd been starving.
 
 My hands were under the hem of his shirt, on his warm stomach, before I'd decided to put them there.
 
@@ -165,7 +165,7 @@ I lay on my back in the dark and typed **Go to sleep, Garrity** and deleted it, 
 
 **.** he sent back.
 
-I did not sleep at all.`,
+I did not sleep at all. I lay there wanting the fourth floor and its broken ice machine until the window went gray.`,
   choices: [
     { id: "scene7l", text: "Show Garrity the case you're building", textHot: "Show Garrity the case you're building, and keep the table between you" },
     { id: "scene7g", text: "Keep the case to yourself and write the rules down", textHot: "Keep the case to yourself and write the rules down, in ink" }

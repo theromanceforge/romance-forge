@@ -8,13 +8,13 @@ Forty thousand people went *ooh* in the dark.
 
 I've killed the lights on a lot of rooms. I've never had one killed on me without a warning. My hand went to the armrest. Then the first shell went up behind center field with a thump I felt in my teeth, and the sky opened up gold, and the whole crowd lit up with it, faces tipped back, mouths open.
 
-The visiting owner's seats were four rows up behind the third-base dugout. I was alone in them, Annie having gone to the clubhouse to deal with something involving a reliever and a rental car. The visitors had stayed out for the show, most of them, sprawled along the dugout steps with sunflower seeds, the way ballplayers watch anything free.
+The visiting owner's seats hung just above the third-base dugout. I was alone in them, Annie having gone to the clubhouse to deal with something involving a reliever and a rental car. The visitors had stayed out for the show, most of them, sprawled along the dugout steps with sunflower seeds, the way ballplayers watch anything free.
 
 He was at the rail. Right below me and to the left. Twenty feet. Cap off, sweat drying in his hair, his catcher's gear in a pile at his feet.
 
 I didn't look at him.
 
-That was the whole job now. Not looking. We'd agreed in Phoenix: nothing more, not while his contract was mine. And not looking was the part nobody tells you about. You can hold a line with your hands. Holding it with your eyes is harder. Eyes go where they want.
+That was the whole job now. Not looking. Phoenix had left us one rule, and nothing more meant nothing more. Not looking was the part nobody tells you about. You can hold a line with your hands. Holding it with your eyes is harder. Eyes go where they want.
 
 A red shell burst and hung and fell apart into sparks.
 
@@ -36,7 +36,7 @@ Ollie Brandt sat down in Annie's empty seat. He had his notebook in his lap and 
 
 "It's a fair six."
 
-Another shell went up. Blue this time. In the light of it I saw Garrity's face in profile, very still, looking straight out at center field. Not toward me. So carefully not toward me that it was almost a direction of its own.
+Another shell went up. Blue this time. In the light of it I saw Garrity's face in profile, set hard, looking straight out at center field. Not toward me. So carefully not toward me that it was almost a direction of its own.
 
 Ollie followed my eyes. He took another bite of hot dog. He chewed it.
 
@@ -72,7 +72,9 @@ The last shell broke and fell into nothing. The smoke drifted out over center fi
 
 Down at the rail, Garrity picked up his gear and walked down the steps into the dark of the dugout without turning his head even once.
 
-"Well?" Ollie said.`,
+"Well?" Ollie said.
+
+All I wanted was to get up and follow Garrity down those steps into the dark.`,
   textHot: `I'd spent nine innings watching him and pretending I wasn't.
 
 It's a particular kind of work. You fix your eyes on the batter, or the scoreboard, or the pitcher's hands, and you let the catcher sit at the edge of the frame where you can feel him without looking. Every time he dropped into his crouch I felt it. Every time he rose to throw the ball back, the long stretch of his back under the jersey, I felt that too. In the seventh he took a foul tip off the inside of his thigh and stood up slowly and walked it off in a little circle behind the plate, and I gripped my own knee so hard I left marks.
@@ -137,7 +139,9 @@ Down at the rail he gathered his gear and went down into the dugout without once
 
 Ollie's pen was still waiting over the page.
 
-"Well?" he said.`,
+"Well?" he said.
+
+I wanted to give him nothing at all and go find the man in the dugout.`,
   choices: [
     { id: "scene7i", text: "Text him what you can't say with Ollie watching", textHot: "Text him what you can't say with Ollie watching, every word of it" },
     { id: "scene7j", text: "Give Ollie a quote about the catcher, and only about the catcher", textHot: "Give Ollie a quote about the catcher, and only about the catcher" }

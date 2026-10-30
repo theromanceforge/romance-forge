@@ -10,7 +10,7 @@ The headline said: **NEW OWNER, OLD CATCHER.**
 
 Under it was the photo from Phoenix. Him and me in the hot dark, his head bent to mine, my face turned up. It wasn't sharp. It didn't need to be. Anybody in Bellwater who'd ever seen either of us would know.
 
-Ollie Brandt had written eleven hundred words. I read them sitting on the edge of the bed in a T-shirt with my heart going. They were careful. That was the worst part. He didn't call me anything ugly. He didn't call Garrity anything ugly. He laid out the contract and the option and the hundred and ten games like a man setting a table, and then he put the photo in the middle of it and let the whole town sit down. The last line said: *The club's front office did not respond to a request for comment. The catcher, reached by phone, said, "I don't talk about my personal life, Ollie. You know that. Go Rivets."*
+Ollie Brandt had written eleven hundred words. I read them cross-legged on the bed in a T-shirt with my heart going. They were careful. That was the worst part. He didn't call me anything ugly. He didn't call Garrity anything ugly. He laid out the contract and the option and the hundred and ten games like a man setting a table, and then he put the photo in the middle of it and let the whole town sit down. The last line said: *The club's front office did not respond to a request for comment. The catcher, reached by phone, said, "I don't talk about my personal life, Ollie. You know that. Go Rivets."*
 
 I laughed out loud, alone in the hotel room, which surprised me.
 
@@ -82,7 +82,7 @@ I looked at the stripe of light on the ceiling. Ollie wanted one sentence. Pike 
 
 "You could." He was quiet a second. "Or you could say nothing and let them all come to you, and make them say it first."
 
-I lay there feeling the rise and fall of him, and thought about which kind of owner I wanted to be.`,
+I lay there feeling the rise and fall of him, and thought about which kind of owner I wanted to be, and how soon I could pull him back under the sheet.`,
   textHot: `Ollie's story went up at 6:02 Monday morning, our off day. By 6:04 my phone was walking itself across the nightstand.
 
 Annie, first: **Don't read the comments. Read the story. Then call me.**
@@ -97,7 +97,7 @@ Annie, on the phone: "Pike's going to be very calm. Don't let him make you feel 
 
 At breakfast a big left-hander from the bullpen stopped at my table. "Ma'am. We don't care. Win games." He considered. "Also he's been in a better mood since June. Keep that up."
 
-I nearly cried into my eggs. The other reliever, a kid with a mustache he was clearly proud of, just nodded at me very seriously, like we'd signed a treaty, and followed his friend out.
+I nearly cried into my eggs.
 
 Garrity at ten: **Saw it. You okay?**
 
@@ -127,13 +127,17 @@ He stood and pulled me up and kissed me, and the coffee went cold on the desk.
 
 I pulled his shirt over his head in the bright morning. He was broad and scarred and real, a long pale line on one knee, a bruise blooming yellow on his ribs from some foul tip. I put my mouth on the bruise and he made a low sound like it hurt in a good way.
 
+"Does that hurt?"
+
+"Everything hurts in July," he said. "That's the first part that ever felt good."
+
 He undressed me slowly, like we had the whole off day, which we did. He laid me back across the bed in the stripe of sun and kissed his way down, and when his mouth found me he went slow and patient until I had both hands in his hair and couldn't say anything at all, only sounds, which he seemed to take as instructions.
 
 He came up over me, grinning, a little wrecked. "You were saying."
 
 "I wasn't saying anything. Get the condom, Garrity. Now."
 
-He did. He came into me slow, his weight on his forearms, his eyes on mine, and we both went still at the same moment like we'd hit something true.
+He did. He came into me slow, his weight on his forearms, his eyes on mine, and we held there, not moving, like we'd hit something true.
 
 "Okay?" he said, very low.
 
@@ -159,7 +163,7 @@ He reached over me to the desk, came back with the churro bag, and ate one lying
 
 Later the phone buzzed again. A voicemail this time. I put it on speaker without thinking. Pike's voice filled the room, smooth as a hotel lobby. *Just checking in. Nothing urgent. Let's find some time to talk about appearances.*
 
-Garrity lay very still beside me, listening, his hand flat on my stomach.
+Garrity listened beside me, his hand flat on my stomach.
 
 "Appearances," he said, when it ended.
 
@@ -167,7 +171,7 @@ Garrity lay very still beside me, listening, his hand flat on my stomach.
 
 "He means us." He turned his head on the pillow to look at me. "Whatever you do with it, Boss, I'm not going anywhere till you tell me to."
 
-I lay there listening to his heart and decided what kind of owner I wanted to be.`,
+I lay there listening to his heart, deciding what kind of owner I wanted to be, and wanting him again before I'd finished deciding.`,
   choices: [
     { id: "scene7m", text: "Give Ollie a quote yourself", textHot: "Give Ollie a quote yourself, from bed if you have to" },
     { id: "scene7n", text: "Say nothing and let the board come to you", textHot: "Say nothing and let the board come to you, one at a time" }

@@ -4,7 +4,7 @@ export default {
   title: "Public Hand",
   text: `After Phoenix, everybody had seen the signs.
 
-I'd made them from the rail. He'd answered. And whoever had been watching, the bench or the booth or both, had decided it was the best thing to happen to a losing summer. By the time we landed in San Diego, the broadcast had a name for it, Rail Watch, and the bench had a running tally on the whiteboard by the bat rack of how many times he looked up at the stands per inning. Monday it was nine. Somebody had drawn a little heart next to the nine.
+I'd made them from the rail, two fingers to my temple, then my palm turned up. *Come find me.* He'd answered. And whoever had been watching, the bench or the booth or both, had decided it was the best thing to happen to a losing summer. By the time we landed in San Diego, the broadcast had a name for it, Rail Watch, and the bench had a running tally on the whiteboard by the bat rack of how many times he looked up at the stands per inning. Monday it was nine. Somebody had drawn a little heart next to the nine.
 
 On Tuesday night, before the game, I stood at the rail by the visitors' dugout for batting practice in the evening sun. The bench guys lined up along the top step and watched me like I was a pitcher warming up.
 
@@ -40,7 +40,7 @@ That night he came to my room at the end of the hall on the eleventh floor with 
 
 "I mean it a little." I sat beside him. "I'm tired of being careful in a place where nobody's fooled."
 
-He turned his head and looked at me for a long moment.
+He turned his head and studied me.
 
 "Then can I stay?" he said. "Not sneak out at five. Stay. Come down to breakfast with you. Get on the bus."
 
@@ -86,10 +86,10 @@ I looked out the window at the freeway going by, and thought about Ollie Brandt,
 
 "You could." He squeezed my hand. "Or you could go back there and ask the old guys what it's costing them. Before they tell somebody else."
 
-The bus turned onto the airport road. I held his hand and thought about it.`,
+The bus turned onto the airport road. I held his hand and thought about it, and wanted Seattle, and a door that locked, and him on the other side of it.`,
   textHot: `After Phoenix, everybody had seen the signs.
 
-I'd made them from the rail; he'd answered; and the bench or the booth or both had decided it was the best thing to happen to a losing summer. By San Diego the broadcast called it Rail Watch, and the bench kept a tally on the whiteboard by the bat rack: how many times he looked up per inning. Monday, nine. Somebody had drawn a heart next to the nine.
+I'd made them from the rail, two fingers to the temple and then a palm turned up; he'd answered; and the bench or the booth or both had decided it was the best thing to happen to a losing summer. By San Diego the broadcast called it Rail Watch, and the bench kept a tally on the whiteboard by the bat rack: how many times he looked up per inning. Monday, nine. Somebody had drawn a heart next to the nine.
 
 Tuesday, during batting practice, the bench lined up on the top step to watch me at the rail.
 
@@ -109,7 +109,7 @@ Later came at eleven-forty. He knocked on my door on the eleventh floor with his
 
 "I'm tired of being careful in a place where nobody's fooled."
 
-He looked at me a long moment. "Then I don't want to sneak out at five. I want to stay. All night. I want to take you to breakfast and get on the bus with you. And right now I want you so badly I can't think. Tell me if that's too much."
+He was quiet a while. "Then I don't want to sneak out at five. I want to stay. All night. I want to take you to breakfast and get on the bus with you. And right now I want you so badly I can't think. Tell me if that's too much."
 
 "It's not too much. Take the ice off. Come here. I want all of it."
 
@@ -161,7 +161,7 @@ The older guys in the back had been quiet when the cheering started. I'd noticed
 
 "Or go ask the old guys what this is costing them," he said, "before they tell somebody else."
 
-I held his hand to the airport and thought about it.`,
+I held his hand to the airport and thought about it, his thumb moving over my knuckles, wanting the plane down so I could have him alone again.`,
   choices: [
     { id: "scene7m", text: "Give the city one sentence yourself before Ollie writes ten", textHot: "Give the city one sentence yourself before Ollie writes ten, his hand still in yours" },
     { id: "scene7p", text: "Ask the clubhouse leaders what this is costing them", textHot: "Ask the clubhouse leaders what this is costing them, and let him hear the answer" }

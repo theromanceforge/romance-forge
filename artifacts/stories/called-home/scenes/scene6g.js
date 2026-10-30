@@ -128,7 +128,7 @@ His hand didn't move. "Is that a real question?"
 
 Wednesday was the getaway day. A day game and a bus to the airport straight after, his bag and mine on the same cart. I thought about two days of two rules, of separate floors and an elevator with him in it, and how long that elevator ride already felt and it hadn't happened yet.
 
-I looked at the paper. I looked at his hand.`,
+I looked at the paper. I looked at his hand. I wanted to put both of mine in it.`,
   textHot: `Monday at four, the lobby bar was empty but for a bartender cutting limes and us.
 
 He had a club soda. I had an iced tea I wasn't drinking. Between us on the table, one sheet of hotel stationery with a blue sailboat printed at the top, and one pen. My knee was two inches from his under the table. I knew exactly how far it was. I could feel the heat of it.
@@ -235,7 +235,7 @@ I didn't ask. I put the paper in my pocket and stood up too fast, and he stood t
 
 "I know you know," he said. "That's what's going to make it hell."
 
-I went up to ten alone. I lay on top of the covers in my clothes with the rules in my fist and the air conditioner roaring, and thought about four. Six floors. A stairwell. Eleven seconds in an elevator. I thought about his knee against mine, and his voice saying *into your neck*, and I turned onto my stomach and pressed my face into the pillow and let myself want it, all of it, for one long minute. Then I made myself stop.
+I went up to ten alone. I lay on top of the covers in my clothes with the rules in my fist and the air conditioner roaring, and thought about four. Six floors. A stairwell. Eleven seconds in an elevator. I thought about his knee against mine, and his voice saying *into your neck*, and I turned onto my stomach and pressed my face into the pillow and let myself want it, all of it, for one whole minute. Then I made myself stop.
 
 At eleven my phone lit up. **Proposed rule three,** he'd written. **No texting after ten.**
 
@@ -247,7 +247,7 @@ I didn't answer. I read it nine times.
 
 Wednesday was getaway day. Two days. Two rules. Separate floors, the same bus, a charter where he'd sit six rows behind me and I'd feel every one of those rows.
 
-His knee was still against mine. I hadn't moved. Neither had he.`,
+I laid the phone on the pillow beside me, screen down, where his head should have been, and lay there wanting him so badly my knee still felt the heat of his.`,
   choices: [
     { id: "scene7g", text: "Make him sign them", textHot: "Make him sign them, and watch his hand while he does" },
     { id: "scene7h", text: "Break rule one before the getaway bus", textHot: "Break rule one before the getaway bus, and find out what he meant by hell" }
