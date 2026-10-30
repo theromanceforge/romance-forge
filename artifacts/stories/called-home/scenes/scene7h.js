@@ -6,7 +6,7 @@ export default {
 
 Thursday in Seattle tested it all day.
 
-The MRI was at seven, and it belonged to the trainers. The read came to me at noon through Annie, a page of careful maybes that said nothing for sure. She'd ordered a second one. At three-fifteen she sent me a photo from my father's office: a corkboard the length of the wall, covered in tour programs with my name circled. I looked at it until my eyes stung, and then I went to the game, because that was my job.
+The MRI was at seven, and it belonged to the trainers. The read came to me at noon through Annie, a page of careful maybes that said nothing for sure. She'd ordered a second one. At three-fifteen a photo came from her, shot inside my father's office: a corkboard the length of the wall, covered in tour programs with my name circled. I looked at it until my eyes stung, and then I went to the game, because that was my job.
 
 He sat out. Rafa caught. We won, 6–4, and Rafa got a hit in the eighth that sent the dugout over the rail, and Garrity was first up the steps to grab him.
 
@@ -24,7 +24,7 @@ I knew the knock. I opened it and he was standing in the hall in a hoodie, with 
 
 "That's not how floors work."
 
-"It's how they work tonight." He took a breath. "I just wanted to see if you were all right. Annie said she sent you something from his office. I didn't want you sitting up here with it alone."
+"It's how they work tonight." He took a breath. "I just wanted to see if you were all right. Annie told me what she sent you. I didn't want you sitting up here with it alone."
 
 I leaned on the door frame. I didn't step back to let him in. He didn't step forward.
 
@@ -74,7 +74,7 @@ He got into the elevator. The doors closed. Rafa stood there holding his pretzel
 
 I shut my door and leaned on it and laughed until I had to sit down, and then I stopped laughing.
 
-On Friday morning I went to the park early to walk the empty stands, which is what I do in a new building. He found me in the upper deck, three hundred feet from the field, sitting in the cheapest seat I could find with a coffee going cold. He sat down two seats away. Rule one didn't cover stadiums. We'd checked.
+On Friday morning I got to the park before anyone to walk the empty stands, which is what I do in a new building. He found me in the upper deck, three hundred feet from the field, sitting in the cheapest seat I could find with a coffee going cold. He sat down two seats away. Rule one didn't cover stadiums. We'd checked.
 
 "You've been looking at that picture," he said.
 
@@ -84,7 +84,7 @@ On Friday morning I went to the park early to walk the empty stands, which is wh
 
 I turned to him.
 
-"When our road trips crossed one of your tours and I had the night, I went," he said. "I sat up high, like this. Seats like this one. I brought him the program and the setlist and a picture of your rig, and the paper the next morning with the review marked up. Twenty-six shows. Ten years."
+"Ten years of road trips," he said. "Now and then one of them parked me in your town, on a night I wasn't catching. I'd sit up high. Seats like this one. Afterward I'd carry home the program, a song list, a snapshot of your rig, and the next morning's paper with the review circled. Twenty-six of them."
 
 "Why?"
 
@@ -92,12 +92,12 @@ I turned to him.
 
 The grounds crew was dragging the infield far below us, tiny men pulling a mat in a slow circle.
 
-Tomorrow the board would meet. Somebody in that room would find out about rule one eventually. Somebody always does.`,
+Tomorrow the board would meet. Somebody in that room would find out about rule one eventually. Somebody always does. I wanted it to be me who told them, and I wanted, first, one more minute in these cheap seats beside him.`,
   textHot: `We'd broken rule one in San Diego and put it back. A rule you put back is still a rule. That's what I kept telling myself.
 
-Thursday in Seattle tested it all day. The MRI was the trainers'. The read came through Annie at noon, careful maybes, a second one ordered. At three-fifteen she sent a photo from my father's office, a corkboard covered in tour programs with my name circled, and I stared at it until my eyes stung and then went to the game.
+Thursday in Seattle tested it all day. The MRI was the trainers'. Annie had the read at noon: all hedges, and another scan booked. Then the photo at three-fifteen, my father's wall papered with my programs, and I stared at it until my eyes stung and then went to the game.
 
-He sat. Rafa caught. I watched the game from the visiting owner's seats and watched him more. He stood at the dugout rail in his warm-up jacket all night, forearms on the padding, and every time he leaned forward to yell something at the field the jacket pulled tight across his back, and every time I caught myself staring I looked at the scoreboard like it had said something interesting.
+He sat. Rafa caught. I watched the game from the seats behind the visitors' dugout and watched him more. He stood at the rail in his warm-up jacket all night, forearms on the padding, and every time he leaned forward to yell something at the field the jacket pulled tight across his back, and every time I caught myself staring I looked at the scoreboard like it had said something interesting.
 
 In the fifth he looked up. Just once. Straight at me, across forty feet of air and a railing and a rule.
 
@@ -131,7 +131,7 @@ He nodded. His eyes dropped to my mouth and came back up, slow, and stayed on mi
 
 I gripped the door frame so hard it hurt.
 
-"This is costing me too," I said. "Every night. I lie there and think about you two floors down and I can't breathe right. Don't think it's easy because I'm the one who wrote it down."
+"This is costing me too," I said. "Every night. I lie there and think about you a few floors down and I can't breathe right. Don't think it's easy because I'm the one who wrote it down."
 
 "I don't." He let out a breath. "I know exactly what it costs. I do the math in the dark."
 
@@ -165,7 +165,7 @@ Friday morning I went to the park early and sat in the very top row of the upper
 
 "All night."
 
-"The handwriting on the dates is mine." He looked down at the tiny field. "When our trips crossed your tours and I had the night, I went. Seats like these. Program, setlist, a picture of your rig, the paper next morning with a sentence about you marked in pen. Twenty-six shows. Ten years."
+"The handwriting on the dates is mine." He looked down at the tiny field. "Any off night that landed me in a town where you were lighting a show, I bought a seat. Up here, mostly. I'd haul home the program and setlist, a blurry shot of the rig, and the paper the next morning with a sentence about you marked in pen. Twenty-six times in ten years."
 
 "Why?"
 
@@ -173,7 +173,7 @@ Friday morning I went to the park early and sat in the very top row of the upper
 
 Far below, the grounds crew dragged the infield in slow circles. The empty seats ran down to the field in long blue rows, and I tried to picture him alone in one like this in Cleveland, in Toronto, waiting for my lights to come up, and couldn't, and then could.
 
-The board met tomorrow. Somebody would find out about rule one eventually. Somebody always does.`,
+The board met tomorrow. Somebody would find out about rule one eventually. Somebody always does. I sat two seats from him and wanted to close the gap so badly that the empty seat between us felt like a third person.`,
   choices: [
     { id: "scene8h", text: "Tell the board before somebody else does", textHot: "Tell the board before somebody else does, with your chin up" },
     { id: "scene8i", text: "Take your father's seat on the charter and don't look back", textHot: "Take your father's seat on the charter and don't look back at him" }

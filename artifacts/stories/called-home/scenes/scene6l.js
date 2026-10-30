@@ -16,13 +16,13 @@ I pulled my chair around. The columns ran off the edge of the screen. Games caug
 
 "What's the bad news first," I said.
 
-"Fifteen years behind the plate. In catcher years his knees are about a hundred and ten. He caught tonight, so he's at eighty. If he gets to a hundred and ten, his option kicks in, and you owe him eleven million dollars next year." She scrolled. "Pike thinks a hundred and ten is a cliff. Pike may be right."
+"Fifteen years behind the plate. In catcher years his knees are about a hundred and ten. He caught tonight, so he's at eighty. If he gets to a hundred and ten, his option kicks in, and you owe him thirteen million dollars next year." She scrolled. "Pike thinks a hundred and ten is a cliff. Pike may be right."
 
 "And the good news."
 
 She clicked over to the second tab. "Look at the young pitchers. Every one of them is better throwing to him. Not a little. A lot. Danny Ochoa's walks are down by a third since May. That's not luck. That's a man sitting in the dirt talking a twenty-two-year-old through his own head."
 
-I looked at the numbers. I'm not a baseball person. I'm a person who ran an office in Lisbon and knows what it looks like when one employee is holding the whole place up and nobody's written it down.
+I looked at the numbers. I'm not a baseball person. I'm a person who lit a six-night run in Lisbon and knows what it looks like when one crew member is holding the whole rig up and nobody's written it down.
 
 "Rafa," I said.
 
@@ -95,9 +95,9 @@ The columns ran off the screen. Games caught, innings, runners thrown out, pitch
 
 "Bad news first."
 
-"Fifteen years behind the plate. Eighty games after tonight. At a hundred and ten the option kicks in and you owe him eleven million next year. Pike thinks a hundred and ten is a cliff." She clicked to the second tab. "Good news. Every young arm on this staff is better throwing to him. Danny Ochoa's walks are down a third since May. That's a man sitting in the dirt talking a twenty-two-year-old out of his own head."
+"Fifteen years behind the plate. Eighty games after tonight. At a hundred and ten the option kicks in and you owe him thirteen million next year. Pike thinks a hundred and ten is a cliff." She clicked to the second tab. "Good news. Every young arm on this staff is better throwing to him. Danny Ochoa's walks are down a third since May. That's a man sitting in the dirt talking a twenty-two-year-old out of his own head."
 
-I'm not a baseball person. I ran an office in Lisbon. I know what it looks like when one person is holding the whole place up and nobody's written it down.
+I'm not a baseball person. I lit a show in Lisbon once that stayed up because one rigger held it together. I know what it looks like when one person is holding the whole thing up and nobody's written it down.
 
 "Rafa?"
 

@@ -2,7 +2,7 @@ export default {
   id: "scene7c",
   layer: 7,
   title: "Frank's Corkboard",
-  text: `In San Diego I'd asked him a question about my father, and he'd looked at me for a long moment and said, "Seattle. Ask me again in Seattle." I hadn't known what Seattle had to do with anything.
+  text: `In San Diego I'd asked him a question about my father, and he'd gone quiet and then said, "Seattle. Ask me again in Seattle." I hadn't known what Seattle had to do with anything.
 
 Thursday morning, at five-forty, with the rain on the window like gravel, he got up to go meet the trainers. He sat on the edge of the bed tying his shoes in the gray light.
 
@@ -14,7 +14,7 @@ Thursday morning, at five-forty, with the rain on the window like gravel, he got
 
 I didn't. I lay there and listened to the door click and the elevator ding down the hall, and thought about how a body can be in a room and still feel like it's leaving.
 
-The read came through Annie at noon, careful and hedged, nothing that said done and nothing that said fine. She was ordering a second one. I said thank you and meant it and went back to my room and sat on the floor by the window with my back against the bed.
+The read came through Annie at noon, careful and hedged, nothing that promised and nothing that ruled out. She was ordering a second one. I said thank you and meant it and went back to my room and sat on the floor by the window with my back against the bed.
 
 At three-fifteen she sent the photo.
 
@@ -56,7 +56,7 @@ The rain filled up the room.
 
 "Why didn't he just ask me?"
 
-"He was too proud." He looked up. "And by the time he wasn't, he thought it was too late. He didn't know how to say he'd been watching. So he had me watch for him."
+"He'd built his whole life on never asking." He looked up. "And by the time he wasn't, he thought it was too late. He didn't know how to say he'd been watching. So he had me watch for him."
 
 I turned the phone over and looked at the wall again. Kansas City. Cleveland. Toronto. Twenty-six times my father had stood in front of this board with a cup of coffee, in a locked room, reading about my lights.
 
@@ -72,7 +72,7 @@ He stood up, slowly. "I'll go. You should have this one by yourself."
 
 He nodded once and went out.
 
-Tomorrow we flew home. Saturday at eleven the board would sit down in the conference room next to my father's office, ten steps from that wall.`,
+Tomorrow we flew home. Saturday at eleven the board would sit down in the conference room next to my father's office, ten steps from that wall. I sat in the armchair and wanted him to knock again, and wanted to have sent him away, and couldn't make the two wants agree.`,
   textHot: `In San Diego I'd asked him something about my father, and he'd said, "Ask me again in Seattle."
 
 Thursday, five-forty a.m., rain on the window like gravel. He was supposed to be getting up for the trainers. Instead he was lying on his side in my bed with his hand moving slowly up the inside of my thigh.
@@ -89,7 +89,7 @@ He didn't. He kissed me slow and lazy while his fingers found me, unhurried, lik
 
 He reached, tore, came back, and slid into me from behind, both of us on our sides, his arm around my waist and his breath in my ear. It was slow and deep and almost silent, the bed barely moving. He pressed his palm low on my stomach and I came gripping his forearm, shaking, and he held me through it and followed with his face pressed into the back of my neck.
 
-At six he sat on the edge of the bed tying his shoes.
+At six he was dressed, crouched by the bed, tying his shoes.
 
 "Ask me again," he said, not turning around. "Tonight. I mean it."
 
@@ -135,7 +135,7 @@ Rain filled the room.
 
 "Why didn't he ask me?"
 
-"Too proud. Then he thought it was too late. So he had me watch for him."
+"Stubborn as a fence post. Then he thought it was too late. So he had me watch for him."
 
 I looked at the photo. Twenty-six times my father had stood alone in a locked room in front of that wall.
 
@@ -151,7 +151,7 @@ He nodded and went.
 
 I sat up until two with the lamp on, zooming in on one program at a time. Cleveland. Toronto. A little theater in Boise I'd forgotten I ever lit. Under every date, his square capitals. Under every capital, a night he could have spent asleep.
 
-Saturday at eleven the board would sit down next door to that wall.`,
+Saturday at eleven the board would sit down next door to that wall. I turned off the lamp at last and lay there wanting him back in that desk chair, and then wanting him a lot closer than the chair.`,
   choices: [
     { id: "scene8c", text: "Hold the meeting in your father's office, under the corkboard", textHot: "Hold the meeting in your father's office, under the corkboard, with every program still pinned" },
     { id: "scene8d", text: "Tell him what the corkboard means to you before you land", textHot: "Tell him what the corkboard means to you before you land, even if it comes out wrong" }

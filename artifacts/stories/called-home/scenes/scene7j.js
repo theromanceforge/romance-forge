@@ -4,7 +4,7 @@ export default {
   title: "Ollie's Question",
   text: `Ollie Brandt asked for ten minutes on Friday afternoon, and I gave him ten minutes in the hotel coffee shop, because saying no to Ollie was a story too.
 
-He came in out of the rain with his collar up and his notebook dry inside his coat. Forty-five years old, a decade covering the Lamps, and as far as I knew he'd never written a cheap sentence about anybody. That was what scared me. A cheap sentence you could laugh off.
+He came in out of the rain with his collar up and his notebook dry inside his coat. Years on the Lamps beat, and as far as I knew he'd never written a cheap sentence about anybody. That was what scared me. A cheap sentence you could laugh off.
 
 He ordered tea. He set a small recorder on the table between us and pressed the button and looked at me to make sure I'd seen it.
 
@@ -52,7 +52,7 @@ He paid for my coffee, which he wasn't supposed to do, and left.
 
 The rain was still going at five. I went down to the ballpark early and walked the long concrete tunnel under the stands, because it was the only quiet place I knew in Seattle. Halfway along it I found Garrity sitting on an equipment trunk, in his practice clothes, taping his own wrist.
 
-"Rafa's catching again tonight," he said. "Me, tomorrow. Back home."
+"I'm back in there tonight," he said. "Trainers signed off. Rafa gets the bench."
 
 "I just did Ollie."
 
@@ -60,17 +60,17 @@ He stopped taping. "And?"
 
 "I told him the truth. Part of it. That I know where the line is and I won't vote on you if I can't hold it."
 
-He went still. Then he nodded, as if he'd expected it. As if it was the thing he'd have said.
+He stopped moving. Then he nodded, as if he'd expected it. As if it was the thing he'd have said.
 
-"I have to tell you something," he said, "before Ollie finds it. Before anybody tells it a worse way. It's not about the knee."
+"Then I owe you something," he said, "before Ollie digs it up, or somebody tells it uglier. It's not about the knee."
 
 He took out his phone and turned the screen toward me. A photo of a long corkboard in an office. Tour programs, two dozen of them, pinned edge to edge. On every one, a circle around *Lighting Design — Halloran.*
 
-"Your father's office," he said. "Fourth floor. The dates are my handwriting."
+"Your father's office," he said. "The dates are my handwriting."
 
 I didn't take the phone. I couldn't.
 
-"When we were on the road somewhere you were working, and I had a night, I went. Top row. I brought him the program and the setlist and a picture of the lights, and the paper the next day. Twenty-six times. He couldn't go, so I went for him." He looked at the tape in his hand. "I should have told you the first week. I didn't know how."
+"Ten years. If the road and your tour put us in the same city and I wasn't playing, I'd buy a seat up under the roof. He got the program from me the next day, and the set, and a picture of your rig, and whatever the paper said. Twenty-six. He couldn't make himself walk in, so I walked in for him." He looked at the tape in his hand. "I owed you that in July. I didn't know how to start."
 
 Somewhere above us, people were finding their seats. The concrete hummed with them.
 
@@ -80,10 +80,10 @@ Somewhere above us, people were finding their seats. The concrete hummed with th
 
 I sat down on the trunk next to him, not touching. Neither of us said anything else. We sat there until the tunnel started filling with noise and a clubhouse attendant came by pushing a cart of towels and looked at us and kept going.
 
-Tomorrow at eleven there'd be a board, and Pike, and a vote. I could carry Pike's own numbers into that room and make them speak. Or I could ask the man beside me what he'd do, if it were his call and not mine.`,
+Tomorrow at eleven there'd be a board, and Pike, and a vote. I could carry Pike's own numbers into that room and make them speak. Or I could ask the man beside me what he'd do, if it were his call and not mine. I sat close enough to feel the warmth off his arm and wanted, very much, to lean the last inch.`,
   textHot: `Ollie Brandt asked for ten minutes Friday afternoon, and I gave him ten minutes in the hotel coffee shop, because saying no to Ollie was a story too.
 
-He came in out of the rain with his notebook dry inside his coat. Forty-five, a decade covering the Lamps, and he'd never written a cheap sentence about anybody. That scared me more than a cheap sentence would have.
+He came in out of the rain with his notebook dry inside his coat. Years on the Lamps beat, and he'd never written a cheap sentence about anybody. That scared me more than a cheap sentence would have.
 
 He set a small recorder between us and pressed the button.
 
@@ -107,7 +107,7 @@ Attendance. The roof, and whether my father ever wanted one. I said he thought r
 
 He let that sit. Then, gently: "I've heard things from Phoenix. That the new owner and the catcher are close."
 
-The milk steamer hissed behind the counter. Under the table my knees pressed together, hard, because the first thing my body did when anyone said *close* about him was remember exactly how close: his mouth an inch from mine in a dark hallway, his thumb on the inside of my wrist, the way he said *Boss* low enough to be a hand on my back.
+The milk steamer hissed behind the counter. Under the table my knees pressed together, hard, because the first thing my body did when anyone said *close* about him was remember exactly how close: his mouth on mine in the Phoenix dark, his thumb on the inside of my wrist, the way he said *Boss* low enough to be a hand on my back.
 
 There were two easy answers, and both were lies.
 
@@ -125,7 +125,7 @@ At five I walked the long concrete tunnel under the stands, the only quiet place
 
 "I just did Ollie," I said. "I told him I know where the line is. That I won't vote on you if I can't hold it."
 
-He stopped taping. He looked at me for a long moment, and his eyes went once to my mouth and away, like a man touching a stove to see if it's still hot.
+He stopped taping. He looked at me, and his eyes went once to my mouth and away, like a man touching a stove to see if it's still hot.
 
 "Good," he said roughly. "That's good. That's the right thing." He pressed the tape down with his thumb, slow. "I'd like it on the record that I'm sitting here wanting to put my hands on you anyway."
 
@@ -133,7 +133,7 @@ He stopped taping. He looked at me for a long moment, and his eyes went once to 
 
 "Off the record," he said, "it's all I think about."
 
-I didn't move. Neither did he. The space between the trunk and my shoes felt like a held breath, and I stood in it until a clubhouse attendant came by pushing a cart of towels and the breath broke. I went up to my seat. He went in to watch Rafa catch.
+I didn't move. Neither did he. The space between the trunk and my shoes felt like a held breath, and I stood in it until a clubhouse attendant came by pushing a cart of towels and the breath broke. I went up to my seat. He went in to put his gear on.
 
 We lost, 5–2. I don't remember any of it.
 
@@ -147,7 +147,7 @@ Garrity came and sat two seats down from me, his leg straight out, and for a whi
 
 He turned his phone toward me. A long corkboard in an office. Two dozen tour programs pinned edge to edge, a circle on every one around *Lighting Design — Halloran.*
 
-"Your father's office. The dates are my handwriting. When we were on the road somewhere you were working and I had a night, I went. Top row. Program, setlist, a picture of the lights, the paper. Twenty-six times. He couldn't go, so I went for him. I should have told you the first week."
+"Your father's office. Those dates are mine. Whenever I had a free night in a city where you were lighting a show, I sat in the last row. He'd get the program out of it, a setlist, a picture of your rig, the review. Twenty-six. He couldn't stand to walk in himself. So I did it for him. You should have heard this from me weeks ago."
 
 All the heat went out of me at once, and something steadier came in.
 
@@ -159,7 +159,7 @@ I didn't cry. I sat in a plastic airport chair under the white lights and looked
 
 At one, the gate agent called the flight.
 
-In ten hours there'd be Pike, and a board, and a vote. I could carry Pike's own numbers into that room. Or I could ask the man beside me what he'd do, if it were his call.`,
+In ten hours there'd be Pike, and a board, and a vote. I could carry Pike's own numbers into that room. Or I could ask the man beside me what he'd do, if it were his call. On the jet bridge his hand brushed my back, once, and I wanted it to stay there all the way home.`,
   choices: [
     { id: "scene8j", text: "Bring Pike's own numbers into the meeting", textHot: "Bring Pike's own numbers into the meeting and make them say what he won't" },
     { id: "scene8k", text: "Ask Garrity what he'd do if it were his call", textHot: "Ask Garrity what he'd do if it were his call, and watch his face when he answers" }

@@ -6,7 +6,7 @@ export default {
 
 The MRI was at seven in the morning, across the city, in a building I never saw. The read came to me through Annie at noon in four careful sentences that said nothing for sure. She was ordering a second read and pushing to get it Saturday. At three-fifteen she sent me a photo from my father's office, a corkboard covered in tour programs, and I looked at it until my eyes burned and then put my phone in my bag and zipped the bag shut like that would keep it in there.
 
-Also in the bag: a manila folder with **CUEVAS, R.** on the tab. Rafa's numbers. Annie had printed them for me in San Diego. Throwing, blocking, framing, how pitchers did with him behind the plate. They were good. They were better than good for twenty-four. I'd read them three times on the plane.
+Also in the bag: a manila folder with **CUEVAS, R.** on the tab. Rafa's numbers. Annie had printed them for me in San Diego. Throwing, blocking, framing, how pitchers did with him behind the plate. They were good. They were better than good for a backup. I'd read them three times on the plane.
 
 So I sat in the visiting owner's seats under the closed roof, with the rain drumming on it so loud it sounded like the whole sky was clapping, and a folder full of the future in my lap.
 
@@ -54,7 +54,7 @@ He found me in the tunnel under the stands, by the door to the visitors' clubhou
 
 I stood there holding the coffee.
 
-"I bought a ticket whenever a road trip crossed one of your tours and I had a night free," he said. "Cheap seats. I brought him back the program. The setlist. A picture of the lights. Twenty-six shows." He shrugged, too casually, like a man who'd practiced the shrug. "He'd sooner have eaten the board than asked you himself. So he asked me. It wasn't a big thing."
+"If we had an off night in a city you were lighting, I'd go," he said. "Nosebleeds. Afterward I'd mail him the program, or a setlist if a stagehand was feeling generous, or a photo of your rig. Twenty-six of those." He shrugged, too casually, like a man who'd practiced the shrug. "He'd sooner have eaten the board than asked you himself. So he asked me. It wasn't a big thing."
 
 "Garrity." My voice came out strange. "That's ten years."
 
@@ -64,7 +64,7 @@ He went. I stood in the tunnel with the coffee and the mist coming in from the f
 
 My phone buzzed. Annie: **Second read could be tomorrow if you sign off on the rush fee. Want it?**
 
-Tomorrow we landed at five in the morning. My father's office was right next door to the board room.`,
+Tomorrow we landed at five in the morning. My father's office was right next door to the board room, and I wanted to stand in front of that wall before anyone else could tell me what it meant.`,
   textHot: `The trainers gave him Thursday off. That's the polite way of saying they took it.
 
 The MRI at seven was theirs. The read came through Annie at noon, four careful sentences that promised nothing. She was ordering a second one, pushing for Saturday. At three-fifteen she sent a photo of a corkboard in my father's office, covered in tour programs, and I put the phone in my bag and zipped it like that would hold it.
@@ -77,13 +77,13 @@ At five he texted from the trainers' room, where I'd never set foot and never wo
 
 **Don't text the owner from the trainers' room.**
 
-**Owner started it,** he wrote, which was a lie, and I sat on my bed grinning at a phone with my father's wall still on it two swipes back.
+**Owner started it,** he wrote, which was a lie, and I sat on my bed grinning at my phone like a teenager.
 
-Also in the bag: a folder labeled **CUEVAS, R.** Rafa's numbers. Throwing, blocking, how pitchers did with him behind the plate. Good. Very good for twenty-four.
+Also in the bag: a folder labeled **CUEVAS, R.** Rafa's numbers. Throwing, blocking, how pitchers did with him behind the plate. Good. Very good for a backup.
 
 Under the closed roof the rain drummed like the whole sky clapping. Garrity stood at the dugout rail in his warm-up jacket, arms folded on the padding. That stance means *I'm useful, don't look at me.*
 
-I looked at him anyway. I couldn't help it. The jacket pulled across his shoulders when he leaned. I'd had my mouth on those shoulders at six that morning, before the trainers came for him.
+I looked at him anyway. The jacket pulled across his shoulders when he leaned. I'd had my mouth on those shoulders at six that morning, before the trainers came for him.
 
 In the third Rafa threw out a runner at second, flat and hard. In the seventh he did it again. Garrity clapped twice, loud.
 
@@ -101,7 +101,7 @@ He came to my room after midnight and lay on top of the covers in his clothes, o
 
 "Good. Someone should."
 
-I lay down beside him and put my hand flat on his chest, over his heart. Not a stop. Just there.
+I lay down beside him and rested my palm over his heart. Not a stop. Just there.
 
 "I don't want to talk about him," I said. "I want to take your mind off every inning of that. Let me. You don't have to do anything. Just lie there and let me."
 
@@ -115,7 +115,7 @@ I undressed him slowly, piece by piece, careful of the sleeve on his knee withou
 
 "Come here," he said. "I want you on me. Please."
 
-I rolled the condom on and sank down onto him, and we both went still, and the rain filled the room. Then I moved. He held my hips and let me set the pace, watching my face like he was learning a new pitcher, and every time I found the spot that made me gasp he said, "That one. Again," and I did it again until I shook apart on top of him, and he followed a breath later with a sound I felt more than heard.
+I rolled the condom on and sank down onto him, and neither of us moved, and the rain filled the room. Then I moved. He held my hips and let me set the pace, watching my face like he was learning a new pitcher, and every time I found the spot that made me gasp he said, "That one. Again," and I did it again until I shook apart on top of him, and he followed a breath later with a sound I felt more than heard.
 
 After, he lay with his arm flung across me and his breathing slowing down.
 
@@ -139,7 +139,7 @@ He found me in the tunnel by the visitors' clubhouse with a black coffee for me 
 
 I held the coffee.
 
-"When a road trip crossed one of your tours and I had a night, I bought a ticket. Cheap seats. Program, setlist, a picture of the lights. Twenty-six shows." A shrug that looked practiced. "He'd never have asked you himself. So he asked me. It wasn't a big thing."
+"Off nights, if you happened to be lighting a show in the same town, I'd buy a seat way up in the rafters. Then I'd send your dad the program, a setlist, a shot of the rig. Twenty-six times." A shrug that looked practiced. "He'd never have asked you himself. So he asked me. It wasn't a big thing."
 
 "That's ten years."
 
@@ -149,7 +149,7 @@ He went. I stood there with the mist coming in and my father's whole wall standi
 
 Annie texted: **Second read could be tomorrow if you sign off on the rush fee. Want it?**
 
-We'd land at five in the morning. His office was right next door to the board room.`,
+We'd land at five in the morning. His office was right next door to the board room. I wanted that wall in front of me, in person, before the vote got anywhere near it.`,
   choices: [
     { id: "scene8b", text: "Tell Annie you won't vote without a second read", textHot: "Tell Annie you won't vote without a second read, and sign off on the rush" },
     { id: "scene8c", text: "Go straight to your father's office when you land", textHot: "Go straight to your father's office when you land, before anyone's awake" }

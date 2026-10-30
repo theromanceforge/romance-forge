@@ -20,7 +20,7 @@ I sat down on the edge of the bed with it in my hands.
 
 The MRI was at seven, across the city, and it wasn't mine. I'd decided that before we ever left Bellwater. So I did what I could do, which was nothing, very hard, for five hours. I answered email. I read Rafa's numbers again. I watched the rain come down on the water and a ferry go back and forth like a slow shuttle on a loom.
 
-At noon Annie brought me the read in the lobby café. It was a careful page of maybes. Wear, some swelling, a phrase about age. Nothing that said done. Nothing that said fine. She'd ordered a second read from our own people and it would be back by Sunday.
+At noon Annie brought me the read in the lobby café. It was a careful page of maybes. Wear, some swelling, a phrase about age. No promises either way. She'd ordered a second read from our own people and if they hurried it could be back by Saturday.
 
 "How are you holding up?" she said.
 
@@ -38,7 +38,7 @@ I looked at it until the screen went dark on its own.
 
 At three-forty he texted me. First time all day.
 
-**Annie said she sent you something from his office. Can I come find you? Lobby. Not your floor.**
+**Annie told me about the photo. Can I come find you? Lobby. Not your floor.**
 
 We met in the hotel library, which was a room off the lobby with two leather chairs and a shelf of books nobody had ever read, and rain on a tall window. He sat in one chair and I sat in the other, with a low table between us and the door open to the lobby. Rule one. He didn't even look at my side of the table.
 
@@ -62,15 +62,15 @@ He nodded slowly. He looked at the rain.
 
 The rain went on against the tall window.
 
-"Every time the team was on the road in a city where you were touring," he said, "and I had a night off, I went. One ticket, top row. I'd get the program after. The setlist, if a stagehand would give it to me. I'd take a picture of the rig on my phone. The next morning I'd buy the paper and look for a line about the lights, and underline it." He put his hand back on the arm of the chair. "Then I'd bring it all back to your father."
+"Some road trips, your tour and ours landed in the same city," he said. "If I had the night, I bought one ticket, highest row they'd sell. I picked up a program on the way out, talked a roadie out of a setlist now and then, snapped your rig on my phone. Morning after, I'd go through the local paper for whatever they said about the lights." He put his hand back on the arm of the chair. "All of it went on your father's desk."
 
 "Why?"
 
-"Because he asked me. Not at first. The first time I went on my own, because I was curious. I brought him the program as a joke. He didn't laugh. He just asked me when we'd be in Chicago next." He was quiet a moment. "He couldn't call you. He'd missed too much. He thought you'd hang up. So I went and sat in the dark and watched your lights for him, and he pinned them up where nobody could see."
+"He asked. Not at first. The first time was me being nosy about Frank's kid. I tossed the program on his desk thinking he'd grin. He went quiet instead, and then he wanted to know when we'd be in Chicago next." He was quiet a moment. "He couldn't call you. He'd missed too much. He thought you'd hang up. So I went and sat in the dark and watched your lights for him, and he pinned them up where nobody could see."
 
 I couldn't speak.
 
-"Ten years," he said. "I'm sorry I didn't tell you in April. It wasn't mine to tell, and then he was gone, and it was on me anyway."
+"Ten years," he said. "I'm sorry I didn't tell you in April. It wasn't mine to tell, and then we buried him, and it was mine anyway."
 
 I looked down at the sheet of stationery still in my bag, folded in half, his name on it in that same square hand. I hadn't noticed before. The same hand that had dated every night of my career on my father's wall.
 
@@ -86,7 +86,7 @@ He stood up, careful of the knee, and went to the door. He stopped there with hi
 
 "Saturday you're going to be in that building," he said. "The board room is right next door to his office. I just didn't want you walking past that door not knowing what was behind it."
 
-He went back out to the lobby. I sat in the leather chair with the photo on my phone and the rules in my bag, and the rain doing what it does in Seattle, which is never stop.`,
+He went back out to the lobby. I sat in the leather chair with the photo on my phone and the rules in my bag, and the rain doing what it does in Seattle, which is never stop. I wanted to go out after him into that lobby. Rule one said I could. Everything else in me said wait.`,
   textHot: `Thursday morning there was a sheet of hotel stationery under my door.
 
 The page from San Diego, little sailboat at the top, coffee ring in the corner. Our rules in my handwriting. *1. No hotel floors but your own. 2. No first names.* And under them, in blue pen, square and pressed hard:
@@ -97,7 +97,7 @@ I sat on the bed holding it and wanted him so badly I had to press the paper fla
 
 He'd stood outside my door at six in the morning to slide it under. He'd been right there. One sheet of paper and a few inches of wood between us, and the rule he'd just signed.
 
-I lay back across the bed with the page on my chest and let myself think about it for exactly one minute. His hands. His mouth on mine in Phoenix, or in a hallway full of anchors; wherever it had been, I could still feel it. The heat of him through a T-shirt. How he'd say *Boss* if I opened the door right now, low, like a question he already knew the answer to.
+I lay back across the bed with the page on my chest and let myself think about it for exactly one minute. His hands. His mouth on mine, the one time we'd let it happen. I could still feel it. The heat of him through a T-shirt. How he'd say *Boss* if I opened the door right now, low, like a question he already knew the answer to.
 
 One minute. Then I got up and put the rules in my bag and went to take a shower so cold it hurt.
 
@@ -145,11 +145,11 @@ The hotel library was two leather chairs and a shelf of unread books off the lob
 
 The rain went on.
 
-"When we were on the road in a city where you were touring and I had a night, I went. Top row. Program after, setlist if a stagehand would part with it, a picture of the rig. Next morning I'd take a pen to the sentence about your lights in the paper. Then I'd bring it all back to him."
+"If our schedule and your tour hit the same city on a night I wasn't playing, I'd go. Highest row. I'd pick up a program, sweet-talk a roadie for a setlist, snap the lighting rig on my phone. Next morning I'd hunt through the paper for anything about your lights and mark it. All of it went to him."
 
 "Why?"
 
-"First time, I was curious. I gave him the program as a joke. He didn't laugh. He asked me when we'd be in Chicago next." A pause. "He'd missed too much. He thought you'd hang up. So I sat in the dark and watched your lights for him, and he pinned them where nobody could see."
+"First time I was just nosy. I dropped the program on his desk to get a rise out of him. He went quiet and asked when we'd be in Chicago next." A pause. "He'd missed too much. He thought you'd hang up. So I sat in the dark and watched your lights for him, and he pinned them where nobody could see."
 
 I couldn't speak.
 
@@ -167,7 +167,7 @@ He stood, careful of the knee, and stopped at the door.
 
 He went back out into the lobby without looking back, which I understood. I'd have done the same.
 
-I sat in the leather chair a long time with the photo on my phone and the rules in my bag and the rain that never stops in Seattle running down the tall glass, and I didn't know which of the two weighed more.`,
+I sat in the leather chair a long time with the photo on my phone and the rules in my bag and the rain that never stops in Seattle running down the tall glass, and I didn't know which of the two weighed more. I only knew which one I wanted my hands on.`,
   choices: [
     { id: "scene8g", text: "Go into the meeting with the rules folded in your bag", textHot: "Go into the meeting with the rules folded in your bag, his signature against your hip" },
     { id: "scene8h", text: "Put the rules in front of the board yourself", textHot: "Put the rules in front of the board yourself, and say what they cost" }

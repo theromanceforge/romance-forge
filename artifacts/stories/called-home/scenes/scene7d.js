@@ -4,7 +4,7 @@ export default {
   title: "Knock",
   text: `By Thursday night in Seattle I'd gotten good at it. That was the part that scared me.
 
-The read had come through Annie at noon, careful and foggy, and she was ordering a second. The photo from my father's office had come at three-fifteen, a corkboard full of tour programs I hadn't opened my mouth about to anyone. He'd sat out the game. Rafa had caught. We'd won. And at eleven-fifty he was in my shower, singing something off-key about a truck, and I was sitting on the bed in a hotel robe eating the last of a bag of airport almonds and feeling, for about four minutes, like a normal person in a normal hotel with a normal man.
+Annie had relayed the read at noon, careful and foggy, and she was ordering a second. At three-fifteen Annie's photo from my father's office had landed, a corkboard full of tour programs I hadn't opened my mouth about to anyone. He'd sat out the game. Rafa had caught. We'd won. And at eleven-fifty he was in my shower, singing something off-key about a truck, and I was sitting on the bed in a hotel robe eating the last of a bag of airport almonds and feeling, for about four minutes, like a normal person in a normal hotel with a normal man.
 
 Somebody knocked.
 
@@ -16,7 +16,7 @@ I froze with an almond halfway to my mouth. The shower kept running. The singing
 
 I stood up. I looked at the bathroom door, which was closed. I looked at his shoes, which were by the bed, size thirteen, very much a catcher's. I kicked them under the bed and went to the door and opened it eight inches.
 
-Ollie stood in the hall in a rain jacket that was still dripping, holding a notebook. He looked about as tired as I felt. Ollie Brandt was forty-five and had covered the Lamps for most of my life, and my father used to say he was the only writer in Bellwater who never got a name wrong.
+Ollie stood in the hall in a rain jacket that was still dripping, holding a notebook. He looked about as tired as I felt. Ollie Brandt had covered the Lamps for most of my life, and my father used to say he was the only writer in Bellwater who never got a name wrong.
 
 "I'm so sorry," he said again. "I wouldn't, except I file at one and I've got a question I'd rather ask you than guess at."
 
@@ -52,7 +52,7 @@ The bathroom door opened. Garrity stood there in a towel with his hair dripping.
 
 "That I hadn't seen you since the game."
 
-He didn't say anything. He went and got dressed. He sat on the edge of the bed and pulled his shoes out from underneath it and looked at them like they'd done something.
+He didn't say anything. He went and got dressed. He sat on the mattress and pulled his shoes out from underneath it and looked at them like they'd done something.
 
 "He half believed you," he said finally. "Ollie's a decent guy. He'll give you the half."
 
@@ -70,7 +70,7 @@ He looked out at the rain for a long time.
 
 "I didn't know it was yours to tell."
 
-"It is. The dates on it are in my handwriting." He kept his eyes on the street. "Every time our schedule crossed one of your tours and I had a night off, I bought a ticket. I brought him the program, the setlist, a picture of the lights. Twenty-six times. He never asked you for any of it. He asked me."
+"It is. The dates on it are in my handwriting." He kept his eyes on the street. "Ten years of road trips. When we had a dark night in a city where you were working, I went and sat up top. I came back with your program, your setlist, a photo of your lights, and I handed them to him. Twenty-six shows. He never once picked up the phone to you. He picked it up to me."
 
 I sat very still in the wet wicker chair.
 
@@ -82,10 +82,12 @@ A cab went by, hissing on the wet street, with a radio on inside it. I caught on
 
 He turned and looked at me then.
 
-"Then don't," he said. "But you'd better be sure, because once you stop, you can't start again."`,
+"Then don't," he said. "But you'd better be sure, because once you stop, you can't start again."
+
+I looked at his mouth and wanted the next true thing out of it, and the one after that.`,
   textHot: `By Thursday night in Seattle I'd gotten good at hiding. That was the part that scared me.
 
-The read had come through Annie at noon, foggy and careful; a second one was ordered. Annie's photo from my father's office had come at three-fifteen, a corkboard full of tour programs I hadn't said a word about to anyone. He'd sat. Rafa caught. We won.
+Annie's noon read had been foggy and careful; a second one was ordered. Annie's three-fifteen photo from my father's office had shown a corkboard full of tour programs I hadn't said a word about to anyone. He'd sat. Rafa caught. We won.
 
 At eleven-thirty he'd come to my door, and at eleven-thirty-one I'd had him against it.
 
@@ -131,7 +133,7 @@ Somebody knocked. Polite, tired, two knuckles.
 
 I kicked his size-thirteen shoes under the bed and opened the door eight inches.
 
-Ollie stood dripping in a rain jacket with his notebook. Forty-five, a decade on the Lamps beat, a man who'd never once written a cheap sentence about anybody.
+Ollie stood dripping in a rain jacket with his notebook. Years on the Lamps beat, and a man who'd never once written a cheap sentence about anybody.
 
 "I file at one," he said. "I'm hearing MRI this morning, and the club's quiet about the read. Anything on or off the record?"
 
@@ -163,13 +165,13 @@ He dressed without a word and pulled his shoes out from under the bed and looked
 
 I couldn't stay in that room. We went down to the covered porch out front, empty at a quarter to one, a row of wet wicker chairs and the rain sheeting past the awning. We sat with a chair between us. A doorman in a long coat looked out once, decided we were nobody's problem, and went back in.
 
-For a while neither of us said anything. The rain came off the awning in a sheet so even it looked like a curtain you could pull aside. I kept seeing Ollie's eyes go past me to the two glasses.
+Neither of us spoke. The rain came off the awning in a sheet so even it looked like a curtain you could pull aside. I kept seeing Ollie's eyes go past me to the two glasses.
 
 "I just lied to a kind man easily," I said. "Give me one true thing. Anything that isn't hiding."
 
 He looked at the street a long time.
 
-"Annie's photo. The corkboard. The dates on it are my handwriting." He didn't look at me. "When our schedule crossed one of your tours and I had a night off, I bought a ticket. Program, setlist, a picture of the lights. Twenty-six times. He never asked you for any of it. He asked me."
+"Annie's photo. The corkboard. The dates on it are my handwriting." He didn't look at me. "Your tours and our road trips crossed more than you'd think. Off nights, I went, cheap seats. I brought your dad what I could carry out: programs, setlists, phone shots of your rig. Twenty-six. He'd have died before he asked you. He asked me instead."
 
 I sat very still in the wet chair.
 
@@ -183,7 +185,7 @@ He turned and looked at me.
 
 "Then don't," he said. "But be sure. Once you stop, you can't start again."
 
-The rain kept on past the awning. Behind us the lobby doors breathed open for nobody and shut again.`,
+The rain kept on past the awning. Behind us the lobby doors breathed open for nobody and shut again. I wanted to stop lying, and I wanted him upstairs again, and for once the two wants pointed the same way.`,
   choices: [
     { id: "scene8d", text: "Tell Garrity you're done lying for both of you", textHot: "Tell Garrity you're done lying for both of you, starting tonight" },
     { id: "scene8e", text: "Ask Buck how a clubhouse keeps a secret", textHot: "Ask Buck how a clubhouse keeps a secret, and how long" }

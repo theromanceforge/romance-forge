@@ -20,7 +20,7 @@ She had a salad she didn't touch and a folder she did. She opened it, read it to
 
 "Push."
 
-"Already pushing." She looked at me for a long beat. Annie's looks always felt like she was reading a box score off my face. "Can I ask you something flat out?"
+"Already pushing." She studied me. Annie's looks always felt like she was reading a box score off my face. "Can I ask you something flat out?"
 
 "You're going to anyway."
 
@@ -36,7 +36,7 @@ At three-fifteen my phone buzzed again. Annie, a photo, no words at first and th
 
 I opened the photo.
 
-It was the wall behind my father's desk. A corkboard ran the whole length of it, and the corkboard was covered. Tour programs, two dozen at least, pinned in rows. On every one somebody had circled a line in red pen. Setlists, the kind you tear off a stage. Photos of lighting rigs taken from far, far back in the cheap seats, a little blurry. Newspaper clippings with one sentence underlined.
+My father's office, the back wall. It had been bare cork for as long as I could remember. Now every inch of it was paper. Tour programs, two dozen at least, pinned in rows. On every one somebody had circled a line in red pen. Setlists, the kind you tear off a stage. Photos of lighting rigs taken from far, far back in the cheap seats, a little blurry. Newspaper clippings with one sentence underlined.
 
 I zoomed in until the pixels broke.
 
@@ -74,13 +74,13 @@ He looked at it for a long time. Then he looked at me.
 
 The night clerk turned a page.
 
-"Every time our road trip crossed one of your tours," he said quietly, "and I had a night off, I bought a ticket. Cheap seat. I brought him back the program with your name circled. The setlist. A picture of the rig. The paper, if they wrote about the lights. Twenty-six shows. Ten years." He put one finger on the corner of the phone and didn't move it. "He never asked you for any of it. He was too proud. So he asked me."
+"Ten years," he said quietly. "Any night the schedule dropped me in a town where you had a show and I had nothing to do, I went. Back row. I carried home whatever I could get for him: your name circled in the program, a setlist off the floor, a blurry shot of your rig, a review if anybody bothered to write up the lights. Twenty-six nights." He put one finger on the corner of the phone and didn't move it. "He couldn't make himself call you about any of it. So he called me."
 
 I couldn't say anything.
 
 "I should've told you in April," he said. "I didn't know how."
 
-Upstairs my bed was still warm. Down here, I sat across from him with the rain on the lobby glass, and thought about Annie, and her careful folder, and the word *no* I'd given her at lunch.`,
+Upstairs my bed was still warm. Down here, I sat across from him with the rain on the lobby glass, and thought about Annie, and her careful folder, and the word *no* I'd given her at lunch. And under all of it, God help me, I wanted to take his hand and go back upstairs and let the morning wait.`,
   textHot: `Seattle met us with rain, the way everyone swore it would.
 
 He left my bed at ten past six Thursday morning for the MRI. The trainers had it. Not my car, not my waiting room. I lay in the warm dent he'd left and listened to rain hit the window like thrown rice and did not get up to watch him go.
@@ -107,7 +107,7 @@ I went upstairs and lay on the bed I'd woken up in and tried to name what I'd ju
 
 Three-fifteen. **Needed Frank's 2016 trade file. Ro let me in. You should see this.** A photo.
 
-The wall behind my father's desk. A corkboard the whole length of it. Tour programs pinned in rows, a line on each circled in red. Torn-off setlists. Blurry pictures of lighting rigs shot from the back of the cheap seats. Clippings with one sentence underlined.
+Dad's back wall, cork end to end, and none of it bare. Tour programs pinned in rows, a line on each circled in red. Torn-off setlists. Blurry pictures of lighting rigs shot from the back of the cheap seats. Clippings with one sentence underlined.
 
 *Lighting Design ... Halloran.* Twenty-six times.
 
@@ -127,7 +127,7 @@ I didn't want to talk about Rafa. I didn't want to talk at all. I straddled his 
 
 "Nothing else gets in." His hands slid up under my shirt, slow, warm. "Tell me if that changes."
 
-"Flat palm," I said. "I remember."
+"Flat palm if it does," I said.
 
 He laid me back on the bed and took my clothes off like he was clearing a table for something that mattered. The rain went on. He kissed down my throat and my ribs and my stomach, taking his time, reading every breath. When his mouth found me I grabbed the headboard and he said against my thigh, "There. Same spot," like he was calling it, and I laughed and then couldn't.
 
@@ -153,13 +153,13 @@ He looked at it a long time.
 
 The clerk turned a page.
 
-"When our road trip crossed one of your tours and I had a night off, I bought a ticket," he said. "Cheap seat. I brought back the program with your name circled. The setlist. The rig. The paper, if they wrote about the lights. Twenty-six shows in ten years. He was too proud to ask you. So he asked me."
+"Whenever the schedule put me in your city on a free night, I went," he said. "Top of the house. I'd bring him back the program with your credit circled, a setlist, a photo of the rig, any paper that mentioned the lights. Twenty-six, over ten years. He'd sooner have swallowed his teeth than ask you how the show went. So he asked me."
 
 My throat had closed.
 
 "I should have told you in April," he said. "I didn't know how."
 
-I sat there with the rain on the lobby glass and thought about Annie's careful folder, and her flat question, and the *no* I'd given her at lunch, and how much heavier it had gotten since.`,
+I sat there with the rain on the lobby glass and thought about Annie's careful folder, and her flat question, and the *no* I'd given her at lunch, and how much heavier it had gotten since. And still, under the weight, I wanted his mouth again before the sun came up.`,
   choices: [
     { id: "scene8a", text: "Walk into the meeting with Annie still not knowing", textHot: "Walk into the meeting with Annie still not knowing, and his handwriting in your bag" },
     { id: "scene8b", text: "Ask Annie for a second opinion on the knee before the vote", textHot: "Ask Annie for a second opinion on the knee before the vote, and tell her why it matters to you" }

@@ -6,7 +6,11 @@ export default {
 
 Garrity came up to my floor at eleven. He didn't knock like a man sneaking anywhere. He knocked like he lived there.
 
-We didn't talk about Pike. We didn't talk about the board. He lay with his head in my lap and his bad leg straight out on the bedspread, and I ran my fingers through his hair and told him about the worst show I ever lit, in a hockey arena in Winnipeg, where the follow-spot operator fell asleep. He laughed so hard the bed shook. Later, the lamp went off. The rain went on.
+We didn't talk about Pike. We didn't talk about the board. He lay with his head in my lap and his bad leg straight out on the bedspread, and I ran my fingers through his hair and told him about the worst show I ever lit, in a hockey arena in Winnipeg, where the follow-spot operator fell asleep. He laughed so hard the bed shook.
+
+"Stay," I said. "All night. I want you here."
+
+"I want that more than sleep," he said, and reached up and turned the lamp off himself. The rain went on.
 
 ---
 
@@ -28,7 +32,7 @@ I looked at the OUT OF ORDER sign. My face was hot. Out the window a delivery tr
 
 "I know what I'm protecting."
 
-"Do you? Have you been up to Frank's office yet? Fourth floor, the wall behind the desk." His voice stayed perfectly smooth. "Your father kept a board up there. Programs from your little shows. Twenty-some of them, with your name circled. Setlists. Newspaper clippings. Your catcher bought the tickets and sat through them and carried the souvenirs home for him, ten years, like a dog bringing in the paper. That's who's been making decisions about this club. A sentimental old man and his errand boy." He let that sit. "I thought you should hear it from someone who isn't sleeping with him."
+"Do you? Have you been up to Frank's office yet? The wall behind the desk." His voice stayed perfectly smooth. "Your father kept a board up there. Programs from your little shows. Twenty-some of them, with your name circled. Setlists. Newspaper clippings. Your catcher bought the tickets and sat through them and carried the souvenirs home for him, ten years, like a dog bringing in the paper. That's who's been making decisions about this club. A sentimental old man and his errand boy." He let that sit. "I thought you should hear it from someone who isn't sleeping with him."
 
 The line went quiet. I held the phone and couldn't speak.
 
@@ -52,17 +56,17 @@ All the color went out of him.
 
 He got off the bike carefully. He didn't come toward me. He sat down on a weight bench, a long way off, and put his elbows on his knees.
 
-"It's true. Not the way he said it." He looked at the floor. "When we were in a city where you were working and I had a night, I went. Top row. I brought your father the program, the setlist, a picture of the lights, and the paper the next day. He couldn't make himself go. He tried once. He couldn't. So he asked me, and I said yes, and then I kept going after he stopped asking. Because I wanted to see the next one." He looked up. "I wrote the dates. He circled your name. Every time. He said *She's better than the band.*"
+"It's true. Not the way he said it." He looked at the floor. "Some nights our road trip and your tour shared a city, and I wasn't in the lineup. So I went, way up top. Your father got the program from me, a setlist, a photo of your rig, the next day's paper. He couldn't make himself go. He tried once. He couldn't. So he asked me, and I said yes, and then I kept going after he stopped asking. Because I wanted to see the next one." He looked up. "I wrote the dates. He circled your name. Every time. He said *She's better than the band.*"
 
 "Why didn't you tell me?"
 
-"I was going to. Saturday, after. I wanted you to hear it in his office, with the wall right there, not from somebody who'd make it ugly." His jaw worked. "I'm sorry he got there first."
+"I was going to. Saturday, after. I wanted you to hear it in his office, standing in front of it, not from somebody who'd make it ugly." His jaw worked. "I'm sorry he got there first."
 
 The bike wheel was still turning slowly by itself. I thought of my father at his desk, reading a review from some city he'd never been to, circling my name in red, and not picking up the phone. I didn't know whether to be angry at him or at the man on the bench or at nobody. I was too wet to decide.
 
 I stood in the doorway, dripping on the rubber floor. Pike's deadline was twenty-seven hours off.
 
-I could call him back right now and refuse his terms, before I'd even walked into the room. Or I could call Aunt Ro, and ask her to sit beside me when I did.`,
+I could call him back right now and refuse his terms, before I'd even walked into the room. Or I could call Aunt Ro, and ask her to sit beside me when I did. He sat across the room with his hands open on his knees, and even angry, even dripping, I wanted to cross that floor and put mine in them.`,
   textHot: `Thursday it rained all day, and Garrity sat, and Rafa caught, and we won on a ball that hit the top of the wall and stayed in. The whole city had seen whatever it had seen. After the game, three of the guys said "Night, Boss" in a row, very politely, and one of them winked, and I let him.
 
 Garrity came up at eleven. He didn't knock like a man sneaking anywhere. He knocked like he lived there.
@@ -111,7 +115,7 @@ I walked the three blocks to the ballpark in the rain without a coat and down th
 
 All the color went out of him. He got off the bike carefully and sat on a bench, a long way from me.
 
-"It's true. Not the way he said it. When we were somewhere you were working and I had a night, I went. Top row. Program, setlist, a picture of the lights, the paper. He couldn't make himself go. So I went, and I kept going after he stopped asking, because I wanted to see the next one. I wrote the dates. He circled your name. He said *She's better than the band.*"
+"It's true. Not the way he said it. Ten years of off nights in towns where your name was on the marquee. I bought a seat up in the dark. He got the program from me after, and a setlist, and a picture of your rig. He couldn't make himself go. So I went, and I kept going after he stopped asking, because I wanted to see the next one. I wrote the dates. He circled your name. He said *She's better than the band.*"
 
 "Why didn't you tell me?"
 
@@ -119,7 +123,7 @@ All the color went out of him. He got off the bike carefully and sat on a bench,
 
 The bike wheel turned slowly by itself. I thought of my father circling my name in red at his desk and never once picking up the phone, and I didn't know who to be angry at. I dripped on the rubber floor. Twenty-seven hours.
 
-I could call Pike back and refuse him now. Or call Aunt Ro and ask her to sit beside me when I did.`,
+I could call Pike back and refuse him now. Or call Aunt Ro and ask her to sit beside me when I did. He didn't move from the bench. I wanted him to, and I wanted to be the one who crossed first.`,
   choices: [
     { id: "scene8n", text: "Refuse Pike's terms before the meeting", textHot: "Refuse Pike's terms before the meeting, in a voice he won't mistake for polite" },
     { id: "scene8o", text: "Ask Aunt Ro to sit beside you at the meeting", textHot: "Ask Aunt Ro to sit beside you at the meeting, where Pike can see her" }

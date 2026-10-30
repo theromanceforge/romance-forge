@@ -2,11 +2,11 @@ export default {
   id: "scene7i",
   layer: 7,
   title: "Text Thread",
-  text: `The trainers told him to stay off his feet on Thursday, which meant he couldn't even stand at the rail. He watched the game from a couch in the visitors' clubhouse, under a TV bolted to the ceiling, with his leg up. I watched from the visiting owner's seats behind the dugout. The whole length of the park was between us, plus a concrete tunnel and a rule.
+  text: `The trainers told him to stay off his feet on Thursday, which meant he couldn't even stand at the rail. He watched the game from a couch in the visitors' clubhouse, under a TV bolted to the ceiling, with his leg up. I watched from the box behind the dugout. The whole length of the park was between us, plus a concrete tunnel and a rule.
 
 So we texted.
 
-The read had come through Annie at noon, a page of careful maybes, and a second one was ordered. At three-fifteen she'd sent me a photo from my father's office: a long corkboard covered in tour programs with my name circled on every one. I hadn't said a word about it to anyone. Not to him either. I didn't know how to start.
+Annie's noon read had been a page of careful maybes, and a second one was ordered. At three-fifteen her photo had come: my father's office wall, a long run of cork thick with programs, my name circled on every one. I hadn't said a word about it to anyone. Not to him either. I didn't know how to start.
 
 At 7:10, first pitch, my phone buzzed.
 
@@ -66,7 +66,7 @@ A voice message. Forty-eight seconds.
 
 I sat back down while forty thousand people sang around me. I couldn't listen to it there. I went up the steps to the concourse and out past the beer lines, to a spot by a window where the rain ran down the glass and nobody was standing, and I put the phone to my ear.
 
-*"Okay. I wasn't going to do this on a phone. But Annie told me she sent you a picture this afternoon, and you haven't said anything, and I figure you're sitting there with it right now. So."* A breath. *"The handwriting on the dates is mine. Every one of those programs, I went. When we were in a city where you were working and I had a night free, I bought a seat way up high and watched the show, and I brought him the program and the setlist, and a picture of the lights, and the paper the next day. Twenty-six times. Ten years. He couldn't make himself go, and he couldn't make himself call you, so he asked me to go for him. And I kept going."* A pause. Someone laughing in the background, far off. *"I should have told you in April. I'm sorry. That's all. You don't have to say anything. I just didn't want you looking at it alone."*
+*"Okay. I wasn't going to do this on a phone. But Annie told me she sent you a picture this afternoon, and you haven't said anything, and I figure you're sitting there with it right now. So."* A breath. *"The handwriting on the dates is mine. Ten years of it. Whenever the road put me in your town on an off night, I bought a ticket in the last row and watched you work, and then I took home the program, the song list, a snapshot of the lights, the review. Twenty-six. Your dad couldn't bring himself to walk in, and couldn't bring himself to dial you, so he asked me to be his eyes. And I just kept on."* A pause. Someone laughing in the background, far off. *"I should have told you in April. I'm sorry. That's all. You don't have to say anything. I just didn't want you looking at it alone."*
 
 The message ended.
 
@@ -80,14 +80,14 @@ I didn't know what to type. There wasn't a thing in the world short enough.
 
 I looked at the words a long time. Rafa came up to bat. The crowd booed him, the way crowds boo the visiting team, cheerfully.
 
-Tomorrow night we'd be on the charter home, in the air at one in the morning, and he'd be twenty rows back, and I'd be up front in my father's seat. Saturday morning I'd walk into a room with Pike in it.
+Tomorrow night we'd be on the charter home, in the air at one in the morning, and he'd be twenty rows back, and I'd be up front in my father's seat. Saturday morning I'd sit across a table from Pike.
 
-I could answer him now, with my thumbs. Or I could put the phone away and go build the case with Annie, and answer him some other way.`,
+I could answer him now, with my thumbs. Or I could put the phone away and go build the case with Annie, and answer him some other way. Either way, I wanted him to hear it in my voice and not my thumbs.`,
   textHot: `The trainers told him to stay off his feet Thursday. He watched the game from a couch in the visitors' clubhouse with his leg up, under a TV bolted to the ceiling. I sat behind the dugout. The whole park lay between us, plus a tunnel and a rule.
 
 So we texted.
 
-The read had come at noon through Annie, careful maybes, a second one ordered. At three-fifteen she'd sent a photo of my father's office, a corkboard covered in tour programs with my name circled. I hadn't said a word about it to anybody.
+Annie had passed on the read at noon, hedged every way, with another scan booked. Her three-fifteen photo showed my father's wall, all cork and programs, my name ringed. I hadn't said a word about it to anybody.
 
 7:10, first pitch.
 
@@ -105,7 +105,7 @@ A very bad seagull. I laughed out loud.
 
 **He'll settle in the second.**
 
-He settled in the second. In the third Rafa threw out a runner and faint through all that concrete somebody in the clubhouse yelled.
+He settled in the second. In the third Rafa gunned down a man at second and faint through all that concrete somebody in the clubhouse yelled.
 
 **THAT'S MY GUY.**
 
@@ -161,7 +161,7 @@ In the fifth Rafa blocked a ball in the dirt with his chest and the whole sectio
 
 **I've got one on my ribs right now from Tuesday. You can see it later.**
 
-**Later,** I typed, and then, because I couldn't help it, I tapped my wrist twice, alone in a crowd of strangers, where nobody on earth would know what it meant.
+**Later,** I typed, and then, because I wanted to, I tapped my wrist twice, alone in a crowd of strangers, where nobody on earth would know what it meant.
 
 **Did you just do the thing?** he wrote. **On the TV. They had a shot of you.**
 
@@ -179,11 +179,11 @@ In the middle of the seventh the organ started for the stretch, and my phone buz
 
 I couldn't play it there. I went up the steps to the concourse, past the beer lines, to an empty window where the rain ran down the glass.
 
-*"I wasn't going to do this on a phone. But Annie sent you a picture this afternoon and you haven't said anything, so. The handwriting on the dates is mine. When we were in a city where you were working and I had a night, I bought a seat way up and watched your show. Program, setlist, a picture of the lights, the paper the next day. Twenty-six times. Ten years. He couldn't make himself go, and couldn't make himself call, so he asked me. I kept going."* A breath. *"I should have told you in April. You don't have to say anything. I just didn't want you looking at it alone."*
+*"I wasn't going to do this on a phone. But Annie sent you a picture this afternoon and you haven't said anything, so. Those dates are in my hand. If the schedule left me loose in your tour's town, I went and sat in the nosebleeds. Program, setlist, a photo of your rig, the morning paper. Twenty-six. Ten years. Your dad couldn't walk in and couldn't call, so I was his eyes, and I never stopped."* A breath. *"I should have told you in April. You don't have to say anything. I just didn't want you looking at it alone."*
 
 I stood at the window with the phone against my ear long after it ended. The city ran together in the rain.
 
-I went into the restroom and ran cold water over my wrists until my hands stopped shaking, and dried them on a paper towel, and looked at my face in the mirror. Thirty-one years old. I'd spent ten of them thinking nobody from that family had ever once come to see the work. A woman at the next sink asked if I was all right. I said it was the rain. She said Seattle did that to people.
+I went into the restroom and ran cold water over my wrists until my hands stopped shaking, and dried them on a paper towel, and looked at my face in the mirror. For ten years I'd believed nobody from that family had ever once come to see the work. A woman at the next sink asked if I was all right. I said it was the rain. She said Seattle did that to people.
 
 Back in my seat, the eighth had started. Rafa came up to bat and the crowd booed him cheerfully.
 
@@ -193,7 +193,7 @@ I didn't know what to type. Nothing was short enough.
 
 Tomorrow night we'd fly home, him somewhere behind me, me up front in my father's seat. Saturday I'd walk into a room with Pike.
 
-I could answer him now. Or put the phone away and build the case, and answer some other way.`,
+I could answer him now. Or put the phone away and build the case, and answer some other way. My thumb hung over the keys, and every part of me wanted to type *come find me*.`,
   choices: [
     { id: "scene8i", text: "Answer his voice message on the charter, out loud, from your father's seat", textHot: "Answer his voice message on the charter, out loud, from your father's seat, and let him hear your voice shake" },
     { id: "scene8j", text: "Don't answer; build the case instead", textHot: "Don't answer; build the case instead, and let it say what you can't" }

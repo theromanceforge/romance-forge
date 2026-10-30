@@ -4,7 +4,7 @@ export default {
   title: "The Back Row",
   text: `Friday afternoon Annie found me in the hotel coffee shop and sat down without asking.
 
-"Second read lands by Sunday," she said. "Not before the vote. I pushed. They won't hurry a knee for a board meeting, and I'd think less of them if they did." She looked at me over her glasses. "So we go in with what we've got. Careful maybes."
+"Second read lands Saturday afternoon," she said. "After the vote. I pushed. They won't hurry a knee for a board meeting, and I'd think less of them if they did." She looked at me over her glasses. "So we go in with what we've got. Careful maybes."
 
 "And the city?"
 
@@ -50,11 +50,11 @@ He got up, carefully, on the knee, and I followed him into the back galley behin
 
 I didn't say anything. I couldn't.
 
-"When we were in a city where you were working and I had a night, I went. I bought the cheapest seat in the house and watched the whole show. I brought him everything. He couldn't make himself go, so I went for him. Ten years. I should have told you the first week. I kept telling myself I'd tell you in his office, with the wall right there, so you'd see it was real and not a story somebody made up." He breathed out. "Then Ollie called and said he was doing a Sunday piece on Frank, and wanted to see the office. So. Here. Thirty thousand feet up. Before anybody else can."
+"Ten years of road trips, and every so often the schedule left me a free night in a town you were lighting. I'd buy a ticket nobody else wanted and stay to the last song. Then I'd carry the whole night home to him. He never once worked up the nerve to go. I owed you this back in April. I kept telling myself I'd tell you in his office, with the wall right there, so you'd see it was real and not a story somebody made up." He breathed out. "Then Ollie called and said he was doing a Sunday piece on Frank, and wanted to see the office. So. Here. Thirty thousand feet up. Before anybody else can."
 
 Out the little window there was nothing at all, only black, and one blinking light on the wingtip.
 
-"What did he say," I said. "When you brought them."
+"What did he say," I said. "Every time you came back."
 
 "*She's better than the band.*" His voice cracked on it. "Every time. Like it was news."
 
@@ -74,8 +74,10 @@ We went back to our seats. He didn't take my hand again right away, and I didn't
 
 We'd land at five. The board met at eleven. Six hours between.
 
-I could go home and walk into that clubhouse first, before anything, and tell them all of it: the board, Pike, the wall. Or I could go home and walk into that board room with nothing to hide and nothing to say sorry for.`,
-  textHot: `Thursday night he came to my room at eleven, and he didn't knock like a man sneaking anywhere. The whole team knew. The whole city knew. He shut the door and leaned on it and looked at me like we had the whole night and nobody to answer to, which for once was true.
+I could go home and walk into that clubhouse first, before anything, and tell them all of it: the board, Pike, the wall. Or I could go home and walk into that board room with nothing to hide and nothing to say sorry for.
+
+Somewhere over the dark his knuckles brushed mine on the armrest. I didn't take his hand yet. I wanted to, badly, and I wanted him to feel me wanting it.`,
+  textHot: `Thursday night he came to my room at eleven, and he knocked like a man with nothing to hide. The whole team knew. The whole city knew. He turned the deadbolt behind him and looked at me like we had the whole night and nobody to answer to, which for once was true.
 
 "Come here," I said.
 
@@ -97,7 +99,7 @@ We fell asleep with the lamp still on and the rain going, his arm heavy across m
 
 Friday afternoon Annie found me in the hotel coffee shop and sat down without asking.
 
-"Second read lands by Sunday," she said. "Not before the vote. I pushed. They won't hurry a knee for a board meeting, and I'd think less of them if they did." She looked at me over her glasses. "So we go in with what we've got. Careful maybes."
+"Second read lands Saturday afternoon," she said. "After the vote. I pushed. They won't hurry a knee for a board meeting, and I'd think less of them if they did." She looked at me over her glasses. "So we go in with what we've got. Careful maybes."
 
 "And the city?"
 
@@ -127,11 +129,11 @@ The charter took off at one. Back row again; he'd saved the aisle with his jacke
 
 We went back into the empty galley behind the last row. A fold-down seat, a window the size of a dinner plate, the curtain falling shut. He leaned on the counter across from me.
 
-"There's a wall in your father's office. A corkboard. Your tour programs, twenty-six, your name circled. Setlists. Pictures of your lights from the top row. The paper the next day, one line about you marked in pen. The dates are in my handwriting. When we were somewhere you were working and I had a night, I went. He couldn't make himself go, so I went for him. Ten years. Ollie wants to see the office Sunday. So, here. Before anybody else."
+"There's a wall in your father's office. A corkboard. Your tour programs, twenty-six, your name circled. Setlists. Pictures of your lights from the top row. The paper the next day, one line about you marked in pen. The dates are in my handwriting. Ten years of off nights, sitting so high the stage looked like a postage stamp, because he couldn't make himself go. Ollie's seeing the office Saturday. So, here. Before anybody else."
 
 Out the little window, black, and one blinking light on the wingtip.
 
-"What did he say, when you brought them?"
+"What did he say? When you handed them over?"
 
 "*She's better than the band.*" His voice cracked. "Every time. Like it was news."
 
@@ -147,7 +149,9 @@ After a while a flight attendant pushed back the curtain, saw us, and let it fal
 
 Back in our seats neither of us reached right away. Rafa looked up from his cards, saw our faces, and looked down.
 
-Land at five. Board at eleven. I could walk into that clubhouse first and tell them everything. Or walk into that board room with nothing to apologize for.`,
+Land at five. Board at eleven. I could walk into that clubhouse first and tell them everything. Or walk into that board room with nothing to apologize for.
+
+His little finger hooked mine on the armrest, barely, a question. I wanted the lamp-lit room from Thursday back, and his weight, and five more hours of dark.`,
   choices: [
     { id: "scene8p", text: "Go home and tell the clubhouse everything", textHot: "Go home and tell the clubhouse everything, with his hand in yours" },
     { id: "scene8m", text: "Go home and walk into the meeting without apologizing", textHot: "Go home and walk into the meeting without apologizing, with last night still on your skin" }

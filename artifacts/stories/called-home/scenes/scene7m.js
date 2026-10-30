@@ -6,7 +6,7 @@ export default {
 
 He picked up on the first ring. In the background I could hear the press box coffee machine at the ballpark wheezing. "Ms. Halloran."
 
-"You've written your story," I said. "It's out there. People have seen what they've seen. I'd like to give you one sentence of mine, so you don't have to guess at it."
+"You've written about us, or you're about to," I said. "It's out there either way. People have seen what they've seen. I'd like to give you one sentence of mine, so you don't have to guess at it."
 
 A pause, and a pen clicking. "On the record?"
 
@@ -36,13 +36,13 @@ The text had come to me too. I'd been not looking at it for twenty minutes.
 
 **Charming. You should learn a new word before Saturday. Recusal. I'll be happy to say it for you if you can't. — R.P.**
 
-I put the phone face down on the table. Annie put her hand flat on top of it, the way you'd hold down a paper in the wind.
+I turned the phone over. Annie put her hand flat on top of it, the way you'd hold down a paper in the wind.
 
 "He wants you angry," she said. "Be anything else."
 
 ---
 
-Garrity sat that night. Rafa caught, and caught well, and the visiting crowd booed him cheerfully. At the end of the bench Garrity leaned on the dugout rail in his warm-up jacket and watched every pitch, and once, in the sixth, looked up at me, and I looked back, and for the first time nobody in my section pretended not to see. A woman two rows down smiled at me like we were in on something together.
+Garrity sat that night. Rafa caught, and caught well, and the Seattle crowd booed him cheerfully. At the end of the bench Garrity leaned on the padding in a team windbreaker and watched every pitch, and once, in the sixth, looked up at me, and I looked back, and for the first time nobody in my section pretended not to see. A woman two rows down smiled at me like we were in on something together.
 
 He came up to my floor at eleven with his hair wet and a limp he wasn't hiding anymore. He shut the door and leaned on it.
 
@@ -52,13 +52,15 @@ He came up to my floor at eleven with his hair wet and a limp he wasn't hiding a
 
 "Our catcher," he said. "In the paper. In front of the whole city." He looked at me like he couldn't get it to make sense. "Nobody ever stood up in a newspaper for me before. Not like that."
 
-I went to him. He opened his arms. We didn't talk for a long time after that, and when the lamp went off the rain was still going.
+I went to him. "Can I have you for a while?" he said. "Not to talk."
+
+"You'd better," I said, and he opened his arms. We didn't talk for a long time after that, and when the lamp went off the rain was still going.
 
 ---
 
 At one in the morning I woke up alone. The bathroom light was off. His jacket was gone from the chair.
 
-I found him downstairs in the all-night diner across the street from the hotel, in a booth by the window, with a coffee he hadn't touched and his phone face down on the table. He looked up when the bell over the door rang, and something in his face told me to sit across from him and not beside him. So I did.
+I found him downstairs in the all-night diner across the street from the hotel, in a booth by the window, with a coffee he hadn't touched and his phone screen-down by the sugar. He looked up when the bell over the door rang, and something in his face told me to sit across from him and not beside him. So I did.
 
 "Ollie called me tonight," he said. "After the game. He's doing a Sunday piece about your father. He asked Ro if he could see the office on Saturday, after the meeting. She said yes."
 
@@ -68,7 +70,7 @@ I found him downstairs in the all-night diner across the street from the hotel, 
 
 A photo of the wall behind my father's desk. A long corkboard. Tour programs pinned in rows, twenty-six of them, a circle on each one around *Lighting Design — Halloran.* Setlists. Pictures of rigs taken from very high up. A clipping from Kansas City with one sentence underlined. Under every program, a date, in square careful capitals.
 
-"Those are my capitals," he said. "When we were in a city where you were working and I had a night, I went. Top row. I brought him the program, the setlist, a picture of the lights, the paper the next morning. He couldn't go himself. He wanted to know everything. So I went for him, and I kept going, ten years. Twenty-six times."
+"Those are my capitals," he said. "Ten years of road trips. Every so often one landed me in your city on a night I wasn't catching, and I'd buy a seat up near the roof. He got all of it after: the program, the song list, my lousy photos of your rig, the next day's review. He couldn't go himself. He wanted every detail anyway. Twenty-six nights."
 
 The waitress came by. I ordered a coffee I didn't want, so she'd go away.
 
@@ -78,12 +80,12 @@ The waitress came by. I ordered a coffee I didn't want, so she'd go away.
 
 I sat there and held the cup and didn't drink it. Across the street the hotel glowed in the wet.
 
-Saturday at eleven I'd walk into a board room. Ollie's story was already out there, and my two sentences with it. I could carry that into the room and set it on the table like a card. Or I could make Pike say his new word out loud, in front of all of them, and see how it sounded in his mouth.`,
+Saturday at eleven I'd walk into a board room. Ollie's story was already out there, and my two sentences with it. I could carry that into the room and set it on the table like a card. Or I could make Pike say his new word out loud, in front of all of them, and see how it sounded in his mouth. Across the table his knee found mine under the booth and stayed there, and I wanted to go back upstairs and finish deciding with my mouth on his.`,
   textHot: `I called Ollie Brandt myself on Thursday morning, before he could call me.
 
 "Ms. Halloran." The press box coffee machine wheezed behind him.
 
-"Your story's out. People have seen what they've seen. I'd like to give you one sentence of mine, so you don't have to guess."
+"You've written about us, or you're about to. People have seen what they've seen. I'd like to give you one sentence of mine, so you don't have to guess."
 
 A pen clicked. "On the record?"
 
@@ -151,7 +153,7 @@ I found him across the street in the all-night diner, in a window booth, with a 
 
 The wall behind my father's desk. A long corkboard. Twenty-six tour programs, a circle on each around *Lighting Design — Halloran.* Setlists. Rigs shot from very high up. A Kansas City clipping, one sentence underlined. Dates in square careful capitals.
 
-"My capitals. When we were somewhere you were working and I had a night, I went. Top row. Program, setlist, a picture of the lights, the paper. He couldn't go himself. Ten years."
+"My capitals. Off nights, if you had a show in town, I was in the last row. He got the program after, a setlist, a picture of your rig, whatever the paper said. He couldn't go himself. Ten years of it."
 
 "He never said a word. Not a card."
 
@@ -159,7 +161,7 @@ The wall behind my father's desk. A long corkboard. Twenty-six tour programs, a 
 
 I held a coffee I didn't drink. Across the street the hotel glowed in the wet.
 
-Saturday I could carry Ollie's story into that room like a card. Or make Pike say his new word out loud, in front of everyone.`,
+Saturday I could carry Ollie's story into that room like a card. Or make Pike say his new word out loud, in front of everyone. His boot nudged mine under the table, and I wanted the diner gone and the bed back.`,
   choices: [
     { id: "scene8m", text: "Walk into the meeting with Ollie's story on the table", textHot: "Walk into the meeting with Ollie's story on the table and his name in your mouth" },
     { id: "scene8n", text: "Make Pike say the word recusal in front of the board", textHot: "Make Pike say the word recusal in front of the board, and watch him choke on it" }

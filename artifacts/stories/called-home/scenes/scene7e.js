@@ -46,7 +46,7 @@ The corkboard. I'd looked at it until midnight, alone in my own room, before I e
 
 Buck put the toast down.
 
-"Gare did," he said. "The catcher Frank traded for while I yelled about it." He wiped his hands. "Every time we were on the road and you were playing a building in the same town, and he had the night, he'd go. Bought a ticket in the cheap seats with his own money. Brought Frank back the program and the setlist and a picture of your lights. Ten years."
+"Gare did," he said. "The catcher Frank traded for while I yelled about it." He wiped his hands. "Ten years of it. We'd roll into some town, he'd check the arena listings like other guys check the steakhouses, and if your name was on a marquee and he had the night, he went. His own money, worst seat in the place. Came back with your program, the song list, a phone picture of your lights, and set it on Frank's desk."
 
 The tea sat there going cold.
 
@@ -78,7 +78,7 @@ Everybody in my life, it turned out, had an opinion about what my father would h
 
 I picked up my phone. I put it down again.
 
-Maybe I should ask Buck to finish the sentence. Or maybe nobody got to finish it but me.`,
+Maybe I should ask Buck to finish the sentence. Or maybe nobody got to finish it but me. I sat there wanting, badly, to be the one who finished it.`,
   textHot: `At five on Friday morning the rain woke me, and then he did.
 
 He was behind me in his bed, warm, his mouth on the back of my neck, his hand flat on my stomach, not moving yet. Asking without asking.
@@ -95,7 +95,7 @@ He laughed into my hair and his hand moved lower, slow, and I turned my face int
 
 "Like this. Just like this."
 
-He came into me from behind, slow, and we stayed on our sides with the gray light coming in and the rain loud, moving together in long lazy strokes that barely shook the bed. He kept one hand spread low on my stomach and talked to me the whole time, quiet, dry, ridiculous. "There. Same spot. You keep calling it, I keep catching it." I laughed and then I couldn't, and I came with his hand holding me against him and his breath in my ear, and he followed with a groan he pressed into my shoulder.
+He came into me from behind, slow, and we stayed on our sides with the gray light coming in and the rain loud, moving together in long lazy strokes that barely shook the bed. He kept one hand spread low on my stomach and talked to me the whole time, quiet, dry, ridiculous. "Right there. You call it, I catch it." I laughed and then I couldn't, and I came with his hand holding me against him and his breath in my ear, and he followed with a groan he pressed into my shoulder.
 
 We lay there afterward until the alarm went off on his phone, and he reached over and killed it, and said, "Five more minutes," and we both knew it was a lie.
 
@@ -137,7 +137,7 @@ The hotel restaurant was nearly empty. Buck ordered eggs and rye toast. I ordere
 
 He put down the toast.
 
-"Gare did. Every time we were on the road in a town you were playing and he had the night, he'd go. Cheap seats, his own money. Brought Frank the program, the setlist, a picture of your lights. Ten years."
+"Gare did. Ten seasons. He'd read the concert listings in every road city, and when your name turned up on a free night he went. Paid his own way, sat in the rafters. Frank got the program and the song list and some fuzzy picture of your rig the next morning."
 
 The tea went cold.
 
@@ -165,7 +165,7 @@ He left me there with cold tea and rain on the glass. A man in a rental doing a 
 
 Everybody had an opinion on what my father would have done. Buck had just handed me his. Pike would hand me his on Saturday. Ro had one she'd never said out loud.
 
-I could ask Buck to finish that sentence for me. Or I could decide nobody finished it but me.`,
+I could ask Buck to finish that sentence for me. Or I could decide nobody finished it but me. I wanted that sentence to be mine so much my hands shook around the cup.`,
   choices: [
     { id: "scene8e", text: "Ask Buck what your father would have done", textHot: "Ask Buck what your father would have done, and brace for the answer" },
     { id: "scene8f", text: "Decide nobody gets to tell you what your father would have done", textHot: "Decide nobody gets to tell you what your father would have done, not even Buck" }

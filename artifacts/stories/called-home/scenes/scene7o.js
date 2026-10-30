@@ -10,7 +10,13 @@ export default {
 
 He rattled the bag of sunflower seeds on his desk. "Me."
 
-Garrity sat that night. Rafa caught. Afterward Garrity came up to my room at eleven with two cartons of noodles from the place across the street, and we ate them cross-legged on the bed, arguing about whether Buck had ever actually fined anybody in his life. Later, the lamp went off, and the rain kept on.
+Garrity sat that night. Rafa caught. Afterward Garrity came up to my room at eleven with two cartons of noodles from the place across the street, and we ate them cross-legged on the bed, arguing about whether Buck had ever actually fined anybody in his life.
+
+When the cartons were empty he set them on the floor and looked at me. "I'd like to stay. If you'd like that."
+
+"I'd like that," I said. "Turn off the lamp."
+
+The lamp went off, and the rain kept on.
 
 ---
 
@@ -24,13 +30,13 @@ I looked at him. He set down the paper. I put the phone on the bed between us an
 
 "Okay," I said.
 
-"First thing. I've seen what the city's seen. All of it. The clip and the pictures and that business on the radio. Russell made sure I saw it. He sent it to me twice, the second time in case I'd missed something." A sniff. "I'm seventy-one. I've seen two people look at each other before."
+"First thing. I've seen what the city's seen. All of it, whatever's been going around, and that business on the radio. Russell made sure I saw it. He sent it to me twice, the second time in case I'd missed something." A sniff. "I'm too old to be shocked. I've seen two people look at each other before."
 
 Garrity's face went red to the ears. I'd never seen that before.
 
 "Second thing." Something creaked. Frank's chair, or the floor by the window. "There's a wall in here, honey. Behind the desk. I don't know if anyone's told you."
 
-I looked at Garrity. He'd gone very still.
+I looked at Garrity. He'd stopped turning the page.
 
 "No," I said. "Nobody's told me."
 
@@ -54,7 +60,7 @@ She said goodbye. The speaker clicked off.
 
 Garrity and I sat for a while without saying anything. Then he got up, slow on the knee, and went to the window, and stood with his back to me looking at the rain.
 
-"I should have told you in April," he said.
+"April," he said. "I should have said it in April."
 
 "You should have."
 
@@ -76,7 +82,7 @@ He went. The door clicked shut.
 
 Tonight was the last night of the trip. The bus to the airport left at eleven. The charter left at one. Half the guys had already asked whether I'd be on the bus, and whether I'd be sitting in the back.
 
-I could call Ro back and ask her straight how she'd vote. Or I could leave it alone, and get on that bus with my team.`,
+I could call Ro back and ask her straight how she'd vote. Or I could leave it alone, and get on that bus with my team, and with his shoulder against mine in the back row, which I wanted more than any answer Ro could give me.`,
   textHot: `On Thursday somebody had taped a photo inside Garrity's locker: the two of us, blurry, shot from very far away, with a speech bubble coming out of my mouth that said *SIT DOWN, GARE. YOU'RE BENCHED.* He'd left it up. When I walked past to Buck's office, half the room went quiet and the other half whistled.
 
 "Fined," Buck said, not looking up from the lineup card. "All of 'em. Ten bucks. Goes to the seed fund." He rattled the sunflower seeds on his desk. "Me."
@@ -111,11 +117,11 @@ Ro called Friday at noon. Garrity was dressed, in the chair by the window, his l
 
 I put the phone on the bed between us.
 
-"I'm standing in Frank's office. First thing: I've seen what the city's seen. The clip, the pictures, the radio. Russell sent it to me twice, in case I'd missed something. I'm seventy-one. I've seen two people look at each other before."
+"I'm standing in Frank's office. First thing: I've seen what the city's seen. Whatever's out there, and the radio. Russell sent it to me twice, in case I'd missed something. I'm not a young woman. I've seen two people look at each other before."
 
 Garrity went red to the ears.
 
-"Second thing. There's a wall in here, honey. Behind the desk. A corkboard. Your tour programs, twenty-six, your name circled in your father's red pen. Setlists. Pictures of your lights from way up high. A Kansas City clipping that says the lights did half the singing, underlined twice. I knew about it all along. I bought him the corkboard. He came to my house with programs in a grocery sack and said, *Ro, where do I put these?* So I drove him to the hardware store."
+"Second thing. There's a wall in here, honey. The one behind the desk is all cork now, and it's covered in your tour programs. Twenty-six. Your father put a red circle around your name on every one. Setlists. Pictures of your lights from way up high. A Kansas City clipping that says the lights did half the singing, underlined twice. I knew about it all along. I bought him the corkboard. He came to my house with programs in a grocery sack and said, *Ro, where do I put these?* So I drove him to the hardware store."
 
 "You knew."
 
@@ -143,7 +149,7 @@ Someone knocked. Rafa, in a hoodie three sizes too big, holding a deck of cards,
 
 "Everybody loses to Buck," Rafa said, and went.
 
-Tonight was the last night of the trip. Bus at eleven, charter at one. I could call Ro back and ask her straight. Or let it be, and ride home with my team.`,
+Tonight was the last night of the trip. Bus at eleven, charter at one. I could call Ro back and ask her straight. Or let it be, and ride home with my team. With him. I wanted the back row, and his knee against mine, and every one of them watching.`,
   choices: [
     { id: "scene8o", text: "Ask Ro how she'll vote", textHot: "Ask Ro how she'll vote, and be ready for either answer" },
     { id: "scene8p", text: "Don't ask, and spend the last night of the trip with the team", textHot: "Don't ask, and spend the last night of the trip with the team, his shoulder against yours the whole way home" }

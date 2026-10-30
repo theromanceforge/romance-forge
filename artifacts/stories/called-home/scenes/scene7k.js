@@ -24,7 +24,7 @@ I turned on the lamp. Rain was running down the window. The photo Annie had sent
 
 "No," Ro said. "Frank wrote like a doctor. This is somebody careful." Another pause, longer. "I think you know whose it is. I think you knew before I called."
 
-I did. I'd seen those capitals on a lineup card taped inside a dugout. On a gear bag going up the charter stairs.
+I did. I'd seen those capitals on a lineup card taped inside a dugout. On the tag of his duffel in the hotel lobby.
 
 "Garrity's," I said.
 
@@ -46,7 +46,7 @@ The rain kept going. Somewhere down the hall an ice machine dumped a load of ice
 
 "Are you angry?"
 
-"I'm seventy-one. I quit smoking because your father asked me to, and I've been angry about it ever since. I don't have a lot of angry left over." She breathed out. "No. I'm not angry. I'm worried for you. Pike's going to walk into that room tomorrow with a story already in his mouth, and it won't be a kind one."
+"I'm too old to be angry at one in the morning. I quit smoking because your father asked me to, and I've been angry about it ever since. I don't have a lot of angry left over." She breathed out. "No. I'm not angry. I'm worried for you. Pike's going to walk into that room Saturday with a story already in his mouth, and it won't be a kind one."
 
 "I know."
 
@@ -70,7 +70,7 @@ Ro was right. I knew. I'd known for days.
 
 What I didn't know was whether to ask him first what he wanted, and let that decide it. Or to walk over to that table and tell him what I wanted, rules or no rules, and let him do the deciding after.
 
-I put a piece of toast on the plate so I'd have something to hold.`,
+I put a piece of toast on the plate so I'd have something to hold, because the thing I wanted to hold was across the room with his leg up on a chair.`,
   textHot: `My phone rang at one in the morning, Thursday night, and the screen said RO.
 
 Aunt Ro never called after nine. I sat up in the dark with my heart going.
@@ -93,7 +93,7 @@ I turned on the lamp. Rain ran down the window. The photo was still open on my l
 
 "Frank wrote like a doctor. This is somebody careful." A pause. "I think you know whose."
 
-I did. I'd seen those capitals on a lineup card, on a gear bag going up the charter stairs.
+I did. I'd seen those capitals on a lineup card, on the tag of his duffel in a hotel lobby.
 
 "Garrity's," I said.
 
@@ -111,7 +111,7 @@ The ice machine down the hall dumped a load of ice.
 
 "Are you angry?"
 
-"I'm seventy-one. I quit smoking because your father asked me to, and I've been angry about that ever since. I don't have much left over." She breathed out. "I'm worried. Pike's going to walk in there with a story in his mouth, and it won't be kind. And I've got a vote. I won't tell you tonight how I'll use it. But before I sit down at that table, I want to hear from you what you want. Not from Pike. From you."
+"At my age? I quit smoking because your father asked me to, and I've been angry about that ever since. I don't have much left over." She breathed out. "I'm worried. Pike's going to walk in there with a story in his mouth, and it won't be kind. And I've got a vote. I won't tell you tonight how I'll use it. But before I sit down at that table, I want to hear from you what you want. Not from Pike. From you."
 
 "I don't know what I want."
 
@@ -129,17 +129,15 @@ Ro was right. I knew exactly what I wanted. I wanted to walk across that room an
 
 I stood at the buffet holding an empty plate and burning. Rafa came up beside me and said good morning, Boss, and loaded his plate with bacon, and I said good morning back in a voice I didn't recognize.
 
-Rafa came up beside me and said good morning, Boss, and piled bacon on his plate, and I answered in a voice I didn't recognize.
-
 Across the room, Garrity watched me. Buck said something. He didn't hear it. His jaw moved once, like he was biting down on a word.
 
 Then he lifted his coffee cup and, with the hand around it, tapped his own wrist twice against the table. *Later.*
 
-I looked down at the plate. The heat had gone all the way to my ears.
+I looked down at the plate. The heat had gone all the way to my ears. Rafa leaned in, mouth full, and said, "He did that to me once. It meant extra cutoff drills." He considered me. "Probably not that, though."
 
 I could go ask him what he wanted, and let that decide it. Or I could walk over and tell him what I wanted, rules or no rules, and let him do the deciding.
 
-I put a piece of toast on the plate so I'd have something to hold. My hand wasn't steady.`,
+I put a piece of toast on the plate so I'd have something to hold. My hand wasn't steady, and I wanted him to see that it wasn't.`,
   choices: [
     { id: "scene8k", text: "Ask him what he wants", textHot: "Ask him what he wants, and make him say it to your face" },
     { id: "scene8l", text: "Tell him what you want, rules or no rules", textHot: "Tell him what you want, rules or no rules, every word of it" }

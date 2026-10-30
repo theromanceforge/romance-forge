@@ -6,13 +6,13 @@ export default {
 
 It wasn't long. Annie didn't believe in long.
 
-Sheet one was what the trackers could see. His framing was still among the best in the league, borderline pitches turned into strikes, the thing he'd changed his whole stance at thirty-four to protect. His throwing had slipped. Annie had written that too, in the same size type. "If we hide the bad number," she said, "Pike holds it up and we're done."
+Sheet one was what the trackers could see. His framing was still among the best in the league, borderline pitches turned into strikes, the thing he'd rebuilt his whole stance three years ago to protect. His throwing had slipped. Annie had written that too, in the same size type. "If we hide the bad number," she said, "Pike holds it up and we're done."
 
 Sheet two was the pitching staff. How the young arms threw to him and how they threw to everyone else. That one surprised even Annie.
 
 Sheet three was the part nobody could measure, so Annie had made it plain. Names of pitchers who'd asked for him. Things they'd said to reporters, with dates. A line from Buck, which Buck had dictated to her in the dugout and which she'd typed out exactly: *He keeps the room level. You don't know what that's worth until you lose it.*
 
-Sheet four was the knee. Annie had written it straight and short. A read that said *consistent with age.* A second read by Sunday. "I'm not putting a word on that page a doctor didn't say," she told me. "Neither are you."
+Sheet four was the knee. Annie had written it straight and short. A read that said *consistent with age.* A second read by Saturday, if they hurried. "I'm not putting a word on that page a doctor didn't say," she told me. "Neither are you."
 
 "Neither am I."
 
@@ -34,7 +34,7 @@ He sat across from me. His knee went out straight under the table, and he winced
 
 He read it slowly. All four sheets. He didn't say anything on sheet one, even at the throwing number. On sheet two he stopped and read one line twice and rubbed his jaw. On sheet three, at Buck's line, he looked up at the ceiling for a second, and then back down.
 
-On sheet four, at the bottom, he went still.
+On sheet four, at the bottom, he stopped breathing for a second.
 
 "She put her name on that," he said.
 
@@ -50,13 +50,13 @@ He turned the laptop back toward me with two fingers, very carefully, like it mi
 
 He took out his phone and set it on the table between us and turned it around.
 
-A long corkboard. I knew it. Annie had sent me the same picture at three-fifteen that afternoon, and I hadn't told him, and I hadn't known how. Twenty-six tour programs pinned edge to edge, a circle on each one around *Lighting Design — Halloran.* Setlists. Blurry photos of a rig taken from very high up. Under each program, a date, in square careful capitals.
+A long corkboard. I knew it. Annie had sent me the same picture at three-fifteen that afternoon, and I hadn't told him, and I hadn't known how. Twenty-six tour programs in four tight rows, my credit ringed in red on every one. Setlists. Blurry photos of a rig taken from very high up. Under each program, a date, printed in small block letters.
 
 "Those are mine," he said. "The dates."
 
 I didn't say anything.
 
-"When we were on the road somewhere you were working and I had a night free, I went. Cheap seats, way up. I brought your father the program and the setlist and a photo of the lights, and the paper the next morning if they wrote about it. He couldn't go. He tried, once, in Chicago. He got as far as the lobby and came back out. So I went for him." He looked at the phone, not at me. "Twenty-six times. I should have told you the first week. I kept waiting for a right time. There isn't one."
+"A decade of it. If the road and your tour crossed on one of my off nights, I bought the worst seat in the building. Your father got the program from me, the set list, a phone picture of your rig, and the review if there was one. He couldn't go. He tried, once, in Chicago. He got as far as the lobby and came back out. So I went for him." He looked at the phone, not at me. "Twenty-six times. I should have told you the first week. I kept waiting for a right time. There isn't one."
 
 "Annie sent it to me," I said. "This afternoon. I've had it all day."
 
@@ -82,7 +82,7 @@ He nodded and stood and pushed the chair in.
 
 "Good night."
 
-After he'd gone I sat alone with the dark screens for a long time. On one of them, if I leaned close, I could see my own face, faint, and behind it the ghost of a ballfield somebody had left paused weeks ago. I closed the laptop. I didn't open the phone. I already knew every program on that wall by heart.`,
+After he'd gone I sat alone with the dark screens for a long time. On one of them, if I leaned close, I could see my own face, faint, and behind it the ghost of a ballfield somebody had left paused weeks ago. I closed the laptop. I didn't open the phone. I already knew every program on that wall by heart. What I didn't know was how to stop wanting to go after him down that hall.`,
   textHot: `The elevator was empty after the game Thursday, until it wasn't. He got on at the clubhouse level in a hoodie, hair wet, and the doors closed, and it was just us and the hum of the cable.
 
 He stood in one corner. I stood in the other. That was the rule.
@@ -125,7 +125,7 @@ Annie and I had built it on the charter up from San Diego, two laptops on a tray
 
 I'd texted him to come down. Business. He came, and sat across the table, and I turned the laptop around.
 
-He read slowly. He didn't flinch at the throwing number. He stopped once on sheet two and rubbed his jaw. At Buck's line he looked at the ceiling. At the bottom of sheet four he went still.
+He read slowly. He didn't flinch at the throwing number. He stopped once on sheet two and rubbed his jaw. At Buck's line he looked at the ceiling. At the bottom of sheet four his thumb stopped on the table.
 
 "She put her name on that."
 
@@ -133,9 +133,9 @@ He read slowly. He didn't flinch at the throwing number. He stopped once on shee
 
 He turned the laptop back with two fingers, carefully. "Then you should see mine."
 
-He set his phone on the table and turned it around. A long corkboard. Annie had sent me the same picture at three-fifteen, and I hadn't told him. Twenty-six tour programs pinned edge to edge, a circle on each around *Lighting Design — Halloran.* Setlists. Blurry photos of a rig from very high up. Dates in square careful capitals.
+He set his phone on the table and turned it around. A long corkboard. Annie had sent me the same picture at three-fifteen, and I hadn't told him. Twenty-six programs, four rows, my credit ringed in red. Setlists. Blurry photos of a rig from very high up. Dates in neat block print.
 
-"Those are mine. The dates. When we were somewhere you were working and I had a night, I went. Cheap seats. I brought your father the program, the setlist, a picture of the lights, the paper next morning. He couldn't go. He tried once in Chicago, got as far as the lobby, and came back out. So I went for him. Twenty-six times. I should have told you the first week."
+"Those are mine. The dates. Whenever my night off and your show landed in one town, I sat in the top row. Afterward your dad got the program, a setlist, a shot of your lights, the morning paper. He couldn't go. He tried once in Chicago, got as far as the lobby, and came back out. So I went for him. Twenty-six times. I should have told you the first week."
 
 "Annie sent it to me this afternoon. I didn't know how to bring it up. So I built a case."
 
@@ -155,7 +155,9 @@ He nodded and pushed the chair in. "Good night, Boss."
 
 "Good night."
 
-I sat alone with the dark screens after he'd gone. I didn't open the photo again. I already knew every program on that wall by heart, and the dates under them, and whose hand had written them.`,
+I sat alone with the dark screens after he'd gone. I didn't open the photo again. I already knew every program on that wall by heart, and the dates under them, and whose hand had written them.
+
+I turned off the last lamp and sat in the dark, still feeling that elevator tip toward him, wanting it to tip all the way.`,
   choices: [
     { id: "scene8l", text: "Take the case into the board room and say what you want", textHot: "Take the case into the board room and say what you want, out loud, with him outside the door" },
     { id: "scene8g", text: "Hold the case back until you know how Ro will vote", textHot: "Hold the case back until you know how Ro will vote, and hold yourself back with it" }
