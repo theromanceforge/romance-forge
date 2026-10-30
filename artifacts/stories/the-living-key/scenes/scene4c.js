@@ -2,68 +2,148 @@ export default {
   id: "scene4c",
   layer: 4,
   title: "Rain on the Stairs",
-  text: `Rain came sideways along Ashmere's cliff stairs. It turned the stone into a mirror and the salt wind into a slap. The copper bells above the Collegium spoke in thin, warning intervals. Below, the Veil Sea wore fog like a held breath.
+  text: `She didn't step back.
 
-[player_name] sparred barefoot on the wet tread, because Cassian Rook had said boots lied about balance. After Isolde's public theater, private drills felt like the only honest classroom left.
+The rain came harder, sideways off the sea, and [player_name] lifted her practice blade and set her feet on the wet stone. Cassian looked at her for a long second. Then he pulled his own blade out of the moss and came in.
 
-Cassian moved like a man who had learned his footwork in places the Collegium redacted. Practice-blade oil darkened in the rain. His scorched-leather gloves flexed on a ward-blunted sparring rod. He corrected her stance with two fingers at her hip, then pretended the touch had been only pedagogy.
+It was a real spar this time. He didn't slow his strikes to teach her. She didn't hold back her braid to spare him. Copper wire sparked where the blades met, and the sparks hissed out in the rain. She wove a small ward under her left foot so the wet stone couldn't take it, and he laughed out loud, surprised, and nearly lost his own footing.
 
-"Again," he said. "Your braid held in the trial because you listened to the stone. Tonight, listen to your body before the stone listens to someone else."
+"Who taught you that?"
 
-They struck. Blue light flared where the rods met, bruises promised. [player_name]'s cracked throat-charm warmed against her rain-cold skin.
+"Nobody. I watched you do it on the way down."
 
-Under their feet, deeper than moss, deeper than the stair's centuries, Thorne's mark pulsed. She couldn't see it from this angle. She felt it. A low, wrong frequency in the granite made her teeth ache and her charm tick hotter, as if the black sigil from trial night were answering her steps.
+"Then you watch too closely." He came in low. She turned his blade. For a few clean minutes there was nothing in the world but the next strike, the cold, his breath and hers.
 
-Cassian noticed. Of course he noticed. His eyes flicked to the cliff face, then to her mouth, then to the rod in her hands. "Don't follow it," he said softly. "Not with your song. Not yet."
+Then the cliff hummed under them.
 
-"It follows me," [player_name] answered, breathless. Rain beaded in her lashes. "I didn't call it."
+She felt it first in her heels, then in her knees. The low note. Thorne's note, rising out of the rock below the landing, where his mark spread black on the stone. Her charm went warm against her collarbone. Her braid, the small ward under her foot, leaned toward the sound like a plant toward a window.
 
-"I know." Something old moved behind his expression: the sealed inquiry, the years paired with a prodigy who left, a border mistake he wouldn't narrate on wet stairs.
+"Let it go," Cassian said. "The little one. Under your foot."
 
-He pressed her back one tread. Their rods locked. Their bodies were close enough that the heat cut the rain.
+She let it go. The note didn't. It kept rising, slow and patient, until the landing seemed to hum like a struck bell.
 
-"Living keys aren't fairy stories Bram invented to sell fear," he said. "They're a Collegium habit. Isolde almost put you in that habit with pretty language. Thorne leaves marks for other reasons. Until we know which hunger is which, you don't answer a pulse under your feet like it's a love song."
+He caught her blade on his and held it. They stood locked, close, the crossed wood between them. Rain ran off his hair and down his face. His eyes were very dark.
 
-The mark pulsed again. [player_name]'s rod slipped. Cassian caught her wrist, then her waist, and for one suspended second in the rain the spar became something else. His forehead nearly touched hers. Salt on both their mouths. The almost-kiss was so near she felt its shape without the fact.
+"It knows you're here," he said quietly.
 
-"Cassian," she whispered.
+"I know."
 
-"I know," he said again, wrecked and disciplined. "If I cross this line on a stair that's singing his frequency, I won't know whose claim I'm answering."
+"Then don't stand on it alone."
 
-He didn't kiss her. The almost hung between them heavier than a kiss would have. Rain wrote cold tracks down her throat into the charm's heat. Below, fog climbed. Above, the bells. Underfoot, the mark.
+He didn't step away. She stayed too. The blades came down slowly between them until they were only touching at the tips, and then not at all. She could feel the heat of him through the cold. She could feel her own heart.
 
-Cassian stepped back first, lowering his rod, his breath rough. "Ward-tape," he said, practical as a blade returned to its sheath. "We mark the pulse zone, and we don't stand in it like fools."
+He lifted one gloved hand and stopped it a finger's width from her cheek.
 
-His gaze sharpened. "Or. Bram called while you were changing. A hymn fragment. He says living keys can be refused. It's still not the full sacrifice map. But it's a door."
+"Can I kiss you?" he asked. His voice was rough.
 
-[player_name] stood in the rain with the almost-kiss unfinished and Thorne's pulse under her soles. Stay here in the heat of it, with tape between them on the stone. Or run toward Bram's scrap of hope that refusal might be real. The cracked charm ticked once against her pulse, unsettled and alive.`,
-  textHot: `Rain came sideways on Ashmere's cliff stairs and plastered [player_name]'s shirt to her breasts, until the cracked charm sat like a wet mouth between them. Salt wind. Copper bells. Veil Sea fog below.
+"Yes."
 
-Cassian Rook sparred her barefoot on the slick stone, practice-blade oil darkening in the rain, scorched-leather gloves on a ward-blunted rod. Every correction of her stance was a hand at her hip. Her cunt translated each one as permission.
+He leaned in. She felt his breath on her mouth, warm in the rain.
 
-"Again," he said, low. "Listen to your body before the stone listens to someone else."
+The landing jolted. Under their feet, the mark on the cliff pulsed like a heart, so hard she felt it in her teeth, and a crack ran across the stone beside her boot with a sound like a snapped plank. Grit sprayed. Cassian's arm went around her waist and hauled her back against the rock wall, and the two of them stood there pressed flat while the cliff hummed and settled.
 
-They struck. Blue light. Promised bruises. Under their feet, Thorne's mark pulsed through the granite into her bones and straight between her legs. The wrong frequency made her clit throb, as if the cliff itself were touching her. Her charm burned. She gasped. Cassian's eyes went dark.
+When it was quiet, he didn't let go right away. His forehead was a breath from hers. His breathing was ragged.
 
-"Don't follow it with your song," he said, soft enough to fuck. "Not yet."
+"Not here," he said. "Not on his stone. I want to know it's me you're saying yes to."
 
-"It follows me."
+"It was you."
 
-"I know." He didn't tell her about the prodigy, the border, the buried inquiry. She saw their teeth anyway.
+"I believe you. I don't believe the stone." He let her go, slowly, and stepped back into the rain. "Give me a minute."
 
-He pressed her back a tread. Their rods locked. His thigh slid between hers, for balance that wasn't only balance. The heat cut the rain. His mouth hovered so close she tasted sleeplessness and blade oil without contact. Her nipples peaked hard against wet cloth. Her cunt clenched around nothing.
+He took a roll of ward-tape from his coat. It was plain gray cloth, sung through with a single warning note, so that it buzzed against anyone who crossed it. Wardens used it to mark broken ground. He knelt and laid a strip along the crack, then another around the place where the hum was strongest, pressing each end into the wet moss so it held. The tape gave off a faint, sour drone.
 
-"Cassian."
+"That's for the stone," he said. "Not for us."
 
-"If I cross this line on stairs singing his frequency, I won't know whose claim I'm answering."
+She laughed, shakily, and he looked up at her from where he knelt, and for a moment they both kept smiling.
 
-He didn't kiss her. The almost was worse: unfinished, filthy, loud. Rain tracked down into her charm. His glove flexed at her waist like a man stopping himself from sliding lower.
+"Did he do this?" she asked. "Thorne. Teach the stone to hum when someone gets close?"
 
-He stepped back, wrecked. "We ward-tape the pulse zone," he said. "Or there's Bram. His hymn fragment says living keys can be refused. Still not the full map. But a door."
+"He used to say the cliff was lonely." Cassian pressed the last strip of tape flat. "That it had sung the same wall for a hundred years and wanted someone to sing back. I thought it was poetry. I was twenty-two and thought everything he said was poetry." He stood and wiped his gloves on his coat. "Now I think he meant it."
 
-Tape on the stone, and his mouth still almost on hers. Or Bram's fragment, and the almost-kiss left aching. Her body voted before she did.`,
+Footsteps on the stair above. A runner came down, a thin junior clerk in an oilskin, red-faced from the climb.
+
+"Handler Rook. Archivist Kestrel sends this." He held out a folded note, already damp.
+
+Cassian read it. His face changed.
+
+"Bram's found another page," he said. "A piece of a hymn, half burned. He says it talks about keys that were refused. Blood that said no and the wall still held." He looked at the runner. "Tell him we'll come."
+
+The runner went. Cassian stood with the note in his hand and the rain soaking it.
+
+"It's not the whole thing," he said. "Bram never has the whole thing. But it's the first time anyone's written down that saying no was possible."
+
+[player_name] looked at the gray tape on the stone, buzzing faintly. She looked at his mouth, wet from the rain. Her lips still felt the warmth of his breath, as if the kiss had happened and left a mark.
+
+She wanted to stay. She wanted to stand right here at the edge of the tape, with his hand back at her waist and the sea below, and find out what his mouth felt like once the stone stopped humming. She also felt the page pulling at her, down in the dry archive, a few lines of old ink that might say she could refuse to be spent.
+
+Cassian folded the note into his coat and waited, rain running off him, his eyes on hers.`,
+  textHot: `She didn't step back.
+
+The rain came harder, sideways off the sea, cold on her face and down inside her collar. [player_name] lifted her practice blade and set her feet. Cassian looked at her for a long second, and she watched him read the answer in her body before she said a word. Then he pulled his blade out of the moss and came in.
+
+It was a real spar this time. He didn't slow down to teach. She didn't hold back her braid to spare him. Every clash rang up through her wrists and into her shoulders. Copper wire sparked and hissed out in the rain. She wove a small ward under her left foot so the wet stone couldn't take it, and he laughed out loud, startled, and nearly slipped.
+
+"Who taught you that?"
+
+"Nobody. I watched you on the way down."
+
+"You watch too closely." He came in low. She turned his blade, and the turn pulled her hips around and brought her chest against his arm for half a second. Her skin knew it long after the blades had parted.
+
+Then the cliff hummed under them.
+
+She felt it in her heels first, then up the backs of her knees. The low note. Thorne's note, rising from the rock below the landing where his mark spread black. The charm at her collarbone went warm. The little ward under her foot leaned toward the sound, and her whole body leaned with it, a slow pull low in her belly like being called by name in the dark.
+
+"Let the little one go," Cassian said. "Under your foot."
+
+She let it go. The note kept rising until the landing seemed to hum like a struck bell.
+
+He caught her blade on his and held it there. They stood locked, close, crossed wood between them. Rain ran off his hair, down his face, into the scar at the corner of his mouth. Her breath came short. She could feel the heat of him through her soaked shirt, and her nipples drew tight against the wet cloth, and she didn't try to hide it.
+
+"It knows you're here," he said.
+
+"I know."
+
+"Then don't stand on it alone."
+
+The blades came down slowly until they touched only at the tips, and then not at all. Nothing between them now but rain. He lifted one gloved hand and stopped it a finger's width from her cheek. She could feel the cold leather's nearness on her skin like a held breath.
+
+"Can I kiss you?" His voice was rough.
+
+"Yes."
+
+He leaned in. His breath touched her lips, warm in all that cold, and her mouth opened a little without her meaning it to. Her whole body went soft and ready.
+
+The landing jolted.
+
+Under their feet the mark pulsed like a heart, so hard she felt it in her teeth. A crack shot across the stone beside her boot with a sound like a snapped plank. Grit stung her ankles. Cassian's arm went around her waist and hauled her back against the cliff wall, and they stood pressed flat together while the rock hummed and settled. His body covered hers from chest to knee. She could feel his heart slamming. She could feel all of him, hard against her hip, and the way he held himself still so she would know he wasn't taking anything.
+
+When it was quiet, he didn't let go right away. His forehead was a breath from hers.
+
+"Not here," he said, ragged. "Not on his stone. I want to know it's me you're saying yes to."
+
+"It was you."
+
+"I believe you. I don't believe the stone." He let her go, slowly, and the rain rushed into the place where he'd been. Her body followed him an inch before she caught it. "Give me a minute."
+
+He took a roll of ward-tape from his coat: plain gray cloth sung through with one warning note, so it buzzed against anyone who crossed it. Wardens used it to mark broken ground. He knelt and laid a strip along the crack and another around the place where the hum was strongest. The tape gave off a faint, sour drone that she felt in her fillings.
+
+"That's for the stone," he said. "Not for us."
+
+She laughed, shaky, and he looked up at her from his knees with rain on his lashes, and her stomach turned over.
+
+"Did he do this?" she asked. "Teach the stone to hum when someone gets close?"
+
+"He used to say the cliff was lonely. That it had sung the same wall for a hundred years and wanted someone to sing back." He pressed the last strip flat. "I was twenty-two and thought it was poetry. Now I think he meant it."
+
+Footsteps on the stair. A junior clerk in an oilskin came down, red-faced, and held out a damp folded note. "From Archivist Kestrel, Handler."
+
+Cassian read it. "Bram's found another page. Half burned. He says it talks about keys that were refused. Blood that said no, and the wall still held." He nodded the clerk away. "It's not the whole thing. It's the first time anyone's written down that no was possible."
+
+[player_name] stood at the edge of the buzzing tape with her lips still tingling where his breath had been, as if the kiss had happened and left a mark. Her skin wanted him back, his arm at her waist, his weight against her and the sea loud below, and this time no stone to stop it. Under the heat, cooler and steady, the page tugged at her: a few dry lines down in the archive that might say she could refuse to be spent.
+
+Cassian rose, the note going soft in his fist, and waited with the rain running off him and his eyes on her mouth.`,
   choices: [
-    { id: "scene5e", text: "Rain kiss unfinished — ward-tape between them on the cliff", textHot: "Rain kiss unfinished — ward-tape between you while your mouths still almost touch" },
-    { id: "scene5f", text: "Bram calls: hymn fragment says living keys can be refused", textHot: "Bram’s fragment: living keys can be refused — leave the almost-kiss aching" }
+    { id: "scene5e", text: "Stay on the cliff with Cassian, the ward-tape between you", textHot: "Stay with him on the cliff, the ward-tape between you" },
+    { id: "scene5f", text: "Go to Bram and read the note about refused keys", textHot: "Go to Bram, your mouth still warm from the near-kiss" }
   ]
 };
