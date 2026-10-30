@@ -79,7 +79,7 @@ Or I could let him do it. Let him retire tonight on his own two feet with his ow
 
 He slid in beside me, warm and damp, and kissed me, and kept kissing me while the coffee went cold. There was no hurry in him at all. He touched me like he was learning a song by ear, slow, coming back to the parts that made me catch my breath, until I was arching against his hand and saying yes, there, yes.
 
-"Can I?" he asked, low, reaching for the nightstand.
+"Can I?" he asked, low, reaching past the coffee cups for the box.
 
 "Yes. Now. Please."
 

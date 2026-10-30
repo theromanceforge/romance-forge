@@ -161,7 +161,7 @@ He picked me up. Actually picked me up, like I weighed nothing, and laid me on t
 
 "Mm."
 
-"I need you. Right now. Condom's on the nightstand."
+"I need you. Right now. I bought some this afternoon. They're by the lamp."
 
 He was already reaching. He came back to me and slid inside slow, and we both swore at the same moment and then laughed at that, breathless, foreheads together.
 

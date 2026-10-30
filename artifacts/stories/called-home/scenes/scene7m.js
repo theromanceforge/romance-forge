@@ -159,7 +159,7 @@ He undressed me slowly with the lamp on, the rain loud on the window, and stoppe
 
 "I can do still."
 
-He couldn't. When I reached for the condom on the nightstand his hands were already on my hips, and when I sank down onto him, slow, both of us watching, his head went back against the pillow and he said, "God," like a man who'd been holding his breath since the morning paper. I rode him slowly at first, his hands sliding up my back, his thumbs on my ribs, then faster when he started saying *yes, like that, like that*. He slid a hand between us and touched me exactly where I needed it, and kept it there, patient, reading my face, until I came apart over him with the lamp on and nobody to hide from. He followed me a minute later, holding my hips down, saying something into my shoulder I couldn't hear and didn't need to.
+He couldn't. He was quick with the condom, and then his hands were on my hips, and when I sank down onto him, slow, both of us watching, his head went back against the pillow and he said, "God," like a man who'd been holding his breath since the morning paper. I rode him slowly at first, his hands sliding up my back, his thumbs on my ribs, then faster when he started saying *yes, like that, like that*. He slid a hand between us and touched me exactly where I needed it, and kept it there, patient, reading my face, until I came apart over him with the lamp on and nobody to hide from. He followed me a minute later, holding my hips down, saying something into my shoulder I couldn't hear and didn't need to.
 
 We lay tangled for a long time, the rain going, his heart slowing under my ear.
 

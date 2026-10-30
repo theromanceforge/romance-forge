@@ -153,7 +153,7 @@ After a long time he said, very low, "I don't want to talk about it anymore toni
 
 It was slow. Slower than it had ever been. He undressed me like he was memorizing it, and I undressed him the same way, and we lay down facing each other in the lamplight and just touched for a while, his hand along my side, mine on his chest, his heartbeat. When he kissed me it was deep and unhurried and tasted a little like salt.
 
-I pushed him gently onto his back, because of the knee, because I wanted to. I kissed my way down him until he was saying my name without saying it, just a sound. Then I came back up, took the condom off the nightstand, rolled it on him, and sank down onto him, and for a breath neither of us did anything at all.
+I pushed him gently onto his back, because of the knee, because I wanted to. I kissed my way down him until he was saying my name without saying it, just a sound. Then I came back up, with a condom, and sank down onto him, and for a breath neither of us did anything at all.
 
 "Okay?" I said.
 

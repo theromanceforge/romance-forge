@@ -103,7 +103,7 @@ He set my bag down and stood there looking at me like he didn't know where to st
 
 "Slow I can do." He undid my blouse one button at a time and kissed every inch he found, and walked me backward to the bed, and laid me down in the gray light like I might break. I didn't. I pulled him down with me.
 
-We got the rest of our clothes off between kisses, clumsy and laughing, his knee making him swear once. He got a condom out of the nightstand and I took it from him and put it on him myself, slowly, watching his face while I did it, and he closed his eyes and said "God, Boss" in a voice I'd never heard him use.
+We got the rest of our clothes off between kisses, clumsy and laughing, his knee making him swear once. He had the condom on before I could ask. When I wrapped my hand around him he closed his eyes and said "God, Boss" in a voice I'd never heard him use.
 
 He came into me on his side, behind me, because of the knee, his arm across my chest and his mouth at the back of my neck. We barely moved. We didn't need to. The rain came down the windows and he rocked into me long and slow and deep, his hand flat on my stomach, and I held his wrist and pressed back against him, and the whole world got small and warm and close.
 

@@ -127,7 +127,7 @@ He had an hour before the car came. He spent it at the Lamplighter, in my room, 
 
 He undressed me standing by the window, slowly, like he was trying to fix the room in his memory, and I let him. When he laid me down he kissed me everywhere, unhurried, and I held on to his shoulders and said yes, yes, keep going, and tapped his shoulder once, and he understood, and still didn't hurry.
 
-He reached for the condom he'd left on the nightstand. "Look at me," he said, when he came into me.
+He'd put the condom on while I was still kicking off my shoes. "Look at me," he said, when he came into me.
 
 I looked at him. I didn't look away the whole time. We moved slow, and I said his name for the first time with him inside me, *Reid*, and felt it go through him like current, and he pressed his forehead to mine and said mine back, again and again, as if he could leave it there and it would keep.
 

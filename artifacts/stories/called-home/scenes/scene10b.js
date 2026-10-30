@@ -157,7 +157,7 @@ In the bedroom he undressed me like a man reading a letter twice. He knelt on th
 
 "I called that one."
 
-He found a condom in the nightstand and came into me slowly, looking down at me, his weight on his forearms, and for a second we only held there, breathing.
+He was careful with the condom, the way he was careful with everything, and came into me slowly, looking down at me, his weight on his forearms, and for a second we only held there, breathing.
 
 "[player_name]," he said. My name. He'd never said it. He said it now the way he'd say the count to an umpire, low and certain, like a fact. "[player_name]."
 

@@ -125,7 +125,7 @@ He kissed me just inside the door, then reached back and pushed it shut. Inside,
 
 "Don't stop. Please don't."
 
-He laid me down and kissed his way down my body, unhurried, until I had both hands in the sheets and was saying his name, and when I pulled him back up and rolled the condom on him myself he was shaking. He came into me slow, his forehead on mine, watching my face. We moved like there was no clock anywhere in the world. I wrapped my legs around him and he groaned and held still, and then didn't, and I came first, hard, clutching his back, and he followed me with my name against my throat.
+He laid me down and kissed his way down my body, unhurried, until I had both hands in the sheets and was saying his name, and when I pulled him back up and he was shaking. It took him two tries with the condom, and he laughed at himself. He came into me slow, his forehead on mine, watching my face. We moved like there was no clock anywhere in the world. I wrapped my legs around him and he groaned and held still, and then didn't, and I came first, hard, clutching his back, and he followed me with my name against my throat.
 
 Afterward he lay with his head on my chest, and the phone buzzed on the dresser, and neither of us moved to get it.
 

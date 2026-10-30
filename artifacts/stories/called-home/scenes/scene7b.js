@@ -115,7 +115,7 @@ I undressed him slowly, piece by piece, careful of the sleeve on his knee withou
 
 "Come here," he said. "I want you on me. Please."
 
-I rolled the condom on and sank down onto him, and neither of us moved, and the rain filled the room. Then I moved. He held my hips and let me set the pace, watching my face like he was learning a new pitcher, and every time I found the spot that made me gasp he said, "That one. Again," and I did it again until I shook apart on top of him, and he followed a breath later with a sound I felt more than heard.
+The wrapper was already torn open on the sheet; I'd done it while he was kissing me. I sank down onto him, and neither of us moved, and the rain filled the room. Then I moved. He held my hips and let me set the pace, watching my face like he was learning a new pitcher, and every time I found the spot that made me gasp he said, "That one. Again," and I did it again until I shook apart on top of him, and he followed a breath later with a sound I felt more than heard.
 
 After, he lay with his arm flung across me and his breathing slowing down.
 

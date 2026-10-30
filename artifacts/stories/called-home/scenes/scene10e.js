@@ -141,7 +141,7 @@ He undressed me like he'd been planning it for a month. I undressed him faster. 
 
 "Don't," he said. "I want to hear it. All summer I've wanted to hear it."
 
-I let him hear it. I tapped his shoulder once, and he didn't stop until I came apart with my hands in the sheets. Then he found the condom in the nightstand and came up over me, slow, his weight on his forearms.
+I let him hear it. I tapped his shoulder once, and he didn't stop until I came apart with my hands in the sheets. Then he held up a condom and raised his eyebrows, and I laughed and said, \"Yes. Obviously.\" He came up over me, slow, his weight on his forearms.
 
 "Tell me yes," he said. "Out loud."
 
