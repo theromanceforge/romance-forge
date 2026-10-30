@@ -52,7 +52,7 @@ He took a long time. "I'd want the ring. I've wanted it since I was eight. I'd w
 
 "It's the only one I've got."
 
-I turned toward him. He turned toward me. We hadn't kissed since Phoenix. We'd agreed: nothing more while his contract sat on my desk. I'd thought about it more than I'd admit to anyone. So had he; I could see it right then, plain on his face.
+I turned toward him. He turned toward me. We hadn't kissed since the night we made the rules. We'd agreed: nothing more while his contract sat on my desk. I'd thought about it more than I'd admit to anyone. So had he; I could see it right then, plain on his face.
 
 "Can I?" he said, very low. "Just once. Whatever you decide."
 
@@ -80,7 +80,7 @@ I sat in the dark with the phone in my lap. At ten it buzzed: a text from him, w
 
 I could tell Annie to make the call. Send him west after the one thing he'd wanted since he was eight, and let him go with my blessing, and kiss him once before he went, if he still wanted it, because it wouldn't be the last thing between us. It would be the first.
 
-Or I could tell him no. Tell him he'd finish in Bellwater, this year and next if the knee let him, and pick his own last day, and I'd fight Pike every week if that's what it cost.`,
+Or I could tell him no. Tell him he'd finish in Bellwater, this year and next if the knee let him, and pick his own last day, and I'd fight Pike every week if that's what it cost. I wanted that one so much it scared me, and I didn't trust anything I wanted that much tonight.`,
   textHot: `The vote was at noon, and it passed three to two, and Ro didn't look at me when she said aye. Pike thanked everyone for their time. The resolution went into a folder. It couldn't trade anybody yet. It could only sit there and make everything after it harder.
 
 Ro caught me at the elevator afterward. She waited until the doors closed on the two of us.
@@ -155,7 +155,7 @@ I sat in the dark with the phone in my lap. At ten it buzzed: a text from him, w
 
 I could tell Annie to make the call. Send him west after the one thing he'd wanted since he was eight, and let him go with my blessing, and kiss him once before he went, if he still wanted it, because it wouldn't be the last thing between us. It would be the first.
 
-Or I could tell him no. Tell him he'd finish in Bellwater, this year and next if the knee let him, and pick his own last day, and I'd fight Pike every week if that's what it cost.`,
+Or I could tell him no. Tell him he'd finish in Bellwater, this year and next if the knee let him, and pick his own last day, and I'd fight Pike every week if that's what it cost. My palms still ached from the rail. I wanted him back in that doorway, and I didn't trust a thing I'd decide while I did.`,
   choices: [
     { id: "scene10c", text: "Tell Annie to make the trade and send him after a ring", textHot: "Tell Annie to make the trade and send him after a ring, and kiss him before he goes" },
     { id: "scene10b", text: "Tell him no: he finishes in Bellwater and picks his own last day", textHot: "Tell him no: he finishes in Bellwater and picks his own last day, and ask him to stay close while he does" }

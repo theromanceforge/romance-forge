@@ -66,7 +66,7 @@ At one in the morning I let myself into the owner's suite with the key Ro had gi
 
 The park was dark. Just the security lights along the concourse and the river beyond the wall. My father's reading glasses were on the ledge where they'd always been.
 
-I sat on the couch with the lights off and the phone in my lap. The file was called *For the Lisbon one*. It was four minutes and eleven seconds long.
+I sat on the couch with the lights off and the phone face up on my knee. The file was called *For the Lisbon one*. It was four minutes and eleven seconds long.
 
 I pressed play.
 
@@ -86,13 +86,13 @@ The siren got louder. Somebody said *Frank, put it down*.
 
 It stopped.
 
-I sat there in the dark with the phone in my lap until the screen went black, and then I sat there longer. He hadn't said a word about the catcher. Not one. Not the contract, not the handshake, not what he'd have done. He'd just told me I was allowed to want something.
+I sat there until the screen went black, and then I sat there longer. Nothing about the catcher. Not one word. Not the contract, not the handshake, not what he'd have done. He'd just told me I was allowed to want something.
 
 The glasses sat on the ledge in the security light.
 
-At six tomorrow a man could waive his rights and be gone. I could tell him no. I could tell him he finishes here, and tell Buck tomorrow morning that no order to sit him was ever coming from this office, not this week and not ever.
+At six tomorrow a man could waive his rights and be gone. I could tell him no. I could tell him he finishes here, and tell Buck tomorrow morning that no order to sit him was ever coming from this office, not this week and not later.
 
-Or I could let him do the thing he'd chosen, for me, and let him go.`,
+Or I could let him do the thing he'd chosen, for me, and let him go. What I wanted, sitting there, was to call my father back and ask which kind of wanting he'd meant.`,
   textHot: `The vote took four minutes.
 
 Pike asked for it at noon exactly. Whitcomb voted with him. Len Abbott voted with me. I voted against it and said why in one sentence. Then everybody looked at the far end of the table, and Ro, in her gray suit, said "Aye," quietly, without looking at me, and folded her hands.
@@ -163,7 +163,7 @@ At one in the morning I let myself into the owner's suite with the key Ro had gi
 
 The park was dark. Just the security lights along the concourse and the river beyond the wall. My father's reading glasses were on the ledge where they'd always been.
 
-I sat on the couch with the lights off and the phone in my lap. The file was called *For the Lisbon one*. It was four minutes and eleven seconds long.
+I sat on the couch with the lights off and the phone face up on my knee. The file was called *For the Lisbon one*. It was four minutes and eleven seconds long.
 
 I pressed play.
 
@@ -183,13 +183,13 @@ The siren got louder. Somebody said *Frank, put it down*.
 
 It stopped.
 
-I sat there in the dark with the phone in my lap until the screen went black, and then I sat there longer. He hadn't said a word about the catcher. Not one. Not the contract, not the handshake, not what he'd have done. He'd just told me I was allowed to want something.
+I sat there until the screen went black, and then I sat there longer. Nothing about the catcher. Not one word. Not the contract, not the handshake, not what he'd have done. He'd just told me I was allowed to want something.
 
 The glasses sat on the ledge in the security light.
 
-At six tomorrow a man could waive his rights and be gone. I could tell him no. I could tell him he finishes here, and tell Buck tomorrow morning that no order to sit him was ever coming from this office, not this week and not ever.
+At six tomorrow a man could waive his rights and be gone. I could tell him no. I could tell him he finishes here, and tell Buck tomorrow morning that no order to sit him was ever coming from this office, not this week and not later.
 
-Or I could let him do the thing he'd chosen, for me, and let him go.`,
+Or I could let him do the thing he'd chosen, for me, and let him go. What I wanted most was one more minute of his voice telling me I was allowed.`,
   choices: [
     { id: "scene10a", text: "Tell him no, and tell Buck no bench order is coming, ever", textHot: "Tell him no, and tell Buck no bench order is coming, ever, and mean ever" },
     { id: "scene10d", text: "Let him waive, and let him go", textHot: "Let him waive, and let him go, and don't make him say goodbye twice" }

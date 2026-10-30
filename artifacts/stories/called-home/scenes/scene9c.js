@@ -82,7 +82,7 @@ So it was mine to decide.
 
 I could keep him on the club, every game he could catch, the option and the handshake and all of it, and end the rest. Tonight. Make nothing in that envelope true by Tuesday. Lose him the other way, the only way that mattered to me.
 
-Or I could let him finish the season with me, and then let him retire in October in his own words, and let Pike's envelope go stale in a drawer, about a man who wasn't here anymore.`,
+Or I could let him finish the season with me, and then let him retire in October in his own words, and let Pike's envelope go stale in a drawer, about a man who wasn't here anymore. I wanted to open the door and go after that uneven step down the hall.`,
   textHot: `Sunday morning at six I woke at the Lamplighter to his hand on my hip, under the sheet, not moving. Waiting.
 
 "You're awake," he murmured into my hair.
@@ -93,7 +93,7 @@ Or I could let him finish the season with me, and then let him retire in October
 
 "Yes. Slowly. We've got an hour."
 
-We had an hour. He spent it like he had a year. He moved behind me, the knee bent out of the way, and kissed the back of my neck and my shoulder, and slid his hand down over my stomach, and touched me until I was pressing back against him and saying please, and then he reached for the nightstand and came into me from behind, slow, his arm wrapped across my chest. The curtains were open. The sky over the river went from gray to pink while we moved. I held his wrist against me and felt his breath catch every time I tightened around him.
+We had an hour. He spent it like he had a year. He moved behind me, the knee bent out of the way, and kissed the back of my neck and my shoulder. His hand slid down over my stomach and touched me until I was pressing back against him and saying please. Then he reached for the nightstand, and came into me from behind, slow, his arm wrapped across my chest. The curtains were open. The sky over the river went from gray to pink while we moved. I held his wrist against me and felt his breath catch every time I tightened around him.
 
 "Tell me," he said.
 
@@ -167,7 +167,7 @@ So it was mine to decide.
 
 I could keep him on the club, every game he could catch, the option and the handshake and all of it, and end the rest. Tonight. Make nothing in that envelope true by Tuesday. Lose him the other way, the only way that mattered to me.
 
-Or I could let him finish the season with me, and then let him retire in October in his own words, and let Pike's envelope go stale in a drawer, about a man who wasn't here anymore.`,
+Or I could let him finish the season with me, and then let him retire in October in his own words, and let Pike's envelope go stale in a drawer, about a man who wasn't here anymore. I could still feel where his hand had waited on my hip at six, and I wanted it there again before I chose anything.`,
   choices: [
     { id: "scene10f", text: "Keep him, and end it, so nothing in the envelope is still true", textHot: "Keep him, and end it, so nothing in the envelope is still true, starting tonight" },
     { id: "scene10h", text: "Let him retire at season's end, and let the envelope go stale", textHot: "Let him retire at season's end, and let the envelope go stale, and keep him until the last out" }

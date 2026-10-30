@@ -80,7 +80,7 @@ I kissed his temple, and his cheekbone, and then his mouth, and he kissed me bac
 
 At two in the morning I was at the window, in a hotel robe, with the curtain open a hand's width and the dark town below.
 
-On the nightstand my phone showed a text he'd sent at nine, before we'd gone up: a file, and one line. *Frank's memo. He made me promise you'd get it.* I hadn't played it. I didn't play it now.
+On the nightstand my phone showed a text he'd sent from the stairwell at nine: a file, and one line. *Frank's memo. He made me promise you'd get it.* I hadn't played it. I didn't play it now.
 
 The surgeon had said November no matter who he caught for. So there wasn't a version of this where the knee got better if I made the right call. There was only what he got to do between now and then, and who got to decide it.
 
@@ -88,7 +88,7 @@ Pike wanted a press release. *The knee won't let him go on.* A clean, sad story 
 
 I could give him the rest of the season instead. Every game he could catch, with Buck sitting him when the knee said so and not when the money said so. And then let him pick his own last day, in his own words, at home.
 
-Or I could release him myself, this week, before Pike could make a show of it. Do it quietly, with him in the room, and let him walk out on his own feet instead of under a headline.`,
+Or I could release him myself, this week, before Pike could make a show of it. Do it quietly, with him in the room, and let him walk out on his own feet instead of under a headline. Behind me he shifted in his sleep, and I wanted him to wake up and tell me which, and I wanted him never to have to.`,
   textHot: `At nine on Sunday morning Annie shut her office door and didn't sit down.
 
 "The surgeon called," she said. "The one the club uses. He went over both reads with Garrity at eight, in person, at his office. Then he called me, because I'm the general manager, and I'm calling you, because you're the owner. That's the whole list. Nobody else gets this from us."
@@ -153,13 +153,13 @@ After a long time he said, very low, "I don't want to talk about it anymore toni
 
 It was slow. Slower than it had ever been. He undressed me like he was memorizing it, and I undressed him the same way, and we lay down facing each other in the lamplight and just touched for a while, his hand along my side, mine on his chest, his heartbeat. When he kissed me it was deep and unhurried and tasted a little like salt.
 
-I pushed him gently onto his back, because of the knee, because I wanted to, and kissed my way down him until he was saying my name without saying it, just a sound, and then I came back up and reached for the nightstand and rolled the condom on him and sank down onto him, and we both went still.
+I pushed him gently onto his back, because of the knee, because I wanted to. I kissed my way down him until he was saying my name without saying it, just a sound. Then I came back up, found the condom on the nightstand and rolled it on him, and sank down onto him, and for a breath neither of us did anything at all.
 
 "Okay?" I said.
 
 "More than okay. Stay there a second."
 
-I stayed. His hands came up and held my face. Then I moved, slow, and he moved with me, and his eyes never left mine, and when I came he held me through it with his hand at the back of my neck, and when he came he pulled me down against his chest and held on like the bed was a boat.
+I stayed. His hands came up and held my face. Then I moved, slow, and he moved with me, and his eyes never left mine. When I came he held me through it with his hand at the back of my neck. When he came he pulled me down against his chest and held on like the bed was a boat.
 
 He fell asleep before ten with his arm across me. I watched the ceiling.
 
@@ -167,7 +167,7 @@ He fell asleep before ten with his arm across me. I watched the ceiling.
 
 At two in the morning I was at the window, in a hotel robe, with the curtain open a hand's width and the dark town below.
 
-On the nightstand my phone showed a text he'd sent at nine, before we'd gone up: a file, and one line. *Frank's memo. He made me promise you'd get it.* I hadn't played it. I didn't play it now.
+On the nightstand my phone showed a text he'd sent from the stairwell at nine: a file, and one line. *Frank's memo. He made me promise you'd get it.* I hadn't played it. I didn't play it now.
 
 The surgeon had said November no matter who he caught for. So there wasn't a version of this where the knee got better if I made the right call. There was only what he got to do between now and then, and who got to decide it.
 
@@ -175,7 +175,7 @@ Pike wanted a press release. *The knee won't let him go on.* A clean, sad story 
 
 I could give him the rest of the season instead. Every game he could catch, with Buck sitting him when the knee said so and not when the money said so. And then let him pick his own last day, in his own words, at home.
 
-Or I could release him myself, this week, before Pike could make a show of it. Do it quietly, with him in the room, and let him walk out on his own feet instead of under a headline.`,
+Or I could release him myself, this week, before Pike could make a show of it. Do it quietly, with him in the room, and let him walk out on his own feet instead of under a headline. On the bed he said something that might have been my name, and I wanted to go back and lie down inside it.`,
   choices: [
     { id: "scene10b", text: "Give him the rest of the season and let him pick his last day", textHot: "Give him the rest of the season and let him pick his last day, and every day between now and then" },
     { id: "scene10j", text: "Release him yourself before Pike can make a show of the knee", textHot: "Release him yourself before Pike can make a show of the knee, quietly, on your terms and his" }

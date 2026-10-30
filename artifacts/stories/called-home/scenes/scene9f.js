@@ -42,7 +42,7 @@ On the way out I stopped at Buck's office. He was at his desk in reading glasses
 
 I found him at seven, sitting on the bottom step of the third-base dugout in the empty park, taping a bat handle he didn't need taped. The game had ended an hour before. We'd won, 3–1, and he'd thrown out two runners.
 
-I sat on the step above him. We'd kept a step between us since Phoenix.
+I sat on the step above him. We'd kept a step between us ever since the rules.
 
 "It passed," I said.
 
@@ -52,13 +52,13 @@ I sat on the step above him. We'd kept a step between us since Phoenix.
 
 "Good. I'd have hated it." He tore the tape with his teeth. "Whatever you need from me, I'll do. That's the only thing I want you to know tonight."
 
-"Have you eaten?"
-
-"Two hot dogs in the fifth. Don't tell Buck." He almost smiled. "That's not a real question."
-
 "That's not fair to you."
 
-"It's fair enough." He looked up at me then. "Can I ask you something that's got nothing to do with any of it?"
+"It's fair enough."
+
+"Have you eaten?"
+
+"Two hot dogs in the fifth. Don't tell Buck." He almost smiled. "That's not a real question." He looked up at me then. "Can I ask you something that's got nothing to do with any of it?"
 
 "Yes."
 
@@ -66,9 +66,11 @@ I sat on the step above him. We'd kept a step between us since Phoenix.
 
 "Yes," I said. "Please."
 
-He reached up and took it, and we sat like that in the empty dugout, his thumb moving over my knuckles, until the lights went off. Before he let go he took his phone out and sent me a file. *Your dad's memo,* the text said. *He wanted you to have it. I don't know where I'll be next week.*
+He reached up and took it, and we sat like that in the empty dugout, his thumb moving over my knuckles, until the lights went off.
 
 ---
+
+I drove back to the Lamplighter the long way, along the floodwall with the windows down. In the hotel lot Annie texted the numbers on the Central deal, and I read them twice under the dome light before I went up. I showered. I ate half a sandwich from room service standing at the window, and watched a barge push upriver against the current.
 
 At eleven I called Ro. She answered on the second ring, as if she'd been waiting.
 
@@ -82,11 +84,11 @@ At eleven I called Ro. She answered on the second ring, as if she'd been waiting
 
 "No. And the shortstop found out from the newspaper." She sighed. "Go to sleep."
 
-At midnight I sat on my hotel bed with my shoes still on. The memo sat on my phone, unplayed. Not yet. Not with this decision in front of me.
+At midnight I sat on my hotel bed with my shoes still on. A file had come from him at half past eleven, one line with it: *Your dad's memo. He wanted you to have it. I don't know where I'll be next week.* It sat on my phone, unplayed. Not yet. Not with this decision in front of me.
 
 I could release him myself. Call him in tomorrow with Annie and Buck, and tell him it was my decision and not Pike's, and then step back and let him choose what came next for himself: another club, a coaching job, home.
 
-Or I could let Annie take the deal on the table, if he'd waive. Send him to the Central for the stretch run with the contract and the option and all of it off my desk, and let him go knowing it was the trade, and not the knee, that sent him.`,
+Or I could let Annie take the deal on the table, if he'd waive. Send him to the Central for the stretch run with the contract and the option and all of it off my desk, and let him go knowing it was the trade, and not the knee, that sent him. I wanted someone to tell me which of those was the kindness Ro meant.`,
   textHot: `I took Ro to breakfast at seven, at the diner on Front Street where she'd eaten eggs with my father every Opening Day for thirty years. She ordered dry toast and tea. I ordered coffee and didn't drink it.
 
 "You're going to ask me to vote no," she said, before the waitress had gone.
@@ -127,13 +129,13 @@ On the way out I stopped at Buck's office. He was at his desk in reading glasses
 
 I found him at seven, sitting on the bottom step of the third-base dugout in the empty park, taping a bat handle he didn't need taped. We'd won, 3–1. His forearms were still streaked with dirt.
 
-I sat on the step above him. We'd kept a step between us since Phoenix. Tonight it felt like nothing.
+I sat on the step above him. We'd kept a step between us ever since the rules. Tonight it felt like nothing.
 
 "It passed," I said.
 
-"I heard." He set the bat down. "Annie told me about the deal. I'd rather hear the rest from you, but not tonight. Tonight I can't think about it." "Whatever you need from me, I'll do."
+"I heard." He set the bat down. "Annie told me about the deal. I'd rather hear the rest from you, but not tonight. Tonight I can't think about it. Whatever you need from me, I'll do."
 
-He turned on the step and looked up at me, and his face was right there at my knee, and neither of us said anything for a long moment. I could see him wanting to put his hand on my leg. I could see him deciding not to. My whole body leaned toward him anyway, as if the rule was only a suggestion.
+He turned on the step and looked up at me, and his face was right there at my knee, and neither of us said anything. I could see him wanting to put his hand on my leg. I could see him deciding not to. My whole body leaned toward him anyway, as if the rule was only a suggestion.
 
 "Ask me something," I said. "Anything. I want to say yes to something today."
 
@@ -143,9 +145,9 @@ His voice came out rough. "Can I put my head here? Just for a minute."
 
 He laid his cheek against my knee and closed his eyes. I put my hand in his hair and felt him shiver, all the way down. We stayed like that until the lights went off, and it was the hardest minute of restraint I'd ever lived through, and the sweetest.
 
-Before he stood he sent me a file. *Your dad's memo. He wanted you to have it. I don't know where I'll be next week.*
-
 ---
+
+I drove back to the Lamplighter the long way, along the floodwall with the windows down. In the hotel lot Annie texted the numbers on the Central deal, and I read them twice under the dome light before I went up. I showered. I ate half a sandwich from room service standing at the window, and watched a barge push upriver against the current.
 
 At eleven I called Ro. She answered on the second ring, as if she'd been waiting.
 
@@ -159,11 +161,11 @@ At eleven I called Ro. She answered on the second ring, as if she'd been waiting
 
 "No. And the shortstop found out from the newspaper." She sighed. "Go to sleep."
 
-At midnight I sat on my hotel bed with my shoes still on. The memo sat on my phone, unplayed. Not yet. Not with this decision in front of me.
+At midnight I sat on my hotel bed with my shoes still on. A file had come from him at half past eleven, one line with it: *Your dad's memo. He wanted you to have it. I don't know where I'll be next week.* It sat on my phone, unplayed. Not yet. Not with this decision in front of me.
 
 I could release him myself. Call him in tomorrow with Annie and Buck, and tell him it was my decision and not Pike's, and then step back and let him choose what came next for himself: another club, a coaching job, home.
 
-Or I could let Annie take the deal on the table, if he'd waive. Send him to the Central for the stretch run with the contract and the option and all of it off my desk, and let him go knowing it was the trade, and not the knee, that sent him.`,
+Or I could let Annie take the deal on the table, if he'd waive. Send him to the Central for the stretch run with the contract and the option and all of it off my desk, and let him go knowing it was the trade, and not the knee, that sent him. I wanted a plan good enough for Ro, and I wanted it so badly I sat up past one trying to write it.`,
   choices: [
     { id: "scene10j", text: "Release him yourself, and let him choose what comes next", textHot: "Release him yourself, and let him choose what comes next, and stand next to him when he does" },
     { id: "scene10d", text: "Let Annie take the deal on the table, if he'll waive", textHot: "Let Annie take the deal on the table, if he'll waive, and drive him to the airport yourself" }

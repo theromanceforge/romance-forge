@@ -2,7 +2,7 @@ export default {
   id: "scene9e",
   layer: 9,
   title: "Frank's Voice Memo",
-  text: `At noon the resolution passed, three to two. Ro said aye in the same voice she used to order lunch. Pike said thank you. Whitcomb looked at the table. I wrote the time in my notebook, 12:07, because my hand needed something to do.
+  text: `The resolution passed at noon, three votes to two. Ro said aye in the same voice she used to order lunch. Pike said thank you. Whitcomb looked at the table. I wrote the time in my notebook, 12:07, because my hand needed something to do.
 
 We lost the afternoon game by three. Garrity caught eight innings and Buck took him out for the ninth, and the crowd booed Buck for it, which Buck seemed to enjoy.
 
@@ -16,9 +16,9 @@ After the game Pike stopped me on the concourse, under the big clock. He had his
 
 He walked off whistling. I stood under the clock until my hands stopped shaking.
 
-He was waiting by my car at six, in the employee lot, in a team windbreaker with his bag over his shoulder. He kept a car-length between us. We'd been doing that since Phoenix, by agreement. It had not gotten easier.
+He was waiting by my car at six, in the employee lot, in a team windbreaker with his bag over his shoulder. He kept a car-length between us. We'd been doing that since the night we made the rules. It had not gotten easier.
 
-"I'm sending it," he said. "Your dad's memo. You asked, and he wanted you to have it, and I don't know where I'll be by Monday night." He held up his phone. "Okay?"
+"I'm sending it," he said. "Your dad's memo. You asked, and he meant you to have it, and Monday night I may be somewhere else." He held up his phone. "Okay?"
 
 "Okay."
 
@@ -50,7 +50,7 @@ At eleven the night guard let me up the back stairs. He was an older man with a 
 
 I let myself into my father's old office. I hadn't been in it at night since April.
 
-I didn't turn on the overhead. The desk lamp was enough. The corkboard hung over the desk where it always had, pinned three deep with Lamps programs and Polaroids and my postcards from Lisbon, the edges curling. I sat in his chair, which still smelled faintly of cigars he'd quit in 2015, and put the phone on the blotter.
+I didn't turn on the overhead. The desk lamp was enough. The corkboard hung over the desk where it always had, pinned three deep with Lamps programs and Polaroids and my postcards from Lisbon, the edges curling. I sat in his chair, which still smelled faintly of cigars he'd quit back in the nineties, and put the phone on the blotter.
 
 *For the Lisbon one.* Four minutes, eleven seconds.
 
@@ -76,14 +76,14 @@ Then nothing.
 
 I sat in his chair under the corkboard and cried the way I hadn't at the funeral, with my forehead on his blotter. When I could see again I played it once more, just the part about wanting something.
 
-He hadn't said a word about the catcher. Not the handshake, not the option, not whether I should keep him. He'd left all of it to me.
+He never got to the catcher. Not the handshake, not the option, not whether I should keep him. He'd left all of it to me.
 
 The lamp hummed. Out past the window the stadium lights were off and the river was black.
 
 Pike was the problem, not the knee. If I sold enough of my stake to the right people, I could buy Pike out of the building and keep every promise my father had made and some he hadn't.
 
-Or I could let Garrity go home at the end of the season, the way he'd always planned, and not ask him to stay one day longer on my account.`,
-  textHot: `At noon the resolution passed, three to two. Ro said aye in the same voice she used to order lunch. Pike said thank you. Whitcomb looked at the table. I wrote the time in my notebook, 12:07, because my hand needed something to do.
+Or I could let Garrity go home at the end of the season, the way he'd always planned, and not ask him to stay one day longer on my account. What I wanted, more than either, was to hear my father say one more sentence.`,
+  textHot: `The resolution passed at noon, three votes to two. Ro said aye in the same voice she used to order lunch. Pike said thank you. Whitcomb looked at the table. I wrote the time in my notebook, 12:07, because my hand needed something to do.
 
 We lost the afternoon game by three. Garrity caught eight innings and Buck took him out for the ninth, and the crowd booed Buck for it, which Buck seemed to enjoy.
 
@@ -97,9 +97,9 @@ After the game Pike stopped me on the concourse, under the big clock. He had his
 
 He walked off whistling. I stood under the clock until my hands stopped shaking.
 
-He was waiting by my car at six, in the employee lot, with his bag over his shoulder and his hair still damp from the shower. He kept a car-length between us. We'd been doing that since Phoenix, by agreement. It had not gotten easier. Lately it had gotten a great deal harder.
+He was waiting by my car at six, in the employee lot, with his bag over his shoulder and his hair still damp from the shower. He kept a car-length between us. We'd been doing that since the night we made the rules. It had not gotten easier. Lately it had gotten a great deal harder.
 
-"I'm sending it," he said. "Your dad's memo. You asked, and he wanted you to have it, and I don't know where I'll be by Monday night."
+"I'm sending it," he said. "Your dad's memo. You asked, and he meant you to have it, and Monday night I may be somewhere else."
 
 My phone buzzed in my bag. One file.
 
@@ -109,7 +109,7 @@ My phone buzzed in my bag. One file.
 
 His eyes dropped to my mouth and came back up. "Would that be so bad?"
 
-"Yes. Tonight it would." I wanted it anyway. I wanted his weight against me and the car door at my back and his hand at my jaw, the way it had been in Phoenix, and I wanted it badly enough that my hands shook. He saw that. He put his own hands in his pockets, deliberately, like a man locking a door.
+"Yes. Tonight it would." I wanted it anyway. I wanted his weight against me and the car door at my back and his hand at my jaw, the way it had been the first time, and I wanted it badly enough that my hands shook. He saw that. He put his own hands in his pockets, deliberately, like a man locking a door.
 
 "When this is over," he said, low, "I'm going to ask you something. And I'm going to take my time asking."
 
@@ -129,7 +129,7 @@ At eleven the night guard let me up the back stairs. He was an older man with a 
 
 I let myself into my father's old office. I hadn't been in it at night since April.
 
-I didn't turn on the overhead. The desk lamp was enough. The corkboard hung over the desk where it always had, pinned three deep with Lamps programs and Polaroids and my postcards from Lisbon, the edges curling. I sat in his chair, which still smelled faintly of cigars he'd quit in 2015, and put the phone on the blotter.
+I didn't turn on the overhead. The desk lamp was enough. The corkboard hung over the desk where it always had, pinned three deep with Lamps programs and Polaroids and my postcards from Lisbon, the edges curling. I sat in his chair, which still smelled faintly of cigars he'd quit back in the nineties, and put the phone on the blotter.
 
 *For the Lisbon one.* Four minutes, eleven seconds.
 
@@ -155,13 +155,13 @@ Then nothing.
 
 I sat in his chair under the corkboard and cried the way I hadn't at the funeral, with my forehead on his blotter. When I could see again I played it once more, just the part about wanting something.
 
-He hadn't said a word about the catcher. Not the handshake, not the option, not whether I should keep him. He'd left all of it to me.
+He never got to the catcher. Not the handshake, not the option, not whether I should keep him. He'd left all of it to me.
 
 The lamp hummed. Out past the window the stadium lights were off and the river was black.
 
 Pike was the problem, not the knee. If I sold enough of my stake to the right people, I could buy Pike out of the building and keep every promise my father had made and some he hadn't.
 
-Or I could let Garrity go home at the end of the season, the way he'd always planned, and not ask him to stay one day longer on my account.`,
+Or I could let Garrity go home at the end of the season, the way he'd always planned, and not ask him to stay one day longer on my account. I reached for the phone to play him a third time, wanting the part about wanting again.`,
   choices: [
     { id: "scene10e", text: "Keep him, and sell enough of your stake to get Pike out of the building", textHot: "Keep him, and sell enough of your stake to get Pike out of the building, and tell him yourself in the morning" },
     { id: "scene10h", text: "Let him go home at season's end, and don't ask him to stay for you", textHot: "Let him go home at season's end, and don't ask him to stay for you, and mean it when you wave" }

@@ -12,7 +12,7 @@ The phone in the suite rang at eight-fifteen. A woman from the league office in 
 
 "It's a request. The committee hasn't acted on it." Another pause. "Off the record, ma'am, these things go easier when the account comes in early and in your own words."
 
-At noon the resolution passed, three to two, with Ro voting aye and not looking at me. Then Pike read his recusal motion into the minutes, and Whitcomb seconded it, and Ro said she'd want to hear from the league first, and it was tabled. Pike didn't seem to mind. He had what he'd come for: a paper trail.
+At noon Pike got his resolution, three to two, with Ro voting aye and not looking at me. Then Pike read his recusal motion into the minutes, and Whitcomb seconded it, and Ro said she'd want to hear from the league first, and it was tabled. Pike didn't seem to mind. He had what he'd come for: a paper trail.
 
 In the hallway afterward Annie walked beside me with her phone buzzing in her hand.
 
@@ -38,15 +38,17 @@ He was waiting at the end of the tunnel after the game, a 6–2 win, still in hi
 
 He laughed, and pulled me in, and I put my face in his shoulder in front of the grounds crew and every camera on the concourse, and stayed. His hand moved slowly up and down my back. Somebody on the crew whistled. He held up one hand without letting go.
 
-"Kiss me," I said into his shirt. "If you want."
+"Kiss me," I said into his shirt. "Out here. I want them to see."
 
-"I want." He tipped my chin up and kissed me, unhurried, a kiss that said they could print whatever they liked. Then he walked me to my car and opened the door for me like it was 1955.
+"Yeah?"
+
+"Yeah." He tipped my chin up and kissed me, unhurried, a kiss that said they could print whatever they liked. Then he walked me to my car and opened the door for me like it was 1955.
 
 "The league wants my account," I said, with one foot in the car. "In writing. Of us."
 
 "Then write it true." He leaned on the door. "Write that I asked you to dinner and you said yes. That's the whole scandal. They can read it in New York over their coffee and be bored."
 
-"Call me tonight," he said. "Even if it's late. Even if you don't want to talk."
+He straightened. "Call me tonight," he said. "Even if it's late. Even if you don't want to talk."
 
 "Even if I just breathe at you?"
 
@@ -58,7 +60,7 @@ At midnight I let myself into the owner's suite alone. I didn't turn on the ligh
 
 My phone lit up on the couch beside me every minute or two. A reporter. Annie. A number from New York. A text from Pike: *I hope you'll consider the committee's view.* I turned it face down. It kept glowing through the cushion.
 
-Before he'd gone home, Garrity had sent me the file. *Frank's memo. He wanted you to have it, and I don't know what this week does to any of us.* I'd saved it and not touched it.
+Before he'd gone home, Garrity had sent me the file. *Frank's memo. Should've been yours months ago. No idea what this week does to any of us.* I'd saved it and not touched it.
 
 I pressed play.
 
@@ -76,13 +78,13 @@ A voice told him to put the phone down.
 
 *Okay, okay. Love you. Go light something.*
 
-That was all. He hadn't said a word about the catcher. Not the handshake, not what he'd do. He'd left it all to me.
+That was all. No catcher in it anywhere, no handshake, no advice. He'd left it all to me.
 
 The phone lit up again. New York. I let it ring out.
 
 I could step aside as control person, hand the committee what it wanted, and ask for one condition in writing: that whoever ran the club after me, he played, every game his knee allowed, until his own last day.
 
-Or I could let him waive his 10-and-5 and take Pike's deal, and let the story be about a trade instead of about us.`,
+Or I could let him waive his 10-and-5 and take Pike's deal, and let the story be about a trade instead of about us. What I wanted was to turn the phone over and play him again from the start.`,
   textHot: `The Sunday paper had us above the fold. Not a scandal story; worse, a nice one. A photo from the Lamplighter awning, his hand at the small of my back, both of us laughing at something nobody else could hear. *LAMPS OWNER, CATCHER: 'WE'RE NOT HIDING.'* Under it, smaller: *Board to vote today on contract review.*
 
 The phone in the suite rang at eight-fifteen. A woman from the league office in New York, polite as a dentist.
@@ -93,7 +95,7 @@ The phone in the suite rang at eight-fifteen. A woman from the league office in 
 
 "It's a request. The committee hasn't acted on it." Another pause. "Off the record, ma'am, these things go easier when the account comes in early and in your own words."
 
-At noon the resolution passed, three to two, with Ro voting aye and not looking at me. Then Pike read his recusal motion into the minutes, and Whitcomb seconded it, and Ro said she'd want to hear from the league first, and it was tabled. Pike didn't seem to mind. He had what he'd come for: a paper trail.
+At noon Pike got his resolution, three to two, with Ro voting aye and not looking at me. Then Pike read his recusal motion into the minutes, and Whitcomb seconded it, and Ro said she'd want to hear from the league first, and it was tabled. Pike didn't seem to mind. He had what he'd come for: a paper trail.
 
 In the hallway afterward Annie walked beside me with her phone buzzing in her hand.
 
@@ -115,9 +117,9 @@ After the game, a 6–2 win, he came to the Lamplighter in broad daylight, walke
 
 His mouth curved. "I can do that. Can I come in?"
 
-"Come in. Come upstairs."
+"Come in. Lock it."
 
-He kissed me just inside the door, then reached back and pushed it shut. In my bedroom the blinds were half down and the late sun came through in stripes. He undressed me slowly, asking with his eyes before every button, and I said yes to every one of them out loud because I wanted to hear myself say it.
+He kissed me just inside the door, then reached back and pushed it shut. Inside, the blinds were half down and the late sun came through in stripes. He undressed me slowly, asking with his eyes before every button, and I said yes to every one of them out loud because I wanted to hear myself say it.
 
 "You can tell me to stop," he murmured against my collarbone.
 
@@ -139,7 +141,7 @@ At midnight I let myself into the owner's suite alone. I didn't turn on the ligh
 
 My phone lit up on the couch beside me every minute or two. A reporter. Annie. A number from New York. A text from Pike: *I hope you'll consider the committee's view.* I turned it face down. It kept glowing through the cushion.
 
-Before he'd gone home, Garrity had sent me the file. *Frank's memo. He wanted you to have it, and I don't know what this week does to any of us.* I'd saved it and not touched it.
+Before he'd gone home, Garrity had sent me the file. *Frank's memo. Should've been yours months ago. No idea what this week does to any of us.* I'd saved it and not touched it.
 
 I pressed play.
 
@@ -157,13 +159,13 @@ A voice told him to put the phone down.
 
 *Okay, okay. Love you. Go light something.*
 
-That was all. He hadn't said a word about the catcher. Not the handshake, not what he'd do. He'd left it all to me.
+That was all. No catcher in it anywhere, no handshake, no advice. He'd left it all to me.
 
 The phone lit up again. New York. I let it ring out.
 
 I could step aside as control person, hand the committee what it wanted, and ask for one condition in writing: that whoever ran the club after me, he played, every game his knee allowed, until his own last day.
 
-Or I could let him waive his 10-and-5 and take Pike's deal, and let the story be about a trade instead of about us.`,
+Or I could let him waive his 10-and-5 and take Pike's deal, and let the story be about a trade instead of about us. I wanted my father to have said one sentence more, and I played the last ten seconds again to be sure he hadn't.`,
   choices: [
     { id: "scene10i", text: "Step aside as control person, on one condition: he plays", textHot: "Step aside as control person, on one condition: he plays, and tell the league yourself" },
     { id: "scene10d", text: "Let him waive his 10-and-5 and take Pike's deal", textHot: "Let him waive his 10-and-5 and take Pike's deal, and be at the gate when he leaves" }

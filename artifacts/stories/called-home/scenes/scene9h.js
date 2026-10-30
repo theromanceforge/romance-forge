@@ -60,13 +60,13 @@ Then Garrity stood up from his stool by his locker, slowly, the way he stood up 
 
 Nobody said anything. Rafa sat down hard on the bench. Somebody near the showers said, "Gary, come on," quietly, and nobody laughed at the nickname this time. Annie had her hand over her mouth. Out in the hallway a clubhouse attendant had stopped with a cart of clean towels and was standing very still, as if moving would make it real.
 
-I thought of the handshake my father had given him, the winter he came here. *You'll finish in Bellwater.* I'd always assumed it meant playing here. Maybe it only meant this: that the last call would be his, made here, in this room. Buck uncrossed his arms and looked at me.
+Rafa still had the petition in his hand, the paper gone soft where twenty-six men had pressed down to sign it. Buck uncrossed his arms and looked at me.
 
 Every man in that room was looking at me.
 
 I could tell him no, right there, in front of all of them. Tell him he didn't get to fall on a sword for me, and then turn to Buck and tell him, so the whole clubhouse heard, that no order to bench him was coming from upstairs. Not this week. Not ever.
 
-Or I could let him do it. Let him retire tonight on his own two feet with his own words. And then sell the club, all of it, and walk out of baseball beside him, and go find out what we were when nobody was keeping score.`,
+Or I could let him do it. Let him retire tonight on his own two feet with his own words. And then sell the club, all of it, and walk out of baseball beside him, and go find out what we were when nobody was keeping score. I wanted that so much it frightened me.`,
   textHot: `Sunday morning I woke at six to the sound of the shower and the smell of the bad hotel coffee he insisted on making. He came back to bed wet-haired, with two cups, and set them on the nightstand, and looked at me.
 
 "Today's going to be loud," he said.
@@ -87,7 +87,7 @@ He came into me and held still, and we looked at each other in the gray morning 
 
 We lay tangled until the coffee was stone cold. He drank his anyway.
 
-"Rustic," he said, and made a face, and I laughed until I had to hold my side.
+"Rustic," he said, which was what he called everything he'd ruined in a kitchen, and made a face, and I laughed until I had to hold my side.
 
 ---
 
@@ -121,13 +121,13 @@ Then Garrity stood up from his stool by his locker, slowly, the way he stood up 
 
 Nobody said anything. Rafa sat down hard on the bench. Somebody near the showers said, "Gary, come on," quietly, and nobody laughed at the nickname this time. Annie had her hand over her mouth. Out in the hallway a clubhouse attendant had stopped with a cart of clean towels and was standing very still, as if moving would make it real.
 
-I thought of the handshake my father had given him, the winter he came here. *You'll finish in Bellwater.* I'd always assumed it meant playing here. Maybe it only meant this: that the last call would be his, made here, in this room. Buck uncrossed his arms and looked at me.
+Rafa still had the petition in his hand, the paper gone soft where twenty-six men had pressed down to sign it. Buck uncrossed his arms and looked at me.
 
 Every man in that room was looking at me.
 
 I could tell him no, right there, in front of all of them. Tell him he didn't get to fall on a sword for me, and then turn to Buck and tell him, so the whole clubhouse heard, that no order to bench him was coming from upstairs. Not this week. Not ever.
 
-Or I could let him do it. Let him retire tonight on his own two feet with his own words. And then sell the club, all of it, and walk out of baseball beside him, and go find out what we were when nobody was keeping score.`,
+Or I could let him do it. Let him retire tonight on his own two feet with his own words. And then sell the club, all of it, and walk out of baseball beside him, and go find out what we were when nobody was keeping score. He was still standing by his locker, and I wanted to cross the room and take his hand before I said a word.`,
   choices: [
     { id: "scene10a", text: "Tell him no in front of all of them, and tell Buck no bench order is coming, ever", textHot: "Tell him no in front of all of them, and tell Buck no bench order is coming, ever, and say it with his hand in yours" },
     { id: "scene10g", text: "Let him retire, then sell, and leave baseball with him", textHot: "Let him retire, then sell, and leave baseball with him, and walk out of that clubhouse beside him" }
