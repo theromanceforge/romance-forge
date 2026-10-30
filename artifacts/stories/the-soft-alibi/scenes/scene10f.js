@@ -2,7 +2,7 @@ export default {
   id: "scene10f",
   layer: 10,
   title: "Pell Bargained",
-  text: `The truce was signed in Marcus Pell's conference room on the fortieth floor, on a Thursday. Rain streaked the glass. A plate of untouched pastries sat in the middle of the table like a joke nobody wanted to laugh at.
+  text: `The truce was signed in the board's conference room on the fortieth floor, on a Thursday. Rain streaked the glass. A plate of untouched pastries sat in the middle of the table like a joke nobody wanted to laugh at.
 
 There were three copies, with three signatures on each. Nolan Greer's was fast and slanted. [player_name]'s was careful. Pell's was small and exact. He had spent thirty years making things disappear on paper. Until now, he had never once had to sign for it with his own name.
 

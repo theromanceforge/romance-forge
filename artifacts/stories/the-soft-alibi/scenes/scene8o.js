@@ -8,7 +8,7 @@ Reporters had taken the pavement out front. Two had got as far as the lobby befo
 
 Nolan was sitting on [player_name]'s sofa with his jacket off and his shoes still on, watching it with the sound turned low.
 
-They had come up the service stairs from the basement an hour before, forty floors of concrete steps and humming strip lights, because the elevators were watched and the lobby was impossible. At the top they had stood in the corridor, breathing hard, on the twelve steps of carpet between his door and hers.
+They had come up the service stairs from the basement an hour before, thirty-odd floors of concrete steps and humming strip lights, because the elevators were watched and the lobby was impossible. At the top they had stood in the corridor, breathing hard, on the twelve steps of carpet between his door and hers.
 
 "Not mine," he'd said, looking at his own door. "They know which one is mine."
 
@@ -75,7 +75,7 @@ Reporters had taken the pavement out front. The phone at the front desk rang wit
 
 Nolan sat on her sofa with his jacket off and his shoes still on, watching with the sound turned low.
 
-They had come up the service stairs from the basement an hour before, forty floors of concrete steps and humming strip lights. Her calves still burned. Her shirt still clung damp between her shoulder blades. At the top they had stood in the corridor outside his door, breathing hard, so close she could smell the sweat at his collar.
+They had come up the service stairs from the basement an hour before, thirty-odd floors of concrete steps and humming strip lights. Her calves still burned. Her shirt still clung damp between her shoulder blades. At the top they had stood in the corridor outside his door, breathing hard, so close she could smell the sweat at his collar.
 
 "Not mine," he'd said. "They know which one is mine." His voice had been rough from the climb, and she had felt it in her stomach.
 
