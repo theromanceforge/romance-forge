@@ -8,7 +8,11 @@ It was easier that way. With her eyes shut there was no room, no stove, no wall 
 
 He didn't move under her palms. She could feel him not moving, the way you feel a held breath.
 
-[player_name] had never kissed a man first. She did it now. She leaned in with her eyes still shut and found his mouth by the warmth of it and kissed him, carefully, as if he might break, and then not carefully at all.
+This time she did not wait for him. "Can I?" she said, with her eyes still shut.
+
+"Yes."
+
+She leaned in and found his mouth by the warmth of it and kissed him, carefully, as if he might break, and then not carefully at all.
 
 He made a sound low in his chest. His hands came up, slowly, and settled on her waist, light as if she were something he'd been told not to touch, and stayed there. He kissed her back. It was not hurried. It was a long kiss, and it asked her a question at every turn, and she answered every one.
 
@@ -73,7 +77,11 @@ It was easier blind. With her eyes shut there was no room and no wall of wood go
 
 He didn't move under her palms. She could feel the stillness, the way you feel someone hold a breath.
 
-[player_name] had never kissed a man first. She did now. She leaned in with her eyes shut and found his mouth by its warmth and kissed him, carefully, as though he might crack, and then not carefully at all.
+This time she didn't wait for him. "Can I?" she said, eyes still shut.
+
+"Yes."
+
+She leaned in and found his mouth by its warmth and kissed him, carefully, as though he might crack, and then not carefully at all.
 
 A sound came up out of his chest, low and rough. His hands rose slowly and settled on her waist, so light she could hardly feel them, as if she were a thing he'd been forbidden. Then his fingers spread and pressed and she felt each one through her clothes. He kissed her back. Long, unhurried, his mouth asking her something at every turn. She answered every time, and with every answer the heat climbed higher in her, up from her belly into her chest and her face until her skin felt too tight to hold it.
 
