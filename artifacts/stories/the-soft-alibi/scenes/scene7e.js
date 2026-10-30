@@ -2,152 +2,142 @@ export default {
   id: "scene7e",
   layer: 7,
   title: "Brooks Ultimatum",
-  text: `Detective Imani Brooks did not sit.
+  text: `Detective Imani Brooks found [player_name] in the Crownspire lobby at ten the next morning, by the post boxes, and did not sit down.
 
-[player_name] stood in the Crownspire lobby under light that made every soft answer look like a charge. Brooks's badge sat visible at her belt. Lieutenant Rasmussen wanted a name by Friday. The ash from Rhea's grate still lived under [player_name]'s nails in memory. Nolan Greer was twelve floors up. Marcus Pell watched from the elevator bank without approaching.
+There was a bench beside them, leather and brass, that nobody ever used. Brooks stood next to it in her gray coat with her badge clipped at her belt. She looked at [player_name] the way she might look at a door she had knocked on too many times.
 
-"Soft cooperation bought you time," Brooks said. "Time is done. You testify — every night, every car, every word he said in the dark — or I write you into the holding's silence as willing cover. Weekly to monthly to gone did not invent itself. Someone managed the optics. Soft alibi is still a story. Stories get sworn."
+"I'll keep this short," she said. "Lieutenant Rasmussen wants a name on his desk by Friday. He doesn't much care whose. Right now the easiest name in this building is yours."
 
-[player_name] kept her voice level. "You still do not have a body."
+[player_name] held her mail against her chest. "Mine?"
 
-"I do not need one to name a complicit neighbor," Brooks said. "GM-0417 opened a freight door at eleven fifty-eight on Vivienne Greer's last night. Board stationery already treats you like a line item. Rasmussen will take the easiest throat if I do not hand him a better one."
+"The neighbor who saw the car. Who's been in and out of Nolan Greer's penthouse at all hours. Who gave me a statement with a hole in the middle of it." Brooks's voice was very even. "On paper, that's a woman covering for a man whose wife disappeared. Rasmussen likes paper."
 
-Rhea Quinn blanked her face behind the desk. Brass key on her wrist caught the light. Soft shield and ash and lobby circles had all led here: fluorescent honesty with nowhere left to omit.
+Across the lobby, Rhea Quinn was very busy at the front desk, her face carefully blank. By the elevators, Marcus Pell had stopped with his phone in his hand and was pretending to read it.
 
-"What do you want on the record?" [player_name] asked.
+"What do you want?" [player_name] said.
 
-"Everything soft has been protecting," Brooks said. "Or I stop protecting you from being his answer."
+"Everything. A formal statement, under oath. Every night you spent across that hall. Every car you saw. Every word he said about his wife when he thought nobody was listening." Brooks paused. "And whatever it is you leave out every time you tell me about the night she left. I can hear it, you know. There's a gap."
 
-Pell cleared his throat from the bank. Brooks did not look at him.
+[player_name]'s face went hot.
 
-[player_name] thought of the sealed V envelope. Of Delivered in Pell's margin. Of Halden Row and the Zurich wire on Vivienne's authorization through Pell's login. Of hotel holds Nolan signed himself. Of Fourteen Calloway Mews and the support-housing euphemism beside it. Of a small bag she still had not named, perfume capped on the way out, a black car idle too long. Greer Meridian's gospel — the silence is the deliverable — tasted like metal under lobby air.
+"And if I don't?"
 
-"You can keep Crownspire the only name," Brooks went on, almost kind. "Refuse the wider map. Stay soft inside this glass and swear carefully. Or you name the old absence method under my ultimatum — the purchased-gone rhyme in his drawer. Watch the holding burn while I decide whether that buys you mercy."
+"Then I write you up as what you look like. Willing cover." Brooks said it without cruelty, almost tiredly. "I don't want to. I don't think it's true. But I've got a woman missing since February. I've got a badge number that opened the freight door at eleven fifty-eight on her last night here. No body. And a board that keeps telling me she's traveling. I need somebody to stop being careful."
 
-Neither option settled whether Vivienne left, got paid, died, or was staging. Both spent [player_name] into sharper paper.
+She took a card out of her pocket and held it out. [player_name] already had three of them. She took a fourth anyway.
 
-"Nolan is not here," [player_name] said.
+"Friday," Brooks said. "Come to me before then, with whatever you've got. After that it's out of my hands."
 
-"That is the point," Brooks said. "Ultimatums land cleaner when the soft cover stands alone."
+She went out through the glass doors into the gray morning. The doors sighed shut behind her.
 
-Wind moved through the revolving door. A resident stared and pretended not to. [player_name] felt the twelve steps upstairs like a missing limb. Soft had fingerprints. Soft had a Friday. Soft had Brooks's eyes refusing to blink first.
+Through the glass [player_name] watched her cross the pavement to an unmarked car, open the door, and pause there, one hand on the roof, looking back up at the tower. Not at the lobby. Higher. Toward the penthouse floor. Then she got in and the car pulled away from the curb, from the exact place where the black car had waited eleven minutes for Vivienne, and was gone.
 
-"I need an hour," [player_name] said.
+[player_name] stood by the post boxes with the card in one hand and her mail in the other. Her heart was going hard. Pell had gone; the elevator doors were closing on him. Rhea looked up from the desk, met her eyes for one second, and looked down again.
 
-"You have until I lose patience," Brooks said. "Patience and Rasmussen are not friends."
+She took the stairs instead of the elevator, all the way up, because she couldn't bear to stand still in a small box. By the time she reached her floor her legs were burning and her breath was short. Nolan was waiting at the top, on the twelve steps of carpet between his door and hers. Rhea must have called him.
 
-[player_name] looked past Brooks toward the elevator lights, then at Pell's still figure, then at her own hands. Keep the tower the only geography on the map — or name the method money once used to make someone gone. The lobby held both futures without softening either.
+"Brooks," he said. It wasn't a question.
 
-Brooks waited. The badge did not. Soft stood in the light and had not picked which hunger got the next sentence.
+"She wants everything by Friday. Otherwise she writes me down as your cover."
 
-Brooks stepped closer until [player_name] smelled rain and station coffee. "Rhea burned a page. You stood in soot with him. You shielded him in this lobby. Every soft hour is a line I can read aloud to a judge. Do not ask me to pretend otherwise."
+He closed his eyes for a second. When he opened them he looked older.
 
-[player_name] did not flinch. "Reading aloud is not the same as knowing what happened to her."
+"I'm sorry," he said. "This is my mess. You walked into it because you got your mail at the wrong moment."
 
-"Correct," Brooks said. "Which is why soft testimony still matters. Crownspire-only keeps the geography small and the questions mean. Naming the absence method widens the weather until the holding has to answer for how it learned to erase people."
+"I walked into it because I kept walking." She leaned against the wall, still breathing hard. "It's not only yours."
 
-Pell finally spoke, careful. "Detective, my client—"
+They stood in the hallway. The elevator chimed below and went on down.
 
-"She is not your client unless she says so," Brooks cut in. "Right now she is my problem with good shoes."
+She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet, Vivienne's name in type. She had carried them for days without knowing what to do with them. Brooks wanted everything. Here was something bigger than any statement, even if it wasn't everything. It showed how a woman could be made to vanish on paper. There was a method. It was quiet, and everyone kept saying traveling.
 
-[player_name] almost smiled without humor. Soft problems with good shoes still bled. She thought of Nolan's mouth on her neck in the drawer night, of ash on her fingers, of board letterhead treating her like inventory. Keep the tower name — or spend the method into Brooks's open hand.
+She could say that out loud. Lay it out where Brooks and the board couldn't look away from it, and let it burn whatever it burned.
 
-The revolving door spilled another stranger into marble hush. Brooks did not look away from [player_name]'s face.
+And under that ran what every nerve in her body wanted, which was to go nowhere at all. Stay inside this building, where everything she had actually seen had happened. Refuse the wider map, the inland addresses, the guesses. Hold on to the one place she knew.
 
-"Friday," Brooks said one more time. "Crownspire only, careful swear. Or method named, holding burned. I leave when you give me a direction, not a performance."
+"What are you thinking?" Nolan asked.
 
-[player_name] tasted metal and want and law. Soft stood under fluorescents with both doors open and neither kind.
+"That Brooks is right about the gap," she said. "And that I'm frightened of what fills it."
 
-She pictured Nolan hearing this later — cufflink still, scar pale. She hated that even now her body leaned toward the elevator as if twelve floors could rewrite an ultimatum. Soft wanted him. Soft also wanted not to become the name Rasmussen practiced in the mirror.
+He reached out and took her hand, there in the hallway, under the ceiling camera, as if he no longer cared who saw.
 
-Brooks waited. Pell waited. Rhea's key flashed once more. [player_name] had not spoken the direction yet. The lobby held its breath with her.
+"Whatever you take to her," he said, "take it because it's true. Not because she frightened you."
 
-She counted the lobby cameras without moving her head — two domes, one mirror polish near the desk, Rhea's eyes as a fourth. Soft had always performed for lenses. Ultimatum only made the audience honest.
+His hand was warm and steady around hers. She stood in the corridor with Brooks's card in her other hand and Friday three days away, and felt the building hold its breath around them.`,
+  textHot: `Detective Imani Brooks found [player_name] in the Crownspire lobby at ten the next morning, by the post boxes, and did not sit down.
 
-Brooks's patience had a sound: the soft click of her pen against the badge case. [player_name] matched her breathing to it and failed. Want for Nolan kept interrupting the count.
+She stood beside the brass bench nobody used, gray coat, badge clipped at her belt, and looked at [player_name] like a door she had knocked on too many times. [player_name]'s skin prickled all over.
 
-Keep Crownspire the only name on every map Brooks would accept tonight — refuse inland, refuse method, swear small. Or open the purchased-absence rhyme and let Greer Meridian answer for how silence became product. Soft tasted both like iron.`,
-  textHot: `Brooks did not sit, and [player_name]'s body treated the badge like a hand on her throat.
+"I'll keep this short. Lieutenant Rasmussen wants a name on his desk by Friday. He doesn't much care whose. Right now the easiest name in this building is yours."
 
-Lobby fluorescents. Rain still on Brooks's coat. Nolan twelve floors up where [player_name]'s pulse kept trying to climb. Soft alibi throbbing under silk while Detective Imani Brooks climbed colder without a corpse.
+[player_name] held her mail against her chest so Brooks wouldn't see her hands shake. "Mine?"
 
-"Time is done," Brooks said. "Testify soft — nights, cars, his mouth in the dark — or I name you willing cover. Rasmussen wants a name by Friday. Board stationery already has you as a line item. GM-0417 at eleven fifty-eight. Soft stories get sworn."
+"The neighbor who saw the car. Who's been in and out of Nolan Greer's penthouse at all hours. Who gave me a statement with a hole in the middle. On paper, that's a woman covering for a man whose wife disappeared."
 
-[player_name]'s nipples tightened for reasons that were not pure fear. Fear and want had shared a bloodstream too long. She tasted Nolan on memory and hated how wet ultimatums made her.
+Across the lobby Rhea Quinn was very busy at the desk. By the elevators, Marcus Pell had stopped with his phone in his hand, pretending to read it. She felt both of them watching like heat on the back of her neck.
 
-"You still do not have a body," [player_name] said.
+"What do you want?"
 
-"I do not need one," Brooks said.
+"A formal statement, under oath. Every night you spent across that hall. Every car. Every word he said about his wife." Brooks paused. "And whatever you leave out every time you tell me about the night she left. There's a gap. I can hear it."
 
-Pell watched from the elevator bank. Rhea's brass key flashed. [player_name] thought of the small bag, perfume capped mid-exit, Calloway's support-housing paper, silence as deliverable, the sealed V. All while her cunt ached around unfinished consequence and Nolan's absence.
+Heat flooded her face, all the way to her hairline. Her heart was slamming.
 
-"Keep Crownspire only," Brooks said, eyes sharp. "Refuse the wider map. Or name the old absence method under this ultimatum and let the holding burn. Soft testimony still tastes like his mouth either way. I can see that on you."
+"And otherwise?"
 
-[player_name] locked her knees. "That is not your inventory."
+"Then I write you up as what you look like. Willing cover." Not cruelly. Tiredly. "I don't think it's true. But I've got a woman missing since February. A badge number opened the freight door at eleven fifty-eight on her last night here. No body. And a board that keeps saying she's traveling. I need somebody to stop being careful."
 
-"It is now," Brooks said.
+She held out a card. [player_name] already had three. She took a fourth.
 
-A resident passed. Curiosity. Soft stood loud in her own skin. She wanted Nolan's thigh between hers and she wanted Brooks gone and she could have neither cleanly.
+"Friday," Brooks said, and went out into the gray morning.
 
-"I need an hour," [player_name] said, voice thinner than she meant.
+Through the glass [player_name] watched her cross to an unmarked car and pause with one hand on the roof, looking up at the tower. Not at the lobby. Higher, toward the penthouse floor. Then the car pulled away from the exact stretch of curb where the black car had waited eleven minutes for Vivienne. A chill ran down [player_name]'s spine and settled in the backs of her knees.
 
-"You have until I lose patience," Brooks said.
+[player_name] stood by the post boxes with the card in one hand and her mail in the other, her knees unsteady. Pell was gone. Rhea met her eyes for one second and looked down.
 
-[player_name] felt dampness between her legs like a second confession. Tower-only map — or method named into weather. Brooks waiting. Badge bright. Soft unfinished and fluorescent, pulse voting for a man who was not in the lobby to catch her when she chose.
+She took the stairs, all of them, because she couldn't bear to stand still in a small box. By the top her thighs burned and her breath tore in and out, and sweat had gathered under her blouse at the small of her back. Nolan was waiting on the twelve steps of carpet between his door and hers. Rhea must have called him.
 
-Brooks's coffee-and-rain smell made [player_name]'s stomach drop and her thighs tighten. "Every soft hour is a line for a judge," Brooks said. "Soot. Shield. Lobby soft. Do not ask me to unsee you."
+"Brooks," he said.
 
-[player_name]'s voice came out rough. "Seeing me is not knowing her fate."
+She nodded. Her mouth was too dry to speak. The climb had burned through the shock and left her lit up and trembling. Her heart was still hammering. Her skin was damp and so sensitive that every brush of her blouse was almost too much.
 
-"Then give me soft testimony that keeps Crownspire small," Brooks said, "or name the erasure method and widen the weather until his holding bleeds paper."
+"Everything by Friday. Otherwise she writes me down as your cover."
 
-Pell started a sentence. Brooks killed it. [player_name] felt wet heat gather as if argument itself were a hand. Soft problems with good shoes still ached. Board letterhead. Ash. His mouth in memory. Tower-only swear — or method into Brooks's palm while her cunt pulsed stupidly for a man upstairs.
+He shut his eyes. When he opened them he looked older.
 
-A stranger crossed marble. [player_name] did not hide her shaking hands. Friday in Brooks's mouth felt like fingers. She squeezed her thighs together hard enough to hurt and still found no quiet.
+"This is my mess. You walked into it because you got your mail at the wrong moment."
 
-"Direction," Brooks said. "Not performance."
+"I walked into it because I kept walking." She leaned back against the wall, chest heaving. "It's not only yours."
 
-She imagined Nolan's scar, his stillness, his want — and her body leaned elevator-ward like a traitor. Soft wanted his thigh. Soft wanted not to be Rasmussen's easy name. Fluorescent light on her wet pulse. Brooks waiting. The decision unfinished on her tongue.
+He came close. He stopped a hand's width away, and she could feel the warmth of him against her flushed skin.
 
-[player_name] exhaled and tasted him on the air that was not there. Keep Crownspire — or name the method. Badge bright. Silk damp. Soft still deciding under a detective's unblinking patience.
+"Can I touch you?" he asked quietly. "You're shaking."
 
-Camera domes watched her nipples peak under silk when Brooks said Friday again. Soft performing for lenses while soaked. Ultimatum as filthy lighting.
+"Yes. Please."
 
-Pen click against badge case. [player_name] tried to breathe with it and instead clenched around nothing, aching for Nolan's thigh twelve floors up.
+He laid his hands along her face, cool against her hot cheeks, and she shut her eyes and leaned into them. His thumbs moved slowly along her cheekbones. She could smell coffee and soap on his wrists. Her breathing began to slow under his palms, by degrees, until she could feel her own pulse settling in her lips.
 
-Crownspire-only swear — small geography, careful mouth. Or method named, holding bleeding paper, weather wide. Both made her wet. Both made her furious.
+She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet. Proof of how a woman could be made to vanish on paper, by a method, quietly, with everyone saying traveling. She could say that out loud, lay it where Brooks and the board couldn't look away from it, and let it burn whatever it burned. The thought sent a hot, reckless jolt through her chest.
 
-Pell's shoe squeak. Human error. Soft felt less alone and more exposed. Brooks filed everything, including the tremor in [player_name]'s hands.
+And under it, heavier, every nerve in her body wanted to go nowhere at all. Stay inside this building, where everything she'd actually seen had happened. Refuse the wider map. Hold on to the one place she knew, and his hands on her face.
 
-Hangar fuel ghost in her nose from other nights. Soft carrying rooms like contraband scent. Private was a closed species.
+"What are you thinking?" he murmured.
 
-Brooks waiting. Pen. Friday. [player_name] unfinished, fluorescent, dripping decision she had not spoken, pulse loud enough to shame her.
+"That Brooks is right about the gap. And I'm frightened of what fills it."
 
-She took one step toward the elevators and stopped, feeling Brooks's attention on the backs of her thighs like heat. Soft wanted to run upstairs and put Nolan's mouth between her legs until the ultimatum blurred. Soft also wanted to turn and throw the absence method into Brooks's teeth like a grenade with a silk pin.
+He drew one hand down and laced his fingers through hers, there in the hallway under the ceiling camera, as if he no longer cared who saw.
 
-"You are shaking," Brooks said, not unkind.
+"Whatever you take to her," he said, "take it because it's true. Not because she frightened you."
 
-"I am deciding," [player_name] said. Deciding tasted like salt. Deciding left her cunt clenched and her dignity thin. Crownspire-only or method-named. The badge waited. Her body had already started the argument without language.
-
-Rhea's slate light blinked once behind Brooks, a tiny green that made [player_name] think of white rows going empty. Soft had learned to read building lights like moods. Ultimatum light was all white and mean.
-
-She pressed her thumbnail into her palm until pain steadied her. Pain was cleaner than wanting Nolan while Brooks inventoried her shaking.
-
-Name the method and become weather. Keep Crownspire and become a smaller sworn thing. Soft felt both futures rub her raw from the inside.
-
-Brooks's pen stopped clicking. The silence after was worse. Soft filled it with pulse. Soft still had not handed over a direction.
-
-Somewhere above, Nolan might already be listening through Pell's phone chain. Soft hoped he was. Soft hoped he was not. Hope and dread shared her wet thighs without asking permission.`,
+She stood against the wall with his hand warm around hers. Brooks's card was damp in her other palm, Friday three days away. She felt the building hold its breath around them.`,
   choices: [
-      {
-          "id": "scene8f",
-          "text": "Keep Crownspire the only name — refuse the wider map",
-          "textHot": "Keep Crownspire only while badge heat still owns your pulse"
-      },
-      {
-          "id": "scene8a",
-          "text": "Name the old absence method under Brooks's ultimatum",
-          "textHot": "Name the absence method while soft testimony still tastes like his mouth"
-      }
+    {
+      "id": "scene8a",
+      "text": "Take the silent-partner pages out tonight and say the method out loud",
+      "textHot": "Take the silent-partner pages out tonight, his touch still on your face, and say the method out loud"
+    },
+    {
+      "id": "scene8f",
+      "text": "Keep the story inside Crownspire and refuse the wider map",
+      "textHot": "Keep the story inside Crownspire, with his fingers laced through yours, and refuse the wider map"
+    }
   ]
 };

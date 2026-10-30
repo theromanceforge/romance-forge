@@ -2,148 +2,132 @@ export default {
   id: "scene7k",
   layer: 7,
   title: "Plane-Desk Messages",
-  text: `Plane-desk messages rose from ash forensics like Rhea's grate refusing to stay silent. Timestamps bloomed under [player_name]'s hands on Crownspire marble while Nolan Greer stood at her shoulder.
+  text: `At seven the next morning, at the marble counter in her kitchen across the hall, [player_name] laid out the pages Rhea Quinn had pulled from the lobby grate. Nolan Greer read them over her shoulder without touching anything.
 
-Private-plane desk traffic rhymed with Vivienne's thinning without settling fate; soft alibi had become a message log with fuel still ghosting the paper edges.
+They weren't whole. Rhea had burned a stack of papers in the service-room grate three nights ago, and the fire had not finished the job. What came out was a dozen sheets with brown edges and a smell of smoke. On them, still readable in places, ran a series of messages to a private-plane desk. A plane desk was the office at a small airfield that booked private jets: who flew, when, with what bags, to where. Somebody had been writing to one for months, and printing the replies, and then trying to burn them.
 
-"Ash kept more than Rhea burned," Nolan said, cufflinks still, charm tired. "Soft reconstruction invents no corpse. Soft also chooses whether Crownspire stays the only name — or whether you burn the night-truth you still withhold before messages own the morning."
+The kitchen light was gray. Rain from the night before still beaded the window. Nolan stood close enough that she could feel the warmth of him at her back, and far enough that it was clearly something he was doing on purpose.
 
-Detective Imani Brooks would subpoena the desk if it widened; Marcus Pell preferred traveling; Lieutenant Rasmussen still wanted a name by Friday.
+"These were in her name," he said quietly.
 
-Wine rings watched. Unused perfume haunted the bath corridor. Soft catalogued handlers, slots, and no settled Vivienne. Weekly to monthly to gone sat beside plane-desk times like cousins at a funeral that might still be a vacation.
+"Some of them." She put her finger on a line near the top. "This one's signed V. Greer. This one isn't signed at all."
 
-Hangar nine still held the jet idle since February; manifest V. GREER. Blank second seat. Halden Row lease. GM-0417 at eleven fifty-eight. Zurich wire. Delivered. Silence as deliverable. Calloway support-housing. Sealed V. Small bag. Perfume capped mid-exit.
+She read them aloud, slowly. Hangar Nine. A jet held there since February, engines off, paid for monthly. A passenger list with one name on it, V. GREER, and under it, a line for a second seat, left blank. A booking for a flight coded GM-0417, leaving at eleven fifty-eight at night, with a note in the margin: confirm second seat blank. A transfer to a bank in Zurich, marked delivered. And at the bottom of the last page, half burned away, an address she had seen before: Calloway Mews, support housing.
 
-"Keep Crownspire only," Nolan offered. "Refuse inland chase language. Or burn the night-truth — mercy or cowardice — before Brooks maps the desk. Neither settles my wife."
+"Confirm second seat blank," she said again. "Who writes that?"
 
-[player_name] touched a timestamp that matched the first white row week and felt her throat close around soft options.
+"Someone who expected the question." His voice was flat. He stood rigid beside her, his cufflinks quiet for once. "Someone who wanted it on paper that she was going alone."
 
-Keeping the tower name meant letting the desk go cold in her hands; burning the night-truth meant spending the gap before messages spent her.
+"Maybe she wasn't going at all."
 
-Soft unfinished between geography small and memory on fire, ash grit still imagined under nails, Nolan's heat close without hands yet.
+He didn't answer that.
 
-City light laid the printouts gold. Soft looked at his mouth. Soft looked at the desk. Soft had not moved the morning into either mouth.
+She knew what the pages could become. Detective Imani Brooks would want them the minute she heard they existed. Brooks had moved from missing person to homicide interest two weeks ago, without a body, without a word to anyone about why. Marcus Pell, who fixed things for Nolan's holding company, would want them gone. Better still, he would want them rewritten into a story about a woman who liked to travel. And Lieutenant Rasmussen, Brooks's boss, had told the building manager he wanted a name by Friday. Any name. Today was Tuesday.
 
-Rhea's brass key flashed in memory beside Pell's penthouse key; soft stood in a building of keys choosing which silence to feed.
+"The minute Brooks sees these," she said, "the plane desk becomes a case. You become the husband whose wife booked a jet with a blank seat beside her, and everything we've said in this kitchen becomes something she can ask me about under oath."
 
-Board letterhead had named her line item; desk messages might name a handler; soft might name a night; Friday named everyone eventually.
+"Yes," Nolan said.
 
-Nolan waited. Soft breathed. Messages blinked in toner as if still alive.
+She turned and looked at him. He was in his shirtsleeves, unshaven, tired in a way the expensive tailoring couldn't hide. He looked at the pages and not at her.
 
-Soft asked whether any callsign matched Rhea's surviving R and received only Nolan's silence, which was answer enough to hurt.
+"Say something more than yes," she said.
 
-A truck far below hit a plate; printouts shivered; soft flinched into his chest and stayed a second longer than strategy allowed.
+"I want to tell you which to do." He said it carefully. "I've wanted to tell you what to do since the night Brooks first came up in the elevator. I'm not going to. It's your name on the lease across the hall and your memory she'll ask for. I'll stand where you put me."
 
-Keep Crownspire — let the desk go. Burn the night — before morning owns soft. Soft stood between those sentences with ash on memory and want on skin.
+That was the trouble. She believed him.
 
-She stacked the pages neatly because order was the last soft magic left; order did not choose for her; soft still had to speak.
+There was a night she had never told him about. The night Vivienne left. She had seen more of it than anyone knew. The black car waiting at the curb. The small bag. The perfume bottle set down on the step and capped, as if someone had meant to come back for it. Eleven minutes from the lobby door to the car pulling away. She had told Brooks a softer version. She had told Nolan nothing at all.
 
-Dawn-edge light made Nolan's scar look newly cut. Soft almost touched it. Soft did not. Soft left the desk humming and the choice unsaid.
+The pages on the counter rhymed with that night in a way she couldn't stop seeing. A small bag. A blank seat. Eleven fifty-eight.
 
-Messages could wait one more breath. Soft took that breath. Soft still did not pick the mouth.
+"The flight," she said. "Did it go?"
 
-[player_name] asked Nolan to read one message aloud. He did. The language was flat — slot times, a callsign, a note that said confirm second seat blank as if blankness were a deliverable. Soft heard Greer Meridian's hymn inside third-party logistics and wanted to wash her hands.
+"I don't know." He finally looked at her. "I found out about the hangar from a bill. I never went. I was afraid of what the logbook would say."
 
-"Keep Crownspire only and the desk becomes a ghost we visited," she said. "Burn the night-truth and I become a woman who set fire to her last private hour because toner scared her."
+A truck went over a steel plate in the street far below, and the window shook, and the pages lifted at their burned edges. Without thinking, she put her hand flat on top of them. He put his hand over hers. For a moment they stood like that, his palm warm on the back of her hand, both of them holding down a woman's last known plans on a kitchen counter.
 
-"Both true," Nolan said. "Both incomplete. Soft is allowed to be incomplete until she chooses which incompleteness she can sleep beside."
+"Whatever you do with these," he said, "do it with your eyes open. I'll live with it."
 
-She walked to the bath corridor and back, catching Vivienne's unused perfume like a dare, then returned to the desk with her eyes changed. Soft had starved through silence-war days in other rooms; this morning soft was done pretending paper did not touch the body.
+She looked at the smoke-stained lines. Hangar Nine. Zurich. Calloway Mews. The blank seat. Someone had tried to burn this in her building.
 
-Rhea's surviving R lived in ash memory beside these timestamps. Soft wondered whether plane desks and guest books were the same religion with different fonts. Board stationery naming her. Desk messages naming routes. Soft naming nothing yet.
+She took her hand out from under his and squared the pages into a neat stack, edges aligned, the way she did with contracts before signing. It steadied her. It always had.
 
-Nolan finally touched her wrist, brief. "I will follow Crownspire-only. I will follow burn. I will not invent your mercy for you while the printouts are still warm."
+"Make coffee," she said. "Strong. I'm not doing this on an empty stomach."
 
-Soft looked at the warm printouts, at his mouth, at the wine rings. Neither sentence would cost her less for waiting. Soft stood between those futures with ash in memory and Friday outside the glass and still did not speak the chosen sentence.
+He almost smiled. He went to the machine. Behind him she stood at the counter with the stack under her palm and the rain drying on the window, and felt the morning lean on her from every side. The plane desk wanted a witness. The tower wanted its silence. And the old night she had never said out loud pressed up under her ribs, asking to be let out or put to rest at last.`,
+  textHot: `At seven the next morning, at the marble counter in her kitchen across the hall, [player_name] laid out the pages Rhea Quinn had pulled from the lobby grate. Nolan Greer read them over her shoulder without touching anything.
 
-[player_name] pinned the top message with a coffee mug so draft would not steal it, ordinary object on extraordinary toner. Soft asked what confirm second seat blank meant if Vivienne had meant to fly alone, stage alone, vanish alone. Or never meant to fly at all. Nolan said he did not know, and the not-knowing looked expensive on his face.
+They weren't whole. Rhea had burned a stack of papers in the service-room grate three nights ago, and the fire had not finished the job. What came out was a dozen sheets with brown edges and a smell of smoke. On them, still readable in places, ran a series of messages to a private-plane desk. A plane desk was the office at a small airfield that booked private jets: who flew, when, with what bags, to where. Somebody had been writing to one for months, and printing the replies, and then trying to burn them.
 
-Soft walked the printouts like a border. On one side, Crownspire-only — refuse inland chase language, let the desk go, keep soft inside glass that already knew their mouths. On the other side, burn the night-truth before messages owned morning — mercy or cowardice named later, fire named now. Soft wanted a third border and did not get one.
+The kitchen light was gray. Rain from the night before still beaded the window. Nolan stood close enough that she could feel the warmth of him at her back, all down her spine, and far enough that it was clearly something he was doing on purpose. Her body knew the exact distance. Her skin kept measuring it.
 
-Rhea's grate ash had led here; Brooks's soft interview slip had led here; hangar nine's idle jet waited with V. GREER and a blank seat like a mouth that would not close. Soft stood with Nolan's cufflink stillness and her own pulse and Friday's blade and still delayed the sentence that would move their feet.
+"These were in her name," he said quietly.
 
-"I need you to hate neither option," [player_name] said.
+"Some of them." She put her finger on a line near the top. "This one's signed V. Greer. This one isn't signed at all."
 
-"I hate both," Nolan said. "I will still walk either with you. That is what breakable soft looks like when it tells the truth."`,
-  textHot: `Ash forensics under [player_name]'s palms while Nolan warmed her from behind made plane-desk messages feel like fingers.
+She read them aloud, slowly. Hangar Nine. A jet held there since February, engines off, paid for monthly. A passenger list with one name on it, V. GREER, and under it, a line for a second seat, left blank. A booking for a flight coded GM-0417, leaving at eleven fifty-eight at night, with a note in the margin: confirm second seat blank. A transfer to a bank in Zurich, marked delivered. And at the bottom of the last page, half burned away, an address she had seen before: Calloway Mews, support housing.
 
-Timestamps bloomed; soft throbbed; Vivienne unsettled; fuel ghost on paper edges like a filthy perfume twin.
+"Confirm second seat blank," she said again. "Who writes that?"
 
-"Ash kept more than Rhea burned," Nolan murmured at her ear, thumb on her ribs. "Crownspire only — or burn the night-truth before messages own morning while your cunt still aches around both."
+"Someone who expected the question." His voice was flat. He stood rigid beside her, his cufflinks quiet for once. "Someone who wanted it on paper that she was going alone."
 
-Brooks colder without corpse; Pell traveling; Rasmussen Friday; soft nipples tight under silk for reasons not pure fear.
+"Maybe she wasn't going at all."
 
-Handlers and slots; weekly to monthly to gone; soft grinding back once against him because toner should not be erotic and was.
+He didn't answer that.
 
-Hangar nine, blank seat, Halden Row, GM-0417, Zurich, Delivered, silence-as-deliverable, Calloway, sealed V, small bag, capped perfume — soft recited while wet.
+She knew what the pages could become. Detective Imani Brooks would want them the minute she heard they existed. Brooks had moved from missing person to homicide interest two weeks ago, without a body, without a word to anyone about why. Marcus Pell, who fixed things for Nolan's holding company, would want them gone. Better still, he would want them rewritten into a story about a woman who liked to travel. And Lieutenant Rasmussen, Brooks's boss, had told the building manager he wanted a name by Friday. Any name. Today was Tuesday.
 
-"Keep Crownspire only," Nolan said, hand sliding lower. "Or burn the gap. Both leave you shaking. Neither boxes her."
+"The minute Brooks sees these," she said, "the plane desk becomes a case. You become the husband whose wife booked a jet with a blank seat beside her, and everything we've said in this kitchen becomes something she can ask me about under oath."
 
-[player_name] pressed a timestamp to the marble with his hand over hers and moaned at the pressure chain.
+"Yes," Nolan said.
 
-Tower-only meant desk going cold; burn meant gap spent before messages spent her; soft unfinished between them.
+She turned and looked at him. He was in his shirtsleeves, unshaven, collar open, tired in a way the expensive tailoring couldn't hide. The bare skin at the base of his jaw made heat climb her face at the worst possible moment. He looked at the pages and not at her.
 
-Printouts gold in city light; his mouth denied; soft chasing kiss and decision both.
+"Say something more than yes," she said.
 
-Keys in memory; soft choosing which silence while dripping on desk light.
+"I want to tell you which to do." He said it carefully. "I've wanted to tell you what to do since the night Brooks first came up in the elevator. I'm not going to. It's your name on the lease across the hall and your memory she'll ask for. I'll stand where you put me."
 
-Board line-item; handler maybe; night maybe; Friday always; soft campaigning with hips.
+That was the trouble. She believed him.
 
-Nolan waited cruelly still against her; soft breathed toner and cologne; messages blinked like a pulse she wanted in her clit.
+There was a night she had never told him about. The night Vivienne left. She had seen more of it than anyone knew. The black car waiting at the curb. The small bag. The perfume bottle set down on the step and capped, as if someone had meant to come back for it. Eleven minutes from the lobby door to the car pulling away. She had told Brooks a softer version. She had told Nolan nothing at all.
 
-Soft had not moved morning into either mouth; soft shook; soft held ash and want in the same palms.
+The pages on the counter rhymed with that night in a way she couldn't stop seeing. A small bag. A blank seat. Eleven fifty-eight.
 
-Soft asked about callsigns and R and got Nolan's silence as a finger on her clit through skirt — answer enough to hurt sweetly.
+"The flight," she said. "Did it go?"
 
-Truck hit plate; printouts shivered; soft flinched into his chest and rubbed once, strategy dead.
+"I don't know." He finally looked at her. "I found out about the hangar from a bill. I never went. I was afraid of what the logbook would say."
 
-Crownspire only or burn before morning; soft stood between sentences soaked.
+A truck went over a steel plate in the street far below, and the window shook, and the pages lifted at their burned edges. Without thinking, she put her hand flat on top of them. He put his hand over hers. For a moment they stood like that, his palm warm on the back of her hand, his chest against her shoulder blades. Between them they held down a woman's last known plans on a kitchen counter. She could feel his heart going hard through his shirt. Hers answered it, low and heavy, in a place that had no business caring about plane desks.
 
-She stacked pages while his hand cupped her; order as last magic; magic not choosing; soft still needing a word.
+"Can I?" he said against her hair. Only that.
 
-Dawn-edge light on his scar; soft licked it; soft stopped; soft left desk humming and choice unsaid while dripping.
+"Yes," she said.
 
-Messages could wait one more breath; soft took it on his thigh; soft still did not pick which mouth got morning.
+He turned her round by the hips, slowly, giving her every second she needed, and kissed her. It was not gentle for long. Her back met the edge of the marble and his hands spread on her waist. She pulled him in by the open collar, tasting coffee and sleeplessness, her whole body going loose and hot against him. When he drew back his breathing was ragged and his eyes were dark.
 
-Ash grit imagined under nails; real wetness under silk; soft unfinished against plane-desk glow.
+"Not this morning," he said, rough. "Not with those on the counter."
 
-[player_name] made Nolan read a message aloud while his other hand stayed under her skirt. Flat logistics. Slot times. Confirm second seat blank. Soft heard deliverable blankness and moaned because her body had lost its manners around paper.
+"No," she agreed, and didn't let go of his collar for a long breath more.
 
-"Crownspire-only makes the desk a ghost we fucked beside," she gasped. "Burn makes me a woman who torched her private hour because toner made her drip."
+"Whatever you do with these," he said, "do it with your eyes open. I'll live with it."
 
-"Both true," Nolan said, fingers stroking once. "Soft can be incomplete until she picks which incompleteness she sleeps wet beside."
+She looked at the smoke-stained lines. Hangar Nine. Zurich. Calloway Mews. The blank seat. Someone had tried to burn this in her building.
 
-She walked the perfume corridor on purpose, let the ghost hit, walked back and put his hand between her legs again. Soft done starving. Soft done pretending paper was not erotic threat.
+She took her hand out from under his and squared the pages into a neat stack, edges aligned, the way she did with contracts before signing. It steadied her. It always had.
 
-Ash R beside timestamps. Same religion different fonts. Board line-item. Desk routes. Soft naming nothing while grinding on his palm.
+"Make coffee," she said. "Strong. I'm not doing this on an empty stomach."
 
-"I follow either," Nolan said, forehead to hers, hand still. "I will not invent your mercy while printouts are warm and you are wetter than they are."
-
-Soft looked at warm toner, his mouth, wine rings. Tower name or burn before morning. Soft unfinished, ash in memory, Friday outside, sentence unsaid, cunt clenched on stillness.
-
-[player_name] pinned the message with a mug and pinned Nolan's hand harder between her legs, ordinary object, extraordinary ache. Soft asked what blank second seat meant if Vivienne flew alone, staged alone, vanished alone, or never meant the jet. Nolan said he did not know, and the not-knowing made him harder against her hip, expensive and honest.
-
-Soft walked the printouts like a border while rubbing on his fingers. Crownspire-only — desk gone cold, soft inside glass that knew their mouths. Burn night-truth before morning — mercy or cowardice later, fire now. Soft wanted a third border and got only more wetness.
-
-Ash grate led here; soft interview slip led here; hangar nine idle with blank seat like an unclosed mouth. Soft shook on his hand, Friday's blade at her calendar, sentence delayed while her cunt begged for nouns.
-
-"Hate neither option," [player_name] demanded, rocking.
-
-"I hate both," Nolan said, kissing her hard then stopping. "I will walk either while you drip. That is breakable soft telling truth with no dignity left to sell."
-
-Nolan turned her to face him fully and kissed her once like a stamp on ash paper, then refused a second kiss until she chose. Soft chased his mouth and got his jaw. Soft cursed. Soft loved him for the cruelty because cruelty meant he would not fuck the decision out of her and call it help. Plane-desk glow painted his scar. Soft pressed her forehead there and breathed toner and skin. Crownspire-only meant walking away from blinking messages with wet thighs and a smaller map. Burn meant setting the withheld hour on fire before Brooks turned timestamps into a leash. Soft unfinished between those walks, dripping on marble logic. Friday outside. Vivienne still four open doors. His hands locked on her hips like a vow that needed a noun.
-
-Soft whispered Crownspire and felt nothing finish. Soft whispered burn and felt his fingers twitch against her. Soft hated how language worked as touch. Nolan waited for a full sentence. Soft gave him shaking instead. Printouts cooled. Soft did not. Soft unfinished at the desk with ash memory and plane times. A mouth that would not crown either future while her body kept auditioning both.`,
+He almost smiled. He touched her lower lip once with his thumb, as if checking it was real, and went to the machine. Behind him she stood at the counter with the stack under her palm and the rain drying on the window, her mouth still tender, her pulse still loud, and felt the morning lean on her from every side. The plane desk wanted a witness. The tower wanted its silence. And the old night she had never said out loud pressed up under her ribs, asking to be let out or put to rest at last.`,
   choices: [
       {
           "id": "scene8f",
-          "text": "Keep Crownspire the only name — let the desk go",
-          "textHot": "Keep Crownspire only while ash heat and his thumb still own you"
+          "text": "Keep Crownspire the only name and let the plane desk go cold",
+          "textHot": "Keep Crownspire the only name, his kiss still on your mouth, and let the plane desk go cold"
       },
       {
           "id": "scene8d",
-          "text": "Burn the night-truth before desk messages own morning",
-          "textHot": "Burn the night-truth before morning"
+          "text": "Burn the night you never told him before these messages take the morning",
+          "textHot": "Burn the night you never told him while your body still hums from his hands"
       }
   ]
 };

@@ -156,6 +156,13 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Money / Law.
 
 L9→L10: 16 arrows onto 10 endings (some shared).
 
+### Arrow changes (B8, branch sa-b8)
+- `scene7p` → `scene8d` repointed to **`scene7p` → `scene8p`** (label: "Go up to the glass lounge with him and ask for the truth instead of a promise"). `scene8d` stays reachable from `scene7b` and `scene7k`. `scene8p` rewritten by hand to open in the lobby after the 7p elevator-bank reunion (her hand still in his, no kiss yet on 7p); 8p has a kiss (spoken consent in Hot, no sex: "Not with Brooks's wire waiting"). 8p choices relabelled: → `scene9d` "Go to Pell with him in the morning and bargain to seal part of Vivienne's file"; → `scene9h` "Stay at the glass with him until dawn and face what morning asks of you".
+- `scene9h` → `scene10j` repointed to **`scene9h` → `scene10d`** (label: "Stay across the hall and let him go"). `scene10j` stays reachable from `scene9c`. 10d opens "kept the apartment", which fits the 9h leave-or-stay dawn.
+- `scene8n` labels rewritten (no arrow change): → `scene9a` "Stand up for him in the hearing and be his cover, with him at your back"; → `scene9e` "Tell them the one thing you know about Vivienne, and nothing more".
+- `scene7k` rewritten by hand ("Soft" no longer used as a name); labels → `scene8f` "Keep Crownspire the only name and let the plane desk go cold", → `scene8d` "Burn the night you never told him before these messages take the morning". 7k Hot has a consented kiss, no sex.
+
+
 ## Layer 10 — endings (`choices: []`)
 
 *(Vivienne fate variants may color any ending — willing leave / paid vanish / dead / staging — without collapsing all ten to one truth.)*

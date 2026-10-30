@@ -2,38 +2,154 @@ export default {
   id: "scene8p",
   layer: 8,
   title: "Glass Anniversary",
-  text: `Glass anniversary meant [player_name] stood at Crownspire glass with Nolan Greer while he proposed truth—not marriage—and Vivienne's name stayed unanswered aloud. Early thirties, across-the-hall neighbor—city light as accusation, Detective Imani Brooks's homicide interest rising without a settled body. A vow of truth did not force any of them.
+  text: `Just after midnight the rain eased. Nolan Greer took [player_name] up in the private elevator from the empty lobby to the glass lounge at the top of Crownspire. He was still holding her hand the way he had held it at the elevator bank.
 
-"Not a ring," Nolan said, mid-forties holding, brutal charm thinned to something almost tender, cufflinks still for once. "Truth between us. Soft alibi stops being only what Brooks prefers. Soft also means Vivienne remains a question we refuse to invent a corpse for." Elevator chime. Wind sheer. Unused perfume from the master bath she should not know floated like a third witness who still had no fate. Marcus Pell would hate unread answers. Rhea Quinn's slate still thinned without closing.
+They didn't say where they were going. The car rose quietly. Her coat dripped on the carpet. In the mirrored wall she watched the two of them, tired and rain-dark and not letting go. They looked like people who had walked out of a long accident.
 
-[player_name] did not invent death by accepting a proposal of truth. She did not invent Milan. Soft meant pliable evidence under a vow that was not wedlock.
+The lounge was closed. He had a key. The lights came on low as they stepped out. The long room was walled in glass on three sides. The city spread out under them in wet gold, the ring road a bright loop, the rail lines running inland. Rain still streaked the panes. The air smelled faintly of furniture polish and cold.
 
-Across the hall waited. Black car. Wine rings. Hope and dread shared the glass.
+He let go of her hand at last and went to the glass.
 
-"Seal parts with Pell's quiet deal," Nolan murmured, "or take glass dawn—leave Crownspire or stay—while Vivienne stays unanswered aloud. Neither settles her. Both spend the anniversary."
+"It's the eleventh," he said.
 
-She catalogued the proposal of truth the way Brooks would: vow without marriage, no forced fate, soft still claimed. [player_name] felt city light watching their mouths, and understood that unanswered Vivienne had already changed which soft she could still swear.`,
-  textHot: `Glass anniversary heat began against floor-to-ceiling accusation—[player_name] with Nolan Greer's mouth almost on hers while he proposed truth instead of marriage and want refused to wait for Vivienne's fate to settle. Early thirties, across-the-hall aching, mid-forties money pressed close, cufflink stillness somehow filthier than the click. Vivienne's unused perfume as third heat that still had no box. Soft alibi pulse; vow-not-wedding made it hammer between her legs and her throat at once.
+She didn't understand at first. Then she did. The eleventh of the month. The date engraved on the inside of the ring he no longer wore. The day, years ago, that he had married Vivienne in a hotel ballroom downtown with three hundred guests and a string quartet.
 
-"Truth," he murmured against her lower lip. Rain-money cologne. Brooks without a corpse.
+"I didn't plan this," he said, not turning round. "I looked at my watch in the elevator and saw the date. I nearly took you back down."
 
-His hands at her waist, thumbs counting ribs. "Quiet deal with Pell—or glass dawn: leave or stay. Both leave you wet. Neither boxes my wife. Neither invents her corpse."
+"Why didn't you?"
 
-She arched against glass, thighs tight, nipples tight under silk. His hips pinned; the almost ached louder than anniversary.
+"Because I'm tired of the date owning me." He put his palm flat on the glass. "Every year it comes round and I sit in that apartment across from yours and wait for something. A call. A card. A detective. Anything that tells me what she did, or what was done to her. Nothing comes. And I stay quiet, because quiet is what Pell wants and what the board wants and what I've been taught."
 
-"If I seal with Pell," she whispered, "I wear quieter teeth and private throb under supervised silence." A beat. "If I take glass dawn, I spend your truth-vow into leave-or-stay heat with your mouth unfinished and Vivienne still unanswered aloud."
+The city hummed below them. A siren, a long way off, rose and fell.
 
-Elevator chime trembled through her teeth. Wind sheer. Wine-ringed marble. Black car curb-idle. She trembled choosing while Vivienne stayed contested—willing, paid, dead, or staging—and homicide interest rose downstairs without naming a body.`,
+"I'm not asking you to marry me," he said. "I want that said out loud, so you don't spend tonight wondering. I'm not free to ask that, and I'm not sure I'd ask it if I were. I don't know where my wife is. I don't know if she's alive. Until I do, I can't promise anyone anything that sounds like a vow."
+
+She waited. Rain ticked on the glass.
+
+"What I can promise," he said, and finally turned to face her, "is the truth. All of it, from now on, as soon as I have it. Not Pell's version. Not the board's. Mine. Even the parts that make me look like what Brooks thinks I am. Every bill, every call, every hangar I was too frightened to visit. If I learn something about Vivienne at three in the morning, you hear it at five past."
+
+She looked at him and didn't answer yet. He was in his ruined suit from the chase, rain on his shoulders, his cufflinks gone, his face stripped of every bit of charm he usually wore like armor. It was the plainest she had ever seen him.
+
+"That's a bigger promise than a ring," she said.
+
+"I know."
+
+"A ring is one afternoon. This is every day."
+
+"I know that too."
+
+She crossed the room to him. Her shoes left wet prints on the pale carpet. She stood beside him at the glass. Below lay the city that had watched the two of them for a year, the lobby and the hallway and the twelve steps of carpet between her door and his.
+
+"Then here's mine," she said. "The truth back. I haven't given you all of it. There's a night I've never told you about. I'm not ready to tonight. But I won't lie to you about it again, and when I'm ready, you'll be the first person I tell. Before Brooks. Before anyone."
+
+He went very still.
+
+"That's enough," he said quietly. "That's more than enough."
+
+"It isn't everything."
+
+"It's honest about not being everything. I'll take that over a perfect story any night."
+
+She put her hand on the glass beside his, not quite touching. Below them a train slid out along the inland line, a string of lit windows going away into the dark. She thought of the hangar, and the blank seat, and the perfume she had never been meant to know about, still sitting capped in a bathroom across the hall.
+
+"Pell will hate this," she said.
+
+"Pell hates anything he didn't draft." Nolan almost smiled. "He'll want to meet. He'll want to know what I've told you, and what you'll say if Brooks asks, and whether there's a deal that keeps parts of this quiet. He'll call by breakfast."
+
+"And Brooks?"
+
+"Brooks will want her wire back on you by Friday." He looked down at her. "Whatever you do about the two of them, I'll tell you the truth about what it costs me. That's the whole promise. It doesn't come with conditions."
+
+She turned and looked up at him, and after a moment he bent his head and kissed her, gently, there against the glass with the rain running down behind them. She kissed him back. When they parted he rested his forehead against hers and breathed out, long and slow, as if he had been holding that breath since the eleventh came round.
+
+"Stay up here with me," he said. "Until it gets light. I don't want to go back down into the building yet."
+
+"All right."
+
+They sat on the low bench by the window with her wet coat over both their knees. The city went on glittering. Somewhere far below, a car door shut. She leaned against his shoulder and watched the rain thin on the glass. The long night stretched ahead of them. Morning would bring Pell's phone call and Brooks's deadline. It would bring the question of what she was willing to seal and what she was willing to say. For now the new promise sat between them, warm and unfamiliar.`,
+  textHot: `Just after midnight the rain eased. Nolan Greer took [player_name] up in the private elevator from the empty lobby to the glass lounge at the top of Crownspire. He was still holding her hand the way he had held it at the elevator bank.
+
+They didn't say where they were going. The car rose quietly. Her coat dripped on the carpet. In the mirrored wall she watched the two of them, tired and rain-dark and not letting go. They looked like people who had walked out of a long accident.
+
+The lounge was closed. He had a key. The lights came on low as they stepped out. The long room was walled in glass on three sides. The city spread out under them in wet gold, the ring road a bright loop, the rail lines running inland. Rain still streaked the panes. The air smelled faintly of furniture polish and cold.
+
+He let go of her hand at last and went to the glass. Her palm felt cold and bare without his. She curled her fingers into it to keep the warmth.
+
+"It's the eleventh," he said.
+
+She didn't understand at first. Then she did. The eleventh of the month. The date engraved on the inside of the ring he no longer wore. The day, years ago, that he had married Vivienne in a hotel ballroom downtown with three hundred guests and a string quartet.
+
+"I didn't plan this," he said, not turning round. "I looked at my watch in the elevator and saw the date. I nearly took you back down."
+
+"Why didn't you?"
+
+"Because I'm tired of the date owning me." He put his palm flat on the glass. "Every year it comes round and I sit in that apartment across from yours and wait for something. A call. A card. A detective. Anything that tells me what she did, or what was done to her. Nothing comes. And I stay quiet, because quiet is what Pell wants and what the board wants and what I've been taught."
+
+The city hummed below them. A siren, a long way off, rose and fell.
+
+"I'm not asking you to marry me," he said. "I want that said out loud, so you don't spend tonight wondering. I'm not free to ask that, and I'm not sure I'd ask it if I were. I don't know where my wife is. I don't know if she's alive. Until I do, I can't promise anyone anything that sounds like a vow."
+
+She waited. Rain ticked on the glass.
+
+"What I can promise," he said, and finally turned to face her, "is the truth. All of it, from now on, as soon as I have it. Not Pell's version. Not the board's. Mine. Even the parts that make me look like what Brooks thinks I am. Every bill, every call, every hangar I was too frightened to visit. If I learn something about Vivienne at three in the morning, you hear it at five past."
+
+She looked at him and didn't answer yet. He was in his ruined suit from the chase, rain on his shoulders, his cufflinks gone, his face stripped of every bit of charm he usually wore like armor. It was the plainest she had ever seen him.
+
+"That's a bigger promise than a ring," she said.
+
+"I know."
+
+"A ring is one afternoon. This is every day."
+
+"I know that too."
+
+She crossed the room to him. Her shoes left wet prints on the pale carpet. Her heart was going hard, and her skin under the wet blouse prickled as she came close enough to feel the heat coming off him. She stood beside him at the glass. Below lay the city that had watched the two of them for a year, the lobby and the hallway and the twelve steps of carpet between her door and his.
+
+"Then here's mine," she said. "The truth back. I haven't given you all of it. There's a night I've never told you about. I'm not ready to tonight. But I won't lie to you about it again, and when I'm ready, you'll be the first person I tell. Before Brooks. Before anyone."
+
+He went very still.
+
+"That's enough," he said quietly. "That's more than enough."
+
+"It isn't everything."
+
+"It's honest about not being everything. I'll take that over a perfect story any night."
+
+She put her hand on the glass beside his, not quite touching. Below them a train slid out along the inland line, a string of lit windows going away into the dark. She thought of the hangar, and the blank seat, and the perfume she had never been meant to know about, still sitting capped in a bathroom across the hall.
+
+"Pell will hate this," she said.
+
+"Pell hates anything he didn't draft." Nolan almost smiled. "He'll want to meet. He'll want to know what I've told you, and what you'll say if Brooks asks, and whether there's a deal that keeps parts of this quiet. He'll call by breakfast."
+
+"And Brooks?"
+
+"Brooks will want her wire back on you by Friday." He looked down at her. "Whatever you do about the two of them, I'll tell you the truth about what it costs me. That's the whole promise. It doesn't come with conditions."
+
+She turned and looked up at him. "Can I kiss you?" he asked, very low.
+
+"Yes."
+
+He bent his head and kissed her, gently at first, there against the glass with the rain running down behind them, and then not gently at all. Her back met the cold pane. His hands came up under her wet coat and spread on her waist, warm through the thin silk. She pulled him closer by his ruined lapels until there was no air between them. Her whole body went hot and loose and aching. She kissed him back until she was dizzy. When he finally eased away, his breath was ragged and his thumbs were still moving slowly over her ribs.
+
+"Not tonight," she whispered. "Not with Brooks's wire waiting for me."
+
+"Not tonight," he agreed, and held her anyway. Then he rested his forehead against hers and breathed out, long and slow, as if he had been holding that breath since the eleventh came round.
+
+"Stay up here with me," he said. "Until it gets light. I don't want to go back down into the building yet."
+
+"All right."
+
+They sat on the low bench by the window with her wet coat over both their knees. The city went on glittering. Somewhere far below, a car door shut. She leaned against his shoulder, his arm around her. Her mouth was still tender, her pulse slow and heavy. She watched the rain thin on the glass while the long night stretched ahead. Morning would bring Pell's phone call and Brooks's deadline. It would bring the question of what she was willing to seal and what she was willing to say. For now the new promise sat between them, warm and unfamiliar.`,
   choices: [
       {
           "id": "scene9d",
-          "text": "Seal parts of Vivienne's file with Pell's quiet deal",
-          "textHot": "Seal with Pell while his truth-vow still hums against your mouth"
+          "text": "Go to Pell with him in the morning and bargain to seal part of Vivienne's file",
+          "textHot": "Go to Pell with his kiss still on your mouth and bargain to seal part of Vivienne's file"
       },
       {
           "id": "scene9h",
-          "text": "Take glass dawn — leave Crownspire or stay",
-          "textHot": "Take glass dawn unfinished against accusation-light with Vivienne still unanswered aloud"
+          "text": "Stay at the glass with him until dawn and face what morning asks of you",
+          "textHot": "Stay curled against him at the glass until dawn and face what morning asks of you"
       }
   ]
 };

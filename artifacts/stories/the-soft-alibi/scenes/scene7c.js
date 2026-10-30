@@ -2,156 +2,170 @@ export default {
   id: "scene7c",
   layer: 7,
   title: "Second Address",
-  text: `Second address arrived at marble-dawn like a paper trail with manners.
+  text: `The envelope had been in the building's lost-mail drawer since last summer. Rhea Quinn gave it to [player_name] at seven in the morning without a word, sliding it across the front desk under a copy of the residents' newsletter.
 
-Fourteen Calloway Mews — inland coordinates Rhea's burned ash had half-named, Pell's traveling language had half-denied. Detective Imani Brooks would call a search map if [player_name] widened it. Printouts on Nolan Greer's wine-ringed marble. Crownspire wind throwing city light as accusation.
+It was addressed to Mrs. V. Greer, at Crownspire, in a printed label. It had been opened once and taped shut again. The return address in the corner said: Billing Office, Fourteen Calloway Mews.
 
-"This is not a body," Nolan said. Cufflinks still. Charm tired. "It is a second door inland. Soft still means we do not invent which fate walked through it. Soft also means you choose whether Crownspire stays the only name on the map."
+[player_name] took it upstairs to her own kitchen and sat looking at it through two cups of tea before she slid the invoice out.
 
-[player_name] traced the address with a fingertip that still smelled faintly of hangar fuel and unused perfume twin. Mail had landed at her door last summer with Vivienne's name — misdelivered, Rhea had said. Misdelivered felt less accidental now.
+It was one page. A monthly statement for a residence at Fourteen Calloway Mews: a room, meals, nursing care on call, laundry. Assisted living, it said at the top, in a gentle blue font. The account holder was Halden Row LLC. The resident's name had been left off, as if that were a kindness. The amount was paid in full.
 
-Calendar cadence weekly to monthly to gone lived beside inland paper like cousins. Brooks's homicide interest rose without a corpse on the table. Pell would call widening a fire hazard. The jet in hangar nine still held V. GREER and a blank seat. GM-0417 still opened a freight door at 11:58 in everyone's head. Zurich wire. Delivered. Silence as deliverable.
+She read it three times. Then she looked out of the window at the river and felt the floor of the case shift under her.
 
-"Or speak the night-truth you still withhold," Nolan said. "Bring the gap into bed before the map owns the morning. Neither settles Vivienne. Both spend soft into sharper paper."
+Calloway Mews was inland, past the ring road and the rail yards, forty minutes from here on a good day. She had never heard of it until Rhea's ash had half-spelled it on a burnt scrap in the lobby grate. Pell had called it nothing. A property. A holding. An old lease.
 
-[player_name] catalogued dawn the way Brooks would: address, dates, methods, no settled fate. Soft alibi had fingerprints and a second door.
+A residence with nursing care, paid for every month by a company Vivienne was a silent partner in.
 
-"If I widen the map," she said, "I admit Crownspire was never the whole stage."
+It could mean anything. Somebody's mother. An old employee. A woman who had chosen to disappear somewhere quiet and be looked after. A woman who had been put there.
 
-"If you speak the night," Nolan said, "you admit you were never only audience."
+She made coffee and didn't drink it. She showered and stood under the water until it ran cool, the invoice lying on her kitchen table the whole time like a guest who wouldn't leave. When she came out, she half expected it to have changed. It hadn't. Paid in full. Halden Row. No name.
 
-He waited with dawn in his eyes and the Mews on the marble, unfinished as the light.
+She thought of the misdelivered mail Rhea had once mentioned, a parcel or two that had come to Crownspire by mistake last summer with Vivienne's name on it. Misdelivered, Rhea had said, in that careful flat voice. It didn't feel like a mistake now.
 
-Coffee went bitter in the carafe Nolan had started and forgotten. [player_name] poured anyway because dawn rituals kept hands busy while mouths decided.
+She took it across the hall at nine.
 
-"Calloway could be a bolt-hole," she said. "Or a stage set. Or a place someone else uses her name. Widening does not promise a reunion with a living woman. It promises more doors."
+Nolan was in his shirtsleeves with coffee he hadn't drunk. He read the invoice standing up, at the marble island where the wine rings were. She watched his face go through several things at once and settle on none of them.
 
-"I know," Nolan said. "I am still offering you the map. That should tell you how little I trust Crownspire alone tonight."
+"I've never heard of this place," he said.
 
-He smoothed a crease in the printout with two fingers, oddly tender toward toner. "Pell kept this pretty in a travel folder. Brooks will not keep it pretty. If you widen, we get ahead of her. If you speak the night first, we might not need the Mews — or we might need it more."
+"Rhea has. She kept the envelope a year."
 
-East room still closed without a warrant. Second level still holding whatever Nolan refused to show. Second address inland offered a different kind of warrant: curiosity with shoes.
+"Rhea keeps everything." He put the page down very carefully. "Assisted living. Nursing care." He was silent a moment. "Vivienne's mother died before we married. Her father's in Spain, with his second wife. There's nobody I know of who'd need this."
 
-[player_name] looked from the Mews to his mouth. Map or night-truth. Dawn would not wait for dignity.
+"Except her."
 
-[player_name] pinned the Calloway page with a coffee mug so dawn draft would not steal it. Ordinary object on extraordinary paper.
+He looked at her. "She wasn't ill. Not that I knew."
 
-"Inland means I leave the hallway that taught me your mouth," she said. "That frightens me more than Brooks."
+"There's a lot you didn't know."
 
-"It frightens me too," Nolan said. "Fear is not a reason to keep the map small if the truth got in a car."
+It came out harder than she meant. He didn't flinch. He just nodded slowly, as if she'd said something he'd been telling himself for months.
 
-He showed her a second sheet: parcel records, a utility alias that might be nothing. A note in Pell's hand that said support housing without saying for whom. Soft alibi read the euphemism and felt sick with possibility — leave, pay, stage, or worse, all still open.
+They sat at the island. He got up once and refilled her cup without asking and sat down again closer than before. The morning light came in white off the river and lay across the invoice. Somewhere below, the elevator chimed and someone went out to work.
 
-"Speaking the night first might make Calloway irrelevant," [player_name] said. "Or it might make Calloway the next sentence after the night."
+"Brooks would want this," Nolan said.
 
-"Yes," Nolan said. "That is why I am not choosing for you while dawn is this honest."
+"Brooks would want a map. Every address Halden Row has ever paid for. A search inland." She traced the address with her finger. "It would stop being about this building. It would be about everywhere she might have gone."
 
-Marble held their reflections over toner. Map or confession. Second door or first withheld hour. Soft stood between geography and memory with coffee cooling and his cufflink finally ticking once, the old tell returning with want.
+"And you don't want that."
 
-[player_name] checked the time on the microwave clock because phones felt like Brooks. Early. Too early for irrevocable geography. Exactly the hour irrevocable things preferred.
+"I don't know what I want."
 
-"If we drive inland, we do it without Pell in the car," she said. "If I speak the night, we do it without maps on the bed."
+That wasn't quite true. She knew one thing very clearly. Every time Calloway Mews came up, every time anyone said the word inland, she felt something in her chest pull back toward the night in the lobby. The camel coat. The small bag. The bus. The part of that night she still hadn't told him.
 
-"Agreed," Nolan said. "No fixer as chaperone. No toner as third lover. Clean roads only."
+He seemed to feel it too. He reached across the marble and laid his hand over hers, over the invoice.
 
-He brushed a curl behind her ear with oddly domestic care. Soft nearly broke from that alone. Crime-romance lived in cufflink ticks and also in tiny tendernesses that made Friday feel unfair.
+"You're somewhere else," he said quietly.
 
-"I keep wanting both," [player_name] admitted. "Map and confession. Soft is greedy."
+"I'm in the lobby."
 
-"Soft is human," Nolan said. "Pick the greed you can survive past noon."
+"The night she left."
 
-Dawn lifted another degree. The Mews address looked sharper. His mouth looked nearer. She stood between them with coffee bitterness on her tongue and want bitterness lower, and still the word would not land.
+"Yes."
 
-[player_name] folded a corner of the Calloway page and unfolded it again, a nervous origami that left a scar in the toner. Nolan watched the fidget with something like tenderness and something like dread.
+He waited. He didn't push. That was the thing about him that undid her most: he had learned to wait.
 
-"Widening the map means I might find a living woman who hates me," she said. "Or a rented emptiness. Or a forwarding trick. Speaking the night means I might hand you a memory that makes you look at me like a witness instead of a lover."
+"There's something I haven't told you," she said. "About that night. It isn't about Calloway. It's about me."
 
-"I am already looking at you like both," Nolan said. "The map and the memory only decide which room we stand in while I do it."
+"Then tell me when you're ready."
 
-She glanced toward the closed east-room hallway beyond the living glass. Warrantless refusal still held there. Inland address offered a door he could not refuse her by lawyer. Night-truth offered a door she could refuse him forever if she burned it.
+"Tonight, maybe." She looked at their hands. "Not here. Not in daylight with this on the table."
 
-Coffee cooled to undrinkable. Soft stood in the temperature drop between geography and confession and felt both chills as the same weather.`,
-  textHot: `Second-address heat meant marble-dawn printouts under [player_name]'s palms while Nolan warmed her from behind.
+He turned her hand over and held it, and his thumb moved once across her palm.
 
-Fourteen Calloway Mews. Inland. Misdelivered mail last summer. Ash half-names. Pell half-denials. Brooks ready to turn paper into a hunt. [player_name]'s nipples tight under silk; his thumb counting ribs; cunt clenched around unfinished choice.
+"The map will still be here tonight," he said. "So will I."
 
-"Widen the map," Nolan murmured at her ear, "or speak the night-truth into bed before geography owns us. Both leave you wet. Neither boxes my wife."
+She sat with the invoice under their joined hands and felt both pulls at once. One went outward, inland, along the rail lines to a quiet building with a nurse on call and a name left off a bill. Spread the city out on his dining table and draw a circle much bigger than Crownspire. The other went inward, to the dark of his bedroom tonight and the thing she'd been carrying since the bus pulled away, said aloud at last before the map could make it smaller.
 
-Hangar nine. Blank seat. GM-0417. Zurich. Delivered. Silence-as-deliverable. All of it while he rocked once against her and held still.
+Outside, a train went by on the far bank, heading inland, and she watched it until it was gone. Part of her wanted to be on it. The rest wanted his hand to stay exactly where it was until tonight.`,
+  textHot: `The envelope had been in the building's lost-mail drawer since last summer. Rhea Quinn gave it to [player_name] at seven in the morning without a word, sliding it across the front desk under a copy of the residents' newsletter.
 
-She arched. "Widen means Crownspire was never the whole stage. Speak means I stop being only audience."
+Addressed to Mrs. V. Greer, at Crownspire. Opened once and taped shut again. The return address: Billing Office, Fourteen Calloway Mews.
 
-"Choose," Nolan said, mouth unfinished on her neck, map glowing in dawn toner.
+[player_name] took it up to her own kitchen and sat with it until her tea went cold before she slid the invoice out. Her fingers were cold.
 
-Bitter coffee steam mixed with his cologne. [player_name] pushed the mug away and pushed her ass back into him instead, frank. Dawn made honesty easier and meaner.
+A monthly statement for a residence at Fourteen Calloway Mews: a room, meals, nursing care on call, laundry. Assisted living, in a gentle blue font. Account holder: Halden Row LLC. The resident's name left off. Paid in full.
 
-"Calloway might be empty theater," she said. "Widening might only open more hunger."
+She read it three times, and felt the floor of the case tilt under her, a slow drop in her stomach like the express elevator going down.
 
-"Then speak," Nolan said, hand sliding to cup her breast through silk, thumb on a tight nipple. "Or widen while I keep you shaking enough to remember why maps matter."
+Calloway Mews was inland, past the ring road and the rail yards, forty minutes on a good day. Rhea's ash had half-spelled it on a burnt scrap in the lobby grate. Pell had called it nothing. An old lease.
 
-He rubbed the printout crease, then rubbed her hip with the same careful fingers. Paper and body under one pedagogy. Soft alibi taking notes with her cunt.
+A residence with nursing care, paid every month by a company Vivienne was a silent partner in.
 
-"Pell pretty. Brooks not," he said. "Ahead of her, or under me naming the night. Both ruin sleep. Only one ruins it with my mouth."
+She pressed the heel of her hand against her breastbone, where her heart was knocking. Somebody's mother. An old employee. A woman who had chosen to disappear somewhere quiet. A woman who had been put there.
 
-She reached back and gripped his neck, holding him at her throat where his lips hovered. Map glowing. Nipples aching. Need made her reckless.
+She showered and stood under the water until it ran cool, her skin pink and prickling, the invoice waiting on her table the whole time like a guest who wouldn't leave. Her body felt strange to her, too alert, every sound in the flat making her start. She dressed slowly. Her hands kept stalling on the buttons.
 
-"Map or night," [player_name] said. "Dawn is already a clock on my skin."
+She took it across the hall at nine.
 
-Dawn thickened toward full morning while they stood locked at the marble. [player_name] could feel her own pulse in her lips. Nolan's hand spanned her ribs and stayed, counting nothing now except whether she would break first.
+Nolan was in his shirtsleeves, unshaven, coffee untouched. He read the invoice standing at the marble island, and she watched his face go through several things at once and settle on none.
 
-"I keep picturing the Mews door," she said. "Paint color I do not know. Mail slot that once ate a letter meant for me by mistake. If we widen, I will put my hands on that door with your heat still on my neck."
+"I've never heard of this place."
 
-"If you speak," Nolan said, kissing the words into her skin without granting a full kiss. "I will put my mouth on every hour you hid. Before either of us drives inland. Soft can have map or confession. Soft cannot have my patience forever while you drip for both."
+"Rhea has. She kept the envelope a year."
 
-She laughed once, wrecked. Toner smudged her thumb. His thigh pressed up. The second address glowed. The night-truth glowed harder. She still had not said which light she would walk into.
+"Assisted living." He set the page down very carefully. "Vivienne's mother died before we married. Her father's in Spain with his second wife. There's nobody I know of who'd need this."
 
-She pinned Calloway with a mug and then pinned Nolan's hand harder against her breast, greedy for weight.
+"Except her."
 
-"Inland means leaving the hallway that trained my body on you," [player_name] said. "That scares me harder than badges."
+"She wasn't ill. Not that I knew."
 
-"Scare with me," Nolan said, pinching lightly until she gasped. "Do not shrink the map because my mouth is convenient."
+"There's a lot you didn't know."
 
-He slid a second sheet in front of her while his other hand stayed busy under silk: parcel records, utility alias, Pell's support housing euphemism. Soft read bureaucracy while dripping. Possibility sick and hot — leave, pay, stage, worse — all open, all vibrating through his fingers.
+It came out harder than she meant. He only nodded slowly, as if she'd said something he'd been telling himself for months, and the hurt in it made her chest ache.
 
-"Night-truth first might kill the need for Calloway," she panted. "Or birth it."
+They sat at the island in the white river light. The elevator chimed somewhere below. She watched his hands on the marble, long fingers spread flat, the faint white scar across one knuckle. She wanted them on her so badly it embarrassed her, here, now, with this on the table.
 
-"Yes," Nolan said, rocking his palm. "Dawn is honest. I will not vote with your clit and call it leadership."
+"Brooks would want this," he said.
 
-Reflections on marble. Toner and wet want. Map or confession. His cufflink ticked once against her spine as he held her through another unfinished wave and waited for a word that was not a moan.
+"Brooks would want a map. Every address Halden Row ever paid for. A search inland. It would stop being about this building."
 
-Microwave clock glowed early numbers. [player_name] hated phones, loved his hands. She pulled Nolan's fingers to her mouth and tasted toner and herself on them, eyes on his.
+Every time Calloway came up, every time anyone said inland, something in her pulled hard back toward the night in the lobby. The camel coat. The small bag. The bus. The part she still hadn't told him. Her pulse sped up just brushing against it.
 
-"Inland drive without Pell in the car," she said around his fingertips. "Night-speech without maps on the sheets."
+He reached across the marble and laid his hand over hers, over the invoice. His palm was warm, and her whole arm leaned into it.
 
-"Clean roads," Nolan agreed, voice ruined. "No fixer chaperone. No toner threesome."
+"You're somewhere else," he said quietly.
 
-He tucked her hair behind her ear and she nearly came from tenderness alone, which was humiliating and perfect. Soft greedy for map and confession both.
+"I'm in the lobby. The night she left."
 
-"Pick the greed you can survive past noon," Nolan said, and sucked his own taste off her lip where she had shared it.
+He waited. He had learned to wait, and it undid her every time.
 
-Dawn brightened. Calloway sharpened. His open collar sharpened more. She rubbed against his thigh in small helpless circles, coffee forgotten, decision unborn, body loud as a fire alarm nobody upstairs would report.
+"There's something I haven't told you," she said. "About that night. It's about me."
 
-She folded and unfolded Calloway until the page wore a soft white scar. Nolan took her fidgeting hand and put it on his cock over his trousers, honest as dawn.
+"Then tell me when you're ready."
 
-"Widening might find a woman who hates me," [player_name] said, gripping despite herself. "Speaking might make you look at me as witness first."
+"Tonight, maybe. Not in daylight with this on the table."
 
-"I already look at you as both," Nolan said. "Map or memory only picks the room."
+He turned her hand over and stroked his thumb slowly across her palm, and the touch went straight up her arm and settled low and warm in her belly.
 
-She stroked him once through cloth and stopped, matching his earlier cruelties. East room closed by warrant games; inland door open to curiosity; night-truth open to fire. Coffee cold. Soft hot. His breath stuttered when she squeezed lightly and let go.
+"Can I come and hold you?" he asked.
 
-"Room," she echoed. "I want a room where your mouth and the truth can share a bed without killing each other."
+"I'd like that."
 
-"Then build it with a word," Nolan said. "Widen — or speak. My body is already inside the construction."`,
+He came round the island and stood behind her stool and wrapped his arms around her from behind, his chin on her shoulder, his chest warm against her back. She leaned back into him and closed her eyes. His stubble scraped her cheek. She felt his heart beating against her shoulder blade, and his breath at her ear, and her body softened into his by slow degrees until she was barely holding herself up.
+
+"The map will still be here tonight," he murmured. "So will I."
+
+"In bed?" Her voice was barely there.
+
+"Only if you want to."
+
+"I want."
+
+His arms tightened. She sat in them with the invoice under her hand and felt both pulls through her body at once. One ran outward, inland, along the rail lines to a quiet building with a nurse on call and a name left off a bill. It was a city spread across his dining table, a circle drawn much wider than Crownspire. The other ran inward and down, toward the dark of his bedroom tonight and his heartbeat under her cheek. There she could say the thing she'd carried since the bus pulled away, before the map could make it smaller.
+
+His lips brushed her temple, once, and her breath caught.
+
+Outside, a train went by on the far bank, heading inland, and she watched it until it was gone. Her body was still leaning back into his, wanting tonight to come faster than the train.`,
   choices: [
-      {
-          "id": "scene8e",
-          "text": "Widen the search map inland — fate still open",
-          "textHot": "Widen the search map while his thumb still counts your ribs"
-      },
-      {
-          "id": "scene8c",
-          "text": "Speak the night-truth before the map owns dawn",
-          "textHot": "Speak the night-truth while marble-dawn heat still unfinished"
-      }
+    {
+      "id": "scene8e",
+      "text": "Spread the city map across his table and widen the search inland",
+      "textHot": "Spread the city map across his table, his arms still warm around you, and widen the search inland"
+    },
+    {
+      "id": "scene8c",
+      "text": "Wait for tonight, and tell him in the dark what you did after the bus went by",
+      "textHot": "Wait for tonight, and tell him in his bed in the dark what you did after the bus went by"
+    }
   ]
 };

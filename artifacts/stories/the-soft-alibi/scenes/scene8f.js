@@ -4,41 +4,41 @@ export default {
   title: "Keep Crownspire Only",
   text: `The observation deck closed at ten. Rhea Quinn let them up at eleven anyway, unlocked the glass door without a word. She went back down in the service car with her face carefully blank. [player_name] understood the gift. She also understood that Rhea would remember it, the way the building remembered everything.
 
-Forty floors up, the city spread out in every direction. Rail lines ran inland like stitches. Somewhere past them, past the ring road, sat Fourteen Calloway Mews with its support-housing paperwork and its upstairs light. Somewhere west, a jet had idled in hangar nine since February, a second seat marked blank.
+Forty floors up, the city spread out in every direction. Rail lines ran inland like stitches. Somewhere past them, past the ring road, sat Fourteen Calloway Mews with its support-housing paperwork and its upstairs light. Somewhere west, a jet had idled in Hangar Nine since February, a second seat marked blank.
 
-She turned her back on all of it.
+She turned her back on all of it. The wind pulled at her coat.
 
 "Crownspire," she said. "Only Crownspire."
 
 Nolan stood by the railing with his hands in his coat pockets. The wind lifted his hair. "You're sure."
 
-"No. But I'm choosing it." She walked to the glass and put her palm flat against it. The cold went straight into her bones. "Everything that happened to Vivienne that I actually saw happened here. The lobby. The curb out front. The car. The bag. The bottle on the steps. Calloway is a lease. The hangar is a manifest. Here is where I was standing."
+"No. But I want it." She walked to the glass and put her palm flat against it. The cold went straight into her bones. "Everything that happened to Vivienne that I actually saw happened here. The lobby. The curb out front. The car. The bag. The bottle on the steps. Calloway is a lease. The hangar is a manifest. Here is where I was standing."
 
 "Brooks will say you're hiding from the map."
 
-"Brooks can say it." She pressed harder against the glass. "If I chase every address Pell's money ever touched, I'll be running until I'm sixty. I'd rather stand still somewhere true."
+"Brooks can say it." She pressed harder against the glass. "Chasing every address Pell's money ever touched would keep me running until I'm old. I'd rather stand still somewhere true."
 
 He came to stand beside her. Not touching. Their reflections hung in the dark window over the city lights, two faint shapes with forty floors of air underneath.
 
 "What about the desk?" Nolan asked. "The plane-desk messages. Confirm second seat blank. Someone sent that."
 
-"Someone did." She let her hand slide down the glass. "I'm letting it go cold. Not forever. Just — I can't hold the hangar and Calloway and the tower all at once. My hands aren't big enough."
+"Someone did." She let her hand slide down the glass. "I'm letting it go cold. Not forever. Just — I can't hold the hangar and Calloway and the tower in one go. My hands aren't big enough."
 
-He was quiet. Then: "Mine either."
+He was quiet. Then: "Nor are mine."
 
-Smaller geography felt like love and like flinching at the same time. She could feel both in her chest, braided. She was choosing to keep the story inside walls she knew. Where she knew which stair creaked and which elevator stuck on eleven and what the lobby smelled like at six in the morning. She was also choosing not to know what was behind a door forty minutes away.
+Smaller geography felt like love and like flinching at the same time. She could feel both in her chest, braided. She was keeping the story inside walls she knew. Where she knew which stair creaked and which elevator stuck on eleven and what the lobby smelled like at six in the morning. She was also turning away from whatever lay behind a door forty minutes away.
 
 "So what do we do inside the glass?" Nolan asked.
 
-She wanted to crack the building open from inside. Board. Press. Brooks. Everything that had happened within these walls — the black car at the curb, the bag, the perfume, Rhea's blank face, Pell's office. Laid out in the lobby for anyone to see. The urge sat bright behind her eyes. Quieter, almost shy, was the pull to say one true thing about Vivienne once. A woman on the steps with a small bag and a capped bottle, going somewhere she had chosen. Say it to the right person and stop.
+She wanted to crack the building open from inside. Board. Press. Brooks. Everything that had happened within these walls — the black car at the curb, the bag, the perfume, Rhea's blank face, Pell's office. Laid out in the lobby for anyone to see. The urge sat bright behind her eyes. Quieter, shy, was the pull to say one true thing about Vivienne once. A woman on the steps with a small bag and a capped bottle, going somewhere she had chosen. Say it to the right person and stop.
 
 "I keep thinking about the perfume," she said. "You said she always sprayed it at the door."
 
-"Like a period at the end of a sentence," Nolan said.
+"Like a full stop nobody's allowed to argue with," Nolan said.
 
 "People don't punctuate an abduction."
 
-He flinched. It wasn't hurt, exactly. It was the look of a man hearing something he had been afraid to think for a year.
+He flinched. He looked like a man hearing something he had been afraid to think for a year.
 
 "You think she left," Nolan said.
 
@@ -46,7 +46,7 @@ He flinched. It wasn't hurt, exactly. It was the look of a man hearing something
 
 The wind moaned against the outer panes. Far below, a taxi pulled up to the curb, the same curb. It idled for a moment before a figure climbed in and it slid away. Ordinary. Thirty seconds. Nothing like eleven minutes.
 
-She watched it go and felt her throat tighten.
+She watched it go and felt her chest tighten.
 
 "I'm with you," Nolan said. "Inside the glass. Whatever you do with it."
 
@@ -69,27 +69,29 @@ She stepped in until her coat brushed his. Not quite a kiss. Close enough to fee
 "You won't be," Nolan said.
 
 Behind her the city kept its thousand doors open. In front of her, his face was close and still and waiting. She rested her forehead against his chin and breathed him in — cologne, cold air, the faint ash of everything they'd burned to get here. She pressed closer until the wool of his coat scratched her cheek. A plane crawled across the dark above the river, its lights blinking slow. She watched it pass without wanting to know whether its second seat was blank.`,
-  textHot: `The observation deck closed at ten. Rhea Quinn let them up at eleven anyway, unlocked the glass door without a word. She rode the service car back down with her face carefully blank. [player_name] understood the gift. She also felt it as a flush along her throat. Someone in this building knew exactly why she wanted to be alone with him forty floors up.
+  textHot: `The observation deck closed at ten. Rhea Quinn let them up at eleven anyway, unlocked the glass door without a word. She rode the service car back down with her face carefully blank. [player_name] understood the gift. She also felt it as a flush along her collarbones. Someone in this building knew exactly why she wanted to be alone with him forty floors up.
 
-The city spread in every direction. Rail lines ran inland like stitches toward Fourteen Calloway Mews and its upstairs light. West, a jet had idled in hangar nine since February, a second seat marked blank.
+The city spread in every direction. Rail lines ran inland like stitches toward Fourteen Calloway Mews and its upstairs light. West, a jet had idled in Hangar Nine since February, a second seat marked blank.
 
-She turned her back on all of it.
+She turned her back on all of it. The wind pulled at her coat.
 
 "Crownspire," she said. "Only Crownspire."
 
 Nolan stood at the railing, coat open, wind pushing his shirt flat against his chest. "You're sure."
 
-"No. But I'm choosing it." She pressed her palm to the glass. The cold shot up her arm and drew her nipples tight under her blouse. "Everything I actually saw happened here. The curb. The car. The bag. The bottle capped on the steps. Calloway is a lease. The hangar is a manifest. Here is where I stood."
+"No. But I want it." She pressed her palm to the glass. The cold shot up her arm and drew her nipples tight under her blouse. "Everything I actually saw happened here. The curb. The car. The bag. The bottle capped on the steps. Calloway is a lease. The hangar is a manifest. Here is where I stood."
 
 He came up behind her. Not touching. She could feel the heat of him at her back anyway, a hand's width away, the way she felt a radiator in a dark room.
 
 "Brooks will say you're hiding from the map," Nolan said.
 
-"I'd rather stand still somewhere true than run until I'm sixty." Her breath fogged the glass. "The plane-desk note, the second seat — I'm letting it go cold. My hands aren't big enough for everything."
+"I'd rather stand still somewhere true than run until I'm old." Her breath fogged the glass. "The plane-desk note, the second seat — I'm letting it go cold. My hands aren't big enough for everything."
 
-"Mine either," Nolan said, and closed the hand's width.
+"Nor are mine," Nolan said. "Do you want me closer?"
 
-His chest met her shoulder blades. His palms settled on the glass on either side of hers. She was caged between cold in front and heat behind. Her whole body lit with the contrast: chilled fingertips, burning back, the slow press of his hips against her ass.
+"Yes."
+
+He closed the hand's width. His chest met her shoulder blades. His palms settled on the glass to each side of hers. She was caged between cold in front and heat behind. Her whole body lit with the contrast: chilled fingertips, burning back, the slow press of his hips against her ass.
 
 Smaller geography felt like love and like flinching. It felt like this, exactly: pinned inside walls she knew, wanting him, refusing to look at the door forty minutes away.
 
@@ -103,7 +105,7 @@ She wanted to crack the building open from inside. Board, press, Brooks — ever
 
 "People don't punctuate an abduction."
 
-He went still behind her. She felt the stillness run the length of his body, chest to thigh. Then a long, unsteady breath against her throat.
+He stopped behind her. She felt the stillness run the length of his body, chest to thigh. Then a long, unsteady breath against her shoulder.
 
 "You think she left," Nolan said.
 
@@ -121,7 +123,7 @@ His breathing changed. Shorter. She felt the hitch of it against her back and pr
 
 She thought of Rhea riding the service car down, counting floors, knowing. The thought should have cooled her. It didn't. It sent a hot prickle over her scalp and down her spine. Being known in this building had always tangled with being wanted in it.
 
-Far below, a taxi stopped at the same curb, idled half a minute, took someone, and slid away. Ordinary. She watched its taillights through the reflection of his face over her shoulder, and her throat tightened even as her hips rolled slow against him.
+Far below, a taxi stopped at the same curb, idled half a minute, took someone, and slid away. Ordinary. She watched its taillights through the reflection of his face over her shoulder, and her chest tightened even as her hips rolled slow against him.
 
 "Do you ever wish I lived on another floor?" she asked.
 

@@ -50,7 +50,7 @@ Wine rings on the marble looked like exhibits. Vivienne's unused perfume still h
 
 "Yes," he said again. No softening. Plain as a charge.
 
-Marcus Pell's name sat unspoken between them like a third fight. The jet in hangar nine with V. GREER on the manifest and a blank second seat. Hotel holds in Zurich and Milan with Nolan's signature at the bottom of every page. A marriage that had thinned weekly to monthly to gone, and a neighbor who had stepped into the gaps with her mouth open.
+Marcus Pell's name sat unspoken between them like a third fight. The jet in Hangar Nine with V. GREER on the manifest and a blank second seat. Hotel holds in Zurich and Milan with Nolan's signature at the bottom of every page. A marriage that had thinned weekly to monthly to gone, and a neighbor who had stepped into the gaps with her mouth open.
 
 [player_name] stopped close enough to see the scar on his jaw.
 

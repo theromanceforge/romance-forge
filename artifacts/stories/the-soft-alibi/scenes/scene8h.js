@@ -2,38 +2,140 @@ export default {
   id: "scene8h",
   layer: 8,
   title: "Pell Confesses",
-  text: `Pell confesses partially meant [player_name] stood in hangar cold while Marcus Pell spent traveling into half-truths that still refused to settle Vivienne. Early thirties, across-the-hall neighbor—Nolan Greer bruised lightly from the breach, Detective Imani Brooks's homicide interest rising without a body. Partial confession did not force any of them.
+  text: `Marcus Pell arrived at the penthouse a little after eight that night, alone, without his briefcase. When Nolan Greer opened the door, the fixer walked past him into the kitchen. He sat down at the marble counter across from [player_name] as if his legs had made the decision for him.
 
-"I managed exits," Pell said, NDA language cracking. "Not a corpse. Not a sole fate. Soft alibi still fits if you want it to." Nolan's cufflinks clicked once—tell alive—then stilled. Wind sheer was memory. Elevator chime was Crownspire. Unused perfume still haunted [player_name]'s coat. Rhea Quinn's slate had never owned this hangar, but Brooks would invent a path from slate to fuel if asked.
+She had never seen him without a pen in his hand. Silver-haired and tailored, he had spent forty years arranging the world into quieter shapes. Tonight his tie was loose and there was a gray look under his tan.
 
-[player_name] did not invent death from Pell's half-mouth. She did not invent Milan. Partial confession only proved silence had been purchased—and that Vivienne's cadence could still be method or coincidence depending on which fear she fed. Soft meant pliable evidence with attorney aftertaste.
+"The board has the recording," he said. "So does the prosecutor's office. I've spent the day on the phone, and for once nobody is taking my calls."
 
-Black car. Wine rings memory. Hope and dread shared the hangar.
+Nolan stayed standing by the window. "Who sent it, Marcus?"
 
-"Hospital or lobby dawn with Nolan," she heard herself cataloguing, "or mercy-rewrite what you'll swear from what Pell half-gave. Neither settles Vivienne. Both spend the partial."
+"I don't know." Pell looked up at him. "I want you both to understand that sorry has nothing to do with it. By Monday there will be lawyers in this kitchen who don't work for me, and I would rather you heard a version of this from my mouth first."
 
-She catalogued Pell's confession the way Brooks would: half-truth, no forced fate, soft still claimed. [player_name] felt traveling language dying in her ears, and understood that partial truth had already changed which soft she could still swear.`,
-  textHot: `Pell's partial confession landed as heat under hangar cold—[player_name] felt Nolan Greer's bruised nearness like a hand under her coat while Marcus Pell's half-truths made her pulse filthy with unfinished questions. Early thirties, across-the-hall aching, cufflink tell flashing once straight between her thighs. Vivienne's perfume ghost as third heat. Soft alibi pulse; partial mouth made it hammer.
+[player_name] put her hands flat on the cold marble. The wine rings from the night before were still there, faint and brown. She didn't wipe them.
 
-"Managed exits," Pell said. Nolan's breath at her temple. Brooks without a corpse.
+"Then tell us," she said.
 
-Nolan's thumb at her waist. "Hospital or lobby dawn with me—or mercy-rewrite what you'll swear. Both leave you wet. Neither boxes my wife."
+He took a long breath.
 
-She arched, thighs tight. His hips brushed; almost louder than Pell's cracking NDAs.
+"Two years ago Vivienne came to my office," he said. "Not Nolan's office. Mine. She asked me to set up a way out. An account the board didn't see. A plane on hold at the private field, paid monthly, ready on a few hours' notice. A standing booking in her name. She wanted to be able to leave without asking anyone's permission, least of all her husband's."
 
-"If I take dawn with you," she whispered, "I keep your bruised heat and unfinished future." A beat. "If I soften the swear, I wear quieter teeth and private throb from what Pell half-gave."
+Nolan didn't move. His cufflink clicked once against the window frame.
 
-Elevator memory. Wind sheer memory. Wine rings. Black car. She trembled choosing while Vivienne stayed contested.`,
+"I did it," Pell said. "That's my job. I make exits. The Zurich account was opened on her authority and run through my login, because she didn't want her own name on the transfers. The jet was held through a company that rents to us. I told the desk man to note on every booking that she was traveling alone, because she asked me to. Second seat blank."
+
+"And the night she left?" [player_name] said.
+
+"She called the desk at nine. She called me at ten. She said she was going." Pell rubbed his eyes. "At one in the morning, the desk rang to say she hadn't arrived. I told them to stand the crew down and keep the hold running in case she came back. I paid the desk man to keep his paperwork tidy. I paid a few other people to stop asking. That is what I do."
+
+"Where is she?" Nolan said. His voice was very quiet.
+
+Pell looked at him and didn't answer right away.
+
+"I don't know," he said. "I swear that to you. She didn't get on the plane. The money in Zurich has moved twice since, both times on her codes, both times to accounts I can't see into. Maybe she's alive and spending it. Maybe someone else has her codes. I've had people looking for months. I've found nothing I would put in front of a judge."
+
+"You told Brooks none of this."
+
+"I told Brooks she was traveling." He spread his hands. "It was what she'd asked me to say. It was also what kept the company's name out of a homicide file. I won't pretend those were separate reasons."
+
+[player_name] didn't move. Every piece of it fit what she knew. The blank seat. The hangar. The eleven fifty-eight booking. The perfume capped on the lobby step, as if someone had meant to come back for it. And none of it told her what had happened in the eleven minutes between the lobby door and the black car.
+
+"What aren't you telling us?" she said.
+
+Pell smiled faintly. It was the first honest expression she'd seen on him.
+
+"A great deal," he said. "Some of it I don't know. Some of it isn't mine to tell. Some of it would end careers that have nothing to do with Vivienne." He stood up, slowly, a tired old man in a good suit. "I've given you what I can live with giving. What you do with it is yours. Brooks will ask you to swear to things. I'd think carefully about how you phrase them."
+
+"Is that a threat?"
+
+"It's advice from someone who has drafted a great many sworn statements." He buttoned his jacket. "Goodnight, Nolan."
+
+He let himself out. The door clicked shut. The kitchen was silent.
+
+Then Nolan sat down heavily on the stool Pell had left and put his face in his hands.
+
+"Two years," he said, muffled. "She was planning to go for two years, and I didn't know."
+
+[player_name] came round the counter and stood beside him. She didn't touch him yet. She looked at the city through the glass, the lights going on in a thousand windows, and thought about everything Pell had said and everything he hadn't.
+
+By morning Brooks would want a statement. By morning the board would want an answer. Pell's half-truth sat between them on the marble like something that could still be shaped, softened, written down kindly or written down hard.
+
+She put her hand on Nolan's shoulder. He covered it with his own and held on. They stayed like that in the bright kitchen while the night went on outside. Both of them knew that whatever she said next would be the version that lasted. She wanted one more minute of saying nothing at all, with his hand over hers.`,
+  textHot: `Marcus Pell arrived at the penthouse a little after eight that night, alone, without his briefcase. When Nolan Greer opened the door, the fixer walked past him into the kitchen and sat down at the marble counter across from [player_name]. Her stomach dropped.
+
+She had never seen him without a pen in his hand. Silver-haired and tailored, he had spent forty years arranging the world into quieter shapes. Tonight his tie was loose and there was a gray look under his tan.
+
+"The board has the recording," he said. "So does the prosecutor's office. For once nobody is taking my calls."
+
+Nolan stayed by the window. She could see the tension running through him, shoulders to jaw, and her own body tightened in answer.
+
+"Who sent it, Marcus?"
+
+"I don't know. Sorry has nothing to do with why I came. By Monday there will be lawyers in this kitchen who don't work for me, and I would rather you heard a version from my mouth first."
+
+She put her palms flat on the cold marble to steady them. The wine rings from the night before were still there.
+
+"Then tell us," she said.
+
+He took a long breath.
+
+"Two years ago Vivienne came to my office. Not Nolan's. Mine. She asked me to set up a way out. An account the board didn't see. A plane on hold at the private field, paid monthly. A standing booking in her name. She wanted to be able to leave without asking anyone's permission, least of all her husband's."
+
+Nolan's cufflink clicked once against the window frame. She felt the sound in her spine, and saw his knuckles go white on the sill, and wanted to cross the room and pry his fingers loose one by one and hold them.
+
+"I did it," Pell said. "I make exits. The Zurich account was opened on her authority and run through my login. The jet was held through a company that rents to us. I told the desk man to note on every booking that she was traveling alone, because she asked me to. Second seat blank."
+
+"And the night she left?"
+
+"She called the desk at nine. She called me at ten. She said she was going. At one in the morning the desk rang to say she hadn't arrived. I told them to keep the hold running in case she came back. I paid the desk man to keep his paperwork tidy. I paid a few other people to stop asking."
+
+"Where is she?" Nolan said, very quietly.
+
+"I don't know. I swear that to you. She didn't get on the plane. The money in Zurich has moved twice since, both times on her codes, to accounts I can't see into. Maybe she's alive. Maybe someone else has her codes. I've found nothing I'd put in front of a judge."
+
+"You told Brooks none of this."
+
+"I told Brooks she was traveling. It was what she'd asked me to say. It also kept the company's name out of a homicide file. I won't pretend those were separate reasons."
+
+[player_name] didn't move, her skin cold and her face hot. Every piece fit what she knew. The blank seat. The hangar. The eleven fifty-eight booking. The perfume capped on the lobby step. And none of it told her what had happened in the eleven minutes between the lobby door and the black car.
+
+"What aren't you telling us?"
+
+Pell smiled faintly, the first honest expression she'd seen on him.
+
+"A great deal. Some of it I don't know. Some of it isn't mine to tell." He stood, slowly. "I've given you what I can live with giving. Brooks will ask you to swear to things. I'd think carefully about how you phrase them."
+
+"Is that a threat?"
+
+"It's advice from someone who has drafted a great many sworn statements. Goodnight, Nolan."
+
+The door clicked shut behind him.
+
+Nolan sat down heavily on the stool Pell had left and put his face in his hands.
+
+"Two years," he said, muffled. "She was planning to go for two years, and I didn't know."
+
+She came round the counter and stood close beside him, close enough to feel the warmth of his arm through her sleeve, and her body ached with wanting to fold him against her. She held back a moment, looking out at the city lights going on in a thousand windows.
+
+By morning Brooks would want a statement. By morning the board would want an answer. Pell's half-truth sat between them on the marble like something that could still be shaped, softened, written down kindly or written down hard.
+
+She put her hand on his shoulder. He reached up and covered it with his own, and pressed it there, and then turned his face and rested his cheek against her wrist. His breath was warm and uneven on her skin. Her pulse jumped under it. She slid her other hand into his hair, slowly, and felt him lean into her touch like a man who had been cold for a long time.
+
+"Stay," he said against her wrist. "Just tonight. Just here."
+
+"I'm here," she said, barely above a whisper.
+
+They stayed like that in the bright kitchen while the night went on outside, his face against her arm, her fingers moving in his hair. Both of them knew that whatever she said next would be the version that lasted. She wanted to stay exactly there, and not say it yet.`,
   choices: [
-      {
-          "id": "scene9g",
-          "text": "Take hospital or lobby dawn with Nolan",
-          "textHot": "Take dawn with his bruise under your palm and want unfinished"
-      },
-      {
-          "id": "scene9b",
-          "text": "Mercy-rewrite what you will swear from Pell's half-truth",
-          "textHot": "Mercy-rewrite wet with hangar cold and his thumb at your waist"
-      }
+    {
+      "id": "scene9g",
+      "text": "Stay with him through the night and meet the morning together",
+      "textHot": "Stay with his face against your wrist through the night and meet the morning together"
+    },
+    {
+      "id": "scene9b",
+      "text": "Sit down with Pell's half-truth and write a gentler version of what you'll swear",
+      "textHot": "Sit down with Pell's half-truth, your hand still in Nolan's hair, and write a gentler version of what you'll swear"
+    }
   ]
 };

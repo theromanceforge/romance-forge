@@ -95,7 +95,7 @@ She could feel his breath, slow and controlled, the way he breathed when he was 
 She didn't move. Neither did his hand. The lamp burned on behind the door. She stood in the cold with her eyes on that thin yellow line, leaning back into his palm. She wanted him to say her name. She didn't know what she'd do if he did.`,
   textHot: `Kessler Field before dawn: a fence, a line of runway lights, a lot of dark. Nolan drove with one hand. The other rested on her thigh the whole forty minutes, not moving, just heavy and warm through her skirt. By the time he parked, her whole body was humming with it.
 
-Hangar nine was the last in the row. Rolling doors shut. A side door with a card lock.
+Hangar Nine was the last in the row. Rolling doors shut. A side door with a card lock.
 
 He took a white keycard from his wallet. Blank except for a black 9 in one corner.
 

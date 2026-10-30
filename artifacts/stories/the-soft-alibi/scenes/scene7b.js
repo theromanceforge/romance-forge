@@ -2,150 +2,168 @@ export default {
   id: "scene7b",
   layer: 7,
   title: "The Gap in Her Story",
-  text: `The gap in her story found her anyway.
+  text: `It was after one in the morning. [player_name] lay down beside Nolan Greer in the dark of his bedroom, still in her clothes, and let him pull the blanket up over them both.
 
-Nolan Greer stood in [player_name]'s apartment across the hall with the unnamed night already mapped in his eyes. Soft alibi with one withheld hour she had worn like underwear under cover. Crownspire's hush pressed the door. Brooks's homicide climb lived in every unfinished sentence.
+No lamp was on. The city came through the blinds in pale bars across the sheets and his arm. Somewhere far down in the building an elevator hummed and stopped. She lay on her side, facing him. He lay on his back with his eyes open, looking at the ceiling.
 
-"You unlocked my drawer," Nolan said. Cufflinks absent tonight, charm raw. "You kept one night unnamed. Black car too long at the curb. Bag by a door. Perfume capped mid-exit. I found the gap because soft is still a story, and stories leave holes money can feel."
+"You don't have to sleep," he said. "I just didn't want you on your own tonight."
 
-[player_name] did not invent a corpse. She had only refused to inventory what she saw — the night Vivienne's cadence might have tipped from monthly toward gone. The night that might still be travel or staging or something colder. Soft meant pliable; withheld meant she still owned one private truth. Now he owned the knowledge that she had withheld it.
+"I know."
 
-Wine rings on her marble looked like exhibits. Somewhere below, Rhea's slate still carried thinning marks. Pell would have preferred she invent nothing. Across twelve steps, his penthouse held silent-partner paper and unused perfume she should not know, and a sealed V she had not opened.
+She could feel the warmth of him under the blanket, a few inches away. She didn't close the gap. She wasn't sure yet whether she wanted to.
 
-"You can speak the night-truth aloud to me," Nolan said, voice low, "read what you saw into bed and consequence. Or burn it — mercy or cowardice, you decide the noun. Neither settles Vivienne. Both spend the soft we built."
+She had come across the hall at midnight with her coat over her nightclothes because she couldn't bear her own walls any longer. He had opened the door before she knocked, as if he'd been standing behind it. He hadn't asked why. He had stepped back to let her in and put the kettle on. When the tea went cold untouched, he had switched off the kitchen light and led her down the hall by the hand.
 
-Hope and dread shared the hallway carpet. GM-0417. Zurich. Halden Row. Calloway mail last summer. Delivered. Silence as deliverable. All of it ringed the gap like spectators.
+They lay there and listened to the building. The heating ticked in the walls. Rain began, very lightly, against the glass.
 
-[player_name] felt the unnamed hour rearrange itself around her throat. Being found had already changed which soft she could claim.
+"Brooks rang me this afternoon," he said at last. "She says the district attorney may issue a subpoena for your statement. A formal one. Under oath."
 
-"If I speak it," she said, "I become co-author of the hour I hid."
+Her stomach went cold.
 
-"If you burn it," Nolan said, "you wear quiet with me and wonder forever whether quiet was kindness."
+"When?"
 
-He did not touch her yet. He waited inside her doorway as if invitation were still a living law. The gap sat between them, breathing.
+"Not this week. Maybe next." He turned his head on the pillow to look at her. "She'll ask you about the night Vivienne left. All of it. Every minute."
 
-She poured water neither of them drank. The glass clicked on marble too loud.
+"Brooks has my statement."
 
-"Brooks will call withholding obstruction if she ever learns the shape," [player_name] said. "Pell will call speaking reckless. Rhea will call both of us late to our own fire."
+"You've told her most of it." He said it gently, without accusation. "You've told me most of it too. I can hear where the rest of it is. There's a place in the story where you always go quiet."
 
-Nolan nodded. "I am not Brooks. I am not Pell. I am the man who crossed twelve steps because your silence started sounding like a door I used to own keys to."
+She didn't answer.
 
-He described what he had reconstructed without her confession: idle time on the curb camera, a fragrance trail in the freight bay. Vivienne's absence shifting from schedule to weather. Close. Not complete. The gap was the missing hinge.
+He was right. There was a place. She knew exactly where it was: the moment after the woman in the camel coat walked past the black car. The moment when a bus came along the street between them and blocked her view. She stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had turned instead and pressed the elevator button and gone upstairs. She had gone to bed. She had slept.
 
-[player_name] listened and felt seen in a way that was intimacy and indictment together.
+She had never told anyone that. Not because it proved anything. Because it was the moment she could have known, and turned away.
 
-Across the hall the penthouse waited with its two levels and closed east room. Here, her smaller rooms held the larger secret.
+"I won't push you," Nolan said. "Whatever it is, you can keep it. I'd rather have you here and quiet than gone and honest."
 
-"Bed and truth," Nolan said, "or burn and wonder. Soft does not get to keep the hour unnamed and keep me gentle. I can do one. Not both."
+"That's not true."
 
-[player_name] opened a window an inch. Night air cut the perfume ghost and made the apartment hers again for a breath.
+"No." He smiled faintly in the dark. "But I'm trying to make it true."
 
-"The bag was small," she said, then stopped, shocked at even that much. Nolan went perfectly still, hunter ethics: do not startle the confession.
+She reached across the gap then and found his hand on the sheet. His fingers closed round hers at once, as if he'd been waiting.
 
-She closed her mouth. Almost was not speak. Almost was not burn either.
+"Can I come closer?" she asked.
 
-He nodded once, accepting the fragment without demanding the rest yet. "Small bag. Long curb idle. Cap on the perfume mid-exit. I can live inside those edges while you decide whether edges become a whole night in my bed or ash in your sink."
+"Please." He lifted his arm to make room.
 
-Brooks's knock lived in future tense somewhere below. Soft alibi had survived lobby circles and ash grates and badge numbers. The gap was the last private room. Spending it as speech or fire would open that room to him forever.
+She moved in against his side and put her head on his shoulder. His arm came round her. His shirt smelled of soap and rain. She felt his heart under her cheek, slow and steady, and the breath go out of him in a long sigh.
 
-[player_name] looked at her own wine rings and saw exhibits that loved her back. "I am afraid speaking makes me complicit in a story I only witnessed."
+Later he turned his head and his mouth was very near her hair.
 
-"I am afraid burning makes us kind in a way that rotting things grow in," Nolan said.
+"I'd like to kiss you," he said. "If you'll let me."
 
-They stood in the almost. Across twelve steps, a penthouse full of methods. Here, a smaller truth with sharper teeth. Speak into bed, or burn into mercy's suspicious quiet. Soft held both matches and had not struck either.
+"I'll let you."
 
-Outside, Crownspire's wind sheer made a low continuous note against her window. Inside, the gap made a quieter note in her chest.
+He kissed her forehead first. Then, when she tipped her face up, he kissed her mouth, slow and careful, the way you touch something you're afraid of startling. She kissed him back. Her hand rested on his chest and stayed there. It was a long, quiet kiss, and when it ended they didn't reach for anything more. He just held her, and she let him.
 
-[player_name] sat on a stool and then stood again because sitting felt like surrender. Nolan remained near the door, giving her the room's center like a gift and a pressure.
+The rain went on against the glass.
 
-"Bed means I undress the hour with you," she said. "Burn means I wash it off and sleep beside a man who knows I chose amnesia on purpose."
+Outside, a siren went by far below and faded toward the river. She listened to it go and thought of Brooks again, in her neat gray coat, with her patient way of waiting for people to fill a silence.
 
-"I will hold you through either insomnia," Nolan said. "I will not pretend amnesia is free."
+She thought of the bus. Red, its windows lit, its brakes sighing at the stop. She thought of the minute it had taken to pass, and how, when it pulled away, the pavement on the far side had been empty. She thought of Brooks's notebook, and the oath, and a lawyer's voice asking: and what did you see then, miss?
 
-She thought of Fourteen Calloway, of hangar manifests, of Delivered written like a blessing. The gap was smaller than those maps and somehow heavier. Witness weight. Mistress weight. Soft weight.
+She could tell him now. Here, in the dark, with his arm around her and nobody listening. She could feel the words gathered in her chest, ready. It would be such a small thing to say, and it would change the way he looked at her forever.
 
-"Stay," [player_name] said, which was not yet speak and not yet burn. Only the refusal to send him back across twelve steps while the hour still kicked in her throat.
+And under that, colder, ran the other pull. Get up before dawn and go back across the hall. Write it all down at her own kitchen table, every minute of it. Then strike a match and watch the pages curl in her sink until there was nothing left for any oath to find.
 
-He stayed. The decision above staying still waited, bright as a wire.`,
-  textHot: `Gap heat meant Nolan already inside [player_name]'s apartment, mid-forties body too close, soft alibi throbbing around the unnamed night he had mapped anyway.
+Nolan's breathing slowed. His hand moved once on her back and was still.
 
-"Car. Bag. Perfume capped mid-exit," he murmured at her jaw. Cufflink-less hands catching her wrists. "I found the hole in your story. Soft still leaves you wet for consequence. Speak it into bed with me — or burn it while your cunt aches around what you saw."
+"I can hear you thinking," he murmured.
 
-No corpse. Her thighs tightened as his thumb counted ribs. Rain-money cologne. Vivienne's perfume ghosting from his side of the hall. Brooks in the bloodstream without a body.
+"Go to sleep."
 
-She arched. "If I speak it, I co-author the hour I hid. If I burn it, I wear mercy or cowardice with a private throb you can feel."
+"Not until you do."
 
-Nolan's mouth hovered. Wine-ringed marble. Black-car memory curb-idle like a held breath. GM-0417 and Delivered and silence-as-deliverable all crowding the same small kitchen while he rolled his hips once against her and stopped, cruel.
+She lay in the bars of city light with her cheek on his chest, his heartbeat under her ear and the night-truth sitting heavy behind her breastbone, and listened to the rain.`,
+  textHot: `It was after one in the morning. [player_name] lay down beside Nolan Greer in the dark of his bedroom, still in her clothes, and let him pull the blanket up over them both.
 
-"Choose the gap's fate," he said. "Speech or fire. I stay unfinished until you pick."
+No lamp was on. The city came through the blinds in pale bars across the sheets and across his bare forearm. She lay on her side, facing him. He lay on his back, eyes open.
 
-She backed into the counter and he followed until her spine found edge and his thigh found home between hers. Water glass forgotten. Pulse loud.
+"You don't have to sleep," he said. "I just didn't want you on your own tonight."
 
-"Brooks would call this obstruction," [player_name] gasped. "Pell would call speech reckless."
+She had come across the hall at midnight with her coat over her nightclothes because she couldn't bear her own walls any longer. He had opened the door before she knocked. He hadn't asked why. He had only led her down the hall by the hand, his palm warm and dry around hers. She had felt that small touch all the way up her arm.
 
-"I call it your mouth deciding whether I get to taste the night with you," Nolan said. He bit softly at her lower lip without taking a full kiss.
+She could feel the heat of him under the blanket a few inches away, and her whole skin knew exactly how many inches.
 
-He recited his reconstruction against her throat — curb time, freight perfume, schedule becoming weather — and every accurate piece made her wetter, ashamed and electric. Seen. Indicted. Wanted.
+The heating ticked in the walls. Rain began, lightly, against the glass.
 
-"You almost have it," she said. "Almost is why it still hurts."
+"Brooks rang me this afternoon," he said. "The district attorney may subpoena your statement. Under oath. She'll ask about the night Vivienne left. Every minute."
 
-He lifted her an inch onto the counter and held her there, skirt high, mouth unfinished, gap breathing between them like a third lover.
+Cold went through her stomach and down into her thighs.
 
-"Bed and truth, or burn and wonder," Nolan said. "I will not be gentle toward an unnamed hour while you shake like this for me. Pick."
+"Brooks has my statement."
 
-A floorboard in the hall settled. Someone — Rhea or a neighbor or only the building — passed and faded. Nolan did not hide. He kept [player_name] on the counter with her legs around his hips and his forehead against hers, breathing like the gap itself was cardio.
+"You've told her most of it." Gently. "Me too. There's a place in the story where you always go quiet."
 
-"I can wait," he said. "I cannot pretend waiting is cold. Feeling you this close while you hold the hour is the warmest cruelty I know."
+She held her breath. Her pulse was suddenly loud in her ears.
 
-She nodded, nose brushing his. Speak or burn. Soft trembling on a Formica edge in an apartment across from a penthouse that had taught her how silence gets priced.
+There was a place. The moment after the woman in the camel coat walked past the black car, when a bus pulled in between them and blocked her view. She stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had pressed the elevator button and gone upstairs to bed.
 
-She cracked the window. Cold air licked her throat where his mouth had been hovering. The contrast made her moan softly.
+She had never told anyone. It was the moment she could have known, and turned away.
 
-"The bag was small," [player_name] heard herself say, then bit her tongue. Nolan froze — good hunter — hips still pressed to hers, hand still under her skirt, not advancing on the fragment like a fool.
+"I won't push you," Nolan said. "Whatever it is, you can keep it."
 
-"Small bag," he repeated against her cheek, reverent and filthy. "Long idle. Perfume capped. I can fuck the edges while you decide whether edges become a whole night under me. Or ash you wash off your hands while I watch."
+She reached across the gap and found his hand. His fingers closed round hers at once.
 
-Future Brooks-knock energy buzzed the floorboards. Soft had survived public circles; the gap was last private heat. Speech would open it into his mouth. Fire would close it into a shared sin of kindness.
+"Can I come closer?"
 
-"Speaking makes me complicit," she whispered, rolling against his fingers.
+"Come here." He was already lifting the blanket.
 
-"Burning makes kindness where rot grows," Nolan said, and kissed her jaw instead of her mouth, denying and promising at once.
+She moved in against him. His arm came round her and pulled her close. She felt the whole warm length of him through her clothes, his heart under her cheek, the breath going out of him.
 
-Almost filled the kitchen. His hand cupping her wet heat through cotton. Her confession half-born. Speak-to-bed or burn-to-quiet. Soft gripping both matches with shaking thighs.
+"I want to kiss you," he said into her hair. "Tell me if that's wrong."
 
-Wind sheer hummed the glass. [player_name] hopped fully onto the counter and hooked her ankles behind Nolan's back. Skirt hiked. Cotton damp against his abdomen where his shirt had come untucked.
+"It isn't wrong."
 
-"Bed means I fuck the hour into language with you," she said. "Burn means I wash it off and let you hold an amnesiac on purpose."
+He kissed her forehead, then her mouth when she tipped it up, slow, and then less slow. Her lips parted and a small sound left her. His hand spread at the small of her back, then slid down over the curve of her hip and stopped there.
 
-"I will hold either insomnia," Nolan said, grinding once so she cried out. "Amnesia is not free. Neither is this."
+"Is this all right?"
 
-Calloway, hangar, Delivered — big maps. The gap smaller and heavier. She dragged his hand into her underwear finally and let him feel the truth her mouth would not finish naming. He cursed, gentle and filthy, fingers sliding through slick without entering, circling her clit until her head fell back.
+"Yes." Her voice was barely there. "Don't stop."
 
-"Stay," [player_name] begged, which was not speak and not burn.
+He kissed her deeper, and his palm moved along her thigh over her skirt, unhurried. She pressed into it, heat pooling low and heavy in her belly. When his hand came to rest high on the inside of her thigh, he lifted his head.
 
-He stayed, fingers still, denying climax like a moral. The decision above staying burned brighter than the touch.
+"Here?" he whispered.
 
-The stool rattled when [player_name]'s heel kicked it. Nolan caught the seat without looking, one-handed, the other hand still tormenting her through soaked cotton with criminal patience.
+She pressed up into his palm. "There. Yes."
 
-"You always could catch falling things," she said.
+His touch through the cloth was light and slow, and her hips rocked up to meet it before she could think. She gasped against his mouth. There was only that: his hand, his mouth, the rain, her breath going ragged.
 
-"I am trying to catch you without forcing the hour," Nolan said. "That requires more grace than cufflinks."
+Then the bus came back into her mind, red and lit, brakes sighing, the pavement empty when it pulled away, and her whole body locked. The heat drained out of her face so fast she felt dizzy.
 
-She laughed and then moaned when his knuckle found a better angle. Soft alibi in her own kitchen, gap kicking, Brooks somewhere below turning missing into colder paper. Speak-into-bed meant she would say the curb idle and the small bag and the capped perfume while he was inside her or about to be. Burn meant she would carry him to the sink and wash the almost-confession off her hands while he watched. He would stay hard and hurt with her on purpose.
+He felt it at once. His hand stopped. It stayed where it was, warm and unmoving, and then drew back to her hip.
 
-"Grace is not what my body wants," [player_name] said.
+"We stop," he said quietly. "That's fine. We stop."
 
-"I know," Nolan said, and stopped moving entirely, leaving her trembling on the edge. "That is why the decision has to come from higher than here." He pressed his forehead to hers. "Higher is relative. Pick anyway."`,
+"I'm sorry."
+
+"Don't be." He kissed her temple. "I'd rather have all of you later than half of you now."
+
+She lay against him, trembling, aching where his hand had been, her face hot. Her thighs were pressed together. Her breasts felt tight and heavy under her blouse, and every breath she took dragged the cotton across them. He kept his hand at her hip, warm and unmoving. She could feel that he was hard against her, and that he was not going to do anything about it, and somehow that made her want to cry. The want hadn't gone. It sat there under her skin, beating, tangled up with the thing she hadn't said.
+
+She could tell him now, here in the dark with his arm around her and nobody listening. The words were gathered in her chest, close enough to taste. It would be such a small thing to say, and it would change how he looked at her forever.
+
+And under that, colder, the other pull. Rise before dawn and cross the hall. Write every minute of it at her own kitchen table. Then strike a match and watch the pages curl black in her sink until nothing was left for any oath to find.
+
+"I can hear you thinking," he murmured.
+
+"Go to sleep."
+
+"Not until you do."
+
+His fingers began to stroke her hair, slowly, from the crown down to the nape, over and over. Her eyes stung and she let them close.
+
+She lay in the bars of city light with her cheek on his chest and her body still humming. His heartbeat was under her ear, the night-truth heavy behind her breastbone, and she listened to the rain.`,
   choices: [
-      {
-          "id": "scene8c",
-          "text": "Speak the night-truth aloud to Nolan in bed",
-          "textHot": "Speak the night-truth while his mouth still unfinished on yours"
-      },
-      {
-          "id": "scene8d",
-          "text": "Burn the night-truth — mercy or cowardice",
-          "textHot": "Burn the night-truth while your body still aches around the gap"
-      }
+    {
+      "id": "scene8c",
+      "text": "Tell him tonight, here in the dark, what you did after the bus went by",
+      "textHot": "Tell him tonight, with your body still aching where his hand stopped, what you did after the bus went by"
+    },
+    {
+      "id": "scene8d",
+      "text": "Write the night down across the hall in the morning, and burn the pages",
+      "textHot": "Write the night down across the hall in the morning, his kiss still on your mouth, and burn the pages"
+    }
   ]
 };

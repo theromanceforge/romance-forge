@@ -2,122 +2,168 @@ export default {
   id: "scene7i",
   layer: 7,
   title: "Across the Hall",
-  text: `[player_name] crossed the twelve steps because inquiry had made the hallway a stage and staying away looked like guilt.
+  text: `[player_name] put the pen down on the yellow pad, very carefully, beside the empty lines.
 
-Nolan Greer's penthouse door stood open. Mid-forties, shirtsleeves, scar pale, cufflinks already clicked once before she entered.
+"No," she said.
 
-"They are reviewing me for you," Nolan said. "Soft alibi became a conflict of interest with a pulse."
+Nolan's hand stayed on the back of her neck a moment longer, and then lifted.
 
-Detective Imani Brooks's homicide interest rose downstairs without a body. Marcus Pell preferred silence. Rhea Quinn's slate had already paid ash for thinner truth. Soft shield hours and ash hours and lobby circles had all poured into this doorway.
+"I'll write what Brooks gets," she said. "Me. In my own words, at my own table. Not his."
 
-[player_name] tasted fluorescent lobby light still on her tongue. Soft had stood as cover in public; now soft was the reason a holding reexamined its principal. Wine rings waited on marble. Unused perfume breathed from the master bath. Somewhere below, a black car could idle without making anything true.
+She stood up. Her legs were steady, which surprised her. She went out of the study and down the long hall, past the kitchen. Marcus Pell sat at the marble counter with his coffee and looked up at her with polite, unsurprised eyes.
 
-"Soft still keeps you from becoming Brooks's sharpest edge," Nolan said. "Soft also means you choose whether a quiet deal or a Pell bargain owns the next hour."
+"Going home?" he said.
 
-She walked the living glass. Behind her, twelve steps. Step nine held their first kiss like a bruise under carpet. Inquiry made even that bruise look like an exhibit. Greer Meridian's old line moved under the floor: the silence is the deliverable.
+"Yes."
 
-Halden Row still nested under the holding. Zurich wire on Vivienne's authorization through Pell's login. Hotel holds Nolan signed. Badge GM-0417 at eleven fifty-eight. Sealed V unopened. Fourteen Calloway Mews with support-housing language. A small bag she still had not fully given him. Perfume capped on the way out. Board stationery already treating her as a line item. Closeness itself now under review — neighbor-mistress translated into risk.
+"Sensible." He lifted his cup an inch, a small salute. "Write carefully, miss. Detective Brooks reads very closely."
 
-"Quiet-deal the pressure," Nolan offered, almost kind. "Or bargain with Pell — seal soft into fixer teeth. Neither settles Vivienne. Willing leave, paid vanish, dead, staging — all still open. This only decides which men get to price our time."
+She didn't answer. She went out of the penthouse door and across the twelve steps to her own. She let herself in and locked the door behind her, and stood in her own small hallway with her back against the wood and her eyes closed.
 
-[player_name] stopped close enough to see his pulse in his throat. Soft wanted her mouth there. Soft also wanted not to become the excuse his board used for exile. Lieutenant Rasmussen still wanted a name by Friday. Across-the-hall geography had always been the affair's shape. Now it was the inquiry's shape too.
+Her apartment was very quiet. It smelled of her own soap and the dying lilies on the windowsill. The wine rings on her little table were from a different night, a better one. She sat down at that table and took out a notebook from the drawer and opened it to a clean page.
 
-Marcus Pell texted once. Nolan turned the phone face-down without reading it aloud. Soft understood fixer impatience anyway. Quiet deal would bring Pell into the room with supervised silence. Bargain would bring Pell with teeth and folders. Soft would remain soft in both pictures; only the invoice would change.
+She wrote the date. Then she wrote: I came home late.
 
-She asked for water and did not drink. The glass cooled her palms while inquiry heat lived in her throat and want lived lower. Cameras had always watched the hallway; now cameras had a committee.
+Then she sat with the pen in her hand and didn't write anything else.
 
-"Rhea logged my crossing," [player_name] said.
+She remembered all of it: the camel coat, the small bag, the little bottle capped on the step, the black car waiting with its engine running. The trouble was that every sentence she began sounded, on the page, like an accusation of somebody. Of Vivienne, for leaving. Of Nolan, for not knowing. Of herself, for going upstairs and not looking back. She crossed out three beginnings and left the fourth, which was only the one line.
 
-"Rhea logs everything that might later need burning," Nolan said. "That is not loyalty. That is weather prediction."
+It was nearly six when Nolan knocked. Two knocks, soft, the way he always did. She let him in.
 
-Soft smiled without softness. Brooks would call this visit cooperation or contamination depending on the memo. Soft had trained herself to hear kindness and inventory in the same sentence.
+He had a letter in his hand, on heavy cream paper with the holding company's crest at the top. He held it out to her without a word.
 
-Nolan stepped out of his doorway onto the carpet between them — not quite onto step nine, not quite into her arms. The almost landed like a hand.
+It was from the board. It informed Mr. Nolan Greer that a conduct review had been opened into his position, in light of a personal relationship which might present a conflict of interest in a matter now before the police. It did not name her. It didn't have to.
 
-"Quiet deal," he repeated. "Or Pell. I will not choose which soft you spend while looking at your mouth. That would be another kind of review."
+"They're reviewing me," he said. "For you."
 
-[player_name] closed the last inches until her forehead touched his jaw. Not a kiss. A lean. Soft unfinished against inquiry's hum. Twelve steps warm under her feet. Two bargains waiting like coats on a rack. Friday leaning on the glass from outside. Fate still contested. Pulse loud enough that she was sure the hall dome could hear it.
+She read it twice. Then she put it on the table, face down, beside her notebook with its one line.
 
-City light moved across his cufflink and went dull again. Soft watched the metal the way she had learned to watch his tells. Inquiry was another tell — institutional, hungry, dressed as policy.
+"I'm sorry," she said.
 
-"If I quiet-deal," [player_name] said, "I need you not to vanish into work and leave me alone with what we sold."
+"Don't be." He sat down across from her without being asked, and for a moment he looked so tired she wanted to put her hand on his face. "They've been looking for a reason for months. You're just the one they found."
 
-"If you bargain with Pell," Nolan said, "I need you not to invent purity afterward. Soft does not get sainthood in my doorway. Soft gets honesty while I am still shaking for you."
+"Pell sent you."
 
-She nodded. Honesty was a high bar with her body leaning into his heat and Vivienne's perfume still haunting the corridor like a third vote. Soft unfinished. Soft choosing which men got to invoice the next hour. Soft still not speaking the chosen invoice aloud.
+"Pell sent a message." He turned his phone over on the table so she could see it. "He says the board will drop the review if things are handled quietly. He'll draw up something tonight. He'd bring the lawyers up in the morning, to my place. A confidentiality agreement. Your silence, supervised. The board stops looking at us."
 
-Outside, a siren rose and fell without entering Crownspire's story. Soft listened anyway. Soft had learned that city noise was a reminder that other people still lived inside simpler problems. Nolan's breath warmed her hair. Quiet deal. Pell bargain. Soft held both like matches and had not struck either.
+She didn't touch the phone.
 
-She stepped half back, then half forward again, testing whether distance clarified anything. It clarified only that she wanted him closer. Soft laughed once at herself. Inquiry had not invented that want; it had only put a badge number on it.
+"And if I go to him?" she said. "Down to his office. Myself."
 
-Rhea's brass key flashed in memory. Pell's penthouse key. Nolan's withheld east room. Soft stood in a building made of keys and refusals, choosing which quiet to buy.
+Nolan studied her face before he answered. "Then you'd be bargaining with Marcus Pell face to face. He'd respect it. He'd also take everything he could get."
 
-Nolan's scar stood white when he clenched his jaw. Soft almost touched it and stopped. Touching would become kissing. Kissing would become a decision she had not priced yet. Quiet deal and Pell bargain waited like two closed elevators. Soft had not pressed a button.
+"I'd be the one setting the terms."
 
-Soft stood with the choice unfinished and the building listening through glass, carpet, and old money habits that never slept.`,
-  textHot: `Crossing the twelve steps left [player_name] wet before she touched his door.
+"You'd think you were." But he smiled a little as he said it.
 
-Inquiry had sexualized the hallway. Soft hated that and stepped through anyway, pulse between her legs matching her stride. Nolan stood shirtsleeved, scar pale, cufflink already clicked. Soft answered the click in her nipples and hated her own fluency.
+The light outside was going. Far below, the traffic thickened on the river road, and a siren rose and fell somewhere and never came closer.
 
-"They are reviewing me for you," Nolan said, and the sentence stroked her like a hand.
+She thought about the stairwell, about step nine, where he had kissed her with the fire door propped open and the whole building humming around them. She thought of how innocent that had seemed then, and how little anyone would believe it now.
 
-Brooks colder downstairs without a corpse. Pell silent somewhere with keys. Rhea's ash in memory. Soft shield hours returning as heat. Soft as conflict-of-interest throb under silk. His cologne hit first; Vivienne's unused perfume ghosted from the bath corridor second; soft braided both into a third hunger that had nothing polite left.
+"You know what I keep thinking about?" she said. "The car. The way she walked past it. As if she'd made up her mind."
 
-"Quiet deal or Pell bargain," Nolan murmured, drawing her in by the hips until her belly met the hard line of him. Soft's cunt clenched on contact. Wine rings watched. Master bath perfume watched. Greer Meridian's silence gospel watched. Soft rubbed once against his thigh because language was late.
+"Maybe she had."
 
-Halden Row. Zurich. GM-0417. Sealed V. Calloway. Small bag. Capped perfume. Board line-item. Soft recited the known map while his hands cupped her ass and lifted her a fraction onto his leg. Risk language with soaked underwear. Rasmussen's Friday somewhere under the building. Hallway as affair geometry and inquiry geometry at once.
+"Then she deserves somebody who doesn't let Pell write her ending for her."
 
-"Quiet-deal the pressure," Nolan said against her mouth, denying the kiss. "Or bargain with Pell while you ache for the twelve steps that made me reviewable. Neither boxes my wife. Both leave you shaking."
+He reached across the table, slowly, and covered her hand with his. His palm was warm. His thumb moved once over her knuckles.
 
-Pell's text lit the phone; Nolan killed the screen and put [player_name]'s palm on his chest so she could feel inquiry's tempo. Soft understood fixer impatience as arousal she should not admit. Quiet deal priced her one way. Pell bargain priced her another. Soft dripped the same in both pictures.
+"Whatever you do," he said, "do it because you want to. Not because the board frightens you. And not for me."
 
-She asked for water, ignored it, pressed cold glass to her throat while his eyes tracked the wet line. Then he slid his thigh higher and she moaned into open doorway air under the camera dome. Soft alibi grinding on conflict light without shame left to spend.
+"Everything's for you, a little."
 
-"Rhea logged me," [player_name] managed.
+"I know." He held her hand tighter. "That's what frightens me."
 
-"Rhea predicts weather with fire," Nolan said against her cheek. Soft laughed once, ugly and hungry, and chased friction.
+They sat there while the room grew dark around them and they didn't get up to turn on the lamp. Her notebook lay open with its one line. The board's letter lay face down beside it. Across the hall, through his door and hers, she could hear his phone ringing in the empty penthouse, ringing, ringing, and then stop.
 
-Brooks would name the visit later. Soft named nothing; soft chased his hand under her skirt until his fingers found cotton already ruined. He stroked once, twice, stopped — cruel accountant of her pulse.
+In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. Otherwise she could put on her good coat and take the elevator down to Pell's floor before he was ready for her. She could sit in his client chair and make him look her in the eye while they talked.
 
-Nolan stepped onto the carpet — not step nine, not full claim — and the almost undid her. Soft pushed forehead to jaw, mouth to the corner of his, denied center, given spark.
+She turned her hand over under his and held on, wanting him to stay until she knew which door she meant to walk through.`,
+  textHot: `[player_name] put the pen down on the yellow pad, very carefully, beside the empty lines.
 
-"Quiet deal or Pell," he said, fingers still, pressed to her clit through cloth like a held note. "I will not pick which soft you spend while you are this wet for the review itself."
+"No," she said.
 
-[player_name] nodded into his jaw and shook on the held note, unfinished. Twelve steps glowed behind her like a second spine. Two bargains hung like coats she had not yet put on. Friday outside. Fate open. Cunt aching around a decision that refused to become a word.
+Nolan's thumb stilled at the top of her spine, warm under her hair, and then his hand lifted, and the place it had been went cool.
 
-City light slid over his cufflink and made her clench. Soft had trained on that tell in bed; inquiry only made the training louder. His fingers stayed still on her clit through soaked cotton, a locked promise.
+"I'll write what Brooks gets. Me. In my own words, at my own table."
 
-"If I quiet-deal, do not vanish into work and leave me alone with what we sold," [player_name] whispered. Her hips tried to cheat motion from his hand.
+She stood. Her legs were steady, which surprised her, though her heart was going hard. She walked past the kitchen, where Marcus Pell sat at the marble counter and looked up with polite, unsurprised eyes.
 
-"If you bargain with Pell, do not invent purity afterward," Nolan said. "Soft gets no sainthood in my doorway. Soft gets honesty while I am hard for you and terrified of my own board."
+"Going home?"
 
-She nodded into his mouth's corner. Honesty high. Body leaning. Vivienne's perfume voting from the bath. Soft unfinished, choosing which men invoiced the next hour, still refusing to say the invoice while dripping on his motionless fingers.
+"Yes."
 
-A siren rose and fell outside, useless to her cunt and useful to her fear. Soft listened while Nolan's breath warmed her hair and his hand refused to move. Quiet deal. Pell bargain. Soft held both like matches against wet skin and had not struck either.
+"Sensible. Write carefully, miss. Detective Brooks reads very closely."
 
-She stepped half back; his fingers almost lost her; she stepped forward again into his hand with a broken sound. Distance clarified nothing except hunger. Soft laughed once, wrecked. Inquiry had not invented the hunger; it had only put a badge number on her soaked pulse.
+She crossed the twelve steps to her own door and locked it behind her. She stood with her back against the wood and her eyes shut. The tremor ran down her arms into her fingers.
 
-Rhea's brass key. Pell's penthouse key. East room refused. Soft stood in a building of keys and refusals, dripping on which quiet to buy. Unfinished in his doorway with the hall dome watching her shake.
+Her apartment smelled of her own soap and the dying lilies on the windowsill. She sat at her little table, opened a notebook to a clean page, and wrote the date. Then: I came home late.
 
-Nolan's scar stood white when he clenched. Soft licked it once, reckless, then stopped because licking would become fucking in an open doorway under review. Quiet deal and Pell bargain waited like two closed elevators. Soft had not pressed a button. Soft shook on his still fingers and let the almost be the whole climate.
+Then nothing else until the light went.
 
-Soft stood unfinished, body loud, building listening through glass and carpet while old money habits paced somewhere above her pulse.
+She remembered all of it: the camel coat, the small bag, the little bottle capped on the step, the black car with its engine running. But every sentence she began looked like an accusation of somebody. Of Vivienne, for leaving. Of Nolan, for not knowing. Of herself, for going upstairs without looking back. She crossed out three beginnings. Her hand ached. Her neck ached from bending. She pressed her cold palm to the back of it, where his thumb had been, and the memory of that small pressure made her shut her eyes.
 
-Quiet deal tasted like supervised breath. Pell bargain tasted like folders on bare skin. Soft had not swallowed either taste yet.
+The lilies dropped a petal onto the sill. She watched it fall and felt, absurdly, close to tears.
 
-Nolan whispered her name like a key that still fit step nine.
+It was nearly six when Nolan knocked. Two soft knocks. She let him in, and the sight of him in her doorway, tired, shirtsleeves, a cream envelope in his hand, sent warmth straight through her.
 
-Soft kept her hands on him and her mouth closed until the next true sentence arrived through the shaking.`,
+The letter was from the board. A conduct review had been opened into Mr. Nolan Greer's position, in light of a personal relationship which might present a conflict of interest in a matter now before the police. It did not name her. It didn't have to.
+
+"They're reviewing me," he said. "For you."
+
+Her face went hot. She read it a second time and her stomach dropped further with every line, as if she were in the express elevator going down without a floor at the bottom. Conflict of interest. Personal relationship. A kiss on step nine and every evening after it, folded into four flat words. She put the letter face down beside her notebook and pressed her hand on it as though it might rise.
+
+"I'm sorry."
+
+"Don't be. They've been looking for a reason for months." He sat across from her, knees nearly touching hers under the small table. "Pell sent a message. The board drops the review if this is handled quietly. He'll bring lawyers up in the morning, to my place. A confidentiality agreement. Your silence, supervised."
+
+She didn't touch his phone.
+
+"And going down to his office myself?"
+
+"Then you'd be bargaining with Marcus face to face. He'd respect it. He'd also take everything he could."
+
+"I'd be the one setting the terms."
+
+"You'd think you were." He smiled a little, and his knee pressed against hers under the table, and stayed.
+
+She thought of the stairwell, step nine, the fire door propped open, his mouth on hers with the whole building humming around them. The memory went through her like heat through cold hands. How innocent it had seemed. How little anyone would believe it now.
+
+"She walked past the car," she said. "As if she'd made up her mind. She deserves somebody who doesn't let Pell write her ending."
+
+He reached across the table and covered her hand. His thumb moved over her knuckles, slow, and she felt the touch all the way up her arm and down her spine.
+
+"Do it because you want to," he said. "Not because the board frightens you. Not for me."
+
+"Everything's for you, a little."
+
+"I know. That's what frightens me."
+
+She looked at his mouth.
+
+"Can I come round to you?" she asked.
+
+"I've been hoping you would."
+
+She got up and came round the little table and stood between his knees. He put his arms round her waist and pressed his face against her stomach, and she held his head there with both hands in his hair. She felt his breath through her blouse, warm and uneven. She felt how tightly he held on. They didn't move toward anything more. This was enough to make her eyes sting.
+
+The room grew dark around them. Across the hall, through his door and hers, his phone rang in the empty penthouse, and rang, and stopped.
+
+In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. The other road ran down in the elevator to Pell's own floor before he was ready for her, into his client chair, to make him look her in the eye.
+
+His arms tightened round her. She could feel the heat of his face through the thin cotton at her waist and his fingers spread wide at the small of her back, holding her as if the floor might go. Her own breath was shaking. She let it.
+
+She bent and pressed her lips to the top of his head, and held on, wanting the morning to wait a long time before it came.`,
   choices: [
-      {
-          "id": "scene8l",
-          "text": "Quiet-deal the inquiry pressure",
-          "textHot": "Quiet-deal while his mouth still unfinished across the hall"
-      },
-      {
-          "id": "scene8b",
-          "text": "Bargain with Pell — seal soft into fixer teeth",
-          "textHot": "Bargain with Pell while across-the-hall heat still owns your pulse"
-      }
+    {
+      "id": "scene8l",
+      "text": "Let Pell bring his lawyers up in the morning and sign a quiet deal",
+      "textHot": "Let Pell bring his lawyers up in the morning, with Nolan's arms still around your waist"
+    },
+    {
+      "id": "scene8b",
+      "text": "Go down to Pell's office yourself and bargain with him face to face",
+      "textHot": "Go down to Pell's office with your pulse still high and bargain with him face to face"
+    }
   ]
 };

@@ -2,36 +2,154 @@ export default {
   id: "scene8n",
   layer: 8,
   title: "Inquiry Hearing",
-  text: `Inquiry hearing meant [player_name] sat under lights and chose whether to testify for or against Nolan Greer while Crownspire's soft alibi tried to fit her mouth like expensive silk. Early thirties, across-the-hall neighbor—Detective Imani Brooks's homicide interest in the room without a settled body. Testimony did not force any of them.
+  text: `On Thursday morning [player_name] sat in the witness chair at the end of a polished table. The conference room was on the fortieth floor of the Greer Meridian offices. She waited for Detective Imani Brooks to finish reading her notes.
 
-"Speak," Brooks said, badge more than flash now. Nolan's cufflinks clicked once across the table—the tell—then stilled. Wind sheer against inquiry glass. Elevator chime distant. Unused perfume memory on [player_name]'s pulse. Marcus Pell sat ready with traveling language. Rhea Quinn's slate lived in a folder nearby.
+The room was too warm and too quiet. Windows ran the length of one wall, and the city lay under a flat white sky. Five men and one woman from the holding company's board sat along the far side of the table with water glasses and leather folders. A recorder the size of a cigarette case sat in the middle of the wood. Brooks had a chair at the near end, by special arrangement, and a folder of her own.
 
-[player_name] did not invent a corpse by testifying. She did not invent Milan. Inquiry only proved soft could be sworn for or against—and that Vivienne's cadence could still be method or coincidence depending on which fear she fed. Soft meant pliable evidence under oath pressure.
+Nolan Greer sat against the wall behind the board members, in the seat they gave to the person being reviewed. He had been told he could watch but not speak. He sat with his hands folded, his cufflinks quiet.
 
-Across the hall waited. Black car outside. Wine rings memory. Hope and dread shared the microphone.
+Marcus Pell sat two chairs from him, silver-haired and beautifully dressed. He had spent the first ten minutes of the hearing smiling at nobody in particular.
 
-"Neither settles Vivienne. Both spend the swear."
+"For the record," the chair of the panel said, a heavy man named Aldous Crane, "this is an internal conduct review. Detective Brooks attends at the company's invitation, as the police inquiry into Mrs. Greer's absence is ongoing. The witness is not under oath. She is, however, expected to be truthful."
 
-She catalogued inquiry the way Brooks would: testimony pending, no forced fate, soft still claimed. [player_name] felt the hearing watching her mouth, and understood that swearing would change which soft she could still wear.`,
-  textHot: `Inquiry hearing heat began under lights that felt like hands—[player_name] ached in the chair while Nolan Greer's stare from across the table turned every question into a physical throb. Early thirties, across-the-hall aching, thighs tight under silk, cufflink tell flashing once straight between her legs. Vivienne's perfume memory as third heat. Soft alibi pulse; oath pressure made it hammer.
+"I understand," [player_name] said.
 
-"Speak," Brooks said. Nolan's nearness even across wood. Rain-money cologne memory.
+Her voice came out steadier than she felt. She had dressed carefully, a dark jacket, low heels, her hair pinned back. Under the table her hands were clasped so tightly that her knuckles ached.
 
-She did not touch him here. Want still owned her. "Stand as cover—or name one fate thread. Both leave you wet after. Neither boxes my wife," his eyes said without sound.
+Brooks looked up from her folder. Plain suit, tired eyes that missed nothing.
 
-She arched in place, fine and furious.
+"You live across the hall from Mr. Greer," Brooks said. "Twelve steps of carpet, by my count. How long?"
 
-"If I stand as cover," she whispered to herself, "I wear his back and private throb after." A beat. "If I name one thread, I keep hunger and law both voting dirty with unfinished heat."`,
+"Just over a year."
+
+"And in that year, how would you describe your relationship with him?"
+
+There it was. The panel leaned in, all of them, without seeming to move. Pell's smile sharpened by a degree.
+
+[player_name] looked across the room at Nolan. He met her eyes and gave nothing away. He wasn't going to tell her what to say. Not here, not with a look, not with anything.
+
+"Close," she said. "We're neighbors who became friends. Over the past months, more than friends. I won't pretend otherwise in this room."
+
+Somebody on the panel coughed. Brooks didn't blink.
+
+"When did it become more than friends?"
+
+"After his wife stopped coming home." She held Brooks's gaze. "Not before. I'd like that written down clearly."
+
+Brooks wrote it down.
+
+"Tell me about the night Mrs. Greer was last seen at Crownspire," Brooks said. "You gave me an account in the first week. A black car. A small bag. You said you saw very little."
+
+"I did say that."
+
+"Was it true?"
+
+The room went very quiet. The recorder's small green light glowed on the table.
+
+Everything in her that had watched him for a year wanted to stand up for him. To say plainly what she knew: his hours, his habits, the way he looked when he was frightened. She had never once seen him raise a hand or his voice to anyone. To make herself his cover in front of all of them and let the panel do what it liked with that.
+
+And under that wanting sat something colder. There was one thing about Vivienne she had never said aloud. Not to Brooks. Not to Nolan. One small, true thing she had seen that night. It might mean nothing, or a great deal, and once she let it out it would stay in the record forever.
+
+"It was mostly true," she said slowly. "I saw a black car at the curb. I saw Mrs. Greer come out of the lobby with a small bag. I didn't see her face clearly. I didn't see who was driving. Those parts are true."
+
+"Mostly," Brooks said.
+
+"Mostly." She made herself breathe. "I left something out. Not because anyone asked me to. Because I didn't know what it meant, and I was frightened of being wrong."
+
+Pell shifted in his chair. Crane glanced at him and then back at her.
+
+"Take your time," Brooks said, and to [player_name]'s surprise she sounded almost kind.
+
+Across the room, Nolan had gone white. He didn't move. He didn't look away from her. He kept his hands folded and his silence intact, and she saw what it cost him.
+
+She thought of the twelve steps of carpet. Of the wine rings on her counter. Of the perfume capped on the step, and a car that sat eleven minutes before it pulled away. She thought of Vivienne, elegant and absent, whose calendar had gone from every week to every month to nothing. She might be alive somewhere. She might not.
+
+"I'd like a glass of water," she said, "before I go on."
+
+Crane nodded. Someone poured. She drank half of it and set it down, and the small sound of the glass on the wood was very loud.
+
+Brooks waited. The board waited. Pell waited, smiling at nothing. At the back of the room Nolan sat with his hands folded and his eyes on her. She could feel the whole hearing leaning toward her, waiting for the next words out of her mouth.
+
+She set her hands flat on the table and looked up, wanting Nolan's eyes before she gave anyone else a word.`,
+  textHot: `On Thursday morning [player_name] sat in the witness chair at the end of a polished table, on the fortieth floor of the Greer Meridian offices. She felt every eye in the room on her skin while Detective Imani Brooks finished reading her notes.
+
+The room was too warm. Her blouse clung at the small of her back. Windows ran the length of one wall, and the city lay under a flat white sky. Five men and one woman from the holding company's board sat along the far side with water glasses and leather folders. A small recorder sat in the middle of the wood, its green light steady. Brooks had a chair at the near end and a folder of her own.
+
+Nolan Greer sat against the wall behind the board, in the seat they gave to the person under review. He had been told he could watch but not speak. He sat with his hands folded, his cufflinks quiet. Every time she glanced at him, heat crawled up from her collar.
+
+Marcus Pell sat two chairs from him, silver-haired, beautifully dressed, smiling at nobody.
+
+"For the record," said the chair of the panel, a heavy man named Aldous Crane, "this is an internal conduct review. Detective Brooks attends at the company's invitation, as the police inquiry into Mrs. Greer's absence is ongoing. The witness is not under oath. She is expected to be truthful."
+
+"I understand," [player_name] said.
+
+Her voice came out steadier than her body felt. Under the table her thighs were pressed together and her hands were clasped so hard her knuckles ached.
+
+Brooks looked up. Plain suit, tired eyes that missed nothing.
+
+"You live across the hall from Mr. Greer," Brooks said. "Twelve steps of carpet, by my count. How long?"
+
+"Just over a year."
+
+"And how would you describe your relationship with him?"
+
+The panel leaned in without seeming to move. Pell's smile sharpened.
+
+She looked across the room at Nolan. He met her eyes and held them, and she felt that look like a hand at the base of her spine, steadying and dangerous at once. He wasn't going to tell her what to say, not even with his eyes.
+
+"Close," she said. "We're neighbors who became friends. Over the past months, more than friends. I won't pretend otherwise in this room."
+
+Somebody coughed. Her face burned. Brooks didn't blink.
+
+"When did it become more than friends?"
+
+"After his wife stopped coming home." Her pulse was thudding in her wrists. "Not before. I'd like that written down clearly."
+
+Brooks wrote it down.
+
+"Tell me about the night Mrs. Greer was last seen at Crownspire. You gave me an account in the first week. A black car. A small bag. You said you saw very little."
+
+"I did say that."
+
+"Was it true?"
+
+The room went silent. The green light glowed. She felt sweat gather under her arms, cold and then hot.
+
+Everything warm in her ran toward the man against the wall. Her whole body wanted to stand up for him. She wanted to say what a year had shown her: his hours, his habits, the way his hands shook when he was frightened. She wanted to make herself his cover in front of every one of them.
+
+Beneath that heat sat a small hard knot under her breastbone, cold as a coin. It was the one thing about Vivienne she had never told anyone, not Brooks, not Nolan. Once it left her mouth it would live in the record forever. She felt the warmth and the cold at once, and her hands trembled under the table.
+
+"It was mostly true," she said slowly. "I saw a black car at the curb. I saw Mrs. Greer come out of the lobby with a small bag. I didn't see her face clearly. I didn't see who was driving."
+
+"Mostly," Brooks said.
+
+"Mostly." Her mouth had gone dry. "I left something out. Not because anyone asked me to. Because I didn't know what it meant, and I was frightened of being wrong."
+
+Pell shifted in his chair. Crane glanced at him and back.
+
+"Take your time," Brooks said, and to [player_name]'s surprise she sounded kind.
+
+Across the room Nolan had gone white. He didn't move. He kept his hands folded and his silence intact. She could see the tension in his shoulders, his jaw, the fine tremor in his clasped fingers. Her body answered it with a hard ache low in her belly. She wanted to cross the room and put her palms flat on his chest until he breathed again.
+
+She thought of the perfume capped on the lobby step. Eleven minutes at the curb, then the car gone. Vivienne, elegant and absent, whose calendar had gone from every week to every month to nothing.
+
+"I'd like a glass of water," she said, "before I go on."
+
+Someone poured. She drank half and set it down, and the small sound of the glass on the wood made her flinch.
+
+Brooks waited. The board waited. Pell waited. Against the wall Nolan sat with his eyes on her. She felt his gaze move over her like warmth from a lamp, along her jaw, her mouth, her hands on the table. Her skin prickled everywhere it touched.
+
+She set her palms flat on the cool wood, felt her heart slam once against her ribs, and looked up. She wanted his eyes first, before any of them got a single word.`,
   choices: [
-      {
-          "id": "scene9a",
-          "text": "Testify as cover — stand fully with Nolan at your back",
-          "textHot": "Stand as cover wet under inquiry lights with his stare owning your pulse"
-      },
-      {
-          "id": "scene9e",
-          "text": "Name one thread of Vivienne's fate — no more",
-          "textHot": "Name one fate thread unfinished and filthy under oath pressure"
-      }
+    {
+      "id": "scene9a",
+      "text": "Stand up for him in the hearing and be his cover, with him at your back",
+      "textHot": "Stand up for him in the hearing with his eyes on you and your pulse giving you away"
+    },
+    {
+      "id": "scene9e",
+      "text": "Tell them the one thing you know about Vivienne, and nothing more",
+      "textHot": "Tell them the one thing you know about Vivienne while his stare burns down your spine"
+    }
   ]
 };

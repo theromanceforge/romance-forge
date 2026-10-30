@@ -24,7 +24,7 @@ She believed that more than she would have believed *yes*.
 
 He straightened off the wall. "Brooks wants someone inside the holding chain," Nolan said. "The people above Pell. The ones who signed off on the Zurich wire and the Halden Row lease. She wants a body with a recorder, sitting in rooms with men who smile like sharks."
 
-She remembered the gray plastic warm against her ribs by the end of an hour in Pell's office. Her skin crawled at the memory. Her pulse sped up too. Somewhere under that, the night Vivienne left still sat in her chest like a match nobody had struck. Nolan wasn't asking about that night. He was asking her to go back under wire.
+She remembered the gray plastic warm against her ribs by the end of an hour in Pell's office. Her skin crawled at the memory. Her pulse sped up too. Somewhere under that, the night Vivienne left still sat in her chest like a match nobody had struck. Nolan had left that night alone. What he wanted was her back under wire.
 
 "You're asking me to wear it again," she said.
 
@@ -40,7 +40,7 @@ Nolan watched her finger. "Testing?"
 
 "It feels like standing still with a deadline." She turned her head to look at him. "That's worse."
 
-He lifted his hand and covered hers on the steel. His palm was warm, his fingers callused at the tips in a way she had memorized. She almost kissed him. She stopped an inch short because the inch felt like the only honest thing left in the building.
+He lifted his hand and covered hers on the steel. His palm was warm, his fingers callused at the tips in a way she had memorized. She leaned close enough to kiss him, and didn't. She stopped an inch short because the inch felt like the only honest thing left in the building.
 
 "I keep asking you for more," Nolan said.
 
@@ -50,11 +50,11 @@ He lifted his hand and covered hers on the steel. His palm was warm, his fingers
 
 "I could." She didn't.
 
-Down the corridor, the night doorman's radio played something low and brassy, a song from before either of them had moved into this building. Nolan tilted his head toward it. "My father used to whistle that," Nolan said. "Badly." She laughed, surprised, and the laugh echoed off the marble louder than she meant.
+Down the corridor, the night doorman's radio played something low and brassy, a song from before they had moved into this building. Nolan tilted his head toward it. "My father used to whistle that," Nolan said. "Badly." She laughed, surprised, and the laugh echoed off the marble louder than she meant.
 
 "Where were you tonight?" she asked. "Before here."
 
-"Driving," Nolan said. "Past the hangar. Past Pell's building. Past a gas station where I bought coffee I didn't drink." He almost smiled. "I kept turning toward the river. Toward this."
+"Driving," Nolan said. "Past the hangar. Past Pell's building. Past a gas station where I bought coffee I didn't drink." A smile ghosted at the corner of his mouth. "I kept turning toward the river. Toward this."
 
 "Toward the elevators."
 
@@ -72,15 +72,15 @@ She thought of Brooks alone in this lobby, giving her the ultimatum with nobody 
 
 "And if I can't?"
 
-"Then you say so before anyone tapes anything to your skin." His thumb moved across her knuckles. "I'd rather lose the chain than lose you to it."
+"Then you say so before anyone tapes anything to your skin." He turned her hand over and held it. "I'd rather lose the chain than lose you to it."
 
 She took her hand back long enough to unbutton her wet coat. Rain had soaked through at the shoulders. Nolan reached over without asking and turned up the collar of her blouse where it had folded under, his knuckles brushing her neck. It was such a small, domestic thing. It made her eyes sting.
 
-The rain picked up outside, ticking against the revolving door. The lights hummed. Her reflection in the glass looked tired and stubborn and very awake.
+The rain quickened outside, ticking against the revolving door. The lights hummed. Her reflection in the glass looked tired and stubborn and very awake.
 
 She told him she was scared of the wire because she could still feel the tape pulling at her skin. A ghost itch along her ribs whenever a man lowered his voice. He listened like her fear was information she was allowed to keep. He didn't try to talk her out of it.
 
-Then she turned her hand over under his so their palms met, and held on. She stood in the elevator bank with him while the building slept around them. Mouth almost on his. The rain writing soft lines down the glass behind their reflections.`,
+Then she turned her hand over under his so their palms met, and held on. She stood in the elevator bank with him while the building slept around them. Mouth an inch from his. The rain writing soft lines down the glass behind their reflections.`,
   textHot: `The chase ended where it had started: Crownspire's elevator bank, after hours, lights humming overhead. [player_name] came through the revolving door with rain soaking through her coat to her blouse. She found Nolan Greer leaning against the brushed steel between cars two and three. The sight of him hit her low and hard, a tug behind her navel. As if her body had been running toward this wall all week.
 
 "You found me," Nolan said.
@@ -99,7 +99,7 @@ Her pulse answered between her legs. She believed him more than she'd have belie
 
 "Brooks wants someone inside the holding chain," Nolan said. "The men above Pell who signed off on Zurich and Halden Row. A body with a recorder in rooms full of shark smiles."
 
-She remembered the gray plastic taped under her blouse, warming against her ribs in Pell's office. Her skin prickled. Her thighs pressed together. The night Vivienne left still sat in her chest like a match nobody had struck — but Nolan wasn't asking about fire. He was asking her to go back under wire.
+She remembered the gray plastic taped under her blouse, warming against her ribs in Pell's office. Her skin prickled. Her thighs pressed together. The night Vivienne left still sat in her chest like a match nobody had struck. Nolan had left that night alone. What he wanted was her back under wire.
 
 "You're asking me to wear it again," she said.
 
@@ -118,6 +118,10 @@ He covered her hand on the steel. His palm was warm against her chilled fingers,
 "Driving," Nolan said. "I kept turning toward the river." His thumb dragged slowly across her knuckles. "Toward you."
 
 The words dropped straight through her. She felt herself go slick, sudden and helpless, standing in a lobby with rain still running down her collar.
+
+"Closer?" he asked, very low.
+
+"Closer," she said. "Yes."
 
 He stepped in. His thigh slid between hers, not pressing, just there, a solid line of heat through her wet skirt. She rocked against it once before she could stop. A small sound escaped her.
 
@@ -157,9 +161,9 @@ She turned her face up. His mouth hovered over hers. She let her lips brush his,
           "textHot": "Wear the holding-chain wire while elevator-bank reunion heat still owns you"
       },
       {
-          "id": "scene8d",
-          "text": "Burn the night-truth after the chase ends",
-          "textHot": "Burn the night-truth while reunion still leaves you aching for his mouth"
+          "id": "scene8p",
+          "text": "Go up to the glass lounge with him and ask for the truth instead of a promise",
+          "textHot": "Go up to the glass lounge with your hand still in his and ask for the truth instead of a promise"
       }
   ]
 };

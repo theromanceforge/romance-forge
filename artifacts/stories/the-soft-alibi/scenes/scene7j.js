@@ -2,176 +2,158 @@ export default {
   id: "scene7j",
   layer: 7,
   title: "Pell's Listening Wire",
-  text: `[player_name] walked into Marcus Pell's office with Brooks's gray recorder taped soft against her ribs. One-party consent turned into jewelry she could feel every time she inhaled.
+  text: `At three that afternoon, [player_name] took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat. Her own heartbeat was so loud she was sure it would be on the tape.
 
-Nolan Greer sat elsewhere under inquiry shadow, which made the wire feel brave and lonely at once. As if soft had left her body in two buildings.
+Marcus Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have.
 
-Pell set his penthouse key beside the blotter as if metal could witness, then smiled the way men smiled when silence was inventory.
+Pell's office was all walnut and leather and gray river light. He rose from behind his desk, silver-haired and beautifully tailored, and came round to shake her hand. His grip was dry and brief.
 
-"Traveling," Pell said, polishing the word until it reflected nothing, about sixty and fixer-calm, eyes landing on her hands before her face.
+"Miss," he said. "What a pleasant surprise. Sit, please. Coffee?"
 
-"Soft cooperation still serves everyone if you remember which doors stay closed," he added. [player_name] heard doors as east rooms and freight bays and sealed envelopes.
+"No, thank you."
 
-She sat wired in neighbor manners while Detective Imani Brooks waited somewhere for playback that could read as gold or obstruction depending on the minute.
+She sat in the client chair. She kept her coat on. The recorder was a small flat weight against her hip, and she was aware of it the way you are aware of a stone in your shoe.
 
-Rhea's ash had pointed toward fixer mouths; soft alibi had become wire; Friday still belonged to Lieutenant Rasmussen beyond the glass.
+Pell sat down again and folded his hands on the blotter. Beside them lay a single brass key on a ring, which he moved an inch to the left, and then an inch back, as if tidying it.
 
-Pell spoke of planes and absences that rhymed with silent-partner paper without settling Vivienne, weekly to monthly to gone nesting inside every polite sentence.
+"I imagine you're here about Vivienne," he said.
 
-Halden Row nested under Greer Meridian. Zurich had moved on Vivienne's authorization through his login the same week as the first white row. Hotel holds carried Nolan's signature.
+"I'm here because I can't sleep."
 
-Badge GM-0417 had opened the freight door at eleven fifty-eight. Delivered still sat in a margin. Greer Meridian still taught that the silence is the deliverable.
+"Ah." He nodded slowly, as though that were the most reasonable thing in the world. "Nobody in that building is sleeping very well just now. Detective Brooks has a way of keeping people up."
 
-Fourteen Calloway Mews waited inland with support-housing language. The sealed V stayed closed upstairs. A small bag and perfume capped mid-exit still lived in [player_name]'s withheld hour.
+"Where is she, Mr. Pell?"
 
-Soft kept her face still while the recorder kissed her ribs. Her body ached stupidly for Nolan's mouth in another room, want interrupting courage like bad timing.
+He smiled. "Travelling."
 
-Pell offered water; soft declined; Pell smiled like NDAs; soft smiled like pliability and hated how well she could still perform it.
+"Where?"
 
-"You look like a woman about to invent courage," Pell said, tapping a pen once against Greer Meridian letterhead.
+"Somewhere she wanted to be. Mrs. Greer was a woman of strong preferences. When she was tired of a place, she left it. When she was tired of a calendar, she cleared it." He spread his hands. "Weekly lunches became monthly lunches, and then no lunches at all. That is not a crime, miss. That is a marriage."
 
-"I look like a woman who lives across the hall," [player_name] said. "Courage is your product. Soft is mine."
+[player_name] thought of the black car at the curb, idling eleven minutes, its door never opening.
 
-He laughed once, almost fond; soft hated the fondness and kept recording while Crownspire held its hush around their chairs.
+"She didn't get in the car," she said.
 
-Risk being made meant soft wire failing in Pell's ear, listening blown, teeth turned on the neighbor who had walked in smiling.
+Pell's face did not change at all. "Didn't she?"
 
-Carry night-truth to Nolan after the wire hour meant bringing the gap into his bed once soft listening either succeeded or burned, aftertaste and all.
+"I saw her walk past it."
 
-Soft unfinished between exposure and later confession, pulse loud under tape, Friday leaning on the calendar, fate still contested four ways.
+"Then you saw a woman taking a walk." He leaned back. "People do."
 
-Pell turned a page of travel language. Soft did not flinch. The box hummed against her heart like a second want she refused to name aloud.
+She tried another way. She asked him about the hangar, and he said the jet was a company asset and had been grounded for maintenance. She asked about Zurich, and he said the holding company had accounts in a dozen cities and he could not possibly comment on any of them. She asked whether Nolan knew where his wife was, and Pell looked at her with something like pity and said, "Nolan has never known where his wife was. That was rather the trouble."
 
-She thought of step nine, ash R, board letterhead naming her as line item, and Nolan's cufflink tick, and still she sat.
+Every answer was smooth. Every answer was true in some small way and told her nothing.
 
-Soft listened. Soft ached. Soft had not yet decided which danger — being made, or later truth — got to spend the next hour of her life.
+After twenty minutes he looked at his watch.
 
-Outside the office glass, elevator lights climbed without her; inside, soft held both futures in a closed mouth and an open recorder.
+"I have a call at four," he said. "But I'm glad you came. It's good to see you looking after yourself." He stood. "Be careful whom you talk to, miss. Some people in this city treat every conversation as evidence."
 
-Pell's key caught the lamp and threw a small bright oval onto the blotter, a tiny moon over quiet paper.
+He held the door for her. She walked out past his assistant, into the elevator, and only when the doors closed did she let herself breathe.
 
-Soft watched that moon and wondered whether silence as deliverable could hear itself being recorded, and whether it cared.
+Brooks was waiting in an unmarked car round the corner on the river road. [player_name] got in the passenger side and handed her the recorder. Brooks plugged in an earpiece and listened to the whole thing through, eyes half closed, without saying a word.
 
-She crossed her ankles tighter, softer armor, and let Pell keep talking while the wire kept eating every polished noun.
+At the end she took the earpiece out.
 
-Made or night-truth after — soft still choosing, still seated, still aching for a man who could not walk into this room without becoming another exhibit.
+"Travelling," she said. "He said it four times."
 
-Pell paused, studying her throat as she swallowed. Soft swallowed again on purpose, feeding the mic nothing but spit and calm.
+"I'm sorry. I couldn't get anything."
 
-The hour stretched. Soft did not break it. Soft only lived inside it with tape on her ribs and want in her blood.
+"You got plenty. You got his voice saying she didn't get in that car and him not arguing." Brooks turned the recorder over in her fingers. "It's not enough for Rasmussen. But it's a start." She looked at [player_name] sideways. "He'll be more relaxed next time. He thinks you're harmless now. I'd like you to go back on Wednesday. Same recorder. Different questions."
 
-When Pell finally looked at the door as if expecting Nolan, soft almost laughed; instead she kept soft, kept wired, kept unfinished.
+"Will he let me in again?"
 
-Soft asked one careful question about hangar nine and received traveling back like a closed lid. Polished and useless except as proof that lids were the point.
+"He let you in today without asking why. He'll let you in Wednesday because he's curious." Brooks handed the recorder back. "Think about it. You don't owe me anything."
 
-Pell checked his watch without hiding it. Soft checked her pulse without moving her hand to her throat, where the recorder would feel like a tell.
+[player_name] walked home along the river with the recorder in her pocket. The light was going. Crownspire rose ahead of her, black glass and gold windows. Near the top was the penthouse, and Nolan, who did not know where she had been this afternoon.
 
-Somewhere Nolan was refusing a warrant walk of an east room, or signing nothing, or pacing twelve steps. Soft carried that image under tape like contraband heat.
+She hadn't told him. She hadn't told him a lot of things.
 
-Being made would turn soft listening into soft exhibit before Brooks's eyes; night-truth after would turn soft listening into a private storm in Nolan's bed.
+She thought about the small bag on Vivienne's shoulder. The little bottle capped at the top of the lobby steps. The way she had stood at the post boxes and watched and then turned and gone up in the elevator without looking back. She had told Brooks some of it, and Pell less. She had told Nolan least of all, because every time she started to tell him she saw his face and stopped.
 
-Neither option was gentle; both cost her. Soft sat in that cost and still had not stood up into either future.
+The elevator carried her up. The doors opened onto the twelve steps of carpet. His door was closed. A line of light showed under it.
 
-Pell offered a mint. Soft took it to give her mouth something innocent to do while her body stayed guilty for wanting.
+She stood in the corridor with the recorder warm in her pocket. Wednesday was two days away, and Pell would smile at her again across his walnut desk, and maybe this time he would say something real.
 
-The mint cracked. Soft flinched at the sound more than at his questions. Soft recovered into pliability that felt like a bruise.
+And behind that door, tonight, was the man she had been keeping her own last hour from. She could feel the whole of it sitting behind her teeth, waiting to be said.`,
+  textHot: `At three that afternoon, [player_name] took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in her coat pocket. Her heartbeat was so loud she was sure it would be on the tape.
 
-Lamp hum. Key moon on blotter. Wire kiss. Soft unfinished, Friday outside, Vivienne still four open doors, choice still locked behind teeth.
+Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have, and the skin between her shoulder blades went damp.
 
-Soft stood when the hour thinned, recorder still warm. She left Pell with traveling unbroken while her own choice walked out beside her like a second shadow.`,
-  textHot: `Brooks's gray recorder kissed [player_name]'s ribs and peaked her nipples before Pell finished polishing the word traveling into empty mirror.
+The office was walnut and leather and gray river light. Pell rose, silver-haired and beautifully tailored, and shook her hand with a dry, brief grip. She felt the touch of it on her palm long afterward.
 
-One-party plastic against soft skin; Nolan elsewhere under inquiry; brave and lonely and wet because absence had always been part of their heat.
+"Miss. What a pleasant surprise. Sit, please."
 
-Pell's penthouse key clicked on blotter and the sound went straight between her legs like a filthy metronome she should not own.
+She sat in the client chair with her coat on. The recorder was a small flat weight against her hip, and every breath she took pressed it into her.
 
-"Traveling," Pell said, eyes on her mouth; soft kept her thighs still and failed, recorder catching the tiny hitch in her breath.
+Pell folded his hands on the blotter. Beside them lay a brass key on a ring, which he moved an inch left and an inch back.
 
-Fixer-calm, about sixty, hands first; soft sat wired under silk and already soaked against her own dignity.
+The room was warm, too warm, and she could feel a thin line of sweat gathering under the strap of her bra and at the backs of her knees. She crossed her legs, uncrossed them. Every movement felt loud. She was sure he could see the shape of the recorder through the wool, sure the small red light was shining through her pocket like an eye. She made herself look at his face and keep looking.
 
-"Doors stay closed," Pell said, and soft heard east rooms, freight bays, sealed V, her own zipper, Nolan's refusals.
+"I imagine you're here about Vivienne."
 
-Brooks would call playback gold or obstruction; soft called it jewelry with teeth pointed at her cunt and her cover at once.
+"I'm here because I can't sleep."
 
-Rhea's ash lived in memory; soft wire lived on skin; soft alibi throbbed while Friday waited on Rasmussen's mean calendar.
+"Nobody in that building is sleeping well just now. Detective Brooks keeps people up."
 
-Planes and absences polished; Vivienne unsettled; soft clenching on etiquette while rain-money adjacent cologne filled the office.
+"Where is she, Mr. Pell?"
 
-Halden Row, Zurich, his login, hotel holds, GM-0417, Delivered, silence-as-deliverable — soft inventory while dripping for a man in another chair elsewhere.
+He smiled. "Travelling."
 
-Calloway support-housing, sealed V, small bag, perfume capped mid-exit — soft face still, soft cunt not, mic eating breath she hoped stayed unlabeled.
+"Where?"
 
-Water offered and declined; NDA smile answered by soft smile; soft hate humming under both.
+"Somewhere she wanted to be. Mrs. Greer was a woman of strong preferences. Weekly lunches became monthly lunches, then no lunches at all. That is not a crime, miss. That is a marriage."
 
-"Courage," Pell said, and soft felt the word land low enough to shame her, a linguistic finger where Nolan's belonged.
+She thought of the black car idling eleven minutes, its door never opening. Her nails dug into her palms.
 
-"Across the hall," [player_name] said. "Courage is your product. Soft is mine." Soft recorded her own voice and ached.
+"She didn't get in the car."
 
-Fond laugh from Pell; soft fury; soft ache for Nolan's thumb exactly where tape sat, cruel substitution.
+His face did not change. "Didn't she?"
 
-Risk being made — wire blown, Pell hearing the lie of calm, soft failing loud while wet.
+"I saw her walk past it."
 
-Or survive the hour and carry night-truth to Nolan after, gap into bed, wire aftertaste worn like filthy perfume under his mouth.
+"Then you saw a woman taking a walk."
 
-Crownspire hush; soft unfinished between exposure and later confession; pulse slamming under plastic.
+She asked about the hangar: a company asset, grounded for maintenance. Zurich: a dozen accounts in a dozen cities, no comment. Whether Nolan knew where his wife was. Pell looked at her with something like pity. "Nolan has never known where his wife was. That was rather the trouble."
 
-Page turn; no flinch; box humming against heart like second want; soft biting the inside of her cheek for control.
+Every answer smooth, every answer true in some small way, and all of it nothing. Her jaw ached from holding her face still.
 
-Step nine memory, ash R, board letterhead, cufflink tick recalled — soft listening while soaked through cotton.
+After twenty minutes he checked his watch. "I have a call at four. Be careful whom you talk to, miss. Some people treat every conversation as evidence."
 
-Pell watched her throat; soft swallowed twice on purpose; mic fed spit and calm and nothing useful about how hard she was throbbing.
+In the elevator, when the doors closed, she sagged against the mirrored wall and let her breath out in a long shudder that went all the way to her knees.
 
-She crossed her legs harder for friction she should not need in a fixer's office; soft danger; soft heat.
+Out on the street the cold hit her flushed face like water. She stood a moment on the pavement with her eyes shut, feeling her pulse slow by degrees, the sweat cooling on her skin under her blouse.
 
-Made or later truth; soft choosing under tape, unfinished, dripping on patience that felt like another law.
+Brooks waited in an unmarked car round the corner. She listened to the whole recording through an earpiece, eyes half closed.
 
-His pen tapped; soft jumped inside and stayed seated, a woman made of wire and want.
+"Travelling," she said at the end. "Four times."
 
-Want for Nolan filled the office like third cologne; soft breathed it, recorded it, refused to say it.
+"I couldn't get anything." Her voice came out small. Her hands, now that it was over, had started to shake in her lap, and she trapped them between her knees.
 
-Elevator lights climbed outside without her; soft held both futures in a closed mouth and an open recorder against her breastbone.
+"You got him not arguing when you said she didn't get in that car. Not enough for Rasmussen. A start." She glanced sideways. "He thinks you're harmless now. Go back Wednesday. Same recorder. Different questions. You don't owe me anything."
 
-Pell's key threw a tiny moon of light on the blotter; soft watched it and clenched, ridiculous and true.
+[player_name] walked home along the river in the falling light with the recorder warm against her hip. Crownspire rose ahead, black glass and gold windows, and near the top was the penthouse, and in it was Nolan, who did not know where she had been.
 
-Silence as deliverable might be hearing itself recorded; soft wondered if silence got wet too; soft almost laughed and turned it into a cough.
+She hadn't told him a lot of things. Her body knew it before her mind would admit it: a tightness under her breastbone every time she pictured his face, a heat in her cheeks that was half shame and half longing.
 
-The hour stretched like silk between danger and confession; soft lived inside it unfinished, aching, wired, still not naming which danger got her next breath.
+The small bag on Vivienne's shoulder. The little bottle capped at the top of the lobby steps. The way she had watched from the post boxes and then gone up in the elevator without looking back. Every time she started to tell him she saw his face and stopped.
 
-When Pell glanced at the door as if expecting Nolan, soft's cunt answered before her face did. She kept soft, kept wired, kept the almost from becoming a sound.
+The elevator carried her up. The doors opened onto the twelve steps of carpet. His door was closed, a line of light under it.
 
-Soft asked about hangar nine and got traveling back like a lid closed on her clit. Useless and exacting. Proof that lids were the whole religion.
+She stood in the corridor and her whole body leaned toward that line of light. She knew exactly how it would go. His hand at the small of her back, his mouth at her temple, her coat on his floor. Then the dark and the sheets and his breath close in it. Somewhere in all that, if she let herself, the truth she had been holding behind her teeth for months. The want of it was so strong her eyes stung.
 
-Pell checked his watch; soft's pulse slammed against the recorder until she was sure he could see the plastic jump under silk.
+And against that, the cool weight in her pocket: Wednesday, Pell smiling across his walnut desk, and maybe this time he would say something real.
 
-Somewhere Nolan paced or refused warrants or stayed scar-pale; soft carried that image under tape and got wetter for the distance.
-
-Being made meant soft exhibit under Brooks; night-truth after meant soft storm under Nolan; soft sat between courtroom and bed with soaked thighs.
-
-Soft took his mint to occupy her mouth; soft stayed guilty in her cunt; soft sucked sugar and wanted salt.
-
-Mint cracked like a small bone; soft flinched hotter than afraid; soft recovered into pliability that felt like being fingered by manners.
-
-Lamp hum. Key moon. Wire kiss. Soft unfinished, Friday leaning, Vivienne unboxed, decision locked, body campaigning for Nolan loud enough to shame the mic.
-
-She almost said his name into the recorder on purpose as sabotage and love. Instead soft breathed, smiled, ached, and kept the hour from breaking open yet.
-
-Soft stood on unsteady legs, recorder warm as a mouth. She walked out carrying exposure and later confession in the same soaked stride while Pell's traveling stayed polished behind her.
-
-In the elevator alone she pressed her palm over the wire and almost came from pressure and fear braided. Soft laughed once, silent, unfinished, and still had not named which danger she would feed.
-
-Hall carpet. Lobby glass. Soft between being made and night-truth, aching for Nolan, mic still kissing ribs like a secret spouse.
-
-Nolan somewhere above or across, the wire warm under her palm. Soft unfinished and walking.`,
+She put her palm flat on her own door, then turned and looked at his, and stood there in the hum of the corridor with her pulse beating everywhere.`,
   choices: [
-      {
-          "id": "scene8j",
-          "text": "Risk being made — soft wire fails in Pell's ear",
-          "textHot": "Risk being made while the wire still kisses your ribs and you ache for Nolan"
-      },
-      {
-          "id": "scene8c",
-          "text": "Carry night-truth to Nolan after the wire hour",
-          "textHot": "Carry night-truth to Nolan while wire aftertaste still owns your pulse"
-      }
+    {
+      "id": "scene8j",
+      "text": "Keep the recorder and go back into Pell's office on Wednesday",
+      "textHot": "Keep the recorder warm against your hip and go back into Pell's office on Wednesday"
+    },
+    {
+      "id": "scene8c",
+      "text": "Knock on Nolan's door tonight and tell him what you saw that night",
+      "textHot": "Knock on Nolan's door tonight and tell him in the dark what you saw that night"
+    }
   ]
 };

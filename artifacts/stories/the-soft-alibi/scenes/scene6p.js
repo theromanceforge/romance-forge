@@ -14,7 +14,7 @@ Brooks's voice carried faintly, then cut off as the door sealed. Lieutenant Rasm
 
 Her phone stayed dark in her bag. She had not taken Brooks's gray recorder. She had not opened Nolan's sealed V. envelope. She had not told anyone the full shape of the unnamed night — black car too long, bag by a door, perfume capped mid-exit. The gap went with her onto the sidewalk like a second coat.
 
-Fourteen Calloway Mews waited inland if she wanted a second address without him. Hangar nine waited with a jet unused since February and V. GREER on a manifest beside a blank seat. GM-0417 waited in both Brooks's folder and Nolan's head. None of those destinations owned her feet yet.
+Fourteen Calloway Mews waited inland if she wanted a second address without him. Hangar Nine waited with a jet unused since February and V. GREER on a manifest beside a blank seat. GM-0417 waited in both Brooks's folder and Nolan's head. None of those destinations owned her feet yet.
 
 She made it to the corner before she heard him.
 
@@ -75,7 +75,7 @@ Revolving door. City air on damp skin. Black car idle. She did not run. Running 
 
 Brooks wanted names by Friday via Rasmussen. Walking made [player_name] a moving target with soaked panties and a gap she still would not name: car too long, bag, perfume capped mid-exit. The gap rubbed against her with every stride like a secret hand.
 
-Calloway inland. Hangar nine and V. GREER and a blank seat. Badge GM-0417. None of them owned her feet. Want did. Want made her stride stupid.
+Calloway inland. Hangar Nine and V. GREER and a blank seat. Badge GM-0417. None of them owned her feet. Want did. Want made her stride stupid.
 
 She heard him at the corner. Not running — hunting at a civilized pace that somehow felt filthier.
 

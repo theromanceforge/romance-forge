@@ -2,150 +2,164 @@ export default {
   id: "scene7g",
   layer: 7,
   title: "Hangar Breach",
-  text: `Hangar nine smelled like fuel and withheld answers.
+  text: `They went to Hangar Nine a little before midnight, in Nolan's own car, with the headlights off for the last quarter mile along the airfield fence.
 
-[player_name] stepped through the breach with Nolan Greer at her shoulder, cold metal replacing Crownspire glass. The jet sat idle the way it had since February. Manifest under plastic: V. GREER. Second seat blank. Rhea's ash had pointed here. Brooks was still outside the fence for now. Pell would call the hour a fire hazard if he knew.
+"It's my family's jet," he said, as he swiped his card at the side door and the lock clicked green. "Technically I'm allowed to be here. Technically." He pushed the door open. "Nobody has asked me to visit it since February."
 
-"Soft and quiet," Nolan said. Operational, charm stripped. "Desk first. Messages money preferred. If a handler still has a pulse on that machine, we catch him. If soft listening fails — if we are made — the wire heat becomes someone else's exhibit."
+Inside, the hangar was enormous and cold and smelled of fuel and rubber. A few security lights burned high in the roof girders. The jet sat in the middle of the concrete floor like a sleeping animal, white and sleek, its stairs folded up, a canvas cover over one engine.
 
-She touched the fuselage and felt calendar cadence rearrange: weekly to monthly to gone. Perfume twin memory on her wrist from reconstruction nights. Small bag she still had not fully named. Perfume capped on the way out. GM-0417 at eleven fifty-eight on Vivienne's last night. Halden Row holding the lease. Silence as deliverable humming like old policy in the rafters.
+[player_name] stood for a moment just inside the door and let her eyes adjust. She had seen this plane in photographs: Vivienne on its steps in sunglasses, laughing, one hand on the rail. It looked smaller in life. It looked like a thing that had been waiting a long time.
 
-The plane-desk screen woke under Nolan's glove. Timestamps. Slots. A short list of callsigns that meant nothing until they meant everything. Soft alibi had never been designed for hangar cold; it grew teeth anyway.
+Before they went to the desk, Nolan unlatched the cabin door and let the stairs down with a soft hydraulic sigh. She climbed three steps and looked in. Cream leather. A walnut table folded flat. Everything wiped and polished, the carpet freshly brushed, two seats facing forward. In the cupholder beside the first seat stood a single bottle of water, unopened, the label turned neatly outward. The second seat had nothing at all. Someone had kept this cabin ready for a woman who was never coming, and kept it clean enough that it told nobody anything.
 
-"Catch the handler," Nolan said, eyes on a blinking cursor, "while the desk still answers. Or risk being made — soft recorder, wrong ear, breach turning into a stage for Brooks."
+"The plane desk is over there," Nolan said quietly, pointing to a glass-walled booth in the corner. "That's where they log the flights. Passengers, times, fuel."
 
-[player_name] watched the blank second seat like it might speak. Fourteen Calloway Mews sat inland with support-housing language in Pell's folder. Zurich wire on Vivienne's authorization through Pell's login. Hotel holds Nolan signed. None of it lived in the hangar as a body. All of it lived as possibility.
+They crossed the floor. Their footsteps rang off the concrete however softly they walked. The booth door was unlocked. Inside there was a desk, a computer, a kettle, a calendar from an aviation supply company, a mug with a cartoon airplane on it and a cold teabag in the bottom.
 
-A sound carried from the far bay — boot on concrete, not wind. Nolan's hand found her elbow. Not romance. Warning.
+Nolan woke the computer. The screen asked for a password. He typed one, and it opened.
 
-"Choose fast," he whispered. "Handler chase while the cursor blinks — or accept that soft listening may fail and spend the next minute surviving being seen."
+"Your password?" she said.
 
-[player_name] looked from the desk to his mouth to the dark beyond the jet's wing. Fuel smell. City far. Soft fingerprints on a place soft was never meant to enter.
+"My father's. They never changed it." His face in the screen-light was hard and pale. "Nobody in this company ever changes anything."
 
-The boot sound came again, closer. Nolan's cufflink caught hangar light and went still. She had not picked chase or made. The breach held both, cold and unfinished.
+He found the flight log and scrolled back. The entries stopped in February. The last one was a flight plan for a night in February, filed under badge GM-0417 and never flown, departure slot eleven fifty-eight. Passenger: V. GREER. Second seat: blank.
 
-Nolan killed the desk brightness to a dim seed. "Manifest still blank in seat two. Fuel log clean since February. Someone kept this jet pretty the way Pell keeps travel language pretty."
+Below it was a short message, sent from the plane desk to an internal address she didn't recognize, at 11:40 that same night. It said only: Confirm second seat blank.
 
-[player_name] peered through the cabin door. Leather. Still air. No body. No proof of staging except the empty shape beside Vivienne's printed name.
+And beneath that, the reply, two minutes later: Confirmed. Traveling alone.
 
-"Pretty is a kind of violence," she said.
+[player_name] read it twice. Her hands had gone cold.
 
-"Yes," Nolan said. "So is a boot in the next bay."
+"Who was supposed to be in the second seat?" she whispered.
 
-They moved along the wing shadow. Soft had walked lobbies and kitchens and ash grates; hangar concrete taught a colder grammar. Brooks outside the fence was temporary. Rasmussen's Friday was not.
+"I don't know." Nolan's voice was rough. "It was never me. She never asked me." He touched the screen, as if he could press through it to the night it described. "She never got on. The plane never flew. And somebody wanted it written down that she was traveling alone."
 
-"If we catch the handler," [player_name] whispered, "we may only catch a courier with clean hands."
+She looked at the calendar on the wall. Someone had written on it in blue biro, small, in the square for today: back 1am, lock up.
 
-"If we are made," Nolan said, "clean hands will not matter. Soft listening becomes soft exhibit."
+"The handler," she said. "Whoever works this desk. He's coming back."
 
-She thought of Calloway inland, of the sealed V, of Delivered, of board stationery naming her. Hangar nine held none of those papers and somehow held all of them in the blank seat's stare.
+Nolan looked at his watch. "An hour. Less."
 
-The boot scuffed again. A radio clicked once — not theirs.
+They looked at each other in the screen-light.
 
-Nolan's mouth brushed her temple, not a kiss, a seal. "Handler — or made. Soft does not get a third disguise in fuel air."
+"He'd know," she said. "Who sent that message. Who answered."
 
-[player_name] set her palm on cold aluminum and felt her own pulse fight the metal. Chase the blinking desk into a person. Or accept exposure and spend the minute surviving eyes. Soft unfinished under the wing, choice sharp as rivets.
+"He'd know, and he'd be terrified, and he'd call Pell the moment he saw my face." Nolan rubbed a hand over his jaw. "But he'd know."
 
-Emergency lighting painted the far wall in mean red intervals. Soft counted them without meaning to — old habit from lobby waits.
+Her phone buzzed in her coat pocket, loud in the silence. She jumped. It was a text, from Detective Imani Brooks.
 
-Nolan mouthed a number: three minutes, maybe less, before the boot resolved into a face. Soft did not ask how he knew. Money had calendars for footsteps too.
+There's a patrol car on the perimeter road. They've seen a vehicle with no lights near Hangar Nine. I'm guessing it's yours. Get out now, before somebody writes your names down.
 
-Catching the handler might mean a name on a plane-desk log that rhymed with ash R and board letterhead. Being made might mean Brooks inside the fence before dawn with soft listening as her ribbon.
+A second text followed.
 
-The jet's blank seat held the shape of a decision Vivienne might have made alone — leave, stage, vanish on a salary of silence. Soft refused to crown any of those with certainty in fuel air.
+I have a cleaner way in. Pell's office. Wednesday. My recorder, your voice. Call me in the morning.
 
-[player_name] nodded once toward the desk, then once toward the dark bay, testing which nod felt like lying. Neither felt clean.
+She showed Nolan. He read it, and his mouth tightened.
 
-Boot. Radio. Cursor. Soft between chase and exposure with rivets for witnesses. She still had not whispered the word that would move their feet.
+"She's right," he said. "Found in here, we let Pell say we broke in, and everything we've seen becomes something we tampered with."
 
-Nolan's glove creaked when he made a fist. Soft noticed the sound the way she noticed cufflink ticks upstairs — tells that meant the man was choosing violence against his own fear.
+"And if we leave, we lose the handler."
 
-She mouthed nothing. Soft let the hangar speak first: fuel, boot, radio click, blank seat. Then she would speak. Not yet. Almost.
+"Maybe." He looked at the calendar again. Back 1am. "Maybe not."
 
-A security camera in the corner wore a black cup over its lens — someone had already softened the hangar's eyes. Soft did not know if that helped them or trapped them.
+Outside, faint and far, a car engine went past along the perimeter road and didn't stop.
 
-Nolan pointed two fingers at the desk, then at the bay dark, then at her. Soft understood the question without nouns.
+[player_name] stood in the cold booth with the screen glowing and her heart beating hard. Part of her wanted to stay. She could turn off the light and wait in the dark beside that sleeping jet. She could catch the one man who had been at this desk the night the second seat was confirmed blank. She could feel how close it was, an hour away, a man with a ring of keys and a guilty conscience.
 
-She chose nothing aloud. Soft let fuel and fear finish one more breath first.`,
-  textHot: `Hangar nine hit [player_name] as cold on her nipples and heat low in her belly.
+The other part of her could hear Brooks's voice, calm and certain. A cleaner way. A room with a recorder in it, and Pell across the desk, and no patrol car writing her name down in the dark.
 
-Fuel. Nolan at her back. Jet idle since February. V. GREER on the manifest. Blank second seat staring like an empty mouth. Soft alibi throbbing in a place designed for machines, not mistresses.
+Nolan took a photograph of the screen with his phone, and of the calendar, and of the mug, for some reason, as if every detail might matter. Then he put the computer back to sleep, and the booth went dim.
 
-"Soft and quiet," Nolan said against her hair. His hand spanned her waist under her coat, thumb pressing as if counting risk through cloth. "Desk first. Catch the handler if the machine still has a pulse. Or risk being made — wire failing in the wrong ear while your cunt still aches for the chase."
+He found her hand in the dark. His fingers were cold and very steady.
 
-She shivered. Cold air. The man close. Perfume twin memory on her wrist. Small bag. Capped exit. GM-0417. Halden Row lease. Silence-as-deliverable in the rafters. Her thighs pressed together and found no relief.
+"I'm with you," he said. "Wherever you go from here."
 
-The plane-desk woke. Cursor blink. Timestamps like a pulse. Nolan guided her hand to the edge of the desk and stood flush behind her so she felt exactly how hangar fear affected him.
+Far across the hangar the jet stood white and silent, its second seat still empty, waiting for somebody to come back. She held on to his cold hand and wanted, badly, to be standing here when the man with the keys came through the door.`,
+  textHot: `They went to Hangar Nine a little before midnight, in Nolan's own car, headlights off for the last quarter mile along the airfield fence.
 
-"Choose," he murmured, mouth at her ear. "Handler while it blinks — or made, soft listening blown, Brooks handed a stage."
+"It's my family's jet," he said, swiping his card at the side door. The lock clicked green. "Technically I'm allowed to be here. Nobody has asked me to visit it since February."
 
-A boot on concrete, far bay. [player_name]'s breath snagged. Nolan's grip tightened on her hip, possessive and warning at once. She was wet in the cold. Ridiculous. True.
+Inside, the hangar was enormous and cold, and the smell of fuel and rubber hit the back of her nose. A few security lights burned high in the girders. The jet sat in the middle of the floor like a sleeping animal, white and sleek, stairs folded, a canvas cover over one engine.
 
-"I can still taste ash when you shake like this," Nolan said, almost inaudible. "Pick before the boot owns the aisle."
+[player_name] stood just inside the door with her arms wrapped tight around herself. The cold went straight through her coat and drew her skin into gooseflesh. She had seen this plane in photographs: Vivienne on its steps in sunglasses, laughing. It looked smaller in life, and lonelier.
 
-Cursor. Wing shadow. His hardness against her. Soft unfinished in hangar dark, chase and exposure both reaching for her mouth.
+Nolan let the stairs down with a soft hydraulic sigh, and she climbed three steps and looked in. Cream leather, a walnut table folded flat, the carpet freshly brushed. In the cupholder by the first seat stood one bottle of water, unopened, label turned neatly outward. The second seat held nothing. The cabin was so clean it told nobody anything, and the stillness of it made the fine hairs rise along the back of her arms. She came down the steps fast, and he caught her at the bottom with both hands at her waist, steadying her, and held on a moment longer than he needed to.
 
-Desk dimmed to a seed of light. Nolan's chest sealed her to the console edge. Blank seat two. Pretty jet. Pretty like Pell's nouns. [player_name] pushed back into him because fear made her shameless.
+"The plane desk is over there," Nolan said quietly, and his hand came to the small of her back, warm through the wool, steering her across the concrete. Their footsteps rang however softly they walked.
 
-"Pretty is violence," she whispered.
+The glass booth was unlocked. A desk, a computer, a kettle, an aviation calendar, a mug with a cartoon airplane and a cold teabag in the bottom.
 
-"Boot is also violence," Nolan said, hand sliding under her shirt to bare skin, hot against hangar cold. Her nipples peaked hard enough to hurt.
+Nolan woke the computer and typed a password.
 
-Wing shadow. Concrete grammar. Soft learning to ache in fuel air. "Courier with clean hands," [player_name] managed.
+"Yours?"
 
-"Made means soft exhibit," Nolan said, fingers sketching her ribs. She was soaked. Cursor blink matched her pulse.
+"My father's. Nobody in this company ever changes anything."
 
-Calloway. Sealed V. Delivered. Board line-item. All of it in the blank seat's stare while his palm cupped her breast and a radio clicked in the next bay — not theirs.
+He scrolled back through the flight log. The entries stopped in February. The last was a February flight plan, filed under badge GM-0417 and never flown, departure slot eleven fifty-eight. Passenger: V. GREER. Second seat: blank.
 
-"Handler or made," Nolan breathed into her ear. "No third mask."
+Below it, a message from the plane desk to an internal address she didn't know, at 11:40 that night. Confirm second seat blank.
 
-Aluminum under her palm. His hardness against her. Rivet-cold choice. She rolled her hips once and bit her lip bloody to stay quiet. Chase the desk — or survive being seen. Soft unfinished, dripping in hangar dark.
+And the reply, two minutes later. Confirmed. Traveling alone.
 
-The boot came closer. Nolan went statue-still behind her, hand still owning her stomach. Soft held both futures in a clamped jaw and a throbbing cunt and had not whispered either noun yet.
+Her hands went cold to the wrists. She felt Nolan go rigid beside her.
 
-Red emergency intervals strobed across her throat where Nolan's mouth hovered. Soft counted light like climax approaching.
+"Who was supposed to be in the second seat?" she whispered.
 
-Three minutes, he mouthed. Footstep calendar. His fingers found her through her waistband and she nearly cried out into fuel air.
+"It was never me. She never asked me." He touched the screen as if he could press through it. "She never got on. And somebody wanted it written down that she was traveling alone."
 
-Handler name on a log — or Brooks with soft listening as ribbon. Both futures stroked her. She pushed into his hand, shameless.
+On the wall calendar, small, in blue biro, in today's square: back 1am, lock up.
 
-Blank seat as maybe-leaving, maybe-staging, maybe-paid quiet. Soft refused certainty while dripping certainty of another kind on his fingers.
+"The handler," she breathed. "He's coming back."
 
-She nodded desk, nodded dark — both nods half-lies. His thumb circled. Soft bit her glove to stay silent.
+"An hour. Less."
 
-Boot. Radio. Cursor. Soft between chase and exposure, unfinished, thighs trembling around his wrist, word still unchosen in a burned mouth.
+They stood close in the screen-light, shoulder against shoulder, her pulse loud in her ears. "He'd know who sent that message," she said.
 
-He turned her, back to the jet's cold skin, and kissed her once — deep, brief, fuel and fear braided. [player_name] hooked a knee around his hip without meaning to. Hangar sex was a bad idea with a boot in the next bay. Her body disagreed loudly.
+"He'd know, and he'd be terrified, and he'd call Pell the second he saw my face," Nolan said. "But yes. He'd know."
 
-"Handler," she tried, and the word broke into his mouth.
+Her phone buzzed against her hip and she jumped so hard he caught her elbow. A text from Detective Imani Brooks.
 
-"Made," he tried, and bit her lower lip soft enough to promise bruises later. Neither word stuck as decision. Both stuck as heat. Soft dripping down her own thigh in secret while concrete listened. Soft still choosing which danger got to touch her next.
+There's a patrol car on the perimeter road. They've seen a vehicle with no lights near Hangar Nine. I'm guessing it's yours. Get out now, before somebody writes your names down.
 
-Condensation beaded on a fuel hose like sweat. [player_name] watched it and felt her own dampness answer, absurd twinning. Soft and machinery in the same fever.
+Then: I have a cleaner way in. Pell's office. Wednesday. My recorder, your voice. Call me in the morning.
 
-Nolan mouthed her name once without sound. The shape of it on his lips nearly finished her. Hangar rules said quiet. Her body said otherwise.
+Nolan read it over her shoulder, his breath warm against her ear. "She's right. Caught in here, we become the people who tampered with it."
 
-Handler meant motion toward the blinking desk and whoever fed it. Made meant freezing while soft listening became someone else's ribbon. Soft wanted both and could survive only one.
+"And leaving, we lose the handler."
 
-She slid her hand over his at her waist and pressed it lower for one stolen second, then back to safety. Proof. Warning. Prayer.
+"Maybe."
 
-Boot scuff nearer. Soft locked eyes with Nolan. Chase or exposure. Cold aluminum at her spine. The decision unborn between her legs.
+A car engine went past along the perimeter road, slow, and didn't stop. She held her breath until it was gone.
 
-He nodded at the desk, asking. She shook her head a fraction — not no forever, not yet. Soft stretching time like silk until it tore.
+Her mouth had gone dry. Her thighs ached from standing braced and still. Every small sound in the hangar, a tick of cooling metal, the hum of the security lights, went through her like a touch.
 
-The radio in the far bay hissed a fragment of a name that might have been freight code and might have been hers. Soft went cold and hot in the same second. Nolan's hand covered her mouth gently — not silencing her words, silencing a sound she had not known she would make.
+Her body pulled hard toward staying. Switch off the light and wait in the dark beside that sleeping jet, his warmth at her side. Catch the one man who had sat at this desk the night the second seat was confirmed blank. The danger of it lit her up from her scalp to her knees.
 
-When he uncovered her lips, she almost said handler. She almost said made. Soft said nothing, only breathed into his palm's ghost and shook, unfinished under the wing while the boot found a nearer aisle.`,
+And under that ran Brooks's calm voice, a cleaner way, a room with a recorder in it, the safety of daylight.
+
+Nolan photographed the screen, the calendar, even the mug. Then he put the computer back to sleep, and the booth went dark.
+
+In the dark he turned to her. She felt rather than saw him there, the heat of him close in the cold.
+
+"Can I hold you?" he asked, very low. "For a second. You're shaking."
+
+"Yes. Don't let go yet."
+
+He drew her against him and wrapped his coat around them both. She pressed her face into the warm hollow under his jaw. His heart was thudding as hard as hers. The shiver went out of her slowly as his hands moved over her back. She breathed fuel and cold air and him.
+
+"I'm with you," he said into her hair. "Wherever you go from here."
+
+Far across the hangar the jet stood white and silent, its second seat still empty, waiting for somebody to come back. She stayed inside his coat with her mouth against his throat, and wanted to stay there until one o'clock and past it.`,
   choices: [
-      {
-          "id": "scene8g",
-          "text": "Catch the plane-desk handler in the breach",
-          "textHot": "Catch the handler while hangar cold still makes you ache for him"
-      },
-      {
-          "id": "scene8j",
-          "text": "Risk being made — soft listening fails",
-          "textHot": "Risk being made in the hangar, pulse racing"
-      }
+    {
+      "id": "scene8g",
+      "text": "Stay in the dark beside the jet and wait for the handler to come back",
+      "textHot": "Stay pressed close to him in the dark beside the jet and wait for the handler to come back"
+    },
+    {
+      "id": "scene8j",
+      "text": "Slip out before the patrol comes round, and take Brooks's recorder into Pell's office on Wednesday",
+      "textHot": "Slip out with his coat still warm around you, and take Brooks's recorder into Pell's office on Wednesday"
+    }
   ]
 };
