@@ -122,14 +122,14 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 
 ## Layer 8
 
-- **`scene8a`** — Ledger public: name the living-key chain
-- **`scene8b`** — Ledger private: bargain with Isolde
-- **`scene8c`** — Page truth: she reads it aloud to Cassian in bed
-- **`scene8d`** — Page burned: mercy or cowardice
-- **`scene8e`** — Second fracture: widen the war map
-- **`scene8f`** — Second fracture: keep Ashmere the only name
-- **`scene8g`** — Tower endgame: catch the prefect
-- **`scene8h`** — Tower endgame: Isolde confesses partially
+- **`scene8a`** — she reads the lineage book to the forty masters, says she is twenty-two; Isolde offers a writ with Cassian sworn at her back; Bram holds Thorne's sealed file
+- **`scene8b`** — the Sallow letter proves she is Ada Marrow's great-granddaughter; Isolde names the price, the door takes the key's whole voice, and offers to seal it all if she sings
+- **`scene8c`** — she reads the page aloud to Cassian; they kiss; alarm bells at dawn, Dunmore hurt
+- **`scene8d`** — she burns the road-log page; Isolde offers to seal that year's papers for her word at the door
+- **`scene8e`** — eleven cracked bells spiral in on Ashmere and Greyhythe; Fisk claims his are sound; she offers herself as bait with Cassian at her back
+- **`scene8f`** — the bells stay inside Ashmere; Isolde shows Hesper's page and a writ with room for terms
+- **`scene8g`** — ambush in the bell-room; she stuns Fisk with the bell; he says a hand pulls his rope and flees down the outside ladder
+- **`scene8h`** — Isolde admits she stood with Thorne at the end and guesses who sent him and Tobin Reeve; the Greyhythe prefect is on the road
 - **`scene8i`** — Listening braid: Isolde incriminates the prefect
 - **`scene8j`** — Listening braid fails: she is made
 - **`scene8k`** — Prefects’ chain: assembly broadcast

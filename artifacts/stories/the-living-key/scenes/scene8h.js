@@ -2,44 +2,138 @@ export default {
   id: "scene8h",
   layer: 8,
   title: "Isolde's Partial Confession",
-  text: `The drowned bell-tower's upper chamber held Isolde Vane like a confession that had decided to arrive late and still charge interest. Salt wind screamed through broken arches. Copper blood-rust mapped old failures on the floor.
+  text: `Isolde made her wait until the fire was lit.
 
-[player_name] stood with Cassian Rook at her shoulder, his scorched leather dark with spray. She listened while the Headmistress partially opened a mouth that had spent a century pretending the wards were purely noble.
+She did it herself, kneeling at the grate in her office with her gray sleeves pushed back, laying kindling and coal with the care of somebody who had done it every morning for nineteen years and didn't trust anyone else to do it right. [player_name] stood by the desk and watched her. The dawn was coming up pale through the one window, and the sea under it was the color of pewter.
 
-"Partial," Isolde said, her copper voice frayed. "You've earned that word. The living-key lineage exists. Candidates have been quieted when their song ran wrong. Prefects carried messages toward border weather that answered Thorne's leftover music. I won't finish the sacrifice map for you, in a tower that wants to eat completions. I won't crown Lord Vesper Thorne monster or prophet. The ambiguity remains. Useful. Dangerous. True."
+When the fire had caught, Isolde sat back on her heels and looked at it.
 
-Cassian's glove found [player_name]'s pulse. "She hears. I hear. If your partial tries to finish as a seal on her throat, we stop."
+"You want to know what I saw," she said. "On Thorne's night."
 
-Isolde's smile was thin as salt-air parchment, and wetter with honesty than Ashmere usually funded. "A mercy rewrite of what binding language can mean. Or catch the prefect still fleeing the lower arches, and name Thorne's mortal agent while my confession stays unfinished. Both remember what I just said."
+"Yes."
 
-Maris's fear of this tower suddenly had a sharper spine. Bram's hymns shadowed the rust.
+"I'll tell you some of it." Isolde got up, slowly, and dusted her hands. "Not all. I'll tell you which parts I'm keeping, so you know there's a door shut and don't go thinking the room is empty. That's more than I gave the masters."
 
-[player_name] thought of the dual-consent bowls, the genealogy blanks, Cassian nearly following Thorne. The partial confession had brought teeth into daylight. It hadn't earned a finished living-key script.
+She sat behind her desk. [player_name] stayed standing.
 
-"Eyes open," [player_name] said. "A mercy rewrite, if the language can refuse quieted. Or we catch the prefect and name the agent while your partial stays partial. My throat decides. His hands stay on my pulse as a claim on the person."
+"I was Second Mistress," Isolde said. "Thorne was my friend. More than my friend, for a while, when we were both young and stupid; that's one part I'll keep. In the last month he was frightened all the time. He'd signed the writ. He'd read the first page of the book. He knew what a key was for." She looked at the fire. "On the last night he went up the north tower. A cadet carried his lantern; you know which cadet. I followed them. I don't know why. I had a feeling. I caught them up at the top, and he let me in. I was the last one through that door with him; I stood in the bell-room at his back, and the cadet stood on the stair with the lantern."
 
-Isolde filed the sentence like interest she could no longer pretend was only Collegium math.
+"What did you hear?"
 
-Cassian's shoulder brushed hers. Heat leapt, even in confession weather.
+"Thorne at the bell. Singing. Not the founders' song." Isolde's voice was flat. "Something else. Something I'd never heard. And the arches went dark, all four, and the cold came in, and the cadet ran with the lantern out, and I stood there. Thorne was in the middle of it with his back to me. He turned his head and looked at me. And he said, *They told me it would only take the voice.*"
 
-The prefect's flight scraped the lower stone. [player_name] held both choices, with Isolde's partial honesty laid across a century of polite fiction. Salt wind tore the chamber.`,
-  textHot: `Isolde's partial confession stroked [player_name]'s sternum like a finger that had no right. Cassian's heat along her back translated every copper syllable into a hand between her thighs. She refused to apologize for it.
+The fire cracked.
 
-Salt scream. Rust. Ozone. Scorched leather wet against her shoulder. His mouth at her ear even while the Headmistress spoke. Her charm went wild until her nipples tightened in wet cloth.
+"Who told him?"
 
-"A mercy rewrite, and I fuck you slow after the language softens, until quieted tastes like a word you killed," Cassian murmured for her alone. "Catch the prefect, name Thorne's mortal agent, and I keep you dripping through the naming."
+"That's the part I'm keeping."
 
-His glove on her pulse sent a filthy line to her clit, and it lodged there, throbbing. Isolde watched their mouths as if heat were evidence. It was.
+[player_name] stared at her.
 
-She wanted to come with Isolde's honesty still in her mouth. She wanted his fingers inside her against salt stone, after. She wanted the fucking deferred until she'd chosen. Denial as proof of self.
+"You know."
 
-"Choose," Cassian mouthed against her jaw. "The rewrite, or catch and name. Your throat stays yours."
+"I have a guess. Twelve years of guessing." Isolde's hands were folded very tightly. "I've never had a scrap of proof. And the person I'd name has friends at this table and up and down the coast who'd see me hanged for saying it. So I sealed the inquiry, and I told the masters Thorne went mad from overuse, and I kept my chair, and I watched." She looked up. "There's one thing more. It's why you're here, I think, whether you knew it or not."
 
-The copper blood-rust stayed unerotic by force of will. Her want stayed on Cassian.
+She opened the shallow drawer and took out a single sheet, a page from the charm-chest ledger, and laid it on the desk.
 
-Fog tore. The prefect scraped below. Cassian's pulse counted against her wrist like an orgasm he refused to give her. All in front of a Headmistress who had finally learned to undress with partial truth.`,
+"Nine days ago my under-clerk, Tobin Reeve, signed a charm out of the chest with the spare key. He told the chest-keeper I'd sent him. I hadn't. The same day he went home sick to his mother's farm, inland, and I signed his leave without a second look because I was busy." Her mouth tightened. "Yesterday a rider came back from the farm. Tobin's there. He's got a bandaged hand and he won't speak to anybody. He's terrified. When the rider asked who sent him up the north tower, he wrote one word on a slate and then burned the slate."
+
+"What word?"
+
+"The rider couldn't read it before it burned. He thought it began with a Q, or an O." Isolde pushed the ledger page across. "That's what I know. That's all of it I'll give you."
+
+[player_name] looked at the page. *One charm. Signed: T. Reeve, for the Headmistress.* The hand was small and frightened.
+
+"You think it's the same person," she said. "Who told Thorne. Who sent Tobin."
+
+"I think somebody in this school has been trying to open that door for twelve years," Isolde said. "First with a key who didn't know the price. Then with a clerk and a charm. And now, I think, with you." She leaned back. "On the spring tide, somebody will want you at the top of that stair."
+
+"Then let them want it," [player_name] said slowly. "I'll be there anyway. I'm the key."
+
+Isolde looked at her. "You'd go up knowing what it costs?"
+
+"Hesper went up knowing. She had nobody. I've got a school." [player_name] put her palm flat on the ledger page. "And I'm twenty-two and stubborn, and I don't think the rock gets to set every term. If there's a hand behind that door, I want it to see me coming."
+
+Isolde said nothing for a long time.
+
+"You sound like him," she said at last, very quietly. "Before he was frightened."
+
+The door opened behind them. Cassian came in, out of breath from the stair, his coat over his arm. He looked from one of them to the other, and at the ledger page, and stopped.
+
+"Bram's had word," he said. "The prefect from Greyhythe is on the coast road. He'll be here by noon. He's asked to stand the north tower with the key on the tide."
+
+Isolde's face went perfectly still. Cassian looked at her, and then at [player_name], and set his coat down on the chair very slowly, like a man putting down something that might go off. Nobody said a name. Nobody had to. Down in the yard the first bell of the morning was ringing for porridge, small and ordinary, and the sound of it seemed to come from a long way off, from some other school where nothing had happened.
+
+[player_name] felt the room close round her: the fire, the gray sea, the ledger page under her palm, Isolde's guess sitting behind Isolde's shut mouth like a coin under a tongue.`,
+  textHot: `Isolde made her wait until the fire was lit.
+
+She did it herself, kneeling at the grate in her office with her gray sleeves pushed back, laying kindling and coal with the care of somebody who had done it every morning for nineteen years and didn't trust anyone else to do it right. [player_name] stood by the desk and watched her. She hadn't slept. Her eyes felt full of sand, and her body ached in a dull low way, all over, as if she'd been carrying something heavy up a long stair. The dawn was coming up pale through the one window, and the sea under it was the color of pewter.
+
+When the fire had caught, Isolde sat back on her heels and looked at it.
+
+"You want to know what I saw," she said. "On Thorne's night."
+
+"Yes."
+
+"I'll tell you some of it." Isolde got up, slowly, and dusted her hands. "Not all. I'll tell you which parts I'm keeping, so you know there's a door shut and don't go thinking the room is empty. That's more than I gave the masters."
+
+She sat behind her desk. [player_name] stayed standing.
+
+"I was Second Mistress," Isolde said. "Thorne was my friend. More than my friend, for a while, when we were both young and stupid; that's one part I'll keep. In the last month he was frightened all the time. He'd signed the writ. He'd read the first page of the book. He knew what a key was for." She looked at the fire. "On the last night he went up the north tower. A cadet carried his lantern; you know which cadet. I followed them. I don't know why. I had a feeling. I caught them up at the top, and he let me in. I was the last one through that door with him; I stood in the bell-room at his back, and the cadet stood on the stair with the lantern."
+
+"What did you hear?"
+
+"Thorne at the bell. Singing. Not the founders' song." Isolde's voice was flat. "Something else. Something I'd never heard. And the arches went dark, all four, and the cold came in, and the cadet ran with the lantern out, and I stood there. Thorne was in the middle of it with his back to me. He turned his head and looked at me. And he said, *They told me it would only take the voice.*"
+
+The fire cracked.
+
+"Who told him?"
+
+"That's the part I'm keeping."
+
+[player_name] stared at her. Heat went up her face, hot and furious, and down her arms into her fists.
+
+"You know."
+
+"I have a guess. Twelve years of guessing." Isolde's hands were folded very tightly. "I've never had a scrap of proof. And the person I'd name has friends at this table and up and down the coast who'd see me hanged for saying it. So I sealed the inquiry, and I told the masters Thorne went mad from overuse, and I kept my chair, and I watched." She looked up. "There's one thing more. It's why you're here, I think, whether you knew it or not."
+
+She opened the shallow drawer and took out a single sheet, a page from the charm-chest ledger, and laid it on the desk.
+
+"Nine days ago my under-clerk, Tobin Reeve, signed a charm out of the chest with the spare key. He told the chest-keeper I'd sent him. I hadn't. The same day he went home sick to his mother's farm, inland, and I signed his leave without a second look because I was busy." Her mouth tightened. "Yesterday a rider came back from the farm. Tobin's there. He's got a bandaged hand and he won't speak to anybody. He's terrified. When the rider asked who sent him up the north tower, he wrote one word on a slate and then burned the slate."
+
+"What word?"
+
+"The rider couldn't read it before it burned. He thought it began with a Q, or an O." Isolde pushed the ledger page across. "That's what I know. That's all of it I'll give you."
+
+[player_name] looked at the page. *One charm. Signed: T. Reeve, for the Headmistress.* The hand was small and frightened. Looking at it made her own hands tremble.
+
+"You think it's the same person," she said. "Who told Thorne. Who sent Tobin."
+
+"I think somebody in this school has been trying to open that door for twelve years," Isolde said. "First with a key who didn't know the price. Then with a clerk and a charm. And now, I think, with you." She leaned back. "On the spring tide, somebody will want you at the top of that stair."
+
+"Then let them want it," [player_name] said slowly. "I'll be there anyway. I'm the key."
+
+Isolde looked at her. "You'd go up knowing what it costs?"
+
+"Hesper went up knowing. She had nobody. I've got a school." [player_name] put her palm flat on the ledger page. "And I'm twenty-two and stubborn, and I don't think the rock gets to set every term. If there's a hand behind that door, I want it to see me coming."
+
+Isolde said nothing for a long time.
+
+"You sound like him," she said at last, very quietly. "Before he was frightened."
+
+The door opened behind them. Cassian came in, out of breath from the stair, his coat over his arm, and at the sight of him her whole body eased, as if somebody had laid a warm hand between her shoulder blades. He looked from one of them to the other, and at the ledger page, and stopped.
+
+"Bram's had word," he said. "The prefect from Greyhythe is on the coast road. He'll be here by noon. He's asked to stand the north tower with the key on the tide."
+
+Isolde's face went perfectly still. Cassian looked at her, and then at [player_name], and set his coat down on the chair very slowly, like a man putting down something that might go off. Nobody said a name. Nobody had to. Down in the yard the first bell of the morning was ringing for porridge, small and ordinary, and the sound of it seemed to come from a long way off, from some other school where nothing had happened.
+
+"Can I stand with you?" Cassian asked her quietly.
+
+"Yes."
+
+He came and stood at her side, his arm against hers from shoulder to wrist, warm through two sleeves. [player_name] felt the room close round her: the fire, the gray sea, the ledger page under her palm, Isolde's guess sitting behind Isolde's shut mouth like a coin under a tongue.`,
   choices: [
-    { id: "scene9e", text: "Prefect caught: Thorne’s mortal agent named", textHot: "Prefect caught: Thorne’s mortal agent named while Isolde’s partial still wet on the air" },
-    { id: "scene9b", text: "Binding path: submit with a mercy rewrite of the sacrifice", textHot: "Binding path: submit with a mercy rewrite — kill quieted with his hands on your pulse" }
+    { id: "scene9e", text: "Go down and meet the prefect from Greyhythe at noon", textHot: "Meet the prefect at noon with Cassian's arm against yours" },
+    { id: "scene9b", text: "Go back to the writ and set your own terms", textHot: "Go back to the writ and set terms, his warmth at your side" }
   ]
 };

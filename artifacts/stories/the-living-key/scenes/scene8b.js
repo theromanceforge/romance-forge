@@ -2,58 +2,134 @@ export default {
   id: "scene8b",
   layer: 8,
   title: "The Private Bargain",
-  text: `Isolde Vane's ashwood office smelled of salt-cured ledgers and cooled copper bowls. Salt wind fretted the leaded glass. Ozone from a night of failed practice braids still clung to the curtains.
+  text: `Isolde locked the office door herself, and put the key on the desk where [player_name] could see it, and sat down.
 
-[player_name] sat across from the Headmistress with the untitled ledger closed between them, like a blade sheathed in private ink. Cassian Rook stood at her left shoulder, in scorched leather and blade oil, sleep carved into his face.
+"There," she said. "Nobody comes in. Nobody hears. Whatever we say in here stays between us, and you can take that key and walk out any time you like." She folded her hands on the blotter beside her own loose note, the four lines she'd written the week of the trial. "Now. You want something from me, and I want something from you. Let's not waste the candle pretending otherwise."
 
-"Ledger private," Isolde said, copper-voiced. "You chose a bargain over assembly theater. Wise. Or cowardly. We'll discover which." She didn't open the genealogy blank. She tapped it once, as if the chain could hear through wood. "Your song recognizes the singers. It doesn't confirm your name. I'll sell you maps, Bram's supervised shelves, and a seal that keeps your frequency off the loudest tongues. If you give me leverage I can invoice."
+[player_name] sat. Outside, the sea was loud under the east tower, and the wind had got into the shutters.
 
-Cassian's glove flexed. "Leverage that smells like a seal on her throat gets stopped. Partnership, Isolde. Not harvest. She bargains as a person."
+"I want to know what you know," she said. "About me. About my mother's side. All of it."
 
-Isolde's smile thinned. "Your theatrical mercy already has interest, Rook." She looked at [player_name]'s cracked charm as if it were a signature waiting to be claimed. "A mercy rewrite of the sacrifice language. Or a quiet deal that seals parts of the living-key file where daylight can't soften them. Both cost. Both keep Calderyn breathing a little longer. Neither settles whether Lord Vesper Thorne is monster, revolutionary, or both."
+"And in return?"
 
-Thorne's name arrived like warm wine over broken glass, and left.
+"In return you get to tell me what you want me to be. And I'll tell you whether I'll be it."
 
-[player_name]'s thumb still stung from an earlier pin-cut. She refused to read it as doom. Recognition settled: a map, not surrender.
+Isolde almost smiled.
 
-"A mercy rewrite means you walk into binding with language that refuses to burn candidates quiet when their song runs wrong," Isolde continued, almost tender. "A quiet deal means parts of this file stay dark on purpose, your frequency included, while we hold what we can of Calderyn's song. Choose the kind of darkness you can ethically carry."
+"Fair," she said. She opened the shallow drawer of the desk, not the locked one, and took out a letter on cheap gray paper with a parish stamp. "This came yesterday by the coast rider. From the parish clerk at Sallow. I wrote to him the day after your trial, asking for the old registers."
 
-Cassian's murmur found [player_name]'s temple. "The rewrite keeps a corridor open for shared cost later. The quiet deal keeps Isolde's seals as a sheath. Neither is soft. Pick the danger you can survive with your mouth still yours."
+She slid it across.
 
-Salt wind rattled the glass. Copper bells far above tasted the air for fracture.
+[player_name] read it twice. The clerk's hand was cramped and careful. *Marriage, seventy years since: Ada Marrow, lately returned to this parish, to Tomas Penhale, net-maker. One daughter, Jenna Penhale, who did not marry, and who bore a daughter, also Penhale, who mends nets on the harbor wall to this day. That woman's daughter was born twenty-two years ago this spring.*
 
-She thought of the dual-consent bowls that had almost sealed her throat mid-reading. Of Cassian's refusal to let naming become harvest. Of the civilians eaten by an early breach he still wouldn't narrate in full. Private ink could earn maps and seals. It couldn't earn a complete sacrifice map. She held that line.
+"Me," [player_name] said.
 
-"I'll bargain," she said. "With him in the room. With my throat still answering to my name first. A mercy rewrite, if the language can refuse quieted as a Collegium word. Or a quiet deal, if sealing parts of this file keeps me a person longer than your loudest mercy."
+"You." Isolde's voice was quiet. "Ada Marrow came home from this school at forty and married a net-maker, and her blood went quietly down three lives on that harbor wall. You're her great-granddaughter. The book says her line was not followed. It was right. Nobody followed it. It came here by itself."
 
-Isolde filed the sentence like interest.
+[player_name] put the letter down very carefully, as if it might break.
 
-Cassian's thumb brushed her wrist, brief and deliberate. "Whatever you pick, I stay where her ink can see my hands on your pulse. Not claiming a key. Claiming a person."
+"Why does it matter so much? Whose line I'm from?"
 
-Isolde heard that. She didn't pretend she hadn't. "Then decide, candidate, before the bowls invent a colder patience."
+"Because of what a key is for." Isolde unlocked the deep drawer then, and took out the gray leather book, and opened it near the front, and turned it so [player_name] could read. "Hesper Lane. The first. Read the last lines under her name."
 
-[player_name] flexed the copper-stained skin on her thumb. She refused to invent belonging where the genealogy blank stopped. Mercy rewrite, or quiet deal. Neither would write her name for her. Outside, the ward-bells changed watch.`,
-  textHot: `Isolde's ashwood office felt like a mouth that had learned to undress with paperwork. Salt wind at the glass. Ozone on the curtains like breath after a kiss denied. Cooled copper bowls. The closed ledger.
+[player_name] read them. The first sealing, sung at low water with nothing but the founders round her. And after it, in a different and sadder ink: *Silent from that night. All her voice given to the rock. Thirty years more, and every word of them on a slate.*
 
-[player_name]'s cracked charm answered between her breasts with a private heat that tightened her nipples before Isolde finished saying bargain. Want was the slick fact she carried into private ink.
+The cold went into her hands.
 
-"A mercy rewrite, or a quiet deal," Isolde said. The words stroked [player_name]'s sternum like a finger that had no right. "Both cost. Both keep Calderyn breathing. Neither settles Thorne."
+"The north tower door is open," Isolde said. "A crack. You've heard it humming. On the spring tide, the dark will push at it harder than it has since Thorne opened it. If someone of Hesper's line sings the founders' song at that door on the tide, it will shut. For good, perhaps. For a lifetime, certainly." She paused. "And it will take her voice, the way it took Hesper's. All of it. That is the cost. It has always been the cost. Thorne knew it. I think that's why he did what he did."
 
-Cassian's voice was soft and absolute at her ear. "She bargains as a person. If it smells like a seal, we stop." His breath hit her jaw. [player_name]'s cunt clenched around nothing. Isolde let the quiet stretch, measuring the color in [player_name]'s face like a debt.
+"You were going to let me walk up there without knowing that."
 
-[player_name] wanted to drag Cassian's glove under the desk and show Isolde what her body answered when stone sang wrong. She wanted his thumb on her clit while the bowls cooled unused. She sat still.
+"I was going to tell you on the stair," Isolde said. "When it was too late to run. I'm not proud of it. I'm telling you now instead. That's the trade. That's what I know."
 
-Cassian's glove found her wrist under the table edge. Thumb on pulse, a wire check and a claim. The shock went straight to her clit and lodged there, throbbing. "The rewrite keeps a corridor open," he murmured. "The quiet deal keeps her seals as a sheath. Neither is soft."
+[player_name] sat very still. The candle hissed.
 
-She was wet enough to feel it when she shifted. She imagined him bending her over the closed ledger the second Isolde looked away. Glove between her legs. Bargain still in her mouth. An orgasm as punctuation the Headmistress would never invoice. Not yet.
+"And what do you want?"
 
-When Isolde tapped the genealogy blank, the sound went through [player_name] like a nail down her spine. Not pain. Want. Cassian mouthed later, almost soundless, and her cunt ached around the word like a vow.
+"I want you to sing the door shut." Isolde didn't soften it. "I want you to agree, here, in this room, privately, with nobody else listening. In return I'll keep this book and that letter and everything in them in my drawer. The masters won't know your line. The coast won't know. Nobody comes asking for Ada Marrow's great-granddaughter. After the tide you'll be a woman without a voice, in a school that owes her everything, and I will see to it personally that nobody ever uses you again."
 
-She thought of his cock hard against her knee under the table. Honest, filthy, banked. Denial on purpose was partnership with teeth. Risk translated into heat. Heat into data. The data said she still had a self Isolde couldn't quietly remake.
+"And Thorne's file? The inquiry you sealed?"
 
-"Choose," Isolde said, and [player_name]'s clit throbbed at the copper syllable. Mercy rewrite, or quiet seal. Cassian's pulse counted against her wrist like an orgasm he refused to give her on ashwood furniture.`,
+"Stays sealed." Isolde's eyes were steady. "Some of what's in it would end me. Some of it would end the school's standing on the coast. Some of it is simply cruel and helps no one." She touched the book. "I'll seal your page too. Your line. Your mother. Nobody reads it for a hundred years."
+
+[player_name] looked at the letter. *Born twenty-two years ago this spring.* Twenty-two years of a voice, singing to the boats from a harbor wall, and then a door, and then a slate.
+
+"There has to be another way to pay it," she said. "Hesper sang alone. At the open water, with no wall, no bells, nothing. That was a hundred years ago. There are forty Wardens now. There's a bell in the tower that rang for me. There are a hundred bells on the coast."
+
+Isolde looked at her for a long moment.
+
+"Nobody's ever tried," she said slowly. "Nobody's ever had the nerve to ask the rock to take less." She closed the book. "I don't know if it can be done. I know I'd rather be the Headmistress who let you try than the one who sent you up there alone."
+
+Isolde's own note still lay by her hand, the ink of *find out* gone brown. She had found out. It hadn't made her any happier. [player_name] could see that now, in the lines round her mouth, in the way her folded hands held each other too tightly.
+
+"You're twenty-two," Isolde said. "I was twenty-two when I came here as a junior mistress. I thought the world was a thing I could hold shut with one hand."
+
+The key lay on the desk between them. Nobody reached for it.`,
+  textHot: `Isolde locked the office door herself, and put the key on the desk where [player_name] could see it, and sat down.
+
+"There," she said. "Nobody comes in. Nobody hears. Whatever we say in here stays between us, and you can take that key and walk out any time you like." She folded her hands on the blotter beside her own loose note, the four lines she'd written the week of the trial. "Now. You want something from me, and I want something from you. Let's not waste the candle pretending otherwise."
+
+[player_name] sat. Her whole body was strung tight, her shoulders up round her ears, her palms damp on her knees. Outside, the sea was loud under the east tower, and the wind had got into the shutters.
+
+"I want to know what you know," she said. "About me. About my mother's side. All of it."
+
+"And in return?"
+
+"In return you get to tell me what you want me to be. And I'll tell you whether I'll be it."
+
+Isolde almost smiled.
+
+"Fair," she said. She opened the shallow drawer of the desk, not the locked one, and took out a letter on cheap gray paper with a parish stamp. "This came yesterday by the coast rider. From the parish clerk at Sallow. I wrote to him the day after your trial, asking for the old registers."
+
+She slid it across.
+
+[player_name] read it twice. The clerk's hand was cramped and careful. *Marriage, seventy years since: Ada Marrow, lately returned to this parish, to Tomas Penhale, net-maker. One daughter, Jenna Penhale, who did not marry, and who bore a daughter, also Penhale, who mends nets on the harbor wall to this day. That woman's daughter was born twenty-two years ago this spring.*
+
+"Me," [player_name] said.
+
+"You." Isolde's voice was quiet. "Ada Marrow came home from this school at forty and married a net-maker, and her blood went quietly down three lives on that harbor wall. You're her great-granddaughter. The book says her line was not followed. It was right. Nobody followed it. It came here by itself."
+
+[player_name] put the letter down very carefully, as if it might break. Her eyes stung. Warmth flooded her chest and went down her arms to her fingers, a strange fierce warmth, like a hand closing round hers from very far away.
+
+"Why does it matter so much? Whose line I'm from?"
+
+"Because of what a key is for." Isolde unlocked the deep drawer then, and took out the gray leather book, and opened it near the front, and turned it so [player_name] could read. "Hesper Lane. The first. Read the last lines under her name."
+
+[player_name] read them. The first sealing, sung at low water with nothing but the founders round her. And after it, in a different and sadder ink: *Silent from that night. All her voice given to the rock. Thirty years more, and every word of them on a slate.*
+
+The cold went into her hands, and up her arms, and pooled under her breastbone, right where the song lived, as if her body were already flinching from the loss.
+
+"The north tower door is open," Isolde said. "A crack. You've heard it humming. On the spring tide, the dark will push at it harder than it has since Thorne opened it. If someone of Hesper's line sings the founders' song at that door on the tide, it will shut. For good, perhaps. For a lifetime, certainly." She paused. "And it will take her voice, the way it took Hesper's. All of it. That is the cost. It has always been the cost. Thorne knew it. I think that's why he did what he did."
+
+"You were going to let me walk up there without knowing that."
+
+"I was going to tell you on the stair," Isolde said. "When it was too late to run. I'm not proud of it. I'm telling you now instead. That's the trade. That's what I know."
+
+[player_name] sat very still. She put her fingers to the base of her own voice, the soft hollow under her collarbone, and felt it hum faintly against her skin, alive. She thought of never feeling that again, and her eyes burned. The candle hissed.
+
+"And what do you want?"
+
+"I want you to sing the door shut." Isolde didn't soften it. "I want you to agree, here, in this room, privately, with nobody else listening. In return I'll keep this book and that letter and everything in them in my drawer. The masters won't know your line. The coast won't know. Nobody comes asking for Ada Marrow's great-granddaughter. After the tide you'll be a woman without a voice, in a school that owes her everything, and I will see to it personally that nobody ever uses you again."
+
+"And Thorne's file? The inquiry you sealed?"
+
+"Stays sealed." Isolde's eyes were steady. "Some of what's in it would end me. Some of it would end the school's standing on the coast. Some of it is simply cruel and helps no one." She touched the book. "I'll seal your page too. Your line. Your mother. Nobody reads it for a hundred years."
+
+[player_name] looked at the letter. *Born twenty-two years ago this spring.* She thought of Cassian's low voice on the stair, and of singing on the cliff with him beside her, and of how it would feel to stand next to him and never sing again, and her chest ached so hard she pressed her hand flat against it. Twenty-two years of a voice, singing to the boats from a harbor wall, and then a door, and then a slate.
+
+"There has to be another way to pay it," she said. "Hesper sang alone. At the open water, with no wall, no bells, nothing. That was a hundred years ago. There are forty Wardens now. There's a bell in the tower that rang for me. There are a hundred bells on the coast."
+
+Isolde looked at her for a long moment.
+
+"Nobody's ever tried," she said slowly. "Nobody's ever had the nerve to ask the rock to take less." She closed the book. "I don't know if it can be done. I know I'd rather be the Headmistress who let you try than the one who sent you up there alone."
+
+Isolde's own note still lay by her hand, the ink of *find out* gone brown. She had found out. It hadn't made her any happier. [player_name] could see that now, in the lines round her mouth, in the way her folded hands held each other too tightly.
+
+"You're twenty-two," Isolde said. "I was twenty-two when I came here as a junior mistress. I thought the world was a thing I could hold shut with one hand."
+
+The key lay on the desk between them. Nobody reached for it.`,
   choices: [
-    { id: "scene9b", text: "Binding path: submit with a mercy rewrite of the sacrifice", textHot: "Binding path: submit with a mercy rewrite — softened cost, his hands still yours" },
-    { id: "scene9d", text: "Quiet deal: seal parts of the living-key file", textHot: "Quiet deal: seal parts of the living-key file while his mouth finds what daylight can’t" }
+    { id: "scene9b", text: "Agree to sing, on terms that spread the cost", textHot: "Agree to sing, and make the rock share the cost" },
+    { id: "scene9d", text: "Take Isolde's bargain and let her seal the file", textHot: "Take the bargain, your voice still warm under your hand" }
   ]
 };

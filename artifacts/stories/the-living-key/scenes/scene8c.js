@@ -2,52 +2,162 @@ export default {
   id: "scene8c",
   layer: 8,
   title: "Read Aloud",
-  text: `Cassian Rook's quarters smelled of blade oil, scorched leather, and the particular patience of a man who had learned to sleep in pieces. Salt wind fretted the cliff-side window. Copper ward-bells far above tasted Ashmere's air for fracture.
+  text: `He came at the ninth bell, the way he'd said, and knocked twice, softly, and she let him in.
 
-On the floor lay a ward-map, still faintly chalked from an off-record night. On the nightstand: a cracked notebook, a Collegium badge facedown, and the withheld page. Cream, salt-cured, living-key Latin that had survived the fire only because [player_name] had chosen reading over burning.
+Her room was small. A bed under the window, a washstand, a chair with her coat on it, a candle on the sill. There was nowhere for a tall man to stand that wasn't in the way. Cassian stood in the middle of it anyway, in his shirtsleeves, with his watch coat over his arm, and looked at her as if he had walked a long way to get here.
 
-She sat against the headboard in a shift that had forgotten how to be armor. Cassian sat half-propped beside her, scarred, his guard down for once without going soft. The cracked charm at her throat ticked warm.
+"You've still got it," he said.
 
-"Aloud," she said. "So you hear what I hear. So neither of us invents belonging where the ink stops."
+"Yes."
 
-Cassian's eyes, sleep-carved and blade-trained, held hers. "I hear. If it tries to finish you into a seal mid-sentence, we stop. Partnership. Not harvest."
+She took the page out from under her pillow. She had folded and unfolded it so many times that the creases had gone soft as cloth.
 
-[player_name] read. The page didn't write her name. It named a refusal grammar Bram had half-translated. Living keys could be refused. Sacrifice maps could be rewritten. It pointed at a second fracture pattern inland, without finishing the war into tidy martyrdom. It hummed with a frequency that answered her charm without owning her.
+"Sit down," she said. "You're making the room nervous."
 
-Her voice roughened on the Latin. Cassian's hand found her wrist. Heat leapt. Trust had never felt so much like reading forbidden ink in a bed that smelled like him.
+He laughed under his breath and sat on the end of the bed, carefully, as far from her as it allowed, which was not far. She sat at the head with her back against the wall and her knees drawn up, and smoothed the page flat on them, and read it to him.
 
-"Hospital dawn," Cassian murmured when she finished, his forehead nearly touching hers. "Means we braid a soft rebuild into what's still living. Gauze light, ward-lamps humming patience, the two of us answering what the page refused to finish. Cliff dawn means leave-or-stay weather on the stairs where Thorne's mark once bloomed, truth spoken where the fog can erase us or keep us. I walk either. I won't walk a third way, where we pretend reading aloud finished the wanting."
+She read it slowly, all of it, every line, out loud, in the candlelight, the way he'd asked. She didn't stop when her voice went thin. When she'd finished, she read it again.
 
-[player_name] traced the cream edge once more. The sacrifice still fogged at the edges. Isolde's invoice waited somewhere in ashwood. Cassian's sealed drawer stayed closed across the room. Tonight had brought the page's truth into shared air. It hadn't earned a finished martyrdom map.
+He didn't say anything for a while. Outside, the sea was moving against the cliff, long and slow, like breathing.
 
-The page's refusal grammar didn't absolve the Collegium. It didn't crown Thorne a prophet. It gave [player_name] a corridor for choosing with her eyes open.
+"Isolde's hand is on it," he said at last.
 
-"I'll choose," she whispered. "Hospital dawn, if we can braid a soft rebuild into what's still living. Or cliff dawn, if leave-or-stay is the cleaner weather. Either way, you stay in this as a man, not a handler's invoice." Cassian's mouth almost found hers, and stopped.
+"Isolde's hand is on everything." She looked at the page. "She had her eye on my mother's side before I ever sang a note in her hall. Before I knew there was anything to have an eye on. I came here thinking I'd found this place. It found me."
 
-Outside, the copper bells changed watch. She refused to invent confirmation where the page stopped. She refused to pretend reading aloud was a climax.
+"Does that change what you are?"
 
-Cassian's sealed drawer watched them from the wall. He didn't open it. She didn't ask, not tonight. The page between them was enough for now. Salt wind rattled the window.`,
-  textHot: `Cassian's bed smelled of blade oil and the unfinished almost of his mouth. Salt wind at the glass. [player_name] sat against the headboard with the cream page between them, Cassian half over her. Scorched leather discarded. His mouth close enough to ruin her, his heat banked on purpose. Her cracked charm pulsed between her breasts until her nipples tightened against the shift.
+"I don't know." She folded the page once. "It changes what I thought I was. I thought I was a net-mender from Sallow who got lucky at a trial. Now I'm a line in a book. I don't know what that is yet." She looked at him. "What do you think I am?"
 
-She read the living-key Latin while his thigh slotted between hers, careful not to crush the page. Her cunt answered the paper's honesty with a pulse she refused to tidy. Recognition without ownership. A refusal grammar. The sacrifice still fog.
+He thought about it. She liked that he did.
 
-"Aloud, so we don't invent belonging," she managed, her voice rough. His bare fingers found the wet edge of her underwear and kept time there. Stroke, stop, stroke. A man who understood want was the only ending Ashmere had earned yet.
+"I think you're the bravest person I've met in this school," he said. "I think you're twenty-two and you've been carrying a page about yourself close for days because you didn't want anyone else to tell you what it meant. I think you're stubborn as the cliff." He looked at his hands. "And I think if you walked out of Ashmere tomorrow and went home and mended nets for the rest of your life, you'd still be all of that. The book doesn't get to say."
 
-"Hospital dawn, and I fuck you slow after the stitch-light fades. Until you come with my name and this page's truth in the same breath," he said against her pulse. "Cliff dawn, and I keep you aching on the stairs. Leave or stay, spoken with my fingers still shiny from you."
+Her eyes stung. She looked down at the page so he wouldn't see, and he saw anyway.
 
-[player_name] arched into the almost. His mouth found her throat. His fingers found her clit and stopped just shy of enough. She cursed softly into the salt air. He smiled like a blade wrapped in care.
+"Can I sit closer?" he asked.
 
-She wanted to come with the Latin still in her mouth. She wanted his fingers inside her while the page crinkled against her sternum. She wanted the fucking deferred one more breath, because consequence mattered. And she wanted that deferral to hurt sweetly.
+"Yes."
 
-Cassian's thumb circled once, a filthy punctuation, then eased away and painted her lower lip with wet honesty. "Choose," he murmured. "A soft rebuild in the hospital, or leave-or-stay on the cliff. Your cunt already voted. Your mouth has to catch up."
+He moved up the bed until his shoulder was against hers and his back was against the wall beside her, and they sat like that, side by side, with the page on her knees and the candle burning down. She leaned her head on his shoulder. He let out a long breath.
 
-Nipples hard. Thighs trembling. His cock stayed hard against her hip, unanswered on purpose.
+"Can I kiss you?" she asked.
 
-She imagined gauze light while he fucked her carefully, after. Then cliff stairs and fog while he kept her dripping through leave-or-stay. Both fantasies left her empty now. She needed the emptiness. It meant she was still choosing.
+"Yes."
 
-"I'll pick," she whispered against his mouth, without taking the kiss fully. Cassian waited, like a man who would walk either dawn.`,
+She turned her face up and kissed him, slowly. He kissed her back the same way, as if there was all the time in the world and nothing on the cliff could touch them. When it ended, she kept her forehead against his.
+
+"I could go home," she said. "Back to Sallow. Let the book stay a book."
+
+"You could."
+
+"Would you come?"
+
+He was quiet a long time.
+
+"I don't know what I'd be, away from the cliff," he said. "I've been a Warden since I was old enough to hold a rope. But I'd want to find out, if you asked me." He put his arm round her. "Ask me at dawn. Not now. Now I just want to sit here."
+
+They sat there. The candle burned down. He told her, in a low voice, about his first winter on the line, and a gull that came to the watch-hut sill every morning for bread, and she told him about the harbor wall at Sallow in a north wind, the smell of tar and wet rope, nets drying on poles along the quay like gray sails. Sometime past midnight she fell asleep against him with the page in her hand, and he didn't move, and when she woke the window was gray.
+
+She woke because the alarm bells were ringing.
+
+Not the long peal of a break. Three short strokes, then silence, then three short again: Wardens down, bring the stretchers. Cassian was already up, pulling on his coat, his face sharp and awake.
+
+Feet on the stair outside. Somebody knocked hard on the next door down and shouted. Then her own door.
+
+"Rook?" It was Wenna Pike, out of breath, in her oilskins, with spray still in her hair. "They said you might be here. Sorry. Dunmore's hurt. They're bringing him up off the rocks to the infirmary. He's asking for you."
+
+Cassian looked at her.
+
+"Go," she said.
+
+"Come with me." He held out his hand. "Please. I want you there. Whatever happens after, I want you there."
+
+She looked at him, and at the gray window, and past it at the cliff, where the light was coming up over the sea and the ward-line was burning pale along the rocks. The page was still in her hand. Sallow was three days south, at the far end of the coast road, and the road began at the top of that cliff.`,
+  textHot: `He came at the ninth bell, the way he'd said, and knocked twice, softly, and she let him in.
+
+Her room was small. A bed under the window, a washstand, a chair with her coat on it, a candle on the sill. There was nowhere for a tall man to stand that wasn't in the way. Cassian stood in the middle of it anyway, in his shirtsleeves, with his watch coat over his arm, and looked at her as if he had walked a long way to get here. She was in her nightshirt with a shawl over it, and she felt his eyes on her bare ankles and her loose hair, and her skin warmed everywhere they went.
+
+"You've still got it," he said.
+
+"Yes."
+
+She took the page out from under her pillow. She had folded and unfolded it so many times that the creases had gone soft as cloth.
+
+"Sit down," she said. "You're making the room nervous."
+
+He laughed under his breath and sat on the end of the bed, carefully, as far from her as it allowed, which was not far. She sat at the head with her back against the wall and her knees drawn up, and smoothed the page flat on them, and read it to him.
+
+She read it slowly, all of it, every line, out loud, in the candlelight, the way he'd asked. She didn't stop when her voice went thin. When she'd finished, she read it again.
+
+He didn't say anything for a while. Outside, the sea was moving against the cliff, long and slow, like breathing.
+
+"Isolde's hand is on it," he said at last.
+
+"Isolde's hand is on everything." She looked at the page. "She had her eye on my mother's side before I ever sang a note in her hall. Before I knew there was anything to have an eye on. I came here thinking I'd found this place. It found me."
+
+"Does that change what you are?"
+
+"I don't know." She folded the page once. "It changes what I thought I was. I thought I was a net-mender from Sallow who got lucky at a trial. Now I'm a line in a book. I don't know what that is yet." She looked at him. "What do you think I am?"
+
+He thought about it. She liked that he did.
+
+"I think you're the bravest person I've met in this school," he said. "I think you're twenty-two and you've been carrying a page about yourself close for days because you didn't want anyone else to tell you what it meant. I think you're stubborn as the cliff." He looked at his hands. "And I think if you walked out of Ashmere tomorrow and went home and mended nets for the rest of your life, you'd still be all of that. The book doesn't get to say."
+
+Her eyes stung. She looked down at the page so he wouldn't see, and he saw anyway.
+
+"Can I sit closer?" he asked.
+
+"Yes."
+
+He moved up the bed until his shoulder was against hers, warm through the thin linen, and his back was against the wall beside her, and they sat like that, side by side, with the page on her knees and the candle burning down. She leaned her head on his shoulder. He let out a long breath.
+
+"Can I kiss you?" she asked.
+
+"Yes."
+
+She turned her face up and kissed him, slowly. His mouth was warm and soft and opened under hers. He kissed her back the same way, unhurried, his hand coming up to cradle her jaw, as if there was all the time in the world and nothing on the cliff could touch them. When it ended, she kept her forehead against his, breathing him in.
+
+"Can I lie down with you?" he asked, very low. "Just to hold you."
+
+"Yes."
+
+They slid down together under the blanket, still half dressed, and he gathered her against his chest, and she fitted herself to him from her shoulder to her knee. His heart was going under her ear. Her body had gone soft and heavy and warm all through, and every place he touched hummed.
+
+"Can I kiss you again?" she whispered.
+
+"Yes."
+
+She kissed him for a long time in the candlelight, slow and deep, his hand moving in slow circles on her back through the linen, until she was breathless and aching and smiling against his mouth.
+
+"I could go home," she said. "Back to Sallow. Let the book stay a book."
+
+"You could."
+
+"Would you come?"
+
+He was quiet a long time.
+
+"I don't know what I'd be, away from the cliff," he said. "I've been a Warden since I was old enough to hold a rope. But I'd want to find out, if you asked me." "Can I?" he murmured, and she said "Yes," and he drew her closer. "Ask me at dawn. Not now. Now I just want to sit here."
+
+They sat there. The candle burned down. He told her, in a low voice, about his first winter on the line, and a gull that came to the watch-hut sill every morning for bread, and she told him about the harbor wall at Sallow in a north wind, the smell of tar and wet rope, nets drying on poles along the quay like gray sails. Sometime past midnight she fell asleep in his arms, warm to her toes, with the page in her hand, and he didn't move, and when she woke the window was gray.
+
+She woke because the alarm bells were ringing.
+
+Not the long peal of a break. Three short strokes, then silence, then three short again: Wardens down, bring the stretchers. Cassian was already up, pulling on his coat, his face sharp and awake.
+
+Feet on the stair outside. Somebody knocked hard on the next door down and shouted. Then her own door.
+
+"Rook?" It was Wenna Pike, out of breath, in her oilskins, with spray still in her hair. "They said you might be here. Sorry. Dunmore's hurt. They're bringing him up off the rocks to the infirmary. He's asking for you."
+
+Cassian looked at her.
+
+"Go," she said.
+
+"Come with me." He held out his hand. "Please. I want you there. Whatever happens after, I want you there."
+
+She looked at him, and at the gray window, and past it at the cliff, where the light was coming up over the sea and the ward-line was burning pale along the rocks. The page was still in her hand. Sallow was three days south, at the far end of the coast road, and the road began at the top of that cliff.`,
   choices: [
-    { id: "scene9g", text: "Hospital dawn: Cassian and her future", textHot: "Hospital dawn: Cassian and her future — soft rebuild with his mouth still on your pulse" },
-    { id: "scene9h", text: "Cliff dawn: leave Ashmere or stay", textHot: "Cliff dawn: leave Ashmere or stay with his fingers still unfinished on you" }
+    { id: "scene9g", text: "Go with Cassian to the infirmary", textHot: "Go with Cassian to the infirmary, still warm from his arms" },
+    { id: "scene9h", text: "Climb to the cliff top at dawn and look at the road home", textHot: "Climb to the cliff at dawn with his kiss still on your mouth" }
   ]
 };

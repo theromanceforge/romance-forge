@@ -2,52 +2,124 @@ export default {
   id: "scene8d",
   layer: 8,
   title: "Ash in the Bowl",
-  text: `The kitchen in the lower residential wards smelled like mercy and cowardice wearing the same coat. A copper bowl held the last ash of the cream page [player_name] had chosen to burn rather than read into another throat. Smoke thinned toward a salt-streaked window.
+  text: `The stove door was hot enough that she had to open it with her sleeve over her hand.
 
-Cassian Rook stood at the tap, his cracked knuckles damp, his scorched leather jacket open. His face was unreadable, the way of men who had burned worse things and still refused to narrate them.
+Inside, the coals were low and red, and the heat came out at her face in a soft dry rush. She stood in front of it with the road-log page in her other hand, the plain hurried writing of a Warden twenty-four years dead or retired, the woman singing on the Sallow wall, *not to follow*, *Seen. I.V.*
 
-"Page burned," he said, his voice low. "Mercy, or cowardice. Both can be true. Neither invents a finished sacrifice out of ash. Neither settles Thorne."
+Cassian was a step behind her. He hadn't said a word since she'd walked to the stove.
 
-[player_name]'s cracked charm ticked cooler without the page's frequency near it. Recognition without ownership had become absence without verdict. Bram's refusal grammar survived only in her memory now. Isolde would smell smoke eventually. Maris would ask.
+"Keep it," she said, without turning round, "and somebody finds it. Isolde will want it back. The masters will want it. Somebody at Greyhythe will want it. And they'll all go down the coast road to Sallow and knock on my mother's door and ask her to sing for them."
 
-"A quiet deal means we wake beside smoke and a handler who held the bowl," Cassian said. "The file kept dark, where Isolde can't soften it. Us, living with what the fire kept private. Cliff dawn means we walk the stairs where a mark once bloomed, and ask whether leaving or staying is the cleaner burn. Both remember what you lit."
+"Yes," Cassian said. "Probably."
 
-She tasted smoke at the back of her throat. Attraction sharpened around the ruin. The bowl cooled. Ashmere's rain kept time on the glass.
+"She's forty-four. She mends nets. She sings to the boats when the men are out, because her mother did, and she doesn't know why the lamps burn steadier when she does it. She's never known." [player_name] looked at the page. "Somebody made up their mind, twenty-four years ago, to let her not know. To let her have a life. Isolde did that. I've been hating her for it for two days, and it's the kindest thing in this whole school."
 
-Salt wind. Copper bells far above. His gloves laid beside the sink. The burning had brought mercy-or-cowardice into the room. It hadn't earned a full map.
+She put the page into the stove.
 
-She thought of Isolde's ashwood invoice, of the dual-consent bowls, of Cassian nearly following Thorne. It wasn't an ending.
+It caught at once. The edge went brown and then black and then curled up bright, and the Warden's hurried words went one by one, *coach road*, *harbor wall*, *Penhale*, until there was only *Seen* left in Isolde's ink, and then that went too, and the whole sheet was a gray ghost of itself on the coals, and then nothing.
 
-"A quiet deal, if sealing parts of what remains keeps us human," she said carefully. "Cliff dawn, if leave-or-stay is the weather ash deserves. Eyes open. My throat is still mine until I spend it."
+She shut the stove door. Her hand was shaking. She watched the red light round the edge of the iron for a while, as if the page might change its mind and come back out, and of course it didn't. There was a smell of scorched paper in the air, faint and sour. In an hour it would be gone too.
 
-Cassian's mouth flicked, a blade in velvet. "I stay human either way. Or I become the clearance fear Isolde is already drafting."
+"Mercy," she said. "That's what I'm telling myself."
 
-Bram's shelves would notice the missing page by scent, if not by the gap. The bowl ticked from heat to cool. Want hummed under the smoke.
+"And what are you afraid it is?"
 
-Cassian didn't open his sealed drawer to match her fire. She loved him a little for that refusal. She hated how love under this pressure felt like another spell with teeth.
+"Cowardice." She turned round. "I didn't do it for her. Not only. I did it because if nobody ever proves my mother sang, then nobody can say for certain what I am, and I can go on being a candidate who got lucky. I'm twenty-two. I'm not ready to be a line in a book." Her voice cracked. "That's the truth. It's half mercy and half running away, and I can't tell which half is bigger."
 
-Outside, the copper bells changed watch. The quiet deal, or the cliff at dawn.`,
-  textHot: `The kitchen still ticked heat from the bowl when Cassian boxed [player_name] against the counter. Smoke thinned. Ash settled like a small, obedient funeral for paper.
+Cassian came and stood in front of her. He didn't touch her. He looked at her steadily.
 
-His hand shoved into her breeches without ceremony. Two fingers found her shamefully slick from watching the paper die, and he fucked the choice into her with kitchen patience. Thumb on her clit. Mouth at her ear. Scorched leather creaking.
+"Most things anybody does are like that," he said. "Half and half. Thorne went up that tower half to save the coast and half because he couldn't stand being used one more day. I carried his lantern half out of duty and half because I was too frightened to say no." He paused. "You burned a page so your mother can keep mending nets. If some of it's fear, that doesn't make the rest of it less true."
 
-"A quiet deal, and I make you come against this counter with ash on your tongue. Until soft darkness feels like something you chose," he growled. "Cliff dawn, and I walk you to the stairs still dripping. Leave or stay, spoken while my fingers smell like your cunt and burnt paper."
+Somewhere below them a door banged, and the wind found the chimney and moaned in it, and the stove ticked as the iron cooled. She thought of the Warden who had written the page, standing on a dark road with his lamp, hearing a young woman sing over the water and knowing exactly what it meant. He had written it down because that was his job. Then he'd been told to forget it, and he had. She wondered whether he had ever gone back to Sallow to listen.
 
-[player_name] came close and was denied. Cassian eased out and painted her lower lip with a wet thumb, his eyes wrecked and careful. He waited. The bowl cooled.
+The door opened behind him.
 
-Nipples hard under her shirt. Her charm cooler without the page. Want louder because of the absence.
+Bram Kestrel came in, out of breath, his spectacles fogged from the cold stair. He looked at the stove. He looked at her face. He took his spectacles off and wiped them slowly on his shirt.
 
-His cock was hard against her hip through wool, honest and banked, while ash ghosted her tongue. Denial on purpose. She hated it. She needed it.
+"The Headmistress sent me," he said. "For the page. She's found out it's gone from the road-logs. She wants it back tonight." He put his spectacles on again. "I'll tell her it's burned."
 
-"Choose," Cassian murmured, kissing her jaw without taking her mouth. "The quiet deal, seals as a sheath. Or leave-or-stay on the cliff. Your cunt already knows the cost. Your mouth has to invoice it."
+"I'll tell her," [player_name] said.
 
-Salt wind fretted the window. Copper bells tasted fracture far above.
+"She'll be angry."
 
-She imagined coming against the counter. Then she imagined the cliff stairs and fog, with his fingers still shiny. Both left her empty now. Empty meant choosing.
+"She'll be relieved," Cassian said quietly. "She's been carrying it for twenty-four years."
 
-[player_name] nodded against his mouth without taking the kiss fully. Ash. Salt. Blade oil. Cassian waited like a man who would hold the bowl again if asked. He still refused to pretend mercy and cowardice couldn't wear the same coat.`,
+Bram looked between them. Then he sat down on the nearest bench, heavily, like a man whose legs had given notice.
+
+"She's offering a deal," he said. "I wasn't to tell you till I had the page in my hand. But it's ash, so." He rubbed his face. "She'll seal the road-logs from that year. Seal your trial measures. Seal the parish returns from Sallow. Every scrap that points down the coast to your mother's door, locked in her drawer under her own seal, the way she sealed Thorne's file. Nobody reads them for a hundred years. In return she wants your word, given to her face, that you'll stand at the north tower door on the spring tide when she asks."
+
+"And if I don't give it?"
+
+"Then she seals nothing," Bram said. "And sooner or later somebody goes down the coast road with a question."
+
+[player_name] stood with her back to the warm stove. Through the window behind Bram, the sky had begun to go gray at the edge of the sea. Dawn was coming up over the cliff. Somewhere at the top of that cliff the coast road began, and three days down it a woman was asleep in a house on a harbor wall, who had sung to the boats all her life and never known why the lamps burned steady.
+
+She could feel the heat of the stove through her coat. The page was gone. Nothing would bring it back.
+
+Cassian stood in front of her and waited, the way he always did, as if whatever she said next would be the right thing simply because she'd said it.`,
+  textHot: `The stove door was hot enough that she had to open it with her sleeve over her hand.
+
+Inside, the coals were low and red, and the heat came out at her face in a soft dry rush, and went down her collar and over her collarbones and made her skin prickle under her shirt. She stood in front of it with the road-log page in her other hand, the plain hurried writing of a Warden twenty-four years dead or retired, the woman singing on the Sallow wall, *not to follow*, *Seen. I.V.*
+
+Cassian was a step behind her. She could feel exactly where he stood, a second warmth at her back to answer the stove's at her front. He hadn't said a word since she'd walked to the stove.
+
+"Keep it," she said, without turning round, "and somebody finds it. Isolde will want it back. The masters will want it. Somebody at Greyhythe will want it. And they'll all go down the coast road to Sallow and knock on my mother's door and ask her to sing for them."
+
+"Yes," Cassian said. "Probably."
+
+"She's forty-four. She mends nets. She sings to the boats when the men are out, because her mother did, and she doesn't know why the lamps burn steadier when she does it. She's never known." [player_name] looked at the page. "Somebody made up their mind, twenty-four years ago, to let her not know. To let her have a life. Isolde did that. I've been hating her for it for two days, and it's the kindest thing in this whole school."
+
+She put the page into the stove.
+
+It caught at once. The edge went brown and then black and then curled up bright, and the Warden's hurried words went one by one, *coach road*, *harbor wall*, *Penhale*, until there was only *Seen* left in Isolde's ink, and then that went too, and the whole sheet was a gray ghost of itself on the coals, and then nothing.
+
+She shut the stove door. Her hand was shaking. She watched the red light round the edge of the iron for a while, as if the page might change its mind and come back out, and of course it didn't. There was a smell of scorched paper in the air, faint and sour. In an hour it would be gone too.
+
+"Mercy," she said. "That's what I'm telling myself."
+
+"And what are you afraid it is?"
+
+"Cowardice." She turned round. "I didn't do it for her. Not only. I did it because if nobody ever proves my mother sang, then nobody can say for certain what I am, and I can go on being a candidate who got lucky. I'm twenty-two. I'm not ready to be a line in a book." Her voice cracked. "That's the truth. It's half mercy and half running away, and I can't tell which half is bigger."
+
+Cassian came and stood in front of her. He looked at her steadily.
+
+"Can I hold your hands?" he asked. "They're shaking."
+
+"Yes."
+
+He took both of them in his, and held them still against his chest, and she felt his heart under her knuckles, slow and sure, and her own slowed to match it.
+
+"Most things anybody does are like that," he said. "Half and half. Thorne went up that tower half to save the coast and half because he couldn't stand being used one more day. I carried his lantern half out of duty and half because I was too frightened to say no." He paused. "You burned a page so your mother can keep mending nets. If some of it's fear, that doesn't make the rest of it less true."
+
+Somewhere below them a door banged, and the wind found the chimney and moaned in it, and the stove ticked as the iron cooled. She thought of the Warden who had written the page, standing on a dark road with his lamp, hearing a young woman sing over the water and knowing exactly what it meant. He had written it down because that was his job. Then he'd been told to forget it, and he had. She wondered whether he had ever gone back to Sallow to listen.
+
+The door opened behind him.
+
+Bram Kestrel came in, out of breath, his spectacles fogged from the cold stair. He looked at the stove. He looked at her face. He took his spectacles off and wiped them slowly on his shirt.
+
+"The Headmistress sent me," he said. "For the page. She's found out it's gone from the road-logs. She wants it back tonight." He put his spectacles on again. "I'll tell her it's burned."
+
+"I'll tell her," [player_name] said.
+
+"She'll be angry."
+
+"She'll be relieved," Cassian said quietly. "She's been carrying it for twenty-four years."
+
+Bram looked between them. Then he sat down on the nearest bench, heavily, like a man whose legs had given notice.
+
+"She's offering a deal," he said. "I wasn't to tell you till I had the page in my hand. But it's ash, so." He rubbed his face. "She'll seal the road-logs from that year. Seal your trial measures. Seal the parish returns from Sallow. Every scrap that points down the coast to your mother's door, locked in her drawer under her own seal, the way she sealed Thorne's file. Nobody reads them for a hundred years. In return she wants your word, given to her face, that you'll stand at the north tower door on the spring tide when she asks."
+
+"And if I don't give it?"
+
+"Then she seals nothing," Bram said. "And sooner or later somebody goes down the coast road with a question."
+
+[player_name] stood with her back to the warm stove. Through the window behind Bram, the sky had begun to go gray at the edge of the sea. Dawn was coming up over the cliff. Somewhere at the top of that cliff the coast road began, and three days down it a woman was asleep in a house on a harbor wall, who had sung to the boats all her life and never known why the lamps burned steady.
+
+She could feel the heat of the stove through her coat. The page was gone. Nothing would bring it back.
+
+Her hands were still warm from his. Cassian stood in front of her and waited, the way he always did, as if whatever she said next would be the right thing simply because she'd said it.`,
   choices: [
-    { id: "scene9d", text: "Quiet deal: seal parts of the living-key file", textHot: "Quiet deal: seal parts of the living-key file with ash still on your tongue" },
-    { id: "scene9h", text: "Cliff dawn: leave Ashmere or stay", textHot: "Cliff dawn: leave Ashmere or stay still dripping from his kitchen hands" }
+    { id: "scene9d", text: "Take Isolde's deal and let her seal the papers", textHot: "Take the deal with his warmth still in your hands" },
+    { id: "scene9h", text: "Walk up to the cliff top at dawn", textHot: "Walk up to the cliff at dawn, your hands still warm from his" }
   ]
 };
