@@ -64,14 +64,14 @@ L4→L5 is 1:1 (8×2=16): 4a→5a/5b … 4h→5o/5p
 ## Layer 5
 
 - **`scene5a`** — Isolde’s office: cooperate fully or lose Ashmere access
-- **`scene5b`** — Cassian’s quarters: off-record honesty after Isolde
-- **`scene5c`** — Counsel present: controlled drip of the frequency truth
-- **`scene5d`** — No counsel: raw admission that her song matches Thorne’s
-- **`scene5e`** — Rain kiss unfinished — ward-tape between them on the cliff
-- **`scene5f`** — Bram calls: hymn fragment says living keys can be *refused* — still not the full sacrifice map
-- **`scene5g`** — Partial hymn — she confronts Isolde alone while the dark past the sea still contested
-- **`scene5h`** — Partial hymn — she brings Cassian to Isolde’s door; dread/hope unresolved
-- **`scene5i`** — Soft net: Cassian surveils Maris instead of charging her
+- **`scene5a`** — Isolde’s office: full cooperation buys the bottom drawer at dusk, with Cassian as witness
+- **`scene5b`** — Cassian’s quarters: she tells him everything off the record; he tells her about the village and shows the ward-break map
+- **`scene5c`** — Counsel present: she gives Isolde small parts; Isolde sets a month; Cassian asks her to see his map tonight
+- **`scene5d`** — No counsel: she tells Isolde plainly her song matches Thorne’s; the recording slate waits for tomorrow
+- **`scene5e`** — The taped crack: they talk beside the ward-tape; Isolde wants her on record at the third bell
+- **`scene5f`** — Bram’s fragment says a living key can refuse, where the first key was sung: the north bell-tower
+- **`scene5g`** — Alone with Isolde: she learns the measure is a bell in the shut north tower that rings for the line
+- **`scene5h`** — Isolde’s door: Isolde turns on Cassian’s sealed file; he tells her to go to the tower while he takes the chair
 - **`scene5j`** — Soft net breaks — Maris burns a letter with Thorne’s seal
 - **`scene5k`** — Tip to Maris: guilt spiral; Cassian senses the leak
 - **`scene5l`** — Tip fallout: Cassian confronts her about obstruction
@@ -161,7 +161,7 @@ L9→L10: 16 arrows onto 10 endings (some shared).
 - **`scene10e`** — Warden’s Reckoning — she leads the public remaking of the school
 - **`scene10f`** — Thorne Bargained — costly truce; the dark held under supervised truth
 - **`scene10g`** — Thorne Buried — full justice; Ashmere cut clean of his song
-- **`scene10h`** — Open Secret — The coast knows the living-key cost; they endure the noise together
+- **`scene10h`** — Open Secret — the whole coast learns what the living key costs, and they bear it together
 - **`scene10i`** — Quiet Resealed — parts reburied; bittersweet cost; wards hold thin
 - **`scene10j`** — Bittersweet Cliff — anniversary unfinished promise in sea fog
 

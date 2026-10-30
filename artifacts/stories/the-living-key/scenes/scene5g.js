@@ -2,36 +2,134 @@ export default {
   id: "scene5g",
   layer: 5,
   title: "Alone with Isolde",
-  text: `[player_name] went to Isolde Vane alone, with Bram's partial hymn folded against her cracked charm. Cassian Rook had wanted to come. She had refused his company the way she had refused the kiss on the cliff. Armor as strategy.
+  text: `She went up the east tower alone, with Bram's copy of the burned hymn folded inside her shirt.
 
-The Headmistress's office smelled of ashwood, and salt wind worked at the leaded glass. Far below, the practice yards glowed with blue bruises. The copper bells tasted fracture overhead.
+She had left Cassian at the foot of the archive stair. He hadn't argued. He'd only looked at her for a long moment, the way he had on the landing when she said no, and then nodded once and stepped aside. She could still feel that look between her shoulder blades all the way up.
 
-"You bring paper without your handler," Isolde observed. "How mature. Or how lonely."
+Isolde's door was open. The Headmistress sat at the ashwood desk with a single lamp lit and the sea gone dark in the windows behind her. She didn't look surprised.
 
-"Living keys can be refused," [player_name] said, and laid the fragment on the desk. "The cost clause is missing. The full sacrifice map is absent. You won't seal me as key on half a hymn. Not while Calderyn's wards thin and Thorne's aim stays a mystery."
+"Candidate. Bram sent word you might come." She laid down her pen. "Alone, I see."
 
-Isolde's smile was thin as old parchment. She didn't deny the burned candidates. She tapped the brass dual-consent key, still waiting for its dusk. "Refusal without cost is a novice's theology. You confront me alone because Rook's mouth makes you soft. Soft Wardens die inland first."
+"Alone."
 
-Want still ached from the refused kiss. Her body hadn't forgiven the solitude. "I confront you alone because the truth shouldn't need his body as witness," she said. "There's a bell-tower lead. Drowned copper beyond the fog. I can take it with him before dawn. Or alone, if partnership is another collar."
+"Sit."
 
-"Choose your collar carefully," Isolde said. "Access remains while you hunt. Bring back evidence or bring back obedience. The Unmade does not care which."
+[player_name] didn't. Her legs were shaking from the climb and from something worse, and she wouldn't give Isolde the sight of her sinking into that chair. She took the folded paper out and laid it on the desk, turned so Isolde could read it. Bram's careful copy of the burned page, the gaps marked with dashes where the ash had eaten the words.
 
-She was dismissed into corridor rain-scent. [player_name] felt Cassian waiting two turns down, though she'd barred him from the office. The bell-tower with Cassian before dawn. Or alone, into whatever copper the fog was hiding, without his hands.`,
-  textHot: `[player_name] confronted Isolde alone. She carried Bram's partial hymn and a body that still ached from refusing Cassian's mouth on the cliff.
+Blood that carries the note runs in families. Not every heir ... is known. Some are found late, by the stone ... the one who holds the measure knows them.
 
-Solitude as armor. Also as punishment. Her cunt still remembered his thigh between hers in the rain. Her nipples were still tight with unfinished want. Isolde's ashwood office smelled of power and salt.
+Isolde read it. Her face didn't change. She read it again.
 
-"Living keys can be refused," [player_name] said, her voice rough. "The cost is missing. The map is incomplete. No seal on half a hymn."
+"Where did Bram find this?"
 
-Isolde's thin smile stroked her like a rival's. "You came without Rook because his mouth makes you soft."
+"Behind his grate. Burned, mostly. He thinks an earlier Headmistress did it."
 
-"I came alone so you'd hear the hymn, not our heat," [player_name] lied. She felt the lie slick between her thighs. Cassian's absence was a physical bruise.
+"He's right. Headmistress Corwen, ninety years ago. She was very thorough with fire." Isolde pushed the paper back across the desk with one finger. "What do you want, Candidate?"
 
-"Bell-tower evidence or obedience," Isolde said. "Access while you hunt."
+"I want to know what the measure is. And I want to know if you hold it."
 
-In the corridor, Cassian caught her wrist anyway. Glove on her pulse. The shock went to her clit. His eyes were dark from being barred. "Going alone to Isolde was brave. Going alone into the tower is a different fuck entirely. With me before dawn, or without. Say it while I can still taste rain on you."`,
+The fire in the grate settled. Outside, wind moved against the leaded glass.
+
+"Yes," Isolde said. "I hold it."
+
+[player_name] hadn't expected her to say it. She stood very still.
+
+"Every Headmistress has, since the sealing," Isolde said. "It's not a mystery. The first Wardens sang their own blood into the outer ward. Their song is in the wall. Their sons and daughters carry it, and their grandsons and granddaughters, thinned out, scattered down the coast. Most of them never know. Most of them grow up and become millers and sailors and never sing a note." She folded her hands. "But the wall knows them. And when the wall thins, it reaches for them. That's what happened to you on the terrace. Not Thorne. The wall."
+
+"Thorne's note came up through the stone."
+
+"Yes. Because Thorne is of the line too. So are you. That's why his note fit yours." Isolde's voice was patient, as if explaining sums to a slow student. "The measure is how we find you. There's a bell in the north tower, at the very top, on the floor that's been shut for sixty years. It was cast with the first Wardens' blood in the bronze. It rings for the line. Only for the line. When a new heir sings near enough to the wall, it rings. It rang the night of your trial."
+
+[player_name] remembered the bells screaming. Every one of them, all at once. One of them, it seemed, had been screaming her name.
+
+"Why is the floor shut?"
+
+"Because the bell is the most dangerous thing in Ashmere." Isolde's eyes held hers. "Anyone of the line who stands under it and sings can call the wall. Strengthen it, or open it. Thorne knew that. He tried, the year he left. We stopped him on the stair." She paused. "I've kept that floor shut ever since. I've kept the list of names it rang for in a ledger nobody else reads. And I've done what had to be done with them, to keep the wall standing."
+
+The way she said it made [player_name]'s skin go cold. She thought of the sealing ring, the silver inlay, the needle, the gold light going dark. She thought of other candidates on other mornings, with no one to put a boot on the ring.
+
+"What had to be done."
+
+"You've seen the sealing ring," Isolde said quietly. "You know."
+
+They looked at each other across the desk. The lamp hissed.
+
+"You'll want to see the bell," Isolde said. "Everyone does. I'm telling you now, as plainly as I can: don't. If you stand under that bell and Thorne's note comes up in you the way it did on the terrace, I don't know what will happen. Nobody else alive does." She took up her pen again. "Go to bed, Candidate. Come back in the morning, and we'll talk about what you're going to do for the wall."
+
+[player_name] went down the tower stair in the dark.
+
+At the bottom she stopped. Across the courtyard, the north tower rose black against a sky just starting to thin toward gray. Somewhere at the top of it, behind a shut door, a bell that knew her blood hung in the dark and waited.
+
+Dawn was perhaps two hours off. The stair would be empty. The door would be locked, and she didn't know if she could open it.
+
+Cassian could. He had keys to half the school, and he'd been up that tower a hundred times for the alarms. He'd said he would stand beside her. She remembered his face on the landing when she said no, the way he'd taken it without a word. She remembered Bram saying Isolde would use his sealed file the moment he stood in the wrong room.
+
+The north tower stood across the courtyard. His window, on the instructors' wing, was dark.`,
+  textHot: `She went up the east tower alone, with Bram's copy of the burned hymn folded inside her shirt.
+
+She had left Cassian at the foot of the archive stair. He hadn't argued. He'd only looked at her for a long moment, the way he had on the landing when she said no, and then nodded once and stepped aside. She could still feel that look between her shoulder blades all the way up, warm as a hand. Her own no still sat in her mouth. Her body hadn't agreed with it. It ached for him in a low, steady way that the cold stair did nothing to cool.
+
+Isolde's door was open. The Headmistress sat at the ashwood desk with a single lamp lit and the sea gone dark in the windows behind her. She didn't look surprised.
+
+"Candidate. Bram sent word you might come." She laid down her pen. "Alone, I see."
+
+"Alone."
+
+"Sit."
+
+[player_name] didn't. Her legs were shaking from the climb and from something worse, and she wouldn't give Isolde the sight of her sinking into that chair. She took the folded paper out and laid it on the desk, turned so Isolde could read it. Bram's careful copy of the burned page, the gaps marked with dashes where the ash had eaten the words.
+
+Blood that carries the note runs in families. Not every heir ... is known. Some are found late, by the stone ... the one who holds the measure knows them.
+
+Isolde read it. Her face didn't change. She read it again.
+
+"Where did Bram find this?"
+
+"Behind his grate. Burned, mostly. He thinks an earlier Headmistress did it."
+
+"He's right. Headmistress Corwen, ninety years ago. She was very thorough with fire." Isolde pushed the paper back across the desk with one finger. "What do you want, Candidate?"
+
+"I want to know what the measure is. And I want to know if you hold it."
+
+The fire in the grate settled. Outside, wind moved against the leaded glass.
+
+"Yes," Isolde said. "I hold it."
+
+[player_name] hadn't expected her to say it. She stood very still while her heart slammed.
+
+"Every Headmistress has, since the sealing," Isolde said. "It's not a mystery. The first Wardens sang their own blood into the outer ward. Their song is in the wall. Their sons and daughters carry it, and their grandsons and granddaughters, thinned out, scattered down the coast. Most of them never know. Most of them grow up and become millers and sailors and never sing a note." She folded her hands. "But the wall knows them. And when the wall thins, it reaches for them. That's what happened to you on the terrace. Not Thorne. The wall."
+
+"Thorne's note came up through the stone."
+
+"Yes. Because Thorne is of the line too. So are you. That's why his note fit yours." Isolde's voice was patient, as if explaining sums to a slow student. "The measure is how we find you. There's a bell in the north tower, at the very top, on the floor that's been shut for sixty years. It was cast with the first Wardens' blood in the bronze. It rings for the line. Only for the line. When a new heir sings near enough to the wall, it rings. It rang the night of your trial."
+
+[player_name] remembered the bells screaming. Every one of them, all at once. One of them, it seemed, had been screaming her name. The memory went through her body like a shudder, from her scalp down to her heels.
+
+"Why is the floor shut?"
+
+"Because the bell is the most dangerous thing in Ashmere." Isolde's eyes held hers. "Anyone of the line who stands under it and sings can call the wall. Strengthen it, or open it. Thorne knew that. He tried, the year he left. We stopped him on the stair." She paused. "I've kept that floor shut ever since. I've kept the list of names it rang for in a ledger nobody else reads. And I've done what had to be done with them, to keep the wall standing."
+
+The way she said it made [player_name]'s skin go cold. She thought of the sealing ring, the silver inlay, the needle, the gold light going dark. She thought of other candidates on other mornings, with no one to put a boot on the ring.
+
+"What had to be done."
+
+"You've seen the sealing ring," Isolde said quietly. "You know."
+
+They looked at each other across the desk. The lamp hissed.
+
+"You'll want to see the bell," Isolde said. "Everyone does. I'm telling you now, as plainly as I can: don't. If you stand under that bell and Thorne's note comes up in you the way it did on the terrace, I don't know what will happen. Nobody else alive does." She took up her pen again. "Go to bed, Candidate. Come back in the morning, and we'll talk about what you're going to do for the wall."
+
+[player_name] went down the tower stair in the dark with her hands cold and her face burning.
+
+At the bottom she stopped. Across the courtyard, the north tower rose black against a sky just starting to thin toward gray. Somewhere at the top of it, behind a shut door, a bell that knew her blood hung in the dark and waited.
+
+Dawn was perhaps two hours off. The stair would be empty. The door would be locked, and she didn't know if she could open it.
+
+Cassian could. He had keys to half the school, and he'd been up that tower a hundred times for the alarms. He'd said he would stand beside her. She remembered his face on the landing when she said no, the way he'd taken it without a word, and how close his mouth had been before she spoke. Her lips tingled with it now, in the cold courtyard. She wanted his warmth at her back on that black stair. She wanted it badly enough to distrust it. She remembered Bram saying Isolde would use his sealed file the moment he stood in the wrong room.
+
+The north tower stood across the courtyard. His window, on the instructors' wing, was dark.`,
   choices: [
-    { id: "scene6g", text: "Bell-tower lead with Cassian before dawn", textHot: "Bell-tower with Cassian before dawn — stop punishing yourself with solitude" },
-    { id: "scene6h", text: "Bell-tower lead alone — she finds copper blood-rust and a cracked charm twin", textHot: "Bell-tower alone — take the ache into copper rust without his hands" }
+    { id: "scene6g", text: "Wake Cassian and climb the north tower together", textHot: "Wake Cassian and take his warmth up the dark stair" },
+    { id: "scene6h", text: "Climb the north tower alone before dawn", textHot: "Climb the tower alone, the ache for him still in you" }
   ]
 };

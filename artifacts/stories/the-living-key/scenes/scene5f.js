@@ -2,34 +2,152 @@ export default {
   id: "scene5f",
   layer: 5,
   title: "Refusal in the Hymn",
-  text: `Archivist Bram Kestrel found them in the lower stacks, where the forbidden shelves breathed dust and copper. Rain hadn't reached here. Ozone had.
+  text: `Bram was waiting for them at the archive grate with a lamp in one hand and his spectacles pushed up into his thin gray hair.
 
-[player_name]'s cracked charm ticked. Cassian Rook stood at her shoulder, smelling of cliff rain and the unfinished kiss, his practice gloves dark with water.
+"You took your time," he said. "Come in. Wipe your boots. Rook, don't touch anything."
 
-Bram's hands shook as he laid a hymn fragment on the reading slate. It was half-translated. The edges were burned, as if someone had tried to erase refusal from history.
+"I never touch anything."
 
-"Living keys can be refused," Bram whispered. "The word is archaic. The cost clause is missing. This is not the full sacrifice map. Don't thank me as if I'd handed you a door without a cliff behind it."
+"You touched the map case in the spring and I'm still finding sand in it." Bram peered at the two of them over the lamp: her wet hair, the grit on Cassian's knees, the strip of gray ward-tape still caught on his cuff. "You both look like you've been arguing with the weather and lost."
 
-[player_name] read the line twice. Refusal. Power that could stay in a body instead of Isolde's wall. Hope spiked, dangerous. Then fear followed. Isolde's ledger didn't love refused keys. And Thorne's frequency in the stone gave no hint whether refusal fed him or starved him.
+"The cliff cracked," Cassian said.
 
-"Who else knows?" Cassian asked, soft absolute.
+"I heard. Half the archive heard. The inkwells jumped."
 
-"Maris suspects. Isolde suspects everyone. Now you two." Bram swallowed. "If you record a raw admission of the match after this, the Collegium may treat refusal as obstruction. If you take the drowned bell-tower lead before dawn, you may find copper evidence that makes refusal look like prophecy. I'm an archivist. I'm not your conscience."
+He led them past the public stacks, through the copper grate and down a short stair into a low room that smelled of dust, lamp smoke and old glue. Shelves ran floor to ceiling. In the middle stood a reading table with a single book on it, open, its pages weighted with smooth gray stones.
 
-He left them with the slate and the smell of burned hymn edges. Cassian's hand settled at the small of [player_name]'s back. Asking.
+"This came up from the deep shelves last week," Bram said. "It's a commonplace book. One of the first Wardens kept it, a woman called Hesper Lane. Recipes for ink, bits of songs, gossip, complaints about the food. Most of it's nothing." He set the lamp down. "Except this."
 
-"Refuse," he said quietly, "and you still have to survive the people who need you not to. Take the bell-tower with me before dawn. Or put the raw match on record and burn the soft exits. Either way, I stay in your war. I won't force either."
+He turned the book gently toward [player_name] and pointed.
 
-Salt wind found the stack stair. The copper bells rang wrong above. Want hummed under the fragment's hope like a second unfinished sentence.`,
-  textHot: `Bram's fragment should have cooled [player_name]. Living keys can be refused. It heated her instead. Refusal as consent's twin. Power that could stay in her body instead of Isolde's wall.
+The handwriting was small and cramped and faded brown. It took her a moment to make it out.
 
-Cassian watched her lips shape the words. He looked like he wanted to kiss the hymn off her tongue. His hand settled low on her back, fingers spanning toward the curve of her ass without apology. He still smelled of scorched leather and cliff rain from the taped kiss.
+The key that is named may unname itself. If she will not be the lock, let her sing so where the first was sung, and the stone will hear her no.
 
-"Refuse," he said softly, "and you still survive the people who need you not to." His thigh pressed hers. Hard. Honest. "Bell-tower before dawn with me. Or admit it raw on record and burn the soft exits. Either way I stay. In your bed or your war. I'd prefer both."
+[player_name] read it twice. Then she looked up.
 
-She was wet enough that shifting her weight made her breath catch. The charm ticked between her breasts. The full map was still denied. The cost clause was missing, Bram said. Somehow that missing cost made her hungrier for Cassian's mouth, as proof she could still choose bodies over walls.`,
+"It means a key can refuse," Bram said. "That's what it says, plainly. A living key, one of the bloodline the wall was sealed with, isn't bound for good. If she goes to the right place and sings her refusal, the stone lets her go." He took off his spectacles and rubbed his eyes. "I've read every account of the sealing we have, and not one of them mentions this. Not one. Somebody went to some trouble to make sure it was forgotten."
+
+"Where the first was sung," Cassian said slowly. "Where's that?"
+
+"That's the question." Bram put his spectacles back on. "The official story is the cliff terrace, where the trials are held. But the official story was written a century later by a Headmistress who wanted the terrace to look important." He turned a page. "Hesper says something different. Here."
+
+The Bells. Up with H. before dawn, cold as charity, to sing the first line. We had to stand on the top floor among the bells because it was the only place high enough to hear the whole coast.
+
+"The bell-tower," [player_name] said.
+
+"Ashmere's bell-tower. The old one, on the north side, the one we still use for the alarms. The top floor's been shut for sixty years. Unsafe, they say." Bram's mouth twisted. "Everything's unsafe when somebody doesn't want you looking at it."
+
+Cassian had gone very still.
+
+"There's a chalk mark," he said. "On the tower stair. Third landing, in the mortar. I saw it last month and thought it was a porter's tally. It isn't. It's a ward sign. Somebody's been up there."
+
+"Who?"
+
+"I don't know." He looked at Bram. "Who else has signed this book out?"
+
+Bram hesitated. Then he took a small ledger from his coat and opened it to a page near the back. One line. A date three weeks ago. A name in Isolde's clerk's hand.
+
+Nobody said anything for a while. The lamp hissed.
+
+"Isolde knows," [player_name] said.
+
+"Isolde knows the book exists," Bram said. "Whether she read that page, I couldn't tell you." He shut the ledger. "Here's what I can tell you. She's sent for you. A runner came while you were on the cliff. Third bell tomorrow, in her office, with a recording braid on the desk." He saw her face. "A slate with a copper thread round it. It keeps your voice exactly, word for word, for the school's permanent record. She wants you to say whose note came up through the cliff. In your own voice. On record."
+
+[player_name] looked down at the cramped brown handwriting. The stone will hear her no.
+
+"If I say it on record," she said, "she can't pretend later she didn't know. Nobody can."
+
+"True," Bram said. "It also means everybody knows. And everybody includes whoever's been chalking marks on that tower stair."
+
+Cassian came round the table and stood beside her, looking down at the page.
+
+"Dawn's in seven hours," he said quietly. "The tower stair's dark until then and nobody climbs it. If we went up before first light, we'd see what's on that top floor before anybody knows we've read this. Before Isolde's third bell."
+
+[player_name] felt the pull of it, sharp and cold as the sea wind. The tower in the dark. The bells. Whatever had been sung up there a hundred years ago, and whatever someone had been doing there for the last month.
+
+She also felt the weight of the copper slate waiting on Isolde's desk. Saying it plainly, once, in her own voice. Ending the secret before it ended her.
+
+Bram closed the commonplace book and laid his hand flat on the cover.
+
+"I'll lock this away," he said. "Wherever you're going, go quietly." He looked at Cassian. "And Rook. Don't touch anything."`,
+  textHot: `Her mouth still felt the kiss that hadn't happened, and her whole body was too warm for the cold stair. Bram was waiting for them at the archive grate with a lamp in one hand and his spectacles pushed up into his thin gray hair.
+
+"You took your time," he said. "Come in. Wipe your boots. Rook, don't touch anything."
+
+"I never touch anything."
+
+"You touched the map case in the spring and I'm still finding sand in it." Bram peered at the two of them over the lamp: her wet hair, the grit on Cassian's knees, the strip of gray ward-tape still caught on his cuff. "You both look like you've been arguing with the weather and lost."
+
+"The cliff cracked," Cassian said.
+
+"I heard. Half the archive heard. The inkwells jumped."
+
+He led them past the public stacks, through the copper grate and down a short stair into a low room that smelled of dust, lamp smoke and old glue. Shelves ran floor to ceiling. In the middle stood a reading table with a single book on it, open, its pages weighted with smooth gray stones.
+
+"This came up from the deep shelves last week," Bram said. "It's a commonplace book. One of the first Wardens kept it, a woman called Hesper Lane. Recipes for ink, bits of songs, gossip, complaints about the food. Most of it's nothing." He set the lamp down. "Except this."
+
+He turned the book gently toward [player_name] and pointed.
+
+The handwriting was small and cramped and faded brown. It took her a moment to make it out.
+
+The key that is named may unname itself. If she will not be the lock, let her sing so where the first was sung, and the stone will hear her no.
+
+[player_name] read it twice. Her heart was going hard against her ribs. Then she looked up.
+
+"It means a key can refuse," Bram said. "That's what it says, plainly. A living key, one of the bloodline the wall was sealed with, isn't bound for good. If she goes to the right place and sings her refusal, the stone lets her go." He took off his spectacles and rubbed his eyes. "I've read every account of the sealing we have, and not one of them mentions this. Not one. Somebody went to some trouble to make sure it was forgotten."
+
+"Where the first was sung," Cassian said slowly. "Where's that?"
+
+"That's the question." Bram put his spectacles back on. "The official story is the cliff terrace, where the trials are held. But the official story was written a century later by a Headmistress who wanted the terrace to look important." He turned a page. "Hesper says something different. Here."
+
+The Bells. Up with H. before dawn, cold as charity, to sing the first line. We had to stand on the top floor among the bells because it was the only place high enough to hear the whole coast.
+
+"The bell-tower," [player_name] said.
+
+"Ashmere's bell-tower. The old one, on the north side, the one we still use for the alarms. The top floor's been shut for sixty years. Unsafe, they say." Bram's mouth twisted. "Everything's unsafe when somebody doesn't want you looking at it."
+
+Cassian had gone very still beside her. She could feel the change in him along her whole arm, though they weren't touching.
+
+"There's a chalk mark," he said. "On the tower stair. Third landing, in the mortar. I saw it last month and thought it was a porter's tally. It isn't. It's a ward sign. Somebody's been up there."
+
+"Who?"
+
+"I don't know." He looked at Bram. "Who else has signed this book out?"
+
+Bram hesitated. Then he took a small ledger from his coat and opened it to a page near the back. One line. A date three weeks ago. A name in Isolde's clerk's hand.
+
+Nobody said anything for a while. The lamp hissed.
+
+"Isolde knows," [player_name] said.
+
+"Isolde knows the book exists," Bram said. "Whether she read that page, I couldn't tell you." He shut the ledger. "Here's what I can tell you. She's sent for you. A runner came while you were on the cliff. Third bell tomorrow, in her office, with a recording braid on the desk." He saw her face. "A slate with a copper thread round it. It keeps your voice exactly, word for word, for the school's permanent record. She wants you to say whose note came up through the cliff. In your own voice. On record."
+
+[player_name] looked down at the cramped brown handwriting. The stone will hear her no.
+
+"If I say it on record," she said, "she can't pretend later she didn't know. Nobody can."
+
+"True," Bram said. "It also means everybody knows. And everybody includes whoever's been chalking marks on that tower stair."
+
+Cassian came round the table and stood beside her, looking down at the page. His shoulder was a finger's width from hers. The warmth of him reached across that gap and her skin leaned toward it.
+
+"Can I?" he asked quietly, and lifted his hand toward the small of her back.
+
+"Yes."
+
+His palm settled there, warm through her damp shirt, and stayed. Her breathing slowed to match his.
+
+"Dawn's in seven hours," he said quietly. "The tower stair's dark until then and nobody climbs it. If we went up before first light, we'd see what's on that top floor before anybody knows we've read this. Before Isolde's third bell."
+
+[player_name] felt the pull of it in her whole body, sharp and cold as the sea wind, his hand still warm at her back. The tower in the dark. The bells. Whatever had been sung up there a hundred years ago, and whatever someone had been doing there for the last month.
+
+She also felt the weight of the copper slate waiting on Isolde's desk. Saying it plainly, once, in her own voice. Ending the secret before it ended her.
+
+Bram closed the commonplace book and laid his hand flat on the cover.
+
+"I'll lock this away," he said. "Wherever you're going, go quietly." He looked at Cassian. "And Rook. Don't touch anything."`,
   choices: [
-    { id: "scene6f", text: "Raw admission recorded — point of no return for the Collegium ledger", textHot: "Record the raw match — point of no return while refusal still tastes like his mouth" },
-    { id: "scene6g", text: "Bell-tower lead with Cassian before dawn", textHot: "Bell-tower before dawn with him — take refusal into the fog together" }
+    { id: "scene6f", text: "Go to Isolde at the third bell and say it on the record", textHot: "Go to Isolde and say it on the record" },
+    { id: "scene6g", text: "Climb the bell-tower with Cassian before dawn", textHot: "Climb the tower with him before dawn, his hand at your back" }
   ]
 };
