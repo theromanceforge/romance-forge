@@ -28,7 +28,7 @@ I looked at the white box. I thought about Ro at my father's funeral, standing a
 
 The meeting was two doors down from Annie, next door to the office nobody had opened since the funeral. You could see the edge of its door from the end of the table if you leaned back. I didn't lean back.
 
-Pike read his resolution in the voice of a man reading a weather report. Advisory, he said, for the record. Whitcomb nodded at the carpet. Len wrote something on his legal pad and underlined it twice.
+Pike read his resolution like a man reading out tomorrow's forecast. Advisory only, he added. Whitcomb nodded at the carpet. Len wrote something on his legal pad and underlined it twice.
 
 Annie gave the numbers, all of them, including the throwing number that made Pike's case for him. Then I talked. I said we'd signed the contract with our eyes open and we'd honor it the same way. I said benching a healthy-enough catcher to stop a clause from vesting would bring the union down on us before the week was out, and Len nodded without looking up. I said the knee was still being read and nobody at this table was a doctor.
 
@@ -115,7 +115,7 @@ I looked at the white box. I thought about Ro at my father's funeral, standing a
 
 The meeting was two doors down from Annie, next door to the office nobody had opened since the funeral. You could see the edge of its door from the end of the table if you leaned back. I didn't lean back.
 
-Pike read his resolution in the voice of a man reading a weather report. Advisory, he said, for the record. Whitcomb nodded at the carpet. Len wrote something on his legal pad and underlined it twice.
+Pike read his resolution like a man reading out tomorrow's forecast. Advisory only, he added. Whitcomb nodded at the carpet. Len wrote something on his legal pad and underlined it twice.
 
 Annie gave the numbers, all of them, including the throwing number that made Pike's case for him. Then I talked. I said we'd signed the contract with our eyes open and we'd honor it the same way. I said benching a healthy-enough catcher to stop a clause from vesting would bring the union down on us before the week was out, and Len nodded without looking up. I said the knee was still being read and nobody at this table was a doctor.
 

@@ -6,7 +6,7 @@ export default {
 
 At eleven o'clock, in the board room, I passed them down the walnut table.
 
-Pike moved his resolution first. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
+Pike went first, with the advisory resolution, read in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
 
 "Before we vote on that," I said, "I'd like to use your numbers, Russell."
 
@@ -83,7 +83,7 @@ Or I could find Ro. She'd left the meeting with my four sheets squared in her ha
 
 At eleven o'clock, in the board room, I passed them down the walnut table.
 
-Pike moved his resolution first. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
+Pike went first, with the advisory resolution, read in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
 
 "Before we vote on that," I said, "I'd like to use your numbers, Russell."
 
