@@ -49,9 +49,9 @@ describe('sceneArt switch: true | false | string[]', () => {
     for (const scene of Object.values(mod.STORIES[id].scenes)) expect(mod.hasSceneArt(id, scene.id)).toBe(false);
   });
 
-  it('Tin Star: scene1, 2a-2b, 3a-3d show art; scene4a shows no frame and requests no image', () => {
+  it('Tin Star: scene1, 2a-2b, 3a-3d, 4a-4h, 5a-5p show art; scene6a shows no frame and requests no image', () => {
     if (!mod.STORIES[TS]) return; // story not on this branch
-    const ART = ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d'];
+    const ART = ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d', 'scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h', 'scene5a', 'scene5b', 'scene5c', 'scene5d', 'scene5e', 'scene5f', 'scene5g', 'scene5h', 'scene5i', 'scene5j', 'scene5k', 'scene5l', 'scene5m', 'scene5n', 'scene5o', 'scene5p'];
     expect(mod.CATALOG.find((c) => c.id === TS).sceneArt).toEqual(ART);
     enter(TS, 'scene1');
     const fig = $('[data-testid="scene-art"]');
@@ -61,7 +61,7 @@ describe('sceneArt switch: true | false | string[]', () => {
       enter(TS, id);
       expect($('[data-testid="scene-art-img"]').getAttribute('src')).toBe(assetUrl(`/art/${TS}/${id}.png`));
     }
-    enter(TS, 'scene4a');
+    enter(TS, 'scene6a');
     expect($('[data-testid="scene-art"]')).toBeNull();
     expect(document.querySelector('#app img[src*="/art/"]')).toBeNull();
     for (const scene of Object.values(mod.STORIES[TS].scenes)) {

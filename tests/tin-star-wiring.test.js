@@ -99,7 +99,7 @@ describe('Tin Star, Cold Night — public (preview gate removed)', () => {
     const entry = mod.CATALOG.find((c) => c.id === ID);
     for (const k of ['title', 'blurb', 'blurbShort', 'hook', 'badge', 'coverAlt']) expect(entry[k], k).toBeTruthy();
     expect(JSON.stringify(entry)).not.toMatch(/\[player_name\]/);
-    expect(entry.sceneArt).toEqual(['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d']);
+    expect(entry.sceneArt).toEqual(['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d', 'scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h', 'scene5a', 'scene5b', 'scene5c', 'scene5d', 'scene5e', 'scene5f', 'scene5g', 'scene5h', 'scene5i', 'scene5j', 'scene5k', 'scene5l', 'scene5m', 'scene5n', 'scene5o', 'scene5p']);
     // Approved copy (Oct 22).
     expect(entry.blurb).toBe("Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.");
     expect(entry.blurbShort).toBe('A murder handbill with your face. A disgraced marshal. A blizzard coming.');
