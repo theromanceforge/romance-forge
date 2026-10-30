@@ -10,6 +10,7 @@ const LOADERS = {
   'what-the-sister-kept': () => import('./what-the-sister-kept.js'),
   'the-living-key': () => import('./the-living-key.js'),
   'the-soft-alibi': () => import('./the-soft-alibi.js'),
+  'tin-star-cold-night': () => import('./tin-star-cold-night.js'),
 };
 
 export const STORY_IDS = Object.freeze(Object.keys(LOADERS));

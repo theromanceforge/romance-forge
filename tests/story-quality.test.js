@@ -103,7 +103,7 @@ describe.each(STORY_IDS.filter((id) => !PENDING.has(id)))('story quality: %s', (
   const extra = endingNamePatterns(scenes);
 
   it('loads scenes', () => {
-    expect(scenes.length).toBeGreaterThan(10);
+    expect(scenes.length).toBeGreaterThanOrEqual(id === 'tin-star-cold-night' ? 97 : 11); // Tin Star complete (97)
   });
 
   it('has no empty text / textHot', () => {

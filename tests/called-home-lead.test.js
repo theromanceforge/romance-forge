@@ -6,7 +6,7 @@ import { execSync } from 'node:child_process';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const css = readFileSync(join(root, 'src/styles.css'), 'utf8');
-const LIVE = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi'];
+const LIVE = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi', 'tin-star-cold-night'];
 
 let mod;
 let app;
@@ -19,7 +19,7 @@ beforeAll(async () => {
 });
 
 describe('Called Home lead teaser + Off the Clock coming-soon card', () => {
-  it('CATALOG keeps exactly the four live stories, in their existing order, all playable', () => {
+  it('CATALOG keeps exactly the live stories, in their existing order, all playable', () => {
     expect(mod.CATALOG.map((c) => c.id)).toEqual(LIVE);
     expect(mod.CATALOG.every((c) => c.available)).toBe(true);
     expect(mod.CATALOG.map((c) => c.id)).not.toContain('called-home');
@@ -69,7 +69,7 @@ describe('Called Home lead teaser + Off the Clock coming-soon card', () => {
     for (const t of teasers) {
       expect(t.querySelector('button, form, input, a, [data-action]')).toBeNull();
     }
-    // picker cards = the four live stories in order; selected story still a live story
+    // picker cards = the live stories in order; selected story still a live story
     const cards = [...app.querySelectorAll('[data-action="pick-story"]')].map((b) => b.getAttribute('data-story-id'));
     expect(cards).toEqual(LIVE);
     expect(app.querySelector('#story-heading').textContent).toBe('Until the Quiet Breaks');

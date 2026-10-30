@@ -15,7 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
-export const STORY_IDS = ["until-the-quiet-breaks", "what-the-sister-kept", "the-living-key", "the-soft-alibi"];
+export const STORY_IDS = ["until-the-quiet-breaks", "what-the-sister-kept", "the-living-key", "the-soft-alibi", "tin-star-cold-night"];
 
 // ---------------------------------------------------------------- text helpers
 const WORD_RE = /[A-Za-z0-9\[\]_’'-]+/g;
