@@ -8,13 +8,13 @@ export default {
 
 The hall noticed. Spoons stopped. Heads came up along the benches, Wardens and masters and kitchen staff and the copyists at their end table, all looking at the candidate standing where she had no business standing.
 
-"My name is [player_name]," she said, and the slate threw her voice up into the rafters and down again, so that she heard it come back to her from the far wall a heartbeat late. "I came here from the coast this spring. I'm twenty-two. Some of you have heard me sing. I need to tell you what that's for, because nobody here has told you, and I don't think that's right."
+"My name is [player_name]," she said, and the slate threw her voice up into the rafters and down again, so that she heard it come back to her from the far wall a heartbeat late. "I came here from the coast this spring. I'm twenty-five. Some of you have heard me sing. I need to tell you what that's for, because nobody here has told you, and I don't think that's right."
 
 Bram was on his feet at the masters' table. He didn't come to stop her. He came and stood at the foot of the dais, below her, with a paper envelope in his hand, and waited.
 
 She told them.
 
-She told them about the book: forty keys in four hundred years, from Hesper Lane to Thorne, every one of them spent. She told them about the north tower door, which had stood open a crack for twelve years and was humming now, louder every night, because the spring tide was coming. She told them that a key who sang the door shut on that tide would lose her voice for good, the way Hesper had. She heard the hall go silent in a new way when she said that, a silence with weight in it.
+She told them about the book: four keys in a hundred years, from Hesper Lane to Thorne, every one of them spent. She told them about the north tower door, which had stood open a crack for twelve years and was humming now, louder every night, because the spring tide was coming. She told them that a key who sang the door shut on that tide would lose her voice for good, the way Hesper had. She heard the hall go silent in a new way when she said that, a silence with weight in it.
 
 Then she told them about the letters.
 
@@ -61,13 +61,13 @@ The hall was still roaring. [player_name] looked at all of them, three hundred f
 
 The hall noticed. Spoons stopped. Heads came up along the benches, Wardens and masters and kitchen staff and the copyists at their end table, all looking at the candidate standing where she had no business standing.
 
-"My name is [player_name]," she said, and the slate threw her voice up into the rafters and down again, so that she heard it come back to her from the far wall a heartbeat late. "I came here from the coast this spring. I'm twenty-two. Some of you have heard me sing. I need to tell you what that's for, because nobody here has told you, and I don't think that's right."
+"My name is [player_name]," she said, and the slate threw her voice up into the rafters and down again, so that she heard it come back to her from the far wall a heartbeat late. "I came here from the coast this spring. I'm twenty-five. Some of you have heard me sing. I need to tell you what that's for, because nobody here has told you, and I don't think that's right."
 
 Bram was on his feet at the masters' table. He didn't come to stop her. He came and stood at the foot of the dais, below her, with a paper envelope in his hand, and waited.
 
 She told them. Her mouth was dry. Her body was hot under her dress, damp at the small of her back, and her knees wanted to shake and she wouldn't let them.
 
-She told them about the book: forty keys in four hundred years, from Hesper Lane to Thorne, every one of them spent. She told them about the north tower door, which had stood open a crack for twelve years and was humming now, louder every night, because the spring tide was coming. She told them that a key who sang the door shut on that tide would lose her voice for good, the way Hesper had. She heard the hall go silent in a new way when she said that, a silence with weight in it.
+She told them about the book: four keys in a hundred years, from Hesper Lane to Thorne, every one of them spent. She told them about the north tower door, which had stood open a crack for twelve years and was humming now, louder every night, because the spring tide was coming. She told them that a key who sang the door shut on that tide would lose her voice for good, the way Hesper had. She heard the hall go silent in a new way when she said that, a silence with weight in it.
 
 Then she told them about the letters.
 

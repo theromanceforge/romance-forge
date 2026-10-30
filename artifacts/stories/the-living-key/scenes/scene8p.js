@@ -60,7 +60,7 @@ She kissed him. His mouth was cold and then it wasn't. He made a small sound and
 
 "I've never once been in the infirmary for it. Morrow would ask."
 
-"Let her ask." [player_name] drew back and looked at him. His lips had gone faintly blue at the edges. He was shivering in a way that had nothing to do with her. "I'm twenty-two, Cassian. I've got a whole life of voice in me that nobody's spent yet. You've been paying for this school alone for twelve years. I won't let you do it on a cliff top tonight because you were too proud to sit by a stove."
+"Let her ask." [player_name] drew back and looked at him. His lips had gone faintly blue at the edges. He was shivering in a way that had nothing to do with her. "I'm twenty-five, Cassian. I've got a whole life of voice in me that nobody's spent yet. You've been paying for this school alone for twelve years. I won't let you do it on a cliff top tonight because you were too proud to sit by a stove."
 
 He laughed again, and coughed, and the cough went on too long.
 
@@ -129,7 +129,7 @@ His arms came round her inside his open coat, and she pressed close against the 
 
 "I've never once been in the infirmary for it. Morrow would ask."
 
-"Let her ask." [player_name] drew back and looked at him. His lips had gone faintly blue at the edges. He was shivering in a way that had nothing to do with her. "I'm twenty-two, Cassian. I've got a whole life of voice in me that nobody's spent yet. You've been paying for this school alone for twelve years. I won't let you do it on a cliff top tonight because you were too proud to sit by a stove."
+"Let her ask." [player_name] drew back and looked at him. His lips had gone faintly blue at the edges. He was shivering in a way that had nothing to do with her. "I'm twenty-five, Cassian. I've got a whole life of voice in me that nobody's spent yet. You've been paying for this school alone for twelve years. I won't let you do it on a cliff top tonight because you were too proud to sit by a stove."
 
 He laughed again, and coughed, and the cough went on too long.
 

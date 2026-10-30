@@ -38,11 +38,11 @@ The fire settled. Nobody spoke.
 
 [player_name] stood with her back against the door and felt the wood cold through her dress.
 
-She thought about Hesper Lane, who had sung the first sealing alone and written on a slate for thirty years after. She thought about Thorne, standing at the door with the dark all round him, finding out the real price too late. She thought about forty keys in a book, each of them told the truth at the last possible moment or not at all.
+She thought about Hesper Lane, who had sung the first sealing alone and written on a slate for thirty years after. She thought about Thorne, standing at the door with the dark all round him, finding out the real price too late. She thought about four keys in a book, each of them told the truth at the last possible moment or not at all.
 
 "There are forty Wardens in this school," she said slowly. "And bells all down the coast. And nobody's ever tried to make the rock take less than everything. Has anybody even asked?"
 
-Ashby shifted in his chair. "The founders' song is the founders' song," he said. "It's been sung the same way for four hundred years."
+Ashby shifted in his chair. "The founders' song is the founders' song," he said. "It's been sung the same way for a hundred years."
 
 "By one voice at a time," [player_name] said. "Because Hesper had nobody. That's not a law. That's just what happened to her." She heard her own voice going up and made it come down again. "I grew up mending nets. One pair of hands can mend a net. It's faster with six, and the knots hold the same."
 
@@ -97,11 +97,11 @@ The fire settled. Nobody spoke.
 
 [player_name] stood with her back against the door and felt the wood cold through her dress, all the way down her spine, a long cold line that kept her steady.
 
-She thought about Hesper Lane, who had sung the first sealing alone and written on a slate for thirty years after. She thought about Thorne, standing at the door with the dark all round him, finding out the real price too late. She thought about forty keys in a book, each of them told the truth at the last possible moment or not at all.
+She thought about Hesper Lane, who had sung the first sealing alone and written on a slate for thirty years after. She thought about Thorne, standing at the door with the dark all round him, finding out the real price too late. She thought about four keys in a book, each of them told the truth at the last possible moment or not at all.
 
 "There are forty Wardens in this school," she said slowly. "And bells all down the coast. And nobody's ever tried to make the rock take less than everything. Has anybody even asked?"
 
-Ashby shifted in his chair. "The founders' song is the founders' song," he said. "It's been sung the same way for four hundred years."
+Ashby shifted in his chair. "The founders' song is the founders' song," he said. "It's been sung the same way for a hundred years."
 
 "By one voice at a time," [player_name] said. "Because Hesper had nobody. That's not a law. That's just what happened to her." She heard her own voice going up and made it come down again. Her heart was loud. She pressed her palms flat to the door behind her and felt them sweat against the wood. "I grew up mending nets. One pair of hands can mend a net. It's faster with six, and the knots hold the same."
 

@@ -22,7 +22,7 @@ He was quiet for a while. Rain ran off his hair and down the old scar by his mou
 
 "That's a better answer than I'd have given at your age," he said at last. "Better than I'd give now, come to that."
 
-"I'm twenty-two."
+"I'm twenty-five."
 
 "I know. I was there when Isolde wrote it down." The half-smile came, and this time it stayed. "All right. No. What do you want instead?"
 
@@ -99,7 +99,7 @@ He didn't speak for a while. Rain ran into the scar at the corner of his mouth, 
 
 "That's a better answer than I'd have given at your age," he said. "Better than I'd give now."
 
-"I'm twenty-two."
+"I'm twenty-five."
 
 "I know. I was there when Isolde wrote it down." The half-smile came and stayed, though his eyes were still dark. "All right. No. What do you want instead?"
 

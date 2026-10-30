@@ -20,7 +20,7 @@ Isolde almost smiled.
 
 She slid it across.
 
-[player_name] read it twice. The clerk's hand was cramped and careful. *Marriage, seventy years since: Ada Marrow, lately returned to this parish, to Tomas Penhale, net-maker. One daughter, Jenna Penhale, who did not marry, and who bore a daughter, also Penhale, who mends nets on the harbor wall to this day. That woman's daughter was born twenty-two years ago this spring.*
+[player_name] read it twice. The clerk's hand was cramped and careful. *Marriage, seventy years since: Ada Marrow, lately returned to this parish, to Tomas Penhale, net-maker. One daughter, Jenna Penhale, who did not marry, and who bore a daughter, also Penhale, who mends nets on the harbor wall to this day. That woman's daughter was born twenty-five years ago this spring.*
 
 "Me," [player_name] said.
 
@@ -52,7 +52,7 @@ The cold went into her hands.
 
 "Stays sealed." Isolde's eyes were steady. "Some of what's in it would end me. Some of it would end the school's standing on the coast. Some of it is simply cruel and helps no one." She touched the book. "I'll seal your page too. Your line. Your mother. Nobody reads it for a hundred years."
 
-[player_name] looked at the letter. *Born twenty-two years ago this spring.* Twenty-two years of a voice, singing to the boats from a harbor wall, and then a door, and then a slate.
+[player_name] looked at the letter. *Born twenty-five years ago this spring.* Twenty-five years of a voice, singing to the boats from a harbor wall, and then a door, and then a slate.
 
 "There has to be another way to pay it," she said. "Hesper sang alone. At the open water, with no wall, no bells, nothing. That was a hundred years ago. There are forty Wardens now. There's a bell in the tower that rang for me. There are a hundred bells on the coast."
 
@@ -62,7 +62,7 @@ Isolde looked at her for a long moment.
 
 Isolde's own note still lay by her hand, the ink of *find out* gone brown. She had found out. It hadn't made her any happier. [player_name] could see that now, in the lines round her mouth, in the way her folded hands held each other too tightly.
 
-"You're twenty-two," Isolde said. "I was twenty-two when I came here as a junior mistress. I thought the world was a thing I could hold shut with one hand."
+"You're twenty-five," Isolde said. "I was twenty-two when I came here as a junior mistress. I thought the world was a thing I could hold shut with one hand."
 
 The key lay on the desk between them. Nobody reached for it.`,
   textHot: `Isolde locked the office door herself, and put the key on the desk where [player_name] could see it, and sat down.
@@ -83,7 +83,7 @@ Isolde almost smiled.
 
 She slid it across.
 
-[player_name] read it twice. The clerk's hand was cramped and careful. *Marriage, seventy years since: Ada Marrow, lately returned to this parish, to Tomas Penhale, net-maker. One daughter, Jenna Penhale, who did not marry, and who bore a daughter, also Penhale, who mends nets on the harbor wall to this day. That woman's daughter was born twenty-two years ago this spring.*
+[player_name] read it twice. The clerk's hand was cramped and careful. *Marriage, seventy years since: Ada Marrow, lately returned to this parish, to Tomas Penhale, net-maker. One daughter, Jenna Penhale, who did not marry, and who bore a daughter, also Penhale, who mends nets on the harbor wall to this day. That woman's daughter was born twenty-five years ago this spring.*
 
 "Me," [player_name] said.
 
@@ -115,7 +115,7 @@ The cold went into her hands, and up her arms, and pooled under her breastbone, 
 
 "Stays sealed." Isolde's eyes were steady. "Some of what's in it would end me. Some of it would end the school's standing on the coast. Some of it is simply cruel and helps no one." She touched the book. "I'll seal your page too. Your line. Your mother. Nobody reads it for a hundred years."
 
-[player_name] looked at the letter. *Born twenty-two years ago this spring.* She thought of Cassian's low voice on the stair, and of singing on the cliff with him beside her, and of how it would feel to stand next to him and never sing again, and her chest ached so hard she pressed her hand flat against it. Twenty-two years of a voice, singing to the boats from a harbor wall, and then a door, and then a slate.
+[player_name] looked at the letter. *Born twenty-five years ago this spring.* She thought of Cassian's low voice on the stair, and of singing on the cliff with him beside her, and of how it would feel to stand next to him and never sing again, and her chest ached so hard she pressed her hand flat against it. Twenty-five years of a voice, singing to the boats from a harbor wall, and then a door, and then a slate.
 
 "There has to be another way to pay it," she said. "Hesper sang alone. At the open water, with no wall, no bells, nothing. That was a hundred years ago. There are forty Wardens now. There's a bell in the tower that rang for me. There are a hundred bells on the coast."
 
@@ -125,7 +125,7 @@ Isolde looked at her for a long moment.
 
 Isolde's own note still lay by her hand, the ink of *find out* gone brown. She had found out. It hadn't made her any happier. [player_name] could see that now, in the lines round her mouth, in the way her folded hands held each other too tightly.
 
-"You're twenty-two," Isolde said. "I was twenty-two when I came here as a junior mistress. I thought the world was a thing I could hold shut with one hand."
+"You're twenty-five," Isolde said. "I was twenty-two when I came here as a junior mistress. I thought the world was a thing I could hold shut with one hand."
 
 The key lay on the desk between them. Nobody reached for it.`,
   choices: [

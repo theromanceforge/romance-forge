@@ -52,7 +52,7 @@ She opened the shallow drawer and took out a single sheet, a page from the charm
 
 Isolde looked at her. "You'd go up knowing what it costs?"
 
-"Hesper went up knowing. She had nobody. I've got a school." [player_name] put her palm flat on the ledger page. "And I'm twenty-two and stubborn, and I don't think the rock gets to set every term. If there's a hand behind that door, I want it to see me coming."
+"Hesper went up knowing. She had nobody. I've got a school." [player_name] put her palm flat on the ledger page. "And I'm twenty-five and stubborn, and I don't think the rock gets to set every term. If there's a hand behind that door, I want it to see me coming."
 
 Isolde said nothing for a long time.
 
@@ -115,7 +115,7 @@ She opened the shallow drawer and took out a single sheet, a page from the charm
 
 Isolde looked at her. "You'd go up knowing what it costs?"
 
-"Hesper went up knowing. She had nobody. I've got a school." [player_name] put her palm flat on the ledger page. "And I'm twenty-two and stubborn, and I don't think the rock gets to set every term. If there's a hand behind that door, I want it to see me coming."
+"Hesper went up knowing. She had nobody. I've got a school." [player_name] put her palm flat on the ledger page. "And I'm twenty-five and stubborn, and I don't think the rock gets to set every term. If there's a hand behind that door, I want it to see me coming."
 
 Isolde said nothing for a long time.
 

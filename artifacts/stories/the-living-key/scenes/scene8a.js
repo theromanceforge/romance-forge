@@ -38,7 +38,7 @@ Down the table, nobody met her eyes. Except Isolde, who met them steadily.
 
 [player_name] found it, tucked inside the back cover, and unfolded it, and read it to the hall.
 
-Four lines in Isolde's neat, hard hand. A candidate from a harbor town. A stone that answered. A mother's side that nobody knew. An order to find out before the measure rang. She lowered it. "That's me. My name is [player_name]. I'm twenty-two. I come from Sallow. My mother mends nets on the harbor wall there. And the founders' stone answered me at my trial, and the north tower bell rang for me, and I'm told that makes me the next name in this book."
+Four lines in Isolde's neat, hard hand. A candidate from a harbor town. A stone that answered. A mother's side that nobody knew. An order to find out before the measure rang. She lowered it. "That's me. My name is [player_name]. I'm twenty-five. I come from Sallow. My mother mends nets on the harbor wall there. And the founders' stone answered me at my trial, and the north tower bell rang for me, and I'm told that makes me the next name in this book."
 
 She closed it.
 
@@ -93,7 +93,7 @@ Down the table, nobody met her eyes. Except Isolde, who met them steadily.
 
 [player_name] found it, tucked inside the back cover, and unfolded it, and read it to the hall.
 
-Four lines in Isolde's neat, hard hand. A candidate from a harbor town. A stone that answered. A mother's side that nobody knew. An order to find out before the measure rang. She lowered it. "That's me. My name is [player_name]. I'm twenty-two. I come from Sallow. My mother mends nets on the harbor wall there. And the founders' stone answered me at my trial, and the north tower bell rang for me, and I'm told that makes me the next name in this book."
+Four lines in Isolde's neat, hard hand. A candidate from a harbor town. A stone that answered. A mother's side that nobody knew. An order to find out before the measure rang. She lowered it. "That's me. My name is [player_name]. I'm twenty-five. I come from Sallow. My mother mends nets on the harbor wall there. And the founders' stone answered me at my trial, and the north tower bell rang for me, and I'm told that makes me the next name in this book."
 
 She closed it.
 

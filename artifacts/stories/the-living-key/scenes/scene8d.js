@@ -24,7 +24,7 @@ She shut the stove door. Her hand was shaking. She watched the red light round t
 
 "And what are you afraid it is?"
 
-"Cowardice." She turned round. "I didn't do it for her. Not only. I did it because if nobody ever proves my mother sang, then nobody can say for certain what I am, and I can go on being a candidate who got lucky. I'm twenty-two. I'm not ready to be a line in a book." Her voice cracked. "That's the truth. It's half mercy and half running away, and I can't tell which half is bigger."
+"Cowardice." She turned round. "I didn't do it for her. Not only. I did it because if nobody ever proves my mother sang, then nobody can say for certain what I am, and I can go on being a candidate who got lucky. I'm twenty-five. I'm not ready to be a line in a book." Her voice cracked. "That's the truth. It's half mercy and half running away, and I can't tell which half is bigger."
 
 Cassian came and stood in front of her. He didn't touch her. He looked at her steadily.
 
@@ -79,7 +79,7 @@ She shut the stove door. Her hand was shaking. She watched the red light round t
 
 "And what are you afraid it is?"
 
-"Cowardice." She turned round. "I didn't do it for her. Not only. I did it because if nobody ever proves my mother sang, then nobody can say for certain what I am, and I can go on being a candidate who got lucky. I'm twenty-two. I'm not ready to be a line in a book." Her voice cracked. "That's the truth. It's half mercy and half running away, and I can't tell which half is bigger."
+"Cowardice." She turned round. "I didn't do it for her. Not only. I did it because if nobody ever proves my mother sang, then nobody can say for certain what I am, and I can go on being a candidate who got lucky. I'm twenty-five. I'm not ready to be a line in a book." Her voice cracked. "That's the truth. It's half mercy and half running away, and I can't tell which half is bigger."
 
 Cassian came and stood in front of her. He looked at her steadily.
 

@@ -30,7 +30,7 @@ He didn't say anything for a while. Outside, the sea was moving against the clif
 
 He thought about it. She liked that he did.
 
-"I think you're the bravest person I've met in this school," he said. "I think you're twenty-two and you've been carrying a page about yourself close for days because you didn't want anyone else to tell you what it meant. I think you're stubborn as the cliff." He looked at his hands. "And I think if you walked out of Ashmere tomorrow and went home and mended nets for the rest of your life, you'd still be all of that. The book doesn't get to say."
+"I think you're the bravest person I've met in this school," he said. "I think you're twenty-five and you've been carrying a page about yourself close for days because you didn't want anyone else to tell you what it meant. I think you're stubborn as the cliff." He looked at his hands. "And I think if you walked out of Ashmere tomorrow and went home and mended nets for the rest of your life, you'd still be all of that. The book doesn't get to say."
 
 Her eyes stung. She looked down at the page so he wouldn't see, and he saw anyway.
 
@@ -101,7 +101,7 @@ He didn't say anything for a while. Outside, the sea was moving against the clif
 
 He thought about it. She liked that he did.
 
-"I think you're the bravest person I've met in this school," he said. "I think you're twenty-two and you've been carrying a page about yourself close for days because you didn't want anyone else to tell you what it meant. I think you're stubborn as the cliff." He looked at his hands. "And I think if you walked out of Ashmere tomorrow and went home and mended nets for the rest of your life, you'd still be all of that. The book doesn't get to say."
+"I think you're the bravest person I've met in this school," he said. "I think you're twenty-five and you've been carrying a page about yourself close for days because you didn't want anyone else to tell you what it meant. I think you're stubborn as the cliff." He looked at his hands. "And I think if you walked out of Ashmere tomorrow and went home and mended nets for the rest of your life, you'd still be all of that. The book doesn't get to say."
 
 Her eyes stung. She looked down at the page so he wouldn't see, and he saw anyway.
 
