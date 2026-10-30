@@ -64,7 +64,7 @@ His phone buzzed. He looked at it, and his face changed.
 
 "It's Brooks," he said, and put her on speaker.
 
-"Nice speech," Brooks said. "Here's the cost. The plane-desk handler at Hangar nine didn't come in this morning. Not sick, not on leave. His apartment's empty and his phone's off. Somebody watched you on television and decided to get out of town."
+"Nice speech," Brooks said. "Here's the cost. The plane-desk handler at Hangar Nine didn't come in this morning. Not sick, not on leave. His apartment's empty and his phone's off. Somebody watched you on television and decided to get out of town."
 
 "Can you find him?"
 
@@ -137,13 +137,13 @@ She sat down on the crate beside him. Their shoulders touched, then their thighs
 
 "Yes."
 
-His arm came round her waist, heavy and sure, and she let her head drop against his shoulder. She could feel the tremor still running through him, the adrenaline of the lectern only now letting go. She put her palm flat on his chest and felt his heart slam under it, and slowly, slowly, the two of them breathed it down together.
+His arm came round her waist, heavy and sure, and she let her head drop against his shoulder. She could feel the tremor still running through him, the adrenaline of the lectern only now letting go. She laid her palm on his chest. His heart was slamming. Slowly, the two of them breathed it down together.
 
 His phone buzzed. He looked at it, and the arm round her tightened.
 
 "Brooks," he said, and put her on speaker.
 
-"Nice speech. Here's the cost. The plane-desk handler at Hangar nine didn't come in this morning. Apartment's empty, phone's off. Somebody watched you on television and decided to get out of town."
+"Nice speech. Here's the cost. The plane-desk handler at Hangar Nine didn't come in this morning. Apartment's empty, phone's off. Somebody watched you on television and decided to get out of town."
 
 "Can you find him?"
 

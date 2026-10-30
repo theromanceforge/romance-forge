@@ -6,7 +6,7 @@ export default {
 
 She hadn't told Nolan. She'd stood outside his door with her hand raised and then lowered it and gone down in the elevator alone. She told herself it was because he'd said he'd never been inside. She told herself she wanted to see it first, without his face beside her to read.
 
-Hangar nine was the last in the row. Big doors shut. The side door wasn't. Somebody had propped it a hand's width open with a red fire extinguisher.
+Hangar Nine was the last in the row. Big doors shut. The side door wasn't. Somebody had propped it a hand's width open with a red fire extinguisher.
 
 She stood looking at that for a while.
 
@@ -67,7 +67,7 @@ She lifted her wrist and pressed it to her mouth. Jasmine and cold skin and her 
 
 She hadn't told Nolan. She'd stood at his door with her hand up and then gone down in the elevator alone. She'd told herself she wanted to see it first, without reading his face.
 
-Hangar nine. Big doors shut. The side door propped a hand's width open with a red fire extinguisher.
+Hangar Nine. Big doors shut. The side door propped a hand's width open with a red fire extinguisher.
 
 Her stomach dropped. She stood there a long moment, listening. Nothing.
 

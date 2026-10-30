@@ -18,9 +18,9 @@ Now he was here, in her small bright kitchen-living room with its secondhand rug
 
 "Pell," he said. "And the board. And Pell again. I don't want to hear any of them tonight."
 
-She brought him a glass of water and sat at the other end of the sofa. On the screen the woman in the red coat had given way to a man in a studio, and a photograph of Vivienne filled the screen: smiling, dark-haired, at some charity dinner, in pearls.
+She brought him a glass of water and sat at the other end of the sofa. On the screen the woman in the red coat had given way to a man in a studio. Then a photograph of Vivienne: smiling, dark-haired, at some charity dinner, in pearls.
 
-Nolan looked at it for a long time.
+Nolan looked at it and didn't touch it.
 
 "That was three years ago," he said. "She hated that dinner. She said the pearls felt like a collar."
 
@@ -44,7 +44,7 @@ She thought about it honestly. "A week ago it would have. Now I think I'm too ti
 
 He laughed, a short surprised sound, and it eased something between them.
 
-She made them something to eat out of what was in her fridge: eggs, toast, the end of a block of cheese. He ate as though he hadn't eaten in days, sitting at her little table with the wine rings. She watched him and thought how strange it was to see Nolan Greer, who owned a penthouse and a jet that had not flown since February, mopping up egg with a piece of toast in her kitchen.
+She made them something to eat out of what was in her fridge: eggs, toast, the end of a block of cheese. He ate as though he hadn't eaten in days, sitting at her little table with the wine rings. Nolan Greer owned a penthouse and a jet that had not flown since February. It was strange to watch him mop up egg with a piece of toast in her kitchen.
 
 Afterward he washed the plates without being asked. She dried. Their hands touched passing a plate and stayed there a moment longer than they needed to. Then the plate went into the cupboard, and the moment closed, and she found she was smiling at the cupboard door.
 
@@ -66,7 +66,7 @@ He went to the window and stood looking down at the crowd. The lights of the cam
 
 "And tomorrow?"
 
-She didn't answer at once. She stood there and felt the two things in herself pulling against each other. One was the wish to open her door in the morning and walk out into the lights and tell all of it, everything she had seen and everything she guessed, from right here inside the building, before anyone else could tell it for her. The other was quieter. It wanted to wait for the dawn with him, here at the glass, and see what kind of person she was when the sun came up.
+She didn't answer at once. She stood there and felt the two things in herself pulling against each other. One was the wish to open her door in the morning and walk out into the lights. She would tell all of it, everything she had seen and everything she guessed, from right here inside the building, before anyone else could tell it for her. The other was quieter. It wanted to wait for the dawn with him, here at the glass, and see what kind of person she was when the sun came up.
 
 Below them, a van pulled away. Another took its place.`,
   textHot: `By seven that evening the story of the hangar raid was on every screen in the city, and Crownspire had become a fortress under siege.
@@ -75,9 +75,9 @@ Reporters had taken the pavement out front. The phone at the front desk rang wit
 
 Nolan sat on her sofa with his jacket off and his shoes still on, watching with the sound turned low.
 
-They had come up the service stairs from the basement an hour before, forty floors of concrete steps and humming strip lights, and her calves still burned and her shirt still clung damp between her shoulder blades. At the top they had stood on the twelve steps of carpet between his door and hers, breathing hard, so close she could smell the sweat at his collar.
+They had come up the service stairs from the basement an hour before, forty floors of concrete steps and humming strip lights. Her calves still burned. Her shirt still clung damp between her shoulder blades. At the top they had stood in the corridor outside his door, breathing hard, so close she could smell the sweat at his collar.
 
-"Not mine," he'd said. "They know which one is mine."
+"Not mine," he'd said. "They know which one is mine." His voice had been rough from the climb, and she had felt it in her stomach.
 
 So she had unlocked hers.
 
@@ -99,7 +99,7 @@ The silence was enormous. Far below, faintly, the murmur of the crowd, like the 
 
 "Pell has a flat on the river. The board would have put me in a hotel." He smiled faintly. "I'd rather be here."
 
-The building creaked in the wind. Once the lift chimed in the corridor and they both froze, and she realized she had stopped breathing until footsteps passed and a door closed down the hall.
+The building creaked in the wind. Once the lift chimed in the corridor and they both froze. She realized she had stopped breathing until footsteps passed and a door closed down the hall.
 
 "Does it frighten you, me being here?" he asked.
 
@@ -107,13 +107,13 @@ The building creaked in the wind. Once the lift chimed in the corridor and they 
 
 He laughed, short and surprised, and the sound loosened something low in her stomach.
 
-She made eggs and toast and the end of a block of cheese. He ate as though he hadn't in days, at her little table with the wine rings, and she watched his mouth, his hands, the tired line of his shoulders, and felt warmth spread slowly under her skin.
+She made eggs and toast and the end of a block of cheese. He ate as though he hadn't in days, at her little table with the wine rings. She watched his mouth, his hands, the tired line of his shoulders, and felt warmth spread slowly under her skin.
 
 He washed the plates. She dried. Their fingers met on a plate and stayed, wet and warm, a second, two, and she felt it go all the way up her arm.
 
 At ten, Brooks texted. The board's lawyers had filed a complaint about the raid. Rasmussen was furious. The plane-desk handler had been seen leaving his apartment with a suitcase. Stay inside.
 
-Her stomach clenched as she read it over his shoulder. A suitcase. The one man who had stood at the desk the night the second seat stayed blank, walking out into the rain with his life in a bag. She felt cold suddenly despite the warm room, and hugged her elbows, and Nolan's hand came to rest briefly between her shoulder blades, steadying.
+Her stomach clenched as she read it over his shoulder. A suitcase. The night man from the plane desk, the one who logged the blank second seat, was walking out into the rain with his life in a bag. She felt cold suddenly despite the warm room, and hugged her elbows, and Nolan's hand came to rest briefly between her shoulder blades, steadying.
 
 Nolan read it twice and went to the window. Camera-van lights glowed white on the wet street. Beyond them the river was black.
 

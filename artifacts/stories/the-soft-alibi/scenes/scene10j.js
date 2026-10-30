@@ -83,7 +83,7 @@ Every night at eleven they met at the corridor window at the far end. The glass 
 
 That was the promise. The promise did not say anything about what happened at the window.
 
-It started with his hand on hers on the ledge, staying too long. Then her head on his shoulder. Then one night in February she turned to him. "Can I kiss you?"
+It started with his hand on hers on the ledge, staying too long. Then her head on his shoulder. Then one night in February she turned to him. "Will you kiss me?"
 
 "Yes," he said, barely.
 
@@ -103,13 +103,13 @@ Some nights it was just the window and the wine. Some nights it was his hand und
 
 Some nights she knelt on the carpet with her back to the city and took him in her mouth, slow, looking up at him. His palms pressed flat against the window on each side of her head. He said her name like a prayer he didn't believe in.
 
-And once, only once, the board extended its inquiry again. That night he stopped with his hands on her waist. "Can I have you? Here, on the ledge?"
+And once, only once, the board extended its inquiry again. That night he stopped with his hands on her waist. "I need you," he said. "Here, on the ledge. Yes?"
 
-"Yes. Please."
+"Yes. Don't be careful."
 
 He lifted her onto the wide window ledge, pushed her dress up and fucked her right there against the glass. It was hard and desperate and far too loud. Her legs locked around his hips, the cold window at her back and the heat of him inside her. The city blazed behind her like it was watching.
 
-She came clenching around him with her nails in his neck. He came with his face buried in her hair, groaning her name, hips jerking. He held her like he was afraid she'd fall thirty floors.
+She came clenching around him with her nails in his neck. He came with his face buried in her hair, groaning her name, hips jerking. He held her like he was afraid she'd vanish.
 
 Then they fixed their clothes with clumsy hands, her cheeks still burning, his shirt untucked, both of them laughing a little under their breath. They walked the twelve steps, six each, and went into separate doors.
 

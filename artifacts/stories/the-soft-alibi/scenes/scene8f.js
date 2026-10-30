@@ -4,9 +4,9 @@ export default {
   title: "Keep Crownspire Only",
   text: `The observation deck closed at ten. Rhea Quinn let them up at eleven anyway, unlocked the glass door without a word. She went back down in the service car with her face carefully blank. [player_name] understood the gift. She also understood that Rhea would remember it, the way the building remembered everything.
 
-Forty floors up, the city spread out in every direction. Rail lines ran inland like stitches. Somewhere past them, past the ring road, sat Fourteen Calloway Mews with its support-housing paperwork and its upstairs light. Somewhere west, a jet had idled in hangar nine since February, a second seat marked blank.
+Forty floors up, the city spread out in every direction. Rail lines ran inland like stitches. Somewhere past them, past the ring road, sat Fourteen Calloway Mews with its support-housing paperwork and its upstairs light. Somewhere west, a jet had idled in Hangar Nine since February, a second seat marked blank.
 
-She turned her back on all of it.
+She turned her back on all of it. The wind pulled at her coat.
 
 "Crownspire," she said. "Only Crownspire."
 
@@ -22,7 +22,7 @@ He came to stand beside her. Not touching. Their reflections hung in the dark wi
 
 "What about the desk?" Nolan asked. "The plane-desk messages. Confirm second seat blank. Someone sent that."
 
-"Someone did." She let her hand slide down the glass. "I'm letting it go cold. Not forever. Just — I can't hold the hangar and Calloway and the tower all at once. My hands aren't big enough."
+"Someone did." She let her hand slide down the glass. "I'm letting it go cold. Not forever. Just — I can't hold the hangar and Calloway and the tower in one go. My hands aren't big enough."
 
 He was quiet. Then: "Nor are mine."
 
@@ -38,7 +38,7 @@ She wanted to crack the building open from inside. Board. Press. Brooks. Everyth
 
 "People don't punctuate an abduction."
 
-He flinched. It wasn't hurt, exactly. It was the look of a man hearing something he had been afraid to think for a year.
+He flinched. He looked like a man hearing something he had been afraid to think for a year.
 
 "You think she left," Nolan said.
 
@@ -71,9 +71,9 @@ She stepped in until her coat brushed his. Not quite a kiss. Close enough to fee
 Behind her the city kept its thousand doors open. In front of her, his face was close and still and waiting. She rested her forehead against his chin and breathed him in — cologne, cold air, the faint ash of everything they'd burned to get here. She pressed closer until the wool of his coat scratched her cheek. A plane crawled across the dark above the river, its lights blinking slow. She watched it pass without wanting to know whether its second seat was blank.`,
   textHot: `The observation deck closed at ten. Rhea Quinn let them up at eleven anyway, unlocked the glass door without a word. She rode the service car back down with her face carefully blank. [player_name] understood the gift. She also felt it as a flush along her collarbones. Someone in this building knew exactly why she wanted to be alone with him forty floors up.
 
-The city spread in every direction. Rail lines ran inland like stitches toward Fourteen Calloway Mews and its upstairs light. West, a jet had idled in hangar nine since February, a second seat marked blank.
+The city spread in every direction. Rail lines ran inland like stitches toward Fourteen Calloway Mews and its upstairs light. West, a jet had idled in Hangar Nine since February, a second seat marked blank.
 
-She turned her back on all of it.
+She turned her back on all of it. The wind pulled at her coat.
 
 "Crownspire," she said. "Only Crownspire."
 

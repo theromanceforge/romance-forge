@@ -20,7 +20,7 @@ Inland, past the ring road, past the rail yards, a pencil dot marked Fourteen Ca
 
 She put her fingertip on the dot. Toner from the cheap print came off on her skin, a small gray smudge. Everything had been the tower. The lobby, the elevator bank, the stairwell, twelve steps from her door to his. Brooks's badge flashing in glass. Pell's office. The service lounge after the raid. Even the hangar had felt like an extension of Crownspire, a place money owned.
 
-Calloway Mews was not Crownspire. It was somewhere Vivienne might have gone to be nobody.
+Calloway Mews was somewhere Vivienne might have gone to be nobody.
 
 "Widening it," she said, "gives Brooks a second address to tear apart."
 
@@ -48,7 +48,7 @@ She traced the line of the ring road with her smudged finger. Pell's offer sat w
 
 "Have you been out there?" she asked. "To Calloway?"
 
-Nolan was quiet a long time. "I drove past once," Nolan said. "In April. There was a light on upstairs. I didn't stop."
+Nolan was quiet. "I drove past once," Nolan said. "In April. There was a light on upstairs. I didn't stop."
 
 "Why not?"
 
@@ -70,12 +70,12 @@ Outside, a delivery truck backed up somewhere below, its warning tone muffled by
 
 She counted the stops on the inland line with her eyes. Nine. Nine stations between the river and a door she had never seen. Nine chances to turn around.
 
-She looked at the gray square of Crownspire. She looked at the pencil dot. She thought of the museum stub in the packed bag. A woman who keeps ticket stubs is a woman who goes places and wants to remember them.
+She looked at the gray square of Crownspire. She looked at the pencil dot. She thought of the ticket stub tucked in Vivienne's bag. A woman who keeps ticket stubs is a woman who goes places and wants to remember them.
 
 She kept her finger on Calloway until the toner warmed and smeared. She kept her other hand in his. His thumb found the gray print she'd left on his knuckle and rubbed at it, slowly, as if he meant to keep it there.`,
   textHot: `The map covered most of Nolan's dining table. Corners pinned by a coffee mug, a stapler, and a brass letter opener with Greer Meridian's crest worn smooth. [player_name] sat in his chair because he had pulled her into it. He stood behind her now with both hands on the table edge to each side of her, caging her in warmth. Crownspire was a gray square near the river. Everything she had lived through for weeks fit under one palm.
 
-She moved her palm. His chest followed the motion, brushing her shoulder blades.
+She moved her palm. His chest followed the motion, brushing her shoulder blades. She felt the brush of it all the way down her spine.
 
 Inland, past the ring road and the rail yards, a pencil dot marked Fourteen Calloway Mews. Support-housing, the paperwork had said. The kind of address that sounded like kindness and read like a locked door.
 
@@ -87,7 +87,7 @@ Inland, past the ring road and the rail yards, a pencil dot marked Fourteen Call
 
 She pressed her fingertip to the dot. Cheap toner came off gray on her skin. Behind her, Nolan's hips settled against the chair back. She felt the hard line of him through the wood and her thin blouse. Her breath went short.
 
-Everything had been the tower. Lobby, elevator bank, stairwell, twelve steps. Brooks's badge in glass. Pell's office. The hangar, which money owned too. Calloway was not Crownspire. It was somewhere Vivienne might have gone to be nobody.
+Everything had been the tower. Lobby, elevator bank, stairwell, twelve steps. Brooks's badge in glass. Pell's office. The hangar, which money owned too. Calloway was somewhere Vivienne might have gone to be nobody.
 
 "Widening it," she said, "gives Brooks a second address to tear apart."
 
@@ -119,7 +119,7 @@ His hand stilled. "I drove past in April. A light was on upstairs. I didn't stop
 
 "Her being there meant she'd gone somewhere I wasn't." His thumb resumed, slower, at the crease of her thigh. "Her not being there meant someone sent her. I couldn't bear to find out which."
 
-She covered his hand on her thigh with her free one. She didn't push it higher. She didn't push it away. She held it there, his warmth soaking into her skin, his pulse beating faintly against her palm.
+She covered his hand on her thigh with her free one. She didn't push it higher. She kept it there, his warmth soaking into her skin, his pulse beating faintly against her palm.
 
 "I'm scared of the tower being too small," she said. "And of the map being too big."
 
@@ -135,7 +135,7 @@ The words made her ache. She tipped her chin and brushed her lips against his, a
 
 She counted the stops on the inland line with her eyes, nine stations between the river and a door she had never seen. His thumb waited at the edge of her underwear. Her hips tried to tilt toward it on their own.
 
-She thought of the museum stub in the packed bag. A woman who keeps ticket stubs goes places and wants to remember being there.
+She thought of the ticket stub tucked in Vivienne's bag. A woman who keeps ticket stubs goes places and wants to remember being there.
 
 "Don't move your hand," she whispered.
 

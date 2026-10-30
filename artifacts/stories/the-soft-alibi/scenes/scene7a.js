@@ -2,7 +2,7 @@ export default {
   id: "scene7a",
   layer: 7,
   title: "Silent-Partner File",
-  text: `The next evening the silent-partner file lay open across Nolan Greer's desk in the study, every page squared to the edge, and [player_name] had read it so many times the words had started to swim.
+  text: `The next evening the silent-partner file lay open across Nolan Greer's desk in the study, every page squared to the edge. [player_name] had read it so many times the words had started to swim.
 
 Halden Row LLC. A company nobody had heard of, sitting quietly underneath Greer Meridian like a cellar under a house. Vivienne Greer, silent partner, since last spring. A lease on a hangar. A jet. A wire to Zurich on Vivienne's authorization, sent through the login of Marcus Pell's office in the same week her calendar first went blank. Hotel holds in Zurich and in Milan, each one signed at the bottom by Nolan himself.
 
@@ -60,14 +60,14 @@ She thought about Vivienne's side letter, the one in her own sharp slanted handw
 
 Nolan put his hand over hers on the page. His palm was warm. She turned her hand and held on.
 
-She could feel what the file wanted from her. One part of it pulled hard toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was, so that nobody could ever use it again without being seen. Under that ran the quieter pull, the one Pell would be counting on. Go down to his office, sit in his client chair, and bargain for something smaller and safer, with this room still standing around her when it was done.
+She could feel what the file wanted from her. One part of it pulled hard toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was. Then nobody could ever use it again without being seen. Under that ran the quieter pull, the one Pell would be counting on. Go down to his office, sit in his client chair, and bargain for something smaller and safer, with this room still standing around her when it was done.
 
 Nolan's thumb moved once across her knuckles.
 
 "Whatever you do with it," he said, "I won't stand in front of you."
 
 The lamp hummed. The sealed envelope lay under his other hand, the V facing up, waiting for a call that had never come.`,
-  textHot: `The next evening the silent-partner file lay open across Nolan Greer's desk in the study, every page squared to the edge, and [player_name] had read it so many times the words had started to swim and her eyes burned.
+  textHot: `The next evening the silent-partner file lay open across Nolan Greer's desk in the study, every page squared to the edge. [player_name] had read it so many times the words swam and her eyes burned.
 
 Halden Row LLC, sitting under Greer Meridian like a cellar under a house. Vivienne Greer, silent partner, since last spring. A hangar lease. A jet. A wire to Zurich on Vivienne's authorization, sent through Pell's office login the week her calendar first went blank. Hotel holds in Zurich and Milan, each signed by Nolan himself.
 
@@ -83,7 +83,7 @@ At the back, still sealed, a long envelope with a V on the front.
 
 [player_name] turned a page. Behind the agreement lay an older sheet, yellowing at the corners. The same structure. A silent partnership, a foreign wire, hotel holds, Delivered in the margin. Dated nearly forty years ago. The partner's name had been blacked out, but not well enough; under the ink she could see the shape of a woman's name.
 
-Cold crept up her arms. She set the page down on the blotter because her fingers had begun to tremble, and pressed them flat beside it, and still she could feel the shake running up into her elbows.
+Cold crept up her arms. She set the page down on the blotter because her fingers had begun to tremble. She pressed them flat beside it. The shake still ran up into her elbows.
 
 "Who was this?"
 
@@ -123,7 +123,7 @@ Nolan turned to her. His eyes were wet.
 
 He drew her up out of the chair and into his arms, and she pressed her face into his shoulder and felt him shaking. She held him as hard as he held her. His hand moved up her spine and cradled the back of her head.
 
-They stood like that a long time. She could feel his breath catching against her neck, and the warmth of his body all along hers, and the dampness on her own cheeks that she didn't wipe away. Her knees felt unsteady. She let him take some of her weight.
+They stood like that until the shaking stopped. She could feel his breath catching against her neck, and the warmth of his body all along hers, and the dampness on her own cheeks that she didn't wipe away. Her knees felt unsteady. She let him take some of her weight.
 
 When he lifted his face, his mouth was very close.
 
@@ -137,7 +137,7 @@ He leaned his brow on hers, eyes shut.
 
 "Whatever you do with it," he said, "I won't stand in front of you."
 
-She stood in his arms with the file at her back and felt it pulling at her. Part of her burned toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was, so nobody could use it again without being seen. Under that, cooler, ran the pull Pell would be counting on: go down to his office, sit in his client chair, and bargain for something smaller and safer, with this room still standing when it was done.
+She stood in his arms with the file at her back and felt it pulling at her. Part of her burned toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was. Then nobody could use it again unseen. Under that, cooler, ran the pull Pell would be counting on: go down to his office, sit in his client chair, and bargain for something smaller and safer. This room would still be standing when it was done.
 
 The lamp hummed. Under the lamp the sealed envelope lay with its V facing up, waiting for a call that had never come.`,
   choices: [

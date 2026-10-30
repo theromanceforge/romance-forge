@@ -10,7 +10,7 @@ export default {
 
 "Brooks will love it," Nolan said. "Pell will hate it."
 
-"I know that too."
+"I know that too." She kept her palm on the paper so he wouldn't see it shake.
 
 Downstairs, Brooks was somewhere in the building, waiting on the ultimatum she'd delivered alone in the lobby: talk by Friday. Pell was somewhere else, using the word *traveling* the way other men used *resting*. And here was the paper that explained how both words worked.
 
@@ -87,7 +87,7 @@ His heart kicked once under her palm, hard, as if it had heard itself. She curle
 
 "Brooks will love it. Pell will hate it."
 
-"I know that too."
+"I know that too." She kept her palm on the paper so he wouldn't see it shake.
 
 Downstairs, Brooks waited on the ultimatum she'd delivered alone in the lobby. Pell was somewhere else, using *traveling* the way other men used *resting*. And here was the paper that explained how both words worked. How a person could walk through a door of leases and wires and come out with no forwarding address.
 

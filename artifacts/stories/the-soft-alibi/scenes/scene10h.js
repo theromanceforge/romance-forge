@@ -10,7 +10,7 @@ It did not name her. It did not have to. It described a billionaire in finance a
 
 She found out who her neighbors were that week.
 
-Mrs. Adler from the nineteenth floor had once complimented her coat. Now she turned to face the elevator wall. The couple from 27B began taking the service car. Someone left a copy of the column folded on her doormat with the headline circled in red. [player_name] stood looking down at it for a long time. Then she lifted it, carried it inside and pinned it to her refrigerator with a magnet shaped like a lemon.
+Mrs. Adler from the nineteenth floor had once complimented her coat. Now she turned to face the elevator wall. The couple from 27B began taking the service car. Someone left a copy of the column folded on her doormat with the headline circled in red. [player_name] stood looking down at it. Then she lifted it, carried it inside and pinned it to her refrigerator with a magnet shaped like a lemon.
 
 Nolan saw it that evening and laughed. It was a real laugh, startled out of him. "You're keeping it," he said.
 
@@ -34,7 +34,7 @@ Nolan didn't move beside [player_name].
 
 "Planned, at least," Brooks said. "Somebody built herself an exit long before she used it. That doesn't tell me whether she's sitting in a café somewhere laughing at all of us, or whether the exit went wrong. People who stage a disappearance usually intend to be found eventually. Some intend never to be." She finished her coffee. "Whatever it was," Brooks said, "it's harder to call you two a conspiracy when the missing woman left her own fingerprints on the door."
 
-After she left, Nolan stood at the window for a long time.
+After she left, Nolan stood at the window until it got dark.
 
 "She planned it," he said finally. "Months. While I was paying Pell to make it look like travel, she'd already bought her own way out." He shook his head slowly. "I thought I was the one managing her absence," Nolan said. "She was managing mine."
 
@@ -56,13 +56,13 @@ They walked in together at eight. The room went quiet the way rooms do. It wasn'
 
 [player_name] took a glass of champagne from a passing tray. She looked around at all of them. These were the neighbors who had watched her through a year of peepholes, elevator walls and folded newspapers. She smiled.
 
-Then she turned to Nolan and put her hand on his chest. "Can I kiss you? Here?"
+Then she turned to Nolan and put her hand on his chest. "I'm going to kiss you in front of all of them. All right?"
 
-"Yes," he said.
+"More than all right," he said.
 
 She rose onto her toes and kissed him in the center of the room.
 
-It was not a brief kiss. It was not a polite one.
+It was a long kiss, and nobody in the room could call it polite.
 
 When she finally pulled back, his eyes were dark. His hand had found the bare small of her back, low, possessive, warm through nothing at all. The whole room was watching. Somewhere a phone camera clicked.
 
@@ -77,13 +77,13 @@ His thumb moved slowly against her spine. Around them the party resumed its nois
 
 The column ran on a Sunday. THE SOFT ALIBI, it said, under a photograph of the tower lit like a glass knife. It put "neighbor" and "mistress" in the same sentence three times. By Monday, Mrs. Adler from nineteen turned to face the elevator wall. The couple from 27B took the service car.
 
-Her cheeks burned for a week. Then, slowly, they stopped. Someone left the column folded on her doormat with the headline circled in red. She pinned it to her refrigerator with a lemon-shaped magnet. When Nolan saw it, he laughed so hard he had to sit down.
+Her cheeks burned for a week. She felt the stares land on the back of her neck in the lift, warm as a hand. Then, slowly, they stopped. Someone left the column folded on her doormat with the headline circled in red. She pinned it to her refrigerator with a lemon-shaped magnet. When Nolan saw it, he laughed so hard he had to sit down.
 
 Detective Imani Brooks came by once with two coffees and news the noise had shaken loose. A landlord three hundred miles inland had rented out a furnished apartment, paid a year ahead in cash, under a maiden name. The tenant was a tall, dark-haired woman, very particular about her perfume. The lease was signed four months before the fourteenth.
 
 "Somebody built her own exit," Brooks said. "She's in a café laughing at all of us, maybe. Maybe it went wrong. But it's harder to call you two a conspiracy when she left her own fingerprints on the door."
 
-Staged. Planned, at least. Afterward Nolan stood at the window a long time. "I thought I was managing her absence," he said. "She was managing mine." Then he spoke more quietly. "It's hers," Nolan said. "I think that's all I wanted for her."
+Staged. Planned, at least. Afterward Nolan stood at the window. "I thought I was managing her absence," he said. "She was managing mine." Then, more quietly: "It's hers. I think that's all I wanted for her."
 
 The noise didn't stop. It became weather. And somewhere in the weather, [player_name] found that it turned her on.
 
@@ -115,9 +115,9 @@ The penthouse lights were off and the curtains were open. The whole city blazed 
 
 "No," she said.
 
-"Can I have you here?" he asked. "Like this, with the whole city watching?"
+"Here?" he asked. "With the whole city out there?"
 
-"Yes," she said. Her voice shook. "Yes."
+"Here," she said. Her voice shook. "Yes."
 
 He went to his knees behind her. His hands spread her thighs apart, and his mouth found her from behind, his tongue sliding through her. She braced both palms flat on the glass and moaned out loud with the whole city in front of her.
 

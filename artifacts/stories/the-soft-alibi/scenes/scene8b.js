@@ -18,7 +18,7 @@ Pell had always known which people bent. He had built a whole price list on it.
 
 Pell smiled. "After the seal, you stand beside him. Fully. Every hearing, every camera. Cover keeps the board looking at the pair of you instead of the books."
 
-The words landed like coins on glass. She thought of the plane-desk note that read *confirm second seat blank*. She thought of the museum stub in the packed bag, the paperback, the silk. A woman who packs a paperback means to sit somewhere and read. Pell wanted all of that folded away behind her smile at a hearing table.
+The words landed like coins on glass. She thought of the plane-desk note that read *confirm second seat blank*. She thought of the packed bag: a paperback, the silk, a ticket stub from the museum. A woman who packs a paperback means to sit somewhere and read. Pell wanted all of that folded away behind her smile at a hearing table.
 
 "You want me to be his alibi in public," she said.
 

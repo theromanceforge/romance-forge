@@ -8,7 +8,7 @@ export default {
 
 The rain had come in off the river overnight and the windows were streaked with it. The city beyond was gray on gray. Pell sat behind his desk with his hands folded and watched them read.
 
-The first page was simple. A confidentiality agreement between [player_name], Nolan Greer and the holding company. The second page listed what it covered. Vivienne's calendar, every week of it. The address at Calloway Mews. The records of Halden Row. The flight log from Hangar nine and its blank second seat. Everything, as far as she could tell, that anyone had found out since February.
+The first page was simple. A confidentiality agreement between [player_name], Nolan Greer and the holding company. The second page listed what it covered. Vivienne's calendar, every week of it. The address at Calloway Mews. The records of Halden Row. The flight log from Hangar Nine and its blank second seat. Everything, as far as she could tell, that anyone had found out since February.
 
 It would all go into a sealed file. Not destroyed. Sealed. Held by the holding company's lawyers, to be opened only by order of a court, or by Vivienne herself if she ever came back to ask for it.
 
@@ -36,7 +36,7 @@ When she reached the end she put the folder down and sat back.
 
 "Detective Brooks will still have her case." Pell spread his hands. "She'll still have whatever you've already told her. She can still ask you questions under oath, and you'll still have to answer them. What she won't have is a pile of paper from my office to wave at a judge." He smiled faintly. "She'll be angry. She'll get over it. She's a professional."
 
-Nolan had said nothing for a long time. He was looking at the second page, at the line that said Calloway Mews.
+Nolan had said nothing since page two. He was looking at the second page, at the line that said Calloway Mews.
 
 "And Vivienne?" he said.
 
@@ -79,7 +79,7 @@ The rain went on running down the glass, and the clock on Pell's shelf ticked to
 
 Rain had come in off the river overnight and streaked the windows. The office was overheated, and within minutes she could feel the warmth gathering under her collar and at the backs of her knees. Pell folded his hands and watched them read. She could feel his gaze on her face like a lamp.
 
-Page one: a confidentiality agreement between [player_name], Nolan Greer and the holding company. Page two: what it covered. Vivienne's calendar. The address at Calloway Mews. The records of Halden Row. The flight log from Hangar nine and its blank second seat. Everything anyone had found since February.
+Page one: a confidentiality agreement between [player_name], Nolan Greer and the holding company. Page two: what it covered. Vivienne's calendar. The address at Calloway Mews. The records of Halden Row. The flight log from Hangar Nine and its blank second seat. Everything anyone had found since February.
 
 All of it into a sealed file. Not destroyed. Held by the company's lawyers, opened only by a court, or by Vivienne herself if she ever came back.
 
@@ -129,7 +129,7 @@ Nolan let out a long breath and closed the folder gently, as if it might wake.
 
 "Please. Hold me together."
 
-He turned his chair and drew her hands into his lap and held them, and then lifted one and pressed his lips to the inside of her wrist, where her pulse was racing. She felt it go through her whole arm, warm, and her breath caught. He held her wrist against his mouth, eyes closed, and the tension in her shoulders began, slowly, to give. Rain ticked on the glass. She could feel his breath on her skin and the slight roughness of his jaw. The heat climbing her arm settled warm and low beneath her ribs, where for an hour there had been only cold.
+He turned his chair and drew her hands into his lap and held them. Then he lifted one and pressed his lips to the inside of her wrist, where her pulse was racing. She felt it go through her whole arm, warm, and her breath caught. He held her wrist against his mouth, eyes closed, and the tension in her shoulders began, slowly, to give. Rain ticked on the glass. She could feel his breath on her skin and the slight roughness of his jaw. The heat climbing her arm settled warm and low beneath her ribs, where for an hour there had been only cold.
 
 "I won't tell you what to do," he murmured against her skin. "Whatever it is, I'm in it. Signed or not."
 

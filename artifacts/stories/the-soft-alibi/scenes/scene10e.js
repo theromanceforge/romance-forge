@@ -50,7 +50,7 @@ The corridor outside the courtroom was long and bright and loud with lawyers and
 
 He saw her. Of course he saw her. He had always been able to find her in any room.
 
-He didn't come toward her. He didn't say anything. He only looked at her, steadily, with that whole beautiful, unreadable face. Then he did something she had never once seen him do in public. He lowered his eyes first.
+He didn't come toward her. He didn't say anything. He only looked at her, steadily, with the face she had never once learned to read. Then he did something she had never once seen him do in public. He lowered his eyes first.
 
 Brooks's hand touched her elbow. "Keep walking," Brooks said.
 
@@ -87,11 +87,11 @@ He set the glass down very carefully on the hall table. "That's the most honest 
 
 He did. And this time she was the one who led.
 
-In the foyer she stopped with her hand on his chest. "Can I kiss you?"
+In the foyer she stopped with her hand on his chest. "I want to kiss you. Do you want me to?"
 
-"Yes," he said.
+"I've wanted nothing else for a year," he said.
 
-She pushed him back against his own foyer wall and kissed him hard, her hands fisting in his shirt. He let her. He let her set the pace and tear the buttons open. He let her drag her nails down his chest until he hissed. When he reached for her, she caught his wrists and pinned them back against the wall. He could have broken her grip easily and didn't. His eyes were black. He was breathing like he'd run up thirty floors.
+She pushed him back against his own foyer wall and kissed him hard, her hands fisting in his shirt. He let her. He let her set the pace and tear the buttons open. He let her drag her nails down his chest until he hissed. When he reached for her, she caught his wrists and pinned them back against the wall. He could have broken her grip easily and didn't. His eyes were black. He was breathing like he'd taken the stairs to the top.
 
 "Don't touch me until I say," she said.
 
@@ -111,9 +111,9 @@ His jaw worked. "I know what you're doing tomorrow," he said.
 
 "I'd let you in if you came with Brooks and a warrant," he said hoarsely. "I've never been able to keep you out."
 
-She stood, stripped off her dress and pulled him down onto the rug by the window. She knelt over him, not yet touching. "Can I have you?"
+She stood, stripped off her dress and pulled him down onto the rug by the window. She knelt over him, not yet touching. "Do you want me like this?"
 
-"Yes," he said hoarsely. "Please."
+"God, yes," he said. "Please."
 
 She sank down onto his cock inch by inch, watching his face break open. Then she rode him. The city threw its light over her breasts and her belly, and his hands were finally, finally allowed on her hips.
 

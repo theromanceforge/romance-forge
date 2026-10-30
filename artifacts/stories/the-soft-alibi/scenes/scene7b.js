@@ -30,7 +30,7 @@ Her stomach went cold.
 
 She didn't answer.
 
-He was right. There was a place. She knew exactly where it was: the moment after the woman in the camel coat walked past the black car. The moment when a bus came along the street between them and blocked her view, and she stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had turned instead and pressed the lift button and gone upstairs. She had gone to bed. She had slept.
+He was right. There was a place. She knew exactly where it was: the moment after the woman in the camel coat walked past the black car. The moment when a bus came along the street between them and blocked her view. She stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had turned instead and pressed the lift button and gone upstairs. She had gone to bed. She had slept.
 
 She had never told anyone that. Not because it proved anything. Because it was the moment she could have known, and turned away.
 
@@ -81,7 +81,7 @@ No lamp was on. The city came through the blinds in pale bars across the sheets 
 
 "You don't have to sleep," he said. "I just didn't want you on your own tonight."
 
-She had come across the hall at midnight with her coat over her nightclothes because she couldn't bear her own walls any longer. He had opened the door before she knocked. He hadn't asked why. He had only led her down the hall by the hand, his palm warm and dry around hers, and she had felt that small touch all the way up her arm.
+She had come across the hall at midnight with her coat over her nightclothes because she couldn't bear her own walls any longer. He had opened the door before she knocked. He hadn't asked why. He had only led her down the hall by the hand, his palm warm and dry around hers. She had felt that small touch all the way up her arm.
 
 She could feel the heat of him under the blanket a few inches away, and her whole skin knew exactly how many inches.
 
@@ -97,7 +97,7 @@ Cold went through her stomach and down into her thighs.
 
 She held her breath. Her pulse was suddenly loud in her ears.
 
-There was a place. The moment after the woman in the camel coat walked past the black car, when a bus pulled in between them and blocked her view, and she stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had pressed the lift button and gone upstairs to bed.
+There was a place. The moment after the woman in the camel coat walked past the black car, when a bus pulled in between them and blocked her view. She stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had pressed the lift button and gone upstairs to bed.
 
 She had never told anyone. It was the moment she could have known, and turned away.
 
@@ -109,7 +109,7 @@ She reached across the gap and found his hand. His fingers closed round hers at 
 
 "Come here." He was already lifting the blanket.
 
-She moved in against him. His arm came round her and pulled her close, and she felt the whole warm length of him through her clothes, his heart under her cheek, the breath going out of him.
+She moved in against him. His arm came round her and pulled her close. She felt the whole warm length of him through her clothes, his heart under her cheek, the breath going out of him.
 
 "I want to kiss you," he said into her hair. "Tell me if that's wrong."
 
@@ -121,7 +121,7 @@ He kissed her forehead, then her mouth when she tipped it up, slow, and then les
 
 "Yes." Her voice was barely there. "Don't stop."
 
-He kissed her deeper, and his palm moved along her thigh over her skirt, unhurried, and she pressed into it, heat pooling low and heavy in her belly. When his hand came to rest high on the inside of her thigh, he lifted his head.
+He kissed her deeper, and his palm moved along her thigh over her skirt, unhurried. She pressed into it, heat pooling low and heavy in her belly. When his hand came to rest high on the inside of her thigh, he lifted his head.
 
 "Here?" he whispered.
 

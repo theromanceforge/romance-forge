@@ -2,7 +2,7 @@ export default {
   id: "scene9b",
   layer: 9,
   title: "Mercy Rewrite",
-  text: `The statement form came from Detective Brooks's office by courier on Saturday morning, in a brown envelope. Four lined pages, a case number at the top, and a box at the bottom of the last page where [player_name] would sign her name and swear that every word above it was true.
+  text: `The statement form came from Detective Brooks's office by courier on Saturday morning, in a brown envelope. Four lined pages, a case number at the top. At the bottom of the last page was a box where [player_name] would sign and swear that every word above it was true.
 
 She sat at her own kitchen table with it all afternoon. Nolan sat across from her and didn't speak unless she spoke first. He had brought coffee from the place on the corner and a bag of pastries that sat unopened between them. The wine rings on her table were from another night. The light moved slowly across the floor.
 
@@ -16,7 +16,7 @@ She was wearing a camel coat and flat shoes. She carried a small bag on her shou
 
 Easy too. True. Every word.
 
-She wrote the eleven minutes. She wrote the car door that never opened. She wrote the bus, red and lit, pulling in to the stop across the street between her and the curb, and how when it pulled away the pavement was empty. Her handwriting got smaller as she went, the way it did when she was tired, and she made herself go back and make the letters clear, because Brooks would read every one.
+She wrote the eleven minutes. She wrote the car door that never opened. She wrote the bus, red and lit, pulling in to the stop across the street between her and the curb, and how when it pulled away the pavement was empty. Her handwriting got smaller as she went, the way it did when she was tired. She made herself go back and make the letters clear, because Brooks would read every one.
 
 Then she came to the place where the story went quiet, and stopped.
 
@@ -32,7 +32,7 @@ Left out, the statement would still be true. Every sentence. It would only be sh
 
 She wrote: I went upstairs to my apartment and went to bed. I slept through the night.
 
-She looked at the line for a long time.
+She looked at the line until the words stopped meaning anything.
 
 "Is that true?" Nolan asked quietly. It was the first thing he'd said in an hour.
 
@@ -113,13 +113,13 @@ A laugh broke out of her, damp and shaky.
 
 "Sit. Stay."
 
-He came round the table and knelt by her chair and put his arms around her waist, and she bent forward over him and pressed her face into his hair. He smelled of coffee and soap. She felt his breath warm through her blouse, his hands spread wide on her back, holding. Her shoulders shook once and then stopped. For a long time they said nothing, and her body slowly unknotted against his.
+He came round the table and knelt by her chair and put his arms around her waist. She bent forward over him and pressed her face into his hair. He smelled of coffee and soap. She felt his breath warm through her blouse, his hands spread wide on her back, holding. Her shoulders shook once and then stopped. They said nothing. Her body slowly unknotted against his.
 
 "The woman from the Ledger is still waiting for my call," he said at last, against her ribs. She'd print every minute of it, and every page of Halden Row, and the whole building would know by Sunday. No folds. Just all of it, and us standing in it together. I'd stand in it with you."
 
 "I know."
 
-She felt both of them in her body. Signing pulled at her chest, a quiet ache: Monday downtown, Brooks reading it twice and saying you slept through the night, and her saying yes. Then out into the cold with her knees shaking and the forty minutes folded inside her, and home to him, and the slow healing of the two of them around one sealed night.
+She felt both of them in her body. Signing pulled at her chest, a quiet ache: Monday downtown, Brooks reading it twice and saying you slept through the night, and her saying yes. Then out into the cold with her knees shaking and the forty minutes folded inside her. Then home to him, and the slow healing of the two of them around one sealed night.
 
 The paper sat lower, a cold drop in her stomach. A Sunday column on every doormat in Crownspire. Mrs. Adler on the nineteenth floor turning to face the lift wall. The whole building looking at her and knowing, and her skin burning under it, and no more folds anywhere.
 

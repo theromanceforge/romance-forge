@@ -16,7 +16,7 @@ Brooks had held her gaze. Then she initialed the page and slid it into the folde
 
 That was March. It was October now, and she and Nolan Greer were rebuilding.
 
-It did not look the way she had imagined love would look when it finally stopped hiding. It looked like Nolan standing in her small kitchen across the hall, not his kitchen but hers, burning onions. At forty-six he had set himself to learn to cook something without a staff. It looked like him leaving his phone face down in another room when she spoke. It looked like a Tuesday therapist with a gray cardigan and a box of tissues [player_name] refused on principle.
+It did not look the way she had imagined love would look when it finally stopped hiding. It looked like Nolan standing in her small kitchen across the hall, not his kitchen but hers, burning onions. He had set himself to learn to cook something without a staff. It looked like him leaving his phone face down in another room when she spoke. It looked like a Tuesday therapist with a gray cardigan and a box of tissues [player_name] refused on principle.
 
 It looked like the private elevator chiming at three in the morning and her sitting bolt upright in bed. Nolan would wake beside her without a word. His hand would find the small of her back and stay there until her breath came down.
 
@@ -69,7 +69,7 @@ Down the shaft, faint and silver, the elevator began to rise.`,
 
 It was October. They were rebuilding.
 
-Rebuilding looked like Nolan in her small kitchen across the hall, forearms bare, no cufflinks. He was burning onions because at forty-six he'd set himself to learn to cook without staff. It looked like a Tuesday therapist in a gray cardigan. It looked like the chime at three a.m. jerking her upright in bed. Nolan would wake beside her without a word. His big warm palm would slide to the small of her back and stay there until her breath slowed.
+Rebuilding looked like Nolan in her small kitchen across the hall, forearms bare, no cufflinks. He was burning onions because he'd set himself to learn to cook without staff. It looked like a Tuesday therapist in a gray cardigan. It looked like the chime at three a.m. jerking her upright in bed. Nolan would wake beside her without a word. His big warm palm would slide to the small of her back and stay there until her breath slowed.
 
 And it looked like sex that was different now. Slower. Less like a secret, more like a question he kept asking with his hands.
 
@@ -81,7 +81,7 @@ Tonight he abandoned the onions and turned off the burner. He looked at her acro
 
 She pulled her sweater over her head. He crossed the kitchen in three steps and stopped with his hands an inch from her waist.
 
-"Can I?" he asked.
+"Is this all right?" he asked.
 
 "Yes. Don't make me wait."
 
@@ -101,11 +101,9 @@ Instead she pulled his mouth up to hers and reached for his belt.
 
 He let her. He stood between her spread knees while she opened his trousers. She wrapped her hand around him, thick and hot and already hard, and stroked him slowly, watching his eyes lose their focus. His breath shuddered. He pushed her skirt up her thighs, hooked her underwear aside with two fingers and found her soaked.
 
-"Christ," he said, low. "All that, and you're this wet."
+"Christ," he said, low. "All that, and you're this wet." He rested his forehead on hers. "I want you right here. Tell me if it's too much."
 
-"Can I have you here?" he asked, his forehead on hers. "Like this?"
-
-"Yes," she whispered. "Rebuild me."
+"It isn't," she whispered. "Come here."
 
 He pushed into her in one long slide. She cried out and wrapped her legs around his hips. He didn't fuck her hard. He fucked her deep, with slow, rolling thrusts that seated him all the way inside her every time. One hand was braced on the cabinet beside her head. The other spread at the base of her spine, holding her open to him. Every stroke dragged over the place that made her shake. She held onto his shoulders and watched his face, and he watched hers. It was close to unbearable to be seen like that while the forty minutes sat between them.
 
@@ -113,7 +111,7 @@ He pushed into her in one long slide. She cried out and wrapped her legs around 
 
 She did. She came with her forehead pressed to his, clenching around him in long, helpless pulses. He groaned through his teeth and kept moving, slow. Then she felt him swell and spill inside her, his hips pressing hard against hers, his breath breaking open against her mouth.
 
-They stayed like that a long time, joined, sweat cooling. The kitchen smelled of burned onion and sex and rain.
+They stayed like that, joined, sweat cooling. The kitchen smelled of burned onion and sex and rain.
 
 "You're not my cover story anymore," he said finally, into her hair. "You're just the woman I'm trying not to lose."
 

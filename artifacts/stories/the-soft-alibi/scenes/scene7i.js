@@ -10,7 +10,7 @@ Nolan's hand stayed on the back of her neck a moment longer, and then lifted.
 
 "I'll write what Brooks gets," she said. "Me. In my own words, at my own table. Not his."
 
-She stood up. Her legs were steady, which surprised her. She went out of the study and down the long hall, past the kitchen, where Marcus Pell sat at the marble counter with his coffee and looked up at her with polite, unsurprised eyes.
+She stood up. Her legs were steady, which surprised her. She went out of the study and down the long hall, past the kitchen. Marcus Pell sat at the marble counter with his coffee and looked up at her with polite, unsurprised eyes.
 
 "Going home?" he said.
 
@@ -18,13 +18,13 @@ She stood up. Her legs were steady, which surprised her. She went out of the stu
 
 "Sensible." He lifted his cup an inch, a small salute. "Write carefully, miss. Detective Brooks reads very closely."
 
-She didn't answer. She went out of the penthouse door and across the corridor, twelve steps of carpet between his door and hers. She let herself in and locked the door behind her, and stood in her own small hallway with her back against the wood and her eyes closed.
+She didn't answer. She went out of the penthouse door and across the twelve steps to her own. She let herself in and locked the door behind her, and stood in her own small hallway with her back against the wood and her eyes closed.
 
 Her apartment was very quiet. It smelled of her own soap and the dying lilies on the windowsill. The wine rings on her little table were from a different night, a better one. She sat down at that table and took out a notebook from the drawer and opened it to a clean page.
 
 She wrote the date. Then she wrote: I came home late.
 
-Then she sat for a long time and didn't write anything else.
+Then she sat with the pen in her hand and didn't write anything else.
 
 It was not that she didn't remember. She remembered all of it: the camel coat, the small bag, the little bottle capped on the step, the black car waiting with its engine running. It was that every sentence she began sounded, on the page, like an accusation of somebody. Of Vivienne, for leaving. Of Nolan, for not knowing. Of herself, for going upstairs and not looking back. She crossed out three beginnings and left the fourth, which was only the one line.
 
@@ -76,7 +76,7 @@ He reached across the table, slowly, and covered her hand with his. His palm was
 
 They sat there while the room grew dark around them and they didn't get up to turn on the lamp. Her notebook lay open with its one line. The board's letter lay face down beside it. Across the hall, through his door and hers, she could hear his phone ringing in the empty penthouse, ringing, ringing, and then stop.
 
-In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. Otherwise she could put on her good coat and take the lift down to Pell's floor before he was ready for her, and sit in his client chair, and make him look her in the eye while they talked.
+In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. Otherwise she could put on her good coat and take the lift down to Pell's floor before he was ready for her. She could sit in his client chair and make him look her in the eye while they talked.
 
 She turned her hand over under his and held on.`,
   textHot: `[player_name] put the pen down on the yellow pad, very carefully, beside the empty lines.
@@ -95,11 +95,11 @@ She stood. Her legs were steady, which surprised her, though her heart was going
 
 "Sensible. Write carefully, miss. Detective Brooks reads very closely."
 
-She crossed the twelve steps of carpet between his door and hers, let herself in, locked it, and stood with her back against the wood and her eyes shut, feeling the tremor run down her arms into her fingers.
+She crossed the twelve steps to her own door and locked it behind her. She stood with her back against the wood and her eyes shut. The tremor ran down her arms into her fingers.
 
 Her apartment smelled of her own soap and the dying lilies on the windowsill. She sat at her little table, opened a notebook to a clean page, and wrote the date. Then: I came home late.
 
-Then nothing else for a long time.
+Then nothing else until the light went.
 
 She remembered all of it: the camel coat, the small bag, the little bottle capped on the step, the black car with its engine running. But every sentence she began looked like an accusation of somebody. Of Vivienne, for leaving. Of Nolan, for not knowing. Of herself, for going upstairs without looking back. She crossed out three beginnings. Her hand ached. Her neck ached from bending. She pressed her cold palm to the back of it, where his thumb had been, and the memory of that small pressure made her shut her eyes.
 

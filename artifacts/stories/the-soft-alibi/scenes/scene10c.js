@@ -73,15 +73,15 @@ Her thumb found the edge of the flap.`,
 
 There was no hurry. There was none of the glass-pressed urgency. He took her to his bed with the curtains open and the city low and silver beneath them. He unbuttoned her blouse one button at a time, as if memorizing the order. When it fell from her shoulders he didn't reach for her breasts. He kissed her collarbone. The curve of her shoulder. The inside of her wrist, where her pulse was hammering.
 
-"You're sure," he said. It was not an argument. It was a fact he needed to hear.
+"You're sure," he said. He needed to hear it.
 
 "I'm sure," [player_name] said.
 
 "Then let me have tonight," Nolan said.
 
-She let him. She lay back while he undressed her the rest of the way. Then he spent a long time just looking at her, his big hands spread on her thighs, his eyes dark in the half-light. "Can I taste you?" he asked at last, his voice gone low.
+She let him. She lay back while he undressed her the rest of the way. Then he just looked at her, his big hands spread on her thighs, his eyes dark in the half-light. "I'd like to taste you," he said at last, his voice gone low. "If you want that."
 
-"Yes," she said. "Please."
+"I want that," she said.
 
 When he lowered his head between her legs, she was already aching for it.
 
@@ -89,9 +89,9 @@ He licked her slowly, the flat of his tongue dragging up through her. Then he ci
 
 When she came it was long and wrenching, her whole body bowing off the sheets. He stayed with her through every pulse, groaning into her like he was the one coming apart.
 
-Then he moved up her body and stopped, braced over her, his eyes on hers. "Can I have you?"
+Then he moved up her body and stopped, braced over her, his eyes on hers. "One more time?"
 
-"Yes," she said, and pulled him into her.
+"Yes. All of you," she said, and pulled him into her.
 
 He fucked her face-to-face, forehead to forehead, her legs wrapped high around his waist. His strokes were deep and unhurried, all the way in and all the way out. The thick slide of him was so good she couldn't keep her eyes open. But he said her name, low, and she opened them, and he was watching her. He watched the whole time, as if he wanted her face to be the last thing he remembered about Crownspire.
 

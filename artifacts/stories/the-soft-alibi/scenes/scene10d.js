@@ -28,7 +28,7 @@ The word Brooks didn't say sat in the room between them, heavy and patient.
 
 "Because you still live across the hall from him," Brooks said. "And because I think you already knew it was colder than he told you. I think that's why you stopped."
 
-After she left, [player_name] stood at her own window for a long time. The city lay spread and glittering below. It threw its light up at the glass like an accusation it had been making for months. Across the hall, Nolan's penthouse was dark except for one room.
+After she left, [player_name] stood at her own window until the street lights came on. The city lay spread and glittering below. It threw its light up at the glass like an accusation it had been making for months. Across the hall, Nolan's penthouse was dark except for one room.
 
 The master bath.
 
@@ -91,7 +91,7 @@ So she'd walked home. In January, Detective Imani Brooks sat on her couch with h
 
 In February she got caught in the elevator with him.
 
-It was just the two of them. The doors slid shut on the lobby, and the car rose thirty floors in expensive silence. He stood at the back in a charcoal coat. She stood at the front and watched his reflection in the brass. His cufflinks. His hands. His eyes went down her body and came back up, slow, and she felt it like his palm dragging over her skin.
+It was just the two of them. The doors slid shut on the lobby, and the car rose through the tower in expensive silence. He stood at the back in a charcoal coat. She stood at the front and watched his reflection in the brass. His cufflinks. His hands. His eyes went down her body and came back up, slow, and she felt it like his palm dragging over her skin.
 
 "You look tired," he said.
 
@@ -101,7 +101,7 @@ It was just the two of them. The doors slid shut on the lobby, and the car rose 
 
 "You're breathing," she said.
 
-He was quiet for three floors. Then he stepped closer. He wasn't touching her. He was just close enough that she felt the heat of him along her back. She smelled rain and cedar and the particular warmth of his skin. Her body betrayed her instantly: wet, aching, her breath going shallow.
+He was quiet for three floors. Then he stepped closer. He stood just close enough that she felt the heat of him along her back, and no closer. She smelled rain and cedar and the particular warmth of his skin. Her body betrayed her instantly: wet, aching, her breath going shallow.
 
 "Tell me to stop," he said against her hair.
 

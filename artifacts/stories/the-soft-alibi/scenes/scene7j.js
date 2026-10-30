@@ -50,7 +50,7 @@ After twenty minutes he looked at his watch.
 
 He held the door for her. She walked out past his assistant, into the lift, and only when the doors closed did she let herself breathe.
 
-Brooks was waiting in an unmarked car round the corner on the river road. [player_name] got in the passenger side and handed her the recorder, and Brooks plugged in an earpiece and listened to the whole thing through, eyes half closed, without saying a word.
+Brooks was waiting in an unmarked car round the corner on the river road. [player_name] got in the passenger side and handed her the recorder. Brooks plugged in an earpiece and listened to the whole thing through, eyes half closed, without saying a word.
 
 At the end she took the earpiece out.
 
@@ -64,18 +64,18 @@ At the end she took the earpiece out.
 
 "He let you in today without asking why. He'll let you in Wednesday because he's curious." Brooks handed the recorder back. "Think about it. You don't owe me anything."
 
-[player_name] walked home along the river with the recorder in her pocket. The light was going. Crownspire rose ahead of her, black glass and gold windows, and somewhere near the top was the penthouse, and in the penthouse was Nolan, who did not know where she had been this afternoon.
+[player_name] walked home along the river with the recorder in her pocket. The light was going. Crownspire rose ahead of her, black glass and gold windows. Near the top was the penthouse, and Nolan, who did not know where she had been this afternoon.
 
 She hadn't told him. She hadn't told him a lot of things.
 
-She thought about the small bag on Vivienne's shoulder. The little bottle capped at the top of the lobby steps. The way she had stood at the post boxes and watched and then turned and gone up in the lift without looking back. She had told Brooks some of it, and Pell less, and Nolan least of all, because every time she started to tell him she saw his face and stopped.
+She thought about the small bag on Vivienne's shoulder. The little bottle capped at the top of the lobby steps. The way she had stood at the post boxes and watched and then turned and gone up in the lift without looking back. She had told Brooks some of it, and Pell less. She had told Nolan least of all, because every time she started to tell him she saw his face and stopped.
 
 The lift carried her up. The doors opened onto the twelve steps of carpet. His door was closed. A line of light showed under it.
 
 She stood in the corridor with the recorder warm in her pocket. Wednesday was two days away, and Pell would smile at her again across his walnut desk, and maybe this time he would say something real.
 
 And behind that door, tonight, was the man she had been keeping her own last hour from. She could feel the whole of it sitting behind her teeth, waiting to be said.`,
-  textHot: `At three that afternoon, [player_name] took the lift to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat, and her heartbeat so loud she was sure it would be on the tape.
+  textHot: `At three that afternoon, [player_name] took the lift to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in her coat pocket. Her heartbeat was so loud she was sure it would be on the tape.
 
 Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have, and the skin between her shoulder blades went damp.
 
@@ -139,7 +139,7 @@ The small bag on Vivienne's shoulder. The little bottle capped at the top of the
 
 The lift carried her up. The doors opened onto the twelve steps of carpet. His door was closed, a line of light under it.
 
-She stood in the corridor and her whole body leaned toward that line of light. She knew exactly how it would go: his hand at the small of her back, his mouth at her temple, her coat on his floor, and at last the dark and the sheets and his breath close in it. Somewhere in all that, if she let herself, the truth she had been holding behind her teeth for months. The want of it was so strong her eyes stung.
+She stood in the corridor and her whole body leaned toward that line of light. She knew exactly how it would go. His hand at the small of her back, his mouth at her temple, her coat on his floor. Then the dark and the sheets and his breath close in it. Somewhere in all that, if she let herself, the truth she had been holding behind her teeth for months. The want of it was so strong her eyes stung.
 
 And against that, the cool weight in her pocket: Wednesday, Pell smiling across his walnut desk, and maybe this time he would say something real.
 

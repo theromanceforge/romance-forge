@@ -74,7 +74,7 @@ She turned. He held out his hand, and she took it, and his thumb moved once acro
 
 "Ask Pell for a time," she said. "And ask Brooks for one too. Give me an hour to know which of them gets me."
 
-He nodded and took up the phone again. She stood holding his other hand while he typed, and the night came down over the river, and somewhere in the building, somewhere she couldn't see, a stranger was listening to her laugh.`,
+He nodded and took up the phone again. She stood holding his other hand while he typed. Night came down over the river. Somewhere in the building, out of sight, a stranger was listening to her laugh.`,
   textHot: `By six the next evening, the recording had left the building.
 
 Nolan Greer played it once for her in the penthouse kitchen, standing at the marble counter with the city going dark beyond the glass. Forty seconds. Her own voice first, low and tired, saying something about a black car at the curb. Then his, saying travelling as if it tasted wrong. Then a laugh she recognized, after a second, as hers.
@@ -137,7 +137,7 @@ She turned. He was very near. His eyes went to her mouth and back.
 
 "One minute," she said, and pulled him down to her.
 
-He kissed her slowly, one hand at her waist, the other at the back of her head, and she rose onto her toes into it. The fear in her didn't go away. It went hot instead, all the way down, and she held a fistful of his shirt and kissed him back until her breath was ragged and the cold of the glass had gone from her palm.
+He kissed her slowly, one hand at her waist, the other at the back of her head, and she rose onto her toes into it. The fear in her didn't go away. It went hot instead, all the way down. She held a fistful of his shirt and kissed him back until her breath was ragged and the cold of the glass had gone from her palm.
 
 He drew back only far enough to rest his forehead on hers. They breathed together, unevenly, his chest rising against hers, and she felt her pulse beating hard in her lips and her fingertips and low in her belly. His thumb moved along her ribs, once, as if counting them.
 

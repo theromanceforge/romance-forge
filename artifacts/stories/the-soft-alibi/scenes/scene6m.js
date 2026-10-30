@@ -6,7 +6,7 @@ export default {
 
 [player_name] sat at the narrow table in Nolan Greer's private office with Marcus Pell across from her. Nolan stood, refusing the third chair as if sitting would make the raid real. Maps of Kessler Field lay open beside a printed badge log. GM-0417 glowed in cheap toner at 11:58 p.m. on Vivienne's last recorded night in the building.
 
-"Hangar nine," Pell said. About sixty, fixer-calm, a penthouse key somewhere on the same ring as his car fob. "Lease held by Halden Row LLC. Jet inside unused since February. Manifest reads V. GREER. Second seat blank. Brooks can get a warrant by Thursday if Rasmussen keeps leaning."
+"Hangar Nine," Pell said. About sixty, fixer-calm, a penthouse key somewhere on the same ring as his car fob. "Lease held by Halden Row LLC. Jet inside unused since February. Manifest reads V. GREER. Second seat blank. Brooks can get a warrant by Thursday if Rasmussen keeps leaning."
 
 "Then we go before Thursday," Nolan said.
 
@@ -30,7 +30,7 @@ Pell looked at [player_name], not at him. "Go public enough that politics burn h
 
 "I am asking you to choose before dawn windows become deadlines," Pell said.
 
-She stood and walked to the glass. Kessler Field was a gray strip beyond the river haze. Somewhere out there hangar nine held a jet with Vivienne's name and a blank seat that could mean travel, staging, purchase, or worse. The Zurich wire had gone out on Vivienne's authorization through Pell's office login the same week as the first white row. Nolan had signed the Zurich and Milan hotel holds himself. None of that settled fate. All of it made a raid feel like opening a mouth that might bite.
+She stood and walked to the glass. Kessler Field was a gray strip beyond the river haze. Somewhere out there Hangar Nine held a jet with Vivienne's name and a blank seat that could mean travel, staging, purchase, or worse. The Zurich wire had gone out on Vivienne's authorization through Pell's office login the same week as the first white row. Nolan had signed the Zurich and Milan hotel holds himself. None of that settled fate. All of it made a raid feel like opening a mouth that might bite.
 
 "Brooks offered me a recorder for your office," [player_name] said without turning. "Gray. One-party."
 
@@ -66,7 +66,7 @@ Pell gathered the maps with tidy fingers. "I will have a car at the south gate i
 
 Nolan's hand brushed [player_name]'s — a brief, private contact under the table edge when she returned to her chair. His skin was warm. Hers was not steady.
 
-She looked at hangar nine on the map until the label blurred. Soft story or public match. Cover or weather. The raid would happen. The only open question was which version of her walked into the light.
+She looked at Hangar Nine on the map until the label blurred. Soft story or public match. Cover or weather. The raid would happen. The only open question was which version of her walked into the light.
 
 "One more thing," [player_name] said. "The sealed envelope. V. If the hangar is empty of answers, do we open it?"
 
@@ -77,7 +77,7 @@ Pell's face closed. "If she calls, you give her that. If anyone else asks, it do
 "Then it still does not exist," Pell said. "Until soft decides existence is cheaper than Friday."`,
   textHot: `Dawn made the glass cold against [player_name]'s shoulder blades when she backed into it, and Nolan Greer's body made everything else hot.
 
-Marcus Pell talked raid logistics from the table as if her pulse were not visible in her throat. Kessler Field maps. Badge GM-0417 at 11:58. Hangar nine. Jet idle since February. Manifest V. GREER. Blank second seat.
+Marcus Pell talked raid logistics from the table as if her pulse were not visible in her throat. Kessler Field maps. Badge GM-0417 at 11:58. Hangar Nine. Jet idle since February. Manifest V. GREER. Blank second seat.
 
 "Hold the soft story through the raid," Pell said. "Neighbor cover. Quiet mouth. We read the hangar before Brooks does."
 
@@ -107,7 +107,7 @@ Nolan bent as if studying the map and spoke against [player_name]'s ear, barely 
 
 His mouth curved. He kept his hand where it was. Pell pretended not to notice and failed.
 
-"Rhea's brass key. My penthouse key. A burned guest page with an R left in the ash," Pell said. "Doors open. Paper burns. Soft either rides with us into hangar nine as cover, or she lights a public match and hopes the wind loves Nolan."
+"Rhea's brass key. My penthouse key. A burned guest page with an R left in the ash," Pell said. "Doors open. Paper burns. Soft either rides with us into Hangar Nine as cover, or she lights a public match and hopes the wind loves Nolan."
 
 [player_name] turned her head. Nolan was right there. Rain-money cologne. The memory of step nine. Her cunt ached with unfinished, inappropriate need while maps of a silent jet waited on the table.
 

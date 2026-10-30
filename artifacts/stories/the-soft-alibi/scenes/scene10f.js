@@ -20,7 +20,7 @@ It meant a gray sedan parked on the street below Crownspire some nights, engine 
 
 "Supervised," she said to Nolan, the first time she noticed it.
 
-"Protected," he said. Then, after a moment, he answered more honestly. "Both."
+"Protected," he said. Then, more honestly: "Both."
 
 Brooks, for her part, did not close the file. She couldn't. The handler's logs were a mess but not a crime. The passport was missing but not found. The only witness who might have filled the hole had signed her statement and gone quiet. So Vivienne Greer remained officially missing. She was a name on a list and a folder in a cabinet. The folder got a little thicker every time a clerk added another page of nothing.
 
@@ -32,7 +32,7 @@ But Brooks called [player_name] once, in the spring. She didn't call from the pr
 
 "Somebody's spending it," Brooks said. "I hope it's her." She paused. "I'm telling you because I think you'd want to hope too," Brooks said. "And because I'm not supposed to."
 
-After she hung up, [player_name] sat for a long time looking at the phone. It was the phone Pell audited. She wondered whether he already knew she'd had the call, and whether it mattered.
+After she hung up, [player_name] sat looking at the phone. It was the phone Pell audited. She wondered whether he already knew she'd had the call, and whether it mattered.
 
 Paid. That was the word the Zurich account said. Paid to go. Paid to stay gone. Paid by the same money that now paid for the gray sedan and the leather notebook. It paid for the quiet that let her wake up beside Nolan every morning without a detective at the door.
 
@@ -77,11 +77,11 @@ Something dark and pleased moved behind his eyes. "Then take it," he said.
 
 She did.
 
-She walked him backward out of the kitchen and into his living room with her hand flat on his chest. She pushed him down onto the leather sofa facing the windows. The whole city was out there. Somewhere down on the street the sedan was idling. She wanted it to see nothing and report nothing. She wanted it to have nothing but a lit window thirty floors up and no idea what was happening behind it.
+She walked him backward out of the kitchen and into his living room with her hand flat on his chest. She pushed him down onto the leather sofa facing the windows. The whole city was out there. Somewhere down on the street the sedan was idling. She wanted it to see nothing and report nothing. She wanted it to have nothing but a lit window high in the tower and no idea what was happening behind it.
 
-She stood over him a moment. "Can I?" she asked.
+She stood over him a moment. "Tell me this is what you want," she said.
 
-"Yes," he said. "Whatever you want. Yes."
+"It is," he said. "Whatever you want. Yes."
 
 She straddled him and unbuttoned her own blouse while he watched. Slowly. His hands came up to her waist, and she let them stay. When the silk fell open, he leaned forward and pressed his mouth to the top of her breast, then lower. He dragged his teeth gently over her nipple through the lace. She gasped and ground down against the hard ridge of him in his trousers.
 

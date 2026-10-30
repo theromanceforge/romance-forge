@@ -2,7 +2,7 @@ export default {
   id: "scene8l",
   layer: 8,
   title: "Quiet Deal",
-  text: `Marcus Pell's lawyers came up to the penthouse at ten the next morning, two of them, a man and a woman in identical gray, carrying three leather folders and a fountain pen in a velvet case.
+  text: `Marcus Pell's lawyers came up to the penthouse at ten the next morning, a man and a woman in identical gray. They carried three leather folders and a fountain pen in a velvet case.
 
 Pell came last. He shook Nolan's hand, then hers, and sat down at the long marble table as if he owned it, which in a sense he did. Out beyond the glass the river was flat and white under a low sky.
 
@@ -36,7 +36,7 @@ She thought of Brooks, with her notebook and her patient eyes. She thought of Rh
 
 Nobody was asking her to lie. Pell was right about that. They were only asking her to stop talking.
 
-She uncapped the fountain pen. Her hand was steady, which surprised her. She signed on the line, and initialed each page where the lawyer showed her, and when she was done the woman lawyer took the folder back and closed it with a soft leather sound.
+She uncapped the fountain pen. Her hand was steady, which surprised her. She signed on the line and initialed each page where the lawyer showed her. When she was done, the woman took the folder back and closed it with a soft leather sound.
 
 "Thank you," said Pell, and he meant it. He stood and buttoned his coat. "You've made everybody's life much easier."
 
@@ -75,7 +75,7 @@ Across from her, Nolan's door opened. He stood there in his shirtsleeves, lookin
 "Come in," he said. "Only if you want to."
 
 She stood in the hallway and felt the two pulls in her. One part of her wanted to tear the seal open, walk into Brooks's office and lay everything on the desk. The other part that only wanted to go through that door and sit with him until the sky over the river went gray.`,
-  textHot: `Marcus Pell's lawyers came up to the penthouse at ten the next morning, a man and a woman in identical gray, carrying three leather folders and a fountain pen in a velvet case.
+  textHot: `Marcus Pell's lawyers came up to the penthouse at ten the next morning, a man and a woman in identical gray. They carried three leather folders and a fountain pen in a velvet case.
 
 Pell came last. He shook Nolan's hand, then hers, holding it a moment too long, and sat at the long marble table as if he owned it. Beyond the glass the river lay flat and white under a low sky.
 
@@ -101,7 +101,7 @@ Nolan stood by the window, back half turned, and his cufflinks clicked once.
 
 Pell didn't answer, which was an answer.
 
-A clause about the Zurich wire. A clause about Halden Row. A clause near the end saying nothing here was an admission of wrongdoing by any party, and she read that one twice, her skin prickling, because it said more than all the others put together.
+A clause about the Zurich wire. A clause about Halden Row. A clause near the end saying nothing here was an admission of wrongdoing by any party. She read that one twice, her skin prickling, because it said more than all the others put together.
 
 "What happened to her? Do you know?"
 

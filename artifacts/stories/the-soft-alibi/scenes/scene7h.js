@@ -6,9 +6,9 @@ export default {
 
 A small glass vial of perfume, jasmine and something darker, which she had found at the bottom of her own coat pocket and still could not explain. It matched the full bottle in the master bathroom down the hall, the one Vivienne had never finished. A weekend bag from the back of Vivienne's closet, still zipped, the price tags still on the straps. Inside it, folded into the side pocket, a ticket stub from the city museum, dated the afternoon of her last day. And Nolan's laptop, open to the lobby camera footage he had finally got from the building's management after weeks of asking.
 
-"All right," he said. He stood across the island with his sleeves rolled up. "From the beginning. Tell me what you saw."
+"All right," he said. He was on the far side of the island, sleeves pushed up. "From the beginning. Tell me what you saw."
 
-She had told Brooks. She had told Pell, or part of it. She had never told him, all at once, in order.
+She had told Brooks. She had told Pell, or part of it. She had never told him the whole of it, in order.
 
 "I came home late," she said. "I'd been at work. I was in the lobby, by the post boxes, getting my mail. She came out of the lift."
 
@@ -81,7 +81,7 @@ Nolan waited, his hands on the marble, the city dark behind him.`,
 
 A small glass vial of perfume, jasmine and something darker, that matched the full bottle in the master bathroom down the hall, the one Vivienne had never finished. She had put a drop on her own wrist earlier and could still smell it rising from her skin, warm. A weekend bag from the back of Vivienne's closet, still zipped, tags on the straps. In its side pocket, a ticket stub from the city museum, dated the afternoon of her last day. And Nolan's laptop, open to the lobby camera footage he had finally pried out of building management.
 
-"From the beginning," he said. He stood across the island with his sleeves rolled to the elbow, forearms bare under the pendant light. "Tell me what you saw."
+"From the beginning," he said. He was on the far side of the island, sleeves pushed to the elbow, forearms bare under the pendant light. "Tell me what you saw."
 
 She had never told him all of it at once, in order. Her mouth went dry.
 
@@ -97,7 +97,7 @@ Nolan scrubbed the footage forward. The gray lobby. The lift doors. A woman in a
 
 On the screen, the woman paused. Her hands moved at her wrists. Then she pushed out into the night. [player_name] lifted her own wrist without thinking, and the jasmine rose between them, and she saw Nolan's nostrils flare and his eyes close for one long second.
 
-Her own pulse answered it. She could feel the place on her wrist where the scent sat, beating, as if her skin had taken a little of Vivienne's last hour into itself, and she wanted, absurdly, to press that wrist to his mouth.
+Her own pulse answered it. She could feel the place on her wrist where the scent sat, beating, as if her skin had taken a little of Vivienne's last hour into itself. She wanted, absurdly, to press that wrist to his mouth.
 
 He switched to the street camera. A black car at the curb, engine running.
 

@@ -2,13 +2,13 @@ export default {
   id: "scene7m",
   layer: 7,
   title: "Raid Consequence",
-  text: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish, and by two in the afternoon [player_name] had been sitting in it for an hour with her coat still on. She couldn't seem to get warm.
+  text: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish. By two in the afternoon [player_name] had been sitting in it for an hour with her coat still on. She couldn't seem to get warm.
 
-That morning the police had raided Hangar nine. She had been there. She had walked the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes of paper out to their vans. She had said, when a young constable with a notebook asked her, exactly what Marcus Pell had told her to say. That Mrs. Greer was travelling. That the jet was grounded for maintenance. That she was a neighbor, here as a friend, and knew nothing else.
+That morning the police had raided Hangar Nine. She had been there. She had walked the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes of paper out to their vans. She had said, when a young constable with a notebook asked her, exactly what Marcus Pell had told her to say. That Mrs. Greer was travelling. That the jet was grounded for maintenance. That she was a neighbor, here as a friend, and knew nothing else.
 
 The story had held. Nobody had arrested anybody. The vans had driven away.
 
-She felt sick. All the way back in the car she had watched the airfield fence slide past and heard her own voice saying travelling, over and over, calm and pleasant, the voice of a woman who had rehearsed. She had not known she could sound like that. She was not sure she liked knowing it now.
+She felt sick. All the way back in the car she had watched the airfield fence slide past. She kept hearing her own voice saying travelling, calm and pleasant, the voice of a woman who had rehearsed. She had not known she could sound like that. She was not sure she liked knowing it now.
 
 Nolan sat across from her at the scratched laminate table, his tie loosened, staring at a paper cup he hadn't drunk from. Rhea Quinn had brought them down here through the loading bay to keep them out of the lobby, where two reporters had already turned up asking questions. Rhea had gone back upstairs. The door was shut. A strip light buzzed overhead.
 
@@ -64,12 +64,12 @@ She thought of the evening. Vans on the street, cameras at the doors, her small 
 
 "Nor do I." He turned her hand over under his and held it. "But I don't want you on every front page by morning."
 
-The strip light buzzed. Somewhere above them, the building's lifts went up and down, carrying people who did not know yet what had happened at Hangar nine.
+The strip light buzzed. Somewhere above them, the building's lifts went up and down, carrying people who did not know yet what had happened at Hangar Nine.
 
 She looked at their joined hands on the scratched table. She could feel the pull of Thursday, of standing up in that long room and answering for what she had said. And under it, stronger tonight, the pull of her own front door, and the lock, and the man across the table, and one more evening when nobody could reach them.`,
   textHot: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish, and by two in the afternoon [player_name] had been sitting in it for an hour with her coat on, because she couldn't seem to get warm. Her fingers were still white at the tips.
 
-That morning the police had raided Hangar nine. She had been there, walking the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes out to their vans. When a young constable with a notebook asked her, she had said exactly what Marcus Pell had told her to say. Mrs. Greer was travelling. The jet was grounded for maintenance. She was a neighbor, here as a friend, and knew nothing else.
+That morning the police had raided Hangar Nine. She had been there, walking the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes out to their vans. When a young constable with a notebook asked her, she had said exactly what Marcus Pell had told her to say. Mrs. Greer was travelling. The jet was grounded for maintenance. She was a neighbor, here as a friend, and knew nothing else.
 
 The story had held. The vans had driven away.
 
@@ -113,7 +113,7 @@ Ten minutes later Pell came down, with no lawyers and no folders, and didn't sit
 
 "The board has convened a conduct review. Thursday at ten, fortieth floor. Aldous Crane is chairing. They want you both. You'll be asked about this morning. I'd advise you to say exactly what you said in the hangar." He put his phone away. "And the press have the raid. It'll be on every channel by six. Vans on the street already. I'd stay out of the lobby tonight."
 
-The door closed behind him with a soft hiss. Nolan's grip on her hands had tightened while Pell talked; she could feel the bones of his fingers pressing hers, and she pressed back until it almost hurt.
+The door closed behind him with a soft hiss. Nolan's grip on her hands had tightened while Pell talked; she could feel the bones of his fingers pressing hers. She pressed back until it almost hurt.
 
 She sat with her hands still held in his and felt the day settle on her like a wet coat.
 
@@ -129,7 +129,7 @@ She looked down at their hands. Her fingers were warm now, and the warmth had sp
 
 The pull of Thursday was there, standing up in that long room and answering for what she'd said. And under it, stronger tonight, her whole body leaning toward her own front door and the lock, and the man holding her hands, and one more evening when nobody could reach them.
 
-The strip light buzzed. Above them, the lifts went up and down, carrying people who did not yet know what had happened at Hangar nine.`,
+The strip light buzzed. Above them, the lifts went up and down, carrying people who did not yet know what had happened at Hangar Nine.`,
   choices: [
     {
       "id": "scene8n",

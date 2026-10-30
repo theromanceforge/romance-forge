@@ -66,7 +66,7 @@ She crossed the kitchen to him. He didn't move. She stopped close enough to feel
 
 "Yes," he said, very low. "Please."
 
-She kissed him. It was slow and careful, the way you touch something you're afraid of breaking. Then it was less careful, his hand coming up to the side of her face, hers closing in the front of his shirt. When she drew back his eyes were wet and he didn't hide it.
+She kissed him. It was slow at first, as if either of them might bolt. Then it was less careful, his hand coming up to the side of her face, hers closing in the front of his shirt. When she drew back his eyes were wet and he didn't hide it.
 
 "Together, then," he said.
 
@@ -141,9 +141,9 @@ She crossed the kitchen to him. She stopped close enough to feel the heat of his
 
 "Yes," he said, very low. "Please."
 
-She kissed him. Slow at first, careful, and then not careful at all. His hand came up and spread along her jaw, his thumb at the corner of her mouth, and hers fisted in the front of his shirt and pulled him down to her. Her back met the edge of the counter. His other hand found her waist, warm through thin silk, and stayed there, and she arched into it without meaning to, all of her gone hot and aching. He made a low sound against her lips that she felt in her knees.
+She kissed him. Slow at first, careful, and then not careful at all. His hand came up and spread along her jaw, his thumb at the corner of her mouth, and hers fisted in the front of his shirt and pulled him down to her. Her back met the edge of the counter. His other hand found her waist, warm through thin silk, and stayed there. She arched into it without meaning to, all of her gone hot and aching. He made a low sound against her lips that she felt in her knees.
 
-When he finally drew back, his breathing was ragged and his eyes were wet.
+When he finally pulled away, his eyes were wet and he couldn't steady his breath.
 
 "Not tonight," he said roughly. "Not with them coming at six. I want to remember it when nobody's at the door."
 

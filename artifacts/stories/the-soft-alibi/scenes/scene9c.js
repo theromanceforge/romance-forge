@@ -2,7 +2,7 @@ export default {
   id: "scene9c",
   layer: 9,
   title: "Open Crownspire",
-  text: `At eleven on a bright September morning, [player_name] stood in the Crownspire lobby in front of two television cameras, a row of phones held up like candles, and every resident who had come down to watch. She opened her mouth to say the thing the building had spent months not saying.
+  text: `At eleven on a bright September morning, [player_name] stood in the Crownspire lobby in front of two television cameras. Phones were held up like candles, and every resident had come down to watch. She opened her mouth to say the thing the building had spent months not saying.
 
 She had asked for it herself. She had rung Detective Imani Brooks at seven and said she wanted to give her statement in public, here, where it had happened. Brooks had been quiet, and then said, "I'll be there. Don't let anyone talk you out of it." Nolan had rung the woman from the Ledger, and the woman from the Ledger had rung everyone else.
 
@@ -14,15 +14,15 @@ Nolan stood at her back. Not in front of her. Not beside her. Just behind, close
 
 The lobby was so quiet she could hear the fountain.
 
-She told it plainly. The camel coat. The small bag. The perfume on her wrists at the top step, the bottle capped. The black car at the curb, its engine running for eleven minutes, its door never opening. The bus that came between them. The empty pavement after.
+She told it plainly. The camel coat. The small bag. The scent on Vivienne's wrists, the little bottle capped. The black car at the curb, its engine running for eleven minutes, its door never opening. The bus that came between them. The empty pavement after.
 
-Then she told them what she had learned since. That from the very first day the board had called it travelling. That the family jet in Hangar nine had not flown since February. That money had moved to Zurich in Vivienne's name while nobody saw her. That Vivienne's calendar had gone from weekly to monthly to nothing, and nobody whose job it was to notice had asked why. That she had given Detective Brooks every page and every name she had, this morning, and would swear to all of it.
+Then she told them what she had learned since. That from the very first day the board had called it travelling. That the family jet in Hangar Nine had not flown since February. That money had moved to Zurich in Vivienne's name while nobody saw her. That Vivienne's calendar had gone from weekly to monthly to nothing, and nobody whose job it was to notice had asked why. That she had given Detective Brooks every page and every name she had, this morning, and would swear to all of it.
 
 She didn't say what any of it meant. She didn't know. She said only what she had seen and what she had read. For months everyone in this building had been told that Vivienne Greer was travelling, and that she, [player_name], no longer believed it.
 
 When she stopped, her hands were shaking. She hadn't noticed until then.
 
-For a moment nobody moved. Then the questions came all at once, a wall of voices, and Brooks stepped forward and raised one hand.
+For a moment nobody moved. Then the questions came, a wall of voices, and Brooks stepped forward and raised one hand.
 
 "Miss [player_name] has given her statement to the police in full," Brooks said. "The investigation is ongoing. That's all."
 
@@ -61,7 +61,7 @@ She could feel it in him, and in herself. The whole city would want them now: re
 She pressed closer, and he held on.
 
 Down below, faint through forty floors of concrete and glass, the lobby was still roaring.`,
-  textHot: `At eleven on a bright September morning, [player_name] stood in the Crownspire lobby in front of two television cameras, a row of phones held up like candles, and every resident who had come down to watch. She opened her mouth to say the thing the building had spent months not saying.
+  textHot: `At eleven on a bright September morning, [player_name] stood in the Crownspire lobby in front of two television cameras. Phones were held up like candles, and every resident had come down to watch. She opened her mouth to say the thing the building had spent months not saying.
 
 She had asked for it herself. She had rung Detective Imani Brooks at seven and said she wanted to give her statement in public, here, where it had happened. Brooks had been quiet and then said, "I'll be there. Don't let anyone talk you out of it." Nolan had rung the woman from the Ledger, and she had rung everyone else.
 
@@ -77,13 +77,13 @@ The lobby was so quiet she could hear the fountain, and her own heart.
 
 She told it plainly. The camel coat. The small bag. The perfume on her wrists, the bottle capped. The black car, eleven minutes, its door never opening. The bus between them. The empty pavement.
 
-Then what she had learned since. The board calling it travelling from the first day. The jet in Hangar nine idle since February. Money moving to Zurich in Vivienne's name while nobody saw her. A calendar gone from weekly to monthly to nothing. Every page and name she had, given to Brooks this morning, and she would swear to all of it.
+Then what she had learned since. The board calling it travelling from the first day. The jet in Hangar Nine idle since February. Money moving to Zurich in Vivienne's name while nobody saw her. A calendar gone from weekly to monthly to nothing. Every page and name she had, given to Brooks this morning, and she would swear to all of it.
 
 She didn't say what it meant. She said what she had seen and read, and that everyone in this building had been told Vivienne Greer was travelling, and that she no longer believed it.
 
 When she stopped her hands were shaking so hard she had to clasp them. Her blouse was damp against her spine.
 
-The questions came all at once, a wall of voices. Brooks raised one hand.
+The questions hit like a wall of voices. Brooks raised one hand.
 
 "Miss [player_name] has given her statement to the police in full. The investigation is ongoing. That's all."
 
@@ -105,21 +105,21 @@ They came out onto the twelve steps of carpet. It was quiet up here. The noise b
 
 He was shaking a little too. She could see it in his hands.
 
-"Can I kiss you?" he asked. His voice was rough.
+"I need to kiss you," he said. His voice was rough. "Tell me I can."
 
-"Yes. Now."
+"You can. Now."
 
-He kissed her between his door and hers, slowly at first and then deeper, his hands framing her face, and the shaking in both of them turned to heat. She pressed up against him, fingers in his hair, and felt the adrenaline of the lobby melt down through her into something warm and heavy and slow. When he lifted his head she was breathless and her lips were tingling.
+He kissed her between his door and hers, slowly at first, then deeper. His hands framed her face, and the shaking in both of them turned to heat. She pressed up against him, fingers in his hair, and felt the adrenaline of the lobby melt down through her into something warm and heavy and slow. When he lifted his head she was breathless and her lips were tingling.
 
 "Let me hold you," he said. "Just hold you."
 
 "Yes."
 
-He wrapped her in his arms, chin on her hair, and she pressed her face into his shirt and felt his heart hammering, then slowing, slowly, under her cheek.
+He wrapped her in his arms, chin on her hair. She pressed her face into his shirt and felt his heart hammering, then slowing, slowly, under her cheek.
 
 "What now?" she whispered.
 
-She could feel the answer moving in both their bodies. The city would want them now: reporters, lawyers, the board, Brooks's endless file. Part of her leaned toward a life made inside that noise, small and private: the hall and his door and hers, nothing true said downstairs and nothing false up here, his body warm against hers every night. Under that was an ache she could feel already in her chest. The noise going on for a year, two, three. The two of them at the tall window at the far end of this corridor, making each other a promise for when it was over, and waiting.
+She could feel the answer moving in both their bodies. The city would want them now: reporters, lawyers, the board, Brooks's endless file. Part of her leaned toward a life made inside that noise, small and private. The hall and his door and hers. Nothing true said downstairs, nothing false up here, his body warm against hers every night. Under that was an ache she could feel already in her chest. The noise going on for a year, two, three. The two of them at the tall window at the far end of this corridor, making each other a promise for when it was over, and waiting.
 
 She pressed closer, and he held on.
 

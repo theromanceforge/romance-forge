@@ -4,7 +4,7 @@ export default {
   title: "Want Returns",
   text: `That evening the printouts covered half of Nolan Greer's marble island, and [player_name] had been standing over them for an hour pretending she was reading.
 
-Rhea Quinn had sent them up at six, in a plain envelope with no note. A staff roster from Hangar nine, three pages, photocopied crooked. Most of the names were crossed through. One was circled in pencil: the night man on the plane desk, the one who logged the flights. He was working alone this week, ten till two, every night until Sunday.
+Rhea Quinn had sent them up at six, in a plain envelope with no note. A staff roster from Hangar Nine, three pages, photocopied crooked. Most of the names were crossed through. One was circled in pencil: the night man on the plane desk, the one who logged the flights. He was working alone this week, ten till two, every night until Sunday.
 
 "Rhea doesn't do favors," Nolan said. "She does weather forecasts. This is her telling us a storm's coming."
 
@@ -75,7 +75,7 @@ Nolan came and stood beside her at the island. His shoulder touched hers, and st
 She put her hand flat on the roster and felt the warmth of the paper under her palm. He was warm beside her, and the night outside was waiting to see which way they'd turn.`,
   textHot: `That evening the printouts covered half of Nolan Greer's marble island, and [player_name] had been standing over them for an hour pretending she was reading.
 
-Rhea Quinn had sent them up at six, in a plain envelope with no note. A staff roster from Hangar nine, photocopied crooked. One name circled in pencil: the night man on the plane desk. He was working alone this week, ten till two, every night until Sunday.
+Rhea Quinn had sent them up at six, in a plain envelope with no note. A staff roster from Hangar Nine, photocopied crooked. One name circled in pencil: the night man on the plane desk. He was working alone this week, ten till two, every night until Sunday.
 
 "Rhea doesn't do favors," Nolan said. "She does weather forecasts."
 
@@ -121,7 +121,7 @@ It was nothing like careful. His hand came up to her jaw and hers fisted in his 
 
 She took his wrist and drew his hand underneath. "Yes. There."
 
-His palm went on up under the silk, over her bare ribs, slow, and she arched into it. His thumb brushed the underside of her breast and her knees went loose. He held her up with his other arm and kissed her neck below her ear, and she clung to his shoulders with her eyes shut and her pulse beating everywhere.
+His palm went on up under the silk, over her bare ribs, slow, and she arched into it. His thumb brushed the underside of her breast and her knees went loose. He held her up with his other arm and kissed her neck below her ear. She clung to his shoulders with her eyes shut and her pulse beating everywhere.
 
 Then his phone buzzed on the marble, once, twice, and they both froze.
 
@@ -156,8 +156,8 @@ She put her palm flat on the warm roster and felt him breathing beside her, and 
     },
     {
       "id": "scene8g",
-      "text": "Drive to Hangar nine now and wait in the dark for the night man on the plane desk",
-      "textHot": "Drive to Hangar nine with your pulse still racing and wait in the dark for the night man on the plane desk"
+      "text": "Drive to Hangar Nine now and wait in the dark for the night man on the plane desk",
+      "textHot": "Drive to Hangar Nine with your pulse still racing and wait in the dark for the night man on the plane desk"
     }
   ]
 };

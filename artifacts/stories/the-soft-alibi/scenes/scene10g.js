@@ -38,7 +38,7 @@ She had come back because of a newspaper in a café a very long way from here. S
 
 "And what didn't you tell her?" [player_name] asked.
 
-Vivienne looked at her for a long time. "That I chose you," she said. "Not by name. I didn't know your name. But I knew there was someone across the hall. I saw the way his door stayed open. I thought: good. Someone will be there. He's a hard man to leave alone, and I needed to leave him."
+Vivienne looked at her. "That I chose you," she said. "Not by name. I didn't know your name. But I knew there was someone across the hall. I saw the way his door stayed open. I thought: good. Someone will be there. He's a hard man to leave alone, and I needed to leave him."
 
 [player_name]'s eyes were stinging. "You left me holding your absence," she said.
 
@@ -93,13 +93,13 @@ Nolan stood there unshaven in last night's coat. His eyes were red from driving 
 
 "Eleven months I thought I'd paid for something I couldn't live with," Nolan said.
 
-She pulled him inside by his coat. "Can I kiss you?"
+She pulled him inside by his coat. "I'd very much like to kiss you now."
 
-"Yes," he said. "Please."
+He was already reaching for her. "Then do."
 
 She kissed him.
 
-It wasn't gentle. It was eleven months of dread breaking open all at once. His hands were in her hair, her back against the entry wall, his mouth hungry and shaking on hers. She shoved the coat off his shoulders. He dragged her sweater over her head.
+It wasn't gentle. Eleven months of dread broke open in it. His hands were in her hair, her back against the entry wall, his mouth hungry and shaking on hers. She shoved the coat off his shoulders. He dragged her sweater over her head.
 
 They didn't make it past the hallway mirror. He lifted her against the wall, and she wrapped her legs around him and felt how hard he was through his trousers. She was already wet, already aching, already past caring about anything but getting him inside her.
 
@@ -125,7 +125,7 @@ Nolan turned on the shower and undressed her slowly under the spray. This time i
 
 She knelt on the warm wet stone and took him in her mouth, water streaming down her back. She sucked him until his hand braced against the tile and his thighs shook. Then he lifted her up and held her face in his wet hands. "Can I have you again? Like this?"
 
-"Yes."
+"Yes," she said. "Again. Exactly like this."
 
 He turned her gently toward the fogged glass. He slid into her from behind, slow and deep, his arm banded across her chest, his mouth at her ear.
 

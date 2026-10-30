@@ -62,7 +62,7 @@ Pell shifted in his chair. Crane glanced at him and then back at her.
 
 Across the room, Nolan had gone white. He didn't move. He didn't look away from her. He kept his hands folded and his silence intact, and she saw what it cost him.
 
-She thought of the twelve steps of carpet. Of the wine rings on her counter. Of the perfume capped on the lobby step, and the eleven minutes between the lobby door and the car pulling away. She thought of Vivienne, elegant and absent, whose calendar had gone from every week to every month to nothing. She might be alive somewhere. She might not.
+She thought of the twelve steps of carpet. Of the wine rings on her counter. Of the perfume capped on the step, and a car that sat eleven minutes before it pulled away. She thought of Vivienne, elegant and absent, whose calendar had gone from every week to every month to nothing. She might be alive somewhere. She might not.
 
 "I'd like a glass of water," she said, "before I go on."
 
@@ -131,7 +131,7 @@ Pell shifted in his chair. Crane glanced at him and back.
 
 Across the room Nolan had gone white. He didn't move. He kept his hands folded and his silence intact. She could see the tension in his shoulders, his jaw, the fine tremor in his clasped fingers. Her body answered it with a hard ache low in her belly. She wanted to cross the room and put her palms flat on his chest until he breathed again.
 
-She thought of the perfume capped on the lobby step. The eleven minutes between the lobby door and the car pulling away. Vivienne, elegant and absent, whose calendar had gone from every week to every month to nothing.
+She thought of the perfume capped on the lobby step. Eleven minutes at the curb, then the car gone. Vivienne, elegant and absent, whose calendar had gone from every week to every month to nothing.
 
 "I'd like a glass of water," she said, "before I go on."
 

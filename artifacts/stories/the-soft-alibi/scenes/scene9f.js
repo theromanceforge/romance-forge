@@ -14,7 +14,7 @@ He had told her where he was going before he went. That was the one promise she 
 
 He rang at half past twelve, from a lay-by with the sea loud behind him. The cottage was dark. There was a car outside it with a dent in the wing. He was going to wait.
 
-He rang at three. Nothing. He was cold. The coffee had run out. She could hear his teeth chattering a little between words, and she sat on the sofa in the dark with a blanket round her shoulders, as if keeping warm herself would somehow help.
+He rang at three. Nothing. He was cold. The coffee had run out. She could hear his teeth chattering a little between words. She sat on the sofa in the dark with a blanket round her shoulders, as if keeping warm herself would somehow help.
 
 He rang at a quarter to six, as the sky over the river began to gray. The car with the dented wing had gone in the night. He had dozed off for twenty minutes, and in those twenty minutes the man had slipped past him on the coast road, south, toward the city.
 

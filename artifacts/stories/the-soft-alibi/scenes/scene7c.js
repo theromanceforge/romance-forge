@@ -6,7 +6,7 @@ export default {
 
 It was addressed to Mrs. V. Greer, at Crownspire, in a printed label. It had been opened once and taped shut again. The return address in the corner said: Billing Office, Fourteen Calloway Mews.
 
-[player_name] took it upstairs to her own kitchen and sat looking at it for a long time before she slid the invoice out.
+[player_name] took it upstairs to her own kitchen and sat looking at it through two cups of tea before she slid the invoice out.
 
 It was one page. A monthly statement for a residence at Fourteen Calloway Mews: a room, meals, nursing care on call, laundry. Assisted living, it said at the top, in a gentle blue font. The account holder was Halden Row LLC. The resident's name had been left off, as if that were a kindness. The amount was paid in full.
 
@@ -24,7 +24,7 @@ She thought of the misdelivered mail Rhea had once mentioned, a parcel or two th
 
 She took it across the hall at nine.
 
-Nolan was in his shirtsleeves with coffee he hadn't drunk. He read the invoice standing up, at the marble island where the wine rings were, and she watched his face go through several things at once and settle on none of them.
+Nolan was in his shirtsleeves with coffee he hadn't drunk. He read the invoice standing up, at the marble island where the wine rings were. She watched his face go through several things at once and settle on none of them.
 
 "I've never heard of this place," he said.
 
@@ -81,7 +81,7 @@ Outside, a train went by on the far bank, heading inland, and she watched it unt
 
 Addressed to Mrs. V. Greer, at Crownspire. Opened once and taped shut again. The return address: Billing Office, Fourteen Calloway Mews.
 
-[player_name] took it up to her own kitchen and sat with it a long time before she slid the invoice out. Her fingers were cold.
+[player_name] took it up to her own kitchen and sat with it until her tea went cold before she slid the invoice out. Her fingers were cold.
 
 A monthly statement for a residence at Fourteen Calloway Mews: a room, meals, nursing care on call, laundry. Assisted living, in a gentle blue font. Account holder: Halden Row LLC. The resident's name left off. Paid in full.
 
@@ -113,7 +113,7 @@ Nolan was in his shirtsleeves, unshaven, coffee untouched. He read the invoice s
 
 It came out harder than she meant. He only nodded slowly, as if she'd said something he'd been telling himself for months, and the hurt in it made her chest ache.
 
-They sat at the island in the white river light. The lift chimed somewhere below. She watched his hands on the marble, long fingers spread flat, the faint white scar across one knuckle, and wanted them on her so badly it embarrassed her, here, now, with this on the table.
+They sat at the island in the white river light. The lift chimed somewhere below. She watched his hands on the marble, long fingers spread flat, the faint white scar across one knuckle. She wanted them on her so badly it embarrassed her, here, now, with this on the table.
 
 "Brooks would want this," he said.
 
@@ -151,7 +151,7 @@ He came round the island and stood behind her stool and wrapped his arms around 
 
 "I want."
 
-His arms tightened. She sat in them with the invoice under her hand and felt both pulls through her body at once. One ran outward, inland, along the rail lines to a quiet building with a nurse on call and a name left off a bill, a city spread across his dining table and a circle drawn much wider than Crownspire. The other ran inward and down, toward the dark of his bedroom tonight and his heartbeat under her cheek, and the thing she'd carried since the bus pulled away, said at last before the map could make it smaller.
+His arms tightened. She sat in them with the invoice under her hand and felt both pulls through her body at once. One ran outward, inland, along the rail lines to a quiet building with a nurse on call and a name left off a bill. It was a city spread across his dining table, a circle drawn much wider than Crownspire. The other ran inward and down, toward the dark of his bedroom tonight and his heartbeat under her cheek. There she could say the thing she'd carried since the bus pulled away, before the map could make it smaller.
 
 His lips brushed her temple, once, and her breath caught.
 

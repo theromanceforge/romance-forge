@@ -34,7 +34,7 @@ He nodded.
 
 "Then she left, and no one will ever be able to prove it. And no one will ever be able to prove otherwise." He did not look away from the flames. "Then it's just the story we tell each other," Nolan said.
 
-[player_name] looked down at the letter for a long time. "Don't let anyone make this into something it isn't." She thought of Vivienne writing that three days before she walked out of the building, weighing every word. She thought of Brooks, who was patient. Brooks had once told her that cold was not the same as closed.
+[player_name] looked down at the letter. "Don't let anyone make this into something it isn't." She thought of Vivienne writing that three days before she walked out of the building, weighing every word. She thought of Brooks, who was patient. Brooks had once told her that cold was not the same as closed.
 
 She leaned forward and put the letter in the fire herself.
 
@@ -72,7 +72,7 @@ She held her breath. The doors slid open. No one stepped out. It was only the ca
 
 And across the hall, Nolan's door opened.
 
-He stood in the frame in the dark, barefoot, in a T-shirt. He wasn't looking at the elevator. He was looking at her door, right at the peephole, as if he knew exactly who stood behind it.
+He stood in the frame in the dark, barefoot, in a T-shirt. He was looking past the elevator at her door, right at the peephole, as if he knew exactly who stood behind it.
 
 He didn't knock. He didn't cross. He just stood there, waiting, the way she had once waited for him.
 
@@ -93,19 +93,19 @@ She knelt there watching the page curl and blacken, her face hot, her hands cold
 
 "I've been waiting all night for you to ask."
 
-His arms came round her. She turned into him. "Can I kiss you?"
+His arms came round her. She turned into him. "Will you kiss me?"
 
-"Yes."
+He tipped his face down to hers. "Please."
 
-She kissed him, and he kissed her back as if the fire were inside both of them. "Can I have you here?" he murmured. "Now?"
+She kissed him, and he kissed her back as if the fire were inside both of them. "I want you," he murmured. "Here, if you'll have me."
 
-"Yes," she said.
+"Here," she said. "I'll have you."
 
 Then she was on her back on the rug with his weight over her. The heat of the flames was on one side of her face. He undressed her with a kind of grave care, as if she were the only thing left in the room he was allowed to keep. He kissed her breasts slowly. He kissed the soft skin of her stomach, her hipbones, the inside of each thigh.
 
-"Can I taste you?" he asked against her hip.
+"Let me taste you," he said against her hip. "Yes?"
 
-"Yes. Please."
+"Yes."
 
 When he put his mouth on her, she arched and gripped the rug. He licked her with long, patient strokes until she was trembling and wet and aching. The smell of burned paper and her own arousal mixed in the warm air.
 
@@ -123,9 +123,9 @@ She came a second time, silent again, clenching around him in long pulses. He fo
 
 That was the reseal. Pell was satisfied. Rhea Quinn archived the old guest logs "for space." Detective Imani Brooks called in December, in March, and then not again. Cold, not closed.
 
-Pell sent a case of wine the week the file went cold, with a card that said only "Well done." [player_name] poured the first bottle down Nolan's sink while he watched. "Can I?" he asked quietly behind her.
+Pell sent a case of wine the week the file went cold, with a card that said only "Well done." [player_name] poured the first bottle down Nolan's sink while he watched. "Do you want me?" he asked quietly behind her.
 
-"Yes."
+She set both hands flat on the marble. "Yes. Like this."
 
 Then she let him bend her over the counter and take her from behind. The empty bottle still stood on the marble, its wet ring spreading beside her splayed hand. She didn't make a sound. She wasn't going to give Pell even that.
 

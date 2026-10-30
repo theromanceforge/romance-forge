@@ -2,7 +2,7 @@ export default {
   id: "scene8g",
   layer: 8,
   title: "Catch the Handler",
-  text: `By the time the man from the plane desk came back to hangar nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes. Her feet had gone numb on the cold concrete.
+  text: `By the time the man from the plane desk came back to Hangar Nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes. Her feet had gone numb on the cold concrete.
 
 He came in through the side door with a small torch and a ring of keys, humming under his breath. He was older than she had pictured, close to retirement, a soft-bellied man in a padded jacket with reading glasses pushed up on his forehead. He went straight to the steps of the jet, climbed them, and reached inside the door for the flight log in its plastic sleeve.
 
@@ -67,13 +67,13 @@ The headlights came on, steady and unhurried, until the long silver car pulled u
 Nolan moved half a step closer to her, so that his shoulder was at hers. He didn't say anything. He didn't need to.
 
 The car door opened.`,
-  textHot: `By the time the man from the plane desk came back to hangar nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes. She could feel his body heat down one side of her. The cold of the concrete crept up through her shoes.
+  textHot: `By the time the man from the plane desk came back to Hangar Nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes. She could feel his body heat down one side of her. The cold of the concrete crept up through her shoes.
 
 He came in through the side door with a small torch and a ring of keys, humming under his breath. Older than she had pictured, close to retirement, soft-bellied in a padded jacket with reading glasses pushed up on his forehead. He climbed the steps of the jet and reached inside for the flight log in its plastic sleeve.
 
 Nolan switched on the hangar lights.
 
-The man froze on the top step. The big lamps came up one bank at a time, loud and white, until the whole hangar was lit: the jet sleek and silent, the painted lines on the floor, the two of them by the nose wheel. Her heart was slamming so hard she felt it in her lips.
+The man froze on the top step. The big lamps came up one bank at a time, loud and white. The whole hangar was lit: the sleek, silent jet, the painted floor, the two of them by the nose wheel. Her heart was slamming so hard she felt it in her lips.
 
 "I wouldn't," Nolan said quietly, as the man's hand moved toward his pocket. "There's nothing in here worth running for."
 

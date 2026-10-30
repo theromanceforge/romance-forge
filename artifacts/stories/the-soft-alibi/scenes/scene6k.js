@@ -40,7 +40,7 @@ They moved to the narrow service table under the emergency light. He spread a cl
 
 He almost smiled. It did not reach his eyes.
 
-"Or for us," he said. "If we get to Kessler Field before she does. Hangar nine still holds the jet. Manifest still reads V. GREER. Second seat still blank. Nobody has flown that plane since February."
+"Or for us," he said. "If we get to Kessler Field before she does. Hangar Nine still holds the jet. Manifest still reads V. GREER. Second seat still blank. Nobody has flown that plane since February."
 
 [player_name] looked at the R in the ash and felt the hallway upstairs rearrange itself. Soft cover had smelled like wine and cologne. Tonight it smelled like soot.
 
@@ -115,7 +115,7 @@ He guided her to the service table without taking his hand off her. The handkerc
 
 Nolan stood behind her. Both hands on the table edge, bracketing her wrists. His mouth found the side of her neck, not quite a kiss — heat and breath while she tried to read soot.
 
-"Hangar nine," he said against her skin. "Jet idle since February. Manifest V. GREER. Blank second seat. If plane-desk scraps lived in Rhea's book, the fire took the polite half."
+"Hangar Nine," he said against her skin. "Jet idle since February. Manifest V. GREER. Blank second seat. If plane-desk scraps lived in Rhea's book, the fire took the polite half."
 
 [player_name] arched without meaning to. Ash grit between her fingers. His belt buckle a hard line at the small of her back.
 

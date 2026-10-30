@@ -4,7 +4,7 @@ export default {
   title: "Brooks Ultimatum",
   text: `Detective Imani Brooks found [player_name] in the Crownspire lobby at ten the next morning, by the post boxes, and did not sit down.
 
-There was a bench beside them, leather and brass, that nobody ever used. Brooks stood next to it in her gray coat with her badge clipped at her belt, and looked at [player_name] the way she might look at a door she had knocked on too many times.
+There was a bench beside them, leather and brass, that nobody ever used. Brooks stood next to it in her gray coat with her badge clipped at her belt. She looked at [player_name] the way she might look at a door she had knocked on too many times.
 
 "I'll keep this short," she said. "Lieutenant Rasmussen wants a name on his desk by Friday. He doesn't much care whose. Right now the easiest name in this building is yours."
 
@@ -22,7 +22,7 @@ Across the lobby, Rhea Quinn was very busy at the front desk, her face carefully
 
 "And if I don't?"
 
-"Then I write you up as what you look like. Willing cover." Brooks said it without cruelty, almost tiredly. "I don't want to. I don't think it's true. But I've got a woman missing since February and a badge number that opened the freight door at eleven fifty-eight on her last night here, and no body, and a board that keeps telling me she's travelling. I need somebody to stop being careful."
+"Then I write you up as what you look like. Willing cover." Brooks said it without cruelty, almost tiredly. "I don't want to. I don't think it's true. But I've got a woman missing since February. I've got a badge number that opened the freight door at eleven fifty-eight on her last night here. No body. And a board that keeps telling me she's travelling. I need somebody to stop being careful."
 
 She took a card out of her pocket and held it out. [player_name] already had three of them. She took a fourth anyway.
 
@@ -34,7 +34,7 @@ Through the glass [player_name] watched her cross the pavement to an unmarked ca
 
 [player_name] stood by the post boxes with the card in one hand and her mail in the other. Her heart was going hard. Pell had gone; the lift doors were closing on him. Rhea looked up from the desk, met her eyes for one second, and looked down again.
 
-She took the stairs instead of the lift, all the way up, because she couldn't bear to stand still in a small box. By the time she reached her floor her legs were burning and her breath was short, and Nolan was waiting at the top, on the twelve steps of carpet between his door and hers. Rhea must have called him.
+She took the stairs instead of the lift, all the way up, because she couldn't bear to stand still in a small box. By the time she reached her floor her legs were burning and her breath was short. Nolan was waiting at the top, on the twelve steps of carpet between his door and hers. Rhea must have called him.
 
 "Brooks," he said. It wasn't a question.
 
@@ -48,7 +48,7 @@ He closed his eyes for a second. When he opened them he looked older.
 
 They stood in the hallway. The lift chimed below and went on down.
 
-She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet, Vivienne's name in type. She had carried them for days without knowing what to do with them. Brooks wanted everything. Here was something bigger than any statement, even if it wasn't everything. It was proof of how a woman could be made to vanish on paper, by a method, quietly, with everyone saying travelling.
+She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet, Vivienne's name in type. She had carried them for days without knowing what to do with them. Brooks wanted everything. Here was something bigger than any statement, even if it wasn't everything. It showed how a woman could be made to vanish on paper. There was a method. It was quiet, and everyone kept saying travelling.
 
 She could say that out loud. Lay it out where Brooks and the board couldn't look away from it, and let it burn whatever it burned.
 
@@ -83,13 +83,13 @@ Heat flooded her face, all the way to her hairline. Her heart was slamming.
 
 "And otherwise?"
 
-"Then I write you up as what you look like. Willing cover." Not cruelly. Tiredly. "I don't think it's true. But I've got a woman missing since February, a badge number that opened the freight door at eleven fifty-eight on her last night here, no body, and a board that keeps saying she's travelling. I need somebody to stop being careful."
+"Then I write you up as what you look like. Willing cover." Not cruelly. Tiredly. "I don't think it's true. But I've got a woman missing since February. A badge number opened the freight door at eleven fifty-eight on her last night here. No body. And a board that keeps saying she's travelling. I need somebody to stop being careful."
 
 She held out a card. [player_name] already had three. She took a fourth.
 
 "Friday," Brooks said, and went out into the gray morning.
 
-Through the glass [player_name] watched her cross to an unmarked car and pause with one hand on the roof, looking up at the tower. Not at the lobby. Higher, toward the penthouse floor. Then the car pulled away from the exact stretch of curb where the black car had waited eleven minutes for Vivienne, and a chill ran down [player_name]'s spine and settled in the backs of her knees.
+Through the glass [player_name] watched her cross to an unmarked car and pause with one hand on the roof, looking up at the tower. Not at the lobby. Higher, toward the penthouse floor. Then the car pulled away from the exact stretch of curb where the black car had waited eleven minutes for Vivienne. A chill ran down [player_name]'s spine and settled in the backs of her knees.
 
 [player_name] stood by the post boxes with the card in one hand and her mail in the other, her knees unsteady. Pell was gone. Rhea met her eyes for one second and looked down.
 
@@ -97,7 +97,7 @@ She took the stairs, all of them, because she couldn't bear to stand still in a 
 
 "Brooks," he said.
 
-She nodded. Her mouth was too dry to speak. The climb had burned through the shock and left her lit up and trembling, her heart still hammering against her ribs, her skin damp and too sensitive, every brush of her blouse against it almost too much.
+She nodded. Her mouth was too dry to speak. The climb had burned through the shock and left her lit up and trembling. Her heart was still hammering. Her skin was damp and so sensitive that every brush of her blouse was almost too much.
 
 "Everything by Friday. Otherwise she writes me down as your cover."
 
@@ -127,7 +127,7 @@ He drew one hand down and laced his fingers through hers, there in the hallway u
 
 "Whatever you take to her," he said, "take it because it's true. Not because she frightened you."
 
-She stood against the wall with his hand warm around hers and Brooks's card damp in her other palm, Friday three days away, and felt the building hold its breath around them.`,
+She stood against the wall with his hand warm around hers. Brooks's card was damp in her other palm, Friday three days away. She felt the building hold its breath around them.`,
   choices: [
     {
       "id": "scene8a",

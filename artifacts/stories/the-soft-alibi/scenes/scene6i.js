@@ -12,7 +12,7 @@ export default {
 
 [player_name] didn't take it. She sat with her hands around a paper cup of coffee that had gone lukewarm, and the ninth-floor windows filled up with flat white sky.
 
-"I'm going to tell you something," Brooks said, "and then I'm going to ask you something, and you don't have to answer the second part." She tore a corner off a croissant, didn't eat it. "Kessler Field has a private desk. Little office, one woman, handles flight plans for the hangars. I talked to her yesterday. She told me that the desk sent three messages in February to a contact number on file for hangar nine. About a filed flight. Did they still want the slot. Did they want it moved."
+"I'm going to tell you something," Brooks said, "and then I'm going to ask you something, and you don't have to answer the second part." She tore a corner off a croissant, didn't eat it. "Kessler Field has a private desk. Little office, one woman, handles flight plans for the hangars. I talked to her yesterday. She told me that the desk sent three messages in February to a contact number on file for Hangar Nine. About a filed flight. Did they still want the slot. Did they want it moved."
 
 "And?" [player_name] asked.
 
@@ -87,7 +87,7 @@ She put her palm flat against the cool glass, right at the height of his face, a
 
 [player_name] held a lukewarm coffee and didn't.
 
-"I'll tell you something, then ask you something," Brooks said. "You can skip the second part." She tore a corner off a croissant. "Kessler Field has a private desk. One woman, flight plans for the hangars. In February that desk sent three messages to the contact number on file for hangar nine. About a filed flight. Keep the slot? Move it?"
+"I'll tell you something, then ask you something," Brooks said. "You can skip the second part." She tore a corner off a croissant. "Kessler Field has a private desk. One woman, flight plans for the hangars. In February that desk sent three messages to the contact number on file for Hangar Nine. About a filed flight. Keep the slot? Move it?"
 
 "And?" [player_name] asked.
 

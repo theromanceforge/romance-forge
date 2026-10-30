@@ -6,7 +6,7 @@ export default {
 
 "Tell me," Nolan said. He didn't reach for her. He had learned that reaching made her stop talking.
 
-She had carried it since the night she saw it. She had carried it through Brooks's badge in the lobby. Through the gray recorder taped to her ribs. Through hangar nine with its covered camera lens. She had carried it so long it had grown a shape inside her, like a stone swallowed whole.
+She had carried it since the night she saw it. She had carried it through Brooks's badge in the lobby. Through the gray recorder taped to her ribs. Through Hangar Nine with its covered camera lens. She had carried it so long it had grown a shape inside her, like a stone swallowed whole.
 
 "The car," she said. "The night Vivienne went. A black car at the curb. It idled too long."
 
@@ -68,7 +68,7 @@ She believed him. That was the worst part. She believed him completely, and it l
 
 "Did you ever think she left on her own?" she asked.
 
-Nolan took a long time to answer. "Every night for a month," Nolan said. "Then I stopped letting myself. It hurt less to believe someone took her than to believe she chose a car over a conversation."
+Nolan didn't answer right away. "Every night for a month," Nolan said. "Then I stopped letting myself. It hurt less to believe someone took her than to believe she chose a car over a conversation."
 
 She turned her hand under his so their palms met. She didn't tell him what the paperback might mean, because she didn't know. She only knew she wanted to hold the stone and his hand at the same time, and couldn't do both forever.
 
@@ -83,7 +83,7 @@ She didn't. Not yet. She held his gaze, mouth a breath from his. She felt his he
 
 "Tell me," Nolan said. He didn't move his hand from her waist. He didn't move it lower.
 
-She had carried it since the night she saw it. Through Brooks's badge, the gray recorder taped to her ribs, hangar nine with its covered lens. It had lived under her breastbone like a swallowed stone, and right now, naked and wanting, she felt it press against every breath.
+She had carried it since the night she saw it. Through Brooks's badge, the gray recorder taped to her ribs, Hangar Nine with its covered lens. It had lived under her breastbone like a swallowed stone, and right now, naked and wanting, she felt it press against every breath.
 
 "The car," she said. "The night Vivienne went. A black car at the curb. It idled too long."
 

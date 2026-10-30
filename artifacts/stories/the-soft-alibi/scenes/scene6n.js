@@ -40,7 +40,7 @@ Nolan's jaw flexed. "If you accept inquiry, take nothing of hers into the room e
 
 [player_name] stopped close enough to see the scar on his jaw pale.
 
-"Fourteen Calloway Mews is inland," she said. "The jet in hangar nine still has her name and a blank seat. Hotel holds in Zurich and Milan carry your signature. None of that is this memo. This memo is someone inside deciding the mistress is a line item."
+"Fourteen Calloway Mews is inland," she said. "The jet in Hangar Nine still has her name and a blank seat. Hotel holds in Zurich and Milan carry your signature. None of that is this memo. This memo is someone inside deciding the mistress is a line item."
 
 "Then pick how we answer a line item," Nolan said. Soft. Almost gentle. "Inquiry on our closeness — public heat, private history dragged into light. Or silent-partner leverage before GM-0417 becomes the only number anyone remembers."
 
@@ -108,7 +108,7 @@ The letterhead crumpled under her palm. His thigh pressed between hers. She moan
 
 She arched. His fingers pressed. Not inside — not yet — just relentless pressure that left her seeing white at the edges.
 
-"Calloway. Hangar nine. Blank second seat. East room locked against warrants." She recited the known facts like a prayer while he rubbed her through cloth. "None of it is this memo. This memo is someone deciding I am a line item."
+"Calloway. Hangar Nine. Blank second seat. East room locked against warrants." She recited the known facts like a prayer while he rubbed her through cloth. "None of it is this memo. This memo is someone deciding I am a line item."
 
 "Then answer the line item," Nolan said. He stopped moving his hand and held her there, on the edge, cruel. "Inquiry heat on our closeness — or silent-partner leverage while your body is still voting for my mouth."
 

@@ -2,7 +2,7 @@ export default {
   id: "scene9e",
   layer: 9,
   title: "One Fate Thread",
-  text: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans. She carried a bottle of wine she said she had been given and would never drink, and sat down at the little table with the wine rings as if she had been coming for years.
+  text: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans. She carried a bottle of wine she said she had been given and would never drink. She sat down at the little table with the wine rings as if she had been coming for years.
 
 "I'm not here," she said. "Officially. I'm off until Tuesday."
 
@@ -20,7 +20,7 @@ Brooks didn't open the wine. She turned the bottle slowly on the table by its ne
 
 She had thought about it every night for months. She had built a dozen stories in the dark. Vivienne taken. Vivienne paid. Vivienne in Milan with a new name, in Zurich spending the money, somewhere inland in a quiet room with a nurse on call. Vivienne in the river. She had believed each of them, for an hour at a time, and then let it go.
 
-But there was one thing she had never been able to let go. It wasn't a theory. It was a picture.
+But there was one thing she had never been able to let go. It was a picture now.
 
 "She put perfume on at the door," she said.
 
@@ -48,7 +48,7 @@ Brooks was silent. Then she nodded, once.
 
 "Because it's your thread, and people are about to start pulling on it." Brooks stood up and put her coat on. "Goodnight. Lock your door."
 
-When she had gone, [player_name] sat for a long time with the inch of wine untouched in front of her.
+When she had gone, [player_name] sat on with the inch of wine untouched in front of her.
 
 She thought of Vivienne on the top step with the little bottle. The scent of jasmine in the cold. The car she didn't get into.
 
@@ -66,8 +66,8 @@ She got up to let him in. He stood in the doorway in a gray sweater with his han
 
 "One thing." She stepped back to let him past. "Only one."
 
-He came in and sat where Brooks had sat, and she sat across from him, and for a moment they just looked at each other over the wine rings. She already knew she would tell him what she'd said. She didn't yet know what he would say back.`,
-  textHot: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans. She carried a bottle of wine she said she'd been given and would never drink, and sat down at the little table with the wine rings as if she'd been coming for years.
+He came in and sat where Brooks had sat. She sat across from him, and for a moment they just looked at each other over the wine rings. She already knew she would tell him what she'd said. She didn't yet know what he would say back.`,
+  textHot: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans. She carried a bottle of wine she said she'd been given and would never drink. She sat down at the little table with the wine rings as if she'd been coming for years.
 
 "I'm not here," she said. "Officially. I'm off until Tuesday."
 
@@ -117,7 +117,7 @@ She let him in. He took one look at her face, and whatever he had been about to 
 
 "Yes," she said, already moving into him.
 
-He wrapped her up right there in the doorway, the door still open behind her and the corridor light falling across them both. She pressed her face against his neck and breathed him in, soap and warm skin, and felt the shaking she hadn't known was in her start to come out. His hands moved slowly up and down her back. She held on with both fists in his sweater.
+He wrapped her up right there in the doorway, the door still open behind her and the corridor light falling across them both. She pressed her face against his neck and breathed him in, soap and warm skin, and felt the shaking she hadn't known was in her start to come out. He stroked her back, slow, until her breathing matched his. She held on with both fists in his sweater.
 
 "Brooks was here," she said into his collar. "I told her what I think happened. The one thing."
 

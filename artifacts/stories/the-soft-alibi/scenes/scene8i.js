@@ -77,7 +77,7 @@ Her phone buzzed. Nolan: Are you all right? I'm in the lobby.
 She looked out of the car window at Crownspire's glass doors, and saw him standing just inside them, not moving, watching the street for her. Everything the wire had caught was sitting in Brooks's lap now, a board's worth of quiet turned into evidence, and none of it told her where his wife had gone.
 
 She opened the car door and got out into the cold.`,
-  textHot: `At ten the next morning [player_name] had Detective Imani Brooks's wire taped flat under her blouse and Nolan Greer's voice still warm in her ear from the lift. She knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
+  textHot: `At ten the next morning [player_name] had Detective Imani Brooks's wire taped flat under her blouse. Nolan Greer's voice was still warm in her ear from the lift. She knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
 
 The wire was small. A flat gray disc taped below her collarbone, a thinner strip along her ribs that Brooks had pressed into place in the back of an unmarked car at half past nine. Every breath she took, she felt the tape pull at her skin, a constant tiny tug that made her hyperaware of her own body. Keep him talking, Brooks had said. Don't touch your chest.
 

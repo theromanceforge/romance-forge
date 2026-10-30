@@ -28,7 +28,7 @@ It had no envelope and no stamp. It was a heavy cream card slid under Nolan's do
 
 Keep the apartment. Keep her. Don't look.
 
-Nolan had read it standing up. Then he handed it to [player_name] and walked to the glass. He stood there a long time while the city threw its light across his face.
+Nolan had read it standing up. Then he handed it to [player_name] and walked to the glass. He stood there while the city threw its light across his face.
 
 "You could give it to Brooks," he said finally, not turning. "It helps me. It might close the file."
 
@@ -87,7 +87,7 @@ Heat punched low in her belly. "That's two true things," she said.
 
 "You want more, come get them," Nolan said.
 
-She didn't. Not yet. She thought of the card instead. Heavy cream stock had been slid under his door in October, with a Milan boutique address embossed in the corner. It carried one line in Vivienne's slanted hand: "Keep the apartment. Keep her. Don't look." It lived in [player_name]'s nightstand now, across the hall, where he'd have to ask her for it. He never had. Some nights she read it with her thighs pressed together. She never knew whether the ache it gave her was guilt or permission.
+She didn't. Not yet. She thought of the card instead. In October a heavy cream card had come under his door, a Milan boutique address embossed in the corner. It carried one line in Vivienne's slanted hand: "Keep the apartment. Keep her. Don't look." It lived in [player_name]'s nightstand now, across the hall, where he'd have to ask her for it. He never had. Some nights she read it with her thighs pressed together. She never knew whether the ache it gave her was guilt or permission.
 
 "You're thinking about the card," he said.
 
@@ -101,7 +101,7 @@ His jaw worked. Behind him the penthouse glass held all of Crownspire, lit and w
 
 That one went through her like his hand between her legs. She closed the six steps, and he caught her before she finished the last one. The glasses were taken, set somewhere, gone. "Can I?" he breathed.
 
-"Yes."
+She pulled his mouth down by the collar. "Yes."
 
 His mouth came down on hers hard enough that her back hit the doorframe. He tasted like wine and the long day and her. His hands pushed under the shirt and found bare hips, bare ass. He made a sound into her mouth like a man who'd been starving politely for hours.
 
@@ -109,11 +109,11 @@ His mouth came down on hers hard enough that her back hit the doorframe. He tast
 
 "Nothing false up here," she said.
 
-He laughed, rough. "Can I taste you? Here, in the hall, with both doors open?"
+He laughed, rough. "I want my mouth on you. Here, in the hall, with both doors open." He looked up at her. "Tell me yes."
 
 "Yes," she said, already shaking.
 
-He went to his knees right there on the carpet. His door was open, and hers was open behind them. The private elevator hummed somewhere in the shaft. He hooked one of her legs over his shoulder. She grabbed the doorframe. The first slow drag of his tongue through her made her knees go loose. The second made her bite her own wrist so the sound wouldn't carry. He ate her like he'd been thinking about it through a board meeting: patient, thorough, filthy. Two fingers slid into her while he sucked her clit. She was grinding shamelessly against his face, wet on his chin, her heel digging into his back.
+He went to his knees right there on the carpet. His door was open, and hers was open behind them. The private lift hummed somewhere in the shaft. He hooked one of her legs over his shoulder. She grabbed the doorframe. The first slow drag of his tongue through her made her knees give. The second made her bite her own wrist so the sound wouldn't carry. He ate her like he'd been thinking about it through a board meeting: patient, thorough, filthy. Two fingers slid into her while he sucked her clit. She was grinding shamelessly against his face, wet on his chin, her heel digging into his back.
 
 "Quiet," he murmured into her, not meaning it.
 
@@ -123,11 +123,11 @@ He did the opposite. He curled his fingers, and she came with his name breaking 
 
 Then he stood, lifted her and carried her inside, and the door swung shut on the hall.
 
-At the window he set her down and stood behind her, not touching yet. "Can I have you here?" he asked. "Against the glass?"
+At the window he set her down and stood behind her, not touching yet. "Against the glass," he said. "If you'll let me."
 
-"Yes. God, yes."
+"I'll let you. Hurry."
 
-He fucked her against the glass. That was the other ritual. Her palms were flat on the cold window, the city spread thirty floors down. His chest was hot against her back, and his cock pushed into her slowly, so slowly she felt every inch stretch her open. Crownspire's lights slid across her breasts. Anyone with a long lens could have watched. She didn't care. That was the point.
+He fucked her against the glass. That was the other ritual. Her palms were flat on the cold window, the city spread out far below. His chest was hot against her back, and his cock pushed into her slowly, so slowly she felt every inch stretch her open. Crownspire's lights slid across her breasts. Anyone with a long lens could have watched. She didn't care. That was the point.
 
 "Tell me," he said into her hair, thrusting deep. "One more."
 
@@ -135,7 +135,7 @@ He fucked her against the glass. That was the other ritual. Her palms were flat 
 
 He stilled inside her, buried to the hilt, breath ragged against her neck. Then his hand slid down her belly and found her clit, and he started moving again. He went harder and deeper, the wet slap of it loud in the huge dark room. Soon she was pushing back onto him and begging with her whole body. She came a second time around him with her cheek against the glass and her breath fogging the skyline. He followed with a groan she felt all the way down her spine, hips jerking. He held her so tight she could feel his heart slamming against her shoulder blades.
 
-After, they lay on the floor under the window, sweat cooling, his hand spread over her stomach. She listened to the elevator chime below. Some neighbor was coming home. Some story was going on without them.
+After, they lay on the floor under the window, sweat cooling, his hand spread over her stomach. She listened to the lift chime below. Some neighbor was coming home. Some story was going on without them.
 
 "Nothing true downstairs," he murmured.
 

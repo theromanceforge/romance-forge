@@ -2,11 +2,11 @@ export default {
   id: "scene9g",
   layer: 9,
   title: "Dawn Under Fluorescents",
-  text: `Dawn found [player_name] and Nolan Greer in the all-night café on the corner across from Crownspire. They sat at a table by the window under a buzzing strip light, with two cups of bad coffee between them and the sky over the river going slowly from black to the color of dishwater.
+  text: `Dawn found [player_name] and Nolan Greer in the all-night café on the corner across from Crownspire. They sat at a table by the window under a buzzing strip light, two cups of bad coffee between them. The sky over the river was going slowly from black to the color of dishwater.
 
-They had come in a little before five, when the long night had finally let go of them. It was the only lit door on the street and they were both too worn out to face another quiet room. Nobody had suggested it. They had simply walked toward the light together, and he had held the door, and the bell above it had rung once, thin and bright, in the cold.
+They had come in a little before five, when the long night had finally let go of them. It was the only lit door on the street and they were both too worn out to face another quiet room. Nobody had suggested it. They had simply walked toward the light together. He had held the door, and the bell above it had rung once, thin and bright, in the cold.
 
-She could not have said exactly how the night had gone. She remembered pieces of it: his voice low in the dark, the hours that would not move, the moment somewhere after three when she had looked at him and understood that she was not going to leave. The rest had blurred. What she knew was that she was still here, and so was he.
+She could not have said exactly how the night had gone. She remembered pieces of it: his voice low in the dark, the hours that would not move. Somewhere after three she had looked at him and understood that she was not going to leave. The rest had blurred. What she knew was that she was still here, and so was he.
 
 The café was empty except for the man behind the counter, who was reading a newspaper and didn't look up. The radio played something old and soft. The windows had steamed at the edges.
 
@@ -26,7 +26,7 @@ The thought frightened her a little. She drank her coffee instead of saying it.
 
 His phone buzzed on the table. He looked at it and turned it so she could see.
 
-It was Brooks. The plane-desk handler had walked out of his flat at three in the morning with a suitcase and got into a taxi, and her officer on the corner had lost him at the river. He's running, the message said. Don't do anything stupid.
+It was Brooks. The plane-desk handler had walked out of his flat at three in the morning with a suitcase and got into a taxi. Her officer on the corner had lost him at the river. He's running, the message said. Don't do anything stupid.
 
 Nolan read it twice and set the phone down.
 
@@ -56,14 +56,14 @@ She could feel the morning pulling at her. There was Pell's truce: costly, caref
 
 "What do you want?" she asked him.
 
-"I want you to sleep," he said. "I want to sleep. I want this over." He reached across the table and took her hand. "And I want to know what happened to her. I can't seem to stop wanting that."
+"Sleep," he said. "For both of us. And for this to be over." His hand found hers on the table. "And I want to know what happened to her. I can't seem to stop wanting that."
 
 "I know."
 
 The strip light buzzed overhead. The coffee had gone cold. Outside, the city was waking up, one window at a time, all the way up the tower.
 
 She turned her hand over in his and held on. She looked across the street at the top step where a woman in a camel coat had once stopped to put on perfume, and didn't let go.`,
-  textHot: `Dawn found [player_name] and Nolan Greer in the all-night café on the corner across from Crownspire. They sat at a table by the window under a buzzing strip light, with two cups of bad coffee between them and the sky over the river going slowly from black to the color of dishwater.
+  textHot: `Dawn found [player_name] and Nolan Greer in the all-night café on the corner across from Crownspire. They sat at a table by the window under a buzzing strip light, two cups of bad coffee between them. The sky over the river was going slowly from black to the color of dishwater.
 
 They had come in a little before five, when the long night had finally let go of them. It was the only lit door on the street and they were both too worn out to face another quiet room. He had held the door for her, and the bell above it had rung once, thin and bright, and the warmth inside had hit her cold cheeks so hard they burned.
 
@@ -105,7 +105,7 @@ Outside, the night porter was unlocking the glass doors. A woman came out with a
 
 "What do you want?" she asked.
 
-"I want you to sleep. I want this over." He reached across and took her hand, his fingers warm from the cup. "And I want to know what happened to her. I can't stop wanting that."
+"I want you to sleep. I want this over." His hand closed over hers, warm from the cup. "And I want to know what happened to her. I can't stop wanting that."
 
 "Can I sit beside you?" she asked.
 
@@ -117,7 +117,7 @@ She moved round to his side of the booth. He put his arm along the back of the s
 
 "Before it wakes," she said, and lifted her face to him.
 
-He kissed her slowly under the buzzing light, one hand at her jaw, and she melted into it, tasting coffee, her fingers curling into his coat. Heat rose through her in a long slow wave, loosening her shoulders, her knees, the tight place in her chest where the night had lived. His thumb moved once along her cheekbone. When he drew back her lips were tingling and her eyes stung, and she found she was smiling, and so was he, tired and a little stunned.
+He kissed her slowly under the buzzing light, one hand at her jaw, and she melted into it, tasting coffee, her fingers curling into his coat. Heat rose through her in a long slow wave, loosening her shoulders, her knees, the tight place in her chest where the night had lived. His thumb moved once along her cheekbone. When he drew back, her eyes stung. She was smiling. So was he, tired and a little stunned.
 
 "Hello," he said.
 
@@ -127,7 +127,7 @@ The man behind the counter turned a page and did not look up.
 
 The strip light buzzed. The coffee had gone cold. Outside, the city was waking, one window at a time, all the way up the tower.
 
-She stayed in the curve of his arm and looked across the street at the top step where a woman in a camel coat had once stopped to put on perfume, and held on to him.`,
+She stayed in the curve of his arm and held on to him. Across the street was the top step where a woman in a camel coat had once stopped to put on perfume.`,
   choices: [
     {
       "id": "scene10f",
