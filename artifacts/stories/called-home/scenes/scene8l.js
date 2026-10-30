@@ -2,7 +2,7 @@ export default {
   id: "scene8l",
   layer: 8,
   title: "What She Wants",
-  text: `At seven that morning I got into the elevator at the Lamplighter Hotel on my floor, and he was already in it, coming down from his.
+  text: `At seven that morning I got into the elevator at the Lamplighter Hotel on my floor, and he was already in it. He'd bought two coffees in the lobby and ridden up on a guess.
 
 We'd landed at five. Neither of us had slept. He was in a team pullover with his hair still wet, holding two coffees, and he looked at me and then at the two coffees and handed me one without a word, like he'd known.
 
@@ -30,9 +30,9 @@ The doors opened on the lobby. He stepped out first and turned left toward the g
 
 ---
 
-At eleven, in the conference room on the fourth floor, Pike moved his resolution. No confidence in carrying the 2027 money. Bench him or move him before Monday at six. Advisory, for the record.
+At eleven, upstairs, Pike moved his resolution: Garrity's next-year money was a mistake, and he should be benched or gone before the deadline. Advisory, for the record.
 
-Annie gave the numbers. All of them, good and bad, in that flat voice. Len Abbott asked about the union and made Pike's ears go pink. Dale Whitcomb said "I'd agree with Russell" and looked at his coffee.
+Annie gave the numbers. All of them, good and bad, in that flat voice. Len put a question about the union that Pike didn't enjoy. Dale Whitcomb said "I'd agree with Russell" and looked at his coffee.
 
 Pike spoke last before me. He spoke well. He always did. He said he'd loved my father, and that love wasn't a business model. He said a catcher at thirty-seven with a knee like that was a beautiful story and a terrible contract. He said the kindest thing for everyone, the catcher included, was a clean break before Monday, with thanks, instead of a slow one next summer with everybody watching.
 
@@ -48,7 +48,7 @@ Ro, at the far end, lifted her eyes.
 
 Pike opened his mouth. I kept going.
 
-"And I want you to know something else, because if I don't say it someone will say it worse. On the road trip I came to care about someone in this building more than I should, given my job. I'm not going to say who. We made rules about it. Written ones. We've kept them, mostly, and when we didn't, we put them back." I could hear my heart. "I'm telling you because I'd rather you hear it from me, plainly, than find it in a hotel lobby photo. It doesn't change my vote. It won't. If you think it does, the league has a process, and I'll stand in front of it."
+"And I want you to know something else, because if I don't say it someone will say it worse. On the road trip I came to care about someone in this building more than I should, given my job. I'm not going to say who. We made rules about it. Written ones. We've kept them." I could hear my heart. "I'm telling you because I'd rather you hear it from me, plainly, than find it in a hotel lobby photo. It doesn't change my vote. It won't. If you think it does, the league has a process, and I'll stand in front of it."
 
 Nobody moved. The air conditioner ticked.
 
@@ -62,9 +62,9 @@ Pike recovered first. He always did.
 
 Ro spoke for the first time.
 
-"Noon tomorrow," she said. "I don't vote on a man the morning after a red-eye." She looked down the table at me for a long moment. "And I'd like to sleep on what I just heard. All of it. I don't think I've ever heard anybody say that in this room. Your father certainly never did."
+"Noon tomorrow," she said. "Nobody decides a thing like this on four hours of airplane sleep." She looked down the table at me and didn't look away. "And I'd like to sleep on what I just heard. All of it. I don't think I've ever heard anybody say that in this room. Your father certainly never did."
 
-She picked up her purse. Meetings with Ro end when Ro stands up.
+She stood. The meeting was over because Ro was standing.
 
 ---
 
@@ -80,8 +80,8 @@ I knew that.
 
 I could leave it with Ro. Let her go home to her porch and her river and decide, and live with whatever she came back with.
 
-Or, before anybody voted, I could ask for the one voice in this whole business I hadn't heard yet. My father's. The memo on Garrity's phone.`,
-  textHot: `At seven that morning I got into the elevator at the Lamplighter Hotel on my floor, and he was already in it, coming down from his.
+Or, before anybody voted, I could ask for the one voice in this whole business I hadn't heard yet. My father's. The memo on Garrity's phone. I wanted to hear him say my name once more, even out of a phone.`,
+  textHot: `At seven that morning I got into the elevator at the Lamplighter Hotel on my floor, and he was already in it. He'd bought two coffees in the lobby and ridden up on a guess.
 
 We'd landed at five. Neither of us had slept. He was in a team pullover with his hair still wet, holding two coffees, and he handed me one without a word, like he'd known.
 
@@ -107,9 +107,9 @@ The doors opened. He stepped out first and went left, and I went right, and I he
 
 ---
 
-At eleven, in the conference room on the fourth floor, Pike moved his resolution. No confidence in carrying the 2027 money. Bench him or move him before Monday at six. Advisory, for the record.
+At eleven, upstairs, Pike moved his resolution: Garrity's next-year money was a mistake, and he should be benched or gone before the deadline. Advisory, for the record.
 
-Annie gave the numbers. All of them, good and bad, in that flat voice. Len Abbott asked about the union and made Pike's ears go pink. Dale Whitcomb said "I'd agree with Russell" and looked at his coffee.
+Annie gave the numbers. All of them, good and bad, in that flat voice. Len put a question about the union that Pike didn't enjoy. Dale Whitcomb said "I'd agree with Russell" and looked at his coffee.
 
 Pike spoke last before me. He spoke well. He always did. He said he'd loved my father, and that love wasn't a business model. He said a catcher at thirty-seven with a knee like that was a beautiful story and a terrible contract. He said the kindest thing for everyone, the catcher included, was a clean break before Monday, with thanks, instead of a slow one next summer with everybody watching.
 
@@ -125,7 +125,7 @@ Ro, at the far end, lifted her eyes.
 
 Pike opened his mouth. I kept going.
 
-"And I want you to know something else, because if I don't say it someone will say it worse. On the road trip I came to care about someone in this building more than I should, given my job. I'm not going to say who. We made rules about it. Written ones. We've kept them, mostly, and when we didn't, we put them back." I could hear my heart. "I'm telling you because I'd rather you hear it from me, plainly, than find it in a hotel lobby photo. It doesn't change my vote. It won't. If you think it does, the league has a process, and I'll stand in front of it."
+"And I want you to know something else, because if I don't say it someone will say it worse. On the road trip I came to care about someone in this building more than I should, given my job. I'm not going to say who. We made rules about it. Written ones. We've kept them." I could hear my heart. "I'm telling you because I'd rather you hear it from me, plainly, than find it in a hotel lobby photo. It doesn't change my vote. It won't. If you think it does, the league has a process, and I'll stand in front of it."
 
 Nobody moved. The air conditioner ticked.
 
@@ -139,9 +139,9 @@ Pike recovered first. He always did.
 
 Ro spoke for the first time.
 
-"Noon tomorrow," she said. "I don't vote on a man the morning after a red-eye." She looked down the table at me for a long moment. "And I'd like to sleep on what I just heard. All of it. I don't think I've ever heard anybody say that in this room. Your father certainly never did."
+"Noon tomorrow," she said. "Nobody decides a thing like this on four hours of airplane sleep." She looked down the table at me and didn't look away. "And I'd like to sleep on what I just heard. All of it. I don't think I've ever heard anybody say that in this room. Your father certainly never did."
 
-She picked up her purse. Meetings with Ro end when Ro stands up.
+She stood. The meeting was over because Ro was standing.
 
 ---
 
@@ -157,9 +157,9 @@ I knew that.
 
 I could leave it with Ro. Let her go home to her porch and her river and decide, and live with whatever she came back with.
 
-Or, before anybody voted, I could ask for the one voice in this whole business I hadn't heard yet. My father's. The memo on Garrity's phone.`,
+Or, before anybody voted, I could ask for the one voice in this whole business I hadn't heard yet. My father's. The memo on Garrity's phone. I wanted to know what he'd have said about the woman who'd just stood up in his board room.`,
   choices: [
     { id: "scene9f", text: "Let Ro decide", textHot: "Let Ro decide, and live with whatever she decides" },
-    { id: "scene9e", text: "Hear your father out before anyone votes", textHot: "Hear your father out before anyone votes, before anyone votes" }
+    { id: "scene9e", text: "Hear your father out before anyone votes", textHot: "Hear your father out before anyone votes, even if his voice undoes you" }
   ]
 };

@@ -4,9 +4,9 @@ export default {
   title: "The Case",
   text: `Annie and I had built it on four sheets of paper on the flight home, in the dark, with the cabin asleep around us. Four sheets, because Annie said nobody on a board reads a fifth.
 
-At eleven o'clock in the conference room on the fourth floor, I passed them down the walnut table.
+At eleven o'clock, in the board room, I passed them down the walnut table.
 
-Pike moved his resolution first: no confidence in carrying the catcher's 2027 money, bench him or move him before the deadline Monday at six. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
+Pike moved his resolution first: no faith in Garrity's money for next year, and a push to bench or trade him before six on Monday. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
 
 "Before we vote on that," I said, "I'd like to use your numbers, Russell."
 
@@ -50,11 +50,11 @@ Then Pike said, easily, "My partner and I would want to discuss that privately,"
 
 Ro read sheet one all the way down. Then she set it on top of the others and squared them.
 
-"Noon tomorrow," she said. "I don't vote on a man the morning after a red-eye."
+"Noon tomorrow," she said. "I'm too tired to be fair this morning, and so is everyone at this table."
 
 ---
 
-That night I watched the game from the booth. Everybody called it Rail Watch: the window seat with the best view of home plate and the worst coffee in the building. She'd gone home to sleep. I had it alone.
+That night I watched the game from the booth. Everybody called it Rail Watch: the window seat with the best view of home plate and the worst coffee in the building. Annie had gone home to sleep. I had it alone.
 
 He caught all nine. In the sixth a runner took off from first and he came up out of his crouch and threw, and it wasn't pretty and it wasn't fast, and the runner was out by a step anyway, because the pitch had been where he'd asked for it. Nine thousand people stood up.
 
@@ -68,12 +68,12 @@ We'd come so close today. One second. One nod from Whitcomb.
 
 I could go down after the game and tell him that. Tell him exactly how close, before he heard some version of it from someone else.
 
-Or I could find Ro. She'd left the meeting with my four sheets squared in her hand. She'd taken them with her. Ro's house was twenty minutes up the river, and her porch light was always on.`,
+Or I could find Ro. She'd left the meeting with my four sheets squared in her hand. She'd taken them with her. Ro's house was twenty minutes up the river, and her porch light was always on. I wanted both, and the night was only long enough for one.`,
   textHot: `Annie and I had built it on four sheets of paper on the flight home, in the dark, with the cabin asleep around us. Four sheets, because Annie said nobody on a board reads a fifth.
 
-At eleven o'clock in the conference room on the fourth floor, I passed them down the walnut table.
+At eleven o'clock, in the board room, I passed them down the walnut table.
 
-Pike moved his resolution first: no confidence in carrying the catcher's 2027 money, bench him or move him before the deadline Monday at six. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
+Pike moved his resolution first: no faith in Garrity's money for next year, and a push to bench or trade him before six on Monday. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
 
 "Before we vote on that," I said, "I'd like to use your numbers, Russell."
 
@@ -117,11 +117,11 @@ Then Pike said, easily, "My partner and I would want to discuss that privately,"
 
 Ro read sheet one all the way down. Then she set it on top of the others and squared them.
 
-"Noon tomorrow," she said. "I don't vote on a man the morning after a red-eye."
+"Noon tomorrow," she said. "I'm too tired to be fair this morning, and so is everyone at this table."
 
 ---
 
-That night I watched the game from the booth. Everybody called it Rail Watch: the window seat with the best view of home plate and the worst coffee in the building. She'd gone home to sleep. I had it alone.
+That night I watched the game from the booth. Everybody called it Rail Watch: the window seat with the best view of home plate and the worst coffee in the building. Annie had gone home to sleep. I had it alone.
 
 He caught all nine. In the sixth a runner took off from first and he came up out of his crouch and threw, and it wasn't pretty and it wasn't fast, and the runner was out by a step anyway, because the pitch had been where he'd asked for it. Nine thousand people stood up.
 
@@ -137,7 +137,7 @@ We'd come so close today. One second. One nod.
 
 I could go down after the game and tell him that, tonight, in some hallway, close enough to smell the dirt on him, and see if either of us could keep our hands to ourselves.
 
-Or I could find Ro. She'd taken my four sheets with her. Ro's house was twenty minutes up the river, and her porch light was always on.`,
+Or I could find Ro. She'd taken my four sheets with her. Ro's house was twenty minutes up the river, and her porch light was always on. My palm had left a print on the glass. I wanted to leave one on him.`,
   choices: [
     { id: "scene9d", text: "Tell Garrity how close it is", textHot: "Tell Garrity how close it is, tonight, where nobody can hear" },
     { id: "scene9f", text: "Go to Ro's house after the game", textHot: "Go to Ro's house after the game, and ask her what it would take" }

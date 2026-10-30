@@ -10,7 +10,11 @@ He unlocked the door and didn't turn on a light. The river was going gray in the
 
 "I'd use them here."
 
-He looked at me a long moment in the half dark. Then he put his hand on my face, his thumb along my jaw, and kissed me once, slow, like a man signing his name.
+He studied me in the half dark. "Yeah?" he said.
+
+"Yeah."
+
+He put his hand on my face, his thumb along my jaw, and kissed me once, slow, like a man signing his name.
 
 "Here, then," he said.
 
@@ -22,11 +26,11 @@ At ten I drove myself to the ballpark in my own car, and parked in my own spot, 
 
 The board room is on the fourth floor of Halloran Park, next door to my father's office. His door was still locked. I walked past it the way you walk past a dog you don't know.
 
-Five chairs around a long table. Pike at one end, already seated, with a single sheet of paper squared in front of him. Next to him Dale Whitcomb, the partner he'd brought in, a soft-spoken man from Louisville who agreed with Pike for a living. Across from them the estate's lawyer, Len Abbott, who'd been my father's lawyer for thirty years and still called me *kiddo* when nobody was listening. Ro in her good blue suit at the far end, with a glass of water and no expression.
+Five chairs around a long table. Pike at one end, already seated, with a single sheet of paper squared in front of him. Next to him Dale Whitcomb, the partner he'd brought in, a soft-spoken man from Louisville who agreed with Pike for a living. Across from them the estate's lawyer, Len Abbott, who'd been my father's lawyer for thirty years and still called me *Halloran*, flat, like I was one of the partners. Ro in her good blue suit at the far end, with a glass of water and no expression.
 
 Annie sat along the wall with her laptop. She nodded at me. She didn't know where I'd slept. Nobody in that room did.
 
-"Thank you all for coming in on a Saturday," Pike said, "and after a red-eye, no less. I'll be brief. I move the following."
+"Thank you all for coming in on a Saturday," Pike said, "and after a red-eye. I'll be brief. I move the following."
 
 He read it in a pleasant voice.
 
@@ -80,7 +84,7 @@ My phone buzzed in my pocket. A text from a number I'd saved under the name of a
 
 **How'd it go, Boss?**
 
-The game was at seven. The vote was at noon tomorrow. Between them was a whole night, and a man in a brick building by the river, and a read that might come in at nine and say anything at all.`,
+The game was at seven. The vote was at noon tomorrow. Between them was a whole night, and a man in a brick building by the river, and a read that might come in at nine and say anything at all. I typed *Tonight?* and deleted it, and typed it again, wanting his yes before I'd even sent it.`,
   textHot: `The charter came down at ten to five. By half past, his truck was in the gravel lot behind the old cannery where he lived, two floors up over a shuttered rope works by the floodwall, and I was climbing his stairs behind him one step at a time, the way he takes them.
 
 He unlocked the door and didn't turn on a light. The river was going gray in the big windows.
@@ -117,11 +121,11 @@ At ten I drove myself to the ballpark in my own car, parked in my own spot, and 
 
 The board room is on the fourth floor of Halloran Park, next door to my father's office. His door was still locked. I walked past it the way you walk past a dog you don't know.
 
-Five chairs around a long table. Pike at one end, already seated, with a single sheet of paper squared in front of him. Next to him Dale Whitcomb, the partner he'd brought in, a soft-spoken man from Louisville who agreed with Pike for a living. Across from them the estate's lawyer, Len Abbott, who'd been my father's lawyer for thirty years and still called me *kiddo* when nobody was listening. Ro in her good blue suit at the far end, with a glass of water and no expression.
+Five chairs around a long table. Pike at one end, already seated, with a single sheet of paper squared in front of him. Next to him Dale Whitcomb, the partner he'd brought in, a soft-spoken man from Louisville who agreed with Pike for a living. Across from them the estate's lawyer, Len Abbott, who'd been my father's lawyer for thirty years and still called me *Halloran*, flat, like I was one of the partners. Ro in her good blue suit at the far end, with a glass of water and no expression.
 
 Annie sat along the wall with her laptop. She nodded at me. She didn't know where I'd slept. Nobody in that room did.
 
-"Thank you all for coming in on a Saturday," Pike said, "and after a red-eye, no less. I'll be brief. I move the following."
+"Thank you all for coming in on a Saturday," Pike said, "and after a red-eye. I'll be brief. I move the following."
 
 He read it in a pleasant voice.
 
@@ -175,7 +179,7 @@ My phone buzzed in my pocket. A text from a number I'd saved under the name of a
 
 **How'd it go, Boss?**
 
-The game was at seven. The vote was at noon tomorrow. Between them was a whole night, and a man in a brick building by the river, and a read that might come in at nine and say anything at all.`,
+The game was at seven. The vote was at noon tomorrow. Between them was a whole night, and a man in a brick building by the river, and a read that might come in at nine and say anything at all. I could still feel that kitchen counter, and I wanted it again tonight.`,
   choices: [
     { id: "scene9a", text: "Go find him tonight, vote or no vote", textHot: "Go find him tonight, vote or no vote, and let the vote wait" },
     { id: "scene9b", text: "Spend the night waiting on the second report with Annie, and nobody else", textHot: "Spend the night waiting on the second report with Annie, and nobody else, and keep your hands to yourself till morning" }

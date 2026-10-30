@@ -6,7 +6,11 @@ export default {
 
 Somebody had told the driver. When we pulled into the ballpark lot he got on the speaker and said, "Last stop, Bellwater. Owner and catcher, you two get off first," and the bus woke up laughing.
 
-We got off first. In the gray lot, by his truck, with forty people watching through the bus windows, he kissed me. Just once, quick, the way you'd kiss somebody at a train station. The bus honked. Somebody whistled. Somebody started a slow clap and Buck's voice said "Enough," and it stopped.
+We got off first. In the gray lot, by his truck, with forty people watching through the bus windows, he said, "I'm going to kiss you. In front of all of them. Yes?"
+
+"Yes."
+
+He kissed me. Just once, quick, the way you'd kiss somebody at a train station. The bus honked. Somebody whistled. Somebody started a slow clap and Buck's voice said "Enough," and it stopped.
 
 "Well," he said, his forehead against mine. "That's out."
 
@@ -22,7 +26,7 @@ I laughed into his collar. Then I went to my car and drove to the Lamplighter an
 
 ---
 
-The meeting at eleven settled nothing. Pike moved his resolution. Annie gave the numbers. Ro put the vote off to Sunday at noon, because she doesn't vote on a man the morning after a red-eye. Pike didn't mention the photograph once. He didn't have to. He mentioned "appearances" three times and "the league" four, and every time, Dale Whitcomb, his partner from Louisville, looked at me and then quickly away. Len Abbott, the estate's lawyer, wrote one word on his pad and underlined it so hard the pen tore through. I walked out of the fourth-floor conference room at a quarter to twelve with nothing decided and everything still at stake.
+The meeting at eleven settled nothing. Pike moved his resolution. Annie gave the numbers. Ro put the vote off to Sunday at noon, because, she said, nobody in that room had slept in a bed since Seattle. Pike didn't mention the photograph once. He didn't have to. He mentioned "appearances" three times and "the league" four, and every time, Dale Whitcomb, his partner from Louisville, looked at me and then quickly away. Len Abbott, the estate's lawyer, wrote one word on his pad and underlined it so hard the pen tore through. I walked out of the fourth-floor conference room at a quarter to twelve with nothing decided and everything still at stake.
 
 That night, in the fourth inning, Buck got himself thrown out.
 
@@ -78,7 +82,7 @@ They all looked at me. Twenty-two men and Buck.
 
 I could keep them out of it. Tell them thank you, and go home, and walk into that room tomorrow alone, and keep the team out of my fight with Pike, because the team had a pennant race and didn't need a war.
 
-Or I could let them in.`,
+Or I could let them in. I wanted to so badly my throat hurt.`,
   textHot: `The charter came down at five. He came back to the Lamplighter with me, through the lobby, the night clerk looking up and smiling and looking down. Nobody was hiding anything anymore.
 
 In my room he pulled the curtains open instead of shut. The sky over the river was going from gray to pink.
@@ -101,13 +105,13 @@ I moved slowly. The sun came up behind me and lit his face, and I watched it, ev
 
 "I've got you," he said. "Let go."
 
-I let go. It went through me long and slow, and he held me through all of it, and then he came, holding me so tight my ribs ached, with his face in my neck.
+I let go. It went through me long and slow, and he didn't let go of me once, and then he came, holding me so tight my ribs ached, with his face in my neck.
 
 We slept with the curtains open, in the sun, four hours.
 
 ---
 
-The meeting at eleven settled nothing. Pike moved his resolution. Annie gave the numbers. Ro put the vote off to Sunday at noon, because she doesn't vote on a man the morning after a red-eye. Pike didn't mention the photograph once. He didn't have to. He mentioned "appearances" three times and "the league" four, and every time, Dale Whitcomb, his partner from Louisville, looked at me and then quickly away. Len Abbott, the estate's lawyer, wrote one word on his pad and underlined it so hard the pen tore through. I walked out of the fourth-floor conference room at a quarter to twelve with nothing decided and everything still at stake.
+The meeting at eleven settled nothing. Pike moved his resolution. Annie gave the numbers. Ro put the vote off to Sunday at noon, because, she said, nobody in that room had slept in a bed since Seattle. Pike didn't mention the photograph once. He didn't have to. He mentioned "appearances" three times and "the league" four, and every time, Dale Whitcomb, his partner from Louisville, looked at me and then quickly away. Len Abbott, the estate's lawyer, wrote one word on his pad and underlined it so hard the pen tore through. I walked out of the fourth-floor conference room at a quarter to twelve with nothing decided and everything still at stake.
 
 That night, in the fourth inning, Buck got himself thrown out.
 
@@ -163,7 +167,7 @@ They all looked at me. Twenty-two men and Buck.
 
 I could keep them out of it. Tell them thank you, and go home, and walk into that room tomorrow alone, and keep the team out of my fight with Pike, because the team had a pennant race and didn't need a war.
 
-Or I could let them in.`,
+Or I could let them in. Across the room he was still watching me, and I wanted the office empty so I could cross it to him.`,
   choices: [
     { id: "scene9g", text: "Keep the team out of your fight with Pike", textHot: "Keep the team out of your fight with Pike, and fight it upstairs alone" },
     { id: "scene9h", text: "Let the team in", textHot: "Let the team in, all of them, at noon" }

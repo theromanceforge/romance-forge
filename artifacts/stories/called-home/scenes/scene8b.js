@@ -8,13 +8,17 @@ export default {
 
 "I'm a guest of the hotel. I'm delivering coffee." He held one out. "It's a service."
 
-I let him in. We sat on the edge of the bed in the gray light with the coffees and didn't touch, for almost a minute, which was a record. Then he set his cup on the nightstand and put his forehead against mine.
+I let him in. We sat side by side on the bed in the gray light with the coffees and didn't touch, for almost a minute, which was a record. Then he set his cup on the nightstand and put his forehead against mine.
 
 "Whatever it says," he said. "Whatever comes in today. You don't carry it for me."
 
 "I'm the owner. I carry all of it."
 
-"Not that." He kissed me once, slow. "That's mine."
+"Not that." He tipped his head. "Can I?"
+
+"You brought coffee. You can."
+
+He kissed me once, slow. "That's mine."
 
 "And if it's bad?"
 
@@ -26,13 +30,13 @@ He left at seven by the stairs. I stood in the shower until the hot water ran ou
 
 At eleven the fourth floor smelled like lemon polish and burned coffee. My father's door was still locked at the end of the hall. I didn't look at it.
 
-Pike had the head of the table, which wasn't his. Dale Whitcomb, the quiet partner he'd brought in from Louisville, sat at his elbow. Len Abbott, the estate's lawyer, sat beside my chair with a yellow pad and his reading glasses pushed up in his hair. Ro came in last in her good blue suit and took the far end.
+Pike had the head of the table, which wasn't his. Dale Whitcomb, the quiet partner he'd brought in from Louisville, sat at his elbow. Len Abbott, the estate's lawyer, sat beside my chair with a yellow pad and his reading glasses pushed up in his hair. Ro arrived last, in the blue suit Pike hated, and took the far end.
 
 Annie sat against the wall with two phones face up on her knee. When she caught my eye, she touched the top one. *Any minute.*
 
 Pike moved his resolution in that pleasant voice of his.
 
-**RESOLVED, that the partners have no confidence in the club carrying the 2027 salary obligation for R. Garrity, and urge ownership to see that he is benched or moved before the August 3 deadline.**
+It was the draft I'd already seen, word for word: the partners didn't trust the club to carry Garrity past next year, and wanted him sat down or traded by Monday.
 
 "It's advisory," he said. "It goes in the record. That's all."
 
@@ -40,7 +44,7 @@ Into my file, he meant.
 
 Annie stood to give the numbers. She'd gotten through the framing and the young pitchers when both her phones lit up at once, and so did mine, face down beside my legal pad.
 
-Annie stopped talking. She looked at the screen and went still.
+Annie stopped talking. She looked at the screen and stopped breathing.
 
 I turned mine over under the edge of the table. An email, forwarded from the club's medical director. *Second read, R. Garrity, left knee.* A PDF. I opened it and started at the top, the way you read a lighting plot, from the house left corner.
 
@@ -76,7 +80,7 @@ It wasn't an answer. It was another question with better grammar.
 
 Whitcomb shifted in his chair. Ro, at the end of the table, had not taken her eyes off Pike since he said *progression*.
 
-"We're not voting today," Ro said. "Not on a man the morning after a red-eye, and not on a piece of paper that came in a side door. Noon tomorrow. I'll want to know by then how that paper walked up four flights of stairs by itself."
+"We're not voting today," Ro said. "Not on a man when half this table hasn't slept, and not on a piece of paper that came in a side door. Noon tomorrow. I'll want to know by then how that paper walked up four flights of stairs by itself."
 
 She stood. So did everyone else, slowly.
 
@@ -94,14 +98,14 @@ Down the hall, through the glass at the end, I could see the light towers over l
 
 He'd said: *You don't carry it for me.* But he didn't know yet there was anything to carry, and in an hour, someone else would hand it to him wrong.
 
-Pike was still in the board room. I could hear his voice through the door, calm and pleasant, making a phone call.`,
+Pike was still in the board room. I could hear his voice through the door, calm and pleasant, making a phone call. I wanted to be the one who told Garrity, and under that, worse, I wanted the gray room back, his forehead on mine, the coffee going cold.`,
   textHot: `I'd been staying since April in a corner room on the ninth floor of the Lamplighter Hotel downtown, because I couldn't make myself sleep in my father's house. At half past five Saturday morning Garrity knocked on that door with two coffees and the face of a man who'd slept forty minutes on an airplane.
 
 "You can't be here."
 
 "I'm a guest of the hotel. Delivering coffee. It's a service."
 
-I let him in. We sat on the edge of the bed with the coffees and didn't touch, for almost a minute, a record. Then he set his cup down and put his forehead against mine.
+I let him in. We sat side by side on the bed with the coffees and didn't touch, for almost a minute, a record. Then he set his cup down and put his forehead against mine.
 
 "Whatever comes in today," he said, "you don't carry it for me."
 
@@ -133,13 +137,13 @@ He left at seven by the stairs.
 
 At eleven the fourth floor smelled like lemon polish and burned coffee. My father's door was still locked at the end of the hall. I didn't look at it.
 
-Pike had the head of the table, which wasn't his. Dale Whitcomb, the quiet partner he'd brought in from Louisville, sat at his elbow. Len Abbott, the estate's lawyer, sat beside my chair with a yellow pad and his reading glasses pushed up in his hair. Ro came in last in her good blue suit and took the far end.
+Pike had the head of the table, which wasn't his. Dale Whitcomb, the quiet partner he'd brought in from Louisville, sat at his elbow. Len Abbott, the estate's lawyer, sat beside my chair with a yellow pad and his reading glasses pushed up in his hair. Ro arrived last, in the blue suit Pike hated, and took the far end.
 
 Annie sat against the wall with two phones face up on her knee. When she caught my eye, she touched the top one. *Any minute.*
 
 Pike moved his resolution in that pleasant voice of his.
 
-**RESOLVED, that the partners have no confidence in the club carrying the 2027 salary obligation for R. Garrity, and urge ownership to see that he is benched or moved before the August 3 deadline.**
+It was the draft I'd already seen, word for word: the partners didn't trust the club to carry Garrity past next year, and wanted him sat down or traded by Monday.
 
 "It's advisory," he said. "It goes in the record. That's all."
 
@@ -147,7 +151,7 @@ Into my file, he meant.
 
 Annie stood to give the numbers. She'd gotten through the framing and the young pitchers when both her phones lit up at once, and so did mine, face down beside my legal pad.
 
-Annie stopped talking. She looked at the screen and went still.
+Annie stopped talking. She looked at the screen and stopped breathing.
 
 I turned mine over under the edge of the table. An email, forwarded from the club's medical director. *Second read, R. Garrity, left knee.* A PDF. I opened it and started at the top, the way you read a lighting plot, from the house left corner.
 
@@ -183,7 +187,7 @@ It wasn't an answer. It was another question with better grammar.
 
 Whitcomb shifted in his chair. Ro, at the end of the table, had not taken her eyes off Pike since he said *progression*.
 
-"We're not voting today," Ro said. "Not on a man the morning after a red-eye, and not on a piece of paper that came in a side door. Noon tomorrow. I'll want to know by then how that paper walked up four flights of stairs by itself."
+"We're not voting today," Ro said. "Not on a man when half this table hasn't slept, and not on a piece of paper that came in a side door. Noon tomorrow. I'll want to know by then how that paper walked up four flights of stairs by itself."
 
 She stood. So did everyone else, slowly.
 
@@ -201,7 +205,7 @@ Down the hall, through the glass at the end, I could see the light towers over l
 
 He'd said: *You don't carry it for me.* But he didn't know yet there was anything to carry, and in an hour, someone else would hand it to him wrong.
 
-Pike was still in the board room. I could hear his voice through the door, calm and pleasant, making a phone call.`,
+Pike was still in the board room. I could hear his voice through the door, calm and pleasant, making a phone call. I wanted to get to Garrity first. I wanted the steam and the white tile and his hands, and an hour where nobody had read anything.`,
   choices: [
     { id: "scene9b", text: "Take the read to Garrity before Pike can use it", textHot: "Take the read to Garrity before Pike can use it, before anyone else puts their hands on it" },
     { id: "scene9c", text: "Ask Pike, in front of everyone, who gave him a private medical report", textHot: "Ask Pike, in front of everyone, who gave him a private medical report, and make him answer with the whole table watching" }

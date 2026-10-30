@@ -22,7 +22,7 @@ I laughed. It came out louder than I meant in that long room. He smiled at the t
 
 ---
 
-The meeting went the way Annie said it would. Pike moved his resolution, bench him or move him before Monday at six, advisory, for the record. Dale Whitcomb nodded. Len Abbott asked about the union. Annie gave the numbers. I said what I believed. Ro sat with her hands folded at the far end of the walnut and at eleven-forty said, "Noon tomorrow. I don't vote on a man the morning after a red-eye," and that was all.
+The meeting went the way Annie said it would. Pike moved his resolution, the one that wanted Garrity gone or sat down by Monday night, on the record. Dale Whitcomb nodded. Len pressed on the union. Annie ran her numbers. I said what I believed. Ro sat with her hands folded at the far end of the walnut and at eleven-forty said, "Noon tomorrow. Go home and sleep, all of you, and we'll do this like grown people," and that was all.
 
 Pike had been smooth. He always was. He'd talked about the club's future like a man describing a house he planned to buy cheap, and said the word "sentimental" four times, and every time he said it Whitcomb nodded, and every time Whitcomb nodded Len wrote something down.
 
@@ -48,7 +48,7 @@ I didn't sit. I stood across the tunnel from him with my back against the cinder
 
 "If it were your call," I said, "and not mine. Not the board's. Not your agent's. Yours. The contract, the option, the deadline Monday. What would you do?"
 
-He looked at me for a long moment. Then down at the ice bag.
+He studied me. Then he looked down at the ice bag.
 
 "That's not a fair question, Boss."
 
@@ -78,7 +78,7 @@ He wasn't going to answer. I could see it in the set of his jaw, the same jaw th
 
 There was another way to ask. He'd told me my father had left something on his phone. A voice memo. I'd never heard it. Whatever my father thought about this, about him, about the handshake, it was on that phone, in my father's voice.
 
-Or I could stay right here against this wall and not let him off the trunk until he told me himself.`,
+Or I could stay right here against this wall and not let him off the trunk until he told me himself. I wanted his answer more than I'd wanted anything on that table.`,
   textHot: `At half past eight that morning, before anyone else was in the building, I heard the sound of a bat from under the stands and followed it.
 
 The indoor cage is a long concrete room behind the clubhouse with netting down the middle and bad fluorescent light. He was alone in it, in shorts and a T-shirt soaked dark down the spine, hitting off a tee. Not hard. The same easy swing, ball after ball into the net.
@@ -111,7 +111,7 @@ He took his hand away first. I went upstairs before I could stay.
 
 ---
 
-The meeting went the way Annie said it would. Pike moved his resolution, bench him or move him before Monday at six, advisory, for the record. Dale Whitcomb nodded. Len Abbott asked about the union. Annie gave the numbers. I said what I believed. Ro sat with her hands folded at the far end of the walnut and at eleven-forty said, "Noon tomorrow. I don't vote on a man the morning after a red-eye," and that was all.
+The meeting went the way Annie said it would. Pike moved his resolution, the one that wanted Garrity gone or sat down by Monday night, on the record. Dale Whitcomb nodded. Len pressed on the union. Annie ran her numbers. I said what I believed. Ro sat with her hands folded at the far end of the walnut and at eleven-forty said, "Noon tomorrow. Go home and sleep, all of you, and we'll do this like grown people," and that was all.
 
 Pike had been smooth. He always was. He'd talked about the club's future like a man describing a house he planned to buy cheap, and said the word "sentimental" four times, and every time he said it Whitcomb nodded, and every time Whitcomb nodded Len wrote something down.
 
@@ -137,7 +137,7 @@ I didn't sit. I stood across the tunnel from him with my back against the cinder
 
 "If it were your call," I said, "and not mine. Not the board's. Not your agent's. Yours. The contract, the option, the deadline Monday. What would you do?"
 
-He looked at me for a long moment. Then down at the ice bag.
+He studied me. Then he looked down at the ice bag.
 
 "That's not a fair question, Boss."
 
@@ -167,7 +167,7 @@ He wasn't going to answer. I could see it in the set of his jaw, the same jaw th
 
 There was another way to ask. He'd told me my father had left something on his phone. A voice memo. I'd never heard it. Whatever my father thought about this, about him, about the handshake, it was on that phone, in my father's voice.
 
-Or I could stay right here against this wall and not let him off the trunk until he told me himself.`,
+Or I could stay right here against this wall and not let him off the trunk until he told me himself. His eyes dropped to my mouth and came back up, and I wanted that to be the question he answered.`,
   choices: [
     { id: "scene9e", text: "Ask for the memo instead", textHot: "Ask for the memo instead, and hear what your father had to say about it" },
     { id: "scene9d", text: "Make him answer", textHot: "Make him answer, even if it costs you both" }

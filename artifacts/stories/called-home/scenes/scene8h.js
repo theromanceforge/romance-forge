@@ -16,11 +16,11 @@ That was the rules, working exactly the way we'd written them. I sat there and h
 
 ---
 
-The conference room on the fourth floor has a long walnut table and portraits of every Bellwater team that ever won anything, which is not many portraits. Pike sat on the window side with Dale Whitcomb, his partner from Louisville. Len Abbott, the estate's lawyer, sat at my left with a legal pad. Ro sat at the far end in her good blue suit, with her hands folded.
+The conference room on the fourth floor has a long walnut table and portraits of every Bellwater team that ever won anything, which is not many portraits. Pike sat on the window side with Dale Whitcomb, his partner from Louisville. Len Abbott, the estate's lawyer, sat at my left with a legal pad. Ro had the far end, hands folded.
 
 Annie stood by the door. She'd asked to stand.
 
-Pike moved his resolution first. No confidence in carrying the 2027 money. Bench him or move him before Monday at six. Advisory. He read it in a pleasant voice and set the paper down square to the edge of the table.
+Pike moved his resolution first. The money for next year, no confidence. Sit him or trade him, six o'clock Monday. Advisory. He read it in a pleasant voice and set the paper down square to the edge of the table.
 
 "Before we talk about that," I said, "I need to tell you something. It's going to sound like it has nothing to do with it. It has everything to do with it."
 
@@ -50,13 +50,13 @@ Len took his glasses off and polished them on his tie. He was hiding a smile, or
 
 Pike opened his mouth. Ro spoke from the far end of the table, the first thing she'd said all morning.
 
-"Noon tomorrow," she said. "I don't vote on a man the morning after a red-eye. And I don't vote on a woman the morning after she told me the truth. I want to think about which one of those this is."
+"Noon tomorrow," she said. "Nobody at this table has slept right since Seattle, me least of all. And I don't vote on a woman the morning after she told me the truth. I want to think about which one of those this is."
 
 She stood up and picked up her purse. Meetings with Ro end when Ro stands up.
 
 ---
 
-They filed out. Len squeezed my shoulder on his way past and murmured "kiddo" like it meant several things. Whitcomb didn't look at me. Pike stopped at the door, considered saying something, and didn't. Annie waited until they were all gone, then came and sat in Pike's chair and put her forehead down on the walnut.
+They filed out. Len squeezed my shoulder on his way past and murmured "Halloran" like it meant several things. Whitcomb didn't look at me. Pike stopped at the door, considered saying something, and didn't. Annie waited until they were all gone, then came and sat in Pike's chair and put her forehead down on the walnut.
 
 "That was either the stupidest thing I've ever seen," she said into the table, "or the smartest."
 
@@ -78,7 +78,7 @@ At the end of the hall was the door to my father's office. I'd walked past it ev
 
 And somewhere downstairs, in the elevator or the lobby or her car, Ro was deciding. I could go after her and ask her, plainly, for her vote.
 
-Or I could walk to the end of the hall, and open his door, and shut it behind me.`,
+Or I could walk to the end of the hall, and open his door, and shut it behind me. Either way I wanted somebody to tell me I'd done the right thing, and the only voice I wanted it in was gone.`,
   textHot: `At ten-thirty I sat in my car in the ballpark garage with the engine off and practiced.
 
 Not the numbers. Annie had the numbers. I practiced the sentence. I said it to the steering wheel four different ways, and every way it sounded like a confession at a church I didn't belong to.
@@ -91,15 +91,15 @@ I felt it in my stomach. Lower. I put both hands on the steering wheel at ten an
 
 He lifted two fingers off the truck door, the smallest wave in the world, and went in through the clubhouse door.
 
-I sat there with my face hot and my pulse going and thought about the hotel corridor in Seattle and what rule one had cost us, and how easy it would be to follow him down that ramp and find the first door that locked. Then I got out of the car and went upstairs to tell five people I hadn't.
+I sat there with my face hot and my pulse going and thought about every line on that folded paper in my bag, and how easy it would be to follow him down that ramp and find the first door that locked. Then I got out of the car and went upstairs to tell five people I hadn't.
 
 ---
 
-The conference room on the fourth floor has a long walnut table and portraits of every Bellwater team that ever won anything, which is not many portraits. Pike sat on the window side with Dale Whitcomb, his partner from Louisville. Len Abbott, the estate's lawyer, sat at my left with a legal pad. Ro sat at the far end in her good blue suit, with her hands folded.
+The conference room on the fourth floor has a long walnut table and portraits of every Bellwater team that ever won anything, which is not many portraits. Pike sat on the window side with Dale Whitcomb, his partner from Louisville. Len Abbott, the estate's lawyer, sat at my left with a legal pad. Ro had the far end, hands folded.
 
 Annie stood by the door. She'd asked to stand.
 
-Pike moved his resolution first. No confidence in carrying the 2027 money. Bench him or move him before Monday at six. Advisory. He read it in a pleasant voice and set the paper down square to the edge of the table.
+Pike moved his resolution first. The money for next year, no confidence. Sit him or trade him, six o'clock Monday. Advisory. He read it in a pleasant voice and set the paper down square to the edge of the table.
 
 "Before we talk about that," I said, "I need to tell you something. It's going to sound like it has nothing to do with it. It has everything to do with it."
 
@@ -129,13 +129,13 @@ Len took his glasses off and polished them on his tie. He was hiding a smile, or
 
 Pike opened his mouth. Ro spoke from the far end of the table, the first thing she'd said all morning.
 
-"Noon tomorrow," she said. "I don't vote on a man the morning after a red-eye. And I don't vote on a woman the morning after she told me the truth. I want to think about which one of those this is."
+"Noon tomorrow," she said. "Nobody at this table has slept right since Seattle, me least of all. And I don't vote on a woman the morning after she told me the truth. I want to think about which one of those this is."
 
 She stood up and picked up her purse. Meetings with Ro end when Ro stands up.
 
 ---
 
-They filed out. Len squeezed my shoulder on his way past and murmured "kiddo" like it meant several things. Whitcomb didn't look at me. Pike stopped at the door, considered saying something, and didn't. Annie waited until they were all gone, then came and sat in Pike's chair and put her forehead down on the walnut.
+They filed out. Len squeezed my shoulder on his way past and murmured "Halloran" like it meant several things. Whitcomb didn't look at me. Pike stopped at the door, considered saying something, and didn't. Annie waited until they were all gone, then came and sat in Pike's chair and put her forehead down on the walnut.
 
 "That was either the stupidest thing I've ever seen," she said into the table, "or the smartest."
 
@@ -157,7 +157,7 @@ At the end of the hall was the door to my father's office. I'd walked past it ev
 
 And somewhere downstairs, in the elevator or the lobby or her car, Ro was deciding. I could go after her and ask her, plainly, for her vote.
 
-Or I could walk to the end of the hall, and open his door, and shut it behind me.`,
+Or I could walk to the end of the hall, and open his door, and shut it behind me. I wanted one person to tell me I'd done it right, and both of the people I'd have asked were out of reach.`,
   choices: [
     { id: "scene9e", text: "Go up to your father's office after the meeting and shut the door", textHot: "Go up to your father's office after the meeting and shut the door, and let the wall have its say" },
     { id: "scene9f", text: "Ask Ro for her vote, plainly", textHot: "Ask Ro for her vote, plainly, while the room's still quiet" }

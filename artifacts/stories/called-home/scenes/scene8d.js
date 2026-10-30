@@ -4,9 +4,9 @@ export default {
   title: "Light Check",
   text: `The meeting took fifty-one minutes. I timed it on my phone under the table, the way I used to time changeovers.
 
-Pike moved his resolution: no confidence in carrying the catcher's 2027 money, bench him or move him before Monday. Annie gave every number, the good and the bad, in the same flat voice. Dale Whitcomb, Pike's quiet partner from Louisville, said "I'd agree with Russell" twice and nothing else. Len Abbott, the estate's lawyer, asked a question about the union that made Pike's ears go pink. I said what I thought, which was that we don't bench a man to dodge a contract we signed, and that I'd like the board to admit out loud who the resolution was really for.
+Pike moved his resolution, the one about Garrity's money next year and getting him off the field or off the club by Monday. Annie gave every number, the good and the bad, in the same flat voice. Dale Whitcomb, Pike's quiet partner from Louisville, said "I'd agree with Russell" twice and nothing else. Len Abbott, the estate's lawyer, asked a question about the union that made Pike's ears go pink. I said what I thought, which was that sitting a man down to duck a contract we signed was the kind of thing the union frames and hangs on a wall, and that I'd like the board to admit out loud who the resolution was really for.
 
-Then Ro set down her water glass and said she didn't vote on a man the morning after a red-eye. Noon tomorrow. Same room.
+Then Ro set down her water glass and said nobody at that table had slept enough to decide a man's job. Noon tomorrow. Same room.
 
 Nobody won. Everybody went home to sleep.
 
@@ -54,6 +54,10 @@ I stood in the bars of light and looked out through a slot at the whole empty fi
 
 He was standing very close behind me. I could feel the warmth of him through my blouse. He didn't touch me. He was waiting.
 
+"Can I?" I said, without turning.
+
+"I've been standing here hoping you'd ask."
+
 I turned around and kissed him. Slow, in the hot dusty dark, with the light from the slots striping his face, and his hand came up to the back of my neck and held me there like he'd been waiting ten years for permission. It went on a long time. When it stopped, neither of us said anything at all.
 
 ---
@@ -66,12 +70,12 @@ Then he walked over to the rail to grab a towel, and stood there a second, wipin
 
 The towers came up all together then, every bank at once, pre-game, the whole park going from gold to white. The warm bank in left glowed a shade yellower than the others. Nobody but me would ever notice.
 
-He was waiting. I could tell him the meeting, the vote at noon, Ro's water glass, and leave it there. Or I could ask him the thing I hadn't asked in Seattle, before Pike got to it first: what his knee actually felt like when he got up in the morning, and what he thought it was going to say.`,
+He was waiting. I could tell him the meeting, the vote at noon, Ro's water glass, and leave it there. Or I could ask him the thing I hadn't asked in Seattle, before Pike got to it first: what his knee actually felt like when he got up in the morning, and what he thought it was going to say. I wanted to ask it back in that scoreboard with the latch down, close enough to feel him answer.`,
   textHot: `The meeting took fifty-one minutes. I timed it on my phone under the table, the way I used to time changeovers.
 
-Pike moved his resolution: no confidence in carrying the catcher's 2027 money, bench him or move him before Monday. Annie gave every number, the good and the bad, in the same flat voice. Dale Whitcomb, Pike's quiet partner from Louisville, said "I'd agree with Russell" twice and nothing else. Len Abbott, the estate's lawyer, asked a question about the union that made Pike's ears go pink. I said what I thought, which was that we don't bench a man to dodge a contract we signed, and that I'd like the board to admit out loud who the resolution was really for.
+Pike moved his resolution, the one about Garrity's money next year and getting him off the field or off the club by Monday. Annie gave every number, the good and the bad, in the same flat voice. Dale Whitcomb, Pike's quiet partner from Louisville, said "I'd agree with Russell" twice and nothing else. Len Abbott, the estate's lawyer, asked a question about the union that made Pike's ears go pink. I said what I thought, which was that sitting a man down to duck a contract we signed was the kind of thing the union frames and hangs on a wall, and that I'd like the board to admit out loud who the resolution was really for.
 
-Then Ro set down her water glass and said she didn't vote on a man the morning after a red-eye. Noon tomorrow. Same room.
+Then Ro set down her water glass and said nobody at that table had slept enough to decide a man's job. Noon tomorrow. Same room.
 
 Nobody won. Everybody went home to sleep.
 
@@ -137,7 +141,7 @@ He had one. Of course he did. He stood between my knees, careful of the bad one,
 
 "I know," he said. "Keep looking."
 
-We moved slow because we had to, and because we wanted to, the old boards creaking under us, his hand braced on a stack of number plates that rang faintly every time. He watched my face in the bars of light. When I started to come apart he slid his thumb between us and held me there, steady, until I shook, and he followed with his mouth pressed to my shoulder to keep quiet.
+We moved slow because we had to, and because we wanted to, the old boards creaking under us, his hand braced flat on the plank wall beside my head. He watched my face in the bars of light. When I started to come apart he slid his thumb between us and held me there, steady, until I shook, and he followed with his mouth pressed to my shoulder to keep quiet.
 
 Afterward we sat on the floor of the scoreboard with our backs against the wall, sweating, laughing at nothing, sharing the one bottle of water he'd had in his pullover pocket.
 
@@ -151,7 +155,7 @@ Then he walked over to the rail to grab a towel, and stood there a second, wipin
 
 The towers came up all together then, every bank at once, pre-game, the whole park going from gold to white. The warm bank in left glowed a shade yellower than the others. Nobody but me would ever notice.
 
-He was waiting. I could tell him the meeting, the vote at noon, Ro's water glass, and leave it there. Or I could ask him the thing I hadn't asked in Seattle, before Pike got to it first: what his knee actually felt like when he got up in the morning, and what he thought it was going to say.`,
+He was waiting. I could tell him the meeting, the vote at noon, Ro's water glass, and leave it there. Or I could ask him the thing I hadn't asked in Seattle, before Pike got to it first: what his knee actually felt like when he got up in the morning, and what he thought it was going to say. His knuckles brushed mine on the padding, and I wanted the scoreboard again, and the latch, and the light in bars across his back.`,
   choices: [
     { id: "scene9a", text: "Tell him how the meeting went and nothing else", textHot: "Tell him how the meeting went and nothing else, and let the rest of the night be yours" },
     { id: "scene9b", text: "Ask him for the truth about the knee before Pike gets it", textHot: "Ask him for the truth about the knee before Pike gets it, even if it's the last thing either of you wants to say" }

@@ -74,7 +74,7 @@ Down on the field, someone hit a ball into the gap, and the crowd came up, and I
 
 I could go. I could sit across a small table from Russell Pike at half past eleven and find out what he wanted badly enough to text it.
 
-Or I could turn the phone off, here, now, set it face down on the ledge next to the glasses, and go down the back stairs and out along the concourse, and find Garrity.`,
+Or I could turn the phone off, here, now, set it face down on the ledge next to the glasses, and go down the back stairs and out along the concourse, and find Garrity. I wanted that more than I wanted to win anything.`,
   textHot: `Pike moved his resolution at eleven-oh-six and Ro put it off until noon tomorrow at eleven-forty. In between, I sat at the long table in the fourth-floor conference room and listened to five people talk about a man's knee like it was a used car.
 
 When it was over, Pike shook my hand. His was dry and cool. "Get some sleep," he said. "You look like you need it."
@@ -151,7 +151,7 @@ Down on the field, someone hit a ball into the gap, and the crowd came up, and I
 
 I could go. I could sit across a small table from Russell Pike at half past eleven and find out what he wanted badly enough to text it.
 
-Or I could turn the phone off, here, now, set it face down on the ledge next to the glasses, and go down the back stairs and out along the concourse, and find Garrity.`,
+Or I could turn the phone off, here, now, set it face down on the ledge next to the glasses, and go down the back stairs and out along the concourse, and find Garrity. I wanted the cannery and the river and a couch where nobody was counting votes.`,
   choices: [
     { id: "scene9c", text: "Meet Pike tonight", textHot: "Meet Pike tonight, and don't tell anyone where you're going" },
     { id: "scene9a", text: "Turn off your phone and go find Garrity", textHot: "Turn off your phone and go find Garrity, and let the rest wait until morning" }

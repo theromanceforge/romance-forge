@@ -26,9 +26,9 @@ I looked at the white box. I thought about Ro at my father's funeral, standing a
 
 ---
 
-The meeting was in the conference room on the fourth floor, next door to the office nobody had opened since the funeral. You could see the edge of its door from the end of the table if you leaned back. I didn't lean back.
+The meeting was two doors down from Annie, next door to the office nobody had opened since the funeral. You could see the edge of its door from the end of the table if you leaned back. I didn't lean back.
 
-Pike read his resolution in the voice of a man reading a weather report. No confidence in carrying the 2027 money, bench him or move him by Monday. Advisory, he said, for the record. Whitcomb nodded at the carpet. Len wrote something on his legal pad and underlined it twice.
+Pike read his resolution in the voice of a man reading a weather report. The partners had no faith in Garrity's money next year; sit him or ship him by Monday. Advisory, he said, for the record. Whitcomb nodded at the carpet. Len wrote something on his legal pad and underlined it twice.
 
 Annie gave the numbers, all of them, including the throwing number that made Pike's case for him. Then I talked. I said we'd signed the contract with our eyes open and we'd honor it the same way. I said benching a healthy-enough catcher to stop a clause from vesting would bring the union down on us before the week was out, and Len nodded without looking up. I said the knee was still being read and nobody at this table was a doctor.
 
@@ -46,7 +46,7 @@ Ro sat at the far end with her hands folded and didn't say a word.
 
 At eleven-forty she unfolded them.
 
-"Noon tomorrow," she said. "I don't vote on a man the morning after a red-eye."
+"Noon tomorrow," she said. "I've been awake since Seattle. I don't do sums on a man's life that tired."
 
 Pike opened his mouth. Ro looked at him. He closed it.
 
@@ -88,7 +88,7 @@ There were two things I could ask him. I could ask him what he wanted, not what 
 
 Or I could ask him for the other thing. The voice memo he'd said my father left on his phone. The one I'd never heard. I could ask him to send it tonight, so I'd hear whatever my father had to say before Ro did any voting.
 
-He was waiting. The tunnel hummed.`,
+He was waiting. The tunnel hummed. More than either answer, I wanted to cross those three feet of concrete, and I stayed exactly where I was.`,
   textHot: `At a quarter to eleven Annie shut the door of her office, turned her laptop around, and showed me a grid with five boxes in it.
 
 "Two and two," she said. "That's where it is."
@@ -113,9 +113,9 @@ I looked at the white box. I thought about Ro at my father's funeral, standing a
 
 ---
 
-The meeting was in the conference room on the fourth floor, next door to the office nobody had opened since the funeral. You could see the edge of its door from the end of the table if you leaned back. I didn't lean back.
+The meeting was two doors down from Annie, next door to the office nobody had opened since the funeral. You could see the edge of its door from the end of the table if you leaned back. I didn't lean back.
 
-Pike read his resolution in the voice of a man reading a weather report. No confidence in carrying the 2027 money, bench him or move him by Monday. Advisory, he said, for the record. Whitcomb nodded at the carpet. Len wrote something on his legal pad and underlined it twice.
+Pike read his resolution in the voice of a man reading a weather report. The partners had no faith in Garrity's money next year; sit him or ship him by Monday. Advisory, he said, for the record. Whitcomb nodded at the carpet. Len wrote something on his legal pad and underlined it twice.
 
 Annie gave the numbers, all of them, including the throwing number that made Pike's case for him. Then I talked. I said we'd signed the contract with our eyes open and we'd honor it the same way. I said benching a healthy-enough catcher to stop a clause from vesting would bring the union down on us before the week was out, and Len nodded without looking up. I said the knee was still being read and nobody at this table was a doctor.
 
@@ -133,7 +133,7 @@ Ro sat at the far end with her hands folded and didn't say a word.
 
 At eleven-forty she unfolded them.
 
-"Noon tomorrow," she said. "I don't vote on a man the morning after a red-eye."
+"Noon tomorrow," she said. "I've been awake since Seattle. I don't do sums on a man's life that tired."
 
 Pike opened his mouth. Ro looked at him. He closed it.
 
@@ -183,7 +183,7 @@ So I looked at him. It was worse. Better. Both.
 
 I could ask him what he wanted. Not what he'd settle for. What he wanted. Or I could ask him for the voice memo he'd said my father left on his phone, the one I'd never heard, and hear it tonight before anybody voted.
 
-My hands were shaking. I put them in my jacket pockets too, and we stood there with our hands hidden like two people guarding something.`,
+My hands were shaking. I put them in my jacket pockets too, and we stood there with our hands hidden like two people guarding something. Whatever I was guarding wanted out.`,
   choices: [
     { id: "scene9d", text: "Ask Garrity what he wants, not what he'll accept", textHot: "Ask Garrity what he wants, not what he'll accept, and stand close enough to hear it" },
     { id: "scene9e", text: "Ask him to send you your father's memo tonight", textHot: "Ask him to send you your father's memo tonight, even if you're not ready to hear his voice" }

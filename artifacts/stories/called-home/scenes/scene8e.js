@@ -18,11 +18,15 @@ He stopped two steps below me, which made us the same height.
 
 "I'd have paid to see that."
 
-"Ro said she doesn't vote on a man the morning after a red-eye, and picked up her purse, and that was that."
+"Ro said nobody decides a man's life off a night on an airplane, and picked up her purse, and that was that."
 
 He laughed, quietly, so it wouldn't carry. "God, I love Ro."
 
-He looked up the stairwell and down it. Then he put one hand on the rail beside my hip and kissed me, quick and warm, the way you'd touch a base you'd already reached. "That's for walking in there," he said. "I'll owe you the rest."
+He looked up the stairwell and down it. Then he put one hand on the rail beside my hip. "Okay?"
+
+"Quick," I said. "Okay."
+
+He kissed me, quick and warm, the way you'd touch a base you'd already reached. "That's for walking in there," he said. "I'll owe you the rest."
 
 "I'm keeping a list."
 
@@ -56,7 +60,7 @@ I shut it and sat down.
 
 The crowd went up through the wall. On the screen somebody's long fly ball died on the track.
 
-"Spring training, ten years ago. The day they signed him. Frank and me and Garrity in a trailer in Arizona that smelled like a wet dog. He was twenty-seven and stubborn as a post, and he said he wasn't signing anything with those rights in it unless he knew where he was going to end up. And your father reached across the table and shook his hand and said, 'You finish in Bellwater. Whatever happens to you. If your arm goes, if your knees go, you finish here. I don't care what as.'"
+"Spring training, ten years ago. The day they signed him. Frank and me and Garrity in a trailer in Arizona that smelled like a wet dog. He was twenty-seven and dug in like a tick, and he said he wasn't signing anything with those rights in it unless he knew where he was going to end up. And your father reached across the table and shook his hand and said, 'You finish in Bellwater. Whatever happens to you. If your arm goes, if your knees go, you finish here. I don't care what as.'"
 
 Buck put the pencil down.
 
@@ -80,7 +84,7 @@ I sat with that. On the television, the inning ended. Somebody walked off the fi
 
 I sat in the hall outside the clubhouse afterward on a folding chair somebody had left there, with the noise of the seventh inning coming through the concrete.
 
-Buck had given me a handshake with no paper on it, and I had to decide who to hand it to. I could walk it down to the catcher it was made to, tonight, and watch his face. Or I could take it upstairs to Pike, who'd say it meant nothing, and find out what it was worth by how fast he said it.`,
+Buck had given me a handshake with no paper on it, and I had to decide who to hand it to. I could walk it down to the catcher it was made to, tonight, and watch his face. Or I could take it upstairs to Pike, who'd say it meant nothing, and find out what it was worth by how fast he said it. On the landing that afternoon he'd said he owed me the rest. I wanted to collect, and I wanted to be holding something true when I did.`,
   textHot: `The meeting ended at ten to one with nothing decided. Ro wanted the vote at noon tomorrow. Pike wanted it now. Ro won by saying it once and picking up her purse.
 
 At half past one I let Garrity into my room at the Lamplighter by the stairwell door. He had three hours before he had to be at the park. He didn't ask how the meeting went. He looked at my face and knew.
@@ -97,7 +101,7 @@ He laughed into the inside of my knee. Then his mouth moved up, unhurried, and m
 
 "Noted," he said, and kept going, and the second time was slower and deeper and I held onto his hair.
 
-Then I pulled him up by the shirt. He got out of the rest of his clothes. I found the box I'd bought at the airport newsstand at five that morning, telling myself I was being practical. He rolled onto his back, because of the knee, and I climbed over him and sank down and we both went still.
+Then I pulled him up by the shirt. He got out of the rest of his clothes. I found the box I'd bought at the airport newsstand at five that morning, telling myself I was being practical. He rolled onto his back, because of the knee, and I climbed over him and sank down, and for a second neither of us moved.
 
 "There she is," he said, hoarse. "Hello."
 
@@ -135,7 +139,7 @@ I shut it and sat down.
 
 The crowd went up through the wall. On the screen somebody's long fly ball died on the track.
 
-"Spring training, ten years ago. The day they signed him. Frank and me and Garrity in a trailer in Arizona that smelled like a wet dog. He was twenty-seven and stubborn as a post, and he said he wasn't signing anything with those rights in it unless he knew where he was going to end up. And your father reached across the table and shook his hand and said, 'You finish in Bellwater. Whatever happens to you. If your arm goes, if your knees go, you finish here. I don't care what as.'"
+"Spring training, ten years ago. The day they signed him. Frank and me and Garrity in a trailer in Arizona that smelled like a wet dog. He was twenty-seven and dug in like a tick, and he said he wasn't signing anything with those rights in it unless he knew where he was going to end up. And your father reached across the table and shook his hand and said, 'You finish in Bellwater. Whatever happens to you. If your arm goes, if your knees go, you finish here. I don't care what as.'"
 
 Buck put the pencil down.
 
@@ -159,7 +163,7 @@ I sat with that. On the television, the inning ended. Somebody walked off the fi
 
 I sat in the hall outside the clubhouse afterward on a folding chair somebody had left there, with the noise of the seventh inning coming through the concrete.
 
-Buck had given me a handshake with no paper on it, and I had to decide who to hand it to. I could walk it down to the catcher it was made to, tonight, and watch his face. Or I could take it upstairs to Pike, who'd say it meant nothing, and find out what it was worth by how fast he said it.`,
+Buck had given me a handshake with no paper on it, and I had to decide who to hand it to. I could walk it down to the catcher it was made to, tonight, and watch his face. Or I could take it upstairs to Pike, who'd say it meant nothing, and find out what it was worth by how fast he said it. Down the hall the clubhouse door banged. Somewhere behind it he was pulling off his gear, and I wanted to be the first face he saw.`,
   choices: [
     { id: "scene9b", text: "Take Buck's version to Garrity", textHot: "Take Buck's version to Garrity, before the night's over" },
     { id: "scene9c", text: "Take Buck's version to Pike", textHot: "Take Buck's version to Pike, and watch which way he flinches" }

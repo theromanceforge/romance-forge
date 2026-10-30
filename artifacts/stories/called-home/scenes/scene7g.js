@@ -20,7 +20,7 @@ I sat down on the edge of the bed with it in my hands.
 
 The MRI was at seven, across the city, and it wasn't mine. I'd decided that before we ever left Bellwater. So I did what I could do, which was nothing, very hard, for five hours. I answered email. I read Rafa's numbers again. I watched the rain come down on the water and a ferry go back and forth like a slow shuttle on a loom.
 
-At noon Annie brought me the read in the lobby café. It was a careful page of maybes. Wear, some swelling, a phrase about age. No promises either way. She'd ordered a second read from our own people and if they hurried it could be back by Saturday.
+At noon Annie brought me the read in the lobby café. It was a careful page of maybes. Wear, some swelling, a phrase about age. No promises either way. She'd ordered a second read from our own people and if they hurried it could be back by Sunday.
 
 "How are you holding up?" she said.
 

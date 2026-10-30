@@ -12,7 +12,7 @@ Sheet two was the pitching staff. How the young arms threw to him and how they t
 
 Sheet three was the part nobody could measure, so Annie had made it plain. Names of pitchers who'd asked for him. Things they'd said to reporters, with dates. A line from Buck, which Buck had dictated to her in the dugout and which she'd typed out exactly: *He keeps the room level. You don't know what that's worth until you lose it.*
 
-Sheet four was the knee. Annie had written it straight and short. A read that said *consistent with age.* A second read by Saturday, if they hurried. "I'm not putting a word on that page a doctor didn't say," she told me. "Neither are you."
+Sheet four was the knee. Annie had written it straight and short. A read that said *consistent with age.* A second read by Sunday at the latest. "I'm not putting a word on that page a doctor didn't say," she told me. "Neither are you."
 
 "Neither am I."
 

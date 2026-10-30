@@ -4,7 +4,7 @@ export default {
   title: "Recusal",
   text: `Pike had the motion typed. Of course he did.
 
-He waited until the resolution was read, and the numbers were given, and Len Abbott had asked his question about the union and made Pike's ears go pink. He waited until Annie sat down. Then he took a single sheet from his folder and slid it to the middle of the walnut table, where everyone could see it and nobody had to touch it.
+He waited until the resolution was read, and the numbers were given, and Len Abbott had asked his union question, the one that sent Pike reaching for his water. He waited until Annie sat down. Then he took a single sheet from his folder and slid it to the middle of the walnut table, where everyone could see it and nobody had to touch it.
 
 "I'd like to make a second motion," he said. "Before we vote on the first."
 
@@ -30,7 +30,7 @@ That landed somewhere under my ribs. I didn't let it show. I didn't answer it ei
 
 Ro, at the far end, in her good blue suit, set down her water glass.
 
-"Noon tomorrow," she said. "Both motions. I don't vote on a man the morning after a red-eye, and I'm certainly not voting on a woman's seat at this table before I've slept." She looked at Pike, then at me. "You'll both live until noon."
+"Noon tomorrow," she said. "Both motions. I'm not taking a woman's seat at this table away, or a man's job, on a night spent in a coach seat." She looked at Pike, then at me. "You'll both live until noon."
 
 ---
 
@@ -62,7 +62,11 @@ He opened his arms. Just that. Not a question in it, not a pitch, just an offer.
 
 I walked into them. He held on hard. Right there in the ballpark garage, under the yellow lights, with fans' cars still pulling out down the ramp and somebody honking twice, friendly. I put my face against his shoulder and breathed.
 
-When I lifted my head he kissed me, once, slow, like a promise he planned to keep.
+When I lifted my head he said, "Okay if I kiss you?"
+
+"Please."
+
+He kissed me, once, slow, like a promise he planned to keep.
 
 "Go get some sleep, Boss," he said. "Tomorrow you get to be brave again. Tonight you don't."
 
@@ -74,10 +78,10 @@ Pike had his word on the record now. Tomorrow at noon he'd ask the board to take
 
 I had a card. In June, Pike had called our catcher himself, behind his agent's back, and asked him to quietly give up his rights. If I put that on the walnut at noon, Pike's motion was finished, and maybe Pike with it. The union would hear. The league would hear. It would be loud, and it would be ugly, and it would work.
 
-Or I could let him have it. Step aside on the one question, keep my seat and every other vote, and walk down to the clubhouse before anyone else did and tell the team myself, in my own words, what had happened and why.`,
+Or I could let him have it. Step aside on the one question, keep my seat and every other vote, and walk down to the clubhouse before anyone else did and tell the team myself, in my own words, what had happened and why. I wanted to call him and hear him say *Tonight you don't* one more time.`,
   textHot: `Pike had the motion typed. Of course he did.
 
-He waited until the resolution was read, and the numbers were given, and Len Abbott had asked his question about the union and made Pike's ears go pink. He waited until Annie sat down. Then he took a single sheet from his folder and slid it to the middle of the walnut table, where everyone could see it and nobody had to touch it.
+He waited until the resolution was read, and the numbers were given, and Len Abbott had asked his union question, the one that sent Pike reaching for his water. He waited until Annie sat down. Then he took a single sheet from his folder and slid it to the middle of the walnut table, where everyone could see it and nobody had to touch it.
 
 "I'd like to make a second motion," he said. "Before we vote on the first."
 
@@ -103,7 +107,7 @@ That landed somewhere under my ribs. I didn't let it show. I didn't answer it ei
 
 Ro, at the far end, in her good blue suit, set down her water glass.
 
-"Noon tomorrow," she said. "Both motions. I don't vote on a man the morning after a red-eye, and I'm certainly not voting on a woman's seat at this table before I've slept." She looked at Pike, then at me. "You'll both live until noon."
+"Noon tomorrow," she said. "Both motions. I'm not taking a woman's seat at this table away, or a man's job, on a night spent in a coach seat." She looked at Pike, then at me. "You'll both live until noon."
 
 ---
 
@@ -149,7 +153,7 @@ Pike had his word on the record now. Tomorrow at noon he'd ask the board to take
 
 I had a card. In June, Pike had called our catcher himself, behind his agent's back, and asked him to quietly give up his rights. If I put that on the walnut at noon, Pike's motion was finished, and maybe Pike with it. The union would hear. The league would hear. It would be loud, and it would be ugly, and it would work.
 
-Or I could let him have it. Step aside on the one question, keep my seat and every other vote, and walk down to the clubhouse before anyone else did and tell the team myself, in my own words, what had happened and why.`,
+Or I could let him have it. Step aside on the one question, keep my seat and every other vote, and walk down to the clubhouse before anyone else did and tell the team myself, in my own words, what had happened and why. Behind me he turned over in his sleep and reached for the place I'd been, and I wanted to go back and fill it.`,
   choices: [
     { id: "scene9g", text: "Fight it with Pike's June call", textHot: "Fight it with Pike's June call, at noon, with everyone watching" },
     { id: "scene9h", text: "Accept the recusal and tell the clubhouse yourself", textHot: "Accept the recusal and tell the clubhouse yourself, before the clubhouse hears it from anyone else" }

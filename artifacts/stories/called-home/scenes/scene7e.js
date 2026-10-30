@@ -36,7 +36,7 @@ The elevator went down. Buck gave Ollie the lineup in the lobby, three sentences
 
 The hotel restaurant was empty except for two flight attendants and a man reading a newspaper. Buck took a booth in the back and ordered eggs, rye toast, and a second coffee. I ordered tea and didn't drink it.
 
-"Ollie got a lineup," he said, buttering toast. "That's all Ollie got. That's all anybody gets. I'm not going to say anything about upstairs." "Not to anybody. Not to you, either, after this sentence. I've managed ballclubs thirty years. A clubhouse keeps a lot of secrets. Mine keeps them better than most. That's all that is."
+"Ollie got a lineup," he said, buttering toast. "That's all Ollie got. That's all anybody gets. I'm not going to say anything about upstairs. Not to anybody. Not to you, either, after this sentence. I've managed ballclubs thirty years. A clubhouse keeps a lot of secrets. Mine keeps them better than most. That's all that is."
 
 "Okay," I said. My voice came out small. "Thank you."
 
@@ -133,7 +133,7 @@ Buck fed Ollie three sentences in the lobby and sent him to the coffee shop, the
 
 The hotel restaurant was nearly empty. Buck ordered eggs and rye toast. I ordered tea I didn't drink.
 
-"Ollie got a lineup," he said, buttering toast. "That's all anybody gets. I won't say a word about upstairs." "Not to anybody. Not even to you, after this sentence. Clubhouses keep secrets. Mine keeps them better than most."
+"Ollie got a lineup," he said, buttering toast. "That's all anybody gets. I won't say a word about upstairs. Not to anybody. Not even to you, after this sentence. Clubhouses keep secrets. Mine keeps them better than most."
 
 "Thank you."
 

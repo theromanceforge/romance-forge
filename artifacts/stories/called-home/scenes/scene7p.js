@@ -4,7 +4,7 @@ export default {
   title: "The Back Row",
   text: `Friday afternoon Annie found me in the hotel coffee shop and sat down without asking.
 
-"Second read lands Saturday afternoon," she said. "After the vote. I pushed. They won't hurry a knee for a board meeting, and I'd think less of them if they did." She looked at me over her glasses. "So we go in with what we've got. Careful maybes."
+"Second read lands Sunday," she said. "Maybe not before the vote. I pushed. They won't hurry a knee for a board meeting, and I'd think less of them if they did." She looked at me over her glasses. "So we go in with what we've got. Careful maybes."
 
 "And the city?"
 
@@ -99,7 +99,7 @@ We fell asleep with the lamp still on and the rain going, his arm heavy across m
 
 Friday afternoon Annie found me in the hotel coffee shop and sat down without asking.
 
-"Second read lands Saturday afternoon," she said. "After the vote. I pushed. They won't hurry a knee for a board meeting, and I'd think less of them if they did." She looked at me over her glasses. "So we go in with what we've got. Careful maybes."
+"Second read lands Sunday," she said. "Maybe not before the vote. I pushed. They won't hurry a knee for a board meeting, and I'd think less of them if they did." She looked at me over her glasses. "So we go in with what we've got. Careful maybes."
 
 "And the city?"
 
