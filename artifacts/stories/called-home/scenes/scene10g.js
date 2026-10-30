@@ -14,7 +14,7 @@ Annie, next to me, said, "Oh, for God's sake," and handed me a tissue from her p
 
 ---
 
-On Monday morning I called Ro, and then the estate's lawyer, and then a woman named in no newspaper I'd ever read. She was Bellwater born. She'd sold programs at Halloran Park in the eighties for a dollar an hour and had gone off and built a company that made the little chips in everybody's car. She'd been trying to buy into the Lamps for six years. My father had never called her back.
+On Monday morning I called Ro, and then the estate's lawyer, and then a woman whose name I'd never once seen in a newspaper. She was Bellwater born. She'd sold programs at Halloran Park in the eighties for a dollar an hour and had gone off and built a company that made the little chips in everybody's car. She'd been trying to buy into the Lamps for six years. My father had never called her back.
 
 "I'll sell you control," I said. "Fifty-one percent. On one condition: you never sell it to Russell Pike."
 
@@ -32,11 +32,11 @@ That afternoon he cleaned out his locker. I didn't go down. Annie told me about 
 
 The deadline passed at six. Nobody traded anybody. The club had no catcher to argue about anymore.
 
-The league approved her in November. Pike voted against her and was outvoted on his own committee. She kept Annie and Buck and the girl who ran the scoreboard, and she let Rafa keep the locker by the door, the one nobody else had used in ten years.
+The league approved her in November. Pike sent the committee a long letter against her, and nobody read it aloud. She kept Annie and Buck and the woman who ran the scoreboard, and she let Rafa keep the locker by the door, the one nobody else had used in ten years.
 
 ---
 
-On Monday night he knocked on my door at the Lamplighter with two coffees and a road atlas, an actual paper one, the kind they don't make anymore.
+On Monday night he turned up at my door at the Lamplighter with two coffees and a road atlas, an actual paper one, the kind they don't make anymore.
 
 "I've got a question," he said.
 
@@ -103,7 +103,7 @@ Annie, next to me, said, "Oh, for God's sake," and handed me a tissue from her p
 
 ---
 
-On Monday morning I called Ro, and then the estate's lawyer, and then a woman named in no newspaper I'd ever read. She was Bellwater born. She'd sold programs at Halloran Park in the eighties for a dollar an hour and had gone off and built a company that made the little chips in everybody's car. She'd been trying to buy into the Lamps for six years. My father had never called her back.
+On Monday morning I called Ro, and then the estate's lawyer, and then a woman whose name I'd never once seen in a newspaper. She was Bellwater born. She'd sold programs at Halloran Park in the eighties for a dollar an hour and had gone off and built a company that made the little chips in everybody's car. She'd been trying to buy into the Lamps for six years. My father had never called her back.
 
 "I'll sell you control," I said. "Fifty-one percent. On one condition: you never sell it to Russell Pike."
 
@@ -121,11 +121,11 @@ That afternoon he cleaned out his locker. I didn't go down. Annie told me about 
 
 The deadline passed at six. Nobody traded anybody. The club had no catcher to argue about anymore.
 
-The league approved her in November. Pike voted against her and was outvoted on his own committee. She kept Annie and Buck and the girl who ran the scoreboard, and she let Rafa keep the locker by the door, the one nobody else had used in ten years.
+The league approved her in November. Pike sent the committee a long letter against her, and nobody read it aloud. She kept Annie and Buck and the woman who ran the scoreboard, and she let Rafa keep the locker by the door, the one nobody else had used in ten years.
 
 ---
 
-On Monday night he knocked on my door at the Lamplighter with no bag and no plan.
+On Monday night he turned up at my door at the Lamplighter with no bag and no plan.
 
 "I haven't had a summer off since I was nineteen," he said in the doorway. "I'm told people go places."
 
@@ -141,7 +141,7 @@ His name, out loud, the first time. He stood in the doorway and closed his eyes 
 
 "I'll have you. Bed."
 
-There was no clock in it at all, for once. No game tomorrow, no flight, nothing to stand up for. He took his time undressing me, and I took mine with him, and when we lay down he kissed me like a man who'd been let out early. I tapped his shoulder once for more and he laughed and said, "I know that one," and gave me more. He came into me slow, with my legs around him, and we moved like people who had nowhere to be.
+There was no clock in it at all, for once. No game tomorrow, no flight, nothing to stand up for. He took his time undressing me, and I took mine with him, and when we lay down he kissed me like a man who'd been let out early. I tapped his shoulder once and he laughed and said, "I know that one." He reached for the nightstand, then came into me slow, with my legs around him, and we moved like people who had nowhere to be.
 
 "There," he said, low, when I gasped. "Right there. Called it."
 

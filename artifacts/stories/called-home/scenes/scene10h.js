@@ -169,9 +169,9 @@ That night, at the motel by the highway where he was staying, he opened the door
 
 "I want this. I want you. Come here."
 
-He undressed me in the blue light from the motel sign, slowly, his rough orchard hands careful on me. When we lay down he kissed me everywhere, unhurried, until I was saying please and tapping his shoulder for more, and he gave me more. He came into me slowly, his eyes on mine, and said my name like he'd been writing it all winter.
+He undressed me in the blue light from the motel sign, slowly, his rough orchard hands careful on me. When we lay down he kissed me everywhere, unhurried, until I was saying please and tapping his shoulder for more, and he gave me more. He'd bought condoms at the gas station on the way in, and said so, and I laughed. He came into me slowly, his eyes on mine, and said my name like he'd been writing it all winter.
 
-We moved together with the desert wind against the window. I came holding him, and he followed me, and afterward he lay with his head on my chest and laughed, quietly, at nothing.
+We moved together with the desert wind against the window. I came holding him, and he followed me, and afterward he lay with his cheek against my breastbone and laughed, quietly, at nothing.
 
 "What?" I said.
 

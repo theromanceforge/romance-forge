@@ -22,13 +22,13 @@ At 6 p.m. the deadline passed. Nobody had traded anybody. By seven, nine people 
 
 Pike sold on the second of September, at a premium, in a lawyer's office with the blinds down. He shook my hand afterward like a man returning a rental car.
 
-"You'll find it's a lot harder with forty partners than with one," he said.
+"You'll find it's a lot harder with nine partners than with one," he said.
 
-"I've had forty crew before," I said. "They were easier than you."
+"I've run forty crew before," I said. "They were easier than you."
 
 That weekend the new partners came to a game. All of them, crammed into the suite with their spouses and a cooler somebody had smuggled past security. The retired schoolteacher kept score in pencil in a book she'd brought from home, every pitch, and corrected the official scorer twice out loud. The rope man cried during the anthem and pretended it was allergies. The parking-lot brothers argued about the bullpen until the hardware woman told them they could argue when they'd paid for one.
 
-In the fifth, Garrity came off the field and looked up at the suite, at eleven strangers waving at him like he was their cousin, and then at me, and raised his eyebrows.
+In the fifth, Garrity came off the field and looked up at the suite, at a suite full of strangers waving at him like he was their cousin, and then at me, and raised his eyebrows.
 
 I shrugged. *Long story.*
 
@@ -48,11 +48,11 @@ He was in the tunnel when I came down after the game. Showered, a towel around h
 
 "The rule's done."
 
-He took one step. "Can I kiss you? Not like Phoenix. Like it's allowed."
+He took one step. "Can I kiss you? Not like the first time. Like it's allowed."
 
 "Yes," I said. "Reid. Yes."
 
-His name. Out loud, the first time in my life. He stopped with his hand halfway to my face.
+His name. I'd never said it to him before. He stopped with his hand halfway to my face.
 
 "Oh," he said, very softly. "Okay. Say it again so I know I heard it."
 
@@ -60,7 +60,7 @@ His name. Out loud, the first time in my life. He stopped with his hand halfway 
 
 He kissed me in the tunnel, slow, his hand on my jaw, as if we had all the time there was. When he pulled back he was smiling in a way I'd never seen.
 
-"[player_name]," he said. The first time. My name, in his voice, in a concrete tunnel that smelled of pine tar and bleach. "I've been saying it in my head since Seattle. Come home with me."
+"[player_name]," he said. He'd never used it. It sounded different in a concrete tunnel that smelled of pine tar and bleach. "I've been saying it in my head since Seattle. Come home with me."
 
 "Is that a question?" I said.
 
@@ -103,13 +103,13 @@ At 6 p.m. the deadline passed. Nobody had traded anybody. By seven, nine people 
 
 Pike sold on the second of September, at a premium, in a lawyer's office with the blinds down. He shook my hand afterward like a man returning a rental car.
 
-"You'll find it's a lot harder with forty partners than with one," he said.
+"You'll find it's a lot harder with nine partners than with one," he said.
 
-"I've had forty crew before," I said. "They were easier than you."
+"I've run forty crew before," I said. "They were easier than you."
 
 That weekend the new partners came to a game. All of them, crammed into the suite with their spouses and a cooler somebody had smuggled past security. The retired schoolteacher kept score in pencil in a book she'd brought from home, every pitch, and corrected the official scorer twice out loud. The rope man cried during the anthem and pretended it was allergies. The parking-lot brothers argued about the bullpen until the hardware woman told them they could argue when they'd paid for one.
 
-In the fifth, Garrity came off the field and looked up at the suite, at eleven strangers waving at him like he was their cousin, and then at me, and raised his eyebrows.
+In the fifth, Garrity came off the field and looked up at the suite, at a suite full of strangers waving at him like he was their cousin, and then at me, and raised his eyebrows.
 
 I shrugged. *Long story.*
 
@@ -119,13 +119,13 @@ On the eleventh, at home, in the bottom of the eighth, Garrity caught his hundre
 
 ---
 
-He was waiting outside my door at the Lamplighter at midnight, showered, a little out of breath from the stairs he always took.
+He was at my door in the Lamplighter at midnight, showered, a little out of breath from the stairs he always took.
 
 "It's not yours anymore," he said. "It vested. You don't get a say." He swallowed. "So I'm asking. Can I come in?"
 
 "Reid," I said. "Come in."
 
-His name, the first time I'd ever said it. He stood in the hall like I'd hit him with a pitch.
+His name. I'd never said it to his face. He stood in the hall like I'd hit him with a pitch.
 
 "Again," he said.
 
@@ -141,15 +141,15 @@ He undressed me like he'd been planning it for a month. I undressed him faster. 
 
 "Don't," he said. "I want to hear it. All summer I've wanted to hear it."
 
-I let him hear it. I tapped his shoulder once for more and he gave me more until I came apart with my hands in the sheets. Then he reached for the nightstand and came up over me, slow, his weight on his forearms.
+I let him hear it. I tapped his shoulder once, and he didn't stop until I came apart with my hands in the sheets. Then he found the condom in the nightstand and came up over me, slow, his weight on his forearms.
 
 "Tell me yes," he said. "Out loud."
 
 "Yes. Now. Please."
 
-He came into me and stopped, and closed his eyes.
+He pushed into me, slowly, then stopped and closed his eyes.
 
-"[player_name]," he said. My name, the first time it had been in his mouth. "God. [player_name]."
+"[player_name]," he said. My name, at last, in his voice. "God. [player_name]."
 
 We moved together until the bed knocked the wall and neither of us cared. He held my face when I came the second time, and followed me, and said my name into my neck like a man who'd finally been let off a long rule.
 

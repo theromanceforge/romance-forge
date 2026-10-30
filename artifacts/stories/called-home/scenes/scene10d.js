@@ -56,8 +56,6 @@ Then he picked up his bag and went.
 
 ---
 
-The rebuilding club made him the backup. Their young catcher played five days of every six, and Garrity sat in the bullpen with a towel around his neck and taught him how to frame a low strike. He finished the year at ninety-six games caught. The option died somewhere in the middle of September, quietly, with nobody counting.
-
 At seven, an hour after the deadline, Pike knocked on the open door of the suite. He didn't come in.
 
 "I wanted to say," he said, "that I know what that cost you. And that it was the right call for the club."
@@ -72,7 +70,7 @@ He looked at me for a moment longer, and then he nodded, as if he were writing i
 
 I stayed. I spent the fall doing the dull work. I bought out Pike's partner's seat with money I'd planned to spend on a house. I wrote a rule into the club's bylaws, in plain English, that any man with 10-and-5 rights would hear about every trade conversation from the general manager first, before anybody else in the building, and that nobody would ever again call a ballplayer without his agent on the line. Annie said it was the most boring document she'd ever loved.
 
-Ro read it twice in her kitchen, with her glasses on the end of her nose, and signed it as a witness.
+Ro read it twice in her kitchen, with her reading glasses pushed down, and signed it as a witness.
 
 "You know he'd have hated this," she said. "Rules. Paper. Your father ran this club out of his hat."
 
@@ -83,6 +81,8 @@ Ro read it twice in her kitchen, with her glasses on the end of her nose, and si
 It wasn't for Garrity. He was gone. It was for the next one.
 
 ---
+
+The rebuilding club made him the backup. Their young catcher played five days of every six, and Garrity sat in the bullpen with a towel around his neck and taught him how to frame a low strike. He finished the year at ninety-six games caught. The option died somewhere in the middle of September, quietly, with nobody counting.
 
 His new club came to Bellwater for three games in late September. I didn't go to the first two. On the third night I sat in the suite with the glass slid back.
 
@@ -115,7 +115,7 @@ I went down to Annie's office at 4:15 and read every page. A middle reliever wit
 
 ---
 
-He had an hour before the car came. He spent it at the Lamplighter, in my room, with the curtains half drawn and the deadline still twenty minutes away on the clock radio.
+He had an hour before the car came. He spent it at the Lamplighter, in my room, with the curtains half drawn and the clock radio reading 4:51.
 
 "I don't want to talk about it," he said at the door.
 
@@ -125,17 +125,15 @@ He had an hour before the car came. He spent it at the Lamplighter, in my room, 
 
 "I'll have you."
 
-He undressed me standing by the window, slowly, like he was trying to fix the room in his memory, and I let him. When he laid me down he kissed me everywhere, unhurried, and I held on to his shoulders and said yes, yes, keep going, and tapped him once for more, and he gave me more and didn't hurry.
+He undressed me standing by the window, slowly, like he was trying to fix the room in his memory, and I let him. When he laid me down he kissed me everywhere, unhurried, and I held on to his shoulders and said yes, yes, keep going, and tapped his shoulder once, and he understood, and still didn't hurry.
 
-"Look at me," he said, when he came into me.
+He reached for the condom he'd left on the nightstand. "Look at me," he said, when he came into me.
 
 I looked at him. I didn't look away the whole time. We moved slow, and I said his name for the first time with him inside me, *Reid*, and felt it go through him like current, and he pressed his forehead to mine and said mine back, again and again, as if he could leave it there and it would keep.
 
 At 5:58 the car honked once in the lot. He got dressed and kissed me at the door and went.
 
 ---
-
-The rebuilding club made him the backup. Their young catcher played five days of every six, and Garrity sat in the bullpen with a towel around his neck and taught him how to frame a low strike. He finished the year at ninety-six games caught. The option died somewhere in the middle of September, quietly, with nobody counting.
 
 At seven, an hour after the deadline, Pike knocked on the open door of the suite. He didn't come in.
 
@@ -151,7 +149,7 @@ He looked at me for a moment longer, and then he nodded, as if he were writing i
 
 I stayed. I spent the fall doing the dull work. I bought out Pike's partner's seat with money I'd planned to spend on a house. I wrote a rule into the club's bylaws, in plain English, that any man with 10-and-5 rights would hear about every trade conversation from the general manager first, before anybody else in the building, and that nobody would ever again call a ballplayer without his agent on the line. Annie said it was the most boring document she'd ever loved.
 
-Ro read it twice in her kitchen, with her glasses on the end of her nose, and signed it as a witness.
+Ro read it twice in her kitchen, with her reading glasses pushed down, and signed it as a witness.
 
 "You know he'd have hated this," she said. "Rules. Paper. Your father ran this club out of his hat."
 
@@ -162,6 +160,8 @@ Ro read it twice in her kitchen, with her glasses on the end of her nose, and si
 It wasn't for Garrity. He was gone. It was for the next one.
 
 ---
+
+The rebuilding club made him the backup. Their young catcher played five days of every six, and Garrity sat in the bullpen with a towel around his neck and taught him how to frame a low strike. He finished the year at ninety-six games caught. The option died somewhere in the middle of September, quietly, with nobody counting.
 
 His new club came to Bellwater for three games in late September. I didn't go to the first two. On the third night I sat in the suite with the glass slid back.
 

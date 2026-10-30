@@ -14,7 +14,7 @@ She read it. She went white around the mouth at the photographs and red at the l
 
 "By tomorrow there won't be anything in it that's true."
 
-Annie looked at me for a long moment. She understood. She'd always been faster than me.
+Annie looked at me over the pages. She understood. She'd always been faster than me.
 
 "You don't have to do that," she said quietly.
 
@@ -60,7 +60,7 @@ He laughed, very softly, and it hurt to hear.
 
 "[player_name]."
 
-Just my name. The first time. He said it to the river, not to me, like a man setting something down on a dock and walking away from it so it would be there later.
+Just my name, once. He said it to the river, not to me, like a man setting something down on a dock and walking away from it so it would be there later.
 
 I held on to the edge of the bench.
 
@@ -100,7 +100,7 @@ Pike's envelope sat in my desk drawer, stale, about something that wasn't true a
 
 ---
 
-Every home game that September he came off the field after the first inning, the last one in, and stopped on the top step of the dugout, and looked up at the suite.
+Every home game that September he came off the field after the first inning, the last one in, and paused at the top of the dugout steps, and looked up at the suite.
 
 Every home game I put my hand out over the rail, flat, palm down, and lowered it slowly. *Bring it down slow.* A lighting sign. It meant easy. It meant I see you, and we're all right, and nobody needs to hurry.
 
@@ -121,7 +121,7 @@ She read it. She went white around the mouth at the photographs and red at the l
 
 "By tomorrow there won't be anything in it that's true."
 
-Annie looked at me for a long moment. She understood. She'd always been faster than me.
+Annie looked at me over the pages. She understood. She'd always been faster than me.
 
 "You don't have to do that," she said quietly.
 
@@ -167,7 +167,7 @@ He laughed, very softly, and it hurt to hear.
 
 "[player_name]."
 
-Just my name. The first time. He said it to the river, not to me, like a man setting something down on a dock and walking away from it so it would be there later.
+Just my name, once. He said it to the river, not to me, like a man setting something down on a dock and walking away from it so it would be there later.
 
 I held on to the edge of the bench.
 
@@ -181,13 +181,13 @@ After a long time he stood up, slowly.
 
 I should have said no. I said, "Yes."
 
-At his place by the cannery we didn't talk about any of it. Not the envelope, not the club, not tomorrow. He undressed me in the half dark like he was learning a song he'd never get to play again, and I let him, and then I did the same. On the bed he held my face and kissed me for a long time before anything else.
+At his place by the cannery we didn't talk about any of it. Not the envelope, not the club, not tomorrow. He undressed me in the half dark like he was learning a song he'd never get to play again, and I let him, and then I did the same. On the bed he held my face and kissed me until I forgot to count.
 
 "Stop me if you need to," he said.
 
 "I won't need to."
 
-He went slow. He went so slow I begged, and he laughed into my shoulder and kept going slow, and I tapped him once and he gave me more, and when he finally came into me we both went still and looked at each other in the light from the river. We moved like we had all night, which we did, and only that. I came with his name in my mouth, the one I'd only just learned to say, and he followed me with mine.
+He went slow. He went so slow I begged, and he laughed into my shoulder and kept going slow, and I tapped him once and he finally gave in. He reached for the drawer, and when he came into me we both held there and looked at each other in the light from the river. We moved like we had all night, which we did, and only that. I came with his name in my mouth, the one I'd only just learned to say, and he followed me with mine.
 
 At four I got dressed and he watched me from the bed and didn't ask me to stay.
 
@@ -199,7 +199,7 @@ Pike's envelope sat in my desk drawer, stale, about something that wasn't true a
 
 ---
 
-Every home game that September he came off the field after the first inning, the last one in, and stopped on the top step of the dugout, and looked up at the suite.
+Every home game that September he came off the field after the first inning, the last one in, and paused at the top of the dugout steps, and looked up at the suite.
 
 Every home game I put my hand out over the rail, flat, palm down, and lowered it slowly. *Bring it down slow.* A lighting sign. It meant easy. It meant I see you, and we're all right, and nobody needs to hurry.
 

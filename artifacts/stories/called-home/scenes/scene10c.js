@@ -34,7 +34,7 @@ He kissed me at the departures curb with a traffic cop blowing a whistle at my c
 
 "Go get your ring," I said against his mouth. "Reid."
 
-He went very still. Then he leaned back and looked at me like I'd thrown him a ball he hadn't seen coming and had caught it anyway.
+He didn't move. Then he leaned back and looked at me like I'd thrown him a ball he hadn't seen coming and had caught it anyway.
 
 "Say it in November," he said. "I'll be listening for it."
 
@@ -78,7 +78,7 @@ I put the coffee down on the step.
 
 He came up the steps one at a time, and at the top he took my face in both his cold wet hands.
 
-"[player_name]," he said. Just my name, the first time he'd ever said it, in the rain on my stoop. He said it like the end of a long drive. "I'm home."
+"[player_name]," he said. Just my name. He'd never once said it, and he said it here, in the rain on my stoop. He said it like the end of a long drive. "I'm home."
 
 He kissed me on the stoop, in front of the whole street, and then I took him inside and shut the door that stuck, and we sat on my kitchen floor with our backs against the cabinets, still in our wet coats, and talked until it got dark.`,
   textHot: `Annie made the call at 2:14 on Monday afternoon. I listened from the chair across her desk with my hands flat on my knees.
@@ -113,7 +113,7 @@ He kissed me at the departures curb with a traffic cop blowing a whistle at my c
 
 "Go get your ring," I said against his mouth. "Reid."
 
-He went very still. Then he leaned back and looked at me like I'd thrown him a ball he hadn't seen coming and had caught it anyway.
+He didn't move. Then he leaned back and looked at me like I'd thrown him a ball he hadn't seen coming and had caught it anyway.
 
 "Say it in November," he said. "I'll be listening for it."
 
@@ -155,7 +155,7 @@ I put the coffee down on the step.
 
 He came up the steps one at a time, and at the top he took my face in both his cold wet hands.
 
-"[player_name]," he said. Just my name, the first time he'd ever said it, in the rain on my stoop. He said it like the end of a long drive. "I'm home."
+"[player_name]," he said. Just my name. He'd never once said it, and he said it here, in the rain on my stoop. He said it like the end of a long drive. "I'm home."
 
 "Come inside," I said. "Come to bed. If you want to."
 
@@ -163,12 +163,14 @@ He came up the steps one at a time, and at the top he took my face in both his c
 
 "Yes."
 
-Upstairs he undressed me in the gray light from the window as if he'd thought about how for months, and he had. I undressed him around the brace. We laughed at it, and then we didn't laugh. He lay back because of the knee and pulled me over him, and when I took him inside me, slowly, he said my name again like it was being drawn out of him, and held my hips, and let me set the pace.
+Upstairs he undressed me in the gray light from the window as if he'd thought about how for months, and he had. I undressed him around the brace. We laughed at it, and then we didn't laugh. He lay back because of the knee, and I found the condoms he'd tucked in his coat, of course he had, and rolled one on him. When I took him inside me, slowly, he said my name again like it was being drawn out of him, and held my hips, and let me set the pace.
 
 "There," he said, rough. "That. You call that one?"
 
 "I've been calling it since July."
 
-I came first, with his hand between us and his eyes on my face. He followed me with my name in his mouth, and held on.`,
+I came first, with his hand between us and his eyes on my face. He followed me with my name in his mouth, and held on.
+
+Later the rain stopped. The ring was still in the truck. Neither of us went out for it.`,
   choices: []
 };

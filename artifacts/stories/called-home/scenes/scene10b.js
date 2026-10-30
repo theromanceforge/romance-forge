@@ -8,7 +8,7 @@ export default {
 
 "You're at a hundred and one."
 
-"I know what I'm at." He ate a bite of pie. "I'm not going to get to a hundred and ten, Boss, and I've decided I don't care. That's the part that surprised me. I don't care at all." He pointed the fork at me. "Nine games. That's what I've got left in me, and I'd like to spend them here, and then I'd like to stand up out of the crouch one last time on purpose, instead of the knee picking the day for me."
+"I know what I'm at." He ate a bite of pie. "I'm not going to get to a hundred and ten, Boss, and I've decided I don't care. That's the part that surprised me. I don't care at all." He waved the fork at me like a fungo bat. "Nine games. That's what I've got left in me, and I'd like to spend them here, and then I'd like to stand up out of the crouch one last time on purpose, instead of the knee picking the day for me."
 
 "Okay," I said. "It's yours. It was always yours."
 
@@ -56,7 +56,7 @@ I found him afterward in the empty dugout, sitting on the top step with his mask
 
 "You chanted *Gary.*" He looked delighted. "Two months. You wouldn't say it. I heard you over forty thousand people."
 
-"That was for the city. They earned it." I sat down next to him on the step. "This one's mine."
+"That was for the city. They earned it." I took the step beside him. "This one's mine."
 
 He waited. He always knew when to wait.
 
@@ -143,7 +143,7 @@ That night he came home with me, and stood in my doorway with his bag over his s
 
 "Can I stay? Not just tonight."
 
-I took his bag off his shoulder and put it on the floor. "Reid," I said. His name, out loud, for the first time in my life. "Stay."
+I took his bag off his shoulder and put it on the floor. "Reid," I said. His first name, to his face, at last. "Stay."
 
 He came in and kissed me against the closed door, and I felt him shaking a little. Not the knee. The rest of him.
 
@@ -151,13 +151,13 @@ He came in and kissed me against the closed door, and I felt him shaking a littl
 
 "I'll be watching your hands." He smiled. "I've been watching for your hands since Denver."
 
-In the bedroom he undressed me like a man reading a letter twice. He knelt on the bed instead of the floor, because of the knee, and laughed about it, and then stopped laughing, and kissed his way down until I had both hands in the sheets and was saying yes, there, yes, and tapping his shoulder once for more. He gave me more.
+In the bedroom he undressed me like a man reading a letter twice. He knelt on the bed instead of the floor, because of the knee, and laughed about it, and then stopped laughing, and kissed his way down until I was gripping the sheets and saying yes, there, yes, and tapping his shoulder once for more. He gave me more.
 
 "You call that one?" he murmured.
 
 "I called that one."
 
-He reached for the nightstand, and came into me slowly, looking down at me, his weight on his forearms, and we both went still at the same time.
+He found a condom in the nightstand and came into me slowly, looking down at me, his weight on his forearms, and for a second we only held there, breathing.
 
 "[player_name]," he said. My name. He'd never said it. He said it now the way he'd say the count to an umpire, low and certain, like a fact. "[player_name]."
 

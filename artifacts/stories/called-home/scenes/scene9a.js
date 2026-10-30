@@ -8,7 +8,7 @@ At noon Ro said "Aye," quietly, without looking at me, and folded her hands, and
 
 Pike thanked everyone for their time. Ro left before he finished.
 
-Out in the hall Annie walked beside me with her laptop hugged to her chest. "It's advisory," she said. "It's a piece of paper."
+Annie fell into step with me in the hall, her laptop hugged to her chest. "It's advisory," she said. "It's a piece of paper."
 
 "It's a piece of paper with Ro's name on it."
 
@@ -42,7 +42,7 @@ We walked along the top of the floodwall in the dark, the town on one side and t
 
 I stopped walking.
 
-"There's a club out west that'll take me. Contender. Pike's been talking to them since June, that's half of what the call was about. If I waive my no-trade, Annie can make the deal before six tomorrow." He looked at the water, not at me. "I'm gone. Pike gets his money off the books. The resolution's moot. Nobody looks at your file in November and wonders why you kept a catcher with a bad knee. And nobody ever looks at us at all."
+"There's a club that'll take me. Rebuilding. They've got a young catcher they're bringing along, and they want a veteran to back him up. They'd give Annie a middle reliever. Pike's been talking to them since June, that's half of what the call was about. If I waive my no-trade, Annie can make the deal before six tomorrow." He looked at the water, not at me. "I'm gone. Pike gets his money off the books. The resolution's moot. Nobody looks at your file in November and wonders why you kept a catcher with a bad knee. And nobody ever looks at us at all."
 
 "No."
 
@@ -97,7 +97,7 @@ At noon Ro said "Aye," quietly, without looking at me, and folded her hands, and
 
 Pike thanked everyone for their time. Ro left before he finished.
 
-Out in the hall Annie walked beside me with her laptop hugged to her chest. "It's advisory," she said. "It's a piece of paper."
+Annie fell into step with me in the hall, her laptop hugged to her chest. "It's advisory," she said. "It's a piece of paper."
 
 "It's a piece of paper with Ro's name on it."
 
@@ -123,7 +123,7 @@ He walked me backward to the bed under the windows. He took my clothes off slowl
 
 He kept them there. He went down on me with my wrists in one of his hands until I was shaking and swearing at him, and then he let go, and I pulled him up by the hair, and he reached for the drawer.
 
-He came into me on his side, behind me, the way that was kind to the knee, one arm under my neck and the other across my hips. Slow. Deep. I could feel his breath on my shoulder and his heart against my back. The river went by outside. I reached back and held the back of his neck and told him not to stop, and he didn't, and when I came it was long and quiet and went on and on, and he followed with his mouth open against my shoulder.
+He moved into me from behind, both of us on our sides, the way that was kind to the knee, one arm under my neck and the other across my hips. Slow. Deep. I could feel his breath on my shoulder and his heart against my back. The river went by outside. I reached back and held the back of his neck and told him not to stop, and he didn't, and when I came it was long and quiet and went on and on, and he followed with his mouth open against my shoulder.
 
 Then he got up, pulled his jeans on, and stood at the window. When he turned around his face had changed.
 
@@ -137,7 +137,7 @@ We walked along the top of the floodwall in the dark, the town on one side and t
 
 I stopped walking.
 
-"There's a club out west that'll take me. Contender. Pike's been talking to them since June, that's half of what the call was about. If I waive my no-trade, Annie can make the deal before six tomorrow." He looked at the water, not at me. "I'm gone. Pike gets his money off the books. The resolution's moot. Nobody looks at your file in November and wonders why you kept a catcher with a bad knee. And nobody ever looks at us at all."
+"There's a club that'll take me. Rebuilding. They've got a young catcher they're bringing along, and they want a veteran to back him up. They'd give Annie a middle reliever. Pike's been talking to them since June, that's half of what the call was about. If I waive my no-trade, Annie can make the deal before six tomorrow." He looked at the water, not at me. "I'm gone. Pike gets his money off the books. The resolution's moot. Nobody looks at your file in November and wonders why you kept a catcher with a bad knee. And nobody ever looks at us at all."
 
 "No."
 

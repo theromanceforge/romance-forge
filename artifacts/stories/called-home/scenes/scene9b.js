@@ -74,7 +74,7 @@ I put my arms around him from the side, and he turned into it and put his face i
 
 "Yes."
 
-I kissed his temple, and his cheekbone, and then his mouth, and he kissed me back slow and tired and grateful, and we lay down on top of the covers in our clothes and he fell asleep with his hand in mine before ten. I watched the ceiling.
+I kissed his temple, and his cheekbone, and then his mouth, and he kissed me back slow and tired and grateful, and we stretched out over the bedspread still dressed and he fell asleep with his hand in mine before ten. I watched the ceiling.
 
 ---
 
@@ -153,7 +153,7 @@ After a long time he said, very low, "I don't want to talk about it anymore toni
 
 It was slow. Slower than it had ever been. He undressed me like he was memorizing it, and I undressed him the same way, and we lay down facing each other in the lamplight and just touched for a while, his hand along my side, mine on his chest, his heartbeat. When he kissed me it was deep and unhurried and tasted a little like salt.
 
-I pushed him gently onto his back, because of the knee, because I wanted to. I kissed my way down him until he was saying my name without saying it, just a sound. Then I came back up, found the condom on the nightstand and rolled it on him, and sank down onto him, and for a breath neither of us did anything at all.
+I pushed him gently onto his back, because of the knee, because I wanted to. I kissed my way down him until he was saying my name without saying it, just a sound. Then I came back up, took the condom off the nightstand, rolled it on him, and sank down onto him, and for a breath neither of us did anything at all.
 
 "Okay?" I said.
 

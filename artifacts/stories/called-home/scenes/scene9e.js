@@ -40,7 +40,7 @@ I laughed, and it came out wet. He took one step forward, and stopped, and put h
 
 ---
 
-At eleven the night guard let me up the back stairs. He was an older man with a flashlight he didn't need, and he walked me all the way to the third floor though I told him I knew the way.
+At eleven the night guard let me up the back stairs. He was an older man with a flashlight he didn't need, and he walked me all the way to the fourth floor though I told him I knew the way.
 
 "Your dad used to come up here this late," he said at the door. "Sit with the lights off. I'd bring him a coffee and he'd say, don't you tell my daughter I'm still here at midnight." He shook his head. "Guess that's not a secret anymore."
 
@@ -107,7 +107,7 @@ My phone buzzed in my bag. One file.
 
 "No," I said. "If you're in the room I'll end up holding on to you instead of listening."
 
-His eyes dropped to my mouth and came back up. "Would that be so bad?"
+He looked at my mouth, then made himself stop. "Would that be so bad?"
 
 "Yes. Tonight it would." I wanted it anyway. I wanted his weight against me and the car door at my back and his hand at my jaw, the way it had been the first time, and I wanted it badly enough that my hands shook. He saw that. He put his own hands in his pockets, deliberately, like a man locking a door.
 
@@ -119,7 +119,7 @@ He breathed out through his teeth and stepped back. "Go listen to him."
 
 ---
 
-At eleven the night guard let me up the back stairs. He was an older man with a flashlight he didn't need, and he walked me all the way to the third floor though I told him I knew the way.
+At eleven the night guard let me up the back stairs. He was an older man with a flashlight he didn't need, and he walked me all the way to the fourth floor though I told him I knew the way.
 
 "Your dad used to come up here this late," he said at the door. "Sit with the lights off. I'd bring him a coffee and he'd say, don't you tell my daughter I'm still here at midnight." He shook his head. "Guess that's not a secret anymore."
 

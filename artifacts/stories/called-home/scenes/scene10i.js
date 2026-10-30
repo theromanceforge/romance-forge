@@ -10,9 +10,9 @@ Then I drove to Ro's house and put it on her kitchen table.
 
 She read it with her glasses on the end of her nose. Then she read it again.
 
-"I'm seventy-one," she said.
+"I'm too old for this," she said.
 
-"I know."
+"You're exactly old enough."
 
 "I don't want this."
 
@@ -107,9 +107,9 @@ Then I drove to Ro's house and put it on her kitchen table.
 
 She read it with her glasses on the end of her nose. Then she read it again.
 
-"I'm seventy-one," she said.
+"I'm too old for this," she said.
 
-"I know."
+"You're exactly old enough."
 
 "I don't want this."
 
@@ -147,13 +147,13 @@ The first time he'd ever said it. My name, quietly, like a man testing a word in
 
 "Yes. Just because."
 
-He undressed me slowly, every button, and I let him. On the bed he kissed me for a long time before anything else, unhurried, as if somebody had taken a clock away. When I tapped his shoulder for more he laughed and said, "I see that," and gave me more. He came into me slow and held there, looking at me.
+He undressed me slowly, every button, and I let him. On the bed he kissed me for a long time before anything else, unhurried, as if somebody had taken a clock away. When I tapped his shoulder for more he laughed and said, "I see that," and gave me more. He found a condom in his wallet and held it up like a question, and I nodded. He came into me slow and held there, looking at me.
 
 "Good?" he said.
 
-"Better than good. Don't stop."
+"Better than good. Keep going."
 
-He didn't stop. I came with his hands in mine pressed to the sheets, and he followed with my name against my temple, saying it like he was making up for lost time.
+He kept going. I came with his hands in mine pressed to the sheets, and he followed with my name against my temple, saying it like he was making up for lost time.
 
 ---
 

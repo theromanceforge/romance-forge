@@ -58,7 +58,7 @@ He laughed, short, surprised, and held it out. I took it. We sat in the car with
 
 "Reid," I said.
 
-He went very still.
+He didn't breathe for a second.
 
 "I couldn't say it while you worked for me," I said. "I can now."
 
@@ -74,9 +74,11 @@ He opened the door and got out and walked across the lot toward his truck, and h
 
 He signed with nobody. He had the knee done in November, and spent the winter somewhere I didn't ask about, and in February a short item ran in the Ledger saying Reid Garrity had retired from professional baseball after fourteen seasons. No press conference. No quote.
 
+In January a postcard came to the club with no return address and a frozen lake on the front. On the back, in square block capitals, one line: *Knee's new. Catching nothing but fish.* Annie pinned it over the copier. Nobody took it down, and I didn't ask anybody to.
+
 ---
 
-On opening day the next spring I stood at the rail of the suite in a navy coat, in the cold, and watched Rafa walk out to catch the first pitch of his first opening day.
+On opening day the next spring I stood in the cold at the front of the suite, my coat buttoned to the throat, and watched Rafa walk out to catch the first pitch of his first opening day.
 
 Annie stood next to me with a coffee she wasn't drinking. "You okay?" she said.
 
@@ -141,11 +143,11 @@ He found me at five-fifteen in the parking lot, sitting in my car with the engin
 
 "I'm a free agent," he said. "Fifteen minutes now."
 
-He was close enough that I could smell the cut grass on him. The car was suddenly much too small. I wanted to climb over the console into his lap. I wanted his hands on me so badly that I sat on mine.
+He was close enough that I could smell the cut grass on him. The car was suddenly much too small. I wanted to climb over the console into his lap. I wanted his hands on me badly enough that I sat on mine.
 
 "Reid," I said.
 
-He went still. I watched the word go through his whole body.
+He stopped breathing. I watched the word go through his whole body.
 
 "I couldn't say it while you worked for me," I said. "I can now."
 
@@ -165,9 +167,11 @@ He went. Across the lot, toward his truck, without looking back. It was the brav
 
 He signed with nobody. He had the knee done in November, and spent the winter somewhere I didn't ask about, and in February a short item ran in the Ledger saying Reid Garrity had retired from professional baseball after fourteen seasons. No press conference. No quote.
 
+In January a postcard came to the club with no return address and a frozen lake on the front. On the back, in square block capitals, one line: *Knee's new. Catching nothing but fish.* Annie pinned it over the copier. Nobody took it down, and I didn't ask anybody to.
+
 ---
 
-On opening day the next spring I stood at the rail of the suite in a navy coat, in the cold, and watched Rafa walk out to catch the first pitch of his first opening day.
+On opening day the next spring I stood in the cold at the front of the suite, my coat buttoned to the throat, and watched Rafa walk out to catch the first pitch of his first opening day.
 
 Annie stood next to me with a coffee she wasn't drinking. "You okay?" she said.
 

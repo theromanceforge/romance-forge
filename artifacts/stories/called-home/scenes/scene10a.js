@@ -133,7 +133,7 @@ He undressed me slowly, which he'd always been good at, and I undressed him less
 
 "Shut up. Don't stop."
 
-He reached for the nightstand, and I took it from him and did it myself, and sank down onto him while he held my hips and watched my face like it was the only light on in the building. We moved together, slow, and then not slow. When I came it was with my forehead pressed to his and my hands in his hair, and I said it again, not quietly this time.
+He reached for the nightstand; I got there first and did it myself, and sank down onto him while he held my hips and watched my face like it was the only light on in the building. We moved together, slow, and then not slow. When I came it was with my forehead pressed to his and my hands in his hair, and I said it, finally, out loud.
 
 "Reid."
 

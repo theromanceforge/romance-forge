@@ -18,7 +18,7 @@ At noon she voted with Pike, and it passed.
 
 Annie found me in the hallway afterward with her laptop under her arm.
 
-"So here's what's on the table," she said, and walked me into an empty office and shut the door. "Pike's trade. The one he's been shopping. A club in the Central wants a veteran catcher for the stretch, and they'll take the whole contract, option and all. Two minor leaguers back, nobody special. It's real. It's there till Tuesday." She set the laptop down. "But it only works if he waives. He's got 10-and-5. Nobody can make him go."
+"So here's what's on the table," she said, and walked me into an empty office and shut the door. "Pike's trade. The one he's been shopping. A rebuilding club wants a veteran to back up their young catcher, and they'll take the whole contract, option and all. A middle reliever back, nobody special. It's real. It's there till Tuesday." She set the laptop down. "But it only works if he waives. He's got 10-and-5. Nobody can make him go."
 
 "And if he won't?"
 
@@ -70,7 +70,7 @@ He reached up and took it, and we sat like that in the empty dugout, his thumb m
 
 ---
 
-I drove back to the Lamplighter the long way, along the floodwall with the windows down. In the hotel lot Annie texted the numbers on the Central deal, and I read them twice under the dome light before I went up. I showered. I ate half a sandwich from room service standing at the window, and watched a barge push upriver against the current.
+I drove back to the Lamplighter the long way, along the floodwall with the windows down. In the hotel lot Annie texted the numbers on the trade, and I read them twice under the dome light before I went up. I showered. I ate half a sandwich from room service standing at the window, and watched a barge push upriver against the current.
 
 At eleven I called Ro. She answered on the second ring, as if she'd been waiting.
 
@@ -88,7 +88,7 @@ At midnight I sat on my hotel bed with my shoes still on. A file had come from h
 
 I could release him myself. Call him in tomorrow with Annie and Buck, and tell him it was my decision and not Pike's, and then step back and let him choose what came next for himself: another club, a coaching job, home.
 
-Or I could let Annie take the deal on the table, if he'd waive. Send him to the Central for the stretch run with the contract and the option and all of it off my desk, and let him go knowing it was the trade, and not the knee, that sent him. I wanted someone to tell me which of those was the kindness Ro meant.`,
+Or I could let Annie take the deal on the table, if he'd waive. Send him to sit behind somebody else's young catcher, with the contract and the option and all of it off my desk, and let him go knowing it was the trade, and not the knee, that sent him. I wanted someone to tell me which of those was the kindness Ro meant.`,
   textHot: `I took Ro to breakfast at seven, at the diner on Front Street where she'd eaten eggs with my father every Opening Day for thirty years. She ordered dry toast and tea. I ordered coffee and didn't drink it.
 
 "You're going to ask me to vote no," she said, before the waitress had gone.
@@ -105,7 +105,7 @@ At noon she voted with Pike, and it passed.
 
 Annie found me in the hallway afterward with her laptop under her arm.
 
-"So here's what's on the table," she said, and walked me into an empty office and shut the door. "Pike's trade. The one he's been shopping. A club in the Central wants a veteran catcher for the stretch, and they'll take the whole contract, option and all. Two minor leaguers back, nobody special. It's real. It's there till Tuesday." She set the laptop down. "But it only works if he waives. He's got 10-and-5. Nobody can make him go."
+"So here's what's on the table," she said, and walked me into an empty office and shut the door. "Pike's trade. The one he's been shopping. A rebuilding club wants a veteran to back up their young catcher, and they'll take the whole contract, option and all. A middle reliever back, nobody special. It's real. It's there till Tuesday." She set the laptop down. "But it only works if he waives. He's got 10-and-5. Nobody can make him go."
 
 "And if he won't?"
 
@@ -147,7 +147,7 @@ He laid his cheek against my knee and closed his eyes. I put my hand in his hair
 
 ---
 
-I drove back to the Lamplighter the long way, along the floodwall with the windows down. In the hotel lot Annie texted the numbers on the Central deal, and I read them twice under the dome light before I went up. I showered. I ate half a sandwich from room service standing at the window, and watched a barge push upriver against the current.
+I drove back to the Lamplighter the long way, along the floodwall with the windows down. In the hotel lot Annie texted the numbers on the trade, and I read them twice under the dome light before I went up. I showered. I ate half a sandwich from room service standing at the window, and watched a barge push upriver against the current.
 
 At eleven I called Ro. She answered on the second ring, as if she'd been waiting.
 
@@ -165,7 +165,7 @@ At midnight I sat on my hotel bed with my shoes still on. A file had come from h
 
 I could release him myself. Call him in tomorrow with Annie and Buck, and tell him it was my decision and not Pike's, and then step back and let him choose what came next for himself: another club, a coaching job, home.
 
-Or I could let Annie take the deal on the table, if he'd waive. Send him to the Central for the stretch run with the contract and the option and all of it off my desk, and let him go knowing it was the trade, and not the knee, that sent him. I wanted a plan good enough for Ro, and I wanted it so badly I sat up past one trying to write it.`,
+Or I could let Annie take the deal on the table, if he'd waive. Send him to sit behind somebody else's young catcher, with the contract and the option and all of it off my desk, and let him go knowing it was the trade, and not the knee, that sent him. I wanted a plan good enough for Ro, and I wanted it so badly I sat up past one trying to write it.`,
   choices: [
     { id: "scene10j", text: "Release him yourself, and let him choose what comes next", textHot: "Release him yourself, and let him choose what comes next, and stand next to him when he does" },
     { id: "scene10d", text: "Let Annie take the deal on the table, if he'll waive", textHot: "Let Annie take the deal on the table, if he'll waive, and drive him to the airport yourself" }
