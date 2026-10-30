@@ -98,7 +98,15 @@ describe('share previews (OG + Twitter)', () => {
       expect(magic, `${name} ${url}`).toBe(ext[url.split('.').pop().toLowerCase()]);
       expect(meta(html, 'og:image:type'), name).toBe(magic);
       expect(imageType(file)).toBe(magic);
-      expect(imageSize(file), name).toEqual({ width: 1280, height: 720 });
+      // Landscape 1280x720 by default; a CATALOG shareImage override (e.g. Tin Star's
+      // square cover) must at least declare its real size.
+      const size = imageSize(file);
+      if (url.includes('/brand/cover-') && url.endsWith('-square.png')) {
+        expect(meta(html, 'og:image:width'), name).toBe(String(size.width));
+        expect(meta(html, 'og:image:height'), name).toBe(String(size.height));
+      } else {
+        expect(size, name).toEqual({ width: 1280, height: 720 });
+      }
     }
   });
 

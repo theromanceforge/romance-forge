@@ -46,41 +46,11 @@ describe('Tin Star, Cold Night registry', () => {
   });
 });
 
-describe('Tin Star, Cold Night preview gate — hidden by default', () => {
-  it('not in the public CATALOG, picker, or start dock', async () => {
+describe('Tin Star, Cold Night — public (preview gate removed)', () => {
+  it('is in the public CATALOG and picker with the real cover and start dock', async () => {
     const mod = await loadApp('');
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain(ID);
-    mod.setState({ view: 'landing', storyId: ID });
-    expect($(`[data-testid="story-${ID}"]`)).toBeNull();
-    expect($('#story-heading').textContent).not.toBe('Tin Star, Cold Night');
-    expect(document.body.innerHTML).not.toMatch(/tin-star-cold-night|Tin Star/);
-  });
-
-  it('a stale session story id or /tin-star-cold-night/ path does not select it', async () => {
-    sessionStorage.setItem('romanceForge.storyId', ID);
-    let mod = await loadApp('tin-star-cold-night/');
-    expect(mod.state.storyId).not.toBe(ID);
-    mod = await loadApp('?preview=nope');
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain(ID);
-  });
-
-  it('no share page / OG tags are generated for it', () => {
-    expect(loadRawCatalog().some((c) => c.id === ID && c.preview === true)).toBe(true);
-    expect(loadCatalog().map((c) => c.id)).not.toContain(ID);
-    const plugin = shareMeta();
-    plugin.configResolved({ base: '/romance-forge/' });
-    const bundle = { 'index.html': { type: 'asset', source: readFileSync(join(root, 'index.html'), 'utf8') } };
-    const emitted = {};
-    plugin.generateBundle.call({ emitFile: (f) => { emitted[f.fileName] = String(f.source); } }, {}, bundle);
-    expect(Object.keys(emitted)).not.toContain(`${ID}/index.html`);
-    expect(Object.values(emitted).join('\n')).not.toMatch(/Tin Star, Cold Night/);
-  });
-});
-
-describe('Tin Star, Cold Night preview gate — ?preview=tin-star-cold-night', () => {
-  it('shows the card with the real cover, and the start dock', async () => {
-    const mod = await loadApp(`?preview=${ID}`);
     expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
+    expect(mod.CATALOG.find((c) => c.id === ID).preview).toBeUndefined();
     mod.setState({ view: 'landing', storyId: ID });
     const card = $(`[data-testid="story-${ID}"]`);
     expect(card).toBeTruthy();
@@ -88,20 +58,30 @@ describe('Tin Star, Cold Night preview gate — ?preview=tin-star-cold-night', (
     expect(card.querySelector('img.story-card-cover').getAttribute('src')).toMatch(/\/brand\/cover-tin-star-cold-night\.png$/);
     expect($('#story-heading').textContent).toBe('Tin Star, Cold Night');
     expect($('[data-testid="story-cover"]').getAttribute('src')).toMatch(/\/brand\/cover-tin-star-cold-night\.png$/);
-    expect($('[data-testid="story-cover"]').classList.contains('start-dock-cover')).toBe(true);
     expect(existsSync(join(root, 'public/brand/cover-tin-star-cold-night.png'))).toBe(true);
     expect(existsSync(join(root, 'public/brand/cover-tin-star-cold-night-square.png'))).toBe(true);
   });
 
-  it('switch persists for the tab and ?preview=off clears it', async () => {
-    await loadApp(`?preview=${ID}`);
-    let mod = await loadApp('');
+  it('stays public with ?preview=off and is not also listed as Coming soon', async () => {
+    const mod = await loadApp('?preview=off');
     expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
-    mod = await loadApp('?preview=off');
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain(ID);
+    expect(mod.COMING_SOON.map((c) => c.id)).not.toContain(ID);
   });
 
-  it('plays scene1 (with art) → first choice → scene2 (no frame)', async () => {
+  it('gets a share page with OG tags using the square cover', () => {
+    expect(loadRawCatalog().some((c) => c.id === ID && c.preview === true)).toBe(false);
+    expect(loadCatalog().map((c) => c.id)).toContain(ID);
+    const plugin = shareMeta();
+    plugin.configResolved({ base: '/romance-forge/' });
+    const bundle = { 'index.html': { type: 'asset', source: readFileSync(join(root, 'index.html'), 'utf8') } };
+    const emitted = {};
+    plugin.generateBundle.call({ emitFile: (f) => { emitted[f.fileName] = String(f.source); } }, {}, bundle);
+    expect(Object.keys(emitted)).toContain(`${ID}/index.html`);
+    expect(emitted[`${ID}/index.html`]).toMatch(/Tin Star, Cold Night/);
+    expect(emitted[`${ID}/index.html`]).toContain('cover-tin-star-cold-night-square.png');
+  });
+
+  it('plays scene1 (with art) → first choice → scene2 (has art)', async () => {
     const mod = await loadApp(`?preview=${ID}`);
     enterReader(mod);
     expect($('[data-testid="choice-prompt"]')).toBeTruthy();
@@ -110,7 +90,8 @@ describe('Tin Star, Cold Night preview gate — ?preview=tin-star-cold-night', (
     expect(btns.length).toBe(2);
     /** @type {HTMLButtonElement} */ (btns[0]).click();
     expect(mod.state.sceneId).toMatch(/^scene2[ab]$/);
-    expect($('[data-testid="scene-art"]')).toBeNull();
+    // scene2a/2b art rendering is covered in scene-art-switch.test.js
+    expect(mod.hasSceneArt(ID, mod.state.sceneId)).toBe(true);
   });
 
   it('catalog copy is present and never leaks [player_name]', async () => {

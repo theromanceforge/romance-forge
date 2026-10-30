@@ -424,9 +424,6 @@ const CATALOG = [
   {
     id: 'tin-star-cold-night',
     title: 'Tin Star, Cold Night',
-    // GATED: preview:true keeps it out of the public catalog and share pages.
-    // Visible/playable only with ?preview=tin-star-cold-night (see previewIds()).
-    preview: true,
     blurb:
       "Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.",
     /** Phone one-liner (<640px) shown instead of the full blurb. */
