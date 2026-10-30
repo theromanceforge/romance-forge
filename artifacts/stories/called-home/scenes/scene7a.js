@@ -162,6 +162,6 @@ My throat had closed.
 I sat there with the rain on the lobby glass and thought about Annie's careful folder, and her flat question, and the *no* I'd given her at lunch, and how much heavier it had gotten since. And still, under the weight, I wanted his mouth again before the sun came up.`,
   choices: [
     { id: "scene8a", text: "Walk into the meeting with Annie still not knowing", textHot: "Walk into the meeting with Annie still not knowing, and his handwriting in your bag" },
-    { id: "scene8b", text: "Ask Annie for a second opinion on the knee before the vote", textHot: "Ask Annie for a second opinion on the knee before the vote, and tell her why it matters to you" }
+    { id: "scene8b", text: "Walk into the meeting with the second read due any minute", textHot: "Walk into the meeting with the second read due any minute, and your phone face up on the table" }
   ]
 };

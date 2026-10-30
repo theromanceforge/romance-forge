@@ -16,9 +16,15 @@ Buck tipped a seed into his mouth, cracked it, and dropped the shell into his co
 
 "Morning," I said.
 
-The elevator arrived. The doors opened. Buck didn't get in. He let them close again.
+The elevator arrived. The doors opened, and Ollie Brandt stepped out of it with his notebook under his arm and his hair still wet from a shower, coming up to catch Buck before the day started.
 
-"Ms. Halloran," he said, "you had breakfast yet?"
+He saw me. He saw the open door.
+
+Buck didn't even turn his head. "So that's the lineup," he said to Garrity, flat and bored, like he'd been saying it for five minutes. "You sit. Rafa catches. Ms. Halloran wanted to hear it from you herself before she signs off, and now she has. Next time somebody tells me ownership doesn't come down to the floor at six in the morning, I'll tell 'em about today." He turned. "Ollie. You're early. Walk with me, I'll give you the same thing and you can have it first."
+
+Ollie looked at me one second longer. Then at Buck. Then he got back on the elevator, because Buck was already in it, holding the door with one arm, and nobody said no to that arm.
+
+"Ms. Halloran," Buck said, over Ollie's head, "you had breakfast yet?"
 
 "No."
 
@@ -26,11 +32,11 @@ The elevator arrived. The doors opened. Buck didn't get in. He let them close ag
 
 Garrity looked at me. I couldn't read his face, which was a first. I gave him the smallest nod I had. He shut the door.
 
-The elevator came back. Buck and I rode down to the lobby without a word. It was the longest thirty seconds of my life, and I've stood in a dark arena with eighteen thousand people waiting on my cue.
+The elevator went down. Buck gave Ollie the lineup in the lobby, three sentences, nothing else, and sent him off to the coffee shop. Then he came back for me. It was the longest ten minutes of my life, and I've stood in a dark arena with eighteen thousand people waiting on my cue.
 
 The hotel restaurant was empty except for two flight attendants and a man reading a newspaper. Buck took a booth in the back and ordered eggs, rye toast, and a second coffee. I ordered tea and didn't drink it.
 
-"I'm not going to say anything about upstairs," he said, buttering toast. "Not to anybody. Not to you, either, after this sentence. I've managed ballclubs thirty years. A clubhouse keeps a lot of secrets. Mine keeps them better than most. That's all that is."
+"Ollie got a lineup," he said, buttering toast. "That's all Ollie got. That's all anybody gets. I'm not going to say anything about upstairs." "Not to anybody. Not to you, either, after this sentence. I've managed ballclubs thirty years. A clubhouse keeps a lot of secrets. Mine keeps them better than most. That's all that is."
 
 "Okay," I said. My voice came out small. "Thank you."
 
@@ -113,17 +119,21 @@ Buck cracked a seed and spat the shell into his coffee lid.
 
 "Morning."
 
-The elevator came. Buck let it go.
+The elevator came, and Ollie Brandt stepped out of it with his notebook, hair wet, up early to catch Buck. He saw me. He saw the open door.
 
-"Ms. Halloran, you had breakfast?" Then, to Garrity: "Not you. Go ice something. Trainers want you at nine."
+Buck didn't turn his head. "So that's the lineup," he told Garrity, bored, like he'd been at it five minutes. "You sit, Rafa catches. Ms. Halloran wanted to hear it from you before she signs off, and now she has." He stepped into the elevator and held the door with one arm. "Ollie. Walk with me. You can have it first."
+
+Ollie looked at me one second too long. Then he got back in, because nobody argued with that arm.
+
+"Ms. Halloran, you had breakfast?" Buck said over Ollie's head. Then, to Garrity: "Not you. Go ice something. Trainers want you at nine."
 
 Garrity looked at me. For once I couldn't read him. I nodded, barely. He shut the door.
 
-The elevator ride down was thirty seconds long and I've stood in a dark arena with eighteen thousand people waiting on my cue and been calmer.
+Buck fed Ollie three sentences in the lobby and sent him to the coffee shop, then came back up for me. The wait was ten minutes long and I've stood in a dark arena with eighteen thousand people waiting on my cue and been calmer.
 
 The hotel restaurant was nearly empty. Buck ordered eggs and rye toast. I ordered tea I didn't drink.
 
-"I won't say a word about upstairs," he said, buttering toast. "Not to anybody. Not even to you, after this sentence. Clubhouses keep secrets. Mine keeps them better than most."
+"Ollie got a lineup," he said, buttering toast. "That's all anybody gets. I won't say a word about upstairs." "Not to anybody. Not even to you, after this sentence. Clubhouses keep secrets. Mine keeps them better than most."
 
 "Thank you."
 

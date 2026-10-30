@@ -52,9 +52,17 @@ He took out his phone and set it on the table between us and turned it around.
 
 A long corkboard. I knew it. Annie had sent me the same picture at three-fifteen that afternoon, and I hadn't told him, and I hadn't known how. Twenty-six tour programs in four tight rows, my credit ringed in red on every one. Setlists. Blurry photos of a rig taken from very high up. Under each program, a date, printed in small block letters.
 
-"Those are mine," he said. "The dates."
+"Those are mine," he said. "The dates. When the road and your tour—"
 
-I didn't say anything.
+The door banged open. Rafa, in shower shoes, hair wet, hunting for the tablet he'd left charging behind the monitors. He saw us and the laptop and the phone and stopped.
+
+"Sorry. Sorry, Boss. Gare." He found the tablet, unplugged it, and stood there holding the cord. "Did you see the throw in the third? Was it good? Tell me the truth."
+
+"It was good," Garrity said. "Your feet were late. The arm saved you. Tomorrow, feet."
+
+"Feet," Rafa said, grinning, and backed out, and the door hissed shut.
+
+The room was very quiet after. Garrity looked at the door a long time before he looked back at the phone, and when he started again it wasn't where he'd left off.
 
 "A decade of it. If the road and your tour crossed on one of my off nights, I bought the worst seat in the building. Your father got the program from me, the set list, a phone picture of your rig, and the review if there was one. He couldn't go. He tried, once, in Chicago. He got as far as the lobby and came back out. So I went for him." He looked at the phone, not at me. "Twenty-six times. I should have told you the first week. I kept waiting for a right time. There isn't one."
 
@@ -82,7 +90,9 @@ He nodded and stood and pushed the chair in.
 
 "Good night."
 
-After he'd gone I sat alone with the dark screens for a long time. On one of them, if I leaned close, I could see my own face, faint, and behind it the ghost of a ballfield somebody had left paused weeks ago. I closed the laptop. I didn't open the phone. I already knew every program on that wall by heart. What I didn't know was how to stop wanting to go after him down that hall.`,
+After he'd gone I sat alone with the dark screens for a long time. On one of them, if I leaned close, I could see my own face, faint, and behind it the ghost of a ballfield somebody had left paused weeks ago. I closed the laptop. I didn't open the phone. I already knew every program on that wall by heart.
+
+A security guard put his head in at midnight, said they were locking the level, and walked me to the elevator. I rode up alone and counted floors and thought about nothing but Annie's four sheets, and whether they'd hold in that room on Saturday.`,
   textHot: `The elevator was empty after the game Thursday, until it wasn't. He got on at the clubhouse level in a hoodie, hair wet, and the doors closed, and it was just us and the hum of the cable.
 
 He stood in one corner. I stood in the other. That was the rule.
@@ -135,7 +145,17 @@ He turned the laptop back with two fingers, carefully. "Then you should see mine
 
 He set his phone on the table and turned it around. A long corkboard. Annie had sent me the same picture at three-fifteen, and I hadn't told him. Twenty-six programs, four rows, my credit ringed in red. Setlists. Blurry photos of a rig from very high up. Dates in neat block print.
 
-"Those are mine. The dates. Whenever my night off and your show landed in one town, I sat in the top row. Afterward your dad got the program, a setlist, a shot of your lights, the morning paper. He couldn't go. He tried once in Chicago, got as far as the lobby, and came back out. So I went for him. Twenty-six times. I should have told you the first week."
+"Those are mine. The dates. Whenever my night off and your show—"
+
+The door banged. Rafa, hair wet, hunting the tablet he'd left behind the monitors. "Sorry, Boss. Gare. The throw in the third, was it good? Truth."
+
+"Arm saved you. Feet were late. Tomorrow, feet."
+
+"Feet," Rafa said, and was gone.
+
+Garrity looked at the shut door a long time. When he started again it wasn't where he'd stopped.
+
+"I sat in the top row. Afterward your dad got the program, a setlist, a shot of your lights, the morning paper. He couldn't go. He tried once in Chicago, got as far as the lobby, and came back out. So I went for him. Twenty-six times. I should have told you the first week."
 
 "Annie sent it to me this afternoon. I didn't know how to bring it up. So I built a case."
 
@@ -157,7 +177,9 @@ He nodded and pushed the chair in. "Good night, Boss."
 
 I sat alone with the dark screens after he'd gone. I didn't open the photo again. I already knew every program on that wall by heart, and the dates under them, and whose hand had written them.
 
-I turned off the last lamp and sat in the dark, still feeling that elevator tip toward him, wanting it to tip all the way.`,
+---
+
+Upstairs, at one, I lay on top of the covers with the lamp off and the rain going and let myself think about the elevator again. The brass rail cold at my back. Four feet that felt like heat off a stove. I wanted it to tip all the way.`,
   choices: [
     { id: "scene8l", text: "Take the case into the board room and say what you want", textHot: "Take the case into the board room and say what you want, out loud, with him outside the door" },
     { id: "scene8g", text: "Hold the case back until you know how Ro will vote", textHot: "Hold the case back until you know how Ro will vote, and hold yourself back with it" }

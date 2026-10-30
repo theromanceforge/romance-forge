@@ -70,7 +70,25 @@ I found him downstairs in the all-night diner across the street from the hotel, 
 
 A photo of the wall behind my father's desk. A long corkboard. Tour programs pinned in rows, twenty-six of them, a circle on each one around *Lighting Design — Halloran.* Setlists. Pictures of rigs taken from very high up. A clipping from Kansas City with one sentence underlined. Under every program, a date, in square careful capitals.
 
-"Those are my capitals," he said. "Ten years of road trips. Every so often one landed me in your city on a night I wasn't catching, and I'd buy a seat up near the roof. He got all of it after: the program, the song list, my lousy photos of your rig, the next day's review. He couldn't go himself. He wanted every detail anyway. Twenty-six nights."
+I spread the photo with two fingers. A program from Cleveland. I looked up at him.
+
+"Top row," he said. "Off night. It was sleeting."
+
+A setlist, folded in quarters, a coffee ring on one corner.
+
+"I asked the guy at the board for it after. He thought I was crazy. I was."
+
+A blurry picture of a lighting rig, all color and smear.
+
+"Mine. I'm a lousy photographer. He liked them anyway."
+
+The Kansas City clipping, one sentence underlined twice.
+
+"He did that. Not me. He read it out loud to me in his office. Twice."
+
+The dates, in square careful capitals.
+
+"Mine. Ten years. Twenty-six." He stopped. "He couldn't make himself go. He wanted every detail anyway."
 
 The waitress came by. I ordered a coffee I didn't want, so she'd go away.
 
@@ -78,9 +96,11 @@ The waitress came by. I ordered a coffee I didn't want, so she'd go away.
 
 "He said it to the wall." He looked out the window at the rain. "I should have said it for him. I'm sorry."
 
-I sat there and held the cup and didn't drink it. Across the street the hotel glowed in the wet.
+I sat there and held the cup and didn't drink it. Saturday at eleven I'd walk into a board room. Ollie's story was already out there, and my two sentences with it. I could carry that into the room and set it on the table like a card. Or I could make Pike say his new word out loud, in front of all of them, and see how it sounded in his mouth.
 
-Saturday at eleven I'd walk into a board room. Ollie's story was already out there, and my two sentences with it. I could carry that into the room and set it on the table like a card. Or I could make Pike say his new word out loud, in front of all of them, and see how it sounded in his mouth. Across the table his knee found mine under the booth and stayed there, and I wanted to go back upstairs and finish deciding with my mouth on his.`,
+---
+
+We paid and crossed the street in the rain without an umbrella, and the night clerk looked up and back down. In the elevator, going up, he leaned on the wall with his eyes closed, and I watched the water run off his hair and down his neck into his collar. Neither of us said anything. When the doors opened on my floor his knuckles found mine, and I wanted to finish the night with my mouth on his.`,
   textHot: `I called Ollie Brandt myself on Thursday morning, before he could call me.
 
 "Ms. Halloran." The press box coffee machine wheezed behind him.
@@ -153,15 +173,35 @@ I found him across the street in the all-night diner, in a window booth, with a 
 
 The wall behind my father's desk. A long corkboard. Twenty-six tour programs, a circle on each around *Lighting Design — Halloran.* Setlists. Rigs shot from very high up. A Kansas City clipping, one sentence underlined. Dates in square careful capitals.
 
-"My capitals. Off nights, if you had a show in town, I was in the last row. He got the program after, a setlist, a picture of your rig, whatever the paper said. He couldn't go himself. Ten years of it."
+I spread the photo with two fingers. A Cleveland program.
+
+"Top row. Off night. Sleeting."
+
+A setlist folded in quarters.
+
+"Asked the guy at the board for it. He thought I was crazy."
+
+A smeared photo of a rig.
+
+"Mine. Lousy. He liked them anyway."
+
+The Kansas City clipping, a sentence underlined twice.
+
+"That's him. Read it to me out loud. Twice."
+
+The dates in square capitals.
+
+"Mine. Ten years. Twenty-six. He couldn't go himself."
 
 "He never said a word. Not a card."
 
 "He said it to the wall. I should have said it for him."
 
-I held a coffee I didn't drink. Across the street the hotel glowed in the wet.
+I held a coffee I didn't drink. Saturday I could carry Ollie's story into that room like a card. Or make Pike say his new word out loud, in front of everyone.
 
-Saturday I could carry Ollie's story into that room like a card. Or make Pike say his new word out loud, in front of everyone. His boot nudged mine under the table, and I wanted the diner gone and the bed back.`,
+---
+
+We crossed back in the rain without an umbrella. In the elevator he leaned on the wall with his eyes shut, water running off his hair into his collar, and I watched it go. When the doors opened on my floor his boot nudged mine, and I wanted the hallway gone and the bed back.`,
   choices: [
     { id: "scene8m", text: "Walk into the meeting with Ollie's story on the table", textHot: "Walk into the meeting with Ollie's story on the table and his name in your mouth" },
     { id: "scene8n", text: "Make Pike say the word recusal in front of the board", textHot: "Make Pike say the word recusal in front of the board, and watch him choke on it" }
