@@ -36,6 +36,7 @@ export const MINOR_NAMES = {
   "the-living-key": [], // Ashmere trains adults only
   "the-soft-alibi": [], // no minors in cast
   "tin-star-cold-night": [], // no minors in cast
+  "called-home": [], // PREMISE: every character 21+ (heroine 31, Reid 37, Rafa 24); no minors, no children
   "off-the-clock": [], // all adults (heroine 34, Hollis 39, Lonnie 67); no minors in cast
 };
 
@@ -52,12 +53,15 @@ export const FAMILY_NAMES = {
   "the-living-key": [], // PREMISE cast: no sibling of Cassian or the heroine
   "the-soft-alibi": [], // PREMISE cast: no sibling of Nolan or the heroine
   "tin-star-cold-night": [], // PREMISE cast: no sibling of Gideon or the heroine (Signe is Jory Lund's sister)
+  "called-home": [], // Reid's older-son brother (runs the family orchard) is unnamed: see FAMILY_REFS. Ro is Frank's sister (heroine's aunt), not a sibling.
   "off-the-clock": [], // PREMISE cast: no sibling of Hollis or the heroine (Curtis Mabry's sister is offstage)
 };
 /** Per-story references that put the sibling on stage without her name. */
 export const FAMILY_REFS = {
   "until-the-quiet-breaks": /\b(?:(?:my|his|your|John's|little|kid|baby|younger) sister)\b/i,
   "what-the-sister-kept": /\b(?:(?:her|your|my|little|baby|younger) sister)\b/i,
+  // Reid's unnamed brother (orchard); "brother-in-law" (security guard) excluded.
+  "called-home": /\b(?:(?:his|my|Reid's|Garrity's) brother)\b(?!-)/i,
 };
 
 /** Per-story indirect references to a minor (pronoun-ish phrases that clearly mean her). */

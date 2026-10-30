@@ -23,6 +23,9 @@ const BLURB = {
     "Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.",
   'off-the-clock':
     "You're an ER doctor on forced leave, hiding in a beach cottage on Pelican Shoal after the summer crowds have gone. You've stopped eating. Then Hollis Tillett, the man who manages the place, pockets your phone and cooks you eggs. And a storm is coming.",
+  // TODO(Editor): draft copy (preview-gated).
+  'called-home':
+    "You've been home thirteen days, and you own your father's ball club. His biggest partner wants the aging catcher gone before a hundred and ten games makes him expensive. Then the team leaves on a twelve-day road trip, and you go with it.",
 };
 const SHORT = {
   'until-the-quiet-breaks': 'Fifteen years gone. One letter. A town in the rain, and the man who stayed.',
@@ -31,6 +34,7 @@ const SHORT = {
   'the-soft-alibi': 'A late knock. An open bottle. A neighbor who needs your version of tonight.',
   'tin-star-cold-night': 'A murder handbill with your face. A disgraced marshal. A blizzard coming.',
   'off-the-clock': "A doctor who's stopped eating. A man who cooks for her. A storm on the way.",
+  'called-home': "Your father's team. His catcher. A hundred and ten games.",
 };
 const HOOK = {
   'until-the-quiet-breaks': 'Somerton rain. John Shaw still waiting. A quiet that wants to break— on your terms.',
@@ -39,6 +43,7 @@ const HOOK = {
   'the-soft-alibi': 'Crownspire glass. Nolan Greer across the hall. A story he needs you to tell his way.',
   'tin-star-cold-night': 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and a blizzard coming in.',
   'off-the-clock': 'Pelican Shoal in October. Hollis Tillett in your kitchen. Your phone in his pocket.',
+  'called-home': 'Bellwater in July. Reid Garrity behind the plate. A board that wants him gone by the deadline.',
 };
 
 let mod;

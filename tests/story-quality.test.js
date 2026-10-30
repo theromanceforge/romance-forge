@@ -71,6 +71,10 @@ import { minorProximityHits, HEAT_TERMS, isHeat, MINOR_NAMES, FAMILY_NAMES } fro
  * the prose instead of allowlisted.
  */
 const MINOR_ALLOW = [
+  { story: 'called-home', sceneId: 'scene9g', field: 'text', snippet: 'rang at eight-fifteen',
+    reason: 'clock time (8:15 a.m. phone call), not an age; no minor in Called Home' },
+  { story: 'called-home', sceneId: 'scene9g', field: 'textHot', snippet: 'rang at eight-fifteen',
+    reason: 'clock time (8:15 a.m. phone call), not an age; no minor in Called Home' },
   // { story: 'until-the-quiet-breaks', sceneId: 'scene5d', field: 'text', paragraphIndex: 14,
   //   reason: 'why this is not a minor inside sexual content' },
 ];

@@ -90,7 +90,7 @@ for (const [width, height] of SIZES) {
     );
   };
   // Preview-gated stories (CATALOG preview:true) need ?preview=<id> to appear.
-  const PREVIEW_STORIES = []; // gated stories only (need ?preview=<id>)
+  const PREVIEW_STORIES = ['called-home']; // gated stories only (need ?preview=<id>)
   for (const storyId of ['the-soft-alibi', 'the-living-key', 'tin-star-cold-night', 'off-the-clock', ...PREVIEW_STORIES]) {
     const url = PREVIEW_STORIES.includes(storyId) ? `${base}?preview=${storyId}` : `${base}?preview=off`;
     await page.goto(url, { waitUntil: 'networkidle' });

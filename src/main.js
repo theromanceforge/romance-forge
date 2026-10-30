@@ -462,6 +462,32 @@ const CATALOG = [
     chips: ['Outer Banks', 'Hollis Tillett', '10 endings'],
     badge: '10 endings · Warm & Hot / Beach-town romance',
   },
+  {
+    id: 'called-home',
+    title: 'Called Home',
+    // Preview-gated: only with ?preview=called-home (Coming-soon card otherwise).
+    preview: true,
+    // TODO(Editor): draft catalog copy from scene1 (nothing past the opening).
+    blurb:
+      "You've been home thirteen days, and you own your father's ball club. His biggest partner wants the aging catcher gone before a hundred and ten games makes him expensive. Then the team leaves on a twelve-day road trip, and you go with it.",
+    /** Phone one-liner (<640px) shown instead of the full blurb. TODO(Editor) */
+    blurbShort: "Your father's team. His catcher. A hundred and ten games.",
+    available: true,
+    accentSrc: assetUrl('/art/called-home/called-home-hero-mitt.jpg'),
+    coverSrc: assetUrl('/art/called-home/called-home-hero-mitt.jpg'),
+    // TODO(Editor)
+    coverAlt: 'Called Home — two people at a ballpark fence at night, a cap and mitt in his hand',
+    // Scene art: scene1, scene2a, scene2b; other scenes render no frame.
+    sceneArt: ['scene1', 'scene2a', 'scene2b'],
+    shareImage: '/art/called-home/called-home-hero-mitt.jpg',
+    // TODO(Editor)
+    hook: 'Bellwater in July. Reid Garrity behind the plate. A board that wants him gone by the deadline.',
+    // TODO(Editor)
+    pull: 'Nobody his age catches a hundred and ten.',
+    chips: ['Bellwater', 'Reid Garrity', '10 endings'],
+    // TODO(Editor)
+    badge: '10 endings · Warm & Hot / Sports romance',
+  },
 ];
 
 /**

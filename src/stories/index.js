@@ -7,6 +7,7 @@ import { story as livingKey } from "./the-living-key.js";
 import { story as softAlibi } from "./the-soft-alibi.js";
 import { story as tinStar } from "./tin-star-cold-night.js";
 import { story as offTheClock } from "./off-the-clock.js";
+import { story as calledHome } from "./called-home.js";
 
 /** @type {Record<string, import("../engine.js").Story>} */
 export const STORIES = {
@@ -16,6 +17,7 @@ export const STORIES = {
   [softAlibi.id]: softAlibi,
   [tinStar.id]: tinStar,
   [offTheClock.id]: offTheClock,
+  [calledHome.id]: calledHome,
 };
 
 /**
