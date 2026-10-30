@@ -63,7 +63,6 @@ L4→L5 is 1:1 (8×2=16): 4a→5a/5b … 4h→5o/5p
 
 ## Layer 5
 
-- **`scene5a`** — Isolde’s office: cooperate fully or lose Ashmere access
 - **`scene5a`** — Isolde’s office: full cooperation buys the bottom drawer at dusk, with Cassian as witness
 - **`scene5b`** — Cassian’s quarters: she tells him everything off the record; he tells her about the village and shows the ward-break map
 - **`scene5c`** — Counsel present: she gives Isolde small parts; Isolde sets a month; Cassian asks her to see his map tonight
@@ -72,13 +71,14 @@ L4→L5 is 1:1 (8×2=16): 4a→5a/5b … 4h→5o/5p
 - **`scene5f`** — Bram’s fragment says a living key can refuse, where the first key was sung: the north bell-tower
 - **`scene5g`** — Alone with Isolde: she learns the measure is a bell in the shut north tower that rings for the line
 - **`scene5h`** — Isolde’s door: Isolde turns on Cassian’s sealed file; he tells her to go to the tower while he takes the chair
-- **`scene5j`** — Soft net breaks — Maris burns a letter with Thorne’s seal
-- **`scene5k`** — Tip to Maris: guilt spiral; Cassian senses the leak
-- **`scene5l`** — Tip fallout: Cassian confronts her about obstruction
-- **`scene5m`** — Maris names a drowned bell-tower beyond the sea fog
-- **`scene5n`** — Maris names a prefect's badge number half-heard in Thorne’s last night
-- **`scene5o`** — Cassian leans hard — she becomes the bad-cop shield for Maris
-- **`scene5p`** — Cassian leans hard — she walks out of the interrogation circle
+- **`scene5i`** — Quiet watch: Isolde finds a cut thread at Maris's door in a busy corridor; Cassian steps in to take her questions
+- **`scene5j`** — Night watch at Maris's door: smoke, a letter with Thorne's seal burned at the grate; porters and Isolde on the way
+- **`scene5k`** — On the stair she confesses she warned Maris; Cassian shows ash and a wax curl from Maris's grate
+- **`scene5l`** — Ready-room fight over obstruction; she gives up Maris's drowned-tower lead; four nights to low water
+- **`scene5m`** — Wenna Pike tells the drowned tower's story; Cassian wants a boat crew; the badge scrap is still in her pocket
+- **`scene5n`** — Badge 417, sworn 26 years ago: Cassian's old Night Company; Isolde could pull his badge over it
+- **`scene5o`** — She steps into the circle; Maris says "under the bell"; Isolde blames Cassian for the questioning
+- **`scene5p`** — She walks out of the circle; Isolde approves and gives her the brass key to the bottom drawer
 
 Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 
