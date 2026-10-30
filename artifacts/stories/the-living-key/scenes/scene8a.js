@@ -56,7 +56,7 @@ Isolde drew a folded paper from her sleeve and laid it on the table beside the b
 
 [player_name] felt Cassian behind her, not touching, close.
 
-Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands. It was the inquiry file of Thorne's night, with Isolde's twelve-year-old seal still on the cover. He was looking at her. He had brought it in case anybody asked. [player_name] wanted that seal broken, and she wanted the writ signed, and the hall was waiting.`,
+Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands. It was the inquiry file of Thorne's night, with the seal Isolde set on it twelve years ago still on the cover. He was looking at her. He had brought it in case anybody asked. [player_name] wanted that seal broken, and she wanted the writ signed, and the hall was waiting.`,
   textHot: `The masters met in the great hall at dusk, all forty of them at the high table. The book of the first sealing lay open in front of the Headmistress's chair.
 
 The hall had been cleared of benches except for three rows at the front. Wardens stood along the walls. The fires were lit at both ends, and the founders' window behind the high table had gone dark blue with the evening. The figure painted in it, a woman with her mouth open in song and a sea curling at her feet, seemed to be singing into the night.
@@ -117,7 +117,7 @@ Isolde drew a folded paper from her sleeve and laid it on the table beside the b
 
 His knuckles brushed the small of her back, once, steady. The trembling went out of her knees, and something warm and sure came up in its place.
 
-Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands. It was the inquiry file of Thorne's night, with Isolde's twelve-year-old seal still on the cover. He was looking at her. He had brought it in case anybody asked. [player_name] wanted that seal broken, and she wanted the writ signed, and the hall was waiting.`,
+Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands. It was the inquiry file of Thorne's night, with the seal Isolde set on it twelve years ago still on the cover. He was looking at her. He had brought it in case anybody asked. [player_name] wanted that seal broken, and she wanted the writ signed, and the hall was waiting.`,
   choices: [
     { id: "scene9a", text: "Sign the writ with Cassian sworn to your back", textHot: "Sign the writ with his touch still warm at the small of your back" },
     { id: "scene9c", text: "Have Bram break the seal on Thorne's file before the hall", textHot: "Have Bram break Thorne's seal while your whole body hums" }
