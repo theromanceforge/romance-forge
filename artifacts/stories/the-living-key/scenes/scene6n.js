@@ -34,7 +34,7 @@ The page had a small square of paper glued to it, a sketch in faded pencil: a ma
 
 "You know him," she said.
 
-"He sponsored me." His voice was quite flat. "When I was a cadet. You need a sworn Warden to stand for you before you can take the oath, and he stood for me. He taught me to sing a break closed. He was on the cliff the night Vesper Thorne went up the north tower. He was the one who sent me up after him with the lantern." He stared at the pencil face. "When Isolde broke up the company, he asked for the border post. I thought he wanted to be left alone."
+"He sponsored me." His voice was quite flat. "When I was a cadet. You need a sworn Warden to stand for you before you can take the oath, and he stood for me. He taught me to sing a break closed. He was on the cliff the night Vesper Thorne went up the north tower. He was the one who sent me up after him with the lantern. He said Thorne would want a light on the stair, and I was the one Thorne would never send back down. I thought he was being kind. Now I think he wanted somebody up there who would swear Thorne went to that door of his own will." He stared at the pencil face. "When Isolde broke up the company, he asked for the border post. I thought he wanted to be left alone."
 
 "Greyhythe," [player_name] said. "Is that far?"
 
@@ -97,7 +97,7 @@ The page had a small square of paper glued to it, a sketch in faded pencil: a ma
 
 "You know him," she said.
 
-"He sponsored me." His voice was quite flat. "When I was a cadet. You need a sworn Warden to stand for you before you can take the oath, and he stood for me. He taught me to sing a break closed. He was on the cliff the night Vesper Thorne went up the north tower. He was the one who sent me up after him with the lantern." He stared at the pencil face. "When Isolde broke up the company, he asked for the border post. I thought he wanted to be left alone."
+"He sponsored me." His voice was quite flat. "When I was a cadet. You need a sworn Warden to stand for you before you can take the oath, and he stood for me. He taught me to sing a break closed. He was on the cliff the night Vesper Thorne went up the north tower. He was the one who sent me up after him with the lantern. He said Thorne would want a light on the stair, and I was the one Thorne would never send back down. I thought he was being kind. Now I think he wanted somebody up there who would swear Thorne went to that door of his own will." He stared at the pencil face. "When Isolde broke up the company, he asked for the border post. I thought he wanted to be left alone."
 
 "Greyhythe," [player_name] said. "Is that far?"
 

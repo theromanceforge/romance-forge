@@ -24,7 +24,7 @@ Cassian didn't move. The lamp hissed.
 
 She looked at him.
 
-"I'm not going to tell you all of it," he said. "Not tonight. But you gave me something, so here's something back." He rubbed his face. "Thorne and I were paired for three years. Best partner I ever had. He could hear the outer song the way other people hear weather. One night we were sent to a village under the cliff. People there were hearing a voice in the fog. They were frightened, and I wanted it to stop. Thorne said he knew how. He said we could open the wall a crack and get at the thing doing the talking. Then we'd close it before anything came through." His voice was flat. "I believed him because I wanted to. I helped him open it. It didn't close."
+"I'm not going to tell you all of it," he said. "Not tonight. But you gave me something, so here's something back." He rubbed his face. "Thorne took me on the year before I swore. I carried his lantern on the cliff watch and learned everything I could from him. Best teacher I ever had. He could hear the outer song the way other people hear weather. One night we were sent to a village under the cliff. People there were hearing a voice in the fog. They were frightened, and I wanted it to stop. Thorne said he knew how. He said we could open the wall a crack and get at the thing doing the talking. Then we'd close it before anything came through." His voice was flat. "I believed him because I wanted to. I helped him open it. It didn't close."
 
 "The village?"
 
@@ -85,7 +85,7 @@ Cassian didn't move. The lamp hissed. Her face was hot, and her heart was going 
 
 She looked at him.
 
-"I'm not going to tell you all of it," he said. "Not tonight. But you gave me something, so here's something back." He rubbed his face. "Thorne and I were paired for three years. Best partner I ever had. He could hear the outer song the way other people hear weather. One night we were sent to a village under the cliff. People there were hearing a voice in the fog. They were frightened, and I wanted it to stop. Thorne said he knew how. He said we could open the wall a crack and get at the thing doing the talking. Then we'd close it before anything came through." His voice was flat. "I believed him because I wanted to. I helped him open it. It didn't close."
+"I'm not going to tell you all of it," he said. "Not tonight. But you gave me something, so here's something back." He rubbed his face. "Thorne took me on the year before I swore. I carried his lantern on the cliff watch and learned everything I could from him. Best teacher I ever had. He could hear the outer song the way other people hear weather. One night we were sent to a village under the cliff. People there were hearing a voice in the fog. They were frightened, and I wanted it to stop. Thorne said he knew how. He said we could open the wall a crack and get at the thing doing the talking. Then we'd close it before anything came through." His voice was flat. "I believed him because I wanted to. I helped him open it. It didn't close."
 
 "The village?"
 
