@@ -30,7 +30,7 @@ Then he sat back and finished my toast without asking, which was its own kind of
 
 ---
 
-At noon the resolution passed, three to two. Ro said aye. Pike said thank you. Pike caught me at the top of the stairs.
+At noon the resolution passed. Pike caught me at the top of the stairs.
 
 "I hear there's a meeting in the clubhouse," he said. "A petition, or some such. I'd be careful there. Owners who take orders from the locker room don't stay owners long."
 
@@ -58,7 +58,7 @@ Then Garrity stood up from his stool by his locker, slowly, the way he stood up 
 
 "I appreciate that," he said. "I appreciate every one of you. And I want you to hear this from me, not from the paper." He took a breath. "I'm going to retire. Tonight. After the game. I'll tell the press it's the knee, and it'll be true enough. Then there's no contract for anybody to fight about, and no story for the league, and nobody's got to vote on anything with my name in it." He looked at me, and his voice softened, just a little. "It's my call. It's the one call I've got left. I'd like to make it."
 
-Nobody said anything. Rafa sat down hard on the bench. Somebody near the showers said, "Gary, come on," quietly, and nobody laughed at the nickname this time. Annie had her hand over her mouth. Out in the hallway a clubhouse attendant had stopped with a cart of clean towels and was standing very still, as if moving would make it real.
+Nobody said anything. Rafa sat down hard on the bench. Somebody near the showers said, "Gare, come on," quietly, and nobody laughed at the nickname this time. Annie had her hand over her mouth. Out in the hallway a clubhouse attendant had stopped with a cart of clean towels and was standing very still, as if moving would make it real.
 
 Rafa still had the petition in his hand, the paper gone soft where twenty-six men had pressed down to sign it. Buck uncrossed his arms and looked at me.
 
@@ -91,7 +91,7 @@ We lay tangled until the coffee was stone cold. He drank his anyway.
 
 ---
 
-At noon the resolution passed, three to two. Ro said aye. Pike said thank you. Pike caught me at the top of the stairs.
+At noon the resolution passed. Pike caught me at the top of the stairs.
 
 "I hear there's a meeting in the clubhouse," he said. "A petition, or some such. I'd be careful there. Owners who take orders from the locker room don't stay owners long."
 
@@ -119,7 +119,7 @@ Then Garrity stood up from his stool by his locker, slowly, the way he stood up 
 
 "I appreciate that," he said. "I appreciate every one of you. And I want you to hear this from me, not from the paper." He took a breath. "I'm going to retire. Tonight. After the game. I'll tell the press it's the knee, and it'll be true enough. Then there's no contract for anybody to fight about, and no story for the league, and nobody's got to vote on anything with my name in it." He looked at me, and his voice softened, just a little. "It's my call. It's the one call I've got left. I'd like to make it."
 
-Nobody said anything. Rafa sat down hard on the bench. Somebody near the showers said, "Gary, come on," quietly, and nobody laughed at the nickname this time. Annie had her hand over her mouth. Out in the hallway a clubhouse attendant had stopped with a cart of clean towels and was standing very still, as if moving would make it real.
+Nobody said anything. Rafa sat down hard on the bench. Somebody near the showers said, "Gare, come on," quietly, and nobody laughed at the nickname this time. Annie had her hand over her mouth. Out in the hallway a clubhouse attendant had stopped with a cart of clean towels and was standing very still, as if moving would make it real.
 
 Rafa still had the petition in his hand, the paper gone soft where twenty-six men had pressed down to sign it. Buck uncrossed his arms and looked at me.
 

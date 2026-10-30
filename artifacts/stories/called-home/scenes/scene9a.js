@@ -4,9 +4,7 @@ export default {
   title: "Deadline Eve",
   text: `The vote took four minutes.
 
-Pike asked for it at noon exactly. Whitcomb voted with him. Len Abbott voted with me. I voted against it and said why in one sentence. Then everybody looked at the far end of the table, and Ro, in her gray suit, said "Aye," quietly, without looking at me, and folded her hands.
-
-Three to two. The resolution passed. It couldn't bench anybody and it couldn't trade anybody. It would sit in my file with the league until November, saying the partners had no confidence in the woman who'd let a thirty-seven-year-old catcher's money vest.
+At noon Ro said "Aye," quietly, without looking at me, and folded her hands, and Pike had his resolution.
 
 Pike thanked everyone for their time. Ro left before he finished.
 
@@ -95,9 +93,7 @@ At six tomorrow a man could waive his rights and be gone. I could tell him no. I
 Or I could let him do the thing he'd chosen, for me, and let him go. What I wanted, sitting there, was to call my father back and ask which kind of wanting he'd meant.`,
   textHot: `The vote took four minutes.
 
-Pike asked for it at noon exactly. Whitcomb voted with him. Len Abbott voted with me. I voted against it and said why in one sentence. Then everybody looked at the far end of the table, and Ro, in her gray suit, said "Aye," quietly, without looking at me, and folded her hands.
-
-Three to two. The resolution passed. It couldn't bench anybody and it couldn't trade anybody. It would sit in my file with the league until November, saying the partners had no confidence in the woman who'd let a thirty-seven-year-old catcher's money vest.
+At noon Ro said "Aye," quietly, without looking at me, and folded her hands, and Pike had his resolution.
 
 Pike thanked everyone for their time. Ro left before he finished.
 

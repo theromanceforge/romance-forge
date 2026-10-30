@@ -14,7 +14,7 @@ I had a notebook full of numbers and no plan. She could see it on my face.
 
 "Then I'm sorry," she said, and she sounded like she meant it. "I loved your father. I'm not voting with his ghost. And I'm not voting for sentiment, not even yours."
 
-At noon she voted with Pike. Three to two. Whitcomb didn't look at me. Pike thanked everyone and put the resolution in a blue folder, and that was that.
+At noon she voted with Pike, and it passed.
 
 Annie found me in the hallway afterward with her laptop under her arm.
 
@@ -101,7 +101,7 @@ I had a notebook full of numbers and no plan. She could see it on my face.
 
 "Then I'm sorry," she said, and she sounded like she meant it. "I loved your father. I'm not voting with his ghost. And I'm not voting for sentiment, not even yours."
 
-At noon she voted with Pike. Three to two. Whitcomb didn't look at me. Pike thanked everyone and put the resolution in a blue folder, and that was that.
+At noon she voted with Pike, and it passed.
 
 Annie found me in the hallway afterward with her laptop under her arm.
 

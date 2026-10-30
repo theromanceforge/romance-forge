@@ -22,7 +22,7 @@ I sat down. She didn't.
 
 ---
 
-The vote took six minutes. Ro voted with Pike, without looking at me, and the resolution passed three to two. It couldn't move anybody. It went in my file.
+The vote took six minutes, and it went Pike's way.
 
 Pike caught me in the hall afterward, alone, by the window that looks down on the field.
 
@@ -109,7 +109,7 @@ I sat down. She didn't.
 
 ---
 
-The vote took six minutes. Ro voted with Pike, without looking at me, and the resolution passed three to two. It couldn't move anybody. It went in my file.
+The vote took six minutes, and it went Pike's way.
 
 Pike caught me in the hall afterward, alone, by the window that looks down on the field.
 

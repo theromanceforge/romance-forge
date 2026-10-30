@@ -2,7 +2,7 @@ export default {
   id: "scene9d",
   layer: 9,
   title: "He Asks for a Trade",
-  text: `The vote was at noon, and it passed three to two, and Ro didn't look at me when she said aye. Pike thanked everyone for their time. The resolution went into a folder. It couldn't trade anybody yet. It could only sit there and make everything after it harder.
+  text: `At noon the resolution passed, and Ro didn't look at me when she said aye.
 
 Ro caught me at the elevator afterward. She waited until the doors closed on the two of us.
 
@@ -81,7 +81,7 @@ I sat in the dark with the phone in my lap. At ten it buzzed: a text from him, w
 I could tell Annie to make the call. Send him west after the one thing he'd wanted since he was eight, and let him go with my blessing, and kiss him once before he went, if he still wanted it, because it wouldn't be the last thing between us. It would be the first.
 
 Or I could tell him no. Tell him he'd finish in Bellwater, this year and next if the knee let him, and pick his own last day, and I'd fight Pike every week if that's what it cost. I wanted that one so much it scared me, and I didn't trust anything I wanted that much tonight.`,
-  textHot: `The vote was at noon, and it passed three to two, and Ro didn't look at me when she said aye. Pike thanked everyone for their time. The resolution went into a folder. It couldn't trade anybody yet. It could only sit there and make everything after it harder.
+  textHot: `At noon the resolution passed, and Ro didn't look at me when she said aye.
 
 Ro caught me at the elevator afterward. She waited until the doors closed on the two of us.
 

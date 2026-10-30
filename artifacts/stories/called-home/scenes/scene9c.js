@@ -24,7 +24,7 @@ I kissed him on the bullpen bench with the whole empty ballpark around us, quick
 
 ---
 
-The vote took five minutes. Ro voted with Pike. Three to two. It couldn't move anyone. It went into my file.
+The vote went the way Annie had counted it.
 
 Pike asked me to stay after.
 
@@ -109,7 +109,7 @@ I put it in my bag, between the pages of my notebook, where nobody would see it.
 
 ---
 
-The vote took five minutes. Ro voted with Pike. Three to two. It couldn't move anyone. It went into my file.
+The vote went the way Annie had counted it.
 
 Pike asked me to stay after.
 

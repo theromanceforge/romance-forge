@@ -12,7 +12,7 @@ The phone in the suite rang at eight-fifteen. A woman from the league office in 
 
 "It's a request. The committee hasn't acted on it." Another pause. "Off the record, ma'am, these things go easier when the account comes in early and in your own words."
 
-At noon Pike got his resolution, three to two, with Ro voting aye and not looking at me. Then Pike read his recusal motion into the minutes, and Whitcomb seconded it, and Ro said she'd want to hear from the league first, and it was tabled. Pike didn't seem to mind. He had what he'd come for: a paper trail.
+At noon Pike got his resolution. Then he read his recusal motion into the minutes, and Whitcomb seconded it, and Ro said she'd want to hear from the league first, and it was tabled. Pike didn't seem to mind. He had what he'd come for: a paper trail.
 
 In the hallway afterward Annie walked beside me with her phone buzzing in her hand.
 
@@ -95,7 +95,7 @@ The phone in the suite rang at eight-fifteen. A woman from the league office in 
 
 "It's a request. The committee hasn't acted on it." Another pause. "Off the record, ma'am, these things go easier when the account comes in early and in your own words."
 
-At noon Pike got his resolution, three to two, with Ro voting aye and not looking at me. Then Pike read his recusal motion into the minutes, and Whitcomb seconded it, and Ro said she'd want to hear from the league first, and it was tabled. Pike didn't seem to mind. He had what he'd come for: a paper trail.
+At noon Pike got his resolution. Then he read his recusal motion into the minutes, and Whitcomb seconded it, and Ro said she'd want to hear from the league first, and it was tabled. Pike didn't seem to mind. He had what he'd come for: a paper trail.
 
 In the hallway afterward Annie walked beside me with her phone buzzing in her hand.
 

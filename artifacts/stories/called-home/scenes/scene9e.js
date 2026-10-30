@@ -2,7 +2,7 @@ export default {
   id: "scene9e",
   layer: 9,
   title: "Frank's Voice Memo",
-  text: `The resolution passed at noon, three votes to two. Ro said aye in the same voice she used to order lunch. Pike said thank you. Whitcomb looked at the table. I wrote the time in my notebook, 12:07, because my hand needed something to do.
+  text: `The resolution passed at noon. I wrote the time in my notebook, 12:07, because my hand needed something to do.
 
 We lost the afternoon game by three. Garrity caught eight innings and Buck took him out for the ninth, and the crowd booed Buck for it, which Buck seemed to enjoy.
 
@@ -83,7 +83,7 @@ The lamp hummed. Out past the window the stadium lights were off and the river w
 Pike was the problem, not the knee. If I sold enough of my stake to the right people, I could buy Pike out of the building and keep every promise my father had made and some he hadn't.
 
 Or I could let Garrity go home at the end of the season, the way he'd always planned, and not ask him to stay one day longer on my account. What I wanted, more than either, was to hear my father say one more sentence.`,
-  textHot: `The resolution passed at noon, three votes to two. Ro said aye in the same voice she used to order lunch. Pike said thank you. Whitcomb looked at the table. I wrote the time in my notebook, 12:07, because my hand needed something to do.
+  textHot: `The resolution passed at noon. I wrote the time in my notebook, 12:07, because my hand needed something to do.
 
 We lost the afternoon game by three. Garrity caught eight innings and Buck took him out for the ninth, and the crowd booed Buck for it, which Buck seemed to enjoy.
 

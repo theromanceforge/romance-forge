@@ -36,7 +36,7 @@ Afterward he held court.
 
 ---
 
-Buck's office is cinder block painted cream with a desk and two chairs and a fridge, and after the game there were twenty-two men in it, plus me. They sat on the desk and the fridge and the floor. Rafa sat on top of a filing cabinet with his knees up. The clubhouse attendants stood in the doorway. Garrity leaned on the wall by the door with ice on his knee and his arms folded and didn't say anything.
+Buck's office is cinder block painted cream with a desk and two chairs and a fridge, and after the game there were twenty-six men in it, plus me. They sat on the desk and the fridge and the floor. Rafa sat on top of a filing cabinet with his knees up. The clubhouse attendants stood in the doorway. Garrity leaned on the wall by the door with ice on his knee and his arms folded and didn't say anything.
 
 Buck sat in his chair with his feet on the desk, still in his uniform.
 
@@ -121,7 +121,7 @@ Afterward he held court.
 
 ---
 
-Buck's office is cinder block painted cream with a desk and two chairs and a fridge, and after the game there were twenty-two men in it, plus me. They sat on the desk and the fridge and the floor. Rafa sat on top of a filing cabinet with his knees up. The clubhouse attendants stood in the doorway. Garrity leaned on the wall by the door with ice on his knee and his arms folded and didn't say anything.
+Buck's office is cinder block painted cream with a desk and two chairs and a fridge, and after the game there were twenty-six men in it, plus me. They sat on the desk and the fridge and the floor. Rafa sat on top of a filing cabinet with his knees up. The clubhouse attendants stood in the doorway. Garrity leaned on the wall by the door with ice on his knee and his arms folded and didn't say anything.
 
 Buck sat in his chair with his feet on the desk, still in his uniform.
 
