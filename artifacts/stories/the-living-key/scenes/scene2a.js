@@ -2,158 +2,136 @@ export default {
   id: "scene2a",
   layer: 2,
   title: "The Training Yard",
-  text: `The training yard at Ashmere smelled of scorched leather, blade oil, and the ozone that clung to stone after a failed braid. Dawn hadn't quite decided to arrive. Veil Sea fog still licked the lower steps. Along the cliff spine the ward-bells rang thin and wrong, aftershocks of the cracked outer song, copper notes that tasted like spent magic when the wind turned.
+  text: `The training yard smelled of wet chalk and the sharp, struck-flint smell a braid leaves when it fails. Dawn was still a gray smudge over the sea. Along the cliff, the alarm bells rang thin and off-key, still shaken from last night.
 
-Cassian Rook didn't wait for [player_name] to finish tying her practice wrap. He tossed her a blunt sparring rod the moment her boots crossed the chalk line. Then he came in hard enough that the first parry jarred her wrists to the bone.
+Cassian Rook didn't wait for [player_name] to finish tying her wrist wrap. He tossed her a blunt sparring rod the moment her boots crossed the chalk. Then he came in hard enough that the first parry jarred her to the elbow.
 
-He looked like overtime and old campaigns: dark hair damp with fog, instructor's coat open at the throat, gloves scorched at the fingertips. A thin scar cut the corner of his mouth when he almost smiled. Almost was the whole weather of him.
+"Again," he said. "You held a ward longer than anyone in ten years, then cracked the outer song like you were answering a knock. I need to know whether that was talent, accident or invitation."
 
-"Again," he said. "You held a decade's braid and then cracked the cliff's hymn like you were answering a knock. I need to know if that was talent, accident, or invitation."
+She set her feet. The cracked charm at her collarbone was warm against her skin, the stranger's note still humming inside it. Below the yard wall, Thorne's black mark still shone on the cliff face like ink that refused to dry.
 
-She set her feet. Salt wind lifted the loose end of her wrap. The cracked throat-charm warmed against her pulse, private and suddenly loud after last night's scream of bells. Isolde Vane had named her Warden-candidate on the terrace. Thorne's sigil still darkened the cliff face below like ink that refused to dry.
+On her way down, Maris Quill had caught her sleeve on the dormitory stair. "Don't let Rook turn you into a blade before you know who's holding it," Maris had whispered, and was gone before [player_name] could ask what she meant.
 
-Maris Quill had caught her sleeve in the corridor afterward. "Don't let Rook make you into a blade before you know who swings it," Maris had whispered. Then she'd vanished toward the dormitory stairs before [player_name] could ask what she'd heard in the Unmade whisper that week.
+Cassian's rod tapped her shoulder. "Stance wider. The dark past the sea doesn't care whether you look graceful. The border villages are already hearing it in the fog. Voices with no mouths. You promised me what the crack felt like. Tell me while you move."
 
-Cassian's rod tapped her shoulder. Correction, not kindness. "Stance wider. The Unmade doesn't care if you look graceful when it presses the wards. Calderyn's border villages are already hearing things in the fog. Voices without mouths. Hunger without a name. You felt the song crack. Tell me what it felt like, and don't tidy the answer for Isolde's ledger."
+They circled. Each clash of rods left a faint blue glow on the bruises rising along her forearms. Practice magic did that: it marked you where it landed, pretty and useless.
 
-[player_name] moved. They circled. Fog pearled on the chalk. Each clash of rods sent a faint blue glow across the bruises rising on her forearms, practice magic's leftover light, pretty and useless.
+She told him between breaths. The braid closing clean. Then the answer from underneath, a second note that slid in beside hers and knew the harmony. How it had felt like someone who knew her name.
 
-She talked between breaths. The braid holding clean. The sudden answer from somewhere that wasn't her. A frequency that felt almost familiar, as if the stone had been waiting for a harmony she'd never been taught.
+His jaw tightened on that last part. He pushed her back across two chalk rings and made her recover without losing her place in the story.
 
-Cassian's jaw tightened on familiar. He didn't explain. He pressed her back across two chalk rings and made her recover without losing the thread of her story.
+"Thorne left notes in the stone the year he walked out," he said at last, his voice flat. "Pieces of his own song, sung into the cliff so they'd stay. Isolde calls them leftovers. Bram Kestrel, the archivist, calls them hymns. I call them trouble with good manners."
 
-"Thorne left fingerprints in the stone the year he walked," Cassian said at last, his voice flat as a sealed file. "The Collegium calls them residual. Bram Kestrel calls them hymns. I call them trouble with good manners."
+He feinted high. She caught it late. The rod cracked her ribs hard enough to teach.
 
-He feinted high. She caught it late. The rod kissed her ribs hard enough to teach, and the warmth it left would bruise blue by noon.
+"Your job is to hold the cliff," he said. "Mine is to keep you alive long enough to fail or succeed on purpose."
 
-"Your job is to hold the cliff, Candidate," he said. "My job is to keep you alive long enough to fail or succeed on purpose. Attraction to drama is optional. Survival isn't."
+She tried a small push of ward-light in the middle of a strike. It fizzled, and the taste of copper flooded her mouth. He caught her wrist, gloved and firm, and turned the failed light down into the chalk, where it scorched a clean arc instead of her own palm.
 
-Heat crawled up her neck, and it wasn't only the sparring. He said attraction like a man laying a weapon on the table between them.
+"Talent with no one steering it burns the hand that casts it." His eyes were storm-colored and too awake. "Isolde will want your oath on record by sundown. The full Warden-candidate oath. Your blood on her page, your name in her ledger, and the school's right to spend you if the wards need spending."
 
-She reset, sweat already cooling in the salt wind. She tried a small ward-shove mid-strike. It fizzled, and copper flooded her mouth. Cassian caught her wrist, gloved and firm, and redirected the failed braid into the chalk. It scorched a clean arc there instead of in her bones. Somewhere above, a ward-bell stuttered and found its note again.
+"Spend me," [player_name] said.
 
-"See? Talent without a leash burns the hand that casts it." His eyes were storm-colored under the thinning fog. Sleep-bruised. Too sharp. "Isolde will want your oath on record by sundown. Full Warden-candidate binding: blood, name, and the Collegium's right to spend you if the wards need spending. She'll call it duty. I call it a contract written by people who sleep above the waterline and send candidates to bleed on the chalk."
+"That's the word in the second clause. They dress it up." He let go of her wrist. "There's a rumor older than this yard about something called a living key. A line of Wardens whose blood can sing the outer song shut, and who can be used up doing it. Nobody here will say whether it's true. Isolde's ledger acts as if it is."
 
-[player_name] pulled free. The throat-charm clicked against her collarbone. "And you? What do you call being assigned to me before the applause died?"
+"And you? What do you call being handed to me before the clapping stopped?"
 
-"Insurance." The half-smile arrived, brief and hard. "I nearly followed a man off a cliff once. The Collegium buried the inquiry. I stayed. That makes me useful for candidates who sound like him when they sing."
+"Insurance." The half-smile came and went. "I came close to following a man off a cliff once. The school buried the inquiry, and I stayed. That makes me useful for candidates who sound like him when they sing."
 
-He didn't say Thorne's name. He didn't need to. The sigil on the cliff was answer enough.
+He didn't say Thorne's name. The mark on the cliff said it for him.
 
-The question sat between them like fog that wouldn't burn off. Did Lord Vesper Thorne want the world rewritten honest, or eaten, or remade in a shape that still had room for mercy? Living keys. Burned candidates. Rumors Bram would only half-translate. Isolde's ledger columns, too neat for mercy. None of it settled.
+Two junior candidates lingered at the gate until one look from him scattered them. Gossip moved faster than ward-light here.
 
-A pair of junior candidates lingered at the gate until Cassian's look sent them scattering. Ashmere gossip moved faster than ward-light. [player_name] wiped sweat from her brow with the end of her wrap and tasted salt.
+"My braid answered him," she said, wiping salt from her lip with her wrap. "Does that mean I belong to his song? Is it possible the stone was simply lonely enough to take anyone?"
 
-"If my braid answered him," she said carefully, "does that mean I belong to his song? Or was the stone lonely enough to take any mouth?"
+He rolled his shoulders. Under his open collar she saw an old blue bruise at his collarbone, someone else's lesson.
 
-Cassian didn't answer at once. He rolled his shoulders, and she saw an old blue bruise at his collarbone, the leftover of someone else's lesson.
+"It means you ask questions Isolde doesn't like," he said. "Ask them where her ledger can't hear."
 
-"It means you ask better questions than Isolde likes," he said. "Keep asking them where the ledger can't hear. And keep your feet under you when I hit."
+They drilled until her shoulders burned. He made her hold a single thread of light while she parried, then drop it clean without scorching herself. Once, resetting her stance, his gloved knuckles brushed the charm at her collarbone. Neither of them moved. He stepped back first.
 
-They drilled until her shoulders burned and the ward-bells settled into a low, uneasy toll. He corrected her grip, her breath, the angle of her elbow when she braided mid-motion. He made her hold a ward-thread while parrying, then drop it clean without scorching her palms.
+A runner appeared at the gate with Isolde's seal on a folded slip. Cassian waved him off.
 
-Once his gloved knuckles brushed the charm at her throat by accident. Both of them went still for half a second that felt longer than the public trial. He stepped back first. Blade oil and scorched leather stayed in the air where he'd been.
+"Not yet," he told the runner. Then to her: "Maris Quill is telling the lower halls she heard a voice in the fog. Warm wine over broken glass, she says. That's how people who knew Thorne describe him. A frightened second-year candidate shouldn't know that."
 
-A runner appeared at the yard gate with Isolde's seal on a slip of parchment. Cassian waved him off with a glance.
+He tossed her a water skin and watched her drink.
 
-"Not yet," he told the empty gate. Then, to [player_name]: "Maris Quill is telling stories in the lower halls. Something about hearing a voice in the Unmade press. Warm wine over broken glass. If that voice is Thorne's, we have a leak in more than stone. If it's fear wearing his shape, we still have a problem. Fear that accurate usually has a teacher."
+"Isolde's chamber is three flights up," he said. "Ink, blood, a ledger that doesn't erase. The cliff stairs run down to the sea, and they're empty at this hour. I'd like an hour with you there before she writes your future down. A real spar. Nobody watching."
 
-He tossed her a water skin and watched her drink. "You can take Isolde's full oath and let the Collegium put your name in the martyr column before the fog lifts. Or you can walk the cliff stairs with me for a private spar, before the Headmistress finishes writing your future in ink that doesn't erase. Your call. The yard already knows which bruises are mine."
+Fog thinned toward a copper dawn. Below, the sea breathed against the rock.
 
-He walked her through one more sequence while the fog still clung. Braid on the inhale, strike on the hold, release on the exhale, so the Unmade couldn't ride an empty lung. Her arms shook. He didn't soften the drill. But he named what she did right, precise and almost reluctant, as if kindness were a currency he spent carefully.
+She felt both pulls in her sore wrists. Up was the oath, where the school would finally say what it wanted from her, and she would have to answer out loud.
 
-"Your song is loud," he said, resetting her elbow with two fingers. "Loud is useful on a cliff. Loud also draws sovereigns and Headmistresses alike. Learn when to mute."
+Down were the rain and the stairs and this man. He had just admitted he once came close to becoming Thorne's echo. Now he was looking at her as if teaching her not to fall was the last thing he wanted to get right.
 
-She tasted copper on the next braid, and the throat-charm answered with a private thrum. He pretended not to notice. She pretended the thrum was only magic.
+The runner had stopped at the top of the yard steps. He hadn't gone far. Cassian held out his hand for her sparring rod, and she found she didn't want to give it back.`,
+  textHot: `The yard smelled of wet chalk and the struck-flint bite a failed braid leaves behind. Dawn was a gray smudge over the sea. The alarm bells along the cliff still rang thin and off-key.
 
-Between rounds he spoke of Calderyn in clipped pieces. Farmlands failing where the ward thinned. Aurora-glass markets still pretending peace. Border prefects sending reports that read like prayers from people who'd stopped believing.
+Cassian Rook tossed her a sparring rod before she'd finished tying her wrist wrap. He came in so hard the first parry rang up to her elbow and lit every nerve in her arm.
 
-"Isolde will tell you the Collegium is the only wall," he said. "Bram will tell you walls have prices. I'll tell you both are true, and neither will keep you warm if you die pretty on the chalk." He tossed her the rod again. "One more. Then you choose."
+"Again," he said. "You held a ward longer than anyone in ten years, then cracked the outer song like you were answering a knock. Talent, accident or invitation. I need to know which."
 
-Fog thinned toward a copper dawn. Light from the waking bells striped the chalk. Below, the Veil Sea breathed against the cliff, and Thorne's mark waited like a question: monster, revolutionary, or the worse mercy of both.
+She set her feet. Her pulse was already up. The cracked charm at her collarbone sat warm on its cord, the stranger's note still humming in it like a second heartbeat.
 
-[player_name] felt the choice in her sore wrists. The oath and the ledger, under Collegium eyes. Or the rain and the stairs and a handler who admitted he had nearly become the Dark Sovereign's echo. He looked at her now as if teaching her power without repeating his own fall was the only redemption he had left.
+On the stair, Maris Quill had caught her sleeve. "Don't let Rook turn you into a blade before you know who's holding it," Maris had whispered. Then she was gone.
 
-The cracked ward-song pressed at the stone. She had to choose before Isolde's messenger found the courage to come back.`,
-  textHot: `The training yard hit [player_name]'s body before her mind caught up. Scorched leather, blade oil, ozone clinging to wet chalk. Salt wind off the Veil Sea slid under her practice wrap like a hand that hadn't asked permission.
+Cassian's rod tapped her shoulder, light, deliberate. "Wider. The dark past the sea doesn't care if you're graceful. You promised me what the crack felt like. Tell me while you move."
 
-The ward-bells along Ashmere's cliff spine rang thin and wrong, aftershocks of the cracked outer song. Each copper note hummed against the charm at her throat until her pulse felt shared with the stone. It was a little too loud between her legs.
+They circled. Every clash left a faint blue glow on her forearms, practice magic marking where it landed. She felt each mark as heat that stayed.
 
-Cassian Rook didn't wait. He put a blunt rod in her hands and came in close enough that the fog-damp heat off his coat reached her mouth. Sleep bruised under his eyes. His instructor's coat hung open at a throat she shouldn't have been watching. His gloves were scorched at the fingertips.
+She told him between breaths. The braid closing clean. The second note sliding in under hers like it knew the harmony. How it had felt like someone who knew her name.
 
-When he almost smiled, the scar at the corner of his mouth made charm look like a cut you wanted to put your tongue to. He was already under her skin, a fuse lit at both ends.
+His jaw locked on that. He drove her back across two chalk rings, and she felt the push of him in her thighs, her hips, the burn of keeping her feet.
 
-"Again," he said. His voice lived behind her sternum. "You cracked the cliff's hymn answering something. I need to know if your body invited it."
+"Thorne left notes in the stone the year he walked out," he said. "Pieces of his own song, sung into the cliff to stay. Bram, the archivist, calls them hymns. I call them trouble with good manners."
 
-They circled. Every parry jarred up her arms into her shoulders. Every near-miss of his rod left a ghost of impact that bloomed warm under her wrap. Blue practice-light glowed in the bruises rising on her forearms, intimate as a fingerprint left on purpose.
+He feinted high. She caught it late, and the rod cracked her ribs. The sting spread warm under her shirt.
 
-She told him about the braid, and the answer that wasn't hers. She told him about the frequency that had shivered through her ribs and lower when the song cracked. Talking while he watched her mouth felt like undressing a secret in a yard full of witnesses.
+She tried a push of ward-light mid-strike. It fizzled. Copper flooded her mouth. He caught her wrist, gloved and firm, his chest suddenly close behind her shoulder, and turned the dying light down into the chalk. She felt his breath on her ear before she heard it.
 
-Cassian's jaw flexed. "Thorne left fingerprints in the stone," he said, flat as a sealed file.
+"Talent no one steers burns the hand that casts it." He didn't let go yet. "Isolde wants your oath by sundown. Blood on her page. Your name in her ledger. The school's right to spend you if the wards need spending."
 
-He feinted. She was late. The rod kissed her ribs with a bright shock that made her gasp, and heat gathered low, and it wasn't from the pain. Sweat slid between her breasts. She hated how alive the hit made her.
+"Spend me," she said.
 
-"Your job is the cliff," he said. "Mine is keeping you breathing. Want is optional. It's also loud when you look at me like that."
+"That's the word they dress up." His thumb pressed once at the inside of her wrist, over the pulse. "There's an old rumor about a living key. A line of Wardens whose blood can sing the outer song shut, and who get used up doing it. Nobody here says if it's true. Isolde's ledger acts like it is."
 
-He said want like he could taste hers on the salt wind. She reset and tried a ward-shove mid-strike. Ozone flared hot in her sinuses, copper flooded her tongue, and the shove fizzled.
+He released her. Her wrist felt colder for it. She flexed her fingers and could still feel the print of his thumb, a small warm coin over her pulse that would not fade.
 
-Cassian caught her wrist in warm leather and redirected the braid into the chalk. The motion pressed his chest nearly to hers. They shared a breath of blade oil and rain. The failed magic scorched a clean arc. His thumb rested a fraction too long against the inside of her wrist, where her pulse hammered toward his hand.
+"And you?" she said. "What are you, handed to me before the clapping stopped?"
 
-"Talent without a leash burns the hand that casts it." His eyes were storm-colored, close enough that she could have counted the sleep-bruises if she hadn't been busy not leaning. "Isolde wants your oath by sundown. Blood, name, and the Collegium's right to spend you when the wards go thin. She'll call it duty. I call it a contract written by people who never bruise on this chalk."
+"Insurance." The half-smile came and went. "I came close to following a man off a cliff once. The school buried the inquiry, and I stayed."
 
-[player_name] pulled free and felt the loss of his grip like a thread pulled low in her belly. The throat-charm clicked against her collarbone, its cracked edge hot as a mouth. "What do you call being assigned to me before the applause died?"
+He didn't say Thorne. The mark on the cliff did.
 
-"Insurance." The half-smile landed full this time. "I nearly followed a man off a cliff once. Buried inquiry. I stayed. That makes me the right kind of ruined to handle a candidate who sings like him."
+"My braid answered him," she said. "Does that make me his?"
 
-He didn't need Thorne's name. The wet-black sigil on the cliff said it. The questions sat thick as fog between their bodies. Living keys. Burned candidates. Whether the Dark Sovereign wanted honesty or hunger or a rewritten world with mercy still in it.
+He studied her face. Under his open collar she saw an old blue bruise on his skin, and wanted, absurdly, to touch it.
 
-Cassian's gaze dropped once, to the charm, her mouth, the rise of her breath under the wrap. It came back up like a man choosing not to take something he'd already mapped.
+"It makes you someone who asks better questions than Isolde likes."
 
-Junior candidates hovered at the gate until one look from him scattered them. Gossip at Ashmere had teeth. [player_name] wiped sweat with the end of her wrap and tasted salt on her lip. His eyes flicked there and away.
+They drilled until her shoulders shook and sweat ran down her spine. He made her hold one thread of light while she parried, then drop it clean. When her stance slipped he stopped and lifted his hand, not touching.
 
-"If my braid answered him," she said, her voice rough, "do I belong to his song? Or was the stone lonely enough to take any mouth?"
+"Can I fix your hips?"
 
-Cassian rolled his shoulders. A faint old bruise showed blue at his collarbone, someone else's lesson. She wanted, absurdly, to put her mouth there.
+"Yes."
 
-"It means you ask questions Isolde would bind shut," he said, softer. "Ask them where the ledger can't hear. And keep your feet under you when I put my hands on you to correct it." The last words landed hotter than instruction.
+His gloved hands settled on her hip bones and turned her a quarter inch. The heat of his palms came through the cloth. She felt it all the way down her legs. His knuckles brushed the charm at her collarbone as he stepped away, and the note inside it jumped. Neither of them moved. He stepped back first, and she could hear his breathing.
 
-They drilled until her thighs burned and the wrap stuck to the sweat between her shoulder blades. He corrected her grip with his fingers over hers on the rod. She felt his calluses even through the leather. He corrected her breath by standing behind her with a gloved palm flat on her ribs.
+A runner appeared at the gate with Isolde's seal. Cassian waved him off without looking.
 
-"In. Hold. Out," he said. "The Unmade presses on the exhale if you give it the opening."
+"Maris is telling the lower halls she heard a voice in the fog," he said, low. "Warm wine over broken glass. That's how people who knew Thorne describe him. A frightened second-year candidate shouldn't know that."
 
-The palm didn't linger as long as her body wanted. When it left, the absence ached.
+He handed her the water skin. Their fingers overlapped on the leather for one second too long.
 
-His knuckles brushed the charm at her throat by accident. The near-touch traveled down her spine and settled heavy between her legs, a pulse of want she couldn't braid away. Both of them went still. Fog pearled on his lashes. She could have tipped her head and found his mouth.
+"Isolde's chamber is three flights up," he said. "Ink, blood, a ledger that doesn't erase. The cliff stairs run down to the sea, empty at this hour. I want an hour with you there before she writes you down. A real spar. Nobody watching."
 
-He stepped back first. The air where he'd been smelled of scorched leather and the kind of restraint that made wanting worse.
+Her body answered before she did. Something tightened low in her belly, and heat climbed her chest.
 
-A runner with Isolde's seal hesitated at the gate. Cassian's glance sent him away without a word. He tossed [player_name] the water skin. She drank, and a drop slid down her chin to the hollow of her throat. His eyes tracked it, then deliberately didn't.
+Up the stairs was the oath, where the school would finally say aloud what it wanted from her. Down was wet stone and fog and this man. He had once come close to becoming Thorne's echo. Now he looked at her like teaching her not to fall was the last thing he meant to get right.
 
-"Maris Quill is telling stories," he said, rougher now. "A voice in the Unmade press. Warm wine over broken glass. Thorne, or fear wearing his mouth. Either way, a leak."
-
-He took the skin back. He'd peeled off a glove to drink, and their bare fingers touched at the neck of it. The brush was brief and clean and filthy anyway, a spark that went straight to the bruises he'd put on her.
-
-"Take Isolde's full oath," he said, "and let them write you into the martyr column while I watch and pretend my hands are only instructional. Or walk the cliff stairs with me for a private spar before she finishes owning your name. Closer. Fewer witnesses."
-
-He walked her through one last sequence with his chest at her back and his gloved hand spanning her ribs. Braid on the inhale, strike on the hold, release on the exhale. The rhythm started to feel like something bodies did in darker rooms than yards. Her arms shook. Her thighs did worse.
-
-He named what she did right in a voice low enough to feel. His reluctant kindness made her want to earn another scrap of it with her mouth.
-
-"Your song is loud," he murmured at her ear, his breath ghosting the shell of it. "Loud draws sovereigns. Loud draws Isolde. Learn when to mute, before someone else puts a hand on your volume."
-
-The throat-charm thrummed against her pulse as if it agreed. He stepped away. His absence was a bruise of its own.
-
-Between rounds he spoke of Calderyn while she caught her breath. Failing farms, aurora-glass markets, border reports like broken prayers. Every practical sentence somehow landed on her skin.
-
-"Isolde says wall. Bram says price. I say neither keeps you warm if you die pretty on my chalk." He put the rod back in her hands, and their fingers brushed, and heat jumped. "One more. Then you choose where this goes. Oath or stairs. I won't pretend I don't feel the yard getting smaller around us."
-
-The ward-bells tolled low. Copper light striped the chalk. Below, the Veil Sea breathed, and Thorne's mark waited in its wet ink. [player_name]'s pulse beat against the cracked charm and against the memory of his palm at her ribs.
-
-The oath and the ledger, under his eyes. Or rain on the cliff stairs, where a private spar meant his body correcting hers with no railing of students to keep them decent.
-
-Cassian waited, rod loose in one hand, gloves dark. Whichever way she went, her bruises would remember him first.`,
+The runner waited at the top of the yard steps, watching them. Cassian didn't step away, and the bruise on her ribs throbbed in time with the want to close the space herself.`,
   choices: [
-    { id: "scene3a", text: "Take Isolde's full Warden oath", textHot: "Swear Isolde's full Warden oath under his eyes" },
-    { id: "scene3b", text: "Private spar on the cliff stairs", textHot: "Private spar on the cliff stairs — closer" }
+    { id: "scene3a", text: "Climb to Isolde's chamber and take the full Warden oath", textHot: "Climb to Isolde's chamber and swear the oath under his eyes" },
+    { id: "scene3b", text: "Take the cliff stairs with Cassian for a private spar", textHot: "Take the cliff stairs with Cassian, closer than a spar" }
   ]
 };

@@ -2,36 +2,178 @@ export default {
   id: "scene4h",
   layer: 4,
   title: "The Chalk Circle",
-  text: `The interrogation circle in the lower ready-room was only chalk and four stools, but Ashmere made circles into verdicts. Maris Quill sat clam-shut, her lips white, her eyes on the floor where rain had tracked in from Cassian's boots. The copper bells thudded faintly above. Ozone from a freshly failed practice braid still hung in the corners. [player_name]'s cracked charm ticked like a nervous second heart.
+  text: `The porter brought Maris down at the second bell.
 
-Cassian Rook didn't raise his voice. He never needed to. He leaned in with his scorched-leather gloves planted on his knees, all his charm turned into pressure.
+[player_name] was already in the ready-room, standing against the back wall because she couldn't make herself sit. It was a low stone room under the training yard, with one high window and a drain in the floor. In the middle of the floor someone had drawn a circle in white chalk, wide enough for four stools. Cassian had explained it on the way down. It was a questioning circle. Anything said inside it went on the record, and the chalk was sung to remember who had sat there and what they'd said. Old circles showed under the new one, gray ghosts of other questionings. The floor looked like a page written over and over.
 
-"You heard something before the mark bloomed," he said. "You went pale in the dining hall when the bells screamed. You aren't protecting a friend by swallowing glass, Quill. You're choosing which throat Isolde cuts first when she decides rumor is evidence."
+Maris came in barefoot in her nightshirt and a borrowed coat, with the porter's hand on her elbow. She was twenty-three, two years into her candidacy. Her face was blotched and swollen and her feet were blue with cold. She saw the circle and stopped.
 
-Maris said nothing. Not defiance. Terror shaped like silence. It made every absence in the room louder.
+"Sit," Cassian said. His voice was flat, though not unkind.
 
-Cassian glanced at [player_name]. "I can lean harder. Legal hard. Collegium hard. The kind that leaves marks on careers, if not skin. Or you walk her out, and I lose the thread. Maybe we lose a week we don't have, while Calderyn's outer song keeps thinning."
+The porter left. Maris stepped over the chalk line as if it might burn her and sat on the nearest stool. Cassian took the one facing her, so close their knees nearly touched. He pulled off his gloves and laid them on his knee, one on top of the other.
 
-"She's not the enemy," [player_name] said.
+[player_name] stayed where she was, at the back, one foot on the outer edge of the chalk.
 
-"Neither is hesitation," Cassian answered, softer. There was an old warning under the softness. "I hesitated at a border once. People didn't get to be complicated afterward. Soft isn't the same as safe."
+"Is she staying?" Maris asked, without looking round.
 
-The ready-room smelled of wet wool and fear. [player_name] wanted his competence, and hated its shape when he aimed it at Maris. She wanted to be the shield. She wanted to be the woman he trusted to let him work.
+"She's your friend," Cassian said. "I thought you'd want her here."
 
-She could become the hard shield. Stand between his lean and Maris's silence, take the pressure, and broker scraps. Or she could walk out of the circle entirely and force him to chase the war and her both.
+Maris said nothing to that, but her shoulders came down a fraction, and [player_name] couldn't tell if it was relief or giving up.
 
-Maris's knuckles whitened. Cassian waited, blade-patient. Salt wind found the door seam. [player_name] felt Ashmere hold its breath, waiting to learn what kind of Warden she meant to become.`,
-  textHot: `A chalk circle. Four stools. Maris, clam-shut. Cassian leaned in with his scorched-leather gloves on his knees, his scarred mouth soft and his pressure absolute.
+"You've been telling the lower halls you heard a voice," Cassian said. "Warm wine over broken glass."
 
-[player_name] hated how his competence made her cunt throb while her ethics flinched. She wanted that voice aimed at her, in a locked room, for different reasons. Watching it aimed at Maris felt like arousal crossed with nausea.
+Maris looked at the floor.
 
-"I can lean harder," he told [player_name]. His eyes flicked to her mouth, then the charm at her throat, then Maris. "Or you walk her out, and I lose the thread." Under it lay the old cost: a border, a hesitation, people who paid. Soft wasn't safe.
+"That's how people who knew Vesper Thorne describe his voice. I knew him. It's a good description. Where did you hear it?"
 
-[player_name]'s thighs pressed together. Her nipples were tight under her shirt from adrenaline and unwanted heat.
+Nothing.
 
-She could become the hard shield. Stand in his lean, broker, stay close enough to smell blade oil while she protected Maris. Or walk out, and make him chase both the war and her. Ashmere's bells waited on her answer.`,
+"Candidate Quill. You were found on the windward battlement at second bell in your nightshirt. You'd been there for hours. Why?"
+
+Maris's lips pressed together until they went white.
+
+Cassian leaned forward, elbows on his knees. His voice dropped. It got gentler, and somehow worse. "I'm going to tell you how this goes. Right now it's me. Tomorrow, if you don't talk to me, it's the Headmistress's clerk with a ledger. The clerk doesn't care whether you're frightened. The clerk writes down what you say and what you don't, and the not-saying goes in the ledger too. I'm the soft version. I'm trying to be."
+
+Maris's hands were shaking in her lap.
+
+"Has someone been talking to you at night?"
+
+A tiny flinch.
+
+"Through the wall? Through the grate?"
+
+Maris's breathing went fast and shallow.
+
+"Have you written to anyone? Have you received anything? Letters, notes, anything with a seal?"
+
+"No," Maris whispered.
+
+"No you haven't, or no you won't say?"
+
+Maris started to cry, silently, tears running straight down without her face moving at all.
+
+[player_name]'s hands were in fists. She had brought Maris into this room as surely as Cassian had. She'd stood on the landing and let him do it, because he was good at this and she'd wanted to watch him be good at it. Now she was watching, and she hated every second.
+
+Cassian didn't stop. He sat back a little to give Maris room and kept going, quieter, steadier, patient as water on stone.
+
+"I know you're scared. I'd be scared too. But whatever's talking to you isn't your friend. I've heard that voice say kind things before, and I've seen what it does with people who believe it. A village. A whole village, on the coast. They heard the same voice you're hearing. It told them they were tired, and that it knew a quiet place. Do you understand what I'm telling you?"
+
+Maris looked up at him for the first time. Her eyes were huge.
+
+"It said that," she said. "A quiet place."
+
+Cassian stopped moving.
+
+"Where?"
+
+Maris's mouth opened. Then she looked past him, at [player_name] by the wall, and her face closed like a shutter coming down.
+
+"I don't know," she said. "I don't remember."
+
+Cassian let out a long breath through his nose. He looked over his shoulder at [player_name], and for a moment she saw something raw in his face, frustration and fear tangled together.
+
+"She'll talk to you," he said quietly. "Not to me. Come here. Sit by her. I'll ask, she'll look at you, and you tell her it's safe."
+
+"Is it?"
+
+He didn't answer that.
+
+Maris was looking at her too, red-eyed, pleading, though for what [player_name] couldn't tell. To be saved, or to be left alone.
+
+The chalk under [player_name]'s boot was cold and slightly gritty. The old circles underneath it seemed to pull at her foot. So many people had sat on these stools and said whatever got them out of this room.
+
+She could feel the circle wanting her in it. Inside, beside Maris, she'd be a wall between her friend and Cassian's patience. Her voice would go on the record with theirs.
+
+Her other foot, still on the plain stone outside the line, wanted to step back off the chalk. She wanted to refuse to stand in this room one minute longer while her friend cried.
+
+Cassian waited, his gloves on his knee, his eyes on her.`,
+  textHot: `The porter brought Maris down at the second bell.
+
+[player_name] was already in the ready-room, her back pressed to the cold wall because her legs wouldn't let her sit. Her palm still burned where Cassian had held it on the landing. It was a low stone room under the training yard, with one high window and a drain in the floor. In the middle of the floor someone had drawn a circle in white chalk, wide enough for four stools. Cassian had explained it on the way down. It was a questioning circle. Anything said inside it went on the record, and the chalk was sung to remember who had sat there and what they'd said. Old circles showed under the new one, gray ghosts of other questionings. The floor looked like a page written over and over.
+
+Maris came in barefoot in her nightshirt and a borrowed coat, with the porter's hand on her elbow. She was twenty-three, two years into her candidacy. Her face was blotched and swollen and her feet were blue with cold. She saw the circle and stopped.
+
+"Sit," Cassian said. His voice was flat, though not unkind.
+
+The porter left. Maris stepped over the chalk line as if it might burn her and sat on the nearest stool. Cassian took the one facing her, so close their knees nearly touched. He pulled off his gloves and laid them on his knee, one on top of the other. [player_name] watched his ungloved hands, the same hands that had closed around hers an hour ago. Something in her belly turned over, warm and uneasy.
+
+[player_name] stayed where she was, at the back, one foot on the outer edge of the chalk.
+
+"Is she staying?" Maris asked, without looking round.
+
+"She's your friend," Cassian said. "I thought you'd want her here."
+
+Maris said nothing to that, but her shoulders came down a fraction, and [player_name] couldn't tell if it was relief or giving up.
+
+"You've been telling the lower halls you heard a voice," Cassian said. "Warm wine over broken glass."
+
+Maris looked at the floor.
+
+"That's how people who knew Vesper Thorne describe his voice. I knew him. It's a good description. Where did you hear it?"
+
+Nothing.
+
+"Candidate Quill. You were found on the windward battlement at second bell in your nightshirt. You'd been there for hours. Why?"
+
+Maris's lips pressed together until they went white.
+
+Cassian leaned forward, elbows on his knees. His voice dropped. It got gentler, and somehow worse. [player_name] knew that voice. He'd used it on her in the fog, low and close. Her skin remembered it now and prickled with a heat she was ashamed of in this room. "I'm going to tell you how this goes. Right now it's me. Tomorrow, if you don't talk to me, it's the Headmistress's clerk with a ledger. The clerk doesn't care whether you're frightened. The clerk writes down what you say and what you don't, and the not-saying goes in the ledger too. I'm the soft version. I'm trying to be."
+
+Maris's hands were shaking in her lap.
+
+"Has someone been talking to you at night?"
+
+A tiny flinch.
+
+"Through the wall? Through the grate?"
+
+Maris's breathing went fast and shallow.
+
+"Have you written to anyone? Have you received anything? Letters, notes, anything with a seal?"
+
+"No," Maris whispered.
+
+"No you haven't, or no you won't say?"
+
+Maris started to cry, silently, tears running straight down without her face moving at all.
+
+[player_name]'s hands were fists, nails biting her palms. She had brought Maris into this room as surely as he had. She'd stood on the landing with her body leaning into his heat and let him do it. He was good at this, and she'd wanted to watch him be good at it. Now she was watching, and her stomach was sour with it. The warmth he'd left in her hand felt like something she'd been paid.
+
+Cassian didn't stop. He sat back a little to give Maris room and kept going, quieter, steadier, patient as water on stone.
+
+"I know you're scared. I'd be scared too. But whatever's talking to you isn't your friend. I've heard that voice say kind things before, and I've seen what it does with people who believe it. A village. A whole village, on the coast. They heard the same voice you're hearing. It told them they were tired, and that it knew a quiet place. Do you understand what I'm telling you?"
+
+Maris looked up at him for the first time. Her eyes were huge.
+
+"It said that," she said. "A quiet place."
+
+Cassian stopped moving.
+
+"Where?"
+
+Maris's mouth opened. Then she looked past him, at [player_name] by the wall, and her face closed like a shutter coming down.
+
+"I don't know," she said. "I don't remember."
+
+Cassian let out a long breath through his nose. He looked over his shoulder at [player_name], and for a moment she saw something raw in his face, frustration and fear tangled together. Her body answered it before she could stop it. Her chest went tight, and her feet wanted to cross the room to him, and she hated that too.
+
+"She'll talk to you," he said quietly. "Not to me. Come here. Sit by her. I'll ask, she'll look at you, and you tell her it's safe."
+
+"Is it?"
+
+He didn't answer that.
+
+Maris was looking at her too, red-eyed, pleading, though for what [player_name] couldn't tell. To be saved, or to be left alone.
+
+Her pulse was loud in her ears. The chalk under her boot was cold and slightly gritty. The old circles underneath it seemed to pull at her foot. So many people had sat on these stools and said whatever got them out of this room.
+
+She could feel the circle wanting her in it. Inside, beside Maris, she'd be a wall between her friend and Cassian's patience. Her voice would go on the record with theirs.
+
+Her other foot, still on the plain stone outside the line, wanted to step back off the chalk. She wanted to refuse to stand in this room one minute longer while her friend cried.
+
+Cassian waited, his gloves on his knee, his eyes on her. She felt the look on her skin, the same weight it had on the landing, and this time it didn't feel like heat. It felt like being asked to hold something heavy.`,
   choices: [
-    { id: "scene5o", text: "Cassian leans hard — she becomes the hard shield for Maris", textHot: "Become the hard shield — stay in his pressure while you protect her" },
-    { id: "scene5p", text: "Cassian leans hard — she walks out of the interrogation circle", textHot: "Walk out of the circle — make him chase war and you both" }
+    { id: "scene5o", text: "Step into the circle and stand between Maris and Cassian", textHot: "Step into the circle and take his pressure yourself" },
+    { id: "scene5p", text: "Step out of the circle and refuse to watch", textHot: "Step out of the circle and make him follow you" }
   ]
 };

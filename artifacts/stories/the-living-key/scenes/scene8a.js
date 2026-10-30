@@ -2,82 +2,124 @@ export default {
   id: "scene8a",
   layer: 8,
   title: "The Chain in Daylight",
-  text: `The Assembly Hall of Ashmere Collegium didn't forgive soft voices. Copper ward-bells hung in a ring above the gallery, like a crown that had learned to listen for fracture. Salt wind from the Veil Sea pressed the high leaded glass. Ozone from a hundred practice braids clung to the stone ribs.
+  text: `The masters met in the great hall at dusk, all forty of them at the high table. The book of the first sealing lay open in front of the Headmistress's chair.
 
-[player_name] stood on the speaking dais with the untitled ledger open in her hands. Cassian Rook stood a half-step behind her left shoulder, in scorched leather and blade oil, his mouth set like a blade.
+The hall had been cleared of benches except for three rows at the front. Wardens stood along the walls. The fires were lit at both ends, and the founders' window behind the high table had gone dark blue with the evening. The figure painted in it, a woman with her mouth open in song and a sea curling at her feet, seemed to be singing into the night.
 
-Isolde Vane occupied the Headmistress's balcony as if the air itself had been invoiced. Maris Quill sat among the candidate rows, pale with fear for her friend. Archivist Bram Kestrel watched from the shelf-side door like a man who had already half-translated what the room was about to choke on. Lord Vesper Thorne wasn't present. His absence was a temperature.
+[player_name] stood in front of the table, where witnesses stood. Cassian was a step behind her and to the left, in his watch coat, where an officer stood beside a candidate. Bram Kestrel sat at the end of the front row with a stack of his own ledgers on his knees, in case anyone asked him to swear to anything.
 
-"The living-key chain," [player_name] said, and the copper bells tasted the words. "Not a hymn fragment. Not dining-hall rumor. The century-wall's singers, listed as the Collegium listed them when it still pretended the wards were purely noble."
+Isolde did not sit. She stood behind her chair with one hand on its back.
 
-A murmur ran the gallery like salt through a wound. Isolde's smile thinned. Cassian didn't move.
+"This book," she said, "has been in the Headmistress's desk for a hundred years, and no master has read it in forty. It belongs to the school. It is the record of every living key Ashmere has found, from the first sealing to the last." She looked along the table. "The candidate before you asked that it be read in full, to all of you, and that she read it herself. I've agreed."
 
-[player_name] read. Names. Cliff-cant notations. Frequencies that answered stone without belonging to a house. Dates that made a century of mercy smell like carefully dried blood-magic. Her cracked charm warmed at her throat for certain singers and stayed cool through others. Pattern without verdict. The genealogy, blank two names short of the present, still refused to write her.
+A murmur went down the table. Old Master Pellam cupped a hand behind his ear.
 
-She didn't invent confirmation. She named the chain, and let Ashmere hear its own buried teeth.
+Isolde turned the book round and pushed it across the wood.
 
-"Still short of my name," she said aloud when she reached the blank. Honesty was the only currency that kept her throat hers. "My song recognizes. It doesn't confirm. The living-key sacrifice is still a shape without clean edges. The Unmade still presses without a tidy map of what closing it costs. Anyone who tells you otherwise is selling martyrdom as duty."
+[player_name] stepped up and set her hands flat on the table below it, steadying them. The leather was soft and cold. She found the first page and began.
 
-Cassian's murmur found her temple, for her alone. "Good. Keep saying that. Public naming forces hands. It doesn't finish you into a seal."
+"Hesper Lane," she read. "A fisher's widow from the coast below the school. Found singing on the rocks in the first bad winter. That was when the dark first came in from past the sea, and the founders had nothing to hold it with. She sang the first sealing at the open water, at low tide, with the founders round her and no wall yet built. The sealing held." She turned the page. "*She did not speak again. Her voice went into the rock, all of it, and stayed there. She lived thirty years after in the founders' house and wrote her answers on a slate.*"
 
-Isolde rose with copper-voiced patience. "The candidate has chosen theater. Very well. Theater has consequences. The Collegium will now decide whether recognition without confirmation is enough to bind. Or whether recognition is only the first syllable of a louder war."
+The hall was very quiet.
 
-The hall inhaled. The ledger's chain sat in daylight, across every polite fiction Ashmere had funded for a century.
+She hadn't known that. Nobody had told her that. She read it again silently and felt the cold go down her arms.
 
-Maris's hand found the edge of her bench. Bram's door stayed open. Cassian's glove brushed [player_name]'s wrist, brief and deliberate. A claim on the person, not the key. Heat leapt.
+"Maren Lane," she went on. "Hesper's daughter. Sang the north ward in a bad winter and lived to be old." Then the line going quiet. Then a cousin found late. Then a woman from the harbor town of Sallow, Ada Marrow. She was found at thirty singing to the boats, nine winters on the outer ward, home in the tenth to marry. *Her line not followed.*
 
-Binding meant walking into Isolde's architecture with her eyes open, and Cassian as her witness. Broadcast meant forcing the maps, the prefect whispers, and the living-key language into every loud mouth, until Ashmere couldn't pretend the wards were purely noble. It also meant Thorne's unfinished myth would rent more corridor space once the truth got loud.
+She heard her own voice go thin on *Sallow*. She kept going.
 
-Neither settled whether Thorne was monster, revolutionary, or both. Neither finished the sacrifice into clean martyrdom.
+Name after name. A dozen of them over eighty years. Some had sung the wall in great storms and been thanked. Some had refused the cliff and been let go. Two had been lost at sea. One had been sent to a school in the south and never written back. She read them all, every date, every few words the keepers of the book had thought them worth.
 
-"You've named the chain," Isolde said. "Now decide what comes next, before Calderyn's thinning song decides for you."
+Last of all, Vesper Thorne: found at twenty, the north ward at twenty-three, and then a single word. *Turned.* "That's all it says," she said, looking up. "One word. Nobody wrote down what happened in the tower. Nobody wrote down who was on the cliff."
 
-Cassian's thumb found her pulse once more. "Binding, with me at your back. Or broadcast, until the Collegium can't bury this again. I walk either. I don't walk a third way, where you become only ink."
+Down the table, nobody met her eyes. Except Isolde, who met them steadily.
 
-She thought of the dual-consent bowls in Isolde's office. Of Cassian's sealed drawer. Of the civilians eaten by an early breach he still wouldn't narrate in full. This naming had earned the chain its daylight. It hadn't earned the full sacrifice map. She held that line with her whole body.
+"There's one more page," Isolde said. "Loose. In my hand. Read that too."
 
-"Eyes open," she said to the hall, to Isolde, to Cassian, to the bells. "I named the chain. I won't invent belonging where the ink stops. I'll decide whether I walk into binding as a person with him behind me. Or whether I make every corridor learn what quieted meant when the Collegium still pretended mercy."
+[player_name] found it, tucked inside the back cover, and unfolded it, and read it to the hall.
 
-The gallery's murmur sharpened. Isolde filed the sentence like interest.
+Four lines in Isolde's neat, hard hand. A candidate from a harbor town. A stone that answered. A mother's side that nobody knew. An order to find out before the measure rang. She lowered it. "That's me. My name is [player_name]. I'm twenty-five. I come from Sallow. My mother mends nets on the harbor wall there. And the founders' stone answered me at my trial, and the north tower bell rang for me, and I'm told that makes me the next name in this book."
 
-Cassian shifted until his shoulder brushed hers. "Whatever you pick, I stay visible. I won't let theater finish you into harvest while you're still deciding."
+She closed it.
 
-Isolde heard that. She filed it too. "Then decide, candidate. Calderyn isn't waiting for your tenderness."
+"Every person in this book was used," she said. "Most of them were thanked. Some of them were asked. Hesper Lane gave her whole voice to the rock and wrote on a slate for thirty years, and the school put her in a window." She glanced up at the painted woman singing over the dark sea. "I want the next page written differently. I want it written with my say in it. That's all I came to ask."
 
-A prefect in the upper gallery coughed into a badge and looked away too fast. Bram noticed. Cassian noticed. [player_name] filed the flinch without inventing a culprit.
+The silence went on for a long time.
 
-She gathered herself the way she gathered a braid before a public trial. Breath, stance, the charm warm against her pulse. Submit fully, with Cassian at her back. Or blow the Collegium open. Person first.`,
-  textHot: `The Assembly Hall smelled of salt, ozone, and a hundred bodies pretending not to want. Copper ward-bells hung above like a crown that could taste arousal if it leaned close enough.
+Then Master Hale, who taught tides, coughed. "The next spring tide is close," he said heavily. "The north tower door is open a crack, if the Wardens are right. Somebody will have to sing at it."
 
-[player_name] stood on the dais with the untitled ledger open. Cassian Rook stood close behind her. His heat ran down her spine like a filthy promise he refused to cash in front of Isolde's balcony. The mouth that had asked at her jaw and left her wet and unfinished in corridors. Want wasn't a mood. It was the slick fact she carried into the hall.
+"I know," [player_name] said.
 
-"The living-key chain," she said. The words stroked her sternum through the cracked charm until her nipples tightened against her shift. Recognition pulsed for certain singers and stayed cool through others. The blank two names short still refused to write her. The fog made her cunt ache around the absence, the way unfinished kisses made her empty.
+Isolde drew a folded paper from her sleeve and laid it on the table beside the book. A writ of service, with the school seal at its foot.
 
-Cassian's glove found her wrist. Thumb on pulse. The shock traveled a clean, filthy line from her wrist to her clit and lodged there, throbbing. "Public naming forces hands," he murmured against her ear. "It doesn't finish you into a seal. Binding with me at your back, or broadcast until every corridor chokes. I walk either."
+"The masters can enter her in the book tonight," she said. "As the school's key, with her own terms written in, and her officer sworn to stand at her back on the tide." She didn't look at Cassian. "Failing that, the masters can go on whispering."
 
-[player_name] was wet enough to feel it when she shifted her weight. Isolde's gaze dropped to her thighs and stayed there long enough to count.
+[player_name] felt Cassian behind her, not touching, close.
 
-She read the names with her whole body. Every Latin singer went through her like a nail drawn slowly down her spine. Not pain. Want. The body's stupid translation of risk into heat.
+Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands. It was the inquiry file of Thorne's night, with the seal Isolde set on it twelve years ago still on the cover. He was looking at her. He had brought it in case anybody asked. [player_name] wanted that seal broken, and she wanted the writ signed, and the hall was waiting.`,
+  textHot: `The masters met in the great hall at dusk, all forty of them at the high table. The book of the first sealing lay open in front of the Headmistress's chair.
 
-She wanted to drag Cassian's glove under the ledger and show the Assembly what her body answered when stone sang wrong. She wanted his thumb on her clit while Isolde's smile waited. She stood still.
+The hall had been cleared of benches except for three rows at the front. Wardens stood along the walls. The fires were lit at both ends, and the founders' window behind the high table had gone dark blue with the evening. The figure painted in it, a woman with her mouth open in song and a sea curling at her feet, seemed to be singing into the night.
 
-"Still short of my name," she told the hall, her voice rough. "It recognizes. It doesn't confirm. Anyone selling clean martyrdom is lying with their mouth open."
+[player_name] stood in front of the table, where witnesses stood. Cassian was a step behind her and to the left, in his watch coat, where an officer stood beside a candidate. Bram Kestrel sat at the end of the front row with a stack of his own ledgers on his knees, in case anyone asked him to swear to anything.
 
-Isolde's copper voice stroked the balcony rail. "Then decide what comes next."
+Isolde did not sit. She stood behind her chair with one hand on its back.
 
-Cassian's thigh brushed hers. An accident to any ledger. Deliberate to her. Heat punched low. His eyes said later, off-record. Her charm ticked harder between her breasts like a second clit Isolde wasn't invited to touch.
+"This book," she said, "has been in the Headmistress's desk for a hundred years, and no master has read it in forty. It belongs to the school. It is the record of every living key Ashmere has found, from the first sealing to the last." She looked along the table. "The candidate before you asked that it be read in full, to all of you, and that she read it herself. I've agreed."
 
-Binding fully meant walking into Isolde's architecture wet and awake, with Cassian as witness. Broadcast meant blowing the Collegium's secrecy open while his hand stayed on her pulse in every loud corridor.
+A murmur went down the table. Old Master Pellam cupped a hand behind his ear.
 
-She imagined, filthy and private, the supply corridor behind the shelf-door. Cassian's glove shoved into her underthings. Two fingers finding her shamefully slick from reading the names aloud. His mouth at her ear saying choose while she came quiet enough for the copper bells. She didn't take that corridor.
+Isolde turned the book round and pushed it across the wood.
 
-"Whatever you pick," he murmured, "I stay visible. Binding or broadcast."
+[player_name] stepped up and set her hands flat on the table below it, steadying them. The leather was soft and cold. Her heart was going so hard she could feel it in her fingertips against the wood. She found the first page and began.
 
-She thought of his cock hard against her hip in a corridor she wasn't standing in yet. Honest, filthy, banked. Denial on purpose was partnership with teeth. She refused to apologize for the wetness between her legs.
+"Hesper Lane," she read. "A fisher's widow from the coast below the school. Found singing on the rocks in the first bad winter. That was when the dark first came in from past the sea, and the founders had nothing to hold it with. She sang the first sealing at the open water, at low tide, with the founders round her and no wall yet built. The sealing held." She turned the page. "*She did not speak again. Her voice went into the rock, all of it, and stayed there. She lived thirty years after in the founders' house and wrote her answers on a slate.*"
 
-"Decide," Isolde said again, and [player_name]'s clit throbbed at the copper syllable. Binding, or blowing it open. Cassian's pulse counted against her wrist like an orgasm he refused to give her on assembly stone.`,
+The hall was very quiet.
+
+She hadn't known that. Nobody had told her that. She read it again silently and felt the cold go down her arms and settle in her belly. Her own voice, the thing that lived under her breastbone and woke when she sang, seemed to shrink into her like a hand pulled back from a flame.
+
+"Maren Lane," she went on. "Hesper's daughter. Sang the north ward in a bad winter and lived to be old." Then the line going quiet. Then a cousin found late. Then a woman from the harbor town of Sallow, Ada Marrow. She was found at thirty singing to the boats, nine winters on the outer ward, home in the tenth to marry. *Her line not followed.*
+
+She heard her own voice go thin on *Sallow*. Her knees had begun to tremble under her skirt. She locked them and kept going.
+
+Name after name. A dozen of them over eighty years. Some had sung the wall in great storms and been thanked. Some had refused the cliff and been let go. Two had been lost at sea. One had been sent to a school in the south and never written back. She read them all, every date, every few words the keepers of the book had thought them worth.
+
+Last of all, Vesper Thorne: found at twenty, the north ward at twenty-three, and then a single word. *Turned.* "That's all it says," she said, looking up. "One word. Nobody wrote down what happened in the tower. Nobody wrote down who was on the cliff."
+
+Down the table, nobody met her eyes. Except Isolde, who met them steadily.
+
+"There's one more page," Isolde said. "Loose. In my hand. Read that too."
+
+[player_name] found it, tucked inside the back cover, and unfolded it, and read it to the hall.
+
+Four lines in Isolde's neat, hard hand. A candidate from a harbor town. A stone that answered. A mother's side that nobody knew. An order to find out before the measure rang. She lowered it. "That's me. My name is [player_name]. I'm twenty-five. I come from Sallow. My mother mends nets on the harbor wall there. And the founders' stone answered me at my trial, and the north tower bell rang for me, and I'm told that makes me the next name in this book."
+
+She closed it.
+
+"Every person in this book was used," she said. "Most of them were thanked. Some of them were asked. Hesper Lane gave her whole voice to the rock and wrote on a slate for thirty years, and the school put her in a window." She glanced up at the painted woman singing over the dark sea. "I want the next page written differently. I want it written with my say in it. That's all I came to ask."
+
+The silence went on for a long time.
+
+Then Master Hale, who taught tides, coughed. "The next spring tide is close," he said heavily. "The north tower door is open a crack, if the Wardens are right. Somebody will have to sing at it."
+
+"I know," [player_name] said.
+
+Isolde drew a folded paper from her sleeve and laid it on the table beside the book. A writ of service, with the school seal at its foot.
+
+"The masters can enter her in the book tonight," she said. "As the school's key, with her own terms written in, and her officer sworn to stand at her back on the tide." She didn't look at Cassian. "Failing that, the masters can go on whispering."
+
+[player_name] felt Cassian behind her, not touching, close, the warmth of him along her back like a hand held an inch from her skin.
+
+"Can I?" he breathed, so low that only she could hear.
+
+"Yes."
+
+His knuckles brushed the small of her back, once, steady. The trembling went out of her knees, and something warm and sure came up in its place.
+
+Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands. It was the inquiry file of Thorne's night, with the seal Isolde set on it twelve years ago still on the cover. He was looking at her. He had brought it in case anybody asked. [player_name] wanted that seal broken, and she wanted the writ signed, and the hall was waiting.`,
   choices: [
-    { id: "scene9a", text: "Binding path: submit fully as living key with Cassian at her back", textHot: "Binding path: submit fully as living key with Cassian at her back — pulse-lock and shared cost" },
-    { id: "scene9c", text: "Broadcast path: blow the Collegium open", textHot: "Broadcast path: blow the Collegium open while his hand stays on your pulse" }
+    { id: "scene9a", text: "Sign the writ with Cassian sworn to your back", textHot: "Sign the writ with his touch still warm at the small of your back" },
+    { id: "scene9c", text: "Have Bram break the seal on Thorne's file before the hall", textHot: "Have Bram break Thorne's seal while your whole body hums" }
   ]
 };

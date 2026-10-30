@@ -2,108 +2,170 @@ export default {
   id: "scene6i",
   layer: 6,
   title: "Cassian Takes the Chair",
-  text: `Isolde Vane's door still held the partial hymn's aftertaste. Parchment grease on [player_name]'s fingertips. Bram's refusal clause, unfinished. The living-key cost, still a blank the Collegium refused to ink in daylight. Salt wind found the corridor's high windows. The bells above kept their thin, wrong intervals.
+  text: `Cassian sat in the chair in front of Isolde's desk, and [player_name] stood behind it.
 
-Cassian Rook stood half a step ahead of her now. His exhaustion looked like courtesy, until you saw the sealed past in his eyes. He had said he wouldn't leave her in that room as Isolde's key. He was making good on it. He meant to take away the theater the Headmistress preferred: candidate alone, handler decorative, silver thread waiting in the wings for a song that ran wrong.
+She stood close, a hand's width from the chair back, where he could feel her there without turning. He'd stood like that behind her in the sealing room on the first night, when she hadn't known anyone in this school and had needed somebody at her back. Now it was his turn.
 
-"I'll take the next hour," Cassian told Isolde when the door opened again on ashwood patience and the brass dual-consent key catching lamp light. "Whatever inquiry you're drafting about her frequency, you draft it with me in the chair. She watches. She does not perform."
+Isolde gave her a long, cool look over his head and didn't tell her to go.
 
-Isolde's smile thinned. "Handler Rook, your invoice for theatrical mercy is already accruing interest."
+"Battlemage Rook," she said. "You know why you're here."
 
-"Then bill me," he said. His charm was a blade wrapped in velvet. "I'm taking away your chance to isolate her while the Unmade still presses and Thorne's mark is still wet on the cliff. You want supervised readings? You get them with my blood-song as chaperone. Not as decoration."
+"I know what you'll say," Cassian said. "I'm not sure that's the same."
 
-[player_name] watched from the threshold, her charm ticking at her throat. Calderyn's thinning wards were a quiet pressure inland. They had nothing to do with how hard her pulse answered Cassian's stance.
+Isolde opened a folder on the desk. It was thin, gray, tied with a black ribbon that she untied without hurry. [player_name] could see the top sheet from where she stood: a seal, broken now, and a date twelve years old.
 
-He was a man who had nearly followed Lord Vesper Thorne once. Who kept one drawer sealed in his own office. Who smiled like he knew exactly which Collegium lies would survive daylight, and which would burn candidates quiet.
+"The sealed inquiry," Isolde said. "Into the night Vesper Thorne turned. I sealed it myself. I'm unsealing it now, here. A candidate's charm has been found cut. A candidate's friend has been hearing Thorne through a drain. And the one Warden who was on the cliff with Thorne that night is the one I've put in charge of both." She laid her hand flat on the folder. "Tell me again what happened."
 
-Isolde invited them both in with a gesture that made hospitality look like a ledger entry. The office smelled of old parchment, morning ozone, and authority that had already decided usefulness was a kind of collar. The ward-tape pulsed faintly on the desk. The ledger waited open to a page that wasn't blank so much as hungry.
+Cassian was quiet. [player_name] watched his shoulders go stiff under his coat.
 
-"Relief," Isolde said, tasting the word, "is not absolution. Your candidate's braid answered a frequency the stone remembers. Whether it's Thorne's leftover music or something older remains contested. Conveniently, for those who prefer fog to record. Watching him stand in for her doesn't erase her usefulness. It only changes which throat I speak into."
+"He was the senior Warden on the cliff watch," he said. "I was a cadet, a year from being sworn, and I carried his lantern. That night he wanted to go up the north tower. Shut sixty years, and he had a key nobody had given him. He said the ward was thinning and the bell would help him sing it thick again. So we climbed. At the top he stood under the bell and sang, and halfway through, he stopped." His voice stayed level. "He turned around and looked at me, and he said, 'Can you hear it, Rook? It's so kind.' And then he walked out through the top window."
 
-Cassian sat without waiting for permission. [player_name] stood a moment longer. Then she took the chair angled so she could see them both. Handler and Headmistress. Want and duty braided so tight she couldn't tell which strand would snap first.
+"Into the sea."
 
-"Frame the inquiry," Cassian said. "No silver thread. No almost-seal dressed as partnership. Readings at dusk, if you insist. But you won't call her living key in any document that leaves this room until Bram's hymns name what refusal costs. They haven't. The sacrifice map is still incomplete. You know it. I know it. The bells know it every time they miss their intervals."
+"Into the dark past the sea. The fog took him before he could have hit the water. We never found him."
 
-Isolde's gaze flicked to [player_name]. "And you? Do you enjoy watching your handler spend himself against my politics? Or do you intend to speak?"
+"And you?"
 
-"I intend to watch him keep his promise," [player_name] said. "And I intend to notice whether your inquiry is about the Unmade pressing Calderyn. Or about collecting keys before the war finishes collecting us."
+"I sang the ward shut behind him. It took till dawn."
 
-Silence held. Practice-yard noise rose from outside: impact, shouted corrections. Ashmere trained adults and late-bloomers, because the war didn't wait. Salt wind rattled the leaded glass.
+Isolde turned a page.
 
-Cassian leaned forward, elbows on the ashwood, gloves creaking. "Maris Quill's fear is walking the dining halls. Soft nets and hard leans have already cost us hours. You want forensics, ward-maps, bell-tower leads, badge numbers? Fine. You get them through me, while she watches the shape of your questions. That's relief. It's also a threat assessment. Choose which you'd rather hear."
+"You told the inquiry that. You also told the inquiry that you'd heard the voice too. That it asked you to come with him." She looked up. "That's in your own words. Sealed. Twelve years."
 
-Isolde's quill scratched once. "Very well. Rook takes primary interface for the next cycle of inquiry. The candidate observes. Access remains contingent on dusk readings. If either of you withholds living-key material I later find in Bram's shelves, or in ash from a burned grate, I'll revoke more than maps."
+[player_name] put her hand on the back of his chair. She didn't touch him. She only wanted him to feel the wood move.
 
-She set the quill down. "Watch him carefully, candidate. Men who spend themselves against Collegium stone sometimes discover the stone was always going to outlast them."
+"Yes," Cassian said. "It asked. I said no."
 
-Cassian didn't flinch. [player_name] felt the want from earlier corridors hum under her ribs, while politics tried to swallow the room.
+"How do I know that?"
 
-He worked the next hour the way he sparred. Economy, pressure, refusal to bleed for theater. Isolde asked about frequency matches. He redirected to the contested hymns. She asked about Maris. He offered surveillance timelines without names that would burn a friend before the evidence cooled. She asked about the bell-tower rumor. He neither confirmed nor denied the lead.
+"You don't." He leaned forward. "But I'll tell you something you do know, Headmistress, because you were there. You were in that tower that night. You came up the stair at the second bell, after he'd gone, and you stood behind me while I sang the ward shut from his window. You were the one who sealed this, and you did it to protect yourself."
 
-[player_name] watched every deflection and felt something dangerous and tender. Trust, earned inch by inch, while the ward-song died in the stones.
+Nobody in the room moved.
 
-When Isolde finally closed the ledger, the brass key still sat between them like a deferred dare. "You've bought her a quieter hour," she said to Cassian. "Don't mistake quiet for safety. The assembly prefers martyrs to handlers with sealed inquiries in their files."
+"Everyone in this school thinks Thorne turned on a night with one witness," Cassian said. "There were two. And the second one made sure nobody ever asked her what she heard."
 
-"I'm aware of my file," Cassian said softly. "I'm more interested in hers staying a person's."
+Isolde's face didn't change. But her hand on the folder went white at the knuckles.
 
-They rose. Cassian's glove brushed her back as they turned toward the door. Brief, deliberate, a private signal under Collegium eyes. Heat leapt.
+"Bram," she said, without looking round. Bram Kestrel was in the corner with his slate, as he always was. "You'll strike that."
 
-At a narrow embrasure three paces down the corridor, she stopped. Veil Sea fog filled the opening. Far below, waves argued with rock. The bells missed another interval, and her cracked charm answered with a tick that was almost a word.
+"I can't, Headmistress," Bram said quietly. "It's on the copper. The braid keeps what's said. You know that better than anyone."
 
-Cassian joined her without touching. Yet. "She'll bill the assembly for this hour," he said. "A handler who stands in for the Headmistress's theater looks like mutiny dressed as duty. I'm fine with that invoice. I'm not fine with you mistaking it for a finished war."
+For a long time nobody spoke. The fire ticked.
 
-"I didn't," [player_name] said. Salt wind worried her hair. "I watched you keep me a person. That's not the same as saving Calderyn. It's just the only kind of usefulness I can survive tonight."
+Then Isolde closed the folder and tied the ribbon again, very neatly.
 
-He nodded once, measuring the fog. "If we visit her under formal inquiry, you speak as witness, not as key. If we leave her seated and braid listening into council, you stay close enough that I can pull you out if the ward turns. Either path costs. Neither settles whether Thorne is monster or revolutionary. Neither opens my drawer."
+"Then the masters will hear it," she said. "They'll hear that I sealed an inquiry I sat in. They'll be within their rights to sit in judgment on me for it, and they will. Some of them have been waiting nineteen years." She looked at Cassian. "Well done, Rook. You've given them a reason."
 
-[player_name] looked at his scarred mouth. Visit Isolde under inquiry. Or wear a listening braid into council while the Headmistress stayed seated. She touched her charm once and didn't choose yet.`,
-  textHot: `Isolde Vane's door still smelled of unfinished confession. Parchment, ozone, the brass key's cold. [player_name]'s cracked charm ticked between her breasts hard enough to tighten her nipples before Cassian even spoke.
+"I've given them the truth."
 
-He stepped half a stride ahead of her, his mouth set for war. [player_name]'s cunt clenched on emptiness at the sheer competence of him, moving to take away Isolde's chance to isolate her.
+"In this school that's often the same thing." She stood. "You may go. Both of you."
 
-"I'll take the next hour," Cassian told Isolde, voice soft enough to feel on wet skin. "Inquiry with me in the chair. She watches. She does not perform."
+On the landing outside, Cassian put his back to the wall and closed his eyes.
 
-Isolde's thin smile tried to make theater of it. Cassian made theater expensive. [player_name] watched from the threshold with her thighs pressed tight. She remembered his glove on her wrist in this same doorway. Thumb on her pulse. Ownership that wasn't a key-seal.
+"I've wanted to say that for twelve years," he said. "I thought it would feel better."
 
-Inside: ashwood, ward-tape pulsing like a rival mouth, the ledger hungry for names. Cassian sat. [player_name] took the angled chair. Every shift of cloth reminded her she was slick from corridor almosts that had never finished.
+[player_name] stood beside him. She could hear Isolde's voice through the door, low and clipped, giving Bram orders.
 
-Isolde spoke of frequency, contested hymns, usefulness as collar. Cassian redirected. He spent himself against politics the way [player_name] wanted him to spend himself against her. Controlled pressure. No wasted motion. Eyes that knew exactly when to look at her mouth and when to deny them both.
+"What will they do to her?"
 
-"Watch carefully," Isolde told [player_name], copper-voiced. "Men who spend themselves against Collegium stone sometimes discover the stone outlasts them."
+"Shut her in her rooms till the masters can sit. Tomorrow, or the day after. She'll keep her title and lose her keys. She'll be alone up there." He opened his eyes. "And she'll still be the only person in this school who's heard that voice and lived to say no to it, besides me."
 
-[player_name] was watching, all right. The flex of Cassian's glove against his thigh. The line of his throat as he swallowed anger into stillness. Every time Isolde said "living key," [player_name] ached as if the words could find her clit. She hated that. She poured it into watching Cassian keep his promise instead.
+The door opened. Isolde stood in it. She looked at Cassian, and then, for longer, at [player_name].
 
-He worked the hour like a spar that was also foreplay she refused to gift the Headmistress. Maris. Soft nets. Bell-tower fog. Badge rumors. [player_name] went wetter at his restraint than she would have at a claim.
+"Candidate," she said. "A word. Tonight, if you can bear it."
 
-When Isolde closed the ledger, Cassian's glove found the small of [player_name]'s back as they rose. A spark, straight to her cunt. In the corridor he backed her one step into shadow, where yard noise could cover a confession. His forehead tipped to hers.
+She held out something small and coiled in her palm. A braid of copper thread, fine as hair, no longer than a finger, with a tiny hook at one end.
 
-"You watched," he murmured. His breath hit the line of her jaw. "Tell me it didn't make you wet, watching me bill her for your quiet hour."
+"A listening braid," Isolde said. "It hooks inside a cuff and keeps whatever's said near it, the way the slate does, only nobody can see it. The masters meet tomorrow night. I won't be allowed in the room. You will. You're a candidate; candidates serve at the long table." Her voice was very even. "I'd like to know what they say about me. And about you."
 
-"It did," [player_name] admitted, shameless, aching. "I wanted to drag your hand under that desk and show her what frequency my body answers when you speak for me."
+[player_name] looked at the coil of copper in Isolde's hand. Behind her, Cassian had stopped breathing.
 
-Cassian's laugh was wrecked. His gloved palm settled at her waist, then slid just enough to press her hips toward his. Not fucking. Not yet. She felt him through leather and wool, thick and restrained. Her cunt throbbed so hard she bit her lip.
+Isolde waited in the doorway, her hand open. [player_name] wanted to know what the masters said, and she hated how much.`,
+  textHot: `Cassian sat in the chair in front of Isolde's desk, and [player_name] stood behind it.
 
-"Next," he whispered. "We visit her under formal inquiry. Walk back in as visitors, not prey, and I keep my hands ready if she reaches for thread. Or we leave her seated, and you wear a listening braid into council while I watch your mouth. And try not to think about putting you against council stone afterward."
+She stood close, a hand's width from the chair back, where he could feel her there without turning. She could feel him too, the heat coming off his back, the faint smell of smoke in his coat. Her body settled toward him the way it did now whenever he was near. He'd stood like that behind her in the sealing room on the first night, when she hadn't known anyone in this school and had needed somebody at her back. Now it was his turn.
 
-[player_name]'s hips twitched. "If I braid listening magic into their gossip, I want you angry enough afterward to fuck the caution into me where her ledger can't reach."
+Isolde gave her a long, cool look over his head and didn't tell her to go.
 
-"And if we visit?" His thumb stroked the edge of her waistband—threat and promise.
+"Battlemage Rook," she said. "You know why you're here."
 
-"Then I want your glove on my pulse in front of her," she breathed. "Not claiming me as key. Claiming me as the woman you're relieving her of."
+"I know what you'll say," Cassian said. "I'm not sure that's the same."
 
-Cassian kissed the corner of her mouth, then stepped back as if distance were a ward he only half believed. [player_name] stayed slick, empty, insistent. Thorne's wrong song stroked the cliff somewhere and made her ribs flutter. She refused to confuse that with Cassian's heat. One was temptation. The other was a man held back by duty, and by the terror of repeating an old border push.
+Isolde opened a folder on the desk. It was thin, gray, tied with a black ribbon that she untied without hurry. [player_name] could see the top sheet from where she stood: a seal, broken now, and a date twelve years old.
 
-At the embrasure, salt wind licked the sweat at her throat and did nothing to cool her.
+"The sealed inquiry," Isolde said. "Into the night Vesper Thorne turned. I sealed it myself. I'm unsealing it now, here. A candidate's charm has been found cut. A candidate's friend has been hearing Thorne through a drain. And the one Warden who was on the cliff with Thorne that night is the one I've put in charge of both." She laid her hand flat on the folder. "Tell me again what happened."
 
-"You're looking at me like the war is optional," he said roughly. His eyes dropped to her mouth, then the charm, then lower for one unprofessional heartbeat.
+Cassian was quiet. [player_name] watched his shoulders go stiff under his coat.
 
-"I'm looking at you like you just spent an hour protecting my song in a room that wanted to collect it," [player_name] answered. "That makes me filthy for you. Not for her brass. Not for Thorne's frequency in the stone. For you."
+"He was the senior Warden on the cliff watch," he said. "I was a cadet, a year from being sworn, and I carried his lantern. That night he wanted to go up the north tower. Shut sixty years, and he had a key nobody had given him. He said the ward was thinning and the bell would help him sing it thick again. So we climbed. At the top he stood under the bell and sang, and halfway through, he stopped." His voice stayed level. "He turned around and looked at me, and he said, 'Can you hear it, Rook? It's so kind.' And then he walked out through the top window."
 
-Cassian's hand found the stone beside her head. Bracing, not trapping. "Then keep that filth for the choice. A visit under inquiry means I stand where she can see my hands on you if she reaches. The listening braid means I watch your mouth while you steal council's truth. Either way, afterward, off-record, we negotiate what my mouth owes your pulse."
+"Into the sea."
 
-She didn't take the wall. He didn't take her mouth fully. The ache was the point. The copper bells changed watch overhead.`,
+"Into the dark past the sea. The fog took him before he could have hit the water. We never found him."
+
+"And you?"
+
+"I sang the ward shut behind him. It took till dawn."
+
+Isolde turned a page.
+
+"You told the inquiry that. You also told the inquiry that you'd heard the voice too. That it asked you to come with him." She looked up. "That's in your own words. Sealed. Twelve years."
+
+[player_name] put her hand on the back of his chair. She bent close to his ear. "Can I touch you?" she whispered.
+
+"Yes," he breathed, without turning.
+
+She laid her palm flat between his shoulder blades. Under it his back was rigid, and hot through the wool, and his breath went in and out once, hard, and then slowed. She kept her hand there. Her own pulse was hammering in her fingertips.
+
+"Yes," Cassian said. "It asked. I said no."
+
+"How do I know that?"
+
+"You don't." He leaned forward. "But I'll tell you something you do know, Headmistress, because you were there. You were in that tower that night. You came up the stair at the second bell, after he'd gone, and you stood behind me while I sang the ward shut from his window. You were the one who sealed this, and you did it to protect yourself."
+
+Nobody in the room moved.
+
+"Everyone in this school thinks Thorne turned on a night with one witness," Cassian said. "There were two. And the second one made sure nobody ever asked her what she heard."
+
+Isolde's face didn't change. But her hand on the folder went white at the knuckles.
+
+"Bram," she said, without looking round. Bram Kestrel was in the corner with his slate, as he always was. "You'll strike that."
+
+"I can't, Headmistress," Bram said quietly. "It's on the copper. The braid keeps what's said. You know that better than anyone."
+
+For a long time nobody spoke. The fire ticked.
+
+Then Isolde closed the folder and tied the ribbon again, very neatly.
+
+"Then the masters will hear it," she said. "They'll hear that I sealed an inquiry I sat in. They'll be within their rights to sit in judgment on me for it, and they will. Some of them have been waiting nineteen years." She looked at Cassian. "Well done, Rook. You've given them a reason."
+
+"I've given them the truth."
+
+"In this school that's often the same thing." She stood. "You may go. Both of you."
+
+On the landing outside, Cassian put his back to the wall and closed his eyes. Her palm still burned where it had lain against him.
+
+"I've wanted to say that for twelve years," he said. "I thought it would feel better."
+
+[player_name] stood beside him, close enough that their sleeves touched, and felt him lean an inch toward her. She could hear Isolde's voice through the door, low and clipped, giving Bram orders.
+
+"What will they do to her?"
+
+"Shut her in her rooms till the masters can sit. Tomorrow, or the day after. She'll keep her title and lose her keys. She'll be alone up there." He opened his eyes. "And she'll still be the only person in this school who's heard that voice and lived to say no to it, besides me."
+
+The door opened. Isolde stood in it. She looked at Cassian, and then, for longer, at [player_name].
+
+"Candidate," she said. "A word. Tonight, if you can bear it."
+
+She held out something small and coiled in her palm. A braid of copper thread, fine as hair, no longer than a finger, with a tiny hook at one end.
+
+"A listening braid," Isolde said. "It hooks inside a cuff and keeps whatever's said near it, the way the slate does, only nobody can see it. The masters meet tomorrow night. I won't be allowed in the room. You will. You're a candidate; candidates serve at the long table." Her voice was very even. "I'd like to know what they say about me. And about you."
+
+[player_name] looked at the coil of copper in Isolde's hand. Behind her, Cassian had gone quiet, and she felt it down her whole spine like a held breath.
+
+Isolde waited in the doorway, her hand open. [player_name] wanted to know what the masters said, and she hated how much.`,
   choices: [
-    { id: "scene7i", text: "Isolde under inquiry: she visits", textHot: "Isolde under inquiry: visit her — keep his glove on your pulse where she can see" },
-    { id: "scene7j", text: "Isolde still seated: she wears a listening braid", textHot: "Isolde still seated: wear a listening braid into council — steal truth wet and quiet" }
+    { id: "scene7i", text: "Go up to Isolde tonight and hear her out", textHot: "Climb to Isolde tonight, your hand still warm from him" },
+    { id: "scene7j", text: "Take the listening braid into the masters' council", textHot: "Hook the braid inside your cuff and walk into council" }
   ]
 };

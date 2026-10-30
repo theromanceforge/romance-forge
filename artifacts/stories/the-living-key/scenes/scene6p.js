@@ -2,40 +2,128 @@ export default {
   id: "scene6p",
   layer: 6,
   title: "She Walks",
-  text: `She walked.
+  text: `She didn't stop at the yard. She didn't stop at the gate. She walked straight through it and down the cliff road with the wind at her back, and nobody called after her.
 
-Not out of Ashmere entirely. Not yet. Out of the interrogation circle. Out of Isolde's antechamber politics. Out of Cassian Rook's reach, long enough that he would have to split himself between war and wanting.
+The road went down in long loops toward the town, between gorse and stone walls and the gray roofs of the harbor coming up below. The sky was getting light. Gulls were out over the water already, crying. Her boots were wet through by the second bend, and she didn't care.
 
-Salt wind hit [player_name]'s face on the cliff stairs like a slap that was also a kiss. The bells screamed a thin watch-change behind her. Fog climbed to meet her boots. Her cracked charm ticked hard, answering every wrong interval as if the stone itself were asking her to stay and be useful.
+She'd thought she would cry. She didn't. She walked. Every step down the hill took her away from the circle and the chalk and Maris's swollen face. Away from Cassian's voice going on and on, gentle and patient and merciless. Every step, something in her chest loosened a little.
 
-Cassian's voice found her from the landing above—not shouting, not yet chasing. "If you walk, I still have a ward-line failing inland and a Headmistress sharpening knives and a badge number that wants my throat. I will chase the war. Then I will chase you. Do not make me choose the order wrongly."
+At the bottom of the road, where it met the coast road, there was an inn. The Crossed Keys, white walls and a slate roof and a yard where the coach stopped twice a week. Smoke was already coming from its chimney. A board by the door said in chalk: *South coach, noon.*
 
-[player_name] didn't turn. Want burned under her ribs anyway. Scorched leather. Glove on pulse. The unfinished obstruction fight. Raid maps on oilcloth. She had tipped Maris. She had watched blowups. She had knelt in ash. Thorne was still unfinished as monster or revolutionary.
+She went in and sat down by the fire and asked for tea. The woman who brought it looked at her coat, her wet boots and her face, and didn't say a word. It was the kindest thing anyone had done for her in days.
 
-Practice-yard bruises glowed far below through the fog. Maris's fear still walked the halls she was leaving. Isolde's sealed drawer still waited with its dual-consent brass and its lineage pages.
+She sat there for an hour. She thought about the harbor town where she'd grown up. Her mother's kitchen. The smell of tar and fish and rain. She thought about the coach, and the noon road, and three days on hard seats, and walking in at her mother's door and saying, *I couldn't. I tried, and I couldn't.* She thought her mother would understand. She thought she would hate herself a little for the rest of her life. She could live with that, probably, the way people lived with a limp.
 
-The festival of bells would light the cliff tonight. Lanterns, copper noise, almost-privacy. Cassian would find her there if she let him. Or she could circle back toward Isolde's sealed drawer while he split himself, war first, her second, and meet him at the ledger with eyes open.
+The inn door opened. Cold air came in.
 
-She touched the charm once, privately. Rain tracked copper on the stair rail. Cassian's sealed past still lived behind one ashwood drawer. Her own almost-becoming-key still lived behind Isolde's smile. Walking forced both truths into motion.
+She knew who it was before she looked up.
 
-"I'm not Isolde's," she said to the fog, loud enough for the landing. "I'm not walking from you. I'm walking until you prove you can chase both without making me the only war you bill."
+Cassian stood in the doorway with frost on his coat and his breath smoking. He'd come down the cliff road fast; she could see it in the color of his face. He looked round the room, and found her, and didn't come any closer.
 
-Boots on stone above. Pursuit, delayed by duty. Inevitable.`,
-  textHot: `She walked. [player_name]'s cunt ached with every stair, as if distance were a denial game she had invented to survive Collegium hunger.
+"Can I sit?" he asked.
 
-Salt wind slapped her face. The bells screamed the watch-change. Her cracked charm ticked between her breasts. Want roared, because Cassian was on the landing above, and she was making him split himself between war and her on purpose.
+She looked at him. Then she nodded.
 
-"If you walk," he called, voice soft enough to feel on wet skin even at distance, "I chase the war. Then I chase you. Do not make me choose the order wrongly."
+He sat across the table from her, on the bench, with his hands on his knees. The woman brought him tea without being asked. He didn't touch it.
 
-She didn't turn. Slick thighs. An empty flutter. She dared trust to survive distance.
+"I'm not here to bring you back," he said.
 
-The festival bells tonight meant lantern fog and his mouth finding hers. The sealed drawer meant circling back to Isolde's lineage ledger while he chased. Dual consent, contested pages, his heat arriving mid-read like a glove on her pulse.
+"Then why are you here?"
 
-"I'm not walking from you," she told the fog, loud enough for him. "I'm walking until you prove you can chase both without billing me as your only war." Her laugh broke wet. "When you find me, I want your mouth first and Isolde's knives second."
+"Because you walked out, and you were right to. I didn't want the last thing you saw of me to be that room." He looked at the fire. "Maris is in the infirmary. Warm, fed, asleep. I didn't ask her anything else. I won't. If anyone does, it'll be with you there, or not at all."
 
-Boots on stone above. Pursuit delayed by duty. Inevitable. Hard. She pressed her palm to the cold rail and felt Ashmere answer wrong and right at once. He hadn't taken her yet. The ache was the point.`,
+[player_name] held her cup in both hands.
+
+"You'd have kept going," she said. "If I'd stayed. You'd have kept at her till she broke."
+
+"Yes." He didn't flinch from it. "I'd have told myself it was for her. It might even have been." He turned his cup on the table, a quarter turn, and back. "I've been doing this a long time. Long enough to forget what it looks like from the doorway. You reminded me."
+
+Outside, a cart went by on the coast road, its wheels loud on the frozen ruts. The fire cracked.
+
+"The coach is at noon," she said.
+
+"I saw the board."
+
+"I might take it."
+
+"I know." He was quiet a moment. "Then I won't follow you onto it. I'll let you go." He looked up at her. "But in six days it's the festival of bells. One night a year, they ring every bell from here to Greyhythe, all night long. Chapels, towns, boats. It holds back what's out past the fog. The school rings from the cliff. I'll be up there all night. If you were anywhere on this coast and wanted to, you could find me."
+
+She didn't answer.
+
+"And there's the other thing." He reached into his coat and set something on the table between them. It was a folded note in Isolde's hand, sealed with gray wax. "She gave me this for you. She says the bottom drawer of her desk is yours to open, tonight at dusk, with me as witness. Everything the school wrote down about the first sealing. About the line. About what you might be." He took his hand away. "She says she should have offered it before she let me put anyone in a circle. I think she's right."
+
+[player_name] looked at the note on the scarred wood. Then at the board by the door, *South coach, noon*, and at the gray light on the road outside.
+
+Her feet still wanted the road. They'd wanted it since she stepped off the chalk. Her mother's kitchen, three days south, and a long quiet life where nobody would ever ask her to sing.
+
+And the drawer wanted something else. Every name in it. The truth of what she was, in writing, at the top of a tower. And the one person who'd chased her down a cliff to tell her it was there.
+
+Cassian sat across the table with his untouched tea and let her look at it. He didn't say another word.`,
+  textHot: `She didn't stop at the yard. She didn't stop at the gate. She walked straight through it and down the cliff road with the wind at her back, and nobody called after her.
+
+The road went down in long loops toward the town, between gorse and stone walls and the gray roofs of the harbor coming up below. The sky was getting light. Gulls were out over the water already, crying. Her boots were wet through by the second bend, and she didn't care.
+
+She'd thought she would cry. She didn't. She walked. Every step down the hill took her away from the circle and the chalk and Maris's swollen face. Away from Cassian's voice going on and on, gentle and patient and merciless. Every step, something in her chest loosened a little.
+
+At the bottom of the road, where it met the coast road, there was an inn. The Crossed Keys, white walls and a slate roof and a yard where the coach stopped twice a week. Smoke was already coming from its chimney. A board by the door said in chalk: *South coach, noon.*
+
+She went in and sat down by the fire and asked for tea. The woman who brought it looked at her coat, her wet boots and her face, and didn't say a word. It was the kindest thing anyone had done for her in days.
+
+She sat there for an hour. She thought about the harbor town where she'd grown up. Her mother's kitchen. The smell of tar and fish and rain. She thought about the coach, and the noon road, and three days on hard seats, and walking in at her mother's door and saying, *I couldn't. I tried, and I couldn't.* She thought her mother would understand. She thought she would hate herself a little for the rest of her life. She could live with that, probably, the way people lived with a limp.
+
+The inn door opened. Cold air came in.
+
+She knew who it was before she looked up. Her body knew. Heat jumped under her breastbone, quick and unwelcome, and spread through her chest though she was still angry.
+
+Cassian stood in the doorway with frost on his coat and his breath smoking. He'd come down the cliff road fast; she could see it in the color of his face. He looked round the room, and found her, and didn't come any closer.
+
+"Can I sit?" he asked.
+
+She looked at him. Then she nodded.
+
+He sat across the table from her, on the bench, with his hands on his knees. The woman brought him tea without being asked. He didn't touch it. Their knees were a hand's width apart under the narrow table, and she could feel that hand's width like a held breath.
+
+"I'm not here to bring you back," he said.
+
+"Then why are you here?"
+
+"Because you walked out, and you were right to. I didn't want the last thing you saw of me to be that room." He looked at the fire. "Maris is in the infirmary. Warm, fed, asleep. I didn't ask her anything else. I won't. If anyone does, it'll be with you there, or not at all."
+
+[player_name] held her cup in both hands.
+
+"You'd have kept going," she said. "If I'd stayed. You'd have kept at her till she broke."
+
+"Yes." He didn't flinch from it. "I'd have told myself it was for her. It might even have been." He turned his cup on the table, a quarter turn, and back. "I've been doing this a long time. Long enough to forget what it looks like from the doorway. You reminded me."
+
+Outside, a cart went by on the coast road, its wheels loud on the frozen ruts. The fire cracked.
+
+"Can I take your hand?" he asked, low. "Only that."
+
+She looked at his hand on the table, open, palm up, waiting. "Yes."
+
+She laid hers in it. His fingers closed, warm and rough, and her whole arm went loose. The anger was still there. So was this, slow and warm, rising up from where their hands met until her face was hot with it.
+
+"The coach is at noon," she said.
+
+"I saw the board."
+
+"I might take it."
+
+"I know." He was quiet a moment. "Then I won't follow you onto it. I'll let you go." He looked up at her. "But in six days it's the festival of bells. One night a year, they ring every bell from here to Greyhythe, all night long. Chapels, towns, boats. It holds back what's out past the fog. The school rings from the cliff. I'll be up there all night. If you were anywhere on this coast and wanted to, you could find me."
+
+She didn't answer.
+
+"And there's the other thing." With his free hand he reached into his coat and set something on the table between them. It was a folded note in Isolde's hand, sealed with gray wax. "She gave me this for you. She says the bottom drawer of her desk is yours to open, tonight at dusk, with me as witness. Everything the school wrote down about the first sealing. About the line. About what you might be." He took his hand away. "She says she should have offered it before she let me put anyone in a circle. I think she's right."
+
+[player_name] looked at the note on the scarred wood. Then at the board by the door, *South coach, noon*, and at the gray light on the road outside.
+
+Her feet still wanted the road. They'd wanted it since she stepped off the chalk. Her mother's kitchen, three days south, and a long quiet life where nobody would ever ask her to sing.
+
+And the drawer wanted something else. Every name in it. The truth of what she was, in writing, at the top of a tower. And the one person who'd chased her down a cliff to tell her it was there.
+
+Cassian sat across the table with his untouched tea and her hand still in his. His thumb moved once over her knuckles. He didn't say another word.`,
   choices: [
-    { id: "scene7p", text: "Chase: reunion at the cliff festival of bells", textHot: "Chase: let reunion catch you at the festival — bells, fog, unfinished mouth" },
-    { id: "scene7a", text: "Sealed drawer: she circles back to Isolde's ledger", textHot: "Sealed drawer: circle back to Isolde's ledger, with him chasing" }
+    { id: "scene7p", text: "Take the noon coach, and find him at the festival", textHot: "Take the coach, and let him find you under the bells" },
+    { id: "scene7a", text: "Go back and open the drawer with him at dusk", textHot: "Go back up the cliff with him and open the drawer" }
   ]
 };

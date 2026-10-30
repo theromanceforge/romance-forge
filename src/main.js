@@ -393,14 +393,14 @@ const CATALOG = [
     id: 'the-living-key',
     title: 'The Living Key',
     blurb:
-      "Ashmere Collegium hums with old wards and older secrets. Tonight you stand your trial before the whole cliff, and the man they send for you does not look away.",
+      "The witch school at Ashmere hums with old wards and older secrets. Tonight you stand your trial before the whole cliff, and the man they send for you does not look away.",
     /** Phone one-liner (<640px) shown instead of the full blurb. */
     blurbShort: "The wards are singing wrong—and the handler they send for you won't look away.",
     available: true,
     accentSrc: assetUrl('/brand/cover-the-living-key-square.png'),
     coverSrc: assetUrl('/brand/cover-the-living-key.png'),
     coverAlt: 'The Living Key — Ashmere wards woodcut',
-    hook: 'Ashmere Collegium. Cassian Rook. The wards are singing wrong.',
+    hook: 'Ashmere. Cassian Rook. The wards are singing wrong.',
     pull: 'A living key. A dying ward-song. A choice that remakes the cliff.',
     chips: ['Ashmere', 'Cassian Rook', '10 endings'],
     badge: '10 endings · Warm & Hot / Magical romance',

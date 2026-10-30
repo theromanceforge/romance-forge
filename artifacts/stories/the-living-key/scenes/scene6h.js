@@ -2,44 +2,114 @@ export default {
   id: "scene6h",
   layer: 6,
   title: "The Tower Alone",
-  text: `[player_name] climbed Ashmere's bell-tower alone before dawn. Cassian Rook's chalk lead was folded in her sleeve. His warning was still warm in her ear: If the hour needs to be yours, without my sealed past in the room, take it. Then come back alive.
+  text: `Nobody saw her cross the courtyard.
 
-Salt wind shoved through the arches. The copper bells hung dark above. Fog erased the yards. Lord Vesper Thorne stayed a rumor shaped like temptation. Her want stayed with the battlemage she had left two floors down, with a listening promise.
+The frost crunched under her boots, loud as breaking glass, and she kept to the shadow of the wall the whole way. Behind her the east tower showed one lit window near the top. Ahead, the north tower stood black against a sky that hadn't begun to gray yet. The door at its foot was shut, and there was nobody on the stair.
 
-The maintenance alcove behind the third bell smelled of ozone and wet stone. On the floor lay copper blood-rust, the residue of a failed ward-braid, with a coin taste waiting on the tongue. Beside it, a cracked charm twin to the one at her throat. The same seam fracture. Older tarnish. When [player_name]'s charm warmed, the twin answered once with a hairline blue glow.
+She hadn't thought about the lock until she was standing in front of it. It was iron, the size of her two fists, and the door was oak gone black with age.
 
-She didn't flinch from working alone. Rubbing stick. Clean slate. Prints of the rust pattern and the crack map. Mortar scratches that looked like someone had braced a shoulder here while a song went wrong. Or right, in a key Isolde never recorded.
+She put her palm flat on the wood and hummed.
 
-"You're not unique as a crack," [player_name] whispered to the twin. The wind stole her voice. "Or Isolde has been collecting cracked songs and calling it mercy. Or both." She refused to settle Thorne into pure monster because rust looked dramatic. She refused to settle the Collegium into pure salvation because the bells still rang.
+She didn't know why. It was the old hymn, the first few bars of it, the ones she'd known before she ever read them. Under her hand, the wood went warm. Inside the lock, something shifted with a slow heavy clank, and the door swung inward an inch on its own.
 
-Under the rope coil she found a second smear, older and darker. And a thread of ward-tape, blackened at the edges like the deepest sheet in Isolde's drawer.
+[player_name] stood frozen on the threshold with her heart hammering. Then she went in.
 
-The last hour came together in fragments. Someone climbed. Someone braided. Something answered from the cliff song. Something failed, or was interrupted. A charm cracked like hers was left behind, or lost. Blood-rust dried into proof Isolde might inventory by noon if [player_name] was careless.
+The air inside was colder than the courtyard and smelled of dust and stone and something sharp, like a coin. She had a stub of candle and a box of matches in her coat. She lit the candle with shaking fingers and cupped it in her hand, and started up.
 
-She didn't have Cassian's glove-seam copper for his listening trick. Instead she braided a simple return-thread of her own charm-heat into the mortar, so she could find the alcove blind if dawn politics scattered her. Then she pocketed the rubbings and left the twin where it lay. Taking the object would smell like theft. Taking the hour's knowledge was the point.
+The stair was narrow, a tight spiral, each step worn into a dip in the middle. She counted landings. One, two, empty rooms with slit windows and old leaves blown in. On the third, the candle showed her a sign in chalk on the wall: a circle, a line through it, three short strokes along the bottom. It was fresh. When she held her hand near it, it gave off a faint cold, like a draft from a door left open.
 
-Descending, she almost walked into Cassian on the mid-stair. He hadn't slept. His eyes measured the fracture lines on her face. "You're alive," he said, soft and absolute. "Show me what alone bought."
+Someone had been here, recently, and had wanted to know if anyone else came.
 
-In a stair-niche out of the wind, she laid out the rubbings. He read without touching them first. "The last hour reconstructs enough for a breach plan. Or enough to walk to Isolde's door while she's under inquiry, with this instead of a tower raid. The twin proves a pattern, not a sacrifice. Good. Reckless. Come back to my rooms before inventory. Eat. Then choose."
+She went on, faster. Four. Five. The coin smell grew. Her candle flame leaned upward, toward the top of the tower, though there was no wind.
 
-Want lived in the niche between them—his heat, her adrenaline, unfinished ask humming. He did not kiss her. She did not climb him. Consequence first.
+On the sixth landing she found the blood.
 
-[player_name] nodded. Her charm ticked. Alone had bought her an hour without his past fogging the rust, and bought them both a sharper map. Gray light found the Veil Sea.`,
-  textHot: `[player_name] climbed the bell-tower alone before dawn, with Cassian's lead in her sleeve. Her body still ached from every almost he had billed as care. Salt wind. Dark copper above. The charm ticking between hard nipples. Her want stayed with him, two floors down. Not with Thorne's myth.
+It was on the edge of the top step, a dark rust-colored smear, dry and flaking at the edges. Not a lot. A cut hand's worth. Someone had sat here and bled, or fallen and caught themselves. She crouched and held the candle close. There was a handprint in it, half a palm and three fingers, smaller than hers.
 
-The alcove: ozone, copper blood-rust, a cracked charm twin to hers. It glowed once in sync with hers, and her cunt clenched. Recognition as arousal and fear, braided.
+Beside it, half under the lip of the step, something pale.
 
-She worked alone. Rubbings, crack map, shoulder marks in the mortar, a scrap of blackened tape. A living-key pattern, without a sacrifice map.
+She knew what it was before she touched it. A ward charm, a disk of pale stone on a broken cord, cracked across the middle. And her hand went to her own collarbone, to the charm she'd worn since her first week. It had split on the cliff at her trial. She drew it out and held them side by side in the candlelight.
 
-She left the twin, pocketed the knowledge, and walked into Cassian on the mid-stair. He hadn't slept. The sight of him punched low and wet. "Show me what alone bought."
+The same stone. The same crack, running the same way, top left to bottom right.
 
-Stair-niche. Rubbings. His glove brushed her wrist as he read, until the shock hit her clit. She wanted him to pin her to cold stone and fuck the adrenaline out of her. He didn't. "Eat. Then choose. Rebuild the last hour, or Isolde's door while she's under inquiry." Later, in his eyes.
+Charms were cut in pairs. She remembered someone telling her that, in her first week, half-listening. One for the candidate. One locked in the school's charm-chest, so the lost could be found. Only the Headmistress kept the key to the chest.
 
-His forehead nearly touched hers. Breath shared, not a kiss. [player_name] rolled her hips half an inch toward him before discipline caught her. He hissed a laugh. "Alone made you shameless. Good. Keep it for after."
+Someone had taken her charm's twin out of that chest and carried it up here. They had bled on the step, dropped the charm, and not come back.
 
-His thumb stroked her pulse once, filthy-soft, then released. She walked the fog-gray stairs with copper on her tongue and want unfinished. The twin's ghost-glow still answered between her breasts.`,
+Above her, six steps up, the stair ended at another black oak door. Under it came a hum so low she felt it in her back teeth, and her own charm hummed back in answer, warm against her palm. The top floor, then. The room of the first singing.
+
+She put the twin in her pocket. She went up three steps toward the door. Then, from far below, she heard the courtyard bell ring. It wasn't the dawn bell. It was the assembly bell, three short strokes, again and again.
+
+[player_name] went down faster than she'd come up. At the tower door she stopped, panting, and looked out.
+
+The courtyard was full of lamps. Masters in their night robes were crossing it toward the east tower, and porters, and a knot of senior Wardens. At the foot of the east tower she saw a porter she knew and caught his sleeve as he hurried past.
+
+"What's happening?"
+
+"The masters have called the Headmistress." He was white. "An inquiry. Someone went to them in the night, said she's been keeping things from the assembly. Her clerk's been sent for with her ledgers. They've shut her in her own office till they meet." He looked at her. "You're Rook's candidate. He's up there with the masters now. First they wanted him, now they've got her. Nobody knows what's going on."
+
+He pulled free and was gone.
+
+[player_name] stood at the foot of the east tower with her hand in her pocket around the cracked twin. Only the Headmistress kept the key to the charm-chest. And the Headmistress was in her office upstairs, under guard, with an inquiry coming.
+
+The blood on the step was dry. It was days old. Somebody's last hour on that stair was still up there, in a handprint and a chalk sign and a cracked stone. If she went back now, before the whole school woke and came looking, she might be able to read it.
+
+Up at the top of the east tower, Isolde's window was still lit. She wanted to be in both places.`,
+  textHot: `Nobody saw her cross the courtyard.
+
+The frost crunched under her boots, loud as breaking glass, and she kept to the shadow of the wall the whole way. Behind her the east tower showed one lit window near the top. Ahead, the north tower stood black against a sky that hadn't begun to gray yet. The door at its foot was shut, and there was nobody on the stair.
+
+She hadn't thought about the lock until she was standing in front of it. It was iron, the size of her two fists, and the door was oak gone black with age.
+
+She put her palm flat on the wood and hummed.
+
+She didn't know why. It was the old hymn, the first few bars of it, the ones she'd known before she ever read them. Under her hand, the wood went warm, and the warmth came back up into her palm. It spread, up her arm, across her chest, down into her belly, slow and heavy as a hand laid on her. Her breath caught. Her knees went soft. Inside the lock, something shifted with a slow heavy clank, and the door swung inward an inch on its own.
+
+[player_name] stood frozen on the threshold with her heart hammering. Then she went in.
+
+The air inside was colder than the courtyard and smelled of dust and stone and something sharp, like a coin. She had a stub of candle and a box of matches in her coat. She lit the candle with shaking fingers, still flushed from the door's warmth, and cupped it in her hand, and started up.
+
+The stair was narrow, a tight spiral, each step worn into a dip in the middle. She counted landings. One, two, empty rooms with slit windows and old leaves blown in. On the third, the candle showed her a sign in chalk on the wall: a circle, a line through it, three short strokes along the bottom. It was fresh. When she held her hand near it, it gave off a faint cold, like a draft from a door left open.
+
+Someone had been here, recently, and had wanted to know if anyone else came.
+
+She went on, faster. Four. Five. The coin smell grew. Her thighs burned from the climb and her breath came short. She found herself wishing, sharply, for Cassian's back on the stair ahead of her, the heat and bulk of him between her and the dark. Her candle flame leaned upward, toward the top of the tower, though there was no wind.
+
+On the sixth landing she found the blood.
+
+It was on the edge of the top step, a dark rust-colored smear, dry and flaking at the edges. Not a lot. A cut hand's worth. Someone had sat here and bled, or fallen and caught themselves. She crouched and held the candle close. There was a handprint in it, half a palm and three fingers, smaller than hers.
+
+Beside it, half under the lip of the step, something pale.
+
+She knew what it was before she touched it. A ward charm, a disk of pale stone on a broken cord, cracked across the middle. And her hand went to her own collarbone, to the charm she'd worn since her first week. It had split on the cliff at her trial. She drew it out and held them side by side in the candlelight.
+
+The same stone. The same crack, running the same way, top left to bottom right.
+
+Charms were cut in pairs. She remembered someone telling her that, in her first week, half-listening. One for the candidate. One locked in the school's charm-chest, so the lost could be found. Only the Headmistress kept the key to the chest.
+
+Someone had taken her charm's twin out of that chest and carried it up here. They had bled on the step, dropped the charm, and not come back.
+
+Above her, six steps up, the stair ended at another black oak door. Under it came a hum so low she felt it in her back teeth, and her own charm hummed back in answer, warm against her palm. The hum went into her like a pulse. It settled low and throbbed there, insistent, and she pressed her free hand flat to her stomach and made herself breathe. The top floor, then. The room of the first singing.
+
+She put the twin in her pocket. She went up three steps toward the door. Then, from far below, she heard the courtyard bell ring. It wasn't the dawn bell. It was the assembly bell, three short strokes, again and again.
+
+[player_name] went down faster than she'd come up. At the tower door she stopped, panting, and looked out.
+
+The courtyard was full of lamps. Masters in their night robes were crossing it toward the east tower, and porters, and a knot of senior Wardens. At the foot of the east tower she saw a porter she knew and caught his sleeve as he hurried past.
+
+"What's happening?"
+
+"The masters have called the Headmistress." He was white. "An inquiry. Someone went to them in the night, said she's been keeping things from the assembly. Her clerk's been sent for with her ledgers. They've shut her in her own office till they meet." He looked at her. "You're Rook's candidate. He's up there with the masters now. First they wanted him, now they've got her. Nobody knows what's going on."
+
+He pulled free and was gone.
+
+[player_name] stood at the foot of the east tower with her hand in her pocket around the cracked twin. Only the Headmistress kept the key to the charm-chest. And the Headmistress was in her office upstairs, under guard, with an inquiry coming.
+
+The blood on the step was dry. It was days old. Somebody's last hour on that stair was still up there, in a handprint and a chalk sign and a cracked stone. If she went back now, before the whole school woke and came looking, she might be able to read it.
+
+Her body was still humming from the tower, hot under the cold. Up at the top of the east tower, Isolde's window was still lit, and somewhere behind it, Cassian.`,
   choices: [
-    { id: "scene7h", text: "Charm twin and blood-rust: reconstruct the last hour", textHot: "Charm twin and blood-rust: reconstruct the hour while your pulse still belongs to him" },
-    { id: "scene7i", text: "Isolde under inquiry: she visits", textHot: "Isolde under inquiry: she visits — walk in still aching from the tower" }
+    { id: "scene7h", text: "Go back up and read the last hour on the stair", textHot: "Go back up the tower alone and read the stair" },
+    { id: "scene7i", text: "Go up to Isolde before the masters meet", textHot: "Climb the east tower to Isolde and to Cassian" }
   ]
 };

@@ -1,85 +1,139 @@
 export default {
   id: "scene7h",
   layer: 7,
-  title: "The Last Hour",
-  text: `The cracked charm twin lay on Cassian Rook's small table, between a chalk-smudged ward-map and a vial of copper dust. Bram Kestrel had labeled the vial in archivist Latin that translated, roughly, to do not lick.
+  title: "The Last Hour on the Stair",
+  text: `In the end she worked out the last hour on the stair itself, on the sixth landing of the north tower. The sun was coming up gray through the arrow-slit, and the cracked charm twin was cold in her palm.
 
-Salt wind fretted the shutter. Rain from the tower climb still darkened [player_name]'s hem. Ozone clung to both their coats like a third companion.
+She had the pieces laid out on the step in front of her like cards. The twin: a thumb-sized disc of pale stone cut in a pair with her own, cracked clean across. The dried blood on the step, brown now, with the small handprint in it where someone had put a hand down to push themselves up. And two landings below, by the third arrow-slit, the chalk sign she had passed on the way up. It was a circle with a line through it, the old watcher's mark. Night Company used to chalk it where somebody was meant to wait and meet.
 
-[player_name]'s own cracked charm ticked against her throat in uneasy conversation with the twin. Recognition without ownership. Pattern without verdict.
+She went over it slowly, the way Bram went over a ledger.
 
-Cassian stripped one glove and set it beside the twin with deliberate care. "The last hour, reconstructed," he said, soft and absolute. "Not the whole Unmade. Not Isolde's sermon. One hour. Badge polish under the blood-rust. A listening braid that delivered a voice into stone that already had too much music. The twin, burned or planted. Contested. Someone Collegium-adjacent was in that tower. Someone wanted your frequency's cousin in the smear."
+Somebody had come up this stair carrying the twin. Somebody with small hands. Only the Headmistress kept the key to the charm-chest, so Isolde had given it to them, or trusted them with the key. They had stopped at the third landing, where the chalk sign was, and waited for someone. Either the someone hadn't come, or had come and sent them on up. They'd climbed. At the top door, where the hum was, the dark had reached through the gap and touched the charm, and the charm had cracked. She could guess how. Her own charm went hot and thin against her skin on the cliff whenever the dark came close, and she had wondered more than once what it would do if the dark came closer.
 
-[player_name] sat. Want from the breach still hummed under her ribs. "If we take this to Isolde as bait for a partial confession," she said, "she may walk into honesty with half her teeth showing."
+They had bled. They had run. On the sixth landing they had fallen and put their hand down in their own blood. They'd dropped the twin, got up, run again, and never come back for it.
 
-"If you wear a listening braid into the next room she owns," Cassian answered, "she may incriminate a prefect without meaning to. Politics talking louder than Latin." His eyes found hers. "Both cost. Neither finishes the sacrifice question. Neither maps the Unmade. Eyes open."
+Nine days ago, by the color of the blood.
 
-Archivist Bram arrived damp and sharp, hymn-slate under one arm. He confirmed what the twin hummed. A sibling frequency to [player_name]'s trial braid, not identical. Adjacent to Thorne's leftover cliff music, not owned by it.
+She sat back on her heels. Somebody with small hands, who could be trusted with the charm-chest key, who had gone missing nine days ago and not been asked about.
 
-"The ambiguity doubles," Bram said. "Maris asked again if the wards were hungry. Tell her hunger has a badge number, if Rook's reading of the polish holds. And tell her I won't invent a martyr to make the math pretty."
+Footsteps came up the stair. She closed her hand round the twin.
 
-Cassian's mouth flicked, a blade in velvet. "Bill me for the tone. Don't bill her for surviving a twin." He looked at [player_name]. "It still splits. Isolde confesses partially, if we force the evidence into her ashwood under dual-consent light. Or you wear listening into her next council breath, and let her politics land on a prefect while your pulse stays yours. I'm in either."
+It was Cassian, with a ledger under his arm and his hair still wet from the morning wash. He stopped two steps below her and looked at the things laid out on the stone.
 
-[player_name] thought of Isolde's thin smile. Of the quieted candidates. Of Cassian nearly following Thorne once. She thought of wanting his mouth where the forensic Latin waited. Later, off-record, after the consequence.
+"You've been up here all night," he said.
 
-Salt wind returned. [player_name] turned the twin with a pencil tip, not her fingers. The cracked face looked like her own charm's cousin after a bad night. The same family of ward-song, at the wrong interval. "Planted to frame me," she said. "Or burned by someone trying to wear my song and failing. Or both, still contested."
+"Most of it."
 
-"All three live until forensics kills two," Cassian said. "We don't let Isolde kill ambiguity early because it makes ledgers itchy." He poured bitterleaf neither of them would finish.
+"I've been in the charm-chest ledger." He came up and crouched beside her and opened it on his knee. "Bram let me in. The chest was opened nine days ago at the eleventh bell. One charm signed out. The signature isn't Isolde's." He turned the book toward her. "It's her under-clerk's. Tobin Reeve. He keeps the spare key when she's at council."
 
-Bram snorted once, almost fond. "Dangerous is billable. I'll compare under lock. I'll also pretend I never saw the badge polish if you order mutiny—though pretending has interest, Rook."
+"Small hands," [player_name] said.
 
-"Bill me," Cassian said. "Always."
+"Tobin's barely taller than you. He went home sick nine days ago. His mother's farm, inland. Isolde signed his leave herself." Cassian's mouth was a hard line. "Nobody's heard from him since."
 
-[player_name] almost smiled. Outside, fog hid more than weather. She flexed the old cut on her thumb and felt recognition settle. Not surrender. Recognition was a map. Maps could be refused mid-reading, if you kept your mouth.
+She held out her palm. The twin lay in it, cracked across.
 
-A partial confession from Isolde might buy quieter ink for a day, and bind her for a year. A listening braid into council might put a prefect's name on the table. Or make [player_name] the story, if the ward turned.
+"He came up with this. He waited at the watcher's mark. Somebody was meant to meet him. He went up to the door. The dark touched the charm, and it broke, and it cut him, and he ran." She looked at the blood. "Who was he meeting?"
 
-Cassian's thumb brushed her wrist—brief, deliberate. Heat leapt. "Whatever you pick, I stay. Partial or listening. I'm not repeating an early breach. I'm not leaving you alone with a twin that smells like your throat."
+"I sent a rider to his mother's farm at dawn," Cassian said. "Bram's idea. If Tobin's there, we'll know by supper."
 
-"If Isolde confesses partially," [player_name] said carefully, "I want Bram present and revocation explicit if she slides key-language into the mercy."
+They sat in silence on the cold step. Somewhere above them, behind the top door, the hum went on.
 
-"If you wear listening," Cassian answered, "I want to be close enough to pull you out if the braid turns. Close enough that closeness is protection, not Isolde's evidence."
+"Isolde signed his leave," [player_name] said. "Isolde has the key to the chest. Isolde was in this tower on Vesper Thorne's night. And she's never said a word about any of it."
 
-Close enough. The phrase landed low.
+"I know."
 
-"Maris deserves a version of this that isn't sermon," [player_name] said. "Inland villages deserve a map that isn't only Ashmere's name. I deserve a throat that still answers to me first."
+"She sent Tobin up here, maybe. Maybe somebody used her under-clerk under her nose and she covered for it after." She stopped herself. "I can't tell which is worse."
 
-"Then pick the theater that keeps those three from becoming invoices," Cassian murmured.
+Cassian was quiet a long time. Then he reached into his coat and took out something small, and laid it on the step between them beside the twin.
 
-Bram packed his slate. "I'll wait in the corridor for countersign. Don't take an hour deciding; copper dust settles and so do Headmistresses."
+A finger-length coil of copper thread, fine as hair, with a little hook at one end.
 
-When Bram stepped out, the room shrank to the rain-leak, the blade oil, and the unfinished ask between them. Somewhere above, Isolde's ashwood waited like weather with teeth. Partial confession, or the listening braid. [player_name] nodded once, eyes open.`,
-  textHot: `The cracked charm twin on Cassian's table made [player_name]'s nipples tighten before the forensic Latin finished landing. A cousin frequency, humming toward her own charm like a mouth that knew her name without earning it.
+"A listening braid," he said. "Bram made it. It hooks inside your cuff. Anything said within an arm's length of you, it keeps. Every word, in the speaker's own voice, for the slate to read back." He didn't look at her. "If Isolde talks to you, alone, with that on your wrist, whatever she says is evidence. Before the masters. Before anybody."
 
-Salt wind. Rain-dark hem. Want from the tower breach still slick between her thighs. Cassian stripped one glove, and her cunt clenched on emptiness at the sheer competence of it.
+[player_name] looked at the braid. It caught the gray light from the arrow-slit and glowed faintly, like a wire with a current in it.
 
-"The last hour, reconstructed," he said, soft and absolute. The words stroked her without touching. "Not the whole Unmade. The twin, burned or planted. Someone wanted your frequency's cousin in the smear."
+"That's a trap," she said.
 
-Bram arrived damp, confirmed the sibling song, and left his interest rates hanging. When the door shut, Cassian's heat filled the small room.
+"Yes."
 
-[player_name]'s charm ticked hot between her breasts. "Isolde's partial confession," Cassian murmured, coming close enough that leather brushed her nipples through cloth. "Or a listening braid that makes her politics land on a prefect." Heat punched low. Thumb on her pulse. The shock went to her clit. "Both cost. Eyes open."
+"She'd never forgive me."
 
-She wanted to shove the twin aside and climb him on the ward-map. She wanted to come with copper dust on her tongue while Bram waited in the corridor.
+"No." He lifted the twin and turned it over. "But Tobin Reeve has small hands and his mother hasn't seen him in nine days. Somebody owes him that hour."
 
-"If she confesses partially," [player_name] whispered, her thighs pressed together, "I want your hand on my throat. Gentle. Person, not key. While her mercy tries to leash me and fails, because I'm already dripping for the man who interrupted her seals."
+[player_name] got up off the step. Her legs were stiff with cold. Out of the arrow-slit, across the yard, she could see the east tower and the window at the top of it. Isolde would be at her desk by now, the way she was every morning, writing in her neat hand.
 
-"If you wear listening," Cassian answered, his breath wet-warm on her jaw, "I want to be close enough to pull you out. And afterward, close enough to fuck the caution into you where her ledger can't reach." His thigh brushed hers, deliberate. She felt him thick behind leather, restrained.
+She thought about going up there plain, with the twin in her fist and the ledger page, and putting them on the desk, and asking. Isolde had never once lied to her face. She had only left things out.
 
-His mouth flicked—fuck held in check. "Either way afterward, off-record, we negotiate what my mouth owes your pulse."
+The braid lay on the step, glinting. She wanted the truth from Isolde, and she wanted to be able to look at her afterward.`,
+  textHot: `In the end she worked out the last hour on the stair itself, on the sixth landing of the north tower. The sun was coming up gray through the arrow-slit, and the cracked charm twin was cold in her palm.
 
-When bitterleaf steam rose between them, her nipples tightened again. She hated the honesty. She needed it. Cassian's glove returned to her wrist. Pulse check, vow check. Heat lodged and throbbed.
+She had the pieces laid out on the step in front of her like cards. The twin: a thumb-sized disc of pale stone cut in a pair with her own, cracked clean across. The dried blood on the step, brown now, with the small handprint in it where someone had put a hand down to push themselves up. And two landings below, by the third arrow-slit, the chalk sign she had passed on the way up. It was a circle with a line through it, the old watcher's mark. Night Company used to chalk it where somebody was meant to wait and meet.
 
-He braced a bare hand on the table beside the twin and watched her mouth the way he watched wards about to fail. "You're dripping decision," he said roughly. "Don't apologize. Use it."
+She went over it slowly, the way Bram went over a ledger.
 
-"I need your glove on my pulse when a prefect's name lands," [player_name] breathed, her hips almost tipping toward him. "Or when partial mercy shows its leash. I need unfinished. On purpose. Until I choose."
+Somebody had come up this stair carrying the twin. Somebody with small hands. Only the Headmistress kept the key to the charm-chest, so Isolde had given it to them, or trusted them with the key. They had stopped at the third landing, where the chalk sign was, and waited for someone. Either the someone hadn't come, or had come and sent them on up. They'd climbed. At the top door, where the hum was, the dark had reached through the gap and touched the charm, and the charm had cracked. She could guess how. Her own charm went hot and thin against her skin on the cliff whenever the dark came close, and she had wondered more than once what it would do if the dark came closer.
 
-His laugh was short, wrecked, private. He kissed the corner of her mouth. Salt, rain, blade oil. Then he stepped back as if distance were a ward he only half believed.
+They had bled. They had run. On the sixth landing they had fallen and put their hand down in their own blood. They'd dropped the twin, got up, run again, and never come back for it.
 
-"Choose with me," Cassian said softly. "Partial teeth—or listening steal."
+Nine days ago, by the color of the blood.
 
-[player_name] looked at his scarred mouth and chose nothing yet.`,
+She sat back on her heels. Her thighs ached from crouching, and her hands were stiff and red with cold, and she pushed them into her armpits to warm them. Somebody with small hands, who could be trusted with the charm-chest key, who had gone missing nine days ago and not been asked about.
+
+Footsteps came up the stair. She closed her hand round the twin.
+
+It was Cassian, with a ledger under his arm and his hair still wet from the morning wash. He stopped two steps below her and looked at the things laid out on the stone.
+
+"You've been up here all night," he said.
+
+"Most of it."
+
+"Can I sit close?" he asked. "You're shaking."
+
+"Yes."
+
+He came up and crouched beside her, his shoulder and hip against hers, and the warmth of him soaked through her coat so fast she shut her eyes for a breath. He opened the ledger on his knee. "I've been in the charm-chest ledger. Bram let me in. The chest was opened nine days ago at the eleventh bell. One charm signed out. The signature isn't Isolde's." He turned the book toward her. "It's her under-clerk's. Tobin Reeve. He keeps the spare key when she's at council."
+
+"Small hands," [player_name] said.
+
+"Tobin's barely taller than you. He went home sick nine days ago. His mother's farm, inland. Isolde signed his leave herself." Cassian's mouth was a hard line. "Nobody's heard from him since."
+
+She held out her palm. The twin lay in it, cracked across.
+
+"He came up with this. He waited at the watcher's mark. Somebody was meant to meet him. He went up to the door. The dark touched the charm, and it broke, and it cut him, and he ran." She looked at the blood. "Who was he meeting?"
+
+"I sent a rider to his mother's farm at dawn," Cassian said. "Bram's idea. If Tobin's there, we'll know by supper."
+
+They sat in silence on the cold step, pressed together from shoulder to knee. She could feel him breathing. Her body had stopped shivering and started something else, a slow warm ache that had nothing to do with the bell. Somewhere above them, behind the top door, the hum went on.
+
+"Isolde signed his leave," [player_name] said. "Isolde has the key to the chest. Isolde was in this tower on Vesper Thorne's night. And she's never said a word about any of it."
+
+"I know."
+
+"She sent Tobin up here, maybe. Maybe somebody used her under-clerk under her nose and she covered for it after." She stopped herself. "I can't tell which is worse."
+
+Cassian was quiet a long time. Then he reached into his coat and took out something small, and laid it on the step between them beside the twin.
+
+A finger-length coil of copper thread, fine as hair, with a little hook at one end.
+
+"A listening braid," he said. "Bram made it. It hooks inside your cuff. Anything said within an arm's length of you, it keeps. Every word, in the speaker's own voice, for the slate to read back." He didn't look at her. "If Isolde talks to you, alone, with that on your wrist, whatever she says is evidence. Before the masters. Before anybody."
+
+[player_name] looked at the braid. It caught the gray light from the arrow-slit and glowed faintly, like a wire with a current in it.
+
+"That's a trap," she said.
+
+"Yes."
+
+"She'd never forgive me."
+
+"No." He lifted the twin and turned it over. "But Tobin Reeve has small hands and his mother hasn't seen him in nine days. Somebody owes him that hour."
+
+[player_name] got up off the step, The cold rushed into every place he'd been warm against her, and she missed it with her whole skin. Her legs were stiff. Out of the arrow-slit, across the yard, she could see the east tower and the window at the top of it. Isolde would be at her desk by now, the way she was every morning, writing in her neat hand.
+
+She thought about going up there plain, with the twin in her fist and the ledger page, and putting them on the desk, and asking. Isolde had never once lied to her face. She had only left things out.
+
+The braid lay on the step, glinting. She wanted the truth from Isolde, and she wanted to be able to look at her afterward.`,
   choices: [
-    { id: "scene8h", text: "Tower endgame: Isolde confesses partially", textHot: "Tower endgame: Isolde confesses partially — his hand on your pulse while Latin tries mercy" },
-    { id: "scene8i", text: "Listening braid: Isolde incriminates the prefect", textHot: "Listening braid: Isolde incriminates the prefect — steal truth wet while his glove stays ready" }
+    { id: "scene8h", text: "Go up to Isolde plain, with the twin and the ledger", textHot: "Climb to Isolde with the twin, still warm from his side" },
+    { id: "scene8i", text: "Hook the listening braid in your cuff and go to her", textHot: "Hook the braid in your cuff and carry his warmth up to her" }
   ]
 };

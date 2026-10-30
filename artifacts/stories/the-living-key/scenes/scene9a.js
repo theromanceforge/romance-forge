@@ -2,78 +2,138 @@ export default {
   id: "scene9a",
   layer: 9,
   title: "Submit Fully",
-  text: `The binding chamber under Ashmere Collegium smelled of copper bowls, salt wind forced through vents, and old ozone with nowhere left to hide. Dual-consent vessels sat on ashwood like a grammar Isolde Vane had practiced for a century. One bowl for the living key's song. One for the witness who refused to let harvest wear kindness's coat.
+  text: `The writ lay on the bell-room floor at the top of the north tower, weighted at the corners with four stones. The ink of her name on it was still wet.
 
-[player_name] stood barefoot on chalk that still glowed faintly blue from last night's rain. Her cracked charm ticked hard enough to bruise. Cassian Rook stood at her back, his mouth set like a blade that knew how to interrupt a seal.
+She had signed it at the foot of the stair, by lantern light. Isolde held the inkwell and Bram held the lamp, and half the masters of Ashmere stood silent on the steps below in their night coats. *Entered as key of the school, of her own will, on her own terms.* Her terms were three lines in her own hand under Isolde's long neat paragraphs. Nobody had argued with them. Nobody had said much of anything. Then she'd carried it up a hundred and forty steps and put it down here, because it seemed wrong to leave it behind.
 
-Isolde's voice carried from the gallery rail above, copper-smooth. "Submit fully as living key. Rook remains your witness. The century-wall needs a singer who answers stone without inventing soft endings."
+The spring tide was coming in.
 
-Maris Quill watched from a narrow door, her fear braided into a loyalty that still might burn. Archivist Bram Kestrel held a half-translated hymn like a man offering refusal as hypothesis, not proof. Lord Vesper Thorne wasn't present. His absence was a temperature.
+She could hear it through the stone, all round the tower: a deep slow pressure, like a hand leaning on a door. The four arches of the bell-room were open to the night, and beyond them there was no sea and no sky, only black. Not the black of night. The other kind. It had been coming up out of the water since dusk. It stood at the arches now the way fog stands at a window, patient, pressing, waiting for something to give.
 
-[player_name] looked at the bowls and felt the living-key shape finally thicken around her ribs. Not ink writing her name for her. An architecture she could walk into with her eyes open, with Cassian's heat along her spine turning Collegium arithmetic into partnership.
+The founders' bell hung over her head, huge and green and silent.
 
-"Consent," Cassian murmured for her alone. "Loud. Dual. If Isolde tries to bill you as harvest mid-braid, I interrupt. That's not theater. It's the only way I can teach power without repeating the push that nearly made me him."
+Cassian was on the stair. He'd sworn it at the writ, in front of all of them: *at her back, on the stair, to the end of it.* She could hear him two steps below the door, breathing. He wasn't allowed further. The bell-room was the key's.
 
-She nodded. The Unmade pressed the cliff like weather with a mouth. She set her palm over the key-bowl.
+"I'm here," he said quietly, through the doorway.
 
-Song rose. It pulsed for the century singers and went cool through the omissions. It warmed where her braid had cracked Ashmere's outer ward on the night of her first public trial. Cassian's bare hand settled over the witness-bowl. Dual consent hummed. The copper bells overhead tasted the braid and found a fracture they couldn't tidy into martyrdom alone.
+"I know."
 
-Isolde leaned forward. "Name the cost."
+She stood in the middle of the floor with her hands at her sides. She let her breath go out of her, all of it, the way she'd been taught in her first week. Then she drew it in again, and began.
 
-"Shared," [player_name] said. "I submit as living key with him at my back. Not as ink. Not as a quiet burn. Not as your leash wearing duty's coat. The sacrifice map still has fog. Bram's refusal hymns still breathe. I won't invent belonging where the ledger left blanks. I'll bind as a person who chooses."
+The song had nine lines. It had no tune that anybody had written down; it had the tune you found when you sang it. Hesper Lane had found it first, alone at the open water, a hundred years back. [player_name] found it now, low, in her chest, and the bell over her head began to hum with her.
 
-Cassian's thumb found her pulse through the heat of the bowl's rim. "Good. Keep saying that while the cliff tries to finish the sentence for you."
+The dark at the arches leaned.
 
-The braid tightened. Salt. Ozone. Spent magic tasting of copper. Isolde wanted the older grammar. Cassian wanted interruption written into every breath near a seal. [player_name] wanted a world that didn't require her silence to stay honest.
+She felt it in her teeth. In the soles of her feet. The pressure came in from four sides and she sang into it, the second line, the third. The true door was under the arches, in the rock. It began very slowly to close. She could feel it closing the way you feel a tide turn. And she could feel what it was taking.
 
-Maris's breath hitched. Bram's pages fluttered. Prefects in the upper dark coughed into their badges.
+Her voice. It was going out of her as she sang, the way water goes out of a cracked jug. Line four. Line five. Each one cost more than the last. She knew it would. She'd read the book. She'd known since the day she held it in her hands that this was what a key was for.
 
-Cassian shifted closer until his chest steadied her shoulder blades. "Two doors from here that don't turn you into only a seal. Walk the New Ward with me. A shared, consensual binding, the truth spoken in daylight, Calderyn held by something that isn't quiet burns. Or spend what we just braided to cut Thorne's song clean out of the Collegium's stone. Full justice. Wards without his leftover music. The cost measured in what burial does to hope."
+At line six she faltered.
 
-Neither door would answer every question.
+Something was in the door. Woven through it, under her song, like a wrong thread in a net. Another song. Older than hers, and thinner, and bent. She knew whose. It had to be his. Vesper Thorne's song, from twelve years ago. He'd sung it at this door instead of the true one, and it had opened it. It was still there. It had been there all this time, in the rock, holding the door ajar like a wedge.
 
-"Eyes open," she told Isolde, Bram, Maris, the bells, the Unmade outside. "I submitted as living key with Cassian Rook at my back. I'm not finished as a martyr. I'm choosing what comes next while my mouth is still mine."
+Her voice cracked on line seven.
 
-Isolde's smile thinned. "Then choose, before Calderyn chooses for you. Shared binding or a clean cut. Both billable. Both irreversible."
+And from the stair, under her, came another voice.
 
-Copper bells changed watch. Cassian's almost-smile was a blade in velvet. "Whatever you pick, I stay visible. The New Ward or the burial."
+It was low and rough and not trained, and it found the tune of the founders' song as if it had always known it. It came up through the doorway and under her own like a hand under an elbow. Cassian. Singing. She had never heard his voice like this. Afterward she would think it had been there all along, under every word he'd ever said to her on that stair. He sang line seven with her. He sang it badly and steadily and all the way through.
 
-She gathered breath, stance, charm.`,
-  textHot: `The binding chamber should have been cold arithmetic. It wasn't. [player_name] stood barefoot on blue-glowing chalk with Cassian Rook flush at her back. She went wet the moment the dual-consent bowls woke under their palms. Salt wind through the vents. Copper rim-heat. Scorched leather.
+The weight came off her.
 
-"Submit fully," Isolde said. The words stroked [player_name]'s sternum through the cracked charm until her nipples tightened. The living-key song rose like a hand between her thighs. She wanted to drag Cassian's mouth to her throat and come while Isolde's copper voice was still filing interest. She stood still.
+Not all of it. Half. She could breathe. Line eight. The door was closing faster now, the dark at the arches pulling back like a wave going out. She could feel the cost going out of both of them instead of one, divided, bearable. Line nine.
 
-"Consent loud," he murmured against her ear, his thumb on her pulse through the bowl's heat. "If she tries harvest mid-braid, I interrupt."
+The door shut.
 
-[player_name] was slick enough to feel it when she shifted. The braid tightened. Her clit throbbed in stupid solidarity with the copper bells. Cassian's bare hand stayed on the witness-bowl. His other found the damp edge of her waistband, checking for injury, then for want.
+She felt it go home in the rock, deep down, with a sound she heard in her bones and not her ears. The black went out of the arches, and there was the sea, gray and ordinary under a sky starting to pale. The cold clean wind came in off it and blew the writ off its stones and across the floor.
 
-"Still with me?"
+[player_name] sat down hard on the boards.
 
-"Filthy with you," she whispered. "Binding as living key with your cock arguing against my spine, and your mouth refusing to let me become only ink."
+"Say something," Cassian said from the stair. His voice was a rasp, a scrape. "Please."
 
-He laughed once and rolled his hips, honest and filthy, and stopped. "Two doors. The New Ward with me. A shared binding, daylight truth, me inside the vow the way I'm almost inside you now. Or bury Thorne's song. Cut his leftover music out of the stone while my hands stay on your spine."
+She opened her mouth. What came out was a whisper. Hoarse, small, cracked down the middle. But it was there.
 
-He fucked the choice into her without entering. Two fingers found her shamefully slick from the waking architecture. His thumb on her clit, while Isolde's patience made the air feel like fingers at her nape. Curl. Stroke. Forehead to the back of her skull. Then he eased out, shining, and painted her lower lip where only he could see.
+"I'm here," she said.
 
-[player_name] tasted herself and war. Charm ticking between her breasts. Her cunt empty and insistent.
+He came through the door then, against every rule, and dropped to his knees beside her. They sat together on the floor of the bell-room while the sun rose.
 
-She imagined the anteroom behind the gallery stair. His glove shoved into her underthings, the Latin still in her mouth, an orgasm Isolde would never invoice. She didn't take the anteroom. Want demanded the ache.
+After a while she put her palm on the boards. The door was shut. She could feel it. And she could still feel, very faint, under the shut door, that other thread: Thorne's bent song, caught in the rock. It wasn't loose now, but it was there, like a splinter in a healed hand.
 
-"Whatever you pick," he murmured, "I stay visible. New Ward or burial."
+"It's still in there," she whispered. "His song. It's shut in with the dark."
 
-She refused to apologize for the wetness between her legs. Risk translated into heat. Heat into data. The data said she still had a self.
+Cassian put his own hand down beside hers and was quiet a long time.
 
-"Choose," he said, his voice wrecked and private. "Before Isolde chooses something that finishes you into a seal."`,
+"Down below," he said at last, "they'll be waiting to hear. All of them. Isolde and Bram and the masters. The whole school, by now."
+
+The sun came over the rim of the sea and laid itself across the floor, and across the fallen writ, and across their two hands on the boards. She wanted that splinter out of the rock, and she wanted the whole school beside her when she pulled it.`,
+  textHot: `The writ lay on the bell-room floor at the top of the north tower, weighted at the corners with four stones. The ink of her name on it was still wet.
+
+She had signed it at the foot of the stair, by lantern light. Isolde held the inkwell and Bram held the lamp, and half the masters of Ashmere stood silent on the steps below in their night coats. *Entered as key of the school, of her own will, on her own terms.* Her terms were three lines in her own hand under Isolde's long neat paragraphs. Nobody had argued with them. Nobody had said much of anything. Then she'd carried it up a hundred and forty steps and put it down here, because it seemed wrong to leave it behind.
+
+The spring tide was coming in. She felt it before she heard it, a slow heavy ache low in her belly, like the pull before a storm.
+
+She could hear it through the stone, all round the tower: a deep slow pressure, like a hand leaning on a door. The four arches of the bell-room were open to the night, and beyond them there was no sea and no sky, only black. Not the black of night. The other kind. It had been coming up out of the water since dusk. It stood at the arches now the way fog stands at a window, patient, pressing, waiting for something to give.
+
+The founders' bell hung over her head, huge and green and silent.
+
+Cassian was on the stair. He'd sworn it at the writ, in front of all of them: *at her back, on the stair, to the end of it.* She could hear him two steps below the door, breathing. He wasn't allowed further. The bell-room was the key's.
+
+"I'm here," he said quietly, through the doorway.
+
+"I know."
+
+She stood in the middle of the floor with her hands at her sides. She let her breath go out of her, all of it, the way she'd been taught in her first week. She emptied herself until her ribs ached and her whole body felt hollow and clean. Then she drew it in again, and began.
+
+The song had nine lines. It had no tune that anybody had written down; it had the tune you found when you sang it. Hesper Lane had found it first, alone at the open water, a hundred years back. [player_name] found it now, low, in her chest, and the bell over her head began to hum with her.
+
+The dark at the arches leaned.
+
+She felt it in her teeth. In the soles of her feet. In her skin, which went hot and then cold and then hot again, every hair standing up. The pressure came in from four sides and she sang into it, the second line, the third. The true door was under the arches, in the rock. It began very slowly to close. She could feel it closing the way you feel a tide turn. And she could feel what it was taking.
+
+Her voice. It was going out of her as she sang, the way water goes out of a cracked jug. Line four. Line five. Each one cost more than the last. She knew it would. She'd read the book. She'd known since the day she held it in her hands that this was what a key was for.
+
+At line six she faltered.
+
+Something was in the door. Woven through it, under her song, like a wrong thread in a net. Another song. Older than hers, and thinner, and bent. She knew whose. It had to be his. Vesper Thorne's song, from twelve years ago. He'd sung it at this door instead of the true one, and it had opened it. It was still there. It had been there all this time, in the rock, holding the door ajar like a wedge.
+
+Her voice cracked on line seven.
+
+And from the stair, under her, came another voice.
+
+It was low and rough and not trained, and it found the tune of the founders' song as if it had always known it. It came up through the doorway and under her own like a hand under an elbow. Cassian. Singing. She had never heard his voice like this. Afterward she would think it had been there all along, under every word he'd ever said to her on that stair. He sang line seven with her. He sang it badly and steadily and all the way through.
+
+The weight came off her. Her chest opened. Heat rushed back into her hands and her face, so fast it stung.
+
+Not all of it. Half. She could breathe. Line eight. The door was closing faster now, the dark at the arches pulling back like a wave going out. She could feel the cost going out of both of them instead of one, divided, bearable. Line nine.
+
+The door shut.
+
+She felt it go home in the rock, deep down, with a sound she heard in her bones and not her ears. The black went out of the arches, and there was the sea, gray and ordinary under a sky starting to pale. The cold clean wind came in off it and blew the writ off its stones and across the floor.
+
+[player_name] sat down hard on the boards.
+
+"Say something," Cassian said from the stair. His voice was a rasp, a scrape. "Please."
+
+She opened her mouth. What came out was a whisper. Hoarse, small, cracked down the middle. But it was there.
+
+"I'm here," she said.
+
+"Can I hold you?" he asked from the doorway, hoarse.
+
+"Yes."
+
+He came through the door then, against every rule, and dropped to his knees beside her and put his arms round her. She leaned into him, shaking. She felt his heart going hard against her cheek and the warmth of him soak slowly into her cold body. They sat together on the floor of the bell-room while the sun rose.
+
+After a while she put her palm on the boards. The door was shut. She could feel it. And she could still feel, very faint, under the shut door, that other thread: Thorne's bent song, caught in the rock. It wasn't loose now, but it was there, like a splinter in a healed hand.
+
+"It's still in there," she whispered. "His song. It's shut in with the dark."
+
+Cassian put his own hand down beside hers and was quiet a long time.
+
+"Down below," he said at last, "they'll be waiting to hear. All of them. Isolde and Bram and the masters. The whole school, by now."
+
+The sun came over the rim of the sea and laid itself across the floor, and across the fallen writ, and across their two hands on the boards. She wanted that splinter out of the rock, and she wanted the whole school beside her when she pulled it.`,
   choices: [
-      {
-          "id": "scene10a",
-          "text": "Bind the new ward together — speak the truth in daylight",
-          "textHot": "Bind it together — him inside the vow, truth in daylight"
-      },
-      {
-          "id": "scene10g",
-          "text": "Cut Thorne’s song out of the Collegium for good",
-          "textHot": "Cut his song clean — Cassian’s hands on your spine"
-      }
+    { id: "scene10a", text: "Go down and bind the new ward with all of them, in daylight", textHot: "Go down in his arms and bind the new ward in daylight" },
+    { id: "scene10g", text: "Cut Thorne's bent song out of the rock for good", textHot: "Cut Thorne's song out of the rock, his warmth still around you" }
   ]
 };

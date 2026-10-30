@@ -2,46 +2,150 @@ export default {
   id: "scene5m",
   layer: 5,
   title: "The Drowned Bell-Tower",
-  text: `Maris Quill named the drowned bell-tower with fog still in her mouth.
+  text: `They walked Maris to the infirmary together, one on each side of her. Cassian took the bench by her door, as he'd promised, still in his coat.
 
-They stood on the windward battlement, where Veil Sea mist crawled through the arrow slits and Ashmere's bells sounded far away and wrong. Cassian Rook kept two paces back. He let [player_name] lead, so the confession wouldn't taste like his interrogation circle. Maris's hands shook on the wet stone rail. Her eyes were red. She hadn't slept since the Unmade whisper learned her name.
+"Go and sleep," he told [player_name].
 
-"There's a tower," Maris said. "Past the fog line. Drowned to the second gallery when the outer wards first cracked, a century back. The bells still hang underwater. Copper gone green, singing wrong when the Unmade presses. He said the living song leaks there. Thorne. Or the thing wearing his kindness said it. I don't know which. I only know the name tasted true."
+She didn't. She went down to the harbor instead.
 
-[player_name]'s cracked charm ticked hard enough to hurt. A drowned tower was a lead, not a sacrifice map. Thorne's voice in the whisper was still unfinished: monster, revolutionary, or both.
+The fishing village sat at the foot of the cliff below the school, a cluster of slate roofs and tarred sheds and boats pulled up on the shingle. At that hour only one lamp was lit, in the net-loft at the end of the jetty. An old woman sat mending by the window with her feet on a brazier. Her name was Wenna Pike. She'd sold [player_name] smoked fish twice that autumn and called her "my witch" both times, with a wink, as if they shared a joke.
 
-Cassian's voice came quiet. "A bell-tower beyond the fog. I can plan a raid before dawn. Wards, rope, smother-braids, no Collegium parade. Or we chase the other scrap Maris keeps almost saying. The badge number from Thorne's last night. Put inquiry teeth on whoever wore Collegium brass beside him."
+"The drowned tower," [player_name] said from the doorway. "I need to know about it."
 
-Maris flinched at badge. "I half-heard it. I didn't want to make it real."
+Wenna's needle stopped.
 
-Choosing the tower meant maps and fog-risk. Choosing the badge meant scraping Cassian's sealed past closer to daylight. The bells above answered an absent twin somewhere under black water.
+"Sit, then," she said. "And shut that. You're letting the warm out."
 
-Fog thickened until Ashmere's cliff became a rumor of stone. [player_name] imagined drowned galleries and green copper mouths. Unmade pressure vibrating through water like a hymn Bram hadn't finished translating. She imagined Isolde hearing the name and turning it into martyrdom logistics before anyone checked whether keys could refuse.
+[player_name] sat on a crate by the brazier. Wenna went on mending, but slower.
 
-Cassian's two-pace distance was respect and weapon both. She felt him catalog exits, tides, raid windows. The border-village past stayed sealed and present. A warning against pushes that ate civilians, without becoming tonight's lecture.
+"It was a bell-tower once," she said. "Your lot built it, the first ones, back before the school was on the cliff at all. It stood on the point. My grandmother's grandmother said there was a road out to it, and a village round its feet. The sea came over the point in one bad winter and took the road and the village and half the tower." She tied off a knot. "The top's still standing. Stone's good. You can row out to it at low water, if you're a fool."
 
-He sketched tide windows on the damp stone with a gloved finger. Maris watched the sea as if it might speak again.
+"Has anyone?"
 
-"If we raid," Cassian said, "we go small. No Isolde parade. Bram gets samples if the underwater hymn-marks match his fragments. If we chase the badge instead, we accept inquiry weather on my name."
+"Fools have." Wenna looked at her over the net. "Nobody's come back saying much."
 
-[player_name] tasted salt. The tower before dawn, or the badge and Cassian's buried name. The bells above seemed to listen for their drowned twins.`,
-  textHot: `Maris named the drowned bell-tower, and Cassian's planning voice made [player_name] wet against all decency.
+"Does it ring?"
 
-Battlement fog. Wrong bells. Maris shaking. Cassian stood two paces back, scarred, in scorched leather. He let [player_name] lead so the confession wouldn't taste like interrogation. Her charm burned between peaked nipples. Her cunt was already interested in the wrong part of war: his competence.
+The old woman put the net down.
 
-"A tower past the fog line," Maris whispered. "Drowned to the second gallery. Copper bells underwater, singing wrong when the Unmade presses. Thorne said the living song leaks there. Or his kindness-mask did."
+"Who told you that?"
 
-Cassian spoke quietly enough to feel between [player_name]'s legs. "Raid before dawn. Or chase the badge scrap from his last night, and put inquiry teeth on Collegium brass."
+"A friend. She hears it. In her sleep."
 
-Maris flinched. [player_name]'s thighs slicked at the word raid in his mouth. War map as foreplay. She wanted his glove on the rail beside hers, then elsewhere.
+Wenna was quiet a while. The brazier ticked.
 
-Drowned bells should have been horror. Instead she pictured Cassian wet to the chest in black water, braid-light on his scars. She pictured her legs wrapped around that focus like a filthy private vow. She didn't say it.
+"It rings," she said finally. "Still nights, no wind, low water. Not loud. Like someone's tapping it with a fingernail. My husband heard it twice before he died. The second time he said there was a light in the top window." She took up the net again. "Low water after dark's four nights off. Tide tables are pinned up in the harbormaster's hut, if you want them exact."
 
-Raid was a sex word in Cassian's mouth whether he meant it or not. She stood in the battlement wind, nipples salt-cold and peaked, mapping his rope-and-braid logistics onto her own body.
+[player_name] thanked her and went out onto the jetty. The fog had lifted a little. Far out past the harbor mouth, the drowned tower stood up black out of the water, square and broken-topped. As she watched, the fog came back over it and took it away.
 
-She wanted his glove over hers on the wet rail, then lower. Fog for cover, bells for alibi. She didn't take it. Dawn raid planning, or the badge and its inquiry shadow. The cliff refused to end anything clean.`,
+Boots on the shingle behind her. Cassian.
+
+"I thought you'd come here," he said. "Isolde's sent Bram to sit with Maris."
+
+"Bram? From the archive?"
+
+"The same. Archives aren't all he keeps. He has the badge rolls too, every number ever sworn, and who signed what out of the stores and when." He came and stood beside her at the end of the jetty, hands in his coat pockets. "He's honest, and he owes me a favor, and he's the most careful man in the school. Nothing will get past him in the night."
+
+She told him what Wenna had said. All of it. She found she wanted to tell him. For the first time in days she had something to give him instead of something to hide. The road, the village, the ringing, the light in the top window.
+
+He listened with his eyes on the fog where the tower was.
+
+"Four nights," he said when she'd finished.
+
+"Four nights."
+
+"It wants Maris out there at low water. It's been telling her so through the grate." He let out a breath. "So we go out there first. Two of us in a rowboat won't do it. We need a proper crew. Wardens on the water and on the cliff. A boat that can take a sea. Someone who knows how to get into a tower flooded to the third floor. Ropes. Light. Songs ready." He rubbed his jaw. "That's a week of planning, and we've got four days. The old harbor charts are down in the lower map-room. If we start tonight, we might have something by morning."
+
+[player_name] put her hand in her pocket. The scrap of paper Maris had given her was still there, soft and warm, three digits, a smudge, two more.
+
+She pulled it out and looked at it under the jetty lamp.
+
+"And this," she said.
+
+Cassian looked at the scrap. His face went white and shut, the way it had on the sea wall.
+
+"Someone in the school," she said. "Someone with a badge. Bram keeps the badge rolls, you said. He'd know whose this is. He's sitting outside Maris's door right now."
+
+"Bram's rolls are locked in the registry," Cassian said. "He'd have to open them for us, at night, without asking Isolde. It's the kind of favor you only get once." He looked out at the fog again. "And whoever it is would know by morning that someone was looking."
+
+The tide was going out. She could hear it, the long drag of shingle, the water pulling back from the stones.
+
+[player_name] held the scrap of paper and wanted both answers. Out there in the fog, four nights off, a tower that rang by itself. In here, in her hand, a number that pointed at someone who walked these halls and smiled at them at breakfast.
+
+Cassian waited beside her at the end of the jetty, the fog coming in cold off the water. She wanted him to choose for her, and knew he wouldn't.`,
+  textHot: `They walked Maris to the infirmary together, one on each side of her. Cassian took the bench by her door, as he'd promised, still in his coat.
+
+"Go and sleep," he told [player_name].
+
+She didn't. She went down to the harbor instead.
+
+The fishing village sat at the foot of the cliff below the school, a cluster of slate roofs and tarred sheds and boats pulled up on the shingle. At that hour only one lamp was lit, in the net-loft at the end of the jetty. An old woman sat mending by the window with her feet on a brazier. Her name was Wenna Pike. She'd sold [player_name] smoked fish twice that autumn and called her "my witch" both times, with a wink, as if they shared a joke.
+
+"The drowned tower," [player_name] said from the doorway. "I need to know about it."
+
+Wenna's needle stopped.
+
+"Sit, then," she said. "And shut that. You're letting the warm out."
+
+[player_name] sat on a crate by the brazier. Wenna went on mending, but slower.
+
+"It was a bell-tower once," she said. "Your lot built it, the first ones, back before the school was on the cliff at all. It stood on the point. My grandmother's grandmother said there was a road out to it, and a village round its feet. The sea came over the point in one bad winter and took the road and the village and half the tower." She tied off a knot. "The top's still standing. Stone's good. You can row out to it at low water, if you're a fool."
+
+"Has anyone?"
+
+"Fools have." Wenna looked at her over the net. "Nobody's come back saying much."
+
+"Does it ring?"
+
+The old woman put the net down.
+
+"Who told you that?"
+
+"A friend. She hears it. In her sleep."
+
+Wenna was quiet a while. The brazier ticked.
+
+"It rings," she said finally. "Still nights, no wind, low water. Not loud. Like someone's tapping it with a fingernail. My husband heard it twice before he died. The second time he said there was a light in the top window." She took up the net again. "Low water after dark's four nights off. Tide tables are pinned up in the harbormaster's hut, if you want them exact."
+
+[player_name] thanked her and went out onto the jetty. The fog had lifted a little. Far out past the harbor mouth, the drowned tower stood up black out of the water, square and broken-topped. As she watched, the fog came back over it and took it away.
+
+Boots on the shingle behind her. Cassian. She knew it was him before she turned; her body knew, a warm loosening between her shoulder blades.
+
+"I thought you'd come here," he said. "Isolde's sent Bram to sit with Maris."
+
+"Bram? From the archive?"
+
+"The same. Archives aren't all he keeps. He has the badge rolls too, every number ever sworn, and who signed what out of the stores and when." He came and stood beside her at the end of the jetty, hands in his coat pockets. His arm was a finger's width from hers. The cold made her aware of every inch of warmth coming off him. "He's honest, and he owes me a favor, and he's the most careful man in the school. Nothing will get past him in the night."
+
+She told him what Wenna had said. All of it. She found she wanted to tell him. For the first time in days she had something to give him instead of something to hide. The road, the village, the ringing, the light in the top window.
+
+He listened with his eyes on the fog where the tower was. She was shivering by the end. He noticed, and asked quietly, "Can I?" and lifted the side of his coat. "Yes," she said, and stepped in against him. He was warm all down her side, solid, his heartbeat slow under her cheek. After one long breath she straightened again, still inside the coat.
+
+"Four nights," he said when she'd finished.
+
+"Four nights."
+
+"It wants Maris out there at low water. It's been telling her so through the grate." He let out a breath. "So we go out there first. Two of us in a rowboat won't do it. We need a proper crew. Wardens on the water and on the cliff. A boat that can take a sea. Someone who knows how to get into a tower flooded to the third floor. Ropes. Light. Songs ready." He rubbed his jaw. "That's a week of planning, and we've got four days. The old harbor charts are down in the lower map-room. If we start tonight, we might have something by morning."
+
+[player_name] slid her hand into her pocket, her hip still pressed to his. The scrap of paper Maris had given her was still there, soft and warm, three digits, a smudge, two more.
+
+She pulled it out and looked at it under the jetty lamp.
+
+"And this," she said.
+
+Cassian looked at the scrap. His face went white and shut, the way it had on the sea wall.
+
+"Someone in the school," she said. "Someone with a badge. Bram keeps the badge rolls, you said. He'd know whose this is. He's sitting outside Maris's door right now."
+
+"Bram's rolls are locked in the registry," Cassian said. "He'd have to open them for us, at night, without asking Isolde. It's the kind of favor you only get once." He looked out at the fog again. "And whoever it is would know by morning that someone was looking."
+
+The tide was going out. She could hear it, the long drag of shingle, the water pulling back from the stones.
+
+[player_name] held the scrap of paper and wanted both answers. Out there in the fog, four nights off, a tower that rang by itself. In here, in her hand, a number that pointed at someone who walked these halls and smiled at them at breakfast.
+
+Cassian waited beside her at the end of the jetty, his coat still around her shoulders and his warmth along her side. The fog came in cold off the water. She wanted to stay inside that coat until morning.`,
   choices: [
-    { id: "scene6m", text: "Bell-tower raid planning", textHot: "Raid planning \u2014 fog, rope, and his voice in your blood" },
-    { id: "scene6n", text: "Badge number: an inquiry shadow falls on Cassian", textHot: "Badge shadow \u2014 let inquiry teeth near the man you want" }
+    { id: "scene6m", text: "Plan the tower raid in the lower map-room tonight", textHot: "Plan the raid with him in the map-room tonight" },
+    { id: "scene6n", text: "Take the badge number to Bram's registry", textHot: "Take the badge number to Bram, Cassian close beside you" }
   ]
 };

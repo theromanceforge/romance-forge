@@ -1,60 +1,114 @@
 export default {
   id: "scene10h",
   layer: 10,
-  title: "Open Secret",
-  text: `Calderyn learned the living-key cost on a market morning under aurora-glass, and the noise didn't end when the proclamations did. [player_name] stood on a temporary dais in a border town with Cassian Rook at her shoulder. Traders, farmers, prefects, and children heard what Ashmere had buried for a century. The wards had been sung shut with living throats. Candidates had been quieted. Recognition wasn't confirmation. Consensual dual bindings were the new craft. Martyrdom-as-duty was a Collegium habit, not a law of stone.
+  title: "Every Bell on the Coast",
+  text: `By the night of the spring tide, there was not a harbor on the coast that didn't know what the living key cost.
 
-An open secret. No more polite fiction. Salt wind carried the words inland. Copper-bell rumor from Ashmere arrived late and apologetic. Isolde Vane's name drew boos and reluctant nods in equal measure. Bram Kestrel's supervised hymns became pamphlets. Maris Quill's survival became a story parents told as warning and as hope. Lord Vesper Thorne remained temptation-shaped weather in some mouths, and a buried villain in others.
+The boxes from the strongroom had gone out of Ashmere's gate in the riders' bags within a day of the reading. Every copyist in the school had worked through the night in shifts. They copied the inquiry and the trial measures and the road-logs and the lineage book with its four names. Isolde had signed every bundle herself. *For the parish clerk, to be read aloud. Nothing sealed.* The riders took them south and north and inland, to every bell-tower on the coast road and every moor crossroads and every harbor town with a wall.
 
-"They'll hate us for days," Cassian murmured, his scorched leather dark with road dust, his charm banked into public patience. "Then they'll argue for years. Enduring the noise together is the point. Silence was the old weapon."
+And the coast read them.
 
-[player_name]'s cracked charm warmed at her throat as the crowd's fear brushed her song. Her Warden's voice stayed steady. "The living-key cost means some of you had kin in ledgers you were never shown. It means the Unmade is still real, and still contested. It means I won't become a quieted solution to make your sleep prettier. Cassian Rook and I hold the lines with consent. You hold us accountable in daylight."
+[player_name] heard how it went from the riders as they came back, one by one, saddle-sore and wide-eyed. In Greyhythe they'd read it on the harbor steps, and a crowd had gone up to the prefect's tower and found it empty. In Hollin the bell-ringers had wept. In a fishing village she'd never heard of, an old woman had stood up in the chapel after the reading. She'd said, "So the school's been spending them one at a time for a hundred years, and never once asked us to help," and nobody had had an answer.
 
-A farmer spat. A mother cried. A prefect tried theater and got laughed down. Noise, honest and ugly. Calderyn endured it the way it endured thin harvests: by refusing to pretend the weather was kind.
+Then the letters started coming back.
 
-They traveled for weeks. Market towns, farm villages, cliff villages that heard the Unmade's whispers first. Everywhere, the same open secret, the same argument. The same evening collapse into rented rooms that smelled of soap and road and want banked under duty. Cassian checked ward-lines at dawn. [player_name] answered questions until her voice frayed. At night they leaned forehead to forehead and let the continent's noise stay outside the door, without letting silence rebuild Isolde's architecture between them.
+They came in the riders' bags and on carters' wagons. Some came in the hands of people who walked up the coast road to the gate and knocked and held them out. Parish letters. Harbor letters. Letters from bell-towers, written by ringers who could barely write. They all said, more or less, the same thing.
 
-"I love you louder in the noise," Cassian admitted once, in an inn above the aurora-glass. Sleep-scarred eyes. A ghost of blade oil on his hands. "Quiet used to mean I could hide the village I pushed into a breach. Noise means I stay visible. A soft rebuild in public. With you."
+*We will ring the turn.*
 
-She kissed him softly. "It means we endure gossip, fear, gratitude, and blame in the same week. And still choose each other's mornings."
+*We will sing at the tide.*
 
-Ashmere received them home like a house forced to air its rooms. The copper bells hummed their watch. Isolde filed reports. Prefects argued ethics in the dining halls, loud enough for the stone to learn. The Unmade pressed. Calderyn knew. Knowing didn't finish the war. Knowing finished the lie.
+*Tell the key she is not to go up alone.*
 
-Evening in their quarters above the lower wards. Kettle, map, rainlight, his coat on her shoulders. [player_name] set her charm beside a stack of pamphlets that still smelled of market ink. "Together," she said.
+By the night of the tide there were more than two hundred of them in a heap on Isolde's desk. She had stopped trying to answer them and simply let them pile up. Sometimes, when she thought nobody was looking, she put her hand flat on the heap as if it were warm.
 
-"Through the noise," Cassian answered.
+The tide came in under a clear sky full of stars.
 
-Outside, Veil Sea fog climbed the cliff stairs. Inland, the aurora-glass towns argued themselves hoarse.
+[player_name] stood in the bell-room at the top of the north tower with the dark pressing at the arches. Below her on the stair the Wardens stood one to a landing. Below them, in the yard, the whole school stood with lanterns. And beyond the school, all down the coast, all along the dark shore in both directions as far as the land went, there were lights.
 
-The noise had textures. Gratitude that felt like pressure. Blame that felt like salt. A ferryman's question about whether living keys still got taken. Cassian's hand finding hers on a dais while she answered without becoming a saint. They endured town after town, until enduring became a craft as real as ward-braids.
+Bonfires on the cliffs. Lanterns on harbor walls. Candles in chapel windows. Every one of them a place where somebody was waiting, with a rope in their hands or a song in their mouths, for the turn.
 
-Back on Ashmere, the pamphlets yellowed on their table, like trophies that refused polish. [player_name] read one aloud in bed until Cassian laughed and kissed the ink off her thumb. Calderyn knew. Knowing stayed loud. Together stayed louder.
+She sang the first line.
 
-The noise followed them home in letters. Threats, thanks, theology, a sailor's drawing of a cracked charm holding up a cliff. [player_name] pinned the drawing above the kettle, and filed the threats with Collegium security without letting fear reseal the secret. Cassian read every letter once, then made her tea, then checked the lower wards, because endurance included chores. The continent's mouth stayed open. Their job wasn't to shut it. Only to refuse to become its sacrifice.
+The weight came at her through the arches like a wave, and she took it and passed it down. Cassian on the top landing took it into his rough voice and passed it on, Warden to Warden, landing to landing. In the yard three hundred voices took it up raggedly, off key, and passed it out through the gate to the cliff.
 
-They held a public questioning on Ashmere's quay, in spray and fog. The questions cut. The answers held. Want stayed banked under duty until the crowd emptied, and Cassian's eyes said quarters. Knowing didn't finish wanting. Together did.`,
-  textHot: `The open secret made [player_name] wet in ways the Assembly never scheduled. Power, fear, and Cassian Rook's public glove on her wrist translated into heat she carried from market dais to inn bed without apology.
+And at the turn of the tide, the coast rang.
 
-Road dust. Aurora-glass. Cassian shut a rented door, his hunger banked all day under pamphlets and boos. "Tell me the noise didn't steal this," he said, already dragging her tunic up.
+She heard it begin far off to the south: one bell, small and clear, on some harbor wall she'd never seen. Then another. Then a dozen, then a hundred, coming up the coast toward her and down from the north to meet it. Bells and bells and bells rang the turn. Under the bells, so faint she could only feel it in her feet through the stone, there was singing. Fishermen on harbor walls. Farmers at crossroads. Women in chapels with their shawls over their heads. The whole land, every village, every wall, every voice, all of it leaning with her on the door.
 
-"It made me need it," [player_name] answered, her thighs parting as his knee shoved between them. Her cunt was already slick through her underthings, from hours of almost-touch under public honesty. "Fuck me like the continent is allowed to know what we cost. And still doesn't own my body."
+The door shut.
 
-Cassian groaned and got her naked on a narrow bed that squeaked like gossip. His mouth on her nipple, his fingers in her cunt, his thumb on her clit. She came fast and shaking, her fist in her mouth, so the inn's hallway wouldn't learn a Warden's sounds. Then his cock, thick and flushed, pushed into her slow while she was still fluttering. Stretch. Heat. Forehead to forehead.
+It went home in the rock with a sound like the whole coast letting out its breath. The dark at the arches went out like a blown lamp. There was the sea, and the stars, and the long line of lights along the shore, blazing.
 
-"Soaked for daylight truth," he muttered, fucking her in deep strokes that made the headboard kiss plaster. "Dripping for an open secret. For enduring the noise with me. Gods, [player_name]—"
+She opened her mouth and hummed, testing, afraid. Her voice was there. Whole, warm, hers. It had cost her nothing she couldn't spare. A breath. A little warmth. It had cost each of them, all those thousands, the same.
 
-She locked her heels at his back and took every inch, coming again when he angled up. Walls fluttering. Pleasure and public cost braided. Cassian spilled with a curse at her charm, hips stuttering, his control cracking.
+[player_name] sat down on the bell-room floor, laughing, with tears running down her face. Cassian came through the door and sat down beside her, laughing too, hoarse. The Wardens on the stair below were shouting up to each other, and in the yard the school was cheering. Far off down the coast in both directions the bells went on and on, ringing the dawn in early because nobody could bear to stop.
 
-They fucked through the travel weeks like a second craft. Quick and filthy after hostile markets. Slow and reverent after towns that thanked them with bread. Once against a bell-tower rail in the rain, coats half-open, her cunt clenched around him while the aurora-glass threw broken light on wet stone. Always asking. Always Cassian.
+"They all knew," she said, when she could talk. "Every one of them. They knew exactly what it costs. And they came anyway."
 
-Home on Ashmere: shower steam, his fingers, her forehead on the tile. She came on his hand while the copper bells hummed, and he murmured that Isolde would never believe accountability could look like this. Night, tangled, sore, chosen. Pamphlets on the table. The charm warm. His seed cooling on her thighs, until she laughed and dragged him into round two. She rode him, her breasts in his hands, grinding until she shook apart, saying open secret like a filthy vow.
+"Of course they did," Cassian said. "It's a fishing coast. Nobody here ever let anybody go out alone in a storm if they could help it." He looked at her, his face wet in the lamplight. "They just never knew there was a storm."
 
-The morning after: bad eggs. His cock soft in daylight, then thickening when she licked salt from his fingers. A slow rocking until she came quietly, with the continent still arguing outside.
+"Can I kiss you?" she asked.
 
-In a hostile market town they fucked in silence in a shuttered room. Her palm over her own mouth. His palm over hers when she got too loud. Bodies slamming in shared spite against a noise that wanted them saintly. [player_name]'s cunt clenched around Cassian's cock every time a shout rose from the street. She came at the ugliest cheer, laughing into his hand. He spilled, shaking, and kissed her knuckles.
+"Yes."
 
-The travel weeks blurred into a map of inns and orgasms and pamphlets. The open secret made them shameless. Calderyn knew the cost. Their bodies knew each other louder.
+She kissed him on the bell-room floor, with the bells of the whole coast ringing round them, and the sky beginning to pale over the sea.
 
-Quay spray still in her hair, he had her on the bed before their coats dried. Fingers first, then tongue, then cock. [player_name] came tasting salt, then came again on his cock with a pamphlet crinkling under her shoulder. They laughed. They kept going. She woke sore and proud. The continent's noise continued. So did they.`,
-  choices: []
+It wasn't a secret any more. It would never be a secret again. And she would never carry it alone.`,
+  textHot: `By the night of the spring tide, there was not a harbor on the coast that didn't know what the living key cost.
+
+The boxes from the strongroom had gone out of Ashmere's gate in the riders' bags within a day of the reading. Every copyist in the school had worked through the night in shifts. They copied the inquiry and the trial measures and the road-logs and the lineage book with its four names. Isolde had signed every bundle herself. *For the parish clerk, to be read aloud. Nothing sealed.* The riders took them south and north and inland, to every bell-tower on the coast road and every moor crossroads and every harbor town with a wall.
+
+And the coast read them.
+
+[player_name] heard how it went from the riders as they came back, one by one, saddle-sore and wide-eyed. In Greyhythe they'd read it on the harbor steps, and a crowd had gone up to the prefect's tower and found it empty. In Hollin the bell-ringers had wept. In a fishing village she'd never heard of, an old woman had stood up in the chapel after the reading. She'd said, "So the school's been spending them one at a time for a hundred years, and never once asked us to help," and nobody had had an answer.
+
+Then the letters started coming back.
+
+They came in the riders' bags and on carters' wagons. Some came in the hands of people who walked up the coast road to the gate and knocked and held them out. Parish letters. Harbor letters. Letters from bell-towers, written by ringers who could barely write. They all said, more or less, the same thing.
+
+*We will ring the turn.*
+
+*We will sing at the tide.*
+
+*Tell the key she is not to go up alone.*
+
+By the night of the tide there were more than two hundred of them in a heap on Isolde's desk. She had stopped trying to answer them and simply let them pile up. Sometimes, when she thought nobody was looking, she put her hand flat on the heap as if it were warm.
+
+The tide came in under a clear sky full of stars.
+
+[player_name] stood in the bell-room at the top of the north tower with the dark pressing at the arches. Below her on the stair the Wardens stood one to a landing. Below them, in the yard, the whole school stood with lanterns. And beyond the school, all down the coast, all along the dark shore in both directions as far as the land went, there were lights.
+
+Bonfires on the cliffs. Lanterns on harbor walls. Candles in chapel windows. Every one of them a place where somebody was waiting, with a rope in their hands or a song in their mouths, for the turn.
+
+She sang the first line. It started in her belly and went up through her whole body like heat.
+
+The weight came at her through the arches like a wave, pressing on her chest and shoulders, and she took it and passed it down. Cassian on the top landing took it into his rough voice and passed it on, Warden to Warden, landing to landing. In the yard three hundred voices took it up raggedly, off key, and passed it out through the gate to the cliff.
+
+And at the turn of the tide, the coast rang.
+
+She heard it begin far off to the south: one bell, small and clear, on some harbor wall she'd never seen. Then another. Then a dozen, then a hundred, coming up the coast toward her and down from the north to meet it. Bells and bells and bells rang the turn. Under the bells, so faint she could only feel it in her feet through the stone, there was singing. Fishermen on harbor walls. Farmers at crossroads. Women in chapels with their shawls over their heads. The whole land, every village, every wall, every voice, all of it leaning with her on the door.
+
+The door shut.
+
+It went home in the rock with a sound like the whole coast letting out its breath. The dark at the arches went out like a blown lamp. There was the sea, and the stars, and the long line of lights along the shore, blazing.
+
+She opened her mouth and hummed, testing, afraid. Her voice was there. Whole, warm, hers. It had cost her nothing she couldn't spare. A breath. A little warmth. It had cost each of them, all those thousands, the same.
+
+[player_name] sat down on the bell-room floor, laughing, her legs gone weak, her skin hot and tingling, with tears running down her face. Cassian came through the door and sat down beside her, laughing too, hoarse. The Wardens on the stair below were shouting up to each other, and in the yard the school was cheering. Far off down the coast in both directions the bells went on and on, ringing the dawn in early because nobody could bear to stop.
+
+"They all knew," she said, when she could talk. "Every one of them. They knew exactly what it costs. And they came anyway."
+
+"Of course they did," Cassian said. "It's a fishing coast. Nobody here ever let anybody go out alone in a storm if they could help it." He looked at her, his face wet in the lamplight. "They just never knew there was a storm."
+
+"Can I kiss you?" she asked.
+
+"Yes."
+
+She kissed him on the bell-room floor, giddy with relief. "Can I?" he murmured, his hands lifting toward her face, and she said yes. His palms were warm on her cheeks, and heat ran through her to her fingertips. The bells of the whole coast rang round them, and the sky began to pale over the sea.
+
+It wasn't a secret any more. It would never be a secret again. And she would never carry it alone.`,
+  choices: [
+
+  ]
 };

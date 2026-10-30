@@ -2,54 +2,146 @@ export default {
   id: "scene5k",
   layer: 5,
   title: "The Leak",
-  text: `Guilt sat on her tongue. [player_name] had slipped Maris Quill a tip when Cassian Rook said he would raid the lower wards.
+  text: `She ran.
 
-She had meant protection. A friend's warning, so Maris wouldn't be caught mid-whisper when battlemage gloves came through the understone doors. She hadn't meant the look on Cassian's face now, in the stairwell between copper bells and salt wind. His scarred mouth was soft, his eyes sharp. His charm had gone quiet in the way that meant he was hunting a leak.
+The stair from the training yard to the instructors' wing was steep and wet and badly lit. She took it two steps at a time with the wind shoving at her back. She caught him on the last landing, under the copper lamp, his key already in his hand.
 
-"Someone told her," Cassian said. Not a question. His gloves flexed around a rail worn smooth by decades of candidates fleeing lectures. "The lower wards were empty except for a cold teacup and a half-burned scrap she didn't finish. She moved like she knew the hour. You tipped her."
+"Cassian."
 
-[player_name]'s cracked charm ticked hard. Her frequency match was still a secret that made the stone hum. Now obstruction sat in her mouth like a second confession. "I didn't want her broken on your raid."
+He turned. In the lamplight his face was tired and closed. His charm lay quiet against his chest, the listening quiet.
 
-"I didn't want her broken either." His honesty hurt more than shouting. "I wanted evidence before Isolde invents a living-key story out of rumor. You chose tip over trust. I can smell it on the timing."
+"Someone told her," he said before she could speak. It wasn't a question. His hand had closed around the stair rail, which was worn smooth by a hundred years of candidates running from lectures. "Someone told Maris Quill I was coming. The night nurse didn't invent a fever on her own."
 
-[player_name] had bought Maris an hour, and spent Cassian's faith to do it.
+"I did," [player_name] said. "It was me."
 
-Maris herself was a rumor again. Seen near a grate, ash on her sleeves, then gone into candidate corridors where loyalty and betrayal wore the same cloak. Cassian didn't ask [player_name] to kneel and confess for theater. He asked with silence, which was worse.
+He didn't move.
 
-"I can take what ash she left to forensics," he said finally, "and pretend the tip was Maris's luck. Or we can have the obstruction fight now. Break up, break open, stop lying with our timing. Pick the one you can live with while the ward-song dies."
+"This morning. After you left the archive. I found her in the lower wards and said you'd be there at dark and she should be somewhere else." Her voice was shaking and she couldn't stop it. "I'm telling you now because you'd have worked it out by morning, and I didn't want you to work it out. I wanted you to have it from my own mouth."
 
-Fog climbed the cliff stairs. She still wanted his teaching, his heat, his sealed-past almost-tenderness. She had still chosen Maris's skin over his plan. The cracked charm burned as if ashamed.
+The wind moaned up the stairwell. Far below, the sea broke on the rocks.
 
-[player_name] watched Cassian's throat work as he swallowed anger into procedure. She thought of the tip's exact words. Lower wards, tonight, clear the understone. Maris's eyes had gone bright with terror. It might have been gratitude. It might have been loyalty already divided toward a maybe-Thorne voice.
+"You told me you'd keep quiet," he said at last. "No. That's not right. I told you the hour. I trusted you with it. That's on me."
 
-The stairwell remembered every tip Ashmere had ever punished. Candidates warning candidates. Handlers smelling timing. Isolde turning loyalty into ledger lines. Her own tip sat in that lineage now.
+"It's not on you."
 
-She said, "If forensics can still read her grate, we use it. If the obstruction fight is what you need to trust me again, we have it. I won't pretend the tip was nothing."
+"Isn't it?" His voice was very level. "I knew she was your friend. I knew what you'd do with it, if I'm honest. Some part of me wanted you to. So I wouldn't have to drag a frightened friend of yours out of her bed in front of four Wardens." He let go of the rail. "What makes me angry is that I'm glad."
 
-Cassian's jaw worked. "I need you alive more than I need you obedient. Alive includes not making me your blind spot while the Unmade eats inland. A guilt spiral isn't a strategy. It's weather. We move through it or we drown in it."
+She hadn't expected that. It hurt worse than anger.
 
-The bells rang wrong. The salt wind was cold. Forensics on the ash, or the fight they both needed. The cracked charm ticked between apology and defense.`,
-  textHot: `Guilt sat behind [player_name]'s teeth. Want sat lower. She was already slick from the stairwell fight she could feel coming.
+He rubbed his face. "She's twenty-three. She's a grown woman who's been hearing Vesper Thorne through a drain, and you helped her hide from the only man here who might have stopped it."
 
-She had tipped Maris that Cassian would raid the lower wards. Mercy. Betrayal. Both. Now Cassian Rook stood on the salt-wind stair with sleep-carved eyes, hunting the leak with a softness that made [player_name]'s nipples peak harder than rage would have.
+[player_name] felt her guilt turn over in her chest like something alive.
 
-"Someone told her," he said. "Empty wards. Cold tea. Half-burned scrap. Timing like a warning. You tipped her."
+"There's more," she said. "When I told her. She wasn't surprised."
 
-Her charm burned between her breasts. "I didn't want her broken on your raid."
+His eyes came up.
 
-"I didn't want her broken either." Honesty as spanking. "I wanted evidence. You chose tip over trust. I can smell it."
+"She was relieved. She sat on her bed and laughed, and then she cried, and she said, 'It told me you'd come. It said you'd warn me, because you're kind.'" [player_name] made herself keep going. "I thought it was a dream she was telling. I told myself so. Then I went to the archive and sat there for six hours pretending to read."
 
-[player_name]'s clit throbbed traitorously. Being known, being caught, went through her like a filthy thrill. She wanted to confess on her knees with his glove in her hair and the war postponed for one honest minute.
+"It knew," Cassian said slowly. "It knew you'd go to her."
 
-"Forensics on her ash," Cassian offered, his voice low enough to feel between her legs. "Or the obstruction fight, now. Break up, break open. Choose."
+"It knew me." She hated how small her voice was. "It used me to move her, and I let it, and I called it loyalty."
 
-The tip lived on her tongue like a kiss given to the wrong mouth. His almost-tenderness made it worse. She wanted his anger turned into friction against stair stone. Apology fucked into salt wind. Trust rebuilt with teeth.
+He said nothing for some time. When he spoke again the hardness had gone out of him.
 
-She wanted his glove at her throat. Not violence. Claim. While she confessed the exact words she had given Maris.
+"That's what it does. It finds the good thing in you and leans on it. That's its craft. Don't take the shame for it." He looked down the dark stair. "But we can't have it leaning on you twice."
 
-"Forensics or fight," he said. Fight sounded like fuck in her blood. She pressed her thighs together in the salt wind. Sift guilt into evidence beside him, or let the fight scrape them open.`,
+"Did you find anything?" she asked. "In her room."
+
+He studied her. Then he reached into his coat and drew out a folded handkerchief. He opened it in his palm under the lamp.
+
+Ash. A small heap of gray flakes, and among them a curl of red, hard and shiny, the size of a fingernail.
+
+"Her grate," he said. "Someone burned something in front of it, recently. Today, I'd guess. Paper, and wax. A seal. This is all that was left, and I only got this much because the porters were busy turning out the bed." He tilted the handkerchief so the red curl caught the light. There was a line pressed into it, and the edge of a curve. "If I had the rest, I could tell you whose."
+
+"Thorne's," she said.
+
+"Maybe. I'd want to see the whole of it before I said that out loud." He folded the handkerchief closed again, carefully, as if it might break. "The rest of it's still in the grate. In the drain, maybe, if it fell through. Nobody's thought to look yet. By morning Isolde's clerk will think of it."
+
+She understood what he was saying.
+
+"You're going back down there."
+
+"Tonight. Before first bell." He looked at the key in his hand, and then at his own door, and then at her. "I should be furious with you. I'm too tired to be, and that frightens me more than anything else tonight."
+
+The lamp hissed. His door stood shut behind him, the plain wood of it, the room beyond where she'd never been.
+
+She wanted to go with him. Down the stairs again, into the damp of the lower wards. She could kneel beside him at Maris's grate and help him find what her warning had nearly lost them. She owed him that.
+
+She also wanted him to be furious. She wanted to follow him through that door and make him say it, all of it, the anger he was too tired to feel. She couldn't stand the gentleness. Better a fight than this.
+
+Cassian waited on the landing, the handkerchief in one hand and the key in the other, and let her look at him.`,
+  textHot: `She ran.
+
+The stair from the training yard to the instructors' wing was steep and wet and badly lit. She took it two steps at a time with the wind shoving at her back. She caught him on the last landing, under the copper lamp, his key already in his hand.
+
+"Cassian."
+
+He turned. In the lamplight his face was tired and closed. Her body, which had no sense at all, went warm from her chest to her knees at the sight of him. His charm lay quiet against his chest, the listening quiet.
+
+"Someone told her," he said before she could speak. It wasn't a question. His hand had closed around the stair rail, which was worn smooth by a hundred years of candidates running from lectures. "Someone told Maris Quill I was coming. The night nurse didn't invent a fever on her own."
+
+"I did," [player_name] said. "It was me."
+
+He didn't move.
+
+"This morning. After you left the archive. I found her in the lower wards and said you'd be there at dark and she should be somewhere else." Her voice was shaking and she couldn't stop it. "I'm telling you now because you'd have worked it out by morning, and I didn't want you to work it out. I wanted you to have it from my own mouth."
+
+The wind moaned up the stairwell. Far below, the sea broke on the rocks.
+
+"You told me you'd keep quiet," he said at last. "No. That's not right. I told you the hour. I trusted you with it. That's on me."
+
+"It's not on you."
+
+"Isn't it?" His voice was very level. "I knew she was your friend. I knew what you'd do with it, if I'm honest. Some part of me wanted you to. So I wouldn't have to drag a frightened friend of yours out of her bed in front of four Wardens." He let go of the rail. "What makes me angry is that I'm glad."
+
+She hadn't expected that. It hurt worse than anger. It also loosened something low in her belly that she didn't want loosened, not now.
+
+He rubbed his face. "She's twenty-three. She's a grown woman who's been hearing Vesper Thorne through a drain, and you helped her hide from the only man here who might have stopped it."
+
+[player_name] felt her guilt turn over in her chest like something alive.
+
+"There's more," she said. "When I told her. She wasn't surprised."
+
+His eyes came up.
+
+"She was relieved. She sat on her bed and laughed, and then she cried, and she said, 'It told me you'd come. It said you'd warn me, because you're kind.'" [player_name] made herself keep going. "I thought it was a dream she was telling. I told myself so. Then I went to the archive and sat there for six hours pretending to read."
+
+"It knew," Cassian said slowly. "It knew you'd go to her."
+
+"It knew me." She hated how small her voice was. "It used me to move her, and I let it, and I called it loyalty."
+
+He said nothing for some time. When he spoke again the hardness had gone out of him.
+
+"That's what it does. It finds the good thing in you and leans on it. That's its craft. Don't take the shame for it." He looked down the dark stair. "But we can't have it leaning on you twice."
+
+"Did you find anything?" she asked. "In her room."
+
+He studied her. Then he reached into his coat and drew out a folded handkerchief. He opened it in his palm under the lamp. She stepped in to see. He was still giving off heat from the climb, and her skin prickled all along the side nearest him.
+
+Ash. A small heap of gray flakes, and among them a curl of red, hard and shiny, the size of a fingernail.
+
+"Her grate," he said. "Someone burned something in front of it, recently. Today, I'd guess. Paper, and wax. A seal. This is all that was left, and I only got this much because the porters were busy turning out the bed." He tilted the handkerchief so the red curl caught the light. There was a line pressed into it, and the edge of a curve. "If I had the rest, I could tell you whose."
+
+"Thorne's," she said.
+
+"Maybe. I'd want to see the whole of it before I said that out loud." He folded the handkerchief closed again, carefully, as if it might break. "The rest of it's still in the grate. In the drain, maybe, if it fell through. Nobody's thought to look yet. By morning Isolde's clerk will think of it."
+
+She understood what he was saying.
+
+"You're going back down there."
+
+"Tonight. Before first bell." He looked at the key in his hand, and then at his own door, and then at her. "I should be furious with you. I'm too tired to be, and that frightens me more than anything else tonight."
+
+The lamp hissed. His door stood shut behind him, the plain wood of it, the room beyond where she'd never been.
+
+She wanted to go with him. Down the stairs again, into the damp of the lower wards. She could kneel beside him at Maris's grate and help him find what her warning had nearly lost them. She owed him that.
+
+She also wanted him to be furious. Her blood was up, her face hot, her hands restless at her sides. She wanted to follow him through that door and make him say it, all of it, the anger he was too tired to feel. She couldn't stand the gentleness. Better a fight than this. Her body wanted that door open nearly as badly as it wanted him to shout.
+
+Cassian waited on the landing, the handkerchief in one hand and the key in the other, and let her look at him.`,
   choices: [
-    { id: "scene6k", text: "Burned letter ash: forensics from Maris\u2019s grate", textHot: "Grate forensics \u2014 sift guilt into evidence beside him" },
-    { id: "scene6l", text: "Obstruction fight: break up / break open", textHot: "Obstruction fight \u2014 let him break you open with the truth" }
+    { id: "scene6k", text: "Go back down with him and sift the ash at Maris's grate", textHot: "Go down with him tonight and sift the ash, side by side" },
+    { id: "scene6l", text: "Follow him into his quarters and have it out", textHot: "Follow him through his door and make him say it" }
   ]
 };

@@ -2,46 +2,144 @@ export default {
   id: "scene7k",
   layer: 7,
   title: "Ash Forensics",
-  text: `Ash forensics lived in a lower-ward chamber that still smelled of burned grate and rain. Black flecks on copper trays. Courier-seal fragments under glass. Salt wind sneaking through a vent that faced the Veil Sea fog.
+  text: `Bram Kestrel laid the ash out on a sheet of black glass under the strongest lamp in the archive, and for a long time he didn't say anything at all.
 
-[player_name] stood with Cassian Rook at the worktable while Archivist Bram Kestrel's borrowed tongs clicked softly. Isolde Vane hadn't joined them. Her patience remained upstairs, like a bill not yet presented.
+It was past midnight. The archive floor was cold and smelled of dust and lamp oil, and rain was ticking on the high windows. Cassian stood at Bram's elbow with his folded handkerchief open in his palm, empty now. [player_name] stood on Bram's other side. Nobody sat. The Wardens had been through Maris's room an hour after they left it, with lamps and boots, and found a swept floor.
 
-"Messages," Bram said without looking up, his tone dry as parchment. "Not hymns. Not living-key liturgy. Courier ash matching eastern-march seals. Someone at a border prefecture has been writing toward Ashmere's wrong song. Or Ashmere has been writing toward them. Contested. Incomplete. Useful, if you prefer maps to martyrdom."
+Bram moved the flakes with a camel-hair brush, one at a time, into rows. The curl that said *the border post*. The fragment that said *—fore the spring tide*. The single *Q* with its hooked tail. The thumbnail of red wax with Vesper Thorne's seal on it, a ring and a slash and a curl like a closed eye. And beside them, coiled on the glass, the three-strand black cord that had been caught in the grate.
 
-Cassian's gloves creaked as he leaned in. "Names."
+"A prefect's rank cord," Bram said at last. "A prefect at a post. Three strands. They wear it at the shoulder." He didn't touch it. "Somebody wore it into that room. Maybe somebody carried one in to burn with the letter, and it didn't burn."
 
-"Not clean ones," Bram answered. "A prefect chain, implied by seal-oil and timing. Maris Quill's soft-net panic overlaps the courier window. Your candidate's charm spiked the same nights the ash burned. Correlation isn't confession. And Thorne's mark on the cliff face is unfinished enough that I won't call him monster or revolutionary for your comfort."
+"The seal," [player_name] said. "Thorne's been dead twelve years."
 
-[player_name]'s charm ticked at her throat. Want hummed under duty anyway: Cassian's shoulder near hers, heat that politics kept interrupting.
+"His ring wasn't buried with him." Bram turned the wax with the tip of the brush. "Seals are school property. When a key dies, the ring goes to the strongroom. I logged it in myself." He glanced at Cassian. "I logged it out again, eight years ago, to a master who wanted to make a study of founders' seals. He signed for it. He never brought it back. I asked twice and then I stopped asking."
 
-They worked the trays. Ash smeared. Seals whispered. A border prefect's cipher emerged in fragments. Requests for ward-interval logs. Questions about Warden-candidate frequencies. A line that might have been Isolde's voice, or someone wearing Isolde's ink. Cassian didn't flinch at the almost-betrayal. He catalogued it like a breach pattern. [player_name] watched his hands and felt her trust earn another inch.
+"Which master?"
 
-"If we take this to the assembly," Cassian said quietly, "we broadcast a prefects' chain and force daylight. If we keep it quiet, we deal. Buy time. Maybe protect Maris. Maybe let Isolde keep burning in private."
+Bram didn't answer. He reached under the table and brought up a duty log, fat and greasy at the corners, and opened it at a page he had already marked with a strip of paper.
 
-[player_name] thought of failing farmlands, dimming aurora-glass, Unmade whispers at the border.
+"Look at the hand," he said. "On the ash. Not the words. The letters."
 
-Bram set the tongs down. "I won't make your choice. I'll say the ash prefers honesty, and honesty prefers consequences. Also: the refusal clauses in the old hymns still don't name what refusal costs. Don't pretend forensics settled the living-key question. It didn't."
+[player_name] bent over the glass. The ink on *the border post* was brown and smudged, but the letters were round and very even, joined at the foot, with a small flourish on the *t*.
 
-Cassian's eyes found [player_name]'s. No smile. "Your call. Assembly broadcast, or a quiet deal. I stand in either blast. I won't pretend quiet is mercy just because it feels like wanting you somewhere ash can't catalog."
+"It's the hand they teach first-years," she said. "Copybook."
 
-Copper bells missed another interval. [player_name]'s cracked charm ticked. Cassian stayed near without smothering. Broadcast the chain loud, or bargain it quiet.`,
-  textHot: `The forensics chamber's burned-grate smell should have killed want. It didn't. [player_name] stood hip-close to Cassian Rook over the copper trays. She went wet watching his gloved fingers sort courier ash the way he sorted her pulse: precise, relentless.
+"It's the hand one man in this school has taught every first-year for thirty years," Bram said. "So all of us write a little like him. But most of us lose it by our second winter. He never did." He put his finger on the duty log. "Here. The master's duty roll for the cliff, last spring. In his own hand."
 
-Her cracked charm ticked between her breasts. Her nipples tightened in the cold air from the vent. Her cunt clenched on emptiness every time Bram said contested.
+She looked. *Master Q. Ashby. Second watch. Cliff stair.* The *Q* with its hooked tail. The flourish on the *t*.
 
-"Names," Cassian said, and the word landed in [player_name]'s body like a filthy promise. She wanted him to name what he'd do to her after the ash settled.
+"Not Quill," Cassian said softly. "Quentin Ashby."
 
-Bram's dry voice catalogued seals, soft nets, Thorne unfinished. When Cassian leaned closer to read a cipher fragment, his breath hit her ear and she dripped, shameless, forensics be damned.
+"I'd stake my archive on it," Bram said. "In a court of the coast I'd want a second archivist to swear to it, but I'd stake it."
 
-"Broadcast or quiet," he murmured later in the corridor, after Bram dismissed them. He backed her one step into shadow. Gloved palm at her waist. Thick restraint against her hip. "Tell me the ash didn't make you wet."
+The rain ticked on the glass.
 
-"It did," [player_name] admitted. "Watching you hunt a prefect chain with those hands made me want them under my wool. Loud or quiet, afterward I want your mouth where Isolde's ink can't reach."
+"Why burn letters in Maris's grate?" [player_name] asked.
 
-His thumb stroked the edge of her waistband. "Broadcast means I fuck the adrenaline out of you after the assembly hears. A quiet deal means I put you on a desk that isn't hers. Then I negotiate mercy with my tongue until you remember you're a person, not a key."
+"Because her room's at the end of the candidates' wing. She was on watch every night, and her grate draws well." Bram was very tired. "He'd go in and burn his drafts there so nothing was ever found in his own fire. Clever, for a quiet man. He didn't count on the draft from the drain blowing the light ash back up through the bars."
 
-"Keep that for the choice," he said roughly. His eyes dropped to her mouth, to the charm, then lower for one unprofessional heartbeat.`,
+Cassian had touched nothing. He stood with his hands flat on the table, looking at the *Q*.
+
+"Ashby's been writing to Greyhythe since the summer," he said. "Under Thorne's seal. To the border post. About something before the spring tide." He looked up. "And the prefect at Greyhythe is Halloran Fisk."
+
+[player_name] looked at him. Something in his voice.
+
+"I know that name."
+
+"He sponsored me into Night Company. He was out on the cliff when Thorne climbed to the bell." Cassian's jaw was set. "Eleven years since I last spoke to him. I'd hoped I'd never need to."
+
+Bram sat down, finally, heavily, on his stool.
+
+"So," he said. "A master of this school, who taught all of us our letters, has been writing under a dead key's seal. To a prefect who was on the cliff that night. About the spring tide, which is in four nights. And the festival's two days after." He rubbed his face. "I have ash, a cord, and a duty roll. I don't have a single whole sentence."
+
+"It's enough to ask him," Cassian said.
+
+"It's enough to warn him." Bram looked at the glass. "The masters' assembly meets in the great hall for the festival notices. The whole school, every candidate, every Warden, every master. The hall has a speaking slate on the wall that carries to every bench. If somebody stood up and put this on that slate, every soul in Ashmere would know by supper. Ashby couldn't run. Nor could Fisk. And the school would be in uproar four nights before the worst tide in a hundred years."
+
+Nobody said anything.
+
+"Isolde would want it quiet," Cassian said at last. "Take it to Ashby alone. Let him go home to his sister's on the grounds of ill health, and give us Fisk in exchange. Nobody else ever hears a word."
+
+"Ashby's taught three generations of this school," Bram said. "There are masters who'd burn the building down for him."
+
+[player_name] looked at the rows of ash on the black glass. A dead man's seal. A cord. A hooked *Q*. A copybook hand she'd learned herself, once, in a harbor-town schoolroom, from a book that had come all the way down the coast from Ashmere.
+
+Bram began, very gently, to sweep the ash into a paper envelope. [player_name] wanted the whole school to see it, and she wanted Fisk more.`,
+  textHot: `Bram Kestrel laid the ash out on a sheet of black glass under the strongest lamp in the archive, and for a long time he didn't say anything at all.
+
+It was past midnight. The archive floor was cold and smelled of dust and lamp oil, and rain was ticking on the high windows. Cassian stood at Bram's elbow with his folded handkerchief open in his palm, empty now. [player_name] stood on Bram's other side. Nobody sat. Her knees were stiff from the grate and her fingers still smelled of ash. She stood close enough to Cassian that she could feel the warmth coming off his side through the cold. The Wardens had been through Maris's room an hour after they left it, with lamps and boots, and found a swept floor.
+
+Bram moved the flakes with a camel-hair brush, one at a time, into rows. The curl that said *the border post*. The fragment that said *—fore the spring tide*. The single *Q* with its hooked tail. The thumbnail of red wax with Vesper Thorne's seal on it, a ring and a slash and a curl like a closed eye. And beside them, coiled on the glass, the three-strand black cord that had been caught in the grate.
+
+"A prefect's rank cord," Bram said at last. "A prefect at a post. Three strands. They wear it at the shoulder." He didn't touch it. "Somebody wore it into that room. Maybe somebody carried one in to burn with the letter, and it didn't burn."
+
+"The seal," [player_name] said. "Thorne's been dead twelve years."
+
+"His ring wasn't buried with him." Bram turned the wax with the tip of the brush. "Seals are school property. When a key dies, the ring goes to the strongroom. I logged it in myself." He glanced at Cassian. "I logged it out again, eight years ago, to a master who wanted to make a study of founders' seals. He signed for it. He never brought it back. I asked twice and then I stopped asking."
+
+"Which master?"
+
+Bram didn't answer. He reached under the table and brought up a duty log, fat and greasy at the corners, and opened it at a page he had already marked with a strip of paper.
+
+"Look at the hand," he said. "On the ash. Not the words. The letters."
+
+"Can I lean on you to see?" she asked Cassian under her breath.
+
+"Yes."
+
+She put a hand on his shoulder and bent over the glass, and felt the muscle shift under her palm as he steadied her, and had to make herself look at the ink. The ink on *the border post* was brown and smudged, but the letters were round and very even, joined at the foot, with a small flourish on the *t*.
+
+"It's the hand they teach first-years," she said. "Copybook."
+
+"It's the hand one man in this school has taught every first-year for thirty years," Bram said. "So all of us write a little like him. But most of us lose it by our second winter. He never did." He put his finger on the duty log. "Here. The master's duty roll for the cliff, last spring. In his own hand."
+
+She looked. *Master Q. Ashby. Second watch. Cliff stair.* The *Q* with its hooked tail. The flourish on the *t*.
+
+"Not Quill," Cassian said softly. "Quentin Ashby."
+
+"I'd stake my archive on it," Bram said. "In a court of the coast I'd want a second archivist to swear to it, but I'd stake it."
+
+The rain ticked on the glass.
+
+"Why burn letters in Maris's grate?" [player_name] asked.
+
+"Because her room's at the end of the candidates' wing. She was on watch every night, and her grate draws well." Bram was very tired. "He'd go in and burn his drafts there so nothing was ever found in his own fire. Clever, for a quiet man. He didn't count on the draft from the drain blowing the light ash back up through the bars."
+
+Cassian had touched nothing. He stood with his hands flat on the table, looking at the *Q*.
+
+"Ashby's been writing to Greyhythe since the summer," he said. "Under Thorne's seal. To the border post. About something before the spring tide." He looked up. "And the prefect at Greyhythe is Halloran Fisk."
+
+[player_name] looked at him. Something in his voice went straight into her chest and ached there.
+
+"I know that name."
+
+"He sponsored me into Night Company. He was out on the cliff when Thorne climbed to the bell." Cassian's jaw was set. "Eleven years since I last spoke to him. I'd hoped I'd never need to."
+
+Bram sat down, finally, heavily, on his stool.
+
+"So," he said. "A master of this school, who taught all of us our letters, has been writing under a dead key's seal. To a prefect who was on the cliff that night. About the spring tide, which is in four nights. And the festival's two days after." He rubbed his face. "I have ash, a cord, and a duty roll. I don't have a single whole sentence."
+
+"It's enough to ask him," Cassian said.
+
+"It's enough to warn him." Bram looked at the glass. "The masters' assembly meets in the great hall for the festival notices. The whole school, every candidate, every Warden, every master. The hall has a speaking slate on the wall that carries to every bench. If somebody stood up and put this on that slate, every soul in Ashmere would know by supper. Ashby couldn't run. Nor could Fisk. And the school would be in uproar four nights before the worst tide in a hundred years."
+
+Nobody said anything.
+
+"Isolde would want it quiet," Cassian said at last. "Take it to Ashby alone. Let him go home to his sister's on the grounds of ill health, and give us Fisk in exchange. Nobody else ever hears a word."
+
+"Ashby's taught three generations of this school," Bram said. "There are masters who'd burn the building down for him."
+
+[player_name] looked at the rows of ash on the black glass. A dead man's seal. A cord. A hooked *Q*. A copybook hand she'd learned herself, once, in a harbor-town schoolroom, from a book that had come all the way down the coast from Ashmere.
+
+Cassian's hand was flat on the table an inch from hers.
+
+"Can I?" he murmured.
+
+"Yes."
+
+He moved his hand over, and covered hers, and she felt the warmth go into her cold knuckles and all the way up her arm. She let out a breath she'd been holding since the grate. Bram began, very gently, to sweep the ash into a paper envelope. [player_name] wanted the whole school to see it, and she wanted Fisk more.`,
   choices: [
-    { id: "scene8k", text: "Prefects’ chain: assembly broadcast", textHot: "Prefects’ chain: assembly broadcast — spend ash loud with his hands still smelling of soot" },
-    { id: "scene8l", text: "Prefects’ chain: quiet deal", textHot: "Prefects’ chain: quiet deal — bargain mercy then take his mouth off-record" }
+    { id: "scene8k", text: "Put the ash and the duty roll before the whole school", textHot: "Lay it all before the school, his hand still warm on yours" },
+    { id: "scene8l", text: "Take it to Ashby quietly and trade him for Fisk", textHot: "Go quietly to Ashby, with Cassian's warmth at your side" }
   ]
 };

@@ -2,86 +2,202 @@ export default {
   id: "scene7b",
   layer: 7,
   title: "Found Anyway",
-  text: `Rain found Cassian Rook's quarters before dawn finished pretending to be kind. The shutter leaked a thin salt line onto the floorboards. Practice-blade oil clung to the air. Scorched leather gloves hung on a peg like a warning and a welcome.
+  text: `The page had spent two days under the loose board below her bed, folded in four and wrapped in a stocking. She had checked it every night before she slept and every morning before she dressed.
 
-On the small table lay a chalk-smudged ward-map and a cold cup of bitterleaf. Folded against [player_name]'s ribs, under her shift, was the living-key page she had withheld from Isolde Vane's drawer.
+Four lines in Isolde's neat hand: the harbor town, the stone that answered, the mother's side nobody knew, and the order at the foot of it, *Find out before the measure rings.*
 
-She had meant to keep it until Bram could compare the blackened ward-tape under lock. She had meant to keep it as a person, not a tool. She hadn't meant for Cassian's eyes to find the wrong crease in her posture, the way they found fracture lines in stone.
+She knew every word by heart now. It didn't help. Knowing it by heart only meant she heard it in Isolde's voice. At drill. Halfway through supper. At the top of the stair when she counted the landings out of habit.
 
-He shut the door with his boot. Sleep-carved. His charm banked to a low heat. Outside, fog erased the practice yards. Lord Vesper Thorne remained a temptation-shaped rumor. Her want stayed with the battlemage watching her hands.
+On the third morning she came back from the baths with her hair wet and found her door open.
 
-"You're carrying paper," Cassian said, soft as a knife set on a table. "Not a map. Not a hymn fragment Bram would sign for. Something that smells like Isolde's drawer, and your pulse deciding the Collegium doesn't get every tooth."
+Cassian was standing in the middle of her room. The board was up. The stocking was on her blanket, and the page was in his hand, unfolded.
 
-[player_name]'s cracked charm ticked. Heat climbed her face. "I withheld one page. Genealogy blank. Blackened tape. The quiet list. Pick the fear you prefer. Full cooperation meant opening. It didn't mean handing her my whole throat."
+For a moment nobody said anything. Water ran from her hair down the back of her shirt.
 
-Cassian's glove flexed. He didn't reach for her. Not yet. "I know. I told you to keep something as a person. I'm still going to find it. If that page walks into a corridor alone and Isolde smells you holding back, she won't bargain. She'll bind. Show me. Or I take the crease in your shift as confession, and we do this the hard way, before the bells invent a louder problem."
+"Close the door," he said quietly.
 
-She could refuse. She could burn it. Instead she slid the folded sheet from under her ribs and laid it on the ward-map like a second wound. Salt-cured hide. Ink that smelled of ozone and old blood-magic. The genealogy that stopped two names short. The rubbing of the blackened tape hummed faintly against the chalk.
+She closed it.
 
-Cassian watched her face first, the way he watched a ward about to fail. Then his fingers found the page's edge, carefully. The tension in his jaw sharpened.
+"Isolde's clerk went to open the desk this morning," Cassian said, "to put the week's letters in. The drawer was shut but the book had been moved, and the note was gone. She told Isolde. Isolde sent for the duty officer and told him to search the candidates' rooms, quietly, before breakfast." He held up the page. "I'm the duty officer this week."
 
-"Frequency may answer a sovereign's leftover music without belonging to him," he read. His eyes lifted. "You stole the fog Isolde wanted to turn into a verdict. Good. Dangerous. Now we decide whether this truth stays with us, or whether you walk it back before her ink can turn it into a seal."
+"So you searched."
 
-He stepped closer. Scorched leather brushed her sleeve. "I found it anyway. That was always going to happen. What happens next is whether you read it to me like a partner."
+"I searched yours first." His face didn't change. "So nobody else would."
 
-Cassian's thumb found [player_name]'s pulse at the wrist. Deliberate. "Eyes open. A private bargain with Isolde is still on the table, if you walk that page back into her teeth on your terms. Or you keep it and read it, and let me hear every unfinished name while we're still people and not invoices. Choose before the shutter leak reaches the chalk."
+She stared at him.
 
-She looked at the blank. She thought of wanting his mouth on the secret she had carried against her skin. Trust had never felt so much like being caught, and choosing to stay caught.
+"Have you searched any of the others?"
 
-"I didn't withhold to punish you," she said. "I withheld because the quieted list smelled like Maris's face in the dining hall, and because Bram's hymns mutter around refusal without telling me how refusal survives a century-wall."
+"No."
 
-Cassian's mouth flicked, a blade in velvet. "I know the smell. I lived inside a sealed inquiry that wore the same perfume. Showing me doesn't make you weak. It makes you someone Isolde can't finish alone."
+"Are you going to?"
 
-He tapped the blank genealogy once, careful not to smear chalk into ink. "Still short of your name. Good. Fog isn't failure. Fog is time. And time is the only currency Calderyn has left."
+"I'm going to walk down the corridor and open six doors and look under six mattresses and find nothing. Then I'm going to go up to Isolde and tell her I found nothing." He folded the page along its old creases, carefully, and held it out to her. "And she'll know I'm lying, because she isn't stupid. And she won't say so, because then she'd have to say what was on it."
 
-[player_name] almost laughed. The rubbing still hummed wrong against the ward-map's inland lines. Across the room, Cassian's sealed drawer stayed shut like a twin secret. None of it made the war cleanly villainous. All of it made her body want the man who had found her theft and called it partnership.
+[player_name] didn't take the page.
 
-"If I walk it back to Isolde," she said, "I bargain. Access. Maps. A seal that keeps my frequency off the loudest tongues."
+"You read it."
 
-"If you keep it," Cassian answered, "you read it where her ink can't kiss it—and you let me hear what your charm does when the blackened tape remembers someone's pulse burning through. That's not softer. That's closer."
+"Yes."
 
-Closer. The word landed low.
+"All of it."
 
-Cassian poured bitterleaf neither of them would finish. "You're carrying Collegium teeth against your skin and calling it survival. I'm calling it partnership, because I found it and you didn't burn the room down. Don't confuse my finding with ownership. The page is still yours to spend."
+"It's four lines." He was still holding it out. "I read it twice."
 
-[player_name] nodded. Bargain in private with Isolde, or read the page aloud to him tonight. Eyes open. Throat still hers.`,
-  textHot: `Rain made Cassian Rook's quarters feel like a mouth waiting to be confessed into. Shutter leak. Blade oil. The ward-map on the table.
+She sat down on the bed because her legs gave, and the stocking slid onto the floor. Cassian didn't move toward her. He stood by the washstand with the note in his hand, waiting.
 
-Under [player_name]'s shift, folded against her ribs where sweat had warmed the hide, the stolen living-key page pulsed like a second heartbeat. Cassian's eyes found the crease in her posture the way his hands found fracture.
+"I didn't take it to keep it from you," she said. "I took it because it's about me. She wrote it before I'd sung a word to anybody but the examiners. I wanted one thing in this school that was mine before anybody else decided what it meant."
 
-He shut the door with his boot. His heat filled the small room. His gaze dropped to her sternum, to the wrong thickness under cloth. Her nipples tightened hard enough to hurt.
+"I know."
 
-"You're carrying paper," he said, soft and absolute. The words stroked her cunt without touching it. "Show me. Or I take the crease as confession, and we do this the hard way."
+"You don't know."
 
-[player_name]'s charm ticked hot between her breasts. She slid the page out. Salt-cured hide. Ozone-ink. The genealogy blank. The blackened tape that hummed wrong. She laid the theft on his map like undressing.
+"I know a little." He sat on the edge of the washstand. It creaked. "When I was a cadet, I carried the lantern up the north tower the night Vesper Thorne went. Afterwards there was a page about me too. In the inquiry file. Two lines. *Cadet Rook, lantern. Saw nothing of use.* I found it four years later when I was made officer and had the keys to the file room." His mouth moved, not quite a smile. "I read it about forty times. Then I put it back. I've never told anyone that."
 
-Cassian read her face first. Then the page. Then he stepped close enough that scorched leather brushed her nipples through cloth, and her empty ache went sharp. "You stole the fog Isolde wanted as a verdict. Good. Dangerous."
+She looked at him.
 
-His glove found her wrist. Thumb on pulse. The shock went to her clit. "Now decide. Walk it back into her private bargain. Or keep it, and read it to me where bed and war share a floor."
+"Did it help?"
 
-She was wet enough to feel it when she shifted. His mouth was close enough to kiss, and he didn't. Filthy mercy. "I found it anyway," he murmured against her jaw. "That was always going to happen."
+"No," he said. "But I'd have liked someone to sit on the bed with me while I read it."
 
-[player_name] wanted to shove his hand between her legs and come while the rubbing hummed on the table. She wanted to read Latin with his fingers inside her. She stood aching, her thighs pressed together.
+The bell for breakfast went in the yard below. Nobody moved.
 
-"I didn't withhold to punish you," she said, voice rough. "I withheld because the quieted list smelled like fear, and because I refuse to let Isolde finish a seal on fog."
+"Mother's side unknown," she said. "My mother's people were Penhales. Net-makers, in Sallow, as far back as anybody bothered to remember. My grandmother died before I was born. Nobody ever said she sang."
 
-"Showing me doesn't make you weak," he answered. His thumb stroked her pulse in a filthy-soft rhythm that made her cunt clench. "It makes you someone she can't harvest alone." He tapped the blank. "Still short of your name. Good."
+"Somebody sang," Cassian said. "The stone doesn't answer just anybody."
 
-"If I walk it back," she whispered, "I bargain with Isolde."
+"Isolde wants to know before the measure rings. What does she want to know it for?"
 
-"If you keep it," he whispered back, mouth nearly on hers, "you read it aloud to me in bed and I listen like the war depends on your voice—because it might."
+"I can't say." He turned the page over in his fingers. "That's the honest answer. I've served her six years. She has never once done a thing for one reason when she could do it for three."
 
-His glove left her wrist only to skim the edge of the folded hide. The nearness of his knuckles to her belly made her breath catch. She wanted to push him onto the ward-map and come with chalk on her knees and living-key Latin bitten into his shoulder.
+He stood and crossed the room and put the note into her hand, and closed her fingers round it with his own. His hand was warm. Hers was cold from the bath.
 
-Not yet. The war didn't pause for orgasm. That was exactly why, when it came, it would have to be chosen.
+"She'll send for you," he said. "Today or tomorrow. She'll ask whether you took it. She'll know you did." He let go. "You can go up there with it in your pocket and make her a trade. What she knows for what you'll give her. She'll respect that. She might even be fair."
 
-"Private bargain," he murmured at her jaw, "means you walk back into her teeth with my heat still on your pulse. Bed means you read Latin with my mouth on your throat and my hands honest." His thigh brushed hers. Deliberate. She felt him, thick behind leather, restrained.
+"And if I don't go up yet?"
 
-She imagined the bed in filthy detail. The ward-map shoved aside. Latin read with his fingers inside her. Orgasm breaking on unfinished names. She imagined the bargain with equal heat. Isolde's ashwood, private ink, Cassian's thumb on her pulse under the desk while she spent her leverage like a woman who still owned her mouth.
+He looked at her. She heard herself, and nearly took it back, and didn't.
 
-Cassian kissed the corner of her mouth. Salt, rain, blade oil. Then he stepped back as if distance were a ward. "Later. Off-record. If you still want a man instead of a key."`,
+"Then you keep it one more night. And you read it to me properly, out loud, all four lines, and tell me what you think each one means. And I'll tell you what I know about every person who could have written to her about you. Which is more than you think." He went to the door. "I have to go and search six rooms."
+
+"Cassian."
+
+He stopped with his hand on the latch.
+
+"Thank you," she said.
+
+"Don't." He opened the door a crack, looked down the corridor, and looked back at her. "I'm off duty at the ninth bell. I'll be in the map room, if you want me. Here, if you'd rather."
+
+He went out. She heard him knock on the next door down, brisk, official, *Candidate, inspection*, and the sleepy curse from inside, and his calm voice apologizing.
+
+She sat on the bed and unfolded the page again and smoothed it flat on her knee.
+
+*Find out before the measure rings.*
+
+The board was still up. She didn't put it back yet. She wanted the ninth bell to come faster.`,
+  textHot: `The page had spent two days under the loose board below her bed, folded in four and wrapped in a stocking. She had checked it every night before she slept and every morning before she dressed.
+
+Four lines in Isolde's neat hand: the harbor town, the stone that answered, the mother's side nobody knew, and the order at the foot of it, *Find out before the measure rings.*
+
+She knew every word by heart now. It didn't help. Knowing it by heart only meant she heard it in Isolde's voice. At drill. Halfway through supper. At the top of the stair when she counted the landings out of habit.
+
+On the third morning she came back from the baths with her hair wet and found her door open.
+
+Cassian was standing in the middle of her room. The board was up. The stocking was on her blanket, and the page was in his hand, unfolded.
+
+For a moment nobody said anything. Water ran from her hair down the back of her shirt, cold along her spine. Her shirt was thin and stuck to her shoulders, and she was suddenly very aware of exactly how little she had on.
+
+"Close the door," he said quietly.
+
+She closed it, and leaned on it, and felt her heart going hard against the wood.
+
+"Isolde's clerk went to open the desk this morning," Cassian said, "to put the week's letters in. The drawer was shut but the book had been moved, and the note was gone. She told Isolde. Isolde sent for the duty officer and told him to search the candidates' rooms, quietly, before breakfast." He held up the page. "I'm the duty officer this week."
+
+"So you searched."
+
+"I searched yours first." His face didn't change. "So nobody else would."
+
+She stared at him.
+
+"Have you searched any of the others?"
+
+"No."
+
+"Are you going to?"
+
+"I'm going to walk down the corridor and open six doors and look under six mattresses and find nothing. Then I'm going to go up to Isolde and tell her I found nothing." He folded the page along its old creases, carefully, and held it out to her. "And she'll know I'm lying, because she isn't stupid. And she won't say so, because then she'd have to say what was on it."
+
+[player_name] didn't take the page.
+
+"You read it."
+
+"Yes."
+
+"All of it."
+
+"It's four lines." He was still holding it out. "I read it twice."
+
+His eyes went to her wet hair and her damp collar and away again, fast, to the window. She saw a flush climb his jaw and felt an answering heat climb her own.
+
+She sat down on the bed because her legs gave, and the stocking slid onto the floor. Cassian didn't move toward her. He stood by the washstand with the note in his hand, waiting.
+
+"I didn't take it to keep it from you," she said. "I took it because it's about me. She wrote it before I'd sung a word to anybody but the examiners. I wanted one thing in this school that was mine before anybody else decided what it meant."
+
+"I know."
+
+"You don't know."
+
+"I know a little." He sat on the edge of the washstand. It creaked. "When I was a cadet, I carried the lantern up the north tower the night Vesper Thorne went. Afterwards there was a page about me too. In the inquiry file. Two lines. *Cadet Rook, lantern. Saw nothing of use.* I found it four years later when I was made officer and had the keys to the file room." His mouth moved, not quite a smile. "I read it about forty times. Then I put it back. I've never told anyone that."
+
+She looked at him.
+
+"Did it help?"
+
+"No," he said. "But I'd have liked someone to sit on the bed with me while I read it."
+
+The bell for breakfast went in the yard below. Nobody moved.
+
+"Mother's side unknown," she said. "My mother's people were Penhales. Net-makers, in Sallow, as far back as anybody bothered to remember. My grandmother died before I was born. Nobody ever said she sang."
+
+"Somebody sang," Cassian said. "The stone doesn't answer just anybody."
+
+"Isolde wants to know before the measure rings. What does she want to know it for?"
+
+"I can't say." He turned the page over in his fingers. "That's the honest answer. I've served her six years. She has never once done a thing for one reason when she could do it for three."
+
+He stood and crossed the room and held the note out over her open palm.
+
+"Can I?" he asked.
+
+"Yes."
+
+He put it into her hand and closed her fingers round it with his own. His hand was warm. Hers was cold from the bath. The warmth went through her knuckles and into her wrist and all the way up, and she had to make herself breathe out slowly.
+
+"She'll send for you," he said. "Today or tomorrow. She'll ask whether you took it. She'll know you did." He let go. "You can go up there with it in your pocket and make her a trade. What she knows for what you'll give her. She'll respect that. She might even be fair."
+
+"And if I don't go up yet?"
+
+He looked at her. She heard herself, and nearly took it back, and didn't.
+
+"Then you keep it one more night. And you read it to me properly, out loud, all four lines, and tell me what you think each one means. And I'll tell you what I know about every person who could have written to her about you. Which is more than you think." He went to the door. "I have to go and search six rooms."
+
+"Cassian."
+
+He stopped with his hand on the latch.
+
+"Thank you," she said.
+
+"Don't." He opened the door a crack, looked down the corridor, and looked back at her. "I'm off duty at the ninth bell. I'll be in the map room, if you want me. Here, if you'd rather."
+
+He went out. She heard him knock on the next door down, brisk, official, *Candidate, inspection*, and the sleepy curse from inside, and his calm voice apologizing.
+
+She sat on the bed with her fingers still tingling where his had been, and unfolded the page again and smoothed it flat on her knee.
+
+*Find out before the measure rings.*
+
+The board was still up. She didn't put it back yet. She lay back on the blanket with the page on her chest and thought about the ninth bell. About his low voice reading four lines out loud in this narrow room, and her skin went warm all over.`,
   choices: [
-    { id: "scene8b", text: "Ledger private: bargain with Isolde", textHot: "Ledger private: bargain with Isolde — walk the page back with his heat still on your pulse" },
-    { id: "scene8c", text: "Page truth: she reads it aloud to Cassian in bed", textHot: "Page truth: read it aloud to Cassian in bed with his mouth on your throat" }
+    { id: "scene8b", text: "Take the page up to Isolde and make her a trade", textHot: "Carry the page to Isolde, his touch still on your fingers" },
+    { id: "scene8c", text: "Keep the page one more night and read it to Cassian", textHot: "Keep the page one more night and read it to Cassian in your bed" }
   ]
 };

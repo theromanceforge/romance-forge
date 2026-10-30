@@ -2,91 +2,143 @@ export default {
   id: "scene10a",
   layer: 10,
   title: "Together in the New Ward",
-  text: `Dawn on Ashmere Collegium smelled of salt wind and copper bells that had finally learned a new song. The outer ward no longer screamed. It hummed, low and shared, braided through cliff stone and Veil Sea fog by two living voices instead of one harvested throat. [player_name] stood on the practice-yard wall with Cassian Rook at her shoulder and felt Calderyn hold.
+  text: `On the morning after the spring tide, the whole of Ashmere came out into the yard in daylight to bind the new ward.
 
-Not martyrdom. Not Isolde Vane's invoice for a living key burned quiet. A dual binding they had spoken into the cliff with their eyes open. The Unmade still pressed somewhere beyond the honest maps. It didn't get to rewrite the continent tonight.
+Nobody had ordered it. That was the strange part, afterward, when [player_name] tried to remember how it had happened. The door had shut on the tide, deep in the rock under the north tower, with more than one voice on the stair; everybody knew that by breakfast. And then somebody had opened the hall doors and walked out into the cold bright yard, and somebody else had followed. By the second bell there were three hundred people standing on the flagstones in their coats with their breath smoking, waiting, not quite knowing for what.
 
-Cassian's glove brushed her wrist. Blade oil, and the sleep he'd finally started taking, clung to him like softer armor. His charm had gone almost gentle without losing its teeth. "Daylight," he said, nodding at the Assembly Hall windows, where prefects already argued ethics instead of burying ledgers. "Truth spoken where the bells can taste it. No sealed drawer pretending to be mercy."
+Isolde stood at the top of the hall steps. She looked down at all of them. Then she turned to [player_name].
 
-[player_name]'s cracked charm warmed at her throat, without demand. Bram Kestrel's hymns had gone public in fragments Isolde could no longer quiet. Maris Quill lived, her friendship scarred, not sacrificed. Lord Vesper Thorne's mark on the cliff face had faded to a dull bruise of stone.
+"It's yours," she said. "Whatever this is. I think they came for you."
 
-"I keep waiting for the ward to ask for more of me," she admitted. Salt on her tongue. Ozone from the spent braid still ghosting the yard. "For Isolde to invent finer print."
+[player_name] went down the steps.
 
-Cassian's mouth twitched. "She'll try. We'll say no in daylight. Together. The new ward isn't a cage with prettier bars. It's a door we both hold." He turned her until forehead found forehead. "I nearly followed him once. You know that. The sealed inquiry still lives in Collegium ink. I'm not pretending my past got tidy because we remade a song. I'm choosing you with the scars still on it. And choosing never to push a breach to end a whisper again."
+Her voice was still rough from the tide. It would be rough for a month, Morrow said, maybe longer. But it was there. She was standing in the middle of the yard where she'd stood in her first week, a frightened candidate with a trial bell in her fist. Now the school was all round her.
 
-They walked the cliff stairs at noon, while the fog climbed like a guest that no longer needed to erase anyone. Practice-yard bruises still glowed faintly blue under [player_name]'s sleeves. Proof of drills that had taught her power without finishing her into a seal. Inland, the farmlands would take seasons to green. The border villages would sleep without the Unmade's first whispers, if the song held. Ashmere would gossip itself hoarse.
+"The door's shut," she said. Her rough voice carried better than she expected; the yard was very quiet. "You know that. What you don't know yet is how. So I'll tell you, plainly, in daylight, and then nobody can ever seal it."
 
-In the Assembly Hall's lower gallery, Isolde waited with a copper-voiced patience that had lost its teeth. "The dual binding is irregular," she said. "The Collegium prefers cleaner architecture."
+She told them.
 
-"The Collegium preferred quieted candidates," [player_name] answered, her voice steady. "Irregular and alive is the point. Cassian and I hold the song. You hold the bureaucracy. If you reach for a living key again, the bells will taste the attempt in daylight."
+She told them about the book, and the four keys in it, every one of them sent up the stair alone. She told them what a key's song cost. She told them about the night of the tide, and the bell-room, and the weight coming at her from four sides. She told them about the moment it had come off her because somebody else had started singing on the stair. She didn't say who. She looked at Cassian, standing at the foot of the north tower with his arms folded and his face unreadable, and she didn't need to.
 
-Cassian's glove stayed visible at her back. Isolde filed the sentence like interest she could no longer collect. Maris, pale in the candidate rows, mouthed a thank-you that wasn't absolution and didn't need to be. Bram's shelf-door stayed open on purpose.
+"It was never meant to be one voice," she said. "Hesper sang alone because she had nobody. That's all. There was no law. A sad thing happened once, and we kept doing it because we were frightened to ask."
 
-Afternoon emptied into Cassian's quarters above the lower wards. The ward-map was still chalked on the floorboards from nights when intimacy and strategy shared a table. The kettle clicked like a domestic religion. Rainlight fell on the scorched leather hung over a chair. [player_name] set her charm on the bedside table and felt naked in the honest way. Not stripped for a trial. Undressed for a life.
+Old Orrin, at the front, had tears running into his beard.
 
-"I built my wanting around listening for a woman who might still be turned into a seal," Cassian admitted. It was a fear he had carried since the first night her braid cracked Ashmere's outer song. "Daylight was supposed to ruin us. Collegium eyes. Thorne's myth renting corridor space. My sealed past scraped raw in every prefect's whisper."
+"So I'm asking," [player_name] said. "The door's shut. But a shut door needs a ward on it, every year, at every spring tide, as long as there's a dark past the sea. I'm not going to sing it alone. I don't think anybody should ever sing it alone again." She lifted her hands a little, empty. "Who'll sing it with me?"
 
-"Does it?" she asked.
+For a moment, nobody moved.
 
-He shook his head. The sleep-lines around his eyes caught the light. "Wanting you was never the hard part. Trust was. Trust feels louder now. Louder, and somehow safer. As if the ward-bells finally meant arrival instead of fracture."
+Then Dunmore stepped forward, out of the line of Wardens, and stood beside her. Then Wenna. Then Bram, slowly, shuffling, with his spectacles pushed up on his forehead. Then Morrow, arms folded, scowling, as if she'd been dragged. Then a copyist from the end table, and a cook in her apron, and old Orrin with his wet beard. Then they were all coming, the whole yard folding in toward her like a net drawn in to the boat.
 
-She stepped into him until her forehead found his. "I'm not erasing the candidates Isolde quieted. I'm not pretending the century-wall was noble. I'm staying. With you. In the light. The living-key chain stays spoken. Your sealed inquiry: if you open the last page, you open it with me in the room. No more armor between us that we pretend is protection."
+Cassian came last. He walked through the crowd to the middle and stopped in front of her.
 
-"Good." His thumb traced her cheek, rough from blade work, warm from the day. "Because I nearly became the man who wanted the wards down so the world could be rewritten honest. Thorne left. I stayed. Staying used to mean burying teeth. Now it means interrupting seals with you."
+"I'll sing it," he said. His voice was a rasp too. "Every year. On the stair or in the yard or wherever you want me."
 
-Evening settled. They ate badly and honestly: bread and salt fish that tasted more of freedom than flavor. Cassian's gloves stayed off. [player_name] set her cracked charm on the map, like a guest allowed to stay without being evidence. Ashmere didn't suddenly become kind. Kindness wasn't the point. Consent was. Redemption, if it came, would come in the slow currency of mornings like this. Coffee not burnt, for once. A handler's badge that didn't feel like a foreign country. A witch and a battlemage, choosing each other after the worst of it.
+"I want you beside me," she said. "Not at my back. Beside."
 
-At the window, fog thinned over the Veil Sea. Cassian's arms circled her from behind. She told him what she wanted, quietly.
+He held her eyes a while. Then he smiled, slow and crooked, the smile that went all the way up into his eyes.
 
-"Sounds like a vow," he said.
+"Beside, then," he said.
 
-"It is." She turned in his hold. "World held. Truth spoken. No more almost. I want the life that comes after the binding. Messy, public, ours."
+Isolde came down the steps. She had the school's writ of service in her hand, the long sheet with its neat paragraphs and the space at the foot for a key's name. She held it up so the whole yard could see it, and then she tore it across, and across again, and let the pieces go on the wind.
 
-Cassian kissed her forehead, then her mouth, soft as rain after a long drought of almost-trust. "Then we take it. Daylight. Work. A continent that gets to breathe. And you in my bed, without either of us tasting harvest in the morning."
+"There's no writ," she said. "There's no key of the school. There's a ward, and it belongs to everybody who sings it."
 
-They stood there until the kettle clicked off. The copper bells hummed the shared song like a tide that no longer threatened to erase a living throat. Ashmere would gossip. Isolde would monitor. Thorne's temptation-weather would sulk on distant stone. None of that wrote the ending alone.
+They sang it then. Three hundred voices in the yard, in daylight, raggedly, off key, the founders' song passed from mouth to mouth with nobody leading and nobody alone. [player_name] felt it go into the stone under her feet and down, into the rock under the north tower where the shut door lay. She felt the door take it, and settle, and hold.
 
-The morning markets under the cliff's shadow sold bread that tasted like ordinary survival. [player_name] bought two loaves with Cassian's coin. Her stigma as a Warden-candidate was already softening into rumor that preferred a living scandal to quieted saints. A child pointed at her cracked charm. A parent pulled the child back, then mouthed a thank-you that needed no ledger. Cassian watched from a copper-bell alley, with a smile that didn't cut. "Daylight," he repeated, as if the word itself were a craft.
+It cost her barely anything. A breath. A little warmth.
 
-They spent an afternoon at Bram Kestrel's shelf, rewriting a hymn line that had once implied harvest was holy. Maris Quill brought tea and stayed for an hour, without bleeding friendship into duty. Isolde Vane sent a note about irregular bindings. [player_name] answered with a public notice on the Assembly board. The Unmade pressed a thin spot inland, and paired wardens held it without asking for a throat.
+It cost everybody next to nothing. That was the point.
 
-At dusk Cassian opened the sealed inquiry drawer the rest of the way. Not theater. Maintenance. The civilians named. The breach mapped. His voice stayed level while his hands shook once. [player_name] didn't fix him. She sat on the floor by the ward-map and listened, until listening became the kind of intimacy war had tried to teach them to skip.
+Afterward, when the yard had emptied and the cooks had gone to start the bread, she stood with Cassian under the north tower in the thin bright sun.
 
-Afterward they walked the cliff stairs in fog that smelled of the Veil Sea, forgiving nothing and erasing no one. It was a practice. It was bread. It was a drawer opened on purpose. It was Cassian Rook choosing her, in a song that remembered consent every time the bells changed watch.`,
-  textHot: `Dawn found [player_name]'s body already answering Cassian Rook before the copper bells finished tasting the new song. The shared binding hummed through cliff stone. The Unmade was held at a supervised distance. Isolde's harvest architecture had burned out of the ledger like smoke after a long fire. Truth sat in her mouth. Want sat lower, shameless, earned.
+"Can I kiss you?" she asked him. "Here. In daylight. Where anybody can see."
 
-Cassian's glove brushed her wrist on the practice-yard wall, and the brush went through her like a finger along her clit. Sleep finally in his eyes. His charm scraped raw into devotion. She stood through the public naming of their dual consent with her pulse hammering between her thighs, duty and arousal sharing a cord. She refused to apologize for it.
+"Yes," he said. "Please."
 
-By the time the Assembly emptied into argument instead of burial, Cassian's hand at the small of her back wasn't comfort alone. It was a claim, and she arched into it, damp already from hours of almost-touch. "Quarters," he said, velvet-low. "Now. Daylight didn't ruin this. Daylight made me hard for the woman who remade a ward without becoming only ink."
+She kissed him. Up in the tower, the founders' bell gave one low note, all by itself, as if somebody had brushed it with a hand.
 
-His place smelled of blade oil and soap, and of a sealed past finally spoken enough to leave room for fucking. The door shut. Cassian pressed her gently against it and kissed her like a man done waiting for the apocalypse's permission. [player_name] opened for him. Mouth, thighs, the hunger that had lived under every handler's look. His thigh pressed between hers, and she rocked on it with a broken sound, her cunt slick through her underthings, soaking the seam.
+"I've got a year before the next tide," she said against his mouth. "No writ. No book. Nothing anybody's told me I'm for."
 
-"Fuck—Cassian—"
+"What do you want to do with it?"
 
-"I know." He dragged her practice tunic up and off. Her shift followed. His mouth found her nipple and sucked hard enough that her knees buckled. She clutched his shoulders and felt him smile against her breast. "You refused Isolde's harvest. I refused to push another breach. Tonight we don't refuse each other. Not your wetness. Not my cock. Not the way you say my name when you come."
+[player_name] looked up at the tower, and the gulls going round it, and the gray sea beyond.
 
-He got her to the bed stripped to skin. His dark eyes were hungry, his trousers shoved down, his cock heavy and flushed against her stomach. [player_name] wrapped her hand around him and stroked once, filthy and reverent, her thumb smearing precum over the head until his breath punched out.
+"Live," she said. "Out loud."`,
+  textHot: `On the morning after the spring tide, the whole of Ashmere came out into the yard in daylight to bind the new ward.
 
-"Inside," she ordered, ward-bright and certain. "I want you in me while the song holds. I want to feel something that isn't sacrifice."
+Nobody had ordered it. That was the strange part, afterward, when [player_name] tried to remember how it had happened. The door had shut on the tide, deep in the rock under the north tower, with more than one voice on the stair; everybody knew that by breakfast. And then somebody had opened the hall doors and walked out into the cold bright yard, and somebody else had followed. By the second bell there were three hundred people standing on the flagstones in their coats with their breath smoking, waiting, not quite knowing for what.
 
-Cassian groaned like she had filed a Collegium charge on his restraint. He hooked her knees wide, dragged her to the edge of the mattress, and pushed in slow. Thick stretch. Burn blooming into heat. Her cunt clenched around him as if her body were trying to keep the new ward from leaving. "Gods, you're soaked," he muttered, forehead to hers. "Dripping for daylight. For me."
+Isolde stood at the top of the hall steps. She looked down at all of them. Then she turned to [player_name].
 
-He fucked her in long, deep strokes that made the headboard kiss stone in a rhythm older than Ashmere's bells. [player_name] took every inch, heels locked at his back, nails in his shoulders, moaning his name into the rainlight. When he angled up and dragged over the spot that whited out her vision, she came hard. Clit pulsing, walls fluttering, a sob of pleasure and relief braided. Just a body, finally allowed to want without becoming a key.
+"It's yours," she said. "Whatever this is. I think they came for you."
 
-Cassian followed with a curse bitten into her throat, spilling deep, hips stuttering, his control cracking into something helpless and holy. They stayed locked. Sweat cooled. Outside, the copper bells hummed the shared song. Inside, his cock softened in her, and she clenched around the leaving like she wasn't ready to be empty of him yet.
+[player_name] went down the steps. Her legs were shaky. Her whole body ached from the tide, a deep warm soreness in her chest and ribs and back, like the ache after a long swim.
 
-Round two was slower. She rode him in the late afternoon, her breasts heavy in his hands, his thumb on her clit, grinding down until she shook apart again. She said the new ward's Latin softly into his shoulder, like a blessing that belonged in the room with pleasure. Round three was shower steam, and his fingers in her cunt while she braced on the tile. She came on his hand with her forehead on cool stone. She laughed wetly when he muttered that Isolde would never believe partnership could look like this.
+Her voice was still rough from the tide. It would be rough for a month, Morrow said, maybe longer. But it was there. She was standing in the middle of the yard where she'd stood in her first week, a frightened candidate with a trial bell in her fist. Now the school was all round her.
 
-Night found them tangled and sore in the best way. Cassian traced the crack in her charm with a fingertip, and asked her what came next.
+"The door's shut," she said. Her rough voice carried better than she expected; the yard was very quiet. "You know that. What you don't know yet is how. So I'll tell you, plainly, in daylight, and then nobody can ever seal it."
 
-"Together," she answered. Thighs sticky. Heart loud. World held, truth spoken, body claimed without shame. [player_name] slept on Cassian Rook's chest with Calderyn humming and her cunt still remembering his cock. They stayed. They told the truth. They kept choosing each other's bodies in a light the old living-key chain could no longer steal.
+She told them.
 
-The morning after, Cassian made eggs that were only half a disaster and fed them to her in bed, his bare thigh against hers. His cock stayed soft until she licked salt from his fingers, and he thickened again with a helpless laugh. They moved slowly in daylight. Her on her back, him rocking deep. He talked filthy-soft about shared bindings and open mouths until she came quiet and shaking, the charm warm at her throat. "Daylight again tomorrow," he said after, and [player_name] believed him. This promise tasted of coffee and sweat and a continent held by consent, not of duty wearing a harvest.
+She told them about the book, and the four keys in it, every one of them sent up the stair alone. She told them what a key's song cost. She told them about the night of the tide, and the bell-room, and the weight coming at her from four sides. She told them about the moment it had come off her because somebody else had started singing on the stair. She didn't say who. She looked at Cassian, standing at the foot of the north tower with his arms folded and his face unreadable, and she didn't need to.
 
-On the second morning of the held song, they barely reached the kettle. Cassian bent her over the ward-map and licked her open until chalk dust stuck to her damp thighs. [player_name] came with the dawn practice's Latin still in her mouth, her cunt fluttering on his tongue. He stood and pushed into her from behind, thick and deep, hands on her hips. He fucked her through the aftershocks while the copper bells hummed outside. "Person," he gritted. "Not key. Say it."
+"It was never meant to be one voice," she said. "Hesper sang alone because she had nobody. That's all. There was no law. A sad thing happened once, and we kept doing it because we were frightened to ask."
 
-"Person—" she gasped, coming again around his cock. "Yours. Still mine."
+Old Orrin, at the front, had tears running into his beard.
 
-He spilled hard, forehead on her spine. Then he softened and stayed, until she laughed and dragged him to the floor for a slow ride that dirtied the map beyond strategy. Later she sucked him clean in the shower, filthy and soft. He hauled her up to fuck her against the tile until her voice broke on his name.`,
-  choices: []
+"So I'm asking," [player_name] said. "The door's shut. But a shut door needs a ward on it, every year, at every spring tide, as long as there's a dark past the sea. I'm not going to sing it alone. I don't think anybody should ever sing it alone again." She lifted her hands a little, empty. "Who'll sing it with me?"
+
+For a moment, nobody moved.
+
+Then Dunmore stepped forward, out of the line of Wardens, and stood beside her. Then Wenna. Then Bram, slowly, shuffling, with his spectacles pushed up on his forehead. Then Morrow, arms folded, scowling, as if she'd been dragged. Then a copyist from the end table, and a cook in her apron, and old Orrin with his wet beard. Then they were all coming, the whole yard folding in toward her like a net drawn in to the boat.
+
+Cassian came last. He walked through the crowd to the middle and stopped in front of her.
+
+"I'll sing it," he said. His voice was a rasp too. "Every year. On the stair or in the yard or wherever you want me."
+
+"I want you beside me," she said. "Not at my back. Beside."
+
+He held her eyes a while. Then he smiled, slow and crooked, the smile that went all the way up into his eyes, and heat went through her from her chest to her fingertips.
+
+"Beside, then," he said.
+
+Isolde came down the steps. She had the school's writ of service in her hand, the long sheet with its neat paragraphs and the space at the foot for a key's name. She held it up so the whole yard could see it, and then she tore it across, and across again, and let the pieces go on the wind.
+
+"There's no writ," she said. "There's no key of the school. There's a ward, and it belongs to everybody who sings it."
+
+They sang it then. Three hundred voices in the yard, in daylight, raggedly, off key, the founders' song passed from mouth to mouth with nobody leading and nobody alone. [player_name] felt it go into the stone under her feet and down, into the rock under the north tower where the shut door lay. She felt the door take it, and settle, and hold.
+
+It cost her barely anything. A breath. A little warmth.
+
+It cost everybody next to nothing. That was the point.
+
+Afterward, when the yard had emptied and the cooks had gone to start the bread, she stood with Cassian under the north tower in the thin bright sun.
+
+"Can I kiss you?" she asked him. "Here. In daylight. Where anybody can see."
+
+"Yes," he said. "Please."
+
+She kissed him. His mouth was warm and sure, and she felt the kiss all the way down, a slow heat in her belly and the backs of her knees. Nobody in the yard had any claim on them now. Up in the tower, the founders' bell gave one low note, all by itself, as if somebody had brushed it with a hand.
+
+"I've got a year before the next tide," she said against his mouth. "No writ. No book. Nothing anybody's told me I'm for."
+
+"What do you want to do with it?"
+
+[player_name] looked up at the tower, and the gulls going round it, and the gray sea beyond.
+
+"Live," she said. "Out loud."
+
+That night, in her room in the east tower, with the shutters open on the sound of the sea, he asked again, "Can I stay?"
+
+"Yes," she said. "Stay."
+
+"Can I touch you?"
+
+"Yes."
+
+His hands were slow and careful on her, asking at every new place, and she answered every time, yes, and yes, until there was nothing left to ask. She fell asleep against him with her skin warm and her body loose and humming, and the shut door far below them in the rock, quiet.`,
+  choices: [
+
+  ]
 };

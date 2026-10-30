@@ -2,46 +2,152 @@ export default {
   id: "scene8g",
   layer: 8,
   title: "Catch the Prefect",
-  text: `The drowned bell-tower beyond the Veil Sea fog didn't forgive hesitation. Copper blood-rust stained the lower steps. Salt wind screamed through broken arches. Ozone clung where old wards had failed, and failed again.
+  text: `They waited for him in the dark at the top of the north tower, behind the founders' bell. They had the lantern shuttered and the four arches open to the sky.
 
-Ashmere's cliff fortress watched from across the weather. [player_name] and Cassian Rook moved as a paired braid. Her cracked charm ticked bruise-blue. His scorched leather was dark with spray, his battlemage focus worn like a second blade.
+It was cold. The wind came straight off the sea through the arches, wet and salt, and the great green bell hung in the middle of the room on its black beam. It hummed so low that [player_name] felt it in her teeth. The bell rope ran down from the beam to the floor. Cassian had spent an hour that afternoon going over every inch of it by lamplight. Whatever had been done to it before, it was sound now.
 
-The prefect tried to vanish into the fog, a Collegium badge half-hidden and a letter sealed in Thorne's almost-familiar ink. Cassian didn't let him. Ward-tape flared. Blade oil cut the salt. [player_name]'s song answered the tower's wrong frequency without inventing belonging.
+He sat beside her on the stone, his back against the curve of the bell's frame, a coil of Warden's line over his shoulder. Nobody had spoken for a long time.
 
-Cassian's glove was on the prefect's shoulder. His other hand checked [player_name]'s pulse in the same breath. "Catch him," he said through his teeth, "and Thorne's mortal agent gets named, without crowning Thorne prophet or monster. Or he slips, and I hunt while you hold the ward-line. Both cost. Neither finishes the sacrifice. Neither maps the Unmade."
+"He might not come," she whispered.
 
-Thorne remained warm wine over broken glass in the letter's seal. Maris had named this tower once, in fear. Bram's hymns had shadowed it. Isolde's politics had pretended it was only fog.
+"He'll come." Cassian's voice was barely a breath. "The copyist told him the north tower. He wrote to ask which one held the founders' bell. He's been down in the town since yesterday, at the Crossed Keys, telling everybody he's here for the festival." A pause. "Fisk never in his life went anywhere for a festival."
 
-[player_name] thought of the Assembly cough, of burned letters, of the civilians in Cassian's early breach. Catching the prefect would bring a mortal name into daylight. It wouldn't earn a finished sacrifice map, or a clean villain called Thorne.
+Below them, far down, the school was asleep. Out on the water the tide was going out, and out, toward the lowest ebb of the spring.
 
-"Eyes open," she said over the scream of the salt. "We catch him if my braid holds. Or you hunt, if the fog takes him, and I stay at the ward-line as a person, not bait. Partnership. Not harvest."
+The stair door creaked.
 
-Cassian's mouth flicked with bloodless humor. "Non-negotiables: you alive. Him answered. Thorne unfinished as myth."
+She felt Cassian tense beside her. Then she heard it: a slow tread on the top steps. Careful. Heavy. Somebody who knew the stair, who knew which treads were loose and stepped round them.
 
-The prefect's badge flashed Collegium brass. Thorne's seal warmed like wine over glass. [player_name] refused to read the warmth as anything but temptation.
+A shape came through the door into the gray starlight from the arches.
 
-Ward-tape hummed. Cassian's shoulder brushed hers. An accident to any ledger. Deliberate to her. Heat leapt even here.
+He was big, broad through the shoulders, and older than she'd expected, with a seaman's beard gone mostly gray and a Warden's long coat. On his shoulder there was a three-strand black rank cord. In his hand, a short hooked knife, the kind fishermen used for cutting net.
 
-Salt wind tore the arch. The prefect twisted. Catch him and name the agent, or let him slip and hunt.`,
-  textHot: `Fog screamed. Salt stung her lips. Cassian Rook's body boxed [player_name] half a step behind a broken pillar, while ward-tape flared on the prefect's coat.
+He crossed to the bell rope without looking round, and reached up, and set the knife to the rope a foot above his head.
 
-His mouth was at her ear even now, soft and absolute. Want was shameless under war. Her cunt clenched when his glove left the prefect long enough to find her pulse. The shock traveled filthy-clean to her clit and lodged there, throbbing, while Unmade whispers pressed the stone.
+"Hello, Hal," Cassian said.
 
-"Catch him, and after the naming I take you apart in a locked ward-room until you come quiet enough for drowned bells," Cassian breathed. "If he slips, I hunt. You hold the line, aching on purpose. Unfinished is how your body refuses to become bait Isolde can invoice."
+The man froze with the knife against the rope.
 
-[player_name]'s nipples tightened against wet cloth. The charm went wild between her breasts. Thorne's seal on the letter stayed temptation and rumor.
+Cassian stood up. He opened the lantern's shutter, and the light swung across the room, across the bell, across the man's face. It was broad and weathered, and for one moment it was wide open with surprise.
 
-She was wet enough to feel it when she shifted for a better braid angle. Risk translated into heat. Heat into data. The data said she still had a self.
+"Cass," Halloran Fisk said.
 
-She wanted to come with the prefect's name still in her mouth. She wanted his fingers inside her against salt-wet stone, after. She wanted the fucking deferred until she'd chosen. Denial hurt. Proof.
+"It's been eleven years."
 
-"Choose," Cassian growled against her jaw, his glove returning to the prefect. "Name the agent, or hold the line while I chase."
+"It has." Fisk didn't lower the knife. His eyes went past Cassian to [player_name], who had stood up too, and stayed there. "So that's her. The harbor-town key." He looked her up and down. "Smaller than I'd heard."
 
-The copper blood-rust wasn't erotic. She refused that translation hard. Her want stayed on Cassian's mouth and the unfinished almost of later.
+"Put the knife down, Hal."
 
-Fog tore. The prefect twisted. Cassian's pulse counted against her wrist like an orgasm he refused to give her on drowned stone.`,
+"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, and the bell falls the first time anybody pulls it at the spring tide. This door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
+
+"You taught me to climb," Cassian said. "And you stood on the cliff with a lamp on the night Vesper Thorne went up this stair. Signaling. I was carrying his lantern. I looked out of the arrow-slit on the sixth landing and saw you."
+
+Fisk's smile went away.
+
+"You never said."
+
+"I was a cadet. I didn't know what I'd seen." Cassian took one step forward. "I do now."
+
+The hum of the bell rose, very slightly. [player_name] felt it change under her feet. The air in the east arch had gone thick and gray, like smoke that didn't move with the wind.
+
+The dark was listening.
+
+Fisk felt it too. He glanced at the arch. And in that half-second, [player_name] sang.
+
+One note, low and hard, straight at the bell. The founders' bell took it and gave it back as a long shuddering hum. It filled the room and went through the stone and through all three of them. The dark in the east arch flinched back. Fisk staggered, his free hand going to his ear.
+
+Cassian was on him.
+
+They went down together against the bell's frame. The knife skittered across the floor, and [player_name] dived and got it, and stood up with it in her fist. Cassian had Fisk's arm twisted behind him and his knee in the man's back, and Fisk was laughing, short and breathless, with his cheek against the stone.
+
+"Thorne didn't open that door alone, Cass," he said. "You think I'm the end of it. I'm the rope. There's a hand that pulls the rope. I can give you the name."
+
+Then he heaved.
+
+He was bigger than Cassian and heavier, and he rolled, and Cassian's grip broke. Fisk was up and through the west arch in two strides, and over the sill. An iron ladder ran down the outside of the tower to the roof-leads of the library below, and he was on it. She heard his boots on the rungs, fast.
+
+Cassian was at the arch already, one leg over the sill.
+
+[player_name] stood in the middle of the bell-room with Fisk's knife in her hand. Through the west arch she could see Fisk's gray head going down the ladder, and Cassian's hand on the top rung. Through the east arch, the dark was leaning in again, thick and patient, toward a bell with nobody singing to it.
+
+Fisk was three rungs down. If she reached the arch now, she could catch his collar.`,
+  textHot: `They waited for him in the dark at the top of the north tower, behind the founders' bell. They had the lantern shuttered and the four arches open to the sky.
+
+It was cold. The wind came straight off the sea through the arches, wet and salt, and the great green bell hung in the middle of the room on its black beam. It hummed so low that [player_name] felt it in her teeth. The bell rope ran down from the beam to the floor. Cassian had spent an hour that afternoon going over every inch of it by lamplight. Whatever had been done to it before, it was sound now.
+
+He sat beside her on the stone, his back against the curve of the bell's frame, a coil of Warden's line over his shoulder. Nobody had spoken for a long time. Her hands had gone numb in her lap.
+
+"Can I warm them?" he breathed.
+
+"Yes."
+
+He took her hands between both of his and held them against his chest inside his coat. She felt his heart through his shirt, slow and strong. The warmth crept back into her fingers one by one until they tingled.
+
+"He might not come," she whispered.
+
+"He'll come." Cassian's voice was barely a breath. "The copyist told him the north tower. He wrote to ask which one held the founders' bell. He's been down in the town since yesterday, at the Crossed Keys, telling everybody he's here for the festival." A pause. "Fisk never in his life went anywhere for a festival."
+
+Below them, far down, the school was asleep. Out on the water the tide was going out, and out, toward the lowest ebb of the spring.
+
+The stair door creaked.
+
+She felt Cassian tense beside her, and her own body tensed with him, every muscle drawn tight, her breath held so long it burned. Then she heard it: a slow tread on the top steps. Careful. Heavy. Somebody who knew the stair, who knew which treads were loose and stepped round them.
+
+A shape came through the door into the gray starlight from the arches.
+
+He was big, broad through the shoulders, and older than she'd expected, with a seaman's beard gone mostly gray and a Warden's long coat. On his shoulder there was a three-strand black rank cord. In his hand, a short hooked knife, the kind fishermen used for cutting net.
+
+He crossed to the bell rope without looking round, and reached up, and set the knife to the rope a foot above his head.
+
+"Hello, Hal," Cassian said.
+
+The man froze with the knife against the rope.
+
+Cassian stood up. He opened the lantern's shutter, and the light swung across the room, across the bell, across the man's face. It was broad and weathered, and for one moment it was wide open with surprise.
+
+"Cass," Halloran Fisk said.
+
+"It's been eleven years."
+
+"It has." Fisk didn't lower the knife. His eyes went past Cassian to [player_name], who had stood up too, and stayed there. "So that's her. The harbor-town key." He looked her up and down. "Smaller than I'd heard."
+
+"Put the knife down, Hal."
+
+"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, and the bell falls the first time anybody pulls it at the spring tide. This door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
+
+"You taught me to climb," Cassian said. "And you stood on the cliff with a lamp on the night Vesper Thorne went up this stair. Signaling. I was carrying his lantern. I looked out of the arrow-slit on the sixth landing and saw you."
+
+Fisk's smile went away.
+
+"You never said."
+
+"I was a cadet. I didn't know what I'd seen." Cassian took one step forward. "I do now."
+
+The hum of the bell rose, very slightly. [player_name] felt it change under her feet. The air in the east arch had gone thick and gray, like smoke that didn't move with the wind.
+
+The dark was listening. Every hair on her body stood up.
+
+Fisk felt it too. He glanced at the arch. And in that half-second, [player_name] sang.
+
+One note, low and hard, straight at the bell. The founders' bell took it and gave it back as a long shuddering hum. It filled the room and went through the stone and through all three of them. The dark in the east arch flinched back. Fisk staggered, his free hand going to his ear.
+
+Cassian was on him.
+
+They went down together against the bell's frame. The knife skittered across the floor, and [player_name] dived and got it, and stood up with it in her fist. Cassian had Fisk's arm twisted behind him and his knee in the man's back, and Fisk was laughing, short and breathless, with his cheek against the stone.
+
+"Thorne didn't open that door alone, Cass," he said. "You think I'm the end of it. I'm the rope. There's a hand that pulls the rope. I can give you the name."
+
+Then he heaved.
+
+He was bigger than Cassian and heavier, and he rolled, and Cassian's grip broke. Fisk was up and through the west arch in two strides, and over the sill. An iron ladder ran down the outside of the tower to the roof-leads of the library below, and he was on it. She heard his boots on the rungs, fast.
+
+Cassian was at the arch already, one leg over the sill.
+
+[player_name] stood in the middle of the bell-room with Fisk's knife in her hand. Her heart was slamming, and her whole body was hot and shaking and more awake than it had ever been. Through the west arch she could see Fisk's gray head going down the ladder, and Cassian's hand on the top rung. Through the east arch, the dark was leaning in again, thick and patient, toward a bell with nobody singing to it.
+
+Fisk was three rungs down. If she reached the arch now, she could catch his collar.`,
   choices: [
-    { id: "scene9e", text: "Prefect caught: Thorne’s mortal agent named", textHot: "Prefect caught: Thorne’s mortal agent named — then his mouth finds you quiet enough for drowned bells" },
-    { id: "scene9f", text: "Prefect escapes: Cassian hunts; she waits at the ward-line", textHot: "Prefect escapes: Cassian hunts; she waits aching at the ward-line on purpose" }
+    { id: "scene9e", text: "Get to the arch and haul Fisk back in", textHot: "Lunge for the arch and haul Fisk back in" },
+    { id: "scene9f", text: "Let Cassian go after him and hold the bell yourself", textHot: "Let Cassian go, and hold the bell with your shaking body" }
   ]
 };

@@ -2,44 +2,166 @@ export default {
   id: "scene5p",
   layer: 5,
   title: "Out of the Circle",
-  text: `Cassian Rook leaned hard, and [player_name] walked out of the interrogation circle.
+  text: `[player_name] stepped back off the chalk.
 
-Chalk. Four stools. Maris shut tight under pressure. Cassian's gloves on his knees, his scarred mouth soft, his questions sharpening toward the kind of break Isolde would love. Salt wind pushed under the ready-room door. [player_name]'s cracked charm ticked like an alarm.
+The line hummed once under her heel as it let her go, and she turned and walked to the door. Behind her she heard Maris's breath catch, and Cassian say her name, once, low. She didn't stop. She opened the door and went up the steps into the training yard and let it bang behind her.
 
-"No," [player_name] said, and stepped out of the chalk on purpose. "You want a hard lean without me as shield? Do it knowing I won't watch you invent a confession out of terror. I'm done with circles that smell like a burning to come."
+The wind hit her like cold water. It was still dark. The yard was empty, the practice posts black against a sky just starting to gray in the east, and the frost on the flagstones crunched under her boots. She walked to the far wall and put both hands on the stone and stood there, breathing.
 
-Cassian's head lifted. Anger. Respect. Something like hurt filed into procedure. "Walking out doesn't stop the Unmade. It doesn't un-hear Maris's rumors. It makes me chase two problems—war and you."
+She'd brought Maris into that room. She'd stood at the back and watched, because she'd wanted to see him be good at it. And he had been good at it. That was the worst part. Every question had been fair. Every one of them had landed on Maris like a stone.
 
-"Then chase," [player_name] said, her throat raw. "Or meet me later, when you're ready to open something besides other people's throats. Isolde's sealed drawer. Your sealed drawer. Bram's unfinished hymns. The living-key truth is still contested, and this circle isn't how we settle Thorne."
+The door opened behind her. Boots on frost.
 
-Maris exhaled like someone granted air. [player_name] took the doorway into corridor fog. Behind her, Cassian stood scarred and sleepless, a handler without a subject in the chalk.
+"[player_name]."
 
-On the cliff stairs, fog licked her face. Walking was a stance, not lovelessness. Her body still remembered his heat. Her mind still needed his teaching to survive the Warden trials.
+She didn't turn around.
 
-Ashmere's stairs knew fleeing and returning as the same ritual. Her boots found wet stone automatically. She thought of trial night. The braid holding, then cracking the outer song. Thorne's sigil blooming. Every exit since had been a negotiation with that crack.
+"I've sent for the nurse," Cassian said. "She'll take Maris up to the infirmary. Somebody's bringing her shoes." He stopped a few paces away. "I'm not going to tell you that was kind. It wasn't. I know what it looked like."
 
-Behind her, Cassian's voice didn't call. Not yet. Restraint was its own message.
+"It looked like you were breaking her."
 
-Walking wasn't abandoning Calderyn. Walking was refusing a method. The sealed drawers would stay closed until a choice opened them with consent instead of a lean. The bells above sounded almost like applause. Or warning.
+"I was trying to get her to talk before something else did." He was quiet for a moment. "You're right to be angry. I'd be angry. But I need you to understand what's at the bottom of this, because Maris isn't the only one it's talking to, and next time it might be you."
 
-She could keep descending until a chase became inevitable, the war and her as twin hunts for a handler who hated divided targets. Or she could turn toward Isolde's sealed drawer and full cooperation with Cassian, spending pride to buy shared daylight on whatever living-key pages the Headmistress hoarded.`,
-  textHot: `Cassian leaned hard, and [player_name] walked out. Walking didn't dry her.
+She turned around then.
 
-Chalk circle. Maris shut tight. Cassian soft and absolute, gloves on his knees, pressure like almost-sex dressed as interrogation. [player_name]'s cunt was already tight from the lean. Her nipples peaked. Her charm scorched. She stepped out anyway.
+He stood in the gray light with his coat open and his gloves in his hand. He looked exhausted.
 
-"No. I won't watch you invent a confession out of terror. I'm done with circles that smell like a burning."
+"I'm not going back in there," she said. "I won't watch that, and I won't help with it. If that's what this school does to people who are frightened, I don't want to be in it."
 
-He lifted his head. Anger, respect, hurt filed into procedure. It went through her like a hand. "Walking makes me chase the war and you."
+"I know."
 
-"Then chase." Her voice was raw. Her thighs were slick. Shameless in retreat. "Or meet me when you'll open drawers. Isolde's. Yours. Not other people's throats. This circle doesn't settle Thorne."
+"Do you? Because you keep saying you know, and you keep doing it."
 
-Fog on the cliff stairs slapped her face. Each stair down wound her tighter around emptiness. Cassian's voice still vibrated in her bones.
+That landed. She saw it land. He didn't flinch, but his jaw went tight.
 
-She wanted him to catch her. Pin her to wet stone. Argue with his mouth.
+"Fair," he said.
 
-Keep walking, so he chased both. Or turn toward full cooperation: Isolde's sealed drawer, opened with the man her body still begged for.`,
+The yard door opened again. They both turned.
+
+Isolde came across the frost toward them, wrapped in her gray coat, her breath smoking. She must have been woken; her hair was down, and she hadn't bothered with her rings. She stopped between them and looked from one to the other.
+
+"The porter says Candidate Quill was brought down at second bell," she said. "And that you, Candidate, walked out of a questioning circle in front of the person being questioned."
+
+"Yes," [player_name] said.
+
+"Why?"
+
+"Because I couldn't stand there and watch it."
+
+Isolde studied her. [player_name] waited to be dismissed. Sent home. Stripped.
+
+"Good," Isolde said.
+
+[player_name] blinked.
+
+"Rook asks questions like a hammer," Isolde said. "Always has. It works on smugglers. It doesn't work on frightened witches, and he knows it. He does it anyway, because he's tired and the cliff is breaking. Someone needed to walk out. I'm glad it was you." She turned to Cassian. "You're not questioning her again. Not without me in the room."
+
+"Headmistress—"
+
+"Not without me." She reached into her coat and drew out something small and bright and held it out to [player_name] on her open palm.
+
+A brass key.
+
+"The bottom drawer of my desk," Isolde said. "Forty years, and no one but a Headmistress has read it. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Vesper Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
+
+The key was warm from Isolde's coat. It was heavier than it looked.
+
+Isolde went back across the yard and through the door. It shut behind her.
+
+[player_name] stood with the key in her fist and looked at Cassian.
+
+"Did you know she was going to do that?"
+
+"No." He was staring at the key. "She's never let anyone near that drawer. Not even me. I've stood in front of that desk a hundred times with it humming at my shins, and she's never once let me open it." He laughed quietly, without much in it. "She's giving it to you because you walked out on me. I don't know whether to be insulted."
+
+The wind rose. Somewhere below the wall, the sea was coming in.
+
+[player_name] could feel the key in her hand and the gate at the far end of the yard at her back. The gate led down the cliff road to the town, to the inn at the crossroads where the coach stopped, and from there to anywhere that wasn't this. Her feet still wanted it. They had wanted it since she stepped off the chalk.
+
+The key wanted something else. It sat warm in her palm, heavy with forty years, and it was the first thing anyone in this place had given her instead of taking.
+
+Cassian stood a few paces off in the frost and waited to see which way she would turn.`,
+  textHot: `[player_name] stepped back off the chalk.
+
+The line hummed once under her heel as it let her go, and she turned and walked to the door. Behind her she heard Maris's breath catch, and Cassian say her name, once, low. She didn't stop. She opened the door and went up the steps into the training yard and let it bang behind her.
+
+The wind hit her like cold water. It was still dark. The yard was empty, the practice posts black against a sky just starting to gray in the east, and the frost on the flagstones crunched under her boots. She walked to the far wall and put both hands on the stone and stood there, breathing.
+
+She'd brought Maris into that room. She'd stood at the back and watched, because she'd wanted to see him be good at it. And he had been good at it. That was the worst part. Every question had been fair. Every one of them had landed on Maris like a stone.
+
+The door opened behind her. Boots on frost. Her back knew him. The skin between her shoulder blades went warm and alert though she didn't turn.
+
+"[player_name]."
+
+She didn't turn around.
+
+"I've sent for the nurse," Cassian said. "She'll take Maris up to the infirmary. Somebody's bringing her shoes." He stopped a few paces away. "I'm not going to tell you that was kind. It wasn't. I know what it looked like."
+
+"It looked like you were breaking her."
+
+"I was trying to get her to talk before something else did." He was quiet for a moment. "You're right to be angry. I'd be angry. But I need you to understand what's at the bottom of this, because Maris isn't the only one it's talking to, and next time it might be you."
+
+She turned around then.
+
+He stood in the gray light with his coat open and his gloves in his hand. He looked exhausted. Her body wanted to go to him anyway, which made her angrier, and the anger made her hot all through despite the wind.
+
+"I'm not going back in there," she said. "I won't watch that, and I won't help with it. If that's what this school does to people who are frightened, I don't want to be in it."
+
+"I know."
+
+"Do you? Because you keep saying you know, and you keep doing it."
+
+That landed. She saw it land. He didn't flinch, but his jaw went tight.
+
+"Fair," he said. He took one step closer. "Can I stand here?" She said yes. He stood near enough that his warmth reached her, and her whole body leaned toward it before she stopped it.
+
+The yard door opened again. They both turned.
+
+Isolde came across the frost toward them, wrapped in her gray coat, her breath smoking. She must have been woken; her hair was down, and she hadn't bothered with her rings. She stopped between them and looked from one to the other.
+
+"The porter says Candidate Quill was brought down at second bell," she said. "And that you, Candidate, walked out of a questioning circle in front of the person being questioned."
+
+"Yes," [player_name] said.
+
+"Why?"
+
+"Because I couldn't stand there and watch it."
+
+Isolde studied her. [player_name] waited to be dismissed. Sent home. Stripped.
+
+"Good," Isolde said.
+
+[player_name] blinked.
+
+"Rook asks questions like a hammer," Isolde said. "Always has. It works on smugglers. It doesn't work on frightened witches, and he knows it. He does it anyway, because he's tired and the cliff is breaking. Someone needed to walk out. I'm glad it was you." She turned to Cassian. "You're not questioning her again. Not without me in the room."
+
+"Headmistress—"
+
+"Not without me." She reached into her coat and drew out something small and bright and held it out to [player_name] on her open palm.
+
+A brass key.
+
+"The bottom drawer of my desk," Isolde said. "Forty years, and no one but a Headmistress has read it. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Vesper Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
+
+The key was warm from Isolde's coat, and heavier than it looked. Cassian's eyes were on her hand, and she felt the look on her skin.
+
+Isolde went back across the yard and through the door. It shut behind her.
+
+[player_name] stood with the key in her fist and looked at Cassian.
+
+"Did you know she was going to do that?"
+
+"No." He was staring at the key. "She's never let anyone near that drawer. Not even me. I've stood in front of that desk a hundred times with it humming at my shins, and she's never once let me open it." He laughed quietly, without much in it. "She's giving it to you because you walked out on me. I don't know whether to be insulted."
+
+The wind rose. Somewhere below the wall, the sea was coming in.
+
+[player_name] could feel the key in her hand and the gate at the far end of the yard at her back. The gate led down the cliff road to the town, to the inn at the crossroads where the coach stopped, and from there to anywhere that wasn't this. Her feet still wanted it. They had wanted it since she stepped off the chalk.
+
+The key wanted something else. It sat warm in her palm, heavy with forty years, and it was the first thing anyone in this place had given her instead of taking.
+
+Cassian stood close in the frost, near enough to touch if she asked, and waited to see which way she would turn.`,
   choices: [
-    { id: "scene6p", text: "She walks \u2014 Cassian has to chase both war and her", textHot: "Keep walking \u2014 make him chase war and your unfinished want" },
-    { id: "scene6a", text: "Full coop: she opens Isolde\u2019s sealed drawer with Cassian", textHot: "Full coop \u2014 open Isolde\u2019s drawer with him while you\u2019re still aching" }
+    { id: "scene6p", text: "Keep walking toward the gate", textHot: "Keep walking, and let him watch you go" },
+    { id: "scene6a", text: "Open the bottom drawer with Cassian at dusk", textHot: "Open the drawer with Cassian at dusk, close at his desk" }
   ]
 };

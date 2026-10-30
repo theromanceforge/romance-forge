@@ -1,66 +1,136 @@
 export default {
   id: "scene10b",
   layer: 10,
-  title: "Soft Rebuild",
-  text: `Rain needled Ashmere's high glass for three days after the wards stopped screaming. [player_name] learned that survival didn't arrive as a clean victory parade. It arrived as a soft rebuild. Shared mornings. Hymns Bram Kestrel fed the Collegium in careful doses. Isolde Vane's harvest architecture dismantled plank by plank. And one sealed page in Cassian Rook's past that still refused to open all the way.
+  title: "The Tide-Keeper's House",
+  text: `By midwinter the door had held for two months, and Cassian could say her name again without his voice breaking on it.
 
-His quarters smelled of blade oil and kettle steam. The ward-map on the floorboards had been half-erased by stockinged feet and want. Calderyn held thinner than the dreams the Assembly liked to invent, but it held. The copper bells hummed a watch, not an emergency. That was enough to live inside.
+They lived, that winter, in the old tide-keeper's house at the end of the north cliff. It was a squat stone cottage with two rooms and a chimney that smoked when the wind was east. Isolde had given them the key to it without being asked, and without a word about what the masters might say. Then she'd gone back to her office and shut the door. Hale, whose house it had been before he moved into the school, had come out on the first evening with a sack of coal and a jar of plum jam. He stood in the doorway looking round at the boards, and said, "Well. It's warmer than it looks," and gone away again.
 
-Cassian sat on the edge of the bed with his scorched leather coat across his knees, like a patient who knew the examination was unfinished. Sleep was closer than it had been in years. The sealed inquiry lived in a drawer. The early breach, the border village, the civilians the whisper ate when he pushed to end it. He had shown her enough to stop lying, and not enough to finish healing.
+It was. Once the fire was going it was the warmest place [player_name] had ever lived.
 
-"I can love you with this still raw," [player_name] said, her voice steady as salt wind. "I'm not asking you to perform a tidy redemption for Isolde's balcony. I'm asking you to keep healing in the same room as me."
+Morrow came every Sunday to listen to Cassian's voice through her brass horn. She would make him say the founders' song, not sing it, just say the words, slowly, and listen, and frown, and write in her book. In the first weeks his voice had been a dry scrape, a whisper with gravel in it. By midwinter it was a low rough thing that cracked at the top, and that he could use for an hour at a time before it gave out.
 
-His mouth twitched. "One page stays sealed a little longer. Not from you, as punishment. From the part of me that still hears the village bells when the foghorn rolls wrong." He looked at her cracked charm, then at her eyes. "A soft rebuild means I don't dump the whole wound in your lap and call it intimacy. It also means I don't wear silence as armor while I demand your honesty."
+"Another year," Morrow said, the Sunday before the solstice, putting the horn away. "Maybe two. It'll never be what it was. But it'll be yours."
 
-She crossed the room and took his hands. Callused, warm, still faintly scorched at the knuckles. "Deal. We remake the mornings. We interrupt Isolde when she reaches for quieted candidates. We let Maris Quill live with her scars without making her a sermon. And when you're ready for the last page, I'll be in the room. Not as a Warden-candidate. As the woman who chose you after the war stopped screaming."
+After she'd gone, Cassian sat by the fire with his hands round a cup of tea and was quiet for a long time.
 
-Outside, fog climbed the cliff stairs. Lord Vesper Thorne remained rumor on distant stone.
+"I've been thinking about the page," he said.
 
-Afternoon took them to the lower wards, where Bram supervised a shelf that no longer pretended the century-wall was purely noble. Isolde watched from a balcony, her copper patience no longer charging interest. Prefects argued ethics loud enough for the bells to taste. [player_name] spoke when asked. Cassian's glove stayed visible at her wrist.
+[player_name] looked up from the net she was mending. She'd found it in the cottage's lean-to, a tide-keeper's old shrimp net rotten at half the knots. She'd been working at it every evening because her hands liked the work and because it was good to be making something small and whole.
 
-Evening returned them to soft domestic ruin. Burnt toast. Rainlight. His coat on her shoulders while she read a hymn fragment aloud, until the Latin stopped sounding like a trap. Cassian listened with his head in her lap, and [player_name] felt trust under siege become trust under repair.
+"The one in the strongroom," she said.
 
-"I keep waiting for soft to mean fragile," he murmured.
+"Yes."
 
-"Soft means we get to be people," she answered. "Not keys. Not closed inquiries. People who get it wrong, heal, and stay."
+There was one page in the strongroom with his name on it. It was in Vesper Thorne's sealed inquiry, among the papers from the night the door was opened. It was the account of the Warden who had found Thorne and passed the lantern-bearer running down the stair. Cassian had never read it. He'd asked, in the autumn, for it to stay where it was, under the wax, and nobody had argued.
 
-He turned enough to kiss the inside of her wrist, where his glove usually claimed her pulse. Heat leapt. Banked, not denied. "Stay, then. With one page still healing. With me still learning not to push a breach to silence a whisper. With you still refusing to become only ink."
+"I used to dream about that night," he said. "Every week. Sometimes every night. The stair and the lantern and Thorne's face." He turned the cup in his hands. "I don't dream about it so much now. Since the tide." He looked at the fire. "I think, one day, I'll want to read it. I think I'll go to Isolde and ask, and she'll open the box, and I'll read what that Warden saw, and it'll be bad, and then it'll be over."
 
-Night settled over Ashmere like a blanket that smelled of salt and ozone. Calderyn's farms would take seasons. The border villages would sleep unevenly. The Collegium would gossip about a handler and a candidate living above the lower wards, a scandal that somehow held the cliff.
+"But not yet."
 
-They chose love with one sealed page still healing. Not as unfinished business that ruined the mornings. As honest work they did together, in rainlight and kettle steam. The cracked charm warmed without demand. Here on the cliff, they shared a bed, a map, and a future. It didn't require the last wound to stop bleeding before wanting was allowed.
+"Not yet." He smiled a little, crooked. "I'm getting there."
 
-A soft rebuild had errands. [player_name] learned them like a craft. Buy salt fish before the quay sold out. Check the thin ward-tape on the lower stairs. Sit with Cassian through the hour after midnight, when the village bells lived in his jaw whether he wanted them or not. She didn't demand the last page on those nights. She put her palm on his sternum and counted his breaths, until he came back as a man instead of a blade.
+She set the net down on her knee.
 
-Isolde tested the soft edges with a proposal to "temporarily" reinstate the quieting of candidates under another name. Maris stood with them. Bram brought footnotes. The proposal died ugly and useful. Calderyn's farms sent a letter thanking someone for sleep. It smelled of dirt and aurora-glass polish. [player_name] pinned it above the kettle.
+"You don't have to be anywhere," she said. "There's no tide for that page. Nobody's waiting at the top of a stair."
 
-On a rainy morning Cassian almost opened the sealed page, then stopped, his eyes wet without performance. "Not yet," he said. "Soon isn't a lie. Soon is a pace." She kissed the corner of his mouth and made toast that burned. The soft rebuild included burnt toast. It included wanting him while the repair stayed incomplete. It included a love that didn't need a finished wound to keep its vow.`,
-  textHot: `Rain on Ashmere's glass made [player_name] wet before Cassian Rook finished saying soft rebuild. Her body answered the man whose sealed page was still healing, while his mouth already knew how to ruin her patiently. Want wasn't the unfinished part. Trust was. Trust made her cunt ache around the honesty.
+He looked at her then, and something in his face eased, the way the sea eases at the turn.
 
-His quarters. Kettle click. Scorched leather on the chair. Cassian sat on the edge of the bed with sleep in his eyes. [player_name] straddled his lap still dressed, her thighs bracketing him, and rocked once against the hard line of his cock until they both hissed.
+"I know," he said. "That's new. I'm still learning it."
 
-"One page sealed," she said against his mouth, already shoving his shirt up. "Not this. Not us. Not the way you get hard when I refuse to become a key."
+Outside the wind had swung round to the east. The chimney began to smoke, the way it always did. [player_name] got up and opened the top half of the door to let it draw, and stood there a moment in the cold air looking out. The cliff ran away into the dark under a sky full of hard bright stars. Far along it, the north tower stood black against them, quiet. It hardly hummed any more. She still listened for it, sometimes, at night, and was surprised each time by how quiet it had grown.
 
-"Fuck—" Cassian's hands found her ass and dragged her closer, grinding her slick underthings along his cock through his trousers until the seam soaked. "I can heal and still fuck you like I mean the mornings. Soft isn't celibacy. Soft is me telling you when the village bells start screaming in my head. And still putting my mouth on your cunt afterward."
+She shut the door and came back to the fire.
 
-He flipped her onto the bed with a handler's care that didn't apologize for hunger. Tunic gone. Shift gone. His mouth traveled from the cracked charm to her nipple to the soft skin under her breast. Two fingers slid into her drenched cunt and curled. [player_name] arched with a broken sound. Her clit throbbed against his palm. Her walls clenched as if she could keep his past from leaving the room by holding his hand inside her.
+"Can I sit with you?" she asked.
 
-"Look at me," he ordered, low. His eyes on hers. "I'm not using your body to bury the page. I'm using my mouth to remind you we're alive while it heals."
+"Yes," he said. "Always."
 
-Then his mouth was on her. Tongue flat on her clit, fingers steady, scarred brow between her thighs like devotion with teeth. She came hard and shaking, thighs locked around his ears, moaning his name into the rainlight. A body allowed to want, beside a wound that was still honest.
+She sat on the rug at his feet and leaned back against his knees. After a moment she felt his hand come down, very lightly, on her hair, asking. She tipped her head back to look at him.
 
-Cassian shoved his trousers down and pushed into her slow while she was still fluttering. Thick stretch. Heat blooming. Forehead to forehead. "Soaked," he muttered, half laugh, half curse. "Dripping for a man who still has a sealed drawer. And a woman who stays anyway."
+"Yes," she said.
 
-He fucked her in deep, careful strokes that still made the headboard kiss stone. [player_name] took him with her heels at his back, nails in his shoulders. She came again when his thumb found her clit and circled. Cassian followed with a groan bitten into her throat, spilling deep, hips stuttering, his control cracking into helpless heat.
+His fingers moved slowly through her hair, careful, the way he did everything now. The fire settled. The net lay half mended on the boards beside her, every whole knot holding.
 
-After, they stayed locked. Sweat cooled. He traced her charm's crack. "When I open the last page," he said into her hair, "you'll be in the room. Naked or not. Person first."
+"Can I kiss you?" he asked, low, in his rough new voice.
 
-"Person first," she echoed. Thighs sticky. Her cunt still remembering him. Love rebuilding around one sealed page, without pretending the seal was pretty.
+"Yes."
 
-Round two came later, in shower steam. Her hands braced on tile. His cock sliding home from behind while he murmured filthy praise about soft mornings, until she shook apart again. Night found them tangled, sore, healing, chosen. Ashmere could call it scandal.
+He leaned down and kissed her, upside down, awkward. She laughed against his mouth, and he laughed too, a cracked low sound that broke at the top and didn't matter at all.
 
-Soft nights meant slower filth. Cassian laid her out and worshipped the insides of her thighs with his mouth until she begged. Only then did his tongue find her clit, circling while two fingers curled. [player_name] came undone quietly, then louder, then with her heels on his back while he fucked her through it. Deep, patient, talking her through it when the sealed-page tremor hit him mid-thrust. "Stay with me," he murmured. "Heal and take it. Soft isn't stop."
+They didn't talk about the page any more that night. It was there, in the strongroom, under its red wax, in the dark. It would be there in the spring. It would be there whenever he was ready, and not before.
 
-She stayed. She took it. She flipped him and rode him until his control cracked and he spilled up into her with a helpless sound that ruined her again. Afterward he held her through the hour the village bells lived in his jaw. Cock soft against her hip. Hand in her hair. Honesty hotter than any tidy redemption could have been.`,
-  choices: []
+Some things healed slowly. She'd grown up mending nets; she knew that. You couldn't rush a knot. You worked at it, a little every evening, by the fire, with your hands, until one evening you looked down and it held.
+
+Outside, the stars wheeled over the quiet tower and the sleeping school and the long dark sea. Inside, the fire burned down to a red glow, and nobody got up to feed it.`,
+  textHot: `By midwinter the door had held for two months, and Cassian could say her name again without his voice breaking on it.
+
+They lived, that winter, in the old tide-keeper's house at the end of the north cliff. It was a squat stone cottage with two rooms and a chimney that smoked when the wind was east. Isolde had given them the key to it without being asked, and without a word about what the masters might say. Then she'd gone back to her office and shut the door. Hale, whose house it had been before he moved into the school, had come out on the first evening with a sack of coal and a jar of plum jam. He stood in the doorway looking round at the boards, and said, "Well. It's warmer than it looks," and gone away again.
+
+It was. Once the fire was going it was the warmest place [player_name] had ever lived. She would come in from the cliff with her cheeks stinging. She stood in front of the hearth until the heat soaked through her skirts and into her legs, and her whole body went soft with it.
+
+Morrow came every Sunday to listen to Cassian's voice through her brass horn. She would make him say the founders' song, not sing it, just say the words, slowly, and listen, and frown, and write in her book. In the first weeks his voice had been a dry scrape, a whisper with gravel in it. By midwinter it was a low rough thing that cracked at the top, and that he could use for an hour at a time before it gave out.
+
+"Another year," Morrow said, the Sunday before the solstice, putting the horn away. "Maybe two. It'll never be what it was. But it'll be yours."
+
+After she'd gone, Cassian sat by the fire with his hands round a cup of tea and was quiet for a long time.
+
+"I've been thinking about the page," he said.
+
+[player_name] looked up from the net she was mending. She'd found it in the cottage's lean-to, a tide-keeper's old shrimp net rotten at half the knots. She'd been working at it every evening because her hands liked the work and because it was good to be making something small and whole.
+
+"The one in the strongroom," she said.
+
+"Yes."
+
+There was one page in the strongroom with his name on it. It was in Vesper Thorne's sealed inquiry, among the papers from the night the door was opened. It was the account of the Warden who had found Thorne and passed the lantern-bearer running down the stair. Cassian had never read it. He'd asked, in the autumn, for it to stay where it was, under the wax, and nobody had argued.
+
+"I used to dream about that night," he said. "Every week. Sometimes every night. The stair and the lantern and Thorne's face." He turned the cup in his hands. "I don't dream about it so much now. Since the tide." He looked at the fire. "I think, one day, I'll want to read it. I think I'll go to Isolde and ask, and she'll open the box, and I'll read what that Warden saw, and it'll be bad, and then it'll be over."
+
+"But not yet."
+
+"Not yet." He smiled a little, crooked. "I'm getting there."
+
+She set the net down on her knee.
+
+"You don't have to be anywhere," she said. "There's no tide for that page. Nobody's waiting at the top of a stair."
+
+He looked at her then, and something in his face eased, the way the sea eases at the turn.
+
+"I know," he said. "That's new. I'm still learning it."
+
+Outside the wind had swung round to the east. The chimney began to smoke, the way it always did. [player_name] got up and opened the top half of the door to let it draw, and stood there a moment in the cold air looking out. The cliff ran away into the dark under a sky full of hard bright stars. Far along it, the north tower stood black against them, quiet. It hardly hummed any more. She still listened for it, sometimes, at night, and was surprised each time by how quiet it had grown.
+
+She shut the door and came back to the fire.
+
+"Can I sit with you?" she asked.
+
+"Yes," he said. "Always."
+
+She sat on the rug at his feet and leaned back against his knees, the fire hot on her face and her shins, his warmth at her back. After a moment she felt his hand come down, very lightly, on her hair, asking. She tipped her head back to look at him.
+
+"Yes," she said.
+
+His fingers moved slowly through her hair, careful, the way he did everything now. The fire settled. The net lay half mended on the boards beside her, every whole knot holding.
+
+"Can I kiss you?" he asked, low, in his rough new voice.
+
+"Yes."
+
+He leaned down and kissed her, upside down, awkward, and the heat of it went down through her slow and sweet. She laughed against his mouth, and he laughed too, a cracked low sound that broke at the top and didn't matter at all.
+
+Later, when the fire was low, he asked, "Can I take you to bed?"
+
+"Yes," she said.
+
+In the narrow bed under the eaves they undressed each other slowly, asking and answering in whispers, two grown people with nothing left to hurry for. His hands were warm on her back. Her body knew him by now and opened to him gladly, and afterward they lay tangled under the heavy quilt with the wind going round the chimney.
+
+They didn't talk about the page any more that night. It was there, in the strongroom, under its red wax, in the dark. It would be there in the spring. It would be there whenever he was ready, and not before.
+
+Some things healed slowly. She'd grown up mending nets; she knew that. You couldn't rush a knot. You worked at it, a little every evening, by the fire, with your hands, until one evening you looked down and it held.
+
+Outside, the stars wheeled over the quiet tower and the sleeping school and the long dark sea. Inside, the fire burned down to a red glow, and nobody got up to feed it.`,
+  choices: [
+
+  ]
 };

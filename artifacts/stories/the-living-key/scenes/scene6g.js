@@ -2,56 +2,150 @@ export default {
   id: "scene6g",
   layer: 6,
   title: "The Charm Twin",
-  text: `Before dawn, Ashmere's bell-tower tasted of copper and old rain. The climb from the cliff stairs left [player_name]'s thighs burning and her cracked charm ticking hard against her throat. Salt wind shoved through the open arches. Below, fog erased the practice yards into blue ghosts. Here, the great copper bells hung like patient animals, waiting to scream fracture.
+  text: `The north tower door was oak gone black with age, banded with iron, and it had a lock the size of [player_name]'s two fists. Cassian had the key on his ring. He'd had it for six years, he said, and never once used it.
 
-Cassian Rook climbed half a step ahead, then slowed until their shoulders shared a line again. A thin chalk mark on the stair mortar, Bram's quiet lead, pointed them toward a maintenance alcove behind the third bell.
+"Alarms only ever ring in the east tower," he said, very low. "This one's been shut since before I was born. Nobody comes here."
 
-"Lead says someone bled copper-song up here," Cassian murmured. "Not a sparring bruise. Not a clean trial cut. If Isolde's inventory is coming, we see this before her ledger writes it up."
+It was two hours before dawn. The courtyard behind them was black and empty, the frost on the flagstones just starting to show gray. Their breath smoked. He fitted the key, and leaned on it with both hands, and the lock gave with a groan that seemed to go on forever.
 
-[player_name] nodded. Climbing a bell-tower before dawn with Cassian felt like choosing eyes-open danger over ashwood bureaucracy.
+Inside, it was colder than outside. The air smelled of stone and old dust and something faintly sharp, like a coin held on the tongue.
 
-The alcove smelled of ozone and wet stone. On the floor was a smear of copper-colored residue. Not quite blood, not quite spent ink. The blood-rust of a failed ward-braid, the kind that left a taste of coins in the mouth.
+He lit the shuttered lantern and opened it a crack. The stair went up in a tight spiral, worn deep in the middle of each step.
 
-Beside it, half-hidden under a coil of discarded bell-rope, lay a cracked charm. A twin to [player_name]'s own. The same seam fracture, older tarnish, a hairline glow that answered when her charm warmed.
+"Stay close," he said. "If I say stop, stop. I won't say it unless I mean it."
 
-[player_name]'s breath caught. "That's not mine."
+"I know."
 
-"No," Cassian said softly. He didn't touch it first. He watched her face. "Same maker's mark as Collegium candidate charms from the quiet years. Same crack language as yours. Someone else sang wrong up here. Or sang right, in a key Isolde didn't want recorded."
+They climbed.
 
-[player_name] crouched. Salt wind lifted her hair. The twin's glow synced once with hers, then dimmed. Recognition without ownership. She thought of the quieted names in Isolde's drawer. Of Maris pale in the dining hall. Of Bram's hymns muttering refusal.
+The first landing held only a slit window and a dead pigeon in the corner. The second was the same, but for a rotted bench. On the third, Cassian stopped so suddenly she nearly walked into his back.
 
-"If this is a twin," she said, "then either I'm not unique as a frequency—or Isolde has been collecting cracked songs and calling it mercy."
+He lifted the lantern.
 
-Cassian's glove flexed. "Both can be true. Don't settle Thorne into a clean villain because copper rust looks like proof. Don't settle Isolde into a clean saint because she keeps the bells ringing. We document. Then we decide. A breach plan with me at your back. Or you reconstruct the last hour from the rust and the twin, and whatever the mortar remembers."
+On the wall beside the next turn of the stair, someone had drawn a sign in chalk. A circle, a line through it, and three short strokes along the bottom like a comb. The chalk was white and clean. It hadn't been there sixty years. It hadn't been there sixty days.
 
-He handed her a clean slate and a rubbing stick. Together they lifted prints: the residue pattern, the charm's crack map. They deepened Bram's chalk into a route-mark for a later raid.
+"Ward sign," Cassian breathed. "A watcher. It tells whoever drew it when someone passes." He held his hand up near it, not touching. "It's gone cold. Whoever set it hasn't fed it in a while. A week. Maybe two."
 
-Want hummed under the work. His shoulder against hers. Breath shared in cold air. They didn't kiss. The tower demanded hands for evidence.
+"Someone's been coming up here."
 
-A thin pre-dawn chime shivered through the copper above them. An early watch-change, or the bells tasting Unmade pressure. [player_name] pocketed a rubbing, not the twin itself. "If we take the object, Isolde smells theft. If we leave it, someone else may finish the story."
+"Someone's been coming up here," he agreed, "and wanted to know if anyone else did."
 
-"Leave it tagged with a listening thread only we can hear," Cassian said. He braided a near-invisible copper hair-line from his glove seam into the rope coil. An old handler trick. "Breach it with me when the tower empties at the next false dawn. Or work out the last hour from what we found. Your call. I won't choose it for you."
+They went on, slower. The cold got deeper the higher they went. By the fifth landing her fingers ached and she'd stopped being able to feel her nose. The coin smell was stronger.
 
-[player_name] stood. The fog brightened toward gray. The twin charm proved a pattern without proving a sacrifice.
+On the sixth landing, under the slit window, something caught the light.
 
-Cassian's bare knuckles brushed her wrist as they descended. A pulse check. Deliberate. Heat leapt. "Eyes open," he said. "Whatever you choose, keep being a person. The bells keep score. So does the war. So do I."`,
-  textHot: `Before dawn the bell-tower was cold enough that [player_name]'s nipples peaked under her shift before she finished the climb. Her charm ticked between her breasts like a filthy metronome. Salt wind came through the arches. Cassian climbed ahead, then shoulder to shoulder. Blade oil and sleep-debt. The unfinished corridor ask still wet in her memory.
+She saw it first. She knelt before he could stop her and held her hand over it. A small disk of pale stone, cracked across the middle, on a broken cord. It was a ward charm. Every candidate was given one in their first week and wore it against the skin. It hummed when the wards were near.
 
-"Copper-song bled up here," he murmured at her ear, close enough to feel on skin. "We see it before Isolde's ledger does."
+She knew it. Her own hand went to her collarbone, where hers hung. It had cracked on the cliff the night of her trial. Same pale stone. Same crack, running the same way, from the top left to the bottom right, as if both had been struck by one blow.
 
-The alcove held ozone, wet stone, a smear of copper blood-rust. And a cracked charm, twin to hers. It glowed once in sync with hers, and her cunt clenched at the recognition. Fear and want, braided.
+"Cassian."
 
-Cassian watched her face, not the object. "Document. Don't invent a clean villain from rust." His glove was off. His bare, scarred hand guided her rubbing stick. His knuckles brushed her wrist until the shock punched straight to her clit.
+He knelt beside her and looked, and didn't say anything for a long time.
 
-She wanted him against the bell-rope. His thigh between hers while the copper hummed above. She wanted to come quietly enough that the bells wouldn't taste it. He didn't take. The tower demanded hands for proof.
+"That's yours," he said at last.
 
-"Breach it with me next false dawn," he said. He braided a listening thread into the rope coil, his mouth almost at her jaw. "Or work out the last hour from what we found. Your call." Later lived in the almost.
+"Mine's here." She drew it out on its cord. They lay side by side in the lantern light, two pale disks, two cracks. "It's its twin."
 
-On the descent his heat walked half a step behind her. When the stair narrowed, he steadied her at the waist with two fingers. [player_name] went slick, hard enough to hate the honesty of it.
+"Charms are cut in pairs," he said slowly. "Always. One for the candidate. One kept in the school's charm-chest, so that if the candidate's lost, the other can find it." He lifted the twin by its broken cord and held it up. "Somebody took yours out of the chest. And brought it here."
 
-"Don't go blank on the lead," he rasped. "If you shake, shake for me after. Not for Isolde's inventory smile." She almost turned and kissed him bloody. She didn't. The copper bells scored the ache.`,
+On the step below the charm, in the lantern's edge, there was a dark rust-colored stain, dry and flaking. Cassian touched it with one fingertip and smelled it, and his face went hard.
+
+"Blood," he said. "Old. Days, not years. Someone bled on this step."
+
+The coin smell. She understood it now.
+
+Above them, the stair turned once more and stopped at a door. She could see the bottom of it in the lantern light, black oak like the one below. Under that door, very faintly, there was a sound. It was the memory of a bell. A hum she felt in her teeth more than heard, and her charm against her collarbone hummed back in answer.
+
+The top floor. The room where Hesper Lane once sang.
+
+Cassian stood up slowly. He looked at the door. He looked at the charm in his hand and the blood on the step.
+
+"Whoever was here," he said, "left in a hurry. They dropped this and didn't come back for it. That means they were frightened, or hurt, or both." He weighed the twin in his palm. "If I take this down to Bram and the charm-chest ledger, I can tell you whose hand took it out, and when. We could work out their last hour on this stair. Before anyone knows we've been here."
+
+"And the door?"
+
+"The door's locked. I don't have that key." He looked up at it. "I could open it anyway. It'd be loud. Whatever's behind it would know we came."
+
+The hum under the door went on, patient as breathing. The lantern flame leaned toward it, as if there were a draft. There wasn't.
+
+[player_name] knelt on the cold step with her own cracked charm in her fist and its twin in his, and the dark rust on the stone between them. The door was six steps up.
+
+Cassian waited beside her, the lantern held low. She wanted that door open more than she wanted to be safe.`,
+  textHot: `The north tower door was oak gone black with age, banded with iron, and it had a lock the size of [player_name]'s two fists. Cassian had the key on his ring. He'd had it for six years, he said, and never once used it.
+
+"Alarms only ever ring in the east tower," he said, very low. "This one's been shut since before I was born. Nobody comes here."
+
+It was two hours before dawn. The courtyard behind them was black and empty, the frost on the flagstones just starting to show gray. Their breath smoked. He stood close at her side to block the wind, and she could feel the warmth of him through two coats, steady as a banked fire. He fitted the key, and leaned on it with both hands, and the lock gave with a groan that seemed to go on forever.
+
+Inside, it was colder than outside. The air smelled of stone and old dust and something faintly sharp, like a coin held on the tongue.
+
+He lit the shuttered lantern and opened it a crack. The stair went up in a tight spiral, worn deep in the middle of each step.
+
+"Stay close," he said. "If I say stop, stop. I won't say it unless I mean it."
+
+"I know." Her voice came out low. The dark and the cold and the nearness of him had her whole body awake.
+
+"Can I take your hand on the stair?" he asked. "It's worn. It's easy to fall."
+
+"Yes."
+
+His glove closed over hers, and they climbed.
+
+The first landing held only a slit window and a dead pigeon in the corner. The second was the same, but for a rotted bench. On the third, Cassian stopped so suddenly she nearly walked into his back.
+
+He lifted the lantern.
+
+On the wall beside the next turn of the stair, someone had drawn a sign in chalk. A circle, a line through it, and three short strokes along the bottom like a comb. The chalk was white and clean. It hadn't been there sixty years. It hadn't been there sixty days.
+
+"Ward sign," Cassian breathed. "A watcher. It tells whoever drew it when someone passes." He held his hand up near it, not touching. "It's gone cold. Whoever set it hasn't fed it in a while. A week. Maybe two."
+
+"Someone's been coming up here."
+
+"Someone's been coming up here," he agreed, "and wanted to know if anyone else did."
+
+They went on, slower. The cold got deeper the higher they went. By the fifth landing her fingers ached inside his grip, though the hand he held was the only warm part of her. She'd stopped being able to feel her nose. The coin smell was stronger.
+
+On the sixth landing, under the slit window, something caught the light.
+
+She saw it first. She knelt before he could stop her and held her hand over it. A small disk of pale stone, cracked across the middle, on a broken cord. It was a ward charm. Every candidate was given one in their first week and wore it against the skin. It hummed when the wards were near.
+
+She knew it. Her own hand went to her collarbone, where hers hung. It had cracked on the cliff the night of her trial. Same pale stone. Same crack, running the same way, from the top left to the bottom right, as if both had been struck by one blow.
+
+"Cassian."
+
+He knelt beside her and looked, and didn't say anything for a long time.
+
+"That's yours," he said at last.
+
+"Mine's here." She drew it out on its cord. They lay side by side in the lantern light, two pale disks, two cracks. "It's its twin."
+
+"Charms are cut in pairs," he said slowly. "Always. One for the candidate. One kept in the school's charm-chest, so that if the candidate's lost, the other can find it." He lifted the twin by its broken cord and held it up. "Somebody took yours out of the chest. And brought it here."
+
+On the step below the charm, in the lantern's edge, there was a dark rust-colored stain, dry and flaking. Cassian touched it with one fingertip and smelled it, and his face went hard. His hand tightened on hers, and her pulse jumped hard against his palm.
+
+"Blood," he said. "Old. Days, not years. Someone bled on this step."
+
+The coin smell. She understood it now.
+
+Above them, the stair turned once more and stopped at a door. She could see the bottom of it in the lantern light, black oak like the one below. Under that door, very faintly, there was a sound. It was the memory of a bell. A hum she felt in her teeth more than heard, and her charm against her collarbone hummed back in answer.
+
+The top floor. The room where Hesper Lane once sang.
+
+Cassian stood up slowly. He looked at the door. He looked at the charm in his hand and the blood on the step.
+
+"Whoever was here," he said, "left in a hurry. They dropped this and didn't come back for it. That means they were frightened, or hurt, or both." He weighed the twin in his palm. "If I take this down to Bram and the charm-chest ledger, I can tell you whose hand took it out, and when. We could work out their last hour on this stair. Before anyone knows we've been here."
+
+"And the door?"
+
+"The door's locked. I don't have that key." He looked up at it. "I could open it anyway. It'd be loud. Whatever's behind it would know we came."
+
+The hum under the door went on, patient as breathing. The lantern flame leaned toward it, as if there were a draft. There wasn't.
+
+[player_name] knelt on the cold step with her own cracked charm in her fist and its twin in his, and the dark rust on the stone between them. The door was six steps up.
+
+Cassian waited beside her, the lantern held low and the twin in his fist, his shoulder warm against hers, his breathing as quick as her own.`,
   choices: [
-    { id: "scene7g", text: "Bell-tower breach with Cassian", textHot: "Bell-tower breach with Cassian — adrenaline and want sharing your pulse" },
-    { id: "scene7h", text: "Charm twin and blood-rust: reconstruct the last hour", textHot: "Charm twin and blood-rust: reconstruct the last hour while your body still aches for him" }
+    { id: "scene7g", text: "Open the top door with Cassian now", textHot: "Go through the top door now, close beside him" },
+    { id: "scene7h", text: "Take the twin and the blood-rust down and work out the last hour", textHot: "Take the twin down and work out the last hour with him" }
   ]
 };

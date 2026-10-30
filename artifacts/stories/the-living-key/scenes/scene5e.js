@@ -1,43 +1,159 @@
 export default {
   id: "scene5e",
   layer: 5,
-  title: "The Taped Kiss",
-  text: `Rain turned Ashmere's cliff stairs into a throat of black stone and silver water. The copper bells above found enough fracture to keep ringing wrong. Below, Veil Sea fog climbed like a living thing.
+  title: "The Taped Crack",
+  text: `The clerk's footsteps faded up the cliff stair, and Bram's note stayed folded in her pocket, unread.
 
-On the spar platform, chalk washed pale. Thorne's mark still pulsed faintly under the wet rock. [player_name] and Cassian Rook stood close enough that the rain made one weather of them.
+[player_name] sat down on the wet stone beside the crack. After a moment Cassian sat too, on the other side of it, so that the strip of gray ward-tape ran between them like a line drawn on a map. The tape gave off a faint steady buzz, a bee trapped in cloth. Under it, the crack in the rock was still warm.
 
-Ward-tape clung damp across her mouth and his. It was a thin copper-threaded strip Isolde used for provisional bindings. Her people had slapped it on after a watching braid caught the almost-kiss on the spar. Not a cruel gag. A Collegium joke with teeth: finish the kiss and break a supervised seal, or leave it and ache.
+Rain had thinned to a mist. Below the landing, the sea worked at the foot of the cliff, slow and heavy. Up above, the alarm bells had gone quiet.
 
-Cassian's gloved hands bracketed [player_name]'s waist. Scorched leather. Blade oil washed thin by rain. He was hungry, and he refused to finish through tape. His forehead pressed hers. Water ran between their faces and over the copper strip until every almost felt louder.
+"You didn't go," he said.
 
-"If we peel it," he said, voice muffled and wrecked, "I won't stop at your mouth."
+"Bram's note will keep till morning."
 
-"If we leave it," [player_name] answered against the tape, "I'll feel you every time it pulls."
+"Bram's notes don't usually keep." But he didn't sound sorry.
 
-Thorne's mark pulsed under their boots. The wrong frequency stroked up through the stone into the cracked charm at her throat. Inland, the Unmade still pressed where Calderyn's farmlands failed.
+They sat. The tape buzzed. She looked at his hands on his knees, the scorched cuffs, the old burn across the back of the left one.
 
-They had sparred. Almost kissed. Been caught by ward-protocol and taped like misbehaving candidates, though both were adults in a war.
+"You said not here," she said. "Not on his stone."
 
-Cassian's thigh slotted between hers for balance on the slick stone. Heat. Rain. The unfinished kiss vibrating through copper. [player_name]'s fingers fisted in his coat. Ozone from the spar's last braid still stung.
+"I did."
 
-"Isolde will ask what the mark did while we stood here," Cassian murmured. "We can drip a careful version. Hide the heat, keep access. Or we walk inside and put the raw match on record, until the ledger can't pretend we didn't feel him in the stone."
+"Is all of it his stone?"
 
-[player_name] didn't peel the strip. She didn't step back. A careful drip that Isolde might smell through, or the raw match in ink. The bells kept score, and the Veil Sea hid more than weather.`,
-  textHot: `Rain made one weather of them. Ward-tape clung damp across [player_name]'s lips and Cassian's. Copper-threaded Collegium chastity for mouths. Every breath dragged the almost-kiss into her cunt like a slow finger.
+He laughed, short and surprised. "No. Just this landing, maybe. This cliff. The rock remembers him. He sang half the wall on this stretch the year before he left, and some of it never let go of him." He touched the edge of the tape lightly with one finger, and the buzz rose to a whine and settled. "When you said yes, it heard. That's what cracked the rock. Him, listening."
 
-His gloved hands owned her waist. Scorched leather. His hard cock was obvious through soaked cloth against her hip. Forehead to forehead. Thorne's mark pulsed under their boots in time with her charm and her clit, a rival metronome she refused to romance.
+[player_name] felt cold run all the way down her back.
 
-"If we peel it," he said, wrecked through tape, "I won't stop at your mouth."
+"He's listening now?"
 
-"If we leave it," she answered, equally wrecked, "I'll still feel you every time it pulls."
+"Something is. It listens like a dog asleep by a door. It hears its name." He took his hand back. "I'm not going to say your name in front of it again if I can help it. Not that way."
 
-She rolled her hips once against his thigh and felt him curse into the copper strip. Rain ran between her breasts. Her nipples were tight. She ached, empty.
+"What way?"
 
-"Isolde will ask what the mark did," he rasped. "Drip careful and hide the heat. Or walk in and record the raw match past mercy. Choose while I can still pretend this is balance training."
+He didn't answer, but he looked at her, and she knew.
 
-[player_name] laughed against the tape and nearly came from the vibration alone.`,
+The mist moved over the landing in slow gray sheets. For a while they sat without speaking.
+
+"Tell me about him," she said finally. "Forget the inquiry. What was he like?"
+
+Cassian was quiet so long she thought he wasn't going to.
+
+"Funny," he said at last. "People forget that. He was the funniest man in the school. He did impressions of every instructor. Isolde's was the best." A ghost of a smile. "He could hear the wall's song better than anyone alive. He'd stand on this landing and tell you which stone was tired and which one was lonely, and he was right every time. One night he told me this whole cliff was lonely, all of it, every stone. I was twenty-two. I'd never heard anything so beautiful."
+
+"And now?"
+
+"Now I think he was telling me about himself." Cassian looked at the tape. "Lonely things want company. They'll take it any way they can get it."
+
+She thought of the note in the stone, how it had settled beside her own song as if it had waited years for a partner.
+
+"Isolde will know," she said. "About this. The crack."
+
+"She knew when it happened. Every alarm in the east tower will have twitched." He pulled a folded paper from inside his coat. "This came for me while you were sparring me into the ground. She wants you in her office at the third bell tomorrow. The crack, the trial, the sealing ring, everything. Counsel present if you want it. And a recording braid on the desk."
+
+"A what?"
+
+"A slate with a copper thread wound round it. The copper's sung to keep a voice exactly. Every word, every breath. Once you've said something into it, it's on the school's record for good." He folded the paper again, slowly. "She'll want you to name the note that came up through this rock. She'll want it in your voice."
+
+[player_name] looked at the crack under the tape. It was still warm.
+
+"I could give her pieces," she said slowly. "What I heard. Not whose."
+
+"Plenty of candidates do. Counsel at your elbow, small parts, nothing you can't take back." He shrugged. "She'll know. She has a nose for it. She'll make you pay later, but later's a long way off."
+
+"What would you do?"
+
+"I stopped knowing what I'd do the day you sang on that terrace." He looked at her across the tape. "I know what I want. I want you safe. I'm not sure that's the same thing."
+
+The mist thickened. The sea went on below. He reached out and pressed the end of the tape flat where it had begun to curl in the damp, careful not to touch the crack.
+
+She watched his hand and thought about the copper thread. Part of her was tired of carrying Vesper Thorne's name in secret. She wanted to say it once, plainly, in her own voice, and stop wondering who knew. Another part flinched from the slate. It wanted counsel at her elbow, small truths, more time.
+
+Below them a gull cried and was gone into the mist. The tape hummed. She found she'd laid her palm flat on the stone beside it, as if to keep the rock warm, or to feel whether anything under it was still listening.
+
+He stood and held out his hand to help her up. She took it. His grip was warm and steady.
+
+On the cliff stair going up, he walked on the outside, between her and the drop. They said nothing about the tape or the crack. They said nothing about what had nearly happened on the landing before the rock broke, though she wanted it back so badly her mouth ached.`,
+  textHot: `The clerk's footsteps faded up the cliff stair, and Bram's note stayed folded in her pocket, unread.
+
+[player_name] sat down on the wet stone beside the crack because her legs had stopped holding her. Her lips still tingled with the kiss that hadn't happened. After a moment Cassian sat too, on the other side of it, so that the strip of gray ward-tape ran between them like a line drawn on a map. The tape gave off a faint steady buzz, a bee trapped in cloth. Under it, the crack in the rock was still warm.
+
+Rain had thinned to a mist. Below the landing, the sea worked at the foot of the cliff, slow and heavy. Up above, the alarm bells had gone quiet.
+
+"You didn't go," he said.
+
+"Bram's note will keep till morning."
+
+"Bram's notes don't usually keep." But he didn't sound sorry.
+
+They sat. The tape buzzed. She looked at his hands on his knees, the scorched cuffs, the old burn across the back of the left one. Those hands had been so close to her face. Heat pooled low in her belly and wouldn't leave.
+
+"You said not here," she said. "Not on his stone."
+
+"I did."
+
+"Is all of it his stone?"
+
+He laughed, short and surprised. "No. Just this landing, maybe. This cliff. The rock remembers him. He sang half the wall on this stretch the year before he left, and some of it never let go of him." He touched the edge of the tape lightly with one finger, and the buzz rose to a whine and settled. "When you said yes, it heard. That's what cracked the rock. Him, listening."
+
+[player_name] felt cold run all the way down her back, chasing the heat out.
+
+"He's listening now?"
+
+"Something is. It listens like a dog asleep by a door. It hears its name." He took his hand back. "I'm not going to say your name in front of it again if I can help it. Not that way."
+
+"What way?"
+
+He didn't answer, but he looked at her, and she knew. The look moved over her mouth like a thumb, and her whole skin went warm in the cold mist.
+
+The mist moved over the landing in slow gray sheets. For a while they sat without speaking.
+
+"Tell me about him," she said finally. "Forget the inquiry. What was he like?"
+
+Cassian was quiet so long she thought he wasn't going to.
+
+"Funny," he said at last. "People forget that. He was the funniest man in the school. He did impressions of every instructor. Isolde's was the best." A ghost of a smile. "He could hear the wall's song better than anyone alive. He'd stand on this landing and tell you which stone was tired and which one was lonely, and he was right every time. One night he told me this whole cliff was lonely, all of it, every stone. I was twenty-two. I'd never heard anything so beautiful."
+
+"And now?"
+
+"Now I think he was telling me about himself." Cassian looked at the tape. "Lonely things want company. They'll take it any way they can get it."
+
+She thought of the note in the stone, how it had settled beside her own song as if it had waited years for a partner.
+
+"Isolde will know," she said. "About this. The crack."
+
+"She knew when it happened. Every alarm in the east tower will have twitched." He pulled a folded paper from inside his coat. "This came for me while you were sparring me into the ground. She wants you in her office at the third bell tomorrow. The crack, the trial, the sealing ring, everything. Counsel present if you want it. And a recording braid on the desk."
+
+"A what?"
+
+"A slate with a copper thread wound round it. The copper's sung to keep a voice exactly. Every word, every breath. Once you've said something into it, it's on the school's record for good." He folded the paper again, slowly. "She'll want you to name the note that came up through this rock. She'll want it in your voice."
+
+[player_name] looked at the crack under the tape. It was still warm.
+
+"I could give her pieces," she said slowly. "What I heard. Not whose."
+
+"Plenty of candidates do. Counsel at your elbow, small parts, nothing you can't take back." He shrugged. "She'll know. She has a nose for it. She'll make you pay later, but later's a long way off."
+
+"What would you do?"
+
+"I stopped knowing what I'd do the day you sang on that terrace." He looked at her across the tape. "I know what I want. I want you safe. I'm not sure that's the same thing."
+
+The mist thickened. The sea went on below. He reached out and pressed the end of the tape flat where it had begun to curl in the damp, careful not to touch the crack.
+
+She watched his hand and thought about the copper thread. Part of her was tired of carrying Vesper Thorne's name in secret. She wanted to say it once, plainly, in her own voice, and stop wondering who knew. Another part flinched from the slate. It wanted counsel at her elbow, small truths, more time.
+
+Below them a gull cried and was gone into the mist. The tape hummed. She found she'd laid her palm flat on the stone beside it, as if to keep the rock warm, or to feel whether anything under it was still listening.
+
+He stood and held out his hand. "Can I help you up?"
+
+"Yes."
+
+She took it. His grip was warm and steady, and he pulled her up in one smooth movement that brought her a hand's width from his chest. She stayed there a breath longer than she needed to. She could feel his heat through her wet shirt and hear his breathing change. His thumb moved once across her knuckles. Then he stepped back, carefully, as if the rock were watching.
+
+On the cliff stair going up, he walked on the outside, between her and the drop. They said nothing about the tape or the crack. They said nothing about what had nearly happened on the landing before the rock broke, though she wanted it back so badly her mouth ached.`,
   choices: [
-    { id: "scene6e", text: "Controlled drip: Isolde smells the holding back", textHot: "Controlled drip with tape-ache still on your mouth — Isolde will smell the heat" },
-    { id: "scene6f", text: "Raw admission recorded — point of no return for the Collegium ledger", textHot: "Raw admission recorded — put the match in ink while you’re still wet from almost-kiss" }
+    { id: "scene6e", text: "Give Isolde small parts tomorrow, with counsel beside you", textHot: "Give Isolde small parts tomorrow, his warmth still on your hand" },
+    { id: "scene6f", text: "Say Thorne's name into the recording braid tomorrow", textHot: "Say Thorne's name into the copper tomorrow, plainly" }
   ]
 };

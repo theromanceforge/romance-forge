@@ -2,62 +2,146 @@ export default {
   id: "scene5j",
   layer: 5,
   title: "Thorne's Seal in the Grate",
-  text: `The soft net tore, smelling of smoke and Thorne's seal.
+  text: `At midnight the lower wards were dark except for one oil lamp at the far end of the corridor, turned down to a blue bead.
 
-It happened on the second night of surveillance, when [player_name] and Cassian Rook thought Maris Quill's water-whispering was the worst of it. Their chalk mark still sat in the lower corridor. The listening braid still hummed. Then the grate in Maris's cell coughed black and sweet. Paper, burning with a ward-slick accelerant that stung copper in the air. Cassian moved like weather.
+Cassian knelt at Maris's door and strung the braid. Up close it was only a thread of song drawn out of the air between his fingers. It was so fine she could only see it when the lamplight caught it. He laid the gold hair across the doorframe at knee height and pressed it into the stone at both ends. It hummed once, very faintly, and went quiet.
 
-"Stay behind me," he snapped. Not soft. Not asking. His gloves were already sparking a smother-braid as he kicked the latch ward aside.
+"Now we wait," he breathed.
 
-Inside, Maris knelt at the grate with shaking hands and huge eyes. The last corner of a letter curled into ash. On the unburned edge was Lord Vesper Thorne's seal. Black wax, pressed like a night-blooming sigil. The same geometry that had stained Ashmere's cliff the night [player_name]'s trial braid cracked the outer song.
+They sat on the floor across the corridor from the door, backs against the cold wall, close enough that their shoulders touched. The lamp didn't help, and the cold made the waiting worse. Damp came off the stone. Somewhere far below, water dripped into the old cistern, slow as a clock.
 
-[player_name]'s cracked charm screamed hot against her throat. Resonance, not contact. Still her mantra. Still the stone answered wrong.
+The first night, nothing happened. Maris snored a little. The thread stayed quiet. At four they crept away before the porters woke.
 
-"Maris," [player_name] said, voice raw. "What did you burn?"
+The second night, at a little after two, the thread hummed.
 
-Maris laughed once, broken. "Proof that I'm not crazy. Or proof that I am. He writes like warm wine. He writes like he knows my name from the Unmade side of the fog. I couldn't let Isolde find it on me. I couldn't let Cassian—" Her eyes cut to Rook. "You were going to be soft. Soft still ends in ledgers."
+[player_name] felt it before she heard it, a vibration in the floor under her palms. Cassian's head came up. Behind the door, very low, Maris was talking.
 
-Cassian smothered the last flame with a gesture that left ozone and rain-hiss. Sleep was gone from his face entirely. "Soft nets tear," he said to [player_name], without looking away from the ash. "You begged for this shape. Now we smell smoke, and choose whether Isolde hears about the seal from our mouths or from a blowup she invents."
+"—so tired," Maris was saying. "I know. I know. But she's my friend—"
 
-Burning a letter didn't explain the sacrifice map. Thorne's seal didn't prove him monster or revolutionary. Bram's hymns still sat half-translated in the archives.
+Cassian's hand closed on [player_name]'s wrist. His grip was light. It meant listen.
 
-[player_name] crouched, careful of the ash. She saw fragments of handwriting before they powdered. A drowned place, hinted. A badge number, half-inked. A line about keys that sing and keys that refuse. Nothing complete. Everything dangerous. Maris sobbed into her knees. Cassian's glove hovered at [player_name]'s shoulder, an anchor, not a claim. Heat jumped anyway.
+Another voice answered. It didn't come from the room. It came from lower, from inside the wall, thin and far off and warm. [player_name] couldn't make out the words. She didn't need to. The tone of it went through her like warm wine poured over broken glass, and her charm woke against her collarbone and hummed in answer.
 
-"We can go to Isolde now," Cassian said quietly, "and let the Collegium blow, without pretending I can smooth it over. Or we take the grate ash to forensics before politics eats the evidence. Bram's methods, my wards, your eyes. Soft died here. What replaces it is your call."
+Cassian's grip tightened. He'd felt it too.
 
-She had asked for mercy. Mercy had bought a burn. The burn still left Maris alive, and Thorne's seal speaking from cinder.
+Behind the door, Maris said, "I can't. Not her." And then, very quietly, crying: "All right. All right."
 
-Ash clung to [player_name]'s fingertips. She thought of Isolde's lit office two levels up, and of how Headmistresses turned seals into martyrdom scripts. She thought of Cassian's buried inquiry. The border village. The push. The almost-following. Smoke could reopen sealed files if politics wanted a villain.
+There was a scrape of paper. A drawer. Then the small dry sound of a match.
 
-Maris whispered apologies that smelled like fear. Cassian whispered procedure that smelled like care pretending to be cold. [player_name] stood between them with Thorne's geometry still glowing in ash-memory and the cracked throat-charm ticking like it recognized a sibling mark.
+The thread across the door screamed.
 
-Ash settled into the mortar lines like a second chalk circle. Cassian bagged the flakes that still held seal geometry, in a ward-glass envelope Bram had once shown him for hymn fragments. [player_name] held the lantern. She hated how steady her hands stayed when her stomach didn't. Soft nets tore into evidence bags. Mercy became chain of custody.
+The sound was high and thin, like a fingernail on glass. It meant someone had crossed it from the inside. But nobody had crossed it. The door was still shut. Smoke was crossing it, curling out from under the door in a gray ribbon, and the thread was shrieking at the smoke.
 
-Maris whispered, "He said the world should be rewritten honest. That doesn't sound like a monster. It sounds like someone who watched the Collegium bury too many songs." Then, smaller: "It also sounds like someone who would burn a village to prove a thesis. I don't know which letter I burned. I only know I couldn't carry it."
+Cassian was on his feet. "Maris." He hit the door with the flat of his hand. "Maris Quill, open the door."
 
-Cassian didn't absolve her. He didn't damn her. He looked at [player_name] instead, asking with handler eyes whether her plea for softness still stood, now that smoke filled the promise.
+Silence. Then the latch, and the door opened a crack, and Maris's white face looked out at them both.
 
-A blowup without cover would throw this cell into Collegium theater by morning. Forensics would slow the theater and sharpen the truth. Maybe. The bells overhead counted the seconds while fog pressed the outer wall like an ear.`,
-  textHot: `The soft net tore, smelling of smoke and Thorne's seal. And of the filthy jolt of Cassian's body moving like a weapon in front of [player_name].
+"What are you doing here?" she whispered. She looked at [player_name]. Her face changed. "You. You were listening."
 
-Second night of soft surveillance. Corridor chalk. Listening braid. Then Maris's grate coughed a black-sweet burn. Cassian kicked the latch ward in with raid shoulders. [player_name]'s cunt clenched on adrenaline and a want she hated admitting in a crisis.
+"Maris—"
 
-Inside: Maris kneeling, the letter dying. Lord Vesper Thorne's black seal, vivid on the unburned edge. The same night-bloom geometry as the cliff mark.
+Cassian pushed the door wide. The room was full of smoke. On the floor in front of the drain grate, in a tin washbasin, a letter was burning. The flames were small and blue. On the corner of the paper that hadn't caught yet, [player_name] saw a blot of red wax. Pressed into the wax was a mark: a ring, a slash, and a curl like a closed eye.
 
-Her charm screamed between her breasts. Her nipples peaked hard in the smoke-cold air. "Maris. What did you burn?"
+The same mark that had opened on the cliff the night of her trial.
 
-Maris's laugh broke. "Proof. He writes like warm wine. He knows my name from the Unmade fog. Soft still ends in ledgers."
+Cassian lunged for the basin. Maris threw herself in front of it.
 
-Cassian smothered the flame. Ozone, rain-hiss, scorched leather. "Soft nets tear," he told [player_name], his eyes on the ash. His voice went straight to her clit despite the war. "You begged for this shape. Now smoke. Now choose. Isolde hears about the seal from a blowup, or we work the grate before politics eats it."
+"No! It's mine! It's mine, it's not yours—"
 
-[player_name] crouched. Ash on her fingers. Ghosts of handwriting: a drowned place, a badge number, keys that refuse. Cassian's glove hovered at her shoulder. Heat punched down her spine. Her thighs slicked with fear and want. Soft had died. Want hadn't.
+He caught her by the shoulders, gently, and moved her aside, and knelt. It was too late. The wax had gone soft and black. The last of the paper curled and fell to ash. The flame went out.
 
-Smoke should have killed arousal. Instead, Cassian's smother-braid flexed his forearms. His gloves shone with accelerant rain. His scarred mouth shaped her name like a command. Every competent motion stroked a want she couldn't spend on this floor.
+The thread across the door stopped screaming. The corridor was very quiet.
 
-She wanted to drag him into the corridor and shove scorched leather against wet stone. Make the failure into an apology neither of them would call sex, because the war was watching. She didn't. She held the lantern. She stayed empty and electric.
+Maris sat down on the edge of her bed and put her face in her hands. She was twenty-three, two years into her candidacy, and she was shaking so hard the bed frame rattled.
 
-"Blowup or grate forensics," Cassian repeated. The words felt like fingers at her waist. Ash cooled, and her body kept begging for a different kind of heat under Ashmere's wrong bells.`,
+"Who sent it?" Cassian asked. His voice was gentle. "Maris. Who sent you that letter?"
+
+"I don't know." Muffled. "It came through the grate. Folded up small. It said things. It said it knew a quiet place, and it said—" She looked up at [player_name] with red, swollen eyes. "It said if I brought you there, it would let me rest."
+
+[player_name] felt the floor tilt. Cassian's hand found her elbow and held it until it stopped.
+
+Doors were opening along the corridor. Someone was calling out about smoke. Far off, up the stair, she heard boots: the night porters, and behind them, heavier, a prefect's tread. The thread's scream would have been felt all the way to the east tower. Isolde would know within the hour.
+
+Cassian was still on his knees beside the washbasin. He stirred the ash with one finger, carefully, and held up a fleck of something that caught the lamplight. A sliver of wax that hadn't burned.
+
+"There's enough left," he said quietly, "to tell us something. If we sift it before anyone else gets here."
+
+The boots were on the stair. Coming down.
+
+[player_name] looked at the ash, and at Maris on the bed, and at the open door. Part of her wanted to kneel down beside him and go through every flake before the porters came, before Isolde could take it away. The rest of her knew where this was going. Isolde would be here within the hour, with a corridor full of prefects. She would want to know why her best battlemage and a new candidate had been crouched in the lower wards at two in the morning. And somebody would have to answer.
+
+Cassian looked up at her and waited. She wanted to kneel beside him so badly her knees ached.`,
+  textHot: `At midnight the lower wards were dark except for one oil lamp at the far end of the corridor, turned down to a blue bead.
+
+Cassian knelt at Maris's door and strung the braid. Up close it was only a thread of song drawn out of the air between his fingers. It was so fine she could only see it when the lamplight caught it. He laid the gold hair across the doorframe at knee height and pressed it into the stone at both ends. It hummed once, very faintly, and went quiet.
+
+"Now we wait," he breathed.
+
+They sat on the floor across the corridor from the door, backs against the cold wall, close enough that their shoulders touched. Through two layers of wool she could feel the warmth of his arm all the way down hers, and her body settled toward it. The lamp didn't help, and the cold made the waiting worse. Damp came off the stone. Somewhere far below, water dripped into the old cistern, slow as a clock.
+
+The first night, nothing happened. Maris snored a little. The thread stayed quiet. At four they crept away before the porters woke. On the stair he paused and asked, very low, "Can I warm your hands?" She said yes. He folded both of hers inside his, ungloved and hot, and held them until her fingers stopped aching. Her whole body was humming when he let go.
+
+The second night, at a little after two, the thread hummed.
+
+[player_name] felt it before she heard it, a vibration in the floor under her palms. Cassian's head came up. Behind the door, very low, Maris was talking.
+
+"—so tired," Maris was saying. "I know. I know. But she's my friend—"
+
+Cassian's hand closed on [player_name]'s wrist. His grip was light. It meant listen. Her pulse jumped under his fingers and she knew he felt it.
+
+Another voice answered. It didn't come from the room. It came from lower, from inside the wall, thin and far off and warm. [player_name] couldn't make out the words. She didn't need to. The tone of it went through her like warm wine poured over broken glass, and her charm woke against her collarbone and hummed in answer.
+
+Cassian's grip tightened. He'd felt it too.
+
+Behind the door, Maris said, "I can't. Not her." And then, very quietly, crying: "All right. All right."
+
+There was a scrape of paper. A drawer. Then the small dry sound of a match.
+
+The thread across the door screamed.
+
+The sound was high and thin, like a fingernail on glass. It meant someone had crossed it from the inside. But nobody had crossed it. The door was still shut. Smoke was crossing it, curling out from under the door in a gray ribbon, and the thread was shrieking at the smoke.
+
+Cassian was on his feet. "Maris." He hit the door with the flat of his hand. "Maris Quill, open the door."
+
+Silence. Then the latch, and the door opened a crack, and Maris's white face looked out at them both.
+
+"What are you doing here?" she whispered. She looked at [player_name]. Her face changed. "You. You were listening."
+
+"Maris—"
+
+Cassian pushed the door wide. The room was full of smoke. On the floor in front of the drain grate, in a tin washbasin, a letter was burning. The flames were small and blue. On the corner of the paper that hadn't caught yet, [player_name] saw a blot of red wax. Pressed into the wax was a mark: a ring, a slash, and a curl like a closed eye.
+
+The same mark that had opened on the cliff the night of her trial.
+
+Cassian lunged for the basin. Maris threw herself in front of it.
+
+"No! It's mine! It's mine, it's not yours—"
+
+He caught her by the shoulders, gently, and moved her aside, and knelt. It was too late. The wax had gone soft and black. The last of the paper curled and fell to ash. The flame went out.
+
+The thread across the door stopped screaming. The corridor was very quiet.
+
+Maris sat down on the edge of her bed and put her face in her hands. She was twenty-three, two years into her candidacy, and she was shaking so hard the bed frame rattled.
+
+"Who sent it?" Cassian asked. His voice was gentle. "Maris. Who sent you that letter?"
+
+"I don't know." Muffled. "It came through the grate. Folded up small. It said things. It said it knew a quiet place, and it said—" She looked up at [player_name] with red, swollen eyes. "It said if I brought you there, it would let me rest."
+
+[player_name] felt the floor tilt. Cassian's hand found her elbow and held it until it stopped.
+
+Doors were opening along the corridor. Someone was calling out about smoke. Far off, up the stair, she heard boots: the night porters, and behind them, heavier, a prefect's tread. The thread's scream would have been felt all the way to the east tower. Isolde would know within the hour.
+
+Cassian was still on his knees beside the washbasin. He stirred the ash with one finger, carefully, and held up a fleck of something that caught the lamplight. A sliver of wax that hadn't burned.
+
+"There's enough left," he said quietly, "to tell us something. If we sift it before anyone else gets here."
+
+The boots were on the stair. Coming down.
+
+[player_name] looked at the ash, and at Maris on the bed, and at the open door. Part of her wanted to kneel down beside him and go through every flake before the porters came, before Isolde could take it away. The rest of her knew where this was going. Isolde would be here within the hour, with a corridor full of prefects. She would want to know why her best battlemage and a new candidate had been crouched in the lower wards at two in the morning. And somebody would have to answer.
+
+Cassian looked up at her and waited. She wanted to kneel beside him so badly her knees ached.`,
   choices: [
-    { id: "scene6j", text: "Isolde door: Collegium blowup without relief yet", textHot: "Isolde door: carry smoke into the blowup \u2014 want still under the ash" },
-    { id: "scene6k", text: "Burned letter ash: forensics on Maris's grate", textHot: "Grate forensics: sift ash with him while your pulse won't cool" }
+    { id: "scene6j", text: "Face Isolde with Cassian when she comes", textHot: "Stand beside Cassian when Isolde comes" },
+    { id: "scene6k", text: "Kneel beside Cassian and sift the ash before the porters arrive", textHot: "Kneel close beside him and sift the ash" }
   ]
 };

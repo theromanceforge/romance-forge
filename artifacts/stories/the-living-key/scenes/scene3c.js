@@ -1,165 +1,159 @@
 export default {
   id: "scene3c",
   layer: 3,
-  title: "Frequency Confessed",
-  text: `The archive stairwell still smelled of ozone and old parchment when [player_name] found Cassian Rook in the lower stacks. His scorched gloves were tucked in his belt. Practice-blade oil ghosted the air.
+  title: "The Match Confessed",
+  text: `The lamp on Bram's reading table had burned low. Two flights up, boots were coming down the archive stair, slow and even, the way people walk when they carry Isolde's seal.
 
-She had come from Bram Kestrel's forbidden shelf with the cracked throat-charm warm against her pulse. Thorne's mark was still wet in her mind's eye, black on cliff stone, blooming the night her braid cracked Ashmere's outer ward-song. Salt wind shoved through a high slit window. Far above, the copper ward-bells tried a clean note and nearly failed.
+Cassian hadn't moved. His scarred knuckles still rested on the wood beside her charm.
 
-Cassian looked up from a ledger of fracture reports as if he'd been waiting for her particular footsteps. His storm-colored eyes flicked to the charm at her throat, then to her mouth, then away. Handler discipline, performing itself.
+[player_name] put her hand flat over the cracked copper and felt the note inside it hum against her palm.
 
-"You smell like Bram's dust and Veil Sea fog," he said. "Tell me you found a hymn that helps. Tell me you didn't find a reason to run."
+"It didn't go into the stone," she said. "It came into this. The note that answered my braid at the trial climbed out of my hand while you were pulling me up. It's been in my charm ever since." She turned her head toward the arrow-slit and the black mark on the cliff. "When I look at that, it gets louder. It's his note, Cassian. Thorne's. Mine matches it."
 
-[player_name] didn't run. She stepped between the shelves until the aisle narrowed enough that a confession had nowhere to hide.
+For a moment the only sound was Bram turning a page somewhere in the stacks, far too carefully.
 
-"My braid answered Thorne's frequency," she said. The words left her raw. "Not a metaphor. Not fear. When I held the song at trial, something in the cliff sang back in his key. Bram's margins black that part out, but the stone doesn't. I felt it again near the mark. I'm telling you because you're my handler. And because lying to you feels like cutting my own ward."
+Cassian took his hand off the table. He didn't step back. He simply stopped touching anything.
 
-Silence stacked between them like unread folios. Cassian's jaw flexed. He set the ledger down with careful violence, and the care was more frightening than a slam.
+"Say it again," he said. "Slower. I want to be sure I'm not hearing what I'm afraid of."
 
-"Say it again," he murmured. "Slowly. So I can't pretend I misheard."
+She said it again. Her voice sounded thin in the narrow hall. The charm warmed under her fingers, as if it liked being talked about.
 
-She said it again. Ozone tasted bright on her tongue. The cracked charm clicked. She watched Cassian's face for the moment he would become Collegium property, instead of the man who had nearly followed Vesper once and stayed.
+He kept his eyes on her face while she talked. When she finished he let out a long breath and looked at the ceiling, at the grooves in the chalk, anywhere but at her.
 
-He became something sharper than either. "Then we have contact without contact," he said. "A frequency bridge. Isolde will call it treason's cousin. I call it a fuse with your name on it."
+"Thank you," he said, which was the last thing she expected. "You could have kept that. Most people would have."
 
-He dragged a hand down his face. "I should walk this upstairs before the bells finish failing. Report Thorne-adjacent resonance, put you under formal watch, raid the lower wards for echo-traps. That's the clean path. The one that keeps my sealed inquiry from growing a second mouth."
+"I nearly did."
 
-"And the unclean path?" [player_name] asked.
+"I know. I watched you nearly do it." The half-smile tried to come and didn't make it. "Now I have to tell you what I'm supposed to do with it."
 
-His laugh was soft and without mercy. "I build a softer net. I watch without charging. I let you breathe while I map the frequency in private. Which is another way of saying I put my career in your cracked charm and hope you don't crush it."
+He laid it out the way he laid out a drill, flat, one move at a time. A candidate whose song matched Thorne's was a danger to the wall until someone proved otherwise. He was bound to report it to Isolde before noon. Isolde would put her under watch. There would be a guard at her door and a clerk at her lessons. Her charm would be taken off its cord and locked in a copper box. And he would be sent to clear the lower wards tonight.
 
-He stepped closer. The shelves boxed them in. Rain ticked the slit window.
+"The lower wards?"
 
-"Don't look at me like that," he said. "Soft nets fail. Soft nets get people killed at borders when the whisper becomes teeth. I'm offering it anyway, because you told me the truth before Isolde could smell it on you. That kind of trust is rare enough to make a battlemage stupid."
+"The halls under the cliff, below the yard. The newest candidates sleep there, and the servants keep the furnaces. Thorne's old rooms were down there too." He rubbed his jaw. "If your note matches his, Isolde's first question will be whether he left more of it in those walls. Scraps of song that wake when someone like you walks past. So I go through with ten Wardens and lamps, door by door. Everyone sleeping there gets turned out into the rain while we look."
 
-[player_name]'s pulse hammered against copper and skin. She thought of Maris Quill in the candidate halls, and how easily a formal raid could shatter the fragile honesty between women training to die usefully. She thought of Bram's half-translated hymns disagreeing with themselves. She thought of Cassian's sealed past: the pushed breach, the civilians. His fear of soft nets was earned.
+Maris slept in the lower wards. [player_name] knew her room. She had sat on its narrow bed the night before the trial, both of them too nervous to talk about anything but the weather.
 
-"If you report hard," she said, "Isolde accelerates everything. She'll talk about keys and need, and consent that tastes like ink. If you go soft, someone else may tip her first. Maris has been hearing things. Or saying she has."
+"And if you don't report it?" she said.
 
-Cassian's eyes narrowed. "Maris Quill collects whispers the way Bram collects margins. Useful. Dangerous. If I raid the lower wards, she'll know before the dust settles. If I don't, she may still invent a story that puts you in Thorne's pocket."
+"Then I lie to the Headmistress for you on your first day." He said it plainly. "I watch you myself, quietly, instead of handing you over. Bram calls that a soft net. I keep you close, I learn what the note does, and nobody locks you in a box while I'm learning. It also means that if I'm wrong, I'm wrong with a village behind me again."
 
-He braced one hand on the shelf above her shoulder. Not touching. Close enough that practice-blade oil and salt became a weather system.
+He didn't explain the village. He didn't need to. Everyone at Ashmere had heard some version of that rumor, and none of the versions ended well.
 
-"You have two honest moves left in this aisle," he said. "Beg me for the softer net. Ask me to risk the inquiry for your breathing room. Or tip Maris yourself that a raid is coming. Buy her trust, and accept that betraying my tactics is a kind of protection I'll hate you for and possibly forgive."
+"Soft nets fail," he said. "I've watched one fail. It got people killed at the border when the voice in the fog stopped whispering and started taking."
 
-His mouth tilted. "I prefer the begging. I'll survive the tip. Choose like the ward-song depends on it, because it might."
+She looked at him across the lamp. Her hand had gone cold on the charm. She thought of the ledger that didn't erase. She thought of the copper box, and the note shut inside it in the dark with nobody listening.
 
-Far above, a bell stuttered. Parchment dust hung in the stormlight like pale ash. [player_name] felt the cracked charm warm, then cool, as if Thorne's frequency had leaned close to listen. Cassian waited, his charm locked behind duty, want under the lock like a second report he refused to file.
+"You'd really do it," she said. "Lie to Isolde."
 
-"I told you because I trust you," [player_name] said. "What I do next is how I keep that trust from becoming a weapon aimed at Calderyn. Or at you."
+"I'd hate it." His eyes came back to hers. "I'd do it if you asked me. That's the trouble. You told me the truth before she could smell it on you, and that does something stupid to a man who's been lied to for ten years."
 
-Cassian's gaze dropped to her mouth for one unprofessional second and climbed back. "Then keep it. Or break it carefully."
+A runner's voice called down the stair for the archivist.
 
-He didn't step back. The lower wards hummed faintly through the stone: Unmade pressure, Collegium copper, and something almost familiar that still wouldn't name itself.
+Bram came out of the stacks wiping his fingers on a rag. "I'll keep them at the grate," he said to nobody in particular, and went to do it.
 
-Bram's cough echoed from a distant bay. Forbidden shelves had ears, even when their keeper pretended to be translating elsewhere. [player_name] pictured his blacked margins, the half-hymns that hinted blood could sing walls shut. Isolde would want that map finished early. Cassian wanted her alive long enough to argue with it.
+In the quiet he left behind, Cassian set one hand on the shelf above her shoulder. He didn't touch her. He was close enough that she could smell rain and blade oil on his sleeve.
 
-"If I soften the net," Cassian went on, still caging her without contact, "you'll owe me honesty every dawn. No more private frequencies. No more charming your way past my questions with that look."
+"Upstairs, it goes by the book," he said, low. "The book is hard. The lower wards get turned out tonight. Isolde gets her guard on your door. Nobody can say I hid anything. Kept quiet, it gets kept badly. I've never been good at keeping things."
 
-The look he meant lived in her face whether she allowed it or not.
+"Maris sleeps down there."
 
-"If you tip Maris," he said, "you'll owe me a different honesty. The kind that admits you chose her fear over my strategy. I can work with either debt. I can't work with surprise."
+"So do forty others. Grown women, most of them, who've never seen ten Wardens put a door in at midnight."
 
-[player_name] nodded once. Rain thickened at the slit window. Somewhere in Calderyn a border village would hear the Unmade whisper before Ashmere's bells admitted the thinness.
+She thought of Maris at the rail last night, both hands pressed over her mouth. Maris was twenty-three and frightened, and she had told half the halls she heard a voice in the fog. If Wardens came through her door hunting Thorne, they would find a scared woman who talked too much. Isolde would write that down as well.
 
-Cassian exhaled as if he'd been holding the century's ward in his lungs. "Vesper could make people feel chosen," he said, quiet enough that Bram couldn't steal the words. "That was his real magic, before the Collegium called him Dark Sovereign. If your braid answers him, it may be answering the part of the stone that still wants to be chosen. Or it may be answering a trap."
+The charm hummed. It wanted something. She didn't know what.
 
-He tapped the shelf near her ear, soft and precise. "I won't pretend I know which. Knowing too early is how I killed a village with good intentions. A softer net means I hunt the trap without hanging you in the square. Tipping Maris means you build a second line of defense that doesn't run through me. Only one keeps my hands on the map."
+"When would you go?" she asked. "If you report it."
 
-Copper bells tried again above them and failed into a minor key. [player_name] thought of Isolde's rings flashing over wet ink, of consent language that opened doors and shut them. The man in front of her had a sealed inquiry and a mouth that could ruin her concentration for a week.
+"At dark." He watched her. "I won't do it behind your back. I'll tell you the hour."
 
-"I need a minute to choose," she said.
+It was a gift. Once she had the hour, she also had Maris's hour.
 
-"You have a minute," Cassian answered. "The Unmade is generous with minutes right before it isn't."
+He saw her think it. His jaw set, and something in him braced, the way he braced in the yard before a blow he meant to take.
 
-He finally stepped half a pace back, giving her air that still smelled like him. Fracture reports waited on the table. Maris waited somewhere with her rumors. [player_name] filled her lungs with parchment and salt. Beg him for the soft net, or warn Maris and break his strategy to keep her. The choice rose in her like a second braid.`,
-  textHot: `The archive stairwell still smelled of ozone and old parchment when [player_name] found Cassian Rook in the lower stacks. Her body reacted before her ethics did. Her nipples tightened under linen. Her cunt gave a slow, shameful clench at the scorched gloves in his belt and the blade-oil scent that meant he'd come from violence dressed as drill.
+"Whatever you do with that," he said, "let me hear it from you first."
 
-She had come from Bram's forbidden shelf with the cracked throat-charm warm against her pulse and Thorne's mark wet behind her eyes. Salt wind shoved through a slit window. Overhead, the ward-bells nearly failed. She was already wet from deciding to tell him the truth.
+At the grate, the runner's voice rose and Bram's answered, mild and endless. Above them the bells found a clean note, held it, and lost it.
 
-Cassian looked up as if he'd been waiting to be ruined by her footsteps. His gaze flicked to her charm, her mouth, the flush at her throat. Handler discipline, cracking.
+[player_name] stood close to him in the narrow hall with the truth already out of her mouth and her pulse loud in her ears. She wanted to put her hand on his chest and ask him to keep her secret. She wanted him to lie for her and stand beside her while he did it.
 
-"You smell like Bram's dust and Veil Sea fog," he said, low enough to stroke. "Tell me you found a hymn that helps."
+Under that ran a colder pull, down the stairs toward Maris's narrow room. It would be so easy to slip a warning under her door before dark.
 
-She stepped into the aisle until the shelves forced them close, and the confession had to share breath with want.
+Cassian stayed where he was, his hand braced above her shoulder, and let her see what it cost him not to ask.`,
+  textHot: `The lamp on Bram's table had burned low, and its small circle of light held the two of them and nothing else. Two flights up, boots were coming down the archive stair, slow and even, the way people walk when they carry Isolde's seal.
 
-"My braid answered Thorne's frequency," she said. Saying it made her clit throb: power, danger, and trust braided into one filthy pulse. "Not a metaphor. The cliff sang back in his key. I'm telling you because lying to you feels like cutting my own ward."
+Cassian hadn't moved. His scarred knuckles rested on the wood an inch from her wrist. She could feel the warmth coming off them.
 
-Cassian's jaw flexed. He set the ledger down with careful violence. "Say it again. Slowly."
+She pressed her palm flat over the cracked copper at her collarbone. The note inside hummed against her skin. Her heart was going so hard she could feel it in her fingertips.
 
-She did. She watched him choose between Collegium property and the man who had almost followed Vesper. Her cunt ached for whichever man stepped closer.
+"It didn't go into the stone," she said. "It came into my charm. The note that answered my braid climbed out of my hand while you were pulling me up." She made herself look at the arrow-slit, at the black mark wet on the cliff. "When I look at that, it gets louder. It's Thorne's note. Mine matches it."
 
-He stepped closer. "Contact without contact," he said. "A fuse with your name on it."
+Saying it emptied her lungs. Her knees went loose. She kept her hand on the charm because it was the only thing holding her still.
 
-He dragged a hand down his face, and glove-leather scent rose. "I should report it hard. Formal watch. Raid the lower wards. The clean path. Or I build a softer net. Watch without charging. Put my career in your cracked charm."
+Cassian took his hand off the table. He didn't step back. He stopped touching anything at all, and the inch of air beside her wrist went cold.
 
-His laugh had no mercy. "Soft nets get people killed. I'm offering one anyway, because you told me the truth. That kind of trust makes a battlemage stupid."
+"Again," he said. "Slower."
 
-Stupid looked good on him. His pupils were blown, his mouth wet. His cock was already a thick outline against his trousers.
+She said it again. This time his eyes stayed on her mouth while she spoke, and she felt every word leave it.
 
-[player_name]'s pulse hammered. "If you report hard, Isolde accelerates," she said. Her thighs pressed tight on slick heat. "If you go soft, someone tips her first."
+When she finished he breathed out, long, and looked at the ceiling.
 
-He braced a hand on the shelf above her shoulder. Not touching, which was worse than touching. Practice-blade oil and salt became weather. Her nipples peaked hard enough to hurt. Her cunt fluttered as if his thigh had already slotted between hers against the folios.
+"Thank you," he said. "You could have kept it."
 
-"Two honest moves," he murmured, rough enough to feel on her clit. "Beg me for the softer net. Ask me to risk the inquiry while you stand there smelling like want. Or tip Maris that a raid is coming. Buy her trust and betray my tactics, with my heat still in your throat."
+"I nearly did."
 
-His mouth tilted. "I prefer the begging. I'll survive the tip. Choose like the ward-song depends on it."
+"I watched you nearly do it." His voice had gone rough at the bottom. "Your hands were flat on this table the whole time. Your pulse was jumping at your collarbone. I could see it from here."
 
-A bell stuttered above. Parchment dust hung like pale ash. The cracked charm warmed against her skin. Her cunt clenched on emptiness, soaked for a man who might report her or ruin himself keeping her breathing.
+Heat climbed her chest and into her face. She had thought she was hiding it well.
 
-"I told you because I trust you," she said, her voice rough. "What I do next is how I keep that trust from becoming a weapon."
+He told her what came next the way he taught a drill, one step at a time. A candidate whose note matched Thorne's was a danger to the wall until someone proved otherwise. He was bound to report it by noon. Isolde would set a guard at her door and a clerk at her lessons. Her charm would be lifted off its cord and locked in a copper box. And he would be sent through the lower wards tonight.
 
-Cassian's gaze dropped to her mouth and lingered on the damp hollow of her throat. It climbed back with visible effort. His cock strained, and he didn't hide it.
+"The halls under the cliff," he said, before she could ask. "Below the yard, where the newest candidates sleep. Thorne's old rooms were down there. Isolde will want to know if he left more of his song in those walls. So I go through with ten Wardens and lamps, door by door. Everyone sleeping there goes out into the rain."
 
-"Then keep it," he said. "Or break it carefully."
+The copper box was the part her body heard. It landed as an ache behind her breastbone, as if someone had already lifted the cord off her skin.
 
-He still didn't step back. Bram's cough echoed from a distant bay. Even that stroked her nerves. Everything in the stacks had turned erotic by proximity: his forearm above her head, the heat rolling off him, his cock a palm's width from her hip if she arched.
+"And if you don't report it?"
 
-She wanted him to fuck the questions out of her against the shelves until the hymns made sense. He wouldn't. Not tonight.
+"Then I watch you myself. Quietly. Bram calls it a soft net. I keep you close, I learn what the note does, and nobody locks anything away while I learn." He looked at her then, all the way. "That's me lying to Isolde for you on your first day. And if I'm wrong, a village pays for it again."
 
-"If I soften the net," he went on, filthy-soft, "you owe me honesty every dawn. No private frequencies. No charming me with that look."
+She knew the rumor. Everyone at Ashmere did. She hadn't known it would sit in his face like that, in the lines beside his eyes, and something in her chest went soft and sore.
 
-The look was her blown pupils, her bitten lip, her slick thighs.
+A runner's voice called down the stair for the archivist. Bram came out of the stacks wiping his fingers on a rag. "I'll keep them talking," he murmured, and went.
 
-"If you tip Maris," he said, "you owe me the honesty of choosing her fear over my strategy."
+The quiet he left behind was thick and close. Cassian set one hand on the shelf above her shoulder. His forearm was near enough that she felt its heat along the side of her face. Rain and blade oil came off his sleeve and went straight down through her.
 
-He leaned a fraction closer. Her nipples brushed his chest through the linen, and she nearly moaned.
+"Can I stand this close?" he asked.
 
-"I can work with either debt," he said. "I can't work with surprise. Or with you coming on my thigh in an aisle before you pick a door."
+"Yes."
 
-She almost did anyway.
+He came half a step nearer. Her back met the shelf. Old leather spines pressed through her shirt, and the whole front of her filled with his warmth without his body touching hers anywhere. Her breath went short. She felt her nipples tighten against the linen and knew he could see it. His eyes dropped once and came back up darker.
 
-Cassian exhaled. "Vesper could make people feel chosen." The name in his mouth stroked her. "If your braid answers him, maybe the stone wants to be chosen. Or maybe it's a trap. Knowing too early is how I killed a village with good intentions."
+"You told me before she could smell it on you," he said, very low. "That does something stupid to me."
 
-He tapped the shelf by her ear. The vibration ran down her spine into the soaked heat between her legs.
+"Stupid how?"
 
-"Softer net, and I hunt without hanging you," he said. "Tip Maris, and you build a line that doesn't run through me. Only one keeps my hands on the map. And my hands, Candidate, aren't innocent when they're near you."
+"I'd lie for you." His jaw worked. "I'd hate it. I'd do it if you asked."
 
-Her nipples ached. She wanted those hands on her breasts, between her thighs, bracing her hips while he fucked the frequency and the fear out of her against Bram's forbidden shelf.
+The want hit her low in the belly, heavy and slow, and spread down the insides of her thighs. She wanted to ask. She wanted to lay her palm on his chest and feel his heart knock against it. She wanted him to stand between her and Isolde's box with his hands on her.
 
-"I need a minute," she whispered.
+Then the cold came back. Maris slept in the lower wards. [player_name] had sat on her narrow bed the night before the trial, both of them too nervous to talk about anything but the weather. Maris was twenty-three, a grown woman who talked too much when she was scared. Ten Wardens through her door at midnight would hand Isolde a frightened voice and a page to write it on.
 
-"You have a minute," he said, and stepped half a pace back.
+"When would you go?" she asked. "If you report it."
 
-The loss of his heat hurt. The air still smelled of blade oil and him. Dust motes drifted through the stormlight and stuck to the damp at her collarbones. She imagined his tongue following them down, over the cracked charm, between her breasts, lower, until she forgot Thorne's name for one filthy minute.
+"At dark." He held her eyes. "I won't do it behind your back. I'll tell you the hour."
 
-He wouldn't give her that minute yet. He gave her strategy, and the outline of his cock, and the ethics of soft nets. Her body took all of it as foreplay.
+She felt the gift land in her body like a dropped stone, and she watched him see it land. Once she had the hour, she had Maris's hour too. A muscle moved in his cheek. He braced, the way he braced in the yard before a blow he meant to take.
 
-"Look at me," he said.
+"Whatever you do with it," he said, "let me hear it from you first."
 
-She did. Storm-colored eyes. A scar at the corner of his mouth. A mouth shaped for orders, and for apologies he hadn't earned the right to speak. Her clit pulsed against the seam of her clothes with every heartbeat.
+At the grate the runner's voice rose and Bram's answered, mild and endless. Above, the bells found a clean note and lost it.
 
-"If you beg, beg like you mean the war, not like you mean my belt," he said. "If you tip Maris, do it knowing I'll smell her on your next lie."
+Her whole body leaned toward him. Under that heat ran a colder pull, down the stairs toward a narrow door she could slip a warning under before dark.
 
-His thumb hovered near her lower lip and didn't land. The almost-touch made her knees soft.
-
-"I'm not a gentle tutor out of a candidate's daydream, [player_name]," he said. "I'm the man who stayed when Vesper left. Staying has a body count. So does leaving. Pick which count you want me to risk for you tonight."
-
-She tasted parchment and her own want. Her nipples were hard, her cunt soaked, and she refused to come before she'd chosen. Beg him for the softer net with her body still hungry. Or tip Maris, with his heat still under her tongue like a kiss she hadn't taken.
-
-Cassian's eyes promised consequences either way, and a hunger that would outlive them. She nodded once, undone.`,
+Cassian stayed exactly where he was, close enough to feel her breathing on his wrist. He let her see what it cost him not to ask.`,
   choices: [
-    { id: "scene4e", text: "Beg Cassian for a softer net on Thorne", textHot: "Beg him soft while wanting him hard" },
-    { id: "scene4f", text: "Tip Maris that Cassian will raid lower wards", textHot: "Tip Maris — betrayal with heat still in your throat" }
+    { id: "scene4e", text: "Ask Cassian to keep it quiet and watch you himself", textHot: "Put your hand on his chest and ask him to keep your secret" },
+    { id: "scene4f", text: "Warn Maris before the search comes", textHot: "Slip out of his heat and warn Maris before dark" }
   ]
 };

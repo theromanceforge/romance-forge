@@ -2,56 +2,122 @@ export default {
   id: "scene6o",
   layer: 6,
   title: "The Shield",
-  text: `[player_name] put her body between Cassian Rook and Isolde Vane's politics the way he had once put his between silver thread and her blood.
+  text: `Isolde's lamp was still lit when they reached the top of the east tower, and the door was open a hand's width, as if she'd been expecting someone.
 
-They stood in the antechamber outside council. Salt wind through tall glass. The copper bells preparing a watch-change. Prefects already arranging their faces for theater. Isolde's ashwood patience waited beyond the inner doors.
+[player_name] went in first. She didn't wait to be asked. She walked across the rug and stopped in front of the desk. Cassian came in behind her, and she moved half a step sideways so that she stood between them.
 
-Cassian's scorched leather brushed [player_name]'s shoulder as he tried to step forward first. She stepped instead.
+Isolde looked up from her ledger. She took in the way they stood. The fire had burned down to embers. On the desk beside the ledger lay a single sheet with Cassian's name at the top and three lines of writing under it. The ink on the last line was still wet. [player_name] couldn't read it upside down. She didn't need to.
 
-"You will address me," [player_name] told the nearest prefect, voice steady enough to lie about steadiness. "Handler Rook's closeness is not your headline while my song is the one the stone answered. If Isolde wants inquiry, she inquires through the candidate who cracked the outer ward-song—not through a sealed file she kept buried until it became convenient."
+"Candidate," she said. "Rook. It's late."
 
-Cassian's breath left him, soft. Surprise, protest, want under duty. Something almost like fear for her. "Don't spend yourself as my shield," he murmured, for her alone. "I've survived Collegium invoices. I haven't survived watching you become ink for my sake."
+"I know what you're going to do," [player_name] said. "I've come to tell you not to."
 
-"Then don't watch," she said, and meant watch harder. "Watch me choose."
+Isolde laid down her pen.
 
-Isolde appeared in the inner doorway as if summoned by defiance. "Candidate. How noble. How theatrical. You shield a handler with a buried push in his past, while living-key language remains contested and Thorne's frequency still hums in your charm. Do you imagine the assembly hears courage? Or compromised hunger?"
+"Do you," she said. "Tell me what I'm going to do."
 
-[player_name]'s cracked charm ticked.
+"You're going to take the cliff watch from him. You're going to put it in a report to the masters with words like *judgment* and *closeness* and *concern*. They'll nod, and he'll be off the cliff by the end of the week." Her voice was steadier than she felt. "And the next time the ward breaks, there'll be nobody on it who's heard that voice and said no to it."
 
-"I imagine they hear a Warden-candidate refusing to let you burn the man who keeps interrupting your seals," she said. "Access can hang. Maps can wait. Calderyn's thinning wards are real. So is the difference between usefulness and ownership. You don't get Cassian's throat tonight. You get mine, if you insist on theater. And you'll find my song less obedient than your ledger prefers."
+"That's quite a speech."
 
-A murmur moved through the prefects. Maris Quill's pale face flashed at the corridor's edge. Fear, gratitude, warning. Bram would hear of this within the hour.
+"It's true."
 
-Cassian's glove found [player_name]'s wrist in plain sight. Pulse, signal, heat. Not claiming her as key. Claiming her as the woman shielding him. Isolde's eyes noticed. Of course they did.
+"Many speeches are." Isolde sat back. She looked past [player_name] at Cassian. "Do you need her to talk for you now, Rook?"
 
-"Very well," Isolde said thinly. "Politics it is. You may go public at the next assembly and spend your name as his shield. Or you may vanish into the festival bells tonight, and let rumor chase you both while I draft the quieter knives. Relief is no longer on offer. Shadow is."
+"No," Cassian said. "She wants to."
 
-The festival of bells was a cliff tradition at storm season, when the copper watch changed. Candidates and handlers walked the fog paths with lanterns. Almost-privacy under noise. A night made for being found.
+"Wants." Isolde's mouth moved. It wasn't a smile. "Sit down, both of you."
 
-Cassian leaned close. "If you go public, I stand where they can see I asked for none of your martyrdom and accepted all of your wanting. If you walk the festival path, I'll chase the war, then chase you. And I'll find you before Isolde's knives do. Either way, thank you for the shield. Either way, I won't let her finish you into a living key while the sacrifice map is blank."
+They both stayed on their feet. Isolde let that go.
 
-Salt. Copper. Blade oil.`,
-  textHot: `[player_name] put her body between Cassian Rook and Isolde's politics. Her cunt ached with the filth of it. Shielding as intimacy. Defiance as foreplay under Collegium eyes.
+"I'll tell you what's true," she said. "I have forty masters, and thirty of them would like this school to be quieter than it is. They'd like the cliff watch run by somebody steady. They'd like the candidate whose song cracked the outer ward to be sealed, or sent home, or put somewhere she can't make anything worse. And the Battlemage has been seen with that candidate in every corridor and map-room, at every hour. They'd like him reminded that he is her handler and nothing else." She folded her hands. "I can't give them all of that. I'm trying to give them as little as I can. If I give them Rook, they'll leave you alone for a while. That's the trade. That's politics."
 
-Antechamber. Salt wind. Bells winding toward the watch-change. Prefects arranging theater. Cassian tried to step first. She stepped instead. His scorched leather brushed her shoulder like a mouth denied.
+[player_name] felt it land, cold, under her ribs.
 
-"Address me," she told the prefect. Her charm ticked between her breasts. Her nipples were tight with the sheer courage of spending herself. "His closeness isn't your headline. My song cracked the ward. Inquire through me."
+"So you'd give them him," she said, "to keep me."
 
-Cassian's murmur at her ear was wrecked heat. "Don't spend yourself as my shield." His breath hit her jaw, and she went slick hard enough to hate the timing.
+"I'd give them his watch. Not him. He'd keep his badge." Isolde looked at Cassian. "There's a post up the coast at Greyhythe that's wanted a battlemage for a year. I could send you there for the festival week. Far from the school, far from her, far from the masters' eyes. When you came back, they'd have found something else to worry about."
 
-Isolde filled the inner doorway. "Shielding a handler with buried teeth while your charm hums Thorne's frequency. Courage, or compromised hunger?"
+Cassian said nothing.
 
-[player_name] laughed once, wet with adrenaline. "You don't get his throat. You get mine if you insist. And my song is less obedient than your ledger." She dragged Cassian's glove to her pulse in plain sight. The shock went straight to her clit while Isolde watched.
+"The festival of bells is in six days," Isolde said, to [player_name], as if she might not know. "One night a year, every bell on the coast is rung from dusk to dawn to keep the dark past the sea at bay. Every town, every chapel, every fishing boat. It's the one night the wall is thickest. If he went up the coast on the morning coach, he'd be ringing at Greyhythe that night and back the week after." She turned her pen over. "Call it a shelter. For both of you."
 
-"Politics," Isolde said. "Go public at assembly as his shield—or vanish into festival bells and let him chase you while I draft quieter knives."
+"It's a punishment," Cassian said quietly.
 
-Cassian's thigh brushed hers as the prefects murmured. "Public means I watch you spend your wet courage for me, then collect afterward off-record. The festival means I chase the war, then chase you through the copper dark until I find your mouth. Either way, thank you. Either way, you're not her key."
+"It's both. Most things are." Isolde looked at [player_name]. "Unless you've a better idea, Candidate. You came up here to tell me not to. Tell me what to do instead."
 
-[player_name] pressed closer until the charm trapped between them burned. "If I go public, I want you hard in the wings. If I take the festival path, I want you to find me under the bells and finish what every corridor started."
+[player_name] stood on the rug with Cassian at her back and the lamp between her and Isolde.
 
-He tipped his forehead to hers. Blade oil. Restraint held by duty and gratitude. Salt wind licked her throat. Go public, or be chased to the festival of bells.`,
+She had one idea, and it frightened her. It was to stand up in front of the masters herself, before Isolde could hand them anything, and say it out loud. That she had gone looking for him, every time. That the corridors and the stairwells had been her doing. That if anyone had lost their distance, it was her, and he had been the one keeping it. It would give them a candidate to blame instead of a battlemage, and she didn't know what they'd do with one.
+
+Against that, the coach. She could see it already: the gray morning, the yard, his bag on the roof, his face in the window. A week of nights on the cliff without him. And then the festival, every bell from here to Greyhythe ringing in the dark. Forty miles of coast road lay between, and a person could ride that in a day if she wanted to badly enough.
+
+"He's done nothing," she said. "You know he's done nothing."
+
+"I know," Isolde said. "That's never once mattered to a room of masters." She looked down at her hands. "When Vesper Thorne was alive, I was his friend. When he turned, I was the one they blamed for not seeing it. I kept my chair by giving them someone else. I've regretted it for twelve years." She raised her eyes. "I'm trying not to make you do the same."
+
+Isolde waited. Behind [player_name], she heard Cassian breathe, slow and even, and not say a word to stop her. She wanted him to. She wanted him not to.`,
+  textHot: `Isolde's lamp was still lit when they reached the top of the east tower, and the door was open a hand's width, as if she'd been expecting someone.
+
+[player_name] went in first. She didn't wait to be asked. She walked across the rug and stopped in front of the desk. Cassian came in behind her, and she moved half a step sideways so that she stood between them. She could feel him at her back, close, the heat of him reaching her through her coat, and it made her braver than she was.
+
+Isolde looked up from her ledger. She took in the way they stood. The fire had burned down to embers. On the desk beside the ledger lay a single sheet with Cassian's name at the top and three lines of writing under it. The ink on the last line was still wet. [player_name] couldn't read it upside down. She didn't need to.
+
+"Candidate," she said. "Rook. It's late."
+
+"I know what you're going to do," [player_name] said. "I've come to tell you not to."
+
+Isolde laid down her pen.
+
+"Do you," she said. "Tell me what I'm going to do."
+
+"You're going to take the cliff watch from him. You're going to put it in a report to the masters with words like *judgment* and *closeness* and *concern*. They'll nod, and he'll be off the cliff by the end of the week." Her voice was steadier than she felt. "And the next time the ward breaks, there'll be nobody on it who's heard that voice and said no to it."
+
+"That's quite a speech."
+
+"It's true."
+
+"Many speeches are." Isolde sat back. She looked past [player_name] at Cassian. "Do you need her to talk for you now, Rook?"
+
+"No," Cassian said. "She wants to."
+
+"Wants." Isolde's mouth moved. It wasn't a smile. "Sit down, both of you."
+
+They both stayed on their feet. Isolde let that go.
+
+"I'll tell you what's true," she said. "I have forty masters, and thirty of them would like this school to be quieter than it is. They'd like the cliff watch run by somebody steady. They'd like the candidate whose song cracked the outer ward to be sealed, or sent home, or put somewhere she can't make anything worse. And the Battlemage has been seen with that candidate in every corridor and map-room, at every hour. They'd like him reminded that he is her handler and nothing else." She folded her hands. "I can't give them all of that. I'm trying to give them as little as I can. If I give them Rook, they'll leave you alone for a while. That's the trade. That's politics."
+
+[player_name] felt it land, cold, under her ribs. Behind her, Cassian shifted, and his chest brushed her shoulder blade for an instant. Her skin lit there and stayed lit.
+
+"So you'd give them him," she said, "to keep me."
+
+"I'd give them his watch. Not him. He'd keep his badge." Isolde looked at Cassian. "There's a post up the coast at Greyhythe that's wanted a battlemage for a year. I could send you there for the festival week. Far from the school, far from her, far from the masters' eyes. When you came back, they'd have found something else to worry about."
+
+Cassian said nothing.
+
+"The festival of bells is in six days," Isolde said, to [player_name], as if she might not know. "One night a year, every bell on the coast is rung from dusk to dawn to keep the dark past the sea at bay. Every town, every chapel, every fishing boat. It's the one night the wall is thickest. If he went up the coast on the morning coach, he'd be ringing at Greyhythe that night and back the week after." She turned her pen over. "Call it a shelter. For both of you."
+
+"It's a punishment," Cassian said quietly.
+
+"It's both. Most things are." Isolde looked at [player_name]. "Unless you've a better idea, Candidate. You came up here to tell me not to. Tell me what to do instead."
+
+[player_name] stood on the rug with Cassian at her back and the lamp between her and Isolde. Without turning, she said, very low, "Can I lean on you?"
+
+"Yes," he murmured.
+
+She let her weight go back an inch, against his chest. He took it. His breath stirred her hair, and his heart thudded against her spine, slow and hard, and her whole body steadied on it.
+
+She had one idea, and it frightened her. It was to stand up in front of the masters herself, before Isolde could hand them anything, and say it out loud. That she had gone looking for him, every time. That the corridors and the stairwells had been her doing. That if anyone had lost their distance, it was her, and he had been the one keeping it. It would give them a candidate to blame instead of a battlemage, and she didn't know what they'd do with one.
+
+Against that, the coach. She could see it already: the gray morning, the yard, his bag on the roof, his face in the window. A week of nights on the cliff without him. And then the festival, every bell from here to Greyhythe ringing in the dark. Forty miles of coast road lay between, and a person could ride that in a day if she wanted to badly enough.
+
+"He's done nothing," she said. "You know he's done nothing."
+
+"I know," Isolde said. "That's never once mattered to a room of masters." She looked down at her hands. "When Vesper Thorne was alive, I was his friend. When he turned, I was the one they blamed for not seeing it. I kept my chair by giving them someone else. I've regretted it for twelve years." She raised her eyes. "I'm trying not to make you do the same."
+
+Isolde waited. Behind [player_name], she heard Cassian breathe, slow and even, and not say a word to stop her, his warmth solid at her back. She wanted him to. She wanted him not to.`,
   choices: [
-    { id: "scene7o", text: "Politics: she goes public to protect Cassian", textHot: "Politics: go public — spend your wet courage as his shield" },
-    { id: "scene7p", text: "Chase: reunion at the cliff festival of bells", textHot: "Chase: let him find you at the festival of bells — in the copper dark" }
+    { id: "scene7o", text: "Take the blame before the masters yourself", textHot: "Stand before the masters and take the blame for him" },
+    { id: "scene7p", text: "Let him go up the coast, and find him at the festival", textHot: "Let him go, and find him again under the festival bells" }
   ]
 };

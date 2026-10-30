@@ -2,62 +2,156 @@ export default {
   id: "scene5l",
   layer: 5,
   title: "The Obstruction Fight",
-  text: `The obstruction fight found them in the lower ready-room, where chalk circles remembered older verdicts and rain tracked in from the cliff stairs.
+  text: `The ready-room at first bell smelled of cold tea and wet wool. The night's Wardens had gone to bed. The day's hadn't come in yet. There was only Cassian, standing at the window with his back to the door, and the long scarred table between them.
 
-Cassian Rook closed the door with a care that was louder than slamming. His scarred mouth was set, soft and absolute. "You tipped Maris Quill that I was raiding the lower wards," he said to [player_name]. "Say it. Don't decorate it with mercy until the noun is honest."
+[player_name] came in with her chin up, as she'd promised herself she would, and shut the door.
 
-[player_name]'s cracked charm ticked. "I tipped her. I didn't want your gloves to be the first thing she felt after hearing Thorne in the Unmade whisper."
+"Sit," he said without turning.
 
-"My gloves were going to collect evidence, not give a beating." His charm flashed, velvet over blade. "You decided I was the danger. Fine. I've been the danger before. Border village. Push. Inquiry buried. Almost followed him."
+She stayed standing.
 
-He didn't say more about the past. "What you don't get to do is obstruct a handler mid-war and call it love of a friend. Not without looking at what it costs inland farms when wards thin because we were busy protecting feelings."
+He turned then. He hadn't slept. The scar by his mouth was white, and his charm lay silent against his chest. He looked at her for a long time, and she made herself look back.
 
-[player_name] felt pride and fear in equal measure.
+"I'll tell you what I think happened," he said. "Then you can tell me I'm wrong. Yesterday morning I told you the hour of the sweep. By noon, the one candidate I needed to speak to had a fever nobody else could find. The night nurse is sixty and kind and has never told a lie in her life. She told one for someone." He put both hands flat on the table. "Am I wrong?"
 
-"I won't apologize for keeping her out of Isolde's ledger for one night," she said. "I will apologize for not telling you first."
+"You're not wrong."
 
-Cassian's laugh was quiet and wrecked. "That's the part that cuts. Not the tip—the secrecy. I can teach you power without repeating my push. I cannot teach you if you treat me like the Dark Sovereign's understudy every time you're scared."
+"Say it, then."
 
-He stepped close enough that the salt wind on his coat became her weather. Anger as intimacy. Fracture as heat that neither of them would name. Outside, the copper bells rang wrong. Inside, maps of the thinning song waited like accusations.
+"I warned her." Her voice came out steady, which surprised her. "I went down to the lower wards and told Maris you'd come at dark. She's my friend. I wasn't going to let four Wardens drag her out of bed in her nightdress and stand her in a corridor."
 
-"We drop the handler fiction," Cassian said, "and break open. Full honesty. Raid planning for whatever tower Maris has been circling. No more sideways tips." His eyes flicked to the door. "Or we freeze this fight into logistics. Plan the bell-tower lead cold. War only, want later."
+"So you obstructed a ward inquiry."
 
-[player_name] held the chalk edge with her fingertips until it powdered.
+"I protected a frightened woman."
 
-The ready-room smelled of old sparring: ozone, chalk, the ghost of blue bruises. [player_name] remembered rain on the cliff stairs and the almost-kisses, and how every almost became a weapon when trust cracked.
+"From me." His voice rose for the first time. "From the one man in this school who was trying to find out what's been talking to her through the wall. Do you understand what you did? Whatever's in that grate has been working on her for weeks. I had one night to catch it at it. You gave it another week. Maybe more. Maybe all the time it needs."
 
-Cassian's sealed drawer lived upstairs like a third person in the argument. Opening it would dump too much too soon. Leaving it shut meant [player_name] had to love a silhouette.
+"You don't know that."
 
-She didn't step back when he stepped in. Distance would have been another tip, another sideways move. She let scorched leather fill her lungs and gave him the noun he'd demanded, until it became a bridge instead of a weapon.
+"No. Because I didn't get to ask her." He straightened. "Obstruction of an inquiry is a sending-off offense, candidate. Isolde would have you packed and on the coast road by noon. I should walk you up to her office myself."
 
-"I tipped her because I still don't know if Thorne is hunting her or recruiting her," she said. "Living-key rumors make everyone look like fuel. I won't feed Isolde first. I should have fed you the plan before I fed Maris the hour."
+The word *candidate* landed like a slap. He'd stopped using it with her days ago.
 
-Cassian closed his eyes once. When he opened them, something like a truce had started. "Then we stop performing handler and candidate as if it isn't already personal. Breaking open means shared maps, shared risks, no more secret warnings. Raid planning cold is the coward's door. Sometimes cowards keep people alive."
+"Then do it," she said.
 
-[player_name] powdered chalk under her fingers. The bells rang wrong above. Fog pressed the door, and the inland farms kept failing while they chose.`,
-  textHot: `The obstruction fight found them in chalk and rain-track. Cassian closed the door with a care that went straight to [player_name]'s cunt, like a threat she wanted.
+They stared at each other across the table. The kettle on the stove ticked as it cooled.
 
-"You tipped Maris," he said. Scarred mouth, soft and absolute. Scorched leather. Blade oil. "Say it."
+He didn't move toward the door.
 
-"I tipped her." The charm burned between her breasts. Her nipples peaked. Her thighs were already slick from being caught. "I didn't want your gloves to be her first terror after Thorne in the whisper."
+"I'm not going to," he said finally, quieter. "And you know that, which is half of why you did it. You knew I'd cover for you." He sat down heavily. "Gods. I'm so angry I can't see straight."
 
-"Evidence, not a beating." His charm flashed. A hint of the sealed past: border push, buried inquiry, almost following Thorne. "Don't obstruct me mid-war and call it friendship without counting the inland dead."
+Her chin was still up. It was starting to hurt.
 
-Anger as intimacy. [player_name]'s clit throbbed. She wanted the fight to become hands on stone, her mouth on his scar, apology fucked into chalk. Want held her empty and electric.
+"Then let me give you something," she said. "Something you'd have got from her last night, if I hadn't warned her."
 
-"I won't apologize for sparing her Isolde's ledger one night. I will apologize for not telling you first."
+He looked up.
 
-His laugh was quiet and wrecked. "Secrecy cuts. I can't teach you if you treat me like his understudy every time you're scared." He was close enough that his coat was her weather. Heat came off his chest.
+"When I told her," [player_name] said, "she didn't ask why you were coming. She said, 'Then it was right.' I asked what was right. She said the voice in the grate had told her you'd come, and that if anyone came for her, she should go to the drowned tower and wait."
 
-"Drop the handler fiction and break open," he said. "Or freeze it into bell-tower raid planning. War only, want later."
+Cassian looked up sharply.
 
-The confrontation voice was a kink she hadn't budgeted for. His sleep-carved eyes named her tip like dirty talk dressed as procedure. She imagined kneeling and confessing, his glove in her hair, while the bells scored how wrong the timing was. She didn't kneel.
+"The drowned tower," he repeated.
 
-She wanted chalk on her bare back. His apology and hers, traded with teeth. Trust rebuilt through friction Isolde would never file. Her nipples stayed tight. Her cunt ached.
+"She said it like I'd know what it was. I didn't. I thought it was a dream."
 
-"Break open, or raid cold," he offered, close enough that breath was almost a kiss. Scrape-raw honesty, or the logistics sheath. She powdered chalk under her fingers and stayed wet.`,
+"It's not a dream." He stood again and crossed to the big chart of the coast on the wall. He put his finger on a speck out past the fog line. "Old bell-tower. It stood on a spit of land a hundred and fifty years ago. The sea took the spit. The tower's still there, flooded to the third floor, standing in the water. At low tide you can row out to it. Nobody does. The fishermen say it rings by itself on still nights."
+
+[player_name] looked at the speck under his finger.
+
+"That's where it wants her," she said.
+
+"That's where it wants someone." He took his hand off the chart. His anger hadn't gone anywhere. She could see it in his shoulders. But the part of him that wanted to know had come up next to it. "If she goes, she'll go at low tide. The next night low tide is in four days. We could have Wardens on the water by then. A boat, a crew, a plan for getting into a flooded tower in the dark." He laughed once without humor. "I'd want the lower map-room for that. The old tide tables are down there."
+
+"Then let's go down," she said.
+
+"Oh, I'm going down." He turned and looked at her, and the anger was back in front. "But I'm not done with you. Not by a long way. You lied to my face on that stair last night and I let you. I'm not letting it go because you brought me a good tip in the morning."
+
+"Then have it out with me."
+
+"Not here." He jerked his chin at the door, where the day's Wardens would come through any minute. "Not in front of my people."
+
+The kettle had stopped ticking. Out in the corridor, boots were coming.
+
+[player_name] wanted both. The map-room, the tide tables, four days and a flooded tower, Maris's life on the clock. And this fight, still open between them, that would rot if they left it.
+
+Cassian lifted his coat from the chair and waited at the door for her.`,
+  textHot: `The ready-room at first bell smelled of cold tea and wet wool. The night's Wardens had gone to bed. The day's hadn't come in yet. There was only Cassian, standing at the window with his back to the door, and the long scarred table between them.
+
+[player_name] came in with her chin up, as she'd promised herself she would, and shut the door.
+
+"Sit," he said without turning.
+
+She stayed standing.
+
+He turned then. He hadn't slept. The scar by his mouth was white, and his charm lay silent against his chest. He looked at her for a long time, and she made herself look back. Her heart was going hard, and her skin had gone hot under her collar.
+
+"I'll tell you what I think happened," he said. "Then you can tell me I'm wrong. Yesterday morning I told you the hour of the sweep. By noon, the one candidate I needed to speak to had a fever nobody else could find. The night nurse is sixty and kind and has never told a lie in her life. She told one for someone." He put both hands flat on the table. "Am I wrong?"
+
+"You're not wrong."
+
+"Say it, then."
+
+"I warned her." Her voice came out steady, which surprised her. "I went down to the lower wards and told Maris you'd come at dark. She's my friend. I wasn't going to let four Wardens drag her out of bed in her nightdress and stand her in a corridor."
+
+"So you obstructed a ward inquiry."
+
+"I protected a frightened woman."
+
+"From me." His voice rose for the first time. "From the one man in this school who was trying to find out what's been talking to her through the wall. Do you understand what you did? Whatever's in that grate has been working on her for weeks. I had one night to catch it at it. You gave it another week. Maybe more. Maybe all the time it needs."
+
+"You don't know that."
+
+"No. Because I didn't get to ask her." He straightened. "Obstruction of an inquiry is a sending-off offense, candidate. Isolde would have you packed and on the coast road by noon. I should walk you up to her office myself."
+
+The word *candidate* landed like a slap. He'd stopped using it with her days ago. Heat flooded her face, and under the heat, to her disgust, something that wasn't only anger.
+
+"Then do it," she said.
+
+They stared at each other across the table. The kettle on the stove ticked as it cooled.
+
+He didn't move toward the door.
+
+"I'm not going to," he said finally, quieter. "And you know that, which is half of why you did it. You knew I'd cover for you." He sat down heavily. "Gods. I'm so angry I can't see straight."
+
+Her chin was still up. It was starting to hurt. Her hands were shaking, and her whole body leaned toward him across the table as if the fight were a rope pulling her in.
+
+"Then let me give you something," she said. "Something you'd have got from her last night, if I hadn't warned her."
+
+He looked up.
+
+"When I told her," [player_name] said, "she didn't ask why you were coming. She said, 'Then it was right.' I asked what was right. She said the voice in the grate had told her you'd come, and that if anyone came for her, she should go to the drowned tower and wait."
+
+Cassian looked up sharply.
+
+"The drowned tower," he repeated.
+
+"She said it like I'd know what it was. I didn't. I thought it was a dream."
+
+"It's not a dream." He stood again and crossed to the big chart of the coast on the wall. He put his finger on a speck out past the fog line. "Old bell-tower. It stood on a spit of land a hundred and fifty years ago. The sea took the spit. The tower's still there, flooded to the third floor, standing in the water. At low tide you can row out to it. Nobody does. The fishermen say it rings by itself on still nights."
+
+[player_name] looked at the speck under his finger.
+
+"That's where it wants her," she said.
+
+"That's where it wants someone." He took his hand off the chart. His anger hadn't gone anywhere. She could see it in his shoulders. But the part of him that wanted to know had come up next to it. "If she goes, she'll go at low tide. The next night low tide is in four days. We could have Wardens on the water by then. A boat, a crew, a plan for getting into a flooded tower in the dark." He laughed once without humor. "I'd want the lower map-room for that. The old tide tables are down there."
+
+"Then let's go down," she said.
+
+"Oh, I'm going down." He turned and looked at her, and the anger was back in front. "But I'm not done with you. Not by a long way. You lied to my face on that stair last night and I let you. I'm not letting it go because you brought me a good tip in the morning."
+
+"Then have it out with me." She heard how it sounded, low and rough, and felt her pulse in her lips.
+
+"Not here." He jerked his chin at the door, where the day's Wardens would come through any minute. "Not in front of my people." His eyes went to her mouth and away, fast, and her stomach turned over.
+
+The kettle had stopped ticking. Out in the corridor, boots were coming.
+
+[player_name] wanted both. The map-room, the tide tables, four days and a flooded tower, Maris's life on the clock. And this fight, still open between them, that would rot if they left it.
+
+Her body wanted the second one so badly it ached.
+
+Cassian lifted his coat from the chair and waited at the door for her.`,
   choices: [
-    { id: "scene6l", text: "Obstruction fight: break up / break open", textHot: "Break open \u2014 fight until the want and the truth share a mouth" },
-    { id: "scene6m", text: "Bell-tower raid planning", textHot: "Raid planning \u2014 war maps while your body still argues with him" }
+    { id: "scene6l", text: "Have it out with him tonight in his quarters", textHot: "Go to his quarters tonight and finish the fight" },
+    { id: "scene6m", text: "Go down to the lower map-room and plan the boat", textHot: "Go down to the map-room with him and plan the boat" }
   ]
 };

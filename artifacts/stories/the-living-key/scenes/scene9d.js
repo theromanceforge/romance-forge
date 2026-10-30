@@ -2,44 +2,146 @@ export default {
   id: "scene9d",
   layer: 9,
   title: "Sealed Pages",
-  text: `Isolde Vane's ashwood office smelled of wax, salt wind at the embrasure, and the particular ozone of bargains that preferred corridors to the Assembly Hall. [player_name] sat across from two ledgers. One held the living-key pages Isolde was willing to bring into daylight. The other held the pages she wanted resealed.
+  text: `The sealing was done at midnight, in the strongroom, by candle, the way it had always been done.
 
-Cassian Rook stood rather than sat. His exhaustion flickered into contempt for quiet arithmetic that still might save lives inland.
+There were four of them in the low stone room. Isolde, in her gray, with the school's great seal on its chain round her wrist. The Bursar, with the wax. Bram, holding the candle, because somebody had to and he'd asked. And [player_name], because the papers were about her, and she had said she wouldn't put her name to any of it unless she watched it done.
 
-"A quiet deal," Isolde said, copper-smooth. "Seal parts of the living-key file. Keep Calderyn from panic theater. Keep Bram's shelves half-supervised. Keep Maris Quill usefully afraid, rather than loudly broken. Keep Thorne's unfinished myth from renting every corridor. In exchange: protection for the candidate, Rook's inquiry softened, and the wards held thin, but held."
+The papers lay on the oak table in a neat stack. She knew what was in them. She'd read every page, the night before, sitting up in Isolde's office with a pot of tea going cold beside her. Things about her line. Things about the school. Things that, if they ever went out of this room, would bring the coast council down on Ashmere like a winter sea.
 
-[player_name]'s cracked charm ticked. Soft wasn't the offer. Quiet was.
+"Once this is shut," Isolde said, "it stays shut for a hundred years. Not even I can open it without the Bursar and two masters. That's the rule."
 
-Cassian's glove flexed once. "Either way the living key stays contested, and Thorne stays unfinished. Neither lets Isolde pretend resealing is kindness without an invoice."
+"I know the rule."
 
-Bram waited outside with hymn fragments he wouldn't be allowed to finish translating if the deal closed. Somewhere, prefects were washing the courier ash into softer stories.
+"I want it said out loud." Isolde looked at her. "You can still walk away from the deal. Up to the moment the wax goes on."
 
-[player_name] set her palm on the pages Isolde wanted sealed. Her charm pulsed for certain singers and stayed cool through the omissions. She wouldn't invent confirmation to make quiet easier.
+[player_name] looked at the stack. She thought about the alternative. Every harbor on the coast would know by the end of the week. Half the masters would be gone, and the school would be in pieces on the spring tide when it most needed to be whole.
 
-"Eyes open," she said. "Rebury the pages, and let the wards hold thin. Or seal what I must, and love him with one page still healing."
+"Seal it," she said.
 
-Isolde filed the sentence like interest. "Choose. Quiet holds thin. Both are irreversible from this blotter."
+The Bursar melted the wax. It dripped red onto the ribbon, and Isolde pressed the great seal into it, and held it there for a slow count of ten, and lifted it away. The wax showed a tower and a key. It was done.
 
-Cassian's almost-smile was a blade in velvet. "I walk either. I won't walk a third way, where quiet finishes you into harvest while you're still a person."
+Bram set the candle down and began lifting the box onto its shelf. And stopped.
 
-Salt. Ozone. Want under duty. She gathered breath, stance, charm.`,
-  textHot: `Quiet deals should have iced her want. Instead [player_name] sat wet across Isolde's blotter, while Cassian Rook's heat filled the embrasure side of the room like a second, filthy climate. Wax. Scorched leather. His cock hard when she stood to look at the sealed pages. Honest, banked. Her nipples tight under Collegium wool.
+"There's something under it," he said.
 
-"Seal parts," Isolde said, and the words stroked [player_name]'s sternum until the living-key architecture ached low. Cassian's bare hand found the small of her back. Checking for an injury politics had invented. Then for the want he refused to apologize for.
+It had been lying flat on the oak, under the stack, where nobody had noticed it. A single leaf of old vellum, yellow-brown, folded once. Bram unfolded it under the candle, very carefully, and [player_name] leaned in to see.
 
-When Isolde stepped out for prefect papers, he backed her to the embrasure. He shoved two fingers into a shameful heat quiet arithmetic had no right to cause. Curl. Thumb on her clit. Forehead to hers. Then he eased out shining, and wiped the evidence on her inner wrist like a vow.
+It was music, written in the old way: words with small marks above them to show the rise and fall. She knew the words. Everybody at Ashmere knew the words. It was the founders' song.
 
-"Choose," he said. "Rebury the pages. Or love me with one still healing."`,
+But there were more of them than there should have been.
+
+Everybody knew the founders' song had nine lines. This had nine, and then, under them, another nine in a different hand, smaller and older. They were set against the first like the second strand of a rope.
+
+*For the voice that follows,* it said at the top of the second column. *Sung under. Bearing half.*
+
+Nobody spoke.
+
+[player_name] read the second column under her breath, not singing, only shaping the words. They fitted. They fitted under the first nine the way a hand fits under a load, taking the weight at the low places, letting the high places ring. She could hear, in her head, how it would sound with two voices. With ten. It was so plain, once it was in front of her, that she wanted to laugh, and couldn't.
+
+"Where did this come from?" Isolde said at last. Her voice was very quiet.
+
+Bram turned it over. On the back, in faded brown ink, somebody had written: *From the founders' case. Removed by order. Not to be sung.* And a date. And a name, the name of a Headmistress who had been dead for ninety years.
+
+"Somebody took it out," [player_name] said. "Somebody took the second voice out of the song." She heard herself, flat and steady, as if from far off. "And every key since has sung alone."
+
+Isolde reached out and touched the edge of the vellum with one finger.
+
+"It's under the seal now," the Bursar said. He was pale. "Technically. It was in the stack. It's part of what's sealed."
+
+"It wasn't in the stack," Bram said. "It was under it."
+
+"It's under the seal." The Bursar's voice rose. "Start pulling things out of sealed boxes on the night of the sealing, and there's no point having seals at all. That's how this school has held together for a hundred years."
+
+[player_name] stood looking at the leaf in the candlelight.
+
+She thought of Cassian. Of the night before, on the stair outside her room, when he'd asked her quietly whether there was a page in all of it about him. She'd said yes, one, from Vesper Thorne's inquiry. It was the Warden's account of the lantern-bearer running down the north tower stair on Thorne's night. He had asked her to let that one be sealed. *I'm not ready for anybody to read it,* he'd said. *I'm getting there. Not yet.* And she'd said yes, and it was in the box now, under the red wax, safe.
+
+Some pages should sleep. She believed that. She'd just watched it done.
+
+But this one.
+
+"The wards are thin," Isolde said slowly. "Everyone knows it. Bells cracking up the coast, the door humming, the tide coming. A school that starts digging up its own seals now, in public, might not hold together long enough to sing anything at all."
+
+"And a key who sings alone loses everything," [player_name] said.
+
+"Yes."
+
+The candle burned. Bram held the vellum open in both hands, waiting.
+
+Down in the rock under the strongroom floor, faint and deep, she could hear the sea working at the foot of the cliff, coming in. She wanted that leaf out of the box, and she wanted Cassian's page left sleeping.`,
+  textHot: `The sealing was done at midnight, in the strongroom, by candle, the way it had always been done.
+
+There were four of them in the low stone room. Isolde, in her gray, with the school's great seal on its chain round her wrist. The Bursar, with the wax. Bram, holding the candle, because somebody had to and he'd asked. And [player_name], because the papers were about her, and she had said she wouldn't put her name to any of it unless she watched it done.
+
+The papers lay on the oak table in a neat stack. She knew what was in them. Looking at them now made her skin prickle all over, as if somebody were watching her undressed. She'd read every page, the night before, sitting up in Isolde's office with a pot of tea going cold beside her. Things about her line. Things about the school. Things that, if they ever went out of this room, would bring the coast council down on Ashmere like a winter sea.
+
+"Once this is shut," Isolde said, "it stays shut for a hundred years. Not even I can open it without the Bursar and two masters. That's the rule."
+
+"I know the rule."
+
+"I want it said out loud." Isolde looked at her. "You can still walk away from the deal. Up to the moment the wax goes on."
+
+[player_name] looked at the stack. She thought about the alternative. Every harbor on the coast would know by the end of the week. Half the masters would be gone, and the school would be in pieces on the spring tide when it most needed to be whole.
+
+"Seal it," she said.
+
+The Bursar melted the wax. It dripped red onto the ribbon. Her chest tightened. Isolde pressed the great seal into it, and held it there for a slow count of ten, and lifted it away. The wax showed a tower and a key. It was done.
+
+Bram set the candle down and began lifting the box onto its shelf. And stopped.
+
+"There's something under it," he said.
+
+It had been lying flat on the oak, under the stack, where nobody had noticed it. A single leaf of old vellum, yellow-brown, folded once. Bram unfolded it under the candle, very carefully, and [player_name] leaned in to see.
+
+It was music, written in the old way: words with small marks above them to show the rise and fall. She knew the words. Everybody at Ashmere knew the words. It was the founders' song.
+
+But there were more of them than there should have been.
+
+Everybody knew the founders' song had nine lines. This had nine, and then, under them, another nine in a different hand, smaller and older. They were set against the first like the second strand of a rope.
+
+*For the voice that follows,* it said at the top of the second column. *Sung under. Bearing half.*
+
+Nobody spoke. [player_name]'s heart was going so hard she could feel it in her fingertips.
+
+[player_name] read the second column under her breath, not singing, only shaping the words. They fitted. They fitted under the first nine the way a hand fits under a load, taking the weight at the low places, letting the high places ring. She could hear, in her head, how it would sound with two voices. With ten. It was so plain, once it was in front of her, that she wanted to laugh, and couldn't.
+
+"Where did this come from?" Isolde said at last. Her voice was very quiet.
+
+Bram turned it over. On the back, in faded brown ink, somebody had written: *From the founders' case. Removed by order. Not to be sung.* And a date. And a name, the name of a Headmistress who had been dead for ninety years.
+
+"Somebody took it out," [player_name] said. "Somebody took the second voice out of the song." She heard herself, flat and steady, as if from far off. "And every key since has sung alone."
+
+Isolde reached out and touched the edge of the vellum with one finger.
+
+"It's under the seal now," the Bursar said. He was pale. "Technically. It was in the stack. It's part of what's sealed."
+
+"It wasn't in the stack," Bram said. "It was under it."
+
+"It's under the seal." The Bursar's voice rose. "Start pulling things out of sealed boxes on the night of the sealing, and there's no point having seals at all. That's how this school has held together for a hundred years."
+
+[player_name] stood looking at the leaf in the candlelight.
+
+She thought of Cassian. Of the night before, on the stair outside her room, when he'd asked her quietly whether there was a page in all of it about him. She'd said yes, one, from Vesper Thorne's inquiry. It was the Warden's account of the lantern-bearer running down the north tower stair on Thorne's night. He had asked her to let that one be sealed. *I'm not ready for anybody to read it,* he'd said. *I'm getting there. Not yet.* And she'd said yes, and it was in the box now, under the red wax, safe.
+
+She remembered the stair, his shoulder against hers, his voice low.
+
+"Can I sit with you?" he'd asked her.
+
+"Yes," she'd said, and he had, close and warm in the dark, until her shivering stopped. Some pages should sleep. She believed that. She'd just watched it done.
+
+But this one.
+
+"The wards are thin," Isolde said slowly. "Everyone knows it. Bells cracking up the coast, the door humming, the tide coming. A school that starts digging up its own seals now, in public, might not hold together long enough to sing anything at all."
+
+"And a key who sings alone loses everything," [player_name] said.
+
+"Yes."
+
+The candle burned. Bram held the vellum open in both hands, waiting.
+
+Down in the rock under the strongroom floor, faint and deep, she could hear the sea working at the foot of the cliff, coming in. She wanted that leaf out of the box, and she wanted Cassian's page left sleeping.`,
   choices: [
-      {
-          "id": "scene10i",
-          "text": "Rebury the pages — let the wards hold thin",
-          "textHot": "Rebury them with him — ache through the cost"
-      },
-      {
-          "id": "scene10b",
-          "text": "Love him with one sealed page still healing",
-          "textHot": "Love him through sealed pages — let the ink cool"
-      }
+    { id: "scene10i", text: "Seal the leaf with the rest and let the wards hold thin", textHot: "Seal the leaf, your heart pounding in your fingertips" },
+    { id: "scene10b", text: "Keep only his page sealed, and stay close while it heals", textHot: "Keep his page sealed and stay close and warm beside him" }
   ]
 };

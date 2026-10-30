@@ -2,118 +2,142 @@ export default {
   id: "scene6a",
   layer: 6,
   title: "The Drawer Opened",
-  text: `Dusk found Isolde Vane's office already lit for confession. Black ashwood drank the lamp-glow. Salt wind fretted the leaded windows. Ozone from the day's failed practice braids clung to the curtains.
+  text: `At the dusk bell, Isolde Vane's office was full of red light.
 
-On the desk lay the brass key, the untitled ledger, and the strip of ward-tape, still faintly warm. Beside them sat two new things: shallow bowls of copper ink. One for Isolde's pulse-consent. One for a Warden-candidate's blood-song.
+It came slanting through the west window across the desk and the ledgers and the rug. It made the brass key in [player_name]'s hand look as if it had just come out of a forge. Isolde stood by the window with her back to the room. She didn't turn when they came in.
 
-Cassian Rook stood at [player_name]'s left shoulder again. Scorched leather and practice-blade oil. The man who had put his body between silver thread and her sternum. The man who had asked at her jaw in a corridor, then withdrawn. That unfinished ask still lived under her skin like a second charm.
+"Rook stands where he can see your hands," she said. "I don't think you'll steal. But the account says a witness is present, and I'd like the account to be true." She took her gloves off the sill. "I'll be in the lecture hall below until the second dusk bell. I'm not going to watch you read it. Some things a person ought to read without the Headmistress breathing on her."
 
-"Full cooperation," Isolde said, copper-voiced, as if the phrase were weather and not a collar. "You open it with me. Handler Rook may remain as witness. You won't withhold what the pages ask your charm to confirm. Access remains. Maps remain. Bram's supervised shelves remain. Refuse mid-reading, and I revoke what dusk purchased."
+She went out. The door closed behind her with a soft, heavy sound.
 
-[player_name]'s cracked ward-charm ticked against her throat. Living key. Still incomplete. Still not her name in any lineage ledger Isolde would show in daylight. Lord Vesper Thorne remained warm wine over broken glass, unfinished on every honest tongue.
+Cassian came and stood at the corner of the desk, a pace off, his arms folded. He'd slept. She could see it in his face, the gray gone from under his eyes. He nodded at the drawer.
 
-Cassian's glove flexed once. "She opens. I watch. If anything in that drawer smells like the sealed hymns, blood as wall, song as lock, we stop. Long enough for her to breathe as a person, not a tool. Call that partnership or call it mutiny. I don't care which invoice you prefer."
+"Go on."
 
-Isolde's smile was thin as old parchment. "Your mercy already carries interest, Rook." She set her palm over the first copper bowl. A thin braid of light rose: Headmistress-consent, old and practiced. "Candidate."
+The bottom drawer of Isolde's desk had no handle. It had a brass plate with a keyhole, and around the keyhole, cut into the wood, a ring of small marks like the ones on the cliff stones. When [player_name] knelt and brought the key close, the marks lit, one by one, a dull dust-colored glow. The key went in as if the lock had been waiting for it. It turned without a sound.
 
-[player_name] cut her thumb on the copper pin. Sharp, clean, no theater. She let three drops fall into the second bowl. The charm at her throat answered with a private heat.
+Inside was a single book, bound in gray leather gone soft as cloth. On the cover, stamped and nearly worn away: *Of the First Sealing.*
 
-When Isolde set both bowls against the drawer's lock-plate, the brass key turned on its own. Dual consent. Undressing by bureaucracy. The drawer slid open with a sound like a held breath finally let go.
+She lifted it out and laid it on the desk. It was lighter than she'd expected. She opened it.
 
-Inside lay thin pages bound in salt-cured hide. Hymn fragments in three hands. A diagram of a cliff-song that looked too much like Ashmere's outer ward. And a strip of older ward-tape, blackened at the edges, as if someone's pulse had burned through it.
+The hand was old, brown ink, tall letters with long tails. It took her a moment to read the first line, and then the rest came easier.
 
-No full sacrifice map. No clean naming of [player_name] as key. But enough to make Isolde's eyes go bright with hunger.
+*In the hundred and fourth year of the school, the sea went dark.*
 
-"Read," Isolde said.
+She read. Cassian didn't move.
 
-Cassian didn't touch the pages first. He watched [player_name]'s face the way he watched a ward about to fail.
+It was a plain account, written by someone who'd been there. A winter when the fog came in and didn't lift. Ships lost. A fishing village on the point gone in one night, every door open in the morning and nobody inside. Then a voice in the fog, warm and kind, that told people it knew a quiet place. The Wardens of that time went out on the cliff to answer it and came back fewer.
 
-She lifted the top sheet. The ink smelled of ozone and old, carefully dried blood-magic. The living-key language unspooled in Collegium Latin braided with older cliff-cant. Those whose blood sings the wall shut. Lineage not always blood of birth. Frequency may answer a sovereign's leftover music without belonging to him. Ambiguity, catalogued. Weaponized. Still not settled.
+Then the sealing. Thirteen Wardens stood on the cliff in a ring and let their blood run into the stone. A woman called Hesper Lane stood in the middle and sang. The writer was careful about this. Hesper Lane wasn't the strongest witch in the school. She was the one whose voice the stone answered. When she sang, the wards held and then locked, like a door, and the voice in the fog went quiet for a hundred years.
 
-Her charm warmed harder. The crack along its face glowed faint blue, the same blue as practice-yard bruises. For a heartbeat the bells far above seemed to lean closer, tasting her.
+*She was the first key*, the account said. *A living key: one whose voice the ward-stone knows as its own, so that what she sings shut stays shut, and what she sings open, opens. We did not make her. We found her. She was of a line.*
 
-"Your song recognizes the diagram," Isolde murmured, already reaching for the quill. "Record it."
+[player_name] stopped reading.
 
-"Record that it recognizes a pattern," Cassian cut in, soft and absolute. "Not that she is the pattern. Not that Thorne owns the frequency. Not that your ledger gets to finish a seal I already stopped once."
+"Keep going," Cassian said quietly.
 
-[player_name] kept reading. A second page listed candidates whose songs had run wrong. Maris's fear from the dining hall walked through the room without needing a body. Bram's half-translated hymns suddenly had a shadow. Cassian's own sealed drawer felt less like privacy, and more like a twin to this one.
+The next pages were the line. Names, one under another, down the years. Hesper Lane's daughter. Her daughter's son. A long gap, a note: *the line goes quiet; we do not find it for two generations.* Then a cousin, found late, at thirty, in a harbor town. Then more names. Beside each one, in a different hand, a date, and sometimes a word. *Sang the wall in the year of the great storm. Lost at sea. Refused the cliff; lived long.*
 
-She didn't stop. Full cooperation meant keeping her teeth out of the way of the maps. She laid each page on the ashwood in the order the drawer offered. Isolde wrote. The ledger took its first honest entries. Fracture pattern matched to hymn fragment three. Candidate present. Handler present. Unmade pressure noted as external, cause still contested.
+The last name on the page was Vesper Thorne.
 
-A third page held a partial genealogy of the Wardens whose blood had held the century-wall. The line stopped two names before the present. No [player_name]. No Thorne. A blank, where hope and fear could both sit.
+Beside it, in a fresh hand, darker ink, Isolde's: *Found at twenty. Sang the north ward in his twenty-third year. Turned.*
 
-"Enough for tonight's access," Isolde said at last. Her hand hovered over the deepest sheet, the one with the blackened tape. "Dawn reading. Dusk reading. Bram compares your charm under lock. You don't speak of these pages in corridors. You don't let Maris Quill invent theology from your face."
+[player_name]'s hands had gone cold on the leather.
 
-Cassian's murmur found [player_name]'s temple, for her alone. "You opened. Good. Now decide whether the deepest sheet stays in this room, or one living-key page walks out folded against your ribs. Isolde smelled full cooperation. She didn't buy your whole throat."
+"He was a key," she said. "Thorne. He was one of them."
 
-[player_name] looked at the blackened tape. It hummed faintly against the desk like a wrong heartbeat. She thought of Thorne's mark on the cliff. Of Cassian nearly following him once. Of civilians eaten by an early breach. She thought of wanting Cassian's mouth where Isolde's silver thread had almost claimed her. Desire under this much pressure wasn't softness. It was a choice with teeth.
+"Yes." Cassian's voice was rough. "I didn't know it was written down. I knew. I didn't know they'd kept it."
 
-Isolde closed the drawer halfway, dual-consent lock waiting to reseal. "Choose your honesty before the bowls cool, candidate. Partnership is not a mood."
+She turned the page. There was nothing after Thorne. The rest of the book was blank, page after page of soft cream paper with faint ruled lines waiting.
 
-Cassian's glove brushed her wrist. Brief, deliberate. Heat leapt. He didn't look at Isolde. "Eyes open," he said, for the stones and for her. "Whatever you keep, keep it as a person."
+No. Not quite blank. Near the back, slipped loose between two empty leaves, was a single sheet of newer paper, folded once. She unfolded it. It was in Isolde's hand too, dated this autumn, the week of her trial.
 
-[player_name] wiped her thumb on the cloth Isolde provided. The charm's heat settled into something steadier. Less panic, more recognition. Recognition wasn't surrender. She had to keep telling herself that while Isolde's quill scratched and Cassian's silence did the heavier work of protection.
+It said: *The candidate from the harbor town. Her song cracked the outer ward on her first trial. The stone answered. Mother's side unknown. Find out before the measure rings.*
 
-"Dawn and dusk," Isolde repeated, as if repetition could braid a candidate into a ledger. "You will arrive without theatrics. You will allow comparison. You will remember that Calderyn's thinning song does not care how tenderly you look at your handler."
+There was no name on it. There didn't need to be.
 
-Cassian's mouth flicked—blade in velvet. "Calderyn also doesn't care how neatly you rename a key-seal as partnership. We'll be here. She'll be alive. Those are non-negotiable metrics."
+The red light was going out of the window. The office was turning gray around them, and the brass plate on the drawer still glowed faintly, as if it knew what she was holding.
 
-[player_name] almost smiled. The blackened tape still hummed like a question with blood in it. She could ask for a rubbing. She could ask for Bram at dawn. She could ask Cassian, later, what the quieted list made him remember about the border village.
+Cassian hadn't seen it. He was standing a pace off, the way Isolde had told him to, and from there all he could see was a loose sheet in her hands.
 
-"I'll be at dawn," she said. "With eyes open. With him in the room. And I will decide, before the bowls cool, how much of what I just read walks out of here in my throat versus in your ledger."
+She could feel it all the way up her arms. A page about her, in Isolde's hand. The account would go back into the drawer with or without it. Part of her wanted to lay it flat beside the book and turn it round so he could read it too. They could read the rest of the line together, every name, until nothing in that drawer was left unseen. Part of her wanted to fold it small and put it inside her shirt. She could carry it out of this room before anyone, even him, could tell her what it meant.
 
-Isolde's gaze sharpened. "That sounds like a withheld page dressed as philosophy."
+"What is it?" Cassian asked.
 
-"It sounds like a Warden-candidate who opened your dual-consent lock and still owns her mouth," Cassian said. "Bill me for the tone. Don't bill her for surviving your office."
+The dusk bell had stopped ringing. Downstairs, Isolde's voice rose faintly through the floor, giving a lecture. [player_name] wanted to answer him, and wanted to keep the page, and couldn't do both.`,
+  textHot: `At the dusk bell, Isolde Vane's office was full of red light.
 
-Open everything and let the ledger name what it would. Or keep one page, folded and dangerous, held against her skin like a secret. She looked at Cassian once and felt trust sharpen into the only spell she still believed in: choose, and mean it.`,
-  textHot: `Dusk made Isolde Vane's office feel like a mouth that had learned bureaucracy. Black ashwood. Salt wind at the leaded glass. Ozone on the curtains like breath after a kiss denied.
+It came slanting through the west window across the desk and the ledgers and the rug. It made the brass key in [player_name]'s hand look as if it had just come out of a forge. Isolde stood by the window with her back to the room. She didn't turn when they came in.
 
-On the desk: the brass key, the ledger, the warm ward-tape, two bowls of copper ink. [player_name]'s cracked charm answered between her breasts. Her nipples tightened before Isolde finished saying "full cooperation."
+"Rook stands where he can see your hands," she said. "I don't think you'll steal. But the account says a witness is present, and I'd like the account to be true." She took her gloves off the sill. "I'll be in the lecture hall below until the second dusk bell. I'm not going to watch you read it. Some things a person ought to read without the Headmistress breathing on her."
 
-Cassian at her shoulder. Scorched leather. Blade oil. The mouth that had asked at her jaw and then left her wet and unfinished in a corridor.
+She went out. The door closed behind her with a soft, heavy sound.
 
-"You open it with me," Isolde said. The words stroked [player_name]'s sternum like a finger with no right. "Your handler may witness. Withhold mid-reading, and I revoke the maps."
+Cassian came and stood at the corner of the desk, a pace off, his arms folded. He'd slept. She could see it in his face, the gray gone from under his eyes. Her body knew him before her mind did: his warmth at the desk's edge, a low tug in her stomach. He nodded at the drawer.
 
-Cassian's voice at her ear was soft enough to feel on wet skin. "She opens. I watch. If it smells like a seal, we stop, so she can breathe as a person." His breath hit the line of her jaw. [player_name]'s cunt clenched around nothing. Isolde's gaze moved from his mouth to her throat, taking notes without ink. She missed nothing.
+"Go on."
 
-[player_name] cut her thumb and let her blood-song fall into the copper. The charm pulsed. The brass key turned. The drawer opened like undressing under a cold lamp.
+The bottom drawer of Isolde's desk had no handle. It had a brass plate with a keyhole, and around the keyhole, cut into the wood, a ring of small marks like the ones on the cliff stones. When [player_name] knelt and brought the key close, the marks lit, one by one, a dull dust-colored glow. The key went in as if the lock had been waiting for it. It turned without a sound.
 
-Pages. Hymn fragments. A cliff-song diagram too like Ashmere's outer ward. Blackened ward-tape that hummed wrong. Blood that sings walls shut. Frequency that may answer a sovereign's leftover music without belonging to him. No full sacrifice map. Not her name.
+Inside was a single book, bound in gray leather gone soft as cloth. On the cover, stamped and nearly worn away: *Of the First Sealing.*
 
-She read anyway. Cassian's heat along her back made every Latin clause feel like a hand between her thighs. The list of quieted candidates made her stomach drop and her nipples harden in the same traitor heartbeat.
+She lifted it out and laid it on the desk. It was lighter than she'd expected. She opened it.
 
-When her charm glowed bruise-blue against her skin, his glove flexed. As if he wanted to put that hand over the glow, then lower.
+The hand was old, brown ink, tall letters with long tails. It took her a moment to read the first line, and then the rest came easier.
 
-"Record recognition of a pattern," he told Isolde, rough. "Not ownership. Not a finished seal."
+*In the hundred and fourth year of the school, the sea went dark.*
 
-[player_name] wanted to drag his hand under the desk. She wanted to open the deepest sheet with his blood-song braided through hers, like fucking with ink. She laid the pages on the ashwood instead. Isolde wrote.
+She read. Cassian didn't move, and she could feel the stillness of him along her left side like a hand that wasn't quite touching her.
 
-A genealogy stopped two names short. A blank where hope and fear both sat. Cassian's murmur found her temple. "You opened. Good. Now decide whether the deepest sheet stays, or one page walks out folded where her ink can't touch it. She smelled full cooperation. She didn't buy your whole throat."
+It was a plain account, written by someone who'd been there. A winter when the fog came in and didn't lift. Ships lost. A fishing village on the point gone in one night, every door open in the morning and nobody inside. Then a voice in the fog, warm and kind, that told people it knew a quiet place. The Wardens of that time went out on the cliff to answer it and came back fewer.
 
-[player_name] was wet enough to feel it when she shifted her weight. The blackened tape hummed. Cassian's thumb found her pulse at the wrist, deliberate, and the shock went straight to her clit.
+Then the sealing. Thirteen Wardens stood on the cliff in a ring and let their blood run into the stone. A woman called Hesper Lane stood in the middle and sang. The writer was careful about this. Hesper Lane wasn't the strongest witch in the school. She was the one whose voice the stone answered. When she sang, the wards held and then locked, like a door, and the voice in the fog went quiet for a hundred years.
 
-"Eyes open," he said. "Whatever you keep, keep it as a person."
+*She was the first key*, the account said. *A living key: one whose voice the ward-stone knows as its own, so that what she sings shut stays shut, and what she sings open, opens. We did not make her. We found her. She was of a line.*
 
-"Dawn and dusk," Isolde repeated.
+[player_name] stopped reading.
 
-Cassian's mouth flicked. "She'll be alive. Non-negotiable."
+"Keep going," Cassian said quietly.
 
-[player_name] wanted him against the ashwood the second Isolde left. His glove between her legs while the drawer still breathed open. She wanted to come with living-key Latin still in her mouth, and then decide which page to steal. She didn't. She stood with her thighs pressed together.
+Her hands were trembling on the page. "Can you come closer?" she asked. "I know what she said. I don't care."
 
-"I'll be at dawn," she said, her voice rough. "Eyes open. Him in the room. And I'll decide how much of what I read walks out in my throat, and how much in your ledger."
+"Yes," he said, and came round the corner of the desk and stood just behind her chair. "Can I put my hand on your shoulder?"
 
-When Isolde turned to half-reseal the lock, Cassian shifted just enough that his thigh brushed [player_name]'s. Accidental to any ledger. Deliberate to any body left unfinished in a corridor. Heat punched low. His eyes said later. Off-record. If you still want a man instead of a key.
+"Yes."
 
-"Partnership is not a mood," Isolde said again.
+His palm settled there, warm through her sleeve, and her breath went out of her in a rush. The heat of it spread down her back and steadied her enough to turn the page.
 
-"Neither is want," [player_name] almost answered, and swallowed it. Instead: "Neither is surviving your office with my song still mine."
+The next pages were the line. Names, one under another, down the years. Hesper Lane's daughter. Her daughter's son. A long gap, a note: *the line goes quiet; we do not find it for two generations.* Then a cousin, found late, at thirty, in a harbor town. Then more names. Beside each one, in a different hand, a date, and sometimes a word. *Sang the wall in the year of the great storm. Lost at sea. Refused the cliff; lived long.*
 
-Cassian's glance was a fuck held in check. "Later," he mouthed, almost soundless. The word alone made her empty.
+The last name on the page was Vesper Thorne.
 
-Full open, and let the ledger name her pattern. Or one folded truth kept warm against her skin, where only Cassian's mouth might be allowed to read it. The war didn't pause for orgasm. That was exactly why, when it came, it would have to be chosen.`,
+Beside it, in a fresh hand, darker ink, Isolde's: *Found at twenty. Sang the north ward in his twenty-third year. Turned.*
+
+[player_name]'s hands had gone cold on the leather. Under his palm her shoulder had gone tight as wire. He felt it; his thumb moved once, slowly, and she let herself lean back into his hand.
+
+"He was a key," she said. "Thorne. He was one of them."
+
+"Yes." Cassian's voice was rough. "I didn't know it was written down. I knew. I didn't know they'd kept it."
+
+She turned the page. There was nothing after Thorne. The rest of the book was blank, page after page of soft cream paper with faint ruled lines waiting.
+
+No. Not quite blank. Near the back, slipped loose between two empty leaves, was a single sheet of newer paper, folded once. She unfolded it. It was in Isolde's hand too, dated this autumn, the week of her trial.
+
+It said: *The candidate from the harbor town. Her song cracked the outer ward on her first trial. The stone answered. Mother's side unknown. Find out before the measure rings.*
+
+There was no name on it. There didn't need to be.
+
+The red light was going out of the window. The office was turning gray around them, and the brass plate on the drawer still glowed faintly, as if it knew what she was holding.
+
+Cassian hadn't seen it. He had stepped back a pace when she reached for the loose sheet, and from there all he could see was paper in her hands. She missed his hand right away. Her shoulder was cold where it had been.
+
+She could feel it all the way up her arms, and in her heart knocking against her ribs. A page about her, in Isolde's hand. The account would go back into the drawer with or without it. Part of her wanted to lay it flat beside the book and turn it round so he could read it too. They could read the rest of the line together, every name, until nothing in that drawer was left unseen. Part of her wanted to fold it small and put it inside her shirt. She could carry it out of this room before anyone, even him, could tell her what it meant.
+
+"What is it?" Cassian asked.
+
+The dusk bell had stopped ringing. Downstairs, Isolde's voice rose faintly through the floor, giving a lecture. [player_name] wanted to answer him, and wanted to keep the page, and couldn't do both.`,
   choices: [
-    { id: "scene7a", text: "Sealed drawer: the ledger names the living-key lineage, but not her", textHot: "Sealed drawer: let the ledger name the lineage while his hand stays on your pulse" },
-    { id: "scene7b", text: "Withheld page: Cassian finds it anyway", textHot: "Withheld page: Cassian finds it anyway — and makes you confess with your mouth full of want" }
+    { id: "scene7a", text: "Lay the page on the desk and read the whole line with Cassian", textHot: "Lay the page down and read the line with Cassian close behind you" },
+    { id: "scene7b", text: "Fold the page into your shirt and keep it", textHot: "Fold the page against your skin and keep it" }
   ]
 };

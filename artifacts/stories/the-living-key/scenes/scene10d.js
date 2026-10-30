@@ -1,54 +1,102 @@
 export default {
   id: "scene10d",
   layer: 10,
-  title: "Stay Cold",
-  text: `[player_name] stayed in Calderyn, and didn't stay with Cassian Rook.
+  title: "The Village Bell",
+  text: `Cassian rode out of the south gate the morning after the boat got away, and [player_name] stayed.
 
-It felt like walking the cliff stairs in Veil Sea fog without opening a ward-charm: present, untied. She took rooms in a market town under aurora-glass, two days' ride from Ashmere. Close enough to hear the copper-bell rumors when traders lied. Far enough that scorched leather and blade oil no longer scored her mornings. The Collegium kept its rain. Isolde Vane kept her invoices, without a living key to collect. Maris Quill kept surviving. Bram Kestrel kept his shelves. Lord Vesper Thorne kept being temptation-shaped weather on distant stone.
+She watched him go from the gatehouse wall. He was one rider on a gray Warden's horse, a pack behind the saddle, his torn hand bandaged on the rein. He looked back once at the bend in the road. She lifted her hand. Then the gorse closed over him, and the road was empty. She went down off the wall and across the yard to the hall, where they were serving porridge, and ate some, because Morrow had told her to.
 
-Cassian kept teaching battlemages on the practice yards. When their paths crossed at a border-ward conference, his charm was banked into professional distance. He poured her nothing. He offered no kettle. His eyes held want and refusal in the same look. [player_name] matched it with an honesty that refused to soften either of them into a lie.
+The spring tide came three nights later.
 
-"You stayed cold," he said once, in a corridor that smelled of ozone and old parchment. Not an accusation. An inventory.
+She sang it with the Wardens on the stair, the way Bram and old Orrin had worked it out in the days after the boat. The key stood at the top, with a Warden on every landing to carry a line, the founders' bell holding the tune. It was the hardest thing she'd ever done. When the dark leaned in through the arches she thought, for one black moment, that it would take everything anyway. Maybe sharing was a story they'd told themselves to feel better. And then Dunmore's rough voice came up from the landing below, and Wenna's under his, and the weight split, and split again, and she could breathe.
 
-"I stayed," she corrected. "Cold is the temperature of a choice that still loves you, and won't become your seal, your redemption, or Isolde's quieter harvest dressed as romance. The living-key fog in my song makes Ashmere look at me like a solution. Calderyn looks at me like weather. I need weather."
+The door shut.
 
-Cassian's mouth twitched. "Then take weather. I nearly followed Thorne once. I won't follow you into a life you've already named a cage, even if the cage smells like my bed." He stepped aside. Glove visible. The claim on her pulse released. "If you need a handler for a ward emergency, the Collegium still has my name. If you need a man, find one who isn't also your unfinished apocalypse."
+It cost her the top of her voice. The high clear notes she'd sung to the boats with since she could remember were gone, like a candle pinched out. What was left was lower and darker and rougher, and it was hers, and it held a tune. Morrow listened through her brass horn and said, "That's all you'll lose. I'd stake my book on it." And it was.
 
-She hated how much that kindness cut. She nodded. They passed. Aurora-glass threw broken rainbows on the corridor stone.
+The first letter from Cassian came a month later, from a harbor town two days north. It was short. He'd found the cove Fisk had put in at. He'd found a fisherman who'd sold Fisk food. He was going on north. *Don't wait,* it said at the bottom. *I mean that kindly. I don't know how long this is.*
 
-Life afterward was work. Small wards for failing farms. Weather-braids for market roofs. Nights when the Unmade pressed the honest maps and she held lines without becoming a century-wall singer. Friendship arrived in careful doses: Maris's letters, Bram's footnotes, an Isolde silence that felt like a gift. Romance didn't. Want still lived under her ribs when the salt wind smelled wrong. She didn't turn it into a summons.
+The second came at midsummer, from over the border. Shorter. *Still looking. Still owe you a cliff.*
 
-Once, from a high window, she watched Ashmere's cliff lights like a constellation she had resigned from. The copper bells would be humming their watch. Cassian's quarters would smell of blade oil. The sealed page of his past would be healing, or not, without her hands on the drawer. Staying cold meant refusing to make his wound her job, and refusing to make her song his cure.
+After that, nothing for a long while.
 
-She stayed in Calderyn without Cassian Rook. Love remained a fact that didn't get a shared address. The wards held thin and honest. [player_name] slept alone under aurora-glass with her cracked charm cool at her throat. She woke as a witch who had chosen weather over keystone, cost and all.
+She didn't wait. Not the way he meant. She got up every morning and went to the music room to work with Orrin. He was teaching her the old songs from the founders' case, the ones nobody had sung in a hundred years. She sat in council, now, in a real chair at the long table, and argued with the Bursar about money for the inland bells. She rode out with Bram in the autumn to see the bell at Starrow rehung with a new tongue. She stood in the cold little tower with the villagers while it rang for the first time in a year. She felt the sound go through her chest and out across the moor.
 
-Staying cold had seasons. Spring under aurora-glass. Summer ward-fires inland. Autumn letters from Maris that didn't mention Cassian unless they had to. Winter fog that smelled of the Veil Sea even two days from the cliff. Once she saw him across a conference hall and nodded, like weather acknowledging weather. He nodded back. Want flared and subsided, without becoming anything more.
+She learned the school. All of it. She learned the names of the kitchen staff and the copyists, and which of the Wardens had sweethearts in the town. She learned which of the old masters needed somebody to sit with them in the evenings so that they didn't drink. The cellars, the stairs, the passages behind the walls. Which masters lied and which only left things out. Which Wardens could be trusted with a lamp on the cliff at night. It was hers now. Nobody had written her into a book. She'd stayed, and worked, and learned it, the way you learn a boat.
 
-She kept a list on her wall of things that weren't keys. Bread. Sleep. Maris's handwriting. The cracked charm, worn as a self and not an office. The right to walk away from a man she still loved. Staying cold wasn't cruelty. It was temperature control. Calderyn needed witches who weren't solutions. She became one on purpose.
+In the winter she took the night round herself, sometimes, when a Warden was sick. She walked the ward-line end to end in the dark with a lantern, touching every white stone, the way Cassian had. At the last stone, above the smugglers' steps, she always stopped. She stood there and looked north up the dark coast, and didn't sing, and didn't call, and after a while she went on.
 
-She measured years in held thin spots and aurora-glass winters. Cassian's name became a tool she could use on emergency paperwork without it becoming a reunion. The cold held. So did she.`,
-  textHot: `Staying cold didn't mean [player_name]'s body forgot Cassian Rook. It meant she refused to let remembering become a door.
+Isolde found her there one night in deep winter, with snow coming in off the sea.
 
-Calderyn nights still made her restless. Thighs shifting under sheets. Her cunt aching with orphaned want when the aurora-glass flickered. Her mind supplied scorched leather, blade oil, the voice that had said her name like interruption and prayer. She touched herself once in the dark, efficient and unromantic. Two fingers slick, thumb on her clit. She came with his face behind her eyelids and her cracked charm a cool weight at her throat. Afterward she cried without drama, and washed her hands like closing a Collegium file. She didn't write to him the way her pulse wanted.
+"You could go after him," Isolde said. "Nobody would stop you. I'd give you a horse."
 
-She didn't summon him. He didn't knock after the corridor inventory. Once, at a border-ward conference, they reached for the same brass chalk and froze. Heat punched low in her belly. Her nipples tightened traitorously under her tunic. Her cunt went damp at the brush of his glove. Cassian's eyes went dark. He set the chalk in her palm without touching skin a moment longer than needed.
+"I know."
 
-"Emergency only," he said, almost inaudible.
+"Then why don't you?"
 
-"Emergency only," she echoed, and walked away before she could drag him into a supply closet and ruin the cold on purpose.
+[player_name] looked at the north. The snow was coming thicker. Somewhere out there, past the headland, past the border, a man was riding through it alone, looking for another man in a hundred coves.
 
-They fucked once. Months later, after a ward-line nearly failed inland, and both of them arrived as specialists who still happened to know each other's frequency. Rain-slick stone behind a temporary bell-tower. Coats half-open. A mistake that wasn't a reunion. [player_name] shoved at his belt with her mouth on his. Cassian lifted her, pushed her underthings aside, and pushed into her slick cunt with a broken sound that wasn't forever.
+"Because he asked me not to wait," she said. "And because he's doing the thing he has to do. And this is the thing I have to do." She put her hand on the white stone, cold and rough under her glove. "He'll find me here whenever he comes. He'd find me here if he never came at all. It's mine. I didn't stay for him."
 
-"This doesn't make you mine," she said against his mouth, already rocking on his cock, her clit dragging against the base of him.
+Isolde was quiet for a long time.
 
-"I know," he gritted, fucking her in short, deep thrusts against the cold stone. "Stay cold. Stay free. Just—fuck—take this."
+"I stayed for a man once," she said at last. "It wasn't the same."
 
-She came hard and quiet, walls fluttering, her face buried in scorched leather so she wouldn't say his name like a vow. He followed with a curse bitten into her shoulder, spilling deep, hips stuttering. Then he set her down and fixed her coat with a handler's care that hurt. They didn't share a kettle. They didn't share a morning.
+"I guessed," [player_name] said gently.
 
-After that, her body's memory was worse, and somehow cleaner. Proof that cold could still be body-hot without becoming forever. She touched herself less. She worked more. When want flared, she let it burn without turning it into ferry tickets to Ashmere. She stayed in Calderyn without Cassian Rook. Her cunt still remembered him. Her life didn't rearrange itself into his bed.
+Isolde laughed, a short surprised sound, and the snow took it. Then she put her gloved hands in her sleeves and stood looking at the north beside her. For a while nobody spoke. It was a good silence, the kind you can only have with somebody who has stopped keeping things from you.
 
-The fuck behind the temporary bell-tower stayed in her body like a bruise she inspected without healing into a story. Cassian's cock. Cold stone. Her order that it not mean forever. Once she dreamed of him opening her with his mouth, and woke furious with want. She finished with two fingers, and didn't write. Staying cold meant letting the body speak without letting it decide the address on her door.
+They walked back along the ward-line together, two women in the snow, with the lantern between them. Behind them the north tower stood dark and silent against the falling white. It didn't hum. It hadn't hummed since the tide.
 
-Touching herself grew rarer and cleaner. When it happened, she came fast, his remembered voice saying emergency only, then slept without drafting letters. The cold stayed chosen.`,
-  choices: []
+At the gate [player_name] turned and looked north once more, into the dark, the way she always did. Then she went in, and shut the gate behind her, and climbed the stair to her own room, and slept.`,
+  textHot: `Cassian rode out of the south gate the morning after the boat got away, and [player_name] stayed.
+
+She watched him go from the gatehouse wall, her hands cold on the stone, her chest tight and aching. He was one rider on a gray Warden's horse, a pack behind the saddle, his torn hand bandaged on the rein. He looked back once at the bend in the road. She lifted her hand. Then the gorse closed over him, and the road was empty. She went down off the wall and across the yard to the hall, where they were serving porridge, and ate some, because Morrow had told her to.
+
+The spring tide came three nights later.
+
+She sang it with the Wardens on the stair, the way Bram and old Orrin had worked it out in the days after the boat. The key stood at the top, with a Warden on every landing to carry a line, the founders' bell holding the tune. It was the hardest thing she'd ever done. When the dark leaned in through the arches she thought, for one black moment, that it would take everything anyway. Maybe sharing was a story they'd told themselves to feel better. And then Dunmore's rough voice came up from the landing below, and Wenna's under his, and the weight split, and split again, and she could breathe.
+
+The door shut. Her body went loose and she sat down on the boards, shaking, hot and cold together.
+
+It cost her the top of her voice. The high clear notes she'd sung to the boats with since she could remember were gone, like a candle pinched out. What was left was lower and darker and rougher, and it was hers, and it held a tune. Morrow listened through her brass horn and said, "That's all you'll lose. I'd stake my book on it." And it was.
+
+The first letter from Cassian came a month later, from a harbor town two days north. It was short. He'd found the cove Fisk had put in at. He'd found a fisherman who'd sold Fisk food. He was going on north. *Don't wait,* it said at the bottom. *I mean that kindly. I don't know how long this is.*
+
+The second came at midsummer, from over the border. Shorter. *Still looking. Still owe you a cliff.*
+
+After that, nothing for a long while.
+
+She didn't wait. Not the way he meant. She got up every morning and went to the music room to work with Orrin. He was teaching her the old songs from the founders' case, the ones nobody had sung in a hundred years. She sat in council, now, in a real chair at the long table, and argued with the Bursar about money for the inland bells. She rode out with Bram in the autumn to see the bell at Starrow rehung with a new tongue. She stood in the cold little tower with the villagers while it rang for the first time in a year. She felt the sound go through her chest and out across the moor.
+
+She learned the school. All of it. She learned the names of the kitchen staff and the copyists, and which of the Wardens had sweethearts in the town. She learned which of the old masters needed somebody to sit with them in the evenings so that they didn't drink. The cellars, the stairs, the passages behind the walls. Which masters lied and which only left things out. Which Wardens could be trusted with a lamp on the cliff at night. It was hers now. Nobody had written her into a book. She'd stayed, and worked, and learned it, the way you learn a boat.
+
+In the winter she took the night round herself, sometimes, when a Warden was sick. She walked the ward-line end to end in the dark with a lantern, touching every white stone, the way Cassian had. The cold was sharp in her lungs, and her body was warm and strong under her coat. At the last stone, above the smugglers' steps, she always stopped. She stood there and looked north up the dark coast, and didn't sing, and didn't call, and after a while she went on.
+
+Isolde found her there one night in deep winter, with snow coming in off the sea, melting on [player_name]'s hot cheeks.
+
+"You could go after him," Isolde said. "Nobody would stop you. I'd give you a horse."
+
+"I know."
+
+"Then why don't you?"
+
+[player_name] looked at the north. The snow was coming thicker. Somewhere out there, past the headland, past the border, a man was riding through it alone, looking for another man in a hundred coves.
+
+"Because he asked me not to wait," she said. "And because he's doing the thing he has to do. And this is the thing I have to do." She put her hand on the white stone, cold and rough under her glove. "He'll find me here whenever he comes. He'd find me here if he never came at all. It's mine. I didn't stay for him."
+
+Isolde was quiet for a long time.
+
+"I stayed for a man once," she said at last. "It wasn't the same."
+
+"I guessed," [player_name] said gently.
+
+Isolde laughed, a short surprised sound, and the snow took it. Then she put her gloved hands in her sleeves and stood looking at the north beside her. For a while nobody spoke. It was a good silence, the kind you can only have with somebody who has stopped keeping things from you.
+
+They walked back along the ward-line together, two women in the snow, with the lantern between them. Behind them the north tower stood dark and silent against the falling white. It didn't hum. It hadn't hummed since the tide.
+
+At the gate [player_name] turned and looked north once more, into the dark, the way she always did. Then she went in, and shut the gate behind her, and climbed the stair to her own room, and slept.`,
+  choices: [
+
+  ]
 };

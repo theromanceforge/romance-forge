@@ -1,53 +1,173 @@
 export default {
   id: "scene6l",
   layer: 6,
-  title: "Break Up or Break Open",
-  text: `The obstruction fight found them in Cassian Rook's quarters after curfew. Practice-blade oil on the table. Scorched leather gloves discarded like shed armor. Salt wind worrying the shutters above the cliff.
+  title: "Say It",
+  text: `He shut the door of his quarters behind them and stood with his back to it, and she turned in the middle of the small room and faced him.
 
-The copper bells outside kept a thin, wrong watch. [player_name]'s cracked charm ticked hard enough to feel like accusation. He knew about the tip. Of course he knew. Soft nets had taught him her tells. Maris's fear had taught him the rest. Isolde's corridor theater had only confirmed what his instincts already tasted.
+"Say it," she said.
 
-"You obstructed me," Cassian said. Not shouting. Exhaustion made quiet more dangerous than volume. "You tipped Maris that I would raid the lower wards. You burned hours we don't have while Calderyn's song thins and Thorne's mark stays wet on our stone. Tell me why, before I decide whether this is a handler problem or a heartbreak."
+"Say what?"
 
-[player_name] stood with her back to his sealed ashwood drawer. "Because you were going to lean hard enough to break her. Because Isolde burns wrong songs quiet and calls it mercy. Because I won't hand Maris to a machine that finishes people into keys before Bram's hymns finish naming the cost."
+"Whatever you've been not saying. All of it." Her voice shook. "I lied to you. I warned her. I sat there and let you walk into an empty room with four Wardens. Say what you think of that. Don't be kind about it."
 
-"That's politics," Cassian said. "It's also lying to my face while asking me to keep you alive as a person. Those two don't braid clean."
+The room was small: a bed, a desk, a shelf of ward-law, a window black with night. The lamp was low. He didn't turn it up.
 
-Heat and hurt shared the room. The want from every unfinished ask lived under the argument like a third pulse. She could walk out. Break the handler bond and the almost-romance, and leave him to chase the war alone. Or she could break open. Tell the whole tip, the whole fear, the whole hunger, and choose him mid-war before the next raid ate what they hadn't named.
+"You want me to shout at you," he said.
 
-Cassian dragged a hand down his face. All the charm was gone; only the rawness was left. "I nearly followed him once. You know the rumor. You don't know the village. You don't get to obstruct me into repeating a push because you're afraid of Isolde's ledger."
+"I want you to stop being careful with me."
 
-"If you can't trust my hands in an interrogation, you can't trust them on a ward-line when the Unmade presses. Say you want out of this assignment. Or say you want in, fully, and stop feeding Maris exits I haven't earned the right to close."
+For a moment he didn't move. Then something in his face gave way.
 
-[player_name]'s mouth went dry. "I want you. That's the obstruction. Wanting you makes every Collegium word feel like a trap. Protecting Maris felt like protecting the part of me that still refuses to be ink. I'm not proud. I'm not finished apologizing. I'm asking whether we break up the lie or break open the wanting, before Isolde's inquiry files us separately."
+"All right," he said. "You made a fool of me. I don't care about the Wardens. You made a fool of me in front of myself. I trusted you with the one hour that mattered, and you used it to make sure I failed. The worst of it is that some part of me knew you would, and told you anyway. Because I wanted to see what you'd do. Because I wanted you to be the sort of person who'd do it." He pushed off the door. "Do you know what's been talking to your friend? I do. I've heard it. I stood on the north tower and watched it talk my senior Warden out of a window. And you went down and warned her, as if I were the danger. As if I were the thing in the wall."
 
-Silence held. Fog climbed the cliff stairs outside.
+"You were the danger to her that night."
 
-Cassian stepped close enough that scorched leather and sleeplessness filled her breath. "Breaking open means you stop running tips around me. Breaking up means I chase the war and you chase your fog alone. I hate that sentence enough to taste blood. There's a third blade. We take this fight to the ward-line raid, and let consequence decide whether trust survives impact. Still costly. Your call."
+"I know!" It came out loud. He stopped, breathing hard. "I know. That's what I can't stand. You weren't wrong to be afraid of me. I'd have frightened her. I'd have stood her in a corridor in her nightshirt, and I'd have called it kindness." He sat down heavily on the edge of the bed. "I've been doing this twelve years, and I've got very good at telling myself things."
 
-[player_name] looked at his scarred mouth, and the sealed drawer, and the unfinished war. Choose each other mid-fight. Or carry the obstruction into a raid, where holding the ward-line or breaking it would rewrite more than maps.`,
-  textHot: `The obstruction fight found them in Cassian's quarters after curfew. [player_name] was already wet, with fear and want braided so tight she couldn't tell which strand made her shake.
+The silence afterward was enormous.
 
-Blade oil on the table. Scorched gloves discarded. The bells wrong. Her cracked charm ticked between her breasts, answering his anger. He knew about the tip. His quiet was filthier than shouting.
+[player_name] stood in the middle of the room with her arms at her sides. She'd wanted him to shout. Now he had, and it hadn't been at her, not really, and she didn't know what to do with her hands.
 
-"You obstructed me," Cassian said. Each exhausted word landed between her legs. "Tell me why, before I decide if this is a handler problem or a heartbreak."
+"I was afraid of you," she said slowly. "I didn't think you'd hurt her. I thought you'd be right. I thought you'd find out something about her that couldn't be taken back. And she's my friend, and I couldn't stand there and be part of that." She drew a breath. "So I made sure I wasn't. And I let you be it alone."
 
-[player_name]'s back hit his sealed ashwood drawer. The impact made her cunt clench. "Because wanting you makes every Collegium word feel like a trap. Because Isolde burns wrong songs quiet. Because I tipped Maris to keep her a person, and kept you in the dark like a coward who still dreams about your glove on her pulse."
+He looked up at her.
 
-Cassian's laugh was wrecked. He braced a hand beside her head. Not trapping. Consent loud in the negative space. His thigh pressed hers through cloth. She felt him, hard and restrained and furious.
+"That's the truest thing anyone's said to me in this school," he said.
 
-"You lie to my face and still get slick when I cage you against my secrets. That isn't fair. It's also the most honest thing in this fortress tonight."
+"It's not an excuse."
 
-Her nipples were tight. She ached, empty. She could break up: walk, leave him to chase the war, lose the unfinished kiss forever. Or break open, and choose him mid-war. Or take the fight to a ward-line raid and let impact decide.
+"No. It's better than one." He scrubbed at his face. "I'm still angry."
 
-"Breaking open," she breathed, shameless, "means you fuck the caution into me after I confess every tip. Breaking up means I walk and hate myself, wet. The raid means we spend this heat on the ward-line and pray trust survives."
+"I know."
 
-She dragged his glove to her throat, over the charm. "I'm sorry I obstructed you. I'm not sorry I wanted Maris alive. I'm asking which way keeps you inside me without making me Isolde's key."
+"I'm going to be angry for a while."
 
-Cassian's forehead tipped to hers. "If we break open, you stop running exits around me. If we raid, I need your eyes on me when the line sings wrong. Not on guilt. If you walk…" His voice dropped, filthy-soft. "I'll chase the war, and then I'll chase you, and Ashmere will bill us both."
+"I know."
 
-He didn't kiss her fully. [player_name] stayed slick against his sealed drawer. Choose each other mid-fight, or carry it to the ward-line, bodies still honest.`,
+He laughed then, short and helpless, and she found that she was laughing too, though her eyes were wet. She sat down on the other end of the bed. The mattress dipped between them.
+
+They sat like that for some time. The lamp hissed. Out past the black window, the sea moved.
+
+"I don't want to be careful with you," he said at last, quietly. "That's the other thing. I've been careful with you since the trial. Careful like a handler, careful like an instructor, careful like a man who knows exactly how many rules he'd break if he stopped." He looked sideways at her. "I'd like to stop. If you want me to. And if you don't, I'll go back to careful in the morning and never say this again."
+
+Her heart was going very hard.
+
+"Ask me," she said.
+
+"Can I kiss you?"
+
+"Yes."
+
+He leaned in. She met him halfway. It was clumsy and fierce and tasted of salt, and her hand found the back of his head and held him there, and his breath broke against her mouth. When they came apart they stayed close, foreheads touching, both of them shaking.
+
+"Well," he said, unsteadily. "That's not careful."
+
+"No," she said. "Good."
+
+The bell rang.
+
+These were the alarm bells, high and fast, three and three and three, from the east tower. Out past the window, down on the cliff, a line of light flared up along the ward, white, then sickly green, then white again.
+
+Cassian was on his feet before the third peal. He had his coat in his hand.
+
+"That's a break," he said. "On the cliff, below the school. They'll want every Warden on the line." He stopped at the door with his hand on the latch and looked back at her, and his mouth was still red. "I have to go."
+
+"I know."
+
+"I don't want to."
+
+The bells went on. Feet were running in the corridor outside. Down on the cliff, the ward-line flickered, green and white, like a candle in a draft.
+
+She stood up. Her mouth was still burning. Part of her wanted to hold him here, a moment more, five minutes, long enough to say what this was before the night took it. Part of her was already reaching for her own coat, because she was a candidate and the line was breaking and she could sing.
+
+Cassian waited at the door, the bells ringing over both of them.`,
+  textHot: `He shut the door of his quarters behind them and stood with his back to it, and she turned in the middle of the small room and faced him.
+
+"Say it," she said.
+
+"Say what?"
+
+"Whatever you've been not saying. All of it." Her voice shook. "I lied to you. I warned her. I sat there and let you walk into an empty room with four Wardens. Say what you think of that. Don't be kind about it."
+
+The room was small: a bed, a desk, a shelf of ward-law, a window black with night. The lamp was low. He didn't turn it up. In the half-dark she could feel him more than see him, the size of him against the door. Her whole body was strung tight and hot with the fight it wanted.
+
+"You want me to shout at you," he said.
+
+"I want you to stop being careful with me."
+
+For a moment he didn't move. Then something in his face gave way.
+
+"All right," he said. "You made a fool of me. I don't care about the Wardens. You made a fool of me in front of myself. I trusted you with the one hour that mattered, and you used it to make sure I failed. The worst of it is that some part of me knew you would, and told you anyway. Because I wanted to see what you'd do. Because I wanted you to be the sort of person who'd do it." He pushed off the door. "Do you know what's been talking to your friend? I do. I've heard it. I stood on the north tower and watched it talk my senior Warden out of a window. And you went down and warned her, as if I were the danger. As if I were the thing in the wall."
+
+"You were the danger to her that night."
+
+"I know!" It came out loud. He stopped, breathing hard. "I know. That's what I can't stand. You weren't wrong to be afraid of me. I'd have frightened her. I'd have stood her in a corridor in her nightshirt, and I'd have called it kindness." He sat down heavily on the edge of the bed. "I've been doing this twelve years, and I've got very good at telling myself things."
+
+The silence afterward was enormous.
+
+[player_name] stood in the middle of the room with her arms at her sides. She'd wanted him to shout. Now he had, and it hadn't been at her, not really, and she didn't know what to do with her hands.
+
+"I was afraid of you," she said slowly. "I didn't think you'd hurt her. I thought you'd be right. I thought you'd find out something about her that couldn't be taken back. And she's my friend, and I couldn't stand there and be part of that." She drew a breath. "So I made sure I wasn't. And I let you be it alone."
+
+He looked up at her.
+
+"That's the truest thing anyone's said to me in this school," he said.
+
+"It's not an excuse."
+
+"No. It's better than one." He scrubbed at his face. "I'm still angry."
+
+"I know."
+
+"I'm going to be angry for a while."
+
+"I know."
+
+He laughed then, short and helpless, and she found that she was laughing too, though her eyes were wet. She sat down on the other end of the bed. The mattress dipped between them and tipped her an inch toward him, and her body went the inch gladly.
+
+They sat like that for some time. The lamp hissed. Out past the black window, the sea moved.
+
+"I don't want to be careful with you," he said at last, quietly. "That's the other thing. I've been careful with you since the trial. Careful like a handler, careful like an instructor, careful like a man who knows exactly how many rules he'd break if he stopped." He looked sideways at her. "I'd like to stop. If you want me to. And if you don't, I'll go back to careful in the morning and never say this again."
+
+Her heart was going very hard. Heat had flooded her from her chest to her knees, and her lips were tingling before he'd touched them.
+
+"Ask me," she said.
+
+"Can I kiss you?"
+
+"Yes."
+
+He leaned in. She met him halfway. It was clumsy and fierce and tasted of salt, and her hand found the back of his head and held him there, and his breath broke against her mouth. When they came apart they stayed close, foreheads touching, both of them shaking.
+
+"Can I hold you?" he breathed.
+
+"Yes. Please."
+
+He drew her in across the mattress, and she went into his arms and pressed herself against him, chest to chest, her thigh over his. His heart was slamming against her. She could feel all of him, hard and warm, and an ache opened low in her belly so sharp it made her gasp. He kissed her again, slower, asking with his mouth, and she answered with hers.
+
+"Well," he said, unsteadily. "That's not careful."
+
+"No," she said. "Good."
+
+The bell rang.
+
+These were the alarm bells, high and fast, three and three and three, from the east tower. Out past the window, down on the cliff, a line of light flared up along the ward, white, then sickly green, then white again.
+
+Cassian was on his feet before the third peal. He had his coat in his hand.
+
+"That's a break," he said. "On the cliff, below the school. They'll want every Warden on the line." He stopped at the door with his hand on the latch and looked back at her, His mouth was still red, and his hand was not quite steady. "I have to go."
+
+"I know."
+
+"I don't want to."
+
+The bells went on. Feet were running in the corridor outside. Down on the cliff, the ward-line flickered, green and white, like a candle in a draft.
+
+She stood up. Her mouth was still burning. Her whole body was, aching where his had been. Part of her wanted to hold him here, a moment more, five minutes, long enough to say what this was before the night took it. Part of her was already reaching for her own coat, because she was a candidate and the line was breaking and she could sing.
+
+Cassian waited at the door, the bells ringing over both of them.`,
   choices: [
-    { id: "scene7l", text: "Break open: choose each other mid-war", textHot: "Break open: choose each other mid-fight and turn obstruction into want" },
-    { id: "scene7m", text: "Raid: hold the ward-line or break it", textHot: "Raid: take the fight to the ward-line — hold or don’t, bodies still honest" }
+    { id: "scene7l", text: "Hold him here a moment longer and say what this is", textHot: "Keep him one moment longer, mouth to mouth" },
+    { id: "scene7m", text: "Grab your coat and run with him to the ward-line", textHot: "Run to the ward-line with his kiss still on you" }
   ]
 };

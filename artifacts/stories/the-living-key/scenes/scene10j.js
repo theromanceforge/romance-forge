@@ -1,56 +1,134 @@
 export default {
   id: "scene10j",
   layer: 10,
-  title: "Bittersweet Cliff",
-  text: `It was one year to the night since her braid cracked Ashmere's outer song. [player_name] stood on the cliff stairs in Veil Sea fog with Cassian Rook, and an unfinished promise that refused to become either a wedding or a goodbye.
+  title: "The Bench on the Cliff",
+  text: `A year to the night after Vesper Thorne's night, the fog came in off the sea at dusk and swallowed the north cliff whole.
 
-Copper bells hummed their watch behind them. Salt wind licked the cracked charm at her throat. Ozone ghosted from a small dual braid they had woven out of anniversary spite. Consensual, shared, not harvest. Calderyn held, thin or steady, depending on which map you trusted. The Unmade still pressed. Isolde Vane still filed. Maris Quill still wrote letters. Bram Kestrel still supervised his shelves. Lord Vesper Thorne remained an unfinished myth at the edge of hearing.
+[player_name] walked up through it alone, with a lantern, along the old cliff track to the headland. She could see nothing past the light: a few yards of wet turf, a few yards of white, the sound of the sea below somewhere, huge and soft. The fog smelled of salt and cold stone. Her boots were soaked by the time she reached the top.
 
-Cassian's scorched leather was dark with spray. Soft at the edges, sharp at the center. Blade oil and the memory of kettle steam clung to him. "I promised you daylight without lids," he said. "I promised you a continent that didn't need your throat. I promised you my last sealed page, opened in a room with you. Some of that happened. Some of it is still fog."
+There was a bench at the headland now, a plain oak plank on two stones. Someone had cut a single line on the back: *For the ones who went up the stair.*
 
-[player_name]'s hands found the rail. "I love you. I live above the lower wards with you more nights than not. I still flinch when the Assembly says Warden like it means key. You still hear the village bells when the foghorn rolls wrong. A soft rebuild, without a tidy anniversary speech."
+She sat on it and set the lantern beside her and waited. The wood was dark with wet, and the lantern made a small gold room in the white around her.
 
-He almost smiled. "Then take the unfinished promise as the vow. I won't push you into a seal to make the year look complete. You won't polish my past into a pretty redemption for a cake neither of us wants. We stand here. We hold the thin song. We go home and argue about breakfast."
+She had thought of this place often, over the year. On bad nights, mostly. She would shut her eyes and see the dark where the sea was, and think about Hesper, and Thorne, and the stair. The cliff would be cold and wet in her mind, and she would feel better anyway, for no reason she could name.
 
-Fog erased the practice yards into blue ghosts. Below, the Veil Sea breathed. Above, Ashmere's windows glowed like a house that had survived itself. They stood until the bells changed watch, and the anniversary became just another night with better metaphors.
+A year. It didn't seem possible. Wherever the year had taken each of them, it had been a long one. There had been the reading, the spring tide, the inquiry, the books opened and the names cut, and arguments in the great hall past midnight. Some of it had gone well. Some of it hadn't. There were people she'd lost, in one way or another, and people she'd found. Some things she'd hoped for hadn't come. Some she'd never thought to hope for had. The door was shut. The cost was still the cost. She'd stopped expecting that to change.
 
-On the walk back, Cassian's glove brushed her wrist. "Next year," he said, "maybe fewer lids. Maybe not. I'll still meet you on these stairs."
+But she'd made a promise, a year ago, before the tide, when nobody knew if the morning was coming. Thorne's night, on the north cliff. Whatever happens. Just to see.
 
-"Deal," [player_name] said. "Unfinished. Alive. Ours."
+Down below, faint through the fog, the school bell rang nine.
 
-Evening in their quarters. Kettle, map, rainlight, two cups, no proclamations. They ate salt fish and didn't toast justice. Outside, fog climbed. Inside, a romance that had learned to breathe in incomplete air.
+Nothing came.
 
-Unfinished promises needed rituals that weren't proclamations. They returned to the cliff stairs on lesser nights, no anniversary, just fog, and braided small dual tunes that held nothing but practice. Every few weeks Cassian told her one new detail from the sealed page, without finishing the book. [player_name] told him one new fear about the Warden-language, without quitting the work.
+She sat with her hands in her lap and listened to the sea. She told herself it was all right. A year was a long time. People changed. Roads washed out. Letters went astray. She'd kept her half; that was the part that was hers to keep. She'd sit till the bell rang ten, and then she'd go down, and she wouldn't be bitter about it. She'd come up again next year, probably, anyway, because she was like that.
 
-They went home. They slept. The war didn't attend their anniversary. Love did, incomplete and stubborn.
+The bell rang the half.
 
-The months around the anniversary softened into a life that refused the language of climax. [player_name] counted small held lines. Cassian counted the nights the village bells stayed quiet in his jaw. They fought about Isolde's finer print and made up without using sex as an eraser, though sex still happened, unfinished promises or not.
+Then, out of the fog below her, a light. Small, swinging. A lantern, coming up the cliff track, slowly, the way anybody walks that track when the fog is down.
 
-On a lesser fog night they stood at the rail again, without speeches. His glove. Her charm. The Veil Sea. "Still unfinished," he said. "Still here," she answered. That was the vow the year had actually earned.
+She stood up.
 
-Fog season returned like a calendar. They kept the appointment on the cliff stairs without needing anniversary language. Spray on scorched leather. The charm cool, then warm. The unfinished promise spoken in half-sentences that refused Isolde's appetite for tidy vows. They held a thin dual braid until the bells changed watch. Then they walked home arguing about toast, and handler audits, and whether next year would open another inch of the sealed page. Calderyn held. The Unmade pressed. They stayed anyway, their want banked into something like marriage, without the parade neither of them trusted yet.
+The light came on. Stopped. Came on again. Then a gust off the sea pulled the fog apart like wet wool, and there he was. Cassian, in a traveler's coat she didn't know, with his collar up and his hair dark with damp. He stood on the track ten yards off with the lantern raised, looking at her.
 
-Maris sent a one-line letter in the anniversary week: still breathing. Bram sent a footnote. Isolde sent nothing, which felt like a gift. [player_name] read them aloud to Cassian over burnt toast. Unfinished could include other people surviving, too. That was part of the cliff's bittersweet vow.`,
-  textHot: `The anniversary fog made [player_name] ache, unfinished. On the cliff stairs, Cassian Rook's glove on her wrist sent a filthy line straight to her clit, while the copper bells hummed and the promise stayed partly open on purpose.
+He looked older. So did she, she supposed.
 
-They barely shut the door of their quarters before the coats hit the floor. Cassian kissed her like unfinished didn't mean untouched. "Tell me what you want from a bittersweet year," he said against her throat.
+"You came," she said.
 
-"Your mouth. Your cock. No speeches," [player_name] answered. Her thighs were already shaking as his hand shoved into her underthings and found her soaked. Two fingers. Thumb on her clit. She came standing up, her forehead on scorched leather, moaning his name into the smell of fog.
+"I said I would." His voice was rough still. It would always be rough, she thought. "I came as straight as I could, from where I've been. The fog came down on me at the bottom of the track." He gestured at the white. "I nearly went off the edge twice." He stopped. "I wasn't sure you'd be here."
 
-Bed. Skin. His cock heavy. She stroked him once and guided him in. Thick stretch. Heat. Her cunt clenching around the anniversary's honesty. "Soaked for an unfinished promise," Cassian muttered, fucking her in deep strokes that made the headboard kiss stone. "Dripping for cliff fog. For next year, maybe. For now—"
+"I said I would," she said.
 
-She locked her heels and took him, coming again when he angled up. Walls fluttering. Pleasure and incomplete air braided. He spilled with a curse at her charm, hips stuttering, his control cracking softly.
+He came the rest of the way. They stood a yard apart with the two lanterns making one ring of light in all that white. Nobody seemed to know what came next.
 
-After, they lay sticky in the rainlight. He traced her wrist. She traced the sealed edge of his past without opening it. Round two was slower. She rode him, her breasts in his hands. She ground down until she shook apart, whispering next year like a filthy, soft vow neither of them needed to finish tonight.
+"How have you been?" he said, at last, absurdly, and she laughed, and that broke it.
 
-Morning. Bad eggs, daylight, his thigh against hers. His cock thickened when she licked salt from his fingers. A slow rocking, until she came quietly, with fog still at the glass and the promise still unfinished on the cliff.
+They sat on the bench and talked. Not about the big things, not at first. About the fog and the track. About the winter, and how long it had been. About Hale's tide tables and Wenna's new post, and who had heard from whom. And then, slowly, about the rest. What the year had cost. What it had given. The people they'd lost track of. The things they'd meant to say and hadn't, in letters, because some things don't go into letters.
 
-Unfinished meant they sometimes stopped mid-fuck to laugh at a year that refused a tidy climax. Then they started again, harder. On the anniversary night, after the cliff, Cassian edged her with his mouth until she cursed the fog, the Collegium, and him. Only then did he push in and let her finish. [player_name] came biting his shoulder, the unfinished promise tasting of salt and cock and next year, maybe.
+It wasn't all happy. Some of it hurt to say out loud. They said it anyway, there in the fog, where nobody else could hear.
 
-They kept a private ritual. Cliff stairs, gloves, almost. Then home, to finish what the fog left hanging.
+The bell rang ten. Nobody moved.
 
-Home from a lesser fog, they edged each other on purpose. His mouth stopped each time she neared climax. Her hand stilled on his cock when he thrust into her fist. Laughter and curses, until unfinished became unbearable, and he finally fucked her through a shaking orgasm that felt like fog burning off. [player_name] dragged him into a second round before sleep. Slower. Talking next year, maybe into his mouth while he rocked deep.
+"I have to go back to it in three days," he said, quietly. "There's work I can't leave yet. A year, maybe two." He looked at the lantern, not at her. "I don't know what that means. For this."
 
-In the fog-season bed he fucked her with the window cracked, so the Veil Sea air could taste them. Slow strokes, thumb on her clit, filthy, soft talk about unfinished next years, until [player_name] came shaking with salt on her tongue. Cassian followed deep, then stayed locked while she clenched around the leaving. Later she sucked him hard again in the rainlight, and rode him until they both laughed at how bittersweet could still mean soaked sheets.`,
-  choices: []
+"I don't know what it means," she said honestly. "Only that I'm glad you came up the track tonight."
+
+They sat with that a while. It was cold. The sea breathed below them.
+
+"Can I kiss you?" he asked.
+
+"Yes," she said.
+
+He kissed her, there on the bench in the fog with the sea far below, gently, like a question that didn't need an answer yet. She put her hand on his cold face and kissed him back.
+
+When they drew apart, she said, "Same night next year?"
+
+"Same night," he said. "Same bench. Whatever happens."
+
+They walked down the cliff track together, two lanterns in the fog, toward the lights of the school.`,
+  textHot: `A year to the night after Vesper Thorne's night, the fog came in off the sea at dusk and swallowed the north cliff whole.
+
+[player_name] walked up through it alone, with a lantern, along the old cliff track to the headland. She could see nothing past the light: a few yards of wet turf, a few yards of white, the sound of the sea below somewhere, huge and soft. The fog smelled of salt and cold stone. Her boots were soaked by the time she reached the top, and her cheeks stung with cold.
+
+There was a bench at the headland now, a plain oak plank on two stones. Someone had cut a single line on the back: *For the ones who went up the stair.*
+
+She sat on it and set the lantern beside her and waited. The wood was dark with wet, and the lantern made a small gold room in the white around her.
+
+She had thought of this place often, over the year. On bad nights, mostly. She would shut her eyes and see the dark where the sea was, and think about Hesper, and Thorne, and the stair. The cliff would be cold and wet in her mind, and she would feel better anyway, for no reason she could name.
+
+A year. It didn't seem possible. Wherever the year had taken each of them, it had been a long one. There had been the reading, the spring tide, the inquiry, the books opened and the names cut, and arguments in the great hall past midnight. Some of it had gone well. Some of it hadn't. There were people she'd lost, in one way or another, and people she'd found. Some things she'd hoped for hadn't come. Some she'd never thought to hope for had. The door was shut. The cost was still the cost. She'd stopped expecting that to change.
+
+But she'd made a promise, a year ago, before the tide, when nobody knew if the morning was coming. Thorne's night, on the north cliff. Whatever happens. Just to see.
+
+Down below, faint through the fog, the school bell rang nine.
+
+Nothing came.
+
+She sat with her hands in her lap and listened to the sea. She told herself it was all right. A year was a long time. People changed. Roads washed out. Letters went astray. She'd kept her half; that was the part that was hers to keep. She'd sit till the bell rang ten, and then she'd go down, and she wouldn't be bitter about it. She'd come up again next year, probably, anyway, because she was like that.
+
+The bell rang the half.
+
+Then, out of the fog below her, a light. Small, swinging. A lantern, coming up the cliff track, slowly, the way anybody walks that track when the fog is down.
+
+She stood up. Her heart was knocking hard against her ribs.
+
+The light came on. Stopped. Came on again. Then a gust off the sea pulled the fog apart like wet wool, and there he was. Cassian, in a traveler's coat she didn't know, with his collar up and his hair dark with damp. He stood on the track ten yards off with the lantern raised, looking at her.
+
+He looked older. So did she, she supposed. Her face went hot in the cold air.
+
+"You came," she said.
+
+"I said I would." His voice was rough still. It would always be rough, she thought. "I came as straight as I could, from where I've been. The fog came down on me at the bottom of the track." He gestured at the white. "I nearly went off the edge twice." He stopped. "I wasn't sure you'd be here."
+
+"I said I would," she said.
+
+He came the rest of the way. They stood a yard apart with the two lanterns making one ring of light in all that white. Nobody seemed to know what came next.
+
+"How have you been?" he said, at last, absurdly, and she laughed, and that broke it.
+
+They sat on the bench and talked. Not about the big things, not at first. About the fog and the track. About the winter, and how long it had been. About Hale's tide tables and Wenna's new post, and who had heard from whom. And then, slowly, about the rest. What the year had cost. What it had given. The people they'd lost track of. The things they'd meant to say and hadn't, in letters, because some things don't go into letters.
+
+It wasn't all happy. Some of it hurt to say out loud. They said it anyway, there in the fog, where nobody else could hear.
+
+The bell rang ten. Nobody moved.
+
+"I have to go back to it in three days," he said, quietly. "There's work I can't leave yet. A year, maybe two." He looked at the lantern, not at her. "I don't know what that means. For this."
+
+"I don't know what it means," she said honestly. "Only that I'm glad you came up the track tonight."
+
+They sat with that a while. It was cold. The sea breathed below them.
+
+"Can I kiss you?" he asked.
+
+"Yes," she said.
+
+He kissed her on the bench in the fog with the sea far below, gently, like a question that didn't need an answer yet. Heat spread through her chest and down into her cold hands. She put her hand on his cold face and kissed him back.
+
+When they drew apart, she said, "Same night next year?"
+
+"Same night," he said. "Same bench. Whatever happens."
+
+They walked down the cliff track together, two lanterns in the fog, toward the lights of the school.`,
+  choices: [
+
+  ]
 };
