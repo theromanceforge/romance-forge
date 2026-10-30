@@ -84,7 +84,7 @@ He let out a breath. Put the mask down on the concrete. Took my face in both han
 
 "Here?" he said.
 
-"Here," I said. "Right here."
+"Here," I said. "Yes."
 
 He kissed me.
 

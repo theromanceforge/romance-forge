@@ -179,7 +179,7 @@ I stepped into him and he caught me.
 
 "You're sure," he said. Not quite a question.
 
-"Keep this too," I said. "I'm sure."
+"I'm sure," I said.
 
 Slow. Slower than I'd imagined. He bent his head and his mouth found mine. It was deliberate, unhurried, a man who'd decided exactly what he was doing and intended to take his time. His free hand slid along my jaw and back to cradle my skull and tilted my head, the smallest adjustment. The kiss went deep and warm and certain.
 

@@ -85,7 +85,7 @@ The hallway light was a row of sconces, cheap amber glass. Every one of them a l
 
 He set his bucket down on the carpet. I set mine down.
 
-"I'm done being careful," I said. "Can I?"
+"Can I?" I said.
 
 "About time. Yes."
 

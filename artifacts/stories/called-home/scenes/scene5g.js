@@ -67,7 +67,7 @@ He set his taco down on the paper plate. Wiped his hands on a napkin, slowly, on
 
 "Anything."
 
-"This," I said. "If you'll pay up."
+"This," I said. "If you want it too."
 
 "Winner's call," he said. "Yes."
 

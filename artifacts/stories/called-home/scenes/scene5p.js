@@ -143,7 +143,7 @@ He took one hand out of his pocket. Put it flat on the door frame by my head. Di
 
 "Can I," he said.
 
-"I opened the door, didn't I? Come here."
+"Yes. I opened the door, didn't I?"
 
 He kissed me in the doorway. Soft first, almost asking, and then I pulled him down by the front of his hoodie and it wasn't soft anymore. He groaned into my mouth. His hand left the door frame and went around my back and pulled me against him, all of him, hard and warm. I gasped and he kissed the gasp away. My back met the edge of the open door. My hands went up under the hem of his hoodie to the hot skin at his waist. He shuddered, his whole big body, and his forehead dropped to mine.
 

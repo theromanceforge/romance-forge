@@ -68,7 +68,7 @@ He reached out and took my left wrist in his hand, gently. Turned it over. Tappe
 
 "Is that a yes?" I said.
 
-"That's a yes. Out loud, even."
+"Out loud? Yes."
 
 I kissed him.
 

@@ -18,7 +18,7 @@ His family grew apples in Michigan, north of Grand Rapids. A hundred and forty a
 
 "Do you miss it?"
 
-"Every September." He turned his glass. "Picking season. That's when we're out of the race or in it, and either way I'm in a hotel somewhere. My brother sends me a picture every year of the first bushel. I keep them all."
+"Every September. Picking season. That's when we're out of the race or in it, and either way I'm in a hotel somewhere. My brother sends me a picture every year of the first bushel. I keep them all."
 
 "Show me," I said.
 
@@ -33,8 +33,6 @@ He hesitated. Then he took out his phone and slid it across the table. A folder 
 "I'd like to try one."
 
 "Come October, I'll have him send a box." Then he seemed to hear himself, and drank his water, and didn't take it back.
-
-I thought about him in September, in some hotel room with a bad overhead light, looking at a photo of apples on his phone. I didn't say anything. I think I didn't need to.
 
 We went on like that until the bartender started flipping chairs onto tables. Apples became load-ins became bus rides. He told me about Tennessee and the minor leagues, eight years of buses before he ever saw a big-league clubhouse. I told him about my first tour at nineteen, sleeping on a pile of cable in the back of a box truck between Lyon and Marseille.
 
@@ -100,7 +98,7 @@ Under the table his knee was still against mine. He didn't move it. He looked at
 
 "It's a hundred and forty acres of one."
 
-Michigan, north of Grand Rapids. A hundred and forty acres of apples. Honeycrisp, Northern Spy, two rows of some old russet his grandmother loved that nobody bought.
+Michigan, north of Grand Rapids. Honeycrisp, Northern Spy, two rows of some old russet his grandmother loved that nobody bought.
 
 "Supposed to be mine," he said. "Oldest son. Turned out I could catch. My brother runs it. Better than I would have."
 
