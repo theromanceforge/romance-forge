@@ -147,7 +147,7 @@ The first time he'd ever said it. My name, quietly, like a man testing a word in
 
 "Yes. Just because."
 
-He undressed me slowly, every button, and I let him. On the bed he kissed me for a long time before anything else, unhurried, as if somebody had taken a clock away. When I tapped his shoulder for more he laughed and said, "I see that," and gave me more. I had a condom in my bag. I'd carried it for a year without saying so. He came into me slow and held there, looking at me.
+He undressed me slowly, every button, and I let him. On the bed he kissed me for a long time before anything else, unhurried, as if somebody had taken a clock away. When I tapped his shoulder for more he laughed and said, "I see that," and gave me more. I had a condom in my bag. I'd carried it for weeks without saying so. He came into me slow and held there, looking at me.
 
 "Good?" he said.
 

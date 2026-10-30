@@ -123,7 +123,7 @@ He kissed me, deep and slow, and rolled us so I was above him, the stars behind 
 
 "It's a yes. It's every yes."
 
-We undressed each other the rest of the way in the warm night, half laughing, the truck creaking under us. He had a condom in his wallet, a little worn at the corners, and he apologized for it. \"Veteran,\" I said. He swore softly at the sky when I put it on him.
+We undressed each other the rest of the way in the warm night, half laughing, the truck creaking under us. He had a condom in his wallet, a little worn at the corners, and he apologized for it. "Veteran," I said. He swore softly at the sky when I put it on him.
 
 I sank down onto him, and we both held there, breathing, and the crickets went on, uninterested. Then I moved. Slow, rolling, his hands on my hips, his eyes on mine in the starlight. The breeze off the river was cool on my skin. He was hot under me. He sat up, holding me, so we were chest to chest, his mouth on my throat, and we rocked together, slow and close, until I came with my arms locked around his neck and my face in his hair. He held on until I was done and then followed, groaning low into my shoulder.
 

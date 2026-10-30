@@ -91,7 +91,7 @@ He came. He kissed me slow, his hand in my hair, until I was pulling at his shir
 
 He undressed me standing up, unhurried, kissing every inch he uncovered, and when he went down on one knee, the good one, I laughed and then couldn't. His mouth was warm and patient and he held my hips steady against the wall while I shook, and he didn't stop when I said *please*, or when I said it again, or when I stopped being able to say anything at all and just held on to his shoulders with both hands.
 
-On the bed he said, \"Let me get one,\" before I could ask, and then I pulled him over me, careful of the knee, and he came into me slow and deep and stopped there, forehead on mine, both of us breathing hard. "There you are," he said. We moved together, easy at first and then not easy at all, the headboard knocking softly, his hand sliding down between us to stay right where I needed it. I came with his mouth on my neck. He followed with a sound I'll remember a long time.
+On the bed he said, "Let me get one," before I could ask, and then I pulled him over me, careful of the knee, and he came into me slow and deep and stopped there, forehead on mine, both of us breathing hard. "There you are," he said. We moved together, easy at first and then not easy at all, the headboard knocking softly, his hand sliding down between us to stay right where I needed it. I came with his mouth on my neck. He followed with a sound I'll remember a long time.
 
 We fell asleep with the lamp still on and the rain going, his arm heavy across my waist.
 
