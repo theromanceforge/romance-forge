@@ -4,7 +4,7 @@ export default {
   title: "Counsel Present",
   text: `The accounting was set for the fourth bell, in Isolde's office at the top of the east tower.
 
-Counsel came early. She was the gray-haired woman in the plain black coat who had read the oath down the night before, and she climbed the tower stairs at a steady pace that didn't slow for the last flight. Her name, it turned out, was Mistress Orrin. She had read the school's laws for thirty years and did not seem to like any of them.
+Counsel came early. She was the gray-haired woman in the plain black coat who had read the oath down the night before. She climbed the tower stairs at a steady pace that didn't slow for the last flight. Her name, it turned out, was Mistress Orrin. She had read the school's laws for thirty years and did not seem to like any of them.
 
 "Remember," she said on the landing, low. "Small parts. Plain words. Nothing you can't take back. If I touch your sleeve, stop talking."
 
@@ -20,7 +20,7 @@ Isolde's mouth thinned. "Go on."
 
 [player_name] put her hands flat on her knees and spoke.
 
-She told them that her trial braid had held longer than she'd expected. That at the edge of the crack, she had heard a second note in the stone, one that wasn't hers. That it had felt old. That it had fit beside her own song as if it belonged there. She did not say that it felt like being known. She did not say that it had come again in the sealing ring, or that part of her had wanted to answer it.
+She told them that her trial braid had held longer than she'd expected. That at the edge of the crack, she had heard a second note in the stone, one that wasn't hers. That it had felt old. That it had fit beside her own song as if it belonged there. She did not say that it felt like being known. She did not say that it had come again in the sealing ring, or that she had wanted to answer.
 
 Bram's chalk scratched.
 
@@ -34,11 +34,11 @@ Mistress Orrin's fingers touched her sleeve.
 
 "The candidate has given you what she heard," Orrin said. "She isn't required to give you her guesses. Guesses go in a ledger and turn into facts. You know that better than I do, Headmistress."
 
-Isolde looked at Orrin for a long cold moment. Then she looked past [player_name] to the door.
+Isolde gave Orrin a cold look. Then she looked past [player_name] to the door.
 
 "Rook. You were there. You felt it. Whose note was it?"
 
-Cassian didn't answer at once.
+Cassian didn't answer right away.
 
 "Battlemage Rook isn't party to this account," Orrin said. "He's here as a courtesy."
 
@@ -54,11 +54,11 @@ Isolde wrote something in the ledger. "This is slow," she said. "The wall isn't 
 
 Isolde stood. They were dismissed.
 
-On the stairs going down, Mistress Orrin walked ahead, and Bram, muttering, went off toward the archive with his slate. [player_name] and Cassian came last. He was quiet. Not the listening quiet she'd learned to read; something heavier.
+On the stairs going down, Mistress Orrin walked ahead, and Bram, muttering, went off toward the archive with his slate. [player_name] and Cassian came last. He was quiet, and it was a heavier quiet than the listening kind she'd learned to read.
 
 "You're angry," she said.
 
-"No." He stopped on a landing. "Yes. Not at you. At standing by a door while somebody else rules on how much I'm allowed to know about your song." He let out a breath. "She was right to keep me out. Orrin. If Isolde opens my file, anything I know about you goes into it. I know that. I still didn't like it."
+"No." He stopped on a landing. "Yes. I'm angry at standing by a door while somebody else rules on how much I'm allowed to know about your song." He let out a breath. "She was right to keep me out. Orrin. If Isolde opens my file, anything I know about you goes into it. I know that. I still didn't like it."
 
 "Nor did I."
 
@@ -74,12 +74,12 @@ He held her eyes. "Whatever you want it to be."
 
 Then he went on down the stairs ahead of her, and she stood on the landing a moment longer with her hand on the cold stone.
 
-She knew what she wanted. She wanted to sit on his floor in the lamplight with the map between them and let him close, close enough that the careful voice he'd used in Isolde's office went away. She also knew what was on that map: seven breaks, and a month, and a ledger waiting to be filled. Some part of her said that if she let him close tonight, she would not be able to think clearly about any of it, and she needed to think.
+She knew what she wanted. She wanted to sit on his floor in the lamplight with the map between them and let him close. Close enough that the careful voice he'd used in Isolde's office went away. She also knew what was on that map: seven breaks, and a month, and a ledger waiting to be filled. If she let him close tonight, she might not think clearly about any of it. She needed to think.
 
-The dusk bell was hours off. She went down the stairs slowly, and the closer she came to the bottom, the less she knew which part of her was going to walk her to his door.`,
+The dusk bell was hours off. She went down the stairs slowly. The closer she came to the bottom, the less she knew which part of her would walk her to his door.`,
   textHot: `The accounting was set for the fourth bell, in Isolde's office at the top of the east tower.
 
-Counsel came early. She was the gray-haired woman in the plain black coat who had read the oath down the night before, and she climbed the tower stairs at a steady pace that didn't slow for the last flight. Her name, it turned out, was Mistress Orrin. She had read the school's laws for thirty years and did not seem to like any of them.
+Counsel came early. She was the gray-haired woman in the plain black coat who had read the oath down the night before. She climbed the tower stairs at a steady pace that didn't slow for the last flight. Her name, it turned out, was Mistress Orrin. She had read the school's laws for thirty years and did not seem to like any of them.
 
 "Remember," she said on the landing, low. "Small parts. Plain words. Nothing you can't take back. If I touch your sleeve, stop talking."
 
@@ -95,7 +95,7 @@ Isolde's mouth thinned. "Go on."
 
 [player_name] put her hands flat on her knees to keep them still and spoke. Her pulse was quick under her palms.
 
-She told them that her trial braid had held longer than she'd expected. That at the edge of the crack, she had heard a second note in the stone, one that wasn't hers. That it had felt old. That it had fit beside her own song as if it belonged there. She did not say that it felt like being known. She did not say that it had come again in the sealing ring, or that part of her had wanted to answer it.
+She told them that her trial braid had held longer than she'd expected. That at the edge of the crack, she had heard a second note in the stone, one that wasn't hers. That it had felt old. That it had fit beside her own song as if it belonged there. She did not say that it felt like being known. She did not say that it had come again in the sealing ring, or that she had wanted to answer.
 
 Bram's chalk scratched.
 
@@ -109,11 +109,11 @@ Mistress Orrin's fingers touched her sleeve.
 
 "The candidate has given you what she heard," Orrin said. "She isn't required to give you her guesses. Guesses go in a ledger and turn into facts. You know that better than I do, Headmistress."
 
-Isolde looked at Orrin for a long cold moment. Then she looked past [player_name] to the door.
+Isolde gave Orrin a cold look. Then she looked past [player_name] to the door.
 
 "Rook. You were there. You felt it. Whose note was it?"
 
-Cassian didn't answer at once.
+Cassian didn't answer right away.
 
 "Battlemage Rook isn't party to this account," Orrin said. "He's here as a courtesy."
 
@@ -129,11 +129,11 @@ Isolde wrote something in the ledger. "This is slow," she said. "The wall isn't 
 
 Isolde stood. They were dismissed.
 
-On the stairs going down, Mistress Orrin walked ahead, and Bram, muttering, went off toward the archive with his slate. [player_name] and Cassian came last. He was quiet. Not the listening quiet she'd learned to read; something heavier.
+On the stairs going down, Mistress Orrin walked ahead, and Bram, muttering, went off toward the archive with his slate. [player_name] and Cassian came last. He was quiet, and it was a heavier quiet than the listening kind she'd learned to read.
 
 "You're angry," she said.
 
-"No." He stopped on a landing. "Yes. Not at you. At standing by a door while somebody else rules on how much I'm allowed to know about your song." He let out a breath. "She was right to keep me out. Orrin. If Isolde opens my file, anything I know about you goes into it. I know that. I still didn't like it."
+"No." He stopped on a landing. "Yes. I'm angry at standing by a door while somebody else rules on how much I'm allowed to know about your song." He let out a breath. "She was right to keep me out. Orrin. If Isolde opens my file, anything I know about you goes into it. I know that. I still didn't like it."
 
 "Nor did I."
 
@@ -147,7 +147,7 @@ Her heart kicked. Heat flooded her face, and lower, a slow warmth that settled i
 
 He held her eyes. "Whatever you want it to be."
 
-"Can I?" he asked, and lifted his bare hand an inch toward her face.
+"Can I?" he asked, and lifted his ungloved hand an inch toward her face.
 
 "Yes."
 
@@ -155,9 +155,9 @@ He tucked a loose strand of hair behind her ear. His knuckles grazed her cheek a
 
 Then he went on down the stairs ahead of her, and she stood on the landing a moment longer with her hand on the cold stone.
 
-Her body knew what it wanted. She wanted to sit on his floor in the lamplight with the map between them and let him close, his knee against hers, his hand where it had just been, close enough that the careful voice he'd used in Isolde's office went away. She also knew what was on that map: seven breaks, and a month, and a ledger waiting to be filled. Some part of her said that if she let him close tonight, she would not be able to think clearly about any of it, and she needed to think.
+Her body knew what it wanted. She wanted to sit on his floor in the lamplight with the map between them and let him close. His knee against hers. His hand where it had just been. Close enough that the careful voice he'd used in Isolde's office went away. She also knew what was on that map: seven breaks, and a month, and a ledger waiting to be filled. If she let him close tonight, she might not think clearly about any of it. She needed to think.
 
-The dusk bell was hours off. She went down the stairs slowly, and the closer she came to the bottom, the less she knew which part of her was going to walk her to his door.`,
+The dusk bell was hours off. She went down the stairs slowly. The closer she came to the bottom, the less she knew which part of her would walk her to his door.`,
   choices: [
     { id: "scene6c", text: "Go to his quarters tonight and let him close", textHot: "Go to him tonight and let him close" },
     { id: "scene6d", text: "Go to his quarters tonight and keep it to the work", textHot: "Go to him tonight and keep your hands on the map" }

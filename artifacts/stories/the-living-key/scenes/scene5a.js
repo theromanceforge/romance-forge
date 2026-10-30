@@ -4,7 +4,7 @@ export default {
   title: "Isolde's Office",
   text: `The next bell rang while she was still on the stair, and she took the last flight at a run.
 
-Isolde Vane's office sat at the top of the east tower, above the lecture halls. It was a long room paneled in black ashwood, with leaded windows that looked out over the sea and a desk so wide it could have served as a bed. The air smelled of lamp oil, beeswax and the faint burnt-metal smell that hung around anyone who sang wards for a living. A fire burned in the grate. It didn't make the room feel warm.
+Isolde Vane's office sat at the top of the east tower, above the lecture halls. It was a long room paneled in black ashwood, with leaded windows over the sea. The desk was so wide it could have served as a bed. The air smelled of lamp oil, beeswax and the faint burnt-metal smell that hung around anyone who sang wards for a living. A fire burned in the grate. It didn't make the room feel warm.
 
 Cassian was already there.
 
@@ -16,7 +16,7 @@ He stood by the window with his back to the room and his gloves in one hand. Whe
 
 Isolde folded her hands on the ledger.
 
-"I'll be plain with you, because Rook tells me you like plainness," she said. "This morning I started a sealing on you. A living-key sealing, the old kind, the kind that binds a Warden's own song into the outer ward so the wall can draw on her. Rook stopped it with his boot. He was right to, as it happens. I was hasty. The note that came up through the ring wasn't mine and it wasn't yours." She looked at [player_name] over her folded hands. "We both know whose it was."
+"I'll be plain with you, because Rook tells me you like plainness," she said. "This morning I started a sealing on you. A living-key sealing, the old kind. It binds a Warden's own song into the outer ward, the sung wall that keeps the dark off this coast, so the wall can draw on her. Rook stopped it with his boot. He was right to, as it happens. I was hasty. The note that came up through the ring wasn't mine and it wasn't yours." She looked at [player_name] over her folded hands. "We both know whose it was."
 
 [player_name] said nothing.
 
@@ -28,9 +28,9 @@ She opened the top drawer of the desk and took out a brass key, old and plain, t
 
 "And if I don't cooperate?"
 
-"Then the archive closes to you. Bram is told to keep you out of the closed stacks. Your trials go ahead as if nothing happened, and when the wall thins again, which it will, you'll stand on that cliff knowing exactly as much as you do now." Isolde's voice didn't change. "I won't threaten you, Candidate. I don't need to. I'll just stop helping."
+"Then the archive closes to you. Bram is told to keep you out of the closed stacks. Your trials go ahead as if nothing happened. When the wall thins again, which it will, you'll stand on that cliff knowing exactly as much as you do now." Isolde's voice didn't change. "I won't threaten you, Candidate. I don't need to. I'll just stop helping."
 
-[player_name] looked at the brass key. She could feel Cassian behind her without turning, the stillness of him.
+[player_name] looked at the brass key. She could feel Cassian behind her without turning, quiet and watchful.
 
 "Why tell me any of this?" she asked. "This morning you were going to seal me without asking."
 
@@ -42,9 +42,9 @@ For the first time, something moved in Isolde's face. It was gone too fast to na
 
 "You're her handler. You've seen more of her song than anyone. You'll have an opinion."
 
-Cassian was silent a long moment.
+Cassian took his time answering.
 
-"My opinion," he said, "is that the bottom drawer has been closed for forty years for a reason, and the reason isn't kindness. I'd like to know what's in it. I'd like her to know. I'd also like to know what it costs her to read it." He met Isolde's eyes. "You don't give anything away for free, Headmistress."
+"My opinion," he said, "is that the bottom drawer has been shut for forty years for a reason. I doubt the reason is kind. I'd like to know what's in it. I'd like her to know. I'd also like to know what it costs her to read it." He met Isolde's eyes. "You don't give anything away for free, Headmistress."
 
 "No," Isolde agreed. "I don't. The cost is honesty. Hers, and yours."
 
@@ -62,14 +62,14 @@ On the stairs going down, Cassian walked one step above her, close enough that h
 
 She nodded. Her hands were cold.
 
-The truth was simple and she didn't like it. She wanted that drawer open. She wanted every name in it, every cost, every page the school had hidden for forty years. And somewhere under the wanting was a small hard voice that said Isolde had just asked for everything, and nobody who gave everything to Isolde Vane ever got it back.
+The truth was simple, and she didn't like it. She wanted that drawer open. She wanted every name in it, every cost, every page the school had hidden for forty years. But under the wanting, a small hard voice spoke up. Isolde had just asked for everything. Nobody who gave everything to Isolde Vane ever got it back.
 
-She thought of the one thing she hadn't told anyone. When Thorne's note rose through the ring that morning, part of her had wanted to answer it. That small page of the truth sat in her mind like a coin in a closed fist.
+She thought of the one thing she hadn't told anyone. When Vesper Thorne's note rose through the ring that morning, some part of her had leaned toward it, wanting to answer. That small page of the truth sat in her mind like a coin in a closed fist.
 
-Cassian waited on the landing beside her while the light went slowly gold, and the next bell, the dusk bell, came closer with every step of the sun.`,
-  textHot: `The next bell rang while she was still on the stair, and she took the last flight at a run, her pulse still loud from his quarters' offer and the heat of his hand on the charm.
+Cassian waited on the landing beside her while the light went slowly gold. She wanted the drawer, and she wanted him beside her when it opened. The dusk bell came closer with every step of the sun.`,
+  textHot: `The next bell rang while she was still on the stair, and she took the last flight at a run. Her pulse was still loud from the heat of his hand on her charm.
 
-Isolde Vane's office sat at the top of the east tower, above the lecture halls. It was a long room paneled in black ashwood, with leaded windows that looked out over the sea and a desk so wide it could have served as a bed. The air smelled of lamp oil, beeswax and the faint burnt-metal smell that hung around anyone who sang wards for a living. A fire burned in the grate. It didn't make the room feel warm.
+Isolde Vane's office sat at the top of the east tower, above the lecture halls. It was a long room paneled in black ashwood, with leaded windows over the sea. The desk was so wide it could have served as a bed. The air smelled of lamp oil, beeswax and the faint burnt-metal smell that hung around anyone who sang wards for a living. A fire burned in the grate. It didn't make the room feel warm.
 
 Cassian was already there.
 
@@ -77,11 +77,11 @@ He stood by the window with his back to the room and his gloves in one hand. Whe
 
 "Candidate," Isolde said from behind the desk. "Sit."
 
-[player_name] sat. Cassian didn't. He came and stood at her left shoulder, a pace behind her chair, the way he'd stood at the edge of the chalk ring that first night. She could feel him there like a hand held just off her skin, not touching, close enough to warm her.
+[player_name] sat. Cassian didn't. He came and stood at her left shoulder, a pace behind her chair, the way he'd stood at the edge of the chalk ring that first night. She could feel him there like a hand held just off her skin, close enough to warm her.
 
 Isolde folded her hands on the ledger.
 
-"I'll be plain with you, because Rook tells me you like plainness," she said. "This morning I started a sealing on you. A living-key sealing, the old kind, the kind that binds a Warden's own song into the outer ward so the wall can draw on her. Rook stopped it with his boot. He was right to, as it happens. I was hasty. The note that came up through the ring wasn't mine and it wasn't yours." She looked at [player_name] over her folded hands. "We both know whose it was."
+"I'll be plain with you, because Rook tells me you like plainness," she said. "This morning I started a sealing on you. A living-key sealing, the old kind. It binds a Warden's own song into the outer ward, the sung wall that keeps the dark off this coast, so the wall can draw on her. Rook stopped it with his boot. He was right to, as it happens. I was hasty. The note that came up through the ring wasn't mine and it wasn't yours." She looked at [player_name] over her folded hands. "We both know whose it was."
 
 [player_name] said nothing.
 
@@ -93,9 +93,9 @@ She opened the top drawer of the desk and took out a brass key, old and plain, t
 
 "And if I don't cooperate?"
 
-"Then the archive closes to you. Bram is told to keep you out of the closed stacks. Your trials go ahead as if nothing happened, and when the wall thins again, which it will, you'll stand on that cliff knowing exactly as much as you do now." Isolde's voice didn't change. "I won't threaten you, Candidate. I don't need to. I'll just stop helping."
+"Then the archive closes to you. Bram is told to keep you out of the closed stacks. Your trials go ahead as if nothing happened. When the wall thins again, which it will, you'll stand on that cliff knowing exactly as much as you do now." Isolde's voice didn't change. "I won't threaten you, Candidate. I don't need to. I'll just stop helping."
 
-[player_name] looked at the brass key. She could feel Cassian behind her without turning, the stillness of him, his breath stirring the loose hair at her nape. Every nerve down her back was listening to him.
+[player_name] looked at the brass key. She could feel Cassian behind her without turning, quiet and watchful, his breath stirring the loose hair at her nape. Every nerve down her back was listening to him.
 
 "Why tell me any of this?" she asked. "This morning you were going to seal me without asking."
 
@@ -107,9 +107,9 @@ For the first time, something moved in Isolde's face. It was gone too fast to na
 
 "You're her handler. You've seen more of her song than anyone. You'll have an opinion."
 
-Cassian was silent a long moment.
+Cassian took his time answering.
 
-"My opinion," he said, "is that the bottom drawer has been closed for forty years for a reason, and the reason isn't kindness. I'd like to know what's in it. I'd like her to know. I'd also like to know what it costs her to read it." He met Isolde's eyes. "You don't give anything away for free, Headmistress."
+"My opinion," he said, "is that the bottom drawer has been shut for forty years for a reason. I doubt the reason is kind. I'd like to know what's in it. I'd like her to know. I'd also like to know what it costs her to read it." He met Isolde's eyes. "You don't give anything away for free, Headmistress."
 
 "No," Isolde agreed. "I don't. The cost is honesty. Hers, and yours."
 
@@ -129,15 +129,15 @@ On the stairs going down, Cassian walked one step above her, close enough that h
 
 "Yes," he said.
 
-She gripped his forearm through the sleeve. It was solid and warm, and the muscle shifted under her fingers. Her cold hands warmed against him. He stood very still and let her hold on, and when she let go, her palm kept the shape of his arm.
+She gripped his forearm through the sleeve. It was solid and warm, and the muscle shifted under her fingers. Her cold hands warmed against him. He let her hold on. When she let go, her palm kept the shape of his arm.
 
-The truth sat low in her body, and she didn't like it. She wanted that drawer open. She wanted every name in it, every cost, every page the school had hidden for forty years. And somewhere under the wanting was a small hard voice that said Isolde had just asked for everything, and nobody who gave everything to Isolde Vane ever got it back.
+The truth sat low in her body, and she didn't like it. She wanted that drawer open. She wanted every name in it, every cost, every page the school had hidden for forty years. But under the wanting, a small hard voice spoke up. Isolde had just asked for everything. Nobody who gave everything to Isolde Vane ever got it back.
 
-She thought of the one thing she hadn't told anyone. When Thorne's note rose through the ring that morning, part of her had wanted to answer it. That small page of the truth sat in her mind like a coin in a closed fist.
+She thought of the one thing she hadn't told anyone. When Vesper Thorne's note rose through the ring that morning, some part of her had leaned toward it, wanting to answer. That small page of the truth sat in her mind like a coin in a closed fist.
 
-Cassian waited on the landing beside her, near enough that she could feel his warmth down her whole left side, while the light went slowly gold, and the next bell, the dusk bell, came closer with every step of the sun.`,
+Cassian waited on the landing beside her, near enough that she could feel his warmth down her whole left side. The light went slowly gold. She wanted the drawer, and she wanted his hands on her when it opened. The dusk bell came closer with every step of the sun.`,
   choices: [
-    { id: "scene6a", text: "Open the bottom drawer with Cassian at dusk and read every page", textHot: "Open the drawer at dusk with Cassian close at your shoulder" },
-    { id: "scene6b", text: "Cooperate at dusk, but keep one page of the truth back", textHot: "Cooperate at dusk, and keep one truth hidden from them both" }
+    { id: "scene6a", text: "Open the drawer at dusk and read it all", textHot: "Open the drawer at dusk, Cassian close behind you" },
+    { id: "scene6b", text: "Cooperate, but keep one truth back", textHot: "Cooperate, but keep one truth from them both" }
   ]
 };

@@ -26,7 +26,7 @@ She turned around then.
 
 He stood in the gray light with his coat open and his gloves in his hand. He looked exhausted.
 
-"I'm not going back in there," she said. "Not to watch that. Not to help with it. If that's what this school does to people who are frightened, I don't want to be in it."
+"I'm not going back in there," she said. "I won't watch that, and I won't help with it. If that's what this school does to people who are frightened, I don't want to be in it."
 
 "I know."
 
@@ -54,7 +54,7 @@ Isolde studied her. [player_name] waited to be dismissed. Sent home. Stripped.
 
 [player_name] blinked.
 
-"Rook asks questions like a hammer," Isolde said. "Always has. It works on smugglers and it doesn't work on frightened witches, and he knows it, and he does it anyway because he's tired and the cliff is breaking. Someone needed to walk out. I'm glad it was you." She turned to Cassian. "You're not questioning her again. Not without me in the room."
+"Rook asks questions like a hammer," Isolde said. "Always has. It works on smugglers. It doesn't work on frightened witches, and he knows it. He does it anyway, because he's tired and the cliff is breaking. Someone needed to walk out. I'm glad it was you." She turned to Cassian. "You're not questioning her again. Not without me in the room."
 
 "Headmistress—"
 
@@ -62,7 +62,7 @@ Isolde studied her. [player_name] waited to be dismissed. Sent home. Stripped.
 
 A brass key.
 
-"The bottom drawer of my desk," Isolde said. "Forty years, and no one but a Headmistress has read it. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
+"The bottom drawer of my desk," Isolde said. "Forty years, and no one but a Headmistress has read it. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Vesper Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
 
 The key was warm from Isolde's coat. It was heavier than it looked.
 
@@ -89,7 +89,7 @@ The wind hit her like cold water. It was still dark. The yard was empty, the pra
 
 She'd brought Maris into that room. She'd stood at the back and watched, because she'd wanted to see him be good at it. And he had been good at it. That was the worst part. Every question had been fair. Every one of them had landed on Maris like a stone.
 
-The door opened behind her. Boots on frost. Her back knew him; the skin between her shoulder blades went warm and alert though she didn't turn.
+The door opened behind her. Boots on frost. Her back knew him. The skin between her shoulder blades went warm and alert though she didn't turn.
 
 "[player_name]."
 
@@ -105,7 +105,7 @@ She turned around then.
 
 He stood in the gray light with his coat open and his gloves in his hand. He looked exhausted. Her body wanted to go to him anyway, which made her angrier, and the anger made her hot all through despite the wind.
 
-"I'm not going back in there," she said. "Not to watch that. Not to help with it. If that's what this school does to people who are frightened, I don't want to be in it."
+"I'm not going back in there," she said. "I won't watch that, and I won't help with it. If that's what this school does to people who are frightened, I don't want to be in it."
 
 "I know."
 
@@ -113,7 +113,7 @@ He stood in the gray light with his coat open and his gloves in his hand. He loo
 
 That landed. She saw it land. He didn't flinch, but his jaw went tight.
 
-"Fair," he said. He took one step closer. "Can I stand here?" She said yes, and he stood near enough that his warmth reached her, not touching, and her whole body leaned toward it before she stopped it.
+"Fair," he said. He took one step closer. "Can I stand here?" She said yes. He stood near enough that his warmth reached her, and her whole body leaned toward it before she stopped it.
 
 The yard door opened again. They both turned.
 
@@ -133,7 +133,7 @@ Isolde studied her. [player_name] waited to be dismissed. Sent home. Stripped.
 
 [player_name] blinked.
 
-"Rook asks questions like a hammer," Isolde said. "Always has. It works on smugglers and it doesn't work on frightened witches, and he knows it, and he does it anyway because he's tired and the cliff is breaking. Someone needed to walk out. I'm glad it was you." She turned to Cassian. "You're not questioning her again. Not without me in the room."
+"Rook asks questions like a hammer," Isolde said. "Always has. It works on smugglers. It doesn't work on frightened witches, and he knows it. He does it anyway, because he's tired and the cliff is breaking. Someone needed to walk out. I'm glad it was you." She turned to Cassian. "You're not questioning her again. Not without me in the room."
 
 "Headmistress—"
 
@@ -141,9 +141,9 @@ Isolde studied her. [player_name] waited to be dismissed. Sent home. Stripped.
 
 A brass key.
 
-"The bottom drawer of my desk," Isolde said. "Forty years, and no one but a Headmistress has read it. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
+"The bottom drawer of my desk," Isolde said. "Forty years, and no one but a Headmistress has read it. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Vesper Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
 
-The key was warm from Isolde's coat. Cassian's eyes were on her hand, and she felt the look on her skin. It was heavier than it looked.
+The key was warm from Isolde's coat, and heavier than it looked. Cassian's eyes were on her hand, and she felt the look on her skin.
 
 Isolde went back across the yard and through the door. It shut behind her.
 

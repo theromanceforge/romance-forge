@@ -24,9 +24,9 @@ He listened without interrupting. When she finished, he nodded slowly.
 
 "Then it's coming through the wall," [player_name] said slowly. "Every room down there has a drain grate. They all run to the same old cistern."
 
-He went still. Then he swore under his breath.
+He stopped. Then he swore under his breath.
 
-"That's it. That's how."  He pushed off the wall. "I'll sing a second thread across the grate tonight. Quietly. I'm not going near her, I'm not questioning her, and she won't know." He paused. "That's still the deal. Watching her, not charging her. I haven't changed my mind."
+"That's it. That's how."  He pushed off the wall. "I'll sing a second thread across the grate tonight. Quietly. I'm not going near her, I'm not questioning her, and she won't know." He paused. "That's still the deal. I watch her. I don't charge her with anything. I haven't changed my mind."
 
 They walked to the dining hall together. Halfway there he said, without looking at her, "Thank you. For telling me first."
 
@@ -36,7 +36,7 @@ Every dawn she told him what the note had done. It hummed. It was quiet. Once it
 
 "Warm wine over broken glass," Cassian said when he told her, and his face was gray.
 
-She saw Maris every day. In the dining hall. On the stairs. Maris looked worse each time, thinner, her eyes ringed dark, but she smiled when she saw [player_name], and once she squeezed her hand under the table and said, "I'm sleeping better, I think. It's quieter." [player_name] smiled back and felt sick.
+She saw Maris every day. In the dining hall. On the stairs. Maris looked worse each time, thinner, her eyes ringed dark. But she smiled when she saw [player_name]. Once she squeezed her hand under the table and said, "I'm sleeping better, I think. It's quieter." [player_name] smiled back and felt sick.
 
 On the fourth morning, Isolde's clerk was waiting in the corridor.
 
@@ -52,7 +52,7 @@ Isolde stood in her own doorway.
 
 The corridor went quiet.
 
-"Maris Quill," Isolde went on, "has been telling half the lower halls she hears Thorne's voice. And instead of bringing her to me, you've been listening at her door for three nights. Without a word in my ledger." Her eyes went to [player_name]. "With or without help, I wonder."
+"Maris Quill," Isolde went on, "has been telling half the lower halls she hears Vesper Thorne's voice. And instead of bringing her to me, you've been listening at her door for three nights. Without a word in my ledger." Her eyes went to [player_name]. "With or without help, I wonder."
 
 Cassian stepped forward, half a pace, so that he stood between Isolde and [player_name].
 
@@ -64,11 +64,11 @@ He looked back at [player_name] once. It was a look she was learning: steady, a 
 
 The prefects were watching. The battlemages were watching. Bram's chalk had stopped. Down the corridor the clerk had his ledger open and his pen ready.
 
-[player_name] felt the words rising in her. It wasn't his decision. It was hers. She had asked him for it, in his office, with her hand on his chest. She could say so, here, out loud, in front of all of them.
+[player_name] felt the words rising in her. The decision had been hers. She had asked him for it, in his office, with her hand on his chest. She could say so, here, out loud, in front of all of them.
 
-She could feel what that would do. Isolde's patience would crack open right here in the corridor, in front of every witness she could have wanted, and nothing about it would be quiet ever again.
+She could feel what that would do. Isolde's patience would crack open right here, in front of every witness she could want. Nothing about it would be quiet ever again.
 
-Cassian was already turning toward the door. Isolde waited beside it with her hand on the frame.`,
+Cassian was already turning toward the door. Isolde waited beside it with her hand on the frame. [player_name] wanted to catch his sleeve and keep him in the corridor with her.`,
   textHot: `She went to bed. It took her a long time to sleep.
 
 At dawn she found Cassian in the corridor outside her room, leaning on the wall with his arms folded and his eyes red at the rims. He had the look of a man who hadn't sat down all night. Her body woke all the way at the sight of him, a warm jolt under her breastbone that the cold corridor did nothing to cool.
@@ -91,19 +91,19 @@ He listened without interrupting, his eyes on her face. She felt the attention o
 
 "Then it's coming through the wall," [player_name] said slowly. "Every room down there has a drain grate. They all run to the same old cistern."
 
-He went still. Then he swore under his breath.
+He stopped. Then he swore under his breath.
 
-"That's it. That's how."  He pushed off the wall. "I'll sing a second thread across the grate tonight. Quietly. I'm not going near her, I'm not questioning her, and she won't know." He paused. "That's still the deal. Watching her, not charging her. I haven't changed my mind."
+"That's it. That's how."  He pushed off the wall. "I'll sing a second thread across the grate tonight. Quietly. I'm not going near her, I'm not questioning her, and she won't know." He paused. "That's still the deal. I watch her. I don't charge her with anything. I haven't changed my mind."
 
 They walked to the dining hall together. Halfway there he said, without looking at her, "Thank you. For telling me first." His knuckles brushed hers as they walked, once, and the touch stayed in her hand all through breakfast.
 
 It went on like that for three days.
 
-Every dawn she told him what the note had done. It hummed. It was quiet. Once it woke her with her own name in a voice that wasn't hers, and she lay awake shaking until the bell, her heart racing, wishing for a warm body at her back. Every dawn he told her what the threads had heard. Maris, talking in her sleep. Maris, crying. Once, at three in the morning, a second voice, very faint, through the grate. Too faint for the thread to keep the words. Just the warmth of it.
+Every dawn she told him what the note had done. It hummed. It was quiet. Once it woke her with her own name in a voice that wasn't hers, and she lay awake shaking until the bell. Her heart raced, and she wished for a warm body at her back. Every dawn he told her what the threads had heard. Maris, talking in her sleep. Maris, crying. Once, at three in the morning, a second voice, very faint, through the grate. Too faint for the thread to keep the words. Just the warmth of it.
 
 "Warm wine over broken glass," Cassian said when he told her, and his face was gray.
 
-She saw Maris every day. In the dining hall. On the stairs. Maris looked worse each time, thinner, her eyes ringed dark, but she smiled when she saw [player_name], and once she squeezed her hand under the table and said, "I'm sleeping better, I think. It's quieter." [player_name] smiled back while her stomach turned over.
+She saw Maris every day. In the dining hall. On the stairs. Maris looked worse each time, thinner, her eyes ringed dark. But she smiled when she saw [player_name]. Once she squeezed her hand under the table and said, "I'm sleeping better, I think. It's quieter." [player_name] smiled back while her stomach turned over.
 
 On the fourth morning, Isolde's clerk was waiting in the corridor.
 
@@ -119,7 +119,7 @@ Isolde stood in her own doorway.
 
 The corridor went quiet.
 
-"Maris Quill," Isolde went on, "has been telling half the lower halls she hears Thorne's voice. And instead of bringing her to me, you've been listening at her door for three nights. Without a word in my ledger." Her eyes went to [player_name]. "With or without help, I wonder."
+"Maris Quill," Isolde went on, "has been telling half the lower halls she hears Vesper Thorne's voice. And instead of bringing her to me, you've been listening at her door for three nights. Without a word in my ledger." Her eyes went to [player_name]. "With or without help, I wonder."
 
 Cassian stepped forward, half a pace, so that he stood between Isolde and [player_name].
 
@@ -131,11 +131,11 @@ He looked back at [player_name] once, and the look went into her like warmth int
 
 The prefects were watching. The battlemages were watching. Bram's chalk had stopped. Down the corridor the clerk had his ledger open and his pen ready.
 
-[player_name] felt the words rising in her, hot in her chest, pressing at her teeth. It wasn't his decision. It was hers. She had asked him for it, in his office, with her hand on his chest and his heart pounding under her palm. Her palm remembered it now. She could say so, here, out loud, in front of all of them.
+[player_name] felt the words rising in her, hot in her chest, pressing at her teeth. The decision had been hers. She had asked him for it, in his office, with her hand on his chest and his heart pounding under her palm. Her palm remembered it now. She could say so, here, out loud, in front of all of them.
 
-She could feel what that would do. Isolde's patience would crack open right here in the corridor, in front of every witness she could have wanted, and nothing about it would be quiet ever again.
+She could feel what that would do. Isolde's patience would crack open right here, in front of every witness she could want. Nothing about it would be quiet ever again.
 
-Cassian was already turning toward the door. Isolde waited beside it with her hand on the frame.`,
+Cassian was already turning toward the door. Isolde waited beside it with her hand on the frame. [player_name] wanted to catch his sleeve and keep him in the corridor with her.`,
   choices: [
     { id: "scene6i", text: "Let Cassian take the chair while Isolde questions him", textHot: "Stand at his back while Isolde questions him" },
     { id: "scene6j", text: "Speak up in the corridor in front of everyone", textHot: "Step forward and speak up in front of everyone" }

@@ -10,7 +10,7 @@ It was colder inside the circle. She hadn't expected that. The air was still and
 
 Cassian looked up at her. He didn't argue. He sat back on his stool and laid his hands on his gloves and waited.
 
-"Maris." [player_name] crouched so their faces were level. "Look at me. Not at him. At me."
+"Maris." [player_name] crouched so their faces were level. "Look at me, love. Just me."
 
 Maris looked at her. Her eyes were swollen and wet, and her lips were blue.
 
@@ -34,7 +34,7 @@ Cassian didn't move.
 
 The door opened.
 
-Isolde came in first, in her gray coat with the frost still on the shoulders. Behind her came her clerk, a thin man with a ledger under his arm, and behind him two senior Wardens [player_name] knew only by sight. Isolde stopped at the edge of the chalk and looked down at the three of them inside it: the crying candidate, the new candidate holding her, and Cassian on his stool with his gloves on his knee.
+Isolde came in first, in her gray coat with the frost still on the shoulders. Behind her came her clerk, a thin man with a ledger under his arm, and behind him two senior Wardens [player_name] knew only by sight. Isolde stopped at the edge of the chalk and looked down at the three of them inside it. The crying candidate. The new candidate holding her. Cassian on his stool with his gloves on his knee.
 
 "Battlemage Rook," she said. "I was told you were questioning a candidate. I wasn't told it was at the second bell, barefoot, in a circle, with no clerk."
 
@@ -56,7 +56,7 @@ Maris didn't answer. She was still crying into [player_name]'s coat.
 
 Isolde looked at her for the first time. Her eyes were the color of the frost on her shoulders.
 
-"Then the chalk will say so," she said. "And it will say he brought her here, and kept her, and brought you to watch. It's his inquiry. Whatever came of it is his." She turned to the clerk. "Take Candidate Quill to the infirmary. Warm her up. Nobody speaks to her until I've read the record."
+"Then the chalk will say so," she said. "And it will say he brought her here, and kept her, and brought you to watch. It's his inquiry. Whatever came of it is his." She turned to the clerk. "Take Candidate Quill to the infirmary. Get her warm. Nobody speaks to her until I've read the record."
 
 The clerk came into the circle. Maris let herself be lifted. At the door she looked back at [player_name] once, a strange look, half grateful and half afraid.
 
@@ -66,21 +66,21 @@ Then it was the four of them: Isolde, the two Wardens, and Cassian. And [player_
 
 She went out. The two Wardens followed, and Dunmore gave Cassian a look on the way past that [player_name] didn't like at all.
 
-Cassian sat very still on his stool.
+Cassian sat on his stool without moving.
 
 "She's going to take the cliff off me," he said. "She's been looking for a reason for two years. You just watched her find one."
 
 "I'll tell her what happened."
 
-"You told her. She heard you. It doesn't matter to her." He gathered up his gloves. His hands weren't steady. "It's politics. She needs someone to blame for Thorne, and I'm the man who was on the cliff."
+"You told her. She heard you. It doesn't matter to her." He gathered up his gloves. His hands weren't steady. "It's politics. She needs someone to blame for Vesper Thorne, and I'm the man who was on the cliff."
 
-[player_name] looked at the door Isolde had gone through. Anger rose in her, clean and hot. Part of her wanted to go straight up to the Headmistress's rooms before the clerk read a line, and stand on Isolde's rug in her damp coat, and make her hear it again until she couldn't pretend not to.
+[player_name] looked at the door Isolde had gone through. Anger rose in her, clean and hot. Part of her wanted to go straight up to the Headmistress's rooms before the clerk read a line. She could stand on Isolde's rug in her damp coat and make her hear it again until she couldn't pretend not to.
 
 The rest of her was sick of all of them. Sick of the circle and the cold and the chalk humming under her boots. Sick of grown witches using a crying woman as a stick to strike each other with. She wanted the door, and the yard, and the wind, and nobody's blame at all.
 
 The chalk hummed. It was still taking down the silence.
 
-Cassian pulled on his gloves and didn't look at her.`,
+Cassian pulled on his gloves and didn't look at her. She wanted him to.`,
   textHot: `[player_name] stepped over the chalk.
 
 It was colder inside the circle. She hadn't expected that. The air was still and close, like the air in a well, and the chalk under her boots gave a faint dry hum as it marked her. *She sat here. She said this.* She didn't sit. She walked to Maris's stool and stood beside it, between her friend and Cassian, and put her hand on Maris's shoulder.
@@ -89,7 +89,7 @@ It was colder inside the circle. She hadn't expected that. The air was still and
 
 Cassian looked up at her. He didn't argue. He sat back on his stool and laid his hands on his gloves and waited.
 
-"Maris." [player_name] crouched so their faces were level. "Look at me. Not at him. At me."
+"Maris." [player_name] crouched so their faces were level. "Look at me, love. Just me."
 
 Maris looked at her. Her eyes were swollen and wet, and her lips were blue.
 
@@ -113,7 +113,7 @@ Cassian didn't move.
 
 The door opened.
 
-Isolde came in first, in her gray coat with the frost still on the shoulders. Behind her came her clerk, a thin man with a ledger under his arm, and behind him two senior Wardens [player_name] knew only by sight. Isolde stopped at the edge of the chalk and looked down at the three of them inside it: the crying candidate, the new candidate holding her, and Cassian on his stool with his gloves on his knee.
+Isolde came in first, in her gray coat with the frost still on the shoulders. Behind her came her clerk, a thin man with a ledger under his arm, and behind him two senior Wardens [player_name] knew only by sight. Isolde stopped at the edge of the chalk and looked down at the three of them inside it. The crying candidate. The new candidate holding her. Cassian on his stool with his gloves on his knee.
 
 "Battlemage Rook," she said. "I was told you were questioning a candidate. I wasn't told it was at the second bell, barefoot, in a circle, with no clerk."
 
@@ -135,7 +135,7 @@ Maris didn't answer. She was still crying into [player_name]'s coat.
 
 Isolde looked at her for the first time. Her eyes were the color of the frost on her shoulders.
 
-"Then the chalk will say so," she said. "And it will say he brought her here, and kept her, and brought you to watch. It's his inquiry. Whatever came of it is his." She turned to the clerk. "Take Candidate Quill to the infirmary. Warm her up. Nobody speaks to her until I've read the record."
+"Then the chalk will say so," she said. "And it will say he brought her here, and kept her, and brought you to watch. It's his inquiry. Whatever came of it is his." She turned to the clerk. "Take Candidate Quill to the infirmary. Get her warm. Nobody speaks to her until I've read the record."
 
 The clerk came into the circle. Maris let herself be lifted. At the door she looked back at [player_name] once, a strange look, half grateful and half afraid.
 
@@ -145,7 +145,7 @@ Then it was the four of them: Isolde, the two Wardens, and Cassian. And [player_
 
 She went out. The two Wardens followed, and Dunmore gave Cassian a look on the way past that [player_name] didn't like at all.
 
-Cassian sat very still on his stool. [player_name] felt it from across the circle, the way he held himself, every muscle locked. Her own body answered it, a tight ache in her chest and a heat in her palms that wanted to go to him.
+Cassian sat on his stool without moving. [player_name] felt it from across the circle, the way he held himself, every muscle locked. Her own body answered it, a tight ache in her chest and a heat in her palms that wanted to go to him.
 
 "She's going to take the cliff off me," he said. "She's been looking for a reason for two years. You just watched her find one."
 
@@ -157,11 +157,11 @@ Cassian sat very still on his stool. [player_name] felt it from across the circl
 
 He looked at it. "Yes."
 
-She took his bare hand before the glove went on. It was cold, and it closed hard on hers, and the strength of the grip went up her arm and settled low and warm in her belly. They stayed like that for three breaths. Then he let go. "It's politics. She needs someone to blame for Thorne, and I'm the man who was on the cliff."
+She took his hand before the glove went on. It was cold, and it closed hard on hers, and the strength of the grip went up her arm and settled low and warm in her belly. They stayed like that for three breaths. Then he let go. "It's politics. She needs someone to blame for Vesper Thorne, and I'm the man who was on the cliff."
 
-[player_name] looked at the door Isolde had gone through. Anger rose in her, clean and hot, flushing her face and her chest, her hand still tingling from his. Part of her wanted to go straight up to the Headmistress's rooms before the clerk read a line, and stand on Isolde's rug in her damp coat, and make her hear it again until she couldn't pretend not to.
+[player_name] looked at the door Isolde had gone through. Anger rose in her, clean and hot, flushing her face and her chest, her hand still tingling from his. Part of her wanted to go straight up to the Headmistress's rooms before the clerk read a line. She could stand on Isolde's rug in her damp coat and make her hear it again until she couldn't pretend not to.
 
-The rest of her was sick of all of them. Sick of the circle and the cold and the chalk humming under her boots. Her body wanted air and wind on her hot skin. Sick of grown witches using a crying woman as a stick to strike each other with. She wanted the door, and the yard, and the wind, and nobody's blame at all.
+The rest of her was sick of all of them. Sick of the circle and the cold and the chalk humming under her boots. Sick of grown witches using a crying woman as a stick to strike each other with. Her body wanted wind on her hot skin. She wanted the door, and the yard, and the wind, and nobody's blame at all.
 
 The chalk hummed. It was still taking down the silence.
 

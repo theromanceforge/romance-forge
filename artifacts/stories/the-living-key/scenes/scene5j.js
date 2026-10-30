@@ -4,7 +4,7 @@ export default {
   title: "Thorne's Seal in the Grate",
   text: `At midnight the lower wards were dark except for one oil lamp at the far end of the corridor, turned down to a blue bead.
 
-Cassian knelt at Maris's door and strung the braid. Up close it was only a thread of song drawn out of the air between his fingers, so fine she could only see it when the lamplight caught it, a hair of gold that he laid across the doorframe at knee height and pressed into the stone at both ends. It hummed once, very faintly, and went quiet.
+Cassian knelt at Maris's door and strung the braid. Up close it was only a thread of song drawn out of the air between his fingers. It was so fine she could only see it when the lamplight caught it. He laid the gold hair across the doorframe at knee height and pressed it into the stone at both ends. It hummed once, very faintly, and went quiet.
 
 "Now we wait," he breathed.
 
@@ -18,7 +18,7 @@ The second night, at a little after two, the thread hummed.
 
 "—so tired," Maris was saying. "I know. I know. But she's my friend—"
 
-Cassian's hand closed on [player_name]'s wrist. Not hard. Just: listen.
+Cassian's hand closed on [player_name]'s wrist. His grip was light. It meant listen.
 
 Another voice answered. It didn't come from the room. It came from lower, from inside the wall, thin and far off and warm. [player_name] couldn't make out the words. She didn't need to. The tone of it went through her like warm wine poured over broken glass, and her charm woke against her collarbone and hummed in answer.
 
@@ -30,7 +30,7 @@ There was a scrape of paper. A drawer. Then the small dry sound of a match.
 
 The thread across the door screamed.
 
-It wasn't loud. It was high and thin, like a fingernail on glass, and it meant someone had crossed it from the inside. But nobody had crossed it. The door was still shut. Smoke was crossing it, curling out from under the door in a gray ribbon, and the thread was shrieking at the smoke.
+The sound was high and thin, like a fingernail on glass. It meant someone had crossed it from the inside. But nobody had crossed it. The door was still shut. Smoke was crossing it, curling out from under the door in a gray ribbon, and the thread was shrieking at the smoke.
 
 Cassian was on his feet. "Maris." He hit the door with the flat of his hand. "Maris Quill, open the door."
 
@@ -40,7 +40,7 @@ Silence. Then the latch, and the door opened a crack, and Maris's white face loo
 
 "Maris—"
 
-Cassian pushed the door wide. The room was full of smoke. On the floor in front of the drain grate, in a tin washbasin, a letter was burning. The flames were small and blue. On the corner of the paper that hadn't caught yet, [player_name] saw a blot of red wax, and pressed into the wax, a mark: a ring, a slash, and a curl like a closed eye.
+Cassian pushed the door wide. The room was full of smoke. On the floor in front of the drain grate, in a tin washbasin, a letter was burning. The flames were small and blue. On the corner of the paper that hadn't caught yet, [player_name] saw a blot of red wax. Pressed into the wax was a mark: a ring, a slash, and a curl like a closed eye.
 
 The same mark that had opened on the cliff the night of her trial.
 
@@ -48,7 +48,7 @@ Cassian lunged for the basin. Maris threw herself in front of it.
 
 "No! It's mine! It's mine, it's not yours—"
 
-He caught her by the shoulders, gently, and moved her aside, and knelt, and it was too late. The wax had gone soft and black. The last of the paper curled and fell to ash. The flame went out.
+He caught her by the shoulders, gently, and moved her aside, and knelt. It was too late. The wax had gone soft and black. The last of the paper curled and fell to ash. The flame went out.
 
 The thread across the door stopped screaming. The corridor was very quiet.
 
@@ -68,18 +68,18 @@ Cassian was still on his knees beside the washbasin. He stirred the ash with one
 
 The boots were on the stair. Coming down.
 
-[player_name] looked at the ash, and at Maris on the bed, and at the open door. Part of her wanted to kneel down beside him and go through every flake before the porters came, before Isolde could take it away. The rest of her knew where this was going. Isolde would be at her own door within the hour, with a corridor full of prefects, demanding to know why her best battlemage and a new candidate had been crouched in the lower wards at two in the morning. And somebody would have to answer.
+[player_name] looked at the ash, and at Maris on the bed, and at the open door. Part of her wanted to kneel down beside him and go through every flake before the porters came, before Isolde could take it away. The rest of her knew where this was going. Isolde would be here within the hour, with a corridor full of prefects. She would want to know why her best battlemage and a new candidate had been crouched in the lower wards at two in the morning. And somebody would have to answer.
 
-Cassian looked up at her and waited.`,
+Cassian looked up at her and waited. She wanted to kneel beside him so badly her knees ached.`,
   textHot: `At midnight the lower wards were dark except for one oil lamp at the far end of the corridor, turned down to a blue bead.
 
-Cassian knelt at Maris's door and strung the braid. Up close it was only a thread of song drawn out of the air between his fingers, so fine she could only see it when the lamplight caught it, a hair of gold that he laid across the doorframe at knee height and pressed into the stone at both ends. It hummed once, very faintly, and went quiet.
+Cassian knelt at Maris's door and strung the braid. Up close it was only a thread of song drawn out of the air between his fingers. It was so fine she could only see it when the lamplight caught it. He laid the gold hair across the doorframe at knee height and pressed it into the stone at both ends. It hummed once, very faintly, and went quiet.
 
 "Now we wait," he breathed.
 
 They sat on the floor across the corridor from the door, backs against the cold wall, close enough that their shoulders touched. Through two layers of wool she could feel the warmth of his arm all the way down hers, and her body settled toward it. The lamp didn't help, and the cold made the waiting worse. Damp came off the stone. Somewhere far below, water dripped into the old cistern, slow as a clock.
 
-The first night, nothing happened. Maris snored a little. The thread stayed quiet. At four they crept away before the porters woke. On the stair he paused and asked, very low, "Can I warm your hands?" She said yes. He folded both of hers inside his, bare and hot, and held them until her fingers stopped aching. Her whole body was humming when he let go.
+The first night, nothing happened. Maris snored a little. The thread stayed quiet. At four they crept away before the porters woke. On the stair he paused and asked, very low, "Can I warm your hands?" She said yes. He folded both of hers inside his, ungloved and hot, and held them until her fingers stopped aching. Her whole body was humming when he let go.
 
 The second night, at a little after two, the thread hummed.
 
@@ -87,7 +87,7 @@ The second night, at a little after two, the thread hummed.
 
 "—so tired," Maris was saying. "I know. I know. But she's my friend—"
 
-Cassian's hand closed on [player_name]'s wrist. Not hard. Just: listen. Her pulse jumped under his fingers and she knew he felt it.
+Cassian's hand closed on [player_name]'s wrist. His grip was light. It meant listen. Her pulse jumped under his fingers and she knew he felt it.
 
 Another voice answered. It didn't come from the room. It came from lower, from inside the wall, thin and far off and warm. [player_name] couldn't make out the words. She didn't need to. The tone of it went through her like warm wine poured over broken glass, and her charm woke against her collarbone and hummed in answer.
 
@@ -99,7 +99,7 @@ There was a scrape of paper. A drawer. Then the small dry sound of a match.
 
 The thread across the door screamed.
 
-It wasn't loud. It was high and thin, like a fingernail on glass, and it meant someone had crossed it from the inside. But nobody had crossed it. The door was still shut. Smoke was crossing it, curling out from under the door in a gray ribbon, and the thread was shrieking at the smoke.
+The sound was high and thin, like a fingernail on glass. It meant someone had crossed it from the inside. But nobody had crossed it. The door was still shut. Smoke was crossing it, curling out from under the door in a gray ribbon, and the thread was shrieking at the smoke.
 
 Cassian was on his feet. "Maris." He hit the door with the flat of his hand. "Maris Quill, open the door."
 
@@ -109,7 +109,7 @@ Silence. Then the latch, and the door opened a crack, and Maris's white face loo
 
 "Maris—"
 
-Cassian pushed the door wide. The room was full of smoke. On the floor in front of the drain grate, in a tin washbasin, a letter was burning. The flames were small and blue. On the corner of the paper that hadn't caught yet, [player_name] saw a blot of red wax, and pressed into the wax, a mark: a ring, a slash, and a curl like a closed eye.
+Cassian pushed the door wide. The room was full of smoke. On the floor in front of the drain grate, in a tin washbasin, a letter was burning. The flames were small and blue. On the corner of the paper that hadn't caught yet, [player_name] saw a blot of red wax. Pressed into the wax was a mark: a ring, a slash, and a curl like a closed eye.
 
 The same mark that had opened on the cliff the night of her trial.
 
@@ -117,7 +117,7 @@ Cassian lunged for the basin. Maris threw herself in front of it.
 
 "No! It's mine! It's mine, it's not yours—"
 
-He caught her by the shoulders, gently, and moved her aside, and knelt, and it was too late. The wax had gone soft and black. The last of the paper curled and fell to ash. The flame went out.
+He caught her by the shoulders, gently, and moved her aside, and knelt. It was too late. The wax had gone soft and black. The last of the paper curled and fell to ash. The flame went out.
 
 The thread across the door stopped screaming. The corridor was very quiet.
 
@@ -137,9 +137,9 @@ Cassian was still on his knees beside the washbasin. He stirred the ash with one
 
 The boots were on the stair. Coming down.
 
-[player_name] looked at the ash, and at Maris on the bed, and at the open door. Part of her wanted to kneel down beside him and go through every flake before the porters came, before Isolde could take it away. The rest of her knew where this was going. Isolde would be at her own door within the hour, with a corridor full of prefects, demanding to know why her best battlemage and a new candidate had been crouched in the lower wards at two in the morning. And somebody would have to answer.
+[player_name] looked at the ash, and at Maris on the bed, and at the open door. Part of her wanted to kneel down beside him and go through every flake before the porters came, before Isolde could take it away. The rest of her knew where this was going. Isolde would be here within the hour, with a corridor full of prefects. She would want to know why her best battlemage and a new candidate had been crouched in the lower wards at two in the morning. And somebody would have to answer.
 
-Cassian looked up at her and waited.`,
+Cassian looked up at her and waited. She wanted to kneel beside him so badly her knees ached.`,
   choices: [
     { id: "scene6j", text: "Face Isolde with Cassian when she comes", textHot: "Stand beside Cassian when Isolde comes" },
     { id: "scene6k", text: "Kneel beside Cassian and sift the ash before the porters arrive", textHot: "Kneel close beside him and sift the ash" }

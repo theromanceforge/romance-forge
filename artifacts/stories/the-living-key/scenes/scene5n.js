@@ -22,11 +22,11 @@ Cassian didn't look at it. He was looking at the infirmary door.
 
 He didn't answer right away. Down the corridor, a door opened and shut, and a nurse in a gray apron went past with a jug of water and didn't look at them.
 
-"Not who," he said finally. "But I know what. The four hundreds were the Night Company. Wardens who walked the cliff after dark, back when there were more breaks than there are now. I was sworn into it myself, eleven years ago. Badge four-six-two." He touched the brass at his collar without seeming to notice. "The company was broken up two years after that. Isolde did it. She said it was too old and too proud, and she was right."
+"Not who," he said finally. "But I know what. The four hundreds were the Night Company. Wardens who walked the cliff after dark, back when there were more breaks than there are now. I was sworn into it myself, fifteen years ago. Badge four-six-two." He touched the brass at his collar without seeming to notice. "The company was broken up two years after that. Isolde did it. She said it was too old and too proud, and she was right."
 
 [player_name] looked at the number again.
 
-"So whoever was talking to Thorne," she said slowly, "was in your company."
+"So whoever was talking to Vesper Thorne," she said slowly, "was in your company."
 
 "Was in my company before I was. Twenty-six years ago. They'd have been my senior officer, or near it." He rubbed his face with both hands. "And Isolde's going to see that the way you just did. Night Company. Cassian Rook's old company. Talking to the man who tried to drown the coast."
 
@@ -60,7 +60,7 @@ They sat for a while. Behind the infirmary door, Maris had stopped crying. [play
 
 "Maybe." He sat back down beside her. "At least she'd hear it from me."
 
-[player_name] looked at him. At the brass at his collar, four-six-two, eleven years of nights on the cliff. At the gray in his stubble that she hadn't noticed before.
+[player_name] looked at him. At the brass at his collar, four-six-two, fifteen years of nights on the cliff. At the gray in his stubble that she hadn't noticed before.
 
 "No," she said. "Not like that. If you go to her, you go with me. I heard it. Maris gave it to me. I'm the one who can say you'd never seen it before tonight."
 
@@ -70,15 +70,15 @@ He turned his head and looked at her.
 
 "Let her."
 
-He held her eyes. Something in his face eased that she hadn't known was clenched. "Nobody's said that to me in this place," he said quietly. "Not once, in eleven years."
+He held her eyes. Something in his face eased that she hadn't known was clenched. "Nobody's said that to me in this place," he said quietly. "Not once, in fifteen years."
 
 The lamp hissed above them. Somewhere above, the bell for the second watch rang once and went quiet.
 
-[player_name] folded the scrap of paper and held it in her fist. Bram's registry was under the east tower, a quarter hour's walk, a ledger and a name, and the price of it written in a book Isolde would read in two days. Isolde herself was awake in her rooms upstairs, and Cassian's badge was on his collar, and she could stand between the two of them if she went now.
+[player_name] folded the scrap of paper and held it in her fist. Bram's registry was under the east tower, a quarter hour's walk. A ledger and a name waited there, and the price of it would be written in a book Isolde read in two days. Isolde herself was awake in her rooms upstairs. Cassian's badge was on his collar, and she could stand between the two of them if she went now.
 
 Her fist stayed shut around the paper.
 
-Cassian sat beside her on the bench, his hands loose between his knees, and waited.`,
+Cassian sat beside her on the bench, his hands loose between his knees, and waited. She wanted to keep sitting there with him, and she knew they couldn't.`,
   textHot: `They took Maris to the infirmary first. Cassian sat down on the bench outside her door as he'd promised and didn't take his coat off.
 
 [player_name] sat down next to him. The bench was narrow, and her thigh settled against his. He didn't move away, and she stayed too. Her body hummed with it, low and steady. She smoothed the scrap of paper flat on her knee under the corridor lamp.
@@ -99,11 +99,11 @@ Cassian didn't look at it. He was looking at the infirmary door.
 
 He didn't answer right away. Down the corridor, a door opened and shut, and a nurse in a gray apron went past with a jug of water and didn't look at them.
 
-"Not who," he said finally. "But I know what. The four hundreds were the Night Company. Wardens who walked the cliff after dark, back when there were more breaks than there are now. I was sworn into it myself, eleven years ago. Badge four-six-two." He touched the brass at his collar without seeming to notice. She watched his fingers and felt the touch in her own skin. "The company was broken up two years after that. Isolde did it. She said it was too old and too proud, and she was right."
+"Not who," he said finally. "But I know what. The four hundreds were the Night Company. Wardens who walked the cliff after dark, back when there were more breaks than there are now. I was sworn into it myself, fifteen years ago. Badge four-six-two." He touched the brass at his collar without seeming to notice. She watched his fingers and felt the touch in her own skin. "The company was broken up two years after that. Isolde did it. She said it was too old and too proud, and she was right."
 
 [player_name] looked at the number again.
 
-"So whoever was talking to Thorne," she said slowly, "was in your company."
+"So whoever was talking to Vesper Thorne," she said slowly, "was in your company."
 
 "Was in my company before I was. Twenty-six years ago. They'd have been my senior officer, or near it." He rubbed his face with both hands. "And Isolde's going to see that the way you just did. Night Company. Cassian Rook's old company. Talking to the man who tried to drown the coast."
 
@@ -137,13 +137,13 @@ They sat for a while. Behind the infirmary door, Maris had stopped crying. [play
 
 "Maybe." He sat back down beside her. "At least she'd hear it from me."
 
-[player_name] looked at him. At the brass at his collar, four-six-two, eleven years of nights on the cliff. At the gray in his stubble that she hadn't noticed before. Her fingers wanted to trace it.
+[player_name] looked at him. At the brass at his collar, four-six-two, fifteen years of nights on the cliff. At the gray in his stubble that she hadn't noticed before. Her fingers wanted to trace it.
 
 "Can I?" she asked, her hand lifting.
 
 "Yes," he said, rough.
 
-She laid her palm against his jaw. The stubble was rough and warm under her hand, and he shut his eyes and leaned into it for one breath, two, before she let her hand fall to his knee and leave it there.
+She laid her palm against his jaw. The stubble was rough and warm under her hand. He shut his eyes and leaned into it for one breath, two. Then she let her hand fall to his knee and left it there.
 
 "No," she said. "Not like that. If you go to her, you go with me. I heard it. Maris gave it to me. I'm the one who can say you'd never seen it before tonight."
 
@@ -153,11 +153,11 @@ He turned his head and looked at her.
 
 "Let her."
 
-He held her eyes. Something in his face eased that she hadn't known was clenched. "Nobody's said that to me in this place," he said quietly. "Not once, in eleven years."
+He held her eyes. Something in his face eased that she hadn't known was clenched. "Nobody's said that to me in this place," he said quietly. "Not once, in fifteen years."
 
 The lamp hissed above them. Somewhere above, the bell for the second watch rang once and went quiet.
 
-[player_name] folded the scrap of paper and held it in her fist. Bram's registry was under the east tower, a quarter hour's walk, a ledger and a name, and the price of it written in a book Isolde would read in two days. Isolde herself was awake in her rooms upstairs, and Cassian's badge was on his collar, and she could stand between the two of them if she went now.
+[player_name] folded the scrap of paper and held it in her fist. Bram's registry was under the east tower, a quarter hour's walk. A ledger and a name waited there, and the price of it would be written in a book Isolde read in two days. Isolde herself was awake in her rooms upstairs. Cassian's badge was on his collar, and she could stand between the two of them if she went now.
 
 Her fist stayed shut around the paper.
 

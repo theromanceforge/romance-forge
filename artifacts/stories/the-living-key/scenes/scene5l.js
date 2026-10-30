@@ -48,23 +48,23 @@ He looked up.
 
 "When I told her," [player_name] said, "she didn't ask why you were coming. She said, 'Then it was right.' I asked what was right. She said the voice in the grate had told her you'd come, and that if anyone came for her, she should go to the drowned tower and wait."
 
-Cassian went very still.
+Cassian looked up sharply.
 
 "The drowned tower," he repeated.
 
 "She said it like I'd know what it was. I didn't. I thought it was a dream."
 
-"It's not a dream." He stood again and crossed to the big chart on the wall, the one of the coast and the sea beyond it, and put his finger on a speck out past the fog line. "Old bell-tower. It stood on a spit of land a hundred and fifty years ago. The sea took the spit. The tower's still there, flooded to the third floor, standing in the water. At low tide you can row out to it. Nobody does. The fishermen say it rings by itself on still nights."
+"It's not a dream." He stood again and crossed to the big chart of the coast on the wall. He put his finger on a speck out past the fog line. "Old bell-tower. It stood on a spit of land a hundred and fifty years ago. The sea took the spit. The tower's still there, flooded to the third floor, standing in the water. At low tide you can row out to it. Nobody does. The fishermen say it rings by itself on still nights."
 
 [player_name] looked at the speck under his finger.
 
 "That's where it wants her," she said.
 
-"That's where it wants someone." He took his hand off the chart. His anger hadn't gone anywhere. She could see it in his shoulders. But something else had come up next to it, the thing in him that wanted to know. "If she goes, she'll go at low tide. The next one at night is in four days. We could have Wardens on the water by then. A boat, a crew, a plan for getting into a flooded tower in the dark." He laughed once without humor. "I'd want the lower map-room for that. The old tide tables are down there."
+"That's where it wants someone." He took his hand off the chart. His anger hadn't gone anywhere. She could see it in his shoulders. But the part of him that wanted to know had come up next to it. "If she goes, she'll go at low tide. The next night low tide is in four days. We could have Wardens on the water by then. A boat, a crew, a plan for getting into a flooded tower in the dark." He laughed once without humor. "I'd want the lower map-room for that. The old tide tables are down there."
 
 "Then let's go down," she said.
 
-"Oh, I'm going down." He turned and looked at her, and the anger was back in front. "But I'm not done with you. Not by a long way. You lied to my face on that stair last night and I let you, and I'm not letting it go because you brought me a good tip in the morning."
+"Oh, I'm going down." He turned and looked at her, and the anger was back in front. "But I'm not done with you. Not by a long way. You lied to my face on that stair last night and I let you. I'm not letting it go because you brought me a good tip in the morning."
 
 "Then have it out with me."
 
@@ -72,7 +72,7 @@ Cassian went very still.
 
 The kettle had stopped ticking. Out in the corridor, boots were coming.
 
-[player_name] could feel both pulls at once. The map-room, the tide tables, four days and a flooded tower, Maris's life on the clock. And this, between them, the fight still open between them, that would rot if they left it.
+[player_name] wanted both. The map-room, the tide tables, four days and a flooded tower, Maris's life on the clock. And this fight, still open between them, that would rot if they left it.
 
 Cassian lifted his coat from the chair and waited at the door for her.`,
   textHot: `The ready-room at first bell smelled of cold tea and wet wool. The night's Wardens had gone to bed. The day's hadn't come in yet. There was only Cassian, standing at the window with his back to the door, and the long scarred table between them.
@@ -121,31 +121,31 @@ He looked up.
 
 "When I told her," [player_name] said, "she didn't ask why you were coming. She said, 'Then it was right.' I asked what was right. She said the voice in the grate had told her you'd come, and that if anyone came for her, she should go to the drowned tower and wait."
 
-Cassian went very still.
+Cassian looked up sharply.
 
 "The drowned tower," he repeated.
 
 "She said it like I'd know what it was. I didn't. I thought it was a dream."
 
-"It's not a dream." He stood again and crossed to the big chart on the wall, the one of the coast and the sea beyond it, and put his finger on a speck out past the fog line. "Old bell-tower. It stood on a spit of land a hundred and fifty years ago. The sea took the spit. The tower's still there, flooded to the third floor, standing in the water. At low tide you can row out to it. Nobody does. The fishermen say it rings by itself on still nights."
+"It's not a dream." He stood again and crossed to the big chart of the coast on the wall. He put his finger on a speck out past the fog line. "Old bell-tower. It stood on a spit of land a hundred and fifty years ago. The sea took the spit. The tower's still there, flooded to the third floor, standing in the water. At low tide you can row out to it. Nobody does. The fishermen say it rings by itself on still nights."
 
 [player_name] looked at the speck under his finger.
 
 "That's where it wants her," she said.
 
-"That's where it wants someone." He took his hand off the chart. His anger hadn't gone anywhere. She could see it in his shoulders. But something else had come up next to it, the thing in him that wanted to know. "If she goes, she'll go at low tide. The next one at night is in four days. We could have Wardens on the water by then. A boat, a crew, a plan for getting into a flooded tower in the dark." He laughed once without humor. "I'd want the lower map-room for that. The old tide tables are down there."
+"That's where it wants someone." He took his hand off the chart. His anger hadn't gone anywhere. She could see it in his shoulders. But the part of him that wanted to know had come up next to it. "If she goes, she'll go at low tide. The next night low tide is in four days. We could have Wardens on the water by then. A boat, a crew, a plan for getting into a flooded tower in the dark." He laughed once without humor. "I'd want the lower map-room for that. The old tide tables are down there."
 
 "Then let's go down," she said.
 
-"Oh, I'm going down." He turned and looked at her, and the anger was back in front. "But I'm not done with you. Not by a long way. You lied to my face on that stair last night and I let you, and I'm not letting it go because you brought me a good tip in the morning."
+"Oh, I'm going down." He turned and looked at her, and the anger was back in front. "But I'm not done with you. Not by a long way. You lied to my face on that stair last night and I let you. I'm not letting it go because you brought me a good tip in the morning."
 
 "Then have it out with me." She heard how it sounded, low and rough, and felt her pulse in her lips.
 
-"Not here." He jerked his chin at the door, where the day's Wardens would come through any minute. "Not in front of my people." His eyes dropped to her mouth and came back up, fast, and her stomach turned over.
+"Not here." He jerked his chin at the door, where the day's Wardens would come through any minute. "Not in front of my people." His eyes went to her mouth and away, fast, and her stomach turned over.
 
 The kettle had stopped ticking. Out in the corridor, boots were coming.
 
-[player_name] could feel both pulls at once. The map-room, the tide tables, four days and a flooded tower, Maris's life on the clock. And this, between them, the fight still open between them, that would rot if they left it.
+[player_name] wanted both. The map-room, the tide tables, four days and a flooded tower, Maris's life on the clock. And this fight, still open between them, that would rot if they left it.
 
 Her body wanted the second one so badly it ached.
 

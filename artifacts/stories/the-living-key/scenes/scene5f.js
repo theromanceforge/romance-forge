@@ -26,7 +26,7 @@ The key that is named may unname itself. If she will not be the lock, let her si
 
 [player_name] read it twice. Then she looked up.
 
-"It means a key can refuse," Bram said. "That's what it says, plainly. A living key, one of the bloodline the wall was sealed with, isn't bound for good. If she goes to the right place and sings her refusal, the stone lets her go." He took off his spectacles and rubbed his eyes. "I've read every account of the sealing we have, and not one of them mentions this. Not one. Somebody went to some trouble to make sure it was forgotten."
+"It means a key can refuse," Bram said. "That's what it says, plainly. A living key is someone from the bloodline the wall was first sealed with. She isn't bound for good. If she goes to the right place and sings her refusal, the stone lets her go." He took off his spectacles and rubbed his eyes. "I've read every account of the sealing we have, and none of them mention this. Somebody went to some trouble to make sure it was forgotten."
 
 "Where the first was sung," Cassian said slowly. "Where's that?"
 
@@ -38,7 +38,7 @@ The Bells. Up with H. before dawn, cold as charity, to sing the first line. We h
 
 "Ashmere's bell-tower. The old one, on the north side, the one we still use for the alarms. The top floor's been shut for sixty years. Unsafe, they say." Bram's mouth twisted. "Everything's unsafe when somebody doesn't want you looking at it."
 
-Cassian had gone very still.
+Cassian's head came up.
 
 "There's a chalk mark," he said. "On the tower stair. Third landing, in the mortar. I saw it last month and thought it was a porter's tally. It isn't. It's a ward sign. Somebody's been up there."
 
@@ -52,7 +52,7 @@ Nobody said anything for a while. The lamp hissed.
 
 "Isolde knows," [player_name] said.
 
-"Isolde knows the book exists," Bram said. "Whether she read that page, I couldn't tell you." He shut the ledger. "Here's what I can tell you. She's sent for you. A runner came while you were on the cliff. Third bell tomorrow, in her office, with a recording braid on the desk." He saw her face. "A slate with a copper thread round it. It keeps your voice exactly, word for word, for the school's permanent record. She wants you to say whose note came up through the cliff. In your own voice. On record."
+"Isolde knows the book exists," Bram said. "Whether she read that page, I couldn't tell you." He shut the ledger. "Here's what I can tell you. She's sent for you. A runner came while you were on the cliff. Third bell tomorrow, in her office, with a recording braid on the desk." He saw her face. "A recording braid is a slate with a copper thread round it. It keeps your voice word for word, for the school's permanent record. She wants you to say whose note came up through the cliff. In your own voice. On record."
 
 [player_name] looked down at the cramped brown handwriting. The stone will hear her no.
 
@@ -64,9 +64,9 @@ Cassian came round the table and stood beside her, looking down at the page.
 
 "Dawn's in seven hours," he said quietly. "The tower stair's dark until then and nobody climbs it. If we went up before first light, we'd see what's on that top floor before anybody knows we've read this. Before Isolde's third bell."
 
-[player_name] felt the pull of it, sharp and cold as the sea wind. The tower in the dark. The bells. Whatever had been sung up there a hundred years ago, and whatever someone had been doing there for the last month.
+[player_name] wanted it, sharp and cold as the sea wind. The tower in the dark. The bells. Whatever had been sung up there a hundred years ago, and whatever someone had been doing there for the last month.
 
-She also felt the weight of the copper slate waiting on Isolde's desk. Saying it plainly, once, in her own voice. Ending the secret before it ended her.
+She also felt the weight of the copper slate waiting on Isolde's desk. She could say it plainly, once, in her own voice, and end the secret before it ended her.
 
 Bram closed the commonplace book and laid his hand flat on the cover.
 
@@ -95,7 +95,7 @@ The key that is named may unname itself. If she will not be the lock, let her si
 
 [player_name] read it twice. Her heart was going hard against her ribs. Then she looked up.
 
-"It means a key can refuse," Bram said. "That's what it says, plainly. A living key, one of the bloodline the wall was sealed with, isn't bound for good. If she goes to the right place and sings her refusal, the stone lets her go." He took off his spectacles and rubbed his eyes. "I've read every account of the sealing we have, and not one of them mentions this. Not one. Somebody went to some trouble to make sure it was forgotten."
+"It means a key can refuse," Bram said. "That's what it says, plainly. A living key is someone from the bloodline the wall was first sealed with. She isn't bound for good. If she goes to the right place and sings her refusal, the stone lets her go." He took off his spectacles and rubbed his eyes. "I've read every account of the sealing we have, and none of them mention this. Somebody went to some trouble to make sure it was forgotten."
 
 "Where the first was sung," Cassian said slowly. "Where's that?"
 
@@ -107,7 +107,7 @@ The Bells. Up with H. before dawn, cold as charity, to sing the first line. We h
 
 "Ashmere's bell-tower. The old one, on the north side, the one we still use for the alarms. The top floor's been shut for sixty years. Unsafe, they say." Bram's mouth twisted. "Everything's unsafe when somebody doesn't want you looking at it."
 
-Cassian had gone very still beside her. She could feel the change in him along her whole arm, though they weren't touching.
+Cassian's head came up beside her. She could feel the change in him along her whole arm, though they weren't touching.
 
 "There's a chalk mark," he said. "On the tower stair. Third landing, in the mortar. I saw it last month and thought it was a porter's tally. It isn't. It's a ward sign. Somebody's been up there."
 
@@ -121,7 +121,7 @@ Nobody said anything for a while. The lamp hissed.
 
 "Isolde knows," [player_name] said.
 
-"Isolde knows the book exists," Bram said. "Whether she read that page, I couldn't tell you." He shut the ledger. "Here's what I can tell you. She's sent for you. A runner came while you were on the cliff. Third bell tomorrow, in her office, with a recording braid on the desk." He saw her face. "A slate with a copper thread round it. It keeps your voice exactly, word for word, for the school's permanent record. She wants you to say whose note came up through the cliff. In your own voice. On record."
+"Isolde knows the book exists," Bram said. "Whether she read that page, I couldn't tell you." He shut the ledger. "Here's what I can tell you. She's sent for you. A runner came while you were on the cliff. Third bell tomorrow, in her office, with a recording braid on the desk." He saw her face. "A recording braid is a slate with a copper thread round it. It keeps your voice word for word, for the school's permanent record. She wants you to say whose note came up through the cliff. In your own voice. On record."
 
 [player_name] looked down at the cramped brown handwriting. The stone will hear her no.
 
@@ -141,7 +141,7 @@ His palm settled there, warm through her damp shirt, and stayed. Her breathing s
 
 [player_name] felt the pull of it in her whole body, sharp and cold as the sea wind, his hand still warm at her back. The tower in the dark. The bells. Whatever had been sung up there a hundred years ago, and whatever someone had been doing there for the last month.
 
-She also felt the weight of the copper slate waiting on Isolde's desk. Saying it plainly, once, in her own voice. Ending the secret before it ended her.
+She also felt the weight of the copper slate waiting on Isolde's desk. She could say it plainly, once, in her own voice, and end the secret before it ended her.
 
 Bram closed the commonplace book and laid his hand flat on the cover.
 

@@ -10,7 +10,7 @@ export default {
 
 "She won't need to lie." He let go of her sleeve. For a moment he looked as if he would say something else, about the landing, about her no. He didn't. "Knock."
 
-Isolde's voice said come. The office was lamp-lit and warm, the windows black, the sea invisible beyond them. Isolde looked up from her ledger and saw them both, and something moved behind her eyes, quick and pleased, like a cat watching two birds land on the same fence post.
+Isolde's voice said come. The office was lamp-lit and warm, the windows black, the sea invisible beyond them. Isolde looked up from her ledger and saw them both. Something moved behind her eyes, quick and pleased, like a cat watching two birds land on one fence post.
 
 She didn't stand. "Candidate. Rook. Together. How useful."
 
@@ -44,11 +44,11 @@ Cassian's face hadn't changed. But his hands, at his sides, had closed.
 
 "And I am the school." Isolde's voice didn't rise. "Sit."
 
-He looked at [player_name] for a long moment. She couldn't read it. Then he crossed the room and sat in the chair in front of the desk, his back very straight, his scorched gloves on his knees.
+He looked at [player_name]. She couldn't read his face. Then he crossed the room and sat in the chair in front of the desk, his back very straight, his scorched gloves on his knees.
 
 "Ask," he said.
 
-[player_name] stood by the door with her heart going hard. This was what Bram had warned her about. Bring Rook into the room, and Isolde will reach for the nearest weapon. She had brought him anyway, because she hadn't wanted to face Isolde alone, and now Isolde had the weapon in her hand and was turning it.
+[player_name] stood by the door with her heart going hard. This was what Bram had warned her about. Bring Rook into the room, and Isolde will reach for the nearest weapon. She had brought him anyway, because she hadn't wanted to face Isolde alone. Now Isolde had the weapon in her hand and was turning it.
 
 "Before we start," Isolde said, not looking at her, "you may go, Candidate. This part doesn't concern you."
 
@@ -58,7 +58,7 @@ He looked at [player_name] for a long moment. She couldn't read it. Then he cros
 
 Cassian turned his head, just slightly, toward her.
 
-"Go," he said, low. Not an order. "The north tower stair is dark till dawn and nobody climbs it. The door at the top is locked, but the lock's old. You know how to sing a lock open; I watched you do it in the archive." His eyes held hers. "She's busy with me. She'll be busy for hours. If you want to see that bell before she rules on what you're allowed to see, tonight's the night."
+"Go," he said, low. It wasn't an order. "The north tower stair is dark till dawn and nobody climbs it. The door at the top is locked, but the lock's old. You know how to sing a lock open; I watched you do it in the archive." His eyes held hers. "She's busy with me. She'll be busy for hours. If you want to see that bell before she rules on what you're allowed to see, tonight's the night."
 
 Isolde's pen stopped.
 
@@ -68,14 +68,14 @@ Isolde's pen stopped.
 
 [player_name] didn't move. The fire ticked. Somewhere far below, a door banged in the wind.
 
-She wanted to stay. She wanted to stand behind his chair the way he'd stood behind hers in the sealing room, so that whatever Isolde dragged out of the sealed inquiry, he wouldn't have to say it into an empty room. She'd brought him here. It felt like the least she owed him.
+She wanted to stay. She wanted to stand behind his chair the way he'd stood behind hers in the sealing room. Whatever Isolde dragged out of the sealed inquiry, he wouldn't have to say it into an empty room. She'd brought him here. It felt like the least she owed him.
 
-And across the courtyard the north tower stood black against a sky beginning to thin toward gray, with a bell at the top that had rung for her and for Thorne, and nobody watching the stair.
+And across the courtyard the north tower stood black against a thinning sky. A bell at the top had rung for her and for Thorne, and nobody was watching the stair.
 
 Isolde set her pen down very precisely beside the ledger.
 
 "Well, Candidate?" she said. "The door's behind you."`,
-  textHot: `Cassian walked up the east tower one step behind her, close enough that she felt his warmth at her back on every turn, the way he had on every stair since the trial. At the top he stopped her with two fingers on her sleeve.
+  textHot: `Cassian walked up the east tower one step behind her, the way he had on every stair since the trial. She felt his warmth at her back on every turn. At the top he stopped her with two fingers on her sleeve.
 
 "Whatever she says about me," he said quietly, "let her say it. Don't defend me in there. It'll cost you more than it costs me."
 
@@ -83,7 +83,7 @@ Isolde set her pen down very precisely beside the ledger.
 
 "She won't need to lie." He let go of her sleeve. For a moment he looked as if he would say something else, about the landing, about her no. He didn't. Her body remembered the landing anyway: his mouth a breath from hers, her own voice saying no. Her lips still ached with it. "Knock."
 
-Isolde's voice said come. The office was lamp-lit and warm, the windows black, the sea invisible beyond them. Isolde looked up from her ledger and saw them both, and something moved behind her eyes, quick and pleased, like a cat watching two birds land on the same fence post.
+Isolde's voice said come. The office was lamp-lit and warm, the windows black, the sea invisible beyond them. Isolde looked up from her ledger and saw them both. Something moved behind her eyes, quick and pleased, like a cat watching two birds land on one fence post.
 
 She didn't stand. "Candidate. Rook. Together. How useful."
 
@@ -117,11 +117,11 @@ Cassian's face hadn't changed. But his hands, at his sides, had closed.
 
 "And I am the school." Isolde's voice didn't rise. "Sit."
 
-He looked at [player_name] for a long moment. She couldn't read it. Then he crossed the room and sat in the chair in front of the desk, his back very straight, his scorched gloves on his knees.
+He looked at [player_name]. She couldn't read his face. Then he crossed the room and sat in the chair in front of the desk, his back very straight, his scorched gloves on his knees.
 
 "Ask," he said.
 
-[player_name] stood by the door with her heart going hard and her palms damp. This was what Bram had warned her about. Bring Rook into the room, and Isolde will reach for the nearest weapon. She had brought him anyway, because she hadn't wanted to face Isolde alone, and now Isolde had the weapon in her hand and was turning it.
+[player_name] stood by the door with her heart going hard and her palms damp. This was what Bram had warned her about. Bring Rook into the room, and Isolde will reach for the nearest weapon. She had brought him anyway, because she hadn't wanted to face Isolde alone. Now Isolde had the weapon in her hand and was turning it.
 
 "Before we start," Isolde said, not looking at her, "you may go, Candidate. This part doesn't concern you."
 
@@ -131,7 +131,7 @@ He looked at [player_name] for a long moment. She couldn't read it. Then he cros
 
 Cassian turned his head, just slightly, toward her, and her whole body answered the movement, leaning toward him before she caught it.
 
-"Go," he said, low. Not an order. "The north tower stair is dark till dawn and nobody climbs it. The door at the top is locked, but the lock's old. You know how to sing a lock open; I watched you do it in the archive." His eyes held hers. "She's busy with me. She'll be busy for hours. If you want to see that bell before she rules on what you're allowed to see, tonight's the night."
+"Go," he said, low. It wasn't an order. "The north tower stair is dark till dawn and nobody climbs it. The door at the top is locked, but the lock's old. You know how to sing a lock open; I watched you do it in the archive." His eyes held hers. "She's busy with me. She'll be busy for hours. If you want to see that bell before she rules on what you're allowed to see, tonight's the night."
 
 Isolde's pen stopped.
 
@@ -141,9 +141,9 @@ Isolde's pen stopped.
 
 [player_name] didn't move. The fire ticked. Somewhere far below, a door banged in the wind.
 
-Her body wanted to stay. Her feet were rooted to the boards, and her hands wanted to rest on his shoulders. She wanted to stand behind his chair the way he'd stood behind hers in the sealing room, so that whatever Isolde dragged out of the sealed inquiry, he wouldn't have to say it into an empty room. She'd brought him here. It felt like the least she owed him. She could still feel the place on her sleeve where his two fingers had rested.
+Her body wanted to stay. Her feet were rooted to the boards, and her hands wanted to rest on his shoulders. She wanted to stand behind his chair the way he'd stood behind hers in the sealing room. Whatever Isolde dragged out of the sealed inquiry, he wouldn't have to say it into an empty room. She'd brought him here. It felt like the least she owed him. She could still feel the place on her sleeve where his two fingers had rested.
 
-And across the courtyard the north tower stood black against a sky beginning to thin toward gray, with a bell at the top that had rung for her and for Thorne, and nobody watching the stair.
+And across the courtyard the north tower stood black against a thinning sky. A bell at the top had rung for her and for Thorne, and nobody was watching the stair.
 
 Isolde set her pen down very precisely beside the ledger.
 
