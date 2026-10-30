@@ -16,11 +16,11 @@ Isolde pricked the pad of her finger and held it over the silver. One drop fell.
 
 Then Isolde began to sing.
 
-It was not the oath's measure. It was older, slower, a tune that seemed to come from the floor up rather than from Isolde's mouth. The silver ring warmed. Light crept along it, pale gold, and as it went, [player_name] felt something reach up out of the stone and fasten onto the drop of her blood like a hand closing round a wrist.
+The tune was older and slower than the oath. It seemed to come up from the floor instead of from Isolde's mouth. The silver ring warmed. Light crept along it, pale gold. As it went, [player_name] felt something reach up out of the stone and fasten onto the drop of her blood like a hand closing round a wrist.
 
 Under the hand, deeper, something else stirred.
 
-The note. Thorne's note, the one that had answered her braid at the trial, the one living in her charm. It surged up out of the floor to meet the gold light, and her charm went so hot she cried out.
+The note. Vesper Thorne's note, the one that had answered her braid at the trial, the one living in her charm. It surged up out of the floor to meet the gold light, and her charm went so hot she cried out.
 
 The light in the ring turned. Gold bled toward black at the edges.
 
@@ -34,11 +34,11 @@ The hand in the stone let go. [player_name] folded forward onto her palms, gaspi
 
 Isolde looked at the boot on her inlay. "Remove that, Rook."
 
-"That line isn't in any candidate's sealing," he said. His voice was quiet and very even. "By the line and the blood. That's from the sealed hymns, the ones Bram keeps behind a grate. That's how you'd seal a living key. Not a candidate. A key."
+"That line isn't in any candidate's sealing," he said. His voice was quiet and very even. "By the line and the blood. That's from the sealed hymns, the ones Bram keeps behind a grate. That's how you'd seal a living key. Nobody seals a candidate that way."
 
-The room went still. The clerks stared at the floor.
+Nobody moved. The clerks stared at the floor.
 
-[player_name] knew the rumor. A family line of Wardens whose blood could close the wall the way a key closes a lock, and who could be used up doing it. She had heard it in the yard. She had never expected to hear it hiding inside a ceremony with her blood already in the floor.
+[player_name] knew the rumor. Some Wardens were born to one family line, and their blood could shut the wall like a key in a lock. Using it could use them up. She had heard it in the yard. She had never expected to hear it hiding inside a ceremony with her blood already in the floor.
 
 "You don't know what you heard," Isolde said.
 
@@ -50,7 +50,7 @@ Isolde's mouth thinned. For the first time since the trial, she looked at [playe
 
 [player_name] stood. Her legs shook. She made them stop.
 
-"The oath stands," Isolde said. "The sealing waits. Not because your handler stamped on my floor, but because I don't seal blood I can't read." She put the needle back in its case with care. "Come to my office at the next bell. If you want to keep your access to the archive, the yard and the ward-maps, you'll tell me everything that answered you just now. Everything."
+"The oath stands," Isolde said. "The sealing waits. I don't seal blood I can't read. Your handler stamping on my floor has nothing to do with it." She put the needle back in its case with care. "Come to my office at the next bell. If you want to keep your access to the archive, the yard and the ward-maps, you'll tell me everything that answered you just now. Everything."
 
 She left. The clerks rolled the rug back over the ring and hurried after her.
 
@@ -60,11 +60,11 @@ Cassian stayed by the window until the door shut. Then he let out a breath that 
 
 "My charm burned." She opened her collar to show him the red coin of skin. "It's going down."
 
-He looked at the burn for a long moment and didn't reach for it. "That note came up to meet her song," he said. "Like it had been waiting for someone to open a door."
+He looked at the burn and didn't reach for it. "That note came up to meet her song," he said. "Like it had been waiting for someone to open a door."
 
 "It answered me, too. At the trial." She swallowed. "Was she going to make me a key?"
 
-"She was going to find out if you were one. That's worse. You only find out by using it." He rubbed his face with a gloved hand. "I've seen Isolde's office after a scare. She'll be kind. She'll offer you everything you want, the archive, the maps, a seat at the table, and all she'll ask in return is the truth about that note. All of it, in her ledger."
+"She was going to find out if you were one. That's worse. You only find out by using it." He rubbed his face with a gloved hand. "I've seen Isolde's office after a scare. She'll be kind. She'll offer you the archive and a seat at her table. All she'll ask in return is the truth about that note. All of it, in her ledger."
 
 "And you?"
 
@@ -72,7 +72,7 @@ His half-smile came and went. "My quarters are halfway down the cliff stair. The
 
 He walked her as far as the corridor. At the stair he stopped, and his glove brushed her wrist, light and quick, as if checking she was still warm.
 
-Up the corridor, Isolde's office door stood open, spilling lamplight. Down the stair, the wind came up off the sea, and somewhere below it his door waited. Her finger still stung where the needle had gone in. The charm hummed at her collarbone, steady again, as if nothing had nearly happened.`,
+Up the corridor, Isolde's office door stood open, spilling lamplight. Down the stair, the wind came up off the sea, and somewhere below it his door waited. Her finger still stung where the needle had gone in. The charm hummed at her collarbone, steady again. She knew which door she wanted to knock on, and that was the trouble.`,
   textHot: `Isolde didn't wait for the hour. She rang a small copper bell, and two clerks came in to roll back the rug.
 
 Under it, set into the floor, was a ring of old silver inlay as wide as a cart wheel. [player_name] felt it before she properly saw it, a faint hum coming up through the soles of her boots and into her shins.
@@ -87,11 +87,11 @@ The needle went into the pad of her finger, a small bright sting. One drop fell.
 
 Then Isolde sang.
 
-It wasn't the oath's measure. It was older and slower and seemed to rise from the floor rather than from Isolde's mouth. Gold light crept along the silver. [player_name] felt something reach up out of the stone and close on that drop of blood, and through it, on her. It was like a hand around her wrist, then her forearm, then her whole arm, a grip that was patient and certain and not at all unkind. Her breath went shallow. Her thighs trembled where she knelt.
+The tune was older and slower than the oath. It seemed to rise from the floor instead of from Isolde's mouth. Gold light crept along the silver. [player_name] felt something reach up out of the stone and close on that drop of blood, and through it, on her. It was like a hand around her wrist, then her forearm, then her whole arm, a grip that was patient and certain and not at all unkind. Her breath went shallow. Her thighs trembled where she knelt.
 
 Under the hand, something else woke.
 
-Thorne's note. It came up out of the floor to meet the gold, and her charm flared so hot she cried out, and the cry came from low in her body, startled and raw.
+Vesper Thorne's note. It came up out of the floor to meet the gold. Her charm flared so hot she cried out, and the cry came from low in her body, startled and raw.
 
 The gold bled toward black at the edges.
 
@@ -101,13 +101,13 @@ The gold bled toward black at the edges.
 
 Cassian crossed the room in four strides and set his boot square across the silver ring. The light hissed against the leather and broke.
 
-The grip in the stone let go all at once. She pitched forward onto her palms, gasping, sweat cold along her spine. Her arm tingled from shoulder to fingertip as the blood came back into it. The charm cooled against her skin in slow, throbbing pulses.
+The grip in the stone let go. She pitched forward onto her palms, gasping, sweat cold along her spine. Her arm tingled from shoulder to fingertip as the blood came back into it. The charm cooled against her skin in slow, throbbing pulses.
 
 "Remove that, Rook," Isolde said.
 
 "That line isn't in a candidate's sealing." His voice was quiet and level, and she felt it in her stomach. "By the line and the blood. That's from the sealed hymns behind Bram's grate. That's how you'd seal a living key."
 
-[player_name] knew the rumor. A family line of Wardens whose blood could close the wall the way a key closes a lock, and who could be used up closing it. Hearing it in this room, with her own blood in the floor, made her skin go tight and cold all over.
+[player_name] knew the rumor. Some Wardens were born to one family line, and their blood could shut the wall like a key in a lock. Using it could use them up. Hearing it in this room, with her own blood in the floor, made her skin go tight and cold all over.
 
 "You don't know what you heard," Isolde said.
 
@@ -119,7 +119,7 @@ Isolde looked at [player_name] then, really looked, and for the first time she s
 
 Her legs shook. She made them hold her.
 
-"The oath stands. The sealing waits," Isolde said. "Not because Rook stamped on my floor. Because I don't seal blood I can't read." She cased the needle. "My office at the next bell. If you want to keep your archive, your yard and your maps, you'll tell me everything that answered you just now."
+"The oath stands. The sealing waits," Isolde said. "Rook stamping on my floor has nothing to do with it. I don't seal blood I can't read." She cased the needle. "My office at the next bell. If you want to keep your archive, your yard and your maps, you'll tell me everything that answered you just now."
 
 She left. The clerks rolled the rug back and fled after her.
 

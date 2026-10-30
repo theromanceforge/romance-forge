@@ -13,7 +13,7 @@
 
 ## Who this story is
 
-[player_name] is a **witch** in her mid-**20s**, newly marked as a **Warden-candidate** at **Ashmere** — a rain-soaked fortress-university on a cliff above the **sea**, where students learn to braid living wards into stone, blood, and weather. The outer wards that have kept the continent of **the coast** safe for a century are fracturing. Something hungry is pressing from the **the dark** — and rumor names a returned **Dark Sovereign**: **Lord Vesper Thorne**, once a Ashmere prodigy, now the man who wants the wards down so the world can be “rewritten honest.”
+[player_name] is a **witch** in her mid-**20s**, newly marked as a **Warden-candidate** at **Ashmere** — a rain-soaked fortress-university on a cliff above the **sea**, where students learn to braid living wards into stone, blood, and weather. The outer wards that have kept **the coast** safe for a century are fracturing. Something hungry is pressing from **the dark** — and rumor names a returned **Dark Sovereign**: **Lord Vesper Thorne**, once an Ashmere prodigy, now the man who wants the wards down so the world can be “rewritten honest.”
 
 **Cassian Rook** (male LI only, v1) is mid-**30s**: Ashmere battlemage, scarred instructor, brutal charm with a sealed past. He is assigned to [player_name] as handler for her Warden trials — and he is the last person who still knows what Thorne used to be. Attraction is immediate and dangerous: she needs his teaching to survive; he needs her raw talent to hold the cliff; neither can afford to want the other while the ward-song dies in the stones.
 

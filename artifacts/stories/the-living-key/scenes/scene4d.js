@@ -16,9 +16,9 @@ Cassian saw it. He didn't follow. He planted his practice blade in the moss and 
 
 The word came out clear over the wind. She watched it land on him. He didn't flinch, but something behind his eyes went careful.
 
-"Not because I don't want to," she said. "I do. That's the trouble. Every time Thorne's note comes up through this rock, my body leans at it. It leaned at you the same way, a minute ago. I can't tell where one ends and the other starts. If I kiss you here, on his stone, I won't know whose yes it was."
+"Not because I don't want to," she said. "I do. That's the trouble. Every time Vesper Thorne's note comes up through this rock, my body leans at it. It leaned at you the same way, a minute ago. I can't tell where one ends and the other starts. If I kiss you here, on his stone, I won't know whose yes it was."
 
-He was quiet for a long moment. Rain ran off his hair and down the scar at the corner of his mouth.
+He was quiet for a while. Rain ran off his hair and down the old scar by his mouth.
 
 "That's a better answer than I'd have given at your age," he said at last. "Better than I'd give now, come to that."
 
@@ -36,7 +36,7 @@ He looked at her the way he'd looked at her braid on trial night, as if measurin
 
 "I'll ask him," Cassian said. He pulled his blade out of the moss. "Come on. Before I talk myself out of it."
 
-The archive was dry and warm after the stairs. Water ran off them both onto the floor, and Bram Kestrel looked up from his lamp at the puddle and then at their faces and sighed like a man who had expected this for twenty years.
+The archive was dry and warm after the stairs. Water ran off them both onto the floor. Bram Kestrel, the archivist, looked up from his lamp at the puddle and then at their faces. He sighed like a man who had expected this for twenty years.
 
 "She wants the hymn," Cassian said. "The real one."
 
@@ -72,11 +72,13 @@ Cassian had been quiet the whole time. Now he said, "She'll go to Isolde with th
 
 Cassian's jaw tightened. He didn't argue.
 
-[player_name] put her hand flat on the closed book. Her fingers were still cold from the rain. Her mouth still felt the kiss she had refused, as if refusing it had made it more real, not less.
+[player_name] put her hand flat on the closed book. Her fingers were still cold from the rain. Her mouth still felt the kiss she had refused, as if refusing it had made it more real.
 
-She looked at Cassian. He was standing by the grate with his hands open at his sides, wet through, waiting. He had taken her no without a word of argument and then walked her straight to the thing she'd asked for. She wanted him beside her when she faced Isolde. She also wanted to walk in alone, look Isolde in the eye, and see what the Headmistress's face did when no handler stood there to blame.
+She looked at Cassian. He was standing by the grate with his hands open at his sides, wet through, waiting. He had taken her no without a word of argument and then walked her straight to the thing she'd asked for. She wanted him beside her when she faced Isolde.
 
-Bram put the book back behind the grate and turned the key. Above them, the bells rang the half hour.`,
+She also wanted to walk in alone. She wanted to see what Isolde's face did when no handler stood there to blame.
+
+Bram put the book back behind the grate and turned the key. Above them, the bells rang the half hour. Her mouth still wanted the kiss she'd said no to.`,
   textHot: `She stepped back.
 
 It cost her. Her body had been leaning toward him the whole spar, and the rain rushed cold into the space where his heat had been. She put her shoulders to the wet rock and pressed them there, as if the cliff could hold her in place.
@@ -91,9 +93,9 @@ Cassian saw it. He didn't follow. He planted his blade in the moss and waited, b
 
 It came out clear over the wind. Her lips tingled as she said it, as if they disagreed. She watched the word land on him. He didn't flinch, but his hands opened and closed once at his sides.
 
-"Not because I don't want it," she said. "I want it so much my knees are shaking. That's the trouble. Every time Thorne's note comes up through this rock, my body leans at it. A minute ago it leaned at you the same way, from the same place, low in my belly. I can't tell where one pull stops and the other starts. If I kiss you on his stone, I won't know whose yes it was."
+"Not because I don't want it," she said. "I want it so much my knees are shaking. That's the trouble. Every time Vesper Thorne's note comes up through this rock, my body leans at it. A minute ago it leaned at you the same way, from the same place, low in my belly. I can't tell where one pull stops and the other starts. If I kiss you on his stone, I won't know whose yes it was."
 
-He was quiet a long moment. Rain ran into the scar at the corner of his mouth, and she couldn't stop looking at it.
+He didn't speak for a while. Rain ran into the scar at the corner of his mouth, and she couldn't stop looking at it.
 
 "That's a better answer than I'd have given at your age," he said. "Better than I'd give now."
 
@@ -109,7 +111,7 @@ He was quiet a long moment. Rain ran into the scar at the corner of his mouth, a
 
 "I'll ask him." He pulled his blade from the moss. "Come on. Before I talk myself out of it."
 
-Going up the stair behind him, she watched the rain darken his coat and felt the refused kiss sitting on her mouth like a held note. Saying no hadn't made the want smaller. It had made it sharper, cleaner, entirely hers.
+Going up the stair behind him, she watched the rain darken his coat and felt the refused kiss sitting on her mouth like a held note. Saying no hadn't made the want smaller. It had made it sharper, and entirely hers.
 
 The archive was dry and warm. Water ran off them both onto Bram's floor. Bram looked at the puddle, then at their faces, and sighed like a man who'd expected this for twenty years.
 
@@ -137,7 +139,7 @@ The rest was ash.
 
 "She knew what it might mean. Not what it does mean. There are no names here, and no word on whether a key must be spent, or only can be." He closed the book. "There's another fragment I'm still working through. It argues with this one."
 
-Cassian had stood by the grate the whole time. When she looked up he was watching her, not the book, and she felt that look on her skin as clearly as she'd felt his breath on the stair.
+Cassian had stood by the grate the whole time. When she looked up he was watching her instead of the book. She felt that look on her skin as clearly as she'd felt his breath on the stair.
 
 "She'll go to Isolde with this," he said.
 
@@ -145,7 +147,9 @@ Cassian had stood by the grate the whole time. When she looked up he was watchin
 
 Cassian's jaw tightened. He didn't argue.
 
-[player_name] put her palm flat on the closed book. Her fingers were still cold from the rain. Her mouth still burned with the kiss she'd turned down, and her body kept circling back to him: his hands open at his sides, wet through, the man who had taken her no without a word and then walked her straight to what she'd asked for. Her body wanted him at her shoulder when she faced Isolde, close enough to feel his warmth through the wet wool. Under that heat ran something steadier and colder, the wish to walk in alone and watch Isolde's face when there was no handler there to blame.
+[player_name] put her palm flat on the closed book. Her fingers were still cold from the rain. Her mouth still burned with the kiss she'd turned down. Her body kept circling back to him, hands open at his sides, wet through. He had taken her no without a word and then walked her straight to what she'd asked for.
+
+She wanted him at her shoulder when she faced Isolde, close enough to feel his warmth through the wet wool. Under that heat ran something colder. She wanted to walk in alone and watch Isolde's face when there was no handler there to blame.
 
 Bram slid the book back behind the grate and turned the key. Above them the bells rang the half hour, and Cassian waited for her to move.`,
   choices: [
