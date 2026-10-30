@@ -179,7 +179,7 @@ He straightened up. Looked at me. His face was flushed and his chest was going u
 
 He didn't answer. He picked up his bag. He stood there with it, waiting, the line of his shoulders tight as a drawn cable. I understood he was leaving the next move to me.`,
   choices: [
-    { id: "scene6f", text: "Ask to see how terrible the lighting is in his hotel room", textHot: "Ask to see how terrible the lighting is in his hotel room, tonight" },
+    { id: "scene6f", text: "Ask to see how terrible the lighting is in his hotel room", textHot: "Ask to see how terrible the lighting is in his hotel room, once you're in San Diego" },
     { id: "scene6l", text: "Make a rule: nothing until the deadline has passed", textHot: "Make a rule: nothing until the deadline has passed, and try to keep it" }
   ]
 };

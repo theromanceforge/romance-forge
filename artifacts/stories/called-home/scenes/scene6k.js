@@ -12,7 +12,7 @@ We'd been holding the line since Phoenix. Nothing more while his contract was on
 
 First pitch was at twelve-ten, under a sky as white and hot as a work light. I sat in the visiting owner's seats with a hat on and a bottle of water and Annie's empty chair beside me.
 
-He was catching. Eighty-one games today, if he got into this one. Twenty-nine to go.
+He was catching. Eighty-one games caught today, if he got into this one. Twenty-nine short of a hundred and ten.
 
 It was a normal game for five innings. He threw out a runner trying to steal second in the third, a throw so flat and fast it looked like it was on a wire, and the crowd groaned and I didn't clap because I was the visiting owner and you don't. In the fifth he went to the mound and said something to the pitcher that made him laugh, and I wanted very badly to know what it was.
 

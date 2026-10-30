@@ -167,7 +167,7 @@ He didn't step forward. He didn't step back. His hands stayed on me, careful, hi
 
 "Your door," he said, very low. "Your room. You tell me."`,
   choices: [
-    { id: "scene6d", text: "Let him in", textHot: "Let him in, and close the door behind him" },
+    { id: "scene6d", text: "Send him back to his floor with a promise for San Diego", textHot: "Send him back to his floor with a promise for San Diego, and mean every word of it" },
     { id: "scene6j", text: "Step into the hall and keep the door between you", textHot: "Step into the hall and keep the door between you, barely" }
   ]
 };

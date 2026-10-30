@@ -30,7 +30,7 @@ I looked at the numbers. I'm not a baseball person. I'm a person who ran an offi
 
 We worked until midnight. She typed and I read the numbers back to her and argued with her about the order, and twice she said, "That's actually good," in the surprised voice of a woman who hadn't expected the new owner to know what a column was for. Down on the water a boat went by with music on it. The string lights buzzed.
 
-Around eleven she ordered fries from room service and we ate them cold off the plate with our fingers. She told me about her first job in baseball, selling programs in Toledo at nineteen, and how she'd kept every scorecard since. "Forty-one years of them," she said. "In boxes. My husband says I'm a fire hazard."
+Around eleven she ordered fries from room service and we ate them cold off the plate with our fingers. She'd kept every scorecard since her first job in baseball. "Twenty years of them. In boxes. My husband says I'm a fire hazard."
 
 At twelve-ten she closed the laptop.
 
@@ -105,7 +105,7 @@ I'm not a baseball person. I ran an office in Lisbon. I know what it looks like 
 
 We worked till midnight. I read numbers back and argued about order. Twice she said, "That's actually good," surprised, like she hadn't expected the new owner to know what a column was for. A boat went by below with music on it.
 
-Around eleven she ordered fries and we ate them cold off the plate. She told me she'd started in baseball selling programs in Toledo at nineteen and kept every scorecard since. "Forty-one years. In boxes. My husband says I'm a fire hazard."
+Around eleven she ordered fries and we ate them cold off the plate. She told me she'd kept every scorecard since her first job in baseball. "Twenty years. In boxes. My husband says I'm a fire hazard."
 
 "Is that what goes in the empty column? Stuff you can't fit in a box?"
 
