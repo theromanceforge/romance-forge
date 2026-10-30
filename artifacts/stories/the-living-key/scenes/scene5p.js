@@ -62,7 +62,7 @@ Isolde studied her. [player_name] waited to be dismissed. Sent home. Stripped.
 
 A brass key.
 
-"The bottom drawer of Rook's desk," Isolde said. "It's been sealed for thirty years. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
+"The bottom drawer of my desk," Isolde said. "Forty years, and no one but a Headmistress has read it. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
 
 The key was warm from Isolde's coat. It was heavier than it looked.
 
@@ -72,13 +72,13 @@ Isolde went back across the yard and through the door. It shut behind her.
 
 "Did you know she was going to do that?"
 
-"No." He was staring at the key. "She's never let anyone near that drawer. Not even me. I've worked at that desk for six years with it under my knee, humming, and she's never once let me open it." He laughed quietly, without much in it. "She's giving it to you because you walked out on me. I don't know whether to be insulted."
+"No." He was staring at the key. "She's never let anyone near that drawer. Not even me. I've stood in front of that desk a hundred times with it humming at my shins, and she's never once let me open it." He laughed quietly, without much in it. "She's giving it to you because you walked out on me. I don't know whether to be insulted."
 
 The wind rose. Somewhere below the wall, the sea was coming in.
 
 [player_name] could feel the key in her hand and the gate at the far end of the yard at her back. The gate led down the cliff road to the town, to the inn at the crossroads where the coach stopped, and from there to anywhere that wasn't this. Her feet still wanted it. They had wanted it since she stepped off the chalk.
 
-The key wanted something else. It sat warm in her palm, heavy with thirty years, and it was the first thing anyone in this place had given her instead of taking.
+The key wanted something else. It sat warm in her palm, heavy with forty years, and it was the first thing anyone in this place had given her instead of taking.
 
 Cassian stood a few paces off in the frost and waited to see which way she would turn.`,
   textHot: `[player_name] stepped back off the chalk.
@@ -141,7 +141,7 @@ Isolde studied her. [player_name] waited to be dismissed. Sent home. Stripped.
 
 A brass key.
 
-"The bottom drawer of Rook's desk," Isolde said. "It's been sealed for thirty years. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
+"The bottom drawer of my desk," Isolde said. "Forty years, and no one but a Headmistress has read it. It holds the records of the first sealing, when the first key was made and the dark past the sea was shut out. Everything anyone knew about the voice, then. Thorne asked me for this key three times. I said no three times." She closed [player_name]'s cold fingers around it. "If you want to understand what's at the bottom of this without breaking anyone, start there. With him, at dusk, when he's slept. He knows how to read the old hand."
 
 The key was warm from Isolde's coat. Cassian's eyes were on her hand, and she felt the look on her skin. It was heavier than it looked.
 
@@ -151,13 +151,13 @@ Isolde went back across the yard and through the door. It shut behind her.
 
 "Did you know she was going to do that?"
 
-"No." He was staring at the key. "She's never let anyone near that drawer. Not even me. I've worked at that desk for six years with it under my knee, humming, and she's never once let me open it." He laughed quietly, without much in it. "She's giving it to you because you walked out on me. I don't know whether to be insulted."
+"No." He was staring at the key. "She's never let anyone near that drawer. Not even me. I've stood in front of that desk a hundred times with it humming at my shins, and she's never once let me open it." He laughed quietly, without much in it. "She's giving it to you because you walked out on me. I don't know whether to be insulted."
 
 The wind rose. Somewhere below the wall, the sea was coming in.
 
 [player_name] could feel the key in her hand and the gate at the far end of the yard at her back. The gate led down the cliff road to the town, to the inn at the crossroads where the coach stopped, and from there to anywhere that wasn't this. Her feet still wanted it. They had wanted it since she stepped off the chalk.
 
-The key wanted something else. It sat warm in her palm, heavy with thirty years, and it was the first thing anyone in this place had given her instead of taking.
+The key wanted something else. It sat warm in her palm, heavy with forty years, and it was the first thing anyone in this place had given her instead of taking.
 
 Cassian stood close in the frost, near enough to touch if she asked, and waited to see which way she would turn.`,
   choices: [

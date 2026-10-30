@@ -84,14 +84,14 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 
 ## Layer 6
 
-- **`scene6a`** — Full coop: she opens Isolde’s sealed drawer with Cassian
-- **`scene6b`** — Full coop: she withholds one living-key page still
-- **`scene6c`** — Off-record night: intimacy + ward-map on the floor
-- **`scene6d`** — Off-record night: intimacy refused; war only
-- **`scene6e`** — Controlled drip: Isolde smells sandbagging
-- **`scene6f`** — Raw admission recorded — point of no return for the school ledger
-- **`scene6g`** — Bell-tower lead with Cassian before dawn
-- **`scene6h`** — Bell-tower lead alone — she finds copper blood-rust and a cracked charm twin
+- **`scene6a`** — Dusk at Isolde's desk: the first-sealing book names Hesper Lane's line down to Thorne; a loose note in Isolde's hand about her
+- **`scene6b`** — Isolde's questions, one lie; she slips Isolde's note into her sleeve; Cassian heard the lie; Bram wants them at dawn
+- **`scene6c`** — Off-record night: the breaks are speeding up, next in five days; first kiss, asked and answered
+- **`scene6d`** — Work only, as she asked: every break came at low water at night; spring tide in five nights; no kiss
+- **`scene6e`** — On the slate with counsel, truth by the teaspoon; Isolde wants the rest by dusk; the slate is copied for the masters
+- **`scene6f`** — No counsel: she says Thorne's name on the slate; Isolde says the north-tower bell rang for her; the slate goes to the masters
+- **`scene6g`** — North tower with Cassian: a fresh chalk watcher, dried blood, and the cracked twin of her charm below the humming top door
+- **`scene6h`** — North tower alone: the door opens to her hum; blood and the charm twin; the masters call an inquiry on Isolde
 - **`scene6i`** — Isolde door: Cassian moves to relieve her; she watches
 - **`scene6j`** — Isolde door: Ashmere blowup without relief yet
 - **`scene6k`** — Burned letter ash: forensics from Maris’s grate
@@ -161,7 +161,7 @@ L9→L10: 16 arrows onto 10 endings (some shared).
 - **`scene10e`** — Warden’s Reckoning — she leads the public remaking of the school
 - **`scene10f`** — Thorne Bargained — costly truce; the dark held under supervised truth
 - **`scene10g`** — Thorne Buried — full justice; Ashmere cut clean of his song
-- **`scene10h`** — Open Secret — the whole coast learns what the living key costs, and they bear it together
+- **`scene10h`** — Open Secret: the whole coast learns what the living key costs, and chooses to carry it with her
 - **`scene10i`** — Quiet Resealed — parts reburied; bittersweet cost; wards hold thin
 - **`scene10j`** — Bittersweet Cliff — anniversary unfinished promise in sea fog
 

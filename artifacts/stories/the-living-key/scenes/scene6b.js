@@ -2,98 +2,166 @@ export default {
   id: "scene6b",
   layer: 6,
   title: "The Stolen Page",
-  text: `The dual-consent bowls were still warm when [player_name] decided which truth would leave Isolde Vane's office in her sleeve instead of the ledger. Salt wind pressed the leaded glass. Cassian Rook stood at her shoulder, watching her hands the way he watched a ward choose its fracture line.
+  text: `There was one thing she was not going to say in that office, and she carried it up the east tower stair the way you carry a hot coal in a cupped hand, careful, not looking at it.
 
-Full cooperation had opened the drawer. Hymn fragments. Quieted names, blacked out. A cliff-song diagram too like Ashmere's outer ward. A genealogy that stopped two names short of the present. Blackened ward-tape humming wrong on the desk, like a heartbeat that had argued with copper and lost. Still no full map. Still not her name.
+Isolde was waiting at her desk with the lamp already lit. Cassian came in behind [player_name] and shut the door and took his place by the wall, where a witness stood.
 
-Isolde's quill hovered. "Enough for access. Dawn and dusk readings. Bram compares under lock. You do not corridor-gossip living-key pages into theology."
+"Sit," Isolde said. "Questions first. Then the drawer."
 
-[player_name]'s cracked charm ticked. She looked at the deepest sheet. The blackened tape was fixed to a partial hymn that circled sacrifice without naming its shape. The corridor's unfinished want braided into a different kind of survival. Maps mattered. Teeth mattered more.
+It took an hour.
 
-Isolde turned to reseal the lock-plate's outer latch. [player_name] slid the blackened-tape page half an inch into the desk's shadow. She folded it once against her palm and let her sleeve swallow it. Not theater. Theft dressed as breath.
+Isolde asked about the trial, and [player_name] told her: the braid holding, the crack running out through the outer ward like ice breaking on a pond, the mark blooming on the cliff. Isolde asked about the archive, and Bram's shelf, and the charm, and [player_name] told her that too. Isolde asked what she'd felt when the ward cracked, and she said, truthfully, that she'd felt it answer her, like a dog lifting its head at a voice it knew.
 
-Cassian saw. Of course he saw. His glove flexed once against his thigh, anger and approval and fear pressed into stillness. He didn't speak. Isolde's dual-consent light dimmed. The drawer closed on everything else.
+Isolde wrote it all down in a small clean hand. Her pen never hurried.
 
-"Dawn," Isolde said. "Without theatrics."
+"Last question," she said. "Is there anything you haven't told me? Anything at all."
 
-"Without solitude," Cassian answered. "I'll be in the room."
+[player_name] looked at the pen.
 
-They left into Veil Sea fog climbing the cliff stairs. Practice-yard bruises glowed faint blue below. [player_name] walked with a living-key page warm against her wrist. Cassian's heat along her spine felt like a second cloak that had just become an accomplice.
+"No," she said.
 
-He didn't wait for his quarters. He took the first empty stair-niche above the yards, salt wind cutting sideways. He put two fingers at her waist. Not her jaw this time. Lower. Proprietary without claiming. "Show me what you stole," he said, soft and absolute.
+It came out level. It came out so easily that she felt sick. The coal in her hand burned and burned and she held it and didn't drop it.
 
-[player_name] met his eyes. "Not here. Not where Isolde's listening braids grow in the mortar."
+Isolde looked at her a moment longer than she had for any other answer. Then she wrote one word and moved on.
 
-"Then my rooms. Now. Full coop bought the maps. Withholding bought you a debt with me—and I collect in honesty, not humiliation." His mouth flicked, blade in velvet. "Unless honesty is what you're afraid tastes like."
+By the wall, Cassian didn't move. But she felt him go still in a different way, the listening way, and she didn't look at him.
 
-His quarters smelled of blade oil and rain working the shutter. The sealed drawer in his own desk sat like a twin accusation. [player_name] drew the folded page from her sleeve and laid it on his scarred table, beside a chalk circle smeared by earlier practice.
+When the questions were done, Isolde took the brass key from her top drawer and laid it on the blotter, and then, without a word, stood and went to the window and turned her back.
 
-Cassian read without touching at first. The blackened tape. The partial hymn. Cliff-cant braided with Collegium Latin. Frequency may be refused. Refusal may still sing. Wall and key are not always the same throat. Still not the full sacrifice map. He exhaled through his nose. Almost a laugh, almost a curse.
+[player_name] knelt and opened the bottom drawer. The lock answered her key with a faint glow, a ring of marks lighting round the keyhole. Inside was one book, gray leather, soft with age. *Of the First Sealing.*
 
-"You took the only sheet that argues you might not have to die prettily for Isolde's century-wall," he said. "Brave. Reckless. If she inventories at dawn, we both burn."
+She read it at the desk with Isolde's back to her and Cassian a pace off. A winter, a hundred years ago, when the fog didn't lift and the sea went dark. A village emptied in a night. A warm voice in the fog. Thirteen Wardens on the cliff with their blood running into the stone, and in the middle a woman called Hesper Lane, singing, and the wards locking behind her song like a door.
 
-"Then we invent a rubbing story before dawn," [player_name] said. "Or we ask Bram what refusal looked like the last time someone tried it with eyes open. I'm done letting her ledger own every syllable my charm answers."
+*A living key*, the book called her. *One whose voice the ward-stone takes for its own.* Then a list of names, the line that came after her, down the years. The last of them was Vesper Thorne.
 
-Cassian's gaze lifted from the page to her mouth, then to the charm. He didn't kiss her. He set his palm flat on the table beside the stolen hymn, close enough that her fingers could have found his without traveling far.
+She was still looking at his name when she turned the page and found the loose sheet.
 
-"I nearly followed Thorne once," he said, low. He offered one tooth of the sealed past, not the whole carcass. "Border village. Early breach. I pushed to end an Unmade whisper, and the push ate civilians. He blamed Collegium dogma and left. I stayed. Learned to smile like a blade."
+It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's side unknown. Find out before the measure rings.*
 
-"If this page is right, if refusal can still sing, then everything Isolde calls partnership is a prettier push. I need you alive as a Warden. And, against better judgment, as a person. Don't make me watch you quiet yourself for access."
+The measure. She didn't know what it was. She knew, all at once, that she didn't want Isolde to know she'd seen it.
 
-[player_name]'s eyes stung. Salt wind found the shutter cracks. She had withheld one living-key page and handed Cassian a conspiracy shaped like care.
+Isolde was still at the window. Cassian was looking at the book, not at her.
 
-"I won't quiet myself," she said. "I also won't pretend ambiguity is a shield forever. Help me read this before dawn. Then we decide whether to return a copy and keep the argument, or burn the original and accept what kind of cowards that makes us."
+[player_name] folded the sheet small and slid it into her sleeve.
 
-Cassian's mouth softened by a millimeter. "Tonight we translate. Tonight you sleep an hour, if the war allows. And you remember that Maris will smell guilt on your face in the dining hall. Bram will smell hymn-theft on your charm if you walk into his shelves careless."
+It took no time at all. Her heart was going so hard she was sure the whole room could hear it. She turned another page, blank, and another, and then closed the book and laid it back in the drawer and turned the key. The marks went dark.
 
-They bent over the page together. Chalk dust. Blade oil. The charm's private heat. The refusal language came in fragments that wouldn't become a neat salvation. [player_name] felt Cassian's shoulder against hers, and the corridor's unfinished ask humming under her skin.
+"Thank you, Headmistress," she said.
 
-Before the hour turned, a thin chime from the tower marked full dark. Isolde's dawn reading waited. The stolen page waited. Cassian's own drawer stayed shut.
+Isolde turned from the window and looked at the closed drawer, and at [player_name]'s face, and at her hands, folded in her lap.
 
-She folded the hymn once more, slower, and left it on his table under a clean slate-weight. "Yours to guard until dawn. If that's too much trust—"
+"You'll come back," Isolde said, "when you've had time to think about what you read."
 
-"It isn't," Cassian said. "It's the only kind I'll bill." His glove brushed her wrist. Pulse, deliberate. Heat leapt.
+"Yes, Headmistress."
 
-They spoke a little longer in low voices. Logistics, not romance. Who would watch Isolde's door before dawn. Whether Maris could be told a half-truth without being drawn into danger. Whether Thorne's frequency in the stone was bait, kinship, or both. Cassian refused clean answers. [player_name] didn't need them tonight. She needed the page out of Isolde's reach, and a handler who treated her mouth as hers.
+On the stair going down, Cassian walked a step behind her, the way he always did. Halfway down he said, without any change in his voice:
 
-When she finally rose to leave, Cassian walked her to the stair and stopped her with two fingers at her waist again. "If your charm sings wrong at dawn," he murmured, "you look at me first. Not her. Not the ledger. Me."
+"You lied to her."
 
-[player_name] nodded. The cracked charm warmed. She went down with the maps in her access and one page in Cassian's keeping. Either he would find every implication the page held, or Bram's floor-map at dawn would show something new first.`,
-  textHot: `The dual-consent bowls were still warm when [player_name] decided which truth would leave Isolde's office inside her sleeve. Warm enough that her charm pulsed between her breasts like a filthy metronome. Cassian stood close enough that his heat felt like a hand hovering at the small of her back, ready to catch her or ruin her carefully.
+[player_name] kept walking.
 
-Full cooperation had opened the drawer. She had let Isolde taste her song. She had gone slick under ashwood bureaucracy while Latin about living keys tightened her nipples.
+"When she asked if there was anything else. I heard you. I've heard you tell the truth all evening, and that wasn't it." He came down another step. "I'm not going to tell her. I'm telling you that I heard."
 
-And still she stole. The blackened-tape page slid into her sleeve while Isolde turned. Cassian saw. His glove flexed. He said nothing. Complicity as foreplay.
+The sheet in her sleeve was warm against the inside of her wrist. Two things now, held back. The one she'd carried up the stair and the one she was carrying down.
 
-In a stair-niche above the yards, he put two fingers at her waist. Lower than the corridor's jaw-ask. The shock went straight to her clit. "Show me what you stole."
+At the foot of the stair, he stopped under the lamp.
 
-"Not here."
+"Bram sent word while you were reading," he said. "He's been laying the ward-break reports out on the archive floor, every one since spring, and he says there's a second pattern under the first. Inland. Away from the cliff. He wants us there at first light." He looked at her. "I'd like you to come. I'd like you to bring whatever you're carrying."
 
-"My rooms. Now. Withholding bought you a debt. I collect in honesty." His breath hit her mouth without becoming a kiss. She wanted him to pin her to the niche stone and make her confess the theft with his thigh between hers. He didn't.
+She didn't answer. The sheet was very warm.
 
-His quarters: blade oil, rain on the shutter, the sealed drawer still shut like a second sin. She laid the page on his scarred table. He read. Refusal language. Wall and key not always the same throat. Still no full sacrifice map. His exhale was almost a curse.
+He waited a moment longer. Then he nodded once, as if she'd said something, and turned toward the instructors' wing.
 
-"You took the sheet that argues you might not die prettily for her wall," he said. "If she inventories at dawn, we burn."
+She stood alone under the lamp with her hand closed over her sleeve. The page wanted hiding. It wanted folding smaller and pushing to the bottom of her trunk, under her winter stockings, where nobody would ever ask her what it meant.
 
-"Then invent a story. Or ask Bram. I'm done letting her ledger own every syllable my charm answers." [player_name]'s voice roughened. Her cunt ached. Stealing in front of him had felt like undressing.
+And the floor of the archive at dawn pulled at her too, Bram's maps laid out edge to edge, and Cassian kneeling among them, and the page lying open between the three of them where she wouldn't have to carry it alone.
 
-Cassian offered a tooth of his past. Border village, push, civilians, Thorne leaving, the blade-smile. "Don't make me watch you quiet yourself for access." The care in it made her wetter than filth alone. She wanted to crawl into his lap and come while he translated hymn-cant against her throat. She held the line.
+The lamp guttered. Her wrist burned.`,
+  textHot: `There was one thing she was not going to say in that office, and she carried it up the east tower stair the way you carry a hot coal in a cupped hand, careful, not looking at it.
 
-They bent over the page together. His glove finally covered her hand on the table. His thumb stroked once across her knuckles, and [player_name]'s empty ache spiked.
+Isolde was waiting at her desk with the lamp already lit. Cassian came in behind [player_name] and shut the door and took his place by the wall, where a witness stood.
 
-"Later," he murmured, reading her body without looking down it. "After we know whether this page is mercy or bait. I won't fuck you stupid on a maybe-sacrifice hymn and call it comfort."
+"Sit," Isolde said. "Questions first. Then the drawer."
 
-"Rude," she whispered, laughing broken, thighs pressed together.
+It took an hour.
 
-"Accurate," he said, eyes dropping to her mouth, then to the charm between her breasts, then lower for one unprofessional heartbeat that made her clench. "You withheld. Good. Now survive dawn without looking like you want me to put you on this table and lick the guilt out of you."
+Isolde asked about the trial, and [player_name] told her: the braid holding, the crack running out through the outer ward like ice breaking on a pond, the mark blooming on the cliff. Isolde asked about the archive, and Bram's shelf, and the charm, and [player_name] told her that too. Isolde asked what she'd felt when the ward cracked, and she said, truthfully, that she'd felt it answer her, like a dog lifting its head at a voice it knew.
 
-On the stair he stopped her again. Two fingers at her waist. "If your charm sings wrong at dawn, you look at me first." His mouth almost found her jaw. Almost. The unfinishedness made her wetter than a claim.
+Isolde wrote it all down in a small clean hand. Her pen never hurried.
 
-She replayed the theft in her body all the way down. Hide sliding against her inner wrist. Isolde's turned back. Cassian's silence, like a hand on the back of her neck. Being believed was the hottest part. Isolde wanted usefulness. Cassian wanted her alive, as a person who stole the right page.
+"Last question," she said. "Is there anything you haven't told me? Anything at all."
 
-In her candidate room, her clit throbbed in time with the distant bells. She pressed her thighs together in the dark and didn't touch herself yet. She saved the ache like a vow. Either he would find everything the withheld page implied, or Bram's floor-map at dawn would find a second fracture before Isolde noticed the missing sheet.`,
+[player_name] looked at the pen.
+
+"No," she said.
+
+It came out level. It came out so easily that she felt sick. The coal in her hand burned and burned and she held it and didn't drop it.
+
+Isolde looked at her a moment longer than she had for any other answer. Then she wrote one word and moved on.
+
+By the wall, Cassian didn't move. But she felt him go still in a different way, the listening way, and she didn't look at him. She didn't need to. Her skin knew where he was, a warmth at the edge of the room that her whole left side kept turning toward.
+
+When the questions were done, Isolde took the brass key from her top drawer and laid it on the blotter, and then, without a word, stood and went to the window and turned her back.
+
+[player_name] knelt and opened the bottom drawer. The lock answered her key with a faint glow, a ring of marks lighting round the keyhole. Inside was one book, gray leather, soft with age. *Of the First Sealing.*
+
+She read it at the desk with Isolde's back to her and Cassian a pace off. A winter, a hundred years ago, when the fog didn't lift and the sea went dark. A village emptied in a night. A warm voice in the fog. Thirteen Wardens on the cliff with their blood running into the stone, and in the middle a woman called Hesper Lane, singing, and the wards locking behind her song like a door.
+
+*A living key*, the book called her. *One whose voice the ward-stone takes for its own.* Then a list of names, the line that came after her, down the years. The last of them was Vesper Thorne.
+
+She was still looking at his name when she turned the page and found the loose sheet.
+
+It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's side unknown. Find out before the measure rings.*
+
+The measure. She didn't know what it was. She knew, all at once, that she didn't want Isolde to know she'd seen it.
+
+Isolde was still at the window. Cassian was looking at the book, not at her.
+
+[player_name] folded the sheet small and slid it into her sleeve.
+
+It took no time at all. Her heart was going so hard she was sure the whole room could hear it. Heat climbed her chest and her face, and sweat prickled cold under her arms. She turned another page, blank, and another, and then closed the book and laid it back in the drawer and turned the key. The marks went dark.
+
+"Thank you, Headmistress," she said.
+
+Isolde turned from the window and looked at the closed drawer, and at [player_name]'s face, and at her hands, folded in her lap.
+
+"You'll come back," Isolde said, "when you've had time to think about what you read."
+
+"Yes, Headmistress."
+
+On the stair going down, Cassian walked a step behind her, the way he always did. Halfway down he said, without any change in his voice:
+
+"You lied to her."
+
+[player_name] kept walking.
+
+"When she asked if there was anything else. I heard you. I've heard you tell the truth all evening, and that wasn't it." He came down another step. "I'm not going to tell her. I'm telling you that I heard."
+
+She stopped on the step. He was close behind her, close enough that she felt his breath stir the hair at her nape, and every nerve down her back lit at once.
+
+"Can I turn around?" she said, and didn't know why she asked it.
+
+"Yes," he said.
+
+She turned. On the narrow stair their faces were level. His eyes were dark and steady and not angry, and that undid her worse than anger would. She wanted to put her forehead against his chest. She didn't. She turned back and kept walking, legs unsteady.
+
+The sheet in her sleeve was warm against the inside of her wrist. Two things now, held back. The one she'd carried up the stair and the one she was carrying down.
+
+At the foot of the stair, he stopped under the lamp.
+
+"Bram sent word while you were reading," he said. "He's been laying the ward-break reports out on the archive floor, every one since spring, and he says there's a second pattern under the first. Inland. Away from the cliff. He wants us there at first light." He looked at her. "I'd like you to come. I'd like you to bring whatever you're carrying."
+
+She didn't answer. The sheet was very warm.
+
+He waited a moment longer. Then he nodded once, as if she'd said something, and turned toward the instructors' wing.
+
+She stood alone under the lamp with her hand closed over her sleeve. The page wanted hiding. It wanted folding smaller and pushing to the bottom of her trunk, under her winter stockings, where nobody would ever ask her what it meant.
+
+And the floor of the archive at dawn pulled at her too, Bram's maps laid out edge to edge, and Cassian kneeling among them, and the page lying open between the three of them where she wouldn't have to carry it alone.
+
+The lamp guttered. Her wrist burned, and the place on her nape where his breath had touched her burned too.`,
   choices: [
-    { id: "scene7b", text: "Withheld page: Cassian finds it anyway", textHot: "Withheld page: Cassian finds it anyway — mouth on your pulse while he reads what you stole" },
-    { id: "scene7c", text: "Floor-map dawn: Bram identifies a second fracture pattern inland", textHot: "Floor-map dawn: Bram finds a second fracture, and you're still wet from the night you didn't finish" }
+    { id: "scene7b", text: "Keep the page hidden in your room", textHot: "Keep the page hidden, warm against your wrist" },
+    { id: "scene7c", text: "Take the page to Bram's floor at first light", textHot: "Bring the page to Bram's floor at dawn and kneel beside Cassian" }
   ]
 };

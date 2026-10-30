@@ -2,94 +2,180 @@ export default {
   id: "scene6c",
   layer: 6,
   title: "The Map on the Floor",
-  text: `Cassian Rook's quarters after Isolde smelled like a truce someone might regret by dawn. Practice-blade oil. Scorched leather gloves on a peg. Rain working the shutter. One lamp. One sealed drawer he still wouldn't open.
+  text: `The map didn't fit on his table, so they put it on the floor.
 
-The table was too small and the war was too large, so Cassian unrolled the ward-map on the floor. Chalk marks traced Ashmere's cliff song and the first inland fracture lines bleeding toward Calderyn's farmlands.
+Cassian moved the one chair against the wall and the lamp down onto the boards, and [player_name] knelt and unrolled the linen across the rug, and they weighted the corners with what came to hand: his boots, a tin cup, two books on ward-law, the heel of a loaf. Rain ran down the window. The room was small and warm and smelled of lamp oil and wet wool.
 
-[player_name] sat opposite him on the boards, her cracked charm warm at her throat, her knees nearly touching his. Off-record honesty had brought them here. No counsel. No Isolde smile. No silver thread. Only salt wind at the shutter, and the thin copper taste of spent magic from dusk's reading.
+"Off the record," he said, kneeling on the other side of it. "Whatever we say in here tonight stays in here."
 
-"Floor," Cassian had said. "If we're going to argue with the century-wall, we do it where her ashwood can't hear the chalk."
+"I know."
 
-The map showed the outer wards as braided copper lines. Fracture sites glowed where [player_name]'s trial braid had cracked the outer song in a way that should have been impossible. Where Thorne's black sigil had bloomed on the cliff in the same hour.
+"I'm saying it so it's said."
 
-Bram's cramped hand muttered around frequency and refusal without completing the sacrifice shape. Unmade pressure was inked as arrows from the Veil Sea's wrong horizon. Still contested. Still not a clean villain chart.
+The map was the coast. Ashmere on its cliff at the center, the harbor village below it, the long gray reach of the sea going out past the fog line to the edge of the linen. Seven red marks lay along the cliffs, each one with a date in his small square hand beside it. Seven breaks in the ward since spring.
 
-[player_name] traced a fracture with one fingertip. "If my song answered his leftover music, does that make me his, or does it make the stone a liar Isolde trained?"
+"Show me how you read it," she said.
 
-Cassian's glove was off. Bare hand, a scar across two knuckles. He caught her tracing finger gently and moved it to a different node inland. "It makes you dangerous to anyone who needs keys to be obedient. Including me, on my worst days." His mouth flicked. "Especially me."
+He showed her. He started at the farthest mark, up the coast in the spring, and walked his finger down, mark by mark, toward the school. The breaks were getting closer. Everyone knew that. What she hadn't seen until he showed her was the spacing. He laid a piece of string from mark to mark and pinned it with his thumb.
 
-Heat leapt up her arm from the point of contact. The want from corridors and offices settled low and honest. Off-record meant they could stop pretending usefulness was the only language left.
+"Eleven days," he said. "Then eleven. Then ten. Then ten. Then nine." He let the string go slack. "They're speeding up. Not much. Enough."
 
-She leaned across the map. Chalk dust ghosted her sleeve. "Then stop handling me like a trial. Kiss me like a man who interrupted a seal and meant it."
+"When's the next one?"
 
-Cassian went still, the way battlemages went still before a real fight. Measuring. Choosing. Refusing to pretend the choice was small.
+"If it holds, eight days from the last. Five from tonight." He sat back on his heels. "And close. Close enough that I'd have Wardens on the cliff every night from the fourth on."
 
-"If I start," he said quietly, "I won't bill it as comfort. I'll bill it as choosing you while the wards die. Tell me that's what you want. Not a distraction from Thorne's myth. Not a rebellion costume against Isolde. You."
+She looked at the string lying across the linen. It ran like a seam from the far coast to the cliff under their feet.
 
-"You," [player_name] said. Her voice was steady enough to pass for steady, and honest enough not to need to.
+"Has anyone else seen this?"
 
-He kissed her over the ward-map. Salt. A ghost of blade oil. Sleeplessness softened by want. His bare hand slid to her jaw, the corridor ask finally answered, then into her hair. She rose onto her knees, and the chalk lines blurred under her shifting weight. The cracked charm ticked hard between them. It answered nothing of Isolde's or Thorne's. Only nearness, chosen.
+"Isolde. Bram. Two of my Wardens." He rubbed his eyes. "Isolde thinks it's the wall wearing thin. Old song getting tired. She thinks if we sing it thicker, it'll hold."
 
-It wasn't elegant. The map edge crumpled. A slate-weight rolled. [player_name] found herself half in his lap on the boards, his mouth at the line of her jaw, her hands under scorched leather, finding heartbeat and heat.
+"And you?"
 
-Cassian rested his forehead against hers when they paused for air. "We stop when you say. We continue when you say. The map stays, because tomorrow Bram will need what we marked. And you stay a Warden-candidate who gets to want without becoming a ledger line."
+He didn't answer straight away. He reached over and moved the tin cup off the corner, and the linen curled up a little, and he flattened it with his palm.
 
-[player_name] nodded and kissed him again, slower. The living-key fog stayed at the edge of the lamplight. Refusal half-translated. The genealogy blank. Isolde's dawn readings waiting. None of it erased the rightness of his mouth. Trust under this much pressure could look like chalk on floorboards, and a man refusing to finish a kiss as a claim.
+"I think something's walking it," he said. "Coming down the coast and leaning on the wall every ten days or so, to see where it gives. I think it's looking for something."
 
-Between kisses they marked three inland nodes together. Her finger, his correction, shared breath. The fracture pattern was branching. Maybe a second song-break. Bram would identify it cleanly at dawn, if the chalk survived their carelessness.
+[player_name] didn't ask what. She knew what. She felt the old crack from her trial like a seam in her own chest.
 
-[player_name] laughed once into Cassian's throat at the absurdity of it. Saving a continent's ward-map with her lips swollen and her charm glowing faint blue against his chest.
+They worked for a long time. He gave her a stub of charcoal and she copied the dates onto a scrap and did the sums herself, twice, because she wanted to be sure. He told her what each break had looked like, the color of the light, which fishermen had seen it, what the Wardens had sung to close it. She asked questions until her knees ached from the boards, and he answered every one, and somewhere in it the careful voice he used in Isolde's office went away and left only his own.
 
-"Absurd suits you," he murmured.
+At some point she noticed that the lamp had burned low and the rain had stopped and they were sitting closer together than they'd started, on the same side of the map now, shoulder to shoulder over the string.
 
-"Handler bias."
+She noticed that he'd noticed too.
 
-"Documented," he said, and kissed the cracked charm through cloth, reverent and hungry at once.
+They both stayed exactly where they were.
 
-Night deepened. Rain thickened. The copper bells marked a watch-change. They didn't race toward an ending. Want stayed a choice: bodies close, map between them and beneath them, the war still real. [player_name] curled against him on the boards with one palm on a fracture line and one on his sternum, listening to two songs. Stone and man.
+"I should go," she said, and didn't.
 
-"Floor-map dawn," she whispered. "Bram. Or we keep going until want breaks the war-only rule permanently."
+"You should." He stayed where he was. His voice had gone quieter. "It's late. You've got drills at first bell."
 
-Cassian's laugh was quiet steel. "Tonight you sleep an hour on my floor like a person who stole nothing from herself." His fingers traced her wrist pulse. Heat. Care.
+"I know."
 
-Outside, Veil Sea fog climbed. Ashmere breathed. Calderyn waited.`,
-  textHot: `Cassian's quarters after Isolde smelled of blade oil, and of the kind of rain that made clothes cling. He unrolled the ward-map on the floor. The table was too small. And putting [player_name] on her knees over chalked fracture lines was either strategy or filth. Tonight it was allowed to be both.
+The lamp ticked. Somewhere in the wall a pipe knocked and went still. He was looking at her, not at the map, and she was looking back, and the silence went on long enough to mean something.
 
-She sat opposite him, the charm warm between her breasts, her thighs already restless. Off-record. No Isolde. No counsel. His glove was off. His bare, scarred hand caught her tracing finger on a copper-inked ward-line and moved it inland. The contact sparked straight to her clit.
+"[player_name]," he said. "I'm going to ask you something, and you can say no, and nothing changes. The map's still here. I'm still your handler in the morning."
 
-"Dangerous," he said, of her song. "To anyone who needs keys obedient. Including me."
+She nodded. Her heart was going hard.
 
-[player_name] leaned across the map until chalk dust kissed her sleeve and her mouth was close enough to steal. "Then stop handling me like a trial. Kiss me like you meant the interrupted seal."
+"Can I kiss you?"
 
-"If I start, I bill it as choosing you while the wards die. Not distraction. Not costume. You."
+"Yes," she said. "Yes."
 
-"You."
+He leaned in slowly, giving her all the time in the world to change her mind. She didn't. His mouth was warm and careful, and his hand came up and rested against her jaw as if she might break, and for a moment the whole coast went quiet. She kissed him back. When they parted, she found her hand had closed in the front of his shirt.
 
-He kissed her over Ashmere's cliff-song. Salt. Hunger. His hand in her hair, answering the corridor ask at last. She climbed into his lap on the boards. The map crumpled. A slate-weight rolled. Her cunt settled against the hard line of him through their clothes, and she gasped into his mouth.
+He rested his forehead against hers.
 
-"Say stop and I stop," he rasped against her jaw. "Say more and I give you more. Map stays. You stay a person."
+"Well," he said, a little unsteadily.
 
-"More," [player_name] said, shameless. She rolled her hips once so the ache dragged sweet along him. He groaned like a man paying a real cost.
+"Well," she agreed.
 
-His mouth found the charm through cloth and sucked heat against the cracked seam until she whimpered. His other hand slid between her thighs, over her leggings. He pressed two fingers to her clit through the fabric and held. Pressure without rush. The chalk arrows smeared under her knee.
+They sat like that for a while, foreheads together over the map, breathing. Then he drew back enough to look at her.
 
-She came close and didn't finish. He felt her shake and eased off, kissed her wet mouth, forehead to forehead. "Not yet. Not blank. I want you awake when you choose dawn."
+"I meant it," he said. "Nothing changes in the morning, if you don't want it to. You can come to drills and I'll be your handler and that'll be all."
 
-"Rude," she panted, laughing, empty and glowing.
+She looked down at the map between their knees. Seven red marks. A string. Five days.
 
-"Accurate." He marked an inland node with her trembling finger, guided by his. Breath shared. Her thighs bracketed his hips.
+Part of her wanted the morning to change everything. To walk into drills with this between them and not hide it. Part of her was cold and clear and said: five days. Keep your head. Keep it to the war until the war gives you room.
 
-They kissed until the rain thickened and the bells changed watch. Bodies close. The map beneath them. Fucking deferred on purpose, so consequence could keep its teeth.
+And there was Bram. He'd want to see the string. He'd want to see it at first light, before anyone else, and if they took it to him at dawn, they'd have the whole night's work laid out on the archive floor for someone with better eyes than theirs.
 
-[player_name] curled against him, one palm on a fracture line and one on his sternum. Her cunt ached. Her nipples were tight. "Floor-map dawn with Bram," she said. "Or want breaks the war-only rule mid-briefing."
+Cassian waited, his hand still warm on her jaw.`,
+  textHot: `The map didn't fit on his table, so they put it on the floor.
 
-Cassian's laugh was steel and sex. His thumb stroked her pulse. "Tonight you sleep on my floor like someone who didn't steal from herself."
+Cassian moved the one chair against the wall and the lamp down onto the boards, and [player_name] knelt and unrolled the linen across the rug, and they weighted the corners with what came to hand: his boots, a tin cup, two books on ward-law, the heel of a loaf. Rain ran down the window. The room was small and warm and smelled of lamp oil and wet wool.
 
-She catalogued every place he had touched. Jaw, hair, charm through cloth, clit through fabric, the small of her back. Each one throbbed like a blue practice bruise made of want. She refused to apologize to the war for having a body. Isolde billed usefulness. Cassian billed choice.
+"Off the record," he said, kneeling on the other side of it. "Whatever we say in here tonight stays in here."
 
-She pressed her face into scorched leather and breathed him in. Oil, rain, sleep-debt. She slept in pieces, wet and chosen. Bram's second pattern at dawn waited, or the war-only streak cracking when desire walked back into a briefing still smelling of chalk and his mouth.`,
+"I know."
+
+"I'm saying it so it's said."
+
+The map was the coast. Ashmere on its cliff at the center, the harbor village below it, the long gray reach of the sea going out past the fog line to the edge of the linen. Seven red marks lay along the cliffs, each one with a date in his small square hand beside it. Seven breaks in the ward since spring.
+
+"Show me how you read it," she said.
+
+He showed her. He started at the farthest mark, up the coast in the spring, and walked his finger down, mark by mark, toward the school. The breaks were getting closer. Everyone knew that. What she hadn't seen until he showed her was the spacing. He laid a piece of string from mark to mark and pinned it with his thumb.
+
+"Eleven days," he said. "Then eleven. Then ten. Then ten. Then nine." He let the string go slack. "They're speeding up. Not much. Enough."
+
+"When's the next one?"
+
+"If it holds, eight days from the last. Five from tonight." He sat back on his heels. "And close. Close enough that I'd have Wardens on the cliff every night from the fourth on."
+
+She looked at the string lying across the linen. It ran like a seam from the far coast to the cliff under their feet.
+
+"Has anyone else seen this?"
+
+"Isolde. Bram. Two of my Wardens." He rubbed his eyes. "Isolde thinks it's the wall wearing thin. Old song getting tired. She thinks if we sing it thicker, it'll hold."
+
+"And you?"
+
+He didn't answer straight away. He reached over and moved the tin cup off the corner, and the linen curled up a little, and he flattened it with his palm.
+
+"I think something's walking it," he said. "Coming down the coast and leaning on the wall every ten days or so, to see where it gives. I think it's looking for something."
+
+[player_name] didn't ask what. She knew what. She felt the old crack from her trial like a seam in her own chest.
+
+They worked for a long time. He gave her a stub of charcoal and she copied the dates onto a scrap and did the sums herself, twice, because she wanted to be sure. He told her what each break had looked like, the color of the light, which fishermen had seen it, what the Wardens had sung to close it. She asked questions until her knees ached from the boards, and he answered every one, and somewhere in it the careful voice he used in Isolde's office went away and left only his own.
+
+At some point she noticed that the lamp had burned low and the rain had stopped and they were sitting closer together than they'd started, on the same side of the map now, shoulder to shoulder over the string. His arm was warm against hers from shoulder to elbow. Now her whole body knew it at once: the heat, the weight, his slow breathing.
+
+She noticed that he'd noticed too.
+
+They both stayed exactly where they were.
+
+"I should go," she said, and didn't.
+
+"You should." He stayed where he was. His voice had gone quieter. "It's late. You've got drills at first bell."
+
+"I know."
+
+The lamp ticked. Somewhere in the wall a pipe knocked and went still. He was looking at her, not at the map, and she was looking back, and the silence went on long enough to mean something.
+
+"[player_name]," he said. "I'm going to ask you something, and you can say no, and nothing changes. The map's still here. I'm still your handler in the morning."
+
+She nodded. Her heart was going hard. Heat had pooled low in her belly and spread outward until her fingertips tingled.
+
+"Can I kiss you?"
+
+"Yes," she said. "Yes."
+
+He leaned in slowly, giving her all the time in the world to change her mind. She didn't. His mouth was warm and careful, and his hand came up and rested against her jaw as if she might break, and for a moment the whole coast went quiet. She kissed him back, and the care went out of it. His breath caught against her mouth. She felt it go through him, a shudder she could feel in her own hands where they'd found his chest.
+
+When they parted, her lips were tingling and her hand had closed in the front of his shirt.
+
+"Can I touch you?" she whispered. "Just my hands. Here."
+
+"Yes," he said, rough.
+
+She slid her palms up under the loose hem of his shirt and laid them flat on his ribs. He was hot, and his heart was hammering under her right hand as fast as hers. He made a low sound and pressed his forehead to her temple.
+
+"Can I hold you?" he asked.
+
+"Yes."
+
+His arm came round her waist and drew her in against him, over the edge of the map, and she went, her knees on the linen, her body fitted to his from chest to thigh. For a long time they only breathed. She could feel all of him, the strength in his arm, the shaking he was keeping out of it, the heat of him all down her front.
+
+Then he drew back just enough to rest his forehead against hers.
+
+"Well," he said, a little unsteadily.
+
+"Well," she agreed.
+
+They sat like that for a while, foreheads together over the map, breathing. Then he drew back enough to look at her.
+
+"I meant it," he said. "Nothing changes in the morning, if you don't want it to. You can come to drills and I'll be your handler and that'll be all."
+
+She looked down at the map between their knees. Seven red marks. A string. Five days.
+
+Part of her wanted the morning to change everything. To walk into drills with this between them and not hide it. Part of her was cold and clear and said: five days. Keep your head. Keep it to the war until the war gives you room.
+
+And there was Bram. He'd want to see the string. He'd want to see it at first light, before anyone else, and if they took it to him at dawn, they'd have the whole night's work laid out on the archive floor for someone with better eyes than theirs.
+
+Cassian waited, his arm still around her and his hand warm on her jaw, and her body ached to stay.`,
   choices: [
-    { id: "scene7c", text: "Floor-map dawn: Bram identifies a second fracture pattern inland", textHot: "Floor-map dawn: Bram identifies a second fracture while your mouth still remembers his" },
-    { id: "scene7d", text: "War-only streak breaks — want returns mid-briefing", textHot: "War-only streak breaks — want returns mid-briefing and you almost come standing" }
+    { id: "scene7c", text: "Take the string and the map to Bram at first light", textHot: "Go to Bram at dawn with the kiss still on your mouth" },
+    { id: "scene7d", text: "Keep it to the war until the five days are done", textHot: "Keep it to the war, though your body wants more" }
   ]
 };

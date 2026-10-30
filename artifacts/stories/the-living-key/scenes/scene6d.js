@@ -2,64 +2,142 @@ export default {
   id: "scene6d",
   layer: 6,
   title: "War Only",
-  text: `Cassian's quarters could have been a doorway into softness. Rain on the shutter. Lamp low. Blade oil and scorched leather. The sealed drawer, shut.
+  text: `"The work," she said at his door. "Only the work. I need you to hear me say it."
 
-[player_name] stood inside the threshold with Isolde's dusk still copper on her tongue. The corridor's unfinished ask was still warm under her skin. She watched Cassian choose the table, not the bed. He unrolled a ward-map with the particular hardness of a man refusing himself a mercy.
+Cassian stood in the doorway of his quarters with the lamp behind him and looked at her for a moment. Then he nodded.
 
-"War only," he said, before she could step closer. Soft. Absolute. "If I touch you the way I want to tonight, I'll be less sharp at dawn, when Isolde inventories and the Unmade presses. I won't risk your life for my mouth. Sit. Mark. Argue. Want can wait in the hallway like a polite monster."
+"Then that's what it is," he said, and stood back to let her in.
 
-[player_name]'s laugh broke. Hurt and respect shared it. She sat. Her cracked charm ticked. Their knees didn't touch. Desire acknowledged, and shelved with eyes open.
+He had cleared the table for it already. The map of the coast lay spread on it, pinned flat with four ward-stones from the practice yard, smooth and gray. Seven red marks ran down the cliffs toward the school, each with a date beside it. There was one chair. He gave it to her and stood across the table from her, his hands on the edge, as if he'd settled where he was going to keep them.
 
-The map spread out. Ashmere's cliff-song. Inland fractures toward Calderyn's farmlands. Thorne's sigil-site marked in black. [player_name]'s trial crack, glowing where her braid had answered an impossible frequency. Bram's notes, incomplete. Unmade arrows from the Veil Sea's wrong horizon. No clean sacrifice shape.
+"Seven breaks since spring," he said. "You've seen them. Tell me what you see that I haven't."
 
-"Here," Cassian said, tapping an inland node. "If the song is thinning in a second pattern, Bram needs to see it before Isolde frames every fracture as your personal sin."
+It was a better question than she'd expected. She took her time.
 
-They worked. Chalk. Correction. Disagreement about whether Thorne's leftover music was bait or kinship or both, and a refusal to settle it for comfort.
+She saw that the marks came closer together the nearer they got. She saw that most were on headlands, places where the cliff stuck out into the sea. And after a while, frowning, she saw something else.
 
-Cassian offered another tooth of his sealed past. The border village push. Civilians lost. Thorne leaving. The Collegium burying the inquiry. [player_name] didn't flinch. She also didn't climb into his lap to make the confession softer. War only meant holding the line, even when holding it ached.
+"Have you got the tide tables?"
 
-"You're allowed to hate me for this," he said once, not looking up from a fracture arrow.
+He went still. Then he went to the shelf and pulled down a fat, salt-stained almanac and laid it open beside the map.
 
-"I don't," [player_name] answered. "I hate the century-wall for making want look like negligence. I hate Isolde for teaching candidates that useful bodies don't get to ask. I still want you after that corridor. And I'm still marking this map, because Calderyn's farmlands don't care what I want. That's not poetry. That's the bill."
+They went through it break by break. The first, up the coast in spring: low water, an hour after dark. The second: low water, two hours before dawn. The third, the fourth. She read the dates off the map and he found them in the almanac and read back the tides, and each time it was the same. Every break had come at low water, at night.
 
-Cassian's mouth went taut, want pressed into focus. "Documented." He slid a slate toward her. "Then document the second pattern. If dawn breaks war-only, it breaks because the briefing earns it. Not because I got selfish on a rainy floor."
+"Gods," Cassian said softly. "I've had this map on my table for six months."
 
-The hours thinned. The bells marked watches. They drank cold tea that tasted of copper and stubbornness. Maris's name came up as a risk. Bram's, as a necessary ally. Isolde's, as an inventory threat. Thorne remained warm wine over broken glass.
+"You had seven red marks and a lot of worry," she said. "I had nothing else to look at."
 
-When [player_name] finally stood to leave, her body protested so clearly that her eyes stung. Cassian walked her to the door and stopped a careful foot away. No jaw ask. No hand at her waist. Want lived in the gap like a third person.
+He laughed, one short surprised breath. It was the first time she'd heard him laugh since the trial.
 
-"If you change your mind about war-only," she said quietly, "you say it mid-briefing like a man, not a handler dodging invoices."
+"All right. Next low water at night." He ran his finger down the almanac. "Five nights off. And the tide's a spring tide, the lowest of the month. If something wants to walk up to the wall when the sea's out of the way, that's the night it'll come."
 
-"If I change my mind," Cassian said, "you'll know because I'll stop mid-sentence and look at your mouth like the Unmade just became secondary. Until then—sleep. Dawn will not be gentle."
+"Then we tell Isolde."
 
-She left into the fog climbing Ashmere's cliff stairs. The practice yards were dark. The map work was done. Intimacy refused without cruelty: refused as strategy, and as care.
+"In the morning." He straightened. "She'll have you back in her office before noon. You could tell her yourself. It'd be a good thing to have said in your own voice."
 
-She lay awake in her candidate room and let the ache stand as evidence. Choosing war only had cost something real. Want could still break into a briefing. Or Isolde's ultimatum could arrive first, while the line still held.`,
-  textHot: `Cassian's quarters could have been sex. Rain. Lamp. Blade oil. His mouth. Instead he chose the table. He unrolled the ward-map and said "war only" before [player_name] could cross the room and put her cunt against his thigh where it belonged.
+She thought of Isolde's pen, never hurrying, taking every word down. She had said hard things in that office already. Tomorrow there would be another.
 
-"If I touch you the way I want," he said, soft absolute, "I'm less sharp at dawn. I won't risk your life for my mouth. Sit. Mark. Argue. Want waits in the hallway."
+They worked on. He marked the five headlands nearest the school, the places the next break was most likely to come, and talked her through how many Wardens he'd need on each and where they'd stand. She asked about the songs they sang to close a break, and he sang her one under his breath, low, a few bars of something old and plain, and she felt her charm stir against her collarbone in answer.
 
-[player_name] went wet at the refusal. She hated that. She needed that. She sat with her thighs pressed together, the charm ticking between hard nipples, and worked the map like a woman billing her own denial. Fracture lines. Thorne's sigil-site. Her trial crack.
+He stopped singing.
 
-His bare hand tapped inland. Hers didn't touch it. The almost throbbed in her clit louder than contact might have. "You're allowed to hate me."
+The room had gone very quiet. The lamp burned steady. He was looking at her across the table, and she knew the look; she'd felt it on the landing and in the archive and every time he'd stood a step behind her on a stair. He didn't move his hands from the table's edge.
 
-"I don't. I'm still wet from your corridor almost-kiss and I'm still marking this map because Calderyn doesn't care about my cunt. That's the bill."
+"I'm sorry," he said. "That was—I shouldn't have sung that one."
 
-Cassian's jaw flexed. Want pressed into focus. She saw the line of him, hard under the table edge, and didn't reach. Want as discipline. No orgasm Isolde could smell on her face at dawn.
+"It's all right."
 
-They worked for hours. Copper bells. Cold tea. His sealed past offered in teeth only: border push, civilians, Thorne leaving. [player_name] wanted to crawl under the table and take him in her mouth until war-only broke. She didn't.
+"It isn't. You told me at the door." He took a breath and let it out. "Work only. I heard you. I'm keeping to it."
 
-He wanted, visibly, to bend her over the fracture arrows and fuck the ache out of both of them. He didn't. Care as denial. Denial as heat.
+She found she was grateful, and she found that the gratitude hurt a little, and she didn't look at those feelings for long.
 
-At the door he kept a foot of space. No jaw, no waist. The gap was obscene. "If I change my mind, I'll stop mid-briefing and look at your mouth like the Unmade became secondary."
+"Five nights," she said instead. "Headlands. Low water. What else?"
 
-[player_name] left aching, nipples tight, empty on purpose. In her room she didn't touch herself. She saved the throb as evidence and as vow.
+He looked down at the map. When he looked up again, the other look was gone, put away somewhere she couldn't see.
 
-She replayed his restraint like a sex act. The distance at the door. The hard line he wouldn't let her touch. The way he said want waits and meant I want you enough to stay dangerous for you. Her cunt clenched around absence until she laughed into her pillow, filthy and fond.
+"What else is that I'm the only battlemage in this school who thinks the wall's being walked," he said. "Isolde thinks it's wearing thin. If I take her tide tables and a theory from a candidate she's still measuring, she'll hear it as me hiding behind you." He rubbed his jaw. "And she's been waiting for a reason to stop listening to me."
 
-Want could break back in mid-briefing. Or Isolde's ultimatum could arrive while war-only still held, and her body still remembered the map-night she hadn't spent on his cock.`,
+It was past midnight when she rolled up her notes. He walked her to the door and no farther.
+
+"Isolde in the morning," he said. "Then the cliff. I'll have the watch out on the headlands from the fourth night on, and I'd like you with me when I brief them."
+
+"And Isolde?"
+
+"Isolde will send for you again after that. She'll want to know what you are before the fifth night, one way or another." He held the door. "When she does, I won't be in the room. She'll make sure of that."
+
+[player_name] stood in the corridor with her notes under her arm. The thing between them had stayed on its side of the table all night. She'd asked for that. She was glad of it, mostly.
+
+But the briefing would be at dusk on the fourth night, in the ready-room, with Cassian at the front and the whole watch listening. And Isolde would send for her, and she'd go up the east tower alone and hear whatever Isolde had made up her mind she was.
+
+He was still in the doorway, waiting to see her safely down the corridor.`,
+  textHot: `"The work," she said at his door. "Only the work. I need you to hear me say it."
+
+Cassian stood in the doorway of his quarters with the lamp behind him and looked at her for a moment. Then he nodded.
+
+"Then that's what it is," he said, and stood back to let her in.
+
+He had cleared the table for it already. The map of the coast lay spread on it, pinned flat with four ward-stones from the practice yard, smooth and gray. Seven red marks ran down the cliffs toward the school, each with a date beside it. There was one chair. He gave it to her and stood across the table from her, his hands on the edge, as if he'd settled where he was going to keep them. She saw it, and her body answered anyway, a warm ache under her breastbone that she told to be quiet.
+
+"Seven breaks since spring," he said. "You've seen them. Tell me what you see that I haven't."
+
+It was a better question than she'd expected. She took her time.
+
+She saw that the marks came closer together the nearer they got. She saw that most were on headlands, places where the cliff stuck out into the sea. And after a while, frowning, she saw something else.
+
+"Have you got the tide tables?"
+
+He went still. Then he went to the shelf and pulled down a fat, salt-stained almanac and laid it open beside the map.
+
+They went through it break by break. The first, up the coast in spring: low water, an hour after dark. The second: low water, two hours before dawn. The third, the fourth. She read the dates off the map and he found them in the almanac and read back the tides, and each time it was the same. Every break had come at low water, at night.
+
+"Gods," Cassian said softly. "I've had this map on my table for six months."
+
+"You had seven red marks and a lot of worry," she said. "I had nothing else to look at."
+
+He laughed, one short surprised breath. It was the first time she'd heard him laugh since the trial. The sound went through her, low and warm, and she had to look down at the almanac until her face cooled.
+
+"All right. Next low water at night." He ran his finger down the almanac. "Five nights off. And the tide's a spring tide, the lowest of the month. If something wants to walk up to the wall when the sea's out of the way, that's the night it'll come."
+
+"Then we tell Isolde."
+
+"In the morning." He straightened. "She'll have you back in her office before noon. You could tell her yourself. It'd be a good thing to have said in your own voice."
+
+She thought of Isolde's pen, never hurrying, taking every word down. She had said hard things in that office already. Tomorrow there would be another.
+
+They worked on. He marked the five headlands nearest the school, the places the next break was most likely to come, and talked her through how many Wardens he'd need on each and where they'd stand. She asked about the songs they sang to close a break, and he sang her one under his breath, low, a few bars of something old and plain, and she felt her charm stir against her collarbone in answer, and under it her pulse quickened, and heat spread slow across her chest.
+
+He stopped singing.
+
+The room had gone very quiet. The lamp burned steady. He was looking at her across the table, and she knew the look; she'd felt it on the landing and in the archive and every time he'd stood a step behind her on a stair. He didn't move his hands from the table's edge. His knuckles had gone white on it. Her own hands were flat on the map, and her palms were damp, and every part of her was leaning toward him across the linen without moving an inch.
+
+"I'm sorry," he said. "That was—I shouldn't have sung that one."
+
+"It's all right."
+
+"It isn't. You told me at the door." He took a breath and let it out. "Work only. I heard you. I'm keeping to it."
+
+She found she was grateful, and she found that the gratitude hurt a little, and she didn't look at those feelings for long.
+
+"Five nights," she said instead. "Headlands. Low water. What else?"
+
+He looked down at the map. When he looked up again, the other look was gone, put away somewhere she couldn't see.
+
+"What else is that I'm the only battlemage in this school who thinks the wall's being walked," he said. "Isolde thinks it's wearing thin. If I take her tide tables and a theory from a candidate she's still measuring, she'll hear it as me hiding behind you." He rubbed his jaw. "And she's been waiting for a reason to stop listening to me."
+
+It was past midnight when she rolled up her notes. He walked her to the door and no farther.
+
+"Isolde in the morning," he said. "Then the cliff. I'll have the watch out on the headlands from the fourth night on, and I'd like you with me when I brief them."
+
+"And Isolde?"
+
+"Isolde will send for you again after that. She'll want to know what you are before the fifth night, one way or another." He held the door. "When she does, I won't be in the room. She'll make sure of that."
+
+[player_name] stood in the corridor with her notes under her arm. The thing between them had stayed on its side of the table all night. She'd asked for that. She was glad of it, mostly. Her body was less glad. It hummed, restless and warm, wanting the thing she'd said no to.
+
+But the briefing would be at dusk on the fourth night, in the ready-room, with Cassian at the front and the whole watch listening. And Isolde would send for her, and she'd go up the east tower alone and hear whatever Isolde had made up her mind she was.
+
+He was still in the doorway, waiting to see her safely down the corridor.`,
   choices: [
-    { id: "scene7d", text: "War-only streak breaks — want returns mid-briefing", textHot: "War-only streak breaks — want returns mid-briefing and your thighs give you away" },
-    { id: "scene7e", text: "Isolde ultimatum: submit as key or be bound", textHot: "Isolde ultimatum: submit as key or be bound — while your body still aches for him" }
+    { id: "scene7d", text: "Stand with Cassian at the watch briefing", textHot: "Stand beside Cassian at the briefing and keep your hands still" },
+    { id: "scene7e", text: "Go up the east tower when Isolde sends for you", textHot: "Climb to Isolde alone when she sends for you" }
   ]
 };
