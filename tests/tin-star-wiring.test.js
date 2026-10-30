@@ -99,7 +99,7 @@ describe('Tin Star, Cold Night — public (preview gate removed)', () => {
     const entry = mod.CATALOG.find((c) => c.id === ID);
     for (const k of ['title', 'blurb', 'blurbShort', 'hook', 'badge', 'coverAlt']) expect(entry[k], k).toBeTruthy();
     expect(JSON.stringify(entry)).not.toMatch(/\[player_name\]/);
-    expect(entry.sceneArt).toEqual(['scene1', 'scene2a', 'scene2b']);
+    expect(entry.sceneArt).toEqual(['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d']);
     // Approved copy (Oct 22).
     expect(entry.blurb).toBe("Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.");
     expect(entry.blurbShort).toBe('A murder handbill with your face. A disgraced marshal. A blizzard coming.');
