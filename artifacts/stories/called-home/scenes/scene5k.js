@@ -55,9 +55,9 @@ The sodium light buzzed. The lightning went on and off over the mountains. He wa
 
 He came.
 
-"Yes?" he said.
+"Tell me to go back inside," he said, "or tell me yes."
 
-"Yes."
+"Yes. Stay in the light."
 
 I don't know if I kissed him or he kissed me. We met in the middle, under that ugly orange lamp, in a hundred degrees. He tasted like club soda and lime and the night. His hands came up on either side of my face and held it like something fragile. Then less like something fragile. I had his shirt in both my fists. He made a sound against my mouth that I felt all the way down.
 
@@ -143,9 +143,9 @@ I laughed. I didn't want to. It came out of me anyway, too loud on the empty str
 
 "Come here," I said.
 
-He stepped into the light. "Yes?" he said.
+He stepped into the light. "This what you want?" he said.
 
-"Yes."
+"Get over here and find out. Yes."
 
 I grabbed his shirt and pulled.
 

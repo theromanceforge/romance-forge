@@ -113,12 +113,12 @@ Rules that hold on **every** path:
 ### scene4c — Second to the Team
 *She tells him about the recitals and the baseball-shaped flowers. He doesn't defend Frank, and that's worse.*
 - **→ scene5e** — Let him apologize for your father
-- **→ scene5f** — Tell him you don't want an apology, you want the truth about the board
+- **→ scene5f** — Skip the apology. Ask for the truth about the board
 
 ### scene4d — The Bet
 *She'll learn the game by Phoenix or she buys the clubhouse dinner. He'll explain the infield fly rule as many times as she asks.*
 - **→ scene5g** — Raise the stakes: winner picks dinner in Phoenix
-- **→ scene5h** — Make the bet about his contract, then try to take it back
+- **→ scene5h** — Bet his contract, then try to take it back
 
 ### scene4e — Last Words
 *He tells her what Frank said in the ambulance, which wasn't much and was mostly about her. Then he tells her there's a voice memo, and that it's on his phone.*
@@ -127,7 +127,7 @@ Rules that hold on **every** path:
 
 ### scene4f — Don't Want to Know
 *She shuts it down. He lets her. Neither of them is any good at the silence.*
-- **→ scene5k** — Walk out of the bar before he can say it anyway
+- **→ scene5k** — Walk out before he can say it anyway
 - **→ scene5l** — Stay, and let him talk about anything else
 
 ### scene4g — Our Sign
@@ -138,7 +138,7 @@ Rules that hold on **every** path:
 ### scene4h — From the Rail
 *The next night she sits by the visitors' dugout. He comes off the field after the third out and she gives him two fingers, his own sign back. He nearly misses the top step.*
 - **→ scene5o** — Sign to him mid-game, cameras or no cameras
-- **→ scene5p** — Sign him to come find you after the game
+- **→ scene5p** — Sign him to come find you after
 
 ## Layer 5
 

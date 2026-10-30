@@ -87,9 +87,9 @@ The doors started to close. He put his hand out and stopped them, and they bounc
 
 I don't know which of us moved. He was right there. The elevator door was trying to close against his forearm, nudging it, giving up, trying again. I put my hand on his chest.
 
-"Can I?" he said.
+"Say if I can," he said.
 
-"Yes."
+"You can. I'm saying it."
 
 He bent his head.
 
@@ -177,9 +177,9 @@ The doors began to close. He put out one arm and stopped them, and they bumped h
 
 I stepped into him and he caught me.
 
-"Yes?" he said.
+"You're sure," he said. Not quite a question.
 
-"Yes."
+"Keep this too," I said. "I'm sure."
 
 Slow. Slower than I'd imagined. He bent his head and his mouth found mine. It was deliberate, unhurried, a man who'd decided exactly what he was doing and intended to take his time. His free hand slid along my jaw and back to cradle my skull and tilted my head, the smallest adjustment. The kiss went deep and warm and certain.
 

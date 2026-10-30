@@ -149,9 +149,9 @@ I'd gone hot all over, and it wasn't the weather. I'd sat at that board table an
 
 I don't really remember crossing the cushion. I know I was on my knees on that daybed with his face in my hands, his stubble rough on my palms.
 
-"Yes?" I said.
+"Tell me you want this," I said.
 
-"Yes."
+"I want this. I wanted it Thursday."
 
 Then I was kissing him like I could take the cereal aisle out of him with my mouth.
 

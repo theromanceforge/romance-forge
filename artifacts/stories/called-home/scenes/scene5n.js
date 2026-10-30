@@ -74,7 +74,7 @@ He took my left hand and turned it over. He didn't tap my wrist. He just held it
 
 "Can I?" I said. "First?"
 
-"Yes."
+"You've earned first. Go ahead."
 
 I kissed him.
 
@@ -131,9 +131,9 @@ He got up slowly. Close. Very close. His chest an inch from mine.
 
 "No."
 
-"Yes?" I said.
+"Then let me fix it," I said.
 
-"Yes."
+"Please. Fix it."
 
 I kissed him.
 
@@ -141,7 +141,7 @@ There on home plate under the hard light, my hands in his shirt, pulling him dow
 
 "Okay?" he got out.
 
-"Yes. More."
+"I'll tell you when it isn't. More."
 
 He kissed my neck under my ear. I shivered hard and it wasn't the air conditioning. Out in center the mower turned at the wall and started back toward us, its headlight sweeping the grass.
 

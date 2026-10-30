@@ -67,9 +67,9 @@ He was very close. I was sitting on the edge with my feet in the water and he wa
 
 I don't know which of us leaned first. I think it was me. I stopped an inch from his mouth.
 
-"Yes?" I said.
+"Is this a fair look?" I said.
 
-"Yes."
+"Fairest I've had all year. Yes."
 
 He tasted like chlorine and something sweet, the limes from his club soda. His hand came up out of the water and touched the side of my face, wet and warm. He held it like it was something he'd been asked to keep safe. It was slow. Nothing about it was hurried. It was the most deliberate kiss of my life, and it went on long enough that the water stopped moving around him.
 

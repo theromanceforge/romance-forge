@@ -67,9 +67,9 @@ He set his taco down on the paper plate. Wiped his hands on a napkin, slowly, on
 
 "Anything."
 
-"This," I said. "Yes?"
+"This," I said. "If you'll pay up."
 
-"Yes."
+"Winner's call," he said. "Yes."
 
 The generator hummed. Down the line the couple in their sixties was laughing about something.
 
@@ -127,7 +127,7 @@ He wore a ballcap pulled low and a plain T-shirt and nobody looked at him twice.
 
 We ate at a red table that rocked whenever either of us leaned on it. Al pastor, carne asada, a green salsa so hot that his eyes watered. He had to take off his cap and drag his forearm across his face.
 
-The old couple at the next table had been watching us since we sat down. The woman leaned over and said, to me, in a voice like gravel and honey, "He's a keeper, that one. My Hector cried at salsa too, the first time." Her husband raised his horchata to Garrity in sympathy. Garrity raised his soda back, eyes streaming, absolutely dignified.
+The old couple at the next table had been watching us since we sat down. The woman leaned over and said, to me, in a voice like gravel and honey, "He's a keeper, that one. My Arturo cried at salsa too, the first time." Her husband raised his horchata to Garrity in sympathy. Garrity raised his soda back, eyes streaming, absolutely dignified.
 
 "Forty-one years," the woman added, apropos of nothing, and went back to her horchata.
 
@@ -145,9 +145,9 @@ He stopped wiping. His eyes dropped to my mouth, to my thumb, and stayed there a
 
 He wiped his fingers on a napkin. Slowly. One at a time. Then he leaned his elbows on the plastic table, which tipped toward him, and said, "Come here."
 
-"Yes?" I said.
+"You mean it?" I said.
 
-"Yes. Come here."
+"I said come here. I meant it."
 
 I came. The table rocked. He caught it with one hand and caught the back of my neck with the other and kissed me.
 
@@ -157,7 +157,7 @@ His thumb moved along the side of my neck. Up and down. Like he was memorizing t
 
 "Okay?" he murmured against my lips.
 
-"Yes. Again."
+"Again. Please."
 
 He did it again.
 

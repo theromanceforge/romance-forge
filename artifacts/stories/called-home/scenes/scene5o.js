@@ -82,9 +82,9 @@ I stepped in close and touched two fingers to my temple, slowly, an inch from hi
 
 He let out a breath. Put the mask down on the concrete. Took my face in both hands.
 
-"Yes?"
+"Here?" he said.
 
-"Yes."
+"Here," I said. "Right here."
 
 He kissed me.
 
@@ -163,9 +163,9 @@ He dropped the chest protector. It hit the concrete with a hollow clunk. He look
 
 *Look at me.*
 
-I was. "Yes?" I said.
+I was. "Say it," I said.
 
-"Yes."
+"Kiss me, Boss."
 
 I kissed him.
 

@@ -85,9 +85,9 @@ The hallway light was a row of sconces, cheap amber glass. Every one of them a l
 
 He set his bucket down on the carpet. I set mine down.
 
-"Can I?" I said.
+"I'm done being careful," I said. "Can I?"
 
-"Yes."
+"About time. Yes."
 
 I kissed him there in the doorway. Not carefully. I'd been careful all day and I was done with it. I put my hands flat on his chest and pushed up onto my toes and kissed him like I was finally saying something out loud. He made a sound, low, surprised. Then his arms came around me and held on, hard. He kissed me back like he'd been waiting for permission for a very long time and wasn't going to waste it.
 
@@ -170,9 +170,9 @@ His eyes went over my face. "You want to talk?"
 
 He set his bucket down on the carpet, very carefully, the way he'd set a ball down. I dropped mine.
 
-"Yes?" I said.
+"Tell me yes," I said.
 
-"Yes."
+"Yes. Get over here."
 
 Then I had two fistfuls of his T-shirt and I was pulling him down and his mouth was on mine.
 

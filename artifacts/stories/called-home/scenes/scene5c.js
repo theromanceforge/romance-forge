@@ -71,9 +71,9 @@ The roof shuddered. Neither of us looked up.
 
 "Boss," he said, very low. "If you're going to—"
 
-"Can I?" I said.
+"Can I kiss you, or is that the storm talking?" I said.
 
-"Yes."
+"It's not the storm," he said. "Go ahead."
 
 I kissed him.
 

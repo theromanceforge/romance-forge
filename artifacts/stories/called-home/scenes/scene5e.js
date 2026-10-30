@@ -75,7 +75,7 @@ He looked at me. "Yeah."
 
 "Can I kiss you?"
 
-"Yes."
+"Yeah. Please."
 
 I kissed him.
 
@@ -149,9 +149,9 @@ This. I didn't say it.
 
 His eyes went to my mouth. Came back up. "Yeah."
 
-So I asked. "Can I kiss you?"
+So I asked. "Do you want me to kiss you?"
 
-"Yes."
+"Since Denver," he said. "Yes."
 
 I put my hand on his jaw, over the stubble, and turned his face to me, and kissed him slow. Just my lips on his, barely, testing. Asking.
 

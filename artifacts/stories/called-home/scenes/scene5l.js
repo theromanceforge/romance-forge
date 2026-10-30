@@ -6,27 +6,11 @@ export default {
 
 "Anything else," I said. "Talk about anything else."
 
-He looked at me. Then something in his shoulders let go. "Okay," he said. "Worst hotel you've ever stayed in."
+He looked at me. Then something in his shoulders let go. "Okay," he said. "Ask me something easy."
 
-I didn't even have to think. "Brussels. A converted convent. They'd left the crucifixes up. Every room had a single bulb on a cord over the bed and the bulb was green. Not a green shade. A green bulb. I lay there for four nights looking like a corpse in a fish tank."
+"Where'd you grow up?"
 
-"That's not bad."
-
-"That's not bad?"
-
-"Triple-A ball, Tennessee, my second year," he said. "Motel by the interstate. Room had a hole in the bathroom ceiling and something lived in it. Never saw it. Heard it every night around two. Scratching. My roommate named it Gerald."
-
-"That's a rodent. That's not a hotel problem. That's a pest problem."
-
-"It was a hotel with a pest. The pest was part of the hotel. You don't get to separate them."
-
-"Mine had nuns."
-
-"Yours had former nuns. Gerald was current."
-
-We went on like that until the bartender started flipping chairs onto tables. Worst hotels became worst load-ins became worst bus rides. He told me about Tennessee and the minor leagues, eight years of buses before he ever saw a big-league clubhouse. I told him about my first tour at nineteen, sleeping on a pile of cable in the back of a box truck between Lyon and Marseille.
-
-He told me about the orchard.
+"On a ladder, mostly." He turned his glass a quarter turn on the napkin. "Apples."
 
 His family grew apples in Michigan, north of Grand Rapids. A hundred and forty acres. His father, his grandfather. Honeycrisp and Northern Spy and some old variety his grandmother loved that nobody bought anymore but they kept two rows of anyway.
 
@@ -36,13 +20,29 @@ His family grew apples in Michigan, north of Grand Rapids. A hundred and forty a
 
 "Every September." He turned his glass. "Picking season. That's when we're out of the race or in it, and either way I'm in a hotel somewhere. My brother sends me a picture every year of the first bushel. I keep them all."
 
+"Show me," I said.
+
+He hesitated. Then he took out his phone and slid it across the table. A folder with no name. Inside, bushel baskets on a tailgate, one a year, the same red truck going from new to rusted around them. In the early ones the apples were mostly red. In the later ones half the basket was a small, ugly, brownish thing.
+
+"That's the russet," he said. "Grandma's. My brother puts more in every year so I'll notice."
+
+"Do you?"
+
+"Every time." He took the phone back and looked at the last one a second longer than he needed to. "Tastes like a pear that lost a fight. Best apple there is."
+
+"I'd like to try one."
+
+"Come October, I'll have him send a box." Then he seemed to hear himself, and drank his water, and didn't take it back.
+
 I thought about him in September, in some hotel room with a bad overhead light, looking at a photo of apples on his phone. I didn't say anything. I think I didn't need to.
+
+We went on like that until the bartender started flipping chairs onto tables. Apples became load-ins became bus rides. He told me about Tennessee and the minor leagues, eight years of buses before he ever saw a big-league clubhouse. I told him about my first tour at nineteen, sleeping on a pile of cable in the back of a box truck between Lyon and Marseille.
 
 At last call we walked back to the team hotel together through the cold Denver night. In the elevator we stood a careful foot apart. He got off at seven and said "Night, Boss," and I rode on up alone and sat on the bed with my coat still on.
 
 That was Monday.
 
-It kept going after that. Not the hard thing. The anything-else. On the charter we argued about whether Lisbon or Seattle had the better rain. In Phoenix, in a hallway, about pancakes versus waffles. He was for pancakes and he was wrong. On the bus to the ballpark Friday he leaned across the aisle and said, apropos of nothing, "Gerald would've liked Phoenix. Warm. Lots of ceilings," and the reliever next to him looked at us both like we'd lost our minds. Every time I saw him we picked up the conversation where we'd left it, as if somebody had hit pause.
+It kept going after that. Not the hard thing. The anything-else. On the charter we argued about whether Lisbon or Seattle had the better rain. In Phoenix, in a hallway, about pancakes versus waffles. He was for pancakes and he was wrong. On the bus to the ballpark Friday he leaned across the aisle and said, apropos of nothing, "Phoenix would kill a russet in a week. Too much sun. No character," and the reliever next to him looked at us both like we'd lost our minds. Every time I saw him we picked up the conversation where we'd left it, as if somebody had hit pause.
 
 
 Saturday night in Phoenix we lost. I took the hotel's parking-garage elevator up, because I'd gone out to sit in the rental car with the air-conditioning on just to be alone somewhere cold. It's a concrete box with a steel door and one flickering fluorescent panel in the ceiling. It's the kind of elevator nobody decorates because nobody's supposed to see it.
@@ -69,15 +69,15 @@ I laughed. I couldn't help it. It came out of me too loud for that small concret
 
 He looked up.
 
-"You never tell me how to feel. Everybody tells me how to feel. The board, the clubhouse, the man who checks badges at the gate. You just talk about Gerald."
+"You never tell me how to feel. Everybody tells me how to feel. The board, the clubhouse, the man who checks badges at the gate. You just talk about apples."
 
-"Gerald was a good listener."
+"Apples don't have opinions."
 
 The light flickered. He was standing there, looking at me with that patient, catcher's attention, the whole of him focused on one point. I stepped across the elevator.
 
-"Yes?" I said.
+"I'm going to kiss you," I said. "Tell me if that's a bad idea."
 
-"Yes."
+"Worst idea I've heard all week," he said. "Do it."
 
 He met me halfway.
 
@@ -94,31 +94,29 @@ The elevator stopped. The steel door began to grind open on the bright, empty lo
 
 "Anything else," I said. "Tell me anything else."
 
-Under the table his knee was still against mine. He didn't move it. He looked at me. Then he said, "Worst hotel."
+Under the table his knee was still against mine. He didn't move it. He looked at me. Then he said, "Apples."
 
-"Brussels," I said. "An old convent. One bare green bulb over every bed. Green. I looked dead for four nights."
+"That's not a story."
 
-"Tennessee," he said. "Triple-A. A motel off the interstate with a hole in the bathroom ceiling. Something lived up there. Scratched at two every morning. My roommate named it Gerald."
+"It's a hundred and forty acres of one."
 
-"That's a pest, not a hotel."
-
-"The pest came with the room. Package deal."
-
-"Mine came with nuns."
-
-"Ex-nuns. Gerald was still active."
-
-I laughed so hard a reliever at the pool table missed his shot.
-
-We went on until they flipped the chairs up. Load-ins and bus rides. Eight years of minor-league buses before he ever saw a big clubhouse. My first tour, at nineteen, sleeping on a coil of cable in the back of a box truck between Lyon and Marseille.
-
-Then the orchard. Michigan, north of Grand Rapids. A hundred and forty acres of apples. Honeycrisp, Northern Spy, two rows of some old russet his grandmother loved that nobody bought.
+Michigan, north of Grand Rapids. A hundred and forty acres of apples. Honeycrisp, Northern Spy, two rows of some old russet his grandmother loved that nobody bought.
 
 "Supposed to be mine," he said. "Oldest son. Turned out I could catch. My brother runs it. Better than I would have."
 
 "You miss it."
 
 "Every September. He sends me a picture of the first bushel. I've got eleven of them."
+
+"Show me."
+
+He slid his phone across. Bushel baskets on a tailgate, one a year, the truck rusting around them. Half of every basket was a small brown apple that looked like a potato.
+
+"Grandma's russet," he said. "Tastes like a pear that lost a fight. Best apple there is."
+
+When I slid the phone back I was careful not to touch his fingers.
+
+We went on until they flipped the chairs up. Load-ins and bus rides. Eight years of minor-league buses before he ever saw a big clubhouse. My first tour, at nineteen, sleeping on a coil of cable in the back of a box truck between Lyon and Marseille.
 
 He told me that with his knee against mine and his eyes on the table. I didn't touch him. I wanted to. My hand lay on the table an inch from his. I could feel the heat of his fingers across that inch like a stove I wasn't allowed to put my hand on.
 
@@ -163,9 +161,9 @@ He was standing close. The box was small. I could smell him: sweat and sunscreen
 
 "Right now?" His voice dropped. "Not sure anymore."
 
-"Yes?" I said.
+"Then figure it out with me," I said. "Can I?"
 
-"Yes."
+"Yeah. You'd better."
 
 I stepped in. He was already moving.
 

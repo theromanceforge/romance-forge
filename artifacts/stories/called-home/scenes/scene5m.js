@@ -66,9 +66,9 @@ I didn't say anything. I looked at him. In that warm, dim tunnel light his face 
 
 He reached out and took my left wrist in his hand, gently. Turned it over. Tapped it twice with two fingers, on the inside, where the skin is thin.
 
-"Yes?" I said.
+"Is that a yes?" I said.
 
-"Yes."
+"That's a yes. Out loud, even."
 
 I kissed him.
 
@@ -145,13 +145,13 @@ I stepped up close. He didn't move off the wall. I took his wrist, the left one,
 
 "Can I?"
 
-"Yes."
+"Since the fifth inning. Yes."
 
 He kissed me like the eighth and ninth innings had been a very long wait. His hand came up into the back of my collar and his other arm came around my waist and pulled me flat against him. He was still half in his gear, chest protector off, shin guards on, sweat-damp and hot through his jersey. I didn't care. I had both hands on his face. I kissed him back, hard. He made a sound into my mouth I could feel in my knees. He turned us so my back was against the cool concrete and he was against all of the front of me.
 
 "Okay?" he breathed.
 
-"Yes. Don't stop."
+"Keep going, Garrity."
 
 He didn't. Not for a long minute. Not until the clubhouse door banged open down the tunnel and the music came spilling out.
 

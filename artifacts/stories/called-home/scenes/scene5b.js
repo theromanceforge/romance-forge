@@ -64,7 +64,7 @@ He was close now. Close enough to see a red mark on his collarbone where the che
 
 The tube buzzed. Somewhere down the tunnel a door slammed.
 
-I don't know who moved first. I've thought about it and I honestly don't. I know I had his shirt in my fist. I know he stopped an inch away and said, "Yes?" and I said, "Yes." I know his bag hit the floor. Then his mouth was on mine, and it was angry. It was all the argument we hadn't finished, and I kissed him back just as hard.
+I don't know who moved first. I've thought about it and I honestly don't. I know I had his shirt in my fist. I know he stopped an inch away and said, "You sure, Boss?" and I said, "Shut up. Yes." I know his bag hit the floor. Then his mouth was on mine, and it was angry. It was all the argument we hadn't finished, and I kissed him back just as hard.
 
 It didn't last long. It didn't have to. When he pulled back he kept his hand flat on the cinderblock beside my head, breathing like he'd run the bases.
 
@@ -137,7 +137,7 @@ He looked at my mouth. He didn't hide it. He looked at it for a long second, and
 
 "Then is that a yes?"
 
-"Yes."
+"That's a yes. Write it down."
 
 His bag hit the floor.
 
