@@ -34,9 +34,7 @@ Pike had the head of the table, which wasn't his. Dale Whitcomb, the quiet partn
 
 Annie sat against the wall with two phones face up on her knee. When she caught my eye, she touched the top one. *Any minute.*
 
-Pike moved his resolution in that pleasant voice of his.
-
-It was the draft I'd already seen, word for word: the partners didn't trust the club to carry Garrity past next year, and wanted him sat down or traded by Monday.
+Pike moved his resolution in that pleasant voice of his, the draft I'd already seen, word for word.
 
 "It's advisory," he said. "It goes in the record. That's all."
 
@@ -141,9 +139,7 @@ Pike had the head of the table, which wasn't his. Dale Whitcomb, the quiet partn
 
 Annie sat against the wall with two phones face up on her knee. When she caught my eye, she touched the top one. *Any minute.*
 
-Pike moved his resolution in that pleasant voice of his.
-
-It was the draft I'd already seen, word for word: the partners didn't trust the club to carry Garrity past next year, and wanted him sat down or traded by Monday.
+Pike moved his resolution in that pleasant voice of his, the draft I'd already seen, word for word.
 
 "It's advisory," he said. "It goes in the record. That's all."
 

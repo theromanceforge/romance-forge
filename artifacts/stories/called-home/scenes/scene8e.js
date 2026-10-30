@@ -60,7 +60,7 @@ I shut it and sat down.
 
 The crowd went up through the wall. On the screen somebody's long fly ball died on the track.
 
-"Spring training, ten years ago. The day they signed him. Frank and me and Garrity in a trailer in Arizona that smelled like a wet dog. He was twenty-seven and dug in like a tick, and he said he wasn't signing anything with those rights in it unless he knew where he was going to end up. And your father reached across the table and shook his hand and said, 'You finish in Bellwater. Whatever happens to you. If your arm goes, if your knees go, you finish here. I don't care what as.'"
+"Spring training, ten years ago. His first week with us, the winter after Frank traded for him. Frank and me and Garrity in a trailer in Arizona that smelled like a wet dog. He was twenty-seven and dug in like a tick and he said he was tired of packing, and he wanted to know where he was going to end up. And your father reached across the table and shook his hand and said, 'You finish in Bellwater. Whatever happens to you. If your arm goes, if your knees go, you finish here. I don't care what as.'"
 
 Buck put the pencil down.
 
@@ -139,7 +139,7 @@ I shut it and sat down.
 
 The crowd went up through the wall. On the screen somebody's long fly ball died on the track.
 
-"Spring training, ten years ago. The day they signed him. Frank and me and Garrity in a trailer in Arizona that smelled like a wet dog. He was twenty-seven and dug in like a tick, and he said he wasn't signing anything with those rights in it unless he knew where he was going to end up. And your father reached across the table and shook his hand and said, 'You finish in Bellwater. Whatever happens to you. If your arm goes, if your knees go, you finish here. I don't care what as.'"
+"Spring training, ten years ago. His first week with us, the winter after Frank traded for him. Frank and me and Garrity in a trailer in Arizona that smelled like a wet dog. He was twenty-seven and dug in like a tick and he said he was tired of packing, and he wanted to know where he was going to end up. And your father reached across the table and shook his hand and said, 'You finish in Bellwater. Whatever happens to you. If your arm goes, if your knees go, you finish here. I don't care what as.'"
 
 Buck put the pencil down.
 

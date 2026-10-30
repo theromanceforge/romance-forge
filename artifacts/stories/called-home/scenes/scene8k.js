@@ -22,7 +22,7 @@ I laughed. It came out louder than I meant in that long room. He smiled at the t
 
 ---
 
-The meeting went the way Annie said it would. Pike moved his resolution, the one that wanted Garrity gone or sat down by Monday night, on the record. Dale Whitcomb nodded. Len pressed on the union. Annie ran her numbers. I said what I believed. Ro sat with her hands folded at the far end of the walnut and at eleven-forty said, "Noon tomorrow. Go home and sleep, all of you, and we'll do this like grown people," and that was all.
+The meeting went the way Annie said it would. Pike moved his resolution, on the record. Dale Whitcomb nodded. Len pressed on the union. Annie ran her numbers. I said what I believed. Ro sat with her hands folded at the far end of the walnut and at eleven-forty said, "Noon tomorrow. Go home and sleep, all of you, and we'll do this like grown people," and that was all.
 
 Pike had been smooth. He always was. He'd talked about the club's future like a man describing a house he planned to buy cheap, and said the word "sentimental" four times, and every time he said it Whitcomb nodded, and every time Whitcomb nodded Len wrote something down.
 
@@ -54,7 +54,7 @@ He studied me. Then he looked down at the ice bag.
 
 "Why not?"
 
-"Because it's not my call." He said it gently. "It was never going to be my call. The day I signed with those rights in it, I gave away every call but one. I can say no to a trade. That's all I get. Everything else is somebody upstairs."
+"Because it's not my call." He said it gently. "It was never going to be my call. Ten years in one place earns you exactly one call. I can say no to a trade. That's all I get. Everything else is somebody upstairs."
 
 "I'm asking anyway."
 
@@ -111,7 +111,7 @@ He took his hand away first. I went upstairs before I could stay.
 
 ---
 
-The meeting went the way Annie said it would. Pike moved his resolution, the one that wanted Garrity gone or sat down by Monday night, on the record. Dale Whitcomb nodded. Len pressed on the union. Annie ran her numbers. I said what I believed. Ro sat with her hands folded at the far end of the walnut and at eleven-forty said, "Noon tomorrow. Go home and sleep, all of you, and we'll do this like grown people," and that was all.
+The meeting went the way Annie said it would. Pike moved his resolution, on the record. Dale Whitcomb nodded. Len pressed on the union. Annie ran her numbers. I said what I believed. Ro sat with her hands folded at the far end of the walnut and at eleven-forty said, "Noon tomorrow. Go home and sleep, all of you, and we'll do this like grown people," and that was all.
 
 Pike had been smooth. He always was. He'd talked about the club's future like a man describing a house he planned to buy cheap, and said the word "sentimental" four times, and every time he said it Whitcomb nodded, and every time Whitcomb nodded Len wrote something down.
 
@@ -143,7 +143,7 @@ He studied me. Then he looked down at the ice bag.
 
 "Why not?"
 
-"Because it's not my call." He said it gently. "It was never going to be my call. The day I signed with those rights in it, I gave away every call but one. I can say no to a trade. That's all I get. Everything else is somebody upstairs."
+"Because it's not my call." He said it gently. "It was never going to be my call. Ten years in one place earns you exactly one call. I can say no to a trade. That's all I get. Everything else is somebody upstairs."
 
 "I'm asking anyway."
 

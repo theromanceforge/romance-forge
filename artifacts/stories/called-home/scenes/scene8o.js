@@ -10,7 +10,7 @@ Then she sat, and folded her hands, and didn't say anything. Not to me. Not to a
 
 Pike noticed. He noticed everything. He gave her a pleasant nod, and she gave him nothing back, not even a nod, and I saw him file that away.
 
-The meeting went the way it was always going to go. Pike moved his resolution, the same one he'd been circulating since July: Garrity's 2027 salary was a risk the partners wouldn't carry, so bench him or trade him by Monday at six. Dale Whitcomb, his partner from Louisville, nodded. Annie gave the numbers. Len asked about the union.
+The meeting went the way it was always going to go. Pike moved his resolution, the same one he'd been circulating since July. Dale Whitcomb, his partner from Louisville, nodded. Annie gave the numbers. Len asked about the union.
 
 Then Pike talked about the photograph. He didn't hold it up. He didn't have to; everyone in Bellwater had seen it. He talked around it, carefully, the way you'd walk around a hole in a floor. Appearances. Exposure. What the league would think in November. Whether it was fair to the catcher himself to have his future decided by someone who couldn't be objective about him.
 
@@ -36,7 +36,7 @@ We sat on the tailgate. He'd brought two cold sodas from the clubhouse fridge an
 
 "Not one. For an hour."
 
-"That's Ro." He handed me a soda. "Buck says she did the same thing years ago, when somebody wanted to move the club to Nashville. Sat there like a stone for a month. Then she stood up at the last meeting and said nine words and the whole thing died."
+"That's Ro." He handed me a soda. "Buck says she did the same thing years ago, when somebody wanted to move the club out of town. Sat there like a stone for a month. Then she stood up at the last meeting and said nine words and the whole thing died."
 
 "What were the nine words?"
 
@@ -52,23 +52,31 @@ He kissed me. Unhurried, gentle, tasting like orange soda, the stars going aroun
 
 ---
 
-At twenty to twelve on Sunday I was in the fourth-floor hallway, early, and Ro was coming toward me from the elevator.
+At half past eleven he pulled the truck up under the awning at the Lamplighter, and there was already a car there, idling, a long dark sedan with its parking lights on. I knew the car. Everybody in Bellwater knew Ro's car.
 
-She was in a different suit. Gray. She had her purse. She stopped in front of me and looked at me, and I waited, and she didn't say anything.
+"That's Ro," I said.
+
+He looked at the sedan, and then at me. "Want me to stay?"
+
+"No. Go home. Sleep. You've got a game tomorrow."
+
+He nodded and didn't argue, which was one of the best things about him. I got down from the cab. He waited until I'd shut the door, and then he drove off slowly, and his taillights went around the corner toward the river.
+
+Ro got out of the sedan. She was still in the blue suit from the morning. She'd been to the game; I'd seen her in the third-base box, alone, in her sunglasses, not cheering. She came around the hood and stopped in front of me under the awning lights, and looked at me, and I waited, and she didn't say anything.
 
 "Ro."
 
-Nothing. Down the hall, through the open conference room door, I could see Annie laying out water glasses, five of them, one at every seat, very precisely, the way she does when she can't do anything else. Len was inside already, reading. Pike's voice came up the stairwell, cheerful, talking to someone on the phone about lunch.
+Nothing. The night clerk inside glanced up at us through the glass and then carefully down. Out past the parking lot a freight train was crossing the river bridge, slow, a long line of dark cars, and Ro watched it go by for a while as if it were the most interesting thing in Bellwater.
 
-Ro looked past me at the room, at the glasses, at Pike's empty chair, and then back at me. Her mouth moved, like she was about to say something. Then it didn't.
+Her mouth moved, like she was about to say something. Then it didn't.
 
-She put her hand on my arm for a second, briefly, and her fingers were cold. Then she let go.
+She put her hand on my arm, briefly, and her fingers were cold even in August. Then she let go and turned back toward her car.
 
-In twenty minutes she'd walk into that room and vote, and I still didn't know which way.
+Twelve hours from now she'd walk into that room and vote, and I still didn't know which way.
 
 I could ask her for the thing I'd never asked anyone for. To stand next to me in public, whatever it cost her with Pike and the league and everyone in the city who had an opinion about my love life. Out loud. In front of everybody.
 
-Or I could tell her to vote her conscience, and mean it, and let her go in there alone. And go find the man who'd been waiting at the bottom of the stairs since ten. I wanted that so much I didn't know if I was allowed to want it this morning.`,
+Or I could tell her to vote her conscience, and mean it, and let her drive home alone. And go after the taillights that had just turned toward the river.`,
   textHot: `Ro sat beside me.
 
 I hadn't been sure she would. She came into the conference room on the fourth floor at five to eleven in her good blue suit, looked at the long walnut table, looked at the chair on my right where Len Abbott usually sat, and put her purse on it. Len, without a word, moved one seat down.
@@ -77,7 +85,7 @@ Then she sat, and folded her hands, and didn't say anything. Not to me. Not to a
 
 Pike noticed. He noticed everything. He gave her a pleasant nod, and she gave him nothing back, not even a nod, and I saw him file that away.
 
-The meeting went the way it was always going to go. Pike moved his resolution, the same one he'd been circulating since July: Garrity's 2027 salary was a risk the partners wouldn't carry, so bench him or trade him by Monday at six. Dale Whitcomb, his partner from Louisville, nodded. Annie gave the numbers. Len asked about the union.
+The meeting went the way it was always going to go. Pike moved his resolution, the same one he'd been circulating since July. Dale Whitcomb, his partner from Louisville, nodded. Annie gave the numbers. Len asked about the union.
 
 Then Pike talked about the photograph. He didn't hold it up. He didn't have to; everyone in Bellwater had seen it. He talked around it, carefully, the way you'd walk around a hole in a floor. Appearances. Exposure. What the league would think in November. Whether it was fair to the catcher himself to have his future decided by someone who couldn't be objective about him.
 
@@ -123,25 +131,33 @@ We lay under the blanket afterward and watched a satellite cross the whole sky.
 
 ---
 
-At twenty to twelve on Sunday I was in the fourth-floor hallway, early, and Ro was coming toward me from the elevator.
+At half past eleven he pulled the truck up under the awning at the Lamplighter, and there was already a car there, idling, a long dark sedan with its parking lights on. I knew the car. Everybody in Bellwater knew Ro's car.
 
-She was in a different suit. Gray. She had her purse. She stopped in front of me and looked at me, and I waited, and she didn't say anything.
+"That's Ro," I said.
+
+He looked at the sedan, and then at me. "Want me to stay?"
+
+"No. Go home. Sleep. You've got a game tomorrow."
+
+He nodded and didn't argue, which was one of the best things about him. I got down from the cab. He waited until I'd shut the door, and then he drove off slowly, and his taillights went around the corner toward the river.
+
+Ro got out of the sedan. She was still in the blue suit from the morning. She'd been to the game; I'd seen her in the third-base box, alone, in her sunglasses, not cheering. She came around the hood and stopped in front of me under the awning lights, and looked at me, and I waited, and she didn't say anything.
 
 "Ro."
 
-Nothing. Down the hall, through the open conference room door, I could see Annie laying out water glasses, five of them, one at every seat, very precisely, the way she does when she can't do anything else. Len was inside already, reading. Pike's voice came up the stairwell, cheerful, talking to someone on the phone about lunch.
+Nothing. The night clerk inside glanced up at us through the glass and then carefully down. Out past the parking lot a freight train was crossing the river bridge, slow, a long line of dark cars, and Ro watched it go by for a while as if it were the most interesting thing in Bellwater.
 
-Ro looked past me at the room, at the glasses, at Pike's empty chair, and then back at me. Her mouth moved, like she was about to say something. Then it didn't.
+Her mouth moved, like she was about to say something. Then it didn't.
 
-She put her hand on my arm for a second, briefly, and her fingers were cold. Then she let go.
+She put her hand on my arm, briefly, and her fingers were cold even in August. Then she let go and turned back toward her car.
 
-In twenty minutes she'd walk into that room and vote, and I still didn't know which way.
+Twelve hours from now she'd walk into that room and vote, and I still didn't know which way.
 
 I could ask her for the thing I'd never asked anyone for. To stand next to me in public, whatever it cost her with Pike and the league and everyone in the city who had an opinion about my love life. Out loud. In front of everybody.
 
-Or I could tell her to vote her conscience, and mean it, and let her go in there alone. And go find the man who'd been waiting at the bottom of the stairs since ten, and put my face in his neck, and stay there until somebody counted the votes.`,
+Or I could tell her to vote her conscience, and mean it, and let her drive home alone. And go after the taillights that had just turned toward the river.`,
   choices: [
-    { id: "scene9g", text: "Ask Ro to stand with you in public, whatever it costs her", textHot: "Ask Ro to stand with you in public, whatever it costs her, now, before she walks in" },
-    { id: "scene9h", text: "Tell Ro to vote her conscience, and go find him", textHot: "Tell Ro to vote her conscience, and go find him, and let her walk in alone" }
+    { id: "scene9g", text: "Ask Ro to stand with you in public, whatever it costs her", textHot: "Ask Ro to stand with you in public, whatever it costs her, tonight, before she drives away" },
+    { id: "scene9h", text: "Tell Ro to vote her conscience, and go find him", textHot: "Tell Ro to vote her conscience, and go find him, and let her drive home alone" }
   ]
 };

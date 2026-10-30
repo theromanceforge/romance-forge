@@ -32,9 +32,7 @@ Annie sat along the wall with her laptop. She nodded at me. She didn't know wher
 
 "Thank you all for coming in on a Saturday," Pike said, "and after a red-eye. I'll be brief. I move the following."
 
-He read it in a pleasant voice.
-
-**RESOLVED, that the partners have no confidence in the club carrying the 2027 salary obligation for R. Garrity, and urge ownership to see that he is benched or moved before the August 3 deadline.**
+He read it in a pleasant voice, the same lines he'd been passing around since July.
 
 "It can't make anybody do anything," he said, "as Len will tell us. But it'll go in the record. The league likes to read the record."
 
@@ -127,9 +125,7 @@ Annie sat along the wall with her laptop. She nodded at me. She didn't know wher
 
 "Thank you all for coming in on a Saturday," Pike said, "and after a red-eye. I'll be brief. I move the following."
 
-He read it in a pleasant voice.
-
-**RESOLVED, that the partners have no confidence in the club carrying the 2027 salary obligation for R. Garrity, and urge ownership to see that he is benched or moved before the August 3 deadline.**
+He read it in a pleasant voice, the same lines he'd been passing around since July.
 
 "It can't make anybody do anything," he said, "as Len will tell us. But it'll go in the record. The league likes to read the record."
 

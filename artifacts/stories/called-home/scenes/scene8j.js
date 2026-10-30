@@ -6,7 +6,7 @@ export default {
 
 At eleven o'clock, in the board room, I passed them down the walnut table.
 
-Pike moved his resolution first: no faith in Garrity's money for next year, and a push to bench or trade him before six on Monday. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
+Pike moved his resolution first. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
 
 "Before we vote on that," I said, "I'd like to use your numbers, Russell."
 
@@ -51,6 +51,16 @@ Then Pike said, easily, "My partner and I would want to discuss that privately,"
 Ro read sheet one all the way down. Then she set it on top of the others and squared them.
 
 "Noon tomorrow," she said. "I'm too tired to be fair this morning, and so is everyone at this table."
+
+Pike caught me at the elevator afterward. He waited until the doors had closed on Len and Whitcomb, and then he stood beside me, looking at the numbers over the door, both of us waiting for the next car.
+
+"That paragraph," he said pleasantly. "Who else has it?"
+
+"Nobody yet."
+
+"Keep it that way, and you and I can talk about a lot of things. The estate's taxes. The lease on the parking garage. Your future in this building." The elevator chimed. He held the door for me like a gentleman. "Put it on the table tomorrow, and we can't."
+
+I didn't get in. He rode down alone, smiling at me until the doors closed.
 
 ---
 
@@ -73,7 +83,7 @@ Or I could find Ro. She'd left the meeting with my four sheets squared in her ha
 
 At eleven o'clock, in the board room, I passed them down the walnut table.
 
-Pike moved his resolution first: no faith in Garrity's money for next year, and a push to bench or trade him before six on Monday. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
+Pike moved his resolution first. Advisory. He read it in the voice of a man reading the minutes. Dale Whitcomb, his partner from Louisville, nodded along. Len Abbott, the estate's lawyer, read the first of my sheets with his glasses pushed up on his forehead. Ro, at the far end, didn't touch hers.
 
 "Before we vote on that," I said, "I'd like to use your numbers, Russell."
 
@@ -118,6 +128,16 @@ Then Pike said, easily, "My partner and I would want to discuss that privately,"
 Ro read sheet one all the way down. Then she set it on top of the others and squared them.
 
 "Noon tomorrow," she said. "I'm too tired to be fair this morning, and so is everyone at this table."
+
+Pike caught me at the elevator afterward. He waited until the doors had closed on Len and Whitcomb, and then he stood beside me, looking at the numbers over the door, both of us waiting for the next car.
+
+"That paragraph," he said pleasantly. "Who else has it?"
+
+"Nobody yet."
+
+"Keep it that way, and you and I can talk about a lot of things. The estate's taxes. The lease on the parking garage. Your future in this building." The elevator chimed. He held the door for me like a gentleman. "Put it on the table tomorrow, and we can't."
+
+I didn't get in. He rode down alone, smiling at me until the doors closed.
 
 ---
 

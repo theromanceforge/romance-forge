@@ -4,7 +4,7 @@ export default {
   title: "Light Check",
   text: `The meeting took fifty-one minutes. I timed it on my phone under the table, the way I used to time changeovers.
 
-Pike moved his resolution, the one about Garrity's money next year and getting him off the field or off the club by Monday. Annie gave every number, the good and the bad, in the same flat voice. Dale Whitcomb, Pike's quiet partner from Louisville, said "I'd agree with Russell" twice and nothing else. Len Abbott, the estate's lawyer, asked a question about the union that made Pike's ears go pink. I said what I thought, which was that sitting a man down to duck a contract we signed was the kind of thing the union frames and hangs on a wall, and that I'd like the board to admit out loud who the resolution was really for.
+Pike moved his resolution. Annie gave every number, the good and the bad, in the same flat voice. Dale Whitcomb, Pike's quiet partner from Louisville, said "I'd agree with Russell" twice and nothing else. Len Abbott, the estate's lawyer, asked a question about the union that made Pike's ears go pink. I said what I thought, which was that sitting a man down to duck a contract we signed was the kind of thing the union frames and hangs on a wall, and that I'd like the board to admit out loud who the resolution was really for.
 
 Then Ro set down her water glass and said nobody at that table had slept enough to decide a man's job. Noon tomorrow. Same room.
 
@@ -73,7 +73,7 @@ The towers came up all together then, every bank at once, pre-game, the whole pa
 He was waiting. I could tell him the meeting, the vote at noon, Ro's water glass, and leave it there. Or I could ask him the thing I hadn't asked in Seattle, before Pike got to it first: what his knee actually felt like when he got up in the morning, and what he thought it was going to say. I wanted to ask it back in that scoreboard with the latch down, close enough to feel him answer.`,
   textHot: `The meeting took fifty-one minutes. I timed it on my phone under the table, the way I used to time changeovers.
 
-Pike moved his resolution, the one about Garrity's money next year and getting him off the field or off the club by Monday. Annie gave every number, the good and the bad, in the same flat voice. Dale Whitcomb, Pike's quiet partner from Louisville, said "I'd agree with Russell" twice and nothing else. Len Abbott, the estate's lawyer, asked a question about the union that made Pike's ears go pink. I said what I thought, which was that sitting a man down to duck a contract we signed was the kind of thing the union frames and hangs on a wall, and that I'd like the board to admit out loud who the resolution was really for.
+Pike moved his resolution. Annie gave every number, the good and the bad, in the same flat voice. Dale Whitcomb, Pike's quiet partner from Louisville, said "I'd agree with Russell" twice and nothing else. Len Abbott, the estate's lawyer, asked a question about the union that made Pike's ears go pink. I said what I thought, which was that sitting a man down to duck a contract we signed was the kind of thing the union frames and hangs on a wall, and that I'd like the board to admit out loud who the resolution was really for.
 
 Then Ro set down her water glass and said nobody at that table had slept enough to decide a man's job. Noon tomorrow. Same room.
 

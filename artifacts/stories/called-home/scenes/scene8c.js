@@ -36,7 +36,7 @@ The office smelled like him. Old paper, pipe tobacco he'd quit in the nineties a
 
 It's one thing to see a thing on a phone. It's another to stand in front of it, in the room where it lived, with the floor creaking under you and the blinds throwing stripes across the cork. It was bigger than I'd thought. It was much bigger than I'd thought.
 
-Twenty-six programs in four rows, edge to edge, a red circle on every one around *Lighting Design — Halloran.* Setlists, flattened. Photos of my rigs taken from so high up the stage was a coin. A clipping from Kansas City with a sentence underlined twice in red. And under each program a date in square block capitals, sevens crossed, pressed hard into the cork.
+I knew what was on it. Every program, every circle, every date. Knowing hadn't prepared me for standing under it.
 
 I stood there long enough that Len Abbott came looking for me. He stopped in the doorway and took his glasses off.
 
@@ -54,9 +54,7 @@ I sat at my father's desk. Not in his chair. On the corner of the desk, facing t
 
 "Go ahead, Russell," I said.
 
-Pike read his resolution. He read it to me, and so to the wall.
-
-No confidence in Garrity's contract past this year. Bench him or trade him before the deadline. He made it sound like a weather report.
+Pike read his resolution, the one we all knew by heart. He read it to me, and so to the wall, and made it sound like a weather report.
 
 "Advisory," he said. "For the record."
 
@@ -73,6 +71,8 @@ Nobody said anything. Whitcomb studied the carpet.
 Ro spoke from the window. "We'll vote tomorrow. Noon. Nobody in here has slept, and I won't decide a man's job on no sleep." She looked at the wall. "And I want to do it in this room."
 
 Pike's jaw moved once. "Fine."
+
+On his way to the door he stopped under the corkboard, close enough to read, and looked at one program for a long moment, a small one near the bottom with a coffee ring on it. He didn't say anything. He just looked. Then he straightened his jacket and went out, and for the first time all morning I couldn't tell what he was thinking.
 
 ---
 
@@ -127,7 +127,7 @@ The office smelled like him. Old paper, pipe tobacco he'd quit in the nineties a
 
 It's one thing to see a thing on a phone. It's another to stand in front of it, in the room where it lived, with the floor creaking under you and the blinds throwing stripes across the cork. It was bigger than I'd thought. It was much bigger than I'd thought.
 
-Twenty-six programs in four rows, edge to edge, a red circle on every one around *Lighting Design — Halloran.* Setlists, flattened. Photos of my rigs taken from so high up the stage was a coin. A clipping from Kansas City with a sentence underlined twice in red. And under each program a date in square block capitals, sevens crossed, pressed hard into the cork.
+I knew what was on it. Every program, every circle, every date. Knowing hadn't prepared me for standing under it.
 
 I stood there long enough that Len Abbott came looking for me. He stopped in the doorway and took his glasses off.
 
@@ -145,9 +145,7 @@ I sat at my father's desk. Not in his chair. On the corner of the desk, facing t
 
 "Go ahead, Russell," I said.
 
-Pike read his resolution. He read it to me, and so to the wall.
-
-No confidence in Garrity's contract past this year. Bench him or trade him before the deadline. He made it sound like a weather report.
+Pike read his resolution, the one we all knew by heart. He read it to me, and so to the wall, and made it sound like a weather report.
 
 "Advisory," he said. "For the record."
 
@@ -164,6 +162,8 @@ Nobody said anything. Whitcomb studied the carpet.
 Ro spoke from the window. "We'll vote tomorrow. Noon. Nobody in here has slept, and I won't decide a man's job on no sleep." She looked at the wall. "And I want to do it in this room."
 
 Pike's jaw moved once. "Fine."
+
+On his way to the door he stopped under the corkboard, close enough to read, and looked at one program for a long moment, a small one near the bottom with a coffee ring on it. He didn't say anything. He just looked. Then he straightened his jacket and went out, and for the first time all morning I couldn't tell what he was thinking.
 
 ---
 

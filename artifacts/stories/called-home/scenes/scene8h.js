@@ -20,7 +20,7 @@ The conference room on the fourth floor has a long walnut table and portraits of
 
 Annie stood by the door. She'd asked to stand.
 
-Pike moved his resolution first. The money for next year, no confidence. Sit him or trade him, six o'clock Monday. Advisory. He read it in a pleasant voice and set the paper down square to the edge of the table.
+Pike moved his resolution first. Advisory. He read it in a pleasant voice and set the paper down square to the edge of the table.
 
 "Before we talk about that," I said, "I need to tell you something. It's going to sound like it has nothing to do with it. It has everything to do with it."
 
@@ -71,6 +71,16 @@ They filed out. Len squeezed my shoulder on his way past and murmured "Halloran"
 "And now he can't use it."
 
 "Now he can't sneak it in. He can still use it." Annie stood. "Go somewhere and breathe."
+
+She went. I was alone with the portraits for about ten seconds before the door opened again and Dale Whitcomb put his head in. He looked behind him down the hall first, like a man crossing against the light.
+
+"For what it's worth," he said, quietly, "I met my wife at work. A long time ago. She was my boss." He cleared his throat. "Russell doesn't know that. I'd appreciate it if he didn't."
+
+"Why are you telling me?"
+
+"Because nobody told anyone at my office. And I always wished we had." He looked at the folded paper on the table. "I'm still voting with Russell. I owe him. But I wanted you to know I heard you."
+
+He shut the door before I could answer.
 
 I picked up the folded rules and put them back in my bag.
 
@@ -99,7 +109,7 @@ The conference room on the fourth floor has a long walnut table and portraits of
 
 Annie stood by the door. She'd asked to stand.
 
-Pike moved his resolution first. The money for next year, no confidence. Sit him or trade him, six o'clock Monday. Advisory. He read it in a pleasant voice and set the paper down square to the edge of the table.
+Pike moved his resolution first. Advisory. He read it in a pleasant voice and set the paper down square to the edge of the table.
 
 "Before we talk about that," I said, "I need to tell you something. It's going to sound like it has nothing to do with it. It has everything to do with it."
 
@@ -150,6 +160,16 @@ They filed out. Len squeezed my shoulder on his way past and murmured "Halloran"
 "And now he can't use it."
 
 "Now he can't sneak it in. He can still use it." Annie stood. "Go somewhere and breathe."
+
+She went. I was alone with the portraits for about ten seconds before the door opened again and Dale Whitcomb put his head in. He looked behind him down the hall first, like a man crossing against the light.
+
+"For what it's worth," he said, quietly, "I met my wife at work. A long time ago. She was my boss." He cleared his throat. "Russell doesn't know that. I'd appreciate it if he didn't."
+
+"Why are you telling me?"
+
+"Because nobody told anyone at my office. And I always wished we had." He looked at the folded paper on the table. "I'm still voting with Russell. I owe him. But I wanted you to know I heard you."
+
+He shut the door before I could answer.
 
 I picked up the folded rules and put them back in my bag.
 

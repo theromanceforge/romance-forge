@@ -62,7 +62,7 @@ Whitcomb couldn't hold my eyes. Len could, and did, and gave me the smallest nod
 
 "Shall we begin?" Pike said.
 
-He moved his resolution: the partners wanted Garrity's guaranteed year off the books, which meant him on the bench or on a plane by Monday. Dale Whitcomb, his partner from Louisville, nodded. Len Abbott, the estate's lawyer, wanted to know what the union would say. Annie read her numbers from her spot by the door. Ro, at the end of the table, said nothing.
+He moved his resolution. Dale Whitcomb, his partner from Louisville, nodded. Len Abbott, the estate's lawyer, wanted to know what the union would say. Annie read her numbers from her spot by the door. Ro, at the end of the table, said nothing.
 
 Pike made his case well, the way he always did. A thirty-seven-year-old catcher, a knee nobody had finished reading, thirteen million dollars next year that the club didn't have to spend. He said "sentimental" twice. He said "exposure" once, and let it sit.
 
@@ -149,7 +149,7 @@ Whitcomb couldn't hold my eyes. Len could, and did, and gave me the smallest nod
 
 "Shall we begin?" Pike said.
 
-He moved his resolution: the partners wanted Garrity's guaranteed year off the books, which meant him on the bench or on a plane by Monday. Dale Whitcomb, his partner from Louisville, nodded. Len Abbott, the estate's lawyer, wanted to know what the union would say. Annie read her numbers from her spot by the door. Ro, at the end of the table, said nothing.
+He moved his resolution. Dale Whitcomb, his partner from Louisville, nodded. Len Abbott, the estate's lawyer, wanted to know what the union would say. Annie read her numbers from her spot by the door. Ro, at the end of the table, said nothing.
 
 Pike made his case well, the way he always did. A thirty-seven-year-old catcher, a knee nobody had finished reading, thirteen million dollars next year that the club didn't have to spend. He said "sentimental" twice. He said "exposure" once, and let it sit.
 

@@ -50,7 +50,7 @@ He was waiting by my car in the garage after the game, freshly showered, his gea
 
 "It's a little more than that."
 
-"I know. Rafa says you should fight. The bullpen says you should fight. Buck says you should get a lawyer who isn't seventy." He almost smiled. "Buck's opinions are always about lawyers."
+"I know. Rafa says you should fight. The bullpen says you should fight. Buck says you should get a lawyer who's meaner than Len." He almost smiled. "Buck's opinions are always about lawyers."
 
 "What do you say?"
 

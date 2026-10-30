@@ -42,7 +42,7 @@ Annie, by the door, had her lips moving, the way they do when she's counting som
 
 "Well," Pike said. "Let's begin."
 
-He read his resolution: the club shouldn't carry Garrity's money into next year, and ownership should sit him down or deal him by Monday's deadline. Advisory. Then he set it down and said, "I'd note for the record that it's a long table. Frank used to say you could see everybody's hands from that end."
+He read his resolution. Advisory. Then he set it down and said, "I'd note for the record that it's a long table. Frank used to say you could see everybody's hands from that end."
 
 "You can," I said.
 
@@ -109,7 +109,7 @@ Annie, by the door, had her lips moving, the way they do when she's counting som
 
 "Well," Pike said. "Let's begin."
 
-He read his resolution: the club shouldn't carry Garrity's money into next year, and ownership should sit him down or deal him by Monday's deadline. Advisory. Then he set it down and said, "I'd note for the record that it's a long table. Frank used to say you could see everybody's hands from that end."
+He read his resolution. Advisory. Then he set it down and said, "I'd note for the record that it's a long table. Frank used to say you could see everybody's hands from that end."
 
 "You can," I said.
 

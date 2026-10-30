@@ -30,7 +30,7 @@ The doors opened on the lobby. He stepped out first and turned left toward the g
 
 ---
 
-At eleven, upstairs, Pike moved his resolution: Garrity's next-year money was a mistake, and he should be benched or gone before the deadline. Advisory, for the record.
+At eleven, upstairs, Pike moved his resolution. Advisory, for the record.
 
 Annie gave the numbers. All of them, good and bad, in that flat voice. Len put a question about the union that Pike didn't enjoy. Dale Whitcomb said "I'd agree with Russell" and looked at his coffee.
 
@@ -44,7 +44,7 @@ Then it was my turn, and I put my four sheets face down on the walnut and didn't
 
 Ro, at the far end, lifted her eyes.
 
-"I want us to keep our word. Not because it's sentimental. Because it's ours. We signed a man for ten years with our eyes open and he gave us every one of them, and I'm not going to bench him in August to save money and call it strategy. I want him to catch every game he can catch. If the knee says he can't, I want him to hear it from a doctor, and not from this room."
+"I want us to keep our word. Not because it's sentimental. Because it's ours. A man gave us ten years, and we signed his deal with our eyes open, and I'm not going to bench him in August to save money and call it strategy. I want him to catch every game he can catch. If the knee says he can't, I want him to hear it from a doctor, and not from this room."
 
 Pike opened his mouth. I kept going.
 
@@ -77,6 +77,16 @@ When they'd gone, Annie sat down on the floor with her back against the door.
 "It was the best thing I've ever seen in a board room. It might also have ended your career." She looked up at me. "Ro's the vote now. All of it. You know that."
 
 I knew that.
+
+Somebody knocked, and Annie scooted away from the door, and Len Abbott leaned in with a folded square of paper torn off his legal pad.
+
+"From Ro," he said. "She wrote it in the elevator and made me promise to deliver it unread." He held it out. "I read it. I'm a lawyer."
+
+I unfolded it. Ro's handwriting, all capitals, the pen pressed hard.
+
+*BRAVE IS NOT A PLAN. BRING ME ONE OR DON'T.*
+
+Annie read it over my shoulder and let out a long breath. "Well," she said. "At least she's consistent."
 
 I could leave it with Ro. Let her go home to her porch and her river and decide, and live with whatever she came back with.
 
@@ -107,7 +117,7 @@ The doors opened. He stepped out first and went left, and I went right, and I he
 
 ---
 
-At eleven, upstairs, Pike moved his resolution: Garrity's next-year money was a mistake, and he should be benched or gone before the deadline. Advisory, for the record.
+At eleven, upstairs, Pike moved his resolution. Advisory, for the record.
 
 Annie gave the numbers. All of them, good and bad, in that flat voice. Len put a question about the union that Pike didn't enjoy. Dale Whitcomb said "I'd agree with Russell" and looked at his coffee.
 
@@ -121,7 +131,7 @@ Then it was my turn, and I put my four sheets face down on the walnut and didn't
 
 Ro, at the far end, lifted her eyes.
 
-"I want us to keep our word. Not because it's sentimental. Because it's ours. We signed a man for ten years with our eyes open and he gave us every one of them, and I'm not going to bench him in August to save money and call it strategy. I want him to catch every game he can catch. If the knee says he can't, I want him to hear it from a doctor, and not from this room."
+"I want us to keep our word. Not because it's sentimental. Because it's ours. A man gave us ten years, and we signed his deal with our eyes open, and I'm not going to bench him in August to save money and call it strategy. I want him to catch every game he can catch. If the knee says he can't, I want him to hear it from a doctor, and not from this room."
 
 Pike opened his mouth. I kept going.
 
@@ -154,6 +164,16 @@ When they'd gone, Annie sat down on the floor with her back against the door.
 "It was the best thing I've ever seen in a board room. It might also have ended your career." She looked up at me. "Ro's the vote now. All of it. You know that."
 
 I knew that.
+
+Somebody knocked, and Annie scooted away from the door, and Len Abbott leaned in with a folded square of paper torn off his legal pad.
+
+"From Ro," he said. "She wrote it in the elevator and made me promise to deliver it unread." He held it out. "I read it. I'm a lawyer."
+
+I unfolded it. Ro's handwriting, all capitals, the pen pressed hard.
+
+*BRAVE IS NOT A PLAN. BRING ME ONE OR DON'T.*
+
+Annie read it over my shoulder and let out a long breath. "Well," she said. "At least she's consistent."
 
 I could leave it with Ro. Let her go home to her porch and her river and decide, and live with whatever she came back with.
 
