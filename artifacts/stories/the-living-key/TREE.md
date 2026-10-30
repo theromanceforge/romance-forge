@@ -141,14 +141,14 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 
 ## Layer 9
 
-- **`scene9a`** — Binding path: submit fully as living key with Cassian at her back
-- **`scene9b`** — Binding path: submit with a mercy rewrite of the sacrifice
-- **`scene9c`** — Broadcast path: blow the school open
-- **`scene9d`** — Quiet deal: seal parts of the living-key file
-- **`scene9e`** — Prefect caught: Thorne’s mortal agent named
-- **`scene9f`** — Prefect escapes: Cassian hunts; she waits at the ward-line
-- **`scene9g`** — Hospital dawn: Cassian and her future
-- **`scene9h`** — Cliff dawn: leave Ashmere or stay
+- **`scene9a`** — Binding: she signs the writ and sings the door on the tide; Cassian's voice joins from the stair and shares the cost; Thorne's bent song stays caught in the rock
+- **`scene9b`** — Mercy rewrite: Hesper's slate says a net is mended by many hands; forty Wardens and the coast's bells share the song; the door holds a finger's width short
+- **`scene9c`** — Broadcast: the strongroom is opened and read aloud to the whole school; Ashby's letters under Thorne's seal come out and his rooms are found empty
+- **`scene9d`** — Quiet deal: the papers are sealed at midnight; a hidden founders' leaf shows a second voice was cut from the song
+- **`scene9e`** — Prefect caught: Fisk names Quentin Ashby on record and gives up his letters at the Crossed Keys; she wants Ashby taken in daylight
+- **`scene9f`** — Prefect escapes: she holds the ward-line all night; the boat gets away north; Cassian offers to hunt Fisk and come back on Thorne's night
+- **`scene9g`** — Infirmary dawn: Morrow finds Cassian's voice worn by twelve years at the lower seal; shutting the door on the tide would let him stop
+- **`scene9h`** — Cliff dawn: the noon coach south or the tower; Cassian would let her go, and asks her to the north cliff next Thorne's night
 
 L9→L10: 16 arrows onto 10 endings (some shared).
 
