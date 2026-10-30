@@ -2,9 +2,9 @@ export default {
   id: "scene10e",
   layer: 10,
   title: "Warden's Reckoning",
-  text: `The first open council in the history of Ashmere sat in the great hall on the first morning of summer, with the doors propped wide and the whole school on the benches.
+  text: `The first open council in the history of Ashmere sat in the great hall on the first morning of summer. It sat with the doors propped wide and the whole school on the benches.
 
-[player_name] had argued for that. The long room over the hall had a door that shut, and a table with forty chairs, and a hundred years of things settled behind it. The great hall had a floor anybody could stand on. So the masters' table had been carried down and set across the dais, and the benches set in rows below it, and the doors opened onto the yard so that the kitchen staff could listen from the steps without leaving the bread. Fishermen had come up from the town. Two bell-ringers had walked in from Hollin. A woman from the inland farms had brought her own stool.
+[player_name] had argued for that. The long room over the hall had a door that shut, and a table with forty chairs, and a hundred years of things settled behind it. The great hall had a floor anybody could stand on. So the masters' table had been carried down and set across the dais, with the benches in rows below it. The doors stood open onto the yard so the kitchen staff could listen from the steps without leaving the bread. Fishermen had come up from the town. Two bell-ringers had walked in from Hollin. A woman from the inland farms had brought her own stool.
 
 Master Ashby's chair was not at the table. He was gone from Ashmere, and would not be back; everybody knew that, and nobody said his name.
 
@@ -14,7 +14,7 @@ Isolde sat at the end of the table, not the middle. She had asked to.
 
 [player_name] stood.
 
-They had made her Warden of the Key in the spring, by a show of hands in this same hall. Not a key; there were no keys any more, not in the old sense. A Warden of the Key was a keeper of the ward: the one who led the song on the tide, and taught it, and made sure nobody ever sang it alone again. She had a seat on the council and a room in the east tower and no writ with her name on it, because she'd refused to sign one.
+They had made her Warden of the Key in the spring, by a show of hands in this same hall. Not a key; there were no keys any more, not in the old sense. A Warden of the Key was a keeper of the ward. She led the song on the tide, and taught it, and made sure nobody ever sang it alone again. She had a seat on the council and a room in the east tower and no writ with her name on it, because she'd refused to sign one.
 
 "Three things," she said. "Then you can all argue."
 
@@ -24,7 +24,7 @@ The hall laughed. She waited for it to settle.
 
 A murmur went through the benches. Somebody at the back began to clap, and stopped, embarrassed.
 
-"Two. The ward." She looked at the Wardens on their bench, Dunmore and Wenna and the rest, rough and tired and listening. "Nobody sings it alone. Ever. It's written into the founding rules now, in plain words, on the first page: *No voice is spent alone.* Every spring tide, the song is shared. Every Warden learns a line. Every bell on the coast rings the turn. And if the day ever comes when there aren't enough voices to share it, the school stands down from the tower and lets the coast council know, and we find more voices, and nobody is sent up the stair to be spent."
+"Two. The ward." She looked at the Wardens on their bench, Dunmore and Wenna and the rest, rough and tired and listening. "Nobody sings it alone. Ever. It's written into the founding rules now, in plain words, on the first page: *No voice is spent alone.* Every spring tide, the song is shared. Every Warden learns a line. Every bell on the coast rings the turn. If the day ever comes when there aren't enough voices to share it, the school stands down from the tower and tells the coast council. We find more voices. Nobody is sent up the stair to be spent."
 
 Old Orrin, at the table, had his face in his hands.
 
@@ -36,11 +36,11 @@ Then the Bursar, at the far end of the table, said in a strangled voice, "That's
 
 "No," [player_name] said. "It's how this one is."
 
-The hall erupted. Not the way it had the night the boxes were opened, in shock and grief; this was something else, loud and ragged and full of laughter, three hundred people all talking at once, Wardens thumping the benches, the fishermen at the door shouting something cheerful and rude. Isolde, at the end of the table, sat back in her chair and shut her eyes, and her mouth moved in what might have been a smile.
+The hall erupted. The night the boxes were opened it had been shock and grief. This was loud and ragged and full of laughter. Three hundred people were talking over each other, Wardens thumping the benches, the fishermen at the door shouting something cheerful and rude. Isolde, at the end of the table, sat back in her chair and shut her eyes, and her mouth moved in what might have been a smile.
 
 The argument went on till dinner. It was long and loud and mostly about money, and [player_name] loved every minute of it.
 
-Afterward, when the hall was emptying and the cooks were carrying the benches back, Cassian found her on the dais, sitting on the edge of the masters' table with her feet dangling, too tired to move.
+Afterward, when the hall was emptying and the cooks were carrying the benches back, Cassian found her on the dais. She was sitting on the edge of the masters' table with her feet dangling, too tired to move.
 
 "You were terrifying," he said.
 
@@ -52,16 +52,16 @@ He stood in front of her. The hall was nearly empty; the light through the high 
 
 She laughed. "Yes."
 
-He kissed her. It was slow and warm and tasted of the cold tea they'd all been drinking for six hours, and when he drew back she kept hold of his coat so he couldn't go far.
+He kissed her. It was slow and warm and tasted of the cold tea they'd all been drinking for six hours. When he drew back she kept hold of his coat so he couldn't go far.
 
 "What now?" he said.
 
 [player_name] looked out at the empty hall, the doors still open on the summer evening, the yard beyond full of long gold light and people walking home.
 
 "Now we do it again," she said. "Every season. Out loud. Till it's ordinary."`,
-  textHot: `The first open council in the history of Ashmere sat in the great hall on the first morning of summer, with the doors propped wide and the whole school on the benches.
+  textHot: `The first open council in the history of Ashmere sat in the great hall on the first morning of summer. It sat with the doors propped wide and the whole school on the benches.
 
-[player_name] had argued for that. The long room over the hall had a door that shut, and a table with forty chairs, and a hundred years of things settled behind it. The great hall had a floor anybody could stand on. So the masters' table had been carried down and set across the dais, and the benches set in rows below it, and the doors opened onto the yard so that the kitchen staff could listen from the steps without leaving the bread. Fishermen had come up from the town. Two bell-ringers had walked in from Hollin. A woman from the inland farms had brought her own stool.
+[player_name] had argued for that. The long room over the hall had a door that shut, and a table with forty chairs, and a hundred years of things settled behind it. The great hall had a floor anybody could stand on. So the masters' table had been carried down and set across the dais, with the benches in rows below it. The doors stood open onto the yard so the kitchen staff could listen from the steps without leaving the bread. Fishermen had come up from the town. Two bell-ringers had walked in from Hollin. A woman from the inland farms had brought her own stool.
 
 Master Ashby's chair was not at the table. He was gone from Ashmere, and would not be back; everybody knew that, and nobody said his name.
 
@@ -71,7 +71,7 @@ Isolde sat at the end of the table, not the middle. She had asked to.
 
 [player_name] stood. Her heart was going hard. She felt every eye in the hall on her skin, warm as sun.
 
-They had made her Warden of the Key in the spring, by a show of hands in this same hall. Not a key; there were no keys any more, not in the old sense. A Warden of the Key was a keeper of the ward: the one who led the song on the tide, and taught it, and made sure nobody ever sang it alone again. She had a seat on the council and a room in the east tower and no writ with her name on it, because she'd refused to sign one.
+They had made her Warden of the Key in the spring, by a show of hands in this same hall. Not a key; there were no keys any more, not in the old sense. A Warden of the Key was a keeper of the ward. She led the song on the tide, and taught it, and made sure nobody ever sang it alone again. She had a seat on the council and a room in the east tower and no writ with her name on it, because she'd refused to sign one.
 
 "Three things," she said. "Then you can all argue."
 
@@ -81,7 +81,7 @@ The hall laughed. She waited for it to settle.
 
 A murmur went through the benches. Somebody at the back began to clap, and stopped, embarrassed.
 
-"Two. The ward." She looked at the Wardens on their bench, Dunmore and Wenna and the rest, rough and tired and listening. "Nobody sings it alone. Ever. It's written into the founding rules now, in plain words, on the first page: *No voice is spent alone.* Every spring tide, the song is shared. Every Warden learns a line. Every bell on the coast rings the turn. And if the day ever comes when there aren't enough voices to share it, the school stands down from the tower and lets the coast council know, and we find more voices, and nobody is sent up the stair to be spent."
+"Two. The ward." She looked at the Wardens on their bench, Dunmore and Wenna and the rest, rough and tired and listening. "Nobody sings it alone. Ever. It's written into the founding rules now, in plain words, on the first page: *No voice is spent alone.* Every spring tide, the song is shared. Every Warden learns a line. Every bell on the coast rings the turn. If the day ever comes when there aren't enough voices to share it, the school stands down from the tower and tells the coast council. We find more voices. Nobody is sent up the stair to be spent."
 
 Old Orrin, at the table, had his face in his hands.
 
@@ -93,11 +93,11 @@ Then the Bursar, at the far end of the table, said in a strangled voice, "That's
 
 "No," [player_name] said. "It's how this one is."
 
-The hall erupted. Not the way it had the night the boxes were opened, in shock and grief; this was something else, loud and ragged and full of laughter, three hundred people all talking at once, Wardens thumping the benches, the fishermen at the door shouting something cheerful and rude. Isolde, at the end of the table, sat back in her chair and shut her eyes, and her mouth moved in what might have been a smile.
+The hall erupted. The night the boxes were opened it had been shock and grief. This was loud and ragged and full of laughter. Three hundred people were talking over each other, Wardens thumping the benches, the fishermen at the door shouting something cheerful and rude. Isolde, at the end of the table, sat back in her chair and shut her eyes, and her mouth moved in what might have been a smile.
 
 The argument went on till dinner. It was long and loud and mostly about money, and [player_name] loved every minute of it, her blood up, her body humming.
 
-Afterward, when the hall was emptying and the cooks were carrying the benches back, Cassian found her on the dais, sitting on the edge of the masters' table with her feet dangling, too tired to move.
+Afterward, when the hall was emptying and the cooks were carrying the benches back, Cassian found her on the dais. She was sitting on the edge of the masters' table with her feet dangling, too tired to move.
 
 "You were terrifying," he said.
 
@@ -109,7 +109,7 @@ He stood in front of her. The hall was nearly empty; the light through the high 
 
 She laughed. "Yes."
 
-He kissed her. Heat went through her like the first swallow of hot tea on a cold morning. It was slow and warm and tasted of the cold tea they'd all been drinking for six hours, and when he drew back she kept hold of his coat so he couldn't go far.
+He kissed her. It was slow and warm and tasted of the cold tea they'd all been drinking for six hours. Heat went through her like the first swallow of hot tea on a cold morning. When he drew back she kept hold of his coat so he couldn't go far.
 
 "What now?" he said.
 
@@ -121,7 +121,7 @@ He laughed. "Can I hold you?"
 
 "Yes."
 
-He drew her off the table into his arms, and she leaned into the long warm length of him, two grown people in an empty hall, and let her tired body rest against his.`,
+He drew her off the table into his arms. She leaned into the long warm length of him, alone in the empty hall, and let her tired body rest against his.`,
   choices: [
 
   ]

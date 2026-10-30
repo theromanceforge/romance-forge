@@ -4,23 +4,23 @@ export default {
   title: "Together in the New Ward",
   text: `On the morning after the spring tide, the whole of Ashmere came out into the yard in daylight to bind the new ward.
 
-Nobody had ordered it. That was the strange part, afterward, when [player_name] tried to remember how it had happened. The door had shut on the tide, deep in the rock under the north tower, with more than one voice on the stair; everybody knew that by breakfast. And then somebody had opened the hall doors and walked out into the cold bright yard, and somebody else had followed, and by the second bell there were three hundred people standing on the flagstones in their coats with their breath smoking, waiting, not quite knowing for what.
+Nobody had ordered it. That was the strange part, afterward, when [player_name] tried to remember how it had happened. The door had shut on the tide, deep in the rock under the north tower, with more than one voice on the stair; everybody knew that by breakfast. And then somebody had opened the hall doors and walked out into the cold bright yard, and somebody else had followed. By the second bell there were three hundred people standing on the flagstones in their coats with their breath smoking, waiting, not quite knowing for what.
 
-Isolde stood at the top of the hall steps. She looked down at all of them for a long moment. Then she turned to [player_name].
+Isolde stood at the top of the hall steps. She looked down at all of them. Then she turned to [player_name].
 
 "It's yours," she said. "Whatever this is. I think they came for you."
 
 [player_name] went down the steps.
 
-Her voice was still rough from the tide. It would be rough for a month, Morrow said, maybe longer. But it was there, and she was standing in the middle of the yard where she'd stood in her first week as a frightened candidate with a trial bell in her fist, and the school was all round her.
+Her voice was still rough from the tide. It would be rough for a month, Morrow said, maybe longer. But it was there. She was standing in the middle of the yard where she'd stood in her first week, a frightened candidate with a trial bell in her fist. Now the school was all round her.
 
 "The door's shut," she said. Her rough voice carried better than she expected; the yard was very quiet. "You know that. What you don't know yet is how. So I'll tell you, plainly, in daylight, and then nobody can ever seal it."
 
 She told them.
 
-She told them about the book, and the four keys in it, every one of them sent up the stair alone. She told them what a key's song cost. She told them about the night of the tide, and the bell-room, and the weight coming at her from four sides, and the moment it had come off her because somebody else had started singing on the stair. She didn't say who. She looked at Cassian, standing at the foot of the north tower with his arms folded and his face very still, and she didn't need to.
+She told them about the book, and the four keys in it, every one of them sent up the stair alone. She told them what a key's song cost. She told them about the night of the tide, and the bell-room, and the weight coming at her from four sides. She told them about the moment it had come off her because somebody else had started singing on the stair. She didn't say who. She looked at Cassian, standing at the foot of the north tower with his arms folded and his face unreadable, and she didn't need to.
 
-"It was never meant to be one voice," she said. "Hesper sang alone because she had nobody. That's all. It was never a law. It was just a sad thing that happened once and that we kept doing because we were frightened to ask."
+"It was never meant to be one voice," she said. "Hesper sang alone because she had nobody. That's all. There was no law. A sad thing happened once, and we kept doing it because we were frightened to ask."
 
 Old Orrin, at the front, had tears running into his beard.
 
@@ -28,7 +28,7 @@ Old Orrin, at the front, had tears running into his beard.
 
 For a moment, nobody moved.
 
-Then Dunmore stepped forward, out of the line of Wardens, and stood beside her. Then Wenna. Then Bram, slowly, shuffling, with his spectacles pushed up on his forehead. Then Morrow, arms folded, scowling, as if she'd been dragged. Then a copyist from the end table, and a cook in her apron, and old Orrin with his wet beard, and then they were all coming, the whole yard folding in toward her like a net drawn in to the boat.
+Then Dunmore stepped forward, out of the line of Wardens, and stood beside her. Then Wenna. Then Bram, slowly, shuffling, with his spectacles pushed up on his forehead. Then Morrow, arms folded, scowling, as if she'd been dragged. Then a copyist from the end table, and a cook in her apron, and old Orrin with his wet beard. Then they were all coming, the whole yard folding in toward her like a net drawn in to the boat.
 
 Cassian came last. He walked through the crowd to the middle and stopped in front of her.
 
@@ -44,7 +44,7 @@ Isolde came down the steps. She had the school's writ of service in her hand, th
 
 "There's no writ," she said. "There's no key of the school. There's a ward, and it belongs to everybody who sings it."
 
-They sang it then. Three hundred voices in the yard, in daylight, raggedly, off key, the founders' song passed from mouth to mouth with nobody leading and nobody alone. [player_name] felt it go into the stone under her feet and down, and down, into the rock under the north tower, where the shut door lay; and she felt the door take it, and settle, and hold.
+They sang it then. Three hundred voices in the yard, in daylight, raggedly, off key, the founders' song passed from mouth to mouth with nobody leading and nobody alone. [player_name] felt it go into the stone under her feet and down, into the rock under the north tower where the shut door lay. She felt the door take it, and settle, and hold.
 
 It cost her barely anything. A breath. A little warmth.
 
@@ -67,23 +67,23 @@ She kissed him. Up in the tower, the founders' bell gave one low note, all by it
 "Live," she said. "Out loud."`,
   textHot: `On the morning after the spring tide, the whole of Ashmere came out into the yard in daylight to bind the new ward.
 
-Nobody had ordered it. That was the strange part, afterward, when [player_name] tried to remember how it had happened. The door had shut on the tide, deep in the rock under the north tower, with more than one voice on the stair; everybody knew that by breakfast. And then somebody had opened the hall doors and walked out into the cold bright yard, and somebody else had followed, and by the second bell there were three hundred people standing on the flagstones in their coats with their breath smoking, waiting, not quite knowing for what.
+Nobody had ordered it. That was the strange part, afterward, when [player_name] tried to remember how it had happened. The door had shut on the tide, deep in the rock under the north tower, with more than one voice on the stair; everybody knew that by breakfast. And then somebody had opened the hall doors and walked out into the cold bright yard, and somebody else had followed. By the second bell there were three hundred people standing on the flagstones in their coats with their breath smoking, waiting, not quite knowing for what.
 
-Isolde stood at the top of the hall steps. She looked down at all of them for a long moment. Then she turned to [player_name].
+Isolde stood at the top of the hall steps. She looked down at all of them. Then she turned to [player_name].
 
 "It's yours," she said. "Whatever this is. I think they came for you."
 
 [player_name] went down the steps. Her legs were shaky. Her whole body ached from the tide, a deep warm soreness in her chest and ribs and back, like the ache after a long swim.
 
-Her voice was still rough from the tide. It would be rough for a month, Morrow said, maybe longer. But it was there, and she was standing in the middle of the yard where she'd stood in her first week as a frightened candidate with a trial bell in her fist, and the school was all round her.
+Her voice was still rough from the tide. It would be rough for a month, Morrow said, maybe longer. But it was there. She was standing in the middle of the yard where she'd stood in her first week, a frightened candidate with a trial bell in her fist. Now the school was all round her.
 
 "The door's shut," she said. Her rough voice carried better than she expected; the yard was very quiet. "You know that. What you don't know yet is how. So I'll tell you, plainly, in daylight, and then nobody can ever seal it."
 
 She told them.
 
-She told them about the book, and the four keys in it, every one of them sent up the stair alone. She told them what a key's song cost. She told them about the night of the tide, and the bell-room, and the weight coming at her from four sides, and the moment it had come off her because somebody else had started singing on the stair. She didn't say who. She looked at Cassian, standing at the foot of the north tower with his arms folded and his face very still, and she didn't need to.
+She told them about the book, and the four keys in it, every one of them sent up the stair alone. She told them what a key's song cost. She told them about the night of the tide, and the bell-room, and the weight coming at her from four sides. She told them about the moment it had come off her because somebody else had started singing on the stair. She didn't say who. She looked at Cassian, standing at the foot of the north tower with his arms folded and his face unreadable, and she didn't need to.
 
-"It was never meant to be one voice," she said. "Hesper sang alone because she had nobody. That's all. It was never a law. It was just a sad thing that happened once and that we kept doing because we were frightened to ask."
+"It was never meant to be one voice," she said. "Hesper sang alone because she had nobody. That's all. There was no law. A sad thing happened once, and we kept doing it because we were frightened to ask."
 
 Old Orrin, at the front, had tears running into his beard.
 
@@ -91,7 +91,7 @@ Old Orrin, at the front, had tears running into his beard.
 
 For a moment, nobody moved.
 
-Then Dunmore stepped forward, out of the line of Wardens, and stood beside her. Then Wenna. Then Bram, slowly, shuffling, with his spectacles pushed up on his forehead. Then Morrow, arms folded, scowling, as if she'd been dragged. Then a copyist from the end table, and a cook in her apron, and old Orrin with his wet beard, and then they were all coming, the whole yard folding in toward her like a net drawn in to the boat.
+Then Dunmore stepped forward, out of the line of Wardens, and stood beside her. Then Wenna. Then Bram, slowly, shuffling, with his spectacles pushed up on his forehead. Then Morrow, arms folded, scowling, as if she'd been dragged. Then a copyist from the end table, and a cook in her apron, and old Orrin with his wet beard. Then they were all coming, the whole yard folding in toward her like a net drawn in to the boat.
 
 Cassian came last. He walked through the crowd to the middle and stopped in front of her.
 
@@ -107,7 +107,7 @@ Isolde came down the steps. She had the school's writ of service in her hand, th
 
 "There's no writ," she said. "There's no key of the school. There's a ward, and it belongs to everybody who sings it."
 
-They sang it then. Three hundred voices in the yard, in daylight, raggedly, off key, the founders' song passed from mouth to mouth with nobody leading and nobody alone. [player_name] felt it go into the stone under her feet and down, and down, into the rock under the north tower, where the shut door lay; and she felt the door take it, and settle, and hold.
+They sang it then. Three hundred voices in the yard, in daylight, raggedly, off key, the founders' song passed from mouth to mouth with nobody leading and nobody alone. [player_name] felt it go into the stone under her feet and down, into the rock under the north tower where the shut door lay. She felt the door take it, and settle, and hold.
 
 It cost her barely anything. A breath. A little warmth.
 
@@ -119,7 +119,7 @@ Afterward, when the yard had emptied and the cooks had gone to start the bread, 
 
 "Yes," he said. "Please."
 
-She kissed him. His mouth was warm and sure, and she felt the kiss all the way down, a slow heat in her belly and the backs of her knees. She was twenty-five and he was a grown man who had stood on that stair for years, and nobody in the yard had any claim on them now. Up in the tower, the founders' bell gave one low note, all by itself, as if somebody had brushed it with a hand.
+She kissed him. His mouth was warm and sure, and she felt the kiss all the way down, a slow heat in her belly and the backs of her knees. Nobody in the yard had any claim on them now. Up in the tower, the founders' bell gave one low note, all by itself, as if somebody had brushed it with a hand.
 
 "I've got a year before the next tide," she said against his mouth. "No writ. No book. Nothing anybody's told me I'm for."
 

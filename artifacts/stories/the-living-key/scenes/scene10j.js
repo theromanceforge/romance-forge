@@ -1,8 +1,8 @@
 export default {
   id: "scene10j",
   layer: 10,
-  title: "Bittersweet Cliff",
-  text: `A year to the night after Thorne's night, the fog came in off the sea at dusk and swallowed the north cliff whole.
+  title: "The Bench on the Cliff",
+  text: `A year to the night after Vesper Thorne's night, the fog came in off the sea at dusk and swallowed the north cliff whole.
 
 [player_name] walked up through it alone, with a lantern, along the old cliff track that ran from the school gate to the headland. She could see nothing past the light: a few yards of wet turf, a few yards of white, the sound of the sea below somewhere, huge and soft. The fog smelled of salt and cold stone. Her boots were soaked by the time she reached the top.
 
@@ -10,9 +10,9 @@ There was a bench at the headland now. Bram had put it there in the spring, with
 
 She sat on it and set the lantern beside her and waited.
 
-She had walked up here often, over the year. On bad nights, mostly. She would sit and look at the dark where the sea was and think about Hesper, and Thorne, and the stair, and the bench would be cold and wet, and she would feel better anyway, for no reason she could name.
+She had walked up here often, over the year. On bad nights, mostly. She would sit and look at the dark where the sea was and think about Hesper, and Thorne, and the stair. The bench would be cold and wet, and she would feel better anyway, for no reason she could name.
 
-A year. It didn't seem possible. Wherever the year had taken each of them, it had been a long one: the reading, the spring tide, the inquiry, the books opened and the names cut and the arguments in the great hall that went on past midnight. Some of it had gone well. Some of it hadn't. There were people she'd lost, in one way or another, and people she'd found, and things she'd hoped for that hadn't come, and things she'd never thought to hope for that had. The door was shut. The cost was still the cost. She'd stopped expecting that to change.
+A year. It didn't seem possible. Wherever the year had taken each of them, it had been a long one. There had been the reading, the spring tide, the inquiry, the books opened and the names cut, and arguments in the great hall past midnight. Some of it had gone well. Some of it hadn't. There were people she'd lost, in one way or another, and people she'd found. Some things she'd hoped for hadn't come. Some she'd never thought to hope for had. The door was shut. The cost was still the cost. She'd stopped expecting that to change.
 
 But she'd made a promise, on the stair, on the worst night, when nobody knew if the morning was coming. A year from tonight, on the cliff. Whatever happens. Just to see.
 
@@ -20,7 +20,7 @@ Down below, faint through the fog, the school bell rang nine.
 
 Nothing came.
 
-She sat with her hands in her lap and listened to the sea. She told herself it was all right. A year was a long time. People changed. Roads washed out. Letters went astray. She'd kept her half; that was the part that was hers to keep. She'd sit till the bell rang ten, and then she'd go down, and she wouldn't be bitter about it, and she'd come up again next year, probably, anyway, because she was like that.
+She sat with her hands in her lap and listened to the sea. She told herself it was all right. A year was a long time. People changed. Roads washed out. Letters went astray. She'd kept her half; that was the part that was hers to keep. She'd sit till the bell rang ten, and then she'd go down, and she wouldn't be bitter about it. She'd come up again next year, probably, anyway, because she was like that.
 
 The bell rang the half.
 
@@ -28,7 +28,7 @@ Then, out of the fog to the south, a light. Small, swinging. A lantern, coming u
 
 She stood up.
 
-The light came on. Stopped. Came on again. And then the fog thinned for a moment, a gust off the sea pulling it apart like wet wool, and there he was: Cassian, in a traveler's coat she didn't know, with his collar up and his hair dark with damp, standing on the track ten yards off with the lantern raised, looking at her.
+The light came on. Stopped. Came on again. Then a gust off the sea pulled the fog apart like wet wool, and there he was. Cassian, in a traveler's coat she didn't know, with his collar up and his hair dark with damp. He stood on the track ten yards off with the lantern raised, looking at her.
 
 He looked older. So did she, she supposed.
 
@@ -65,7 +65,7 @@ When they drew apart, she said, "Same night next year?"
 "Same night," he said. "Same bench. Whatever happens."
 
 They walked down the cliff track together, two lanterns in the fog, toward the lights of the school.`,
-  textHot: `A year to the night after Thorne's night, the fog came in off the sea at dusk and swallowed the north cliff whole.
+  textHot: `A year to the night after Vesper Thorne's night, the fog came in off the sea at dusk and swallowed the north cliff whole.
 
 [player_name] walked up through it alone, with a lantern, along the old cliff track that ran from the school gate to the headland. She could see nothing past the light: a few yards of wet turf, a few yards of white, the sound of the sea below somewhere, huge and soft. The fog smelled of salt and cold stone. Her boots were soaked by the time she reached the top, and her cheeks stung with cold.
 
@@ -73,9 +73,9 @@ There was a bench at the headland now. Bram had put it there in the spring, with
 
 She sat on it and set the lantern beside her and waited.
 
-She had walked up here often, over the year. On bad nights, mostly. She would sit and look at the dark where the sea was and think about Hesper, and Thorne, and the stair, and the bench would be cold and wet, and she would feel better anyway, for no reason she could name.
+She had walked up here often, over the year. On bad nights, mostly. She would sit and look at the dark where the sea was and think about Hesper, and Thorne, and the stair. The bench would be cold and wet, and she would feel better anyway, for no reason she could name.
 
-A year. It didn't seem possible. Wherever the year had taken each of them, it had been a long one: the reading, the spring tide, the inquiry, the books opened and the names cut and the arguments in the great hall that went on past midnight. Some of it had gone well. Some of it hadn't. There were people she'd lost, in one way or another, and people she'd found, and things she'd hoped for that hadn't come, and things she'd never thought to hope for that had. The door was shut. The cost was still the cost. She'd stopped expecting that to change.
+A year. It didn't seem possible. Wherever the year had taken each of them, it had been a long one. There had been the reading, the spring tide, the inquiry, the books opened and the names cut, and arguments in the great hall past midnight. Some of it had gone well. Some of it hadn't. There were people she'd lost, in one way or another, and people she'd found. Some things she'd hoped for hadn't come. Some she'd never thought to hope for had. The door was shut. The cost was still the cost. She'd stopped expecting that to change.
 
 But she'd made a promise, on the stair, on the worst night, when nobody knew if the morning was coming. A year from tonight, on the cliff. Whatever happens. Just to see.
 
@@ -83,7 +83,7 @@ Down below, faint through the fog, the school bell rang nine.
 
 Nothing came.
 
-She sat with her hands in her lap and listened to the sea. She told herself it was all right. A year was a long time. People changed. Roads washed out. Letters went astray. She'd kept her half; that was the part that was hers to keep. She'd sit till the bell rang ten, and then she'd go down, and she wouldn't be bitter about it, and she'd come up again next year, probably, anyway, because she was like that.
+She sat with her hands in her lap and listened to the sea. She told herself it was all right. A year was a long time. People changed. Roads washed out. Letters went astray. She'd kept her half; that was the part that was hers to keep. She'd sit till the bell rang ten, and then she'd go down, and she wouldn't be bitter about it. She'd come up again next year, probably, anyway, because she was like that.
 
 The bell rang the half.
 
@@ -91,7 +91,7 @@ Then, out of the fog to the south, a light. Small, swinging. A lantern, coming u
 
 She stood up. Her heart was knocking hard against her ribs.
 
-The light came on. Stopped. Came on again. And then the fog thinned for a moment, a gust off the sea pulling it apart like wet wool, and there he was: Cassian, in a traveler's coat she didn't know, with his collar up and his hair dark with damp, standing on the track ten yards off with the lantern raised, looking at her.
+The light came on. Stopped. Came on again. Then a gust off the sea pulled the fog apart like wet wool, and there he was. Cassian, in a traveler's coat she didn't know, with his collar up and his hair dark with damp. He stood on the track ten yards off with the lantern raised, looking at her.
 
 He looked older. So did she, she supposed. Her face went hot in the cold air.
 
@@ -121,7 +121,7 @@ They sat with that a while. It was cold. The sea breathed below them.
 
 "Yes," she said.
 
-He kissed her, two grown people on a bench in the fog, and heat spread through her chest and down into her cold hands, there with the sea far below, gently, like a question that didn't need an answer yet. She put her hand on his cold face and kissed him back.
+He kissed her on the bench in the fog with the sea far below, gently, like a question that didn't need an answer yet. Heat spread through her chest and down into her cold hands. She put her hand on his cold face and kissed him back.
 
 When they drew apart, she said, "Same night next year?"
 
