@@ -2,11 +2,11 @@ export default {
   id: "scene8i",
   layer: 8,
   title: "Holding-Chain Wire",
-  text: `At ten the next morning [player_name] had Detective Imani Brooks's wire taped flat under her blouse and Nolan Greer's voice still in her ear from the lift. She knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
+  text: `At ten the next morning [player_name] had Detective Imani Brooks's wire taped flat under her blouse and Nolan Greer's voice still in her ear from the elevator. She knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
 
 The wire was small. A flat gray disc no bigger than a coin, taped below her collarbone. A thinner strip along her ribs, which Brooks had pressed into place herself in the back of an unmarked car at half past nine. One-party consent, Brooks had said. You're allowed to record anything said to you. Just keep him talking. Don't lead him. Don't touch your chest.
 
-She had not wanted to do this. She had told Nolan so, and he had not argued. In the lift on the way up he had only said that he would be in his own office two floors above. If she came out and wanted to go straight home without saying a word, he would understand.
+She had not wanted to do this. She had told Nolan so, and he had not argued. In the elevator on the way up he had only said that he would be in his own office two floors above. If she came out and wanted to go straight home without saying a word, he would understand.
 
 Pell's office was all walnut and leather and a wide view of the river. Pell, silver-haired and beautifully dressed, stood up from behind his desk when she came in, as if she were a client.
 
@@ -34,7 +34,7 @@ Her heart was going very hard under the gray disc. She kept her hands in her lap
 
 "They agreed," she said. "The board."
 
-"In a meeting I minuted myself." He sounded almost proud. "The instruction was clear. Mrs. Greer was travelling. Inquiries were to be met with that word. Staff who might have seen anything were to be thanked for their discretion. Some were thanked generously." He shrugged. "The desk at the private field. Two people in the building. A driver."
+"In a meeting I minuted myself." He sounded almost proud. "The instruction was clear. Mrs. Greer was traveling. Inquiries were to be met with that word. Staff who might have seen anything were to be thanked for their discretion. Some were thanked generously." He shrugged. "The desk at the private field. Two people in the building. A driver."
 
 "A driver," she said.
 
@@ -62,7 +62,7 @@ She turned.
 
 "Whatever you think you know about Vivienne," Pell said, "the board does not know where she is. That's the one thing I'll tell you for free. Nobody in this building has her."
 
-She went out. She walked down the corridor and into the lift and pressed the button for the ground floor. Only when the doors closed did she put her hand flat against her chest, over the disc. The tape had gone wet with sweat.
+She went out. She walked down the corridor and into the elevator and pressed the button for the ground floor. Only when the doors closed did she put her hand flat against her chest, over the disc. The tape had gone wet with sweat.
 
 In the back of the unmarked car, Brooks took off her headphones and rubbed her tired, sharp eyes.
 
@@ -76,12 +76,12 @@ Her phone buzzed. Nolan: Are you all right? I'm in the lobby.
 
 She looked out of the car window at Crownspire's glass doors, and saw him standing just inside them, not moving, watching the street for her. Everything the wire had caught was sitting in Brooks's lap now, a board's worth of quiet turned into evidence, and none of it told her where his wife had gone.
 
-She opened the car door and got out into the cold.`,
-  textHot: `At ten the next morning [player_name] had Detective Imani Brooks's wire taped flat under her blouse. Nolan Greer's voice was still warm in her ear from the lift. She knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
+She opened the car door and got out into the cold, wanting nothing in the world so much as to be inside those doors with him.`,
+  textHot: `At ten the next morning [player_name] had Detective Imani Brooks's wire taped flat under her blouse. Nolan Greer's voice was still warm in her ear from the elevator. She knocked on Marcus Pell's office door on the thirty-eighth floor and went in before she could change her mind.
 
 The wire was small. A flat gray disc taped below her collarbone, a thinner strip along her ribs that Brooks had pressed into place in the back of an unmarked car at half past nine. Every breath she took, she felt the tape pull at her skin, a constant tiny tug that made her hyperaware of her own body. Keep him talking, Brooks had said. Don't touch your chest.
 
-She had not wanted to do this. She had told Nolan so. In the lift he had stood very close and said he would be two floors up, and that if she came out and wanted to go straight home without a word, he would understand. His hand had brushed hers once when the doors opened, and she still felt it.
+She had not wanted to do this. She had told Nolan so. In the elevator he had stood very close and said he would be two floors up, and that if she came out and wanted to go straight home without a word, he would understand. His hand had brushed hers once when the doors opened, and she still felt it.
 
 Pell's office was walnut and leather and a wide view of the river. Silver-haired and beautifully dressed, he stood when she came in, as if she were a client.
 
@@ -95,7 +95,7 @@ He gestured to the leather chair. She sat, and felt the tape tug along her ribs.
 
 "What happens to you depends on what you say next, and to whom," he said. "You're a private person who lives across the hall from a man whose wife is absent. A sensible woman in your place would say very little."
 
-He rose and poured two glasses of water from a crystal jug and set one at her elbow. She left it untouched; her hands would have shaken on the glass. He drank slowly, watching her over the rim, and his gaze dropped for one long second to her collar, where she could feel the edge of the tape lifting against damp skin. Every muscle in her body locked. She kept her breathing slow and even and felt the sweat bead between her shoulder blades until he looked away.
+He rose and poured two glasses of water from a crystal jug and set one at her elbow. She left it untouched; her hands would have shaken on the glass. He drank slowly, watching her over the rim, and his gaze dropped for a second to her collar, where she could feel the edge of the tape lifting against damp skin. Every muscle in her body locked. She kept her breathing slow and even and felt the sweat bead between her shoulder blades until he looked away.
 
 "Sensible for who?"
 
@@ -109,7 +109,7 @@ Her heart was slamming under the gray disc, so hard she was sure he could see it
 
 "The board agreed," she said.
 
-"In a meeting I minuted myself. Mrs. Greer was travelling. Inquiries were to be met with that word. Staff who might have seen anything were to be thanked for their discretion. The desk at the private field. Two people in the building. A driver."
+"In a meeting I minuted myself. Mrs. Greer was traveling. Inquiries were to be met with that word. Staff who might have seen anything were to be thanked for their discretion. The desk at the private field. Two people in the building. A driver."
 
 "A driver."
 
@@ -131,9 +131,9 @@ She stood. Her knees were water. She made them hold.
 
 At the door he said, "Miss. Whatever you think you know about Vivienne, the board doesn't know where she is. Nobody in this building has her."
 
-She walked to the lift. Only when the doors closed did she press her palm flat over the disc. The tape had soaked through, her skin hot and slick beneath it, her heartbeat thudding against her hand.
+She walked to the elevator. Only when the doors closed did she press her palm flat over the disc. The tape had soaked through, her skin hot and slick beneath it, her heartbeat thudding against her hand.
 
-In the back of the unmarked car Brooks took off her headphones. About forty, plain-suited, sharp-eyed.
+In the back of the unmarked car Brooks took off her headphones.
 
 "He named the board," Brooks said. "Crane. The minutes. The payments. The driver. That's the holding company, not just Pell."
 

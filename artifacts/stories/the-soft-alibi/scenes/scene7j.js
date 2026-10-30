@@ -2,7 +2,7 @@ export default {
   id: "scene7j",
   layer: 7,
   title: "Pell's Listening Wire",
-  text: `At three that afternoon, [player_name] took the lift to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat. Her own heartbeat was so loud she was sure it would be on the tape.
+  text: `At three that afternoon, [player_name] took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat. Her own heartbeat was so loud she was sure it would be on the tape.
 
 Marcus Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have.
 
@@ -48,7 +48,7 @@ After twenty minutes he looked at his watch.
 
 "I have a call at four," he said. "But I'm glad you came. It's good to see you looking after yourself." He stood. "Be careful whom you talk to, miss. Some people in this city treat every conversation as evidence."
 
-He held the door for her. She walked out past his assistant, into the lift, and only when the doors closed did she let herself breathe.
+He held the door for her. She walked out past his assistant, into the elevator, and only when the doors closed did she let herself breathe.
 
 Brooks was waiting in an unmarked car round the corner on the river road. [player_name] got in the passenger side and handed her the recorder. Brooks plugged in an earpiece and listened to the whole thing through, eyes half closed, without saying a word.
 
@@ -68,14 +68,14 @@ At the end she took the earpiece out.
 
 She hadn't told him. She hadn't told him a lot of things.
 
-She thought about the small bag on Vivienne's shoulder. The little bottle capped at the top of the lobby steps. The way she had stood at the post boxes and watched and then turned and gone up in the lift without looking back. She had told Brooks some of it, and Pell less. She had told Nolan least of all, because every time she started to tell him she saw his face and stopped.
+She thought about the small bag on Vivienne's shoulder. The little bottle capped at the top of the lobby steps. The way she had stood at the post boxes and watched and then turned and gone up in the elevator without looking back. She had told Brooks some of it, and Pell less. She had told Nolan least of all, because every time she started to tell him she saw his face and stopped.
 
-The lift carried her up. The doors opened onto the twelve steps of carpet. His door was closed. A line of light showed under it.
+The elevator carried her up. The doors opened onto the twelve steps of carpet. His door was closed. A line of light showed under it.
 
 She stood in the corridor with the recorder warm in her pocket. Wednesday was two days away, and Pell would smile at her again across his walnut desk, and maybe this time he would say something real.
 
 And behind that door, tonight, was the man she had been keeping her own last hour from. She could feel the whole of it sitting behind her teeth, waiting to be said.`,
-  textHot: `At three that afternoon, [player_name] took the lift to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in her coat pocket. Her heartbeat was so loud she was sure it would be on the tape.
+  textHot: `At three that afternoon, [player_name] took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in her coat pocket. Her heartbeat was so loud she was sure it would be on the tape.
 
 Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have, and the skin between her shoulder blades went damp.
 
@@ -119,7 +119,7 @@ Every answer smooth, every answer true in some small way, and all of it nothing.
 
 After twenty minutes he checked his watch. "I have a call at four. Be careful whom you talk to, miss. Some people treat every conversation as evidence."
 
-In the lift, when the doors closed, she sagged against the mirrored wall and let her breath out in a long shudder that went all the way to her knees.
+In the elevator, when the doors closed, she sagged against the mirrored wall and let her breath out in a long shudder that went all the way to her knees.
 
 Out on the street the cold hit her flushed face like water. She stood a moment on the pavement with her eyes shut, feeling her pulse slow by degrees, the sweat cooling on her skin under her blouse.
 
@@ -135,9 +135,9 @@ Brooks waited in an unmarked car round the corner. She listened to the whole rec
 
 She hadn't told him a lot of things. Her body knew it before her mind would admit it: a tightness under her breastbone every time she pictured his face, a heat in her cheeks that was half shame and half longing.
 
-The small bag on Vivienne's shoulder. The little bottle capped at the top of the lobby steps. The way she had watched from the post boxes and then gone up in the lift without looking back. Every time she started to tell him she saw his face and stopped.
+The small bag on Vivienne's shoulder. The little bottle capped at the top of the lobby steps. The way she had watched from the post boxes and then gone up in the elevator without looking back. Every time she started to tell him she saw his face and stopped.
 
-The lift carried her up. The doors opened onto the twelve steps of carpet. His door was closed, a line of light under it.
+The elevator carried her up. The doors opened onto the twelve steps of carpet. His door was closed, a line of light under it.
 
 She stood in the corridor and her whole body leaned toward that line of light. She knew exactly how it would go. His hand at the small of her back, his mouth at her temple, her coat on his floor. Then the dark and the sheets and his breath close in it. Somewhere in all that, if she let herself, the truth she had been holding behind her teeth for months. The want of it was so strong her eyes stung.
 

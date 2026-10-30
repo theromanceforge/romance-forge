@@ -16,7 +16,7 @@ Nolan stood by the railing with his hands in his coat pockets. The wind lifted h
 
 "Brooks will say you're hiding from the map."
 
-"Brooks can say it." She pressed harder against the glass. "Chasing every address Pell's money ever touched would keep me running until I'm sixty. I'd rather stand still somewhere true."
+"Brooks can say it." She pressed harder against the glass. "Chasing every address Pell's money ever touched would keep me running until I'm old. I'd rather stand still somewhere true."
 
 He came to stand beside her. Not touching. Their reflections hung in the dark window over the city lights, two faint shapes with forty floors of air underneath.
 
@@ -85,9 +85,9 @@ He came up behind her. Not touching. She could feel the heat of him at her back 
 
 "Brooks will say you're hiding from the map," Nolan said.
 
-"I'd rather stand still somewhere true than run until I'm sixty." Her breath fogged the glass. "The plane-desk note, the second seat — I'm letting it go cold. My hands aren't big enough for everything."
+"I'd rather stand still somewhere true than run until I'm old." Her breath fogged the glass. "The plane-desk note, the second seat — I'm letting it go cold. My hands aren't big enough for everything."
 
-"Nor are mine," Nolan said. "Can I come closer?"
+"Nor are mine," Nolan said. "Do you want me closer?"
 
 "Yes."
 

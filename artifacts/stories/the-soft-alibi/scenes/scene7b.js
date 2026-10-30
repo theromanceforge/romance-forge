@@ -4,7 +4,7 @@ export default {
   title: "The Gap in Her Story",
   text: `It was after one in the morning. [player_name] lay down beside Nolan Greer in the dark of his bedroom, still in her clothes, and let him pull the blanket up over them both.
 
-No lamp was on. The city came through the blinds in pale bars across the sheets and his arm. Somewhere far down in the building a lift hummed and stopped. She lay on her side, facing him. He lay on his back with his eyes open, looking at the ceiling.
+No lamp was on. The city came through the blinds in pale bars across the sheets and his arm. Somewhere far down in the building an elevator hummed and stopped. She lay on her side, facing him. He lay on his back with his eyes open, looking at the ceiling.
 
 "You don't have to sleep," he said. "I just didn't want you on your own tonight."
 
@@ -30,7 +30,7 @@ Her stomach went cold.
 
 She didn't answer.
 
-He was right. There was a place. She knew exactly where it was: the moment after the woman in the camel coat walked past the black car. The moment when a bus came along the street between them and blocked her view. She stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had turned instead and pressed the lift button and gone upstairs. She had gone to bed. She had slept.
+He was right. There was a place. She knew exactly where it was: the moment after the woman in the camel coat walked past the black car. The moment when a bus came along the street between them and blocked her view. She stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had turned instead and pressed the elevator button and gone upstairs. She had gone to bed. She had slept.
 
 She had never told anyone that. Not because it proved anything. Because it was the moment she could have known, and turned away.
 
@@ -97,7 +97,7 @@ Cold went through her stomach and down into her thighs.
 
 She held her breath. Her pulse was suddenly loud in her ears.
 
-There was a place. The moment after the woman in the camel coat walked past the black car, when a bus pulled in between them and blocked her view. She stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had pressed the lift button and gone upstairs to bed.
+There was a place. The moment after the woman in the camel coat walked past the black car, when a bus pulled in between them and blocked her view. She stood at the post boxes with her mail in her hand and could have gone to the door, could have looked, and didn't. She had pressed the elevator button and gone upstairs to bed.
 
 She had never told anyone. It was the moment she could have known, and turned away.
 

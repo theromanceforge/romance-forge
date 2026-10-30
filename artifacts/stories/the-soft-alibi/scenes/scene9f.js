@@ -30,7 +30,7 @@ There was a long silence on the line. She could hear gulls.
 
 "I'll come home," he said at last. "For a few hours."
 
-She didn't sleep. She sat at her kitchen table with her phone face up beside a cold cup of tea and watched the light come up over the river, white and then gold. At half past eight she heard the lift, and footsteps on the twelve steps of carpet, and a key in his lock. Then nothing. Then, a minute later, a soft knock on her door.
+She didn't sleep. She sat at her kitchen table with her phone face up beside a cold cup of tea and watched the light come up over the river, white and then gold. At half past eight she heard the elevator, and footsteps on the twelve steps of carpet, and a key in his lock. Then nothing. Then, a minute later, a soft knock on her door.
 
 He looked terrible. Unshaven, gray under the eyes, his coat creased from the car seat. He stood on her mat and didn't come in.
 
@@ -68,7 +68,7 @@ Nolan reached across and put his cold hand over hers.
 
 "Whatever you want," he said. "I mean it."
 
-Outside, the morning was bright and ordinary. A delivery van pulled up at the curb, where the black car had once waited, and a man got out with a parcel and whistled his way into the lobby.`,
+Outside, the morning was bright and ordinary. A delivery van pulled up at the curb, where the black car had once waited, and a man got out with a parcel and whistled his way into the lobby. She turned her hand over under his and held on, wanting him to stay in that chair all day.`,
   textHot: `Nolan Greer went after the plane-desk handler at ten o'clock that night, in his own car, with a thermos of coffee and a road map he hadn't opened in twenty years. [player_name] stood at her window across the hall and watched his tail lights turn out of the street toward the river, her palm flat and cold against the glass.
 
 He had told her where he was going. That was the one promise she'd asked for. The handler's sister had a cottage on the coast road, two hours north. Brooks's people had been once and found nobody. Nolan thought they'd gone too early.
@@ -95,13 +95,13 @@ A long silence. Gulls.
 
 "I'll come home. For a few hours."
 
-She didn't sleep. Twice she lay down on top of her bed in her clothes and twice got up again. Her skin was too alert, every sound in the building going through her: the lift, a pipe knocking, a door down the hall. She sat at her kitchen table with her phone face up beside a cold cup of tea, every nerve stretched thin, and watched the light come up over the river. At half past eight: the lift, footsteps on the carpet, his key. Then a soft knock on her door.
+She didn't sleep. Twice she lay down on top of her bed in her clothes and twice got up again. Her skin was too alert, every sound in the building going through her: the elevator, a pipe knocking, a door down the hall. She sat at her kitchen table with her phone face up beside a cold cup of tea, every nerve stretched thin, and watched the light come up over the river. At half past eight: the elevator, footsteps on the carpet, his key. Then a soft knock on her door.
 
 He looked terrible. Unshaven, gray under the eyes, coat creased from the car seat. He stood on her mat.
 
 "I just wanted you to see I was back."
 
-"Can I hold you?" she said.
+"Hold me?" she said. "Please?"
 
 "Yes. God. Yes."
 
@@ -129,7 +129,7 @@ He reached across and covered her hand with his. His fingers were still cold. Sh
 
 "Whatever you want," he said. "I mean it."
 
-Outside, the morning was bright and ordinary. A delivery van pulled up at the curb where the black car had once waited, and a man got out with a parcel and whistled his way into the lobby.`,
+Outside, the morning was bright and ordinary. A delivery van pulled up at the curb where the black car had once waited, and a man got out with a parcel and whistled his way into the lobby. She held on, wanting his hand warm in hers a while longer before she answered.`,
   choices: [
     {
       "id": "scene10g",

@@ -32,7 +32,7 @@ She read the second page, and the third. There was a clause about the Zurich wir
 
 "I know she wanted to go," he said. "I know she was very tired of being Mrs. Greer. Beyond that I know what the board knows, which is very little, and I intend to keep it that way."
 
-She thought of Brooks, with her notebook and her patient eyes. She thought of Rhea at the front desk, and the ash in the grate. She thought of the black car, idling eleven minutes at the curb, and the woman in it who had never come back.
+She thought of Brooks, with her notebook and her patient eyes. She thought of Rhea at the front desk, and the ash in the grate. She thought of the black car, idling eleven minutes at the curb, and the woman who had walked past it and never come back.
 
 Nobody was asking her to lie. Pell was right about that. They were only asking her to stop talking.
 
@@ -74,7 +74,7 @@ Across from her, Nolan's door opened. He stood there in his shirtsleeves, lookin
 
 "Come in," he said. "Only if you want to."
 
-She stood in the hallway and felt the two pulls in her. One part of her wanted to tear the seal open, walk into Brooks's office and lay everything on the desk. The other part that only wanted to go through that door and sit with him until the sky over the river went gray.`,
+She stood in the hallway and felt the two pulls in her. One part of her wanted to tear the seal open, walk into Brooks's office and lay everything on the desk. The other part only wanted to go through that door and sit with him until the sky over the river went gray.`,
   textHot: `Marcus Pell's lawyers came up to the penthouse at ten the next morning, a man and a woman in identical gray. They carried three leather folders and a fountain pen in a velvet case.
 
 Pell came last. He shook Nolan's hand, then hers, holding it a moment too long, and sat at the long marble table as if he owned it. Beyond the glass the river lay flat and white under a low sky.
@@ -111,7 +111,7 @@ She thought of Brooks's patient eyes. Rhea's grate ash. The black car idling ele
 
 They were only asking her to stop talking.
 
-Her mouth had gone dry. She could feel Pell watching her hands, and Nolan, by the window, not watching them. The two kinds of attention pressed on her skin from opposite sides until she felt flushed all over, the silk of her blouse clinging at the small of her back. She wet her lips. Somewhere in the building the lift chimed, faint as a bell under water.
+Her mouth had gone dry. She could feel Pell watching her hands, and Nolan, by the window, not watching them. The two kinds of attention pressed on her skin from opposite sides until she felt flushed all over, the silk of her blouse clinging at the small of her back. She wet her lips. Somewhere in the building the elevator chimed, faint as a bell under water.
 
 She uncapped the pen. Her hand was steady, which surprised her, though her heart was knocking against her ribs. She signed and initialed each page, and when the lawyer closed the folder the soft leather sound went through her like a door shutting.
 

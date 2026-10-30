@@ -30,7 +30,7 @@ He hesitated.
 
 "Who?" Nolan said, very softly.
 
-"It came from the holding company's legal office," the man said. "In writing. I was to note on every booking that she was travelling alone. I thought it was odd. I'm not paid to think things are odd."
+"It came from the holding company's legal office," the man said. "In writing. I was to note on every booking that she was traveling alone. I thought it was odd. I'm not paid to think things are odd."
 
 "Mr. Pell's office," [player_name] said.
 
@@ -50,7 +50,7 @@ He reached into his jacket, slowly, and held out a creased card: the original st
 
 She looked at Nolan. His face was gray under the hangar lights.
 
-The handler had been a voice on a phone, a name on a page, a ghost in the ash from Rhea Quinn's grate. Now he was a tired old man in a padded jacket who had taken money to keep a jet waiting for a woman who never came. It was not proof of anything. It wasn't a body, or a ticket, or a sighting. But it was a person who had been paid to be quiet, standing in the light and talking.
+The handler had been a voice on a phone, a name on a page, a ghost in the ash from Rhea Quinn's grate. Now he was a tired old man in a padded jacket who had taken money to keep a jet waiting for a woman who never came. It proved nothing. There was no body, no ticket, no sighting. There was only a person who had been paid to be quiet, standing in the light and talking.
 
 Outside, far off across the airfield, a pair of headlights swung round the perimeter road and turned toward the hangar.
 
@@ -62,11 +62,11 @@ Nolan closed his eyes for a second.
 
 The headlights came on, steady and unhurried, until the long silver car pulled up outside the open hangar door and stopped. The engine idled. Nobody got out yet.
 
-[player_name] stood beside the nose of the jet with the cold coming up through her shoes and the flight log in Nolan's hand, and felt the shape of what was coming before it arrived. Marcus Pell, polished and patient, would step out of that car with a pen. He would have a quieter version of tonight already drafted in his head, one that kept the handler's pension safe and the holding company's name out of it and sealed whatever could be sealed. And Detective Imani Brooks, wherever she was tonight, would want every word the old man had just said, on the record, with the woman across the hall standing up to say she heard it.
+[player_name] stood beside the nose of the jet with the cold coming up through her shoes and the flight log in Nolan's hand, and felt the shape of what was coming before it arrived. Marcus Pell, polished and patient, would step out of that car with a pen. He would have a quieter version of tonight already drafted in his head. It would keep the handler's pension safe and the holding company's name out of it, and seal whatever could be sealed. And Detective Imani Brooks, wherever she was tonight, would want every word the old man had just said, on the record, with the woman across the hall standing up to say she heard it.
 
 Nolan moved half a step closer to her, so that his shoulder was at hers. He didn't say anything. He didn't need to.
 
-The car door opened.`,
+The car door opened. She found his cold hand with hers, and wanted to be holding it when whoever it was stood up.`,
   textHot: `By the time the man from the plane desk came back to Hangar Nine, [player_name] and Nolan Greer had been waiting in the dark beside the idle jet for forty minutes. She could feel his body heat down one side of her. The cold of the concrete crept up through her shoes.
 
 He came in through the side door with a small torch and a ring of keys, humming under his breath. Older than she had pictured, close to retirement, soft-bellied in a padded jacket with reading glasses pushed up on his forehead. He climbed the steps of the jet and reached inside for the flight log in its plastic sleeve.
@@ -95,7 +95,7 @@ He hesitated.
 
 "Who?" Nolan said, very softly, and the low sound of it went through her like a hand down her back.
 
-"The holding company's legal office. In writing. I was to note on every booking that she was travelling alone. I thought it was odd. I'm not paid to think things are odd."
+"The holding company's legal office. In writing. I was to note on every booking that she was traveling alone. I thought it was odd. I'm not paid to think things are odd."
 
 "Mr. Pell's office," [player_name] said.
 
@@ -113,7 +113,7 @@ Nolan's cufflink clicked once, sharp, against the log's metal clip, and she felt
 
 He reached into his jacket, slowly, and held out a creased card: the original standing booking, signed at the bottom in a looping, confident hand. V. Greer. Nolan took it and stared at the signature as if it might move. She watched his fingers whiten on the edge of the card, and her own hands curled at her sides, aching to cover his.
 
-The handler had been a voice on a phone, a ghost in the ash from Rhea Quinn's grate. Now he was a tired old man who had taken money to keep a jet waiting for a woman who never came. It was not proof. It was not a body. But it was a person who had been paid to be quiet, standing in the light and talking, and her pulse would not slow down.
+The handler had been a voice on a phone, a ghost in the ash from Rhea Quinn's grate. Now he was a tired old man who had taken money to keep a jet waiting for a woman who never came. It proved nothing. There was no body. There was only a person who had been paid to be quiet, standing in the light and talking, and her pulse would not slow down.
 
 Across the airfield a pair of headlights swung round the perimeter road and turned toward the hangar.
 
@@ -127,7 +127,7 @@ She stood by the jet's nose with the cold soaking into her feet and the heat of 
 
 Nolan turned his head and looked down at her, and his eyes went to her mouth and away again. He moved half a step closer, so his shoulder pressed hers, warm and solid. Her breath went short.
 
-The car door opened.`,
+The car door opened. She laced her fingers through his and wanted, fiercely, to keep them there through whatever stepped out.`,
   choices: [
     {
       "id": "scene9d",

@@ -26,13 +26,13 @@ He found the flight log and scrolled back. The entries stopped in February. The 
 
 Below it was a short message, sent from the plane desk to an internal address she didn't recognize, at 11:40 that same night. It said only: Confirm second seat blank.
 
-And beneath that, the reply, two minutes later: Confirmed. Travelling alone.
+And beneath that, the reply, two minutes later: Confirmed. Traveling alone.
 
 [player_name] read it twice. Her hands had gone cold.
 
 "Who was supposed to be in the second seat?" she whispered.
 
-"I don't know." Nolan's voice was rough. "It was never me. She never asked me." He touched the screen, as if he could press through it to the night it described. "She never got on. The plane never flew. And somebody wanted it written down that she was travelling alone."
+"I don't know." Nolan's voice was rough. "It was never me. She never asked me." He touched the screen, as if he could press through it to the night it described. "She never got on. The plane never flew. And somebody wanted it written down that she was traveling alone."
 
 She looked at the calendar on the wall. Someone had written on it in blue biro, small, in the square for today: back 1am, lock up.
 
@@ -74,7 +74,7 @@ He found her hand in the dark. His fingers were cold and very steady.
 
 "I'm with you," he said. "Wherever you go from here."
 
-Far across the hangar the jet stood white and silent, its second seat still empty, waiting for somebody to come back.`,
+Far across the hangar the jet stood white and silent, its second seat still empty, waiting for somebody to come back. She held on to his cold hand and wanted, badly, to be standing here when the man with the keys came through the door.`,
   textHot: `They went to Hangar Nine a little before midnight, in Nolan's own car, headlights off for the last quarter mile along the airfield fence.
 
 "It's my family's jet," he said, swiping his card at the side door. The lock clicked green. "Technically I'm allowed to be here. Nobody has asked me to visit it since February."
@@ -99,13 +99,13 @@ He scrolled back through the flight log. The entries stopped in February. The la
 
 Below it, a message from the plane desk to an internal address she didn't know, at 11:40 that night. Confirm second seat blank.
 
-And the reply, two minutes later. Confirmed. Travelling alone.
+And the reply, two minutes later. Confirmed. Traveling alone.
 
-Her hands went cold to the wrists. She felt Nolan go rigid beside her, his whole body still as stone.
+Her hands went cold to the wrists. She felt Nolan go rigid beside her.
 
 "Who was supposed to be in the second seat?" she whispered.
 
-"It was never me. She never asked me." He touched the screen as if he could press through it. "She never got on. And somebody wanted it written down that she was travelling alone."
+"It was never me. She never asked me." He touched the screen as if he could press through it. "She never got on. And somebody wanted it written down that she was traveling alone."
 
 On the wall calendar, small, in blue biro, in today's square: back 1am, lock up.
 
@@ -149,7 +149,7 @@ He drew her against him and wrapped his coat around them both. She pressed her f
 
 "I'm with you," he said into her hair. "Wherever you go from here."
 
-Far across the hangar the jet stood white and silent, its second seat still empty, waiting for somebody to come back.`,
+Far across the hangar the jet stood white and silent, its second seat still empty, waiting for somebody to come back. She stayed inside his coat with her mouth against his throat, and wanted to stay there until one o'clock and past it.`,
   choices: [
     {
       "id": "scene8g",

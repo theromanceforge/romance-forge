@@ -12,7 +12,7 @@ Nobody said what "it" was. They didn't need to. It was Detective Imani Brooks's 
 
 Mostly it was Vivienne.
 
-Nothing had settled. Not after everything: the broadcast, the glass dawn, the long nights of weighing. The harder [player_name] looked, the more doors opened.
+Nothing had settled, even after the broadcast and the glass dawn. The harder [player_name] looked, the more doors opened.
 
 A woman matching Vivienne's description had been seen in Milan, at a boutique that sold the same perfume. Later the witness wasn't sure. A Zurich account in her name had been drawn on twice, then gone dormant. Brooks couldn't say who had drawn on it. The plane-desk handler's logs showed one passenger too few on a flight to the coast and a lawyer too many at every interview.
 
@@ -22,7 +22,7 @@ Willing. Paid. Dead. Staged.
 
 [player_name] turned the four words over at night like stones in a pocket. Some nights one was heavier. Some nights another. She had stopped expecting any of them to become the only one.
 
-So they had made the promise. Not to marry. Not to stop. Only to wait. Nolan would stay in his penthouse, and she would stay in her apartment. Nobody would cross a threshold until something, anything, finished. Brooks might close the file, or the board might close its inquiry. Vivienne might walk through the lobby doors and sign Rhea Quinn's slate.
+So they had made the promise, and it was only a promise to wait. Nolan would stay in his penthouse, and she would stay in her apartment. Nobody would cross a threshold until something, anything, finished. Brooks might close the file, or the board might close its inquiry. Vivienne might walk through the lobby doors and sign Rhea Quinn's slate.
 
 Until then, they had the hall.
 
@@ -30,9 +30,9 @@ Every night at eleven, she came out of her door with two glasses, and he came ou
 
 Then, at midnight, they walked the twelve steps back, six each, and went into their separate doors.
 
-It was the strangest love she had ever known. It was also, in some ways, the most honest. There was no cover story in it. No cover. There were just two people who wanted each other badly and had agreed that wanting was not yet enough. They stood in a hallway with the whole city throwing its light up at them, like an accusation they had agreed to hear out.
+It was the strangest love she had ever known. It was also, in some ways, the most honest. There was no cover story in it. There were just two people who wanted each other badly and had agreed that wanting was not yet enough. They stood in a hallway with the whole city throwing its light up at them, like an accusation they had agreed to hear out.
 
-Rhea, who saw everything, asked her once in the lobby. "Is it hard?" Rhea said.
+Rhea, who saw everything, asked her once in the lobby. "Is it hard?"
 
 "Every night," [player_name] said.
 
@@ -54,11 +54,11 @@ She stopped beside him. The glass was cold. The city below was a million lit win
 
 "I know," she said.
 
-"Brooks may never close it. The board may never finish. She may never come back, or be found, or—" He stopped. "I could be sixty. You could be forty-five," Nolan said. "We could be standing at this window with two glasses and a bottle, still waiting for someone else's ending to give us permission for ours."
+"Brooks may never close it. The board may never finish. She may never come back, or be found, or—" He stopped. "Years could go by," Nolan said. "We could be standing at this window with two glasses and a bottle, still waiting for someone else's ending to give us permission for ours."
 
 "So what are you saying?" she asked.
 
-He turned then and looked at her. The city light caught one side of his face and left the other in shadow. For once he didn't look dangerous or charming or polished. He looked like a man about to ask for something he could not buy.
+He turned then and looked at her. The city light caught one side of his face and left the other in shadow. For once he looked like nothing but a man about to ask for something he could not buy.
 
 "I'm saying I don't want to wait for her ending anymore." His voice was low. "I want to know whether you'll let me write ours without one," Nolan said.
 
@@ -68,12 +68,14 @@ The hall held its breath around them. The glasses were in her hands, empty. The 
 
 [player_name] looked at him. Then she set the glasses down on the window ledge, very carefully, side by side.
 
-"Ask me properly," she said.`,
+"Ask me properly," she said.
+
+He set the bottle down beside the glasses and asked her properly. She said yes before he had finished, and they walked the twelve steps together to the same door.`,
   textHot: `The promise was simple: no doors.
 
 Not his, not hers. Nobody would cross the other's threshold until it was over. Detective Imani Brooks might close the file. The holding board might close its inquiry into Nolan Greer. Vivienne might walk into the lobby and sign Rhea Quinn's slate. Until something finished, the doors stayed shut.
 
-Nothing finished. Vivienne stayed four stories at once. A possible sighting in Milan fell apart. A Zurich account moved, went quiet, moved again. A handler's log showed one passenger too few. An inland apartment had been rented in cash months before the fourteenth and left spotless, as if someone had rehearsed.
+Nothing finished. Vivienne stayed four stories. A possible sighting in Milan fell apart. A Zurich account moved, went quiet, moved again. A handler's log showed one passenger too few. An inland apartment had been rented in cash months before the fourteenth and left spotless, as if someone had rehearsed.
 
 Willing. Paid. Dead. Staged. [player_name] carried all four under her ribs. She had stopped expecting any of them to be the only one.
 
@@ -123,9 +125,9 @@ Tonight was the fourteenth of October. A year. She came out at eleven with two g
 
 "I know," she said.
 
-"I could be sixty. You could be forty-five," Nolan said. "Still out here with two glasses, waiting for her ending to give us permission for ours."
+"Years could go by," Nolan said. "We'd still be out here with two glasses, waiting for her ending to give us permission for ours."
 
-He turned. City light cut across his face. He didn't look dangerous or polished. He looked like a man about to ask for something he couldn't buy. "I don't want to wait for her ending anymore," he said. "I want to write ours without one."
+He turned. City light cut across his face. He looked like nothing but a man about to ask for something he couldn't buy. "I don't want to wait for her ending anymore," he said. "I want to write ours without one."
 
 Down the shaft, soft and silver, the elevator chimed.
 
@@ -133,6 +135,8 @@ Her whole body answered him: pulse, breath, the familiar ache low and insistent.
 
 She set the glasses down on the ledge, side by side.
 
-"Ask me properly," she said, "and then take me through your door."`,
+"Ask me properly," she said, "and then take me through your door."
+
+He asked. She said yes against his mouth. For the first time in a year, a door opened behind them and didn't close until morning.`,
   choices: []
 };

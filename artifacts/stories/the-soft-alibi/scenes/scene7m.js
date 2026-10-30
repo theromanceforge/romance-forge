@@ -4,11 +4,11 @@ export default {
   title: "Raid Consequence",
   text: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish. By two in the afternoon [player_name] had been sitting in it for an hour with her coat still on. She couldn't seem to get warm.
 
-That morning the police had raided Hangar Nine. She had been there. She had walked the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes of paper out to their vans. She had said, when a young constable with a notebook asked her, exactly what Marcus Pell had told her to say. That Mrs. Greer was travelling. That the jet was grounded for maintenance. That she was a neighbor, here as a friend, and knew nothing else.
+That morning the police had raided Hangar Nine. She had been there. She had walked the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes of paper out to their vans. She had said, when a young constable with a notebook asked her, exactly what Marcus Pell had told her to say. That Mrs. Greer was traveling. That the jet was grounded for maintenance. That she was a neighbor, here as a friend, and knew nothing else.
 
 The story had held. Nobody had arrested anybody. The vans had driven away.
 
-She felt sick. All the way back in the car she had watched the airfield fence slide past. She kept hearing her own voice saying travelling, calm and pleasant, the voice of a woman who had rehearsed. She had not known she could sound like that. She was not sure she liked knowing it now.
+She felt sick. All the way back in the car she had watched the airfield fence slide past. She kept hearing her own voice saying traveling, calm and pleasant, the voice of a woman who had rehearsed. She had not known she could sound like that. She was not sure she liked knowing it now.
 
 Nolan sat across from her at the scratched laminate table, his tie loosened, staring at a paper cup he hadn't drunk from. Rhea Quinn had brought them down here through the loading bay to keep them out of the lobby, where two reporters had already turned up asking questions. Rhea had gone back upstairs. The door was shut. A strip light buzzed overhead.
 
@@ -24,7 +24,7 @@ He didn't answer.
 
 The door opened and Detective Imani Brooks came in, alone, her coat damp from the rain. She looked at the two of them, and the cold coffee, and the strip light, and sat down at the end of the table without being asked.
 
-"Travelling," she said. "Grounded for maintenance." She took out her notebook but didn't open it. "My constable wrote it all down very neatly. I read it in the car."
+"Traveling," she said. "Grounded for maintenance." She took out her notebook but didn't open it. "My constable wrote it all down very neatly. I read it in the car."
 
 [player_name] looked at the table.
 
@@ -64,16 +64,16 @@ She thought of the evening. Vans on the street, cameras at the doors, her small 
 
 "Nor do I." He turned her hand over under his and held it. "But I don't want you on every front page by morning."
 
-The strip light buzzed. Somewhere above them, the building's lifts went up and down, carrying people who did not know yet what had happened at Hangar Nine.
+The strip light buzzed. Somewhere above them, the building's elevators went up and down, carrying people who did not know yet what had happened at Hangar Nine.
 
 She looked at their joined hands on the scratched table. She could feel the pull of Thursday, of standing up in that long room and answering for what she had said. And under it, stronger tonight, the pull of her own front door, and the lock, and the man across the table, and one more evening when nobody could reach them.`,
-  textHot: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish, and by two in the afternoon [player_name] had been sitting in it for an hour with her coat on, because she couldn't seem to get warm. Her fingers were still white at the tips.
+  textHot: `The service lounge in Crownspire's basement smelled of burnt coffee and floor polish. By two in the afternoon [player_name] had been sitting in it for an hour with her coat on. She couldn't seem to get warm. Her fingers were still white at the tips.
 
-That morning the police had raided Hangar Nine. She had been there, walking the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes out to their vans. When a young constable with a notebook asked her, she had said exactly what Marcus Pell had told her to say. Mrs. Greer was travelling. The jet was grounded for maintenance. She was a neighbor, here as a friend, and knew nothing else.
+That morning the police had raided Hangar Nine. She had been there, walking the cold concrete beside Nolan Greer while Brooks's officers opened lockers and photographed the jet and carried boxes out to their vans. When a young constable with a notebook asked her, she had said exactly what Marcus Pell had told her to say. Mrs. Greer was traveling. The jet was grounded for maintenance. She was a neighbor, here as a friend, and knew nothing else.
 
 The story had held. The vans had driven away.
 
-Her stomach churned. She could still taste the lie, metallic, at the back of her tongue. All the way back in the car she had heard her own voice saying travelling, calm and pleasant, and felt her skin crawl under her clothes as if it wanted to get away from her. She had pressed her knees together hard and stared at the fence sliding past and not trusted herself to speak.
+Her stomach churned. She could still taste the lie, metallic, at the back of her tongue. All the way back in the car she had heard her own voice saying traveling, calm and pleasant, and felt her skin crawl under her clothes as if it wanted to get away from her. She had pressed her knees together hard and stared at the fence sliding past and not trusted herself to speak.
 
 Nolan sat across the scratched laminate table, tie loosened, staring at a paper cup he hadn't touched. Rhea Quinn had brought them down through the loading bay to keep them out of the lobby, where reporters were already asking questions. A strip light buzzed overhead.
 
@@ -89,7 +89,7 @@ He didn't answer.
 
 The door opened and Detective Imani Brooks came in alone, her coat damp from the rain. She sat at the end of the table without being asked.
 
-"Travelling," she said. "Grounded for maintenance. My constable wrote it all down very neatly." She didn't open her notebook. "We found nothing. No body. No luggage. A jet that hasn't moved since February and a plane desk wiped very clean. Too clean. Somebody went through that booth with a cloth before we got there."
+"Traveling," she said. "Grounded for maintenance. My constable wrote it all down very neatly." She didn't open her notebook. "We found nothing. No body. No luggage. A jet that hasn't moved since February and a plane desk wiped very clean. Too clean. Somebody went through that booth with a cloth before we got there."
 
 Nolan's cufflinks clicked once against the table.
 
@@ -127,9 +127,9 @@ And tonight. Vans and cameras below, her small apartment above with its secondha
 
 She looked down at their hands. Her fingers were warm now, and the warmth had spread, into her palms, up her arms, low into her belly where the fear had been sitting all day.
 
-The pull of Thursday was there, standing up in that long room and answering for what she'd said. And under it, stronger tonight, her whole body leaning toward her own front door and the lock, and the man holding her hands, and one more evening when nobody could reach them.
+The strip light buzzed. Above them, the elevators went up and down, carrying people who did not yet know what had happened at Hangar Nine.
 
-The strip light buzzed. Above them, the lifts went up and down, carrying people who did not yet know what had happened at Hangar Nine.`,
+The pull of Thursday was there, standing up in that long room and answering for what she'd said. And under it, stronger tonight, her whole body leaning toward her own front door and the lock, and the man holding her hands, and one more evening when nobody could reach them.`,
   choices: [
     {
       "id": "scene8n",

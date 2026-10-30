@@ -62,7 +62,7 @@ A clock above the elevator bank read a quarter past four. Three days to Friday. 
 
 "I lose it anyway," Nolan said. "This way I lose it next to you."
 
-She came close to saying she wasn't ready. A flyer for the building's spring gala curled on a nearby stand, edge catching the corridor light. She pressed the cold bottle harder against her wrist until the plastic ached, and let him see the ache instead of a noun.`,
+She came close to saying she wasn't ready. A flyer for the building's spring gala curled on a nearby stand, edge catching the corridor light. She pressed the cold bottle harder against her wrist until the plastic ached, and let him see the ache instead of an answer.`,
   textHot: `The inquiry room had no windows and too much polish, and the chair was cold through [player_name]'s skirt. She sat where Marcus Pell pointed and watched Nolan Greer take the chair under review. The scar on his jaw looked pale under fluorescent light. Her body was still tight from the raid, still humming from the hour she'd carried Brooks's gray recorder into Pell's office. The hum hadn't found anywhere to go.
 
 Detective Imani Brooks wasn't on the panel. [player_name] felt her anyway behind every question, a draft on the back of her neck.
@@ -119,7 +119,7 @@ The clock above the elevator bank read a quarter past four. Three days to Friday
 
 "I want to go somewhere without cameras," she said.
 
-"I know," Nolan said. His hand stayed at her spine, warm and steady through thin cotton. "Then I'll take you anywhere."
+"I know," Nolan said. His hand pressed a little harder at her spine. "Then I'll take you anywhere."
 
 Her mouth watered. Her nipples ached against her blouse. She almost tipped her head back against his shoulder. She closed her eyes instead. A flyer for the building's spring gala curled on a nearby stand, edge catching the corridor light. Her thighs pressed together, aching, and she let him feel her tremble without giving him a single word.`,
   choices: [

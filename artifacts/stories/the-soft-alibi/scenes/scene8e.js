@@ -107,6 +107,10 @@ Pell's offer sat warm and easy — a soft-close drawer, his mouth on her neck ev
 
 He leaned down until his cheek rested against her temple. One hand left the table and settled on her thigh, high, his thumb on the inside seam of her skirt. Her cunt clenched so hard she gasped.
 
+"Yes?" he asked against her ear.
+
+"Yes."
+
 "I want you to stop letting Pell rule on which addresses are real," Nolan said, low.
 
 His thumb moved, one slow inch up the seam. She spread her knees without deciding to. The air under her skirt felt cool against how wet she was. Her finger stayed on Calloway, pressing so hard the paper dented.

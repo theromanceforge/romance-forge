@@ -22,7 +22,7 @@ Page three was what they got in return. The board's conduct review into Nolan wo
 
 "You'd resign?"
 
-"I'm sixty," Pell said. "I'm tired. And I'd like the last thing I do for this family to be something it can live with." He looked at Nolan. "Your father would have signed this without reading it."
+"I'm old," Pell said. "I'm tired. And I'd like the last thing I do for this family to be something it can live with." He looked at Nolan. "Your father would have signed this without reading it."
 
 "I'm not my father," said Nolan.
 
@@ -72,7 +72,7 @@ Part of her wanted to take it right now and carry it downtown in her bag. Put it
 
 Nolan reached across and took her hand. His fingers were cold from the room.
 
-The rain went on running down the glass, and the clock on Pell's shelf ticked toward Thursday.`,
+The rain went on running down the glass, and the clock on Pell's shelf ticked toward Thursday. She held on to his cold fingers and wanted, badly, a reason never to let go.`,
   textHot: `Marcus Pell's deal was ready on Tuesday. He had it brought up to his office on the thirty-eighth floor in a gray folder, eleven pages under a black clip. He laid it on the walnut desk between [player_name] and Nolan Greer as if serving a meal he had cooked himself.
 
 "Take your time. Read every word. I'd think less of you if you didn't."
@@ -91,7 +91,7 @@ Page three: what they got. The board's review into Nolan closed with no finding.
 
 She read that line twice. "You'd resign?"
 
-"I'm sixty, and tired. I'd like the last thing I do for this family to be something it can live with." He looked at Nolan. "Your father would have signed this without reading it."
+"I'm old, and tired. I'd like the last thing I do for this family to be something it can live with." He looked at Nolan. "Your father would have signed this without reading it."
 
 "I'm not my father."
 
@@ -137,7 +137,7 @@ She looked at the gray folder on the walnut, so neat, so reasonable, so exactly 
 
 Her body answered before her mind did. One pull was hot and sharp, running up her spine. Carry it downtown in her bag right now and set it on Brooks's desk without a word. Let Brooks see what the holding company would pay to stop her looking. Under it, slower and heavier and more tempting than she liked, ran the wish to sign and be done, his lips on her wrist, ten years of rain washing Crownspire clean.
 
-The rain went on running down the glass, and the clock on Pell's shelf ticked toward Thursday.`,
+The rain went on running down the glass, and the clock on Pell's shelf ticked toward Thursday. She turned her wrist in his hand, wanting his mouth back on it.`,
   choices: [
     {
       "id": "scene10e",

@@ -56,7 +56,7 @@ She held his eyes. Then she looked back out at the river, at the ferry and the b
 
 Behind her, down the long hallway, her door and his stood twelve steps apart, both closed. In the street far below, a taxi pulled up to the curb outside the lobby and waited, engine running, for nobody in particular.
 
-She set the cup down on the sill and stood very straight in the new light. The whole building was at her back. The whole open morning was in front of her.`,
+She set the cup down on the sill and stood very straight in the new light. The whole building was at her back. The whole open morning was in front of her. She wanted, very much, to walk into it and find out what she would choose.`,
   textHot: `When the sky over the river finally went from black to gray, [player_name] was standing at the glass high in Crownspire with Nolan Greer close at her shoulder. She understood, with a calm that made her skin go cold and then hot, that she could not go on living the way she had been living.
 
 Nothing had happened to make her see it. No call from Detective Imani Brooks. No letter from the board. No black car at the curb. Only the light coming up over the water, picking out the bridges one by one. The warmth of him was a careful few inches from her arm. Her body had been measuring that distance for most of a year.
@@ -111,7 +111,7 @@ She held his eyes until her pulse was loud in her ears. Then she made herself lo
 
 Behind her, down the long hallway, her door and his stood twelve steps apart, both closed. In the street far below a taxi pulled up outside the lobby and waited, engine running.
 
-She set the cup down on the sill. Her hands were trembling. She pressed them flat against the cool glass to still them. She stood there, very straight, the heat of him at her shoulder and the whole open morning in front of her.`,
+She set the cup down on the sill. Her hands were trembling. She pressed them flat against the cool glass to still them. She stood there, very straight, the heat of him at her shoulder and the whole open morning in front of her. She wanted both so much it frightened her.`,
   choices: [
     {
       "id": "scene10c",

@@ -56,7 +56,7 @@ Rasmussen wanted a name by Friday. Brooks wanted a body or a confession. Pell wa
 
 She looked at Nolan's back, the line of his shoulders under the jacket, the scar she couldn't see from here but knew by touch. She thought of the lobby, twelve steps, step nine, the first time his mouth found hers in a stairwell that smelled of cold concrete.
 
-Cover would put her face next to his on every camera. If he fell, she fell in the same photo. Somewhere under that, a quieter hunger waited — one sentence about Vivienne, spoken once, then silence — but Pell wasn't selling silence after the seal. He was selling her as a wall.
+Cover would put her face next to his on every camera. If he fell, she fell in the same photo. Somewhere under that, a quieter hunger waited — one sentence about Vivienne, spoken once, then silence. Pell was selling something louder than that. He was selling her as a wall.
 
 "Can I ask you something?" she said to Nolan.
 

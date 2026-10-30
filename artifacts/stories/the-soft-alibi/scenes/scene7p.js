@@ -24,7 +24,7 @@ She believed that more than she would have believed *yes*.
 
 He straightened off the wall. "Brooks wants someone inside the holding chain," Nolan said. "The people above Pell. The ones who signed off on the Zurich wire and the Halden Row lease. She wants a body with a recorder, sitting in rooms with men who smile like sharks."
 
-She remembered the gray plastic warm against her ribs by the end of an hour in Pell's office. Her skin crawled at the memory. Her pulse sped up too. Somewhere under that, the night Vivienne left still sat in her chest like a match nobody had struck. Nolan wasn't asking about that night. He was asking her to go back under wire.
+She remembered the gray plastic warm against her ribs by the end of an hour in Pell's office. Her skin crawled at the memory. Her pulse sped up too. Somewhere under that, the night Vivienne left still sat in her chest like a match nobody had struck. Nolan had left that night alone. What he wanted was her back under wire.
 
 "You're asking me to wear it again," she said.
 
@@ -99,7 +99,7 @@ Her pulse answered between her legs. She believed him more than she'd have belie
 
 "Brooks wants someone inside the holding chain," Nolan said. "The men above Pell who signed off on Zurich and Halden Row. A body with a recorder in rooms full of shark smiles."
 
-She remembered the gray plastic taped under her blouse, warming against her ribs in Pell's office. Her skin prickled. Her thighs pressed together. The night Vivienne left still sat in her chest like a match nobody had struck — but Nolan wasn't asking about fire. He was asking her to go back under wire.
+She remembered the gray plastic taped under her blouse, warming against her ribs in Pell's office. Her skin prickled. Her thighs pressed together. The night Vivienne left still sat in her chest like a match nobody had struck. Nolan had left that night alone. What he wanted was her back under wire.
 
 "You're asking me to wear it again," she said.
 
@@ -118,6 +118,10 @@ He covered her hand on the steel. His palm was warm against her chilled fingers,
 "Driving," Nolan said. "I kept turning toward the river." His thumb dragged slowly across her knuckles. "Toward you."
 
 The words dropped straight through her. She felt herself go slick, sudden and helpless, standing in a lobby with rain still running down her collar.
+
+"Closer?" he asked, very low.
+
+"Closer," she said. "Yes."
 
 He stepped in. His thigh slid between hers, not pressing, just there, a solid line of heat through her wet skirt. She rocked against it once before she could stop. A small sound escaped her.
 

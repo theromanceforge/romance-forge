@@ -12,7 +12,7 @@ It was hers. She had signed the lease before she ever met Nolan Greer. Back then
 
 So she lived across the hall from him without him.
 
-It was colder than she had expected. Not the apartment, because the building always ran warm. The living. She learned his schedule by sound so she could avoid it. The private elevator came at seven-forty, the door at seven-forty-one, and his footsteps never paused at hers anymore. Some mornings she took the stairs down four flights just to miss the chime. In the lobby, Rhea Quinn slid her packages across the desk with a look somewhere between pity and respect. [player_name] said thank you and did not linger.
+It was colder than she had expected. The building always ran warm. The living was what had gone cold. She learned his schedule by sound so she could avoid it. The private elevator came at seven-forty, the door at seven-forty-one, and his footsteps never paused at hers anymore. Some mornings she took the stairs down four flights just to miss the chime. In the lobby, Rhea Quinn slid her packages across the desk with a look somewhere between pity and respect. [player_name] said thank you and did not linger.
 
 In January, Brooks came in person.
 
@@ -34,13 +34,13 @@ The master bath.
 
 He had never packed it. She knew because she had been inside once more after she ended it. It was one terrible November night when he had asked her to come and see. She had gone and stood in the doorway of that marble room. Vivienne's perfume still sat on the counter, full and untouched. A housekeeper dusted the bottle every week under instructions.
 
-It was a shrine, or a stage set, or a man who could not bring himself to admit an ending. She had looked at it and understood that she would never know which. She could not lie down beside someone who kept a room like that without telling her why.
+It was a shrine or a stage set. Maybe it was only a man who could not admit an ending. She had looked at it and understood that she would never know which. She could not lie down beside someone who kept a room like that without telling her why.
 
 "Tell me," she had said that night. "Tell me what happened at the hangar."
 
 He had looked at her with his whole beautiful, unreadable face. "I can't," Nolan said.
 
-Not "I don't know." Not "nothing." Just "I can't."
+Not "I don't know." Just "I can't."
 
 She had walked the twelve steps home, and she had not walked them back.
 
@@ -74,7 +74,9 @@ Her hand slid down to the deadbolt. The metal was cold. Her heart was not.
 
 "What happened at the hangar?" she asked.
 
-On the other side of the door, Nolan Greer drew a breath.`,
+On the other side of the door, Nolan Greer drew a breath.
+
+She turned the deadbolt. Whatever he said next, she would hear it with the door open.`,
   textHot: `[player_name] kept the apartment and lost the man, and her body never forgave her for the arithmetic.
 
 It still knew his schedule. Seven-forty, the private elevator. Seven-forty-one, his door. Footsteps that used to slow at hers and now didn't. She'd lie in bed listening with her thighs pressed together and her nipples tight under the sheet, furious at herself, furious at the ache. She had ended it. She had meant it. She was not going to be run out of her own lease by twelve steps of carpet. And still, every morning, the sound of his door went straight between her legs.
@@ -117,7 +119,7 @@ She didn't. The doors opened on their floor. She walked the twelve steps home wi
 
 She was soaked. She came in less than a minute, standing up, her forehead against the door. She bit her lip so hard it hurt. She was thinking of his breath on her neck and his hands on the brass instead of on her. She was thinking of the power of that single word, and of how much it had cost him. She came again on the floor of her entryway, slower, angrier, her own fingers deep inside her. She whispered his name to the wood like an accusation.
 
-Afterward she lay there with her heart hammering and understood what she had become. Not his cover. Not his convenient witness. She was the one person in Crownspire he could not buy, could not have and could not stop wanting.
+Afterward she lay there with her heart hammering and understood what she had become. She was the one person in Crownspire he could not buy. He could not have her, and he could not stop wanting her.
 
 It felt like power. It felt like grief. Most nights it felt like both.
 
@@ -137,6 +139,8 @@ Her hand slid down to the deadbolt. The metal was cold. Her pulse was not.
 
 "What happened at the hangar?" she asked.
 
-On the other side of the door, Nolan Greer drew a breath.`,
+On the other side of the door, Nolan Greer drew a breath.
+
+She turned the deadbolt. Whatever he said next, she would hear it with the door open.`,
   choices: []
 };

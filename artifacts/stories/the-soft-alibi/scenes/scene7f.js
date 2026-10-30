@@ -4,7 +4,7 @@ export default {
   title: "Leaked Recording",
   text: `By six the next evening, the recording had left the building.
 
-Nolan Greer played it once for her in the penthouse kitchen, from his phone, standing at the marble counter with the city going dark beyond the glass. It was only forty seconds long. Her own voice came first, low and tired, saying something about a black car at the curb. Then his, saying the word travelling as if it tasted wrong. Then a laugh that she recognized, after a second, as hers. Then nothing.
+Nolan Greer played it once for her in the penthouse kitchen, from his phone, standing at the marble counter with the city going dark beyond the glass. It was only forty seconds long. Her own voice came first, low and tired, saying something about a black car at the curb. Then his, saying the word traveling as if it tasted wrong. Then a laugh that she recognized, after a second, as hers. Then nothing.
 
 He switched it off.
 
@@ -22,7 +22,7 @@ He switched it off.
 
 She thought about where they had been sitting when they said those things. Here, probably, at this counter, late, with a bottle open and the lights low, believing the room was theirs. She looked around the kitchen now as if it belonged to someone else: the steel fridge, the shelf of cookbooks nobody used, the vent above the hob. Any of it could have been listening.
 
-She thought about the forty seconds. The black car. The word travelling. The laugh. She could hear exactly how a stranger would hear it: a neighbor and a husband, sharing a joke about a missing woman.
+She thought about the forty seconds. The black car. The word traveling. The laugh. She could hear exactly how a stranger would hear it: a neighbor and a husband, sharing a joke about a missing woman.
 
 "Brooks will have it by morning," she said.
 
@@ -36,7 +36,7 @@ He hesitated. "She wants you to go into Pell's office wearing a wire. Not a reco
 
 "I know." He came round the counter and stood beside her stool, not touching her. "So does he. That's the point."
 
-The lift chimed faintly out in the corridor, and neither of them spoke until it passed.
+The elevator chimed faintly out in the corridor, and neither of them spoke until it passed.
 
 She thought about Pell. Silver-haired, a man who smiled when he threatened you. She thought about the thirty-eighth floor, the walnut desk, the leather chair, and a strip of tape against her skin while he looked at her across the blotter.
 
@@ -74,10 +74,10 @@ She turned. He held out his hand, and she took it, and his thumb moved once acro
 
 "Ask Pell for a time," she said. "And ask Brooks for one too. Give me an hour to know which of them gets me."
 
-He nodded and took up the phone again. She stood holding his other hand while he typed. Night came down over the river. Somewhere in the building, out of sight, a stranger was listening to her laugh.`,
+He nodded and took up the phone again. She stood holding his other hand while he typed. Night came down over the river. Somewhere in the building, out of sight, a stranger was listening to her laugh. She held on to his hand and wanted the hour to last much longer than an hour.`,
   textHot: `By six the next evening, the recording had left the building.
 
-Nolan Greer played it once for her in the penthouse kitchen, standing at the marble counter with the city going dark beyond the glass. Forty seconds. Her own voice first, low and tired, saying something about a black car at the curb. Then his, saying travelling as if it tasted wrong. Then a laugh she recognized, after a second, as hers.
+Nolan Greer played it once for her in the penthouse kitchen, standing at the marble counter with the city going dark beyond the glass. Forty seconds. Her own voice first, low and tired, saying something about a black car at the curb. Then his, saying traveling as if it tasted wrong. Then a laugh she recognized, after a second, as hers.
 
 He switched it off. Her skin had gone hot all over, as if someone had walked in on her undressed.
 
@@ -133,9 +133,9 @@ Behind her, Nolan came close. She felt the warmth of him at her back before he s
 
 She turned. He was very near. His eyes went to her mouth and back.
 
-"Can I kiss you?" he asked. "Just for a minute. Before any of them get here."
+"Will you let me kiss you?" he asked. "Just for a minute. Before any of them get here."
 
-"One minute," she said, and pulled him down to her.
+"Yes. One minute," she said, and pulled him down to her.
 
 He kissed her slowly, one hand at her waist, the other at the back of her head, and she rose onto her toes into it. The fear in her didn't go away. It went hot instead, all the way down. She held a fistful of his shirt and kissed him back until her breath was ragged and the cold of the glass had gone from her palm.
 
@@ -143,7 +143,7 @@ He drew back only far enough to rest his forehead on hers. They breathed togethe
 
 "Ask Pell for a time," she whispered. "And ask Brooks for one too. Give me an hour to know which of them gets me."
 
-He nodded against her forehead. He took up the phone with one hand and kept the other at her waist while he typed. She stood inside the circle of his arm with her lips still tingling. The night came down over the river, and somewhere in the building, somewhere she couldn't see, a stranger was listening to her laugh.`,
+He nodded against her forehead. He took up the phone with one hand and kept the other at her waist while he typed. She stood inside the circle of his arm with her lips still tingling. The night came down over the river, and somewhere in the building, somewhere she couldn't see, a stranger was listening to her laugh. She wanted the minute back, and every minute after it.`,
   choices: [
     {
       "id": "scene8h",

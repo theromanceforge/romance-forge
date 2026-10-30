@@ -2,7 +2,7 @@ export default {
   id: "scene9a",
   layer: 9,
   title: "Stand as Cover",
-  text: `On Friday morning, the day Lieutenant Rasmussen had wanted his name, [player_name] walked out of the lift into the Crownspire lobby with Nolan Greer beside her. She did not let go of his arm.
+  text: `On Friday morning, the day Lieutenant Rasmussen had wanted his name, [player_name] walked out of the elevator into the Crownspire lobby with Nolan Greer beside her. She did not let go of his arm.
 
 It was just after nine. The lobby was full in the way it was full on weekdays: residents going out to work, a courier at the desk, a woman with a dog. And by the fountain, in her gray coat, Detective Imani Brooks, with a tall man in a dark suit beside her who could only be Rasmussen. He had a heavy, patient face and a folder under his arm.
 
@@ -58,7 +58,7 @@ Pell came across the marble. He stopped in front of them and looked at [player_n
 
 "Don't," said Nolan. "Tell him the truth."
 
-Pell looked at him for a moment as if he had never seen him before. Then he nodded, once, and went to the lifts.
+Pell looked at him for a moment as if he had never seen him before. Then he nodded, once, and went to the elevators.
 
 Rhea Quinn caught her eye across the lobby. For a second the concierge's careful face slipped, and what showed underneath was something [player_name] had not expected. It was relief, plain and tired. Rhea looked as if she had been waiting months for somebody to say anything true out loud in this room.
 
@@ -78,8 +78,8 @@ It came to her that she had just made a promise, out loud, in the most public ro
 
 He rubbed his thumb slowly over the back of her hand.
 
-The fountain went on splashing. Outside, a black car drew up at the curb and waited, and nobody got in.`,
-  textHot: `On Friday morning, the day Lieutenant Rasmussen had wanted his name, [player_name] walked out of the lift into the Crownspire lobby with Nolan Greer beside her. She did not let go of his arm.
+The fountain went on splashing. Outside, a black car drew up at the curb and waited, and nobody got in. She held on to his hand and did not want to let it go.`,
+  textHot: `On Friday morning, the day Lieutenant Rasmussen had wanted his name, [player_name] walked out of the elevator into the Crownspire lobby with Nolan Greer beside her. She did not let go of his arm.
 
 Just after nine. Residents going out to work, a courier at the desk, a woman with a dog. And by the fountain, in her gray coat, Detective Imani Brooks, with a tall man in a dark suit who could only be Rasmussen, heavy-faced, a folder under his arm.
 
@@ -129,7 +129,7 @@ Pell came across the marble. "That was brave," he said. "And very unwise. The bo
 
 "Don't. Tell him the truth."
 
-Pell looked at him as if he had never seen him before, nodded once, and went to the lifts.
+Pell looked at him as if he had never seen him before, nodded once, and went to the elevators.
 
 Across the lobby Rhea Quinn's careful face slipped for a second. What showed underneath was relief, plain and tired. She had been waiting months for somebody to say something true out loud in this room. [player_name] felt her own eyes prickle in answer. A hot ache rose behind her breastbone, and she had to breathe through it slowly before she trusted herself to move.
 
@@ -141,9 +141,9 @@ Her legs gave a little. Nolan felt it and caught her elbow and steered her to th
 
 He took her hand in both of his. His fingers were cold. Hers were colder. He chafed them slowly until warmth crept back in, tingling. She watched his bent head, the gray at his temples, and felt her whole body lean toward him on the bench.
 
-"Can I kiss you?" he asked quietly. "Here. Where they can see."
+"Will you let me kiss you?" he asked quietly. "Here. Where they can see."
 
-Her breath caught. "Let them look."
+Her breath caught. "Yes. Let them look."
 
 He leaned in and kissed her, gentle and unhurried, one hand at her jaw, in the middle of the Crownspire lobby under the turning cameras. She felt the whole building's gaze on the back of her neck and didn't care. Heat spread through her chest and down her arms into her hands, and when he drew back her lips were tingling and her eyes stung.
 
@@ -153,7 +153,7 @@ She had made a promise out loud in the most public room she knew. Now she could 
 
 He rubbed his thumb slowly over the back of her hand.
 
-The fountain went on splashing. Outside, a black car drew up at the curb and waited, and nobody got in.`,
+The fountain went on splashing. Outside, a black car drew up at the curb and waited, and nobody got in. She held on to his hand and did not want to let it go.`,
   choices: [
     {
       "id": "scene10a",

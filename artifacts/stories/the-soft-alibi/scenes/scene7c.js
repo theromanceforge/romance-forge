@@ -40,7 +40,7 @@ He looked at her. "She wasn't ill. Not that I knew."
 
 It came out harder than she meant. He didn't flinch. He just nodded slowly, as if she'd said something he'd been telling himself for months.
 
-They sat at the island. He got up once and refilled her cup without asking and sat down again closer than before. The morning light came in white off the river and lay across the invoice. Somewhere below, the lift chimed and someone went out to work.
+They sat at the island. He got up once and refilled her cup without asking and sat down again closer than before. The morning light came in white off the river and lay across the invoice. Somewhere below, the elevator chimed and someone went out to work.
 
 "Brooks would want this," Nolan said.
 
@@ -76,7 +76,7 @@ He turned her hand over and held it, and his thumb moved once across her palm.
 
 She sat with the invoice under their joined hands and felt both pulls at once. One went outward, inland, along the rail lines to a quiet building with a nurse on call and a name left off a bill. Spread the city out on his dining table and draw a circle much bigger than Crownspire. The other went inward, to the dark of his bedroom tonight and the thing she'd been carrying since the bus pulled away, said aloud at last before the map could make it smaller.
 
-Outside, a train went by on the far bank, heading inland, and she watched it until it was gone.`,
+Outside, a train went by on the far bank, heading inland, and she watched it until it was gone. Part of her wanted to be on it. The rest wanted his hand to stay exactly where it was until tonight.`,
   textHot: `The envelope had been in the building's lost-mail drawer since last summer. Rhea Quinn gave it to [player_name] at seven in the morning without a word, sliding it across the front desk under a copy of the residents' newsletter.
 
 Addressed to Mrs. V. Greer, at Crownspire. Opened once and taped shut again. The return address: Billing Office, Fourteen Calloway Mews.
@@ -85,7 +85,7 @@ Addressed to Mrs. V. Greer, at Crownspire. Opened once and taped shut again. The
 
 A monthly statement for a residence at Fourteen Calloway Mews: a room, meals, nursing care on call, laundry. Assisted living, in a gentle blue font. Account holder: Halden Row LLC. The resident's name left off. Paid in full.
 
-She read it three times, and felt the floor of the case tilt under her, a slow drop in her stomach like the express lift going down.
+She read it three times, and felt the floor of the case tilt under her, a slow drop in her stomach like the express elevator going down.
 
 Calloway Mews was inland, past the ring road and the rail yards, forty minutes on a good day. Rhea's ash had half-spelled it on a burnt scrap in the lobby grate. Pell had called it nothing. An old lease.
 
@@ -93,7 +93,7 @@ A residence with nursing care, paid every month by a company Vivienne was a sile
 
 She pressed the heel of her hand against her breastbone, where her heart was knocking. Somebody's mother. An old employee. A woman who had chosen to disappear somewhere quiet. A woman who had been put there.
 
-She showered and stood under the water until it ran cool, her skin pink and prickling, the invoice waiting on her table the whole time like a guest who wouldn't leave. Her body felt strange to her, too alert, every sound in the flat making her start. She dressed slowly. Her hands kept going still on the buttons.
+She showered and stood under the water until it ran cool, her skin pink and prickling, the invoice waiting on her table the whole time like a guest who wouldn't leave. Her body felt strange to her, too alert, every sound in the flat making her start. She dressed slowly. Her hands kept stalling on the buttons.
 
 She took it across the hall at nine.
 
@@ -113,7 +113,7 @@ Nolan was in his shirtsleeves, unshaven, coffee untouched. He read the invoice s
 
 It came out harder than she meant. He only nodded slowly, as if she'd said something he'd been telling himself for months, and the hurt in it made her chest ache.
 
-They sat at the island in the white river light. The lift chimed somewhere below. She watched his hands on the marble, long fingers spread flat, the faint white scar across one knuckle. She wanted them on her so badly it embarrassed her, here, now, with this on the table.
+They sat at the island in the white river light. The elevator chimed somewhere below. She watched his hands on the marble, long fingers spread flat, the faint white scar across one knuckle. She wanted them on her so badly it embarrassed her, here, now, with this on the table.
 
 "Brooks would want this," he said.
 
@@ -155,7 +155,7 @@ His arms tightened. She sat in them with the invoice under her hand and felt bot
 
 His lips brushed her temple, once, and her breath caught.
 
-Outside, a train went by on the far bank, heading inland, and she watched it until it was gone.`,
+Outside, a train went by on the far bank, heading inland, and she watched it until it was gone. Her body was still leaning back into his, wanting tonight to come faster than the train.`,
   choices: [
     {
       "id": "scene8e",

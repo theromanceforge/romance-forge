@@ -26,7 +26,7 @@ She wrote the date. Then she wrote: I came home late.
 
 Then she sat with the pen in her hand and didn't write anything else.
 
-It was not that she didn't remember. She remembered all of it: the camel coat, the small bag, the little bottle capped on the step, the black car waiting with its engine running. It was that every sentence she began sounded, on the page, like an accusation of somebody. Of Vivienne, for leaving. Of Nolan, for not knowing. Of herself, for going upstairs and not looking back. She crossed out three beginnings and left the fourth, which was only the one line.
+She remembered all of it: the camel coat, the small bag, the little bottle capped on the step, the black car waiting with its engine running. The trouble was that every sentence she began sounded, on the page, like an accusation of somebody. Of Vivienne, for leaving. Of Nolan, for not knowing. Of herself, for going upstairs and not looking back. She crossed out three beginnings and left the fourth, which was only the one line.
 
 It was nearly six when Nolan knocked. Two knocks, soft, the way he always did. She let him in.
 
@@ -76,9 +76,9 @@ He reached across the table, slowly, and covered her hand with his. His palm was
 
 They sat there while the room grew dark around them and they didn't get up to turn on the lamp. Her notebook lay open with its one line. The board's letter lay face down beside it. Across the hall, through his door and hers, she could hear his phone ringing in the empty penthouse, ringing, ringing, and then stop.
 
-In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. Otherwise she could put on her good coat and take the lift down to Pell's floor before he was ready for her. She could sit in his client chair and make him look her in the eye while they talked.
+In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. Otherwise she could put on her good coat and take the elevator down to Pell's floor before he was ready for her. She could sit in his client chair and make him look her in the eye while they talked.
 
-She turned her hand over under his and held on.`,
+She turned her hand over under his and held on, wanting him to stay until she knew which door she meant to walk through.`,
   textHot: `[player_name] put the pen down on the yellow pad, very carefully, beside the empty lines.
 
 "No," she said.
@@ -111,7 +111,7 @@ The letter was from the board. A conduct review had been opened into Mr. Nolan G
 
 "They're reviewing me," he said. "For you."
 
-Her face went hot. She read it a second time and her stomach dropped further with every line, as if she were in the express lift going down without a floor at the bottom. Conflict of interest. Personal relationship. A kiss on step nine and every evening after it, folded into four flat words. She put the letter face down beside her notebook and pressed her hand on it as though it might rise.
+Her face went hot. She read it a second time and her stomach dropped further with every line, as if she were in the express elevator going down without a floor at the bottom. Conflict of interest. Personal relationship. A kiss on step nine and every evening after it, folded into four flat words. She put the letter face down beside her notebook and pressed her hand on it as though it might rise.
 
 "I'm sorry."
 
@@ -149,11 +149,11 @@ She got up and came round the little table and stood between his knees. He put h
 
 The room grew dark around them. Across the hall, through his door and hers, his phone rang in the empty penthouse, and rang, and stopped.
 
-In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. The other road ran down in the lift to Pell's own floor before he was ready for her, into his client chair, to make him look her in the eye.
+In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. The other road ran down in the elevator to Pell's own floor before he was ready for her, into his client chair, to make him look her in the eye.
 
 His arms tightened round her. She could feel the heat of his face through the thin cotton at her waist and his fingers spread wide at the small of her back, holding her as if the floor might go. Her own breath was shaking. She let it.
 
-She bent and pressed her lips to the top of his head, and held on.`,
+She bent and pressed her lips to the top of his head, and held on, wanting the morning to wait a long time before it came.`,
   choices: [
     {
       "id": "scene8l",

@@ -2,11 +2,11 @@ export default {
   id: "scene8p",
   layer: 8,
   title: "Glass Anniversary",
-  text: `Just after midnight the rain eased, and Nolan Greer took [player_name] up in the private elevator from the empty lobby to the glass lounge at the top of Crownspire, still holding her hand the way he had held it at the elevator bank.
+  text: `Just after midnight the rain eased. Nolan Greer took [player_name] up in the private elevator from the empty lobby to the glass lounge at the top of Crownspire. He was still holding her hand the way he had held it at the elevator bank.
 
-They didn't say where they were going. The car rose quietly. Her coat dripped on the carpet. In the mirrored wall she watched the two of them, tired and rain-dark and not letting go, and thought they looked like people who had been in a long accident and walked out of it.
+They didn't say where they were going. The car rose quietly. Her coat dripped on the carpet. In the mirrored wall she watched the two of them, tired and rain-dark and not letting go. They looked like people who had walked out of a long accident.
 
-The lounge was closed. He had a key. The lights came on low as they stepped out: a long room walled in glass on three sides, the city spread out under them in wet gold, the ring road a bright loop, the rail lines running inland. Rain still streaked the panes. The air smelled faintly of furniture polish and cold.
+The lounge was closed. He had a key. The lights came on low as they stepped out. The long room was walled in glass on three sides. The city spread out under them in wet gold, the ring road a bright loop, the rail lines running inland. Rain still streaked the panes. The air smelled faintly of furniture polish and cold.
 
 He let go of her hand at last and went to the glass.
 
@@ -14,7 +14,7 @@ He let go of her hand at last and went to the glass.
 
 She didn't understand at first. Then she did. The eleventh of the month. The date engraved on the inside of the ring he no longer wore. The day, years ago, that he had married Vivienne in a hotel ballroom downtown with three hundred guests and a string quartet.
 
-"I didn't plan this," he said, not turning round. "I looked at my watch in the lift and saw the date. I nearly took you back down."
+"I didn't plan this," he said, not turning round. "I looked at my watch in the elevator and saw the date. I nearly took you back down."
 
 "Why didn't you?"
 
@@ -28,7 +28,7 @@ She waited. Rain ticked on the glass.
 
 "What I can promise," he said, and finally turned to face her, "is the truth. All of it, from now on, as soon as I have it. Not Pell's version. Not the board's. Mine. Even the parts that make me look like what Brooks thinks I am. Every bill, every call, every hangar I was too frightened to visit. If I learn something about Vivienne at three in the morning, you hear it at five past."
 
-She looked at him for a long moment. He was in his ruined suit from the chase, rain on his shoulders, his cufflinks gone, his face stripped of every bit of charm he usually wore like armor. It was the plainest she had ever seen him.
+She looked at him and didn't answer yet. He was in his ruined suit from the chase, rain on his shoulders, his cufflinks gone, his face stripped of every bit of charm he usually wore like armor. It was the plainest she had ever seen him.
 
 "That's a bigger promise than a ring," she said.
 
@@ -38,7 +38,7 @@ She looked at him for a long moment. He was in his ruined suit from the chase, r
 
 "I know that too."
 
-She crossed the room to him. Her shoes left wet prints on the pale carpet. She stood beside him at the glass and looked out at the city that had watched the two of them for a year: the lobby, the hallway, the twelve steps of carpet between her door and his.
+She crossed the room to him. Her shoes left wet prints on the pale carpet. She stood beside him at the glass. Below lay the city that had watched the two of them for a year, the lobby and the hallway and the twelve steps of carpet between her door and his.
 
 "Then here's mine," she said. "The truth back. I haven't given you all of it. There's a night I've never told you about. I'm not ready to tonight. But I won't lie to you about it again, and when I'm ready, you'll be the first person I tell. Before Brooks. Before anyone."
 
@@ -66,20 +66,20 @@ She turned and looked up at him, and after a moment he bent his head and kissed 
 
 "All right."
 
-They sat on the low bench by the window with her wet coat over both their knees. The city went on glittering. Somewhere far below, a car door shut. She leaned against his shoulder and watched the rain thin on the glass, and the long night stretched ahead of them toward a morning that would bring Pell's phone call and Brooks's deadline and the question of what she was willing to seal, and what she was willing to say, with this new promise sitting warm and unfamiliar between them.`,
-  textHot: `Just after midnight the rain eased, and Nolan Greer took [player_name] up in the private elevator from the empty lobby to the glass lounge at the top of Crownspire, still holding her hand the way he had held it at the elevator bank.
+They sat on the low bench by the window with her wet coat over both their knees. The city went on glittering. Somewhere far below, a car door shut. She leaned against his shoulder and watched the rain thin on the glass. The long night stretched ahead of them. Morning would bring Pell's phone call and Brooks's deadline. It would bring the question of what she was willing to seal and what she was willing to say. For now the new promise sat between them, warm and unfamiliar.`,
+  textHot: `Just after midnight the rain eased. Nolan Greer took [player_name] up in the private elevator from the empty lobby to the glass lounge at the top of Crownspire. He was still holding her hand the way he had held it at the elevator bank.
 
-They didn't say where they were going. The car rose quietly. Her coat dripped on the carpet. In the mirrored wall she watched the two of them, tired and rain-dark and not letting go, and thought they looked like people who had been in a long accident and walked out of it.
+They didn't say where they were going. The car rose quietly. Her coat dripped on the carpet. In the mirrored wall she watched the two of them, tired and rain-dark and not letting go. They looked like people who had walked out of a long accident.
 
-The lounge was closed. He had a key. The lights came on low as they stepped out: a long room walled in glass on three sides, the city spread out under them in wet gold, the ring road a bright loop, the rail lines running inland. Rain still streaked the panes. The air smelled faintly of furniture polish and cold.
+The lounge was closed. He had a key. The lights came on low as they stepped out. The long room was walled in glass on three sides. The city spread out under them in wet gold, the ring road a bright loop, the rail lines running inland. Rain still streaked the panes. The air smelled faintly of furniture polish and cold.
 
-He let go of her hand at last and went to the glass, and her palm felt cold and bare without his, and she curled her fingers into it to keep the warmth.
+He let go of her hand at last and went to the glass. Her palm felt cold and bare without his. She curled her fingers into it to keep the warmth.
 
 "It's the eleventh," he said.
 
 She didn't understand at first. Then she did. The eleventh of the month. The date engraved on the inside of the ring he no longer wore. The day, years ago, that he had married Vivienne in a hotel ballroom downtown with three hundred guests and a string quartet.
 
-"I didn't plan this," he said, not turning round. "I looked at my watch in the lift and saw the date. I nearly took you back down."
+"I didn't plan this," he said, not turning round. "I looked at my watch in the elevator and saw the date. I nearly took you back down."
 
 "Why didn't you?"
 
@@ -93,7 +93,7 @@ She waited. Rain ticked on the glass.
 
 "What I can promise," he said, and finally turned to face her, "is the truth. All of it, from now on, as soon as I have it. Not Pell's version. Not the board's. Mine. Even the parts that make me look like what Brooks thinks I am. Every bill, every call, every hangar I was too frightened to visit. If I learn something about Vivienne at three in the morning, you hear it at five past."
 
-She looked at him for a long moment. He was in his ruined suit from the chase, rain on his shoulders, his cufflinks gone, his face stripped of every bit of charm he usually wore like armor. It was the plainest she had ever seen him.
+She looked at him and didn't answer yet. He was in his ruined suit from the chase, rain on his shoulders, his cufflinks gone, his face stripped of every bit of charm he usually wore like armor. It was the plainest she had ever seen him.
 
 "That's a bigger promise than a ring," she said.
 
@@ -103,7 +103,7 @@ She looked at him for a long moment. He was in his ruined suit from the chase, r
 
 "I know that too."
 
-She crossed the room to him. Her shoes left wet prints on the pale carpet. Her heart was going hard, and her skin under the wet blouse prickled as she came close enough to feel the heat coming off him. She stood beside him at the glass and looked out at the city that had watched the two of them for a year: the lobby, the hallway, the twelve steps of carpet between her door and his.
+She crossed the room to him. Her shoes left wet prints on the pale carpet. Her heart was going hard, and her skin under the wet blouse prickled as she came close enough to feel the heat coming off him. She stood beside him at the glass. Below lay the city that had watched the two of them for a year, the lobby and the hallway and the twelve steps of carpet between her door and his.
 
 "Then here's mine," she said. "The truth back. I haven't given you all of it. There's a night I've never told you about. I'm not ready to tonight. But I won't lie to you about it again, and when I'm ready, you'll be the first person I tell. Before Brooks. Before anyone."
 
@@ -129,7 +129,7 @@ She turned and looked up at him. "Can I kiss you?" he asked, very low.
 
 "Yes."
 
-He bent his head and kissed her, gently at first, there against the glass with the rain running down behind them, and then not gently at all. Her back met the cold pane. His hands came up under her wet coat and spread on her waist, warm through the thin silk, and she pulled him closer by his ruined lapels until there was no air between them, her whole body going hot and loose and aching. She kissed him back until she was dizzy. When he finally eased away, his breath was ragged and his thumbs were still moving slowly over her ribs.
+He bent his head and kissed her, gently at first, there against the glass with the rain running down behind them, and then not gently at all. Her back met the cold pane. His hands came up under her wet coat and spread on her waist, warm through the thin silk. She pulled him closer by his ruined lapels until there was no air between them. Her whole body went hot and loose and aching. She kissed him back until she was dizzy. When he finally eased away, his breath was ragged and his thumbs were still moving slowly over her ribs.
 
 "Not tonight," she whispered. "Not with Brooks's wire waiting for me."
 
@@ -139,7 +139,7 @@ He bent his head and kissed her, gently at first, there against the glass with t
 
 "All right."
 
-They sat on the low bench by the window with her wet coat over both their knees. The city went on glittering. Somewhere far below, a car door shut. She leaned against his shoulder, his arm around her, her mouth still tender and her pulse still slow and heavy, and watched the rain thin on the glass, and the long night stretched ahead of them toward a morning that would bring Pell's phone call and Brooks's deadline and the question of what she was willing to seal, and what she was willing to say, with this new promise sitting warm and unfamiliar between them.`,
+They sat on the low bench by the window with her wet coat over both their knees. The city went on glittering. Somewhere far below, a car door shut. She leaned against his shoulder, his arm around her. Her mouth was still tender, her pulse slow and heavy. She watched the rain thin on the glass while the long night stretched ahead. Morning would bring Pell's phone call and Brooks's deadline. It would bring the question of what she was willing to seal and what she was willing to say. For now the new promise sat between them, warm and unfamiliar.`,
   choices: [
       {
           "id": "scene9d",

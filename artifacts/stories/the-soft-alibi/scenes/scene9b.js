@@ -8,7 +8,7 @@ She sat at her own kitchen table with it all afternoon. Nolan sat across from he
 
 She wrote in pencil first.
 
-I came home late on the fourteenth of February. I was in the lobby, at the post boxes, collecting my mail, when Mrs. Greer came out of the lift.
+I came home late on the fourteenth of February. I was in the lobby, at the post boxes, collecting my mail, when Mrs. Greer came out of the elevator.
 
 That part was easy. She had said it so many times now that it came out of her hand smooth as a stone.
 
@@ -22,7 +22,7 @@ Then she came to the place where the story went quiet, and stopped.
 
 Nolan saw her stop. He didn't ask.
 
-The pencil hovered. Out in the corridor, the lift chimed and someone walked past her door and went on down the hall.
+The pencil hovered. Out in the corridor, the elevator chimed and someone walked past her door and went on down the hall.
 
 There were forty minutes in that night that she had never given anyone. Not Brooks. Not Pell. Not even, fully, him. Forty minutes between the moment the bus pulled away from the curb and the moment she finally let herself into this flat and locked the door. She knew exactly what had happened in them. She had carried them for months like a stone sewn into a hem.
 
@@ -50,7 +50,7 @@ A laugh broke out of her, damp and shaky. "Nor am I."
 
 He reached across the table and took her hand, the one with graphite on the side of it. His palm was warm.
 
-He looked down at their hands. "The woman from the Ledger is still waiting for my call," he said. She'd print every minute of it, and every page of Halden Row, and the whole building would know by Sunday. No folds. No mercy. Just all of it, out in the open, and us standing in it together." He paused. "I'd stand in it with you. You know that."
+He looked down at their hands. "The woman from the Ledger is still waiting for my call," he said. "She'd print every minute of it, and every page of Halden Row, and the whole building would know by Sunday. No folds. No mercy. Just all of it, out in the open, and us standing in it together." He paused. "I'd stand in it with you. You know that."
 
 "I know."
 
@@ -58,7 +58,7 @@ She looked at the four pages. Three of them were full of her careful, true handw
 
 She thought of what it would be like to sign it. To walk downtown on Monday and hand it to Brooks and watch her read it twice and look up and say, you slept through the night. To say yes. To walk out into the cold with her knees shaking, the forty minutes still folded inside her. To come home to him, and let the two of them heal around that one sealed night for as long as it took.
 
-And she thought of the other thing. A Sunday paper on every doormat in Crownspire. Mrs. Adler on the nineteenth floor turning to face the lift wall. The whole building looking at her and knowing. No more folds.
+And she thought of the other thing. A Sunday paper on every doormat in Crownspire. Mrs. Adler on the nineteenth floor turning to face the elevator wall. The whole building looking at her and knowing. No more folds.
 
 Both had a cost. She could feel the weight of each one in her body: the first in her chest, a quiet ache, and the second in her stomach, a cold drop.
 
@@ -66,14 +66,14 @@ Nolan held her hand and waited.
 
 Outside, the afternoon light went gold and then gray. The coffee had gone cold in its paper cups. Down in the street a car door shut, and someone laughed, and the sound came up faint through the glass.
 
-[player_name] took up the pencil again and held it over the box at the bottom of the page.`,
+[player_name] took up the pencil again and held it over the box at the bottom of the page. More than either answer, she wanted his hand to stay on hers while she chose.`,
   textHot: `The statement form came from Detective Brooks's office by courier on Saturday morning. Four lined pages, a case number, and a box at the bottom where [player_name] would sign and swear every word above it was true.
 
 She sat at her kitchen table with it all afternoon, in an old soft sweater with the sleeves pushed up, her bare feet hooked around the chair legs because the floor was cold. Nolan sat across from her, his knee touching hers under the small table, and didn't speak unless she spoke first. The light moved slowly across the floor.
 
 She wrote in pencil.
 
-I came home late on the fourteenth of February. I was in the lobby, at the post boxes, when Mrs. Greer came out of the lift.
+I came home late on the fourteenth of February. I was in the lobby, at the post boxes, when Mrs. Greer came out of the elevator.
 
 Easy. It came out of her hand smooth as a stone.
 
@@ -113,15 +113,15 @@ A laugh broke out of her, damp and shaky.
 
 "Sit. Stay."
 
-He came round the table and knelt by her chair and put his arms around her waist. She bent forward over him and pressed her face into his hair. He smelled of coffee and soap. She felt his breath warm through her blouse, his hands spread wide on her back, holding. Her shoulders shook once and then stopped. They said nothing. Her body slowly unknotted against his.
+He came round the table and knelt by her chair and put his arms around her waist. She bent forward over him and pressed her face into his hair. He smelled of coffee and soap. She felt his breath warm through her sweater, his hands spread wide on her back, holding. Her shoulders shook once and then stopped. They said nothing. Her body slowly unknotted against his.
 
-"The woman from the Ledger is still waiting for my call," he said at last, against her ribs. She'd print every minute of it, and every page of Halden Row, and the whole building would know by Sunday. No folds. Just all of it, and us standing in it together. I'd stand in it with you."
+"The woman from the Ledger is still waiting for my call," he said at last, against her ribs. "She'd print every minute of it, and every page of Halden Row, and the whole building would know by Sunday. No folds. Just all of it, and us standing in it together. I'd stand in it with you."
 
 "I know."
 
 She felt both of them in her body. Signing pulled at her chest, a quiet ache: Monday downtown, Brooks reading it twice and saying you slept through the night, and her saying yes. Then out into the cold with her knees shaking and the forty minutes folded inside her. Then home to him, and the slow healing of the two of them around one sealed night.
 
-The paper sat lower, a cold drop in her stomach. A Sunday column on every doormat in Crownspire. Mrs. Adler on the nineteenth floor turning to face the lift wall. The whole building looking at her and knowing, and her skin burning under it, and no more folds anywhere.
+The paper sat lower, a cold drop in her stomach. A Sunday column on every doormat in Crownspire. Mrs. Adler on the nineteenth floor turning to face the elevator wall. The whole building looking at her and knowing, and her skin burning under it, and no more folds anywhere.
 
 Nolan's hands moved slowly up and down her back, as if he were memorizing it. She let her fingers sink deeper into his hair. Her breathing had gone slow and heavy, and she could feel his breathing match it.
 
@@ -129,11 +129,11 @@ Nolan's hands moved slowly up and down her back, as if he were memorizing it. Sh
 
 "Yes. Don't stop there."
 
-He kissed the side of her ribs through her blouse, once, softly, and looked up at her, and the warmth of it spread under her skin long after his mouth had gone.
+He kissed the side of her ribs through the soft wool, once, softly, and looked up at her, and the warmth of it spread under her skin long after his mouth had gone.
 
 The afternoon light went gold and then gray. The coffee had gone cold. Her legs had gone stiff from sitting, and she didn't move them, because moving would mean his arms letting go. Down in the street a car door shut and someone laughed.
 
-She took the pencil up again, her other hand still in his hair, and held it over the box at the bottom of the page.`,
+She took the pencil up again, her other hand still in his hair, and held it over the box at the bottom of the page. She wanted his arms to stay exactly where they were while she chose.`,
   choices: [
     {
       "id": "scene10b",

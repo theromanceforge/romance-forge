@@ -42,9 +42,9 @@ He didn't touch her. He kept his hands at his sides and waited.
 
 "I've missed you," she said. "I've missed you while you were standing right in front of me."
 
-"Can I kiss you?" he asked. His voice was not steady.
+"I want to kiss you," he said. His voice was not steady. "Is that all right?"
 
-"I was about to ask you the same thing."
+"Yes. I was about to ask you the same thing."
 
 He kissed her. It was nothing like careful. His hand came up to her face, and hers went into his shirt. The printouts slid off the edge of the island and scattered across the floor, and nobody looked down. She kissed him the way she'd been wanting to for days. She felt him shaking a little under her hands and understood that the distance had been costing him exactly what it had been costing her.
 
@@ -107,9 +107,9 @@ He didn't touch her. His hands stayed at his sides, his chest rising fast.
 
 "I've missed you," she said, "while you were standing right in front of me."
 
-"Can I kiss you?" His voice was not steady.
+"Tell me I can kiss you." His voice was not steady.
 
-"You'd better."
+"You can. You'd better."
 
 It was nothing like careful. His hand came up to her jaw and hers fisted in his shirt, and the printouts slid off the marble and scattered across the floor. She kissed him the way she'd been starving to for days, open-mouthed, and felt him shaking under her hands. He backed her against the island. She felt its cool edge at the small of her back and the hard, hot length of him against her front, and a sound came out of her she didn't recognize.
 
@@ -127,7 +127,7 @@ Then his phone buzzed on the marble, once, twice, and they both froze.
 
 He didn't look at it. He rested his forehead against hers, breathing hard, his hand still warm and still on her ribs.
 
-"That's all for tonight," he said roughly. "Not because I don't want more. Because when it's more, I want nobody else in the room. Not Brooks. Not my phone. Is that all right?"
+"That's all for tonight," he said roughly. "I want more. God, I want more. But when it's more, I want nobody else in the room. Not Brooks. Not my phone. Is that all right?"
 
 "Yes." She was trembling. "That's right."
 

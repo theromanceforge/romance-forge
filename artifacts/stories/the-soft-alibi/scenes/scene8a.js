@@ -117,7 +117,11 @@ She thought of the leak to prosecutor and board. The covered hangar lens. The ra
 
 She had seen them. She still wanted to put her mouth on them. Loving a man who knew how to make people disappear meant some part of her admired the craftsmanship. That part frightened her nearly as much as it made her wet.
 
-His hand slid from her waist to her stomach, then lower, stopping at the button of her trousers. He waited. She pushed into his palm. He undid the button with one practiced flick and slipped his fingers under the waistband, over her underwear, and pressed.
+His hand slid from her waist to her stomach, then lower, stopping at the button of her trousers. He waited.
+
+"Tell me," he said against her neck.
+
+"Yes." She pushed into his palm. "Please." He undid the button with one practiced flick and slipped his fingers under the waistband, over her underwear, and pressed.
 
 She gasped. Her head fell back against his shoulder. His other hand came up and cupped her breast through her blouse, thumb finding her nipple through fabric, stroking once.
 
@@ -143,7 +147,7 @@ Across the avenue, a light flicked on in an office that should have been empty. 
 
 "I know," Nolan said. "Until Friday, I'll keep my hand right here."
 
-She held his gaze. She held the paper. She curled her fingers into his shirt and felt his heart kick once under her palm, hard. His hand stayed between her legs, throbbing. She held on to both.`,
+She held his gaze. She held the paper. She curled her fingers into his shirt and felt his heart kick once under her palm, hard. His hand stayed between her legs, and she throbbed against it. She held on to both.`,
   choices: [
       {
           "id": "scene9a",

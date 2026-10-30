@@ -4,7 +4,7 @@ export default {
   title: "Plane-Desk Messages",
   text: `At seven the next morning, at the marble counter in her kitchen across the hall, [player_name] laid out the pages Rhea Quinn had pulled from the lobby grate. Nolan Greer read them over her shoulder without touching anything.
 
-They weren't whole. Rhea had burned a stack of papers in the service-room grate three nights ago, and the fire had not finished the job. What came out was a dozen sheets with brown edges and a smell of smoke, and on them, still readable in places, a run of messages to a private-plane desk. A plane desk was the office at a small airfield that booked private jets: who flew, when, with what bags, to where. Somebody had been writing to one for months, and printing the replies, and then trying to burn them.
+They weren't whole. Rhea had burned a stack of papers in the service-room grate three nights ago, and the fire had not finished the job. What came out was a dozen sheets with brown edges and a smell of smoke. On them, still readable in places, ran a series of messages to a private-plane desk. A plane desk was the office at a small airfield that booked private jets: who flew, when, with what bags, to where. Somebody had been writing to one for months, and printing the replies, and then trying to burn them.
 
 The kitchen light was gray. Rain from the night before still beaded the window. Nolan stood close enough that she could feel the warmth of him at her back, and far enough that it was clearly something he was doing on purpose.
 
@@ -16,13 +16,13 @@ She read them aloud, slowly. Hangar Nine. A jet held there since February, engin
 
 "Confirm second seat blank," she said again. "Who writes that?"
 
-"Someone who expected the question." His voice was flat. He was very still beside her, his cufflinks quiet for once. "Someone who wanted it on paper that she was going alone."
+"Someone who expected the question." His voice was flat. He stood rigid beside her, his cufflinks quiet for once. "Someone who wanted it on paper that she was going alone."
 
 "Maybe she wasn't going at all."
 
 He didn't answer that.
 
-She knew what the pages could become. Detective Imani Brooks would want them the minute she heard they existed. Brooks had moved from missing person to homicide interest two weeks ago, without a body, without a word to anyone about why. Marcus Pell, who fixed things for Nolan's holding company, would want them gone, or better, rewritten into a story about a woman who liked to travel. And Lieutenant Rasmussen, Brooks's boss, had told the building manager he wanted a name by Friday. Any name. Today was Tuesday.
+She knew what the pages could become. Detective Imani Brooks would want them the minute she heard they existed. Brooks had moved from missing person to homicide interest two weeks ago, without a body, without a word to anyone about why. Marcus Pell, who fixed things for Nolan's holding company, would want them gone. Better still, he would want them rewritten into a story about a woman who liked to travel. And Lieutenant Rasmussen, Brooks's boss, had told the building manager he wanted a name by Friday. Any name. Today was Tuesday.
 
 "The minute Brooks sees these," she said, "the plane desk becomes a case. You become the husband whose wife booked a jet with a blank seat beside her, and everything we've said in this kitchen becomes something she can ask me about under oath."
 
@@ -32,7 +32,7 @@ She turned and looked at him. He was in his shirtsleeves, unshaven, tired in a w
 
 "Say something more than yes," she said.
 
-"I want to tell you which to do." He said it carefully. "I've wanted to tell you what to do since the night Brooks first came up in the lift. I'm not going to. It's your name on the lease across the hall and your memory she'll ask for. I'll stand where you put me."
+"I want to tell you which to do." He said it carefully. "I've wanted to tell you what to do since the night Brooks first came up in the elevator. I'm not going to. It's your name on the lease across the hall and your memory she'll ask for. I'll stand where you put me."
 
 That was the trouble. She believed him.
 
@@ -57,7 +57,7 @@ She took her hand out from under his and squared the pages into a neat stack, ed
 He almost smiled. He went to the machine. Behind him she stood at the counter with the stack under her palm and the rain drying on the window, and felt the morning lean on her from every side. The plane desk wanted a witness. The tower wanted its silence. And the old night she had never said out loud pressed up under her ribs, asking to be let out or put to rest at last.`,
   textHot: `At seven the next morning, at the marble counter in her kitchen across the hall, [player_name] laid out the pages Rhea Quinn had pulled from the lobby grate. Nolan Greer read them over her shoulder without touching anything.
 
-They weren't whole. Rhea had burned a stack of papers in the service-room grate three nights ago, and the fire had not finished the job. What came out was a dozen sheets with brown edges and a smell of smoke, and on them, still readable in places, a run of messages to a private-plane desk. A plane desk was the office at a small airfield that booked private jets: who flew, when, with what bags, to where. Somebody had been writing to one for months, and printing the replies, and then trying to burn them.
+They weren't whole. Rhea had burned a stack of papers in the service-room grate three nights ago, and the fire had not finished the job. What came out was a dozen sheets with brown edges and a smell of smoke. On them, still readable in places, ran a series of messages to a private-plane desk. A plane desk was the office at a small airfield that booked private jets: who flew, when, with what bags, to where. Somebody had been writing to one for months, and printing the replies, and then trying to burn them.
 
 The kitchen light was gray. Rain from the night before still beaded the window. Nolan stood close enough that she could feel the warmth of him at her back, all down her spine, and far enough that it was clearly something he was doing on purpose. Her body knew the exact distance. Her skin kept measuring it.
 
@@ -69,13 +69,13 @@ She read them aloud, slowly. Hangar Nine. A jet held there since February, engin
 
 "Confirm second seat blank," she said again. "Who writes that?"
 
-"Someone who expected the question." His voice was flat. He was very still beside her, his cufflinks quiet for once. "Someone who wanted it on paper that she was going alone."
+"Someone who expected the question." His voice was flat. He stood rigid beside her, his cufflinks quiet for once. "Someone who wanted it on paper that she was going alone."
 
 "Maybe she wasn't going at all."
 
 He didn't answer that.
 
-She knew what the pages could become. Detective Imani Brooks would want them the minute she heard they existed. Brooks had moved from missing person to homicide interest two weeks ago, without a body, without a word to anyone about why. Marcus Pell, who fixed things for Nolan's holding company, would want them gone, or better, rewritten into a story about a woman who liked to travel. And Lieutenant Rasmussen, Brooks's boss, had told the building manager he wanted a name by Friday. Any name. Today was Tuesday.
+She knew what the pages could become. Detective Imani Brooks would want them the minute she heard they existed. Brooks had moved from missing person to homicide interest two weeks ago, without a body, without a word to anyone about why. Marcus Pell, who fixed things for Nolan's holding company, would want them gone. Better still, he would want them rewritten into a story about a woman who liked to travel. And Lieutenant Rasmussen, Brooks's boss, had told the building manager he wanted a name by Friday. Any name. Today was Tuesday.
 
 "The minute Brooks sees these," she said, "the plane desk becomes a case. You become the husband whose wife booked a jet with a blank seat beside her, and everything we've said in this kitchen becomes something she can ask me about under oath."
 
@@ -85,7 +85,7 @@ She turned and looked at him. He was in his shirtsleeves, unshaven, collar open,
 
 "Say something more than yes," she said.
 
-"I want to tell you which to do." He said it carefully. "I've wanted to tell you what to do since the night Brooks first came up in the lift. I'm not going to. It's your name on the lease across the hall and your memory she'll ask for. I'll stand where you put me."
+"I want to tell you which to do." He said it carefully. "I've wanted to tell you what to do since the night Brooks first came up in the elevator. I'm not going to. It's your name on the lease across the hall and your memory she'll ask for. I'll stand where you put me."
 
 That was the trouble. She believed him.
 

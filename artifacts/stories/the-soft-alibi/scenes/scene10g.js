@@ -10,13 +10,13 @@ She had stopped at the desk and looked Rhea straight in the eye. "Good morning, 
 
 Rhea had handed her the pen. Vivienne Greer had signed. Then she had asked to use the house phone, and she had called Detective Imani Brooks.
 
-By noon it was everywhere. By evening, Crownspire's lobby was full of news vans. [player_name] sat on the floor of her own apartment with her back against the door. She listened to the building hum with a sound she had never heard it make before. Not hush. Not gossip. Something closer to relief, and closer to shame.
+By noon it was everywhere. By evening, Crownspire's lobby was full of news vans. [player_name] sat on the floor of her own apartment with her back against the door. She listened to the building hum with a sound she had never heard it make before. It sounded like relief, and a little like shame.
 
 Nolan had not come home. He had been out all night, hunting. He had been driving the coast roads after the plane-desk handler who had slipped Brooks's net. He had been answering calls from men [player_name] didn't know. Some mornings he had come back to her at dawn, gray-faced and silent. She had waited across the hall through all of it. She had not known what she was waiting for.
 
 Not this.
 
-The knock came at nine. Not three measured taps. Two, light and brisk. It was a knock she had never heard.
+The knock came at nine. Two taps, light and brisk. It was a knock she had never heard.
 
 She knew before she opened the door.
 
@@ -44,7 +44,7 @@ Vivienne looked at her. "That I chose you," she said. "Not by name. I didn't kno
 
 "Yes. I'm sorry for that. Truly." Vivienne set down the cup. "I didn't expect you to love him," she said. "And I certainly didn't expect him to let you."
 
-There was no anger in it. There was only a strange, tired recognition, one woman to another. They sat across a kitchen table in a glass tower where both of them had once been kept.
+What she heard in it was a strange, tired recognition, one woman to another. They sat across a kitchen table in a glass tower where both of them had once been kept.
 
 "What happens now?" [player_name] asked.
 
@@ -74,7 +74,7 @@ Behind him, across the hall, his door stood open. From inside came the faint sou
 
 [player_name] looked at his open door, and at hers, and at the twelve steps of carpet that had held every secret of the last year.
 
-She stepped out into the hall.`,
+She stepped out into the hall and closed the distance herself.`,
   textHot: `Vivienne Greer came back on a Wednesday at dawn. She signed Rhea Quinn's slate for the first time in eleven months and called Detective Imani Brooks from the house phone. By nine o'clock she was sitting at [player_name]'s kitchen table with an untouched cup of tea, telling her everything.
 
 She'd left on her own. She'd thinned the calendar herself, week to month to gone, so her leaving would look like drift. Marcus Pell had paid her a fortune to go quietly, and she'd taken it. The handler had flown her to the coast. She'd walked away from the airfield into another name and left her passport and phone so no one could follow.
@@ -101,11 +101,11 @@ She kissed him.
 
 It wasn't gentle. Eleven months of dread broke open in it. His hands were in her hair, her back against the entry wall, his mouth hungry and shaking on hers. She shoved the coat off his shoulders. He dragged her sweater over her head.
 
-They didn't make it past the hallway mirror. He lifted her against the wall, and she wrapped her legs around him and felt how hard he was through his trousers. She was already wet, already aching, already past caring about anything but getting him inside her.
+They didn't make it past the hallway mirror. He lifted her against the wall, and she wrapped her legs around him and felt how hard he was through his trousers. She was already wet and aching, past caring about anything but getting him inside her.
 
-"Can I?" he asked against her mouth, his hands braced at her hips, holding still.
+"Here?" he asked against her mouth, his hands braced at her hips, holding still.
 
-"Yes," she gasped. "Here. Now."
+"Here," she gasped. "Don't you dare wait."
 
 He fumbled his belt open one-handed, shoved her skirt up and pulled her underwear aside. He pushed into her in one long stroke that made them both cry out. For a moment he just held there, buried deep, forehead against hers. He was breathing like he'd surfaced from underwater.
 
@@ -129,9 +129,9 @@ She knelt on the warm wet stone and took him in her mouth, water streaming down 
 
 He turned her gently toward the fogged glass. He slid into her from behind, slow and deep, his arm banded across her chest, his mouth at her ear.
 
-"Stay," he said, moving inside her. "Not across the hall. Not as anything to hide. Just stay."
+"Stay," he said, moving inside her. "Not across the hall. Just stay."
 
-She reached back, gripped his hip and pulled him deeper. She came with her palm flat against the fogged glass. His name echoed off bare marble where another woman's perfume had waited for years.
+She reached back, gripped his hip and pulled him deeper. She came with her palm flat against the fogged glass. His name echoed off bare marble where another woman's perfume had waited eleven months.
 
 Afterward, wrapped in his robe, she stood in his doorway. She looked across at her own door, twelve steps away, still standing open.
 
@@ -139,10 +139,12 @@ Her door. His door. One hall. No ghost.
 
 Nolan came up behind her and rested his chin on her shoulder. His hands slid inside the robe and settled warm on her bare stomach. Her body answered him instantly, shamelessly, as if it had known all along.
 
-She felt his heartbeat against her back, steady now, and the warmth of his palms, and the soft scrape of his jaw where he hadn't shaved. Her skin prickled from her shoulders to her knees.
+His heartbeat was steady against her back now. His jaw scraped softly where he hadn't shaved, and her skin prickled from her shoulders to her knees.
 
 "Stay," he murmured again.
 
-She leaned back into him and let the word settle on her skin.`,
+She leaned back into him and let the word settle on her skin.
+
+"Yes," she said. "I'm staying."`,
   choices: []
 };

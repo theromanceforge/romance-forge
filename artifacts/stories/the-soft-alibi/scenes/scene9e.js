@@ -38,7 +38,7 @@ Brooks was silent. Then she nodded, once.
 
 "Does it help?"
 
-"It changes where I look." Brooks finally unscrewed the cap on the wine and poured an inch into each glass. "Here's my problem. You're not the only one who thinks it. There's a woman at the Ledger who's been circling the same idea for weeks. Wife walks away from a billionaire, holding company covers it with the word travelling. It's a good story. She'll print it with or without you."
+"It changes where I look." Brooks finally unscrewed the cap on the wine and poured an inch into each glass. "Here's my problem. You're not the only one who thinks it. There's a woman at the Ledger who's been circling the same idea for weeks. Wife walks away from a billionaire, holding company covers it with the word traveling. It's a good story. She'll print it with or without you."
 
 [player_name]'s stomach dropped.
 
@@ -66,7 +66,7 @@ She got up to let him in. He stood in the doorway in a gray sweater with his han
 
 "One thing." She stepped back to let him past. "Only one."
 
-He came in and sat where Brooks had sat. She sat across from him, and for a moment they just looked at each other over the wine rings. She already knew she would tell him what she'd said. She didn't yet know what he would say back.`,
+He came in and sat where Brooks had sat. She sat across from him, and for a moment they just looked at each other over the wine rings. She already knew she would tell him what she'd said. She didn't yet know what he would say back. She wanted, badly, to hear it.`,
   textHot: `On Sunday evening Detective Imani Brooks came up to [player_name]'s flat without her badge, in a green sweater and jeans. She carried a bottle of wine she said she'd been given and would never drink. She sat down at the little table with the wine rings as if she'd been coming for years.
 
 "I'm not here," she said. "Officially. I'm off until Tuesday."
@@ -85,7 +85,7 @@ Brooks turned the bottle slowly by its neck and looked out at the river going da
 
 She had built a dozen stories in the dark. Vivienne taken. Vivienne paid. Vivienne in Milan, in Zurich, somewhere inland with a nurse on call. Vivienne in the river. She had believed each for an hour and let it go, and each one had left her lying awake with her heart racing.
 
-But one thing she had never been able to let go. Not a theory. A picture.
+But one thing she had never been able to let go. It had stopped being a theory long ago and become a picture.
 
 "She put perfume on at the door," she said, and her voice came out low and rough.
 
@@ -99,7 +99,7 @@ Brooks waited.
 
 Brooks nodded once. "That's more than anyone else has been willing to say out loud."
 
-She poured an inch of wine into each glass. "Here's my problem. There's a woman at the Ledger circling the same idea. Wife walks away from a billionaire, holding company covers it with the word travelling. She'll print it with or without you. And Pell knows she's circling. He'll want a truce first. Seal what can be sealed, keep everybody's name out of it." She drank and made a face.
+She poured an inch of wine into each glass. "Here's my problem. There's a woman at the Ledger circling the same idea. Wife walks away from a billionaire, holding company covers it with the word traveling. She'll print it with or without you. And Pell knows she's circling. He'll want a truce first. Seal what can be sealed, keep everybody's name out of it." She drank and made a face.
 
 "Why tell me?"
 
@@ -113,7 +113,7 @@ Then, across the hall, a door. Footsteps on the carpet. A soft knock.
 
 She let him in. He took one look at her face, and whatever he had been about to say went out of his eyes.
 
-"Can I hold you?"
+"Is it all right if I hold you?"
 
 "Yes," she said, already moving into him.
 
@@ -125,7 +125,7 @@ He wrapped her up right there in the doorway, the door still open behind her and
 
 He drew back just far enough to look at her, his hands still at her waist, and brushed a strand of hair from her damp cheek with his thumb. She felt the touch all the way down her spine. Behind her the inch of wine sat untouched on the table, and the corridor light hummed, and his breathing slowed to match hers.
 
-She stood in his arms in her own doorway, her body leaning into his, and knew she would tell him. She didn't yet know what he would say back.`,
+She stood in his arms in her own doorway, her body leaning into his, and knew she would tell him. She didn't yet know what he would say back. She wanted, badly, to hear it.`,
   choices: [
     {
       "id": "scene10h",

@@ -42,7 +42,7 @@ The lobby smelled like floor wax, lilies from the concierge arrangement, and som
 
 "They wouldn't," Nolan said. "Not until you open your mouth. A camera can't tell a woman shielding a man from a woman lighting him up. Only what you say next can."
 
-The words rose to her lips and stayed there. She didn't.
+The words rose to her lips and stayed there. She didn't let them out.
 
 A concierge laughed into a phone. An elderly man in a camel overcoat shuffled past and dropped a leather glove on the marble. Nolan bent, retrieved it, and handed it back without a word. The man nodded at him the way people nodded at Nolan before the papers had his name. The small courtesy undid something in her chest.
 

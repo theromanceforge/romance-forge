@@ -10,13 +10,13 @@ A small glass vial of perfume, jasmine and something darker, which she had found
 
 She had told Brooks. She had told Pell, or part of it. She had never told him the whole of it, in order.
 
-"I came home late," she said. "I'd been at work. I was in the lobby, by the post boxes, getting my mail. She came out of the lift."
+"I came home late," she said. "I'd been at work. I was in the lobby, by the post boxes, getting my mail. She came out of the elevator."
 
 "What was she wearing?"
 
 "A camel coat. Flat shoes. She had a small bag on her shoulder. Not that one." She nodded at the weekend bag. "Smaller. Like a gym bag."
 
-Nolan scrubbed the footage forward. The lobby, gray and silent on the screen. Then the lift doors, and a woman in a camel coat stepping out.
+Nolan scrubbed the footage forward. The lobby, gray and silent on the screen. Then the elevator doors, and a woman in a camel coat stepping out.
 
 [player_name] had to look away for a second.
 
@@ -76,7 +76,7 @@ She thought of Vivienne putting on perfume at the door. A woman getting ready fo
 
 [player_name] stood at the island with the reconstructed hour laid out in front of her and felt the weight of it settle in her hands. She could feel the pull of the newspaper: the noise, the light, the board exposed and scrambling. And under that, quieter, the pull of a sealed folder and a closed door, and the long breath of a building that no longer had to look at her.
 
-Nolan waited, his hands on the marble, the city dark behind him.`,
+Nolan waited, his hands on the marble, the city dark behind him. She wanted to go round the island and put her hands over his before she said a word.`,
   textHot: `Close to midnight, [player_name] laid everything she had on the marble of Nolan Greer's kitchen island, one piece at a time, the way Brooks laid out photographs.
 
 A small glass vial of perfume, jasmine and something darker, that matched the full bottle in the master bathroom down the hall, the one Vivienne had never finished. She had put a drop on her own wrist earlier and could still smell it rising from her skin, warm. A weekend bag from the back of Vivienne's closet, still zipped, tags on the straps. In its side pocket, a ticket stub from the city museum, dated the afternoon of her last day. And Nolan's laptop, open to the lobby camera footage he had finally pried out of building management.
@@ -85,9 +85,9 @@ A small glass vial of perfume, jasmine and something darker, that matched the fu
 
 She had never told him all of it at once, in order. Her mouth went dry.
 
-"I came home late. I was in the lobby by the post boxes. She came out of the lift. A camel coat. Flat shoes. A small bag on her shoulder, smaller than that one. Like a gym bag."
+"I came home late. I was in the lobby by the post boxes. She came out of the elevator. A camel coat. Flat shoes. A small bag on her shoulder, smaller than that one. Like a gym bag."
 
-Nolan scrubbed the footage forward. The gray lobby. The lift doors. A woman in a camel coat stepping out.
+Nolan scrubbed the footage forward. The gray lobby. The elevator doors. A woman in a camel coat stepping out.
 
 [player_name] had to look away, and felt heat climb from her collarbones into her face.
 
@@ -95,7 +95,7 @@ Nolan scrubbed the footage forward. The gray lobby. The lift doors. A woman in a
 
 "I never knew she did that," Nolan said quietly. "Put it on at the door."
 
-On the screen, the woman paused. Her hands moved at her wrists. Then she pushed out into the night. [player_name] lifted her own wrist without thinking, and the jasmine rose between them, and she saw Nolan's nostrils flare and his eyes close for one long second.
+On the screen, the woman paused. Her hands moved at her wrists. Then she pushed out into the night. [player_name] lifted her own wrist without thinking, and the jasmine rose between them, and she saw Nolan's nostrils flare and his eyes close.
 
 Her own pulse answered it. She could feel the place on her wrist where the scent sat, beating, as if her skin had taken a little of Vivienne's last hour into itself. She wanted, absurdly, to press that wrist to his mouth.
 
@@ -145,7 +145,7 @@ He kissed her slowly, his hand coming up to her jaw. She tasted the coffee he'd 
 
 She stood in the circle of his arms with the reconstructed hour on the marble beside her and jasmine rising off her warm wrist. Her body pulled toward the newspaper, toward noise and light and the board exposed and scrambling, a reckless heat in her chest. And under that, slower and heavier, toward a sealed folder and a closed door and the long breath of a building that no longer had to look at her.
 
-On the laptop screen, the woman in the camel coat stood frozen at the edge of the frame, one step from leaving the world.`,
+On the laptop screen, the woman in the camel coat stood frozen at the edge of the frame, one step from leaving the world. [player_name] kept her wrist against his chest, and wanted his mouth on it before she chose anything at all.`,
   choices: [
     {
       "id": "scene8k",

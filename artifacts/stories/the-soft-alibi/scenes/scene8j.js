@@ -62,7 +62,7 @@ Pell looked at him with something close to pity. "You're under review yourself. 
 
 "Then I'll do it from no position."
 
-Nobody spoke. The river glittered outside the tall window. Somewhere below, a siren rose and fell. Pell turned the dead wand over once in his fingers and set it down square to the edge of the blotter, the way he set everything down.
+Nobody spoke. The river glittered outside the tall window. Somewhere below, a siren rose and fell. Pell turned the wand over once in his fingers and set it down square to the edge of the blotter, the way he set everything down.
 
 Pell lifted the dead recorder and held it out to her.
 
@@ -70,13 +70,13 @@ Pell lifted the dead recorder and held it out to her.
 
 [player_name] took the recorder. It was warm from her own body. She stood up, and her legs held, barely.
 
-Nolan put his hand under her elbow, light and steady, and walked her out. They walked the corridor in silence. In the lift, as the doors closed, she let out a breath that shook all the way down.
+Nolan put his hand under her elbow, light and steady, and walked her out. They walked the corridor in silence. In the elevator, as the doors closed, she let out a breath that shook all the way down.
 
 "I'm sorry," she said.
 
 "Don't be." He was staring at the floor numbers counting down. "You did what I was too frightened to do."
 
-The lift reached the lobby. Through the glass doors the afternoon had gone gray and cold. The black car that had once waited for Vivienne was nowhere in sight. Instead there was only the street, and the long evening ahead of them, and the knowledge that by four o'clock every man on the board would know her face.`,
+The elevator reached the lobby. Through the glass doors the afternoon had gone gray and cold. The black car that had once waited for Vivienne was nowhere in sight. Instead there was only the street, and the long evening ahead of them, and the knowledge that by four o'clock every man on the board would know her face. She wanted his hand back under her elbow before they reached the doors, and reached for it first.`,
   textHot: `On Wednesday afternoon [player_name] walked into Marcus Pell's office with Detective Imani Brooks's recorder in the inside pocket of her jacket. Within a minute she knew something was wrong, because Pell did not stand up. Every hair on her arms lifted.
 
 He sat behind his walnut desk with his hands folded and watched her cross the room. His tie pin caught the gray window light; his blotter sat squared to the desk's edge. On the desk lay a small black wand the length of a pen, with a single light on its tip.
@@ -107,7 +107,7 @@ She didn't answer.
 
 He sat down heavily, and for once she saw his age in the way he moved.
 
-She could not stop looking at the dead light. Her mouth had gone dry and her stomach had dropped somewhere below the leather seat, the way it did on the Crownspire express lift. All the careful sentences she had rehearsed in the car were gone. What remained was her body, hot in the face and cold in the hands, waiting to be told what it had cost her.
+She could not stop looking at the dead light. Her mouth had gone dry and her stomach had dropped somewhere below the leather seat, the way it did on the Crownspire express elevator. All the careful sentences she had rehearsed in the car were gone. What remained was her body, hot in the face and cold in the hands, waiting to be told what it had cost her.
 
 "Do you know what you've done? Not to me. To yourself. Until today you were a neighbor who had seen a car on a curb. Now you are a woman who walked into the holding company's offices wearing police equipment. The board will hear within the hour. Mr. Crane will want to know what you were looking for, who sent you, and what else you've heard through that wall of yours."
 
@@ -141,28 +141,28 @@ Pell held the dead recorder out to her. "Take it back to Brooks. Tell her you we
 
 She took it. It was warm from her own body. She stood, and her legs held, barely.
 
-Nolan put his hand under her elbow and walked her out. In the lift, as the doors closed, she let out a breath that shook all the way down. He turned and put both hands on her shoulders, warm and heavy, and looked into her face.
+Nolan put his hand under her elbow and walked her out. In the elevator, as the doors closed, she let out a breath that shook all the way down. He turned and put both hands on her shoulders, warm and heavy, and looked into her face.
 
 "Are you hurt?" he said roughly.
 
 "No. Just shaking."
 
-"Can I hold you?"
+"Let me hold you. Is that all right?"
 
 "Yes."
 
-He pulled her in against his chest. She pressed her face into his crooked tie and breathed him in, starch and skin and the faint salt of his running, and felt his heart pounding as hard as hers. His hand spread between her shoulder blades and stayed there. Her whole body went loose against him, trembling, and for six floors the board and Pell and Brooks ceased to exist.
+He pulled her in against his chest. She pressed her face into his crooked tie and breathed him in, starch and skin and the faint salt of his running, and felt his heart pounding as hard as hers. His hand spread between her shoulder blades and stayed there. Her whole body went loose against him, trembling, and for the long drop to the lobby the board and Pell and Brooks ceased to exist.
 
 "I'm sorry," she said into his shirt.
 
 "Don't be. You did what I was too frightened to do."
 
-The lift reached the lobby. He let her go slowly. Through the glass doors the afternoon had gone gray and cold, and the long evening waited, and by four o'clock every man on the board would know her face.`,
+The elevator reached the lobby. He let her go slowly. Through the glass doors the afternoon had gone gray and cold, and the long evening waited, and by four o'clock every man on the board would know her face. She wanted to step straight back into his arms and ride the elevator all the way up again.`,
   choices: [
     {
       "id": "scene9d",
       "text": "Let Pell set up the board's quiet arrangement and keep your silence supervised",
-      "textHot": "Let Pell set up the board's quiet arrangement while your body still remembers being held in the lift"
+      "textHot": "Let Pell set up the board's quiet arrangement while your body still remembers being held in the elevator"
     },
     {
       "id": "scene9g",

@@ -38,7 +38,7 @@ Nolan read it twice and set the phone down.
 
 Before she could answer, her own phone buzzed. A text from a number she didn't know, but she knew the voice in it at once.
 
-Miss, I'd like to propose a truce. Thursday, my conference room, forty-first floor. Bring Nolan. Everything can be settled quietly, to everyone's benefit. M. Pell.
+Miss, I'd like to propose a truce. Thursday, my conference room, fortieth floor. Bring Nolan. Everything can be settled quietly, to everyone's benefit. M. Pell.
 
 She showed him. He read it and laughed, without any humor at all.
 
@@ -62,7 +62,7 @@ She could feel the morning pulling at her. There was Pell's truce: costly, caref
 
 The strip light buzzed overhead. The coffee had gone cold. Outside, the city was waking up, one window at a time, all the way up the tower.
 
-She turned her hand over in his and held on. She looked across the street at the top step where a woman in a camel coat had once stopped to put on perfume, and didn't let go.`,
+She turned her hand over in his and held on. She looked across the street at the top step where a woman in a camel coat had once stopped to put on perfume, and didn't let go. She wanted the morning to wait for them a little longer.`,
   textHot: `Dawn found [player_name] and Nolan Greer in the all-night café on the corner across from Crownspire. They sat at a table by the window under a buzzing strip light, two cups of bad coffee between them. The sky over the river was going slowly from black to the color of dishwater.
 
 They had come in a little before five, when the long night had finally let go of them. It was the only lit door on the street and they were both too worn out to face another quiet room. He had held the door for her, and the bell above it had rung once, thin and bright, and the warmth inside had hit her cold cheeks so hard they burned.
@@ -95,7 +95,7 @@ His phone buzzed. Brooks. The plane-desk handler had walked out of his flat at t
 
 Her own phone buzzed. A number she didn't know, a voice she did.
 
-Miss, I'd like to propose a truce. Thursday, my conference room, forty-first floor. Bring Nolan. Everything can be settled quietly. M. Pell.
+Miss, I'd like to propose a truce. Thursday, my conference room, fortieth floor. Bring Nolan. Everything can be settled quietly. M. Pell.
 
 He read it and laughed without humor. "The minute the handler runs, Marcus wants a signature. The board off my back. Your name out of the papers. Some of the file sealed for good. He'll make it very easy to say yes."
 
@@ -113,7 +113,7 @@ Outside, the night porter was unlocking the glass doors. A woman came out with a
 
 She moved round to his side of the booth. He put his arm along the back of the seat and she leaned into him, her head on his shoulder, his warmth soaking through her coat. He turned and pressed his lips to her hair, and stayed there, breathing.
 
-"May I kiss you?" he murmured. "Here. Before the city wakes up."
+"May I kiss you before the city wakes up?" he murmured.
 
 "Before it wakes," she said, and lifted her face to him.
 
@@ -127,7 +127,7 @@ The man behind the counter turned a page and did not look up.
 
 The strip light buzzed. The coffee had gone cold. Outside, the city was waking, one window at a time, all the way up the tower.
 
-She stayed in the curve of his arm and held on to him. Across the street was the top step where a woman in a camel coat had once stopped to put on perfume.`,
+She stayed in the curve of his arm and held on to him. Across the street was the top step where a woman in a camel coat had once stopped to put on perfume. She wanted the morning to wait, and his mouth on hers again before it came.`,
   choices: [
     {
       "id": "scene10f",

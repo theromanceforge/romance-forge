@@ -10,7 +10,7 @@ She had never seen him without a pen in his hand. Silver-haired and tailored, he
 
 Nolan stayed standing by the window. "Who sent it, Marcus?"
 
-"I don't know." Pell looked up at him. "I want you both to understand that I am not here because I am sorry. I'm here because by Monday there will be lawyers in this kitchen who don't work for me, and I would rather you heard a version of this from my mouth first."
+"I don't know." Pell looked up at him. "I want you both to understand that sorry has nothing to do with it. By Monday there will be lawyers in this kitchen who don't work for me, and I would rather you heard a version of this from my mouth first."
 
 [player_name] put her hands flat on the cold marble. The wine rings from the night before were still there, faint and brown. She didn't wipe them.
 
@@ -22,7 +22,7 @@ He took a long breath.
 
 Nolan didn't move. His cufflink clicked once against the window frame.
 
-"I did it," Pell said. "That's my job. I make exits. The Zurich account was opened on her authority and run through my login, because she didn't want her own name on the transfers. The jet was held through a company that rents to us. I told the desk man to note on every booking that she was travelling alone, because she asked me to. Second seat blank."
+"I did it," Pell said. "That's my job. I make exits. The Zurich account was opened on her authority and run through my login, because she didn't want her own name on the transfers. The jet was held through a company that rents to us. I told the desk man to note on every booking that she was traveling alone, because she asked me to. Second seat blank."
 
 "And the night she left?" [player_name] said.
 
@@ -36,7 +36,7 @@ Pell looked at him and didn't answer right away.
 
 "You told Brooks none of this."
 
-"I told Brooks she was travelling." He spread his hands. "It was what she'd asked me to say. It was also what kept the company's name out of a homicide file. I won't pretend those were separate reasons."
+"I told Brooks she was traveling." He spread his hands. "It was what she'd asked me to say. It was also what kept the company's name out of a homicide file. I won't pretend those were separate reasons."
 
 [player_name] didn't move. Every piece of it fit what she knew. The blank seat. The hangar. The eleven fifty-eight booking. The perfume capped on the lobby step, as if someone had meant to come back for it. And none of it told her what had happened in the eleven minutes between the lobby door and the black car.
 
@@ -60,7 +60,7 @@ Then Nolan sat down heavily on the stool Pell had left and put his face in his h
 
 By morning Brooks would want a statement. By morning the board would want an answer. Pell's half-truth sat between them on the marble like something that could still be shaped, softened, written down kindly or written down hard.
 
-She put her hand on Nolan's shoulder. He covered it with his own and held on. They stayed like that in the bright kitchen while the night went on outside. Both of them knew that whatever she said next would be the version that lasted.`,
+She put her hand on Nolan's shoulder. He covered it with his own and held on. They stayed like that in the bright kitchen while the night went on outside. Both of them knew that whatever she said next would be the version that lasted. She wanted one more minute of saying nothing at all, with his hand over hers.`,
   textHot: `Marcus Pell arrived at the penthouse a little after eight that night, alone, without his briefcase. When Nolan Greer opened the door, the fixer walked past him into the kitchen and sat down at the marble counter across from [player_name]. Her stomach dropped.
 
 She had never seen him without a pen in his hand. Silver-haired and tailored, he had spent forty years arranging the world into quieter shapes. Tonight his tie was loose and there was a gray look under his tan.
@@ -71,7 +71,7 @@ Nolan stayed by the window. She could see the tension running through him, shoul
 
 "Who sent it, Marcus?"
 
-"I don't know. I'm not here because I'm sorry. I'm here because by Monday there will be lawyers in this kitchen who don't work for me, and I would rather you heard a version from my mouth first."
+"I don't know. Sorry has nothing to do with why I came. By Monday there will be lawyers in this kitchen who don't work for me, and I would rather you heard a version from my mouth first."
 
 She put her palms flat on the cold marble to steady them. The wine rings from the night before were still there.
 
@@ -83,7 +83,7 @@ He took a long breath.
 
 Nolan's cufflink clicked once against the window frame. She felt the sound in her spine, and saw his knuckles go white on the sill, and wanted to cross the room and pry his fingers loose one by one and hold them.
 
-"I did it," Pell said. "I make exits. The Zurich account was opened on her authority and run through my login. The jet was held through a company that rents to us. I told the desk man to note on every booking that she was travelling alone, because she asked me to. Second seat blank."
+"I did it," Pell said. "I make exits. The Zurich account was opened on her authority and run through my login. The jet was held through a company that rents to us. I told the desk man to note on every booking that she was traveling alone, because she asked me to. Second seat blank."
 
 "And the night she left?"
 
@@ -95,7 +95,7 @@ Nolan's cufflink clicked once against the window frame. She felt the sound in he
 
 "You told Brooks none of this."
 
-"I told Brooks she was travelling. It was what she'd asked me to say. It also kept the company's name out of a homicide file. I won't pretend those were separate reasons."
+"I told Brooks she was traveling. It was what she'd asked me to say. It also kept the company's name out of a homicide file. I won't pretend those were separate reasons."
 
 [player_name] didn't move, her skin cold and her face hot. Every piece fit what she knew. The blank seat. The hangar. The eleven fifty-eight booking. The perfume capped on the lobby step. And none of it told her what had happened in the eleven minutes between the lobby door and the black car.
 
@@ -125,7 +125,7 @@ She put her hand on his shoulder. He reached up and covered it with his own, and
 
 "I'm here," she said, barely above a whisper.
 
-They stayed like that in the bright kitchen while the night went on outside, his face against her arm, her fingers moving in his hair. Both of them knew that whatever she said next would be the version that lasted.`,
+They stayed like that in the bright kitchen while the night went on outside, his face against her arm, her fingers moving in his hair. Both of them knew that whatever she said next would be the version that lasted. She wanted to stay exactly there, and not say it yet.`,
   choices: [
     {
       "id": "scene9g",

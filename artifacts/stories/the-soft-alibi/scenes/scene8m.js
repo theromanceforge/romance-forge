@@ -72,12 +72,12 @@ It was nearly midnight when they came out of the hospital. The street was empty 
 
 The car came. In the back, in the dark, he leaned his head against the window, and she sat beside him and watched the city slide past.
 
-She knew that something had changed today. The raid had come and gone and not found Vivienne, but it had found something else: the cameras, and her face beside his in all of them. There was no going back to being a neighbor who had happened to see a car.
+She knew that something had changed today. The raid had come and gone without Vivienne. What it had found instead was the cameras, and her face beside his in all of them. There was no going back to being a neighbor who had happened to see a car.
 
 And she could feel, under the tiredness, two different wants pulling at her. One of them was to stay beside him here, in the dark and the hospital smell, and see the morning in wherever it found them. The other was larger and stranger. To go up to the glass at the top of the tower when the sky began to gray. To look out at the river and settle what kind of life she meant to have now.`,
   textHot: `By four in the afternoon, news of the police raid on Hangar Nine had reached every newsroom in the city, and the pavement outside Crownspire was crowded with cameras.
 
-Brooks's team had been through the hangar since dawn. They had taken the plane-desk logs, the fuel records and the jet's maintenance book. They had photographed the empty second seat. They had not found Vivienne Greer, and the only thing anybody knew for certain was that the jet had sat idle since February while someone wanted it to look as if it hadn't.
+Brooks's team had been through the hangar since dawn. They had taken the plane-desk logs, the fuel records and the jet's maintenance book. They had photographed the empty second seat. They had not found Vivienne Greer. The only certainty was that the jet had sat idle since February, and someone had wanted it to look otherwise.
 
 [player_name] came back in Nolan's car without having slept. When she saw the crowd on the steps her stomach dropped and her fingers dug into the leather seat.
 
@@ -149,7 +149,7 @@ She didn't know what to say. She held on tighter instead, and he let her. The wo
 
 In the back of the car, in the dark, he leaned his head against the window. She sat with her thigh pressed along his and her hand in his lap, held, and watched the city slide past.
 
-The raid had not found Vivienne, but it had found her face beside his in every camera. And under the tiredness her body pulled hard toward staying pressed against him in the dark and hospital smell until morning found them. Under that pull ran a colder one, toward the glass at the top of the tower, the river going gray, and the larger reckoning with what kind of life she meant to have now.`,
+The raid had come up empty of Vivienne. What it had found was her face beside his in every camera. And under the tiredness her body pulled hard toward staying pressed against him in the dark and hospital smell until morning found them. Under that pull ran a colder one, toward the glass at the top of the tower, the river going gray, and the larger reckoning with what kind of life she meant to have now.`,
   choices: [
     {
       "id": "scene9g",

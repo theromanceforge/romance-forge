@@ -22,7 +22,7 @@ Brooks studied her across the desk without a word. Then she stood and gathered u
 
 It took nine months.
 
-There were nine months of statements and re-statements. She sat across from assistant district attorneys who asked the same question four ways to see if the answer changed. It didn't. She learned the language of flight manifests, fuel logs and the private terminal's locker records. She watched Brooks lay out a timeline on a whiteboard in colored marker. Slowly the missing wife's last night looked less like a mystery and more like a map with one road going into the dark.
+There were nine months of statements and re-statements. She sat across from assistant district attorneys who asked the same question four ways to see if the answer changed. It didn't. She learned the language of flight manifests, fuel logs and the private terminal's locker records. She watched Brooks lay out a timeline on a whiteboard in colored marker. Slowly the missing wife's last night turned into a map with one road going into the dark.
 
 The plane-desk handler broke first. He had logged a flight out of the private hangar at 4:02 a.m. on the fifteenth with two passengers aboard. The flight landed at a small field on the coast at 5:40 with one. His explanation for the discrepancy changed three times. The third time, his lawyer stopped letting him talk.
 
@@ -32,7 +32,7 @@ Marcus Pell was indicted in June for obstruction and witness tampering. The elev
 
 Nolan Greer was indicted in July.
 
-It was not for the flight. The grand jury could not put him on the plane, and [player_name] could not do it alone. She had seen Vivienne in the hall, and Pell's driver, and the thick cream envelope, and Nolan's closed door. She had not seen what happened after.
+The charges left out the flight. The grand jury could not put him on the plane, and [player_name] could not do it alone. She had seen Vivienne in the hall, and Pell's driver, and the thick cream envelope, and Nolan's closed door. She had not seen what happened after.
 
 What the grand jury could put on Nolan was everything the money did in the months that followed. The travel story. The altered building logs. The payments routed through the old holding structure he had once used to make a silent partner disappear from a deal. It was the same method and the same quiet. It was the same soft cover, and this time the cover had been her.
 
@@ -42,7 +42,11 @@ She testified on a Tuesday in October.
 
 She wore navy. She said her name and spelled it. She described the building, the hallway, the twelve steps between her door and his. She said, "I was in a relationship with the defendant," without looking away from the jury. She described the night of the fourteenth: the chime, the peephole, the camel raincoat, the driver, the envelope lifted an inch like a toast. The closed door. She described Pell's eleven pages. She described the months she had spent saying the right things in the lobby, and what they had cost.
 
-Nolan's attorney was not Pell anymore but someone expensive and new. He asked if she was a woman scorned. "No," [player_name] said. "I'm a woman who stopped lying." A juror in the second row wrote something down.
+Nolan's attorney was not Pell anymore but someone expensive and new. He asked if she was a woman scorned.
+
+"No," [player_name] said. "I'm a woman who stopped lying."
+
+A juror in the second row wrote something down.
 
 When it was over, Brooks walked her out.
 
@@ -50,17 +54,19 @@ The corridor outside the courtroom was long and bright and loud with lawyers and
 
 He saw her. Of course he saw her. He had always been able to find her in any room.
 
-He didn't come toward her. He didn't say anything. He only looked at her, steadily, with the face she had never once learned to read. Then he did something she had never once seen him do in public. He lowered his eyes first.
+He didn't come toward her. He didn't say anything. He only looked at her, steadily, with the face she had never once learned to read. Then he did something she had never seen him do in public. He lowered his eyes first.
 
 Brooks's hand touched her elbow. "Keep walking," Brooks said.
 
-[player_name] kept walking. Past the window. Past him. Past the smell of rain and cedar that reached her for one half-second as she went by, sharp enough to sting her eyes.
+[player_name] kept walking, past the window and past him. The smell of rain and cedar reached her for one half-second as she went by, sharp enough to sting her eyes.
 
 At the end of the corridor, at the top of the stairs, she stopped.
 
 She did not want to turn around. She wanted to turn around more than she had ever wanted anything.
 
-Brooks waited beside her, silent, letting her take her time.`,
+Brooks waited beside her, silent, letting her take her time.
+
+[player_name] put her hand on the cold rail. Then she started down the stairs into the noise of the street, and she did not look back.`,
   textHot: `He knew.
 
 That was the thing [player_name] would remember afterward. By then the trial was a stack of transcripts and a verdict she read on her phone in a coffee shop. The night before she testified, Nolan Greer knew exactly where she was going in the morning. He opened his door to her anyway.
@@ -117,7 +123,7 @@ She stood, stripped off her dress and pulled him down onto the rug by the window
 
 She sank down onto his cock inch by inch, watching his face break open. Then she rode him. The city threw its light over her breasts and her belly, and his hands were finally, finally allowed on her hips.
 
-She fucked him hard and deliberately, grinding down, taking exactly what she wanted. When she came, she did it with her eyes open, staring down at him. She let him see all of it: the want and the fury and the goodbye. He came seconds after, her name torn out of him, his fingers digging into her hips like he could hold her there.
+She fucked him hard and deliberately, grinding down, taking exactly what she wanted. When she came, she did it with her eyes open, staring down at him. She let him see the want and the fury. She let him see the goodbye. He came seconds after, her name torn out of him, his fingers digging into her hips like he could hold her there.
 
 She didn't stay. She dressed in the dark while he lay on the rug watching her. At the door he said her name once. She stopped and didn't turn around.
 
@@ -125,14 +131,18 @@ She didn't stay. She dressed in the dark while he lay on the rug watching her. A
 
 The next morning she did.
 
-She wore navy. She told the jury about the twelve steps, the chime and the peephole. She told them about Vivienne in a camel raincoat, the driver, the envelope lifted like a toast, the closed door. She said, "I was in a relationship with the defendant," without looking away. His new attorney asked if she was a woman scorned. "No," she said. "I'm a woman who stopped lying."
+She wore navy. She told the jury about the twelve steps, the chime and the peephole. She told them about Vivienne in a camel raincoat, the driver, the envelope lifted like a toast, the closed door. She said, "I was in a relationship with the defendant," without looking away. His new attorney asked if she was a woman scorned.
 
-Afterward, Brooks walked her out. Halfway down the bright corridor, Nolan stood by a window with his lawyers. He saw her. He looked at her with his whole unreadable face. Then, for the first time she had ever seen in public, he lowered his eyes.
+"No," she said. "I'm a woman who stopped lying."
+
+Afterward, Brooks walked her out. Halfway down the bright corridor, Nolan stood by a window with his lawyers. He saw her. He looked at her with his whole unreadable face. Then he lowered his eyes. She had never seen him do that in public.
 
 She kept walking. The smell of cedar reached her as she passed. Her body remembered the rug, his hands, his voice saying "all of it."
 
 At the top of the stairs she stopped. Brooks waited beside her in silence.
 
-She wanted to turn around so badly her skin burned.`,
+She wanted to turn around so badly her skin burned.
+
+She didn't. She went down the stairs with her body still aching for him and the truth finally out of it.`,
   choices: []
 };

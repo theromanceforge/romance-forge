@@ -111,7 +111,13 @@ He crossed the kitchen. He stopped close enough that she felt the warmth coming 
 
 "I hate that you needed fire." His knuckles brushed her jaw, then the soft hollow below her ear, slow and careful. Her breath stuttered. "I don't hate you. I couldn't."
 
-He set two fingers against her sternum, over the shirt, right where the truth still lived. Then he let them drift down a single inch. Her nipple hardened under the cotton beside his hand. She arched into it before she could stop herself.
+He set two fingers against her sternum, over the shirt, right where the truth still lived. Then he let them drift down a single inch, and stopped.
+
+"Is this all right?"
+
+"Yes," she whispered. "Don't move them."
+
+Her nipple hardened under the cotton beside his hand. She arched into it before she could stop herself.
 
 "Fire didn't get this," Nolan said quietly.
 

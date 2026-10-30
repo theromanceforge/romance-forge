@@ -70,7 +70,7 @@ Crane nodded. Someone poured. She drank half of it and set it down, and the smal
 
 Brooks waited. The board waited. Pell waited, smiling at nothing. At the back of the room Nolan sat with his hands folded and his eyes on her. She could feel the whole hearing leaning toward her, waiting for the next words out of her mouth.
 
-She set her hands flat on the table and looked up.`,
+She set her hands flat on the table and looked up, wanting Nolan's eyes before she gave anyone else a word.`,
   textHot: `On Thursday morning [player_name] sat in the witness chair at the end of a polished table, on the fortieth floor of the Greer Meridian offices. She felt every eye in the room on her skin while Detective Imani Brooks finished reading her notes.
 
 The room was too warm. Her blouse clung at the small of her back. Windows ran the length of one wall, and the city lay under a flat white sky. Five men and one woman from the holding company's board sat along the far side with water glasses and leather folders. A small recorder sat in the middle of the wood, its green light steady. Brooks had a chair at the near end and a folder of her own.
@@ -139,7 +139,7 @@ Someone poured. She drank half and set it down, and the small sound of the glass
 
 Brooks waited. The board waited. Pell waited. Against the wall Nolan sat with his eyes on her. She felt his gaze move over her like warmth from a lamp, along her jaw, her mouth, her hands on the table. Her skin prickled everywhere it touched.
 
-She set her palms flat on the cool wood, felt her heart slam once against her ribs, and looked up.`,
+She set her palms flat on the cool wood, felt her heart slam once against her ribs, and looked up. She wanted his eyes first, before any of them got a single word.`,
   choices: [
     {
       "id": "scene9a",

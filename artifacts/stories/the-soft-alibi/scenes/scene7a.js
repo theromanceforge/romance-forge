@@ -20,13 +20,13 @@ At the back of the file, still sealed, lay a long envelope with a V on the front
 
 "Who was this?" she asked.
 
-Nolan came and looked over her shoulder. He said nothing at all.
+Nolan came and looked over her shoulder. For a while he said nothing.
 
-"My father's first wife," he said. "Before my mother. She went travelling, they always said. I was very young. Nobody ever said where." He touched the blacked-out line. "She sent Christmas cards for a few years. Then she didn't."
+"My father's first wife," he said. "Before my mother. She went traveling, they always said. I was very young. Nobody ever said where." He touched the blacked-out line. "She sent Christmas cards for a few years. Then she didn't."
 
 The room went quiet.
 
-"This is how they do it," [player_name] said slowly. "This is a method. A woman becomes a silent partner in a company nobody's heard of. Money goes abroad in her name. Hotels are booked. Someone writes Delivered in a margin. And she's gone, and everyone says she's travelling, and nobody ever asks again."
+"This is how they do it," [player_name] said slowly. "This is a method. A woman becomes a silent partner in a company nobody's heard of. Money goes abroad in her name. Hotels are booked. Someone writes Delivered in a margin. And she's gone, and everyone says she's traveling, and nobody ever asks again."
 
 "It doesn't prove she's dead," Nolan said. "Not this one, not the first one."
 
@@ -44,7 +44,7 @@ He sat down on the edge of the desk beside her. His hand rested on the sealed en
 
 She looked at him. At the scar on his jaw, white in the lamplight. At his hand flat on the envelope with the V on it.
 
-"If Brooks saw this," she said, and stopped, because she could already see it: Brooks at this desk, reading the old page, her face going still. And then the board's lawyers. And then the newspapers. And then the whole of Greer Meridian coming down in public, for a method that had been used at least twice and maybe more.
+"If Brooks saw this," she said, and stopped, because she could already see it: Brooks at this desk, reading the old page, her face closing like a door. And then the board's lawyers. And then the newspapers. And then the whole of Greer Meridian coming down in public, for a method that had been used at least twice and maybe more.
 
 "The holding would burn," Nolan said, as if he'd followed her thoughts. "All of it. My name on the hotel holds. My father's name on the old one. Pell's handwriting on both."
 
@@ -66,7 +66,7 @@ Nolan's thumb moved once across her knuckles.
 
 "Whatever you do with it," he said, "I won't stand in front of you."
 
-The lamp hummed. The sealed envelope lay under his other hand, the V facing up, waiting for a call that had never come.`,
+The lamp hummed. The sealed envelope lay under his other hand, the V facing up, waiting for a call that had never come. She left her hand under his, and wanted him to keep it there until she knew which door she meant to open.`,
   textHot: `The next evening the silent-partner file lay open across Nolan Greer's desk in the study, every page squared to the edge. [player_name] had read it so many times the words swam and her eyes burned.
 
 Halden Row LLC, sitting under Greer Meridian like a cellar under a house. Vivienne Greer, silent partner, since last spring. A hangar lease. A jet. A wire to Zurich on Vivienne's authorization, sent through Pell's office login the week her calendar first went blank. Hotel holds in Zurich and Milan, each signed by Nolan himself.
@@ -89,11 +89,11 @@ Cold crept up her arms. She set the page down on the blotter because her fingers
 
 Nolan came and looked over her shoulder. She felt the heat of him at her back, his breath stirring her hair, and then felt him go rigid.
 
-"My father's first wife," he said. "Before my mother. She went travelling, they always said. I was very young. She sent Christmas cards for a few years. Then she didn't."
+"My father's first wife," he said. "Before my mother. She went traveling, they always said. I was very young. She sent Christmas cards for a few years. Then she didn't."
 
 The room went quiet. Her heart was pounding.
 
-"This is a method," she said slowly. "A woman becomes a silent partner in a company nobody's heard of. Money goes abroad in her name. Hotels get booked. Someone writes Delivered. And everyone says she's travelling, and nobody asks again."
+"This is a method," she said slowly. "A woman becomes a silent partner in a company nobody's heard of. Money goes abroad in her name. Hotels get booked. Someone writes Delivered. And everyone says she's traveling, and nobody asks again."
 
 "It doesn't prove she's dead."
 
@@ -117,7 +117,7 @@ Tucked between the hotel holds was Vivienne's side letter, four lines in her sha
 
 Nolan turned to her. His eyes were wet.
 
-"Can I hold you?" he said.
+"Come here?" he said, opening his arms. "If you want."
 
 "Please."
 
@@ -139,7 +139,7 @@ He leaned his brow on hers, eyes shut.
 
 She stood in his arms with the file at her back and felt it pulling at her. Part of her burned toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was. Then nobody could use it again unseen. Under that, cooler, ran the pull Pell would be counting on: go down to his office, sit in his client chair, and bargain for something smaller and safer. This room would still be standing when it was done.
 
-The lamp hummed. Under the lamp the sealed envelope lay with its V facing up, waiting for a call that had never come.`,
+The lamp hummed. Under the lamp the sealed envelope lay with its V facing up, waiting for a call that had never come. His mouth was still close to her temple. She wanted to turn her face that inch and stay there, and not decide anything yet.`,
   choices: [
     {
       "id": "scene8a",

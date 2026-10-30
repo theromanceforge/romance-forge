@@ -12,7 +12,7 @@ There was a bench beside them, leather and brass, that nobody ever used. Brooks 
 
 "The neighbor who saw the car. Who's been in and out of Nolan Greer's penthouse at all hours. Who gave me a statement with a hole in the middle of it." Brooks's voice was very even. "On paper, that's a woman covering for a man whose wife disappeared. Rasmussen likes paper."
 
-Across the lobby, Rhea Quinn was very busy at the front desk, her face carefully blank. By the lifts, Marcus Pell had stopped with his phone in his hand and was pretending to read it.
+Across the lobby, Rhea Quinn was very busy at the front desk, her face carefully blank. By the elevators, Marcus Pell had stopped with his phone in his hand and was pretending to read it.
 
 "What do you want?" [player_name] said.
 
@@ -22,7 +22,7 @@ Across the lobby, Rhea Quinn was very busy at the front desk, her face carefully
 
 "And if I don't?"
 
-"Then I write you up as what you look like. Willing cover." Brooks said it without cruelty, almost tiredly. "I don't want to. I don't think it's true. But I've got a woman missing since February. I've got a badge number that opened the freight door at eleven fifty-eight on her last night here. No body. And a board that keeps telling me she's travelling. I need somebody to stop being careful."
+"Then I write you up as what you look like. Willing cover." Brooks said it without cruelty, almost tiredly. "I don't want to. I don't think it's true. But I've got a woman missing since February. I've got a badge number that opened the freight door at eleven fifty-eight on her last night here. No body. And a board that keeps telling me she's traveling. I need somebody to stop being careful."
 
 She took a card out of her pocket and held it out. [player_name] already had three of them. She took a fourth anyway.
 
@@ -32,9 +32,9 @@ She went out through the glass doors into the gray morning. The doors sighed shu
 
 Through the glass [player_name] watched her cross the pavement to an unmarked car, open the door, and pause there, one hand on the roof, looking back up at the tower. Not at the lobby. Higher. Toward the penthouse floor. Then she got in and the car pulled away from the curb, from the exact place where the black car had waited eleven minutes for Vivienne, and was gone.
 
-[player_name] stood by the post boxes with the card in one hand and her mail in the other. Her heart was going hard. Pell had gone; the lift doors were closing on him. Rhea looked up from the desk, met her eyes for one second, and looked down again.
+[player_name] stood by the post boxes with the card in one hand and her mail in the other. Her heart was going hard. Pell had gone; the elevator doors were closing on him. Rhea looked up from the desk, met her eyes for one second, and looked down again.
 
-She took the stairs instead of the lift, all the way up, because she couldn't bear to stand still in a small box. By the time she reached her floor her legs were burning and her breath was short. Nolan was waiting at the top, on the twelve steps of carpet between his door and hers. Rhea must have called him.
+She took the stairs instead of the elevator, all the way up, because she couldn't bear to stand still in a small box. By the time she reached her floor her legs were burning and her breath was short. Nolan was waiting at the top, on the twelve steps of carpet between his door and hers. Rhea must have called him.
 
 "Brooks," he said. It wasn't a question.
 
@@ -46,9 +46,9 @@ He closed his eyes for a second. When he opened them he looked older.
 
 "I walked into it because I kept walking." She leaned against the wall, still breathing hard. "It's not only yours."
 
-They stood in the hallway. The lift chimed below and went on down.
+They stood in the hallway. The elevator chimed below and went on down.
 
-She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet, Vivienne's name in type. She had carried them for days without knowing what to do with them. Brooks wanted everything. Here was something bigger than any statement, even if it wasn't everything. It showed how a woman could be made to vanish on paper. There was a method. It was quiet, and everyone kept saying travelling.
+She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet, Vivienne's name in type. She had carried them for days without knowing what to do with them. Brooks wanted everything. Here was something bigger than any statement, even if it wasn't everything. It showed how a woman could be made to vanish on paper. There was a method. It was quiet, and everyone kept saying traveling.
 
 She could say that out loud. Lay it out where Brooks and the board couldn't look away from it, and let it burn whatever it burned.
 
@@ -73,7 +73,7 @@ She stood beside the brass bench nobody used, gray coat, badge clipped at her be
 
 "The neighbor who saw the car. Who's been in and out of Nolan Greer's penthouse at all hours. Who gave me a statement with a hole in the middle. On paper, that's a woman covering for a man whose wife disappeared."
 
-Across the lobby Rhea Quinn was very busy at the desk. By the lifts, Marcus Pell had stopped with his phone in his hand, pretending to read it. She felt both of them watching like heat on the back of her neck.
+Across the lobby Rhea Quinn was very busy at the desk. By the elevators, Marcus Pell had stopped with his phone in his hand, pretending to read it. She felt both of them watching like heat on the back of her neck.
 
 "What do you want?"
 
@@ -83,7 +83,7 @@ Heat flooded her face, all the way to her hairline. Her heart was slamming.
 
 "And otherwise?"
 
-"Then I write you up as what you look like. Willing cover." Not cruelly. Tiredly. "I don't think it's true. But I've got a woman missing since February. A badge number opened the freight door at eleven fifty-eight on her last night here. No body. And a board that keeps saying she's travelling. I need somebody to stop being careful."
+"Then I write you up as what you look like. Willing cover." Not cruelly. Tiredly. "I don't think it's true. But I've got a woman missing since February. A badge number opened the freight door at eleven fifty-eight on her last night here. No body. And a board that keeps saying she's traveling. I need somebody to stop being careful."
 
 She held out a card. [player_name] already had three. She took a fourth.
 
@@ -115,7 +115,7 @@ He came close. He stopped a hand's width away, and she could feel the warmth of 
 
 He laid his hands along her face, cool against her hot cheeks, and she shut her eyes and leaned into them. His thumbs moved slowly along her cheekbones. She could smell coffee and soap on his wrists. Her breathing began to slow under his palms, by degrees, until she could feel her own pulse settling in her lips.
 
-She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet. Proof of how a woman could be made to vanish on paper, by a method, quietly, with everyone saying travelling. She could say that out loud, lay it where Brooks and the board couldn't look away from it, and let it burn whatever it burned. The thought sent a hot, reckless jolt through her chest.
+She thought of the folded pages in her purse: the silent-partner agreement, Halden Row's seal embossed at the foot of each sheet. Proof of how a woman could be made to vanish on paper, by a method, quietly, with everyone saying traveling. She could say that out loud, lay it where Brooks and the board couldn't look away from it, and let it burn whatever it burned. The thought sent a hot, reckless jolt through her chest.
 
 And under it, heavier, every nerve in her body wanted to go nowhere at all. Stay inside this building, where everything she'd actually seen had happened. Refuse the wider map. Hold on to the one place she knew, and his hands on her face.
 

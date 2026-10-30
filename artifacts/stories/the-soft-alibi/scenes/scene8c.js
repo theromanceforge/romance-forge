@@ -14,7 +14,7 @@ Nolan didn't move.
 
 "How long?"
 
-"Long enough that I noticed. Long enough that I stood at my window and counted." She swallowed. "Eleven minutes. Then she came out."
+"Long enough that I noticed. I was at the post boxes with my mail, and I counted." She swallowed. "Eleven minutes. Then she came out."
 
 "With what?"
 
@@ -52,7 +52,7 @@ She didn't feel clean. She had thought confession would feel like rinsing. It fe
 
 "What do we do with it?" Nolan asked.
 
-She wanted to take it into Crownspire's glass. Board. Prosecutor. Every silence Greer Meridian had sold for years, cracked open on the word of the woman across the street. The urge sat hot behind her teeth. Her hand, resting on his chest, already wanted to edit — leave out the eleven minutes, leave out the bus. Keep only what Brooks could use without building a case on a sidewalk.
+She wanted to take it into Crownspire's glass. Board. Prosecutor. Every silence Greer Meridian had sold for years, cracked open on the word of the woman across the hall. The urge sat hot behind her teeth. Her hand, resting on his chest, already wanted to edit — leave out the eleven minutes, leave out the bus. Keep only what Brooks could use without building a case on a sidewalk.
 
 "I don't know," she said.
 
@@ -91,7 +91,7 @@ His fingers stilled on her waist. The stillness ran straight down her spine.
 
 "How long?"
 
-"Eleven minutes. I counted from my window." Her nipples were tight in the cool air. She didn't cover them. "Then she came out with a small bag. Not a suitcase. And perfume. She capped the bottle on the steps, like she'd sprayed it at the door and forgotten to set it down."
+"Eleven minutes. I counted, standing at the post boxes." Her nipples were tight in the cool air. She didn't cover them. "Then she came out with a small bag. Not a suitcase. And perfume. She capped the bottle on the steps, like she'd sprayed it at the door and forgotten to set it down."
 
 Nolan's breath caught. She felt it in his chest against her breasts before she heard it.
 

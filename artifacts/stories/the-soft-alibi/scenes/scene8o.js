@@ -8,7 +8,7 @@ Reporters had taken the pavement out front. Two had got as far as the lobby befo
 
 Nolan was sitting on [player_name]'s sofa with his jacket off and his shoes still on, watching it with the sound turned low.
 
-They had come up the service stairs from the basement an hour before, forty floors of concrete steps and humming strip lights, because the lifts were watched and the lobby was impossible. At the top they had stood in the corridor, breathing hard, on the twelve steps of carpet between his door and hers.
+They had come up the service stairs from the basement an hour before, forty floors of concrete steps and humming strip lights, because the elevators were watched and the lobby was impossible. At the top they had stood in the corridor, breathing hard, on the twelve steps of carpet between his door and hers.
 
 "Not mine," he'd said, looking at his own door. "They know which one is mine."
 
@@ -34,7 +34,7 @@ The silence was enormous. Outside, very faintly, she could hear the noise of the
 
 "Pell has a flat on the river. The board would have put me in a hotel." He smiled faintly. "I'd rather be here."
 
-They sat without speaking. The building creaked in the wind the way tall buildings do. Once the lift chimed out in the corridor and they both stopped talking, listening, until footsteps passed and a door closed somewhere down the hall.
+They sat without speaking. The building creaked in the wind the way tall buildings do. Once the elevator chimed out in the corridor and they both stopped talking, listening, until footsteps passed and a door closed somewhere down the hall.
 
 "Do you think they'll find out you're here?" she asked.
 
@@ -66,9 +66,9 @@ He went to the window and stood looking down at the crowd. The lights of the cam
 
 "And tomorrow?"
 
-She didn't answer at once. She stood there and felt the two things in herself pulling against each other. One was the wish to open her door in the morning and walk out into the lights. She would tell all of it, everything she had seen and everything she guessed, from right here inside the building, before anyone else could tell it for her. The other was quieter. It wanted to wait for the dawn with him, here at the glass, and see what kind of person she was when the sun came up.
+Below them, a van pulled away. Another took its place.
 
-Below them, a van pulled away. Another took its place.`,
+She didn't answer at once. She stood there and felt the two things in herself pulling against each other. One was the wish to open her door in the morning and walk out into the lights. She would tell all of it, everything she had seen and everything she guessed, from right here inside the building, before anyone else could tell it for her. The other was quieter. It wanted to wait for the dawn with him, here at the glass, and see what kind of person she was when the sun came up.`,
   textHot: `By seven that evening the story of the hangar raid was on every screen in the city, and Crownspire had become a fortress under siege.
 
 Reporters had taken the pavement out front. The phone at the front desk rang without stopping. On the television in the corner of [player_name]'s kitchen, a woman in a red coat stood on the street below, pointing up at the tower, saying heir and mystery and missing wife.
@@ -99,7 +99,7 @@ The silence was enormous. Far below, faintly, the murmur of the crowd, like the 
 
 "Pell has a flat on the river. The board would have put me in a hotel." He smiled faintly. "I'd rather be here."
 
-The building creaked in the wind. Once the lift chimed in the corridor and they both froze. She realized she had stopped breathing until footsteps passed and a door closed down the hall.
+The building creaked in the wind. Once the elevator chimed in the corridor and they both froze. She realized she had stopped breathing until footsteps passed and a door closed down the hall.
 
 "Does it frighten you, me being here?" he asked.
 
@@ -125,9 +125,9 @@ She came and stood beside him. She could see their reflections in the dark glass
 
 He turned from the glass to face her. He was very close. He was warm that close, and her own breath went short.
 
-"I want to kiss you," he said quietly. "May I?"
+"Kiss me?" he asked quietly. "If you want to."
 
-"Yes."
+"I want to."
 
 He bent his head and kissed her slowly, one hand coming up to cradle her jaw, the other resting at her waist. Her lips parted under his and a soft sound left her before she could stop it. Her hands went flat on his chest, then curled into his shirt. She pressed up into him until she could feel the whole long length of his body against hers, warm and solid and trembling a little, the way she was.
 
@@ -139,9 +139,9 @@ When they broke apart he rested his forehead against hers. His breath was uneven
 
 They stood at the glass with his arms round her from behind, her back against his chest, his chin on her hair. Her body hummed all over. Below them, the crowd, the vans, the lights.
 
-And inside her, two pulls. One was hot and reckless: open her door at first light and walk out and tell all of it, from right here inside the building, before anyone else could tell it for her. The other was slow and deep: stay exactly where she was, in his arms at the glass, until the dawn showed her who she had become.
+Down on the street, a van pulled away. Another took its place.
 
-Below them, a van pulled away. Another took its place.`,
+And inside her, two pulls. One was hot and reckless: open her door at first light and walk out and tell all of it, from right here inside the building, before anyone else could tell it for her. The other was slow and deep: stay exactly where she was, in his arms at the glass, until the dawn showed her who she had become.`,
   choices: [
     {
       "id": "scene9h",

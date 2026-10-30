@@ -48,7 +48,7 @@ And she and Nolan stayed together.
 
 But something had gone into the fire with the letter, and nobody could say exactly what. They still made love. They still cooked badly in her kitchen and fell asleep on his couch. But there were nights now when she slept across the hall in her own bed without explaining why. There were nights when his door stayed closed, and nobody asked.
 
-Their own calendar had begun to thin. Not to nothing, never to nothing, but to a rhythm with gaps in it. Some weeks, every night. Some weeks, three.
+Their own calendar had begun to thin. It never thinned to nothing. It settled into a rhythm with gaps in it. Some weeks, every night. Some weeks, three.
 
 She noticed it the way you notice a clock you've stopped hearing. Once a week. Once a month. The cadence was so familiar it frightened her.
 
@@ -78,7 +78,7 @@ He didn't knock. He didn't cross. He just stood there, waiting, the way she had 
 
 The elevator doors began, slowly, to close.
 
-[player_name]'s hand found the lock.`,
+[player_name]'s hand found the lock. She turned it and opened her door before the elevator could finish closing. Then she walked the twelve steps to him, and he met her halfway.`,
   textHot: `They burned the file on a Sunday night in November, in a fireplace [player_name] had never seen lit. Afterward Nolan Greer made love to her on the rug in front of it with the ash still warm.
 
 The old silent-partner papers went first. Then Marcus Pell's travel memos. Then the bank confirmations. Last came the letter: one page in Vivienne's slanted hand, dated three days before the fourteenth: "I'm going. It's my choice. Don't let anyone make this into something it isn't." It was proof she'd left. It was also proof he'd known and let Pell pay to make it tidy. It would clear him of one thing and bury him under everything else.
@@ -129,7 +129,7 @@ She set both hands flat on the marble. "Yes. Like this."
 
 Then she let him bend her over the counter and take her from behind. The empty bottle still stood on the marble, its wet ring spreading beside her splayed hand. She didn't make a sound. She wasn't going to give Pell even that.
 
-And the sex stayed good. That was the strange part. It stayed good and got quieter. She learned to come without a sound, sometimes with his hand over her mouth. It wasn't because anyone could hear. Silence had become the thing they shared.
+And the sex stayed good. That was the strange part. It stayed good and got quieter. She learned to come without a sound, sometimes with his hand over her mouth. Nobody could hear them. Silence had simply become the thing they shared.
 
 Some nights he took her against his bedroom wall with her face turned into his shoulder, and she bit him to keep from crying out. Some nights she rode him in the dark with her eyes closed, and not one word passed between them from start to finish.
 
@@ -155,6 +155,8 @@ He didn't knock. He didn't cross. He just waited.
 
 Slowly, the elevator doors slid shut again.
 
-Her hand found the lock.`,
+Her hand found the lock.
+
+She turned it and opened the door. This time she crossed the twelve steps first, and she didn't make a single sound when he pulled her in.`,
   choices: []
 };
