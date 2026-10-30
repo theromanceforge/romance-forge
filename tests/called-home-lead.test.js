@@ -39,7 +39,7 @@ describe('Called Home lead teaser + Off the Clock coming-soon card', () => {
     expect(lead.getAttribute('data-story-id')).toBe('called-home');
     expect(lead.querySelector('.lead-title').textContent).toBe('Called Home');
     expect(lead.querySelector('[data-testid="lead-teaser"]').textContent).toBe(
-      "The owner's daughter inherits her father's team, and the board wants the aging star gone."
+      "The owner's daughter inherits her father's team, and the board wants the aging catcher gone."
     );
     expect(lead.querySelector('[data-testid="lead-cover"]').getAttribute('src')).toMatch(
       /\/art\/called-home\/palette-test-mood\.jpg$/

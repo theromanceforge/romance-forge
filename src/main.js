@@ -539,7 +539,7 @@ const COMING_SOON = [
     id: 'called-home',
     title: 'Called Home',
     lead: true,
-    teaser: "The owner's daughter inherits her father's team, and the board wants the aging star gone.",
+    teaser: "The owner's daughter inherits her father's team, and the board wants the aging catcher gone.",
     heroSrc: CALLED_HOME_MITT
       ? assetUrl('/art/called-home/called-home-hero-mitt.jpg')
       : assetUrl('/art/called-home/palette-test-mood.jpg'),
