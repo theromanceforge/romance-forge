@@ -38,7 +38,7 @@ Cassian stood up. He opened the lantern's shutter, and the light swung across th
 
 "Put the knife down, Hal."
 
-"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, and the bell falls the first time anybody pulls it at the spring tide, festival night. This door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
+"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, and the bell falls the first time anybody pulls it at the spring tide. This door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
 
 "You taught me to climb," Cassian said. "And you stood on the cliff with a lamp on the night Vesper Thorne went up this stair. Signaling. I was carrying his lantern. I looked out of the arrow-slit on the sixth landing and saw you."
 
@@ -113,7 +113,7 @@ Cassian stood up. He opened the lantern's shutter, and the light swung across th
 
 "Put the knife down, Hal."
 
-"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, and the bell falls the first time anybody pulls it at the spring tide, festival night. This door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
+"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, and the bell falls the first time anybody pulls it at the spring tide. This door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
 
 "You taught me to climb," Cassian said. "And you stood on the cliff with a lamp on the night Vesper Thorne went up this stair. Signaling. I was carrying his lantern. I looked out of the arrow-slit on the sixth landing and saw you."
 

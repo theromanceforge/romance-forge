@@ -14,7 +14,7 @@ She had thought of this place often, over the year. On bad nights, mostly. She w
 
 A year. It didn't seem possible. Wherever the year had taken each of them, it had been a long one. There had been the reading, the spring tide, the inquiry, the books opened and the names cut, and arguments in the great hall past midnight. Some of it had gone well. Some of it hadn't. There were people she'd lost, in one way or another, and people she'd found. Some things she'd hoped for hadn't come. Some she'd never thought to hope for had. The door was shut. The cost was still the cost. She'd stopped expecting that to change.
 
-But she'd made a promise, on the stair, on the worst night, when nobody knew if the morning was coming. A year from tonight, on the cliff. Whatever happens. Just to see.
+But she'd made a promise, a year ago, before the tide, when nobody knew if the morning was coming. Thorne's night, on the north cliff. Whatever happens. Just to see.
 
 Down below, faint through the fog, the school bell rang nine.
 
@@ -77,7 +77,7 @@ She had thought of this place often, over the year. On bad nights, mostly. She w
 
 A year. It didn't seem possible. Wherever the year had taken each of them, it had been a long one. There had been the reading, the spring tide, the inquiry, the books opened and the names cut, and arguments in the great hall past midnight. Some of it had gone well. Some of it hadn't. There were people she'd lost, in one way or another, and people she'd found. Some things she'd hoped for hadn't come. Some she'd never thought to hope for had. The door was shut. The cost was still the cost. She'd stopped expecting that to change.
 
-But she'd made a promise, on the stair, on the worst night, when nobody knew if the morning was coming. A year from tonight, on the cliff. Whatever happens. Just to see.
+But she'd made a promise, a year ago, before the tide, when nobody knew if the morning was coming. Thorne's night, on the north cliff. Whatever happens. Just to see.
 
 Down below, faint through the fog, the school bell rang nine.
 

@@ -54,7 +54,7 @@ Someone had been here before them, and recently. Days ago. There were boot print
 
 Cassian got up and went to it. He untied it with his fingers and held it to the light.
 
-"A prefect's rank cord," he said. "A prefect at a post. Three strands." He turned it over. "The rope's been cut most of the way through above the knot. If anyone pulled it on the festival night, the bell would have dropped."
+"A prefect's rank cord," he said. "A prefect at a post. Three strands." He turned it over. "The rope's been cut most of the way through above the knot. If anyone pulled it at the spring tide, the bell would have dropped."
 
 "Fisk," she said.
 
@@ -139,7 +139,7 @@ Someone had been here before them, and recently. Days ago. There were boot print
 
 Cassian got up and went to it. He untied it with his fingers and held it to the light.
 
-"A prefect's rank cord," he said. "A prefect at a post. Three strands." He turned it over. "The rope's been cut most of the way through above the knot. If anyone pulled it on the festival night, the bell would have dropped."
+"A prefect's rank cord," he said. "A prefect at a post. Three strands." He turned it over. "The rope's been cut most of the way through above the knot. If anyone pulled it at the spring tide, the bell would have dropped."
 
 "Fisk," she said.
 
