@@ -35,6 +35,8 @@ export const MINOR_NAMES = {
   "what-the-sister-kept": ["Renny", "Irene", "Renee"], // Renny (Irene; 'Renee' kept as a guard), 16 when she vanished
   "the-living-key": [], // Ashmere trains adults only
   "the-soft-alibi": [], // no minors in cast
+  "tin-star-cold-night": [], // no minors in cast
+  "off-the-clock": [], // all adults (heroine 34, Hollis 39, Lonnie 67); no minors in cast
 };
 
 /**
@@ -49,6 +51,8 @@ export const FAMILY_NAMES = {
   "what-the-sister-kept": ["Renny", "Irene", "Renee"], // heroine's younger sister (also a minor marker: 16 when she vanished)
   "the-living-key": [], // PREMISE cast: no sibling of Cassian or the heroine
   "the-soft-alibi": [], // PREMISE cast: no sibling of Nolan or the heroine
+  "tin-star-cold-night": [], // PREMISE cast: no sibling of Gideon or the heroine (Signe is Jory Lund's sister)
+  "off-the-clock": [], // PREMISE cast: no sibling of Hollis or the heroine (Curtis Mabry's sister is offstage)
 };
 /** Per-story references that put the sibling on stage without her name. */
 export const FAMILY_REFS = {

@@ -6,7 +6,9 @@ import { execSync } from 'node:child_process';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const css = readFileSync(join(root, 'src/styles.css'), 'utf8');
-const LIVE = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi', 'tin-star-cold-night'];
+const LIVE = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi'];
+// Stories that went public after the original four (in CATALOG order).
+const CATALOG_IDS = [...LIVE, 'tin-star-cold-night', 'off-the-clock'];
 
 let mod;
 let app;
@@ -19,17 +21,15 @@ beforeAll(async () => {
 });
 
 describe('Called Home lead teaser + Off the Clock coming-soon card', () => {
-  it('CATALOG keeps exactly the live stories, in their existing order, all playable', () => {
-    expect(mod.CATALOG.map((c) => c.id)).toEqual(LIVE);
+  it('CATALOG keeps the live stories, in their existing order, all playable (Tin Star, Off the Clock now public)', () => {
+    expect(mod.CATALOG.map((c) => c.id)).toEqual(CATALOG_IDS);
     expect(mod.CATALOG.every((c) => c.available)).toBe(true);
     expect(mod.CATALOG.map((c) => c.id)).not.toContain('called-home');
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain('off-the-clock');
   });
 
-  it('COMING_SOON order: Called Home lead, then Off the Clock', () => {
+  it('COMING_SOON: Called Home lead only (live Off the Clock is de-duped out)', () => {
     expect(mod.COMING_SOON.map((c) => [c.id, c.title, c.lead])).toEqual([
       ['called-home', 'Called Home', true],
-      ['off-the-clock', 'Off the Clock', false],
     ]);
   });
 
@@ -54,24 +54,24 @@ describe('Called Home lead teaser + Off the Clock coming-soon card', () => {
     expect(i('forge-strip')).toBeLessThan(i('start-reading'));
     expect(i('start-reading')).toBeLessThan(i('coming-soon-row'));
     expect(i('coming-soon-row')).toBeLessThan(i('soon-called-home'));
-    expect(i('soon-called-home')).toBeLessThan(i('soon-off-the-clock'));
+    expect(i('soon-off-the-clock')).toBe(-1);
   });
 
-  it('Called Home and Off the Clock cannot be started (no picker card, button, form, or share page)', () => {
-    for (const id of ['called-home', 'off-the-clock']) {
+  it('Called Home cannot be started (no picker card, button, form, or share page)', () => {
+    for (const id of ['called-home']) {
       expect(app.querySelector(`[data-action="pick-story"][data-story-id="${id}"]`)).toBeNull();
       expect(app.querySelector(`[data-testid="story-${id}"]`)).toBeNull();
     }
     const teasers = app.querySelectorAll(
       '[data-testid="lead-hero"], [data-testid="soon-called-home"], [data-testid="soon-off-the-clock"]'
     );
-    expect(teasers).toHaveLength(3);
+    expect(teasers).toHaveLength(2);
     for (const t of teasers) {
       expect(t.querySelector('button, form, input, a, [data-action]')).toBeNull();
     }
     // picker cards = the live stories in order; selected story still a live story
     const cards = [...app.querySelectorAll('[data-action="pick-story"]')].map((b) => b.getAttribute('data-story-id'));
-    expect(cards).toEqual(LIVE);
+    expect(cards).toEqual(CATALOG_IDS);
     expect(app.querySelector('#story-heading').textContent).toBe('Until the Quiet Breaks');
     expect(mod.state.storyId).toBe('until-the-quiet-breaks');
   });

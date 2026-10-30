@@ -441,6 +441,27 @@ const CATALOG = [
     chips: ['Montana Territory', 'Gideon Pruett', '10 endings'],
     badge: '10 endings · Warm & Hot / Western romance',
   },
+  {
+    id: 'off-the-clock',
+    title: 'Off the Clock',
+    // Catalog copy: PREMISE.md facts only (nothing past scene 1).
+    blurb:
+      "You're an ER doctor on forced leave, hiding in a beach cottage on Pelican Shoal after the summer crowds have gone. You've stopped eating. Then Hollis Tillett, the man who manages the place, pockets your phone and cooks you eggs. And a storm is coming.",
+    /** Phone one-liner (<640px) shown instead of the full blurb. */
+    blurbShort: "A doctor who's stopped eating. A man who cooks for her. A storm on the way.",
+    available: true,
+    accentSrc: assetUrl('/brand/cover-off-the-clock-square.png'),
+    coverSrc: assetUrl('/brand/cover-off-the-clock.png'),
+    coverAlt: 'Off the Clock — a woman and a man close together on the porch of a weathered beach cottage, gray sea behind them, a lamp lit inside',
+    // Only scene1 has art: frame on scene1, none elsewhere (no 404s).
+    sceneArt: ['scene1'],
+    // Share-page OG image (when ungated): the square cover.
+    shareImage: '/brand/cover-off-the-clock-square.png',
+    hook: 'Pelican Shoal in October. Hollis Tillett in your kitchen. Your phone in his pocket.',
+    pull: 'Eat that, and you get it back Sunday.',
+    chips: ['Outer Banks', 'Hollis Tillett', '10 endings'],
+    badge: '10 endings · Warm & Hot / Beach-town romance',
+  },
 ];
 
 /**
@@ -514,6 +535,10 @@ const COMING_SOON = [
     heroAlt: 'Off the Clock — storm-gray sea and a lit kitchen window',
   },
 ];
+// A teaser whose story is live in CATALOG (e.g. unlocked via ?preview=) drops its Coming-soon card.
+for (let i = COMING_SOON.length - 1; i >= 0; i -= 1) {
+  if (CATALOG.some((c) => c.id === COMING_SOON[i].id)) COMING_SOON.splice(i, 1);
+}
 
 function renderLeadHeroHtml() {
   const lead = COMING_SOON.find((c) => c.lead);

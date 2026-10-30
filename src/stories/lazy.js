@@ -11,6 +11,7 @@ const LOADERS = {
   'the-living-key': () => import('./the-living-key.js'),
   'the-soft-alibi': () => import('./the-soft-alibi.js'),
   'tin-star-cold-night': () => import('./tin-star-cold-night.js'),
+  'off-the-clock': () => import('./off-the-clock.js'),
 };
 
 export const STORY_IDS = Object.freeze(Object.keys(LOADERS));

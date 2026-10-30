@@ -209,7 +209,8 @@ describe('first visit: pre-story copy budget', () => {
     // Was ~281 words (4 blurbs + forge-strip essay + pull/chips/hint).
     // Counts: site header, how-it-works, live grid (titles, CTAs, selected
     // blurb), start dock (title, hook, badge), Warm/Hot options, Begin.
-    expect(words.length).toBeLessThanOrEqual(120);
+    // +12 for two more live picker cards (Tin Star, Off the Clock: title + CTA).
+    expect(words.length).toBeLessThanOrEqual(132);
     expect(document.querySelectorAll('.story-card-blurb.blurb-full').length).toBe(1);
     expect(document.querySelectorAll('.story-card-blurb.blurb-short').length).toBe(1);
     expect(document.querySelector('.story-card.selected .blurb-full')).toBeTruthy();

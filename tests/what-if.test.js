@@ -123,9 +123,9 @@ describe("what-if pure selection", () => {
 describe("what-if for all 4 live stories", () => {
   const slugs = Object.keys(STORIES);
 
-  it("registry has the 4 live stories + preview-gated tin-star-cold-night", () => {
+  it("registry has the live stories incl. tin-star-cold-night and off-the-clock", () => {
     expect(slugs.sort()).toEqual(
-      ["the-living-key", "the-soft-alibi", "tin-star-cold-night", "until-the-quiet-breaks", "what-the-sister-kept"].sort()
+      ["off-the-clock", "the-living-key", "the-soft-alibi", "tin-star-cold-night", "until-the-quiet-breaks", "what-the-sister-kept"].sort()
     );
   });
 

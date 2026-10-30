@@ -90,6 +90,13 @@ const ALLOW = [
   { story: 'until-the-quiet-breaks', text: 'without asking what was under the garnish' }, // 4c plate metaphor
 ];
 
+/**
+ * Stories landing in per-layer batches (not yet in the reader catalog). Every
+ * hard check still runs on them; only the 'loads scenes' floor is lowered to
+ * the number of scenes committed so far. Remove the entry when the tree is full.
+ */
+const STAGED_MIN_SCENES = {};
+
 /** Stories whose cleanup has not landed yet (skipped by the hard checks). */
 const PENDING = new Set([]);
 
@@ -103,7 +110,9 @@ describe.each(STORY_IDS.filter((id) => !PENDING.has(id)))('story quality: %s', (
   const extra = endingNamePatterns(scenes);
 
   it('loads scenes', () => {
-    expect(scenes.length).toBeGreaterThanOrEqual(id === 'tin-star-cold-night' ? 97 : 11); // Tin Star complete (97)
+    if (id === 'tin-star-cold-night') expect(scenes.length).toBeGreaterThanOrEqual(97); // Tin Star complete (97)
+    else if (STAGED_MIN_SCENES[id]) expect(scenes.length).toBeGreaterThanOrEqual(STAGED_MIN_SCENES[id]);
+    else expect(scenes.length).toBeGreaterThan(10);
   });
 
   it('has no empty text / textHot', () => {
