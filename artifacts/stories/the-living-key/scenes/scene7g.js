@@ -70,7 +70,7 @@ Isolde Vane stood on the top step in her night robe with a candle in her hand. S
 
 "I haven't heard that sound," Isolde said, "in twelve years."
 
-Cassian held up the cord. "Someone cut the rope. They meant it to fall at the festival."
+Cassian held up the cord. "Someone cut the rope. They meant it to fall at the spring tide."
 
 "Yes," Isolde said. "I imagine they did." She came into the room and stood under the bell and looked up at it. "I came up here once before, the night Vesper Thorne went. I was the last one through that door before he opened it. I've never told the masters what I saw." She lowered her eyes to [player_name]. "You've rung the founders' bell. I suppose you've earned some of it."
 
@@ -155,7 +155,7 @@ Isolde Vane stood on the top step in her night robe with a candle in her hand. S
 
 "I haven't heard that sound," Isolde said, "in twelve years."
 
-Cassian held up the cord. "Someone cut the rope. They meant it to fall at the festival."
+Cassian held up the cord. "Someone cut the rope. They meant it to fall at the spring tide."
 
 "Yes," Isolde said. "I imagine they did." She came into the room and stood under the bell and looked up at it. "I came up here once before, the night Vesper Thorne went. I was the last one through that door before he opened it. I've never told the masters what I saw." She lowered her eyes to [player_name]. "You've rung the founders' bell. I suppose you've earned some of it."
 
