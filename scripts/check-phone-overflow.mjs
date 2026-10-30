@@ -8,7 +8,7 @@
  * or any <img> renders taller than 1.3× its width (lost aspect-ratio crop).
  *
  * Pages: landing, landing with a story selected, scene 1 of The Soft Alibi,
- * The Living Key, Tin Star, Cold Night and Off the Clock (Warm, default name), and every share page /<story-id>/.
+ * The Living Key, Tin Star, Cold Night and Off the Clock, Null Corridor (Warm, default name), and every share page /<story-id>/.
  * Event POSTs and Google ad requests are aborted, so prod analytics and ad
  * traffic stay clean when this runs against the live site.
  *
@@ -91,7 +91,7 @@ for (const [width, height] of SIZES) {
   };
   // Preview-gated stories (CATALOG preview:true) need ?preview=<id> to appear.
   const PREVIEW_STORIES = ['called-home']; // gated stories only (need ?preview=<id>)
-  for (const storyId of ['the-soft-alibi', 'the-living-key', 'tin-star-cold-night', 'off-the-clock', ...PREVIEW_STORIES]) {
+  for (const storyId of ['the-soft-alibi', 'the-living-key', 'tin-star-cold-night', 'off-the-clock', 'null-corridor', ...PREVIEW_STORIES]) {
     const url = PREVIEW_STORIES.includes(storyId) ? `${base}?preview=${storyId}` : `${base}?preview=off`;
     await page.goto(url, { waitUntil: 'networkidle' });
     await page.evaluate(() => localStorage.clear());

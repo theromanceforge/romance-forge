@@ -13,6 +13,7 @@ const LOADERS = {
   'tin-star-cold-night': () => import('./tin-star-cold-night.js'),
   'off-the-clock': () => import('./off-the-clock.js'),
   'called-home': () => import('./called-home.js'),
+  'null-corridor': () => import('./null-corridor.js'),
 };
 
 export const STORY_IDS = Object.freeze(Object.keys(LOADERS));

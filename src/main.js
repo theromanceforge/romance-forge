@@ -483,6 +483,26 @@ const CATALOG = [
     chips: ['Bellwater', 'Reid Garrity', '10 endings'],
     badge: '10 endings · Warm & Hot / Sports romance',
   },
+  {
+    id: 'null-corridor',
+    title: 'Null Corridor',
+    blurb:
+      'Two surveyors alone on a company ship, mapping a stretch of dark no one has ever crossed. Then the ship starts failing, and something out there answers back.',
+    /** Phone one-liner (<640px) shown instead of the full blurb. */
+    blurbShort: 'Two of you. One failing ship. And something in the dark that answers back.',
+    available: true,
+    accentSrc: assetUrl('/brand/cover-null-corridor-square.png'),
+    coverSrc: assetUrl('/brand/cover-null-corridor.png'),
+    coverAlt: 'Null Corridor — a small survey ship alone in the dark between stars',
+    // Scene art so far: scene1 only; other scenes render no frame.
+    sceneArt: ['scene1'],
+    // Share-page OG image: the square cover.
+    shareImage: '/brand/cover-null-corridor-square.png',
+    hook: 'Alone on the Solace with Torren Kael, mapping a dark no ship has crossed.',
+    pull: "The air is thinning. Something out there is listening. And he's always one breath away.",
+    chips: ['The Solace', 'Torren Kael', '10 endings'],
+    badge: '10 endings · Warm & Hot / Deep-space romance',
+  },
 ];
 
 /**

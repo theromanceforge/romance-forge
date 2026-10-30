@@ -38,6 +38,7 @@ export const MINOR_NAMES = {
   "tin-star-cold-night": [], // no minors in cast
   "called-home": [], // PREMISE: every character 21+ (heroine 31, Reid 37, Rafa 24); no minors, no children
   "off-the-clock": [], // all adults (heroine 34, Hollis 39, Lonnie 67); no minors in cast
+  "null-corridor": [], // PREMISE: two-person crew, both adults (heroine 32, Torren 35); no other living cast; no minors
 };
 
 /**
@@ -55,6 +56,7 @@ export const FAMILY_NAMES = {
   "tin-star-cold-night": [], // PREMISE cast: no sibling of Gideon or the heroine (Signe is Jory Lund's sister)
   "called-home": [], // Reid's older-son brother (runs the family orchard) is unnamed: see FAMILY_REFS. Ro is Frank's sister (heroine's aunt), not a sibling.
   "off-the-clock": [], // PREMISE cast: no sibling of Hollis or the heroine (Curtis Mabry's sister is offstage)
+  "null-corridor": [], // PREMISE cast: no sibling of Torren or the heroine (Aperture, Solace, Peregrine Nine are not people on stage)
 };
 /** Per-story references that put the sibling on stage without her name. */
 export const FAMILY_REFS = {
