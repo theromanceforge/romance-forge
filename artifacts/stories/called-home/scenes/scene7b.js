@@ -54,7 +54,7 @@ He found me in the tunnel under the stands, by the door to the visitors' clubhou
 
 I stood there holding the coffee.
 
-"I bought a ticket whenever a road trip crossed one of your tours and I had a night free," he said. "Cheap seats. I brought him back the program. The setlist. A picture of the lights. Twenty-six shows." He shrugged, too casually, like a man who'd practiced the shrug. "He was too proud to ask you for any of it. So he asked me. It wasn't a big thing."
+"I bought a ticket whenever a road trip crossed one of your tours and I had a night free," he said. "Cheap seats. I brought him back the program. The setlist. A picture of the lights. Twenty-six shows." He shrugged, too casually, like a man who'd practiced the shrug. "He'd sooner have eaten the board than asked you himself. So he asked me. It wasn't a big thing."
 
 "Garrity." My voice came out strange. "That's ten years."
 
@@ -139,7 +139,7 @@ He found me in the tunnel by the visitors' clubhouse with a black coffee for me 
 
 I held the coffee.
 
-"When a road trip crossed one of your tours and I had a night, I bought a ticket. Cheap seats. Program, setlist, a picture of the lights. Twenty-six shows." A shrug that looked practiced. "He was too proud to ask you. So he asked me. It wasn't a big thing."
+"When a road trip crossed one of your tours and I had a night, I bought a ticket. Cheap seats. Program, setlist, a picture of the lights. Twenty-six shows." A shrug that looked practiced. "He'd never have asked you himself. So he asked me. It wasn't a big thing."
 
 "That's ten years."
 

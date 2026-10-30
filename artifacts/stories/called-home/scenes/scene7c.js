@@ -131,7 +131,7 @@ That night I waited in the armchair by the window in jeans and a sweater, the la
 
 Rain filled the room.
 
-"When the schedule crossed one of your tours and I had a night off, I went. One ticket, way up. Program after, setlist if a stagehand would give it up, a picture of the rig. Next morning I'd look for the paper and underline the line about the lights." He rubbed his face. "First time was Toronto, my first year. I saw your name on a poster and went because I was curious about Frank's daughter. I gave him the program as a joke. He didn't laugh. A month later he asked, real casual, if we'd be anywhere near Cleveland in August."
+"When the schedule crossed one of your tours and I had a night off, I went. One ticket, way up. Program after, setlist if a stagehand would give it up, a picture of the rig. Next morning I'd look for the paper and underline whatever they said about the lighting." He rubbed his face. "First time was Toronto, my first year. I saw your name on a poster and went because I was curious about Frank's daughter. I gave him the program as a joke. He didn't laugh. A month later he asked, real casual, if we'd be anywhere near Cleveland in August."
 
 "Why didn't he ask me?"
 
