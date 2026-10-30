@@ -23,9 +23,8 @@ const BLURB = {
     "Three weeks after you ran from your own wedding night, your face turns up on a murder handbill. The disgraced ex-marshal who works the ranch where you're hiding is using it to light the stove.",
   'off-the-clock':
     "You're an ER doctor on forced leave, hiding in a beach cottage on Pelican Shoal after the summer crowds have gone. You've stopped eating. Then Hollis Tillett, the man who manages the place, pockets your phone and cooks you eggs. And a storm is coming.",
-  // TODO(Editor): draft copy (preview-gated).
   'called-home':
-    "You've been home thirteen days, and you own your father's ball club. His biggest partner wants the aging catcher gone before a hundred and ten games makes him expensive. Then the team leaves on a twelve-day road trip, and you go with it.",
+    "You've been home thirteen days, and you own your father's ball club. His biggest partner wants the aging catcher gone before he catches a hundred and ten games and locks in next year's salary. Then the team leaves on a twelve-day road trip, and you go with it.",
 };
 const SHORT = {
   'until-the-quiet-breaks': 'Fifteen years gone. One letter. A town in the rain, and the man who stayed.',
