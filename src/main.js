@@ -435,8 +435,8 @@ const CATALOG = [
     accentSrc: assetUrl('/brand/cover-tin-star-cold-night-square.png'),
     coverSrc: assetUrl('/brand/cover-tin-star-cold-night.png'),
     coverAlt: 'Tin Star, Cold Night — Romance Forge',
-    // Only scene1 has art: frame on scene1, none elsewhere (no 404s).
-    sceneArt: ['scene1'],
+    // Scene art: scene1, scene2a, scene2b; other scenes render no frame (no 404s).
+    sceneArt: ['scene1', 'scene2a', 'scene2b'],
     // Share-page OG image (when ungated): the square cover.
     shareImage: '/brand/cover-tin-star-cold-night-square.png',
     hook: 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and a blizzard coming in.',

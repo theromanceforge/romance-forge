@@ -49,18 +49,23 @@ describe('sceneArt switch: true | false | string[]', () => {
     for (const scene of Object.values(mod.STORIES[id].scenes)) expect(mod.hasSceneArt(id, scene.id)).toBe(false);
   });
 
-  it('Tin Star: scene1 shows art; scene2a shows no frame and requests no image', () => {
+  it('Tin Star: scene1/2a/2b show art; scene3a shows no frame and requests no image', () => {
     if (!mod.STORIES[TS]) return; // story not on this branch
-    expect(mod.CATALOG.find((c) => c.id === TS).sceneArt).toEqual(['scene1']);
+    const ART = ['scene1', 'scene2a', 'scene2b'];
+    expect(mod.CATALOG.find((c) => c.id === TS).sceneArt).toEqual(ART);
     enter(TS, 'scene1');
     const fig = $('[data-testid="scene-art"]');
     expect(fig).toBeTruthy();
     expect($('[data-testid="scene-art-img"]').getAttribute('src')).toBe(assetUrl(`/art/${TS}/scene1.png`));
-    enter(TS, 'scene2a');
+    for (const id of ['scene2a', 'scene2b']) {
+      enter(TS, id);
+      expect($('[data-testid="scene-art-img"]').getAttribute('src')).toBe(assetUrl(`/art/${TS}/${id}.png`));
+    }
+    enter(TS, 'scene3a');
     expect($('[data-testid="scene-art"]')).toBeNull();
     expect(document.querySelector('#app img[src*="/art/"]')).toBeNull();
     for (const scene of Object.values(mod.STORIES[TS].scenes)) {
-      expect(mod.hasSceneArt(TS, scene.id)).toBe(scene.id === 'scene1');
+      expect(mod.hasSceneArt(TS, scene.id)).toBe(ART.includes(scene.id));
     }
   });
 });
