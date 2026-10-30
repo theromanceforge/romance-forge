@@ -2,168 +2,140 @@ export default {
   id: "scene3a",
   layer: 3,
   title: "The Oath on Record",
-  text: `The oath chamber sat three flights above the training yard. The copper ward-bells still trembled from Cassian Rook's last drill call. Salt wind off the Veil Sea shoved through every unlatched shutter, as if Ashmere Collegium had invited the weather to witness.
+  text: `The oath chamber sat three flights above the training yard. Salt wind came through every unlatched shutter, as if Ashmere had invited the weather to witness.
 
-[player_name] climbed with the taste of spent magic on her tongue: ozone and chalk and the faint metallic bite that always followed a braid held too long. Her practice bruises glowed faintly blue under the linen of her sleeves. The cracked ward-charm at her throat clicked against her collarbone with each step, a small broken metronome.
+[player_name] climbed with copper still on her tongue from the drill. Her practice bruises glowed faintly blue under her sleeves. The cracked charm at her collarbone ticked against the bone with each step.
 
-Cassian walked half a pace behind her, not quite escort, not quite shadow. Scorched leather gloves hung from his belt. Practice-blade oil clung to him the way some men wore cologne: deliberate, intimate, a warning you smelled before you saw the edge. He was handsome enough to distract and scarred enough to remind you that distraction had a cost.
+Cassian Rook walked half a pace behind her, something between an escort and a shadow. When Isolde's clerk opened the doors, his eyes went once to her face and away, as if looking too long might be written down.
 
-When Isolde Vane's clerk opened the chamber doors, Cassian's storm-colored eyes flicked once to [player_name]'s face and then away. Looking too long might have counted as a confession on Collegium parchment.
+The chamber smelled of beeswax, wet stone and crushed herbs. A long blackwood table held a ledger open to a blank line. Above the Headmistress's chair hung a shallow arc of small copper bells. These were the record-bells. They rang when an oath was spoken, and Ashmere believed they remembered it, the way stone remembered a ward. Whatever she said here would be kept.
 
-The chamber smelled of beeswax, wet stone, and the sharp green of crushed ward-herbs. A long table of blackwood held a ledger already open to a blank line. Copper bells hung in a shallow arc above Isolde's chair, quieter than the yard bells, tuned for record rather than alarm.
+Headmistress Isolde Vane sat as straight as the cliff. Silver hair braided tight. Rings of office catching the storm light. Behind her, through rain-streaked glass, fog climbed the cliff stairs, and far below, Thorne's black mark still clung to the rock.
 
-Headmistress Isolde Vane sat as if the cliff itself had taught her posture. Silver hair braided tight. Rings of office catching the stormlight. Her mouth held the patient severity of someone who had burned candidates before and called it stewardship.
+"Candidate," Isolde said. "You will speak the full Warden-candidate oath on record, with Cassian Rook as witness. The Collegium requires your voice, a drop of your blood on this page, and your consent to be bound to the outer song should the wards keep thinning."
 
-Behind her, through rain-smeared glass, the fog climbed the cliff stairs in slow white sheets. Far below, Thorne's black sigil still clung to the stone where it had bloomed the night of [player_name]'s trial. Wet, wrong, almost familiar.
+She touched the ledger. "You held a braid longer than anyone in ten years. Then you cracked our outer song in a way that should not be possible. That is a gift or a warning. Your oath tells us which."
 
-"Candidate," Isolde said, and the word landed like a brand. "You will speak the full Warden-candidate oath on record. Cassian Rook stands as handler witness. The Collegium requires your voice, your blood-sigil, and your consent to be bound to Calderyn's outer song should the wards continue to thin."
+The charm warmed against [player_name]'s skin. Not heat exactly. A second pulse arguing with her first.
 
-She gestured to the ledger. "There are candidates who hesitate. Hesitation has a body count. You held a braid longer than any in a decade, then cracked our outer ward-song in a manner that should have been impossible. That is either gift or warning. The oath decides which."
+Cassian spoke before she could. "She drills. She bleeds chalk. She doesn't know yet what the second clause costs." His voice was low. "Record the first vow. Leave the binding words for a day when she's slept."
 
-[player_name] felt the cracked charm warm against her skin. Not heat exactly. More like a second pulse arguing with the first.
+Isolde's gaze cut to him. "Your sealed inquiry doesn't make you editor of Collegium law, Rook. You came close to following a man who wanted the wards down. You stayed. That's why you hold her leash. It is not why you rewrite my page."
 
-Living-key rumors drifted through Ashmere like fog. Wardens whose blood sang the wall shut. Quiet burnings when a song ran wrong. Isolde's sealed drawer, which Cassian wouldn't open. None of it was proven in this room. All of it pressed at the edges of Isolde's careful language. Consent to be bound. Should the wards continue to thin. The words opened doors and shut them at the same time.
+His jaw flexed once. He never denied his history when Isolde used it as a knife. His stillness said the knife still cut him.
 
-Cassian spoke before she could. "She drills. She bleeds chalk. She doesn't yet know what the oath's second clause costs when the Unmade presses inland." His voice was low, his charm worn down to duty. "Record the first vow if you must. Leave the binding language for a day when she's slept."
+[player_name] stepped to the ledger. A silver stylus. A shallow copper dish. Isolde recited the first clause in a voice like warm wine poured over iron: duty to Calderyn, fidelity to the outer song, refusal to bargain with the dark across the sea.
 
-Isolde's gaze cut to him. "Your sealed inquiry does not grant you editorial rights over Collegium law, Rook. You nearly followed a man who wanted the wards down. You stayed. That staying is why you hold her leash. It is not why you rewrite my parchment."
+The second clause came softer, and the softness was worse. Consent to serve as key, should the Collegium name the need. Consent to let the song take what the song required.
 
-The air thickened. [player_name] heard her own breath, the tick of rain, the soft copper shiver of the record-bells. Cassian's jaw flexed once. He never denied Isolde's history when she used it like a knife. But something in his stillness said the knife still cut both ways.
+No one in this room said living key. No one needed to. Need, and naming, and the polite story that naming was mercy.
 
-[player_name] stepped to the ledger. Standing between them felt like standing in a braid mid-cast. One wrong tug and the whole song went wrong.
-
-Ink waited. A silver stylus. A shallow dish of copper-salt for the blood-sigil. Isolde recited the first clause in a voice like warm wine poured over iron. Duty to Calderyn. Fidelity to the ward-song. Refusal to treat with Unmade hunger.
-
-The second clause arrived softer, almost tender, and the tenderness was worse. Consent to serve as key should the Collegium name the need. Consent to let the song use what the song required. No mention of living lineage. No mention of the candidates who vanished into Isolde's quiet arithmetic. Only need, and naming, and the polite fiction that naming was mercy.
-
-[player_name]'s throat worked. She thought of the training yard: Cassian's hands correcting her wrist, the heat under the bruises, his praise landing like a touch he wouldn't allow himself. She thought of Thorne's mark on the cliff, and the impossible way her braid had answered something in the stone. She could refuse. She could lawyer. She could speak the full oath and learn later what she had given.
+She thought of the yard: Cassian's hand turning her wrist, his praise landing like a touch he wouldn't allow himself. She thought of the stranger's note humming in her charm.
 
 "I will speak it," she said.
 
-Cassian let out a breath too quiet for Isolde to own. [player_name] set her palm above the copper-salt. The stylus pricked, clean and small, not theater. Her blood met the dish and darkened.
+The stylus pricked her palm, clean and small. Her blood darkened in the dish. She spoke the first clause clearly, and the record-bells chimed once. When the second clause rose in her mouth, the charm went cold, then hot, then cold, as if something in the stone under Ashmere had leaned closer to listen.
 
-She spoke the first clause clearly, and the record-bells chimed once in acknowledgment. When the second clause rose in her mouth, the cracked charm flared cold, then hot, then cold again. It was as if something in the stone below Ashmere had leaned closer to listen.
+She didn't stop. The words left her. The ledger took the blood. Isolde blotted the page.
 
-She didn't stop. The words left her. The ledger drank the sigil. Isolde's rings flashed as she blotted the page.
+"On record," Isolde said. "Warden-candidate [player_name], witnessed by Cassian Rook. The Collegium holds your consent."
 
-"On record," Isolde murmured. "Warden-candidate [player_name], witnessed by Cassian Rook. The Collegium holds your consent."
+She closed the ledger. "One more thing is available tonight. A sealing. I would sing your blood into the outer song now, this hour, rather than waiting for the need to come. Some candidates ask for it when the fog grows loud. It ties them to the wall more closely. It also ties the wall to them." She folded her hands. "Wet ink remembers better than dry, Candidate. I'd like to begin within the hour."
 
-She closed the ledger with a soft finality that felt nothing like safety. "There is a further sealing available tonight. An acceleration, which some candidates request when the Unmade whisper grows loud. It would bind you more closely to the outer song. Cassian objects on principle. I offer it as a choice. You may also request Collegium counsel to parse the oath's residual language before any acceleration. Choose while the ink is still wet. Wet ink remembers better than dry."
+"She's entitled to counsel first," Cassian said. "An advocate who reads oaths for a living. Someone to tell her what the second clause allows before you go any further. Say so, Headmistress."
 
-Cassian had moved nearer without [player_name] noticing. Blade oil and salt wind braided together at the edge of her senses. His gloved knuckles rested on the blackwood, white with restraint.
+Isolde's mouth thinned. "She is entitled to it. Counsel is slow. The fog is not."
 
-"You don't have to let her hurry you into a second mouthful," he said. He pitched it for her alone, though Isolde heard every syllable. "Counsel can slow a blade. Acceleration can put your blood in a song you haven't finished learning. I'll stand either way. I won't pretend both ways cost the same."
+Cassian had moved nearer without [player_name] seeing it. His gloved knuckles rested on the blackwood, white.
 
-Outside, a ward-bell on the cliff face stuttered, one wrong note in a century's habit, and steadied. Fog pressed the glass. [player_name] tasted copper.
+"Don't let her hurry you into a second mouthful," he said, for her, though Isolde heard every word. "A sealing puts your blood into a song you haven't learned yet. I'll stand beside you whatever you say. I won't pretend it's cheap."
 
-Isolde waited with the patience of a woman who had already decided which answer history would prefer. She was polite enough to let the candidate believe the deciding was still hers.
+Outside, a ward-bell on the cliff struck one wrong note and steadied.
 
-Cassian's eyes held something hungrier than duty and quieter than a plea. He had almost become the Dark Sovereign's echo once. He would rather burn than watch her walk that corridor blind.
+Isolde didn't fill the silence. Silence was a kind of pressure here.
 
-Isolde didn't fill the silence. Ashmere taught its headmistresses that silence was a ward of its own. It pressed candidates toward speech the way fog pressed cliffs toward drowning.
+"You look as though you expect the stone to answer," she said at last, close to kind. "Thorne left his note in our cliff the night the old Warden died. Your braid answered something. I don't know yet whether it answered him, or the wound he left, or a third song nobody has named. The oath doesn't require you to know. It requires you to stand where knowing can be made useful."
 
-[player_name] used the quiet to catalog what the chamber refused to say. No hymn naming living keys. No ledger line admitting how many candidates had spoken this same second clause and never returned to the yards. Only copper, ink, and Isolde's rings catching the stormlight like small obedient suns.
+"Useful," Cassian said, "is Isolde's word for expensive."
 
-Bram Kestrel's forbidden shelf swam up in her memory. Half-translated hymns. Margins blacked out. A phrase about blood that sang walls shut. She kept it off her face, the way Cassian kept back whatever lived in his sealed drawer.
+He peeled off his gloves and set them on the table. His bare knuckles were scarred, a fighter's map of old ward-burns.
 
-"You look as if you expect the stone to answer," Isolde observed, almost kind. "Stone answers when we give it permission. That is the Collegium's oldest mercy and its oldest lie, depending on who is listening."
+"I won't open my drawer for you tonight, Headmistress," he said. "I'll say one thing for the bells. Seal her before she understands what answered her braid, and you aren't making a Warden. You're making a fuse."
 
-She rose, crossed to the glass, and watched the fog climb. "Lord Vesper Thorne left a frequency in our cliff the night the old Warden died. Your braid answered something. I won't pretend I know yet whether it answered him, or the wound he left, or a third song we haven't named. The oath doesn't require you to know. It requires you to stand where knowing can be made useful."
+[player_name] touched the charm. It had gone cool and quiet. She thought of Maris somewhere below, and of the farms past the cliff that failed when the ward thinned. Calderyn didn't care whether her consent felt romantic. It cared whether the wall held.
 
-Cassian's laugh was soft and humorless. "Useful is Isolde's favorite word for expensive."
+"I spoke what I spoke," she said. "I won't unsay it."
 
-He peeled off one scorched glove, then the other, and set them on the blackwood like small dead birds. His bare hands were scarred across the knuckles, a battlemage's map.
+Cassian's bare hand hovered a breath from her elbow and didn't land. Waiting to be asked. Heat jumped the gap anyway.
 
-"I won't open my drawer for you tonight, Headmistress," he said. "I won't recite the inquiry you buried. I'll say this much for the record-bells. If you accelerate her binding before she understands what answered her braid, you aren't making a Warden. You're making a fuse."
+The pull in her was plain. Part of her wanted it over tonight: her blood in the wall, the fear finished, Isolde's hand on her head like a blessing. Part of her wanted to slow everything down, to make the Collegium read her its own words aloud, and to keep the man beside her looking at her like this while it did.
 
-[player_name] touched the cracked charm. It was cool now, almost shy. The wind found a seam in the shutters and salted the chamber.
+Isolde's pen waited above the closed ledger.`,
+  textHot: `The oath chamber sat three flights above the yard. Every step up, her thighs ached from the drill and her skin still remembered where Cassian's hands had turned her.
 
-She thought of Maris Quill somewhere below in the candidate halls, and of how easily a full oath could become a wall between them. She thought of Calderyn beyond the cliff. Market cities under aurora-glass. Farmlands thinning when the ward thinned. Border villages already hearing the Unmade whisper. The continent didn't care whether her consent was romantic. It cared whether the song held.
+The cracked charm at her collarbone ticked against the bone. Cassian walked half a pace behind her. She could feel exactly where he was without looking, the way you feel a fire at your back.
 
-"I spoke what I spoke," [player_name] said. "I won't unsay it. But I won't pretend acceleration and counsel are the same kindness dressed in different ink."
+The chamber smelled of beeswax and wet stone. A blackwood table. A ledger open to a blank line. Over the Headmistress's chair hung a shallow arc of small copper bells, the record-bells, which rang when an oath was spoken and were said to keep it the way stone keeps a ward.
 
-She met Isolde's eyes, then Cassian's. He wanted her alive as a Warden and, against his better judgment, as a person. Standing between him and the Headmistress felt like holding a braid with both hands while the weather tried to tear it.
+Isolde Vane sat as straight as the cliff, silver braid tight, rings catching the storm light. Far below the glass, Thorne's black mark clung to the rock.
 
-"Tell me what the record-bells will hear if I choose wrong," she said.
+"Candidate," she said. "The full Warden-candidate oath, on record, Rook as witness. Your voice. A drop of your blood on this page. And your consent to be bound to the outer song should the wards keep thinning."
 
-Isolde's mouth tilted. "If you accelerate, the bells will hear a candidate who trusts the Collegium to finish what her talent began. If you call counsel, they'll hear a candidate who trusts procedure more than hunger. Both can save a world. Both can doom one. I have buried enough tidy funerals to stop promising certainty."
+The charm warmed. A second pulse, arguing with hers.
 
-She returned to the table. The ledger waited like a throat. "Choose, [player_name]. The Unmade doesn't adjourn for our ethics."
+"She doesn't know what the second clause costs yet," Cassian said. "Record the first. Leave the binding words for when she's slept."
 
-Cassian's bare hand hovered a breath from her elbow and didn't land. Consent of a different kind, withheld until asked. Heat jumped the gap anyway.
+"Your sealed inquiry doesn't make you editor of Collegium law, Rook." Isolde's voice didn't rise. "You came close to following a man who wanted the wards down. That's why you hold her leash."
 
-Outside, another wrong note tried the cliff bells and failed to become a scream. [player_name] breathed salt, beeswax, blade oil, and the copper of a vow still settling in her blood. Isolde's acceleration, or counsel's slow blade. She had only to step.`,
-  textHot: `The oath chamber sat three flights above the training yard, and [player_name] felt every stair. She felt it in her thighs and in the blue-glow bruises Cassian Rook had put on her during drills. She felt it in the shameless low ache that had nothing to do with magic and everything to do with the man climbing half a pace behind her.
+Leash. The word landed in [player_name]'s body somewhere it shouldn't have, low and warm, and she felt her face heat. She kept her eyes on the ledger. She could feel Cassian go very still behind her, and knew he had heard the word land too.
 
-Salt wind shoved through the shutters. The copper ward-bells still trembled from his last call. Spent magic tasted like ozone and chalk on her tongue. Under it lived a hotter flavor. Want. Her nipples tightened against linen whenever his scorched-leather scent caught up to her on a landing.
+She stepped to the ledger. Stylus. Copper dish. Isolde recited the first clause like warm wine poured over iron: duty to Calderyn, fidelity to the outer song, no bargains with the dark.
 
-Cassian walked like a handler and a hunger, his charm held on a leash of Collegium duty. Practice-blade oil clung to him. When Isolde's clerk opened the chamber, his gaze dragged over [player_name]'s mouth, her throat, the cracked charm in the damp hollow between her collarbones. She felt that look land between her legs as surely as a hand.
+The second clause came soft. Consent to serve as key, should the Collegium name the need. Consent to let the song take what it required.
 
-He looked away first. She didn't. Her cunt had opinions the ledger wasn't prepared to hear.
+Nobody said living key. Her skin said it for them, prickling cold from her wrists to her shoulders. The rumor Cassian had told her in the yard came back whole: a line of Wardens whose blood could close the wall, and who could be used up closing it. Her stomach turned over once and went still.
 
-The chamber smelled of beeswax, wet stone, and crushed ward-herbs. A blackwood table. An open ledger. Copper record-bells. Isolde Vane sat as if the cliff had taught her how to own a room: silver braid, rings of office, a mouth severe and almost tender, like someone who burned candidates and slept afterward.
+"I will speak it," she said.
 
-Through the rain-smeared glass, Veil Sea fog climbed. Far below, Thorne's black sigil still clung to the stone. Wrong and wet. Her body remembered its frequency even though her mouth hadn't confessed it.
+The stylus pricked her palm. A small bright sting. Her blood darkened in the dish. She spoke the first clause and the record-bells chimed once, a shiver she felt in her teeth. At the second clause the charm went cold, hot, cold against her skin, as if something under Ashmere had pressed its ear to the stone.
 
-"Candidate," Isolde said. "The full Warden-candidate oath, on record. Blood-sigil. Consent to be bound to Calderyn's outer song should the wards thin."
+She finished. The ledger drank her blood.
 
-The word consent did filthy work in [player_name]'s head. Isolde meant Collegium binding. [player_name]'s body heard Cassian's voice from the yard, low against her ear while he corrected her stance, his glove hot at her hip.
+"On record," Isolde said. "The Collegium holds your consent."
 
-"Hesitation has a body count," Isolde went on. "Your braid held, then cracked our song. Gift or warning. The oath decides."
+She closed the book. "A sealing is available tonight. I would sing your blood into the outer song now, rather than waiting for the need. It ties you to the wall more closely. It ties the wall to you. Wet ink remembers better than dry. I'd like to begin within the hour."
 
-"She drills. She bleeds chalk. She doesn't yet know what the second clause costs," Cassian cut in, his voice rough. He stood close enough that [player_name] could have turned and put her mouth on the line of his jaw. "Record the first vow. Leave the binding language until she's slept."
+"She's owed counsel first," Cassian said, and his voice had an edge she felt along her spine. "An advocate who reads oaths for a living. Someone to tell her what that second clause allows. Say it, Headmistress."
 
-Isolde's gaze knifed him. "Your sealed inquiry doesn't rewrite my parchment, Rook. You nearly followed the man who wants the wards down. You stayed. That is why you hold her leash. It isn't why you soften her oath."
+"She is owed it," Isolde said. "Counsel is slow. The fog is not."
 
-[player_name]'s pulse hammered in her throat, her wrists, the soft place behind her knees. Living-key rumors pressed the room without proof. She stepped to the ledger, because if she stood still she might do something stupid and public. Reach for Cassian's belt. Ask him to put his mouth on the cracked charm. Make Isolde watch what wanting looked like when it stopped pretending to be duty.
+Cassian had come close without her noticing. Now she noticed nothing else. The heat of his arm a finger's width from hers. The rough edge in his breathing.
 
-Ink. A silver stylus. A copper-salt dish. Isolde recited the first clause: duty, fidelity, refusal of Unmade hunger. [player_name] spoke it steadily enough to make the record-bells chime, even while her thighs pressed together in the table's shadow. The stylus pricked. Blood darkened the dish.
+"She'll hurry you," he said, for her ears, though Isolde heard. "A sealing puts your blood in a song you haven't learned. I'll stand beside you whatever you say. I won't pretend it's cheap."
 
-The second clause arrived soft, almost loving. Consent to serve as key should the Collegium name the need. Consent to let the song use what the song required. No map of the sacrifice. Not knowing felt like a tongue on a pulse point.
+He peeled off his gloves. His bare knuckles were scarred, and she wanted, badly and stupidly, to trace them with her mouth.
 
-[player_name] said the words anyway. The cracked charm flared cold, hot, cold against her skin, as if the stone below Ashmere had leaned in to taste her. The ledger drank. Isolde blotted the page.
+"Seal her before she understands what answered her braid," he told Isolde, "and you aren't making a Warden. You're making a fuse."
 
-"On record," Isolde murmured. "The Collegium holds your consent."
+Isolde watched them both, and [player_name] saw her see it: the heat between them, the inch they were both refusing to close. Something like satisfaction moved at the corner of the older woman's mouth, as if she had found a lever.
 
-She offered more. An acceleration that would bind [player_name] closer to the outer song tonight. Or Collegium counsel to parse the residual language first. "Wet ink remembers," Isolde said. [player_name] thought of Cassian's mouth remembering her bruises, and of how wet she already was in a room where power and need shared a table.
+"You may touch her, Rook," Isolde said dryly. "I'm not blind."
 
-Cassian had closed the distance. Blade oil and salt wind and the clean sweat under his collar hit her senses like a palm between her legs. His gloved knuckles whitened on the blackwood.
+Cassian didn't. He looked at [player_name] instead.
 
-"You don't have to let her hurry you into a second mouthful," he said, pitched private, though Isolde heard every careful syllable. "Counsel can slow a blade. Acceleration puts your blood in a song you haven't finished learning. I'll stand either way."
+"Can I?" he asked, very low. "Your hand. That's all."
 
-His eyes said the rest. He would stand, and he would want. If she asked him to watch Isolde bind her tighter, he would do it with his jaw locked and his cock hard and his hands empty.
+"Yes."
 
-Outside, a cliff ward-bell stuttered one wrong note and steadied. [player_name] tasted copper and want. Her nipples ached. The soaked heat between her thighs had everything to do with a man who'd rather ruin himself than let Isolde finish this without her choosing.
+He took her pricked palm in his bare hand and turned it up to the light, checking the small cut. His thumb rested beside it, not on it. The warmth of his skin went straight up her arm and spread through her chest, and her breath came out uneven. She felt Isolde watching and did not care.
 
-Isolde let the silence work like a second pair of hands. [player_name] felt it on the damp under her breasts and on the insides of her thighs, where linen clung. The chamber's refusal to name living keys only made her body louder. Her cunt answered the tease with a slow, shameless clench that had no Collegium form to file.
+He let go slowly, the way you set down something you mean to come back for.
 
-"You look as if you expect the stone to answer," Isolde said, almost kind.
+The pull in her was plain and physical. Part of her wanted it finished tonight: her blood in the wall, the fear over, the strange note in her charm silenced or answered. Part of her wanted everything slowed, the clauses read aloud by someone who'd explain them, and this man standing this close, hungry, waiting, for as long as it took.
 
-[player_name] nearly laughed. The stone was already answering, low in her belly, every time Cassian shifted his weight. Isolde spoke of Thorne's frequency in the cliff, of braids that answered wounds, of oaths that required only usefulness. The word shouldn't have stroked anything. It did.
-
-Cassian's soft, humorless laugh rolled down her spine. He peeled off his scorched gloves and set them on the blackwood. His bare, scarred knuckles flexed, and [player_name]'s mouth watered.
-
-"If you accelerate her binding before she understands what answered her braid," he told Isolde, "you aren't making a Warden. You're making a fuse."
-
-His eyes flicked to [player_name] on fuse. The word landed like a thumb on her clit, threat and promise braided.
-
-She touched the cracked charm and felt her pulse hammer against copper and skin. Maris Quill somewhere below. Calderyn beyond, its farmlands failing, Unmade whispers at its borders. The continent didn't care that she was soaked for her handler. She cared anyway.
-
-"I spoke what I spoke," she said, steadier than the heat pooling between her legs. "Acceleration and counsel aren't the same kindness."
-
-She looked at Isolde, then at Cassian. She looked at him slowly and deliberately, the way you'd touch someone. It left him no doubt what her body wanted while her mouth negotiated war.
-
-Isolde's mouth tilted. "Both paths can save a world. Both can doom one." She returned to the table. The ledger waited like an open mouth.
-
-Cassian's bare hand hovered a breath from [player_name]'s elbow. Heat jumped the gap. The almost-touch was worse than touch. Her nipples peaked hard enough to ache, and her cunt fluttered as if he'd already slid two fingers into her against the blackwood. He didn't land the hand. She didn't ask. Yet.
-
-"Choose," Isolde said, softer now, almost a lover's cadence.
-
-[player_name]'s cunt clenched at the word as if Cassian had whispered it against her clit. He hadn't. He only stood there, scarred and hard-eyed, fighting his own desire under battlemage discipline.
-
-Seal, with his eyes on her. Or lawyer it, and keep him hungry. The ink was wet. She still had to pick a door.`,
+Isolde's pen waited above the closed ledger. Rain ticked on the glass.`,
   choices: [
-    { id: "scene4a", text: "Let Isolde almost seal the living key", textHot: "Let Isolde almost seal you while Cassian watches" },
-    { id: "scene4b", text: "Lawyer the oath with Collegium counsel", textHot: "Lawyer the oath — keep him hungry" }
+    { id: "scene4a", text: "Let Isolde begin the sealing tonight", textHot: "Let Isolde begin the sealing tonight while Cassian watches" },
+    { id: "scene4b", text: "Ask for Collegium counsel to read the oath first", textHot: "Ask for counsel to read the oath, and keep him close and hungry" }
   ]
 };
