@@ -2,7 +2,7 @@ export default {
   id: "scene6f",
   layer: 6,
   title: "On Record",
-  text: `She came up the east tower at the third bell without counsel and without notes, and sat down in front of the recording braid before Isolde could tell her to.
+  text: `She came up the east tower at the third bell without counsel and without notes. She sat down in front of the recording braid before Isolde could tell her to.
 
 The slate lay on the desk, its copper thread catching the morning light. Isolde looked at it, and at her, and at Cassian, who had come up the stair behind her and taken his place by the wall. Bram sat in the corner with his pen. Nobody spoke for a moment.
 
@@ -20,11 +20,11 @@ Isolde touched the copper. It hummed, bright and thin, and began to listen.
 
 The copper hummed. Bram's pen stopped, then started again.
 
-"Not often. Not in words, mostly. In my sleep, and once on the cliff, and once through the ring when a note came up out of the stone. His voice is warm. It sounds like someone who loves me and is very tired of waiting." She made herself keep her hands still on her knees. "And when I sing, my song is his song. Not like it. The same. Bram showed me the old hymn, and I knew it before I'd read it, the way you know a tune your mother sang before you could talk. The ward on the cliff answered me the night of my trial because it knew my voice. It knew it because it knew his."
+"Not often. Not in words, mostly. In my sleep, and once on the cliff, and once through the ring when a note came up out of the stone. His voice is warm. It sounds like someone who loves me and is very tired of waiting." She made herself keep her hands still on her knees. "And when I sing, my song is his song. The very same. Bram showed me the old hymn, and I knew it before I'd read it, the way you know a tune your mother sang before you could talk. The ward on the cliff answered me the night of my trial because it knew my voice. It knew it because it knew his."
 
 Isolde didn't move.
 
-"I don't know what that makes me," [player_name] said. "I've been afraid to find out. I've been afraid that if I said it in this room, you'd lock me up or seal me or send me back to the harbor town, and I've been more afraid that you'd be right to. But it's mine, and it's true, and I'm tired of carrying it where nobody can see." She drew a breath. "That's all. That's what I came to say."
+"I don't know what that makes me," [player_name] said. "I've been afraid to find out. I've been afraid that if I said it in this room, you'd lock me up or seal me or send me home. I've been more afraid that you'd be right to. But it's mine, and it's true, and I'm tired of carrying it where nobody can see." She drew a breath. "That's all. That's what I came to say."
 
 The slate hummed on in the silence, keeping the silence too.
 
@@ -58,14 +58,14 @@ On the landing, Cassian shut the door behind them and stood with his back agains
 
 "The north tower," she said. "She said it rang for me."
 
-"I know." His face had gone serious again. "It's shut. It's been shut for sixty years. And if Bram's right about the first key being sung up there, then whatever's at the top of that tower is the closest thing we've got to an answer." He looked at the stair going down. "The slate goes to the copy-room tonight. The masters meet in four days. If we went up the north tower before dawn, we'd see what's at the top before anybody hears what's on that slate."
+"I know." His face had gone serious again. "It's been shut for sixty years. If Bram's right that the first key was sung up there, whatever's at the top is the closest thing we've got to an answer." He looked at the stair going down. "The slate goes to the copy-room tonight. The masters meet in four days. If we went up the north tower before dawn, we'd see what's at the top before anybody hears what's on that slate."
 
-Somewhere below them, Bram was carrying the slate under his arm, toward the copy-room in the library basement, where nothing stayed secret long.
+Somewhere below them, Bram was carrying the slate down to the copy-room in the library basement, where nothing stayed secret long.
 
 [player_name] listened to them go. Her own voice was in that cloth. And across the courtyard, the north tower stood shut and dark, with a bell at the top that had rung for her.
 
-Cassian waited beside her on the landing.`,
-  textHot: `She came up the east tower at the third bell without counsel and without notes, and sat down in front of the recording braid before Isolde could tell her to.
+Cassian waited beside her on the landing. She wanted to go up that tower, and she wanted to hear her own voice before anyone else did.`,
+  textHot: `She came up the east tower at the third bell without counsel and without notes. She sat down in front of the recording braid before Isolde could tell her to.
 
 The slate lay on the desk, its copper thread catching the morning light. Isolde looked at it, and at her, and at Cassian, who had come up the stair behind her and taken his place by the wall. Bram sat in the corner with his pen. Nobody spoke for a moment.
 
@@ -83,11 +83,11 @@ Isolde touched the copper. It hummed, bright and thin, and began to listen.
 
 The copper hummed. Bram's pen stopped, then started again.
 
-"Not often. Not in words, mostly. In my sleep, and once on the cliff, and once through the ring when a note came up out of the stone. His voice is warm. It sounds like someone who loves me and is very tired of waiting." She made herself keep her hands still on her knees. "And when I sing, my song is his song. Not like it. The same. Bram showed me the old hymn, and I knew it before I'd read it, the way you know a tune your mother sang before you could talk. The ward on the cliff answered me the night of my trial because it knew my voice. It knew it because it knew his."
+"Not often. Not in words, mostly. In my sleep, and once on the cliff, and once through the ring when a note came up out of the stone. His voice is warm. It sounds like someone who loves me and is very tired of waiting." She made herself keep her hands still on her knees. "And when I sing, my song is his song. The very same. Bram showed me the old hymn, and I knew it before I'd read it, the way you know a tune your mother sang before you could talk. The ward on the cliff answered me the night of my trial because it knew my voice. It knew it because it knew his."
 
 Isolde didn't move.
 
-"I don't know what that makes me," [player_name] said. "I've been afraid to find out. I've been afraid that if I said it in this room, you'd lock me up or seal me or send me back to the harbor town, and I've been more afraid that you'd be right to. But it's mine, and it's true, and I'm tired of carrying it where nobody can see." She drew a breath. "That's all. That's what I came to say."
+"I don't know what that makes me," [player_name] said. "I've been afraid to find out. I've been afraid that if I said it in this room, you'd lock me up or seal me or send me home. I've been more afraid that you'd be right to. But it's mine, and it's true, and I'm tired of carrying it where nobody can see." She drew a breath. "That's all. That's what I came to say."
 
 The slate hummed on in the silence, keeping the silence too.
 
@@ -123,17 +123,17 @@ He saw it. "Can I?" he asked, and lifted his hands a little toward her.
 
 "Yes."
 
-He took her by the arms, gently, and held her up. His grip was warm through her sleeves. She remembered the landing on the cliff, his face close to hers, the yes she'd given him a moment before the rock broke, and her body remembered it too: a slow rush of heat that loosened her knees worse than the fear had. She let her forehead rest against his shoulder for one breath.
+He took her by the arms, gently, and held her up. His grip was warm through her sleeves. She remembered the landing on the cliff, his face close to hers, the yes she'd given him a moment before the rock broke. Her body remembered it too: a slow rush of heat that loosened her knees worse than the fear had. She let her forehead rest against his shoulder for one breath.
 
 "The north tower," she said. "She said it rang for me."
 
-"I know." His face had gone serious again. "It's shut. It's been shut for sixty years. And if Bram's right about the first key being sung up there, then whatever's at the top of that tower is the closest thing we've got to an answer." He looked at the stair going down. "The slate goes to the copy-room tonight. The masters meet in four days. If we went up the north tower before dawn, we'd see what's at the top before anybody hears what's on that slate."
+"I know." His face had gone serious again. "It's been shut for sixty years. If Bram's right that the first key was sung up there, whatever's at the top is the closest thing we've got to an answer." He looked at the stair going down. "The slate goes to the copy-room tonight. The masters meet in four days. If we went up the north tower before dawn, we'd see what's at the top before anybody hears what's on that slate."
 
-Somewhere below them, Bram was carrying the slate under his arm, toward the copy-room in the library basement, where nothing stayed secret long.
+Somewhere below them, Bram was carrying the slate down to the copy-room in the library basement, where nothing stayed secret long.
 
 [player_name] listened to them go. Her own voice was in that cloth. And across the courtyard, the north tower stood shut and dark, with a bell at the top that had rung for her.
 
-Cassian waited beside her on the landing, his hands still warm on her arms.`,
+Cassian waited beside her on the landing, his hands still warm on her arms. She wanted to go up that tower with him, and she wanted him not to let go.`,
   choices: [
     { id: "scene7f", text: "Follow your slate to the copy-room tonight", textHot: "Follow the slate tonight, his hands still warm on your arms" },
     { id: "scene7g", text: "Climb the north tower with Cassian before dawn", textHot: "Climb the north tower with Cassian close at your side" }

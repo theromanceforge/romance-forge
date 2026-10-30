@@ -4,7 +4,7 @@ export default {
   title: "The Tower Alone",
   text: `Nobody saw her cross the courtyard.
 
-The frost crunched under her boots, loud as breaking glass, and she kept to the shadow of the wall the whole way. Behind her the east tower showed one lit window near the top. Ahead, the north tower stood black against a sky that hadn't begun to gray yet, and the door at its foot was shut, and there was nobody on the stair.
+The frost crunched under her boots, loud as breaking glass, and she kept to the shadow of the wall the whole way. Behind her the east tower showed one lit window near the top. Ahead, the north tower stood black against a sky that hadn't begun to gray yet. The door at its foot was shut, and there was nobody on the stair.
 
 She hadn't thought about the lock until she was standing in front of it. It was iron, the size of her two fists, and the door was oak gone black with age.
 
@@ -12,11 +12,11 @@ She put her palm flat on the wood and hummed.
 
 She didn't know why. It was the old hymn, the first few bars of it, the ones she'd known before she ever read them. Under her hand, the wood went warm. Inside the lock, something shifted with a slow heavy clank, and the door swung inward an inch on its own.
 
-[player_name] stood very still on the threshold with her heart hammering. Then she went in.
+[player_name] stood frozen on the threshold with her heart hammering. Then she went in.
 
 The air inside was colder than the courtyard and smelled of dust and stone and something sharp, like a coin. She had a stub of candle and a box of matches in her coat. She lit the candle with shaking fingers and cupped it in her hand, and started up.
 
-The stair was narrow, a tight spiral, each step worn into a dip in the middle. She counted landings. One, two, bare rooms with slit windows and old leaves blown in. On the third, the candle showed her a sign in chalk on the wall: a circle, a line through it, three short strokes along the bottom. It was fresh. When she held her hand near it, it gave off a faint cold, like a draft from a door left open.
+The stair was narrow, a tight spiral, each step worn into a dip in the middle. She counted landings. One, two, empty rooms with slit windows and old leaves blown in. On the third, the candle showed her a sign in chalk on the wall: a circle, a line through it, three short strokes along the bottom. It was fresh. When she held her hand near it, it gave off a faint cold, like a draft from a door left open.
 
 Someone had been here, recently, and had wanted to know if anyone else came.
 
@@ -28,17 +28,17 @@ It was on the edge of the top step, a dark rust-colored smear, dry and flaking a
 
 Beside it, half under the lip of the step, something pale.
 
-She knew what it was before she touched it. A ward charm, a disk of pale stone on a broken cord, cracked across the middle. And her hand went to her own collarbone, to the charm she'd worn since her first week, the one that had cracked on the cliff the night of her trial. She drew it out and held them side by side in the candlelight.
+She knew what it was before she touched it. A ward charm, a disk of pale stone on a broken cord, cracked across the middle. And her hand went to her own collarbone, to the charm she'd worn since her first week. It had split on the cliff at her trial. She drew it out and held them side by side in the candlelight.
 
 The same stone. The same crack, running the same way, top left to bottom right.
 
 Charms were cut in pairs. She remembered someone telling her that, in her first week, half-listening. One for the candidate. One locked in the school's charm-chest, so the lost could be found. Only the Headmistress kept the key to the chest.
 
-Someone had taken her charm's twin out of that chest and carried it up here and bled on the step and dropped it and not come back.
+Someone had taken her charm's twin out of that chest and carried it up here. They had bled on the step, dropped the charm, and not come back.
 
 Above her, six steps up, the stair ended at another black oak door. Under it came a hum so low she felt it in her back teeth, and her own charm hummed back in answer, warm against her palm. The top floor, then. The room of the first singing.
 
-She put the twin in her pocket. She went up three steps toward the door. Then, from far below, she heard the courtyard bell ring. Not the dawn bell. The assembly bell, three short strokes, again and again.
+She put the twin in her pocket. She went up three steps toward the door. Then, from far below, she heard the courtyard bell ring. It wasn't the dawn bell. It was the assembly bell, three short strokes, again and again.
 
 [player_name] went down faster than she'd come up. At the tower door she stopped, panting, and looked out.
 
@@ -52,24 +52,24 @@ He pulled free and was gone.
 
 [player_name] stood at the foot of the east tower with her hand in her pocket around the cracked twin. Only the Headmistress kept the key to the charm-chest. And the Headmistress was in her office upstairs, under guard, with an inquiry coming.
 
-The blood on the step was dry. It was days old. Somebody's last hour on that stair was still up there, in a handprint and a chalk sign and a cracked stone, and if she went back now, before the whole school woke and came looking, she might be able to read it.
+The blood on the step was dry. It was days old. Somebody's last hour on that stair was still up there, in a handprint and a chalk sign and a cracked stone. If she went back now, before the whole school woke and came looking, she might be able to read it.
 
-Up at the top of the east tower, Isolde's window was still lit.`,
+Up at the top of the east tower, Isolde's window was still lit. She wanted to be in both places.`,
   textHot: `Nobody saw her cross the courtyard.
 
-The frost crunched under her boots, loud as breaking glass, and she kept to the shadow of the wall the whole way. Behind her the east tower showed one lit window near the top. Ahead, the north tower stood black against a sky that hadn't begun to gray yet, and the door at its foot was shut, and there was nobody on the stair.
+The frost crunched under her boots, loud as breaking glass, and she kept to the shadow of the wall the whole way. Behind her the east tower showed one lit window near the top. Ahead, the north tower stood black against a sky that hadn't begun to gray yet. The door at its foot was shut, and there was nobody on the stair.
 
 She hadn't thought about the lock until she was standing in front of it. It was iron, the size of her two fists, and the door was oak gone black with age.
 
 She put her palm flat on the wood and hummed.
 
-She didn't know why. It was the old hymn, the first few bars of it, the ones she'd known before she ever read them. Under her hand, the wood went warm, and the warmth came back up into her palm and spread, up her arm, across her chest, down into her belly, slow and heavy as a hand laid on her. Her breath caught. Her knees went soft. Inside the lock, something shifted with a slow heavy clank, and the door swung inward an inch on its own.
+She didn't know why. It was the old hymn, the first few bars of it, the ones she'd known before she ever read them. Under her hand, the wood went warm, and the warmth came back up into her palm. It spread, up her arm, across her chest, down into her belly, slow and heavy as a hand laid on her. Her breath caught. Her knees went soft. Inside the lock, something shifted with a slow heavy clank, and the door swung inward an inch on its own.
 
-[player_name] stood very still on the threshold with her heart hammering. Then she went in.
+[player_name] stood frozen on the threshold with her heart hammering. Then she went in.
 
 The air inside was colder than the courtyard and smelled of dust and stone and something sharp, like a coin. She had a stub of candle and a box of matches in her coat. She lit the candle with shaking fingers, still flushed from the door's warmth, and cupped it in her hand, and started up.
 
-The stair was narrow, a tight spiral, each step worn into a dip in the middle. She counted landings. One, two, bare rooms with slit windows and old leaves blown in. On the third, the candle showed her a sign in chalk on the wall: a circle, a line through it, three short strokes along the bottom. It was fresh. When she held her hand near it, it gave off a faint cold, like a draft from a door left open.
+The stair was narrow, a tight spiral, each step worn into a dip in the middle. She counted landings. One, two, empty rooms with slit windows and old leaves blown in. On the third, the candle showed her a sign in chalk on the wall: a circle, a line through it, three short strokes along the bottom. It was fresh. When she held her hand near it, it gave off a faint cold, like a draft from a door left open.
 
 Someone had been here, recently, and had wanted to know if anyone else came.
 
@@ -81,17 +81,17 @@ It was on the edge of the top step, a dark rust-colored smear, dry and flaking a
 
 Beside it, half under the lip of the step, something pale.
 
-She knew what it was before she touched it. A ward charm, a disk of pale stone on a broken cord, cracked across the middle. And her hand went to her own collarbone, to the charm she'd worn since her first week, the one that had cracked on the cliff the night of her trial. She drew it out and held them side by side in the candlelight.
+She knew what it was before she touched it. A ward charm, a disk of pale stone on a broken cord, cracked across the middle. And her hand went to her own collarbone, to the charm she'd worn since her first week. It had split on the cliff at her trial. She drew it out and held them side by side in the candlelight.
 
 The same stone. The same crack, running the same way, top left to bottom right.
 
 Charms were cut in pairs. She remembered someone telling her that, in her first week, half-listening. One for the candidate. One locked in the school's charm-chest, so the lost could be found. Only the Headmistress kept the key to the chest.
 
-Someone had taken her charm's twin out of that chest and carried it up here and bled on the step and dropped it and not come back.
+Someone had taken her charm's twin out of that chest and carried it up here. They had bled on the step, dropped the charm, and not come back.
 
 Above her, six steps up, the stair ended at another black oak door. Under it came a hum so low she felt it in her back teeth, and her own charm hummed back in answer, warm against her palm. The hum went into her like a pulse. It settled low and throbbed there, insistent, and she pressed her free hand flat to her stomach and made herself breathe. The top floor, then. The room of the first singing.
 
-She put the twin in her pocket. She went up three steps toward the door. Then, from far below, she heard the courtyard bell ring. Not the dawn bell. The assembly bell, three short strokes, again and again.
+She put the twin in her pocket. She went up three steps toward the door. Then, from far below, she heard the courtyard bell ring. It wasn't the dawn bell. It was the assembly bell, three short strokes, again and again.
 
 [player_name] went down faster than she'd come up. At the tower door she stopped, panting, and looked out.
 
@@ -105,7 +105,7 @@ He pulled free and was gone.
 
 [player_name] stood at the foot of the east tower with her hand in her pocket around the cracked twin. Only the Headmistress kept the key to the charm-chest. And the Headmistress was in her office upstairs, under guard, with an inquiry coming.
 
-The blood on the step was dry. It was days old. Somebody's last hour on that stair was still up there, in a handprint and a chalk sign and a cracked stone, and if she went back now, before the whole school woke and came looking, she might be able to read it.
+The blood on the step was dry. It was days old. Somebody's last hour on that stair was still up there, in a handprint and a chalk sign and a cracked stone. If she went back now, before the whole school woke and came looking, she might be able to read it.
 
 Her body was still humming from the tower, hot under the cold. Up at the top of the east tower, Isolde's window was still lit, and somewhere behind it, Cassian.`,
   choices: [

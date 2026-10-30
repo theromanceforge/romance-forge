@@ -4,9 +4,9 @@ export default {
   title: "The Drawer Opened",
   text: `At the dusk bell, Isolde Vane's office was full of red light.
 
-It came slanting through the west window across the desk and the ledgers and the rug, and it made the brass key in [player_name]'s hand look as if it had just come out of a forge. Isolde stood by the window with her back to the room. She didn't turn when they came in.
+It came slanting through the west window across the desk and the ledgers and the rug. It made the brass key in [player_name]'s hand look as if it had just come out of a forge. Isolde stood by the window with her back to the room. She didn't turn when they came in.
 
-"Rook stands where he can see your hands," she said. "Not because I think you'll steal. Because the account says a witness is present, and I'd like the account to be true." She took her gloves off the sill. "I'll be in the lecture hall below until the second dusk bell. I'm not going to watch you read it. Some things a person ought to read without the Headmistress breathing on her."
+"Rook stands where he can see your hands," she said. "I don't think you'll steal. But the account says a witness is present, and I'd like the account to be true." She took her gloves off the sill. "I'll be in the lecture hall below until the second dusk bell. I'm not going to watch you read it. Some things a person ought to read without the Headmistress breathing on her."
 
 She went out. The door closed behind her with a soft, heavy sound.
 
@@ -28,7 +28,7 @@ She read. Cassian didn't move.
 
 It was a plain account, written by someone who'd been there. A winter when the fog came in and didn't lift. Ships lost. A fishing village on the point gone in one night, every door open in the morning and nobody inside. Then a voice in the fog, warm and kind, that told people it knew a quiet place. The Wardens of that time went out on the cliff to answer it and came back fewer.
 
-Then the sealing. Thirteen Wardens stood on the cliff in a ring and opened their arms and let their blood run into the stone, and a woman called Hesper Lane stood in the middle and sang. The writer was careful about this. Hesper Lane wasn't the strongest witch in the school. She was the one whose voice the stone answered. When she sang, the wards didn't just hold. They locked, like a door, and the voice in the fog went quiet for a hundred years.
+Then the sealing. Thirteen Wardens stood on the cliff in a ring and let their blood run into the stone. A woman called Hesper Lane stood in the middle and sang. The writer was careful about this. Hesper Lane wasn't the strongest witch in the school. She was the one whose voice the stone answered. When she sang, the wards held and then locked, like a door, and the voice in the fog went quiet for a hundred years.
 
 *She was the first key*, the account said. *A living key: one whose voice the ward-stone knows as its own, so that what she sings shut stays shut, and what she sings open, opens. We did not make her. We found her. She was of a line.*
 
@@ -60,16 +60,16 @@ The red light was going out of the window. The office was turning gray around th
 
 Cassian hadn't seen it. He was standing a pace off, the way Isolde had told him to, and from there all he could see was a loose sheet in her hands.
 
-She could feel it all the way up her arms. A page about her, in Isolde's hand. The account would go back into the drawer with or without it. Part of her wanted to lay it flat on the desk beside the book and turn it round so he could read it too, and read the rest of the line with him, every name, until there was nothing in that drawer they hadn't seen together. Part of her wanted to fold it small and put it inside her shirt and carry it out of this room before anyone, even him, could tell her what it meant.
+She could feel it all the way up her arms. A page about her, in Isolde's hand. The account would go back into the drawer with or without it. Part of her wanted to lay it flat beside the book and turn it round so he could read it too. They could read the rest of the line together, every name, until nothing in that drawer was left unseen. Part of her wanted to fold it small and put it inside her shirt. She could carry it out of this room before anyone, even him, could tell her what it meant.
 
 "What is it?" Cassian asked.
 
-The dusk bell had stopped ringing. Downstairs, Isolde's voice rose faintly through the floor, giving a lecture.`,
+The dusk bell had stopped ringing. Downstairs, Isolde's voice rose faintly through the floor, giving a lecture. [player_name] wanted to answer him, and wanted to keep the page, and couldn't do both.`,
   textHot: `At the dusk bell, Isolde Vane's office was full of red light.
 
-It came slanting through the west window across the desk and the ledgers and the rug, and it made the brass key in [player_name]'s hand look as if it had just come out of a forge. Isolde stood by the window with her back to the room. She didn't turn when they came in.
+It came slanting through the west window across the desk and the ledgers and the rug. It made the brass key in [player_name]'s hand look as if it had just come out of a forge. Isolde stood by the window with her back to the room. She didn't turn when they came in.
 
-"Rook stands where he can see your hands," she said. "Not because I think you'll steal. Because the account says a witness is present, and I'd like the account to be true." She took her gloves off the sill. "I'll be in the lecture hall below until the second dusk bell. I'm not going to watch you read it. Some things a person ought to read without the Headmistress breathing on her."
+"Rook stands where he can see your hands," she said. "I don't think you'll steal. But the account says a witness is present, and I'd like the account to be true." She took her gloves off the sill. "I'll be in the lecture hall below until the second dusk bell. I'm not going to watch you read it. Some things a person ought to read without the Headmistress breathing on her."
 
 She went out. The door closed behind her with a soft, heavy sound.
 
@@ -91,7 +91,7 @@ She read. Cassian didn't move, and she could feel the stillness of him along her
 
 It was a plain account, written by someone who'd been there. A winter when the fog came in and didn't lift. Ships lost. A fishing village on the point gone in one night, every door open in the morning and nobody inside. Then a voice in the fog, warm and kind, that told people it knew a quiet place. The Wardens of that time went out on the cliff to answer it and came back fewer.
 
-Then the sealing. Thirteen Wardens stood on the cliff in a ring and opened their arms and let their blood run into the stone, and a woman called Hesper Lane stood in the middle and sang. The writer was careful about this. Hesper Lane wasn't the strongest witch in the school. She was the one whose voice the stone answered. When she sang, the wards didn't just hold. They locked, like a door, and the voice in the fog went quiet for a hundred years.
+Then the sealing. Thirteen Wardens stood on the cliff in a ring and let their blood run into the stone. A woman called Hesper Lane stood in the middle and sang. The writer was careful about this. Hesper Lane wasn't the strongest witch in the school. She was the one whose voice the stone answered. When she sang, the wards held and then locked, like a door, and the voice in the fog went quiet for a hundred years.
 
 *She was the first key*, the account said. *A living key: one whose voice the ward-stone knows as its own, so that what she sings shut stays shut, and what she sings open, opens. We did not make her. We found her. She was of a line.*
 
@@ -105,7 +105,7 @@ Her hands were trembling on the page. "Can you come closer?" she asked. "I know 
 
 "Yes."
 
-His palm settled there, warm through her sleeve, and her breath went out of her all at once. The heat of it spread down her back and steadied her enough to turn the page.
+His palm settled there, warm through her sleeve, and her breath went out of her in a rush. The heat of it spread down her back and steadied her enough to turn the page.
 
 The next pages were the line. Names, one under another, down the years. Hesper Lane's daughter. Her daughter's son. A long gap, a note: *the line goes quiet; we do not find it for two generations.* Then a cousin, found late, at thirty, in a harbor town. Then more names. Beside each one, in a different hand, a date, and sometimes a word. *Sang the wall in the year of the great storm. Lost at sea. Refused the cliff; lived long.*
 
@@ -129,13 +129,13 @@ There was no name on it. There didn't need to be.
 
 The red light was going out of the window. The office was turning gray around them, and the brass plate on the drawer still glowed faintly, as if it knew what she was holding.
 
-Cassian hadn't seen it. He had stepped back a pace when she reached for the loose sheet, and from there all he could see was paper in her hands. She missed his hand at once. Her shoulder was cold where it had been.
+Cassian hadn't seen it. He had stepped back a pace when she reached for the loose sheet, and from there all he could see was paper in her hands. She missed his hand right away. Her shoulder was cold where it had been.
 
-She could feel it all the way up her arms, and in her heart knocking against her ribs. A page about her, in Isolde's hand. The account would go back into the drawer with or without it. Part of her wanted to lay it flat on the desk beside the book and turn it round so he could read it too, and read the rest of the line with him, every name, until there was nothing in that drawer they hadn't seen together. Part of her wanted to fold it small and put it inside her shirt and carry it out of this room before anyone, even him, could tell her what it meant.
+She could feel it all the way up her arms, and in her heart knocking against her ribs. A page about her, in Isolde's hand. The account would go back into the drawer with or without it. Part of her wanted to lay it flat beside the book and turn it round so he could read it too. They could read the rest of the line together, every name, until nothing in that drawer was left unseen. Part of her wanted to fold it small and put it inside her shirt. She could carry it out of this room before anyone, even him, could tell her what it meant.
 
 "What is it?" Cassian asked.
 
-The dusk bell had stopped ringing. Downstairs, Isolde's voice rose faintly through the floor, giving a lecture.`,
+The dusk bell had stopped ringing. Downstairs, Isolde's voice rose faintly through the floor, giving a lecture. [player_name] wanted to answer him, and wanted to keep the page, and couldn't do both.`,
   choices: [
     { id: "scene7a", text: "Lay the page on the desk and read the whole line with Cassian", textHot: "Lay the page down and read the line with Cassian close behind you" },
     { id: "scene7b", text: "Fold the page into your shirt and keep it", textHot: "Fold the page against your skin and keep it" }

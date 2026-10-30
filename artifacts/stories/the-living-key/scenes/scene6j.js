@@ -4,7 +4,7 @@ export default {
   title: "The Corridor",
   text: `Isolde came down into the lower wards with four prefects at her back, and by then the corridor was full.
 
-Candidates stood in every doorway in their nightshirts and coats. Porters held lamps. Someone's cat had got out and was winding between ankles, and nobody bent to catch it. Maris stood in her own doorway with her arms wrapped around herself and her face gray, and Cassian stood a pace in front of her, between her and everyone else.
+Candidates stood in every doorway in their nightshirts and coats. Porters held lamps. Someone's cat had got out and was winding between ankles, and nobody bent to catch it. Maris stood in her own doorway with her arms wrapped around herself and her face gray. Cassian stood a pace in front of her, between her and everyone else.
 
 Isolde stopped in the middle of the corridor and looked at all of it.
 
@@ -22,7 +22,7 @@ The prefects moved. Candidates began to shuffle backward.
 
 "No," [player_name] said.
 
-She hadn't known she was going to say it until it was out, and then it was too late, and every face in the corridor turned toward her.
+She hadn't known she was going to say it until it was out. Then it was too late, and every face in the corridor turned toward her.
 
 Isolde looked at her.
 
@@ -40,7 +40,7 @@ The corridor had gone dead silent. Somewhere near the stair, a candidate began t
 
 Isolde's face was white.
 
-"You have just," she said, very quietly, "told forty frightened people that the most dangerous man in the history of this school is speaking to them through the walls of their bedrooms. At night. With no Warden posted and no plan." She took a step closer. "Do you know what happens now? Half of them won't sleep. A quarter of them will write home. By the end of the week there will be parents at the gate and a letter from every town on the coast, and the masters will sit, and the first thing they'll ask is why the Headmistress let a candidate stand in a corridor and start a panic."
+"You have just," she said, very quietly, "told forty frightened people that the most dangerous man in this school's history is talking to them. Through their bedroom walls. At night. With no Warden posted and no plan." She took a step closer. "Do you know what happens now? Half of them won't sleep. A quarter of them will write home. By the end of the week there will be parents at the gate and a letter from every town on the coast. The masters will sit, and the first thing they'll ask is why the Headmistress let a candidate start a panic in a corridor."
 
 "Then let them ask."
 
@@ -72,18 +72,18 @@ Cassian let out a long breath.
 
 He was quiet. Then he looked down at the floor in front of Maris's door, at the place where the grate was, behind the wall.
 
-"Whatever's left at that grate," he said slowly, "ash, threads, whatever was burned or cut, is the only thing in this corridor that hasn't lied to anyone tonight. If it gets to Bram before the Wardens trample it, it might tell us who's been sending." He reached into his coat and hesitated. "Bram gave me something else too, a year ago. I've never used it."
+"Whatever's left at that grate," he said slowly. "Ash, threads, whatever was burned or cut. It's the only thing in this corridor that hasn't lied to anyone tonight. If it gets to Bram before the Wardens trample it, it might tell us who's been sending." He reached into his coat and hesitated. "Bram gave me something else too, a year ago. I've never used it."
 
-He held out a coil of copper thread, fine as hair, no longer than her finger.
+He held out a coil of copper wire, thin as a hair, the length of her finger.
 
-"A listening braid. It hooks inside a cuff and keeps what's said near it, the way the slate does, only nobody can see it." He turned it over. "The masters will meet tomorrow night. Candidates serve at the long table; you'll be there whether you like it or not. If you wore this, Isolde would know exactly what they said about her. And about you."
+"A listening braid. Hook it inside your cuff and it remembers every word around you. Nobody would ever see it." He turned it over. "The masters will meet tomorrow night. Candidates serve at the long table; you'll be there whether you like it or not. If you wore this, Isolde would know exactly what they said about her. And about you."
 
 [player_name] looked at the copper in his palm. Behind the wall, very faintly, water dripped into the cistern.
 
-The Wardens' boots were already coming down the stair.`,
+The Wardens' boots were already coming down the stair. She wanted the braid, and she wanted the ash, and there was time for one.`,
   textHot: `Isolde came down into the lower wards with four prefects at her back, and by then the corridor was full.
 
-Candidates stood in every doorway in their nightshirts and coats. Porters held lamps. Someone's cat had got out and was winding between ankles, and nobody bent to catch it. Maris stood in her own doorway with her arms wrapped around herself and her face gray, and Cassian stood a pace in front of her, between her and everyone else.
+Candidates stood in every doorway in their nightshirts and coats. Porters held lamps. Someone's cat had got out and was winding between ankles, and nobody bent to catch it. Maris stood in her own doorway with her arms wrapped around herself and her face gray. Cassian stood a pace in front of her, between her and everyone else.
 
 Isolde stopped in the middle of the corridor and looked at all of it.
 
@@ -101,7 +101,7 @@ The prefects moved. Candidates began to shuffle backward.
 
 "No," [player_name] said.
 
-She hadn't known she was going to say it until it was out, and then it was too late, and every face in the corridor turned toward her.
+She hadn't known she was going to say it until it was out. Then it was too late, and every face in the corridor turned toward her.
 
 Isolde looked at her.
 
@@ -119,7 +119,7 @@ The corridor had gone dead silent. Somewhere near the stair, a candidate began t
 
 Isolde's face was white.
 
-"You have just," she said, very quietly, "told forty frightened people that the most dangerous man in the history of this school is speaking to them through the walls of their bedrooms. At night. With no Warden posted and no plan." She took a step closer. "Do you know what happens now? Half of them won't sleep. A quarter of them will write home. By the end of the week there will be parents at the gate and a letter from every town on the coast, and the masters will sit, and the first thing they'll ask is why the Headmistress let a candidate stand in a corridor and start a panic."
+"You have just," she said, very quietly, "told forty frightened people that the most dangerous man in this school's history is talking to them. Through their bedroom walls. At night. With no Warden posted and no plan." She took a step closer. "Do you know what happens now? Half of them won't sleep. A quarter of them will write home. By the end of the week there will be parents at the gate and a letter from every town on the coast. The masters will sit, and the first thing they'll ask is why the Headmistress let a candidate start a panic in a corridor."
 
 "Then let them ask."
 
@@ -157,15 +157,15 @@ He took her cold hand in his warm one and held it, low, between them where no on
 
 He was quiet. Then he looked down at the floor in front of Maris's door, at the place where the grate was, behind the wall.
 
-"Whatever's left at that grate," he said slowly, "ash, threads, whatever was burned or cut, is the only thing in this corridor that hasn't lied to anyone tonight. If it gets to Bram before the Wardens trample it, it might tell us who's been sending." He reached into his coat and hesitated. "Bram gave me something else too, a year ago. I've never used it."
+"Whatever's left at that grate," he said slowly. "Ash, threads, whatever was burned or cut. It's the only thing in this corridor that hasn't lied to anyone tonight. If it gets to Bram before the Wardens trample it, it might tell us who's been sending." He reached into his coat and hesitated. "Bram gave me something else too, a year ago. I've never used it."
 
-He held out a coil of copper thread, fine as hair, no longer than her finger.
+He held out a coil of copper wire, thin as a hair, the length of her finger.
 
-"A listening braid. It hooks inside a cuff and keeps what's said near it, the way the slate does, only nobody can see it." He turned it over. "The masters will meet tomorrow night. Candidates serve at the long table; you'll be there whether you like it or not. If you wore this, Isolde would know exactly what they said about her. And about you."
+"A listening braid. Hook it inside your cuff and it remembers every word around you. Nobody would ever see it." He turned it over. "The masters will meet tomorrow night. Candidates serve at the long table; you'll be there whether you like it or not. If you wore this, Isolde would know exactly what they said about her. And about you."
 
 [player_name] looked at the copper in his palm. Behind the wall, very faintly, water dripped into the cistern.
 
-The Wardens' boots were already coming down the stair. He let go of her hand, and her palm stayed warm.`,
+The Wardens' boots were already coming down the stair. She wanted the braid, and she wanted the ash, and there was time for one. He let go of her hand, and her palm stayed warm.`,
   choices: [
     { id: "scene7j", text: "Wear the listening braid to the masters' table", textHot: "Wear the braid to the masters' table, his warmth still in your palm" },
     { id: "scene7k", text: "Get the ash and threads to Bram before the Wardens come", textHot: "Kneel at the grate with Cassian and save the ash" }

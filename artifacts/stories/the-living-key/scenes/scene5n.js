@@ -22,7 +22,7 @@ Cassian didn't look at it. He was looking at the infirmary door.
 
 He didn't answer right away. Down the corridor, a door opened and shut, and a nurse in a gray apron went past with a jug of water and didn't look at them.
 
-"Not who," he said finally. "But I know what. The four hundreds were the Night Company. Wardens who walked the cliff after dark, back when there were more breaks than there are now. I was sworn into it myself, fifteen years ago. Badge four-six-two." He touched the brass at his collar without seeming to notice. "The company was broken up two years after that. Isolde did it. She said it was too old and too proud, and she was right."
+"Not who," he said finally. "But I know what. The four hundreds were the Night Company. Wardens who walked the cliff after dark, back when there were more breaks than there are now. I was sworn into it myself, eleven years ago. Badge four-six-two." He touched the brass at his collar without seeming to notice. "The company was broken up two years after that. Isolde did it. She said it was too old and too proud, and she was right."
 
 [player_name] looked at the number again.
 
@@ -60,7 +60,7 @@ They sat for a while. Behind the infirmary door, Maris had stopped crying. [play
 
 "Maybe." He sat back down beside her. "At least she'd hear it from me."
 
-[player_name] looked at him. At the brass at his collar, four-six-two, fifteen years of nights on the cliff. At the gray in his stubble that she hadn't noticed before.
+[player_name] looked at him. At the brass at his collar, four-six-two, eleven years of nights on the cliff. At the gray in his stubble that she hadn't noticed before.
 
 "No," she said. "Not like that. If you go to her, you go with me. I heard it. Maris gave it to me. I'm the one who can say you'd never seen it before tonight."
 
@@ -70,7 +70,7 @@ He turned his head and looked at her.
 
 "Let her."
 
-He held her eyes. Something in his face eased that she hadn't known was clenched. "Nobody's said that to me in this place," he said quietly. "Not once, in fifteen years."
+He held her eyes. Something in his face eased that she hadn't known was clenched. "Nobody's said that to me in this place," he said quietly. "Not once, in eleven years."
 
 The lamp hissed above them. Somewhere above, the bell for the second watch rang once and went quiet.
 
@@ -99,7 +99,7 @@ Cassian didn't look at it. He was looking at the infirmary door.
 
 He didn't answer right away. Down the corridor, a door opened and shut, and a nurse in a gray apron went past with a jug of water and didn't look at them.
 
-"Not who," he said finally. "But I know what. The four hundreds were the Night Company. Wardens who walked the cliff after dark, back when there were more breaks than there are now. I was sworn into it myself, fifteen years ago. Badge four-six-two." He touched the brass at his collar without seeming to notice. She watched his fingers and felt the touch in her own skin. "The company was broken up two years after that. Isolde did it. She said it was too old and too proud, and she was right."
+"Not who," he said finally. "But I know what. The four hundreds were the Night Company. Wardens who walked the cliff after dark, back when there were more breaks than there are now. I was sworn into it myself, eleven years ago. Badge four-six-two." He touched the brass at his collar without seeming to notice. She watched his fingers and felt the touch in her own skin. "The company was broken up two years after that. Isolde did it. She said it was too old and too proud, and she was right."
 
 [player_name] looked at the number again.
 
@@ -137,7 +137,7 @@ They sat for a while. Behind the infirmary door, Maris had stopped crying. [play
 
 "Maybe." He sat back down beside her. "At least she'd hear it from me."
 
-[player_name] looked at him. At the brass at his collar, four-six-two, fifteen years of nights on the cliff. At the gray in his stubble that she hadn't noticed before. Her fingers wanted to trace it.
+[player_name] looked at him. At the brass at his collar, four-six-two, eleven years of nights on the cliff. At the gray in his stubble that she hadn't noticed before. Her fingers wanted to trace it.
 
 "Can I?" she asked, her hand lifting.
 
@@ -153,7 +153,7 @@ He turned his head and looked at her.
 
 "Let her."
 
-He held her eyes. Something in his face eased that she hadn't known was clenched. "Nobody's said that to me in this place," he said quietly. "Not once, in fifteen years."
+He held her eyes. Something in his face eased that she hadn't known was clenched. "Nobody's said that to me in this place," he said quietly. "Not once, in eleven years."
 
 The lamp hissed above them. Somewhere above, the bell for the second watch rang once and went quiet.
 

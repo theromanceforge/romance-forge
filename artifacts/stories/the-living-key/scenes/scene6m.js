@@ -14,11 +14,11 @@ It was a chart of the sea beyond the harbor, drawn by hand in brown ink. The coa
 
 He fetched a second book, fat and salt-stained, and laid it open beside the chart. Tide tables.
 
-"Four nights," he said. "Low water an hour after dark. A spring tide, the lowest of the month. That's when the voice told Maris to go, and that's when the water's far enough out to row to the tower without being smashed against it." He traced a line from the harbor mouth out past the fog. "Two miles. In the dark. In fog, probably."
+"Four nights," he said. "Low water an hour after dark. A spring tide, the lowest of the month. That's when the voice told Maris to go. It's also when the water's far enough out to row to the tower without being smashed against it." He traced a line from the harbor mouth out past the fog. "Two miles. In the dark. In fog, probably."
 
 "How many people?"
 
-"As few as can do it and as many as can come back." He started writing on a slate. "A boat that can take a sea. Wenna Pike's, if she'll lend it. She's the net-mender at the end of the jetty, and her husband's boat is the best in the harbor and she won't let anyone touch it, so I'll have to ask nicely. Four oars. Two Wardens on the oars who can also sing. One at the tiller. Me in the bow."
+"As few as can do it and as many as can come back." He started writing on a slate. "A boat that can take a sea. Wenna Pike's, if she'll lend it. She's the net-mender at the end of the jetty. Her husband's boat is the best in the harbor, and she won't let anyone touch it, so I'll have to ask nicely. Four oars. Two Wardens on the oars who can also sing. One at the tiller. Me in the bow."
 
 "And me."
 
@@ -32,7 +32,7 @@ He didn't argue. That was how she knew he'd already thought it.
 
 "All right."
 
-They worked through it for an hour. Ropes, and how long. Lanterns, shuttered, and how many. What to do if the fog came down so thick they lost the harbor lights behind them: a Warden on the jetty would sing a long low note every minute, and the boat would steer toward the sound. What to do if the tower rang. What to do if it didn't. Cassian drew the tower's floors from memory, the ones above the water, and she asked how he knew them, and he said he'd rowed out once at nineteen on a dare and climbed as far as the third floor and come down again faster than he'd gone up.
+They worked through it for an hour. Ropes, and how long. Lanterns, shuttered, and how many. What to do if the fog came down so thick they lost the harbor lights behind them? A Warden on the jetty would sing a long low note every minute, and the boat would steer toward the sound. What to do if the tower rang. What to do if it didn't. Cassian drew the tower's floors from memory, the ones above the water. She asked how he knew them. He said he'd rowed out once at nineteen on a dare, climbed as far as the third floor, and come down faster than he'd gone up.
 
 "What was on the third floor?"
 
@@ -52,7 +52,7 @@ Cassian straightened. "Master Ashby."
 
 "Whether a handler who has lost his distance can still be trusted with a living key." Ashby laid the folded paper on the table, on top of the drowned tower. "Nobody's accusing you of anything, Rook. Yet. But it would be wise to be seen to take it seriously." He nodded to them both and went back up the stair. The door shut.
 
-Cassian stood very still.
+Cassian didn't move.
 
 "Tomorrow," he said. "And low water's four nights off."
 
@@ -79,11 +79,11 @@ It was a chart of the sea beyond the harbor, drawn by hand in brown ink. The coa
 
 He fetched a second book, fat and salt-stained, and laid it open beside the chart. Tide tables.
 
-"Four nights," he said. "Low water an hour after dark. A spring tide, the lowest of the month. That's when the voice told Maris to go, and that's when the water's far enough out to row to the tower without being smashed against it." He traced a line from the harbor mouth out past the fog. "Two miles. In the dark. In fog, probably."
+"Four nights," he said. "Low water an hour after dark. A spring tide, the lowest of the month. That's when the voice told Maris to go. It's also when the water's far enough out to row to the tower without being smashed against it." He traced a line from the harbor mouth out past the fog. "Two miles. In the dark. In fog, probably."
 
 "How many people?"
 
-"As few as can do it and as many as can come back." He started writing on a slate. "A boat that can take a sea. Wenna Pike's, if she'll lend it. She's the net-mender at the end of the jetty, and her husband's boat is the best in the harbor and she won't let anyone touch it, so I'll have to ask nicely. Four oars. Two Wardens on the oars who can also sing. One at the tiller. Me in the bow."
+"As few as can do it and as many as can come back." He started writing on a slate. "A boat that can take a sea. Wenna Pike's, if she'll lend it. She's the net-mender at the end of the jetty. Her husband's boat is the best in the harbor, and she won't let anyone touch it, so I'll have to ask nicely. Four oars. Two Wardens on the oars who can also sing. One at the tiller. Me in the bow."
 
 "And me."
 
@@ -97,13 +97,13 @@ He didn't argue. That was how she knew he'd already thought it.
 
 "All right."
 
-They worked through it for an hour. Ropes, and how long. Lanterns, shuttered, and how many. What to do if the fog came down so thick they lost the harbor lights behind them: a Warden on the jetty would sing a long low note every minute, and the boat would steer toward the sound. What to do if the tower rang. What to do if it didn't. Cassian drew the tower's floors from memory, the ones above the water, and she asked how he knew them, and he said he'd rowed out once at nineteen on a dare and climbed as far as the third floor and come down again faster than he'd gone up.
+They worked through it for an hour. Ropes, and how long. Lanterns, shuttered, and how many. What to do if the fog came down so thick they lost the harbor lights behind them? A Warden on the jetty would sing a long low note every minute, and the boat would steer toward the sound. What to do if the tower rang. What to do if it didn't. Cassian drew the tower's floors from memory, the ones above the water. She asked how he knew them. He said he'd rowed out once at nineteen on a dare, climbed as far as the third floor, and come down faster than he'd gone up.
 
 "What was on the third floor?"
 
 "Nothing," he said. "That was what frightened me."
 
-They were bent close over the chart, her shoulder against his arm, the heat of him soaking slowly through her sleeve until she could think of little else, when the door at the top of the stair opened.
+They were bent close over the chart, her shoulder against his arm, the heat of him soaking through her sleeve. She could think of little else. Then the door at the top of the stair opened.
 
 Light spilled down. Boots on the ladder-stair. A thin man in a master's gray gown came halfway down and stopped, and looked at the two of them, at the lamp, at how near they were standing.
 
@@ -117,7 +117,7 @@ Cassian straightened. "Master Ashby."
 
 "Whether a handler who has lost his distance can still be trusted with a living key." Ashby laid the folded paper on the table, on top of the drowned tower. "Nobody's accusing you of anything, Rook. Yet. But it would be wise to be seen to take it seriously." He nodded to them both and went back up the stair. The door shut.
 
-Cassian stood very still. Her face was burning. Her shoulder was cold where it had come away from him, and she hated that she missed it.
+Cassian didn't move. Her face was burning. Her shoulder was cold where it had come away from him, and she hated that she missed it.
 
 "Can I?" she asked, very low, and touched two fingers to the back of his hand on the chart.
 

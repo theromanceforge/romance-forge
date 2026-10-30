@@ -6,7 +6,7 @@ export default {
 
 She stood close, a hand's width from the chair back, where he could feel her there without turning. He'd stood like that behind her in the sealing room on the first night, when she hadn't known anyone in this school and had needed somebody at her back. Now it was his turn.
 
-Isolde looked at her over his head for a long, cool moment and didn't tell her to go.
+Isolde gave her a long, cool look over his head and didn't tell her to go.
 
 "Battlemage Rook," she said. "You know why you're here."
 
@@ -14,7 +14,7 @@ Isolde looked at her over his head for a long, cool moment and didn't tell her t
 
 Isolde opened a folder on the desk. It was thin, gray, tied with a black ribbon that she untied without hurry. [player_name] could see the top sheet from where she stood: a seal, broken now, and a date twelve years old.
 
-"The sealed inquiry," Isolde said. "Into the night Vesper Thorne turned. I sealed it myself. I'm unsealing it now, here, because a candidate's charm has been found cut, and a candidate's friend has been hearing Thorne through a drain, and the one Warden in this school who was on the cliff with Thorne that night is the one I've put in charge of both." She laid her hand flat on the folder. "Tell me again what happened."
+"The sealed inquiry," Isolde said. "Into the night Vesper Thorne turned. I sealed it myself. I'm unsealing it now, here. A candidate's charm has been found cut. A candidate's friend has been hearing Thorne through a drain. And the one Warden who was on the cliff with Thorne that night is the one I've put in charge of both." She laid her hand flat on the folder. "Tell me again what happened."
 
 Cassian was quiet. [player_name] watched his shoulders go stiff under his coat.
 
@@ -38,9 +38,9 @@ Isolde turned a page.
 
 "How do I know that?"
 
-"You don't." He leaned forward. "But I'll tell you something you do know, Headmistress, because you were there. You were in that tower that night. You came up the stair at the second bell, after he'd gone, and you stood behind me while I sang the ward shut from his window. You were the one who sealed this. Not to protect me. To protect yourself."
+"You don't." He leaned forward. "But I'll tell you something you do know, Headmistress, because you were there. You were in that tower that night. You came up the stair at the second bell, after he'd gone, and you stood behind me while I sang the ward shut from his window. You were the one who sealed this, and you did it to protect yourself."
 
-The room went very still.
+Nobody in the room moved.
 
 "Everyone in this school thinks Thorne turned on a night with one witness," Cassian said. "There were two. And the second one made sure nobody ever asked her what she heard."
 
@@ -78,14 +78,14 @@ She held out something small and coiled in her palm. A braid of copper thread, f
 
 "A listening braid," Isolde said. "It hooks inside a cuff and keeps whatever's said near it, the way the slate does, only nobody can see it. The masters meet tomorrow night. I won't be allowed in the room. You will. You're a candidate; candidates serve at the long table." Her voice was very even. "I'd like to know what they say about me. And about you."
 
-[player_name] looked at the coil of copper in Isolde's hand. Behind her, Cassian had gone still.
+[player_name] looked at the coil of copper in Isolde's hand. Behind her, Cassian had stopped breathing.
 
-Isolde waited in the doorway, her hand open.`,
+Isolde waited in the doorway, her hand open. [player_name] wanted to know what the masters said, and she hated how much.`,
   textHot: `Cassian sat in the chair in front of Isolde's desk, and [player_name] stood behind it.
 
-She stood close, a hand's width from the chair back, where he could feel her there without turning. She could feel him too, the heat coming off his back, the faint smell of smoke in his coat, and her body settled toward him the way it did now whenever he was near. He'd stood like that behind her in the sealing room on the first night, when she hadn't known anyone in this school and had needed somebody at her back. Now it was his turn.
+She stood close, a hand's width from the chair back, where he could feel her there without turning. She could feel him too, the heat coming off his back, the faint smell of smoke in his coat. Her body settled toward him the way it did now whenever he was near. He'd stood like that behind her in the sealing room on the first night, when she hadn't known anyone in this school and had needed somebody at her back. Now it was his turn.
 
-Isolde looked at her over his head for a long, cool moment and didn't tell her to go.
+Isolde gave her a long, cool look over his head and didn't tell her to go.
 
 "Battlemage Rook," she said. "You know why you're here."
 
@@ -93,7 +93,7 @@ Isolde looked at her over his head for a long, cool moment and didn't tell her t
 
 Isolde opened a folder on the desk. It was thin, gray, tied with a black ribbon that she untied without hurry. [player_name] could see the top sheet from where she stood: a seal, broken now, and a date twelve years old.
 
-"The sealed inquiry," Isolde said. "Into the night Vesper Thorne turned. I sealed it myself. I'm unsealing it now, here, because a candidate's charm has been found cut, and a candidate's friend has been hearing Thorne through a drain, and the one Warden in this school who was on the cliff with Thorne that night is the one I've put in charge of both." She laid her hand flat on the folder. "Tell me again what happened."
+"The sealed inquiry," Isolde said. "Into the night Vesper Thorne turned. I sealed it myself. I'm unsealing it now, here. A candidate's charm has been found cut. A candidate's friend has been hearing Thorne through a drain. And the one Warden who was on the cliff with Thorne that night is the one I've put in charge of both." She laid her hand flat on the folder. "Tell me again what happened."
 
 Cassian was quiet. [player_name] watched his shoulders go stiff under his coat.
 
@@ -121,9 +121,9 @@ She laid her palm flat between his shoulder blades. Under it his back was rigid,
 
 "How do I know that?"
 
-"You don't." He leaned forward. "But I'll tell you something you do know, Headmistress, because you were there. You were in that tower that night. You came up the stair at the second bell, after he'd gone, and you stood behind me while I sang the ward shut from his window. You were the one who sealed this. Not to protect me. To protect yourself."
+"You don't." He leaned forward. "But I'll tell you something you do know, Headmistress, because you were there. You were in that tower that night. You came up the stair at the second bell, after he'd gone, and you stood behind me while I sang the ward shut from his window. You were the one who sealed this, and you did it to protect yourself."
 
-The room went very still.
+Nobody in the room moved.
 
 "Everyone in this school thinks Thorne turned on a night with one witness," Cassian said. "There were two. And the second one made sure nobody ever asked her what she heard."
 
@@ -161,9 +161,9 @@ She held out something small and coiled in her palm. A braid of copper thread, f
 
 "A listening braid," Isolde said. "It hooks inside a cuff and keeps whatever's said near it, the way the slate does, only nobody can see it. The masters meet tomorrow night. I won't be allowed in the room. You will. You're a candidate; candidates serve at the long table." Her voice was very even. "I'd like to know what they say about me. And about you."
 
-[player_name] looked at the coil of copper in Isolde's hand. Behind her, Cassian had gone still, and she felt his stillness down her whole spine like a held breath.
+[player_name] looked at the coil of copper in Isolde's hand. Behind her, Cassian had gone quiet, and she felt it down her whole spine like a held breath.
 
-Isolde waited in the doorway, her hand open.`,
+Isolde waited in the doorway, her hand open. [player_name] wanted to know what the masters said, and she hated how much.`,
   choices: [
     { id: "scene7i", text: "Go up to Isolde tonight and hear her out", textHot: "Climb to Isolde tonight, your hand still warm from him" },
     { id: "scene7j", text: "Take the listening braid into the masters' council", textHot: "Hook the braid inside your cuff and walk into council" }

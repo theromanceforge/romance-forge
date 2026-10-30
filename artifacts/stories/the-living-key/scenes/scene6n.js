@@ -2,7 +2,7 @@ export default {
   id: "scene6n",
   layer: 6,
   title: "Badge 417",
-  text: `The registry was a long low room under the east tower, behind an iron door with three locks, and Bram Kestrel opened all three with keys from a ring on his belt, one after another, without hurrying.
+  text: `The registry was a long low room under the east tower, behind an iron door with three locks. Bram Kestrel opened all three with keys from a ring on his belt, one after another, without hurrying.
 
 "I want it said before we go in," he said, with his hand on the last one. "I keep a book. Every roll anyone opens, every page anyone reads, I write it down, with the hour and the name. The Headmistress reads my book on the first of the month. I don't make exceptions, Rook. Not for you."
 
@@ -34,11 +34,11 @@ The page had a small square of paper glued to it, a sketch in faded pencil: a ma
 
 "You know him," she said.
 
-"He sponsored me." His voice was quite flat. "When I was a cadet. You need a sworn Warden to stand for you before you can take the oath, and he stood for me. He taught me to sing a break closed. He was on the cliff the night Thorne went up the north tower; he was the one who sent me up after him with the lantern." He stared at the pencil face. "When Isolde broke up the company, he asked for the border post. I thought he wanted to be left alone."
+"He sponsored me." His voice was quite flat. "When I was a cadet. You need a sworn Warden to stand for you before you can take the oath, and he stood for me. He taught me to sing a break closed. He was on the cliff the night Vesper Thorne went up the north tower. He was the one who sent me up after him with the lantern." He stared at the pencil face. "When Isolde broke up the company, he asked for the border post. I thought he wanted to be left alone."
 
 "Greyhythe," [player_name] said. "Is that far?"
 
-"Forty miles up the coast," Bram said. "Where the school's land stops. A prefect at a border post sits alone, keeps the road and the cliff for forty miles, and sends a report down every week." He looked at Cassian. "Every week, Rook. In the school's post bag, with his seal. It would be the easiest thing in the world for a man at that post to send a letter down to a drain and have it look like any other."
+"Forty miles up the coast," Bram said. "Where the school's land stops. A prefect at a border post sits alone, keeps the road and the cliff for forty miles, and sends a report down every week." He looked at Cassian. "Every week, Rook. In the school's post bag, with his seal. A man at that post could send a letter down to a drain, and it would look like any other."
 
 Nobody spoke.
 
@@ -60,12 +60,12 @@ They went out into the corridor. Bram locked the three locks behind them, one by
 
 [player_name] stood under the corridor lamp with her hands cold. She looked at Cassian, who was looking at the iron door as if he could see the pencil face through it.
 
-Two days. Then the Headmistress would open Bram's book, and the masters would sit, and Cassian would be in the chair with his old sponsor's name hung on him like a chain.
+Two days. Then the Headmistress would open Bram's book, and the masters would sit. Cassian would be in the chair with his old sponsor's name hung on him like a chain.
 
 Unless the school heard it from someone else first. From her, standing up, saying: I found that number. I asked him to read it. He'd never opened that page before tonight.
 
-Cassian turned and looked at her, and she saw that he'd already guessed what she was thinking, and that he didn't know whether to stop her.`,
-  textHot: `The registry was a long low room under the east tower, behind an iron door with three locks, and Bram Kestrel opened all three with keys from a ring on his belt, one after another, without hurrying.
+Cassian turned and looked at her. He'd already guessed what she was thinking, and he didn't know whether to stop her. She wanted him to try, so she could say no.`,
+  textHot: `The registry was a long low room under the east tower, behind an iron door with three locks. Bram Kestrel opened all three with keys from a ring on his belt, one after another, without hurrying.
 
 "I want it said before we go in," he said, with his hand on the last one. "I keep a book. Every roll anyone opens, every page anyone reads, I write it down, with the hour and the name. The Headmistress reads my book on the first of the month. I don't make exceptions, Rook. Not for you."
 
@@ -97,11 +97,11 @@ The page had a small square of paper glued to it, a sketch in faded pencil: a ma
 
 "You know him," she said.
 
-"He sponsored me." His voice was quite flat. "When I was a cadet. You need a sworn Warden to stand for you before you can take the oath, and he stood for me. He taught me to sing a break closed. He was on the cliff the night Thorne went up the north tower; he was the one who sent me up after him with the lantern." He stared at the pencil face. "When Isolde broke up the company, he asked for the border post. I thought he wanted to be left alone."
+"He sponsored me." His voice was quite flat. "When I was a cadet. You need a sworn Warden to stand for you before you can take the oath, and he stood for me. He taught me to sing a break closed. He was on the cliff the night Vesper Thorne went up the north tower. He was the one who sent me up after him with the lantern." He stared at the pencil face. "When Isolde broke up the company, he asked for the border post. I thought he wanted to be left alone."
 
 "Greyhythe," [player_name] said. "Is that far?"
 
-"Forty miles up the coast," Bram said. "Where the school's land stops. A prefect at a border post sits alone, keeps the road and the cliff for forty miles, and sends a report down every week." He looked at Cassian. "Every week, Rook. In the school's post bag, with his seal. It would be the easiest thing in the world for a man at that post to send a letter down to a drain and have it look like any other."
+"Forty miles up the coast," Bram said. "Where the school's land stops. A prefect at a border post sits alone, keeps the road and the cliff for forty miles, and sends a report down every week." He looked at Cassian. "Every week, Rook. In the school's post bag, with his seal. A man at that post could send a letter down to a drain, and it would look like any other."
 
 Nobody spoke.
 
@@ -129,11 +129,11 @@ They went out into the corridor. Bram locked the three locks behind them, one by
 
 [player_name] stood under the corridor lamp. One hand was cold. The other was still warm from his, and her body kept turning toward the warmth. She looked at Cassian, who was looking at the iron door as if he could see the pencil face through it.
 
-Two days. Then the Headmistress would open Bram's book, and the masters would sit, and Cassian would be in the chair with his old sponsor's name hung on him like a chain.
+Two days. Then the Headmistress would open Bram's book, and the masters would sit. Cassian would be in the chair with his old sponsor's name hung on him like a chain.
 
 Unless the school heard it from someone else first. From her, standing up, saying: I found that number. I asked him to read it. He'd never opened that page before tonight.
 
-Cassian turned and looked at her, and she saw that he'd already guessed what she was thinking, and that he didn't know whether to stop her. His eyes stayed on her face, dark and unguarded, and her pulse throbbed in her lips.`,
+Cassian turned and looked at her. He'd already guessed what she was thinking, and he didn't know whether to stop her. She wanted him to try, so she could say no. His eyes stayed on her face, dark and unguarded, and her pulse throbbed in her lips.`,
   choices: [
     { id: "scene7n", text: "Let the review come and stand by him in it", textHot: "Stand close beside him when the review comes" },
     { id: "scene7o", text: "Tell the school yourself before Isolde reads Bram's book", textHot: "Stand up in front of the school for him" }

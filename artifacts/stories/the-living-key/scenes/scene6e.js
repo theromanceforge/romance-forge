@@ -2,7 +2,7 @@ export default {
   id: "scene6e",
   layer: 6,
   title: "Truth by the Teaspoon",
-  text: `The recording braid sat in the middle of Isolde's desk like a plate set for a meal nobody wanted. A flat gray slate, a copper thread wound round its edge, and when Isolde touched the thread it gave a small bright hum and began to listen.
+  text: `The recording braid sat in the middle of Isolde's desk like a plate set for a meal nobody wanted. It was a flat gray slate with a copper thread wound round its edge. When Isolde touched the thread, it gave a small bright hum and settled in to listen.
 
 "Third bell," Isolde said. "For the record. Candidate, Headmistress, counsel present. Bram Kestrel keeping the written account." She folded her hands. "Mistress Orrin, you'll stop us if you need to."
 
@@ -14,7 +14,7 @@ Bram, in the corner, uncapped his pen.
 
 "Begin with the trial," Isolde said.
 
-She began with the trial. That was safe. The whole school had seen it. The braid holding, then cracking. The light running out through the outer ward. Thorne's mark opening on the cliff. She said it plainly, and the copper hummed, and Bram's pen moved.
+She began with the trial. That was safe. The whole school had seen it. The braid holding, then cracking. The light running out through the outer ward. Vesper Thorne's mark opening on the cliff. She said it plainly, and the copper hummed, and Bram's pen moved.
 
 "What did you feel when the ward cracked?"
 
@@ -50,7 +50,7 @@ Bram capped his pen.
 
 [player_name] made herself hold Isolde's eyes. Her hands were cold in her lap.
 
-"You have the right to counsel," Isolde said. "You have the right to answer only what's asked. I'll respect both. But there are five nights to the next low water, Rook tells me, and the wall is breaking, and I need to know what you are before then. So I'll be plain, as you weren't. Come back tomorrow at dusk. Alone, or with counsel, I don't care. And bring me the rest. If you don't, I'll have to make my own judgment of what you are, and I'll have to act on it."
+"You have the right to counsel," Isolde said. "You have the right to answer only what's asked. I'll respect both. But there are five nights to the next low water, Rook tells me. The wall is breaking, and I need to know what you are before then. So I'll be plain, as you weren't. Come back tomorrow at dusk. Alone, or with counsel, I don't care. And bring me the rest. If you don't, I'll have to make my own judgment of what you are, and I'll have to act on it."
 
 "What does that mean?" Orrin asked sharply.
 
@@ -74,14 +74,14 @@ His face did something unhappy.
 
 "The masters' assembly," [player_name] said. "Every master in the school."
 
-"Forty of them." Bram glanced back at the door and lowered his voice. "It's within her rights. Anything on the slate can be read to the assembly. But a copy goes through the copy-room first, tonight, and the copy-room is in the basement under the library, and I'll be honest, I've never seen a copy come out of there that didn't leak to half the school by breakfast." He tightened his grip on the cloth. "I'm sorry. I'm just the clerk."
+"Forty of them." Bram glanced back at the door and lowered his voice. "It's within her rights. Anything on the slate can be read to the assembly. But a copy goes through the copy-room first, tonight, in the basement under the library. I'll be honest. I've never seen a copy come out of there that didn't leak to half the school by breakfast." He tightened his grip on the cloth. "I'm sorry. I'm just the clerk."
 
 He went down the stair.
 
 [player_name] stood there with her back to Isolde's door. Tomorrow at dusk, Isolde wanted everything, and Isolde had said she'd act. Tonight, in a basement under the library, her own voice was being copied for forty masters and whoever else was listening.
 
-She could feel the cold in her hands all the way to the elbow.`,
-  textHot: `The recording braid sat in the middle of Isolde's desk like a plate set for a meal nobody wanted. A flat gray slate, a copper thread wound round its edge, and when Isolde touched the thread it gave a small bright hum and began to listen.
+She could feel the cold in her hands all the way to the elbow. She wanted her voice back, and she wanted someone to tell her it had been enough.`,
+  textHot: `The recording braid sat in the middle of Isolde's desk like a plate set for a meal nobody wanted. It was a flat gray slate with a copper thread wound round its edge. When Isolde touched the thread, it gave a small bright hum and settled in to listen.
 
 "Third bell," Isolde said. "For the record. Candidate, Headmistress, counsel present. Bram Kestrel keeping the written account." She folded her hands. "Mistress Orrin, you'll stop us if you need to."
 
@@ -93,7 +93,7 @@ Bram, in the corner, uncapped his pen.
 
 "Begin with the trial," Isolde said.
 
-She began with the trial. That was safe. The whole school had seen it. The braid holding, then cracking. The light running out through the outer ward. Thorne's mark opening on the cliff. She said it plainly, and the copper hummed, and Bram's pen moved.
+She began with the trial. That was safe. The whole school had seen it. The braid holding, then cracking. The light running out through the outer ward. Vesper Thorne's mark opening on the cliff. She said it plainly, and the copper hummed, and Bram's pen moved.
 
 "What did you feel when the ward cracked?"
 
@@ -109,7 +109,7 @@ Also true.
 
 They went on like that for most of an hour. Isolde asked, and [player_name] answered, and every answer was true and every answer was small. The archive: she'd been shown a forbidden shelf. Yes. By Bram. Yes. What was on it: old ward-law, a hymn, an account of the first sealing. What she'd read: parts. What Rook had told her: about his work, the breaks, the map.
 
-She didn't say the warm voice. She didn't say the way her song matched the old hymn. She didn't say what Cassian had told her about the village, or what she'd felt on the landing, the heat of Cassian's body a hand's width from hers, or how often she dreamed of the cliff.
+She didn't say the warm voice. She didn't say the way her song matched the old hymn. She didn't say what Cassian had told her about the village. Or what she'd felt on the landing, the heat of his body a hand's width from hers. Or how often she dreamed of the cliff.
 
 Isolde's pen didn't move. Isolde never took notes when the slate was running. She just watched, with her hands folded, and after a while [player_name] understood that she was not listening to the answers at all. She was listening to the spaces between them.
 
@@ -129,7 +129,7 @@ Bram capped his pen.
 
 [player_name] made herself hold Isolde's eyes. Her hands were cold in her lap. Her face was hot. Sweat ran down the small of her back under her shirt, and she was sure Isolde could see her pulse jumping at her wrist.
 
-"You have the right to counsel," Isolde said. "You have the right to answer only what's asked. I'll respect both. But there are five nights to the next low water, Rook tells me, and the wall is breaking, and I need to know what you are before then. So I'll be plain, as you weren't. Come back tomorrow at dusk. Alone, or with counsel, I don't care. And bring me the rest. If you don't, I'll have to make my own judgment of what you are, and I'll have to act on it."
+"You have the right to counsel," Isolde said. "You have the right to answer only what's asked. I'll respect both. But there are five nights to the next low water, Rook tells me. The wall is breaking, and I need to know what you are before then. So I'll be plain, as you weren't. Come back tomorrow at dusk. Alone, or with counsel, I don't care. And bring me the rest. If you don't, I'll have to make my own judgment of what you are, and I'll have to act on it."
 
 "What does that mean?" Orrin asked sharply.
 
@@ -153,13 +153,13 @@ His face did something unhappy.
 
 "The masters' assembly," [player_name] said. "Every master in the school."
 
-"Forty of them." Bram glanced back at the door and lowered his voice. "It's within her rights. Anything on the slate can be read to the assembly. But a copy goes through the copy-room first, tonight, and the copy-room is in the basement under the library, and I'll be honest, I've never seen a copy come out of there that didn't leak to half the school by breakfast." He tightened his grip on the cloth. "I'm sorry. I'm just the clerk."
+"Forty of them." Bram glanced back at the door and lowered his voice. "It's within her rights. Anything on the slate can be read to the assembly. But a copy goes through the copy-room first, tonight, in the basement under the library. I'll be honest. I've never seen a copy come out of there that didn't leak to half the school by breakfast." He tightened his grip on the cloth. "I'm sorry. I'm just the clerk."
 
 He went down the stair.
 
 [player_name] stood there with her back to Isolde's door. Tomorrow at dusk, Isolde wanted everything, and Isolde had said she'd act. Tonight, in a basement under the library, her own voice was being copied for forty masters and whoever else was listening.
 
-She could feel the cold in her hands all the way to the elbow.
+She could feel the cold in her hands all the way to the elbow. She wanted her voice back, and she wanted someone to tell her it had been enough.
 
 At the foot of the stair, Cassian was leaning against the wall with his arms folded, waiting. He straightened when he saw her face.
 
@@ -169,7 +169,7 @@ At the foot of the stair, Cassian was leaning against the wall with his arms fol
 
 "Yes," he said, and opened his arms.
 
-She walked into them. He was warm, and solid, and he held her hard enough that her shaking had nowhere to go. She pressed her face into his coat and breathed him in, wool and soap and smoke, until the cold went out of her hands and something else, slow and warm, came into the rest of her.`,
+She walked into them. He was warm, and solid, and he held her hard enough that her shaking had nowhere to go. She pressed her face into his coat and breathed him in, wool and soap and smoke. Slowly the cold went out of her hands and something else, slow and warm, came into the rest of her.`,
   choices: [
     { id: "scene7e", text: "Go back to Isolde at dusk and hear her terms", textHot: "Go back to Isolde at dusk, Cassian's warmth still on you" },
     { id: "scene7f", text: "Go down to the copy-room tonight after your own voice", textHot: "Go down to the copy-room tonight with your heart pounding" }

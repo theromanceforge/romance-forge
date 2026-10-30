@@ -18,17 +18,17 @@ The room was small: a bed, a desk, a shelf of ward-law, a window black with nigh
 
 For a moment he didn't move. Then something in his face gave way.
 
-"All right," he said. "You made a fool of me. Not in front of the Wardens; I don't care about them. In front of myself. I trusted you with the one hour that mattered, and you used it to make sure I failed, and the worst of it is that some part of me knew you would and told you anyway. Because I wanted to see what you'd do. Because I wanted you to be the sort of person who'd do it." He pushed off the door. "Do you know what's been talking to your friend? I do. I've heard it. I stood on the north tower and watched it talk my senior Warden out of a window. And you went down and warned her, as if I were the danger. As if I were the thing in the wall."
+"All right," he said. "You made a fool of me. I don't care about the Wardens. You made a fool of me in front of myself. I trusted you with the one hour that mattered, and you used it to make sure I failed. The worst of it is that some part of me knew you would, and told you anyway. Because I wanted to see what you'd do. Because I wanted you to be the sort of person who'd do it." He pushed off the door. "Do you know what's been talking to your friend? I do. I've heard it. I stood on the north tower and watched it talk my senior Warden out of a window. And you went down and warned her, as if I were the danger. As if I were the thing in the wall."
 
 "You were the danger to her that night."
 
-"I know!" It came out loud. He stopped, breathing hard. "I know. That's what I can't stand. You weren't wrong to be afraid of me. I'd have frightened her. I'd have stood her in a corridor in her nightshirt, and I'd have told myself it was for her own good." He sat down heavily on the edge of the bed. "I've been doing this twelve years, and I've got very good at telling myself things."
+"I know!" It came out loud. He stopped, breathing hard. "I know. That's what I can't stand. You weren't wrong to be afraid of me. I'd have frightened her. I'd have stood her in a corridor in her nightshirt, and I'd have called it kindness." He sat down heavily on the edge of the bed. "I've been doing this twelve years, and I've got very good at telling myself things."
 
 The silence afterward was enormous.
 
 [player_name] stood in the middle of the room with her arms at her sides. She'd wanted him to shout. Now he had, and it hadn't been at her, not really, and she didn't know what to do with her hands.
 
-"I was afraid of you," she said slowly. "Not because I thought you'd hurt her. Because I thought you'd be right. I thought you'd find out something about her that couldn't be taken back. And she's my friend, and I couldn't stand there and be part of that." She drew a breath. "So I made sure I wasn't. And I let you be it alone."
+"I was afraid of you," she said slowly. "I didn't think you'd hurt her. I thought you'd be right. I thought you'd find out something about her that couldn't be taken back. And she's my friend, and I couldn't stand there and be part of that." She drew a breath. "So I made sure I wasn't. And I let you be it alone."
 
 He looked up at her.
 
@@ -58,7 +58,7 @@ Her heart was going very hard.
 
 "Yes."
 
-He leaned in. She met him halfway. It wasn't careful. It was clumsy and fierce and tasted of salt, and her hand found the back of his head and held him there, and his breath broke against her mouth. When they came apart they stayed close, foreheads touching, both of them shaking.
+He leaned in. She met him halfway. It was clumsy and fierce and tasted of salt, and her hand found the back of his head and held him there, and his breath broke against her mouth. When they came apart they stayed close, foreheads touching, both of them shaking.
 
 "Well," he said, unsteadily. "That's not careful."
 
@@ -66,7 +66,7 @@ He leaned in. She met him halfway. It wasn't careful. It was clumsy and fierce a
 
 The bell rang.
 
-Not the hour bell. The alarm bells, high and fast, three and three and three, from the east tower. Out past the window, down on the cliff, a line of light flared up along the ward, white, then sickly green, then white again.
+These were the alarm bells, high and fast, three and three and three, from the east tower. Out past the window, down on the cliff, a line of light flared up along the ward, white, then sickly green, then white again.
 
 Cassian was on his feet before the third peal. He had his coat in his hand.
 
@@ -89,7 +89,7 @@ Cassian waited at the door, the bells ringing over both of them.`,
 
 "Whatever you've been not saying. All of it." Her voice shook. "I lied to you. I warned her. I sat there and let you walk into an empty room with four Wardens. Say what you think of that. Don't be kind about it."
 
-The room was small: a bed, a desk, a shelf of ward-law, a window black with night. The lamp was low. He didn't turn it up. In the half-dark she could feel him more than see him, the size of him against the door, and her whole body was strung tight and hot with the fight it wanted.
+The room was small: a bed, a desk, a shelf of ward-law, a window black with night. The lamp was low. He didn't turn it up. In the half-dark she could feel him more than see him, the size of him against the door. Her whole body was strung tight and hot with the fight it wanted.
 
 "You want me to shout at you," he said.
 
@@ -97,17 +97,17 @@ The room was small: a bed, a desk, a shelf of ward-law, a window black with nigh
 
 For a moment he didn't move. Then something in his face gave way.
 
-"All right," he said. "You made a fool of me. Not in front of the Wardens; I don't care about them. In front of myself. I trusted you with the one hour that mattered, and you used it to make sure I failed, and the worst of it is that some part of me knew you would and told you anyway. Because I wanted to see what you'd do. Because I wanted you to be the sort of person who'd do it." He pushed off the door. "Do you know what's been talking to your friend? I do. I've heard it. I stood on the north tower and watched it talk my senior Warden out of a window. And you went down and warned her, as if I were the danger. As if I were the thing in the wall."
+"All right," he said. "You made a fool of me. I don't care about the Wardens. You made a fool of me in front of myself. I trusted you with the one hour that mattered, and you used it to make sure I failed. The worst of it is that some part of me knew you would, and told you anyway. Because I wanted to see what you'd do. Because I wanted you to be the sort of person who'd do it." He pushed off the door. "Do you know what's been talking to your friend? I do. I've heard it. I stood on the north tower and watched it talk my senior Warden out of a window. And you went down and warned her, as if I were the danger. As if I were the thing in the wall."
 
 "You were the danger to her that night."
 
-"I know!" It came out loud. He stopped, breathing hard. "I know. That's what I can't stand. You weren't wrong to be afraid of me. I'd have frightened her. I'd have stood her in a corridor in her nightshirt, and I'd have told myself it was for her own good." He sat down heavily on the edge of the bed. "I've been doing this twelve years, and I've got very good at telling myself things."
+"I know!" It came out loud. He stopped, breathing hard. "I know. That's what I can't stand. You weren't wrong to be afraid of me. I'd have frightened her. I'd have stood her in a corridor in her nightshirt, and I'd have called it kindness." He sat down heavily on the edge of the bed. "I've been doing this twelve years, and I've got very good at telling myself things."
 
 The silence afterward was enormous.
 
 [player_name] stood in the middle of the room with her arms at her sides. She'd wanted him to shout. Now he had, and it hadn't been at her, not really, and she didn't know what to do with her hands.
 
-"I was afraid of you," she said slowly. "Not because I thought you'd hurt her. Because I thought you'd be right. I thought you'd find out something about her that couldn't be taken back. And she's my friend, and I couldn't stand there and be part of that." She drew a breath. "So I made sure I wasn't. And I let you be it alone."
+"I was afraid of you," she said slowly. "I didn't think you'd hurt her. I thought you'd be right. I thought you'd find out something about her that couldn't be taken back. And she's my friend, and I couldn't stand there and be part of that." She drew a breath. "So I made sure I wasn't. And I let you be it alone."
 
 He looked up at her.
 
@@ -137,7 +137,7 @@ Her heart was going very hard. Heat had flooded her from her chest to her knees,
 
 "Yes."
 
-He leaned in. She met him halfway. It wasn't careful. It was clumsy and fierce and tasted of salt, and her hand found the back of his head and held him there, and his breath broke against her mouth. When they came apart they stayed close, foreheads touching, both of them shaking.
+He leaned in. She met him halfway. It was clumsy and fierce and tasted of salt, and her hand found the back of his head and held him there, and his breath broke against her mouth. When they came apart they stayed close, foreheads touching, both of them shaking.
 
 "Can I hold you?" he breathed.
 
@@ -151,11 +151,11 @@ He drew her in across the mattress, and she went into his arms and pressed herse
 
 The bell rang.
 
-Not the hour bell. The alarm bells, high and fast, three and three and three, from the east tower. Out past the window, down on the cliff, a line of light flared up along the ward, white, then sickly green, then white again.
+These were the alarm bells, high and fast, three and three and three, from the east tower. Out past the window, down on the cliff, a line of light flared up along the ward, white, then sickly green, then white again.
 
 Cassian was on his feet before the third peal. He had his coat in his hand.
 
-"That's a break," he said. "On the cliff, below the school. They'll want every Warden on the line." He stopped at the door with his hand on the latch and looked back at her, and his mouth was still red, and his hand was not quite steady on the latch. "I have to go."
+"That's a break," he said. "On the cliff, below the school. They'll want every Warden on the line." He stopped at the door with his hand on the latch and looked back at her, His mouth was still red, and his hand was not quite steady. "I have to go."
 
 "I know."
 

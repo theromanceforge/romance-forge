@@ -18,7 +18,7 @@ He lit the shuttered lantern and opened it a crack. The stair went up in a tight
 
 They climbed.
 
-The first landing was empty, a bare stone room with a slit window and a dead pigeon in the corner. The second was the same, but for a rotted bench. On the third, Cassian stopped so suddenly she nearly walked into his back.
+The first landing held only a slit window and a dead pigeon in the corner. The second was the same, but for a rotted bench. On the third, Cassian stopped so suddenly she nearly walked into his back.
 
 He lifted the lantern.
 
@@ -34,9 +34,9 @@ They went on, slower. The cold got deeper the higher they went. By the fifth lan
 
 On the sixth landing, under the slit window, something caught the light.
 
-She saw it first. She knelt before he could stop her and held her hand over it. A small disk of pale stone, cracked across the middle, on a broken cord. A ward charm, the kind every candidate was given in their first week and wore against the skin, the kind that hummed when the wards were near.
+She saw it first. She knelt before he could stop her and held her hand over it. A small disk of pale stone, cracked across the middle, on a broken cord. It was a ward charm. Every candidate was given one in their first week and wore it against the skin. It hummed when the wards were near.
 
-She knew it. Her own hand went to her collarbone, where hers hung, the one she'd been given in her first week, the one that had cracked on the cliff the night of her trial. Same pale stone. Same crack, running the same way, from the top left to the bottom right, as if both had been struck by one blow.
+She knew it. Her own hand went to her collarbone, where hers hung. It had cracked on the cliff the night of her trial. Same pale stone. Same crack, running the same way, from the top left to the bottom right, as if both had been struck by one blow.
 
 "Cassian."
 
@@ -54,7 +54,7 @@ On the step below the charm, in the lantern's edge, there was a dark rust-colore
 
 The coin smell. She understood it now.
 
-Above them, the stair turned once more and stopped at a door. She could see the bottom of it in the lantern light, black oak like the one below. Under that door, very faintly, there was a sound. Not a bell. The memory of a bell. A hum, so low she felt it in her teeth more than heard it, and her charm against her collarbone hummed back in answer.
+Above them, the stair turned once more and stopped at a door. She could see the bottom of it in the lantern light, black oak like the one below. Under that door, very faintly, there was a sound. It was the memory of a bell. A hum she felt in her teeth more than heard, and her charm against her collarbone hummed back in answer.
 
 The top floor. The room where Hesper Lane once sang.
 
@@ -70,7 +70,7 @@ The hum under the door went on, patient as breathing. The lantern flame leaned t
 
 [player_name] knelt on the cold step with her own cracked charm in her fist and its twin in his, and the dark rust on the stone between them. The door was six steps up.
 
-Cassian waited beside her, the lantern held low.`,
+Cassian waited beside her, the lantern held low. She wanted that door open more than she wanted to be safe.`,
   textHot: `The north tower door was oak gone black with age, banded with iron, and it had a lock the size of [player_name]'s two fists. Cassian had the key on his ring. He'd had it for six years, he said, and never once used it.
 
 "Alarms only ever ring in the east tower," he said, very low. "This one's been shut since before I was born. Nobody comes here."
@@ -91,7 +91,7 @@ He lit the shuttered lantern and opened it a crack. The stair went up in a tight
 
 His glove closed over hers, and they climbed.
 
-The first landing was empty, a bare stone room with a slit window and a dead pigeon in the corner. The second was the same, but for a rotted bench. On the third, Cassian stopped so suddenly she nearly walked into his back.
+The first landing held only a slit window and a dead pigeon in the corner. The second was the same, but for a rotted bench. On the third, Cassian stopped so suddenly she nearly walked into his back.
 
 He lifted the lantern.
 
@@ -103,13 +103,13 @@ On the wall beside the next turn of the stair, someone had drawn a sign in chalk
 
 "Someone's been coming up here," he agreed, "and wanted to know if anyone else did."
 
-They went on, slower. The cold got deeper the higher they went. By the fifth landing her fingers ached inside his grip, though the hand he held was the only warm part of her, and she'd stopped being able to feel her nose. The coin smell was stronger.
+They went on, slower. The cold got deeper the higher they went. By the fifth landing her fingers ached inside his grip, though the hand he held was the only warm part of her. She'd stopped being able to feel her nose. The coin smell was stronger.
 
 On the sixth landing, under the slit window, something caught the light.
 
-She saw it first. She knelt before he could stop her and held her hand over it. A small disk of pale stone, cracked across the middle, on a broken cord. A ward charm, the kind every candidate was given in their first week and wore against the skin, the kind that hummed when the wards were near.
+She saw it first. She knelt before he could stop her and held her hand over it. A small disk of pale stone, cracked across the middle, on a broken cord. It was a ward charm. Every candidate was given one in their first week and wore it against the skin. It hummed when the wards were near.
 
-She knew it. Her own hand went to her collarbone, where hers hung, the one she'd been given in her first week, the one that had cracked on the cliff the night of her trial. Same pale stone. Same crack, running the same way, from the top left to the bottom right, as if both had been struck by one blow.
+She knew it. Her own hand went to her collarbone, where hers hung. It had cracked on the cliff the night of her trial. Same pale stone. Same crack, running the same way, from the top left to the bottom right, as if both had been struck by one blow.
 
 "Cassian."
 
@@ -127,7 +127,7 @@ On the step below the charm, in the lantern's edge, there was a dark rust-colore
 
 The coin smell. She understood it now.
 
-Above them, the stair turned once more and stopped at a door. She could see the bottom of it in the lantern light, black oak like the one below. Under that door, very faintly, there was a sound. Not a bell. The memory of a bell. A hum, so low she felt it in her teeth more than heard it, and her charm against her collarbone hummed back in answer.
+Above them, the stair turned once more and stopped at a door. She could see the bottom of it in the lantern light, black oak like the one below. Under that door, very faintly, there was a sound. It was the memory of a bell. A hum she felt in her teeth more than heard, and her charm against her collarbone hummed back in answer.
 
 The top floor. The room where Hesper Lane once sang.
 

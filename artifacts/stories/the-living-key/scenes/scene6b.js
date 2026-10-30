@@ -2,7 +2,7 @@ export default {
   id: "scene6b",
   layer: 6,
   title: "The Stolen Page",
-  text: `There was one thing she was not going to say in that office, and she carried it up the east tower stair the way you carry a hot coal in a cupped hand, careful, not looking at it.
+  text: `There was one thing she was not going to say in that office. She carried it up the east tower stair the way you carry a hot coal in a cupped hand, careful, not looking at it.
 
 Isolde was waiting at her desk with the lamp already lit. Cassian came in behind [player_name] and shut the door and took his place by the wall, where a witness stood.
 
@@ -10,7 +10,7 @@ Isolde was waiting at her desk with the lamp already lit. Cassian came in behind
 
 It took an hour.
 
-Isolde asked about the trial, and [player_name] told her: the braid holding, the crack running out through the outer ward like ice breaking on a pond, the mark blooming on the cliff. Isolde asked about the archive, and Bram's shelf, and the charm, and [player_name] told her that too. Isolde asked what she'd felt when the ward cracked, and she said, truthfully, that she'd felt it answer her, like a dog lifting its head at a voice it knew.
+Isolde asked about the trial, and [player_name] told her. The braid holding. The crack running out through the outer ward like ice breaking on a pond. The mark blooming on the cliff. Isolde asked about the archive, and Bram's shelf, and the charm, and [player_name] told her that too. Isolde asked what she'd felt when the ward cracked. She said, truthfully, that she'd felt it answer her, like a dog lifting its head at a voice it knew.
 
 Isolde wrote it all down in a small clean hand. Her pen never hurried.
 
@@ -24,21 +24,21 @@ It came out level. It came out so easily that she felt sick. The coal in her han
 
 Isolde looked at her a moment longer than she had for any other answer. Then she wrote one word and moved on.
 
-By the wall, Cassian didn't move. But she felt him go still in a different way, the listening way, and she didn't look at him.
+By the wall, Cassian didn't move. But she felt his attention sharpen, the listening way, and she didn't look at him.
 
-When the questions were done, Isolde took the brass key from her top drawer and laid it on the blotter, and then, without a word, stood and went to the window and turned her back.
+When the questions were done, Isolde took the brass key from her top drawer and laid it on the blotter. Then, without a word, she stood and went to the window and turned her back.
 
 [player_name] knelt and opened the bottom drawer. The lock answered her key with a faint glow, a ring of marks lighting round the keyhole. Inside was one book, gray leather, soft with age. *Of the First Sealing.*
 
-She read it at the desk with Isolde's back to her and Cassian a pace off. A winter, a hundred years ago, when the fog didn't lift and the sea went dark. A village emptied in a night. A warm voice in the fog. Thirteen Wardens on the cliff with their blood running into the stone, and in the middle a woman called Hesper Lane, singing, and the wards locking behind her song like a door.
+She read it at the desk with Isolde's back to her and Cassian a pace off. A winter, a hundred years ago, when the fog didn't lift and the sea went dark. A village emptied in a night. A warm voice in the fog. Thirteen Wardens on the cliff with their blood running into the stone. In the middle, a woman called Hesper Lane, singing, and the wards locking behind her song like a door.
 
-*A living key*, the book called her. *One whose voice the ward-stone takes for its own.* Then a list of names, the line that came after her, down the years. The last of them was Vesper Thorne.
+*A living key*, the book called her. *One whose voice the ward-stone answers to.* Then a list of names, the line that came after her, down the years. The last of them was Vesper Thorne.
 
 She was still looking at his name when she turned the page and found the loose sheet.
 
-It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's side unknown. Find out before the measure rings.*
+It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's line unknown. Learn it before the measure rings.*
 
-The measure. She didn't know what it was. She knew, all at once, that she didn't want Isolde to know she'd seen it.
+The measure. She didn't know what it was. She knew, suddenly, that she didn't want Isolde to know she'd seen it.
 
 Isolde was still at the window. Cassian was looking at the book, not at her.
 
@@ -74,10 +74,10 @@ He waited a moment longer. Then he nodded once, as if she'd said something, and 
 
 She stood alone under the lamp with her hand closed over her sleeve. The page wanted hiding. It wanted folding smaller and pushing to the bottom of her trunk, under her winter stockings, where nobody would ever ask her what it meant.
 
-And the floor of the archive at dawn pulled at her too, Bram's maps laid out edge to edge, and Cassian kneeling among them, and the page lying open between the three of them where she wouldn't have to carry it alone.
+And the archive floor at dawn pulled at her too. Bram's maps laid out edge to edge. Cassian kneeling among them. The page lying open between the three of them, so she wouldn't have to carry it alone.
 
 The lamp guttered. Her wrist burned.`,
-  textHot: `There was one thing she was not going to say in that office, and she carried it up the east tower stair the way you carry a hot coal in a cupped hand, careful, not looking at it.
+  textHot: `There was one thing she was not going to say in that office. She carried it up the east tower stair the way you carry a hot coal in a cupped hand, careful, not looking at it.
 
 Isolde was waiting at her desk with the lamp already lit. Cassian came in behind [player_name] and shut the door and took his place by the wall, where a witness stood.
 
@@ -85,7 +85,7 @@ Isolde was waiting at her desk with the lamp already lit. Cassian came in behind
 
 It took an hour.
 
-Isolde asked about the trial, and [player_name] told her: the braid holding, the crack running out through the outer ward like ice breaking on a pond, the mark blooming on the cliff. Isolde asked about the archive, and Bram's shelf, and the charm, and [player_name] told her that too. Isolde asked what she'd felt when the ward cracked, and she said, truthfully, that she'd felt it answer her, like a dog lifting its head at a voice it knew.
+Isolde asked about the trial, and [player_name] told her. The braid holding. The crack running out through the outer ward like ice breaking on a pond. The mark blooming on the cliff. Isolde asked about the archive, and Bram's shelf, and the charm, and [player_name] told her that too. Isolde asked what she'd felt when the ward cracked. She said, truthfully, that she'd felt it answer her, like a dog lifting its head at a voice it knew.
 
 Isolde wrote it all down in a small clean hand. Her pen never hurried.
 
@@ -99,21 +99,21 @@ It came out level. It came out so easily that she felt sick. The coal in her han
 
 Isolde looked at her a moment longer than she had for any other answer. Then she wrote one word and moved on.
 
-By the wall, Cassian didn't move. But she felt him go still in a different way, the listening way, and she didn't look at him. She didn't need to. Her skin knew where he was, a warmth at the edge of the room that her whole left side kept turning toward.
+By the wall, Cassian didn't move. But she felt his attention sharpen, the listening way, and she didn't look at him. She didn't need to. Her skin knew where he was, a warmth at the edge of the room that her whole left side kept turning toward.
 
-When the questions were done, Isolde took the brass key from her top drawer and laid it on the blotter, and then, without a word, stood and went to the window and turned her back.
+When the questions were done, Isolde took the brass key from her top drawer and laid it on the blotter. Then, without a word, she stood and went to the window and turned her back.
 
 [player_name] knelt and opened the bottom drawer. The lock answered her key with a faint glow, a ring of marks lighting round the keyhole. Inside was one book, gray leather, soft with age. *Of the First Sealing.*
 
-She read it at the desk with Isolde's back to her and Cassian a pace off. A winter, a hundred years ago, when the fog didn't lift and the sea went dark. A village emptied in a night. A warm voice in the fog. Thirteen Wardens on the cliff with their blood running into the stone, and in the middle a woman called Hesper Lane, singing, and the wards locking behind her song like a door.
+She read it at the desk with Isolde's back to her and Cassian a pace off. A winter, a hundred years ago, when the fog didn't lift and the sea went dark. A village emptied in a night. A warm voice in the fog. Thirteen Wardens on the cliff with their blood running into the stone. In the middle, a woman called Hesper Lane, singing, and the wards locking behind her song like a door.
 
-*A living key*, the book called her. *One whose voice the ward-stone takes for its own.* Then a list of names, the line that came after her, down the years. The last of them was Vesper Thorne.
+*A living key*, the book called her. *One whose voice the ward-stone answers to.* Then a list of names, the line that came after her, down the years. The last of them was Vesper Thorne.
 
 She was still looking at his name when she turned the page and found the loose sheet.
 
-It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's side unknown. Find out before the measure rings.*
+It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's line unknown. Learn it before the measure rings.*
 
-The measure. She didn't know what it was. She knew, all at once, that she didn't want Isolde to know she'd seen it.
+The measure. She didn't know what it was. She knew, suddenly, that she didn't want Isolde to know she'd seen it.
 
 Isolde was still at the window. Cassian was looking at the book, not at her.
 
@@ -137,7 +137,7 @@ On the stair going down, Cassian walked a step behind her, the way he always did
 
 "When she asked if there was anything else. I heard you. I've heard you tell the truth all evening, and that wasn't it." He came down another step. "I'm not going to tell her. I'm telling you that I heard."
 
-She stopped on the step. He was close behind her, close enough that she felt his breath stir the hair at her nape, and every nerve down her back lit at once.
+She stopped on the step. He was close behind her, close enough that she felt his breath stir the hair at her nape, and every nerve down her back lit up.
 
 "Can I turn around?" she said, and didn't know why she asked it.
 
@@ -157,7 +157,7 @@ He waited a moment longer. Then he nodded once, as if she'd said something, and 
 
 She stood alone under the lamp with her hand closed over her sleeve. The page wanted hiding. It wanted folding smaller and pushing to the bottom of her trunk, under her winter stockings, where nobody would ever ask her what it meant.
 
-And the floor of the archive at dawn pulled at her too, Bram's maps laid out edge to edge, and Cassian kneeling among them, and the page lying open between the three of them where she wouldn't have to carry it alone.
+And the archive floor at dawn pulled at her too. Bram's maps laid out edge to edge. Cassian kneeling among them. The page lying open between the three of them, so she wouldn't have to carry it alone.
 
 The lamp guttered. Her wrist burned, and the place on her nape where his breath had touched her burned too.`,
   choices: [
