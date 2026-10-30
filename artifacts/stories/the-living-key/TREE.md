@@ -92,14 +92,14 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 - **`scene6f`** — No counsel: she says Thorne's name on the slate; Isolde says the north-tower bell rang for her; the slate goes to the masters
 - **`scene6g`** — North tower with Cassian: a fresh chalk watcher, dried blood, and the cracked twin of her charm below the humming top door
 - **`scene6h`** — North tower alone: the door opens to her hum; blood and the charm twin; the masters call an inquiry on Isolde
-- **`scene6i`** — Isolde door: Cassian moves to relieve her; she watches
-- **`scene6j`** — Isolde door: Ashmere blowup without relief yet
-- **`scene6k`** — Burned letter ash: forensics from Maris’s grate
-- **`scene6l`** — Obstruction fight: break up / break open
-- **`scene6m`** — Bell-tower raid planning
-- **`scene6n`** — Badge number: internal inquiry shadow on Cassian
-- **`scene6o`** — She shields Cassian from Isolde’s politics
-- **`scene6p`** — She walks — Cassian has to chase both war and her
+- **`scene6i`** — Cassian in the chair: Thorne's night in the north tower, twelve years ago; Isolde was there and sealed it; she offers a listening braid
+- **`scene6j`** — She tells the lower-wards corridor the voice is Thorne's; Isolde confines her; Cassian has the grate's ash and a listening braid
+- **`scene6k`** — Ash at Maris's grate: Thorne's seal, "the border post", a school hand, a three-strand rank cord; Cassian admits what he feels
+- **`scene6l`** — The fight in his quarters, said out loud; a kiss, asked and answered; alarm bells, a break on the cliff
+- **`scene6m`** — Lower map-room: chart, tides, Wenna Pike's boat, four nights; Master Ashby brings a masters' review of Rook's closeness
+- **`scene6n`** — Bram's registry: Badge 417 is Halloran Fisk, Cassian's old sponsor, now prefect at Greyhythe; Bram logs the read
+- **`scene6o`** — She stands between Cassian and Isolde; Isolde offers to send him to Greyhythe for the festival of bells in six days
+- **`scene6p`** — She walks down to the Crossed Keys; Cassian follows, tells her of the festival of bells, and brings Isolde's drawer offer
 
 ## Layer 7
 

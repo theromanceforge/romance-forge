@@ -2,44 +2,142 @@ export default {
   id: "scene6m",
   layer: 6,
   title: "Planning the Raid",
-  text: `They planned the drowned bell-tower raid on the floor of the lower map-room. Ward-lines glowed faintly through the chalk, and salt wind found every crack in the cliff fortress. Fog pressed the slit windows. Cassian Rook spread an oilcloth chart between them.
+  text: `The lower map-room was under the library, down a stair so steep it was nearly a ladder, and it smelled of damp paper and lamp oil and old salt. The walls were all drawers. Wide flat ones, a hundred of them, each with a brass label gone green: *Harbor, North Reach, 1790–1820. Soundings, the Point. Wrecks.*
 
-"Maris named the tower beyond the fog-line," he said. "Copper blood-rust rumors. Maybe a charm-twin. Prefects who may already be writing inland. We don't go as pilgrims. We go as a two-person braid. You on song-sense, me on impact."
+Cassian pulled six of them out before he found what he wanted and spread it on the long table under the lamp.
 
-"If the ward-line at the tower's throat sings wrong, you decide whether we hold it shut or let it speak long enough to read. There's consequence either way. The Unmade doesn't need our blood to make a point. It needs our hesitation."
+It was a chart of the sea beyond the harbor, drawn by hand in brown ink. The coast ran along the bottom. The fog line was marked with a dotted curve. And out past it, alone, a small square with a cross through it and a word in faded capitals: *BELL*.
 
-[player_name]'s cracked charm ticked against the map's copper ink. No living-key language on the chart. No sacrifice map. Isolde's inquiry was still drafting itself somewhere above.
+"The drowned tower," [player_name] said.
 
-"If we raid tonight," she said, "Isolde will call it obstruction of process. If we wait for council, the prefect chain cools and the tower keeps its ghosts. And if your closeness to me hits formal review before we move—" She glanced at his sealed past. "They will use proximity as a weapon either way."
+"Drawn the year after the sea took the point." He weighed the corners with brass weights. "This is the last chart anyone made of the shoals round it. Everything after this just says *foul ground* and leaves it."
 
-Cassian's mouth flicked, a blade in velvet. "They already are. The inquiry shadow isn't rumor anymore. It's a prefect with a polished badge, asking how often my glove finds your pulse. We can walk into that review on purpose, with honesty as shield. Or we hit the tower first, and let the ward-line's truth outrun their paperwork."
+He fetched a second book, fat and salt-stained, and laid it open beside the chart. Tide tables.
 
-"I'm not clean enough to pretend review won't hurt. I'm clean enough to tell you I'd rather bleed for a held line than for Isolde's theater."
+"Four nights," he said. "Low water an hour after dark. A spring tide, the lowest of the month. That's when the voice told Maris to go, and that's when the water's far enough out to row to the tower without being smashed against it." He traced a line from the harbor mouth out past the fog. "Two miles. In the dark. In fog, probably."
 
-Blue chalk dust clung to [player_name]'s palms. Ozone from a test braid still lived in the curtains. Calderyn's thinning song pressed inland through every incomplete ward-mark on the chart.
+"How many people?"
 
-They traced approach routes. The cliff stairs under fog. A service tunnel that smelled of old copper. A silence braid that would cost them speech for twenty minutes if cast dirty. Cassian's shoulder brushed hers each time the chart wrinkled. Want hummed under duty. The unfinished corridor ask. The unfinished fight. Raid-planning felt like undressing with maps.
+"As few as can do it and as many as can come back." He started writing on a slate. "A boat that can take a sea. Wenna Pike's, if she'll lend it. She's the net-mender at the end of the jetty, and her husband's boat is the best in the harbor and she won't let anyone touch it, so I'll have to ask nicely. Four oars. Two Wardens on the oars who can also sing. One at the tiller. Me in the bow."
 
-"Holding means we risk becoming the wall," Cassian said softly. "Not holding means we risk letting something through that we then have to name. Neither settles whether Thorne is monster or revolutionary. Neither opens my drawer. Tonight we only decide whether the tower hears us before the inquiry does."
+"And me."
 
-[player_name] looked at his scarred hands on the oilcloth, and at the drowned tower's inked X beyond the fog. The raid and the ward-line. Or the review room, standing with him under Collegium eyes.`,
-  textHot: `They planned the drowned bell-tower raid on the floor of the lower map-room. [player_name] couldn't stop watching Cassian's mouth while he talked about holding and releasing.
+He looked up from the slate.
 
-Oilcloth chart. Blade oil on his gloves. Salt wind through the slit windows. He knelt close enough that her cracked charm ticked between her breasts in time with his breath. Every approach route felt like a path his hands might take on her body.
+"The bell knows the line," she said. "If whatever's out there is waiting at that bell, it's waiting for someone with my voice. You can't open whatever's at the top of that tower without me, and you know it."
 
-"You on song-sense," he said. "Me on impact. If the ward-line sings wrong, you decide whether we hold or release. Consequence either way." His glove traced the fog-line. [player_name] went slick watching, imagining that same glove tracing her inner thigh instead of copper ink.
+He didn't argue. That was how she knew he'd already thought it.
 
-The inquiry shadow lived in the room too. Prefects asking how often his pulse-check found her wrist. Closeness as weapon. [player_name]'s nipples tightened under her shirt.
+"You'd be in the middle of the boat," he said finally. "Between the oars. Where I can reach you."
 
-"If we raid tonight, I'll be wet the whole approach," she admitted, shameless. "If we walk you into review first, I'll be wet under their eyes, remembering your thigh in the obstruction fight. Pick the filth you can survive."
+"All right."
 
-Cassian's laugh was wrecked. He leaned until his forehead nearly touched hers over the chart. "I'm hard already from watching you read maps like you want to fuck the war into making sense."
+They worked through it for an hour. Ropes, and how long. Lanterns, shuttered, and how many. What to do if the fog came down so thick they lost the harbor lights behind them: a Warden on the jetty would sing a long low note every minute, and the boat would steer toward the sound. What to do if the tower rang. What to do if it didn't. Cassian drew the tower's floors from memory, the ones above the water, and she asked how he knew them, and he said he'd rowed out once at nineteen on a dare and climbed as far as the third floor and come down again faster than he'd gone up.
 
-She caught his glove and pressed it flat over her charm. Pulse, heat, claim without key. "The raid means I want your eyes on me when the line sings. Not on Isolde's invoice. The review means I stand where they can see I'm choosing closeness on purpose. Either way, you're not leaving me as her martyr."
+"What was on the third floor?"
 
-He didn't take her on the oilcloth. Blue chalk on her palms. Empty aching. Hit the ward-line, or walk him into review, closeness honest and want unfinished.`,
+"Nothing," he said. "That was what frightened me."
+
+They were bent close over the chart, her shoulder against his arm, when the door at the top of the stair opened.
+
+Light spilled down. Boots on the ladder-stair. A thin man in a master's gray gown came halfway down and stopped, and looked at the two of them, at the lamp, at how near they were standing.
+
+"Battlemage Rook," he said. "Candidate."
+
+Cassian straightened. "Master Ashby."
+
+"I was told I'd find you here." The master came the rest of the way down. He had a folded paper in his hand. "The masters have had a complaint. More than one, in fact. It concerns how much time the Battlemage spends alone with his candidate, and where, and at what hours." His eyes went over the chart, the slate, her shoulder still close to Cassian's. "I'm to tell you that the masters will sit tomorrow to review it. You'll be expected. So will she."
+
+"Review what, exactly?"
+
+"Whether a handler who has lost his distance can still be trusted with a living key." Ashby laid the folded paper on the table, on top of the drowned tower. "Nobody's accusing you of anything, Rook. Yet. But it would be wise to be seen to take it seriously." He nodded to them both and went back up the stair. The door shut.
+
+Cassian stood very still.
+
+"Tomorrow," he said. "And low water's four nights off."
+
+"They can't stop the raid."
+
+"They can stop me going on it. If they take me off you, they take me off anything you're part of." He took the paper, read it, put it down. "They'll want to hear from you. Whether I've been proper. Whether you feel safe." He didn't look at her. "You can tell them the truth."
+
+[player_name] looked at the chart under the folded paper. The small square with its cross. Four nights, fog, two miles of black water.
+
+And tomorrow, a room full of masters, and Cassian in a chair, and her own voice saying whatever it said.
+
+The lamp ticked. Above them, through the floor, she heard the library clock strike.
+
+Cassian stood with his hand flat on the chart and waited. He didn't ask her what she'd say. She thought he was afraid to.`,
+  textHot: `The lower map-room was under the library, down a stair so steep it was nearly a ladder, and it smelled of damp paper and lamp oil and old salt. The walls were all drawers. Wide flat ones, a hundred of them, each with a brass label gone green: *Harbor, North Reach, 1790–1820. Soundings, the Point. Wrecks.*
+
+Cassian pulled six of them out before he found what he wanted and spread it on the long table under the lamp.
+
+It was a chart of the sea beyond the harbor, drawn by hand in brown ink. The coast ran along the bottom. The fog line was marked with a dotted curve. And out past it, alone, a small square with a cross through it and a word in faded capitals: *BELL*.
+
+"The drowned tower," [player_name] said.
+
+"Drawn the year after the sea took the point." He weighed the corners with brass weights. "This is the last chart anyone made of the shoals round it. Everything after this just says *foul ground* and leaves it."
+
+He fetched a second book, fat and salt-stained, and laid it open beside the chart. Tide tables.
+
+"Four nights," he said. "Low water an hour after dark. A spring tide, the lowest of the month. That's when the voice told Maris to go, and that's when the water's far enough out to row to the tower without being smashed against it." He traced a line from the harbor mouth out past the fog. "Two miles. In the dark. In fog, probably."
+
+"How many people?"
+
+"As few as can do it and as many as can come back." He started writing on a slate. "A boat that can take a sea. Wenna Pike's, if she'll lend it. She's the net-mender at the end of the jetty, and her husband's boat is the best in the harbor and she won't let anyone touch it, so I'll have to ask nicely. Four oars. Two Wardens on the oars who can also sing. One at the tiller. Me in the bow."
+
+"And me."
+
+He looked up from the slate.
+
+"The bell knows the line," she said. "If whatever's out there is waiting at that bell, it's waiting for someone with my voice. You can't open whatever's at the top of that tower without me, and you know it."
+
+He didn't argue. That was how she knew he'd already thought it.
+
+"You'd be in the middle of the boat," he said finally. "Between the oars. Where I can reach you." His voice had gone low on the last words, and they went through her like warmth through cold fingers.
+
+"All right."
+
+They worked through it for an hour. Ropes, and how long. Lanterns, shuttered, and how many. What to do if the fog came down so thick they lost the harbor lights behind them: a Warden on the jetty would sing a long low note every minute, and the boat would steer toward the sound. What to do if the tower rang. What to do if it didn't. Cassian drew the tower's floors from memory, the ones above the water, and she asked how he knew them, and he said he'd rowed out once at nineteen on a dare and climbed as far as the third floor and come down again faster than he'd gone up.
+
+"What was on the third floor?"
+
+"Nothing," he said. "That was what frightened me."
+
+They were bent close over the chart, her shoulder against his arm, the heat of him soaking slowly through her sleeve until she could think of little else, when the door at the top of the stair opened.
+
+Light spilled down. Boots on the ladder-stair. A thin man in a master's gray gown came halfway down and stopped, and looked at the two of them, at the lamp, at how near they were standing.
+
+"Battlemage Rook," he said. "Candidate."
+
+Cassian straightened. "Master Ashby."
+
+"I was told I'd find you here." The master came the rest of the way down. He had a folded paper in his hand. "The masters have had a complaint. More than one, in fact. It concerns how much time the Battlemage spends alone with his candidate, and where, and at what hours." His eyes went over the chart, the slate, her shoulder still close to Cassian's. "I'm to tell you that the masters will sit tomorrow to review it. You'll be expected. So will she."
+
+"Review what, exactly?"
+
+"Whether a handler who has lost his distance can still be trusted with a living key." Ashby laid the folded paper on the table, on top of the drowned tower. "Nobody's accusing you of anything, Rook. Yet. But it would be wise to be seen to take it seriously." He nodded to them both and went back up the stair. The door shut.
+
+Cassian stood very still. Her face was burning. Her shoulder was cold where it had come away from him, and she hated that she missed it.
+
+"Can I?" she asked, very low, and touched two fingers to the back of his hand on the chart.
+
+"Yes," he said, and turned his hand over, and her fingers lay in his palm. His thumb closed over them. It was a small thing. Her whole body felt it.
+
+"Tomorrow," he said. "And low water's four nights off."
+
+"They can't stop the raid."
+
+"They can stop me going on it. If they take me off you, they take me off anything you're part of." He took the paper, read it, put it down. "They'll want to hear from you. Whether I've been proper. Whether you feel safe." He didn't look at her. "You can tell them the truth."
+
+[player_name] looked at the chart under the folded paper. The small square with its cross. Four nights, fog, two miles of black water.
+
+Her fingers were still warm from his palm. And tomorrow, a room full of masters, and Cassian in a chair, and her own voice saying whatever it said.
+
+The lamp ticked. Above them, through the floor, she heard the library clock strike.
+
+Cassian stood with his hand flat on the chart and waited. He didn't ask her what she'd say. She thought he was afraid to.`,
   choices: [
-    { id: "scene7m", text: "Raid: hold the ward-line or break it", textHot: "Raid: hit the ward-line — hold or release while your pulse owns his" },
-    { id: "scene7n", text: "Inquiry: stand with Cassian under review", textHot: "Inquiry: walk him into review — keep closeness honest under Collegium eyes" }
+    { id: "scene7m", text: "Keep to the raid and go out on the water", textHot: "Keep to the raid, and to the boat, at his side" },
+    { id: "scene7n", text: "Stand by Cassian at the masters' review", textHot: "Sit beside him at the review and tell them the truth" }
   ]
 };
