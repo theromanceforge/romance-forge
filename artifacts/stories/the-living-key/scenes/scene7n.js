@@ -2,26 +2,184 @@ export default {
   id: "scene7n",
   layer: 7,
   title: "Under Review",
-  text: `The inquiry chamber smelled of wax, salt, and Collegium judgment. Ashwood rails. Ward-tape pulsing. Copper bells wrong overhead.
+  text: `The review sat in the small council room behind the library, five masters at a table under the window and Cassian in a hard chair in front of them, and [player_name] on the bench along the wall where witnesses waited.
 
-Cassian Rook stood under review for closeness to his Warden-candidate, while Isolde Vane's proxy read charges that made devotion sound like conspiracy. [player_name] sat as witness, her cracked charm ticking. Closeness was exactly what they had chosen, and exactly what Ashmere wanted to punish.
+It was raining. The window behind the masters ran with it, gray on gray, so that their faces were hard to read against the light. Master Ashby sat in the middle with a slate at his elbow. Mistress Orrin sat at the end, with her pen. The other three were masters [player_name] knew only by sight: Hale, who taught tides; a stout woman called Morrow from the infirmary; and old Master Pellam, who was half deaf and seemed to have come for the fire.
 
-"Handler Rook's sealed inquiry remains a matter of record," the proxy said. "His nearness to the candidate has compromised his objectivity. Soft nets. Burned hours. Corridor theater. Dusk readings that look like courtship. The assembly prefers martyrs to handlers who smile like blades."
+Cassian sat very straight. His coat was brushed. His face was calm. [player_name] had seen him calm on the cliff with the line breaking. This was a different calm, thinner, held on with pins.
 
-Cassian stayed quiet. His posture refused to apologize for keeping her a person.
+"Officer Rook," Ashby said gently, "you understand why we're here."
 
-[player_name] was invited to speak. "Closeness kept me from becoming ink. Distance is how candidates burn quiet. If you want objectivity, measure the Unmade pressing Calderyn. Not whether my handler's glove found my pulse when Isolde reached for thread."
+"Yes, Master."
 
-Silence. Veil Sea fog at the windows.
+"Two matters. The first is closeness. It's been put to us that you've been closer to your candidate than an officer ought to be. Alone with her at night. In rooms where you had no duty. That you've put her before the line." He turned a page. "The second is older. When you came to Ashmere as a cadet, your sponsor into Night Company was a Warden named Halloran Fisk."
 
-Cassian's eyes found hers for one unprofessional heartbeat. He had told her earlier what came after adjournment. Testify further in full hearing. Or take the public storm, and hide in the lower wards while politics tried to unmake them.`,
-  textHot: `The inquiry should have iced her. Instead [player_name] sat with wet thighs while Cassian Rook stood under review for the crime of wanting her alive. And wanting her. His scorched leather and blade oil filled her head until her cunt ached with every charge that named corridor theater and dusk readings like courtship.
+"Yes, Master."
 
-"Closeness," the proxy said, and [player_name]'s emptiness fluttered. She wanted to stand and confess the filth: that his glove on her pulse made her drip. She confessed her stance instead, and the stance was hot enough.
+"Fisk was on the cliff the night Vesper Thorne went up the north tower. He's now prefect at Greyhythe, the border post." Ashby's voice stayed soft. "The masters wonder, given recent events, whether an officer sponsored by Fisk and grown so close to the first living key in twelve years is quite the right man to keep her."
 
-When adjournment broke, Cassian caught her in a side corridor. Forehead to hers. His cock hard through restraint against her hip for one stolen second. "Testify in full hearing. Or hide with me in the lower wards through the public storm. Either way I'll be filthy for how you spoke me human." His gloved thumb at her lower lip. Consent loud.`,
+Cassian didn't move.
+
+"I haven't spoken to Halloran Fisk in eleven years," he said. "I owe him my place. I owe him nothing else."
+
+"So you say."
+
+"So I say, Master. It's all I can say. I can't prove a man is a stranger to me."
+
+Ashby made a small note.
+
+"The closeness," Mistress Orrin said, without looking up from her own page. "Answer that."
+
+Cassian was quiet for a breath.
+
+"I've been alone with her at night," he said. "On watch. In the archive with Master Kestrel present. At her door when she was searched. Once on the north tower stair before dawn. I've never laid a hand on her she didn't ask for. I've never given her an order I wouldn't give a Warden twice her age." He looked at the table, not at [player_name]. "And I care for her. More than an officer should. That's true. I won't tell you it isn't."
+
+The room was silent except for the rain.
+
+Old Pellam leaned toward Morrow. "What did he say?"
+
+"He said he cares for her," said Morrow, loudly.
+
+"Oh," said Pellam, and nodded, and seemed satisfied.
+
+[player_name] stood up off the bench.
+
+"Candidate," Ashby said, "you'll be called."
+
+"Call me now."
+
+Ashby looked at her with mild, patient eyes. Mistress Orrin put down her pen.
+
+"Let her speak," Orrin said. "It's her safety the review's about. She's a grown woman, not a parcel."
+
+Ashby spread his hands.
+
+[player_name] came and stood beside Cassian's chair. She didn't touch him. She stood close enough that he'd know she was there.
+
+"He's never once made me do anything," she said. "He's told me the truth when everybody else in this school told me half of it. He's stood between me and things I didn't know were there. When the line broke, he put himself in front of me without even stopping to think about it." She took a breath. "And I care for him too. I asked him to stay. I'm the one who asked. If that's a fault, it's mine."
+
+Ashby wrote that down. She watched him do it, his round copybook hand moving smoothly across the slate.
+
+"Thank you, Candidate," he said. "That's very clear."
+
+He looked along the table.
+
+"I don't think a review of five can settle this," he said. "Not with Greyhythe involved, and the festival in four days. I propose a full hearing, before the assembly, the day after tomorrow. Officer Rook stood down from the candidate's watch until then. The candidate may testify again, at length, before all forty masters." He smiled faintly at her. "She seems eager to."
+
+Orrin's mouth went tight. Hale nodded. Morrow shrugged. Pellam was asleep.
+
+"Carried," said Ashby.
+
+They came out into the corridor together. Cassian's face was gray now that nobody was watching it. Down at the end of the corridor, by the library stair, there were candidates. Six, eight, more. Somebody had been listening at the council-room door. Somebody always was.
+
+They were whispering. [player_name] heard her own name. She heard Cassian's. She heard *Fisk*, and *the first key*, and *alone with her at night*.
+
+By supper it would be all over the school. By morning it would be in the harbor towns, carried down the coast road by every carter who stopped at the kitchen door.
+
+Cassian stopped walking.
+
+"I'm stood down from your watch," he said quietly. "I'm not to be alone with you till the hearing. Ashby made sure of that."
+
+"I heard."
+
+"There'll be talk. A lot of it. They'll watch every door you go through." He looked at the whispering knot by the stair. "The lower wards are empty this week. The old store rooms under the east wall. Nobody goes down there but the Wardens on round."
+
+She looked at him. He didn't look away.
+
+Behind them, the council-room door opened, and Ashby came out with his slate under his arm, and went past them toward the library without a word.`,
+  textHot: `The review sat in the small council room behind the library, five masters at a table under the window and Cassian in a hard chair in front of them, and [player_name] on the bench along the wall where witnesses waited.
+
+It was raining. The window behind the masters ran with it, gray on gray, so that their faces were hard to read against the light. Master Ashby sat in the middle with a slate at his elbow. Mistress Orrin sat at the end, with her pen. The other three were masters [player_name] knew only by sight: Hale, who taught tides; a stout woman called Morrow from the infirmary; and old Master Pellam, who was half deaf and seemed to have come for the fire.
+
+Cassian sat very straight. His coat was brushed. His face was calm. [player_name] had seen him calm on the cliff with the line breaking. This was a different calm, thinner, held on with pins, and watching it made her chest ache.
+
+"Officer Rook," Ashby said gently, "you understand why we're here."
+
+"Yes, Master."
+
+"Two matters. The first is closeness. It's been put to us that you've been closer to your candidate than an officer ought to be. Alone with her at night. In rooms where you had no duty. That you've put her before the line." He turned a page. "The second is older. When you came to Ashmere as a cadet, your sponsor into Night Company was a Warden named Halloran Fisk."
+
+"Yes, Master."
+
+"Fisk was on the cliff the night Vesper Thorne went up the north tower. He's now prefect at Greyhythe, the border post." Ashby's voice stayed soft. "The masters wonder, given recent events, whether an officer sponsored by Fisk and grown so close to the first living key in twelve years is quite the right man to keep her."
+
+Cassian didn't move.
+
+"I haven't spoken to Halloran Fisk in eleven years," he said. "I owe him my place. I owe him nothing else."
+
+"So you say."
+
+"So I say, Master. It's all I can say. I can't prove a man is a stranger to me."
+
+Ashby made a small note.
+
+"The closeness," Mistress Orrin said, without looking up from her own page. "Answer that."
+
+Cassian was quiet for a breath.
+
+"I've been alone with her at night," he said. "On watch. In the archive with Master Kestrel present. At her door when she was searched. Once on the north tower stair before dawn. I've never laid a hand on her she didn't ask for. I've never given her an order I wouldn't give a Warden twice her age." He looked at the table, not at [player_name]. Her breath stopped. "And I care for her. More than an officer should. That's true. I won't tell you it isn't."
+
+The room was silent except for the rain. Heat had gone up her face to her hairline and down through her whole body, and she sat on the bench with her hands clenched in her lap and her heart pounding.
+
+Old Pellam leaned toward Morrow. "What did he say?"
+
+"He said he cares for her," said Morrow, loudly.
+
+"Oh," said Pellam, and nodded, and seemed satisfied.
+
+[player_name] stood up off the bench.
+
+"Candidate," Ashby said, "you'll be called."
+
+"Call me now."
+
+Ashby looked at her with mild, patient eyes. Mistress Orrin put down her pen.
+
+"Let her speak," Orrin said. "It's her safety the review's about. She's a grown woman, not a parcel."
+
+Ashby spread his hands.
+
+[player_name] came and stood beside Cassian's chair. She didn't touch him. She stood close enough that he'd know she was there, close enough to feel the warmth coming off him, and felt him feel it.
+
+"He's never once made me do anything," she said. "He's told me the truth when everybody else in this school told me half of it. He's stood between me and things I didn't know were there. When the line broke, he put himself in front of me without even stopping to think about it." She took a breath. "And I care for him too. I asked him to stay. I'm the one who asked. If that's a fault, it's mine."
+
+Ashby wrote that down. She watched him do it, his round copybook hand moving smoothly across the slate.
+
+"Thank you, Candidate," he said. "That's very clear."
+
+He looked along the table.
+
+"I don't think a review of five can settle this," he said. "Not with Greyhythe involved, and the festival in four days. I propose a full hearing, before the assembly, the day after tomorrow. Officer Rook stood down from the candidate's watch until then. The candidate may testify again, at length, before all forty masters." He smiled faintly at her. "She seems eager to."
+
+Orrin's mouth went tight. Hale nodded. Morrow shrugged. Pellam was asleep.
+
+"Carried," said Ashby.
+
+They came out into the corridor together. Cassian's face was gray now that nobody was watching it. Down at the end of the corridor, by the library stair, there were candidates. Six, eight, more. Somebody had been listening at the council-room door. Somebody always was.
+
+They were whispering. [player_name] heard her own name. She heard Cassian's. She heard *Fisk*, and *the first key*, and *alone with her at night*.
+
+By supper it would be all over the school. By morning it would be in the harbor towns, carried down the coast road by every carter who stopped at the kitchen door.
+
+Cassian stopped walking.
+
+"I'm stood down from your watch," he said quietly. "I'm not to be alone with you till the hearing. Ashby made sure of that."
+
+"I heard."
+
+"There'll be talk. A lot of it. They'll watch every door you go through." He looked at the whispering knot by the stair. "The lower wards are empty this week. The old store rooms under the east wall. Nobody goes down there but the Wardens on round."
+
+She looked at him. He didn't look away.
+
+"Can I take your hand?" she said, very low. "Just here. Just once."
+
+"Yes."
+
+She found his fingers in the fold of his coat and held them, hidden between their bodies, and felt his grip close hard on hers, and felt her whole body go warm and loose with it, rain and masters and whispering be damned.
+
+Behind them, the council-room door opened, and Ashby came out with his slate under his arm, and went past them toward the library without a word.`,
   choices: [
-    { id: "scene8n", text: "Inquiry hearing: testify for Cassian", textHot: "Inquiry hearing: testify for Cassian — swear closeness as vow under Collegium eyes" },
-    { id: "scene8o", text: "Public storm: they hide together in the lower wards", textHot: "Public storm: they hide together in the lower wards — weather the blast wet and hidden" }
+    { id: "scene8n", text: "Get ready to speak for him at the full hearing", textHot: "Ready yourself to speak for him, his grip still on your fingers" },
+    { id: "scene8o", text: "Go down to the lower wards with him tonight", textHot: "Slip down to the lower wards with him tonight" }
   ]
 };

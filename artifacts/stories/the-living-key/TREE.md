@@ -111,14 +111,14 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 - **`scene7f`** — The leak: a copyist feeds slates to Greyhythe; Halloran Fisk is coming down for the festival
 - **`scene7g`** — The top door: she rings the founders' bell, finds a prefect's cord and a cut rope; Isolde arrives
 - **`scene7h`** — The last hour on the stair: under-clerk Tobin Reeve took the twin; Cassian offers a listening braid
-- **`scene7i`** — Isolde under inquiry: she visits
-- **`scene7j`** — Isolde still seated: she wears a listening braid into council
-- **`scene7k`** — Ash-forensics: messages to a border prefect
-- **`scene7l`** — Break-open: she and Cassian choose each other mid-war
-- **`scene7m`** — Raid: hold/don’t-hold the ward-line (non-gore; consequence)
-- **`scene7n`** — Inquiry: Cassian under review for closeness to candidate
-- **`scene7o`** — Politics: she goes public to protect Cassian
-- **`scene7p`** — Chase: reunion at the cliff festival of bells
+- **`scene7i`** — Isolde under inquiry, keys taken: the lamp signal on Thorne's night, Fisk named, the braid on the desk
+- **`scene7j`** — Listening in council: Isolde silent in her chair; Ashby admits writing to Fisk and sees the braid
+- **`scene7k`** — Ash forensics: Bram matches the copybook hand and Thorne's missing seal ring to Master Quentin Ashby
+- **`scene7l`** — Break open: she says what she feels, they kiss, sing the line together; Cassian cut on the rock
+- **`scene7m`** — Holding the line: Cassian steps into the dark and is grazed; Ashby calls a review; a lamp signals from the cliff
+- **`scene7n`** — Under review: closeness and Fisk; both say they care; a full hearing is set and Cassian is stood down
+- **`scene7o`** — Going public: she stands up at supper and takes the blame; Isolde backs her; Thorne's twelfth year tomorrow
+- **`scene7p`** — The festival of bells: reunion and kiss on a harbor wall; Isolde's letter, the book goes before the masters
 
 ## Layer 8
 
