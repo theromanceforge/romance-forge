@@ -26,7 +26,7 @@ I felt the bus notice. It was like walking into a room where the music stops. Ra
 
 Garrity was in the last row by the window, his bad leg out in the aisle. He looked up. He moved his leg.
 
-I sat down next to him. After a second he reached over and took my hand on the seat between us, his fingers through mine, and left it there, in plain sight, like it was the most ordinary thing in the world.
+I sat down next to him. After a second he reached across and found my hand on the seat between us, his fingers through mine, and left it there, in plain sight, like it was the most ordinary thing in the world.
 
 Nobody said anything. Then somebody near the middle started to clap, slowly, and a few others joined in, and Buck said, "All right, all right, that's enough, it's a bus," and the bus pulled out into the rain.
 
@@ -58,7 +58,7 @@ I put the rest together from his face. Off nights. Cheap seats. A program carrie
 
 He got that one out whole. "*She's better than the band.* Every time. Like it was news."
 
-I sat down on the fold-down seat and put my face in my hands. He didn't come to me. He let me have it, all of it.
+I sat down on the fold-down seat and buried my face in my hands. He didn't come to me. He let me have it, all of it.
 
 After a while a flight attendant pushed back the curtain, saw us, and let it fall shut again.
 
@@ -91,7 +91,7 @@ He came. He kissed me slow, his hand in my hair, until I was pulling at his shir
 
 He undressed me standing up, unhurried, kissing every inch he uncovered, and when he went down on one knee, the good one, I laughed and then couldn't. His mouth was warm and patient and he held my hips steady against the wall while I shook, and he didn't stop when I said *please*, or when I said it again, or when I stopped being able to say anything at all and just held on to his shoulders with both hands.
 
-On the bed I rolled the condom on him myself and pulled him over me, careful of the knee, and he came into me slow and deep and stopped there, forehead on mine, both of us breathing hard. "There you are," he said. We moved together, easy at first and then not easy at all, the headboard knocking softly, his hand sliding down between us to stay right where I needed it. I came with his mouth on my neck. He followed with a sound I'll remember a long time.
+On the bed he said, "Let me get one," before I could ask, and then I pulled him over me, careful of the knee, and he came into me slow and deep and stopped there, forehead on mine, both of us breathing hard. "There you are," he said. We moved together, easy at first and then not easy at all, the headboard knocking softly, his hand sliding down between us to stay right where I needed it. I came with his mouth on my neck. He followed with a sound I'll remember a long time.
 
 We fell asleep with the lamp still on and the rain going, his arm heavy across my waist.
 

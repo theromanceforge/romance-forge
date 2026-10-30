@@ -80,7 +80,7 @@ I kissed him.
 
 On home plate, in the bad white light, with the mowers droning in the outfield and our shadows thrown out long across the dirt behind us. He kissed me back slowly, like there was nothing anywhere but this, one hand at my waist and the other still holding my wrist. I could feel his pulse through his fingers. I could feel mine under his thumb.
 
-When we came apart, he didn't let go of my wrist. He looked down at it, then at me.
+When we broke apart, he still had my wrist. He looked down at it, then at me.
 
 "Okay," he said, quiet. "I'll ask one more time. Then I'll stop asking. What's it mean?"
 
@@ -145,7 +145,7 @@ There on home plate under the hard light, my hands in his shirt, pulling him dow
 
 He kissed my neck under my ear. I shivered hard and it wasn't the air conditioning. Out in center the mower turned at the wall and started back toward us, its headlight sweeping the grass.
 
-He lifted his head. His hand slid down my arm and found my left wrist and closed around it. His thumb lay on the inside, where the skin is thin, and I knew he could feel how fast my pulse was going.
+He lifted his head. His hand slid down my arm and found my left wrist and closed around it. His thumb lay along the soft inside of it, and I knew he could feel how fast my pulse was going.
 
 "I've asked before," he said. "I'll ask once more. Then I'm done asking."
 

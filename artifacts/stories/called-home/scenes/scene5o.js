@@ -131,7 +131,7 @@ I signed him anyway. He signed back. In the seventh he did it slower than usual,
 
 We won six to one. He doubled in the eighth, stood on second, and touched his helmet with two fingers, looking at the rail. The visiting section behind me, all twelve of them, cheered.
 
-I went down the tunnel after the handshake line.
+After the handshake line I went down the tunnel.
 
 It was packed. Ballplayers headed for the showers, a clubhouse kid with a cart of wet towels, a security guard, the visiting radio engineer coiling a cable along the wall. I slid past it all and around the bend into the long, dim back stretch under the third-base stands. The bulbs in their cages were thirty feet apart.
 

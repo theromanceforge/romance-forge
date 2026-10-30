@@ -46,7 +46,7 @@ Twenty-six of them. I counted twice. Every one dated in the corner in the same s
 
 I knew that handwriting. I'd seen it every day for two weeks, on the luggage tag of a catcher's gear bag going up the charter stairs.
 
-I put the phone face down on the bed and didn't pick it up again until the game.
+I turned the phone over on the bed and didn't pick it up again until the game.
 
 He sat out that night. The roof was closed and the rain on it sounded like applause that never stopped. Rafa caught. I watched from the visiting owner's seats and every few innings found Garrity at the end of the dugout bench in his warm-up jacket, very still, watching Rafa the way you watch your own hands do something hard.
 
@@ -68,7 +68,7 @@ I put the phone on the table with the photo up.
 
 "Whose handwriting is that?" I said. "On the dates."
 
-He looked at it for a long time. Then he looked at me.
+He studied it a long time. Then he raised his eyes to me.
 
 "Mine," he said.
 
@@ -129,7 +129,7 @@ I didn't want to talk about Rafa. I didn't want to talk at all. I straddled his 
 
 "Flat palm if it does," I said.
 
-He laid me back on the bed and took my clothes off like he was clearing a table for something that mattered. The rain went on. He kissed down my throat and my ribs and my stomach, taking his time, reading every breath. When his mouth found me I grabbed the headboard and he said against my thigh, "There. Same spot," like he was calling it, and I laughed and then couldn't.
+He laid me back on the bed and undressed me like he was clearing a table for something that mattered. The rain went on. He kissed down my throat and my ribs and my stomach, taking his time, reading every breath. When his mouth found me I grabbed the headboard and he said against my thigh, "There. Same spot," like he was calling it, and I laughed and then couldn't.
 
 I came with the rain loud on the glass and his hand flat on my stomach holding me down.
 

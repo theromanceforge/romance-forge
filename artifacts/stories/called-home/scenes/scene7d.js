@@ -115,7 +115,7 @@ At eleven-thirty he'd come to my door, and at eleven-thirty-one I'd had him agai
 
 "Enjoy faster."
 
-I laughed and reached for the nightstand, and rolled the condom down him, and he watched my hands like it was the best thing he'd seen all week.
+I laughed and leaned over for the box. "Hold that thought," I said, rolling it down him. "Holding," he said, like a man on the mound with nobody on.
 
 He lay still. Mostly. I rode him slow under the lamp with his hands on my hips, the rain loud on the glass, his eyes on my face like nothing else in Seattle existed. When I started to lose the rhythm he took it from me, two hard slow thrusts up into me, and said, "Easy. I've got it," and I came apart so hard I had to put my hand over my own mouth.
 

@@ -4,7 +4,7 @@ export default {
   title: "Buck Knows",
   text: `Friday morning in Seattle, at ten to six, I opened his door to go back to my own room and Buck Tolliver was standing in the hallway in a windbreaker with a paper cup of coffee in one hand and a bag of sunflower seeds in the other.
 
-He was two doors down, waiting for the elevator. He looked at me. He looked at the door I was holding. He looked at Garrity, behind me, in a T-shirt and sweatpants, who had come to the door to say something and had stopped saying it.
+He was two doors down, waiting for the elevator. He looked at me, then at the door I was holding. He looked at Garrity, behind me, in a T-shirt and sweatpants, who had come to the door to say something and had stopped saying it.
 
 Nobody moved. The elevator dinged somewhere far below and started up.
 
@@ -97,7 +97,7 @@ He was behind me in his bed, warm, his mouth on the back of my neck, his hand fl
 
 He laughed into my hair and his hand moved lower, slow, and I turned my face into the pillow. He touched me like he had all morning, patient, until I was pushing back against him and saying his name into the cotton. Garrity. Only Garrity. It was enough.
 
-"Like this?" he said, low, reaching past me for the nightstand. "Or do you want to see me?"
+"Like this?" he said, low, reaching for his jeans on the floor, for his wallet. "Or do you want to see me?"
 
 "Like this. Just like this."
 

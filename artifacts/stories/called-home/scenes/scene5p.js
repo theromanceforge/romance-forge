@@ -62,7 +62,7 @@ He was standing in the hall with his hands in the pockets of his hoodie. The lig
 
 "Come find me."
 
-He looked at me in that bad hallway light. Then he took his hands out of his pockets.
+He looked at me in that bad hallway light. Then his hands came out of his pockets.
 
 "Found you," he said.
 
@@ -88,7 +88,7 @@ He looked past me into the room, then back at me. He didn't move.
 
 "This is where I ask what you want," he said quietly. "And I wait."
 
-Down the hall, the elevator dinged. Somebody laughed in another room. His hands were still on my waist, careful, ready to let go the second I asked.`,
+Down the hall the elevator chimed. Someone laughed behind a door. His hands were still on my waist, careful, ready to let go the second I asked.`,
   textHot: `Phoenix. Friday. The visitors' rail, ninth inning, a two-run loss nobody would remember by Sunday, and I'd stopped pretending I was there for the baseball.
 
 In Denver, he'd lifted his chin toward the tunnel and I hadn't gone. I'd got on the bus. He'd sat six rows ahead of me with his hood up. I'd watched the back of his neck the whole ride and wanted to put my mouth on it. That was not a thought I'd ever had about a man's neck before.

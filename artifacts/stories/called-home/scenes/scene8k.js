@@ -167,7 +167,7 @@ He wasn't going to answer. I could see it in the set of his jaw, the same jaw th
 
 There was another way to ask. He'd told me my father had left something on his phone. A voice memo. I'd never heard it. Whatever my father thought about this, about him, about the handshake, it was on that phone, in my father's voice.
 
-Or I could stay right here against this wall and not let him off the trunk until he told me himself. His eyes dropped to my mouth and came back up, and I wanted that to be the question he answered.`,
+Or I could stay right here against this wall and not let him off the trunk until he told me himself. His gaze went to my mouth and back, and I wanted that to be the question he answered.`,
   choices: [
     { id: "scene9e", text: "Ask for the memo instead", textHot: "Ask for the memo instead, and hear what your father had to say about it" },
     { id: "scene9d", text: "Make him answer", textHot: "Make him answer, even if it costs you both" }

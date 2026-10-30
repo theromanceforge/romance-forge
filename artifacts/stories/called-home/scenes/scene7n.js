@@ -97,7 +97,7 @@ He lay back with his bad leg straight out and pulled me over him by the belt loo
 
 "Up here," he said finally, rough. "Please. I want to see you."
 
-I got the condom from the drawer and rolled it on him and sank down, slow, all the way, and we both stopped. His hands came up to my hips. Then we moved. It was slow and deep and he watched my face the whole time like he was calling pitches off it, and when I started to shake he pulled me down against his chest and held me there and pushed up into me, steady, and said *I've got you, I've got you* until I came, and then he did.
+There was a pause, a drawer, a small tearing sound. Then I sank down, slow, all the way, and we both stopped. His hands came up to my hips. Then we moved. It was slow and deep and he watched my face the whole time like he was calling pitches off it, and when I started to shake he gathered me down onto his chest and held me there and pushed up into me, steady, and said *I've got you, I've got you* until I came, and then he did.
 
 Afterward he lay with his head in my lap, and I ran my fingers through his hair and told him about the worst show I ever lit, in a hockey arena in Winnipeg, where the follow-spot operator fell asleep. He laughed so hard the bed shook.
 

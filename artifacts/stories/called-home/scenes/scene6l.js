@@ -70,7 +70,7 @@ He set the bucket on the carpet very carefully, like it might go off. He stepped
 
 I didn't. I kissed him.
 
-It was slow. It was careful. It was a kiss from a man who'd thought about it for a long time and wasn't going to waste it by rushing. When we stopped, neither of us moved away.
+It was slow. It was careful. It was a kiss from a man who'd thought about it for a long time and refused to waste it by rushing. When we stopped, neither of us moved away.
 
 "Okay," I said against his collar. "Here's the thing."
 
@@ -127,11 +127,11 @@ The hall was long, carpeted in little anchors. Halfway down it, he was coming to
 
 He almost smiled. He didn't. He stood three feet away and looked at me, and the look went all the way down and came back up slow, and every nerve in me lit up like the string lights.
 
-"I'm going to say it once," he said, low. "I want to kiss you. I've wanted to since the airport. I've wanted a lot more than that, if you want the truth, and I'm not asking for any of it tonight. Just that. If it's no, I'll take my ice and go."
+"I'll say this once," he said, low. "I want to kiss you. I've wanted to since the airport. I've wanted a lot more than that, if you want the truth, and I'm not asking for any of it tonight. Just that. If it's no, I'll take my ice and go."
 
 "It's not no." My voice came out rough. "Put the ice down, Garrity."
 
-He set the bucket on the carpet. He stepped in close enough that I could feel the heat coming off him through the T-shirt. One hand came up along my jaw, his thumb by my ear, and he waited, one more second, letting me have it.
+He set the bucket on the carpet. He stepped in so close that his heat reached me through the T-shirt. One hand came up along my jaw, his thumb by my ear, and he waited, one more second, letting me have it.
 
 I pulled him down by the shirt and kissed him.
 

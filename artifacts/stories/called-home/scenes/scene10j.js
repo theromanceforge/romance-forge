@@ -20,7 +20,7 @@ He didn't move. Buck was looking at his hands.
 
 "The other reason is that I couldn't make this decision fairly if I waited another day. So I made it today."
 
-He looked at me for a long time. Then he looked at Buck.
+He held my eyes a long time. Then he turned to Buck.
 
 "You knew?"
 
@@ -119,7 +119,7 @@ He didn't move. Buck was looking at his hands.
 
 "The other reason is that I couldn't make this decision fairly if I waited another day. So I made it today."
 
-He looked at me for a long time. Then he looked at Buck.
+He held my eyes a long time. Then he turned to Buck.
 
 "You knew?"
 
@@ -143,7 +143,7 @@ He found me at five-fifteen in the parking lot, sitting in my car with the engin
 
 "I'm a free agent," he said. "Fifteen minutes now."
 
-He was close enough that I could smell the cut grass on him. The car was suddenly much too small. I wanted to climb over the console into his lap. I wanted his hands on me badly enough that I sat on mine.
+In that small car I could smell the cut grass on him. The car was suddenly much too small. I wanted to climb over the console into his lap. I wanted his hands on me badly enough that I sat on mine.
 
 "Reid," I said.
 
@@ -155,7 +155,7 @@ He stopped breathing. I watched the word go through his whole body.
 
 "Yes."
 
-He kissed me across the console like he'd been holding it in all day, deep and slow, his hand at my jaw, his thumb under my chin, holding me exactly where he wanted me. I made a sound I'd never made in a car. He pulled back an inch and pressed his forehead to mine, breathing hard.
+He kissed me across the console like he'd been holding it in all day, deep and slow, his hand at my jaw, his thumb under my chin, holding me exactly where he wanted me. A sound came out of me that no car had ever heard. He pulled back an inch and pressed his forehead to mine, breathing hard.
 
 "If I don't get out of this car now," he said, "I'm never going to answer those phone calls."
 

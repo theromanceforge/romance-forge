@@ -93,7 +93,7 @@ Or I could let him finish the season with me, and then let him retire in October
 
 "Yes. Slowly. We've got an hour."
 
-We had an hour. He spent it like he had a year. He moved behind me, the knee bent out of the way, and kissed the back of my neck and my shoulder. His hand slid down over my stomach and touched me until I was pressing back against him and saying please. Then he reached for the nightstand, and came into me from behind, slow, his arm wrapped across my chest. The curtains were open. The sky over the river went from gray to pink while we moved. I held his wrist against me and felt his breath catch every time I tightened around him.
+We had an hour. He spent it like he had a year. He moved behind me, the knee bent out of the way, and kissed the back of my neck and my shoulder. His hand slid down over my stomach and touched me until I was pressing back against him and saying please. Then I heard the wrapper, and he came into me from behind, slow, his arm wrapped across my chest. The curtains were open. The sky over the river went from gray to pink while we moved. I held his wrist against me and felt his breath catch every time I tightened around him.
 
 "Tell me," he said.
 

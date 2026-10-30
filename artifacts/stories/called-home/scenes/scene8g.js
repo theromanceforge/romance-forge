@@ -183,7 +183,7 @@ So I looked at him. It was worse. Better. Both.
 
 I could ask him what he wanted. Not what he'd settle for. What he wanted. Or I could ask him for the voice memo he'd said my father left on his phone, the one I'd never heard, and hear it tonight before anybody voted.
 
-My hands were shaking. I put them in my jacket pockets too, and we stood there with our hands hidden like two people guarding something. Whatever I was guarding wanted out.`,
+My hands were unsteady. I shoved them in my jacket pockets too, and we stood there with our hands hidden like two people guarding something. Whatever I was guarding wanted out.`,
   choices: [
     { id: "scene9d", text: "Ask Garrity what he wants, not what he'll accept", textHot: "Ask Garrity what he wants, not what he'll accept, and stand close enough to hear it" },
     { id: "scene9e", text: "Ask him to send you your father's memo tonight", textHot: "Ask him to send you your father's memo tonight, even if you're not ready to hear his voice" }

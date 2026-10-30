@@ -76,7 +76,7 @@ On the second Tuesday it clicked. He put the circle where I was about to walk, a
 
 ---
 
-In June, in a hockey arena in Montreal, on the first night of the tour, I sat in the booth at the back of the house in the dark with my headset on and a hundred and forty cues ahead of me.
+In June, in a hockey arena in Montreal, on the first night of the tour, I sat in the dark of the booth behind the last row of seats, with my headset on and a hundred and forty cues ahead of me.
 
 Sixty feet up the truss, on spot two, in a harness and a borrowed black T-shirt, was a retired catcher with two bad knees and the best hands in the building.
 
@@ -141,7 +141,7 @@ His name, out loud, the first time. He stood in the doorway and closed his eyes 
 
 "I'll have you. Bed."
 
-There was no clock in it at all, for once. No game tomorrow, no flight, nothing to stand up for. He took his time undressing me, and I took mine with him, and when we lay down he kissed me like a man who'd been let out early. I tapped his shoulder once and he laughed and said, "I know that one." He reached for the nightstand, then came into me slow, with my legs around him, and we moved like people who had nowhere to be.
+There was no clock in it at all, for once. No game tomorrow, no flight, nothing to stand up for. He took his time undressing me, and I took mine with him, and when we lay down he kissed me like a man who'd been let out early. I tapped his shoulder once and he laughed and said, "I know that one." We stopped for the condom without a word about it, and then he came into me slow, with my legs around him, and we moved like people who had nowhere to be.
 
 "There," he said, low, when I gasped. "Right there. Called it."
 
@@ -161,7 +161,7 @@ On the second Tuesday it clicked. He put the circle where I was about to walk, a
 
 ---
 
-In June, in a hockey arena in Montreal, on the first night of the tour, I sat in the booth at the back of the house in the dark with my headset on and a hundred and forty cues ahead of me.
+In June, in a hockey arena in Montreal, on the first night of the tour, I sat in the dark of the booth behind the last row of seats, with my headset on and a hundred and forty cues ahead of me.
 
 Sixty feet up the truss, on spot two, in a harness and a borrowed black T-shirt, was a retired catcher with two bad knees and the best hands in the building.
 

@@ -38,7 +38,7 @@ I looked at the cart. Two seats. Small seats. The bench was maybe four feet wide
 
 I got in.
 
-It was very small. My shoulder was not quite touching his. I could feel the heat of his arm through the inch of warm air between us. He put the cart in gear and it hummed off down the concourse at a speed a determined toddler could have matched.
+It was very small. My shoulder was not quite touching his. The heat of his arm reached me through the inch of warm air between us. He put the cart in gear and it hummed off down the concourse at a speed a determined toddler could have matched.
 
 "This is the slowest vehicle I've ever been in," I said.
 
@@ -111,7 +111,7 @@ He nodded slowly, his hands loose on the wheel, inches from mine. Then he put th
 
 Phoenix had ended with a deal: nothing until his contract was off my desk. No signs. Nothing. And every inning I didn't sign him I felt it in my fingers like a held breath.
 
-In the sixth he came off the field and looked up. Just once, quick, the way you check a clock. I kept my hands still. He went down the steps. The color man said, "No sign tonight, folks, looks like the Rail Watch is on hiatus," and the crowd around me laughed, and I laughed with them, and under the laugh my whole body ached like a pulled muscle.
+In the sixth, coming off the field, he looked up. Just once, quick, the way you check a clock. I kept my hands still. He went down the steps. The color man said, "No sign tonight, folks, looks like the Rail Watch is on hiatus," and the crowd around me laughed, and I laughed with them, and under the laugh my whole body ached like a pulled muscle.
 
 We won in ten. By midnight the park was empty and I was walking the concourse alone toward the gate when the bullpen cart pulled up beside me with a little electric whine.
 
@@ -129,7 +129,7 @@ I looked at the seat. Four feet of vinyl bench. "Inches," I said.
 
 I got in.
 
-My shoulder was almost touching his. Almost. I could feel the heat of his arm across that last inch like a stove burner. He smelled like the clubhouse shower and something under it that was just him, and I had to look straight ahead and breathe through my mouth.
+My shoulder was almost touching his. Almost. I could feel the heat of his arm across that last inch like a stove burner. He smelled like the clubhouse shower and something underneath that was only him, and I had to look straight ahead and breathe through my mouth.
 
 He drove us down a ramp and out onto the warning track. One bank of lights left on over the bullpen. Dark green grass that smelled like water. Navy sky above the park. The cart's headlight a little yellow pool on the dirt.
 

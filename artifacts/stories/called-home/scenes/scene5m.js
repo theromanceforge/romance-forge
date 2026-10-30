@@ -72,7 +72,7 @@ He reached out and took my left wrist in his hand, gently. Turned it over. Tappe
 
 I kissed him.
 
-His back against the wall, my hands on his chest, his hand still around my wrist. He kissed me like he'd been waiting through eight innings and a whole week for it, slow, then deeper. His free hand came up to the back of my head. The warm light was on both of us and the noise of the clubhouse was very far away.
+His back against the wall, my hands on his chest, his hand still around my wrist. He kissed me as if he'd waited through eight innings and a whole week for it, slow, then deeper. His free hand came up to the back of my head. The warm light was on both of us and the noise of the clubhouse was very far away.
 
 When we stopped, I stayed close. He didn't let go of my wrist.
 
@@ -86,7 +86,7 @@ When we stopped, I stayed close. He didn't let go of my wrist.
 
 "Rafa saw too. And probably half the bullpen." He almost smiled. "Bench is a small town, Boss. Small town, no secrets."
 
-Down the tunnel a door banged open and somebody shouted his name. "Gare! Court's in session! Get in here!" Kangaroo court: the clubhouse's fake trial after a win, where the guys fine each other for anything dumb.
+Somewhere down the tunnel a door slammed and somebody shouted his name. "Gare! Court's in session! Get in here!" Kangaroo court: the clubhouse's fake trial after a win, where the guys fine each other for anything dumb.
 
 He looked toward the voice, then back at me. He didn't let go of my wrist. He was waiting to see what I'd want him to say when he walked in there.`,
   textHot: `Phoenix, Saturday, a one-run game, and I'd stopped sitting on my hands.

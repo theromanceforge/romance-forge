@@ -64,11 +64,11 @@ He took it. Turned it over, as if there might be instructions on the back. Put i
 
 "Then come here so I can say thank you properly."
 
-The kiss was quiet and sure, and it went on long enough that the lamp seemed to brighten. He backed me toward the bed and stopped with my knees against it and looked at me.
+The kiss was quiet and sure, and it lasted until the lamp seemed to brighten. He backed me toward the bed and stopped with my knees against it and looked at me.
 
 "Still want this?"
 
-"More than the key," I said, and pulled him down by the front of his shirt.
+"More than the key," I said, and pulled him down by his shirtfront.
 
 Later, the sheet half off us and the bay outside full of small lights, we planned like two people robbing a bank together.
 

@@ -60,7 +60,7 @@ I turned toward him. He turned toward me. We hadn't kissed since the night we ma
 
 He nodded slowly. "Then you'd better decide first."
 
-He was right. I hated that he was right.
+He was right. I hated it.
 
 ---
 
@@ -76,7 +76,7 @@ Annie called at nine. "He told you."
 
 "I'd do whatever you can live with in October," she said. "That's all I've got. Goodnight, boss."
 
-I sat in the dark with the phone in my lap. At ten it buzzed: a text from him, with a file. *Frank's memo. He wanted you to have it, and I might not be here to hand it over.* I saved it and didn't play it. Not tonight. Not with this in front of me.
+I sat on in the dark, the phone in my lap. At ten it buzzed: a text from him, with a file. *Frank's memo. He wanted you to have it, and I might not be here to hand it over.* I saved it and didn't play it. Not tonight. Not with this in front of me.
 
 I could tell Annie to make the call. Send him west after the one thing he'd wanted since he was eight, and let him go with my blessing, and kiss him once before he went, if he still wanted it, because it wouldn't be the last thing between us. It would be the first.
 
@@ -151,7 +151,7 @@ Annie called at nine. "He told you."
 
 "I'd do whatever you can live with in October," she said. "That's all I've got. Goodnight, boss."
 
-I sat in the dark with the phone in my lap. At ten it buzzed: a text from him, with a file. *Frank's memo. He wanted you to have it, and I might not be here to hand it over.* I saved it and didn't play it. Not tonight. Not with this in front of me.
+I sat on in the dark, the phone in my lap. At ten it buzzed: a text from him, with a file. *Frank's memo. He wanted you to have it, and I might not be here to hand it over.* I saved it and didn't play it. Not tonight. Not with this in front of me.
 
 I could tell Annie to make the call. Send him west after the one thing he'd wanted since he was eight, and let him go with my blessing, and kiss him once before he went, if he still wanted it, because it wouldn't be the last thing between us. It would be the first.
 

@@ -24,7 +24,7 @@ At ten I drove myself to the ballpark in my own car, and parked in my own spot, 
 
 ---
 
-The board room is on the fourth floor of Halloran Park, next door to my father's office. His door was still locked. I walked past it the way you walk past a dog you don't know.
+The board room is up on four, next door to my father's office. His door was still locked. I walked past it the way you walk past a dog you don't know.
 
 Five chairs around a long table. Pike at one end, already seated, with a single sheet of paper squared in front of him. Next to him Dale Whitcomb, the partner he'd brought in, a soft-spoken man from Louisville who agreed with Pike for a living. Across from them the estate's lawyer, Len Abbott, who'd been my father's lawyer for thirty years and still called me *Halloran*, flat, like I was one of the partners. Ro in her good blue suit at the far end, with a glass of water and no expression.
 
@@ -78,7 +78,7 @@ In the hall afterward, Annie caught up to me by the elevator.
 
 The doors closed on her.
 
-My phone buzzed in my pocket. A text from a number I'd saved under the name of a lighting supplier.
+My phone buzzed against my hip: a text from a number I'd saved under the name of a lighting supplier.
 
 **How'd it go, Boss?**
 
@@ -117,7 +117,7 @@ At ten I drove myself to the ballpark in my own car, parked in my own spot, and 
 
 ---
 
-The board room is on the fourth floor of Halloran Park, next door to my father's office. His door was still locked. I walked past it the way you walk past a dog you don't know.
+The board room is up on four, next door to my father's office. His door was still locked. I walked past it the way you walk past a dog you don't know.
 
 Five chairs around a long table. Pike at one end, already seated, with a single sheet of paper squared in front of him. Next to him Dale Whitcomb, the partner he'd brought in, a soft-spoken man from Louisville who agreed with Pike for a living. Across from them the estate's lawyer, Len Abbott, who'd been my father's lawyer for thirty years and still called me *Halloran*, flat, like I was one of the partners. Ro in her good blue suit at the far end, with a glass of water and no expression.
 
@@ -171,7 +171,7 @@ In the hall afterward, Annie caught up to me by the elevator.
 
 The doors closed on her.
 
-My phone buzzed in my pocket. A text from a number I'd saved under the name of a lighting supplier.
+My phone buzzed against my hip: a text from a number I'd saved under the name of a lighting supplier.
 
 **How'd it go, Boss?**
 

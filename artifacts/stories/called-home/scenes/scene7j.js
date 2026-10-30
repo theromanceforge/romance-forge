@@ -141,7 +141,7 @@ We lost, 5–2. I don't remember any of it.
 
 The charter was late. Rain on the runway, a crew problem, nobody would say. At half past midnight the team sat scattered across a gate at the far end of the airport, under bad white lights, half asleep on duffel bags. Buck was cracking seeds into a paper cup. Rafa was snoring with his mouth open.
 
-Garrity came and sat two seats down from me, his leg straight out, and for a while neither of us said anything.
+Garrity came and sat two seats down from me, his leg straight out, and for a while we let the quiet sit.
 
 "There's something I should have told you," he said finally, low. "Before Ollie finds it. It's not about the knee, and it's not about us."
 
@@ -149,7 +149,7 @@ He turned his phone toward me. A long corkboard in an office. Two dozen tour pro
 
 "Your father's office. Those dates are mine. Whenever I had a free night in a city where you were lighting a show, I sat in the last row. He'd get the program out of it, a setlist, a picture of your rig, the review. Twenty-six. He couldn't stand to walk in himself. So I did it for him. You should have heard this from me weeks ago."
 
-All the heat went out of me at once, and something steadier came in.
+The heat drained out of me all at once, and something steadier came in.
 
 "Did he ever say anything," I said, "when you brought them?"
 

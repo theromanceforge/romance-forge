@@ -50,7 +50,7 @@ I kept my eyes on the sky. "Maybe he's tired."
 
 "Sure," he said, mildly. "Everyone's looking at the fireworks. That's the point of them." He wrote something else. "Except it isn't what you're doing. You're looking at the fireworks the way people look at the floor in an elevator."
 
-I didn't answer that. A shell boomed and broke white and hung. In that white light I could feel Ollie beside me not looking at me, which was its own kind of looking, and Garrity below not looking at me, which was another, and I sat between them like the only thing in the frame that wasn't lit.
+I didn't answer that. A shell boomed and broke white and hung. In that white light I could feel Ollie beside me not looking at me, which was a kind of looking too, and Garrity below not looking at me, which was another, and I sat between them like the only thing in the frame that wasn't lit.
 
 "Ollie," I said. "Is this on the record?"
 

@@ -58,7 +58,7 @@ I sat down next to him. Not touching. Then I couldn't stand it.
 
 "Can I hold on to you?" I said.
 
-He let out a breath like he'd been holding it all day. "Please."
+He let out a breath he seemed to have held all day. "Please."
 
 I put my arms around him from the side, and he turned into it and put his face in my shoulder, and we stayed like that a long time. He didn't cry. He just breathed. I could feel him doing it carefully, the way you carry something full to the brim.
 
@@ -153,13 +153,13 @@ After a long time he said, very low, "I don't want to talk about it anymore toni
 
 It was slow. Slower than it had ever been. He undressed me like he was memorizing it, and I undressed him the same way, and we lay down facing each other in the lamplight and just touched for a while, his hand along my side, mine on his chest, his heartbeat. When he kissed me it was deep and unhurried and tasted a little like salt.
 
-I pushed him gently onto his back, because of the knee, because I wanted to. I kissed my way down him until he was saying my name without saying it, just a sound. Then I came back up, took the condom off the nightstand, rolled it on him, and sank down onto him, and for a breath neither of us did anything at all.
+I pushed him gently onto his back, because of the knee, because I wanted to. I kissed my way down him until he was saying my name without saying it, just a sound. Then I came back up, tore a condom open with my teeth and rolled it down him, and sank onto him, and for a breath neither of us did anything at all.
 
 "Okay?" I said.
 
 "More than okay. Stay there a second."
 
-I stayed. His hands came up and held my face. Then I moved, slow, and he moved with me, and his eyes never left mine. When I came he held me through it with his hand at the back of my neck. When he came he pulled me down against his chest and held on like the bed was a boat.
+I stayed. His hands came up and held my face. Then I moved, slow, and he moved with me, and his eyes never left mine. When I came he held me through it with his hand at the back of my neck. When he came he pulled me down onto him and held on like the bed was a boat.
 
 He fell asleep before ten with his arm across me. I watched the ceiling.
 

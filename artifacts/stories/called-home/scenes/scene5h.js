@@ -20,7 +20,7 @@ He didn't move.
 
 "I'm taking it back. It's off. Forget it."
 
-He put money on the bar for both drinks and stood up. "Night, Boss," he said, very pleasantly. And left.
+He left cash on the bar for both drinks and stood up. "Night, Boss," he said, very pleasantly. And left.
 
 
 He didn't speak to me for two days.
@@ -153,7 +153,7 @@ I put my hands on his knees. Both of them. Lightly. He looked down at them and h
 
 "Let me—"
 
-I leaned in. His face was right there, tired and wounded and close. I could see the flecks of darker gray in his eyes. I could see his lips part. I could feel his breath on my mouth, quick and uneven. I knew he wanted it. I could feel how much in the muscles under my hands. I closed the last inch—
+I leaned in. His face was right there, tired and wounded and close. I could see the flecks of darker gray in his eyes. I could see his lips part. His breath touched my mouth, quick and uneven. I knew he wanted it. I could feel how much in the muscles under my hands. I closed the last inch—
 
 "Not like that."
 
@@ -175,7 +175,7 @@ He let his head fall back against the cinderblock and shut his eyes and exhaled,
 
 "Harder than catching?"
 
-"Catching's easy." He opened his eyes and looked at me. "You're not."
+"Catching's easy." He opened his eyes, and they were on me. "You're not."
 
 Far down the stairwell a door banged. Heavy footsteps started climbing toward us, slow and steady.
 

@@ -74,7 +74,7 @@ My heart turned over.
 
 He let out a breath like he'd been holding it since Arizona. "I've been waiting all week for you to ask me that," he said. "Yes. Please."
 
-I crossed the last of the room and put my hand on his chest. I could feel his heart going hard. I went up on my toes. He bent his head. And at last, at long last, there was nothing in the way.
+I crossed the last of the room and put my hand on his chest. His heart was going hard under it. I went up on my toes. He bent his head. And at last, at long last, there was nothing in the way.
 
 It was slow. It was so slow. His mouth was warm and careful and then not careful at all. His hand came up to cradle the back of my head and the other one spread across my back and held me against him like he'd been afraid I'd change my mind. I didn't. I made a sound I'd never made in my life and he smiled against my mouth.
 

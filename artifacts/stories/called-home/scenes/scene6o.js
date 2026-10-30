@@ -139,7 +139,7 @@ On the way out, three of the guys shook my hand like I'd closed a trade. The big
 
 In the hallway Buck said, "Well said. Now he has to earn it. That's the right way round."
 
-I stood alone by the elevators afterward with my face hot and my hands shaking a little, and realized I was happy.
+I stood alone by the elevators afterward with my face hot and my hands shaking a little, and realized I was happy. On the way up I'd stopped in the lobby shop for gum and come out with a box of condoms too, and the clerk hadn't blinked.
 
 Garrity knocked on my door on the fourteenth floor an hour later with his hair still wet.
 
@@ -161,7 +161,7 @@ He picked me up. Actually picked me up, like I weighed nothing, and laid me on t
 
 "Mm."
 
-"I need you. Right now. Condom's on the nightstand."
+"I need you. Right now. The box from the lobby shop. By the lamp."
 
 He was already reaching. He came back to me and slid inside slow, and we both swore at the same moment and then laughed at that, breathless, foreheads together.
 

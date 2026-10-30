@@ -125,7 +125,7 @@ At seven I went down to breakfast. The team was scattered across the hotel resta
 
 He looked up when I came in, and he didn't look away fast enough.
 
-Ro was right. I knew exactly what I wanted. I wanted to walk across that room and put my hand flat on his chest, over that soft gray cotton, and feel his heart go. I wanted his hand on the back of my neck. I wanted him to say my name in front of everybody, and I wanted to say his back. I wanted the lamp in my room on and him in it, and the rain on the window, and no line at all.
+Ro was right. I knew exactly what I wanted. I wanted to walk across that room and lay my palm flat on his chest, over that soft gray cotton, and feel his heart go. I wanted his hand on the back of my neck. I wanted him to say my name in front of everybody, and I wanted to say his back. I wanted the lamp in my room on and him in it, and the rain on the window, and no line at all.
 
 I stood at the buffet holding an empty plate and burning. Rafa came up beside me and said good morning, Boss, and loaded his plate with bacon, and I said good morning back in a voice I didn't recognize.
 

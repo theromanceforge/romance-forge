@@ -94,7 +94,7 @@ He looked at me, and I saw how hard it was for him to keep his face still. I saw
 
 "Good night, Boss."
 
-He stepped out. The doors started to close. Through the narrowing gap I could see him standing in the hall, not walking away, just standing there with his back to me and his head down.
+He stepped out, and the doors began to close. Through the narrowing gap I could see him standing in the hall, not walking away, just standing there with his back to me and his head down.
 
 I put my hand out and stopped the door.
 
@@ -185,7 +185,7 @@ He didn't move. Neither did I. The doors stood open. The light buzzed.
 
 "Good night, Boss."
 
-He let go of the rail. He stepped out. The doors started to close.
+He let go of the rail. He stepped out, and the doors began to close.
 
 I put my hand out and caught one, and it bumped back against my palm and slid open again. He turned around in the hall. The door chirped, impatient. Seven more floors above me. Annie's printout crumpled in my other fist, Rafa's name on the second line. And him, four feet away, his chest rising and falling, waiting to see what I'd do.`,
   choices: [

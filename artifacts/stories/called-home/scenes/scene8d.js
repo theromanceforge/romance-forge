@@ -58,7 +58,7 @@ He was standing very close behind me. I could feel the warmth of him through my 
 
 "I've been standing here hoping you'd ask."
 
-I turned around and kissed him. Slow, in the hot dusty dark, with the light from the slots striping his face, and his hand came up to the back of my neck and held me there like he'd been waiting ten years for permission. It went on a long time. When it stopped, neither of us said anything at all.
+I turned around and kissed him. Slow, in the hot dusty dark, with the light from the slots striping his face, and his hand found the back of my neck and kept me there like he'd been waiting ten years for permission. It went on a long time. When it stopped, neither of us said anything at all.
 
 ---
 
@@ -141,7 +141,7 @@ He had one. Of course he did. He stood between my knees, careful of the bad one,
 
 "I know," he said. "Keep looking."
 
-We moved slow because we had to, and because we wanted to, the old boards creaking under us, his hand braced flat on the plank wall beside my head. He watched my face in the bars of light. When I started to come apart he slid his thumb between us and held me there, steady, until I shook, and he followed with his mouth pressed to my shoulder to keep quiet.
+We moved slow because we had to, and because we wanted to, the old boards creaking under us, his hand braced flat on the plank wall beside my head. He watched my face in the bars of light. When I started to come apart he slid his thumb between us and held me there, steady, until I shook, and he followed, his mouth against my shoulder to keep quiet.
 
 Afterward we sat on the floor of the scoreboard with our backs against the wall, sweating, laughing at nothing, sharing the one bottle of water he'd had in his pullover pocket.
 

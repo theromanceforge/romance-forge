@@ -145,9 +145,9 @@ We didn't turn the lights off. That was the point. I undressed him with the lamp
 
 He took my clothes off slowly, like he was memorizing the order. He laid me down and kissed me everywhere, unhurried, his mouth and his hands and his rough jaw, until I was arching up off the sheets and pulling at his shoulders.
 
-"Now," I said. "Condom's in my bag. Front pocket. I put it there in Phoenix."
+"Now," I said. "Front pocket of my bag. I've carried one since Phoenix."
 
-That made him laugh against my hip, and then he got it, and then he was over me, inside me, slow and deep, his eyes open on mine the whole time like he'd promised. I didn't look away either. I watched his face change as we moved, watched him lose his careful control a little at a time, and when I came I was looking straight at him and he was looking straight at me, and he followed a breath later with a sound I felt in my own chest.
+That made him laugh against my hip, and then he got it, and then he was over me, inside me, slow and deep, his eyes open on mine the whole time like he'd promised. I didn't look away either. I watched his face change as we moved, watched him lose his careful control a little at a time, and when I came I was looking straight at him and his eyes were on mine, and he followed a breath later with a sound I felt in my own chest.
 
 After, we lay tangled with the lamp still on and the window cracked and the harbor slapping at the pilings below.
 

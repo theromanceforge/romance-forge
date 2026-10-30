@@ -54,9 +54,9 @@ I stopped walking.
 
 I couldn't say anything. I stood there on the wall with my hands at my sides.
 
-"You don't have to answer tonight," he said. "Six tomorrow. Think about it." He took his phone out and thumbed it, and mine buzzed in my pocket. "And I sent you something. I should've done it in April. He told me to let you pick when. If I'm on a plane Tuesday, I can't hand it to you."
+"You don't have to answer tonight," he said. "Six tomorrow. Think about it." He took his phone out and thumbed it, and mine buzzed in my pocket. "And I sent you something. I should've done it in April. He said you should be the one to pick when. If I'm on a plane Tuesday, I can't hand it to you."
 
-I knew what it was before I looked.
+I knew what it was without looking.
 
 ---
 
@@ -123,7 +123,7 @@ He walked me backward to the bed under the windows. He took my clothes off slowl
 
 He kept them there. He went down on me with my wrists in one of his hands until I was shaking and swearing at him, and then he let go, and I pulled him up by the hair, and he reached for the drawer.
 
-He moved into me from behind, both of us on our sides, the way that was kind to the knee, one arm under my neck and the other across my hips. Slow. Deep. I could feel his breath on my shoulder and his heart against my back. The river went by outside. I reached back and held the back of his neck and told him not to stop, and he didn't, and when I came it was long and quiet and went on and on, and he followed with his mouth open against my shoulder.
+He moved into me from behind, the two of us lying on our sides, the way that was kind to the knee, one arm under my neck and the other across my hips. Slow. Deep. I could feel his breath on my shoulder and his heart against my back. The river went by outside. I reached back and held the back of his neck and told him not to stop, and he didn't, and when I came it was long and quiet and went on and on, and he followed with his mouth open against my shoulder.
 
 Then he got up, pulled his jeans on, and stood at the window. When he turned around his face had changed.
 
@@ -149,9 +149,9 @@ I stopped walking.
 
 I couldn't say anything. I stood there on the wall with my hands at my sides.
 
-"You don't have to answer tonight," he said. "Six tomorrow. Think about it." He took his phone out and thumbed it, and mine buzzed in my pocket. "And I sent you something. I should've done it in April. He told me to let you pick when. If I'm on a plane Tuesday, I can't hand it to you."
+"You don't have to answer tonight," he said. "Six tomorrow. Think about it." He took his phone out and thumbed it, and mine buzzed in my pocket. "And I sent you something. I should've done it in April. He said you should be the one to pick when. If I'm on a plane Tuesday, I can't hand it to you."
 
-I knew what it was before I looked.
+I knew what it was without looking.
 
 ---
 

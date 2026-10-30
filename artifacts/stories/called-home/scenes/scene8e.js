@@ -105,9 +105,9 @@ Then I pulled him up by the shirt. He got out of the rest of his clothes. I foun
 
 "There she is," he said, hoarse. "Hello."
 
-I moved. Slow at first, his hands on my hips guiding nothing, just holding, his eyes on mine in the curtain-edge light. Then not slow. The headboard tapped the wall once and we both froze and laughed, and I put my hand flat on his chest and kept going and he stopped laughing.
+I moved. Slow at first, his hands on my hips guiding nothing, just holding, his eyes on mine in the curtain-edge light. Then not slow. The headboard tapped the wall once and we both froze and laughed, and I spread my hand on his chest and kept going and he stopped laughing.
 
-When he came he pulled me down and held me so tight I couldn't breathe and didn't want to.
+When he came he pulled me down and held me so hard I couldn't breathe and didn't care.
 
 We slept an hour. He set the alarm.
 
