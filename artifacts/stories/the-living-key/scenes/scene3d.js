@@ -24,11 +24,11 @@ He looked at her closed hand. He looked long enough that she felt her face warm.
 
 The lie tasted of copper. She held his eyes while it sat between them.
 
-He didn't call it. He let the silence run until it felt like a hand held out to her, and when she didn't take it, he let his own hand drop to his side.
+He didn't call it. He let the silence run until it felt like a hand held out to her. When she didn't take it, he let his own hand drop to his side.
 
 "All right," he said. "We go after Maris. I don't believe that's all of it. I'll act as if it is for as long as that keeps you breathing, and I'll find the rest myself."
 
-She wanted to tell him then. It rose in her, warm and quick: the note in the charm, the way it swelled when she looked at the mark. Then she thought of Isolde's ledger and the word spend. If Cassian knew, he would have to report it. The moment he reported it, she would stop being his candidate and become evidence, and she wanted one more day as the first thing.
+She wanted to tell him then. It rose in her, warm and quick: the note in the charm, the way it swelled when she looked at the mark. Then she thought of Isolde's ledger and the word spend. If Cassian knew, he would have to report it. The moment he did, she would stop being his candidate and become evidence. She wanted one more day of being his candidate.
 
 She said nothing. The charm hummed on under her fingers.
 
@@ -56,7 +56,7 @@ So she did. Maris was twenty-three and two years into her candidacy. She had sha
 
 "Good. Then she'll lie to you more carefully than she lies to me." He stopped on the landing and turned. "People lie to friends to spare them. They lie to me to get away from me. I'll take the second kind. It comes out faster."
 
-He laid out his plan without dressing it up. He would send a porter to bring Maris down from the battlement to the ready-room, the bare room below the yard where handlers questioned candidates who'd broken a rule. A chalk circle, four stools, nothing on the walls. He would sit across from her and lean, kindly at first and then not, until her account came out whole. He would carry it to Isolde himself, before noon, before the clerk got near her.
+He laid out his plan without dressing it up. He would send a porter to bring Maris down from the battlement to the ready-room. It was an empty room below the yard where handlers questioned candidates who'd broken a rule. It held a chalk circle and four stools. He would sit across from her and lean, kindly at first and then not, until her account came out whole. Then he would carry it to Isolde himself, before the clerk got near her.
 
 "She'll hate me by the end," he said. "She'll be alive to do it."
 
@@ -66,15 +66,17 @@ He laid out his plan without dressing it up. He would send a porter to bring Mar
 
 "And sometimes it's whatever you look like you want."
 
-He didn't argue. He looked at her on the landing, and she felt the weight of what she was still holding back pressing on her like a hand on her chest. He knew there was more. He meant to go hunting with her anyway.
+He didn't argue. He looked at her on the landing. What she was still holding back pressed on her like a weight on her chest. He knew there was more. He meant to go hunting with her anyway.
 
 "You're holding something," he said quietly. "I know the shape of a held breath. When this is done, you and I aren't done. The cliff, Bram's shelf, whatever put that lie in your mouth."
 
-The ward-bells along the cliff rang thin. Wind came up the stair from the sea side, cold and clean, the way it must be blowing across the battlement where Maris stood alone.
+The bells along the cliff rang thin. Wind came up the stair from the sea side, cold and clean, the way it must be blowing across the battlement where Maris stood alone.
 
-[player_name] thought of her friend up there, looking at a gray sea and listening for a kind voice. She wanted to climb to her alone, sit beside her on the cold stone, and let her talk until the untidy truth came out. She also felt the hard, ugly sense in Cassian's plan: noon, the clerk, a chalk circle that would get it done before anyone else could.
+[player_name] thought of her friend up there, looking at a gray sea and listening for a kind voice. She wanted to climb to her alone and sit beside her on the cold stone. She wanted to let Maris talk until the untidy truth came out.
 
-Cassian waited on the landing with the sealed slip still in his hand, ready to send the porter.`,
+She also felt the hard, ugly sense in Cassian's plan. The chalk circle would get it done before the clerk could.
+
+Cassian waited on the landing with the sealed slip still in his hand. He was ready to send the porter. His eyes stayed on her mouth, as if he still hoped the rest of it would come out first.`,
   textHot: `Bram's lamp was guttering. Its shrinking ring of light held her and Cassian and the copper on the table. Somewhere above the archive a door banged, and she felt it in her shoulders: Isolde's runners, coming.
 
 [player_name] closed her hand around the charm. The note inside hummed against her fingers like something asking to be let out. She kept them shut, and felt the hum travel up her wrist and settle under her ribs.
@@ -105,7 +107,7 @@ The truth rose in her, warm and quick. It wanted out the way a held breath wants
 
 The charm hummed on against her palm, damp now with her own sweat.
 
-Bram came out of the stacks wiping his fingers. "If you're hunting Maris Quill, she isn't in her bed. She came by an hour ago for a hymn I wouldn't give her. Said she was going up where the fog couldn't follow."
+Bram shuffled out from the shelves, ink on his fingers. "If you're hunting Maris Quill, she isn't in her bed. She came by an hour ago for a hymn I wouldn't give her. Said she was going up where the fog couldn't follow."
 
 "The windward battlement," Cassian said, and when [player_name] frowned, "the high wall on the sea side. The wind's too strong there for fog to settle. People go up when they want to hear nothing."
 
@@ -121,7 +123,7 @@ She told him. Maris was twenty-three, two years into her candidacy. She had shar
 
 "She trusts you," Cassian said. "So she'll lie to you more carefully than to me." He stopped on the landing and turned, and she nearly walked into him. "Friends lie to spare you. People lie to me to get away from me. The second kind comes out faster."
 
-He laid out his plan. A porter would bring Maris down to the ready-room, the bare room below the yard where handlers questioned candidates who'd broken a rule. A chalk circle, four stools. He would sit across from her and lean, kind at first and then not, until her account came out whole, and he'd carry it to Isolde before the clerk got near her.
+He laid out his plan. A porter would bring Maris down to the ready-room, an empty room below the yard where handlers questioned candidates who'd broken a rule. He would sit across from her and lean, kind at first and then not, until her account came out whole. Then he'd carry it to Isolde before the clerk got near her.
 
 "She'll hate me by the end," he said. "She'll be alive to do it."
 
@@ -131,21 +133,23 @@ He laid out his plan. A porter would bring Maris down to the ready-room, the bar
 
 They were close on the small landing. Too close. She could feel his breath on her forehead and the heat of him all down her front without any part of him touching her. Her nipples had gone tight under her shirt. Her pulse was loud between her legs, and she hated that the lie had made it louder, as if hiding from him and wanting him were the same muscle.
 
-"Can I?" he asked, and lifted one bare hand toward her fist on the charm.
+"Can I?" he asked, and lifted one ungloved hand toward her fist on the charm.
 
 "Yes."
 
-He closed his fingers around hers, around the copper, and held. Not prying. Just holding. The note inside jumped against both their palms. She felt it in her teeth, and she watched him feel it, his pupils going wide and black.
+He closed his fingers around hers, around the copper, and held. He didn't pry. He just held on. The note inside jumped against both their palms. She felt it in her teeth, and she watched him feel it, his pupils going wide and black.
 
 "You're holding something," he said, very quietly. "I can feel the space where it is. When this is done, you and I aren't done."
 
 He let go slowly. Her hand stayed warm where his had been, and the rest of her went cold by comparison.
 
-The ward-bells rang thin. Wind came up the stair from the sea side, the same wind that must be scouring the battlement where Maris stood alone. [player_name]'s body wanted to stay on this landing, in this heat, and let him go and do the hard thing while she watched him do it well. Under that ran a quieter pull up the stairs, toward her friend on the cold stone, and the untidy truth that might only come out to someone sitting beside her.
+The bells rang thin. Wind came up the stair from the sea side. The same wind must be scouring the battlement where Maris stood alone.
 
-Cassian waited with the sealed slip in his other hand, ready to send the porter.`,
+[player_name]'s body wanted to stay on this landing, in this heat. It wanted to let him do the hard thing and watch him do it well. Under that ran a quieter pull up the stairs, toward her friend on the cold stone. Some truths only came out to someone sitting beside you.
+
+Cassian waited with the sealed slip in his other hand, ready to send the porter. Her palm still burned where he'd held it, and she wanted him to take it again.`,
   choices: [
     { id: "scene4g", text: "Climb to the battlement and draw Maris out yourself", textHot: "Leave his heat on the landing and go to Maris yourself" },
-    { id: "scene4h", text: "Let Cassian bring Maris to the chalk circle and lean hard", textHot: "Let him bring Maris down and lean hard while you watch him work" }
+    { id: "scene4h", text: "Let Cassian bring Maris to the chalk circle and lean hard", textHot: "Let him bring Maris down and lean hard" }
   ]
 };

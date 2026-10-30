@@ -4,7 +4,7 @@ export default {
   title: "The Match Confessed",
   text: `The lamp on Bram's reading table had burned low. Two flights up, boots were coming down the archive stair, slow and even, the way people walk when they carry Isolde's seal.
 
-Cassian hadn't moved. His bare knuckles still rested on the wood beside her charm.
+Cassian hadn't moved. His scarred knuckles still rested on the wood beside her charm.
 
 [player_name] put her hand flat over the cracked copper and felt the note inside it hum against her palm.
 
@@ -18,7 +18,7 @@ Cassian took his hand off the table. He didn't step back. He simply stopped touc
 
 She said it again. Her voice sounded thin in the narrow hall. The charm warmed under her fingers, as if it liked being talked about.
 
-He listened with his eyes on her face, not on the copper. When she finished he let out a long breath and looked at the ceiling, at the grooves in the chalk, anywhere but at her.
+He kept his eyes on her face while she talked. When she finished he let out a long breath and looked at the ceiling, at the grooves in the chalk, anywhere but at her.
 
 "Thank you," he said, which was the last thing she expected. "You could have kept that. Most people would have."
 
@@ -26,11 +26,11 @@ He listened with his eyes on her face, not on the copper. When she finished he l
 
 "I know. I watched you nearly do it." The half-smile tried to come and didn't make it. "Now I have to tell you what I'm supposed to do with it."
 
-He laid it out the way he laid out a drill, flat, one move at a time. A candidate whose song matched Thorne's was a danger to the wall until someone proved otherwise. He was bound to report it to Isolde before noon. Isolde would put her under watch: a guard at her door, a clerk at her lessons, her charm taken off its cord and locked in a copper box. And he would be sent to clear the lower wards tonight.
+He laid it out the way he laid out a drill, flat, one move at a time. A candidate whose song matched Thorne's was a danger to the wall until someone proved otherwise. He was bound to report it to Isolde before noon. Isolde would put her under watch. There would be a guard at her door and a clerk at her lessons. Her charm would be taken off its cord and locked in a copper box. And he would be sent to clear the lower wards tonight.
 
 "The lower wards?"
 
-"The halls under the cliff, below the yard. The newest candidates sleep there, and the servants keep the furnaces. Thorne's old rooms were down there too." He rubbed his jaw. "If your note matches his, Isolde's first question will be whether he left more of it in those walls. Scraps of song that wake when someone like you walks past. So I go through with ten Wardens and lamps, door by door, and everyone sleeping there gets turned out into the rain while we look."
+"The halls under the cliff, below the yard. The newest candidates sleep there, and the servants keep the furnaces. Thorne's old rooms were down there too." He rubbed his jaw. "If your note matches his, Isolde's first question will be whether he left more of it in those walls. Scraps of song that wake when someone like you walks past. So I go through with ten Wardens and lamps, door by door. Everyone sleeping there gets turned out into the rain while we look."
 
 Maris slept in the lower wards. [player_name] knew her room. She had sat on its narrow bed the night before the trial, both of them too nervous to talk about anything but the weather.
 
@@ -60,7 +60,7 @@ In the quiet he left behind, Cassian set one hand on the shelf above her shoulde
 
 "So do forty others. Grown women, most of them, who've never seen ten Wardens put a door in at midnight."
 
-She thought of Maris at the rail last night, both hands pressed over her mouth. Maris was twenty-three and frightened, and she had told half the halls she heard a voice in the fog. If Wardens came through her door hunting Thorne, they would find a scared woman who talked too much, and Isolde would write that down as well.
+She thought of Maris at the rail last night, both hands pressed over her mouth. Maris was twenty-three and frightened, and she had told half the halls she heard a voice in the fog. If Wardens came through her door hunting Thorne, they would find a scared woman who talked too much. Isolde would write that down as well.
 
 The charm hummed. It wanted something. She didn't know what.
 
@@ -68,20 +68,22 @@ The charm hummed. It wanted something. She didn't know what.
 
 "At dark." He watched her. "I won't do it behind your back. I'll tell you the hour."
 
-That was a gift, and they both knew it. Once she had the hour, she also had Maris's hour.
+It was a gift. Once she had the hour, she also had Maris's hour.
 
 He saw her think it. His jaw set, and something in him braced, the way he braced in the yard before a blow he meant to take.
 
 "Whatever you do with that," he said, "let me hear it from you first."
 
-At the grate, the runner's voice rose and Bram's answered, mild and endless. Above them the ward-bells found a clean note, held it, and lost it.
+At the grate, the runner's voice rose and Bram's answered, mild and endless. Above them the bells found a clean note, held it, and lost it.
 
-[player_name] stood close to him in the narrow hall with the truth already out of her mouth and her pulse loud in her ears. She wanted to put her hand on his chest and ask him to keep her secret, to lie for her and stand beside her while he did it. Under that wanting ran a colder pull, down the stairs toward Maris's narrow room, and how easy it would be to slip a warning under her door before dark.
+[player_name] stood close to him in the narrow hall with the truth already out of her mouth and her pulse loud in her ears. She wanted to put her hand on his chest and ask him to keep her secret. She wanted him to lie for her and stand beside her while he did it.
+
+Under that ran a colder pull, down the stairs toward Maris's narrow room. It would be so easy to slip a warning under her door before dark.
 
 Cassian stayed where he was, his hand braced above her shoulder, and let her see what it cost him not to ask.`,
   textHot: `The lamp on Bram's table had burned low, and its small circle of light held the two of them and nothing else. Two flights up, boots were coming down the archive stair, slow and even, the way people walk when they carry Isolde's seal.
 
-Cassian hadn't moved. His bare knuckles rested on the wood an inch from her wrist. She could feel the warmth coming off them.
+Cassian hadn't moved. His scarred knuckles rested on the wood an inch from her wrist. She could feel the warmth coming off them.
 
 She pressed her palm flat over the cracked copper at her collarbone. The note inside hummed against her skin. Her heart was going so hard she could feel it in her fingertips.
 
@@ -105,9 +107,9 @@ When she finished he breathed out, long, and looked at the ceiling.
 
 Heat climbed her chest and into her face. She had thought she was hiding it well.
 
-He told her what came next the way he taught a drill, one step at a time. A candidate whose note matched Thorne's was a danger to the wall until someone proved otherwise. He was bound to report it by noon. Isolde would set a watch on her: a guard at her door, a clerk at her lessons, her charm lifted off its cord and locked in a copper box. And he would be sent through the lower wards tonight.
+He told her what came next the way he taught a drill, one step at a time. A candidate whose note matched Thorne's was a danger to the wall until someone proved otherwise. He was bound to report it by noon. Isolde would set a guard at her door and a clerk at her lessons. Her charm would be lifted off its cord and locked in a copper box. And he would be sent through the lower wards tonight.
 
-"The halls under the cliff," he said, before she could ask. "Below the yard, where the newest candidates sleep and the servants keep the furnaces. Thorne's old rooms were down there. Isolde will want to know whether he left more of his song in those walls. So I go through with ten Wardens and lamps, door by door, and everyone sleeping there goes out into the rain."
+"The halls under the cliff," he said, before she could ask. "Below the yard, where the newest candidates sleep. Thorne's old rooms were down there. Isolde will want to know if he left more of his song in those walls. So I go through with ten Wardens and lamps, door by door. Everyone sleeping there goes out into the rain."
 
 The copper box was the part her body heard. It landed as an ache behind her breastbone, as if someone had already lifted the cord off her skin.
 
@@ -115,7 +117,7 @@ The copper box was the part her body heard. It landed as an ache behind her brea
 
 "Then I watch you myself. Quietly. Bram calls it a soft net. I keep you close, I learn what the note does, and nobody locks anything away while I learn." He looked at her then, all the way. "That's me lying to Isolde for you on your first day. And if I'm wrong, a village pays for it again."
 
-She knew the rumor. Everyone at Ashmere did. She hadn't known it would sit in his face like that, in the lines beside his eyes, and something in her chest went soft and hurt at once.
+She knew the rumor. Everyone at Ashmere did. She hadn't known it would sit in his face like that, in the lines beside his eyes, and something in her chest went soft and sore.
 
 A runner's voice called down the stair for the archivist. Bram came out of the stacks wiping his fingers on a rag. "I'll keep them talking," he murmured, and went.
 
@@ -125,7 +127,7 @@ The quiet he left behind was thick and close. Cassian set one hand on the shelf 
 
 "Yes."
 
-He came half a step nearer. Her back met the shelf. Old leather spines pressed through her shirt, and the whole front of her filled with his warmth without his body touching hers anywhere. Her breath went short. She felt her nipples tighten against the linen and knew he could see it, and his eyes dropped once and came back up darker.
+He came half a step nearer. Her back met the shelf. Old leather spines pressed through her shirt, and the whole front of her filled with his warmth without his body touching hers anywhere. Her breath went short. She felt her nipples tighten against the linen and knew he could see it. His eyes dropped once and came back up darker.
 
 "You told me before she could smell it on you," he said, very low. "That does something stupid to me."
 
@@ -133,7 +135,7 @@ He came half a step nearer. Her back met the shelf. Old leather spines pressed t
 
 "I'd lie for you." His jaw worked. "I'd hate it. I'd do it if you asked."
 
-The want hit her low in the belly, heavy and slow, and spread down the insides of her thighs. She wanted to ask. She wanted to lay her palm on his chest, feel his heart knock against it, and ask him to keep her, to stand between her and Isolde's box with his hands on her.
+The want hit her low in the belly, heavy and slow, and spread down the insides of her thighs. She wanted to ask. She wanted to lay her palm on his chest and feel his heart knock against it. She wanted him to stand between her and Isolde's box with his hands on her.
 
 Then the cold came back. Maris slept in the lower wards. [player_name] had sat on her narrow bed the night before the trial, both of them too nervous to talk about anything but the weather. Maris was twenty-three, a grown woman who talked too much when she was scared. Ten Wardens through her door at midnight would hand Isolde a frightened voice and a page to write it on.
 
@@ -147,9 +149,11 @@ She felt the gift land in her body like a dropped stone, and she watched him see
 
 At the grate the runner's voice rose and Bram's answered, mild and endless. Above, the bells found a clean note and lost it.
 
-Her whole body leaned toward him: hips, mouth, the open hand at her side. Under that heat ran a colder pull, down the stairs toward the lower halls and a narrow door she could slip a warning under before dark. Cassian stayed exactly where he was, close enough to feel her breathing on his wrist, and let her see what it cost him not to ask.`,
+Her whole body leaned toward him. Under that heat ran a colder pull, down the stairs toward a narrow door she could slip a warning under before dark.
+
+Cassian stayed exactly where he was, close enough to feel her breathing on his wrist. He let her see what it cost him not to ask.`,
   choices: [
     { id: "scene4e", text: "Ask Cassian to keep it quiet and watch you himself", textHot: "Put your hand on his chest and ask him to keep your secret" },
-    { id: "scene4f", text: "Warn Maris that Cassian's search of the lower wards is coming", textHot: "Slip out of his heat and warn Maris before dark" }
+    { id: "scene4f", text: "Warn Maris before the search comes", textHot: "Slip out of his heat and warn Maris before dark" }
   ]
 };
