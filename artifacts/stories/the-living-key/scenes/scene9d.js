@@ -14,7 +14,7 @@ The papers lay on the oak table in a neat stack. She knew what was in them. She'
 
 "I want it said out loud." Isolde looked at her. "You can still walk away from the deal. Up to the moment the wax goes on."
 
-[player_name] looked at the stack. She thought about the alternative, which was every harbor on the coast knowing by the end of the week, and half the masters gone, and the school in pieces on the spring tide when it most needed to be whole.
+[player_name] looked at the stack. She thought about the alternative. Every harbor on the coast would know by the end of the week. Half the masters would be gone, and the school would be in pieces on the spring tide when it most needed to be whole.
 
 "Seal it," she said.
 
@@ -26,11 +26,11 @@ Bram set the candle down and began lifting the box onto its shelf. And stopped.
 
 It had been lying flat on the oak, under the stack, where nobody had noticed it. A single leaf of old vellum, yellow-brown, folded once. Bram unfolded it under the candle, very carefully, and [player_name] leaned in to see.
 
-It was music. Not written the way music was written now, in lines and dots, but in the old way, words with small marks above them to show the rise and fall. She knew the words. Everybody at Ashmere knew the words. It was the founders' song.
+It was music, written in the old way: words with small marks above them to show the rise and fall. She knew the words. Everybody at Ashmere knew the words. It was the founders' song.
 
 But there were more of them than there should have been.
 
-Everybody knew the founders' song had nine lines. This had nine, and then, under them, in a different hand, smaller and older, another nine, set against the first like the second strand of a rope.
+Everybody knew the founders' song had nine lines. This had nine, and then, under them, another nine in a different hand, smaller and older. They were set against the first like the second strand of a rope.
 
 *For the voice that follows,* it said at the top of the second column. *Sung under. Bearing half.*
 
@@ -54,7 +54,7 @@ Isolde reached out and touched the edge of the vellum with one finger.
 
 [player_name] stood looking at the leaf in the candlelight.
 
-She thought of Cassian. Of the night before, on the stair outside her room, when he'd asked her quietly whether there was a page in all of it about him, and she'd said yes, one, from Thorne's inquiry, the Warden's account of the lantern-bearer running down the north tower stair on Thorne's night. He had asked her to let that one be sealed. *I'm not ready for anybody to read it,* he'd said. *I'm getting there. Not yet.* And she'd said yes, and it was in the box now, under the red wax, safe.
+She thought of Cassian. Of the night before, on the stair outside her room, when he'd asked her quietly whether there was a page in all of it about him. She'd said yes, one, from Vesper Thorne's inquiry. It was the Warden's account of the lantern-bearer running down the north tower stair on Thorne's night. He had asked her to let that one be sealed. *I'm not ready for anybody to read it,* he'd said. *I'm getting there. Not yet.* And she'd said yes, and it was in the box now, under the red wax, safe.
 
 Some pages should sleep. She believed that. She'd just watched it done.
 
@@ -66,9 +66,9 @@ But this one.
 
 "Yes."
 
-The candle burned. Bram held the vellum open in both hands, very still, waiting.
+The candle burned. Bram held the vellum open in both hands, waiting.
 
-Down in the rock under the strongroom floor, faint and deep, she could hear the sea working at the foot of the cliff, coming in.`,
+Down in the rock under the strongroom floor, faint and deep, she could hear the sea working at the foot of the cliff, coming in. She wanted that leaf out of the box, and she wanted Cassian's page left sleeping.`,
   textHot: `The sealing was done at midnight, in the strongroom, by candle, the way it had always been done.
 
 There were four of them in the low stone room. Isolde, in her gray, with the school's great seal on its chain round her wrist. The Bursar, with the wax. Bram, holding the candle, because somebody had to and he'd asked. And [player_name], because the papers were about her, and she had said she wouldn't put her name to any of it unless she watched it done.
@@ -81,11 +81,11 @@ The papers lay on the oak table in a neat stack. She knew what was in them. Look
 
 "I want it said out loud." Isolde looked at her. "You can still walk away from the deal. Up to the moment the wax goes on."
 
-[player_name] looked at the stack. She thought about the alternative, which was every harbor on the coast knowing by the end of the week, and half the masters gone, and the school in pieces on the spring tide when it most needed to be whole.
+[player_name] looked at the stack. She thought about the alternative. Every harbor on the coast would know by the end of the week. Half the masters would be gone, and the school would be in pieces on the spring tide when it most needed to be whole.
 
 "Seal it," she said.
 
-The Bursar melted the wax. It dripped red onto the ribbon, and Her chest tightened. Isolde pressed the great seal into it, and held it there for a slow count of ten, and lifted it away. The wax showed a tower and a key. It was done.
+The Bursar melted the wax. It dripped red onto the ribbon. Her chest tightened. Isolde pressed the great seal into it, and held it there for a slow count of ten, and lifted it away. The wax showed a tower and a key. It was done.
 
 Bram set the candle down and began lifting the box onto its shelf. And stopped.
 
@@ -93,11 +93,11 @@ Bram set the candle down and began lifting the box onto its shelf. And stopped.
 
 It had been lying flat on the oak, under the stack, where nobody had noticed it. A single leaf of old vellum, yellow-brown, folded once. Bram unfolded it under the candle, very carefully, and [player_name] leaned in to see.
 
-It was music. Not written the way music was written now, in lines and dots, but in the old way, words with small marks above them to show the rise and fall. She knew the words. Everybody at Ashmere knew the words. It was the founders' song.
+It was music, written in the old way: words with small marks above them to show the rise and fall. She knew the words. Everybody at Ashmere knew the words. It was the founders' song.
 
 But there were more of them than there should have been.
 
-Everybody knew the founders' song had nine lines. This had nine, and then, under them, in a different hand, smaller and older, another nine, set against the first like the second strand of a rope.
+Everybody knew the founders' song had nine lines. This had nine, and then, under them, another nine in a different hand, smaller and older. They were set against the first like the second strand of a rope.
 
 *For the voice that follows,* it said at the top of the second column. *Sung under. Bearing half.*
 
@@ -121,7 +121,7 @@ Isolde reached out and touched the edge of the vellum with one finger.
 
 [player_name] stood looking at the leaf in the candlelight.
 
-She thought of Cassian. Of the night before, on the stair outside her room, when he'd asked her quietly whether there was a page in all of it about him, and she'd said yes, one, from Thorne's inquiry, the Warden's account of the lantern-bearer running down the north tower stair on Thorne's night. He had asked her to let that one be sealed. *I'm not ready for anybody to read it,* he'd said. *I'm getting there. Not yet.* And she'd said yes, and it was in the box now, under the red wax, safe.
+She thought of Cassian. Of the night before, on the stair outside her room, when he'd asked her quietly whether there was a page in all of it about him. She'd said yes, one, from Vesper Thorne's inquiry. It was the Warden's account of the lantern-bearer running down the north tower stair on Thorne's night. He had asked her to let that one be sealed. *I'm not ready for anybody to read it,* he'd said. *I'm getting there. Not yet.* And she'd said yes, and it was in the box now, under the red wax, safe.
 
 She remembered the stair, his shoulder against hers, his voice low.
 
@@ -137,9 +137,9 @@ But this one.
 
 "Yes."
 
-The candle burned. Bram held the vellum open in both hands, very still, waiting.
+The candle burned. Bram held the vellum open in both hands, waiting.
 
-Down in the rock under the strongroom floor, faint and deep, she could hear the sea working at the foot of the cliff, coming in.`,
+Down in the rock under the strongroom floor, faint and deep, she could hear the sea working at the foot of the cliff, coming in. She wanted that leaf out of the box, and she wanted Cassian's page left sleeping.`,
   choices: [
     { id: "scene10i", text: "Seal the leaf with the rest and let the wards hold thin", textHot: "Seal the leaf, your heart pounding in your fingertips" },
     { id: "scene10b", text: "Keep only his page sealed, and stay close while it heals", textHot: "Keep his page sealed and stay close and warm beside him" }

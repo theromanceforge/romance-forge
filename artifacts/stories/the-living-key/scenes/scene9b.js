@@ -18,9 +18,9 @@ Bram turned the book round. Pressed between the pages was a rubbing in gray chal
 
 "She knew," Orrin said. "And somebody put the slate in a case and shut the lid, and for a hundred years every key went up the stair alone."
 
-They worked through the night. It wasn't hard, once they saw it. The song was nine lines, and each line carried its own weight; the trick was to split the weight without splitting the song. Orrin found the places where a second voice could come in under the first. Bram worked out from the book how much each line had cost the keys who'd sung it. Hale said the tide would peak an hour before dawn, and that the bells along the coast would have to ring the turn, which meant riders. [player_name] sat with the strips of paper and sang each line under her breath, over and over, until she could feel where it would bear another voice.
+They worked through the night. It wasn't hard, once they saw it. The song was nine lines, and each line carried its own weight; the trick was to split the weight without splitting the song. Orrin found the places where a second voice could come in under the first. Bram worked out from the book how much each line had cost the keys who'd sung it. Hale said the tide would peak an hour before dawn, and that the bells along the coast would have to ring the turn, which meant riders. [player_name] sat with the strips of paper and sang each line under her breath. She sang them over and over, until she could feel where each would bear another voice.
 
-By morning they had it. Not nine lines for one. Nine lines for forty: the key at the top of the tower to lead, and the Wardens on the stair to carry, each landing taking a line, and the founders' bell to hold the tune, and every sound bell on the coast to ring at the turn so the whole land leaned with them.
+By morning they had it: nine lines for forty voices. The key at the top of the tower would lead, and the Wardens on the stair would carry, each landing taking a line. The founders' bell would hold the tune. Every sound bell on the coast would ring at the turn, so the whole land leaned with them.
 
 "It may not work," Orrin said. He was weeping a little, without seeming to notice. "Nobody's tried it."
 
@@ -44,11 +44,11 @@ Forty Wardens stood on the north tower stair, one to a landing and two at the tu
 
 [player_name] stood in the bell-room, under the founders' bell, with the dark pressing at the arches, and sang the first line.
 
-The weight came at her like a wave. And then, from the landing below, came Cassian's voice under hers, taking the second line, and from below him the next Warden, and the next, all the way down the stair, forty voices passing the song from hand to hand like a rope in a storm.
+The weight came at her like a wave. And then, from the landing below, came Cassian's voice under hers, taking the second line. Below him came the next Warden, and the next, all the way down the stair. Forty voices passed the song from hand to hand like a rope in a storm.
 
 The door began to close.
 
-She felt it in the stone. She felt the cost going out of her, and it was still a cost, it still hurt, but it was going out of forty chests instead of one, and every one of them could bear it. At the turn of the tide the bells began to ring along the coast, a long far shimmer of sound coming in over the water from every direction at once, and the whole land leaned.
+She felt it in the stone. She felt the cost going out of her. It still hurt, but it was going out of forty chests instead of one, and every one of them could bear it. At the turn of the tide the bells began to ring along the coast. A long far shimmer of sound came in over the water from every direction, and the whole land leaned.
 
 The door shut.
 
@@ -62,7 +62,7 @@ Cassian came through the door. He was gray-faced and grinning and he could barel
 
 "It held," she whispered back. "Mostly."
 
-They sat on the bell-room floor and listened to the Wardens on the stair below them, laughing and coughing and calling up and down to each other, and the last bells along the coast ringing the dawn in.`,
+They sat on the bell-room floor and listened to the Wardens on the stair below them, laughing and coughing and calling up and down to each other. The last bells along the coast were ringing the dawn in. Under her, the thin cold line in the rock was still there. She wanted it closed, and she wanted to rest first, just a little, with him.`,
   textHot: `Orrin had the founders' song spread across three tables in the music room, line by line, on strips of paper pinned to the wood.
 
 He was very old and his hands shook, and he had been awake, by the look of him, for two days. Bram was at the next table with the lineage book open and a lamp pulled low. Hale had brought the tide tables. Between the three of them, and her, and a great deal of cold tea, they had taken the song apart.
@@ -79,9 +79,9 @@ Bram turned the book round. Pressed between the pages was a rubbing in gray chal
 
 "She knew," Orrin said. "And somebody put the slate in a case and shut the lid, and for a hundred years every key went up the stair alone."
 
-They worked through the night. It wasn't hard, once they saw it. The song was nine lines, and each line carried its own weight; the trick was to split the weight without splitting the song. Orrin found the places where a second voice could come in under the first. Bram worked out from the book how much each line had cost the keys who'd sung it. Hale said the tide would peak an hour before dawn, and that the bells along the coast would have to ring the turn, which meant riders. [player_name] sat with the strips of paper and sang each line under her breath, over and over, until she could feel where it would bear another voice, the places in her chest where the song pressed hardest and the places where it eased.
+They worked through the night. It wasn't hard, once they saw it. The song was nine lines, and each line carried its own weight; the trick was to split the weight without splitting the song. Orrin found the places where a second voice could come in under the first. Bram worked out from the book how much each line had cost the keys who'd sung it. Hale said the tide would peak an hour before dawn, and that the bells along the coast would have to ring the turn, which meant riders. [player_name] sat with the strips of paper and sang each line under her breath. She sang them over and over, until she could feel where each would bear another voice. She found the places in her chest where the song pressed hardest and the places where it eased.
 
-By morning they had it. Not nine lines for one. Nine lines for forty: the key at the top of the tower to lead, and the Wardens on the stair to carry, each landing taking a line, and the founders' bell to hold the tune, and every sound bell on the coast to ring at the turn so the whole land leaned with them.
+By morning they had it: nine lines for forty voices. The key at the top of the tower would lead, and the Wardens on the stair would carry, each landing taking a line. The founders' bell would hold the tune. Every sound bell on the coast would ring at the turn, so the whole land leaned with them.
 
 "It may not work," Orrin said. He was weeping a little, without seeming to notice. "Nobody's tried it."
 
@@ -105,11 +105,11 @@ Forty Wardens stood on the north tower stair, one to a landing and two at the tu
 
 [player_name] stood in the bell-room, under the founders' bell, with the dark pressing at the arches, and sang the first line.
 
-The weight came at her like a wave. It hit her chest and her belly and the backs of her knees, and her whole body braced against it. And then, from the landing below, came Cassian's voice under hers, taking the second line, and from below him the next Warden, and the next, all the way down the stair, forty voices passing the song from hand to hand like a rope in a storm.
+The weight came at her like a wave. It hit her chest and her belly and the backs of her knees, and her whole body braced against it. And then, from the landing below, came Cassian's voice under hers, taking the second line. Below him came the next Warden, and the next, all the way down the stair. Forty voices passed the song from hand to hand like a rope in a storm.
 
 The door began to close.
 
-She felt it in the stone. She felt the cost going out of her, and it was still a cost, it still hurt, but it was going out of forty chests instead of one, and every one of them could bear it. At the turn of the tide the bells began to ring along the coast, a long far shimmer of sound coming in over the water from every direction at once, and the whole land leaned.
+She felt it in the stone. She felt the cost going out of her. It still hurt, but it was going out of forty chests instead of one, and every one of them could bear it. At the turn of the tide the bells began to ring along the coast. A long far shimmer of sound came in over the water from every direction, and the whole land leaned.
 
 The door shut.
 
@@ -127,7 +127,7 @@ Cassian came through the door and knelt and took both her hands in his. His were
 
 "It held," she whispered back. "Mostly."
 
-They sat on the bell-room floor and listened to the Wardens on the stair below them, laughing and coughing and calling up and down to each other, and the last bells along the coast ringing the dawn in.`,
+They sat on the bell-room floor and listened to the Wardens on the stair below them, laughing and coughing and calling up and down to each other. The last bells along the coast were ringing the dawn in. Under her, the thin cold line in the rock was still there. She wanted it closed, and she wanted to rest first, just a little, with him.`,
   choices: [
     { id: "scene10b", text: "Let the last gap heal slowly, with Cassian beside you", textHot: "Let it heal slowly, your hands warm in his" },
     { id: "scene10f", text: "Keep the dark under watch through the gap", textHot: "Keep the dark under watch, his cold hands warming in yours" }

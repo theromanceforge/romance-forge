@@ -2,11 +2,11 @@ export default {
   id: "scene9h",
   layer: 9,
   title: "Cliff Dawn",
-  text: `By the time the sun came up out of the sea, Cassian was beside her on the turf at the cliff edge, and the coast road was a thin pale line going south until it was lost in the hills.
+  text: `By sunrise, Cassian was beside her on the turf at the cliff edge. The coast road was a thin pale line going south until it was lost in the hills.
 
-She'd been looking at it a long time. It went down from the school gate through the gorse, past the Crossed Keys, where the south coach stood every morning with its horses steaming, and on along the cliffs, harbor after harbor, all the way down the coast to a town with a long stone wall where the boats came in. Three days by coach. She'd come up it in the spring with one bag and a letter from Isolde and no idea what a key was.
+She'd been looking at it a long time. It went down from the school gate through the gorse, past the Crossed Keys, where the south coach stood every morning with its horses steaming. Then it ran on along the cliffs, harbor after harbor, all the way to a town with a long stone wall where the boats came in. Three days by coach. She'd come up it in the spring with one bag and a letter from Isolde and no idea what a key was.
 
-She could see the town at the end of it as clearly as if she were standing there: the wall, the gulls on the wall, the nets spread out to dry on the warm stones in the afternoon, the smell of tar and fish and woodsmoke. The boats coming in at dusk with their lamps lit. Her own voice going out over the water to them, the way it had every evening for years, and nobody in the world asking what it was for.
+She could see the town at the end of it as clearly as if she were standing there. The wall, the gulls on the wall, the nets spread out to dry on the warm stones. The smell of tar and fish and woodsmoke. The boats coming in at dusk with their lamps lit. Her own voice going out over the water to them, the way it had every evening for years, and nobody in the world asking what it was for.
 
 The coach left at noon. She knew because she'd asked, yesterday, without telling anyone why.
 
@@ -30,13 +30,13 @@ She was quiet.
 
 "I don't know," she said finally. "Maybe they'd find somebody else. There might be somebody else, somewhere. A cousin. A line nobody's followed." She tore the grass stalk in half. "Maybe it holds without anybody. It's held twelve years."
 
-Cassian said nothing. He didn't argue. She'd thought he might, and she found that she'd wanted him to, a little, so she could argue back; and he didn't, and that was worse.
+Cassian said nothing. He didn't argue. She'd thought he might. She found she'd wanted him to, a little, so she could argue back. He didn't, and that was worse.
 
 "You think I should stay," she said.
 
-"I think you should do what you'll be able to live with in twenty years," he said. "That's all. I think nobody ever gave Hesper that, nor Thorne, nor any of the others. They were told what they were for, and they went up the stair." He looked at her then. His face was tired and gentle. "I'm not going to tell you what you're for."
+"I think you should do what you'll be able to live with in twenty years," he said. "That's all. I think nobody ever gave Hesper that, nor Vesper Thorne, nor any of the others. They were told what they were for, and they went up the stair." He looked at her then. His face was tired and gentle. "I'm not going to tell you what you're for."
 
-The sun cleared the rim of the sea. Light came across the water, gold and very bright, and lay over the cliff and over the two of them on the turf, and it was warm, for the first time in days.
+The sun cleared the rim of the sea. Light came across the water, gold and very bright, and lay over the cliff and over the two of them on the turf. It was warm, for the first time in days.
 
 "Say I go," she said. "Will you hate me?"
 
@@ -50,18 +50,18 @@ He didn't answer straight away. He looked at the tower, and at the school, and a
 
 She looked at the coast road, going south, gold now in the sun.
 
-She looked at the tower. She thought of the book, and of every name in it, and of the small blank space at the bottom of the last page where the next name would go. She thought of how quiet the wall at home would be, and how loud this school was, and how she had not once, since the spring, felt that the noise was too much.
+She looked at the tower. She thought of the book, and every name in it. She thought of the small blank space at the bottom of the last page where the next name would go. She thought of how quiet the wall at home would be, and how loud this school was. Not once since the spring had the noise felt like too much.
 
 "Every year on Thorne's night I go out on the north cliff," Cassian said quietly, after a while. "Alone, in whatever weather. Usually it's fog. It's always fog, that time of year." He was looking at the sea. "Next year, I'd like it if you were there. That's all. Wherever the road's taken you by then."
 
 The bell in the yard rang again: the second bell, for porridge.
 
-She sat with the torn grass in her hand and the warm light on her face, and the road going south, and the tower humming at her back.`,
-  textHot: `By the time the sun came up out of the sea, Cassian was beside her on the turf at the cliff edge, and the coast road was a thin pale line going south until it was lost in the hills.
+She sat with the torn grass in her hand and the warm light on her face, and the road going south, and the tower humming at her back. She wanted home. She wanted him. The coach left at noon.`,
+  textHot: `By sunrise, Cassian was beside her on the turf at the cliff edge. The coast road was a thin pale line going south until it was lost in the hills.
 
-She'd been looking at it a long time. It went down from the school gate through the gorse, past the Crossed Keys, where the south coach stood every morning with its horses steaming, and on along the cliffs, harbor after harbor, all the way down the coast to a town with a long stone wall where the boats came in. Three days by coach. She'd come up it in the spring with one bag and a letter from Isolde and no idea what a key was.
+She'd been looking at it a long time. It went down from the school gate through the gorse, past the Crossed Keys, where the south coach stood every morning with its horses steaming. Then it ran on along the cliffs, harbor after harbor, all the way to a town with a long stone wall where the boats came in. Three days by coach. She'd come up it in the spring with one bag and a letter from Isolde and no idea what a key was.
 
-She could see the town at the end of it as clearly as if she were standing there: the wall, the gulls on the wall, the nets spread out to dry on the warm stones in the afternoon, the smell of tar and fish and woodsmoke. The boats coming in at dusk with their lamps lit. Her own voice going out over the water to them, the way it had every evening for years, and nobody in the world asking what it was for.
+She could see the town at the end of it as clearly as if she were standing there. The wall, the gulls on the wall, the nets spread out to dry on the warm stones. The smell of tar and fish and woodsmoke. The boats coming in at dusk with their lamps lit. Her own voice going out over the water to them, the way it had every evening for years, and nobody in the world asking what it was for.
 
 The coach left at noon. She knew because she'd asked, yesterday, without telling anyone why.
 
@@ -69,7 +69,7 @@ The coach left at noon. She knew because she'd asked, yesterday, without telling
 
 "I know."
 
-He didn't say anything else. He sat on the turf so close she could feel the warmth of him on her side through her shawl, with his arms round his knees, and looked at the sea, not at her, and waited. She was grateful to him for that. It was one of the things about him she'd come to count on: he could wait without making the waiting heavy.
+He didn't say anything else. He sat on the turf so close she could feel the warmth of him through her shawl. His arms were round his knees, and he looked at the sea, not at her, and waited. She was grateful to him for that. It was one of the things about him she'd come to count on: he could wait without making the waiting heavy.
 
 Below them the school was waking. She could hear it: the gate creaking, a bucket at the well, the first bell. Behind them, over the roofs, the north tower stood dark against the morning, and even from here, if she listened, she could hear it humming.
 
@@ -85,13 +85,13 @@ She was quiet.
 
 "I don't know," she said finally. "Maybe they'd find somebody else. There might be somebody else, somewhere. A cousin. A line nobody's followed." She tore the grass stalk in half. "Maybe it holds without anybody. It's held twelve years."
 
-Cassian said nothing. He didn't argue. She'd thought he might, and she found that she'd wanted him to, a little, so she could argue back; and he didn't, and that was worse.
+Cassian said nothing. He didn't argue. She'd thought he might. She found she'd wanted him to, a little, so she could argue back. He didn't, and that was worse.
 
 "You think I should stay," she said.
 
-"I think you should do what you'll be able to live with in twenty years," he said. "That's all. I think nobody ever gave Hesper that, nor Thorne, nor any of the others. They were told what they were for, and they went up the stair." He looked at her then. His face was tired and gentle. "I'm not going to tell you what you're for."
+"I think you should do what you'll be able to live with in twenty years," he said. "That's all. I think nobody ever gave Hesper that, nor Vesper Thorne, nor any of the others. They were told what they were for, and they went up the stair." He looked at her then. His face was tired and gentle. "I'm not going to tell you what you're for."
 
-The sun cleared the rim of the sea. Light came across the water, gold and very bright, and lay over the cliff and over the two of them on the turf, and it was warm, for the first time in days. It soaked into her face and her shoulders and her hands, and her whole body eased under it.
+The sun cleared the rim of the sea. Light came across the water, gold and very bright, and lay over the cliff and over the two of them on the turf. It was warm, for the first time in days. It soaked into her face and her shoulders and her hands, and her whole body eased under it.
 
 "Say I go," she said. "Will you hate me?"
 
@@ -111,13 +111,13 @@ His fingers laced through hers, warm and sure, and her pulse went quick and stea
 
 She looked at the coast road, going south, gold now in the sun.
 
-She looked at the tower. She thought of the book, and of every name in it, and of the small blank space at the bottom of the last page where the next name would go. She thought of how quiet the wall at home would be, and how loud this school was, and how she had not once, since the spring, felt that the noise was too much.
+She looked at the tower. She thought of the book, and every name in it. She thought of the small blank space at the bottom of the last page where the next name would go. She thought of how quiet the wall at home would be, and how loud this school was. Not once since the spring had the noise felt like too much.
 
 "Every year on Thorne's night I go out on the north cliff," Cassian said quietly, after a while. "Alone, in whatever weather. Usually it's fog. It's always fog, that time of year." He was looking at the sea. "Next year, I'd like it if you were there. That's all. Wherever the road's taken you by then."
 
 The bell in the yard rang again: the second bell, for porridge.
 
-She sat with the torn grass in her hand and the warm light on her face, and the road going south, and the tower humming at her back.`,
+She sat with the torn grass in her hand and the warm light on her face, and the road going south, and the tower humming at her back. She wanted home. She wanted him. The coach left at noon.`,
   choices: [
     { id: "scene10c", text: "Take the noon coach south, and let him let you go", textHot: "Take the noon coach, his hand slipping from yours" },
     { id: "scene10j", text: "Promise to meet him on the north cliff next Thorne's night", textHot: "Promise him the north cliff, your fingers laced in his" }
