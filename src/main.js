@@ -399,14 +399,35 @@ const CATALOG = [
  * Art is TEMPORARY palette-test mood art until Forge Artist cuts covers.
  * Palettes are scoped in styles.css by data-story-id; live stories keep ink-and-ember.
  */
+/**
+ * Hero preview: ?preview=called-home-mitt swaps in the new Called Home hero
+ * (tab-persistent via the shared 'romanceForge.preview' key; ?preview=off clears).
+ * Default (public) hero is unchanged.
+ */
+function heroPreviewOn(id) {
+  try {
+    const q = new URLSearchParams(location.search).get('preview');
+    if (q === 'off' || q === '') sessionStorage.removeItem('romanceForge.preview');
+    else if (q) sessionStorage.setItem('romanceForge.preview', q);
+    return (sessionStorage.getItem('romanceForge.preview') || '').split(',').map((x) => x.trim()).includes(id);
+  } catch {
+    return false;
+  }
+}
+const CALLED_HOME_MITT = heroPreviewOn('called-home-mitt');
+
 const COMING_SOON = [
   {
     id: 'called-home',
     title: 'Called Home',
     lead: true,
     teaser: "The owner's daughter inherits her father's team, and the board wants the aging star gone.",
-    heroSrc: assetUrl('/art/called-home/palette-test-mood.jpg'),
-    heroAlt: 'Called Home — night ballpark under the lights',
+    heroSrc: CALLED_HOME_MITT
+      ? assetUrl('/art/called-home/called-home-hero-mitt.jpg')
+      : assetUrl('/art/called-home/palette-test-mood.jpg'),
+    heroAlt: CALLED_HOME_MITT
+      ? 'Called Home — two people at a ballpark fence at night, a cap and mitt in his hand'
+      : 'Called Home — night ballpark under the lights',
   },
   {
     id: 'off-the-clock',
