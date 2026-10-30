@@ -2,70 +2,142 @@ export default {
   id: "scene7e",
   layer: 7,
   title: "Key or Collar",
-  text: `Headmistress Isolde Vane didn't raise her voice. The ashwood drank the lamp-glow. Salt wind fretted the leaded glass. The dual-consent bowls sat empty on the desk, like a threat that had learned manners.
+  text: `Isolde's room at the top of the east tower had one window, and at dusk it faced the sea and went the color of a bruise.
 
-On the blotter lay a binding braid of silver thread, coiled as neat as a noose that refused to call itself one. Beside it, a single sheet titled in Collegium Latin. In any honest throat it translated to: submit as living key, or be bound until your song learns obedience.
+She was standing at it when [player_name] came in, with her back to the door and her hands folded behind her. She didn't turn round. On the desk, laid out as neatly as cutlery, were two things: a sheet of thick cream paper with the school seal at the foot, and a narrow band of dull gray metal, open at one side like a cuff.
 
-Cassian Rook stood at [player_name]'s shoulder, close enough that scorched leather brushed her sleeve with every breath. His charm was banked to something colder than flirtation and hotter than fear. Inland, Calderyn's farmlands failed along Bram's second fracture line. The genealogy still stopped short of [player_name]'s name.
+"Shut the door, Candidate."
 
-"The controlled drip has ended," Isolde said, copper-voiced. "Holding back has a smell. Your charm answers the cliff song and the inland rhyme. Recognition without confirmation is a luxury Calderyn can no longer fund."
+[player_name] shut it.
 
-"Submit as key under supervised binding. Partnership language, dawn and dusk comparison, Bram present, Rook as handler witness. Or I bind your frequency to the Collegium's listening braid until the Unmade's pressure resolves, or you do." Her smile was thin as old parchment. "Choose before the silver cools. Martyrdom as duty is still duty."
+"I'll be plain," Isolde said to the window. "There isn't time for anything else. The next break comes in four nights on the spring tide. My Wardens are tired. Master Kestrel has found something in the parish post that frightens me more than anything on the cliff, and he's right to be frightened. And there's a candidate in my school whom the founders' stone answered, and whose voice can hold a wall, and who has spent the last three weeks doing whatever she likes."
 
-[player_name]'s cracked charm ticked hard. Submit as key. Be bound. Neither was soft. Neither settled what Thorne was. Cassian's glove flexed once.
+She turned round.
 
-"She isn't a seal you get to finish because you're impatient," he said, soft and absolute. "Have her submit under terms she can revoke. Bind her, and you make me your enemy in every corridor that still has chalk. Call that loyalty, if you need the invoice."
+"That paper," she said, "is a writ of service. Sign it, and you're the school's key. Not a candidate. Not a cadet. The key, entered in the book in your own name, the first since Thorne. You'll sing where I send you, when I send you. On the spring tide I'll send you to the cliff. You'll be measured before and after, and the measures will go in the book. You'll be fed, guarded, and honored. And you'll be mine."
 
-Isolde's gaze flicked to him. "Your sealed inquiry already carries interest, Rook. Don't add mutiny to the bill while the wards thin." She looked back at [player_name]. "Widen the war map, if you must. Carry the inland fracture into every assembly ear. Or keep Ashmere the only name, and pretend the cliff is the whole patient while villages die quietly. But first: key or collar. That's what this office funds today."
+"And that?" [player_name] looked at the gray band.
 
-The want from the broken briefing still lived under [player_name]'s skin. The ultimatum made it sharper, not smaller. She thought of Maris's pale face. Of the quieted candidates. Of wanting Cassian's mouth where the silver thread waited.
+"That is a binding band." Isolde didn't look at it. "Old work. Lead and something else. It closes round the wrist, and while it's shut the wearer can't sing a note that carries. They used them in the founders' time on keys who went wrong. I've never put one on anybody." She paused. "I'll put it on you tonight if you walk out of this room without signing. Not to punish you. Because a key that won't be used can't be left loose, with what's coming at the land. Somebody will find you and use you, and it won't be me."
 
-"Eyes open," Cassian murmured at her temple. "Submitting as key, with me at your back, is still a choice, if the terms stay revocable. Being bound is Isolde writing your throat into her ledger without your consent. Decide whether you walk into key-language, or into a fight that starts the moment that braid touches your pulse."
+The room was very quiet. Far down, the tide was turning.
 
-She catalogued the office: location—ashwood confession; intensity—charm ticking like a second heart; ask—survive without going blank. "If I submit," [player_name] said carefully, "I submit as a person who can revoke. Dawn and dusk. Bram. Him. No quieting verb hidden in the fine Latin."
+"You said someone would find me," [player_name] said. "Like they found Thorne?"
 
-"If you are bound," Isolde answered, "revocation becomes a petition, not a right. That is the difference you are tasting." She did not pretend kindness. "Calderyn does not care how tenderly you look at your handler. It cares whether a key holds."
+Something moved in Isolde's face and was put away again.
 
-Cassian's mouth flicked, a blade in velvet. "Calderyn also doesn't care how neatly you rename a collar as partnership. She'll be alive. Her song will still be hers. Those aren't negotiable. Widen inland or keep the cliff loud, after she answers your silver without becoming it."
+"Thorne signed," she said. "Twelve years ago, at twenty-two. He sang the north ward for a year. He was measured and fed and guarded and honored. And on the last night he went up the north tower with my lantern-bearer behind him and opened the top door, and what came through it is the reason my Wardens are tired." She came to the desk and put one finger on the writ. "I'm not offering you a better thing than he had. I'm offering you the same thing, with me watching more closely. That is the most I've got."
 
-Isolde had tried to collapse everything into key or collar. [player_name] held the rest open. Widen the second fracture. Or keep Ashmere the only name.
+"And if I sign, what happens to the bells?"
 
-"I'll answer the silver," she said. "Then I'll decide how loud inland gets. With him in the room. With my mouth still mine."
+Isolde's eyes sharpened.
 
-Isolde's gaze sharpened. "That sounds like a candidate who understands consequence and still wants two theaters."
+"Who told you about the bells?"
 
-"It sounds like a Warden-candidate who won't let your ultimatum erase Bram's copper," Cassian said. "Bill me for the tone."
+"Nobody had to. Seven villages lost them. Everybody in the ready-room heard."
 
-Silver light from the braid caught Isolde's quill and threw a thin line across the ledger like a scar. [player_name] refused to look away. Looking away was how quieted names started.
+Isolde was quiet a moment.
 
-[player_name] flexed the old copper-pin cut on her thumb. Recognition settled again. Not surrender. Recognition was a map, and maps could be refused mid-reading, if you kept your mouth.
+"Then you know what I know," she said. "Something is moving round the land, inland, silencing every bell it passes, and coming round toward the harbor towns. The festival is in a week. Every bell on the coast is meant to ring from dusk to dawn. If enough of them are cracked by then, the line will be thin from here to Sallow." She looked at [player_name] steadily. "The masters want me to write to every school and post on the coast and tell them. Greyhythe. The southern colleges. The harbor masters. A war map from one end of the land to the other."
 
-"Dawn and dusk if she submits," Cassian repeated for the stones. "Bram present. Me present. Revocation explicit. If those terms aren't in the braid, the braid doesn't touch her."
+"You don't want to."
 
-Isolde filed the tone of mutiny without blinking. "Then choose, candidate. Inland loud, or Ashmere only. The Unmade won't wait for your tenderness either way."`,
-  textHot: `Isolde Vane's silver binding braid sat on the ashwood like a collar that had learned Latin. Empty copper bowls. Salt wind. Ozone. [player_name]'s cracked charm answered between her breasts. Her nipples tightened before Isolde finished saying "submit as key, or be bound."
+"I want to keep it in Ashmere." Isolde's voice was low and hard. "Every school I write to will ask what we're doing about it. And the answer is you. And then they'll want you, and they'll send for you, and they'll have the right. A key is the coast's, not one school's. That's the law." She looked down at the band. "Kept in Ashmere, it lets me keep you here. Sign, and the bells are mine to handle quietly, and you're mine to protect."
 
-Cassian's heat ran down her spine. Scorched leather, blade oil, the sleep-carved mouth that had broken war-only mid-briefing and left her wet on purpose.
+[player_name] stood very still between the paper and the band.
 
-"Holding back has a smell," Isolde said. The words stroked [player_name]'s sternum like a finger with no right. "Key, or collar."
+"You knew about my mother," she said.
 
-Cassian's voice at her ear was soft enough to feel on wet skin. "Submit only on revocable terms. Bind her, and she makes me her enemy." His glove found [player_name]'s wrist. Thumb on pulse. The shock went to her clit. Isolde tapped the silver once, unimpressed by how hard they were trying not to touch.
+Isolde didn't move.
 
-[player_name]'s cunt clenched around nothing. She wanted to drag his hand under the desk and come while the silver waited unused. She wanted to spit key-language with his thigh between hers. She stood still, aching.
+"Twenty-four years ago. A woman singing to the boats in Sallow. You told the Warden not to follow her."
 
-"Widen the war map, if you must," Isolde went on. "Or keep Ashmere the only name. But first, the silver."
+"I did," Isolde said quietly. "She had a life. I let her keep it. I thought it was the kindest thing I'd done that year. It may have been." She drew a breath. "And her daughter walked into my examination hall and the stone sang. So you'll forgive me if I've stopped believing kindness keeps anybody safe."
 
-Cassian's murmur: "Eyes open. Person first. Inland loud, or the cliff only. After you answer without becoming her seal." His thigh brushed hers. Heat punched low. Deliberate.
+The window had gone black. The lamp on the desk lit the writ and left the band in shadow.
 
-She was wet enough to feel it when she shifted her weight. "I'll answer the silver," [player_name] said, rough. "Then I decide how loud inland gets. Him in the room. My throat."
+"You have until the bell," Isolde said. "I'll wait."
 
-When Isolde touched the silver braid, Cassian shifted closer. An accident to any ledger. Deliberate to any body. [player_name]'s nipples hardened, as if the cold metal had already kissed them. She hated that her body translated threat into heat. She used the data anyway. It meant she still had a self Isolde hadn't collared.
+[player_name] looked at the writ, at her own name already written at the head of it in Isolde's neat hand, and at the space below for her to sign. Then she looked at the band, open like a mouth.
 
-"Later," he mouthed, almost soundless. The word alone made her hollow.
+She thought of the seven cracked bells inland, and the curve Bram had drawn, and her mother's house on the wall above the boats at Sallow, a long way off at the bottom of that curve, with no school writing to warn it.
 
-His glance was a fuck held in check. Promise and protection, braided. She felt him thick behind leather, restrained by duty. The unfinishedness made her drip. Widen the second fracture, or keep Ashmere the only loud name.`,
+"What if you wrote the letters anyway?" she said slowly. "Whatever I do with that pen. What if you told the coast?"
+
+"Once I write them," Isolde said, "you won't stay mine."
+
+"I'm not yours now."
+
+Isolde looked at her for a long time.`,
+  textHot: `Isolde's room at the top of the east tower had one window, and at dusk it faced the sea and went the color of a bruise.
+
+She was standing at it when [player_name] came in, with her back to the door and her hands folded behind her. She didn't turn round. On the desk, laid out as neatly as cutlery, were two things: a sheet of thick cream paper with the school seal at the foot, and a narrow band of dull gray metal, open at one side like a cuff.
+
+"Shut the door, Candidate."
+
+[player_name] shut it. Her palms were damp. She wiped them on her coat and felt her pulse knocking at her wrists, as if her body already knew what lay on the desk.
+
+"I'll be plain," Isolde said to the window. "There isn't time for anything else. The next break comes in four nights on the spring tide. My Wardens are tired. Master Kestrel has found something in the parish post that frightens me more than anything on the cliff, and he's right to be frightened. And there's a candidate in my school whom the founders' stone answered, and whose voice can hold a wall, and who has spent the last three weeks doing whatever she likes."
+
+She turned round.
+
+"That paper," she said, "is a writ of service. Sign it, and you're the school's key. Not a candidate. Not a cadet. The key, entered in the book in your own name, the first since Thorne. You'll sing where I send you, when I send you. On the spring tide I'll send you to the cliff. You'll be measured before and after, and the measures will go in the book. You'll be fed, guarded, and honored. And you'll be mine."
+
+"And that?" [player_name] looked at the gray band.
+
+"That is a binding band." Isolde didn't look at it. "Old work. Lead and something else. It closes round the wrist," she said, and [player_name]'s own wrist went cold and prickling. "And while it's shut the wearer can't sing a note that carries. They used them in the founders' time on keys who went wrong. I've never put one on anybody." She paused. "I'll put it on you tonight if you walk out of this room without signing. Not to punish you. Because a key that won't be used can't be left loose, with what's coming at the land. Somebody will find you and use you, and it won't be me."
+
+The room was very quiet. Far down, the tide was turning. She could feel the band from where she stood, a dead patch in the air, the way a cold stone feels when you hold your hand over it, and every warm thing in her drew back from it: her breath, her voice, the place under her breastbone where the song lived.
+
+"You said someone would find me," [player_name] said. "Like they found Thorne?"
+
+Something moved in Isolde's face and was put away again.
+
+"Thorne signed," she said. "Twelve years ago, at twenty-two. He sang the north ward for a year. He was measured and fed and guarded and honored. And on the last night he went up the north tower with my lantern-bearer behind him and opened the top door, and what came through it is the reason my Wardens are tired." She came to the desk and put one finger on the writ. "I'm not offering you a better thing than he had. I'm offering you the same thing, with me watching more closely. That is the most I've got."
+
+"And if I sign, what happens to the bells?"
+
+Isolde's eyes sharpened.
+
+"Who told you about the bells?"
+
+"Nobody had to. Seven villages lost them. Everybody in the ready-room heard."
+
+Isolde was quiet a moment.
+
+"Then you know what I know," she said. "Something is moving round the land, inland, silencing every bell it passes, and coming round toward the harbor towns. The festival is in a week. Every bell on the coast is meant to ring from dusk to dawn. If enough of them are cracked by then, the line will be thin from here to Sallow." She looked at [player_name] steadily. "The masters want me to write to every school and post on the coast and tell them. Greyhythe. The southern colleges. The harbor masters. A war map from one end of the land to the other."
+
+"You don't want to."
+
+"I want to keep it in Ashmere." Isolde's voice was low and hard. "Every school I write to will ask what we're doing about it. And the answer is you. And then they'll want you, and they'll send for you, and they'll have the right. A key is the coast's, not one school's. That's the law." She looked down at the band. "Kept in Ashmere, it lets me keep you here. Sign, and the bells are mine to handle quietly, and you're mine to protect."
+
+[player_name] stood very still between the paper and the band. She thought, absurdly, of Cassian's hand on hers in the map room, warm and careful, asking first, and of how nothing on this desk asked anything. Her chest ached with it.
+
+"You knew about my mother," she said.
+
+Isolde didn't move.
+
+"Twenty-four years ago. A woman singing to the boats in Sallow. You told the Warden not to follow her."
+
+"I did," Isolde said quietly. "She had a life. I let her keep it. I thought it was the kindest thing I'd done that year. It may have been." She drew a breath. "And her daughter walked into my examination hall and the stone sang. So you'll forgive me if I've stopped believing kindness keeps anybody safe."
+
+The window had gone black. The lamp on the desk lit the writ and left the band in shadow.
+
+"You have until the bell," Isolde said. "I'll wait."
+
+[player_name] looked at the writ, at her own name already written at the head of it in Isolde's neat hand, and at the space below for her to sign. Then she looked at the band, open like a mouth.
+
+Her body was shaking, very finely, all over, the way it did on the cliff before she sang. She made herself stand straight inside it. She thought of the seven cracked bells inland, and the curve Bram had drawn, and her mother's house on the wall above the boats at Sallow, a long way off at the bottom of that curve, with no school writing to warn it.
+
+"What if you wrote the letters anyway?" she said slowly. "Whatever I do with that pen. What if you told the coast?"
+
+"Once I write them," Isolde said, "you won't stay mine."
+
+"I'm not yours now."
+
+Isolde looked at her for a long time.`,
   choices: [
-    { id: "scene8e", text: "Second fracture: widen the war map", textHot: "Second fracture: widen the war map — say it with his pulse still locked to yours" },
-    { id: "scene8f", text: "Second fracture: keep Ashmere the only name", textHot: "Second fracture: keep Ashmere the only name while his mouth promises later" }
+    { id: "scene8e", text: "Make Isolde write to every post on the coast", textHot: "Make Isolde write to the coast, your pulse loud in your wrists" },
+    { id: "scene8f", text: "Keep the bells inside Ashmere's walls for now", textHot: "Keep it inside Ashmere and stand firm in your shaking body" }
   ]
 };

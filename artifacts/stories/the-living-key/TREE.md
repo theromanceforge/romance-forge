@@ -103,14 +103,14 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 
 ## Layer 7
 
-- **`scene7a`** — Sealed drawer: ledger names the living-key lineage — still short of her name confirmed
-- **`scene7b`** — Withheld page: Cassian finds it anyway
-- **`scene7c`** — Floor-map dawn: Bram IDs a second fracture pattern inland
-- **`scene7d`** — War-only streak breaks — want returns mid-briefing
-- **`scene7e`** — Isolde ultimatum: submit as key or be bound
-- **`scene7f`** — Recording leaks toward the school assembly
-- **`scene7g`** — Bell-tower breach with Cassian
-- **`scene7h`** — Charm twin + blood: a last hour reconstructed — the dark still not fully mapped
+- **`scene7a`** — The lineage named: Ada Marrow of Sallow in the book; Isolde offers the masters or a private bargain
+- **`scene7b`** — Found anyway: Cassian, duty officer, finds the note in her room and hides it from Isolde
+- **`scene7c`** — Second fracture: Bram's inland bells curve toward Sallow; a road-log page shows her mother sang
+- **`scene7d`** — The briefing breaks: the bells go to the Wardens, the road-log page reaches her, they kiss
+- **`scene7e`** — Key or band: Isolde's writ of service or a binding band; the bells and the letters to the coast
+- **`scene7f`** — The leak: a copyist feeds slates to Greyhythe; Halloran Fisk is coming down for the festival
+- **`scene7g`** — The top door: she rings the founders' bell, finds a prefect's cord and a cut rope; Isolde arrives
+- **`scene7h`** — The last hour on the stair: under-clerk Tobin Reeve took the twin; Cassian offers a listening braid
 - **`scene7i`** — Isolde under inquiry: she visits
 - **`scene7j`** — Isolde still seated: she wears a listening braid into council
 - **`scene7k`** — Ash-forensics: messages to a border prefect

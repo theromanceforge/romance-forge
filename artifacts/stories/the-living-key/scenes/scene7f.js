@@ -2,62 +2,154 @@ export default {
   id: "scene7f",
   layer: 7,
   title: "The Leak",
-  text: `The recording braid Isolde had set on her desk like a polite snake didn't stay polite. By late afternoon its copper thread had been copied. Unauthorized, clumsy, smelling of someone else's fear. The copy was moving toward the Collegium assembly like weather with a mouth.
+  text: `The copy-room was under the library, down a stair that smelled of wet stone and lamp oil, and at the tenth bell its door was shut but there was light under it.
 
-Archivist Bram Kestrel found [player_name] and Cassian Rook in the lower ward corridor, the news already copper on his tongue.
+[player_name] stood on the bottom step and listened. Water dripped somewhere in the dark behind her. Through the door she could hear a slate humming, faint and tinny, and a voice coming out of it. Her own voice. *I didn't walk into your examination hall to be anybody's.* Then a click, and the voice stopped, and started again from the beginning.
 
-"Raw admission. Your voice. Frequency answered leftover music. Living-key language incomplete. Thorne named as resemblance, not ownership." Bram's hands shook once around his slate. "Someone leaked the point of no return toward every ear that still pretends the wards were purely noble. Assembly convenes at bells-last. Isolde didn't authorize this copy. That doesn't mean she won't use it."
+She opened the door.
 
-Salt wind shoved through the corridor arches. The bells tasted panic rising through the stone. Cassian stopped close enough that [player_name] felt his heat turn the leak into a body problem as much as a political one.
+The room was long and low, with a stone vault and a gutter cut down the middle of the floor where the leaks ran off. Six copying tables stood along one wall, each with a fresh copper braid coiled beside a blank slate. Only one lamp was lit. Under it, at the last table, a woman in a gray copyist's smock sat with the school's slate in its cloth beside her and a second slate on a stand, recording, its copper thread winding slowly onto a spool.
 
-"Keep Ashmere the only name, and you frame the leak as cliff-local theater," Cassian said, soft and fast. "Widen nothing. Starve inland of assembly oxygen. Bargain for time. Or stop pretending, and catch the prefect-shaped hand that carried the copy. Tower endgame, before the assembly turns your throat into public property." His glove flexed. "Both are war. One is quieter. Quiet isn't always mercy."
+The woman looked up. She was forty or so, with ink on her fingers and her hair tied back in a scarf, and when she saw who it was her face went white.
 
-[player_name]'s cracked charm ticked. She thought of Maris hearing her raw admission in a hall of witnesses. Of Isolde's thin smile finding a use for theft. Of the inquiry shadow on Cassian. She had to choose which fire to walk into with her voice still sounding like hers.
+"You shouldn't be down here, Candidate."
 
-Bram swallowed. "I cannot un-speak what's already braided into copper. Eyes open, candidate."
+"Neither should that," [player_name] said, and nodded at the second slate.
 
-Fog climbed the cliff stairs. The practice yards glowed faint bruise-blue.
+The copyist put her hand flat on it. "This is the assembly copy. Master Kestrel brought the original down at supper. Forty masters, forty copies. That's the order."
 
-She catalogued the corridor: location—lower wards; intensity—charm answering fear and want in the same pulse; ask—survive publicity without becoming Isolde's sermon. "If I keep Ashmere the only name," she said, "inland keeps dying while assembly argues cliff theology."
+"Those are the forty." [player_name] pointed along the wall at the six tables, the stacked slates beside each one, blank and waiting. "You haven't started them. That one's the first thing you've made tonight." She came closer. "Who's it for?"
 
-"If you catch the prefect," Cassian answered, "you may find Thorne's mortal hand. Or Isolde's. Or both, still contested. You may also find a tower breach that doesn't care what you want." His mouth flicked. "I'll breach with you either way. Not negotiable: you alive, your song yours, the leak not rewritten as your consent."
+The copyist didn't answer.
 
-[player_name] almost laughed. Bram's slate still shook.
+Under the table, half hidden by the woman's skirts, there was a leather post bag. Not the school's brown. Black, with a brass plate on the flap. [player_name] crouched, and the copyist made a small movement to stop her, and didn't.
 
-"I'll choose," she said. "With him. With your delay. With my voice still mine, even when copper lies about who owns it."
+The plate read *Greyhythe Post. By hand.*
 
-Bram nodded. Cassian's thumb brushed her wrist. Brief, deliberate. Heat leapt. The bells counted down toward the assembly.
+"It goes up the coast at first light," the copyist said. Her voice had gone very small. "The carrier comes to the kitchen door. He's been coming every week since the summer. Copies of anything the Headmistress sends down. Anything with your name on, since you came." She swallowed. "I'm paid for it. Not much. My brother's a Warden at Greyhythe and the prefect there gets him extra watches if I'm useful."
 
-Bells-last wasn't a metaphor. Maris would hear. Half the battlemage cohort would hear. Isolde would stand as if surprise were a garment she could remove when useful. The leak was a weapon whether or not Isolde had forged it.
+"Which prefect?"
 
-Cassian walked [player_name] three steps toward the stair that climbed to the bell-tower. Then he stopped, giving her the choice with his body.
+"Fisk. Halloran Fisk." The copyist looked at the bag, not at her. "He was Night Company here, years back. Before Thorne went. He said the school was keeping things from the coast and the coast had a right to know. I believed him." She laughed, unsteady. "I still might."
 
-"Naming only Ashmere buys fog for inland, and time to sniff out who touched the braid," he said. "The tower catch burns time, and may burn the prefect's trail into something Isolde can still deny. I don't need clean. I need you not blank when the hall starts chanting your frequency like a hymn."
+[player_name] stood up slowly.
 
-[player_name] remembered the raw admission. Saying resemblance isn't ownership. Refusing to let Thorne rent her song. Ambiguity had been her shield. The leak tried to turn the shield into a spectacle. She wouldn't let spectacle finish her name.
+Halloran Fisk. She had heard the name only once before, at a supper table, as somebody who'd been on the cliff the night Thorne went up the tower.
 
-"If we keep Ashmere the only name," she said, "we write the leak as cliff theology and starve inland of oxygen on purpose."
+"What does he do with them?"
 
-"If we catch the prefect," Cassian said, "we may put a mortal hand on the table before the assembly invents a cleaner story. Ambiguity doesn't die in a chase. It just runs faster."`,
-  textHot: `The leaked recording tasted like [player_name]'s raw throat walking toward strangers without her permission. And Cassian's heat in the lower ward corridor made even that violation feel like a reason to pull him into an alcove and come before the assembly could own her voice.
+"I don't know. I copy. I put them in the bag." The woman's hands were shaking now. "But he's coming down himself this time. For the festival. He wrote to say the carrier won't come next week, he'll collect by hand. He asked which tower the old founders' bell was in. I told him the north." She looked up. "I didn't think it mattered. Nobody's opened it since before I was born."
 
-Bram's news shook. A copper copy. Point of no return. Isolde maybe not the author, definitely the user. [player_name]'s charm ticked hot between her breasts. Her nipples hardened under the fear. Her cunt ached, unfinished since the ultimatum.
+The room was cold. The drip in the gutter went on, steady as a clock.
 
-Cassian stopped close enough that scorched leather brushed her nipples through cloth. "Keep Ashmere the only name. Quiet inland, hunt the leaker soft. Or the tower endgame: catch the prefect, before the assembly eats your throat." His breath hit her jaw. The shock went low. "Both war. Quiet isn't always mercy."
+Footsteps on the stair. [player_name] turned, ready for anything, and it was Cassian, out of breath, in his watch coat, with a lamp.
 
-She wanted his glove between her legs while Bram's delay ran. She wanted to fuck the leak's panic out of her body. She wanted tower adrenaline, and his mouth after. She stood wet.
+"Bram said you might be here," he said. Then he saw the black bag, and the copyist's face, and the slate turning on its stand, and he stopped in the doorway.
 
-"Eyes open," he murmured, thumb on her pulse, filthy-soft. "Person first. The leak isn't consent. I'll breach or bargain beside you."
+[player_name] told him. All of it. Fisk, the post bag, the summer, the brother at Greyhythe, the north tower. Cassian listened without moving. When she said *Halloran Fisk* something went across his face that she hadn't seen there before.
 
-Shame tried to arrive. She refused it. Bram looked away with archivist mercy. The corridor smelled of salt and fear and blade oil.
+"He sponsored me," he said quietly. "When I came in. He was the one who put my name down for Night Company." He set the lamp on the table. "I haven't spoken to him in eleven years."
 
-His thigh brushed hers. Deliberate. She felt him thick behind leather, restrained. His refusal to let stolen copper rewrite her consent was hotter than any rescue. It made her want an alcove, and his name bitten into her palm, while the assembly doors opened somewhere above.
+"He's coming for the festival."
 
-"Later," Cassian mouthed. Her cunt ached around the promise.
+"Then he'll be on the stair of the north tower on the spring tide," Cassian said, "and I want to be at the top of it when he gets there."
 
-"I'll choose," [player_name] said, rough. "Ashmere only, or catch the prefect. Him in the room. My voice, even when copper lies."`,
+The copyist had her face in her hands.
+
+[player_name] looked at the slate on its stand, still recording her own voice onto the copper. At the black bag. At the six tables of blank slates waiting for forty masters.
+
+She reached over and stopped the spool with one finger. The voice cut off mid-word.
+
+"The assembly gets its copies," she said. "From Bram. Not from this room." She looked at the copyist. "And that bag stays empty."
+
+"Then the carrier will know," the copyist said. "And Fisk will know."
+
+"Maybe he should."
+
+Cassian was looking at her across the lamp.
+
+"Isolde will want this kept inside the walls," he said slowly. "She'll want the copy burned and the copyist sent home quiet and not one word of it reaching the coast. The school takes care of its own. She's said it to me a hundred times." He looked at the black bag. "Fisk taught me to climb. First week I was here. He held the rope." His jaw was tight. "I'd like to see his face when he opens that bag and finds it empty."
+
+The slate stood silent on its stand. The water dripped. Above them, through a floor of stone and a hundred thousand books, the whole school was asleep.`,
+  textHot: `The copy-room was under the library, down a stair that smelled of wet stone and lamp oil, and at the tenth bell its door was shut but there was light under it.
+
+[player_name] stood on the bottom step and listened. Water dripped somewhere in the dark behind her. Through the door she could hear a slate humming, faint and tinny, and a voice coming out of it. Her own voice. Hearing it from outside made her skin crawl and her face burn at once, the way it did when someone read her letter over her shoulder. *I didn't walk into your examination hall to be anybody's.* Then a click, and the voice stopped, and started again from the beginning.
+
+She opened the door.
+
+The room was long and low, with a stone vault and a gutter cut down the middle of the floor where the leaks ran off. Six copying tables stood along one wall, each with a fresh copper braid coiled beside a blank slate. Only one lamp was lit. Under it, at the last table, a woman in a gray copyist's smock sat with the school's slate in its cloth beside her and a second slate on a stand, recording, its copper thread winding slowly onto a spool.
+
+The woman looked up. She was forty or so, with ink on her fingers and her hair tied back in a scarf, and when she saw who it was her face went white.
+
+"You shouldn't be down here, Candidate."
+
+"Neither should that," [player_name] said, and nodded at the second slate.
+
+The copyist put her hand flat on it. "This is the assembly copy. Master Kestrel brought the original down at supper. Forty masters, forty copies. That's the order."
+
+"Those are the forty." [player_name] pointed along the wall at the six tables, the stacked slates beside each one, blank and waiting. "You haven't started them. That one's the first thing you've made tonight." She came closer. "Who's it for?"
+
+The copyist didn't answer.
+
+Under the table, half hidden by the woman's skirts, there was a leather post bag. Not the school's brown. Black, with a brass plate on the flap. [player_name] crouched, and the copyist made a small movement to stop her, and didn't.
+
+The plate read *Greyhythe Post. By hand.*
+
+"It goes up the coast at first light," the copyist said. Her voice had gone very small. "The carrier comes to the kitchen door. He's been coming every week since the summer. Copies of anything the Headmistress sends down. Anything with your name on, since you came." She swallowed. "I'm paid for it. Not much. My brother's a Warden at Greyhythe and the prefect there gets him extra watches if I'm useful."
+
+"Which prefect?"
+
+"Fisk. Halloran Fisk." The copyist looked at the bag, not at her. "He was Night Company here, years back. Before Thorne went. He said the school was keeping things from the coast and the coast had a right to know. I believed him." She laughed, unsteady. "I still might."
+
+[player_name] stood up slowly. Her knees ached from the stone and her heart was going fast and hard.
+
+Halloran Fisk. She had heard the name only once before, at a supper table, as somebody who'd been on the cliff the night Thorne went up the tower.
+
+"What does he do with them?"
+
+"I don't know. I copy. I put them in the bag." The woman's hands were shaking now. "But he's coming down himself this time. For the festival. He wrote to say the carrier won't come next week, he'll collect by hand. He asked which tower the old founders' bell was in. I told him the north." She looked up. "I didn't think it mattered. Nobody's opened it since before I was born."
+
+The room was cold. The drip in the gutter went on, steady as a clock.
+
+Footsteps on the stair. [player_name] turned, ready for anything, and it was Cassian, out of breath, in his watch coat, with a lamp, and the relief went through her so hard her knees nearly gave, warm from her chest to her fingertips.
+
+"Bram said you might be here," he said. Then he saw the black bag, and the copyist's face, and the slate turning on its stand, and he stopped in the doorway.
+
+[player_name] told him. All of it. Fisk, the post bag, the summer, the brother at Greyhythe, the north tower. Cassian listened without moving. When she said *Halloran Fisk* something went across his face that she hadn't seen there before.
+
+She wanted to touch him.
+
+"Can I?" she said, offering her hand.
+
+"Yes."
+
+She took his fingers. They were cold from the stair, and they tightened round hers at once, hard, and she felt the shock go up her arm and settle warm under her ribs.
+
+"He sponsored me," he said quietly. "When I came in. He was the one who put my name down for Night Company." He set the lamp on the table. "I haven't spoken to him in eleven years."
+
+"He's coming for the festival."
+
+"Then he'll be on the stair of the north tower on the spring tide," Cassian said, "and I want to be at the top of it when he gets there."
+
+The copyist had her face in her hands.
+
+[player_name] looked at the slate on its stand, still recording her own voice onto the copper. At the black bag. At the six tables of blank slates waiting for forty masters.
+
+She reached over and stopped the spool with one finger. The voice cut off mid-word.
+
+"The assembly gets its copies," she said. "From Bram. Not from this room." She looked at the copyist. "And that bag stays empty."
+
+"Then the carrier will know," the copyist said. "And Fisk will know."
+
+"Maybe he should."
+
+Cassian was looking at her across the lamp, and the light was on his mouth, and in the middle of all of it she thought about that mouth, and felt the heat climb her face.
+
+"Isolde will want this kept inside the walls," he said slowly. "She'll want the copy burned and the copyist sent home quiet and not one word of it reaching the coast. The school takes care of its own. She's said it to me a hundred times." He looked at the black bag. "Fisk taught me to climb. First week I was here. He held the rope." His jaw was tight. "I'd like to see his face when he opens that bag and finds it empty."
+
+The slate stood silent on its stand. The water dripped. Above them, through a floor of stone and a hundred thousand books, the whole school was asleep.`,
   choices: [
-    { id: "scene8f", text: "Second fracture: keep Ashmere the only name", textHot: "Second fracture: keep Ashmere the only name — leak still copper on your tongue, his hand on your pulse" },
-    { id: "scene8g", text: "Tower endgame: catch the prefect", textHot: "Tower endgame: catch the prefect with adrenaline and want sharing your pulse" }
+    { id: "scene8f", text: "Let the bag go up empty and tell only Isolde", textHot: "Keep it inside the walls, your hand still in his" },
+    { id: "scene8g", text: "Lie in wait for Fisk at the north tower", textHot: "Wait for Fisk in the north tower with Cassian close" }
   ]
 };

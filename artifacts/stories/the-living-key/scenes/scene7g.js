@@ -1,95 +1,169 @@
 export default {
   id: "scene7g",
   layer: 7,
-  title: "The Drowned Tower",
-  text: `Fog made the drowned bell-tower look like a throat the Veil Sea had tried to swallow and failed halfway through. Copper blood-rust streaked the lowest stair. Salt wind fretted every open embrasure. Ozone clung where someone, or something, had burned a braid wrong and left the stone humming.
+  title: "The Top Door",
+  text: `The top door of the north tower was black oak bound with iron, and it hummed.
 
-[player_name] stood on the wet stair with Cassian Rook at her shoulder. Her cracked charm ticked against her throat like a second pulse that refused to call itself sacrifice.
+[player_name] stood on the last step below it with Cassian beside her and the lantern held low between them. The sound came through the wood so faint she felt it more than heard it, a long low note under everything, as patient as breathing. The lantern flame leaned toward the gap under the door, though there was no draft on the stair.
 
-"We breach soft," Cassian said, his glove on the rail. "We're not Isolde's hammer, and we're not Thorne's rumor. We're two people who smelled blood-rust on a lead and decided dawn was cheaper than assembly theater." His eyes found hers. "Your name isn't confirmed in any lineage ledger. The Unmade isn't mapped. If the tower tries to finish a story on your throat, we leave."
+"It's locked," Cassian said. "Isolde has the key. I'm going to open it anyway."
 
-[player_name] nodded. Somewhere above, Isolde's ashwood patience waited with its bowls and its silver.
+"How?"
 
-They climbed. The drowned bell hung crooked in a cage of salt-eaten iron. Its tongue was cracked. Its copper skin was mapped with old ward-script that tasted wrong when [player_name]'s charm warmed near it. Not identical to Thorne's cliff mark. Not identical to Ashmere's outer song. Adjacent. A sibling.
+He set the lantern down, took a flat steel bar from inside his coat, and fitted it into the gap beside the lock.
 
-Cassian's boot found a smear of blood-rust and stopped. "Prefect oil under the rust. Badge polish. Someone Collegium-adjacent bled here and tried to wash it off with seawater. Seawater doesn't erase frequency. It only makes the stone remember wetter." He glanced at her. "You hear it?"
+"Night Company," he said. "We used to get into the bell-rooms to oil the frames. Nobody ever changed the locks." He leaned on the bar. "It's going to be loud. Whatever's behind it will know we're here."
 
-She did. The charm ticked harder. "I hear a last hour trying to rebuild itself," [player_name] said. "Not a full Unmade map. A door left ajar."
+"It knows already," she said. The hum had changed. It had risen half a tone when she spoke, as if it had been listening for her voice.
 
-"Good." Cassian's mouth flicked, a blade in velvet. "Ajar is workable. Closed is Isolde's favorite lie. Wide open is how civilians die when someone pushes early." He didn't name the border village. He never did. The sealed past lived in the way he checked corners twice, and trusted her pulse more than Collegium runners.
+He looked at her, and pushed.
 
-They found the alcove where the last hour had happened. A chalk circle smeared by rain. A cracked charm, twin to [player_name]'s, lying in copper dust. A listening braid's dead thread, coiled like a snake that had finished delivering someone else's voice.
+The lock broke with a crack that went down the stair like a shot. The door swung in.
 
-Want hummed under [player_name]'s ribs even here. War pressure, translating his competence into heat she refused to apologize for.
+Cold came out. Not winter cold. Deeper, older, the cold of the bottom of the sea, and with it the smell of salt and wet stone and something else, sweet and wrong, like fruit left too long in the sun. [player_name] felt it go into her coat and her skin and her teeth. The lantern guttered and nearly died.
 
-"Charm twin," she whispered, crouching. Salt. Ozone. Old blood-magic carefully dried into rust. "Someone wore my frequency's cousin and burned through. Or someone planted a cousin to make Isolde's ledger smell like me."
+The bell-room was round, with four tall arches open to the sky, and in the middle, hung from a beam of black wood thicker than a man, was the founders' bell.
 
-Cassian crouched opposite, close enough that scorched leather brushed her sleeve. "Both possible. Both contested. Don't let the tower own your mouth." His glove hovered near the twin and didn't touch it yet.
+It was bigger than she had imagined. Green bronze, taller than Cassian, with letters cast round its lip in a script she didn't know. And it was not silent. It hummed. And all around it, in the arches, the dark was pressing in.
 
-"This is where it splits. Catch the prefect, if the badge polish leads up the cage stairs. Chase a mortal hand before the assembly invents a cleaner story. Or hold and listen until Isolde comes down to meet us. Headmistresses who smell copper sometimes arrive with half-truths dressed as mercy."
+Not the night. The night was behind it, with stars. This was something in front of the night, in the arches, like smoke that didn't move with the wind. It filled the west arch and the north arch and was leaning in at the east, and where it touched the stone sill, the stone had gone gray and soft and cracked.
 
-"If we catch the prefect," she said, "we may put a hand on the table. Hand might be Thorne's agent. Might be Isolde's. Might be both, still contested."
+"The dark past the sea," Cassian said very quietly. He had his hand on her arm. "Up here. Inside the walls."
 
-"If Isolde confesses partially," Cassian answered, "we may get ink that protects you for a day and binds you for a year. Partial is her favorite currency." His thumb brushed [player_name]'s wrist. Brief, deliberate. Heat leapt. "Eyes open. Person first. I won't repeat an early breach. I also won't leave you alone with a twin charm that smells like your throat."
+"The bell's holding it," she said. She didn't know how she knew. The hum was in her chest now, under her breastbone, where the song lived. "It's been holding it for sixty years. On its own. Nobody to sing it."
 
-Cassian rose first, offering a hand she could refuse. She took it. The twin charm stayed on the stone until Bram could bag it under lock. Touching it felt like inviting Isolde's silver into her pulse.
+The dark in the east arch leaned further in. A piece of the sill broke off and fell inside, and did not make a sound when it hit the floor.
 
-"You're looking at the cage like it owes you a name," Cassian murmured.
+[player_name] opened her mouth and sang.
 
-"I'm looking at it like it owes Calderyn an honest map," she said. "And like it owes me a choice that doesn't finish my name in quiet ink."
+She didn't know the words cast round the bell's lip. She sang the only thing she had: the tune her mother had sung to the boats from the harbor wall at Sallow, a long slow line with no words at all. The founders' bell took the note from her as if it had been waiting for exactly that one. The hum swelled. The bronze shivered. And the bell rang, once, with no hand on its rope, a sound so deep and wide that she felt the whole tower answer it from the foundations up.
 
-He nodded once. "Then choose. The prefect chase. Or Isolde's partial teeth, walking into this fog with partnership language and a leash in the fine Latin. I'll breach either with you."
+The dark went out of the arches like a breath let go.
 
-Salt rattled the crooked bell. Somewhere below, waves argued with rock. The bell swayed without ringing, as if sound itself had been quieted into Collegium manners.
+Stars. Cold air. The sea, far below, gray in the first light.
 
-"Maris asked if the wards were hungry," [player_name] said quietly, remembering dining-hall pale. "This tower smells like hunger that learned to wear a badge."
+She sat down on the floor because her legs had stopped holding her. Cassian knelt beside her. He was white to the lips.
 
-"Hunger is a metaphor until it isn't," Cassian answered, echoing Bram without the softness. "Tonight it isn't. Tonight it's rust, and a twin charm, and a listening braid that delivered someone's voice into stone that already had too much music."
+"You rang it," he said.
 
-"If the prefect runs," she asked, "do you chase alone?"
+"It rang."
 
-"No." Absolute. "I chased alone once, in a village I won't name. Civilians paid. I stayed. I learned to smile like a blade. I won't teach you power by repeating that push. We catch together, or we don't catch. If Isolde comes down with a partial confession, we hear it together, or we don't hear it. Partnership. Not harvest."
+He looked round the room in the growing light, and she saw his face change.
 
-[player_name]'s throat tightened. Not fear exactly. Trust, the dangerous kind. The bells far above changed watch. Fog erased and revealed the stair in pulses. Catch the prefect, with adrenaline and want sharing her pulse. Or meet Isolde's partial mercy in the fog, with Latin that might protect and bind in the same breath.`,
-  textHot: `Fog made the drowned bell-tower feel like a mouth waiting to be confessed into. [player_name]'s cunt clenched on emptiness the moment Cassian's scorched leather brushed her back on the wet stair.
+Someone had been here before them. Not sixty years ago. Days. There were boot prints in the dust on the floor, going round the bell and back to the door. A ladder had been set up against the beam, and taken down again, and left lying on its side. And on the bell's rope, which hung from the beam to the floor, someone had tied a knot of black cord, tight, three strands.
 
-Salt wind. Ozone. Copper blood-rust. Her cracked charm ticked hot between her breasts like a second clit Isolde Vane wasn't invited to touch.
+Cassian got up and went to it. He untied it with his fingers and held it to the light.
 
-"We breach soft," Cassian murmured at her ear. His breath was wet-warm on her jaw. The words stroked her without touching. "Person first. If the tower tries to finish a story on your throat, we leave."
+"A prefect's rank cord," he said. "A prefect at a post. Three strands." He turned it over. "The rope's been cut most of the way through above the knot. If anyone pulled it on the festival night, the bell would have dropped."
 
-She nodded, nipples hard under damp wool. Competence was erotic on him. Restraint was filthier. He checked corners twice and trusted her pulse more than Collegium runners. Every careful motion made her wetter than a claim would have.
+"Fisk," she said.
 
-They found the alcove. Chalk smeared by rain. A cracked charm twin to hers in copper dust. A dead listening braid, coiled like spent sex. [player_name] crouched. Cassian crouched opposite, close enough that leather brushed her nipples through cloth, and heat punched low.
+"Maybe." His voice was flat. "Maybe somebody who wants us to think so."
 
-"A charm twin," she whispered, her voice rough. "A cousin frequency. Planted, or burned through."
+There were footsteps on the stair below. Slow. Climbing.
 
-"Both." His glove hovered near the twin, then found her wrist instead. Thumb on pulse. The shock went straight to her clit. "This is where it splits. Catch the prefect up the cage. A mortal hand, before the assembly invents cleaner lies. Or wait for Isolde's partial confession, coming down with partnership language and a leash in the fine Latin."
+They both went still.
 
-She wanted to shove him against the salt-eaten iron and come with copper rust on her tongue. She wanted his fingers inside her while the crooked bell swayed silent.
+The steps came up and up, unhurried, and stopped below the broken door, and a voice she knew said, "I heard the bell from my window."
 
-"Eyes open," Cassian said. His thigh brushed hers. Deliberate. "I'll breach either way with you." His glance dropped to her mouth, then lower for one unprofessional heartbeat. "I can smell you deciding. The chase smells like heat. The partial smells like a collar dressed as mercy. Pick the one you can fuck through later without going blank."
+Isolde Vane stood on the top step in her night robe with a candle in her hand. She looked at the broken lock, and the bell, and the cord in Cassian's fingers. Her face, in the candle and the dawn, was older than [player_name] had ever seen it.
 
-[player_name]'s laugh broke soft and filthy. "If we catch the prefect, I want you angry enough afterward to take me where fog hides the sound."
+"I haven't heard that sound," Isolde said, "in twelve years."
 
-"And if Isolde confesses partially?" His thumb stroked her pulse in a rhythm that made her cunt clench.
+Cassian held up the cord. "Someone cut the rope. They meant it to fall at the festival."
 
-"Then I want your hand on my throat—gentle, claiming person not key—while her Latin tries to own the morning and fails because I'm already wet for the man who interrupted her seals."
+"Yes," Isolde said. "I imagine they did." She came into the room and stood under the bell and looked up at it. "I came up here once before, the night Thorne went. I was the last one through that door before he opened it. I've never told the masters what I saw." She lowered her eyes to [player_name]. "You've rung the founders' bell. I suppose you've earned some of it."
 
-Cassian's breath hitched once. Controlled. He didn't kiss her fully. A mercy filthier than a claim. But his forehead touched hers, and she felt him thick behind leather, restrained by duty and the terror of repeating an old border push. The unfinishedness made her drip.
+[player_name] got up off the floor.
 
-His mouth flicked—blade in velvet, fuck held in check. "Either way afterward, off-record, we negotiate what my mouth owes your pulse."
+Below, at the foot of the stair, the first bell of the morning was ringing in the yard, ordinary and small. Somewhere on the coast road, a prefect from Greyhythe was coming down for the festival.`,
+  textHot: `The top door of the north tower was black oak bound with iron, and it hummed.
 
-The promise alone made her hollow. She rose carefully, thighs pressed together, the charm ticking.
+[player_name] stood on the last step below it with Cassian beside her and the lantern held low between them. The sound came through the wood so faint she felt it more than heard it, a long low note under everything, as patient as breathing. The lantern flame leaned toward the gap under the door, though there was no draft on the stair.
 
-On the climb she watched the line of his shoulders under scorched leather. The shoulders that interrupted Isolde's seals and refused early pushes. Her slickness answered his competence with shameless precision.
+"It's locked," Cassian said. "Isolde has the key. I'm going to open it anyway."
 
-Cassian braced one gloved hand on the stone beside her head. Not trapping. Consent loud in the negative space. "You're dripping decision," he said roughly, his eyes on her mouth. "Don't apologize. Use it. I won't look away. I also won't fuck you through a prefect's trail and call that strategy."
+"How?"
 
-"I don't need you to fuck the trail," [player_name] breathed. Her hips almost tipped toward him. "I need your glove on my pulse when badge polish turns into a name. I need—" She stopped. Swallowed. "I need unfinished. On purpose. Until I choose."
+He set the lantern down, took a flat steel bar from inside his coat, and fitted it into the gap beside the lock.
 
-His laugh was short, wrecked, private. "Then take unfinished." He kissed the corner of her mouth. Salt, fog, blade oil. Then he stepped back as if distance were a ward he only half believed. She stayed slick, empty, insistent. The prefect chase, or Isolde's partial confession.`,
+"Night Company," he said. "We used to get into the bell-rooms to oil the frames. Nobody ever changed the locks." He leaned on the bar. "It's going to be loud. Whatever's behind it will know we're here."
+
+"It knows already," she said. The hum had changed. It had risen half a tone when she spoke, as if it had been listening for her voice.
+
+He looked at her, and pushed.
+
+The lock broke with a crack that went down the stair like a shot. The door swung in.
+
+Cold came out. Not winter cold. Deeper, older, the cold of the bottom of the sea, and with it the smell of salt and wet stone and something else, sweet and wrong, like fruit left too long in the sun. [player_name] felt it go into her coat and her skin and her teeth, and every hair on her arms rose, and her nipples went tight and aching under her shirt from the cold. The lantern guttered and nearly died.
+
+The bell-room was round, with four tall arches open to the sky, and in the middle, hung from a beam of black wood thicker than a man, was the founders' bell.
+
+It was bigger than she had imagined. Green bronze, taller than Cassian, with letters cast round its lip in a script she didn't know. And it was not silent. It hummed. And all around it, in the arches, the dark was pressing in.
+
+Not the night. The night was behind it, with stars. This was something in front of the night, in the arches, like smoke that didn't move with the wind. It filled the west arch and the north arch and was leaning in at the east, and where it touched the stone sill, the stone had gone gray and soft and cracked.
+
+"Can I hold on to you?" Cassian said very quietly.
+
+"Yes."
+
+His hand closed round her arm above the elbow, warm through the sleeve, the only warm thing in the room. "The dark past the sea," he said. "Up here. Inside the walls."
+
+She leaned into his grip without meaning to. "The bell's holding it," she said. She didn't know how she knew. The hum was in her chest now, under her breastbone, where the song lived. "It's been holding it for sixty years. On its own. Nobody to sing it."
+
+The dark in the east arch leaned further in. A piece of the sill broke off and fell inside, and did not make a sound when it hit the floor.
+
+[player_name] opened her mouth and sang.
+
+She didn't know the words cast round the bell's lip. She sang the only thing she had: the tune her mother had sung to the boats from the harbor wall at Sallow, a long slow line with no words at all. The founders' bell took the note from her as if it had been waiting for exactly that one. The hum swelled. The bronze shivered. And the bell rang, once, with no hand on its rope, a sound so deep and wide that she felt the whole tower answer it from the foundations up.
+
+The dark went out of the arches like a breath let go.
+
+Stars. Cold air. The sea, far below, gray in the first light.
+
+She sat down on the floor because her legs had stopped holding her. Her whole body was ringing like the bronze, a long sweet shiver from her scalp to her heels that wouldn't stop. Cassian knelt beside her. He was white to the lips.
+
+"Can I?" he asked, and lifted a hand toward her face.
+
+"Yes."
+
+He laid his palm against her cheek. She turned her face into it and shut her eyes and breathed, and the shiver went warm.
+
+"You rang it," he said.
+
+"It rang."
+
+He looked round the room in the growing light, and she saw his face change.
+
+Someone had been here before them. Not sixty years ago. Days. There were boot prints in the dust on the floor, going round the bell and back to the door. A ladder had been set up against the beam, and taken down again, and left lying on its side. And on the bell's rope, which hung from the beam to the floor, someone had tied a knot of black cord, tight, three strands.
+
+Cassian got up and went to it. He untied it with his fingers and held it to the light.
+
+"A prefect's rank cord," he said. "A prefect at a post. Three strands." He turned it over. "The rope's been cut most of the way through above the knot. If anyone pulled it on the festival night, the bell would have dropped."
+
+"Fisk," she said.
+
+"Maybe." His voice was flat. "Maybe somebody who wants us to think so."
+
+There were footsteps on the stair below. Slow. Climbing.
+
+They both went still.
+
+The steps came up and up, unhurried, and stopped below the broken door, and a voice she knew said, "I heard the bell from my window."
+
+Isolde Vane stood on the top step in her night robe with a candle in her hand. She looked at the broken lock, and the bell, and the cord in Cassian's fingers. Her face, in the candle and the dawn, was older than [player_name] had ever seen it.
+
+"I haven't heard that sound," Isolde said, "in twelve years."
+
+Cassian held up the cord. "Someone cut the rope. They meant it to fall at the festival."
+
+"Yes," Isolde said. "I imagine they did." She came into the room and stood under the bell and looked up at it. "I came up here once before, the night Thorne went. I was the last one through that door before he opened it. I've never told the masters what I saw." She lowered her eyes to [player_name]. "You've rung the founders' bell. I suppose you've earned some of it."
+
+[player_name] got up off the floor.
+
+Below, at the foot of the stair, the first bell of the morning was ringing in the yard, ordinary and small. Somewhere on the coast road, a prefect from Greyhythe was coming down for the festival.`,
   choices: [
-    { id: "scene8g", text: "Tower endgame: catch the prefect", textHot: "Tower endgame: catch the prefect with adrenaline and want sharing your pulse" },
-    { id: "scene8h", text: "Tower endgame: Isolde confesses partially", textHot: "Tower endgame: Isolde confesses partially — his hand on your pulse while Latin tries to collar morning" }
+    { id: "scene8g", text: "Fix the rope and lie in wait for Fisk", textHot: "Mend the rope and wait for Fisk, his palm still on your cheek" },
+    { id: "scene8h", text: "Ask Isolde what she saw on Thorne's night", textHot: "Make Isolde tell you what she saw, your body still ringing" }
   ]
 };

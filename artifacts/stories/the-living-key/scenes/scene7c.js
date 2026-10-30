@@ -2,80 +2,176 @@ export default {
   id: "scene7c",
   layer: 7,
   title: "The Second Fracture",
-  text: `Dawn light found Archivist Bram Kestrel already on his knees in Cassian Rook's quarters. Chalk under his nails. His supervised hymn-slate propped against a chair leg like a patient animal.
+  text: `Bram Kestrel had the floor-map unrolled before the sun was up.
 
-The ward-map covered most of the floor. Ashmere's cliff song drawn in white. Inland fracture lines bleeding toward Calderyn's farmlands in blue. And a newer set of marks Bram had added in copper dust that smelled faintly of ozone and old coins.
+It covered the whole of the archive table and hung off both ends, the great survey of Ashmere's land that the founders had drawn on oxhide and every archivist since had corrected in a different ink. Bram had weighted the corners with four ledgers and a teapot. He was in his shirtsleeves, and his spectacles were pushed up into his gray hair, and when [player_name] came in from the stair with the cold still on her coat he didn't look round.
 
-Salt wind fretted the glass. Rain from the night still worked a thin leak at the shutter. Cassian stood close. He had given Bram the floor and [player_name] the bitterleaf. He gave the sealed drawer across the room the same refusal he always gave it: not yet.
+"Put whatever you've brought on the end there," he said. "Mind the tea. Then come and look at this, because I've been up since the third bell and I need somebody to tell me I'm wrong."
 
-[player_name]'s cracked charm ticked against her throat. The genealogy still stopped short of her name. Lord Vesper Thorne remained warm wine over broken glass.
+She set her things down on the corner of the table and came round beside him.
 
-"Second pattern," Bram said without looking up, his voice dry as salt-cured hide. "Not an echo of Ashmere's outer song. A sibling fracture. Inland. Same frequency family as the leftover music your trial braid answered, but not identical. If Thorne left a note in the cliff stone, something else, or someone else, left a rhyme in the farmlands."
+The cliff breaks were marked in red along the coast, the ones she knew: the cove, the jetty stair, the cliff walk, the shelf below the school. Five red crosses with dates beside them in Bram's small hand. Eleven days. Eleven. Ten. Ten. Nine.
 
-He tapped the copper dust. "Clean enough for a war map. Not clean enough for a sermon. Isolde will want both."
+Inland, in pencil, there was a second set of marks she had never seen.
 
-Cassian's boot stopped at the map's edge so he wouldn't smear the copper. "Say it plainly, Bram. What does a second inland fracture mean for the living-key question?"
+"What are those?"
 
-Bram's mouth twisted. "It means the century-wall was never one song. It means the quieted candidates may have been answering the inland rhyme while Isolde listened only to the cliff. It means her charm may recognize both without belonging to either. The ambiguity doubles."
+"Bells," Bram said. "Chapel bells. Village bells. Little ones, mostly. The sort that hang in a stone arch over a road and get rung for weddings and fires." He touched the first pencil mark with a dry fingertip. "Hollin. The bell cracked in its frame a month ago. Nobody touched it. The sexton thought it was frost." The next. "Starrow. Cracked three weeks ago. Same." The next. "Dunnock Cross. Fell out of its arch. Clean through the rope." And on. Seven marks. "I've been reading the parish post. Every village sends its returns to the archive at the quarter. Nobody reads them but me. Nobody's read them properly in forty years."
 
-He finally looked at [player_name]. "Maris Quill asked me yesterday if the wards were hungry. I told her hunger is a metaphor until it isn't. This copper dust isn't a metaphor."
+She looked at the seven pencil marks, then at the five red crosses on the coast, then back.
 
-Cassian's glove flexed. "Widen the war map, and Isolde's assembly will smell panic. Keep Ashmere the only name, and inland villages keep dying quietly while we pretend the cliff is the whole patient."
+"They're in a line," she said.
 
-His eyes found [player_name]. "You decide how loud the second fracture gets. And the page still waits. Read it aloud, if that's your honesty. Burn it, if mercy or cowardice needs a flame. But this dawn is Bram's copper, and your choice."
+"They're in a curve." He ran his finger along it. "Starting inland, there, a long way off, and coming round toward the coast. Toward us." His finger stopped. "Toward the harbor towns, maybe. I can't tell yet. There aren't enough points."
 
-[player_name] traced the inland line without touching it. She thought of Cassian's border village, and his early breach. Every map felt like a body she might undress.
+"And the dates?"
 
-"Floor-map dawn," Bram muttered, already packing copper into a vial. "Identification done. I will not carry this into Isolde's office without your handler's countersign and your pulse-consent. Partnership, candidate. Or mutiny. Pick a theater."
+"Each one a day or two before a break on the cliff." He pushed his spectacles down onto his nose and finally looked at her. "Something is going round the land putting out the bells before it pushes on the sea-ward. Every bell it silences is one fewer voice to hold the line. I don't know what does that. The founders' books don't say." His voice was very even. "And the festival of bells is in a week. Every bell on the coast ringing from dusk to dawn."
 
-"Your song answered the cliff," Bram said carefully. "It may answer this rhyme too. That is not confirmation you are key. That is confirmation Isolde's ledger has been listening with one ear." He capped the vial. "I will compare under lock if you bring me the blackened tape. I will also pretend I never saw this copper if you order me to—though my pretending has interest, Rook, and you know the rates."
+"Every one that's left," she said.
 
-Cassian's mouth flicked, a blade in velvet. "Bill me. Don't bill her for surviving a floor-map." He looked at [player_name]. "You're not a tool. You're the only frequency we have that can hear both songs without Isolde finishing a seal mid-hearing. That doesn't make you a sacrifice. It makes you dangerous to anyone who needs a clean martyr."
+"Yes," Bram said. "That was my thought too."
 
-[player_name] almost smiled. Outside, fog erased the practice yards into blue ghosts. Inland, the farmlands failed by inches along Bram's copper line.
+Boots sounded on the stair. Cassian came in with two mugs, stopped at the sight of the map, and set the mugs down very carefully on the floor.
 
-"I'll choose," she said. "With eyes open. With him in the room. With your copper in a vial and my throat still mine."
+"Bram sent a runner," he said to her. "He said bring tea and don't talk."
 
-Bram capped the vial. The soft click sounded like a door choosing whether to stay ajar. [player_name] stayed on chalk-sore knees a breath longer, reading the inland blue against Ashmere's white cliff song, until the sibling fracture stopped being abstract and became villages with no Collegium poetry.
+"I said bring tea," Bram said. "The second part was hope." He waved Cassian round to the inland marks and told it again, quickly, while [player_name] stood with her hands flat on the oxhide and stared at the curve until it swam.
 
-"Reading the page aloud keeps the fog intimate," Cassian said quietly. "You read what you withheld where Isolde's ink can't turn it into a seal. And I listen like the war depends on your voice, because it might. Burning it keeps Isolde from turning ambiguity into verdict. Mercy or cowardice, depending on who writes the invoice."
+Cassian listened without a word. When Bram had finished, he crouched down and looked at the map at eye level, the way he looked at a cliff face before a climb.
 
-Cassian's thumb brushed her wrist. Brief, deliberate. Heat leapt. "Whatever you do with the page, do it as a person. Bram's second pattern doesn't get to own your mouth. Neither does Isolde. Neither do I, unless you hand it to me."
+"It's coming from the south-west," he said. "Toward the harbor towns. Sallow's the biggest."
 
-Hand it. The phrase landed low.
+[player_name] lifted her head.
 
-Bram nodded, archivist-sharp, and stepped toward the door. When he left, the room shrank to the rain-leak, the blade oil, and the unfinished ask between [player_name] and Cassian. Read the page aloud to him in bed, or burn it.`,
-  textHot: `Dawn made Cassian Rook's floor into a bed the war had stolen and redrawn in chalk. Bram Kestrel on his knees with copper dust. The ward-map bleeding inland. Rain at the shutter.
+Bram had gone quiet. He reached under the ledgers at the far corner, slid out a single sheet of brown paper, and laid it on the map between her hands.
 
-[player_name] crouched opposite the archivist with her thighs still slick from an unfinished night. Her cracked charm ticked hot between her breasts. Cassian's boot rested at the map's edge. The sleep-carved mouth that had left her empty on purpose.
+"I found this while I was reading the Warden road-logs for the bell dates," he said. "I wasn't looking for it. I'd have kept it to myself if I could've thought of a good reason. I couldn't."
 
-"Second pattern," Bram said. The words shouldn't have been erotic. War map, inland fracture, frequency family. But Cassian's heat along [player_name]'s spine translated every syllable into a hand between her legs. A sibling fracture. A rhyme in the farmlands. The living-key fog doubled.
+It was a page torn, long ago and neatly, from a Warden's daybook. The hand was plain and hurried. The date was twenty-four years back.
 
-[player_name]'s nipples tightened when the copper dust caught the light. She hated the honesty of it. She needed it. Cassian's glove flexed, as if he wanted to put that hand on her pulse, and then lower.
+*Coach road, Sallow, third night. Heard a woman singing to the boats from the harbor wall. Strong, true, very old tune. The lamps on the wall burned steady while she sang. Asked her name: Penhale, net-maker, unwed, about twenty. Reported to the school. Told: not to follow. Not to be recorded.*
 
-"Widen the war map and Isolde smells panic," Cassian murmured at her ear. His breath was wet-warm on her jaw. [player_name]'s cunt clenched. "Keep Ashmere the only name, and inland keeps dying quiet. You decide how loud. And the page: read it in bed, or burn it."
+Under it, in a different ink, in a hand [player_name] knew from a note in a drawer:
 
-She wanted to shove the map aside and climb him while Bram pretended to study chalk. She wanted the withheld page read aloud with his fingers inside her. Or burned, while he kissed the ash-taste off her tongue.
+*Seen. I.V.*
 
-Bram capped the copper in a vial, oblivious or kind. "Pulse-consent. Countersign. Partnership or mutiny."
+The room was very quiet. She could hear the sea against the cliff, a long way down.
 
-Cassian's thumb found [player_name]'s wrist. The shock went to her clit. "Eyes open. Person first."
+"My mother," she said. "She was a Penhale. She mended nets. She was twenty-four years ago."
 
-When Bram turned to pack his slate, Cassian shifted just enough that his thigh brushed hers over the chalk-dust. Accidental to any ledger. Deliberate to any body left unfinished. Heat punched low. His eyes said later, off-record, after copper.
+Nobody answered her.
 
-The division of labor was almost funny. Bram gave them a war fact. Cassian gave her a body fact. Neither pretended the two were unrelated.
+"She used to sing to the boats," [player_name] said. "When I was small. On the wall, when my father was out. I thought every mother did." She put a finger on *not to follow*. "Isolde saw this. Twenty-four years ago. Before she was even Headmistress."
 
-"If you read the page in bed," Cassian said, low enough for her alone, "I listen with my hands honest. If you burn it, I hold the flame with you, and kiss the ash off your mouth after." His breath touched her ear. [player_name]'s empty ache went sharp.
+"She was Second Mistress then," Bram said quietly. "She read all the road-logs. It was her job."
 
-She imagined the bed in filthy detail. The map shoved aside. His fingers inside her while unfinished names broke on orgasm. She imagined the burning with equal heat. Ash on her tongue. His mouth cleaning mercy or cowardice off hers.
+"And she told them to leave my mother alone."
 
-"Bram's copper doesn't own your mouth," he said. "Neither does Isolde. Neither do I, unless you hand it to me."
+"She might have told them to leave her where she could be found later," Cassian said. "I don't know which. I'd like to."
 
-Hand it. The phrase landed filthy-low. "I'll choose," she said, rough. "Read it in bed, or burn it. Him in the room. My throat."
+[player_name] looked at the page under her hands, and at the curve of pencil marks on the map coming round toward Sallow, and felt her whole life tilt very slightly sideways, like a floor when a ship rolls.
 
-His mouth flicked, a fuck held in check. "Later. Off-record. After copper." Later alone made her hollow.`,
+She didn't cry. She was surprised by that.
+
+"Can I keep it?" she asked Bram.
+
+"It's the school's," Bram said. "So no." He pinched the bridge of his nose under his spectacles. "Yes. Take it. I've copied the dates and the road. That's all I need."
+
+She folded it once and held it against her chest.
+
+Cassian was watching her from across the map. He didn't come round. He was waiting to see what she'd do with it, and whether she'd want him near her while she did it.
+
+The page was warm from her hands. Paper burned fast. The archive stove was lit.`,
+  textHot: `Bram Kestrel had the floor-map unrolled before the sun was up.
+
+It covered the whole of the archive table and hung off both ends, the great survey of Ashmere's land that the founders had drawn on oxhide and every archivist since had corrected in a different ink. Bram had weighted the corners with four ledgers and a teapot. He was in his shirtsleeves, and his spectacles were pushed up into his gray hair, and when [player_name] came in from the stair with the cold still on her coat and her cheeks stinging from the wind, he didn't look round.
+
+"Put whatever you've brought on the end there," he said. "Mind the tea. Then come and look at this, because I've been up since the third bell and I need somebody to tell me I'm wrong."
+
+She set her things down on the corner of the table and came round beside him.
+
+The cliff breaks were marked in red along the coast, the ones she knew: the cove, the jetty stair, the cliff walk, the shelf below the school. Five red crosses with dates beside them in Bram's small hand. Eleven days. Eleven. Ten. Ten. Nine.
+
+Inland, in pencil, there was a second set of marks she had never seen.
+
+"What are those?"
+
+"Bells," Bram said. "Chapel bells. Village bells. Little ones, mostly. The sort that hang in a stone arch over a road and get rung for weddings and fires." He touched the first pencil mark with a dry fingertip. "Hollin. The bell cracked in its frame a month ago. Nobody touched it. The sexton thought it was frost." The next. "Starrow. Cracked three weeks ago. Same." The next. "Dunnock Cross. Fell out of its arch. Clean through the rope." And on. Seven marks. "I've been reading the parish post. Every village sends its returns to the archive at the quarter. Nobody reads them but me. Nobody's read them properly in forty years."
+
+She looked at the seven pencil marks, then at the five red crosses on the coast, then back.
+
+"They're in a line," she said.
+
+"They're in a curve." He ran his finger along it. "Starting inland, there, a long way off, and coming round toward the coast. Toward us." His finger stopped. "Toward the harbor towns, maybe. I can't tell yet. There aren't enough points."
+
+"And the dates?"
+
+"Each one a day or two before a break on the cliff." He pushed his spectacles down onto his nose and finally looked at her. "Something is going round the land putting out the bells before it pushes on the sea-ward. Every bell it silences is one fewer voice to hold the line. I don't know what does that. The founders' books don't say." His voice was very even. "And the festival of bells is in a week. Every bell on the coast ringing from dusk to dawn."
+
+"Every one that's left," she said.
+
+"Yes," Bram said. "That was my thought too."
+
+Boots sounded on the stair. Cassian came in with two mugs, stopped at the sight of the map, and set the mugs down very carefully on the floor.
+
+"Bram sent a runner," he said to her. "He said bring tea and don't talk."
+
+"I said bring tea," Bram said. "The second part was hope." She felt Cassian come up behind her, the warmth of him at her back across a hand's width of air, and her shoulders loosened before she knew they had. Bram waved him round to the inland marks and told it again, quickly, while [player_name] stood with her hands flat on the oxhide and stared at the curve until it swam.
+
+Cassian listened without a word. When Bram had finished, he crouched down and looked at the map at eye level, the way he looked at a cliff face before a climb.
+
+"It's coming from the south-west," he said. "Toward the harbor towns. Sallow's the biggest."
+
+[player_name] lifted her head.
+
+Bram had gone quiet. He reached under the ledgers at the far corner, slid out a single sheet of brown paper, and laid it on the map between her hands.
+
+"I found this while I was reading the Warden road-logs for the bell dates," he said. "I wasn't looking for it. I'd have kept it to myself if I could've thought of a good reason. I couldn't."
+
+It was a page torn, long ago and neatly, from a Warden's daybook. The hand was plain and hurried. The date was twenty-four years back.
+
+*Coach road, Sallow, third night. Heard a woman singing to the boats from the harbor wall. Strong, true, very old tune. The lamps on the wall burned steady while she sang. Asked her name: Penhale, net-maker, unwed, about twenty. Reported to the school. Told: not to follow. Not to be recorded.*
+
+Under it, in a different ink, in a hand [player_name] knew from a note in a drawer:
+
+*Seen. I.V.*
+
+The room was very quiet. She could hear the sea against the cliff, a long way down.
+
+"My mother," she said. "She was a Penhale. She mended nets. She was twenty-four years ago."
+
+Nobody answered her.
+
+"She used to sing to the boats," [player_name] said. "When I was small. On the wall, when my father was out. I thought every mother did." She put a finger on *not to follow*. "Isolde saw this. Twenty-four years ago. Before she was even Headmistress."
+
+"She was Second Mistress then," Bram said quietly. "She read all the road-logs. It was her job."
+
+"And she told them to leave my mother alone."
+
+"She might have told them to leave her where she could be found later," Cassian said. "I don't know which. I'd like to."
+
+[player_name] looked at the page under her hands, and at the curve of pencil marks on the map coming round toward Sallow, and felt her whole life tilt very slightly sideways, like a floor when a ship rolls. Her knees went soft. Her hands were shaking on the oxhide, and she pressed them down hard to stop it.
+
+She didn't cry. She was surprised by that.
+
+"Can I keep it?" she asked Bram.
+
+"It's the school's," Bram said. "So no." He pinched the bridge of his nose under his spectacles. "Yes. Take it. I've copied the dates and the road. That's all I need."
+
+She folded it once and held it against her chest, and felt her heart going under it, hard and fast, as if the paper could hear.
+
+Cassian was watching her from across the map. He didn't come round. He was waiting to see what she'd do with it, and whether she'd want him near her while she did it.
+
+"Can I come round?" he asked quietly.
+
+"Yes."
+
+He came round the table and stood beside her, and she leaned, just slightly, until her shoulder rested against his arm. He was solid and warm, and her breathing slowed against him, and something low in her that had been clenched since the stair let go.
+
+The page was warm from her hands. Paper burned fast. The archive stove was lit.`,
   choices: [
-    { id: "scene8c", text: "Page truth: she reads it aloud to Cassian in bed", textHot: "Page truth: read it aloud to Cassian in bed while copper dust still stains your knees" },
-    { id: "scene8d", text: "Page burned: mercy or cowardice", textHot: "Page burned: mercy or cowardice — kiss the ash off your mouth with his" }
+    { id: "scene8c", text: "Take the page back to your room and read it to Cassian", textHot: "Read the page to Cassian tonight, close, in your own bed" },
+    { id: "scene8d", text: "Feed the page to the archive stove", textHot: "Feed the page to the stove with his shoulder against yours" }
   ]
 };
