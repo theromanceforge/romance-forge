@@ -2,60 +2,134 @@ export default {
   id: "scene8j",
   layer: 8,
   title: "Made",
-  text: `The listening braid failed mid-hum. The filament shrieked copper, and the plaster tasted [player_name]'s attention and named it aloud. Isolde Vane's office door opened like a mouth that had been waiting. Ward-tape along the blotter pulsed hungry. Cassian Rook's glove found [player_name]'s wrist before the prefects' boots finished turning the corner.
+  text: `The council sat in the long room over the great hall, and the braid sat on her cuff.
 
-"Made," Isolde said, almost tender. "Candidate and handler both. Listening without dual consent is still theft. Useful theft. Billable theft." Her smile was thin as salt-air parchment. "Council will feast. Prefects will invent softer stories. You'll stand where I put you, unless you choose louder weather."
+Nobody had told her she couldn't come. Bram had walked in beside her, and the masters had looked at her and at him and at one another, and then the Bursar had coughed and said they might as well begin. So she sat at the foot of the long table, on a hard chair somebody had brought in from the corridor, with her hands in her lap and the copper plait warm against the inside of her wrist.
 
-[player_name]'s cracked charm ticked bruise-blue. Made. Public. The living-key fog didn't resolve just because a wall-ear burned. Failure had edges. It didn't finish her name in any lineage ledger Isolde preferred.
+Master Quentin Ashby sat four places up. He was a small, neat old man in a black coat with a white collar, and he had taught letters at Ashmere for forty years. He had taught her letters, in a way: the copybook she'd learned from in her harbor-town schoolroom had his name on the flyleaf. He had a slate in front of him and a stick of chalk, and every now and then he wrote something on it in his small slanted hand.
 
-Cassian stepped half in front of her, his exhaustion flickering into pride and terror. "She visited as witness. She listened as a Warden-candidate under siege. If you wanted the quiet burns kept quiet, Isolde, you should have stopped speaking them into plaster that sings."
+Once, very briefly, at the start, he looked at her cuff.
 
-Prefect Halden Crowe arrived with two ward-runners and a face already inventing innocence. The braid's failure had given him a corridor. Isolde's gaze flicked once, permission or warning, and Crowe's boots angled toward the cliff stairs like a man who understood escape.
+The masters argued about the spring tide. They argued about the festival and the bells. Hale, who kept the tide tables, said the tide would be the highest in thirty years. Morrow, from the infirmary, said she had two Wardens in bed already and didn't want more. Orrin, who taught the founders' song, said nothing at all and looked at his hands.
 
-"Hold her for council naming," Isolde ordered. "Rook is under review for closeness. Crowe, secure the courier map."
+Then Ashby put down his chalk.
 
-The last was too smooth. [player_name] heard the washing-clean beginning. Cassian's murmur found her temple. "He's going to slip. I can hunt while you wait at the ward-line. Or we blow the failed wire into an assembly broadcast before Isolde makes shame your whole story."
+"May I say something about the candidate," he said, "while she's here to hear it?"
 
-They were walked through corridors that smelled of ozone and old parchment. Maris Quill's face flashed in a doorway, fear and loyalty braided, then vanished. Copper bells missed intervals like applause for the wrong play.
+The room went quiet.
 
-In a holding alcove floored with rain-smeared chalk, [player_name] took stock. Made public. Her song wanted to scream. Recognition without ownership still hummed in her charm.
+"She's a remarkable singer," Ashby said. "Everybody at this table has heard her. She rang the founders' bell from the yard in her first month, which nobody's done in my time. I think she's the key the book describes. I think Hesper's line has come back to us." He turned his head and looked at her with his mild old eyes. "And I think we owe her the truth about what that means, before the tide, so that she goes up the tower knowing. Not at the door. Before."
 
-"Eyes open," Cassian said. He checked her for an injury the adrenaline had invented, with a tenderness the moment hadn't required. "Being named isn't being keyed. Isolde still hasn't written your throat into the chain. Don't let public weather finish you into martyrdom-as-duty. I nearly followed Thorne once. I won't watch you become a quieter burn because a filament screamed."
+[player_name] felt the braid on her cuff begin to warm.
 
-[player_name] almost laughed. Almost cried. She thought of Cassian's sealed drawer, of Thorne's warm-wine voice, of the civilians eaten by an early breach he still wouldn't narrate.
+"The door takes the key's voice," Ashby said. "All of it. For good. That's the price. Hesper paid it. Thorne tried to dodge it, and you all know what that cost us. I'm sorry, my dear. I'd rather you heard it from me, kindly, than from a page."
 
-Isolde's proxy arrived with ward-tape and a script. "Council naming at second bell. The candidate, caught in unauthorized listening. Handler Rook, complicit. Living-key rumors to be… managed."
+He looked round the table. "So I propose the council gives her a week. A week with no lessons, no rounds, no duty. Time to sing. Time to be heard, in the hall, at the festival, wherever she likes. And then the tide."
 
-Managed. The word tasted like quiet burns wearing nicer coats.
+Murmurs. Morrow nodded. The Bursar nodded. It sounded, the way he said it, like mercy.
 
-[player_name] looked at Cassian's scarred mouth. "If Crowe runs, hunt. I'll hold the ward-line. If we refuse managed stories, we broadcast. Blow Ashmere open with what Isolde admitted before the wall screamed."
+[player_name] sat very still. The braid was hot now, burning against her wrist, and she understood, slowly, with a cold feeling spreading down her back, why.
 
-His glove flexed. "Either door. I walk both."
+Bram had told her one more thing when he hooked it on: copper warms a little for any voice, and hot for a false one. A lie sits wrong in the wire, he'd said, like a stone in a shoe. It had gone hot on one sentence. *Thorne tried to dodge it.*
 
-Salt wind fretted the alcove. She gathered breath, stance, charm. Made wasn't finished. The prefect would escape into Cassian's hunt and her vigil. Or the broadcast would get loud enough to crack the Collegium's fiction.`,
-  textHot: `Being made should have iced her. Instead [player_name] stood with wet thighs in Isolde Vane's corridor. Cassian Rook's glove crushed her wrist in a pulse-check that felt like sex wearing emergency's coat. The filament burn still smoked. The copper shriek echoed in her cunt as much as her ears.
+Thorne hadn't tried to dodge anything. That morning Bram had read her a single line out of Thorne's sealed inquiry, the last thing Thorne said at the door, written down by the Warden who found him: *They told me it would only take the voice.* Somebody had sent him up believing a smaller price. And the only people who could know he'd been lied to were the man himself and whoever had done the lying.
 
-"Still with me?" Cassian rasped, his scar white.
+Ashby had taken up his chalk again. [player_name] stood up.
 
-"Filthy with you," she admitted. "Public naming makes me shamefully wet. Don't tidy that into Isolde's shame script."
+"Thank you, Master Ashby," she said. Her own voice came out steady, which surprised her. "That's very kind. I'd like to ask you something, since we're telling the truth."
 
-He pulled her into a holding alcove hard enough that blue chalk smeared her shoulder blades. His hands checked for injury, for filament burn. Then they shoved under her shirt onto bare ribs, because alive was also sex and he refused to pretend otherwise. Mouth on her jaw. Kiss denied. Hand into her trousers, two fingers pushing into heat the adrenaline had only made worse. Thumb on her clit. Forehead to hers.
+"Of course."
 
-"Wait at the ward-line while I hunt Crowe," he said against her cheek, curling. "After the steel cools, I finish you, locked in, until the wrong copper bells cover your voice." "Broadcast the failed braid, blow the Collegium open, and I keep you aching through the storm. Unfinished is how your body refuses to let Isolde turn theft into shame."
+"Who told Master Thorne it would only take the voice?"
 
-He fucked the choice into her with chase patience. Curl, stroke, deny. Then he eased out shining, and wiped his fingers on her stomach like evidence.
+The room went silent. Ashby looked at her. Nothing in his face moved. He set the chalk down, square to the slate.
 
-[player_name]'s hips chased the denial. Prefects' boots hammered distant stone. Crowe was already running for the cliff stairs. "Choose," Cassian said. His cock still argued against leather. "Vigil or volume. Before council invents your spine."
+"I don't follow," he said.
 
-Salt licked the sweat at her throat. She wanted him to finish her against Collegium stone, and knew finishing belonged to the next door.
+"Somebody told him that," [player_name] said. "He said so at the door, and it's in the sealed file. And he was wrong, and it took everything, and you've just told this table the true price as kindly as anybody could. So you knew it then. You knew it twelve years ago." She held up her wrist. The braid glowed red-orange in the lamplight, and every master at the table looked at it. "This is a listening braid. Bram made it. It's been on my cuff since the soup."
 
-She laughed once, wrecked and private. "I won't let being made christen me key. Isolde still hasn't written the last letters."
+Ashby's eyes went to Bram.
 
-"That's why you're still a person," he said, and rolled his hips once. Honest, filthy, stopped.
+Bram said, very quietly, "It's sound, Quentin."
 
-Copper bells scored the hallway. [player_name] pressed her thighs together until slick fabric dragged. The prefect escapes and she keeps vigil, or the broadcast blows Ashmere open.`,
+Ashby stood up. He was a small old man, and he did it slowly, and for a moment nobody at the table understood what he was doing. Then he went to the door. Nobody stopped him. Nobody quite believed it. The door shut behind him, and they heard his step on the stair, quick, quicker than an old man's.
+
+[player_name] was round the table before she knew it. On the landing she met Cassian coming up with the lamp for the night round, and he looked past her at the stair, at the small black figure going down it two steps at a time.
+
+"Ashby," she said. "It was Ashby. He's going for the cliff stair."
+
+Cassian handed her the lamp without a word. Down below, a door banged, and cold air came up the stairwell, smelling of the sea.
+
+"There's a Greyhythe boat in the harbor," Cassian said. "Fisk's. It came in at dusk." He was already moving. "If Ashby reaches it, he's gone."
+
+Behind her in the council room, the masters had begun to shout.`,
+  textHot: `The council sat in the long room over the great hall, and the braid sat on her cuff.
+
+Nobody had told her she couldn't come. Bram had walked in beside her, and the masters had looked at her and at him and at one another, and then the Bursar had coughed and said they might as well begin. So she sat at the foot of the long table, on a hard chair somebody had brought in from the corridor, with her hands in her lap and the copper plait warm against the inside of her wrist, warm as a fingertip resting on her pulse. She was aware of her whole body on that hard chair: the straight line of her back, her knees pressed together, the heat in her face.
+
+Master Quentin Ashby sat four places up. He was a small, neat old man in a black coat with a white collar, and he had taught letters at Ashmere for forty years. He had taught her letters, in a way: the copybook she'd learned from in her harbor-town schoolroom had his name on the flyleaf. He had a slate in front of him and a stick of chalk, and every now and then he wrote something on it in his small slanted hand.
+
+Once, very briefly, at the start, he looked at her cuff.
+
+The masters argued about the spring tide. They argued about the festival and the bells. Hale, who kept the tide tables, said the tide would be the highest in thirty years. Morrow, from the infirmary, said she had two Wardens in bed already and didn't want more. Orrin, who taught the founders' song, said nothing at all and looked at his hands.
+
+Then Ashby put down his chalk.
+
+"May I say something about the candidate," he said, "while she's here to hear it?"
+
+The room went quiet.
+
+"She's a remarkable singer," Ashby said. "Everybody at this table has heard her. She rang the founders' bell from the yard in her first month, which nobody's done in my time. I think she's the key the book describes. I think Hesper's line has come back to us." He turned his head and looked at her with his mild old eyes. "And I think we owe her the truth about what that means, before the tide, so that she goes up the tower knowing. Not at the door. Before."
+
+[player_name] felt the braid on her cuff begin to warm. Her skin prickled under it. Her breath went shallow and quick.
+
+"The door takes the key's voice," Ashby said. "All of it. For good. That's the price. Hesper paid it. Thorne tried to dodge it, and you all know what that cost us. I'm sorry, my dear. I'd rather you heard it from me, kindly, than from a page."
+
+He looked round the table. "So I propose the council gives her a week. A week with no lessons, no rounds, no duty. Time to sing. Time to be heard, in the hall, at the festival, wherever she likes. And then the tide."
+
+Murmurs. Morrow nodded. The Bursar nodded. It sounded, the way he said it, like mercy.
+
+[player_name] sat very still. The braid was hot now, burning against her wrist, and she understood, slowly, with a cold feeling spreading down her back, why.
+
+Bram had told her one more thing when he hooked it on: copper warms a little for any voice, and hot for a false one. A lie sits wrong in the wire, he'd said, like a stone in a shoe. It had gone hot on one sentence. *Thorne tried to dodge it.*
+
+Thorne hadn't tried to dodge anything. That morning Bram had read her a single line out of Thorne's sealed inquiry, the last thing Thorne said at the door, written down by the Warden who found him: *They told me it would only take the voice.* Somebody had sent him up believing a smaller price. And the only people who could know he'd been lied to were the man himself and whoever had done the lying.
+
+Ashby had taken up his chalk again. [player_name] stood up. Her legs were steady. Her heart was not; it was going so hard she felt it in her lips.
+
+"Thank you, Master Ashby," she said. Her own voice came out steady, which surprised her. "That's very kind. I'd like to ask you something, since we're telling the truth."
+
+"Of course."
+
+"Who told Master Thorne it would only take the voice?"
+
+The room went silent. Ashby looked at her. Nothing in his face moved. He set the chalk down, square to the slate.
+
+"I don't follow," he said.
+
+"Somebody told him that," [player_name] said. "He said so at the door, and it's in the sealed file. And he was wrong, and it took everything, and you've just told this table the true price as kindly as anybody could. So you knew it then. You knew it twelve years ago." She held up her wrist. The braid glowed red-orange in the lamplight, and every master at the table looked at it. "This is a listening braid. Bram made it. It's been on my cuff since the soup."
+
+Ashby's eyes went to Bram.
+
+Bram said, very quietly, "It's sound, Quentin."
+
+Ashby stood up. He was a small old man, and he did it slowly, and for a moment nobody at the table understood what he was doing. Then he went to the door. Nobody stopped him. Nobody quite believed it. The door shut behind him, and they heard his step on the stair, quick, quicker than an old man's.
+
+[player_name] was round the table before she knew it. On the landing she met Cassian coming up with the lamp for the night round, and "Can I hold you a moment?" he asked.
+
+"Yes."
+
+He caught her by both arms, hard and brief, and she felt the strength in his hands and the warmth of him all down her front for one breath before he let go. Then he looked past her at the stair, at the small black figure going down it two steps at a time.
+
+"Ashby," she said. "It was Ashby. He's going for the cliff stair."
+
+Cassian handed her the lamp without a word. Down below, a door banged, and cold air came up the stairwell, smelling of the sea.
+
+"There's a Greyhythe boat in the harbor," Cassian said. "Fisk's. It came in at dusk." He was already moving. "If Ashby reaches it, he's gone."
+
+Behind her in the council room, the masters had begun to shout.`,
   choices: [
-    { id: "scene9f", text: "Prefect escapes: Cassian hunts; she waits at the ward-line", textHot: "Prefect escapes: Cassian hunts; she waits at the ward-line — ache through vigil for his mouth" },
-    { id: "scene9c", text: "Broadcast path: blow the Collegium open", textHot: "Broadcast path: blow the Collegium open — spend failed wire loud with him" }
+    { id: "scene9f", text: "Let Cassian hunt Ashby down to the harbor", textHot: "Let Cassian run, the heat of his grip still on your arms" },
+    { id: "scene9c", text: "Go back in and tell the whole school what Ashby did", textHot: "Go back in, your heart pounding, and tell the whole school" }
   ]
 };

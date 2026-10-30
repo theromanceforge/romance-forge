@@ -2,68 +2,162 @@ export default {
   id: "scene8i",
   layer: 8,
   title: "The Wall Listens",
-  text: `The listening braid lived in the wall behind Isolde Vane's ashwood office, like a second ear the Collegium pretended not to own. [player_name] knelt with Cassian Rook at her shoulder while copper filament hummed against plaster. Salt wind fretted the embrasure. Her cracked charm ticked hard enough to bruise. Tonight was theft dressed as craft. Ears only, with Isolde's patience on the other side of the stone.
+  text: `The braid on her cuff had gone warm.
 
-Cassian's glove settled at the small of her back. Not claiming her for ledgers. Claiming her for breath. "Ears only," he murmured. "If Isolde smells braided attention, we burn the filament and leave. You're a person first. Warden-candidate second. Key only if you choose it with your eyes open."
+It was a thin plait of copper wire and gray hair, no longer than her finger, hooked through the cuff of her sleeve, and it listened. That was all it did. Anything said near it stayed in the copper, the way a smell stays in wool, until a master with the trick of it drew the words back out. Bram had made it. Bram had told her, handing it over, that it was the only one in the school, and that if anybody asked, it was a mourning band.
 
-Isolde's voice came through the wall first, copper-smooth, warm rules over cold arithmetic. A second voice answered. Prefect Halden Crowe, junior keeper of courier seals, his tone too eager for a man who only carried ash. [player_name]'s listening braid tightened.
+Isolde was looking at it.
 
-"You'll move the prefect chain before the assembly," Isolde said, and the words stroked stone like a finger. "Crowe will bleed the courier map into private trays. The candidate's frequency is useful. Don't christen her key until I say. Ambiguity is a leash I still prefer. The quiet burns, when songs run wrong, remain my arithmetic. Not Bram's hymns."
+"I know what that is," she said. "I sat in Bram's workroom when he made the first one, twenty years ago. It didn't work. That one does, I take it."
 
-Crowe's laugh was thin. "And if Rook interferes?"
+"It does."
 
-Isolde answered without warmth. "Rook is interest already billed. Interfere politely. Keep Maris Quill afraid enough to be useful. Keep the Unmade hungry enough that Calderyn begs for seals. The century-wall was never purely noble. Your courier ash knows it, even if assembly language still pretends mercy."
+Isolde sat behind her desk with her hands folded on the blotter. The candle between them had burned down past the second ring. Outside the one window the yard was dark, and the sea under the cliff was making the long low sound it made at the bottom of the tide.
 
-[player_name]'s breath hitched. Cassian's glove flexed once against her spine. Incriminating: yes. The complete living-key shape: no. Isolde had named the quiet burns and the prefect logistics, without settling whether Thorne's leftover music made him prophet or predator. The braid stole edges, not endings.
+"Then I'll say it once," Isolde said, "and I'll say it plainly, and after that it's yours and not mine." She looked at the braid, not at [player_name]. "My name is Isolde Vane. I'm Headmistress of Ashmere. Twelve years ago, on the night Master Thorne opened the north tower door, I saw a lamp signal three times from the cliff below the sixth landing, toward the sea. I knew the lamp. It was a Greyhythe storm lamp with a red shutter. I'd seen it on the prefect's boat that same summer. The prefect of Greyhythe is Halvard Fisk."
 
-"Halden Crowe," Cassian mouthed, for her alone. "Thorne's mortal convenience, if the courier ash matches forensics. We can catch him before the paper rinses itself. Or you spend what you just heard as a binding vow, with me at your back."
+The braid on [player_name]'s cuff glowed faintly, a dull orange, like a coal blown on.
 
-The filament pulsed. Isolde's chair scraped. Footsteps came toward the wall's other side. [player_name] killed the braid with a practiced snip of will, and ozone coughed softly into the corridor. They retreated to a stairwell where chalk circles smeared by rain still glowed faint blue from dusk practice.
+"I never said so," Isolde went on, in the same flat voice. "I sealed the inquiry. I told the masters Thorne broke from overuse. I did it because I had a lamp and nothing else, and because a Headmistress who accuses a serving prefect without proof doesn't stay Headmistress for a week. That's my reason. It isn't a good one."
 
-Her charm warmed in pulses that matched Crowe's frequency and stayed cool through Isolde's careful omissions. Recognition without surrender.
+She stopped.
 
-"Eyes open," Cassian said. His mouth was close enough that heat leapt, without finishing into a kiss the corridor would own. "Isolde just admitted to quiet burns. That isn't the full sacrifice shape. Bram's hymns still argue refusal might be possible. You aren't finished as key until you choose to be. I won't teach you power by repeating my old push."
+The candle hissed. [player_name] didn't move her wrist.
 
-She nodded. She thought of Maris's fear, of Bram's shelves muttering around refusal, of wanting Cassian's mouth where Isolde's silver thread had almost claimed her. Desire under war pressure wasn't softness. It was a choice with teeth, and the teeth were hers.
+"There's more," she said.
 
-Copper bells missed another interval overhead. [player_name] pressed her palm to cold stone and felt the outer song thin as wire. Enough to act. Not enough to pretend the Unmade had offered a clean map of closing costs.
+"There's always more." Isolde unfolded her hands. "Fisk didn't do it alone. Someone inside these walls told Thorne the door would only take his voice. Someone let a Greyhythe man up our cliff stair on a night when the Wardens' round had been moved. I don't know who. I have a guess. I won't put a guess in copper."
 
-"Catch Crowe," Cassian murmured. "Put him in a room before Isolde invents a softer story. Or bind. Submit to the living-key path fully, with me at your back, and spend tonight's theft as a vow instead of a net. I walk either."
+"Why not?"
 
-[player_name] looked at his scarred mouth and chose nothing yet.
+"Because copper doesn't care whether it's true."
 
-"I'm angry," she said, when he noted the shake in her hands. "And I'm not ready to let anger make Thorne finished. Isolde wants a leash. Crowe wants a courier map. You want me alive as a person. Those are three different songs. I refuse to braid them into Isolde's preferred hymn just because the wall gave us teeth."
+[player_name] looked down at the braid. It had stopped glowing. The words were in it now: a lamp, a red shutter, a name. Enough to take to the coast council. Enough, maybe, to put a prefect in irons.
 
-His almost-smile was a blade in velvet. "That's my candidate."
+And then she heard it.
 
-She gathered herself the way she gathered a braid before a public trial. Breath, stance, the charm warm against her pulse. Catch the prefect, or bind.`,
-  textHot: `The listening braid should have been craft alone. It wasn't. [player_name] knelt in the wall cavity behind Isolde Vane's ashwood with Cassian Rook's glove hot at the small of her back. She went wet the moment Isolde's copper voice named the quiet burns. Copper filament humming against plaster. Charm ticking between her breasts. Fear and want sharing one pulse.
+It was very small. A scratch. Not from the window, not from the door. From the wall behind Isolde's desk, where the old bookcase stood against the stone. A sound like a fingernail drawn once along plaster.
 
-"Ears only," Cassian had said, and his breath at her nape made ears feel like foreplay. His thigh braced hers in the dark. His cock was hard against the line of her hip, through leather and wool, honest and unfinished. Consent lived in the way he'd waited for her nod before the braid even hummed.
+Isolde heard it too. Her face didn't change, but her eyes went sideways.
 
-Isolde's incrimination stroked [player_name]'s sternum like a finger that had no right. The prefect chain. The courier map. The candidate's frequency is useful. Don't christen her key yet. Crowe's thin laugh. [player_name]'s cunt clenched on every syllable of danger that tasted like power she could steal.
+[player_name] got up. She went round the desk and put her ear to the bookcase, between the bound minutes and the tide tables. The wood was cold. Behind it, through it, there was a hollow, the way there's a hollow behind a cupboard that isn't quite flush. She knocked once with her knuckle. It rang.
 
-Cassian's thumb found the damp edge of her waistband, checking for injury, then for want, and stopped. "Still with me?"
+"There's a space back here," she said.
 
-"Filthy with you," she whispered. "Steal this truth. Then we decide whether we catch Crowe, or I spend myself as living key with your hands on my spine."
+"There's no space back there," Isolde said. "That's the outer wall."
 
-They killed the braid when Isolde's chair scraped. In the stairwell, chalk still glowed blue. He backed her to rain-smeared stone and kissed her jaw, denying her his mouth. His bare hand shoved into her trousers and found her shamefully slick. Two fingers. Thumb on her clit. Forehead to hers.
+"It's hollow."
 
-"Catch the prefect and name Thorne's mortal agent," he growled, curling his fingers. "Then I finish you in a locked room until you come quiet enough for the wrong copper bells." "Bind fully as living key with me at your back, and I keep you aching through the vow. Unfinished is how your cunt tells the truth Isolde's ledger can't bill."
+Isolde got up. Together they pulled the end of the bookcase out from the stone. It came with a groan and a shower of dust, and behind it, at the height of a sitting woman's head, there was a hole in the plaster no bigger than a coin. Somebody had bored it carefully, and plugged it with a twist of wax, and the wax had been pulled out and not put back.
 
-He fucked the choice into her with controlled strokes. Curl, pause, curl. Then he eased out, shining, and painted her lower lip.
+[player_name] bent and looked through. Darkness, and cold air moving, and the smell of old stone. A service passage. The school was full of them, from the years before the coast road, when coal came up from the beach on men's backs.
 
-[player_name] tasted herself and war. Her hips chased his retreat and were denied. "Choose," he said. "Before Isolde chooses for you." She wanted his mouth lower, his cock in her, the stairwell owned. She knew finishing belonged to the next door.
+"Where does it go?" she asked.
 
-She pressed her thighs together until slick fabric dragged. "I heard Isolde admit the quiet burns," she said, her voice wrecked and private. "I didn't hear the full sacrifice shape. I won't let an orgasm invent the certainty Isolde wants for her leash."
+Isolde's face had gone white to the lips. "Down," she said. "To the old coal door on the cliff stair. It was bricked up forty years ago."
 
-Cassian laughed once. "That's why you're dangerous." He rolled his hips once against her. Honest, filthy, stopped. "Net or vow. Both leave you mine in the only way that matters: chosen. I nearly followed Thorne once. I won't push your song the way I pushed a breach."
+"It isn't now."
 
-Copper bells scored the hallway. Catch Halden Crowe in a room with steel, or bind with Cassian at her back, on purpose.
+[player_name] put her hand to the hole. The air coming through it was moving, steady, from below. Someone had opened a door down there tonight. Someone had sat in that passage in the dark with their ear to this coin of a hole, and heard a Headmistress name a prefect on record, and gone.
 
-[player_name] almost asked him to finish her anyway, and swallowed the ask. Climax belonged to the choice. "I'm ready to pick," she whispered. "Keep your hand on my pulse while I do." His glove returned to her wrist, and the stairwell held its breath with them.`,
+"How long would it take," she said, "to get from the coal door to the harbor?"
+
+"Running? A quarter hour."
+
+"And from the harbor to a Greyhythe boat?"
+
+Isolde didn't answer. She was looking at the hole in her own wall as if it were a wound in her own body.
+
+Feet on the stair outside. The door opened. Cassian came in, in his night-round coat, a lantern in his hand. He'd heard the bookcase go. He took in the dust and the hole and the two of them standing by it, and his eyes went to [player_name]'s cuff.
+
+"What happened?"
+
+"The wall was listening," [player_name] said. "Somebody heard everything. A quarter hour ago, maybe less."
+
+Cassian set the lantern down on the desk. "Then Fisk will know by the turn of the tide," he said. "He's got men in the town for the festival. If he's going to run, he'll run tonight. If he's going to come here, he'll come with six Wardens and a writ and a smile."
+
+[player_name] looked at the braid on her wrist, holding Isolde's words. She looked at the dark hole, holding someone else's. Down below, faintly, through the stone, she thought she heard a door shut.`,
+  textHot: `The braid on her cuff had gone warm.
+
+It was a thin plait of copper wire and gray hair, no longer than her finger, hooked through the cuff of her sleeve, and it listened. That was all it did. Anything said near it stayed in the copper, the way a smell stays in wool, until a master with the trick of it drew the words back out. Bram had made it. Bram had told her, handing it over, that it was the only one in the school, and that if anybody asked, it was a mourning band.
+
+Isolde was looking at it. [player_name] felt the look on her skin, on the soft inside of her wrist where the copper lay, and her pulse jumped under it.
+
+"I know what that is," she said. "I sat in Bram's workroom when he made the first one, twenty years ago. It didn't work. That one does, I take it."
+
+"It does."
+
+Isolde sat behind her desk with her hands folded on the blotter. The candle between them had burned down past the second ring. Outside the one window the yard was dark, and the sea under the cliff was making the long low sound it made at the bottom of the tide.
+
+"Then I'll say it once," Isolde said, "and I'll say it plainly, and after that it's yours and not mine." She looked at the braid, not at [player_name]. "My name is Isolde Vane. I'm Headmistress of Ashmere. Twelve years ago, on the night Master Thorne opened the north tower door, I saw a lamp signal three times from the cliff below the sixth landing, toward the sea. I knew the lamp. It was a Greyhythe storm lamp with a red shutter. I'd seen it on the prefect's boat that same summer. The prefect of Greyhythe is Halvard Fisk."
+
+The braid on [player_name]'s cuff glowed faintly, a dull orange, like a coal blown on.
+
+"I never said so," Isolde went on, in the same flat voice. "I sealed the inquiry. I told the masters Thorne broke from overuse. I did it because I had a lamp and nothing else, and because a Headmistress who accuses a serving prefect without proof doesn't stay Headmistress for a week. That's my reason. It isn't a good one."
+
+She stopped.
+
+The candle hissed. [player_name] didn't move her wrist. Her arm ached from holding it out, a hot slow ache from shoulder to fingertips, and she let it ache.
+
+"There's more," she said.
+
+"There's always more." Isolde unfolded her hands. "Fisk didn't do it alone. Someone inside these walls told Thorne the door would only take his voice. Someone let a Greyhythe man up our cliff stair on a night when the Wardens' round had been moved. I don't know who. I have a guess. I won't put a guess in copper."
+
+"Why not?"
+
+"Because copper doesn't care whether it's true."
+
+[player_name] looked down at the braid. It had stopped glowing. The words were in it now: a lamp, a red shutter, a name. Enough to take to the coast council. Enough, maybe, to put a prefect in irons.
+
+And then she heard it.
+
+It was very small. A scratch. Not from the window, not from the door. From the wall behind Isolde's desk, where the old bookcase stood against the stone. A sound like a fingernail drawn once along plaster.
+
+Isolde heard it too. Her face didn't change, but her eyes went sideways.
+
+[player_name] got up. She went round the desk and put her ear to the bookcase, between the bound minutes and the tide tables. The wood was cold. Behind it, through it, there was a hollow, the way there's a hollow behind a cupboard that isn't quite flush. She knocked once with her knuckle. It rang. A shiver went down her back and settled low in her belly, cold and alert.
+
+"There's a space back here," she said.
+
+"There's no space back there," Isolde said. "That's the outer wall."
+
+"It's hollow."
+
+Isolde got up. Together they pulled the end of the bookcase out from the stone. It came with a groan and a shower of dust, and behind it, at the height of a sitting woman's head, there was a hole in the plaster no bigger than a coin. Somebody had bored it carefully, and plugged it with a twist of wax, and the wax had been pulled out and not put back.
+
+[player_name] bent and looked through. Darkness, and cold air moving, and the smell of old stone. A service passage. The school was full of them, from the years before the coast road, when coal came up from the beach on men's backs.
+
+"Where does it go?" she asked.
+
+Isolde's face had gone white to the lips. "Down," she said. "To the old coal door on the cliff stair. It was bricked up forty years ago."
+
+"It isn't now."
+
+[player_name] put her hand to the hole. The air coming through it was moving, steady, from below. Someone had opened a door down there tonight. Someone had sat in that passage in the dark with their ear to this coin of a hole, and heard a Headmistress name a prefect on record, and gone.
+
+"How long would it take," she said, "to get from the coal door to the harbor?"
+
+"Running? A quarter hour."
+
+"And from the harbor to a Greyhythe boat?"
+
+Isolde didn't answer. She was looking at the hole in her own wall as if it were a wound in her own body.
+
+Feet on the stair outside. The door opened. Cassian came in, in his night-round coat, a lantern in his hand. He'd heard the bookcase go. At the sight of him the tight knot under her ribs let go so fast her knees went weak. He took in the dust and the hole and the two of them standing by it, and his eyes went to [player_name]'s cuff.
+
+"What happened?"
+
+"The wall was listening," [player_name] said. "Somebody heard everything. A quarter hour ago, maybe less."
+
+"Can I take your hand?" he asked her, very low.
+
+"Yes."
+
+His fingers closed round hers, warm and rough, and the heat of them ran up her arm into her chest. Cassian set the lantern down on the desk with his other hand. "Then Fisk will know by the turn of the tide," he said. "He's got men in the town for the festival. If he's going to run, he'll run tonight. If he's going to come here, he'll come with six Wardens and a writ and a smile."
+
+[player_name] looked at the braid on her wrist, holding Isolde's words. She looked at the dark hole, holding someone else's. Down below, faintly, through the stone, she thought she heard a door shut.`,
   choices: [
-    { id: "scene9e", text: "Prefect caught: Thorne’s mortal agent named", textHot: "Prefect caught: Thorne’s mortal agent named — steel the net with him wet at your back" },
-    { id: "scene9a", text: "Binding path: submit fully as living key with Cassian at her back", textHot: "Binding path: submit fully as living key with Cassian at her back — spend the braid as vow" }
+    { id: "scene9e", text: "Go after Fisk tonight with Isolde's words on your cuff", textHot: "Go after Fisk with Cassian's hand still warm in yours" },
+    { id: "scene9a", text: "Stand as the school's key, with Cassian at your back", textHot: "Stand as the key with his warmth at your back" }
   ]
 };

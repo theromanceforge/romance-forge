@@ -2,42 +2,168 @@ export default {
   id: "scene8m",
   layer: 8,
   title: "Lightly Wounded",
-  text: `Lamp oil and antiseptic braided in the infirmary bay beneath Ashmere's cliff stairs. The gauze at Cassian Rook's temple looked too small for the sound the ward-line had made when the Unmade pressure kissed steel. The healer's back was a temporary wall. Isolde Vane's name already lived on someone's slate two floors up. Review weather was coming, invited or not.
+  text: `The infirmary was the warmest room in Ashmere, and it smelled of carbolic and boiled linen and the tallow of the night candles.
 
-[player_name]'s cracked charm ticked hard enough to hurt. Salt wind fretted the bay doors.
+Mistress Morrow had put Cassian in the end bed by the stove. She'd cut his shirt off him with a pair of long scissors, without asking, and dropped the bloody rags in a bucket, and now she was sitting on a stool beside him with a needle and gut thread, working on his wound by the light of a lamp she'd pulled down low on its chain. She worked fast. She had big red-knuckled hands and a face like a shut cupboard, and she didn't talk.
 
-"Lightly wounded still has teeth," Cassian said, grit under the plea. His scorched leather had been cut away at one shoulder. Blade oil ghosted through the blood-smear. "Hospital dawn with me means a bedside, stitch-light, soft language. The two of us answering the living-key footnotes with actual breath. The chase means you wait while I hunt Crowe, save the soft for the vigil, and I repay the waiting when the steel cools. I put you behind me in that raid, and I'd do it again."
+[player_name] sat on the other side of the bed. Nobody had told her to go, so she hadn't.
 
-[player_name] almost laughed. Almost cried. A raid didn't finish her as key. Maris Quill's fear would walk the corridors by morning. Cassian's sealed drawer still had teeth.
+"Hold still, Rook," Morrow said, once.
 
-Her song wanted to braid into his pulse and stop. Recognition without ownership hummed in her charm. Soft was never the offer, if soft meant pretending wounds erased war.
+"I am holding still."
 
-Salt wind shoved fog into the bay. Cassian's cracked knuckles had forced the rail open. He refused to hold a lover and a blade with the same fist.
+"Hold stiller."
 
-"Eyes open," he murmured. "Isolde will bill the closeness. The prefects will feast. Crowe is already running for the cliff, if the raid's chaos held a corridor for him. You choose soft-rebuild weather, or the vigil while I chase. I walk either."
+Cassian lay with his head turned toward [player_name] and his jaw set. Every time the needle went in, a muscle jumped in his cheek. He didn't make a sound. She watched his face and not the needle, and after a while she found she was counting the stitches by the jumping of that muscle. Nine. Ten. Eleven.
 
-[player_name] looked at the gauze, at his scarred mouth. She wouldn't invent funerals for clearance. She wouldn't christen herself key because blood made stories simple.
+"There," Morrow said at last, and cut the thread with her teeth. "Twelve. Clean edges. It'll scar. You'll live." She stood and wiped her hands on her apron. "I want you flat for two days. Not on the cliff, not on the stair, not on any round. Show your face on the stair, Rook, and I'll stitch your feet to the mattress."
 
-"Hospital dawn," she tested, tasting the words. "Or I wait at the ward-line while you hunt."
+"Yes, Mistress."
 
-His almost-smile was a blade in velvet. "Either costs. Both leave you a person first."`,
-  textHot: `Raid heat should have been fear alone. The aftermath made [player_name] wet anyway. Cassian Rook's blood-smeared gauze brushed her temple when he kissed her, hard enough to bruise, in the supply alcove off the bay. Lamp oil. Antiseptic. Scorched leather cut away. Blade oil under iron. Her cunt ached with a survival that refused to tidy itself into dread.
+Morrow looked at [player_name]. She seemed to be making up her mind about something. "You can stay," she said finally. "Keep the stove up. Ring if he goes hot." And she took her lamp and went away down the long room between the empty beds, and they heard her door shut at the far end.
 
-He dropped to his knees despite the throb, yanked her trousers down, and put his mouth on her cunt like survival had a flavor. Tongue fucking her, nose on her clit, until she shook. Then he denied the edge on purpose.
+The infirmary went quiet. The stove ticked. Somewhere in the walls, water moved in the pipes.
 
-"Still with me?" he asked, rising, shining.
+[player_name] got up and fed the stove, two shovels of coal from the scuttle, and shut the iron door on the red glow and came back. The long room was dark beyond their lamp. Twenty empty beds, made tight, white as gulls on a wall. Over the far door hung the infirmary's charm, a ring of blue glass the size of a plate that was meant to keep fever out; it caught the stove light and held it.
 
-"Filthy with you," she gasped. "Don't pretend blood erased how wet I am for your mouth."
+She sat down again. Her hands were shaking a little. She hadn't noticed until now. She folded them in her lap and they went on shaking, and she let them.
 
-He rolled his hips once so she felt the unfinished claim through the gown the healer had forced on him. Cock hard. Denied. "Dawn, and I get your mouth on my unbloodied throat after the stitch. My fingers back in this slick while the ward-lamps hum," he said. "The chase, and you save the soft for waiting. I repay you with my tongue until your waiting voice breaks on my name."
+"You didn't have to stay," Cassian said.
 
-Salt licked the sweat at her throat. She wanted the alcove owned, and knew finishing belonged to the next door.
+"I know."
 
-"I won't let gauze christen me key," she whispered. His laugh was wrecked and private. His thumb on her lower lip let her taste herself. "Choose. Before Isolde's slate makes review your whole story."
+He lay looking at the ceiling. His face had a little color back in it now. "The man on the shingle," he said, after a while. "The one who cut me. Did you see his wrist?"
 
-She pressed her thighs together until slick fabric dragged. Hospital dawn, or the ward-line.`,
+She had. She'd seen it in the moment the lantern swung: a cord of three strands, gray and blue and red, knotted twice. "A three-strand cord."
+
+"Greyhythe make. The prefect gives them to his own men." He shut his eyes. "Fisk's men were on our shingle tonight, with knives, on the side of the cliff where nobody watches. They weren't there for fish."
+
+"What were they there for?"
+
+"For the old smugglers' steps," he said. "That's my guess. There's a way up from the shingle that comes out under the north tower. It's been bricked for years. Somebody's been unbricking it."
+
+[player_name] sat very still. The stove ticked.
+
+Below the window, the sea dragged on the shingle and let go, dragged and let go. She thought of the steps going up through the rock in the dark, and of a man with a bar working the bricks loose one at a time, patient, night after night, while the whole school slept on top of him.
+
+"The spring tide's in four days," she said.
+
+"I know."
+
+"If they can get up under the tower on the night of the tide..."
+
+"I know." He opened his eyes. "And Morrow wants me flat for two of them."
+
+Someone knocked at the infirmary door: two quick raps. It was Dunmore, in his round coat, with rain on his shoulders and his face grim. He came down between the beds and stood at the foot of Cassian's.
+
+"Sorry, Rook. Morrow'll have my hide." He looked at [player_name] and nodded. "There's a Greyhythe boat gone out of the harbor half an hour ago without a light. Wenna saw it from the wall. Going north, close in, along the cliff." He paused. "And Fisk's not at the Crossed Keys. His room's empty. He's paid up."
+
+Cassian was already trying to sit up.
+
+"Don't," [player_name] said.
+
+"He's running. Else he's coming round by sea to the steps." He got one elbow under him and went white. "Running, he has to be caught before he's past the headland and out of our water. Coming in, he has to find somebody waiting on the steps."
+
+"Morrow said flat."
+
+"Morrow's not a Warden."
+
+Dunmore looked at the ceiling. "I can take four men," he said. "Not more. The rest are on the bells."
+
+Cassian looked at [player_name]. He was still half up on his elbow, sweating, the clean white bandage stark against his skin.
+
+"I know that shingle better than anyone in this school," he said quietly. "I grew up on it. Without me down there, they'll miss things."
+
+"Go out there with twelve stitches in you and tear them, and you'll miss everything," she said. "For good."
+
+They looked at each other. The stove ticked. Dunmore waited at the foot of the bed, saying nothing, in his wet coat.
+
+Outside, far off, through the rain, a bell on the cliff began to ring.`,
+  textHot: `The infirmary was the warmest room in Ashmere, and it smelled of carbolic and boiled linen and the tallow of the night candles.
+
+Mistress Morrow had put Cassian in the end bed by the stove. She'd cut his shirt off him with a pair of long scissors, without asking, and dropped the bloody rags in a bucket, and now she was sitting on a stool beside him with a needle and gut thread, working on his wound by the light of a lamp she'd pulled down low on its chain. She worked fast. She had big red-knuckled hands and a face like a shut cupboard, and she didn't talk.
+
+[player_name] sat on the other side of the bed. Nobody had told her to go, so she hadn't.
+
+"Hold still, Rook," Morrow said, once.
+
+"I am holding still."
+
+"Hold stiller."
+
+Cassian lay with his head turned toward [player_name] and his jaw set. Every time the needle went in, a muscle jumped in his cheek. He didn't make a sound. She watched his face and not the needle, and felt each stitch go into her own body as a small hot flinch under her ribs, and after a while she found she was counting the stitches by the jumping of that muscle. Nine. Ten. Eleven.
+
+"There," Morrow said at last, and cut the thread with her teeth. "Twelve. Clean edges. It'll scar. You'll live." She stood and wiped her hands on her apron. "I want you flat for two days. Not on the cliff, not on the stair, not on any round. Show your face on the stair, Rook, and I'll stitch your feet to the mattress."
+
+"Yes, Mistress."
+
+Morrow looked at [player_name]. She seemed to be making up her mind about something. "You can stay," she said finally. "Keep the stove up. Ring if he goes hot." And she took her lamp and went away down the long room between the empty beds, and they heard her door shut at the far end.
+
+The infirmary went quiet. The stove ticked. Somewhere in the walls, water moved in the pipes.
+
+[player_name] got up and fed the stove, two shovels of coal from the scuttle, and shut the iron door on the red glow and came back. The long room was dark beyond their lamp. Twenty empty beds, made tight, white as gulls on a wall. Over the far door hung the infirmary's charm, a ring of blue glass the size of a plate that was meant to keep fever out; it caught the stove light and held it.
+
+She sat down again. Her hands were shaking a little, and her knees, and there was a strange heat in her whole body, the heat that comes after fear. She hadn't noticed until now. She folded them in her lap and they went on shaking, and she let them.
+
+"Can I hold your hand?" she asked.
+
+"Yes," he said.
+
+She took it. His palm was damp and hot and his fingers closed round hers hard, and the warmth of him went up her arm and loosened something in her chest that had been clenched since the shingle.
+
+"You didn't have to stay," Cassian said.
+
+"I know."
+
+He lay looking at the ceiling. His face had a little color back in it now. "The man on the shingle," he said, after a while. "The one who cut me. Did you see his wrist?"
+
+She had. She'd seen it in the moment the lantern swung: a cord of three strands, gray and blue and red, knotted twice. "A three-strand cord."
+
+"Greyhythe make. The prefect gives them to his own men." He shut his eyes. "Fisk's men were on our shingle tonight, with knives, on the side of the cliff where nobody watches. They weren't there for fish."
+
+"What were they there for?"
+
+"For the old smugglers' steps," he said. "That's my guess. There's a way up from the shingle that comes out under the north tower. It's been bricked for years. Somebody's been unbricking it."
+
+[player_name] sat very still. The stove ticked.
+
+Below the window, the sea dragged on the shingle and let go, dragged and let go. She thought of the steps going up through the rock in the dark, and of a man with a bar working the bricks loose one at a time, patient, night after night, while the whole school slept on top of him.
+
+"The spring tide's in four days," she said.
+
+"I know."
+
+"If they can get up under the tower on the night of the tide..."
+
+"I know." He opened his eyes. "And Morrow wants me flat for two of them."
+
+Someone knocked at the infirmary door: two quick raps. It was Dunmore, in his round coat, with rain on his shoulders and his face grim. He came down between the beds and stood at the foot of Cassian's.
+
+"Sorry, Rook. Morrow'll have my hide." He looked at [player_name] and nodded. "There's a Greyhythe boat gone out of the harbor half an hour ago without a light. Wenna saw it from the wall. Going north, close in, along the cliff." He paused. "And Fisk's not at the Crossed Keys. His room's empty. He's paid up."
+
+Cassian was already trying to sit up.
+
+"Don't," [player_name] said.
+
+"He's running. Else he's coming round by sea to the steps." He got one elbow under him and went white. "Running, he has to be caught before he's past the headland and out of our water. Coming in, he has to find somebody waiting on the steps."
+
+"Morrow said flat."
+
+"Morrow's not a Warden."
+
+Dunmore looked at the ceiling. "I can take four men," he said. "Not more. The rest are on the bells."
+
+Cassian looked at [player_name]. He was still half up on his elbow, sweating, his bare shoulders gleaming in the lamplight, and she felt her own skin flush at the sight of him, the clean white bandage stark against his skin.
+
+"I know that shingle better than anyone in this school," he said quietly. "I grew up on it. Without me down there, they'll miss things."
+
+"Go out there with twelve stitches in you and tear them, and you'll miss everything," she said. "For good."
+
+They looked at each other. The stove ticked. Dunmore waited at the foot of the bed, saying nothing, in his wet coat.
+
+Outside, far off, through the rain, a bell on the cliff began to ring.`,
   choices: [
-    { id: "scene9g", text: "Hospital dawn: Cassian and her future", textHot: "Hospital dawn: Cassian and her future — soft light after blood-taste want" },
-    { id: "scene9f", text: "Prefect escapes: Cassian hunts; she waits at the ward-line", textHot: "Prefect escapes: Cassian hunts; she waits at the ward-line — repay waiting with tongue" }
+    { id: "scene9g", text: "Keep Cassian flat in the infirmary till dawn", textHot: "Keep him in bed till dawn, his hand hot in yours" },
+    { id: "scene9f", text: "Let Cassian go after Fisk with Dunmore's men", textHot: "Let him go after Fisk, your skin still flushed" }
   ]
 };

@@ -48,7 +48,7 @@ Below the terrace, on the black cliff face where the spray never dried, a mark w
 
 Isolde Vane, the Headmistress, came down from the canopy with her ledger shut against her chest. She did not look at the cliff. She looked at [player_name], the way a buyer looks at a horse that has just kicked down its stall.
 
-"Candidate [player_name]," Isolde said, and her voice carried without rising. "Twenty-five years of age. Held past the glass." She opened the ledger and wrote. "Warden-candidate, effective tonight."
+"Candidate [player_name]," Isolde said, and her voice carried without rising. "Twenty-two years of age. Held past the glass." She opened the ledger and wrote. "Warden-candidate, effective tonight."
 
 Wardens were the few who looked after the outer song. Candidates were tested to see if they could hold it or would break.
 
@@ -137,7 +137,7 @@ Lord Vesper Thorne. And the second note was still in her fists, under the burn, 
 
 Isolde Vane, the Headmistress, came down from the canopy with her ledger shut against her chest. Her eyes went over [player_name] like hands checking a horse's legs.
 
-"Candidate [player_name]. Twenty-five years of age. Held past the glass." Isolde opened the ledger and wrote. "Warden-candidate, effective tonight."
+"Candidate [player_name]. Twenty-two years of age. Held past the glass." Isolde opened the ledger and wrote. "Warden-candidate, effective tonight."
 
 Wardens looked after the outer song. Candidates were tested to see if they could hold it.
 

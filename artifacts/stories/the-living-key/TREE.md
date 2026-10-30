@@ -130,14 +130,14 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 - **`scene8f`** — the bells stay inside Ashmere; Isolde shows Hesper's page and a writ with room for terms
 - **`scene8g`** — ambush in the bell-room; she stuns Fisk with the bell; he says a hand pulls his rope and flees down the outside ladder
 - **`scene8h`** — Isolde admits she stood with Thorne at the end and guesses who sent him and Tobin Reeve; the Greyhythe prefect is on the road
-- **`scene8i`** — Listening braid: Isolde incriminates the prefect
-- **`scene8j`** — Listening braid fails: she is made
-- **`scene8k`** — Prefects’ chain: assembly broadcast
-- **`scene8l`** — Prefects’ chain: quiet deal
-- **`scene8m`** — Raid aftermath: Cassian wounded lightly / hospital vs chase
-- **`scene8n`** — Inquiry hearing: testify for Cassian
-- **`scene8o`** — Public storm: they hide together in the lower wards
-- **`scene8p`** — Cliff anniversary: proposal of truth not marriage
+- **`scene8i`** — Isolde names Fisk into the listening braid; a bored spy-hole behind her bookcase shows someone heard it all
+- **`scene8j`** — in council the braid runs hot on Ashby's lie about Thorne; she names him and he flees for Fisk's boat
+- **`scene8k`** — at the hall's speaking slate she tells the whole school the price and names Ashby; he admits writing to Fisk
+- **`scene8l`** — Ashby offers sworn evidence against Fisk for a quiet retirement; she makes opening the founders' song her term
+- **`scene8m`** — Morrow stitches Cassian's wound; Fisk's men were on the shingle and Fisk has slipped the harbor
+- **`scene8n`** — she speaks for Cassian at the review of five; he testifies to the red-shuttered lamp; cleared three to two
+- **`scene8o`** — hiding in the lower wards they find thirteen bell-tongues from the cracked inland bells, labeled in Ashby's hand
+- **`scene8p`** — on the cliff at night Cassian tells her he has sung the lower seal alone for twelve years; they kiss
 
 ## Layer 9
 
