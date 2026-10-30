@@ -93,7 +93,7 @@ In my room he pulled the curtains open instead of shut. The sky over the river w
 
 He did. He undressed me slowly, standing by the window, with the dawn on the glass. He kissed my mouth, and my neck, and my shoulders, and knelt, careful on the good knee, and kissed lower. I held onto the curtain. I said "please," and he looked up and asked, "Here? Or the bed?" and I said "Here, first," and he smiled and did as he was told.
 
-When my legs gave out he caught me and walked me back to the bed.
+When my legs gave out he caught me and steered me back to the bed.
 
 "Tell me how," he said.
 

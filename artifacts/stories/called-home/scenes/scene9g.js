@@ -133,7 +133,7 @@ Afterward he lay with his head on my chest, and the phone buzzed on the dresser,
 
 "Then be quiet and use it."
 
-He left at eight, in daylight still, and kissed me in the hall where anyone could see.
+He left at eight, in daylight still, and kissed me in the hallway, in plain view.
 
 ---
 

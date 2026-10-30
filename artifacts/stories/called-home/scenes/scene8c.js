@@ -78,7 +78,7 @@ On his way to the door he stopped under the corkboard, close enough to read, and
 
 They didn't leave right away. People don't, after a thing like that. Len put his glasses back on and pretended to read his pad. Annie checked her phone.
 
-I had a card in my pocket. Pike had called our catcher in June, with no agent on the line, and asked him to waive his rights quietly. The union would love it. The league would hate it. I could lay it on my father's desk right now, under that wall, and watch Pike's face.
+I had a card in my pocket. Pike had called our catcher in June, with no agent on the line, and asked him to waive his rights quietly. The union would cheer. The league would hate it. I could lay it on my father's desk right now, under that wall, and watch Pike's face.
 
 Or I could get up and walk out of my father's office, and down four floors, and out onto the grass, where I could breathe. Somewhere under those stands a man with a wrapped knee was waiting to hear how it went, and I wanted him to hear it from me.`,
   textHot: `At half past six, an hour after the charter landed, I found Garrity in the empty tunnel under the first-base stands, coming out of the training room in a sweatshirt with his knee wrapped under his sweats. The trainers had wanted him in early. The ballpark was hollow at that hour, every sound carrying.
@@ -169,7 +169,7 @@ On his way to the door he stopped under the corkboard, close enough to read, and
 
 They didn't leave right away. People don't, after a thing like that. Len put his glasses back on and pretended to read his pad. Annie checked her phone.
 
-I had a card in my pocket. Pike had called our catcher in June, with no agent on the line, and asked him to waive his rights quietly. The union would love it. The league would hate it. I could lay it on my father's desk right now, under that wall, and watch Pike's face.
+I had a card in my pocket. Pike had called our catcher in June, with no agent on the line, and asked him to waive his rights quietly. The union would cheer. The league would hate it. I could lay it on my father's desk right now, under that wall, and watch Pike's face.
 
 Or I could get up and walk out of my father's office, and down four floors, and out onto the grass, where I could breathe. And find a tunnel, and a man in a sweatshirt, and finish what four hours hadn't come close to finishing.`,
   choices: [

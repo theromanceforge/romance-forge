@@ -101,7 +101,7 @@ Garrity sat that night. Rafa caught, and threw a man out at second in the fourth
 
 "I've been good with that since the sixth inning."
 
-He lay back on the bed, and I stripped him slowly, and myself slower while he watched with his hands behind his head pretending to be patient. He lasted about a minute. Then he sat up and pulled me into his lap facing him, my knees on either side of his hips, and put his mouth on my breast and his hand between my legs, slow, slow, until I was rocking against his fingers and gripping his shoulders and begging him in a voice I didn't recognize.
+He lay back on the bed, and I stripped him slowly, and myself slower while he watched with his hands behind his head pretending to be patient. He lasted about a minute. Then he sat up and pulled me into his lap facing him, my knees bracketing his hips, and put his mouth on my breast and his hand between my legs, slow, slow, until I was rocking against his fingers and gripping his shoulders and begging him in a voice I didn't recognize.
 
 "Condom," I said. "Now. Please."
 

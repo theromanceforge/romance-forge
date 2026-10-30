@@ -131,7 +131,7 @@ Annie came back. "You're flushed."
 
 "That's not how fog works."
 
-We lost by one. I didn't care. He went oh-for-four and caught every pitch, and in the ninth he took a foul tip off the mask that snapped his head back, and I was on my feet before I knew it. He shook it off. Two fingers to the mask, toward the mound, toward nobody. *I'm fine.* I sat down slowly. Annie looked at me sideways and said nothing at all.
+We lost by one. I didn't care. He went oh-for-four and caught every pitch, and in the ninth he took a foul tip off the mask that snapped his head back, and I was standing before I'd decided to. He shook it off. Two fingers to the mask, toward the mound, toward nobody. *I'm fine.* I sat down slowly. Annie looked at me sideways and said nothing at all.
 
 In my room I changed my shirt twice. I turned the lamps on and off. I stood in the shower with the water too hot and thought about his throat moving when he drank, and my hand drifted, and I made myself stop, because I wanted to wait for him. I wanted the whole of it to be his.
 
@@ -153,7 +153,7 @@ He let out a breath. "I've wanted it since Phoenix. I just wanted to hear it wit
 
 "Then get over here, Boss."
 
-He caught me by the waist and turned us so my back was against the door, and kissed me slow and deep, his thumbs at my hipbones. I pulled his shirt up. He pulled it off one-handed. I put my mouth on his chest, his collarbone, the salt of his skin, and he dropped his head back against the door and swore softly.
+He caught me by the waist and turned us until the door was at my back, and kissed me slow and deep, his thumbs at my hipbones. I pulled his shirt up. He pulled it off one-handed. I put my mouth on his chest, his collarbone, the salt of his skin, and he dropped his head back against the door and swore softly.
 
 "Easy," he said. "I'm still sore from the fifth."
 

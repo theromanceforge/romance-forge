@@ -10,7 +10,7 @@ At the bottom he passed me. He didn't stop. He said, "Morning, Boss," the way he
 
 But he walked a little slower going past me than he needed to. Just a little. And I stood there in the damp and the jet noise and felt that slowness like a hand on my back. Nobody else would have seen it. It was meant for one person, and it landed.
 
-Rafa, behind him, looked from one of us to the other with great innocence and said nothing at all, which from Rafa was a speech.
+Rafa, behind him, glanced between the two of us with great innocence and said nothing at all, which from Rafa was a speech.
 
 ---
 
@@ -77,7 +77,7 @@ I stood there in the damp and the jet noise and my knees were not entirely relia
 
 I wanted to follow him onto that bus and sit down next to him in the back and put my head on his shoulder and my hand on his thigh and let everyone see. I wanted it so badly my hands curled in my pockets.
 
-Rafa, behind him, looked from one of us to the other with great innocence and said nothing, which from Rafa was a speech.
+Rafa, behind him, glanced between the two of us with great innocence and said nothing, which from Rafa was a speech.
 
 ---
 

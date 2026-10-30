@@ -73,7 +73,7 @@ Or I could let him do it. Let him retire tonight on his own two feet with his ow
 
 "I know."
 
-"So I was thinking." He sat on the edge of the bed. "Quiet first. If you want."
+"So I was thinking." He sat down on the bed beside me. "Quiet first. If you want."
 
 "I want." I pulled the sheet back. "Come here and be quiet with me."
 
@@ -87,7 +87,7 @@ He came into me and held still, and we looked at each other in the gray morning 
 
 We lay tangled until the coffee was stone cold. He drank his anyway.
 
-"Rustic," he said, which was what he called everything he'd ruined in a kitchen, and made a face, and I laughed until I had to hold my side.
+"Rustic," he said, which was what he called everything he'd ruined in a kitchen, and made a face, and I laughed until my side hurt.
 
 ---
 

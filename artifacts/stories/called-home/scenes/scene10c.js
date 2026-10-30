@@ -40,7 +40,7 @@ He didn't move. Then he leaned back and looked at me like I'd thrown him a ball 
 
 ---
 
-Rafa caught the next night. He was terrible for three innings and fine for six, and in the eighth he threw out a runner at second and looked straight up at the suite, startled, as if he'd expected somebody else to be standing there.
+Rafa caught the next night. He was terrible for three innings and fine for six, and in the eighth he gunned down a runner at second and looked straight up at the suite, startled, as if he'd expected somebody else to be standing there.
 
 Buck came up afterward and stood at the rail with me, which he had never once done.
 
@@ -119,7 +119,7 @@ He didn't move. Then he leaned back and looked at me like I'd thrown him a ball 
 
 ---
 
-Rafa caught the next night. He was terrible for three innings and fine for six, and in the eighth he threw out a runner at second and looked straight up at the suite, startled, as if he'd expected somebody else to be standing there.
+Rafa caught the next night. He was terrible for three innings and fine for six, and in the eighth he gunned down a runner at second and looked straight up at the suite, startled, as if he'd expected somebody else to be standing there.
 
 Buck came up afterward and stood at the rail with me, which he had never once done.
 
@@ -163,7 +163,7 @@ He came up the steps one at a time, and at the top he took my face in both his c
 
 "Yes."
 
-Upstairs he undressed me in the gray light from the window as if he'd thought about how for months, and he had. I undressed him around the brace. We laughed at it, and then we didn't laugh. He lay back because of the knee, and I found the condoms he'd tucked in his coat, of course he had, and rolled one on him. When I took him inside me, slowly, he said my name again like it was being drawn out of him, and held my hips, and let me set the pace.
+Upstairs he undressed me in the gray light from the window as if he'd thought about how for months, and he had. I undressed him around the brace. We laughed at it, and then we didn't laugh. He lay back because of the knee, and I found the condoms he'd tucked in his coat, of course he had, and rolled one on him. When I took him inside me, slowly, he said my name again like it was being drawn out of him, and held my hips, and let me decide how fast.
 
 "There," he said, rough. "That. You call that one?"
 

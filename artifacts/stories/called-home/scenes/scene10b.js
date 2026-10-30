@@ -151,7 +151,7 @@ He came in and kissed me against the closed door, and I felt him shaking a littl
 
 "I'll be watching your hands." He smiled. "I've been watching for your hands since Denver."
 
-In the bedroom he undressed me like a man reading a letter twice. He knelt on the bed instead of the floor, because of the knee, and laughed about it, and then stopped laughing, and kissed his way down until I was gripping the sheets and saying yes, there, yes, and tapping his shoulder once for more. He gave me more.
+In the bedroom he undressed me like a man reading a letter twice. He knelt on the bed instead of the floor, because of the knee, and laughed about it, and then stopped laughing, and kissed his way down until my fists were full of sheet and I was saying yes, there, yes, and tapping his shoulder once for more. He gave me more.
 
 "You call that one?" he murmured.
 

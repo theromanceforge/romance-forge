@@ -4,7 +4,7 @@ export default {
   title: "Frank's Corkboard",
   text: `In San Diego I'd asked him a question about my father, and he'd gone quiet and then said, "Seattle. Ask me again in Seattle." I hadn't known what Seattle had to do with anything.
 
-Thursday morning, at five-forty, with the rain on the window like gravel, he got up to go meet the trainers. He sat on the edge of the bed tying his shoes in the gray light.
+Thursday morning, at five-forty, with the rain on the window like gravel, he got up to go meet the trainers. He perched at the foot of the bed tying his shoes in the gray light.
 
 "Ask me again," he said, without turning around. "Tonight. I mean it."
 
@@ -36,7 +36,7 @@ I sat on the floor with the rain going and the phone in both hands.
 
 The game was a blur. He sat it out. Rafa caught. I didn't look at the dugout once, which took more effort than looking would have.
 
-He came to my room at eleven. I'd changed into jeans and a sweater and I was sitting in the armchair by the window with the lamp on and the phone face down on my knee. He saw how I was sitting and stopped just inside the door. He didn't come any closer. He sat on the desk chair across the room, his bad leg out straight.
+He came to my room at eleven. I'd changed into jeans and a sweater and I was sitting in the window armchair with the lamp on and the phone face down on my knee. He saw how I was sitting and stopped just inside the door. He didn't come any closer. He sat on the desk chair across the room, his bad leg out straight.
 
 "You got Annie's picture," he said.
 

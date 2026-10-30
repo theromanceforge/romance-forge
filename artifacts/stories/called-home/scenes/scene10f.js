@@ -100,7 +100,7 @@ Pike's envelope sat in my desk drawer, stale, about something that wasn't true a
 
 ---
 
-Every home game that September he came off the field after the first inning, the last one in, and paused at the top of the dugout steps, and looked up at the suite.
+Every home game that September he came off the field after the first inning, the last one in, and paused on the dugout steps, and looked up at the suite.
 
 Every home game I put my hand out over the rail, flat, palm down, and lowered it slowly. *Bring it down slow.* A lighting sign. It meant easy. It meant I see you, and we're all right, and nobody needs to hurry.
 
@@ -199,7 +199,7 @@ Pike's envelope sat in my desk drawer, stale, about something that wasn't true a
 
 ---
 
-Every home game that September he came off the field after the first inning, the last one in, and paused at the top of the dugout steps, and looked up at the suite.
+Every home game that September he came off the field after the first inning, the last one in, and paused on the dugout steps, and looked up at the suite.
 
 Every home game I put my hand out over the rail, flat, palm down, and lowered it slowly. *Bring it down slow.* A lighting sign. It meant easy. It meant I see you, and we're all right, and nobody needs to hurry.
 

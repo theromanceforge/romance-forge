@@ -76,7 +76,7 @@ On the second Tuesday it clicked. He put the circle where I was about to walk, a
 
 ---
 
-In June, in a hockey arena in Montreal, on the first night of the tour, I sat in the booth at the back of the house in the dark with my headset on and a hundred and forty cues ahead of me.
+In June, in a hockey arena in Montreal, on the first night of the tour, I sat in the dark of the booth behind the last row of seats, with my headset on and a hundred and forty cues ahead of me.
 
 Sixty feet up the truss, on spot two, in a harness and a borrowed black T-shirt, was a retired catcher with two bad knees and the best hands in the building.
 
@@ -161,7 +161,7 @@ On the second Tuesday it clicked. He put the circle where I was about to walk, a
 
 ---
 
-In June, in a hockey arena in Montreal, on the first night of the tour, I sat in the booth at the back of the house in the dark with my headset on and a hundred and forty cues ahead of me.
+In June, in a hockey arena in Montreal, on the first night of the tour, I sat in the dark of the booth behind the last row of seats, with my headset on and a hundred and forty cues ahead of me.
 
 Sixty feet up the truss, on spot two, in a harness and a borrowed black T-shirt, was a retired catcher with two bad knees and the best hands in the building.
 

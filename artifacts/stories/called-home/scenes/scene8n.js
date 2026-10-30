@@ -72,7 +72,7 @@ He kissed me, once, slow, like a promise he planned to keep.
 
 ---
 
-I didn't sleep. At three in the morning I sat on the edge of the hotel bed in the dark, with the river out the window, thinking it all through.
+I didn't sleep. At three in the morning I sat up in the dark at the foot of the bed, with the river out the window, thinking it all through.
 
 Pike had his word on the record now. Tomorrow at noon he'd ask the board to take my vote on this one question, and Ro would decide.
 
@@ -129,11 +129,11 @@ He knocked on my door at the Lamplighter at a quarter to midnight, showered, in 
 
 "Done," he said, and kissed me.
 
-He took his time. He took my clothes off in the light from the window, the river glittering below, and kissed my shoulders and my collarbones and the inside of each wrist like he was counting something. When I reached for him he caught my hands, gently, and held them.
+He took his time. He took my clothes off in the light from the window, the river glittering below, and kissed my shoulders and my collarbones and the inside of each wrist like he was counting something. When I reached for him he took my hands, gently, and held them.
 
 "Let me," he said. "You've been carrying it all day. Let me carry something."
 
-So I let him. He laid me down across the bed and knelt on the floor beside it, on the good knee, and put his mouth on me, slow and patient and unhurried, until I couldn't think about any vote at all. I held onto the sheets. I said something that wasn't a word, and he laughed against me and kept going until I came apart and came apart again.
+So I let him. He laid me down across the bed and knelt on the floor beside it, on the good knee, and put his mouth on me, slow and patient and unhurried, until I couldn't think about any vote at all. I held onto the sheets. A noise came out of me that wasn't a word, and he laughed against me and kept going until I came apart and came apart again.
 
 Then he climbed up beside me, careful with the knee, and I pushed him onto his back and he saw the condom I'd left on the pillow and laughed, low, with his eyes dark. I straddled him and sank down slowly, and we both groaned at the same time and then laughed at ourselves.
 

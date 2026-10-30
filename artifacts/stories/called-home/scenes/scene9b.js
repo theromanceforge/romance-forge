@@ -58,7 +58,7 @@ I sat down next to him. Not touching. Then I couldn't stand it.
 
 "Can I hold on to you?" I said.
 
-He let out a breath like he'd been holding it all day. "Please."
+He let out a breath he seemed to have held all day. "Please."
 
 I put my arms around him from the side, and he turned into it and put his face in my shoulder, and we stayed like that a long time. He didn't cry. He just breathed. I could feel him doing it carefully, the way you carry something full to the brim.
 
@@ -159,7 +159,7 @@ I pushed him gently onto his back, because of the knee, because I wanted to. I k
 
 "More than okay. Stay there a second."
 
-I stayed. His hands came up and held my face. Then I moved, slow, and he moved with me, and his eyes never left mine. When I came he held me through it with his hand at the back of my neck. When he came he pulled me down against his chest and held on like the bed was a boat.
+I stayed. His hands came up and held my face. Then I moved, slow, and he moved with me, and his eyes never left mine. When I came he held me through it with his hand at the back of my neck. When he came he pulled me down onto him and held on like the bed was a boat.
 
 He fell asleep before ten with his arm across me. I watched the ceiling.
 

@@ -147,7 +147,7 @@ He took my clothes off slowly, like he was memorizing the order. He laid me down
 
 "Now," I said. "Front pocket of my bag. I've carried one since Phoenix."
 
-That made him laugh against my hip, and then he got it, and then he was over me, inside me, slow and deep, his eyes open on mine the whole time like he'd promised. I didn't look away either. I watched his face change as we moved, watched him lose his careful control a little at a time, and when I came I was looking straight at him and he was looking straight at me, and he followed a breath later with a sound I felt in my own chest.
+That made him laugh against my hip, and then he got it, and then he was over me, inside me, slow and deep, his eyes open on mine the whole time like he'd promised. I didn't look away either. I watched his face change as we moved, watched him lose his careful control a little at a time, and when I came I was looking straight at him and his eyes were on mine, and he followed a breath later with a sound I felt in my own chest.
 
 After, we lay tangled with the lamp still on and the window cracked and the harbor slapping at the pilings below.
 

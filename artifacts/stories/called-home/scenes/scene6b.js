@@ -145,7 +145,7 @@ I turned around on the bench. His face was right there, salt in his eyebrows, th
 
 "Not much risk of that," he said, and kissed me.
 
-It was hot and slow and tasted like cherries and beer. His hand spread on my ribs under my shirt. The boat rocked and creaked, and somewhere a gull was screaming at us, and I didn't care. When his thumb brushed the underside of my breast I arched into it and he made a sound against my mouth that I felt between my legs.
+It was hot and slow and tasted like cherries and beer. His hand spread on my ribs under my shirt. The boat rocked and creaked, and somewhere a gull was screaming at us, and I didn't care. When his thumb brushed the underside of my breast I arched into it and the sound he made against my mouth went straight between my legs.
 
 "Not here," I said. "There are navy ships with binoculars."
 

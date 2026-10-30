@@ -26,7 +26,7 @@ I felt the bus notice. It was like walking into a room where the music stops. Ra
 
 Garrity was in the last row by the window, his bad leg out in the aisle. He looked up. He moved his leg.
 
-I sat down next to him. After a second he reached over and took my hand on the seat between us, his fingers through mine, and left it there, in plain sight, like it was the most ordinary thing in the world.
+I sat down next to him. After a second he reached across and found my hand on the seat between us, his fingers through mine, and left it there, in plain sight, like it was the most ordinary thing in the world.
 
 Nobody said anything. Then somebody near the middle started to clap, slowly, and a few others joined in, and Buck said, "All right, all right, that's enough, it's a bus," and the bus pulled out into the rain.
 
@@ -58,7 +58,7 @@ I put the rest together from his face. Off nights. Cheap seats. A program carrie
 
 He got that one out whole. "*She's better than the band.* Every time. Like it was news."
 
-I sat down on the fold-down seat and put my face in my hands. He didn't come to me. He let me have it, all of it.
+I sat down on the fold-down seat and buried my face in my hands. He didn't come to me. He let me have it, all of it.
 
 After a while a flight attendant pushed back the curtain, saw us, and let it fall shut again.
 

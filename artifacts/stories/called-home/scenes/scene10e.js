@@ -28,7 +28,7 @@ Pike sold on the second of September, at a premium, in a lawyer's office with th
 
 That weekend the new partners came to a game. All of them, crammed into the suite with their spouses and a cooler somebody had smuggled past security. The retired schoolteacher kept score in pencil in a book she'd brought from home, every pitch, and corrected the official scorer twice out loud. The rope man cried during the anthem and pretended it was allergies. The parking-lot brothers argued about the bullpen until the hardware woman told them they could argue when they'd paid for one.
 
-In the fifth, Garrity came off the field and looked up at the suite, at a suite full of strangers waving at him like he was their cousin, and then at me, and raised his eyebrows.
+In the fifth, Garrity jogged in from the field and looked up at the suite, at a suite full of strangers waving at him like he was their cousin, and then at me, and raised his eyebrows.
 
 I shrugged. *Long story.*
 
@@ -109,7 +109,7 @@ Pike sold on the second of September, at a premium, in a lawyer's office with th
 
 That weekend the new partners came to a game. All of them, crammed into the suite with their spouses and a cooler somebody had smuggled past security. The retired schoolteacher kept score in pencil in a book she'd brought from home, every pitch, and corrected the official scorer twice out loud. The rope man cried during the anthem and pretended it was allergies. The parking-lot brothers argued about the bullpen until the hardware woman told them they could argue when they'd paid for one.
 
-In the fifth, Garrity came off the field and looked up at the suite, at a suite full of strangers waving at him like he was their cousin, and then at me, and raised his eyebrows.
+In the fifth, Garrity jogged in from the field and looked up at the suite, at a suite full of strangers waving at him like he was their cousin, and then at me, and raised his eyebrows.
 
 I shrugged. *Long story.*
 
@@ -137,7 +137,7 @@ He came in and shut the door and kissed me against it, not carefully at all, and
 
 "I promise. I won't need it."
 
-He undressed me like he'd been planning it for a month. I undressed him faster. When he laid me back on the bed and kissed his way down my body I had to put my hand over my own mouth, and he looked up and moved it away, gently.
+He undressed me like he'd been planning it for a month. I undressed him faster. When he pressed me down onto the bed and kissed his way down my body I had to clap a hand over my mouth, and he looked up and moved it away, gently.
 
 "Don't," he said. "I want to hear it. All summer I've wanted to hear it."
 

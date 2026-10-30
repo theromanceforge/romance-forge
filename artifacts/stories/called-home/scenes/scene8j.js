@@ -66,7 +66,7 @@ I didn't get in. He rode down alone, smiling at me until the doors closed.
 
 That night I watched the game from the booth. Everybody called it Rail Watch: the window seat with the best view of home plate and the worst coffee in the building. Annie had gone home to sleep. I had it alone.
 
-He caught all nine. In the sixth a runner took off from first and he came up out of his crouch and threw, and it wasn't pretty and it wasn't fast, and the runner was out by a step anyway, because the pitch had been where he'd asked for it. Nine thousand people stood up.
+He caught all nine. In the sixth a runner took off from first and he rose out of his crouch and threw, and it wasn't pretty and it wasn't fast, and the runner was out by a step anyway, because the pitch had been where he'd asked for it. Nine thousand people stood up.
 
 I stood up too. Alone in the booth. I didn't care who saw.
 
@@ -143,7 +143,7 @@ I didn't get in. He rode down alone, smiling at me until the doors closed.
 
 That night I watched the game from the booth. Everybody called it Rail Watch: the window seat with the best view of home plate and the worst coffee in the building. Annie had gone home to sleep. I had it alone.
 
-He caught all nine. In the sixth a runner took off from first and he came up out of his crouch and threw, and it wasn't pretty and it wasn't fast, and the runner was out by a step anyway, because the pitch had been where he'd asked for it. Nine thousand people stood up.
+He caught all nine. In the sixth a runner took off from first and he rose out of his crouch and threw, and it wasn't pretty and it wasn't fast, and the runner was out by a step anyway, because the pitch had been where he'd asked for it. Nine thousand people stood up.
 
 I stood up too, alone in the booth, with my palm flat on the glass.
 

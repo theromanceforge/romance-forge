@@ -14,7 +14,7 @@ First pitch was at twelve-ten, under a sky as white and hot as a work light. I s
 
 He was catching. Eighty-one games caught today, if he got into this one. Twenty-nine short of a hundred and ten.
 
-It was a normal game for five innings. He threw out a runner trying to steal second in the third, a throw so flat and fast it looked like it was on a wire, and the crowd groaned and I didn't clap because I was the visiting owner and you don't. In the fifth he went to the mound and said something to the pitcher that made him laugh, and I wanted very badly to know what it was.
+It was a normal game for five innings. In the third he cut down a runner stealing second, a throw so flat and fast it looked like it was on a wire, and the crowd groaned and I didn't clap because I was the visiting owner and you don't. In the fifth he went to the mound and said something to the pitcher that made him laugh, and I wanted very badly to know what it was.
 
 In the sixth, with a man on third, the pitcher bounced a curveball in the dirt.
 
@@ -79,9 +79,9 @@ The line we'd drawn in Phoenix was simple: nothing more while his contract was m
 
 I didn't answer. I went down to the lobby at six-thirty and drank coffee and looked at my phone.
 
-Three seconds. The back of his neck. The place where his hair was still wet from the shower. That was all. I felt it for an hour.
+Three seconds. The back of his neck. The place where his hair was still damp from the shower. That was all. I felt it for an hour.
 
-On the bus to the park he sat in the back with the catchers and I sat up front with Annie's empty seat and her bag on it, and I didn't turn around once. I could hear him, though. His low voice under the noise, telling Rafa something about a hitter's front foot. Rafa laughing. The bus swaying through the turns along the water. I sat with my hands in my lap and listened to him talk about a front foot as if it were poetry.
+On the bus to the park he sat in the back with the catchers and I sat up front with Annie's empty seat and her bag on it, and I didn't turn around once. I could hear him, though. His low voice under the noise, telling Rafa something about a hitter's front foot. Rafa laughing. The bus swaying through the turns along the water. I sat with my hands folded and listened to him talk about a front foot as if it were poetry.
 
 At the park I walked the concourse during batting practice to have something to do with my legs. The grounds crew were watering the dirt around the plate in long dark arcs. He was out there in shorts and a cutoff shirt, playing catch with Rafa in left field, long easy throws, and every time he reached back to throw I watched the muscles move across his shoulders and had to keep walking.
 
@@ -95,7 +95,7 @@ First pitch at twelve-ten. White sky, white heat. I sat in the visiting owner's 
 
 In the sixth, man on third, the curveball bounced.
 
-He dropped to block it, both knees, chest square. The ball hit the chest protector and died at his feet. The runner held.
+He dropped to block it, both knees, chest square. The ball smacked his chest protector and dropped dead at his feet. The runner held.
 
 He didn't get up.
 

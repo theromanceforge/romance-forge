@@ -26,7 +26,7 @@ It was slow and warm and tasted like airplane coffee, and he put his free hand o
 
 "Go sleep, Boss," he said. "I'll see you in there."
 
-I went up and lay down on top of the covers in my clothes, and slept two hours without dreaming.
+I went up and dropped onto the bed fully dressed, and slept two hours without dreaming.
 
 ---
 
@@ -101,9 +101,9 @@ He set my bag down and stood there looking at me like he didn't know where to st
 
 "Later." I pulled his pullover over his head. "Come here. Slow. I'm too tired for fast."
 
-"Slow I can do." He undid my blouse one button at a time and kissed every inch he found, and walked me backward to the bed, and laid me down in the gray light like I might break. I didn't. I pulled him down with me.
+"Slow I can do." He undid my blouse one button at a time and kissed each new inch of skin, and walked me backward to the bed, and laid me down in the gray light like I might break. I didn't. I pulled him down with me.
 
-We got the rest of our clothes off between kisses, clumsy and laughing, his knee making him swear once. He had the condom on before I could ask. When I wrapped my hand around him he closed his eyes and said "God, Boss" in a voice I'd never heard him use.
+We got the rest of our clothes off between kisses, clumsy and laughing, his knee making him swear once. He had the condom on before I could ask. When I took him in my hand he closed his eyes and said "God, Boss" in a voice I'd never heard him use.
 
 He came into me on his side, behind me, because of the knee, his arm across my chest and his mouth at the back of my neck. We barely moved. We didn't need to. The rain came down the windows and he rocked into me long and slow and deep, his hand flat on my stomach, and I held his wrist and pressed back against him, and the whole world got small and warm and close.
 
@@ -111,7 +111,7 @@ He came into me on his side, behind me, because of the knee, his arm across my c
 
 "More than okay. Don't stop."
 
-He didn't. He slid his hand down and touched me in time with the rain until I came, a long slow wave that went on and on, and he kept me there through every bit of it, and followed with his face pressed into my shoulder.
+He didn't. He slid his hand down and touched me in time with the rain until I came, a long slow wave that went on and on, and he kept me there through every bit of it, and followed with his face buried in my shoulder.
 
 We fell asleep like that, still joined, the rain on the glass. He'd set an alarm. I didn't hear it. He woke me with coffee at ten.
 

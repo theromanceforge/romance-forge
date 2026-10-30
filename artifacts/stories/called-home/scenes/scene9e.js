@@ -46,7 +46,7 @@ At eleven the night guard let me up the back stairs. He was an older man with a 
 
 "I guess not."
 
-"I'll be downstairs." He touched the brim of his cap and went.
+"I'll be downstairs." He tipped his cap and was gone.
 
 I let myself into my father's old office. I hadn't been in it at night since April.
 
@@ -111,7 +111,7 @@ He looked at my mouth, then made himself stop. "Would that be so bad?"
 
 "Yes. Tonight it would." I wanted it anyway. I wanted his weight against me and the car door at my back and his hand at my jaw, the way it had been the first time, and I wanted it badly enough that my hands shook. He saw that. He put his own hands in his pockets, deliberately, like a man locking a door.
 
-"When this is over," he said, low, "I'm going to ask you something. And I'm going to take my time asking."
+"When this is over," he said, low, "I'm going to ask you something. And I'll take my time asking."
 
 "When this is over," I said, "I'm going to say yes before you finish."
 
@@ -125,7 +125,7 @@ At eleven the night guard let me up the back stairs. He was an older man with a 
 
 "I guess not."
 
-"I'll be downstairs." He touched the brim of his cap and went.
+"I'll be downstairs." He tipped his cap and was gone.
 
 I let myself into my father's old office. I hadn't been in it at night since April.
 

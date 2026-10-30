@@ -18,7 +18,7 @@ I unpacked. I repacked. I answered two emails from Pike's assistant with one sen
 
 I had not ordered anything yet. I ordered too much.
 
-He knocked at six fifty-eight, which was so exactly like him that I laughed before I opened the door. He was in a gray T-shirt and the jeans he wore on charters, and he'd shaved, which he never did on an off day. He had a paper bag in one hand.
+He knocked at six fifty-eight, which was so exactly like him that I laughed before I opened the door. He wore a gray T-shirt and the jeans he wore on charters, and he'd shaved, which he never did on an off day. He had a paper bag in one hand.
 
 "What's that?"
 
@@ -86,7 +86,7 @@ He leaned in and stopped halfway, and waited, the way he'd waited in Phoenix. He
 
 "You're allowed," I said. "I'm asking you to."
 
-He kissed me. Phoenix had been a door opening. This was walking through it and closing it behind us and knowing exactly whose room we were in. His hand came up to the back of my neck. The carpet was scratchy under my knees and I didn't care at all. Somewhere a boat horn went off on the bay, long and low, and he smiled against my mouth.
+He kissed me. Phoenix had been a door opening. This was walking through it and closing it behind us and knowing exactly whose room we were in. His hand slid to the nape of my neck. The carpet was scratchy under my knees and I didn't care at all. Somewhere a boat horn went off on the bay, long and low, and he smiled against my mouth.
 
 "Even the harbor's got an opinion," he said.
 
@@ -123,7 +123,7 @@ It was Annie. **Starting the case for keeping G. Need everything you've got by T
 He was asleep, or pretending to be, his breathing deep and even. I lay there with the phone lit up in my hand like a cue I wasn't ready to call, and wanted one more minute of being the woman who didn't answer it.`,
   textHot: `San Diego gave us a Monday with nothing on it, and by four in the afternoon I'd decided what I wanted to do with it.
 
-No game. No bus. No board call. Just the team hotel on the bay and a sky so blue it looked lit from behind, and me on the ninth floor walking from the window to the bed and back like a caged cat.
+No game. No bus. No board call. Just the team hotel on the bay and a sky so blue it looked backlit, and me on the ninth floor walking from the window to the bed and back like a caged cat.
 
 **My room,** I texted him. **Seven. Bring an appetite.**
 

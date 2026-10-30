@@ -44,7 +44,7 @@ I turned the phone over. Annie put her hand flat on top of it, the way you'd hol
 
 Garrity sat that night. Rafa caught, and caught well, and the Seattle crowd booed him cheerfully. At the end of the bench Garrity leaned on the padding in a team windbreaker and watched every pitch, and once, in the sixth, looked up at me, and I looked back, and for the first time nobody in my section pretended not to see. A woman two rows down smiled at me like we were in on something together.
 
-He came up to my floor at eleven with his hair wet and a limp he wasn't hiding anymore. He shut the door and leaned on it.
+He came up to my floor at eleven with his hair wet and a limp he wasn't hiding anymore. He shut the door and leaned back against it.
 
 "Two sentences," he said.
 
