@@ -2,7 +2,7 @@ export default {
   id: "scene9e",
   layer: 9,
   title: "The Agent Named",
-  text: `Halvard Fisk sat in the Wardens' lockroom with his hands tied in front of him and his gray beard dripping onto his coat.
+  text: `Halloran Fisk sat in the Wardens' lockroom with his hands tied in front of him and his gray beard dripping onto his coat.
 
 It was a bare stone room off the gatehouse, with a bench and a table and a barred window that looked out on the yard, and the Wardens used it for drunk fishermen at festival time and nothing else. Fisk filled it. He was a big man, broad as a door, and even sitting on the bench with his wrists bound in rope he made the room feel small. His net-hook knife lay on the table out of his reach. Somebody had cut the three-strand cord off his wrist and laid it beside the knife.
 
@@ -69,7 +69,7 @@ For a breath Isolde didn't answer. Then something in her shoulders let go.
 "Yes," she said. "All right. Yes."
 
 Outside the barred window, the yard was filling for the morning bell. Wardens, copyists, kitchen staff, masters with their gowns flapping. Above them, against a pale sky, the north tower stood dark and humming, waiting for the tide.`,
-  textHot: `Halvard Fisk sat in the Wardens' lockroom with his hands tied in front of him and his gray beard dripping onto his coat.
+  textHot: `Halloran Fisk sat in the Wardens' lockroom with his hands tied in front of him and his gray beard dripping onto his coat.
 
 It was a bare stone room off the gatehouse, with a bench and a table and a barred window that looked out on the yard, and the Wardens used it for drunk fishermen at festival time and nothing else. Fisk filled it. He was a big man, broad as a door, and even sitting on the bench with his wrists bound in rope he made the room feel small. His net-hook knife lay on the table out of his reach. Somebody had cut the three-strand cord off his wrist and laid it beside the knife.
 

@@ -4,13 +4,13 @@ export default {
   title: "The Quiet Deal",
   text: `Isolde's office smelled of candle smoke and cold tea, and Master Ashby was already sitting in it.
 
-He sat in the low chair by the hearth with his coat buttoned to the collar and his hands folded on his knee, a small neat old man who had taught letters at Ashmere for forty years. He looked up when [player_name] came in. He didn't stand.
+He sat in the low chair by the hearth with his coat buttoned to the collar and his hands folded on his knee. He was a small neat old man. He'd been teaching Ashmere its letters for forty years. He looked up when [player_name] came in. He didn't stand.
 
 "Shut the door, please," Isolde said from behind her desk. "Nobody else is coming. That's the point."
 
 [player_name] shut it. She stayed standing with her back to it. The window behind Isolde was black, and in it she could see the three of them reflected, small and yellow in the candlelight, like figures in a painted box.
 
-"I'll be brief," Isolde said. "It's late, and none of us want to be here. Master Ashby has been writing to Halvard Fisk under Master Thorne's seal for eight years. We all know this now. Bram knows it. By tomorrow, if it goes to the inquiry, the whole coast knows it." She looked at Ashby. "Master Ashby has something to offer to keep that from happening."
+"I'll be brief," Isolde said. "It's late, and none of us want to be here. Master Ashby has been writing to Halloran Fisk under Master Vesper Thorne's seal for eight years. We all know this now. Bram knows it. By tomorrow, if it goes to the inquiry, the whole coast knows it." She looked at Ashby. "Master Ashby has something to offer to keep that from happening."
 
 Ashby spoke without looking up. He looked at the fire.
 
@@ -44,7 +44,7 @@ She thought about Hesper Lane, who had sung the first sealing alone and written 
 
 Ashby shifted in his chair. "The founders' song is the founders' song," he said. "It's been sung the same way for a hundred years."
 
-"By one voice at a time," [player_name] said. "Because Hesper had nobody. That's not a law. That's just what happened to her." She heard her own voice going up and made it come down again. "I grew up mending nets. One pair of hands can mend a net. It's faster with six, and the knots hold the same."
+"By one voice at a time," [player_name] said. "Because Hesper had nobody. There's no law in it. It's just what happened to her." She heard her own voice going up and made it come down again. "I grew up mending nets. One pair of hands can mend a net. It's faster with six, and the knots hold the same."
 
 Isolde was silent a long while, watching her.
 
@@ -60,16 +60,16 @@ Ashby made a small dry sound. It might have been a laugh.
 
 He didn't answer. He looked back at the fire.
 
-Isolde took a sheet of the school's heavy paper from the drawer and laid it between them, blank, with a pen beside it. The candle guttered. Outside the window, far down, the sea was coming in.`,
+Isolde took a sheet of the school's heavy paper from the drawer and laid it between them, blank, with a pen beside it. The candle guttered. Outside the window, far down, the sea was coming in. She wanted Ashby gone, and she wanted the song opened, and she meant to have both.`,
   textHot: `Isolde's office smelled of candle smoke and cold tea, and Master Ashby was already sitting in it.
 
-He sat in the low chair by the hearth with his coat buttoned to the collar and his hands folded on his knee, a small neat old man who had taught letters at Ashmere for forty years. He looked up when [player_name] came in. He didn't stand.
+He sat in the low chair by the hearth with his coat buttoned to the collar and his hands folded on his knee. He was a small neat old man. He'd been teaching Ashmere its letters for forty years. He looked up when [player_name] came in. He didn't stand.
 
 "Shut the door, please," Isolde said from behind her desk. "Nobody else is coming. That's the point."
 
 [player_name] shut it. She stayed standing with her back to it. Her body felt tight all over, braced, her shoulders up, her breath held high in her chest. The window behind Isolde was black, and in it she could see the three of them reflected, small and yellow in the candlelight, like figures in a painted box.
 
-"I'll be brief," Isolde said. "It's late, and none of us want to be here. Master Ashby has been writing to Halvard Fisk under Master Thorne's seal for eight years. We all know this now. Bram knows it. By tomorrow, if it goes to the inquiry, the whole coast knows it." She looked at Ashby. "Master Ashby has something to offer to keep that from happening."
+"I'll be brief," Isolde said. "It's late, and none of us want to be here. Master Ashby has been writing to Halloran Fisk under Master Vesper Thorne's seal for eight years. We all know this now. Bram knows it. By tomorrow, if it goes to the inquiry, the whole coast knows it." She looked at Ashby. "Master Ashby has something to offer to keep that from happening."
 
 Ashby spoke without looking up. He looked at the fire.
 
@@ -95,7 +95,7 @@ The fire settled. Nobody spoke.
 
 "Then it all goes to the coast council. Every page. Master Ashby hangs, probably, or rots in Greyhythe gaol, and Fisk perhaps with him, if they can catch him before he runs. The school's name is mud from here to the border for a generation. Half the masters walk out. And on the spring tide the door is still open, and there's still one key." Isolde laid her hands flat on the blotter. "I'm not threatening you. I'm telling you what's in the room."
 
-[player_name] stood with her back against the door and felt the wood cold through her dress, all the way down her spine, a long cold line that kept her steady.
+[player_name] stood with her back against the door and felt the wood cold through her dress. It ran all the way down her spine, a long cold line that kept her steady.
 
 She thought about Hesper Lane, who had sung the first sealing alone and written on a slate for thirty years after. She thought about Thorne, standing at the door with the dark all round him, finding out the real price too late. She thought about four keys in a book, each of them told the truth at the last possible moment or not at all.
 
@@ -103,7 +103,7 @@ She thought about Hesper Lane, who had sung the first sealing alone and written 
 
 Ashby shifted in his chair. "The founders' song is the founders' song," he said. "It's been sung the same way for a hundred years."
 
-"By one voice at a time," [player_name] said. "Because Hesper had nobody. That's not a law. That's just what happened to her." She heard her own voice going up and made it come down again. Her heart was loud. She pressed her palms flat to the door behind her and felt them sweat against the wood. "I grew up mending nets. One pair of hands can mend a net. It's faster with six, and the knots hold the same."
+"By one voice at a time," [player_name] said. "Because Hesper had nobody. There's no law in it. It's just what happened to her." She heard her own voice going up and made it come down again. Her heart was loud. She pressed her palms flat to the door behind her and felt them sweat against the wood. "I grew up mending nets. One pair of hands can mend a net. It's faster with six, and the knots hold the same."
 
 Isolde was silent a long while, watching her.
 
@@ -119,7 +119,7 @@ Ashby made a small dry sound. It might have been a laugh.
 
 He didn't answer. He looked back at the fire.
 
-Isolde took a sheet of the school's heavy paper from the drawer and laid it between them, blank, with a pen beside it. The candle guttered. [player_name] stood looking at the blank sheet with her pulse thudding in her wrists, warm and alive and entirely her own. Outside the window, far down, the sea was coming in.`,
+Isolde took a sheet of the school's heavy paper from the drawer and laid it between them, blank, with a pen beside it. The candle guttered. [player_name] stood looking at the blank sheet with her pulse thudding in her wrists, warm and alive and entirely her own. Outside the window, far down, the sea was coming in. She wanted Ashby gone, and she wanted the song opened, and she meant to have both.`,
   choices: [
     { id: "scene9d", text: "Sign the quiet deal and let Isolde seal Ashby's part", textHot: "Sign the deal with your pulse loud in your wrists" },
     { id: "scene9b", text: "Make your term the price: open the founders' song first", textHot: "Make your term the price, warm and steady in your own skin" }

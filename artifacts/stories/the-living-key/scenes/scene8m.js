@@ -4,7 +4,7 @@ export default {
   title: "Lightly Wounded",
   text: `The infirmary was the warmest room in Ashmere, and it smelled of carbolic and boiled linen and the tallow of the night candles.
 
-Mistress Morrow had put Cassian in the end bed by the stove. She'd cut his shirt off him with a pair of long scissors, without asking, and dropped the bloody rags in a bucket, and now she was sitting on a stool beside him with a needle and gut thread, working on his wound by the light of a lamp she'd pulled down low on its chain. She worked fast. She had big red-knuckled hands and a face like a shut cupboard, and she didn't talk.
+Mistress Morrow had put Cassian in the end bed by the stove. She'd cut his shirt off him with a pair of long scissors, without asking, and dropped the bloody rags in a bucket. Now she sat on a stool beside him with a needle and gut thread. She worked on his wound by the light of a lamp she'd pulled down low on its chain. She worked fast. She had big red-knuckled hands and a face like a shut cupboard, and she didn't talk.
 
 [player_name] sat on the other side of the bed. Nobody had told her to go, so she hadn't.
 
@@ -24,7 +24,7 @@ Morrow looked at [player_name]. She seemed to be making up her mind about someth
 
 The infirmary went quiet. The stove ticked. Somewhere in the walls, water moved in the pipes.
 
-[player_name] got up and fed the stove, two shovels of coal from the scuttle, and shut the iron door on the red glow and came back. The long room was dark beyond their lamp. Twenty empty beds, made tight, white as gulls on a wall. Over the far door hung the infirmary's charm, a ring of blue glass the size of a plate that was meant to keep fever out; it caught the stove light and held it.
+[player_name] got up and fed the stove, two shovels of coal from the scuttle, and shut the iron door on the red glow and came back. The long room was dark beyond their lamp. Twenty empty beds, made tight, white as gulls on a wall. Over the far door hung the infirmary's charm, a ring of blue glass the size of a plate, meant to keep fever out. It caught the stove light and held it.
 
 She sat down again. Her hands were shaking a little. She hadn't noticed until now. She folded them in her lap and they went on shaking, and she let them.
 
@@ -42,9 +42,9 @@ She had. She'd seen it in the moment the lantern swung: a cord of three strands,
 
 "For the old smugglers' steps," he said. "That's my guess. There's a way up from the shingle that comes out under the north tower. It's been bricked for years. Somebody's been unbricking it."
 
-[player_name] sat very still. The stove ticked.
+[player_name] didn't move. The stove ticked.
 
-Below the window, the sea dragged on the shingle and let go, dragged and let go. She thought of the steps going up through the rock in the dark, and of a man with a bar working the bricks loose one at a time, patient, night after night, while the whole school slept on top of him.
+Below the window, the sea dragged on the shingle and let go, dragged and let go. She thought of the steps going up through the rock in the dark. She thought of a man with a bar working the bricks loose one at a time, patient, night after night, while the whole school slept on top of him.
 
 "The spring tide's in four days," she said.
 
@@ -78,10 +78,10 @@ Cassian looked at [player_name]. He was still half up on his elbow, sweating, th
 
 They looked at each other. The stove ticked. Dunmore waited at the foot of the bed, saying nothing, in his wet coat.
 
-Outside, far off, through the rain, a bell on the cliff began to ring.`,
+Outside, far off, through the rain, a bell on the cliff began to ring. She wanted him safe in this bed, and she wanted Fisk caught, and she could only ask for one.`,
   textHot: `The infirmary was the warmest room in Ashmere, and it smelled of carbolic and boiled linen and the tallow of the night candles.
 
-Mistress Morrow had put Cassian in the end bed by the stove. She'd cut his shirt off him with a pair of long scissors, without asking, and dropped the bloody rags in a bucket, and now she was sitting on a stool beside him with a needle and gut thread, working on his wound by the light of a lamp she'd pulled down low on its chain. She worked fast. She had big red-knuckled hands and a face like a shut cupboard, and she didn't talk.
+Mistress Morrow had put Cassian in the end bed by the stove. She'd cut his shirt off him with a pair of long scissors, without asking, and dropped the bloody rags in a bucket. Now she sat on a stool beside him with a needle and gut thread. She worked on his wound by the light of a lamp she'd pulled down low on its chain. She worked fast. She had big red-knuckled hands and a face like a shut cupboard, and she didn't talk.
 
 [player_name] sat on the other side of the bed. Nobody had told her to go, so she hadn't.
 
@@ -91,7 +91,7 @@ Mistress Morrow had put Cassian in the end bed by the stove. She'd cut his shirt
 
 "Hold stiller."
 
-Cassian lay with his head turned toward [player_name] and his jaw set. Every time the needle went in, a muscle jumped in his cheek. He didn't make a sound. She watched his face and not the needle, and felt each stitch go into her own body as a small hot flinch under her ribs, and after a while she found she was counting the stitches by the jumping of that muscle. Nine. Ten. Eleven.
+Cassian lay with his head turned toward [player_name] and his jaw set. Every time the needle went in, a muscle jumped in his cheek. He didn't make a sound. She watched his face and not the needle. She felt each stitch as a small hot flinch under her own ribs. After a while she found she was counting the stitches by the jumping of that muscle. Nine. Ten. Eleven.
 
 "There," Morrow said at last, and cut the thread with her teeth. "Twelve. Clean edges. It'll scar. You'll live." She stood and wiped her hands on her apron. "I want you flat for two days. Not on the cliff, not on the stair, not on any round. Show your face on the stair, Rook, and I'll stitch your feet to the mattress."
 
@@ -101,7 +101,7 @@ Morrow looked at [player_name]. She seemed to be making up her mind about someth
 
 The infirmary went quiet. The stove ticked. Somewhere in the walls, water moved in the pipes.
 
-[player_name] got up and fed the stove, two shovels of coal from the scuttle, and shut the iron door on the red glow and came back. The long room was dark beyond their lamp. Twenty empty beds, made tight, white as gulls on a wall. Over the far door hung the infirmary's charm, a ring of blue glass the size of a plate that was meant to keep fever out; it caught the stove light and held it.
+[player_name] got up and fed the stove, two shovels of coal from the scuttle, and shut the iron door on the red glow and came back. The long room was dark beyond their lamp. Twenty empty beds, made tight, white as gulls on a wall. Over the far door hung the infirmary's charm, a ring of blue glass the size of a plate, meant to keep fever out. It caught the stove light and held it.
 
 She sat down again. Her hands were shaking a little, and her knees, and there was a strange heat in her whole body, the heat that comes after fear. She hadn't noticed until now. She folded them in her lap and they went on shaking, and she let them.
 
@@ -109,7 +109,7 @@ She sat down again. Her hands were shaking a little, and her knees, and there wa
 
 "Yes," he said.
 
-She took it. His palm was damp and hot and his fingers closed round hers hard, and the warmth of him went up her arm and loosened something in her chest that had been clenched since the shingle.
+She took it. His palm was damp and hot and his fingers closed round hers hard. The warmth of him went up her arm and eased the knot she'd carried since the shingle.
 
 "You didn't have to stay," Cassian said.
 
@@ -125,9 +125,9 @@ She had. She'd seen it in the moment the lantern swung: a cord of three strands,
 
 "For the old smugglers' steps," he said. "That's my guess. There's a way up from the shingle that comes out under the north tower. It's been bricked for years. Somebody's been unbricking it."
 
-[player_name] sat very still. The stove ticked.
+[player_name] didn't move. The stove ticked.
 
-Below the window, the sea dragged on the shingle and let go, dragged and let go. She thought of the steps going up through the rock in the dark, and of a man with a bar working the bricks loose one at a time, patient, night after night, while the whole school slept on top of him.
+Below the window, the sea dragged on the shingle and let go, dragged and let go. She thought of the steps going up through the rock in the dark. She thought of a man with a bar working the bricks loose one at a time, patient, night after night, while the whole school slept on top of him.
 
 "The spring tide's in four days," she said.
 
@@ -153,7 +153,7 @@ Cassian was already trying to sit up.
 
 Dunmore looked at the ceiling. "I can take four men," he said. "Not more. The rest are on the bells."
 
-Cassian looked at [player_name]. He was still half up on his elbow, sweating, his bare shoulders gleaming in the lamplight, and she felt her own skin flush at the sight of him, the clean white bandage stark against his skin.
+Cassian looked at [player_name]. He was still half up on his elbow, sweating, the clean white bandage stark against his skin. His shoulders gleamed in the lamplight, and she felt her own skin flush at the sight of him.
 
 "I know that shingle better than anyone in this school," he said quietly. "I grew up on it. Without me down there, they'll miss things."
 
@@ -161,7 +161,7 @@ Cassian looked at [player_name]. He was still half up on his elbow, sweating, hi
 
 They looked at each other. The stove ticked. Dunmore waited at the foot of the bed, saying nothing, in his wet coat.
 
-Outside, far off, through the rain, a bell on the cliff began to ring.`,
+Outside, far off, through the rain, a bell on the cliff began to ring. She wanted him safe in this bed, and she wanted Fisk caught, and she could only ask for one.`,
   choices: [
     { id: "scene9g", text: "Keep Cassian flat in the infirmary till dawn", textHot: "Keep him in bed till dawn, his hand hot in yours" },
     { id: "scene9f", text: "Let Cassian go after Fisk with Dunmore's men", textHot: "Let him go after Fisk, your skin still flushed" }

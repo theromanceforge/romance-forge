@@ -2,9 +2,9 @@ export default {
   id: "scene8g",
   layer: 8,
   title: "Catch the Prefect",
-  text: `They waited for him in the dark at the top of the north tower, behind the founders' bell, with the lantern shuttered and the four arches open to the sky.
+  text: `They waited for him in the dark at the top of the north tower, behind the founders' bell. They had the lantern shuttered and the four arches open to the sky.
 
-It was cold. The wind came straight off the sea through the arches, wet and salt, and the great green bell hung in the middle of the room on its black beam and hummed so low that [player_name] felt it in her teeth. The bell rope ran down from the beam to the floor. Cassian had spent an hour that afternoon going over every inch of it by lamplight. Whatever had been done to it before, it was sound now.
+It was cold. The wind came straight off the sea through the arches, wet and salt, and the great green bell hung in the middle of the room on its black beam. It hummed so low that [player_name] felt it in her teeth. The bell rope ran down from the beam to the floor. Cassian had spent an hour that afternoon going over every inch of it by lamplight. Whatever had been done to it before, it was sound now.
 
 He sat beside her on the stone, his back against the curve of the bell's frame, a coil of Warden's line over his shoulder. Nobody had spoken for a long time.
 
@@ -16,7 +16,7 @@ Below them, far down, the school was asleep. Out on the water the tide was going
 
 The stair door creaked.
 
-She felt Cassian go still beside her. Then she heard it: a slow tread on the top steps. Careful. Heavy. Somebody who knew the stair, who knew which treads were loose and stepped round them.
+She felt Cassian tense beside her. Then she heard it: a slow tread on the top steps. Careful. Heavy. Somebody who knew the stair, who knew which treads were loose and stepped round them.
 
 A shape came through the door into the gray starlight from the arches.
 
@@ -26,9 +26,9 @@ He crossed to the bell rope without looking round, and reached up, and set the k
 
 "Hello, Hal," Cassian said.
 
-The man went still with the knife against the rope.
+The man froze with the knife against the rope.
 
-Cassian stood up. He opened the lantern's shutter, and the light swung across the room, across the bell, across the man's face, which was broad and weathered and, for one moment, completely naked with surprise.
+Cassian stood up. He opened the lantern's shutter, and the light swung across the room, across the bell, across the man's face. It was broad and weathered, and for one moment it was wide open with surprise.
 
 "Cass," Halloran Fisk said.
 
@@ -38,9 +38,9 @@ Cassian stood up. He opened the lantern's shutter, and the light swung across th
 
 "Put the knife down, Hal."
 
-"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, the bell falls the first time anybody pulls it on the festival, and this door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
+"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, and the bell falls the first time anybody pulls it on the festival. This door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
 
-"You taught me to climb," Cassian said. "And you stood on the cliff with a lamp on the night Thorne went up this stair. Signaling. I was carrying his lantern. I looked out of the arrow-slit on the sixth landing and saw you."
+"You taught me to climb," Cassian said. "And you stood on the cliff with a lamp on the night Vesper Thorne went up this stair. Signaling. I was carrying his lantern. I looked out of the arrow-slit on the sixth landing and saw you."
 
 Fisk's smile went away.
 
@@ -54,7 +54,7 @@ The dark was listening.
 
 Fisk felt it too. He glanced at the arch. And in that half-second, [player_name] sang.
 
-One note, low and hard, straight at the bell. The founders' bell took it and rang it back, not a stroke but a long shuddering hum that filled the room and went through the stone and through all three of them. The dark in the east arch flinched back. Fisk staggered, his free hand going to his ear.
+One note, low and hard, straight at the bell. The founders' bell took it and gave it back as a long shuddering hum. It filled the room and went through the stone and through all three of them. The dark in the east arch flinched back. Fisk staggered, his free hand going to his ear.
 
 Cassian was on him.
 
@@ -64,16 +64,16 @@ They went down together against the bell's frame. The knife skittered across the
 
 Then he heaved.
 
-He was bigger than Cassian and heavier, and he rolled, and Cassian's grip broke. Fisk was up and through the west arch in two strides, and over the sill, and onto the iron ladder that ran down the outside of the tower to the roof-leads of the library below. She heard his boots on the rungs, fast.
+He was bigger than Cassian and heavier, and he rolled, and Cassian's grip broke. Fisk was up and through the west arch in two strides, and over the sill. An iron ladder ran down the outside of the tower to the roof-leads of the library below, and he was on it. She heard his boots on the rungs, fast.
 
 Cassian was at the arch already, one leg over the sill.
 
 [player_name] stood in the middle of the bell-room with Fisk's knife in her hand. Through the west arch she could see Fisk's gray head going down the ladder, and Cassian's hand on the top rung. Through the east arch, the dark was leaning in again, thick and patient, toward a bell with nobody singing to it.
 
 Fisk was three rungs down. If she reached the arch now, she could catch his collar.`,
-  textHot: `They waited for him in the dark at the top of the north tower, behind the founders' bell, with the lantern shuttered and the four arches open to the sky.
+  textHot: `They waited for him in the dark at the top of the north tower, behind the founders' bell. They had the lantern shuttered and the four arches open to the sky.
 
-It was cold. The wind came straight off the sea through the arches, wet and salt, and the great green bell hung in the middle of the room on its black beam and hummed so low that [player_name] felt it in her teeth. The bell rope ran down from the beam to the floor. Cassian had spent an hour that afternoon going over every inch of it by lamplight. Whatever had been done to it before, it was sound now.
+It was cold. The wind came straight off the sea through the arches, wet and salt, and the great green bell hung in the middle of the room on its black beam. It hummed so low that [player_name] felt it in her teeth. The bell rope ran down from the beam to the floor. Cassian had spent an hour that afternoon going over every inch of it by lamplight. Whatever had been done to it before, it was sound now.
 
 He sat beside her on the stone, his back against the curve of the bell's frame, a coil of Warden's line over his shoulder. Nobody had spoken for a long time. Her hands had gone numb in her lap.
 
@@ -81,7 +81,7 @@ He sat beside her on the stone, his back against the curve of the bell's frame, 
 
 "Yes."
 
-He took her hands between both of his and held them against his chest inside his coat, and she felt his heart through his shirt, slow and strong, and the warmth crept back into her fingers one by one until they tingled.
+He took her hands between both of his and held them against his chest inside his coat. She felt his heart through his shirt, slow and strong. The warmth crept back into her fingers one by one until they tingled.
 
 "He might not come," she whispered.
 
@@ -91,7 +91,7 @@ Below them, far down, the school was asleep. Out on the water the tide was going
 
 The stair door creaked.
 
-She felt Cassian go still beside her, and her own body went still with him, every muscle drawn tight, her breath held so long it burned. Then she heard it: a slow tread on the top steps. Careful. Heavy. Somebody who knew the stair, who knew which treads were loose and stepped round them.
+She felt Cassian tense beside her, and her own body tensed with him, every muscle drawn tight, her breath held so long it burned. Then she heard it: a slow tread on the top steps. Careful. Heavy. Somebody who knew the stair, who knew which treads were loose and stepped round them.
 
 A shape came through the door into the gray starlight from the arches.
 
@@ -101,9 +101,9 @@ He crossed to the bell rope without looking round, and reached up, and set the k
 
 "Hello, Hal," Cassian said.
 
-The man went still with the knife against the rope.
+The man froze with the knife against the rope.
 
-Cassian stood up. He opened the lantern's shutter, and the light swung across the room, across the bell, across the man's face, which was broad and weathered and, for one moment, completely naked with surprise.
+Cassian stood up. He opened the lantern's shutter, and the light swung across the room, across the bell, across the man's face. It was broad and weathered, and for one moment it was wide open with surprise.
 
 "Cass," Halloran Fisk said.
 
@@ -113,9 +113,9 @@ Cassian stood up. He opened the lantern's shutter, and the light swung across th
 
 "Put the knife down, Hal."
 
-"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, the bell falls the first time anybody pulls it on the festival, and this door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
+"I don't think I will." Fisk's voice was mild, almost friendly. "I think I'll finish what I came to do. The rope goes, and the bell falls the first time anybody pulls it on the festival. This door stays open for whoever's been waiting on the other side of it these twelve years. You'll have to take the knife off me to stop it." He smiled slightly. "You were never much good at taking anything off me, Cass. I taught you to climb."
 
-"You taught me to climb," Cassian said. "And you stood on the cliff with a lamp on the night Thorne went up this stair. Signaling. I was carrying his lantern. I looked out of the arrow-slit on the sixth landing and saw you."
+"You taught me to climb," Cassian said. "And you stood on the cliff with a lamp on the night Vesper Thorne went up this stair. Signaling. I was carrying his lantern. I looked out of the arrow-slit on the sixth landing and saw you."
 
 Fisk's smile went away.
 
@@ -129,7 +129,7 @@ The dark was listening. Every hair on her body stood up.
 
 Fisk felt it too. He glanced at the arch. And in that half-second, [player_name] sang.
 
-One note, low and hard, straight at the bell. The founders' bell took it and rang it back, not a stroke but a long shuddering hum that filled the room and went through the stone and through all three of them. The dark in the east arch flinched back. Fisk staggered, his free hand going to his ear.
+One note, low and hard, straight at the bell. The founders' bell took it and gave it back as a long shuddering hum. It filled the room and went through the stone and through all three of them. The dark in the east arch flinched back. Fisk staggered, his free hand going to his ear.
 
 Cassian was on him.
 
@@ -139,11 +139,11 @@ They went down together against the bell's frame. The knife skittered across the
 
 Then he heaved.
 
-He was bigger than Cassian and heavier, and he rolled, and Cassian's grip broke. Fisk was up and through the west arch in two strides, and over the sill, and onto the iron ladder that ran down the outside of the tower to the roof-leads of the library below. She heard his boots on the rungs, fast.
+He was bigger than Cassian and heavier, and he rolled, and Cassian's grip broke. Fisk was up and through the west arch in two strides, and over the sill. An iron ladder ran down the outside of the tower to the roof-leads of the library below, and he was on it. She heard his boots on the rungs, fast.
 
 Cassian was at the arch already, one leg over the sill.
 
-[player_name] stood in the middle of the bell-room with Fisk's knife in her hand, her heart slamming, her breath tearing in and out, her whole body hot and shaking and more awake than it had ever been. Through the west arch she could see Fisk's gray head going down the ladder, and Cassian's hand on the top rung. Through the east arch, the dark was leaning in again, thick and patient, toward a bell with nobody singing to it.
+[player_name] stood in the middle of the bell-room with Fisk's knife in her hand. Her heart was slamming, and her whole body was hot and shaking and more awake than it had ever been. Through the west arch she could see Fisk's gray head going down the ladder, and Cassian's hand on the top rung. Through the east arch, the dark was leaning in again, thick and patient, toward a bell with nobody singing to it.
 
 Fisk was three rungs down. If she reached the arch now, she could catch his collar.`,
   choices: [

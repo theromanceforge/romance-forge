@@ -4,11 +4,11 @@ export default {
   title: "Isolde's Partial Confession",
   text: `Isolde made her wait until the fire was lit.
 
-She did it herself, kneeling at the grate in her office with her gray sleeves pushed back, laying kindling and coal with the care of somebody who had done it every morning for nineteen years and didn't trust anyone else to do it right. [player_name] stood by the desk and watched her. The dawn was coming up pale through the one window, and the sea under it was the color of pewter.
+She did it herself, kneeling at the grate in her office with her gray sleeves pushed back, laying kindling and coal with great care. She had done it every morning for nineteen years and didn't trust anyone else to do it right. [player_name] stood by the desk and watched her. The dawn was coming up pale through the one window, and the sea under it was the color of pewter.
 
 When the fire had caught, Isolde sat back on her heels and looked at it.
 
-"You want to know what I saw," she said. "On Thorne's night."
+"You want to know what I saw," she said. "On Vesper Thorne's night."
 
 "Yes."
 
@@ -16,7 +16,7 @@ When the fire had caught, Isolde sat back on her heels and looked at it.
 
 She sat behind her desk. [player_name] stayed standing.
 
-"I was Second Mistress," Isolde said. "Thorne was my friend. More than my friend, for a while, when we were both young and stupid; that's one part I'll keep. In the last month he was frightened all the time. He'd signed the writ. He'd read the first page of the book. He knew what a key was for." She looked at the fire. "On the last night he went up the north tower. A cadet carried his lantern; you know which cadet. I followed them. I don't know why. I had a feeling. I caught them up at the top, and he let me in. I was the last one through that door with him; I stood in the bell-room at his back, and the cadet stood on the stair with the lantern."
+"I was Second Mistress," Isolde said. "Thorne was my friend. More than my friend, for a while, when we were both young and stupid; that's one part I'll keep. In the last month he was frightened all the time. He'd signed the writ. He'd read the first page of the book. He knew what a key was for." She looked at the fire. "On the last night he went up the north tower. A cadet carried his lantern; you know which cadet. I followed them. I don't know why. I had a feeling. I caught them up at the top, and he let me in. I was the last one through that door with him. I stood in the bell-room at his back, and the cadet stood on the stair with the lantern."
 
 "What did you hear?"
 
@@ -32,7 +32,7 @@ The fire cracked.
 
 "You know."
 
-"I have a guess. Twelve years of guessing." Isolde's hands were folded very tightly. "I've never had a scrap of proof. And the person I'd name has friends at this table and up and down the coast who'd see me hanged for saying it. So I sealed the inquiry, and I told the masters Thorne went mad from overuse, and I kept my chair, and I watched." She looked up. "There's one thing more. It's why you're here, I think, whether you knew it or not."
+"I have a guess. Twelve years of guessing." Isolde's hands were folded very tightly. "I've never had a scrap of proof. And the person I'd name has friends at this table and up and down the coast who'd see me hanged for saying it. So I sealed the inquiry. I told the masters Thorne went mad from overuse, and I kept my chair, and I watched." She looked up. "There's one thing more. It's why you're here, I think, whether you knew it or not."
 
 She opened the shallow drawer and took out a single sheet, a page from the charm-chest ledger, and laid it on the desk.
 
@@ -62,16 +62,16 @@ The door opened behind them. Cassian came in, out of breath from the stair, his 
 
 "Bram's had word," he said. "The prefect from Greyhythe is on the coast road. He'll be here by noon. He's asked to stand the north tower with the key on the tide."
 
-Isolde's face went perfectly still. Cassian looked at her, and then at [player_name], and set his coat down on the chair very slowly, like a man putting down something that might go off. Nobody said a name. Nobody had to. Down in the yard the first bell of the morning was ringing for porridge, small and ordinary, and the sound of it seemed to come from a long way off, from some other school where nothing had happened.
+Isolde's face closed. Cassian looked at her, and then at [player_name]. He set his coat down on the chair very slowly, like a man putting down something that might go off. Nobody said a name. Nobody had to. Down in the yard the first bell of the morning was ringing for porridge, small and ordinary. It seemed to come from a long way off, from some other school where nothing had happened.
 
-[player_name] felt the room close round her: the fire, the gray sea, the ledger page under her palm, Isolde's guess sitting behind Isolde's shut mouth like a coin under a tongue.`,
+[player_name] felt the room close round her. There was the fire, the gray sea, the ledger page under her palm, Isolde's guess sitting behind Isolde's shut mouth like a coin under a tongue. She wanted that name, and she wanted it before noon.`,
   textHot: `Isolde made her wait until the fire was lit.
 
-She did it herself, kneeling at the grate in her office with her gray sleeves pushed back, laying kindling and coal with the care of somebody who had done it every morning for nineteen years and didn't trust anyone else to do it right. [player_name] stood by the desk and watched her. She hadn't slept. Her eyes felt full of sand, and her body ached in a dull low way, all over, as if she'd been carrying something heavy up a long stair. The dawn was coming up pale through the one window, and the sea under it was the color of pewter.
+She did it herself, kneeling at the grate in her office with her gray sleeves pushed back, laying kindling and coal with great care. She had done it every morning for nineteen years and didn't trust anyone else to do it right. [player_name] stood by the desk and watched her. She hadn't slept. Her eyes felt full of sand, and her body ached in a dull low way, all over, as if she'd been carrying something heavy up a long stair. The dawn was coming up pale through the one window, and the sea under it was the color of pewter.
 
 When the fire had caught, Isolde sat back on her heels and looked at it.
 
-"You want to know what I saw," she said. "On Thorne's night."
+"You want to know what I saw," she said. "On Vesper Thorne's night."
 
 "Yes."
 
@@ -79,7 +79,7 @@ When the fire had caught, Isolde sat back on her heels and looked at it.
 
 She sat behind her desk. [player_name] stayed standing.
 
-"I was Second Mistress," Isolde said. "Thorne was my friend. More than my friend, for a while, when we were both young and stupid; that's one part I'll keep. In the last month he was frightened all the time. He'd signed the writ. He'd read the first page of the book. He knew what a key was for." She looked at the fire. "On the last night he went up the north tower. A cadet carried his lantern; you know which cadet. I followed them. I don't know why. I had a feeling. I caught them up at the top, and he let me in. I was the last one through that door with him; I stood in the bell-room at his back, and the cadet stood on the stair with the lantern."
+"I was Second Mistress," Isolde said. "Thorne was my friend. More than my friend, for a while, when we were both young and stupid; that's one part I'll keep. In the last month he was frightened all the time. He'd signed the writ. He'd read the first page of the book. He knew what a key was for." She looked at the fire. "On the last night he went up the north tower. A cadet carried his lantern; you know which cadet. I followed them. I don't know why. I had a feeling. I caught them up at the top, and he let me in. I was the last one through that door with him. I stood in the bell-room at his back, and the cadet stood on the stair with the lantern."
 
 "What did you hear?"
 
@@ -95,7 +95,7 @@ The fire cracked.
 
 "You know."
 
-"I have a guess. Twelve years of guessing." Isolde's hands were folded very tightly. "I've never had a scrap of proof. And the person I'd name has friends at this table and up and down the coast who'd see me hanged for saying it. So I sealed the inquiry, and I told the masters Thorne went mad from overuse, and I kept my chair, and I watched." She looked up. "There's one thing more. It's why you're here, I think, whether you knew it or not."
+"I have a guess. Twelve years of guessing." Isolde's hands were folded very tightly. "I've never had a scrap of proof. And the person I'd name has friends at this table and up and down the coast who'd see me hanged for saying it. So I sealed the inquiry. I told the masters Thorne went mad from overuse, and I kept my chair, and I watched." She looked up. "There's one thing more. It's why you're here, I think, whether you knew it or not."
 
 She opened the shallow drawer and took out a single sheet, a page from the charm-chest ledger, and laid it on the desk.
 
@@ -121,17 +121,17 @@ Isolde said nothing for a long time.
 
 "You sound like him," she said at last, very quietly. "Before he was frightened."
 
-The door opened behind them. Cassian came in, out of breath from the stair, his coat over his arm, and at the sight of him her whole body eased, as if somebody had laid a warm hand between her shoulder blades. He looked from one of them to the other, and at the ledger page, and stopped.
+The door opened behind them. Cassian came in, out of breath from the stair, his coat over his arm. At the sight of him her whole body eased, as if somebody had laid a warm hand between her shoulder blades. He looked from one of them to the other, and at the ledger page, and stopped.
 
 "Bram's had word," he said. "The prefect from Greyhythe is on the coast road. He'll be here by noon. He's asked to stand the north tower with the key on the tide."
 
-Isolde's face went perfectly still. Cassian looked at her, and then at [player_name], and set his coat down on the chair very slowly, like a man putting down something that might go off. Nobody said a name. Nobody had to. Down in the yard the first bell of the morning was ringing for porridge, small and ordinary, and the sound of it seemed to come from a long way off, from some other school where nothing had happened.
+Isolde's face closed. Cassian looked at her, and then at [player_name]. He set his coat down on the chair very slowly, like a man putting down something that might go off. Nobody said a name. Nobody had to. Down in the yard the first bell of the morning was ringing for porridge, small and ordinary. It seemed to come from a long way off, from some other school where nothing had happened.
 
 "Can I stand with you?" Cassian asked her quietly.
 
 "Yes."
 
-He came and stood at her side, his arm against hers from shoulder to wrist, warm through two sleeves. [player_name] felt the room close round her: the fire, the gray sea, the ledger page under her palm, Isolde's guess sitting behind Isolde's shut mouth like a coin under a tongue.`,
+He came and stood at her side, his arm against hers from shoulder to wrist, warm through two sleeves. [player_name] felt the room close round her. There was the fire, the gray sea, the ledger page under her palm, Isolde's guess sitting behind Isolde's shut mouth like a coin under a tongue. She wanted that name, and she wanted it before noon.`,
   choices: [
     { id: "scene9e", text: "Go down and meet the prefect from Greyhythe at noon", textHot: "Meet the prefect at noon with Cassian's arm against yours" },
     { id: "scene9b", text: "Go back to the writ and set your own terms", textHot: "Go back to the writ and set terms, his warmth at your side" }

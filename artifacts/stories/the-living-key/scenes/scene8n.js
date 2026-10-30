@@ -4,7 +4,7 @@ export default {
   title: "Testimony",
   text: `The review sat at noon in the council room, five masters in a row behind the long table, and the chair in front of them was for her.
 
-[player_name] sat in it. It was a plain wooden chair with a rush seat, the kind they had in every schoolroom, and it had been set in the middle of the bare floor so that whoever sat in it had nothing to put her hands on. She put them in her lap.
+[player_name] sat in it. It was a plain wooden chair with a rush seat, the kind they had in every schoolroom. It had been set in the middle of the floor, so whoever sat in it had nothing to put her hands on. She put them in her lap.
 
 Behind the table, left to right: Hale, who kept the tide tables, gray and patient. Morrow from the infirmary, arms folded. Orrin, who taught the founders' song, with his hands round a cup of tea he wasn't drinking. Pellam, the Bursar's man, with a pen and a ledger. And in the middle, because he was the senior master, Quentin Ashby, small and neat in his black coat.
 
@@ -28,7 +28,7 @@ Morrow made a short noise that might have been approval.
 
 Cassian stood. He didn't look at [player_name]. He looked at Ashby.
 
-"I've one thing to add," he said. "It's not about the candidate. It's about the night I carried the lantern up the north tower for Master Thorne. I was young. Everybody in this school knows I was there." He took a breath. "Before Thorne went through the door, I looked out of the arrow-slit on the sixth landing. There was a lamp on the cliff below. Signalling. Three times, out to sea. A red shutter."
+"I've one thing to add," he said. "It's not about the candidate. It's about the night I carried the lantern up the north tower for Master Vesper Thorne. I was young. Everybody in this school knows I was there." He took a breath. "Before Thorne went through the door, I looked out through the sixth-landing arrow-slit. There was a lamp on the cliff below. Signalling. Three times, out to sea. A red shutter."
 
 The room was very quiet.
 
@@ -50,7 +50,7 @@ Ashby turned his head. "Master Orrin, the review isn't..."
 
 Nobody answered him. Out on the water a gull went over, crying, and the sound came in through the high window and went away again.
 
-They voted with their hands, the old way. Hale, Morrow and Orrin for Warden Rook, fit and to stay at his post. Ashby and Pellam against. Three to two. Ashby smiled as if it were all one to him and said the review was closed, and stood, and gathered his slate, and went out first, and nobody looked at anybody until the door had shut.
+They voted with their hands, the old way. Hale, Morrow and Orrin for Warden Rook, fit and to stay at his post. Ashby and Pellam against. Three to two. Ashby smiled as if it were all one to him and said the review was closed. He stood, gathered his slate and went out first. Nobody looked at anybody until the door had shut.
 
 In the corridor afterward Morrow stopped beside them.
 
@@ -66,10 +66,10 @@ She went. The corridor was empty. Down the stair, from the great hall, came the 
 
 "That Thorne wasn't alone up there." He opened his eyes. "And that whoever stood below him is still in this school."
 
-At the end of the corridor, Ashby's door clicked shut.`,
+At the end of the corridor, Ashby's door clicked shut. [player_name] wanted to knock on it, and she wanted to get Cassian to Morrow first.`,
   textHot: `The review sat at noon in the council room, five masters in a row behind the long table, and the chair in front of them was for her.
 
-[player_name] sat in it. It was a plain wooden chair with a rush seat, the kind they had in every schoolroom, and it had been set in the middle of the bare floor so that whoever sat in it had nothing to put her hands on. She put them in her lap. They were cold. The rest of her was hot, her face, her chest, the back of her knees against the rush seat.
+[player_name] sat in it. It was a plain wooden chair with a rush seat, the kind they had in every schoolroom. It had been set in the middle of the floor, so whoever sat in it had nothing to put her hands on. She put them in her lap. They were cold. The rest of her was hot, her face, her chest, the back of her knees against the rush seat.
 
 Behind the table, left to right: Hale, who kept the tide tables, gray and patient. Morrow from the infirmary, arms folded. Orrin, who taught the founders' song, with his hands round a cup of tea he wasn't drinking. Pellam, the Bursar's man, with a pen and a ledger. And in the middle, because he was the senior master, Quentin Ashby, small and neat in his black coat.
 
@@ -93,7 +93,7 @@ Morrow made a short noise that might have been approval.
 
 Cassian stood. He didn't look at [player_name]. He looked at Ashby.
 
-"I've one thing to add," he said. "It's not about the candidate. It's about the night I carried the lantern up the north tower for Master Thorne. I was young. Everybody in this school knows I was there." He took a breath. "Before Thorne went through the door, I looked out of the arrow-slit on the sixth landing. There was a lamp on the cliff below. Signalling. Three times, out to sea. A red shutter."
+"I've one thing to add," he said. "It's not about the candidate. It's about the night I carried the lantern up the north tower for Master Vesper Thorne. I was young. Everybody in this school knows I was there." He took a breath. "Before Thorne went through the door, I looked out through the sixth-landing arrow-slit. There was a lamp on the cliff below. Signalling. Three times, out to sea. A red shutter."
 
 The room was very quiet. Her own breath sounded loud to her. She felt it in her ribs, short and high.
 
@@ -115,7 +115,7 @@ Ashby turned his head. "Master Orrin, the review isn't..."
 
 Nobody answered him. Out on the water a gull went over, crying, and the sound came in through the high window and went away again.
 
-They voted with their hands, the old way. Hale, Morrow and Orrin for Warden Rook, fit and to stay at his post. Ashby and Pellam against. Three to two. Ashby smiled as if it were all one to him and said the review was closed, and stood, and gathered his slate, and went out first, and nobody looked at anybody until the door had shut.
+They voted with their hands, the old way. Hale, Morrow and Orrin for Warden Rook, fit and to stay at his post. Ashby and Pellam against. Three to two. Ashby smiled as if it were all one to him and said the review was closed. He stood, gathered his slate and went out first. Nobody looked at anybody until the door had shut.
 
 In the corridor afterward Morrow stopped beside them.
 
@@ -137,7 +137,7 @@ She stepped in until her shoulder rested against his arm, and felt him lean, ver
 
 "That Thorne wasn't alone up there." He opened his eyes. "And that whoever stood below him is still in this school."
 
-At the end of the corridor, Ashby's door clicked shut.`,
+At the end of the corridor, Ashby's door clicked shut. [player_name] wanted to knock on it, and she wanted to get Cassian to Morrow first.`,
   choices: [
     { id: "scene9g", text: "Take Cassian to Morrow tonight as she asked", textHot: "Take him to Morrow tonight, close against his arm" },
     { id: "scene9a", text: "Go up and claim the key's place before Ashby moves", textHot: "Claim the key's place with his warmth still at your shoulder" }

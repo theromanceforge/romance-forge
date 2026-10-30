@@ -2,9 +2,9 @@ export default {
   id: "scene8a",
   layer: 8,
   title: "The Chain in Daylight",
-  text: `The masters met in the great hall at dusk, all forty of them at the high table, and the book of the first sealing lay open in front of the Headmistress's chair.
+  text: `The masters met in the great hall at dusk, all forty of them at the high table. The book of the first sealing lay open in front of the Headmistress's chair.
 
-The hall had been cleared of benches except for three rows at the front. Wardens stood along the walls. The fires were lit at both ends, and the founders' window behind the high table had gone dark blue with the evening, so that the painted figures in it, a woman with her mouth open in song and a sea curling at her feet, seemed to be singing into the night.
+The hall had been cleared of benches except for three rows at the front. Wardens stood along the walls. The fires were lit at both ends, and the founders' window behind the high table had gone dark blue with the evening. The figure painted in it, a woman with her mouth open in song and a sea curling at her feet, seemed to be singing into the night.
 
 [player_name] stood in front of the table, where witnesses stood. Cassian was a step behind her and to the left, in his watch coat, where an officer stood beside a candidate. Bram Kestrel sat at the end of the front row with a stack of his own ledgers on his knees, in case anyone asked him to swear to anything.
 
@@ -18,13 +18,13 @@ Isolde turned the book round and pushed it across the wood.
 
 [player_name] stepped up and set her hands flat on the table below it, steadying them. The leather was soft and cold. She found the first page and began.
 
-"Hesper Lane," she read. "A fisher's widow from the coast below the school. Found singing on the rocks in the first bad winter, when the dark first came in from past the sea and the founders had nothing to hold it with. She sang the first sealing at the open water, at low tide, with the founders round her and no wall yet built. The sealing held." She turned the page. "*She did not speak again. Her voice went into the rock, all of it, and stayed there. She lived thirty years after in the founders' house and wrote her answers on a slate.*"
+"Hesper Lane," she read. "A fisher's widow from the coast below the school. Found singing on the rocks in the first bad winter. That was when the dark first came in from past the sea, and the founders had nothing to hold it with. She sang the first sealing at the open water, at low tide, with the founders round her and no wall yet built. The sealing held." She turned the page. "*She did not speak again. Her voice went into the rock, all of it, and stayed there. She lived thirty years after in the founders' house and wrote her answers on a slate.*"
 
 The hall was very quiet.
 
 She hadn't known that. Nobody had told her that. She read it again silently and felt the cold go down her arms.
 
-"Maren Lane," she went on. "Hesper's daughter. Sang the north ward in a bad winter and lived to be old." Then the line going quiet. Then a cousin found late. Then a woman from the harbor town of Sallow, Ada Marrow, found at thirty singing to the boats, nine winters on the outer ward, home in the tenth to marry. *Her line not followed.*
+"Maren Lane," she went on. "Hesper's daughter. Sang the north ward in a bad winter and lived to be old." Then the line going quiet. Then a cousin found late. Then a woman from the harbor town of Sallow, Ada Marrow. She was found at thirty singing to the boats, nine winters on the outer ward, home in the tenth to marry. *Her line not followed.*
 
 She heard her own voice go thin on *Sallow*. She kept going.
 
@@ -56,10 +56,10 @@ Isolde drew a folded paper from her sleeve and laid it on the table beside the b
 
 [player_name] felt Cassian behind her, not touching, close.
 
-Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands, the inquiry file of Thorne's night, with the seal Isolde had set on it twelve years ago still on the cover. He was looking at her. He had brought it in case anybody asked.`,
-  textHot: `The masters met in the great hall at dusk, all forty of them at the high table, and the book of the first sealing lay open in front of the Headmistress's chair.
+Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands. It was the inquiry file of Thorne's night, with Isolde's twelve-year-old seal still on the cover. He was looking at her. He had brought it in case anybody asked. [player_name] wanted that seal broken, and she wanted the writ signed, and the hall was waiting.`,
+  textHot: `The masters met in the great hall at dusk, all forty of them at the high table. The book of the first sealing lay open in front of the Headmistress's chair.
 
-The hall had been cleared of benches except for three rows at the front. Wardens stood along the walls. The fires were lit at both ends, and the founders' window behind the high table had gone dark blue with the evening, so that the painted figures in it, a woman with her mouth open in song and a sea curling at her feet, seemed to be singing into the night.
+The hall had been cleared of benches except for three rows at the front. Wardens stood along the walls. The fires were lit at both ends, and the founders' window behind the high table had gone dark blue with the evening. The figure painted in it, a woman with her mouth open in song and a sea curling at her feet, seemed to be singing into the night.
 
 [player_name] stood in front of the table, where witnesses stood. Cassian was a step behind her and to the left, in his watch coat, where an officer stood beside a candidate. Bram Kestrel sat at the end of the front row with a stack of his own ledgers on his knees, in case anyone asked him to swear to anything.
 
@@ -73,13 +73,13 @@ Isolde turned the book round and pushed it across the wood.
 
 [player_name] stepped up and set her hands flat on the table below it, steadying them. The leather was soft and cold. Her heart was going so hard she could feel it in her fingertips against the wood. She found the first page and began.
 
-"Hesper Lane," she read. "A fisher's widow from the coast below the school. Found singing on the rocks in the first bad winter, when the dark first came in from past the sea and the founders had nothing to hold it with. She sang the first sealing at the open water, at low tide, with the founders round her and no wall yet built. The sealing held." She turned the page. "*She did not speak again. Her voice went into the rock, all of it, and stayed there. She lived thirty years after in the founders' house and wrote her answers on a slate.*"
+"Hesper Lane," she read. "A fisher's widow from the coast below the school. Found singing on the rocks in the first bad winter. That was when the dark first came in from past the sea, and the founders had nothing to hold it with. She sang the first sealing at the open water, at low tide, with the founders round her and no wall yet built. The sealing held." She turned the page. "*She did not speak again. Her voice went into the rock, all of it, and stayed there. She lived thirty years after in the founders' house and wrote her answers on a slate.*"
 
 The hall was very quiet.
 
 She hadn't known that. Nobody had told her that. She read it again silently and felt the cold go down her arms and settle in her belly. Her own voice, the thing that lived under her breastbone and woke when she sang, seemed to shrink into her like a hand pulled back from a flame.
 
-"Maren Lane," she went on. "Hesper's daughter. Sang the north ward in a bad winter and lived to be old." Then the line going quiet. Then a cousin found late. Then a woman from the harbor town of Sallow, Ada Marrow, found at thirty singing to the boats, nine winters on the outer ward, home in the tenth to marry. *Her line not followed.*
+"Maren Lane," she went on. "Hesper's daughter. Sang the north ward in a bad winter and lived to be old." Then the line going quiet. Then a cousin found late. Then a woman from the harbor town of Sallow, Ada Marrow. She was found at thirty singing to the boats, nine winters on the outer ward, home in the tenth to marry. *Her line not followed.*
 
 She heard her own voice go thin on *Sallow*. Her knees had begun to tremble under her skirt. She locked them and kept going.
 
@@ -115,9 +115,9 @@ Isolde drew a folded paper from her sleeve and laid it on the table beside the b
 
 "Yes."
 
-His knuckles brushed the small of her back, once, steady, and the trembling in her knees went out of her and something warm and sure came up in its place.
+His knuckles brushed the small of her back, once, steady. The trembling went out of her knees, and something warm and sure came up in its place.
 
-Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands, the inquiry file of Thorne's night, with the seal Isolde had set on it twelve years ago still on the cover. He was looking at her. He had brought it in case anybody asked.`,
+Down at the end of the front row, Bram had stood up with one of his ledgers open in his hands. It was the inquiry file of Thorne's night, with Isolde's twelve-year-old seal still on the cover. He was looking at her. He had brought it in case anybody asked. [player_name] wanted that seal broken, and she wanted the writ signed, and the hall was waiting.`,
   choices: [
     { id: "scene9a", text: "Sign the writ with Cassian sworn to your back", textHot: "Sign the writ with his touch still warm at the small of your back" },
     { id: "scene9c", text: "Have Bram break the seal on Thorne's file before the hall", textHot: "Have Bram break Thorne's seal while your whole body hums" }

@@ -122,7 +122,7 @@ Convergence into L6 (32→16): thematic merges Truth / Heart / Ashmere / Blade.
 
 ## Layer 8
 
-- **`scene8a`** — she reads the lineage book to the forty masters, says she is twenty-two; Isolde offers a writ with Cassian sworn at her back; Bram holds Thorne's sealed file
+- **`scene8a`** — she reads the lineage book to the forty masters, says she is twenty-five; Isolde offers a writ with Cassian sworn at her back; Bram holds Thorne's sealed file
 - **`scene8b`** — the Sallow letter proves she is Ada Marrow's great-granddaughter; Isolde names the price, the door takes the key's whole voice, and offers to seal it all if she sings
 - **`scene8c`** — she reads the page aloud to Cassian; they kiss; alarm bells at dawn, Dunmore hurt
 - **`scene8d`** — she burns the road-log page; Isolde offers to seal that year's papers for her word at the door
