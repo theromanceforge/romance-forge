@@ -2,11 +2,11 @@ export default {
   id: "scene7b",
   layer: 7,
   title: "Found Anyway",
-  text: `The page had spent two days under the loose board below her bed, folded in four, wrapped in a stocking, and she had checked it every night before she slept and every morning before she dressed.
+  text: `The page had spent two days under the loose board below her bed, folded in four and wrapped in a stocking. She had checked it every night before she slept and every morning before she dressed.
 
 Four lines in Isolde's neat hand: the harbor town, the stone that answered, the mother's side nobody knew, and the order at the foot of it, *Find out before the measure rings.*
 
-She knew every word by heart now. It didn't help. Knowing it by heart only meant she could hear it in Isolde's voice in the middle of drill, or halfway through supper, or at the top of the stair when she counted the landings out of habit.
+She knew every word by heart now. It didn't help. Knowing it by heart only meant she heard it in Isolde's voice. At drill. Halfway through supper. At the top of the stair when she counted the landings out of habit.
 
 On the third morning she came back from the baths with her hair wet and found her door open.
 
@@ -32,7 +32,7 @@ She stared at him.
 
 "Are you going to?"
 
-"I'm going to walk down the corridor and open six doors and look under six mattresses and find nothing, and then I'm going to go up to Isolde and tell her I found nothing." He folded the page along its old creases, carefully, and held it out to her. "And she'll know I'm lying, because she isn't stupid. And she won't say so, because then she'd have to say what was on it."
+"I'm going to walk down the corridor and open six doors and look under six mattresses and find nothing. Then I'm going to go up to Isolde and tell her I found nothing." He folded the page along its old creases, carefully, and held it out to her. "And she'll know I'm lying, because she isn't stupid. And she won't say so, because then she'd have to say what was on it."
 
 [player_name] didn't take the page.
 
@@ -46,13 +46,13 @@ She stared at him.
 
 She sat down on the bed because her legs gave, and the stocking slid onto the floor. Cassian didn't move toward her. He stood by the washstand with the note in his hand, waiting.
 
-"I didn't take it to keep it from you," she said. "I took it because it's about me, and she wrote it before I'd sung a word to anybody but the examiners, and I wanted one thing in this school that was mine before anybody else decided what it meant."
+"I didn't take it to keep it from you," she said. "I took it because it's about me. She wrote it before I'd sung a word to anybody but the examiners. I wanted one thing in this school that was mine before anybody else decided what it meant."
 
 "I know."
 
 "You don't know."
 
-"I know a little." He sat on the edge of the washstand. It creaked. "When I was a cadet, I carried the lantern up the north tower the night Thorne went. Afterwards there was a page about me too. In the inquiry file. Two lines. *Cadet Rook, lantern. Saw nothing of use.* I found it four years later when I was made officer and had the keys to the file room." His mouth moved, not quite a smile. "I read it about forty times. Then I put it back. I've never told anyone that."
+"I know a little." He sat on the edge of the washstand. It creaked. "When I was a cadet, I carried the lantern up the north tower the night Vesper Thorne went. Afterwards there was a page about me too. In the inquiry file. Two lines. *Cadet Rook, lantern. Saw nothing of use.* I found it four years later when I was made officer and had the keys to the file room." His mouth moved, not quite a smile. "I read it about forty times. Then I put it back. I've never told anyone that."
 
 She looked at him.
 
@@ -94,18 +94,18 @@ She sat on the bed and unfolded the page again and smoothed it flat on her knee.
 
 *Find out before the measure rings.*
 
-The board was still up. She didn't put it back yet.`,
-  textHot: `The page had spent two days under the loose board below her bed, folded in four, wrapped in a stocking, and she had checked it every night before she slept and every morning before she dressed.
+The board was still up. She didn't put it back yet. She wanted the ninth bell to come faster.`,
+  textHot: `The page had spent two days under the loose board below her bed, folded in four and wrapped in a stocking. She had checked it every night before she slept and every morning before she dressed.
 
 Four lines in Isolde's neat hand: the harbor town, the stone that answered, the mother's side nobody knew, and the order at the foot of it, *Find out before the measure rings.*
 
-She knew every word by heart now. It didn't help. Knowing it by heart only meant she could hear it in Isolde's voice in the middle of drill, or halfway through supper, or at the top of the stair when she counted the landings out of habit.
+She knew every word by heart now. It didn't help. Knowing it by heart only meant she heard it in Isolde's voice. At drill. Halfway through supper. At the top of the stair when she counted the landings out of habit.
 
 On the third morning she came back from the baths with her hair wet and found her door open.
 
 Cassian was standing in the middle of her room. The board was up. The stocking was on her blanket, and the page was in his hand, unfolded.
 
-For a moment nobody said anything. Water ran from her hair down the back of her shirt, cold along her spine, and her shirt was thin and stuck to her shoulders, and she was suddenly very aware of exactly how little she had on.
+For a moment nobody said anything. Water ran from her hair down the back of her shirt, cold along her spine. Her shirt was thin and stuck to her shoulders, and she was suddenly very aware of exactly how little she had on.
 
 "Close the door," he said quietly.
 
@@ -125,7 +125,7 @@ She stared at him.
 
 "Are you going to?"
 
-"I'm going to walk down the corridor and open six doors and look under six mattresses and find nothing, and then I'm going to go up to Isolde and tell her I found nothing." He folded the page along its old creases, carefully, and held it out to her. "And she'll know I'm lying, because she isn't stupid. And she won't say so, because then she'd have to say what was on it."
+"I'm going to walk down the corridor and open six doors and look under six mattresses and find nothing. Then I'm going to go up to Isolde and tell her I found nothing." He folded the page along its old creases, carefully, and held it out to her. "And she'll know I'm lying, because she isn't stupid. And she won't say so, because then she'd have to say what was on it."
 
 [player_name] didn't take the page.
 
@@ -141,13 +141,13 @@ His eyes went to her wet hair and her damp collar and away again, fast, to the w
 
 She sat down on the bed because her legs gave, and the stocking slid onto the floor. Cassian didn't move toward her. He stood by the washstand with the note in his hand, waiting.
 
-"I didn't take it to keep it from you," she said. "I took it because it's about me, and she wrote it before I'd sung a word to anybody but the examiners, and I wanted one thing in this school that was mine before anybody else decided what it meant."
+"I didn't take it to keep it from you," she said. "I took it because it's about me. She wrote it before I'd sung a word to anybody but the examiners. I wanted one thing in this school that was mine before anybody else decided what it meant."
 
 "I know."
 
 "You don't know."
 
-"I know a little." He sat on the edge of the washstand. It creaked. "When I was a cadet, I carried the lantern up the north tower the night Thorne went. Afterwards there was a page about me too. In the inquiry file. Two lines. *Cadet Rook, lantern. Saw nothing of use.* I found it four years later when I was made officer and had the keys to the file room." His mouth moved, not quite a smile. "I read it about forty times. Then I put it back. I've never told anyone that."
+"I know a little." He sat on the edge of the washstand. It creaked. "When I was a cadet, I carried the lantern up the north tower the night Vesper Thorne went. Afterwards there was a page about me too. In the inquiry file. Two lines. *Cadet Rook, lantern. Saw nothing of use.* I found it four years later when I was made officer and had the keys to the file room." His mouth moved, not quite a smile. "I read it about forty times. Then I put it back. I've never told anyone that."
 
 She looked at him.
 
@@ -171,7 +171,7 @@ He stood and crossed the room and held the note out over her open palm.
 
 "Yes."
 
-He put it into her hand and closed her fingers round it with his own. His hand was warm. Hers was cold from the bath, and the warmth went through her knuckles and into her wrist and all the way up, and she had to make herself breathe out slowly.
+He put it into her hand and closed her fingers round it with his own. His hand was warm. Hers was cold from the bath. The warmth went through her knuckles and into her wrist and all the way up, and she had to make herself breathe out slowly.
 
 "She'll send for you," he said. "Today or tomorrow. She'll ask whether you took it. She'll know you did." He let go. "You can go up there with it in your pocket and make her a trade. What she knows for what you'll give her. She'll respect that. She might even be fair."
 
@@ -195,7 +195,7 @@ She sat on the bed with her fingers still tingling where his had been, and unfol
 
 *Find out before the measure rings.*
 
-The board was still up. She didn't put it back yet. She lay back on the blanket with the page on her chest and thought about the ninth bell, and his low voice reading four lines out loud in this narrow bed-lit room, and her skin went warm all over.`,
+The board was still up. She didn't put it back yet. She lay back on the blanket with the page on her chest and thought about the ninth bell. About his low voice reading four lines out loud in this narrow room, and her skin went warm all over.`,
   choices: [
     { id: "scene8b", text: "Take the page up to Isolde and make her a trade", textHot: "Carry the page to Isolde, his touch still on your fingers" },
     { id: "scene8c", text: "Keep the page one more night and read it to Cassian", textHot: "Keep the page one more night and read it to Cassian in your bed" }

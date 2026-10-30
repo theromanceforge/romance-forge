@@ -4,7 +4,7 @@ export default {
   title: "The Second Fracture",
   text: `Bram Kestrel had the floor-map unrolled before the sun was up.
 
-It covered the whole of the archive table and hung off both ends, the great survey of Ashmere's land that the founders had drawn on oxhide and every archivist since had corrected in a different ink. Bram had weighted the corners with four ledgers and a teapot. He was in his shirtsleeves, and his spectacles were pushed up into his gray hair, and when [player_name] came in from the stair with the cold still on her coat he didn't look round.
+It covered the whole of the archive table and hung off both ends, the great survey of Ashmere's land. The founders had drawn it on oxhide, and every archivist since had corrected it in a different ink. Bram had weighted the corners with four ledgers and a teapot. He was in his shirtsleeves, with his spectacles pushed up into his gray hair. When [player_name] came in from the stair with the cold still on her coat he didn't look round.
 
 "Put whatever you've brought on the end there," he said. "Mind the tea. Then come and look at this, because I've been up since the third bell and I need somebody to tell me I'm wrong."
 
@@ -26,7 +26,7 @@ She looked at the seven pencil marks, then at the five red crosses on the coast,
 
 "And the dates?"
 
-"Each one a day or two before a break on the cliff." He pushed his spectacles down onto his nose and finally looked at her. "Something is going round the land putting out the bells before it pushes on the sea-ward. Every bell it silences is one fewer voice to hold the line. I don't know what does that. The founders' books don't say." His voice was very even. "And the festival of bells is in a week. Every bell on the coast ringing from dusk to dawn."
+"Each one a day or two before a break on the cliff." He pushed his spectacles down onto his nose and finally looked at her. "Something is going round the land putting out the bells before it pushes on the sea-ward. Every bell it silences is one fewer voice to hold the line. I don't know what does that. The founders' books don't say." His voice was very even. "And the festival of bells is in a week. The whole coast ringing from dusk to dawn."
 
 "Every one that's left," she said.
 
@@ -48,7 +48,7 @@ Bram had gone quiet. He reached under the ledgers at the far corner, slid out a 
 
 "I found this while I was reading the Warden road-logs for the bell dates," he said. "I wasn't looking for it. I'd have kept it to myself if I could've thought of a good reason. I couldn't."
 
-It was a page torn, long ago and neatly, from a Warden's daybook. The hand was plain and hurried. The date was twenty-four years back.
+It was a page torn, long ago and neatly, from a Warden's daybook. The hand was plain and hurried. The date was twenty-seven years back.
 
 *Coach road, Sallow, third night. Heard a woman singing to the boats from the harbor wall. Strong, true, very old tune. The lamps on the wall burned steady while she sang. Asked her name: Penhale, net-maker, unwed, about twenty. Reported to the school. Told: not to follow. Not to be recorded.*
 
@@ -58,11 +58,11 @@ Under it, in a different ink, in a hand [player_name] knew from a note in a draw
 
 The room was very quiet. She could hear the sea against the cliff, a long way down.
 
-"My mother," she said. "She was a Penhale. She mended nets. She was twenty-four years ago."
+"My mother," she said. "She was a Penhale. She mended nets. She'd have been about twenty then."
 
 Nobody answered her.
 
-"She used to sing to the boats," [player_name] said. "When I was small. On the wall, when my father was out. I thought every mother did." She put a finger on *not to follow*. "Isolde saw this. Twenty-four years ago. Before she was even Headmistress."
+"She used to sing to the boats," [player_name] said. "When I was small. On the wall, when my father was out. I thought every mother did." She put a finger on *not to follow*. "Isolde saw this. Twenty-seven years ago. Before she was even Headmistress."
 
 "She was Second Mistress then," Bram said quietly. "She read all the road-logs. It was her job."
 
@@ -70,7 +70,7 @@ Nobody answered her.
 
 "She might have told them to leave her where she could be found later," Cassian said. "I don't know which. I'd like to."
 
-[player_name] looked at the page under her hands, and at the curve of pencil marks on the map coming round toward Sallow, and felt her whole life tilt very slightly sideways, like a floor when a ship rolls.
+[player_name] looked at the page under her hands, and at the curve of pencil marks on the map coming round toward Sallow. She felt her whole life tilt very slightly sideways, like a floor when a ship rolls.
 
 She didn't cry. She was surprised by that.
 
@@ -82,10 +82,10 @@ She folded it once and held it against her chest.
 
 Cassian was watching her from across the map. He didn't come round. He was waiting to see what she'd do with it, and whether she'd want him near her while she did it.
 
-The page was warm from her hands. Paper burned fast. The archive stove was lit.`,
+The page was warm from her hands. Paper burned fast. The archive stove was lit. She wanted to keep it, and she wanted it gone.`,
   textHot: `Bram Kestrel had the floor-map unrolled before the sun was up.
 
-It covered the whole of the archive table and hung off both ends, the great survey of Ashmere's land that the founders had drawn on oxhide and every archivist since had corrected in a different ink. Bram had weighted the corners with four ledgers and a teapot. He was in his shirtsleeves, and his spectacles were pushed up into his gray hair, and when [player_name] came in from the stair with the cold still on her coat and her cheeks stinging from the wind, he didn't look round.
+It covered the whole of the archive table and hung off both ends, the great survey of Ashmere's land. The founders had drawn it on oxhide, and every archivist since had corrected it in a different ink. Bram had weighted the corners with four ledgers and a teapot. He was in his shirtsleeves, with his spectacles pushed up into his gray hair. When [player_name] came in from the stair with the cold still on her coat and her cheeks stinging from the wind, he didn't look round.
 
 "Put whatever you've brought on the end there," he said. "Mind the tea. Then come and look at this, because I've been up since the third bell and I need somebody to tell me I'm wrong."
 
@@ -107,7 +107,7 @@ She looked at the seven pencil marks, then at the five red crosses on the coast,
 
 "And the dates?"
 
-"Each one a day or two before a break on the cliff." He pushed his spectacles down onto his nose and finally looked at her. "Something is going round the land putting out the bells before it pushes on the sea-ward. Every bell it silences is one fewer voice to hold the line. I don't know what does that. The founders' books don't say." His voice was very even. "And the festival of bells is in a week. Every bell on the coast ringing from dusk to dawn."
+"Each one a day or two before a break on the cliff." He pushed his spectacles down onto his nose and finally looked at her. "Something is going round the land putting out the bells before it pushes on the sea-ward. Every bell it silences is one fewer voice to hold the line. I don't know what does that. The founders' books don't say." His voice was very even. "And the festival of bells is in a week. The whole coast ringing from dusk to dawn."
 
 "Every one that's left," she said.
 
@@ -129,7 +129,7 @@ Bram had gone quiet. He reached under the ledgers at the far corner, slid out a 
 
 "I found this while I was reading the Warden road-logs for the bell dates," he said. "I wasn't looking for it. I'd have kept it to myself if I could've thought of a good reason. I couldn't."
 
-It was a page torn, long ago and neatly, from a Warden's daybook. The hand was plain and hurried. The date was twenty-four years back.
+It was a page torn, long ago and neatly, from a Warden's daybook. The hand was plain and hurried. The date was twenty-seven years back.
 
 *Coach road, Sallow, third night. Heard a woman singing to the boats from the harbor wall. Strong, true, very old tune. The lamps on the wall burned steady while she sang. Asked her name: Penhale, net-maker, unwed, about twenty. Reported to the school. Told: not to follow. Not to be recorded.*
 
@@ -139,11 +139,11 @@ Under it, in a different ink, in a hand [player_name] knew from a note in a draw
 
 The room was very quiet. She could hear the sea against the cliff, a long way down.
 
-"My mother," she said. "She was a Penhale. She mended nets. She was twenty-four years ago."
+"My mother," she said. "She was a Penhale. She mended nets. She'd have been about twenty then."
 
 Nobody answered her.
 
-"She used to sing to the boats," [player_name] said. "When I was small. On the wall, when my father was out. I thought every mother did." She put a finger on *not to follow*. "Isolde saw this. Twenty-four years ago. Before she was even Headmistress."
+"She used to sing to the boats," [player_name] said. "When I was small. On the wall, when my father was out. I thought every mother did." She put a finger on *not to follow*. "Isolde saw this. Twenty-seven years ago. Before she was even Headmistress."
 
 "She was Second Mistress then," Bram said quietly. "She read all the road-logs. It was her job."
 
@@ -151,7 +151,7 @@ Nobody answered her.
 
 "She might have told them to leave her where she could be found later," Cassian said. "I don't know which. I'd like to."
 
-[player_name] looked at the page under her hands, and at the curve of pencil marks on the map coming round toward Sallow, and felt her whole life tilt very slightly sideways, like a floor when a ship rolls. Her knees went soft. Her hands were shaking on the oxhide, and she pressed them down hard to stop it.
+[player_name] looked at the page under her hands, and at the curve of pencil marks on the map coming round toward Sallow. She felt her whole life tilt very slightly sideways, like a floor when a ship rolls. Her knees went soft. Her hands were shaking on the oxhide, and she pressed them down hard to stop it.
 
 She didn't cry. She was surprised by that.
 
@@ -169,7 +169,7 @@ Cassian was watching her from across the map. He didn't come round. He was waiti
 
 He came round the table and stood beside her, and she leaned, just slightly, until her shoulder rested against his arm. He was solid and warm, and her breathing slowed against him, and something low in her that had been clenched since the stair let go.
 
-The page was warm from her hands. Paper burned fast. The archive stove was lit.`,
+The page was warm from her hands. Paper burned fast. The archive stove was lit. She wanted to keep it, and she wanted it gone.`,
   choices: [
     { id: "scene8c", text: "Take the page back to your room and read it to Cassian", textHot: "Read the page to Cassian tonight, close, in your own bed" },
     { id: "scene8d", text: "Feed the page to the archive stove", textHot: "Feed the page to the stove with his shoulder against yours" }

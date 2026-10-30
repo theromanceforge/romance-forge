@@ -20,13 +20,13 @@ The masters had called an inquiry into the Headmistress. The whole school knew b
 
 She was quiet a moment. The fire settled.
 
-"Twelve years ago Vesper Thorne went up the north tower," she said, "and opened the top door, and let in what's been pushing at our cliff ever since. I was Second Mistress. I was his friend. I was on that stair, two landings below him, when the door opened. I saw what came through." Her voice didn't change. "I sealed the inquiry myself, the next morning, before the old Headmistress could. I told the masters Thorne had gone mad from overuse, and that nobody else was to blame. They believed me. They wanted to."
+"Twelve years ago Vesper Thorne went up the north tower," she said. "He opened the top door and let in what's been pushing at our cliff ever since. I was Second Mistress. I was his friend. I was on that stair. I came up just after the door opened, and I saw what came through." Her voice didn't change. "I sealed the inquiry myself, the next morning, before the old Headmistress could. I told the masters Thorne had gone mad from overuse, and that nobody else was to blame. They believed me. They wanted to."
 
 "Was it true?"
 
-"No." Isolde's hands tightened on the blotter. "There was a man on the cliff below that night, with a lamp. Signaling. Up at the tower, and out to sea. I saw the light go three times before Thorne opened the door. I never found out who it was. I didn't try very hard. I was afraid of what I'd find, and I was afraid of what the masters would do to the school if they knew a Warden had helped." She looked up. "I've had twelve years to try harder. I've spent most of them keeping my chair."
+"No." Isolde's hands tightened on the blotter. "There was a man on the cliff below that night, with a lamp. Signaling. Up at the tower, and out to sea. I saw the light go three times before Thorne opened the door. I never found out who it was. I didn't try very hard. I was afraid of what I'd find. And I was afraid of what the masters would do to the school if they knew a Warden had helped." She looked up. "I've had twelve years to try harder. I've spent most of them keeping my chair."
 
-[player_name] sat very still.
+[player_name] didn't move.
 
 "Who do you think it was?"
 
@@ -54,7 +54,7 @@ A coil of copper thread, fine as hair, no longer than a finger, with a tiny hook
 
 "There's another use for it," she said slowly. "Right here. Tonight."
 
-Isolde went very still.
+Isolde's hands stopped on the blotter.
 
 "You just told me about the lamp on the cliff and the three signals and Fisk," [player_name] said. "Nobody's heard it but me. Tomorrow you'll be a frightened woman trying to keep her chair, and nobody will believe you. Tonight you're not." She reached out and lifted the braid, and turned her wrist over, and held the little hook against the inside of her own cuff. "Say it again. All of it. His name. With this on."
 
@@ -68,7 +68,7 @@ Isolde laughed, very quietly, without any humor at all.
 
 "You're more like him than I'd like," she said. "Thorne. He never let anybody keep anything."
 
-The candle burned down a finger. [player_name] held her wrist out over the desk with the braid against her cuff, glowing, and waited.`,
+The candle burned down a finger. [player_name] held her wrist out over the desk with the braid against her cuff, glowing, and waited. She wanted that name on the copper so badly her arm ached.`,
   textHot: `The Warden at Isolde's door let her through without a word. Her heart was going so hard on the stair that she'd had to stop on the last landing with her palm flat on the cold wall, and her face was still hot from the climb.
 
 It was late. The east tower was quiet, the stair lamps turned low, and the office at the top was lit by one candle on the desk and the last red of the fire. Isolde sat behind the desk in her gray day-dress with her hands folded on the blotter. Her keys were gone from her belt. [player_name] had never once seen her without them.
@@ -87,13 +87,13 @@ The masters had called an inquiry into the Headmistress. The whole school knew b
 
 She was quiet a moment. The fire settled.
 
-"Twelve years ago Vesper Thorne went up the north tower," she said, "and opened the top door, and let in what's been pushing at our cliff ever since. I was Second Mistress. I was his friend. I was on that stair, two landings below him, when the door opened. I saw what came through." Her voice didn't change. "I sealed the inquiry myself, the next morning, before the old Headmistress could. I told the masters Thorne had gone mad from overuse, and that nobody else was to blame. They believed me. They wanted to."
+"Twelve years ago Vesper Thorne went up the north tower," she said. "He opened the top door and let in what's been pushing at our cliff ever since. I was Second Mistress. I was his friend. I was on that stair. I came up just after the door opened, and I saw what came through." Her voice didn't change. "I sealed the inquiry myself, the next morning, before the old Headmistress could. I told the masters Thorne had gone mad from overuse, and that nobody else was to blame. They believed me. They wanted to."
 
 "Was it true?"
 
-"No." Isolde's hands tightened on the blotter. "There was a man on the cliff below that night, with a lamp. Signaling. Up at the tower, and out to sea. I saw the light go three times before Thorne opened the door. I never found out who it was. I didn't try very hard. I was afraid of what I'd find, and I was afraid of what the masters would do to the school if they knew a Warden had helped." She looked up. "I've had twelve years to try harder. I've spent most of them keeping my chair."
+"No." Isolde's hands tightened on the blotter. "There was a man on the cliff below that night, with a lamp. Signaling. Up at the tower, and out to sea. I saw the light go three times before Thorne opened the door. I never found out who it was. I didn't try very hard. I was afraid of what I'd find. And I was afraid of what the masters would do to the school if they knew a Warden had helped." She looked up. "I've had twelve years to try harder. I've spent most of them keeping my chair."
 
-[player_name] sat very still. Something had gone cold along her spine and was spreading out from it under her skin.
+[player_name] didn't move. Something had gone cold along her spine and was spreading out from it under her skin.
 
 "Who do you think it was?"
 
@@ -121,9 +121,9 @@ A coil of copper thread, fine as hair, no longer than a finger, with a tiny hook
 
 "There's another use for it," she said slowly. "Right here. Tonight."
 
-Isolde went very still.
+Isolde's hands stopped on the blotter.
 
-"You just told me about the lamp on the cliff and the three signals and Fisk," [player_name] said. "Nobody's heard it but me. Tomorrow you'll be a frightened woman trying to keep her chair, and nobody will believe you. Tonight you're not." She reached out and lifted the braid, and turned her wrist over, and held the little hook against the inside of her own cuff. The copper was warm against the thin skin of her wrist, and it hummed there, very faintly, in time with her pulse, so that she could feel her own heartbeat answering it. "Say it again. All of it. His name. With this on."
+"You just told me about the lamp on the cliff and the three signals and Fisk," [player_name] said. "Nobody's heard it but me. Tomorrow you'll be a frightened woman trying to keep her chair, and nobody will believe you. Tonight you're not." She reached out and lifted the braid, and turned her wrist over, and held the little hook against the inside of her own cuff. The copper was warm against the thin skin of her wrist. It hummed there, very faintly, in time with her pulse, so that she could feel her own heartbeat answering it. "Say it again. All of it. His name. With this on."
 
 Isolde looked at the copper against [player_name]'s wrist for a long time.
 

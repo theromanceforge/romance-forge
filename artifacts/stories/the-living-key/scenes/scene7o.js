@@ -8,7 +8,7 @@ The masters sat at the high table under the founders' window, Isolde in the midd
 
 [player_name] put down her spoon and stood up on the bench.
 
-The candidates on both sides of her looked up, startled. Then the next table. Then the noise of the hall began to drop away, table by table, the way the sea goes quiet before a wave, until there was only the crackle of the fires and somebody's cup going down very carefully on the wood.
+The candidates on both sides of her looked up, startled. Then the next table. Then the noise of the hall began to drop away, table by table, the way the sea goes quiet before a wave. Soon there was only the crackle of the fires and somebody's cup going down very carefully on the wood.
 
 At the high table, Isolde raised her head.
 
@@ -28,11 +28,11 @@ She stepped down off the bench.
 
 For a moment nothing happened at all. Then the hall broke.
 
-Not into shouting. Into voices, all at once, three hundred of them, rising like a tide coming in over flat sand. Candidates were turning to each other. Wardens were standing on benches to see. At the Wardens' table, Dunmore had his head in his hands, and beside him Cassian sat very still, staring at her across the length of the hall as if he'd been struck.
+There was no shouting. Three hundred voices rose together, like a tide coming in over flat sand. Candidates were turning to each other. Wardens were standing on benches to see. At the Wardens' table, Dunmore had his head in his hands. Beside him Cassian sat without moving, staring at her across the length of the hall as if he'd been struck.
 
 At the high table, Master Ashby rose.
 
-"That's enough," he said, in his soft voice, and for once the soft voice didn't carry; nobody heard it but the masters near him. He tried again, louder. "The candidate will be heard at the hearing. This is not the place."
+"That's enough," he said, in his soft voice. For once the soft voice didn't carry. Nobody heard it but the masters near him. He tried again, louder. "The candidate will be heard at the hearing. This is not the place."
 
 "It's exactly the place," said Isolde.
 
@@ -48,7 +48,7 @@ She drank it. Her teeth chattered on the rim.
 
 Somebody touched her shoulder.
 
-It was Cassian. He'd come the whole length of the hall, past every bench, with three hundred people watching him do it, and he stood beside her now in his brushed coat with his face white and his eyes very bright.
+It was Cassian. He'd come the whole length of the hall, past every bench, with three hundred people watching. He stood beside her now in his brushed coat with his face white and his eyes very bright.
 
 "Come outside," he said. "Please."
 
@@ -70,16 +70,16 @@ Behind them the hall door opened, spilling light and noise, and a knot of Warden
 
 Cassian didn't move away from her.
 
-"It's twelve years tomorrow night," he said quietly. "Since Thorne. Since I carried the lantern up that stair. I go out on the cliff every year, alone, on the night. I've never told anyone." He looked out at the dark sea. "I'd like to not go alone this year."
+"It's twelve years tomorrow night," he said quietly. "Since Vesper Thorne. Since I carried the lantern up that stair. I go out on the cliff every year, alone, on the night. I've never told anyone." He looked out at the dark sea. "I'd like to not go alone this year."
 
-The Wardens were still staring. Up in the hall, the noise went on.`,
+The Wardens were still staring. Up in the hall, the noise went on. She wanted to say yes, and she wanted to say it somewhere nobody was looking.`,
   textHot: `She did it at supper, in the great hall, with the whole school there to hear it.
 
 The masters sat at the high table under the founders' window, Isolde in the middle in her gray, Master Ashby three places down with his soft face bent over his soup. Below them, on the long benches, sat every candidate and Warden and servant in Ashmere, three hundred of them, knocking spoons and passing bread. The fires were lit at both ends. The rain had stopped. It was the most ordinary evening in the world.
 
 [player_name] put down her spoon and stood up on the bench. Her legs were shaking. Her stomach had turned to water and her palms were wet.
 
-The candidates on both sides of her looked up, startled. Then the next table. Then the noise of the hall began to drop away, table by table, the way the sea goes quiet before a wave, until there was only the crackle of the fires and somebody's cup going down very carefully on the wood.
+The candidates on both sides of her looked up, startled. Then the next table. Then the noise of the hall began to drop away, table by table, the way the sea goes quiet before a wave. Soon there was only the crackle of the fires and somebody's cup going down very carefully on the wood.
 
 At the high table, Isolde raised her head.
 
@@ -99,11 +99,11 @@ She stepped down off the bench.
 
 For a moment nothing happened at all. Then the hall broke.
 
-Not into shouting. Into voices, all at once, three hundred of them, rising like a tide coming in over flat sand. Candidates were turning to each other. Wardens were standing on benches to see. At the Wardens' table, Dunmore had his head in his hands, and beside him Cassian sat very still, staring at her across the length of the hall as if he'd been struck.
+There was no shouting. Three hundred voices rose together, like a tide coming in over flat sand. Candidates were turning to each other. Wardens were standing on benches to see. At the Wardens' table, Dunmore had his head in his hands. Beside him Cassian sat without moving, staring at her across the length of the hall as if he'd been struck.
 
 At the high table, Master Ashby rose.
 
-"That's enough," he said, in his soft voice, and for once the soft voice didn't carry; nobody heard it but the masters near him. He tried again, louder. "The candidate will be heard at the hearing. This is not the place."
+"That's enough," he said, in his soft voice. For once the soft voice didn't carry. Nobody heard it but the masters near him. He tried again, louder. "The candidate will be heard at the hearing. This is not the place."
 
 "It's exactly the place," said Isolde.
 
@@ -119,7 +119,7 @@ She drank it. Her teeth chattered on the rim.
 
 Somebody touched her shoulder.
 
-It was Cassian. He'd come the whole length of the hall, past every bench, with three hundred people watching him do it, and he stood beside her now in his brushed coat with his face white and his eyes very bright.
+It was Cassian. He'd come the whole length of the hall, past every bench, with three hundred people watching. He stood beside her now in his brushed coat with his face white and his eyes very bright.
 
 "Come outside," he said. "Please. Can I take your hand?"
 
@@ -143,13 +143,13 @@ Behind them the hall door opened, spilling light and noise, and a knot of Warden
 
 Cassian didn't move away from her. He was close enough that she could feel his breath on her cold cheek, and her whole body leaned toward the warmth of it.
 
-"It's twelve years tomorrow night," he said quietly. "Since Thorne. Since I carried the lantern up that stair. I go out on the cliff every year, alone, on the night. I've never told anyone." He looked out at the dark sea. "I'd like to not go alone this year."
+"It's twelve years tomorrow night," he said quietly. "Since Vesper Thorne. Since I carried the lantern up that stair. I go out on the cliff every year, alone, on the night. I've never told anyone." He looked out at the dark sea. "I'd like to not go alone this year."
 
 "Can I?" she whispered, and lifted her hand to his face.
 
 "Yes."
 
-She rested her palm along his jaw. It was rough and warm, and his eyes closed, and he turned his mouth into her palm, and the heat of it went through her like a struck bell. The Wardens were still staring. Up in the hall, the noise went on.`,
+She rested her palm along his jaw. It was rough and warm, and his eyes closed, and he turned his mouth into her palm, and the heat of it went through her like a struck bell. The Wardens were still staring. Up in the hall, the noise went on. She wanted to say yes, and she wanted to say it somewhere nobody was looking.`,
   choices: [
     { id: "scene8o", text: "Get away from the staring and go below the east wall with him", textHot: "Slip away with him below the east wall, out of every eye" },
     { id: "scene8p", text: "Stand on the cliff with him tomorrow night", textHot: "Stand on the cliff with him tomorrow night, his mouth in your palm" }

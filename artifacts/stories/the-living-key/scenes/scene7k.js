@@ -6,7 +6,7 @@ export default {
 
 It was past midnight. The archive floor was cold and smelled of dust and lamp oil, and rain was ticking on the high windows. Cassian stood at Bram's elbow with his folded handkerchief open in his palm, empty now. [player_name] stood on Bram's other side. Nobody sat. The Wardens had been through Maris's room an hour after they left it, with lamps and boots, and found a swept floor.
 
-Bram moved the flakes with a camel-hair brush, one at a time, into rows. The curl that said *the border post*. The fragment that said *—fore the spring tide*. The single *Q* with its hooked tail. The thumbnail of red wax with Thorne's seal on it, a ring and a slash and a curl like a closed eye. And beside them, coiled on the glass, the three-strand black cord that had been caught in the grate.
+Bram moved the flakes with a camel-hair brush, one at a time, into rows. The curl that said *the border post*. The fragment that said *—fore the spring tide*. The single *Q* with its hooked tail. The thumbnail of red wax with Vesper Thorne's seal on it, a ring and a slash and a curl like a closed eye. And beside them, coiled on the glass, the three-strand black cord that had been caught in the grate.
 
 "A prefect's rank cord," Bram said at last. "A prefect at a post. Three strands. They wear it at the shoulder." He didn't touch it. "Somebody wore it into that room. Maybe somebody carried one in to burn with the letter, and it didn't burn."
 
@@ -28,7 +28,7 @@ Bram didn't answer. He reached under the table and brought up a duty log, fat an
 
 She looked. *Master Q. Ashby. Second watch. Cliff stair.* The *Q* with its hooked tail. The flourish on the *t*.
 
-"Quentin Ashby," Cassian said softly. "Quill."
+"Not Quill," Cassian said softly. "Quentin Ashby."
 
 "I'd stake my archive on it," Bram said. "In a court of the coast I'd want a second archivist to swear to it, but I'd stake it."
 
@@ -36,9 +36,9 @@ The rain ticked on the glass.
 
 "Why burn letters in Maris's grate?" [player_name] asked.
 
-"Because her room's at the end of the candidates' wing, and she was on watch every night, and her grate draws well." Bram was very tired. "He'd go in and burn his drafts there so nothing was ever found in his own fire. Clever, for a quiet man. He didn't count on the draft from the drain blowing the light ash back up through the bars."
+"Because her room's at the end of the candidates' wing. She was on watch every night, and her grate draws well." Bram was very tired. "He'd go in and burn his drafts there so nothing was ever found in his own fire. Clever, for a quiet man. He didn't count on the draft from the drain blowing the light ash back up through the bars."
 
-Cassian had touched nothing; he stood with his hands flat on the table, looking at the *Q*.
+Cassian had touched nothing. He stood with his hands flat on the table, looking at the *Q*.
 
 "Ashby's been writing to Greyhythe since the summer," he said. "Under Thorne's seal. To the border post. About something before the spring tide." He looked up. "And the prefect at Greyhythe is Halloran Fisk."
 
@@ -46,11 +46,11 @@ Cassian had touched nothing; he stood with his hands flat on the table, looking 
 
 "I know that name."
 
-"He sponsored me into Night Company. He was on the cliff the night Thorne went up the tower." Cassian's jaw was set. "Eleven years since I last spoke to him. I'd hoped I'd never need to."
+"He sponsored me into Night Company. He was out on the cliff when Thorne climbed to the bell." Cassian's jaw was set. "Eleven years since I last spoke to him. I'd hoped I'd never need to."
 
 Bram sat down, finally, heavily, on his stool.
 
-"So," he said. "A master of this school, who taught all of us our letters, has been writing under a dead key's seal to a prefect who was on the cliff that night, about the spring tide, which is in four nights. And the festival's two days after." He rubbed his face. "I have ash, a cord, and a duty roll. I don't have a single whole sentence."
+"So," he said. "A master of this school, who taught all of us our letters, has been writing under a dead key's seal. To a prefect who was on the cliff that night. About the spring tide, which is in four nights. And the festival's two days after." He rubbed his face. "I have ash, a cord, and a duty roll. I don't have a single whole sentence."
 
 "It's enough to ask him," Cassian said.
 
@@ -64,12 +64,12 @@ Nobody said anything.
 
 [player_name] looked at the rows of ash on the black glass. A dead man's seal. A cord. A hooked *Q*. A copybook hand she'd learned herself, once, in a harbor-town schoolroom, from a book that had come all the way down the coast from Ashmere.
 
-Bram began, very gently, to sweep the ash into a paper envelope.`,
+Bram began, very gently, to sweep the ash into a paper envelope. [player_name] wanted the whole school to see it, and she wanted Fisk more.`,
   textHot: `Bram Kestrel laid the ash out on a sheet of black glass under the strongest lamp in the archive, and for a long time he didn't say anything at all.
 
-It was past midnight. The archive floor was cold and smelled of dust and lamp oil, and rain was ticking on the high windows. Cassian stood at Bram's elbow with his folded handkerchief open in his palm, empty now. [player_name] stood on Bram's other side. Nobody sat. Her knees were stiff from the grate and her fingers still smelled of ash, and she stood close enough to Cassian that she could feel the warmth coming off his side through the cold. The Wardens had been through Maris's room an hour after they left it, with lamps and boots, and found a swept floor.
+It was past midnight. The archive floor was cold and smelled of dust and lamp oil, and rain was ticking on the high windows. Cassian stood at Bram's elbow with his folded handkerchief open in his palm, empty now. [player_name] stood on Bram's other side. Nobody sat. Her knees were stiff from the grate and her fingers still smelled of ash. She stood close enough to Cassian that she could feel the warmth coming off his side through the cold. The Wardens had been through Maris's room an hour after they left it, with lamps and boots, and found a swept floor.
 
-Bram moved the flakes with a camel-hair brush, one at a time, into rows. The curl that said *the border post*. The fragment that said *—fore the spring tide*. The single *Q* with its hooked tail. The thumbnail of red wax with Thorne's seal on it, a ring and a slash and a curl like a closed eye. And beside them, coiled on the glass, the three-strand black cord that had been caught in the grate.
+Bram moved the flakes with a camel-hair brush, one at a time, into rows. The curl that said *the border post*. The fragment that said *—fore the spring tide*. The single *Q* with its hooked tail. The thumbnail of red wax with Vesper Thorne's seal on it, a ring and a slash and a curl like a closed eye. And beside them, coiled on the glass, the three-strand black cord that had been caught in the grate.
 
 "A prefect's rank cord," Bram said at last. "A prefect at a post. Three strands. They wear it at the shoulder." He didn't touch it. "Somebody wore it into that room. Maybe somebody carried one in to burn with the letter, and it didn't burn."
 
@@ -95,7 +95,7 @@ She put a hand on his shoulder and bent over the glass, and felt the muscle shif
 
 She looked. *Master Q. Ashby. Second watch. Cliff stair.* The *Q* with its hooked tail. The flourish on the *t*.
 
-"Quentin Ashby," Cassian said softly. "Quill."
+"Not Quill," Cassian said softly. "Quentin Ashby."
 
 "I'd stake my archive on it," Bram said. "In a court of the coast I'd want a second archivist to swear to it, but I'd stake it."
 
@@ -103,9 +103,9 @@ The rain ticked on the glass.
 
 "Why burn letters in Maris's grate?" [player_name] asked.
 
-"Because her room's at the end of the candidates' wing, and she was on watch every night, and her grate draws well." Bram was very tired. "He'd go in and burn his drafts there so nothing was ever found in his own fire. Clever, for a quiet man. He didn't count on the draft from the drain blowing the light ash back up through the bars."
+"Because her room's at the end of the candidates' wing. She was on watch every night, and her grate draws well." Bram was very tired. "He'd go in and burn his drafts there so nothing was ever found in his own fire. Clever, for a quiet man. He didn't count on the draft from the drain blowing the light ash back up through the bars."
 
-Cassian had touched nothing; he stood with his hands flat on the table, looking at the *Q*.
+Cassian had touched nothing. He stood with his hands flat on the table, looking at the *Q*.
 
 "Ashby's been writing to Greyhythe since the summer," he said. "Under Thorne's seal. To the border post. About something before the spring tide." He looked up. "And the prefect at Greyhythe is Halloran Fisk."
 
@@ -113,11 +113,11 @@ Cassian had touched nothing; he stood with his hands flat on the table, looking 
 
 "I know that name."
 
-"He sponsored me into Night Company. He was on the cliff the night Thorne went up the tower." Cassian's jaw was set. "Eleven years since I last spoke to him. I'd hoped I'd never need to."
+"He sponsored me into Night Company. He was out on the cliff when Thorne climbed to the bell." Cassian's jaw was set. "Eleven years since I last spoke to him. I'd hoped I'd never need to."
 
 Bram sat down, finally, heavily, on his stool.
 
-"So," he said. "A master of this school, who taught all of us our letters, has been writing under a dead key's seal to a prefect who was on the cliff that night, about the spring tide, which is in four nights. And the festival's two days after." He rubbed his face. "I have ash, a cord, and a duty roll. I don't have a single whole sentence."
+"So," he said. "A master of this school, who taught all of us our letters, has been writing under a dead key's seal. To a prefect who was on the cliff that night. About the spring tide, which is in four nights. And the festival's two days after." He rubbed his face. "I have ash, a cord, and a duty roll. I don't have a single whole sentence."
 
 "It's enough to ask him," Cassian said.
 
@@ -137,7 +137,7 @@ Cassian's hand was flat on the table an inch from hers.
 
 "Yes."
 
-He moved his hand over, and covered hers, and she felt the warmth go into her cold knuckles and all the way up her arm, and let out a breath she'd been holding since the grate. Bram began, very gently, to sweep the ash into a paper envelope.`,
+He moved his hand over, and covered hers, and she felt the warmth go into her cold knuckles and all the way up her arm. She let out a breath she'd been holding since the grate. Bram began, very gently, to sweep the ash into a paper envelope. [player_name] wanted the whole school to see it, and she wanted Fisk more.`,
   choices: [
     { id: "scene8k", text: "Put the ash and the duty roll before the whole school", textHot: "Lay it all before the school, his hand still warm on yours" },
     { id: "scene8l", text: "Take it to Ashby quietly and trade him for Fisk", textHot: "Go quietly to Ashby, with Cassian's warmth at your side" }

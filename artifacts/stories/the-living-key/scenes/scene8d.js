@@ -4,7 +4,7 @@ export default {
   title: "Ash in the Bowl",
   text: `The stove door was hot enough that she had to open it with her sleeve over her hand.
 
-Inside, the coals were low and red, and the heat came out at her face in a soft dry rush. She stood in front of it with the road-log page in her other hand, the plain hurried writing of a Warden twenty-four years dead or retired, the woman singing on the Sallow wall, *not to follow*, *Seen. I.V.*
+Inside, the coals were low and red, and the heat came out at her face in a soft dry rush. She stood in front of it with the road-log page in her other hand, the plain hurried writing of a Warden twenty-seven years dead or retired, the woman singing on the Sallow wall, *not to follow*, *Seen. I.V.*
 
 Cassian was a step behind her. He hadn't said a word since she'd walked to the stove.
 
@@ -12,7 +12,7 @@ Cassian was a step behind her. He hadn't said a word since she'd walked to the s
 
 "Yes," Cassian said. "Probably."
 
-"She's forty-four. She mends nets. She sings to the boats when the men are out, because her mother did, and she doesn't know why the lamps burn steadier when she does it. She's never known." [player_name] looked at the page. "Somebody made up their mind, twenty-four years ago, to let her not know. To let her have a life. Isolde did that. I've been hating her for it for two days, and it's the kindest thing in this whole school."
+"She's forty-seven. She mends nets. She sings to the boats when the men are out, because her mother did, and she doesn't know why the lamps burn steadier when she does it. She's never known." [player_name] looked at the page. "Somebody made up their mind, twenty-seven years ago, to let her not know. To let her have a life. Isolde did that. I've been hating her for it for two days, and it's the kindest thing in this whole school."
 
 She put the page into the stove.
 
@@ -42,7 +42,7 @@ Bram Kestrel came in, out of breath, his spectacles fogged from the cold stair. 
 
 "She'll be angry."
 
-"She'll be relieved," Cassian said quietly. "She's been carrying it for twenty-four years."
+"She'll be relieved," Cassian said quietly. "She's been carrying it for twenty-seven years."
 
 Bram looked between them. Then he sat down on the nearest bench, heavily, like a man whose legs had given notice.
 
@@ -59,7 +59,7 @@ She could feel the heat of the stove through her coat. The page was gone. Nothin
 Cassian stood in front of her and waited, the way he always did, as if whatever she said next would be the right thing simply because she'd said it.`,
   textHot: `The stove door was hot enough that she had to open it with her sleeve over her hand.
 
-Inside, the coals were low and red, and the heat came out at her face in a soft dry rush, and went down her collar and over her collarbones and made her skin prickle under her shirt. She stood in front of it with the road-log page in her other hand, the plain hurried writing of a Warden twenty-four years dead or retired, the woman singing on the Sallow wall, *not to follow*, *Seen. I.V.*
+Inside, the coals were low and red, and the heat came out at her face in a soft dry rush, and went down her collar and over her collarbones and made her skin prickle under her shirt. She stood in front of it with the road-log page in her other hand, the plain hurried writing of a Warden twenty-seven years dead or retired, the woman singing on the Sallow wall, *not to follow*, *Seen. I.V.*
 
 Cassian was a step behind her. She could feel exactly where he stood, a second warmth at her back to answer the stove's at her front. He hadn't said a word since she'd walked to the stove.
 
@@ -67,7 +67,7 @@ Cassian was a step behind her. She could feel exactly where he stood, a second w
 
 "Yes," Cassian said. "Probably."
 
-"She's forty-four. She mends nets. She sings to the boats when the men are out, because her mother did, and she doesn't know why the lamps burn steadier when she does it. She's never known." [player_name] looked at the page. "Somebody made up their mind, twenty-four years ago, to let her not know. To let her have a life. Isolde did that. I've been hating her for it for two days, and it's the kindest thing in this whole school."
+"She's forty-seven. She mends nets. She sings to the boats when the men are out, because her mother did, and she doesn't know why the lamps burn steadier when she does it. She's never known." [player_name] looked at the page. "Somebody made up their mind, twenty-seven years ago, to let her not know. To let her have a life. Isolde did that. I've been hating her for it for two days, and it's the kindest thing in this whole school."
 
 She put the page into the stove.
 
@@ -103,7 +103,7 @@ Bram Kestrel came in, out of breath, his spectacles fogged from the cold stair. 
 
 "She'll be angry."
 
-"She'll be relieved," Cassian said quietly. "She's been carrying it for twenty-four years."
+"She'll be relieved," Cassian said quietly. "She's been carrying it for twenty-seven years."
 
 Bram looked between them. Then he sat down on the nearest bench, heavily, like a man whose legs had given notice.
 

@@ -36,7 +36,7 @@ She read it at the desk with Isolde's back to her and Cassian a pace off. A wint
 
 She was still looking at his name when she turned the page and found the loose sheet.
 
-It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's line unknown. Learn it before the measure rings.*
+It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's side unknown. Find out before the measure rings.*
 
 The measure. She didn't know what it was. She knew, suddenly, that she didn't want Isolde to know she'd seen it.
 
@@ -111,7 +111,7 @@ She read it at the desk with Isolde's back to her and Cassian a pace off. A wint
 
 She was still looking at his name when she turned the page and found the loose sheet.
 
-It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's line unknown. Learn it before the measure rings.*
+It was folded once, tucked between two blank leaves near the back. Newer paper. Isolde's hand. Dated the week of her trial. *The candidate from the harbor town. The stone answered her. Mother's side unknown. Find out before the measure rings.*
 
 The measure. She didn't know what it was. She knew, suddenly, that she didn't want Isolde to know she'd seen it.
 

@@ -24,7 +24,7 @@ Hesper Lane, who sang the first sealing. Her daughter Maren, who sang the north 
 
 "No," Cassian said quietly. "Nobody did."
 
-It wasn't proof. She knew it wasn't. Sallow was a big harbor town, and Marrow was a common enough name on that coast, and her mother had been born a Penhale and never once mentioned a grandmother who sang. But Isolde's loose note lay beside the book, where she'd put it down so they could both see it: *The candidate from the harbor town. The stone answered her. Mother's side unknown.*
+It wasn't proof. She knew it wasn't. Sallow was a big harbor town, and Marrow was a common enough name on that coast. Her mother had been born a Penhale and never once mentioned a grandmother who sang. But Isolde's loose note lay beside the book, where she'd put it down so they could both see it: *The candidate from the harbor town. The stone answered her. Mother's side unknown.*
 
 Mother's side. Sallow. Ada Marrow, nine winters on the wall, then home.
 
@@ -50,7 +50,7 @@ Isolde shut the door. She didn't take her chair. She stood by the cold fireplace
 
 "Why didn't you tell me?"
 
-"Because a living key isn't a title, Candidate. It's a use." Isolde's voice was flat. "Every name in that book was used. Some of them chose it. Some of them didn't get asked. I wanted to know what you were before anybody else did, so that when they came to use you, I'd be standing between you and them."
+"Because a living key is something people use, Candidate." Isolde's voice was flat. "Every name in that book was used. Some of them chose it. Some of them didn't get asked. I wanted to know what you were before anybody else did, so that when they came to use you, I'd be standing between you and them."
 
 "So you'd be the one using me."
 
@@ -64,18 +64,18 @@ The lamp hissed. Cassian hadn't moved.
 
 [player_name] looked down at the page of names. Hesper. Maren. Ada. Vesper. A hundred years of people used and thanked and written down and let go.
 
-Something in her wanted every one of those names said out loud, in front of the whole school, so that nobody could ever again find a woman singing to the boats and use her quietly and send her home without a line. And something else in her looked at Isolde by the cold fireplace, and saw a woman who had spent twelve years carrying Thorne's name alone, and who was offering, in her hard way, to carry this one too.
+Something in her wanted every one of those names said out loud, in front of the whole school. Then nobody could ever again find a woman singing to the boats, use her quietly, and send her home without a line. And something else in her looked at Isolde by the cold fireplace. She saw a woman who had carried Thorne's name alone for twelve years. In her hard way, Isolde was offering to carry this one too.
 
 Cassian's knee was against hers under the desk. He didn't press. He was waiting.
 
-"Whatever you do with it," Isolde said, "do it before the masters sit. After that it's out of both our hands." She went to the window and stood with her back to them, which was the nearest thing to privacy she had ever given anyone in that room.
+"Whatever you do with it," Isolde said, "do it before the masters sit. After that it's out of both our hands." She went to the window and stood with her back to them. It was the nearest thing to privacy she had ever given anyone in that room.
 
 [player_name] put her palm flat on Ada Marrow's name. The ink was brown with age and a little raised, as if the writer had pressed hard. Nine winters on the wall. Home in the tenth.
 
-"Whatever you want," Cassian said, very low, "I'll stand next to it."`,
+"Whatever you want," Cassian said, very low, "I'll stand next to it." She wanted to choose right, and she wanted his hand while she did.`,
   textHot: `By the time the lamp was lit, they had read the book through twice.
 
-It lay open on Isolde's desk between them, gray leather gone soft as cloth, and the red dusk had drained out of the window and left the office blue. Cassian had pulled the second chair round so they could sit side by side, close enough that his sleeve brushed hers every time he turned a page, and every time it did she felt it all the way up her arm. Isolde had not come back. Down through the floor, faintly, the lecture hall had emptied, and the tower had gone quiet.
+It lay open on Isolde's desk between them, gray leather gone soft as cloth, and the red dusk had drained out of the window and left the office blue. Cassian had pulled the second chair round so they could sit side by side, close enough that his sleeve brushed hers every time he turned a page. Every time, she felt it all the way up her arm. Isolde had not come back. Down through the floor, faintly, the lecture hall had emptied, and the tower had gone quiet.
 
 "Again," [player_name] said. "The line. From the start."
 
@@ -91,7 +91,7 @@ Hesper Lane, who sang the first sealing. Her daughter Maren, who sang the north 
 
 "I know."
 
-He was looking at her, not the book. She felt it on her cheek like lamp-heat.
+He was looking at her instead of the book. She felt it on her cheek like lamp-heat.
 
 "Can I take your hand?" he asked.
 
@@ -103,7 +103,7 @@ His palm closed over her cold fingers and held them still on the desk, and the w
 
 "No," Cassian said quietly. "Nobody did."
 
-It wasn't proof. She knew it wasn't. Sallow was a big harbor town, and Marrow was a common enough name on that coast, and her mother had been born a Penhale and never once mentioned a grandmother who sang. But Isolde's loose note lay beside the book, where she'd put it down so they could both see it: *The candidate from the harbor town. The stone answered her. Mother's side unknown.*
+It wasn't proof. She knew it wasn't. Sallow was a big harbor town, and Marrow was a common enough name on that coast. Her mother had been born a Penhale and never once mentioned a grandmother who sang. But Isolde's loose note lay beside the book, where she'd put it down so they could both see it: *The candidate from the harbor town. The stone answered her. Mother's side unknown.*
 
 Mother's side. Sallow. Ada Marrow, nine winters on the wall, then home.
 
@@ -129,7 +129,7 @@ Isolde shut the door. She didn't take her chair. She stood by the cold fireplace
 
 "Why didn't you tell me?"
 
-"Because a living key isn't a title, Candidate. It's a use." Isolde's voice was flat. "Every name in that book was used. Some of them chose it. Some of them didn't get asked. I wanted to know what you were before anybody else did, so that when they came to use you, I'd be standing between you and them."
+"Because a living key is something people use, Candidate." Isolde's voice was flat. "Every name in that book was used. Some of them chose it. Some of them didn't get asked. I wanted to know what you were before anybody else did, so that when they came to use you, I'd be standing between you and them."
 
 "So you'd be the one using me."
 
@@ -143,11 +143,11 @@ The lamp hissed. Cassian hadn't moved.
 
 [player_name] looked down at the page of names. Hesper. Maren. Ada. Vesper. A hundred years of people used and thanked and written down and let go.
 
-Something in her wanted every one of those names said out loud, in front of the whole school, so that nobody could ever again find a woman singing to the boats and use her quietly and send her home without a line. And something else in her looked at Isolde by the cold fireplace, and saw a woman who had spent twelve years carrying Thorne's name alone, and who was offering, in her hard way, to carry this one too.
+Something in her wanted every one of those names said out loud, in front of the whole school. Then nobody could ever again find a woman singing to the boats, use her quietly, and send her home without a line. And something else in her looked at Isolde by the cold fireplace. She saw a woman who had carried Thorne's name alone for twelve years. In her hard way, Isolde was offering to carry this one too.
 
-Cassian's knee was against hers under the desk, warm through two layers of wool, and she was aware of nothing in that room so much as that one small pressure. He didn't press harder. He was waiting.
+Cassian's knee was against hers under the desk, warm through two layers of wool. She was aware of nothing in that room so much as that one small pressure. He didn't press harder. He was waiting.
 
-"Whatever you do with it," Isolde said, "do it before the masters sit. After that it's out of both our hands." She went to the window and stood with her back to them, which was the nearest thing to privacy she had ever given anyone in that room.
+"Whatever you do with it," Isolde said, "do it before the masters sit. After that it's out of both our hands." She went to the window and stood with her back to them. It was the nearest thing to privacy she had ever given anyone in that room.
 
 [player_name] put her palm flat on Ada Marrow's name. The ink was brown with age and a little raised, as if the writer had pressed hard. Nine winters on the wall. Home in the tenth.
 
@@ -157,7 +157,7 @@ Cassian's knee was against hers under the desk, warm through two layers of wool,
 
 His thumb moved once over her pulse, slow, and her skin went bright under it.
 
-"Whatever you want," he said, very low, "I'll stand next to it."`,
+"Whatever you want," he said, very low, "I'll stand next to it." She wanted to choose right, and she wanted his hand while she did.`,
   choices: [
     { id: "scene8a", text: "Put the book before the masters and name every key in it", textHot: "Lay the book before the masters, his knee still warm against yours" },
     { id: "scene8b", text: "Keep the book in the drawer and talk terms with Isolde", textHot: "Keep the book in the drawer and face Isolde alone" }

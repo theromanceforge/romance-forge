@@ -2,9 +2,9 @@ export default {
   id: "scene7n",
   layer: 7,
   title: "Under Review",
-  text: `The review sat in the small council room behind the library, five masters at a table under the window and Cassian in a hard chair in front of them, and [player_name] on the bench along the wall where witnesses waited.
+  text: `The review sat in the small council room behind the library. Five masters sat at a table under the window, with Cassian in a hard chair in front of them. [player_name] waited on the witnesses' bench along the wall.
 
-It was raining. The window behind the masters ran with it, gray on gray, so that their faces were hard to read against the light. Master Ashby sat in the middle with a slate at his elbow. Mistress Orrin sat at the end, with her pen. The other three were masters [player_name] knew only by sight: Hale, who taught tides; a stout woman called Morrow from the infirmary; and old Master Pellam, who was half deaf and seemed to have come for the fire.
+It was raining. The window behind the masters ran with it, gray on gray, so that their faces were hard to read against the light. Master Ashby sat in the middle with a slate at his elbow. Mistress Orrin sat at the end, with her pen. The other three [player_name] knew only by sight. Hale taught tides. Morrow was a stout woman from the infirmary. Old Master Pellam was half deaf and seemed to have come for the fire.
 
 Cassian sat very straight. His coat was brushed. His face was calm. [player_name] had seen him calm on the cliff with the line breaking. This was a different calm, thinner, held on with pins.
 
@@ -74,7 +74,7 @@ They came out into the corridor together. Cassian's face was gray now that nobod
 
 They were whispering. [player_name] heard her own name. She heard Cassian's. She heard *Fisk*, and *the first key*, and *alone with her at night*.
 
-By supper it would be all over the school. By morning it would be in the harbor towns, carried down the coast road by every carter who stopped at the kitchen door.
+By supper it would be all over the school. By morning every carter who stopped at the kitchen door would carry it down the coast road to the harbor towns.
 
 Cassian stopped walking.
 
@@ -86,10 +86,10 @@ Cassian stopped walking.
 
 She looked at him. He didn't look away.
 
-Behind them, the council-room door opened, and Ashby came out with his slate under his arm, and went past them toward the library without a word.`,
-  textHot: `The review sat in the small council room behind the library, five masters at a table under the window and Cassian in a hard chair in front of them, and [player_name] on the bench along the wall where witnesses waited.
+Behind them, the council-room door opened, and Ashby came out with his slate under his arm, and went past them toward the library without a word. She wanted the hearing, and she wanted the lower wards tonight more.`,
+  textHot: `The review sat in the small council room behind the library. Five masters sat at a table under the window, with Cassian in a hard chair in front of them. [player_name] waited on the witnesses' bench along the wall.
 
-It was raining. The window behind the masters ran with it, gray on gray, so that their faces were hard to read against the light. Master Ashby sat in the middle with a slate at his elbow. Mistress Orrin sat at the end, with her pen. The other three were masters [player_name] knew only by sight: Hale, who taught tides; a stout woman called Morrow from the infirmary; and old Master Pellam, who was half deaf and seemed to have come for the fire.
+It was raining. The window behind the masters ran with it, gray on gray, so that their faces were hard to read against the light. Master Ashby sat in the middle with a slate at his elbow. Mistress Orrin sat at the end, with her pen. The other three [player_name] knew only by sight. Hale taught tides. Morrow was a stout woman from the infirmary. Old Master Pellam was half deaf and seemed to have come for the fire.
 
 Cassian sat very straight. His coat was brushed. His face was calm. [player_name] had seen him calm on the cliff with the line breaking. This was a different calm, thinner, held on with pins, and watching it made her chest ache.
 
@@ -159,7 +159,7 @@ They came out into the corridor together. Cassian's face was gray now that nobod
 
 They were whispering. [player_name] heard her own name. She heard Cassian's. She heard *Fisk*, and *the first key*, and *alone with her at night*.
 
-By supper it would be all over the school. By morning it would be in the harbor towns, carried down the coast road by every carter who stopped at the kitchen door.
+By supper it would be all over the school. By morning every carter who stopped at the kitchen door would carry it down the coast road to the harbor towns.
 
 Cassian stopped walking.
 
@@ -175,9 +175,9 @@ She looked at him. He didn't look away.
 
 "Yes."
 
-She found his fingers in the fold of his coat and held them, hidden between their bodies, and felt his grip close hard on hers, and felt her whole body go warm and loose with it, rain and masters and whispering be damned.
+She found his fingers in the fold of his coat and held them, hidden between their bodies, and felt his grip close hard on hers. Her whole body went warm and loose with it, rain and masters and whispering be damned.
 
-Behind them, the council-room door opened, and Ashby came out with his slate under his arm, and went past them toward the library without a word.`,
+Behind them, the council-room door opened, and Ashby came out with his slate under his arm, and went past them toward the library without a word. She wanted the hearing, and she wanted the lower wards tonight more.`,
   choices: [
     { id: "scene8n", text: "Get ready to speak for him at the full hearing", textHot: "Ready yourself to speak for him, his grip still on your fingers" },
     { id: "scene8o", text: "Go down to the lower wards with him tonight", textHot: "Slip down to the lower wards with him tonight" }

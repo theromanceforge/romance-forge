@@ -2,15 +2,15 @@ export default {
   id: "scene7j",
   layer: 7,
   title: "Listening in Council",
-  text: `The masters' council met in the long room over the great hall, under a ceiling painted with ships, and the braid was inside her left cuff, hooked into the seam, warm against her wrist.
+  text: `The masters' council met in the long room over the great hall, under a ceiling painted with ships. The braid was inside her left cuff, hooked into the seam, warm against her wrist.
 
-[player_name] carried the water jug. Four other candidates carried bread, wine, the ink-pots and the candles. They wore gray tabards over their coats and moved round the long table in silence, the way they'd been taught, and the forty masters took no more notice of them than of the chairs.
+[player_name] carried the water jug. Four other candidates carried bread, wine, the ink-pots and the candles. They wore gray tabards over their coats and moved round the long table in silence, the way they'd been taught. The forty masters took no more notice of them than of the chairs.
 
 Isolde Vane sat at the head of the table. The chair was still hers, and she had taken it with her back straight and her hands folded, and she said nothing. Nobody spoke to her. Mistress Orrin sat at her left as counsel, with a stack of papers she never touched.
 
 Master Ashby opened.
 
-He was a narrow, careful man with ink-stained cuffs and a soft voice, and he taught the first-years their letters, and had for thirty years. [player_name] had never heard him say anything louder than a cough.
+He was a narrow, careful man with ink-stained cuffs and a soft voice. He had taught the first-years their letters for thirty years. [player_name] had never heard him say anything louder than a cough.
 
 "We are here about the Headmistress's keeping of the school's business," he said. "And about the candidate. Both matters touch the coast. I propose we take the candidate first."
 
@@ -38,7 +38,7 @@ At the head of the table, Isolde's folded hands went white at the knuckles.
 
 "You sent slate copies," Orrin said, "out of this school, to a prefect at a post, without the Headmistress's leave."
 
-"I sent them," said Ashby softly, "because the Headmistress has been sitting on the first living key in twelve years like a hen on an egg, and something is cracking the village bells inland, and the festival is in five days, and someone in this room had to think about the coast." He turned his head. "Water, Candidate. Thank you."
+"I sent them," said Ashby softly, "because the Headmistress has been sitting on the first living key in twelve years like a hen on an egg. Something is cracking the village bells inland. The festival is in five days. Someone in this room had to think about the coast." He turned his head. "Water, Candidate. Thank you."
 
 She came to his shoulder and poured. Her hand was steady. She didn't know how.
 
@@ -60,7 +60,7 @@ Every master at the table turned toward her. She hadn't spoken all night. By the
 
 Ashby inclined his head politely. "Of course."
 
-Master Hale coughed. Somebody at the far end asked, a little too loudly, whether the wine had run out, and a candidate hurried down with the jug, and the room let out its breath and pretended nothing had happened. That was how the long table worked. [player_name] had served at it four times now. Things happened, and everybody poured more wine over them.
+Master Hale coughed. Somebody at the far end asked, a little too loudly, whether the wine had run out, and a candidate hurried down with the jug. The room let out its breath and pretended nothing had happened. That was how the long table worked. [player_name] had served at it four times now. Things happened, and everybody poured more wine over them.
 
 [player_name] stood behind his chair with the jug against her chest and the braid burning on her wrist. Every word Ashby had said was in it. *Since the summer. Slate copies. He takes an interest.* All of it, in his own soft voice.
 
@@ -68,18 +68,18 @@ And Ashby knew it was there.
 
 Across the table, Mistress Orrin had put down her pen and was watching [player_name] with sharp, thoughtful eyes. At the head, Isolde had sat down again. She didn't look at [player_name]. Her face was blank as a shut door.
 
-Down through the floor came the sound of the great hall at supper, three hundred voices. The whole school, under her feet, eating its bread, knowing nothing. The assembly had a horn-voiced speaking slate on its wall, the one the Headmistress used for notices, that could play anything put on it to every corner of the hall below.
+Down through the floor came the sound of the great hall at supper, three hundred voices. The whole school, under her feet, eating its bread, knowing nothing. The hall had a horn-voiced speaking slate on its wall, the one the Headmistress used for notices. Anything put on it played to every corner of the room.
 
-The masters went back to arguing. Ashby sat with his hands folded. Once, very briefly, he looked at her cuff again.`,
-  textHot: `The masters' council met in the long room over the great hall, under a ceiling painted with ships, and the braid was inside her left cuff, hooked into the seam, warm against her wrist, and every time her pulse moved she felt it move with it.
+The masters went back to arguing. Ashby sat with his hands folded. Once, very briefly, he looked at her cuff again. She wanted to run down to that slate and make the whole school hear him.`,
+  textHot: `The masters' council met in the long room over the great hall, under a ceiling painted with ships. The braid was inside her left cuff, hooked into the seam, warm against her wrist. Every time her pulse moved she felt it move with it.
 
-[player_name] carried the water jug. Four other candidates carried bread, wine, the ink-pots and the candles. They wore gray tabards over their coats and moved round the long table in silence, the way they'd been taught, and the forty masters took no more notice of them than of the chairs.
+[player_name] carried the water jug. Four other candidates carried bread, wine, the ink-pots and the candles. They wore gray tabards over their coats and moved round the long table in silence, the way they'd been taught. The forty masters took no more notice of them than of the chairs.
 
 Isolde Vane sat at the head of the table. The chair was still hers, and she had taken it with her back straight and her hands folded, and she said nothing. Nobody spoke to her. Mistress Orrin sat at her left as counsel, with a stack of papers she never touched.
 
 Master Ashby opened.
 
-He was a narrow, careful man with ink-stained cuffs and a soft voice, and he taught the first-years their letters, and had for thirty years. [player_name] had never heard him say anything louder than a cough.
+He was a narrow, careful man with ink-stained cuffs and a soft voice. He had taught the first-years their letters for thirty years. [player_name] had never heard him say anything louder than a cough.
 
 "We are here about the Headmistress's keeping of the school's business," he said. "And about the candidate. Both matters touch the coast. I propose we take the candidate first."
 
@@ -107,7 +107,7 @@ At the head of the table, Isolde's folded hands went white at the knuckles.
 
 "You sent slate copies," Orrin said, "out of this school, to a prefect at a post, without the Headmistress's leave."
 
-"I sent them," said Ashby softly, "because the Headmistress has been sitting on the first living key in twelve years like a hen on an egg, and something is cracking the village bells inland, and the festival is in five days, and someone in this room had to think about the coast." He turned his head. "Water, Candidate. Thank you."
+"I sent them," said Ashby softly, "because the Headmistress has been sitting on the first living key in twelve years like a hen on an egg. Something is cracking the village bells inland. The festival is in five days. Someone in this room had to think about the coast." He turned his head. "Water, Candidate. Thank you."
 
 She came to his shoulder and poured. Her hand was steady. She didn't know how. Inside her coat her skin was slick with sweat, and her heart was knocking so hard against her ribs she was sure he could hear it over the pouring.
 
@@ -129,7 +129,7 @@ Every master at the table turned toward her. She hadn't spoken all night. By the
 
 Ashby inclined his head politely. "Of course."
 
-Master Hale coughed. Somebody at the far end asked, a little too loudly, whether the wine had run out, and a candidate hurried down with the jug, and the room let out its breath and pretended nothing had happened. That was how the long table worked. [player_name] had served at it four times now. Things happened, and everybody poured more wine over them.
+Master Hale coughed. Somebody at the far end asked, a little too loudly, whether the wine had run out, and a candidate hurried down with the jug. The room let out its breath and pretended nothing had happened. That was how the long table worked. [player_name] had served at it four times now. Things happened, and everybody poured more wine over them.
 
 [player_name] stood behind his chair with the jug pressed against her chest and the braid burning on her wrist, and her knees trembling under the tabard so that she had to lock them. Every word Ashby had said was in it. *Since the summer. Slate copies. He takes an interest.* All of it, in his own soft voice.
 
@@ -137,9 +137,9 @@ And Ashby knew it was there.
 
 Across the table, Mistress Orrin had put down her pen and was watching [player_name] with sharp, thoughtful eyes. At the head, Isolde had sat down again. She didn't look at [player_name]. Her face was blank as a shut door.
 
-Down through the floor came the sound of the great hall at supper, three hundred voices. The whole school, under her feet, eating its bread, knowing nothing. The assembly had a horn-voiced speaking slate on its wall, the one the Headmistress used for notices, that could play anything put on it to every corner of the hall below.
+Down through the floor came the sound of the great hall at supper, three hundred voices. The whole school, under her feet, eating its bread, knowing nothing. The hall had a horn-voiced speaking slate on its wall, the one the Headmistress used for notices. Anything put on it played to every corner of the room.
 
-The masters went back to arguing. Ashby sat with his hands folded. Once, very briefly, he looked at her cuff again, and she felt the look on her wrist like a cold finger, and wanted, with her whole aching body, to be somewhere warm with Cassian's coat round her shoulders and nobody looking at her at all.`,
+The masters went back to arguing. Ashby sat with his hands folded. Once, very briefly, he looked at her cuff again, and she felt the look on her wrist like a cold finger. She wanted, with her whole aching body, to be somewhere warm with Cassian's coat round her shoulders and nobody looking at her at all.`,
   choices: [
     { id: "scene8j", text: "Stay at the long table with Ashby watching your cuff", textHot: "Stay at the table with his eyes on your wrist and your knees locked" },
     { id: "scene8k", text: "Take the braid down to the hall's speaking slate", textHot: "Carry the burning braid down to the hall's speaking slate" }
