@@ -142,7 +142,7 @@ const ALLOW = [
  * hard check still runs on them; only the 'loads scenes' floor is lowered to
  * the number of scenes committed so far. Remove the entry when the tree is full.
  */
-const STAGED_MIN_SCENES = { 'called-home': 92 }; // batches 1–8: L1–L9 + scene10a–10e
+const STAGED_MIN_SCENES = {};
 
 /** Stories whose cleanup has not landed yet (skipped by the hard checks). */
 const PENDING = new Set([]);

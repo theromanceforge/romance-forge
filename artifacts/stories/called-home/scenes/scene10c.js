@@ -44,7 +44,7 @@ Rafa caught the next night. He was terrible for three innings and fine for six, 
 
 Buck came up afterward and stood at the rail with me, which he had never once done.
 
-"He texted me from the plane," Buck said. "Garrity. Said to tell Rafa to quit looking at the dugout after every pitch, because the dugout doesn't know either." He snorted. "Fifteen years in the game and that's his parting wisdom."
+"He texted me from the plane," Buck said. "Garrity. Said to tell Rafa to quit looking at the dugout after every pitch, because the dugout doesn't know either." He snorted. "Fourteen years in the big leagues and that's his parting wisdom."
 
 "Is he right?"
 
@@ -64,7 +64,7 @@ My crew thought I'd lost my mind. I was standing on a hotel bed, in my socks, at
 
 ---
 
-In November it rained for a week. I'd rented a brick row house on Front Street in September, with a stoop and a door that stuck, and I was on that stoop on the Sunday before Thanksgiving with a cup of coffee, watching the rain come off the floodwall, when a truck I knew pulled up at the curb.
+In November it rained for a week. I'd rented a brick row house on Front Street in September, with a stoop and a door that stuck. I was on that stoop on the Sunday before Thanksgiving with a cup of coffee, watching the rain come off the floodwall, when a truck I knew pulled up at the curb.
 
 He got out with nothing in his hands. He came up the walk in the rain, slowly, the knee in a brace under his jeans, the surgery two weeks behind him. He stopped at the bottom of the steps and looked up at me.
 
@@ -123,7 +123,7 @@ Rafa caught the next night. He was terrible for three innings and fine for six, 
 
 Buck came up afterward and stood at the rail with me, which he had never once done.
 
-"He texted me from the plane," Buck said. "Garrity. Said to tell Rafa to quit looking at the dugout after every pitch, because the dugout doesn't know either." He snorted. "Fifteen years in the game and that's his parting wisdom."
+"He texted me from the plane," Buck said. "Garrity. Said to tell Rafa to quit looking at the dugout after every pitch, because the dugout doesn't know either." He snorted. "Fourteen years in the big leagues and that's his parting wisdom."
 
 "Is he right?"
 
@@ -141,7 +141,7 @@ They won it in seven. With two out in the ninth the camera found him in the crou
 
 ---
 
-In November it rained for a week. I'd rented a brick row house on Front Street in September, with a stoop and a door that stuck, and I was on that stoop on the Sunday before Thanksgiving with a cup of coffee, watching the rain come off the floodwall, when a truck I knew pulled up at the curb.
+In November it rained for a week. I'd rented a brick row house on Front Street in September, with a stoop and a door that stuck. I was on that stoop on the Sunday before Thanksgiving with a cup of coffee, watching the rain come off the floodwall, when a truck I knew pulled up at the curb.
 
 He got out with nothing in his hands. He came up the walk in the rain, slowly, the knee in a brace under his jeans, the surgery two weeks behind him. He stopped at the bottom of the steps and looked up at me.
 
