@@ -2,73 +2,117 @@ export default {
   id: "scene10g",
   layer: 10,
   title: "Thorne Buried",
-  text: `Dawn after Thorne's burial didn't smell like victory wine. It smelled of salt wind, spent ozone, and copper bells learning a harmony with one frequency finally cut clean from the cliff. [player_name] stood on Ashmere's practice-yard wall with Cassian Rook at her shoulder. Calderyn held, without warm wine over broken glass renting space in the outer song.
+  text: `They went down to cut Thorne's song out of the rock on the first still night after the tide, the three of them, with one lamp.
 
-Full justice hadn't been tidy. Lord Vesper Thorne had been named, bound, and ended in a public rite Isolde Vane couldn't soften into quiet myth. His mortal agents were listed. His mark on the cliff face was chiselled to inert stone. His frequency was scraped from the ward-braids by paired work: [player_name]'s witch-song and Cassian's battlemage precision. Consent spoken, cost carried, no living-key harvest required to finish him.
+Orrin led, because he knew the way. There was a stair under the bell-room that nobody used, narrow and steep and cut straight down through the stone, and at the bottom of it a low chamber no bigger than a cupboard, where the rock of the wall was the rock of the door itself. Orrin had found it in the founders' drawings. He'd been Thorne's teacher, once. He'd asked to come.
 
-Maris Quill wept without apology in the candidate rows. Bram Kestrel supervised the hymn revisions that removed Thorne's almost-tender Latin from the curriculum. Prefects stood through the naming like people learning a harder grammar. The Unmade still pressed the honest maps. Burying a man wasn't burying a hunger. But the continent no longer heard his voice inviting it to call rewriting honesty.
+Cassian came last, carrying the lamp. His voice was a rasp still, from the night on the stair. Morrow had forbidden him to sing for a month. He'd told her he was only going to listen, which was true as far as it went.
 
-Cassian's glove brushed [player_name]'s wrist. Blade oil. Sleep he might finally take. His charm banked into something raw and quiet. "Cut clean," he said. "Not because killing him made me soft. Because leaving his song in the walls would have made every morning a recruitment pitch. I nearly followed him once. Today I buried the path."
+[player_name] put her palm on the stone.
 
-[player_name]'s cracked charm warmed without demand. "The harvest architecture still dies. The quieted candidates still get named. Your sealed inquiry stays spoken. Justice isn't a parade that erases our teeth."
+It was cold, and very still. The door was shut; she could feel that, deep and solid, the way you feel a bolt home in a heavy lock. And under the shut door, threaded through it like a wrong strand in a net, she could feel the other thing. Thin, bent, old. Thorne's song. The one he'd sung that night twelve years ago instead of the true one, frightened and lied to, the song that had opened the door. It was still in the rock. It had been holding the door ajar all those years like a wedge, and now that the door was shut it lay caught in the stone like a splinter in a healed hand.
 
-"Good." Cassian's mouth twitched. "Full justice, with the repair unfinished. I can live inside that. I couldn't live inside a myth that kept sounding like him every time the foghorn rolled."
+"It'll work its way out," Orrin said quietly. "Some year. A bad tide. A crack in the stone. And the door will open again round it." He touched the wall with his old shaking fingers. "It has to be cut out. Clean. While we're here and the door's shut and we know what we're doing."
 
-They walked the cliff stairs at noon, while the fog climbed like a guest without a sovereign's invitation. Practice-yard bruises glowed faintly blue under her sleeves. The farms inland would take seasons. The border villages would sleep without first whispers in Thorne's cadence. Ashmere would gossip about the Warden-candidate and the handler who cut a Dark Sovereign out of the song without becoming him.
+"How?"
 
-In the Assembly Hall, Isolde filed the burial like interest she couldn't convert into a new key. "The Collegium is cut clean of his song," she said carefully. "Don't mistake clean for finished. The Unmade remains. The living-key fog remains. Your dual refusals remain irregular."
+"The same way it went in." He looked at her. "You sing it. His song. Every bent note. And then you sing the true one over it, so the rock lets go of the one and takes the other." He paused. "I can't. My voice is gone. I can only tell you the notes."
 
-"Irregular and alive," [player_name] said, for the gallery. "Cut clean means we don't keep his frequency as a teaching tool, or a scare story that justifies quieting throats. Bram's shelves stay supervised. Maris stays breathing. Cassian Rook stays visible as interruption, not as the trophy husband of a harvest rite."
+So he told her. Sitting on the step with his hands folded, in his cracked whisper, he gave her Thorne's song a phrase at a time, the way he must have heard it that night from the foot of the tower, or in his dreams since. It was a terrible thing. It went up where the founders' song went down. It pleaded. It bargained. It was the sound of a frightened man trying to find a smaller price.
 
-Cassian's glove stayed at her back, where Isolde could see it. The gallery inhaled. Daylight did the rest.
+[player_name] sang it.
 
-Afternoon emptied into their quarters above the lower wards. Kettle, a ward-map half-erased by living, rainlight on leather. [player_name] set her charm on the table and felt the absence of Thorne's weather like a pressure change in her sinuses. Relief, with an edge. Cassian made tea that tasted more of freedom than skill.
+She sang it low, into the stone, with her palm flat on the wall, and felt the bent thread in the rock wake and shiver and answer. It was like singing to somebody in the next room who'd been alone a long time. She sang it all the way through. Then she drew a breath and sang the founders' song over it, the true one, nine lines, slow and plain.
 
-"I keep waiting for burial to feel like purity," he admitted. "It feels like work. Like checking lines. Like not letting Isolde invent a prettier martyrdom, now that the villain is conveniently dead."
+The rock let go.
 
-"Then we do the work." She took his hands. "Together. Collegium cut clean. Person first."
+She felt it happen. The thread came loose all at once, the whole bent length of it, and for one moment it was in the room with them, not a sound exactly, more a pressure, a cold breath on the back of her hand, a voice just past hearing. She thought it said something. She would never be sure what. Orrin, on the step, had his face in his hands.
 
-Evening settled. They ate badly and honestly. Outside, the copper bells hummed without the warm-wine fracture. Inside, a want that had lived under war pressure finally had a room that didn't taste of his almost-familiar magic. The Unmade didn't attend funerals. Here on the cliff, [player_name] and Cassian Rook chose each other after full justice.
+Then it was gone. Out through the stone, up through the tower, away over the sea. And the door under her palm was only a door: shut, whole, clean, with nothing in it but the founders' song.
 
-At the window, fog thinned over the Veil Sea. Cassian's arms circled her from behind. She told him she meant to keep the song clean.
+Nobody spoke for a long time.
 
-"Sounds like a vow to keep cutting clean," he said.
+"He's gone," Orrin said at last, through his fingers. "Really gone. Twelve years." He wiped his face with his sleeve. "I'd like to bury him properly now. In the founders' yard, with the others. With his real name and what really happened, cut in the stone, so nobody ever reads the lie."
 
-"It is." She turned in his hold. "World held without his song. Truth spoken. You in my bed, without either of us becoming what he was. I want the mornings that come after justice. Messy, public, ours."
+They did, a week later.
 
-Cassian kissed her forehead, then her mouth, soft as rain after a long drought of almost-war. Ashmere would monitor. Isolde would try finer print. The Unmade would press. Thorne was buried, and the Collegium cut clean of his song. [player_name] and Cassian Rook were alive, chosen, and done letting temptation-weather set the key of their days.
+The whole school came. They stood in the little walled yard behind the chapel, where the keys were buried, in the spring rain, and Isolde read the true account aloud from Bram's copy of the inquiry: how Thorne had been lied to, how he'd gone up frightened, how he'd sung the wrong song and paid for it alone. She didn't leave anything out. When she got to the end her voice broke, and she stopped, and stood there with the paper in her hand and the rain on her face, and nobody hurried her.
 
-After the burial, clean had chores. Scraping residual cadence from practice-yard chalk. Reviewing prefect oaths for warm-wine metaphors. Sitting with Cassian through the afternoon he visited the inquiry drawer and named the village aloud, without Thorne there to rent the grief. [player_name] held the line between justice and purity theater every time the Assembly tried to make the burial into a holiday.
+The stone said: *Vesper Thorne. Key of Ashmere. Lied to, and spent. He tried to pay less. We have learned how.*
 
-Maris asked if she felt empty without a sovereign to refuse. "I feel spacious," [player_name] said. "Empty would mean I needed him to know my shape." Cassian's mouth twitched. Spacious became their private word for nights without temptation-weather at the glass. Work unfinished. Love loud.`,
-  textHot: `Burial dawn made [player_name]'s body answer Cassian Rook before the copper bells finished tasting a song cut clean. Thorne's frequency gone. The Unmade still pressing. Isolde's harvest outlawed. Want, shameless and earned.
+Afterward, when the yard had emptied, [player_name] stood by the new stone with Cassian. The rain had stopped. The gulls were coming back.
 
-His glove brushed her wrist on the practice wall, and the brush went through her like a finger along her clit. The man who had buried the path he nearly walked. She stood through the public naming with her pulse hammering between her thighs.
+"I've hated him for twelve years," Cassian said quietly. "For leaving all of us with that door." He looked at the stone. "I don't think I do any more."
 
-"Quarters," Cassian said when the Assembly emptied, his voice low. "Now. You refused to let the burial become purity theater. It made me hard for the woman who kept the Collegium honest while we cut him out."
+"Can I hold you?" she asked.
 
-Door shut. Salt and ozone and relief. He pressed her against the wood and kissed her like a man done waiting for the apocalypse's permission. [player_name] opened for him. Mouth, thighs, hunger. His thigh between hers. She rocked, her cunt slick through her underthings, the charm warm at her throat.
+"Yes."
 
-"Fuck—Cassian—"
+She put her arms round him. He held on hard. Over his shoulder she could see the north tower, dark against the clearing sky, silent. No hum. No thread. Nothing in the rock but the song they'd put there themselves.
 
-"I know." Tunic off. His mouth on her nipple, sucking until her knees buckled. "He's gone from the song. You're not gone from my hands. Tonight we don't hold anything back. Not your wetness. Not my cock."
+"Can I kiss you?" he asked, after a while.
 
-Bed. Skin. His cock heavy against her stomach. She stroked him, filthy and reverent, until his breath punched out. "Inside. While the bells still taste justice."
+"Yes."
 
-He hooked her knees wide and pushed in slow. Thick stretch. Heat. Her cunt clenched as if she could keep clean from becoming naive by holding him deep. "Soaked for a daylight burial," he muttered. "Gods."
+He kissed her, there in the wet yard by the new stone, gently, and when they drew apart the sun had come out over the sea.
 
-He fucked her in long, deep strokes. The headboard kissed stone. She took every inch with her heels locked, coming hard when his thumb found her clit. Walls fluttering. Pleasure and relief braided. Cassian followed with a curse at her throat, spilling deep, his control cracking.
+Ashmere was clean. For the first time in a hundred years, there was nothing in its walls that anybody had to hide.`,
+  textHot: `They went down to cut Thorne's song out of the rock on the first still night after the tide, the three of them, with one lamp.
 
-Round two: she rode him in the rainlight, her breasts in his hands. She ground down until she shook apart, saying his name like a clause Thorne never owned. Round three: shower steam, fingers in her cunt, forehead on the tile. She came on his hand while he muttered that Isolde would never believe justice could look like this.
+Orrin led, because he knew the way. There was a stair under the bell-room that nobody used, narrow and steep and cut straight down through the stone, and at the bottom of it a low chamber no bigger than a cupboard, where the rock of the wall was the rock of the door itself. Orrin had found it in the founders' drawings. He'd been Thorne's teacher, once. He'd asked to come.
 
-Night: tangled, sore, chosen. "Cut clean," he said into her hair.
+Cassian came last, carrying the lamp. His voice was a rasp still, from the night on the stair. Morrow had forbidden him to sing for a month. He'd told her he was only going to listen, which was true as far as it went.
 
-"Together," she answered. Thighs sticky. The sovereign buried. Her body claimed without shame. The morning after, he fed her bad eggs, and thickened when she licked salt from his fingers. They moved slowly in daylight, until she came quietly, the charm warm, his name warm.
+[player_name] put her palm on the stone. The cold went into her hand and up her arm, and her heart was going fast.
 
-On the burial night they lit no candles for Thorne. They lit the kettle and stripped. Cassian worshipped her with a mouth that had spoken justice all day. Clit, cunt, the soft crease of her thigh, until [player_name] had come three times before he entered her. When he did, it was slow enough to hurt sweetly. She wrapped around him and said cut clean between kisses. He fucked the phrase into meaning with deep strokes and a thumb that ruined her again.
+It was cold, and very still. The door was shut; she could feel that, deep and solid, the way you feel a bolt home in a heavy lock. And under the shut door, threaded through it like a wrong strand in a net, she could feel the other thing. Thin, bent, old. Thorne's song. The one he'd sung that night twelve years ago instead of the true one, frightened and lied to, the song that had opened the door. It was still in the rock. It had been holding the door ajar all those years like a wedge, and now that the door was shut it lay caught in the stone like a splinter in a healed hand.
 
-After, sticky and laughing, she pushed him onto his back and rode him until his composure broke into raw sound. Seed on her thighs. The charm warm. A song without warm wine. Morning sex followed like punctuation. Daylight, eggs abandoned, his cock in her while the bells hummed clean.
+"It'll work its way out," Orrin said quietly. "Some year. A bad tide. A crack in the stone. And the door will open again round it." He touched the wall with his old shaking fingers. "It has to be cut out. Clean. While we're here and the door's shut and we know what we're doing."
 
-A week after the burial they christened the clean song properly. Cassian bent her over the practice-yard wall after midnight drills. Coats open, underthings aside, his cock pushing into soaked heat while the copper bells hummed. [player_name] bit his glove to stay quiet and came hard around him. Then she dragged him back to their quarters for a slower second act on the map table. By day, cut clean stayed political. By night it was his mouth, her cunt, and a shameless repetition that proved justice hadn't sterilized wanting.`,
-  choices: []
+"How?"
+
+"The same way it went in." He looked at her. "You sing it. His song. Every bent note. And then you sing the true one over it, so the rock lets go of the one and takes the other." He paused. "I can't. My voice is gone. I can only tell you the notes."
+
+So he told her. Sitting on the step with his hands folded, in his cracked whisper, he gave her Thorne's song a phrase at a time, the way he must have heard it that night from the foot of the tower, or in his dreams since. It was a terrible thing. It went up where the founders' song went down. It pleaded. It bargained. It was the sound of a frightened man trying to find a smaller price.
+
+[player_name] sang it.
+
+She sang it low, from deep in her chest, the sound vibrating in her ribs, into the stone, with her palm flat on the wall, and felt the bent thread in the rock wake and shiver and answer. It was like singing to somebody in the next room who'd been alone a long time. She sang it all the way through. Then she drew a breath and sang the founders' song over it, the true one, nine lines, slow and plain.
+
+The rock let go.
+
+She felt it happen. The thread came loose all at once, the whole bent length of it, and for one moment it was in the room with them, not a sound exactly, more a pressure, a cold breath on the back of her hand, a voice just past hearing. She thought it said something. She would never be sure what. Orrin, on the step, had his face in his hands.
+
+Then it was gone. Out through the stone, up through the tower, away over the sea. And the door under her palm was only a door: shut, whole, clean, with nothing in it but the founders' song.
+
+Nobody spoke for a long time.
+
+"He's gone," Orrin said at last, through his fingers. "Really gone. Twelve years." He wiped his face with his sleeve. "I'd like to bury him properly now. In the founders' yard, with the others. With his real name and what really happened, cut in the stone, so nobody ever reads the lie."
+
+They did, a week later.
+
+The whole school came. They stood in the little walled yard behind the chapel, where the keys were buried, in the spring rain, and Isolde read the true account aloud from Bram's copy of the inquiry: how Thorne had been lied to, how he'd gone up frightened, how he'd sung the wrong song and paid for it alone. She didn't leave anything out. When she got to the end her voice broke, and she stopped, and stood there with the paper in her hand and the rain on her face, and nobody hurried her.
+
+The stone said: *Vesper Thorne. Key of Ashmere. Lied to, and spent. He tried to pay less. We have learned how.*
+
+Afterward, when the yard had emptied, [player_name] stood by the new stone with Cassian. The rain had stopped. The gulls were coming back.
+
+"I've hated him for twelve years," Cassian said quietly. "For leaving all of us with that door." He looked at the stone. "I don't think I do any more."
+
+"Can I hold you?" she asked.
+
+"Yes."
+
+She put her arms round him. He held on hard, and she felt the warmth of him through both their wet coats, his heart going under her cheek. Over his shoulder she could see the north tower, dark against the clearing sky, silent. No hum. No thread. Nothing in the rock but the song they'd put there themselves.
+
+"Can I kiss you?" he asked, after a while.
+
+"Yes."
+
+He kissed her, there in the wet yard by the new stone, gently, a grown man and a grown woman with rain on their faces, and the warmth of it spread slowly down through her chest and belly, and when they drew apart the sun had come out over the sea.
+
+Ashmere was clean. For the first time in a hundred years, there was nothing in its walls that anybody had to hide.`,
+  choices: [
+
+  ]
 };

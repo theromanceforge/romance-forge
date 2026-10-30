@@ -159,11 +159,11 @@ L9→L10: 16 arrows onto 10 endings (some shared).
 - **`scene10c`** — Leave Free — she takes the noon coach home; Cassian lets her go; letters come and the road runs both ways
 - **`scene10d`** — Stay Cold — Cassian rides north after Fisk; she sings the tide with the Wardens, loses her high notes, and makes the school her own
 - **`scene10e`** — Warden's Reckoning — the first open council in the great hall; the trial ledger goes to the library and no voice is spent alone
-- **`scene10f`** — Thorne Bargained — costly truce; the dark held under supervised truth
-- **`scene10g`** — Thorne Buried — full justice; Ashmere cut clean of his song
+- **`scene10f`** — Thorne Bargained — the gap stays a finger's width open; every soul in Ashmere takes an hourly turn singing it held, and the watch-book is read aloud at every council
+- **`scene10g`** — Thorne Buried — she sings his bent song out of the rock and the true one over it; he is buried in the founders' yard under his real account, and Ashmere is clean
 - **`scene10h`** — Open Secret: the whole coast learns what the living key costs, and chooses to carry it with her
-- **`scene10i`** — Quiet Resealed — parts reburied; bittersweet cost; wards hold thin
-- **`scene10j`** — Bittersweet Cliff — anniversary unfinished promise in sea fog
+- **`scene10i`** — Quiet Resealed — the leaf goes back into the wall; she sings the tide alone, shuts the door, and loses her singing voice; the wards hold thin
+- **`scene10j`** — Bittersweet Cliff — a year on, in sea fog on the north cliff, the promise is kept; a kiss, no answers yet, and the same night set for next year
 
 ## Path map (Layers 1–4)
 
