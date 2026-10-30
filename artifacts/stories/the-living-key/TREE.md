@@ -154,11 +154,11 @@ L9→L10: 16 arrows onto 10 endings (some shared).
 
 ## Layer 10 — endings (`choices: []`)
 
-- **`scene10a`** — Together in the New Ward — Cassian + her; world held by shared consensual binding; truth spoken daylight
-- **`scene10b`** — Soft Rebuild — love with one sealed page of Cassian’s past still healing
-- **`scene10c`** — Leave Free — she leaves Ashmere; Cassian respects the freedom
-- **`scene10d`** — Stay Cold — she stays on the coast without Cassian
-- **`scene10e`** — Warden’s Reckoning — she leads the public remaking of the school
+- **`scene10a`** — Together in the New Ward — the whole school binds the shut door in daylight; Isolde tears up the writ; Cassian sings beside her, not behind
+- **`scene10b`** — Soft Rebuild — a winter in the tide-keeper's cottage; Cassian's voice mends; his one sealed page waits until he is ready
+- **`scene10c`** — Leave Free — she takes the noon coach home; Cassian lets her go; letters come and the road runs both ways
+- **`scene10d`** — Stay Cold — Cassian rides north after Fisk; she sings the tide with the Wardens, loses her high notes, and makes the school her own
+- **`scene10e`** — Warden's Reckoning — the first open council in the great hall; the trial ledger goes to the library and no voice is spent alone
 - **`scene10f`** — Thorne Bargained — costly truce; the dark held under supervised truth
 - **`scene10g`** — Thorne Buried — full justice; Ashmere cut clean of his song
 - **`scene10h`** — Open Secret: the whole coast learns what the living key costs, and chooses to carry it with her
