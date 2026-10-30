@@ -46,38 +46,30 @@ describe('Off the Clock registry', () => {
   });
 });
 
-describe('Off the Clock preview gate — hidden by default', () => {
-  it('not in the public CATALOG, picker, or start dock', async () => {
+describe('Off the Clock — public (preview gate removed)', () => {
+  it('is in the public CATALOG and picker without ?preview', async () => {
     const mod = await loadApp('');
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain(ID);
+    expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
+    expect(mod.CATALOG.find((c) => c.id === ID).preview).toBeUndefined();
     mod.setState({ view: 'landing', storyId: ID });
-    expect($(`[data-testid="story-${ID}"]`)).toBeNull();
-    expect($('#story-heading').textContent).not.toBe('Off the Clock');
-    expect(document.body.innerHTML).not.toMatch(/story-off-the-clock|Off the Clock — Romance Forge|Hollis Tillett/);
+    expect($(`[data-testid="story-${ID}"]`)).toBeTruthy();
+    expect($('#story-heading').textContent).toBe('Off the Clock');
   });
 
-  it('a stale session story id or /off-the-clock/ path does not select it', async () => {
-    sessionStorage.setItem('romanceForge.storyId', ID);
-    let mod = await loadApp('off-the-clock/');
-    expect(mod.state.storyId).not.toBe(ID);
-    mod = await loadApp('?preview=nope');
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain(ID);
-  });
-
-  it('no share page / OG tags are generated for it', () => {
-    expect(loadRawCatalog().some((c) => c.id === ID && c.preview === true)).toBe(true);
-    expect(loadCatalog().map((c) => c.id)).not.toContain(ID);
+  it('gets a share page with OG tags', () => {
+    expect(loadRawCatalog().some((c) => c.id === ID && c.preview === true)).toBe(false);
+    expect(loadCatalog().map((c) => c.id)).toContain(ID);
     const plugin = shareMeta();
     plugin.configResolved({ base: '/romance-forge/' });
     const bundle = { 'index.html': { type: 'asset', source: readFileSync(join(root, 'index.html'), 'utf8') } };
     const emitted = {};
     plugin.generateBundle.call({ emitFile: (f) => { emitted[f.fileName] = String(f.source); } }, {}, bundle);
-    expect(Object.keys(emitted)).not.toContain(`${ID}/index.html`);
-    expect(Object.values(emitted).join('\n')).not.toMatch(/Off the Clock/);
+    expect(Object.keys(emitted)).toContain(`${ID}/index.html`);
+    expect(emitted[`${ID}/index.html`]).toMatch(/Off the Clock/);
   });
 });
 
-describe('Off the Clock preview gate — ?preview=off-the-clock', () => {
+describe('Off the Clock with ?preview=off-the-clock (harmless now that it is public)', () => {
   it('shows the card with the real cover, and the start dock', async () => {
     const mod = await loadApp(`?preview=${ID}`);
     expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
@@ -93,12 +85,9 @@ describe('Off the Clock preview gate — ?preview=off-the-clock', () => {
     expect(existsSync(join(root, 'public/brand/cover-off-the-clock-square.png'))).toBe(true);
   });
 
-  it('switch persists for the tab and ?preview=off clears it', async () => {
-    await loadApp(`?preview=${ID}`);
-    let mod = await loadApp('');
+  it('stays public with ?preview=off', async () => {
+    const mod = await loadApp('?preview=off');
     expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
-    mod = await loadApp('?preview=off');
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain(ID);
   });
 
   it('plays scene1 (with art) → first choice → scene2 (no frame)', async () => {
@@ -130,13 +119,14 @@ describe('Off the Clock preview gate — ?preview=off-the-clock', () => {
 });
 
 describe('Off the Clock Coming-soon card vs live card', () => {
-  it('gate off: only the Coming-soon card', async () => {
+  it('no ?preview: shows once, as the live card (no Coming-soon card)', async () => {
     const mod = await loadApp('');
     mod.setState({ view: 'landing' });
-    expect(document.querySelectorAll('[data-testid="soon-off-the-clock"]').length).toBe(1);
-    expect($(`[data-testid="story-${ID}"]`)).toBeNull();
+    expect(document.querySelectorAll(`[data-story-id="${ID}"]`).length).toBe(1);
+    expect($('[data-testid="soon-off-the-clock"]')).toBeNull();
+    expect(mod.COMING_SOON.map((c) => c.id)).not.toContain(ID);
   });
-  it('gate on: shows once, as the live card (no Coming-soon card)', async () => {
+  it('?preview: shows once, as the live card (no Coming-soon card)', async () => {
     const mod = await loadApp(`?preview=${ID}`);
     mod.setState({ view: 'landing' });
     expect(document.querySelectorAll(`[data-story-id="${ID}"]`).length).toBe(1);

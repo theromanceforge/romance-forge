@@ -19,18 +19,22 @@ const BLURB = {
     'Ashmere Collegium hums with old wards and older secrets. Tonight you stand your trial before the whole cliff, and the man they send for you does not look away.',
   'the-soft-alibi':
     'Crownspire is all glass and good manners. The wine is open, the hour is late, and the man across the hall needs you to remember tonight exactly his way.',
+  'off-the-clock':
+    "You're an ER doctor on forced leave, hiding in a beach cottage on Pelican Shoal after the summer crowds have gone. You've stopped eating. Then Hollis Tillett, the man who manages the place, pockets your phone and cooks you eggs. And a storm is coming.",
 };
 const SHORT = {
   'until-the-quiet-breaks': 'Fifteen years gone. One letter. A town in the rain, and the man who stayed.',
   'the-living-key': "The wards are singing wrong—and the handler they send for you won't look away.",
   'what-the-sister-kept': 'Seven years of fog. A detective who already knows your name.',
   'the-soft-alibi': 'A late knock. An open bottle. A neighbor who needs your version of tonight.',
+  'off-the-clock': "A doctor who's stopped eating. A man who cooks for her. A storm on the way.",
 };
 const HOOK = {
   'until-the-quiet-breaks': 'Somerton rain. John Shaw still waiting. A quiet that wants to break— on your terms.',
   'the-living-key': 'Ashmere Collegium. Cassian Rook. The wards are singing wrong.',
   'what-the-sister-kept': 'Harborwick fog. William Akers at the door. A secret seven years deep.',
   'the-soft-alibi': 'Crownspire glass. Nolan Greer across the hall. A story he needs you to tell his way.',
+  'off-the-clock': 'Pelican Shoal in October. Hollis Tillett in your kitchen. Your phone in his pocket.',
 };
 
 let mod;

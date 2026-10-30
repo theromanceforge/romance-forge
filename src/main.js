@@ -424,9 +424,6 @@ const CATALOG = [
   {
     id: 'off-the-clock',
     title: 'Off the Clock',
-    // GATED: preview:true keeps it out of the public catalog and share pages.
-    // Visible/playable only with ?preview=off-the-clock (see previewIds()).
-    preview: true,
     // Catalog copy: PREMISE.md facts only (nothing past scene 1).
     blurb:
       "You're an ER doctor on forced leave, hiding in a beach cottage on Pelican Shoal after the summer crowds have gone. You've stopped eating. Then Hollis Tillett, the man who manages the place, pockets your phone and cooks you eggs. And a storm is coming.",
