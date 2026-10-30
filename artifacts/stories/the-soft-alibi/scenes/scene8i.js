@@ -6,7 +6,7 @@ export default {
 
 The wire was small. A flat gray disc no bigger than a coin, taped below her collarbone. A thinner strip along her ribs, which Brooks had pressed into place herself in the back of an unmarked car at half past nine. One-party consent, Brooks had said. You're allowed to record anything said to you. Just keep him talking. Don't lead him. Don't touch your chest.
 
-She had not wanted to do this. She had told Nolan so, and he had not argued. In the elevator on the way up he had only said that he would be in his own office two floors above. If she came out and wanted to go straight home without saying a word, he would understand.
+She had not wanted to do this. She had told Nolan so, and he had not argued. In the office tower's elevator on the way up he had only said that he would be in his own office two floors above. If she came out and wanted to go straight home without saying a word, he would understand.
 
 Pell's office was all walnut and leather and a wide view of the river. Pell, silver-haired and beautifully dressed, stood up from behind his desk when she came in, as if she were a client.
 
@@ -81,7 +81,7 @@ She opened the car door and got out into the cold, wanting nothing in the world 
 
 The wire was small. A flat gray disc taped below her collarbone, a thinner strip along her ribs that Brooks had pressed into place in the back of an unmarked car at half past nine. Every breath she took, she felt the tape pull at her skin, a constant tiny tug that made her hyperaware of her own body. Keep him talking, Brooks had said. Don't touch your chest.
 
-She had not wanted to do this. She had told Nolan so. In the elevator he had stood very close and said he would be two floors up, and that if she came out and wanted to go straight home without a word, he would understand. His hand had brushed hers once when the doors opened, and she still felt it.
+She had not wanted to do this. She had told Nolan so. In the office tower's elevator he had stood very close and said he would be two floors up, and that if she came out and wanted to go straight home without a word, he would understand. His hand had brushed hers once when the doors opened, and she still felt it.
 
 Pell's office was walnut and leather and a wide view of the river. Silver-haired and beautifully dressed, he stood when she came in, as if she were a client.
 

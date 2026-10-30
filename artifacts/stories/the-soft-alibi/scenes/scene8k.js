@@ -4,7 +4,7 @@ export default {
   title: "Broadcast",
   text: `The story broke at seven the next morning. By eight there were three vans parked on the curb outside Crownspire, on the same stretch of pavement where the black car had once waited eleven minutes for Vivienne Greer.
 
-[player_name] watched them from her window with a cup of coffee going cold in her hands. Someone had talked. A clerk, a driver, a reporter with a good source on the fortieth floor; it hardly mattered who. The headline on her phone said WIFE OF CROWNSPIRE HEIR NOT SEEN IN MONTHS, and underneath, in smaller type, BOARD SAYS SHE IS "TRAVELLING PRIVATELY."
+[player_name] watched them from her window with a cup of coffee going cold in her hands. Someone had talked. A clerk, a driver, a reporter with a good source on the board; it hardly mattered who. The headline on her phone said WIFE OF CROWNSPIRE HEIR NOT SEEN IN MONTHS, and underneath, in smaller type, BOARD SAYS SHE IS "TRAVELLING PRIVATELY."
 
 At nine her phone rang. It was Nolan.
 
@@ -18,7 +18,7 @@ She did.
 
 The lobby had been transformed. Somebody had set up a small lectern on the marble near the elevators, with the holding company's crest on the front, and a row of folding chairs that nobody sat in. Reporters stood packed in tight with their phones held up. Camera lights made the brass fittings blaze. [player_name] stood near the back, by a pillar, beside a woman from the building's management office who kept murmuring apologies to nobody.
 
-At eleven exactly, Aldous Crane walked out of the elevator. He was broad and white-haired, with the calm, heavy face of a man who had read many statements in his life. Marcus Pell came behind him, and then Nolan, in a dark suit, his face pale and set.
+At eleven exactly, Aldous Crane came in through the street doors from the office tower across the road. He was broad and white-haired, with the calm, heavy face of a man who had read many statements in his life. Marcus Pell came behind him, and then Nolan, in a dark suit, his face pale and set.
 
 Crane read from a single sheet.
 
@@ -32,7 +32,7 @@ The room erupted anyway.
 
 "Is it true the company jet hasn't flown since February?"
 
-That last question landed. [player_name] saw Pell's jaw tighten. Crane folded his sheet and turned toward the elevator.
+That last question landed. [player_name] saw Pell's jaw tighten. Crane folded his sheet and turned toward the street doors.
 
 And Nolan stepped up to the lectern.
 
@@ -42,7 +42,7 @@ He did not raise his voice. He just put both hands on the wood and waited, and t
 
 Then he stepped back.
 
-Crane's face did not change at all, which was somehow worse than anger. He said something quietly to Pell and walked into the elevator without looking at Nolan, and the doors closed on him.
+Crane's face did not change at all, which was somehow worse than anger. He said something quietly to Pell and walked out through the street doors without looking at Nolan, and the doors swung shut behind him.
 
 Pell did not follow. He stood a moment by the lectern, buttoning his coat, and his eyes traveled the crowd until they found [player_name] by her pillar. He held her gaze for a second, unsmiling, and gave her the smallest nod, the nod of a man noting a name for later. Then he turned and went out through the side door into the gray, and a cold feeling settled at the base of her spine and stayed there.
 
@@ -93,7 +93,7 @@ She did. She dressed with clumsy fingers, missing a button twice, and the closer
 
 Somebody had set up a lectern on the marble near the elevators, with the holding company's crest on the front. Reporters stood packed in tight with phones raised. Camera lights made the brass blaze, and the heat of them reached her even by the pillar at the back, prickling along her bare arms.
 
-At eleven Aldous Crane came out of the elevator, broad and white-haired, with the heavy calm face of a man who had read many statements. Marcus Pell came behind him, and then Nolan, in a dark suit, pale and set. She felt her breath stop when she saw him.
+At eleven Aldous Crane came in through the street doors, broad and white-haired, with the heavy calm face of a man who had read many statements. Marcus Pell came behind him, and then Nolan, in a dark suit, pale and set. She felt her breath stop when she saw him.
 
 Crane read from a single sheet.
 
@@ -115,7 +115,7 @@ He put both hands on the wood and waited until all that was left was the hum of 
 
 Then he stepped back.
 
-Crane's face did not change at all, which was worse than anger. He murmured to Pell and walked into the elevator without looking at Nolan.
+Crane's face did not change at all, which was worse than anger. He murmured to Pell and walked out through the street doors without looking at Nolan.
 
 Pell stayed. Buttoning his coat, he let his eyes travel the crowd until they found her by the pillar, and held her gaze, unsmiling, with the smallest nod, a man noting a name for later. Cold ran straight down her spine and gathered there, and the skin along her arms crawled long after he had slipped out the side door into the gray.
 

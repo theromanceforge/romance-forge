@@ -2,7 +2,7 @@ export default {
   id: "scene7j",
   layer: 7,
   title: "Pell's Listening Wire",
-  text: `At three that afternoon, [player_name] took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat. Her own heartbeat was so loud she was sure it would be on the tape.
+  text: `At three that afternoon, [player_name] crossed the street to the office tower and took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat. Her own heartbeat was so loud she was sure it would be on the tape.
 
 Marcus Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have.
 
@@ -75,7 +75,7 @@ The elevator carried her up. The doors opened onto the twelve steps of carpet. H
 She stood in the corridor with the recorder warm in her pocket. Wednesday was two days away, and Pell would smile at her again across his walnut desk, and maybe this time he would say something real.
 
 And behind that door, tonight, was the man she had been keeping her own last hour from. She could feel the whole of it sitting behind her teeth, waiting to be said.`,
-  textHot: `At three that afternoon, [player_name] took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in her coat pocket. Her heartbeat was so loud she was sure it would be on the tape.
+  textHot: `At three that afternoon, [player_name] crossed the street to the office tower and took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in her coat pocket. Her heartbeat was so loud she was sure it would be on the tape.
 
 Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have, and the skin between her shoulder blades went damp.
 

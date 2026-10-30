@@ -30,7 +30,7 @@ Smaller geography felt like love and like flinching at the same time. She could 
 
 "So what do we do inside the glass?" Nolan asked.
 
-She wanted to crack the building open from inside. Board. Press. Brooks. Everything that had happened within these walls — the black car at the curb, the bag, the perfume, Rhea's blank face, Pell's office. Laid out in the lobby for anyone to see. The urge sat bright behind her eyes. Quieter, shy, was the pull to say one true thing about Vivienne once. A woman on the steps with a small bag and a capped bottle, going somewhere she had chosen. Say it to the right person and stop.
+She wanted to crack it all open from inside. Board. Press. Brooks. Everything that had happened in these two towers — the black car at the curb, the bag, the perfume, Rhea's blank face, Pell's office. Laid out in the lobby for anyone to see. The urge sat bright behind her eyes. Quieter, shy, was the pull to say one true thing about Vivienne once. A woman on the steps with a small bag and a capped bottle, going somewhere she had chosen. Say it to the right person and stop.
 
 "I keep thinking about the perfume," she said. "You said she always sprayed it at the door."
 
@@ -97,7 +97,7 @@ Smaller geography felt like love and like flinching. It felt like this, exactly:
 
 "So what do we do inside the glass?" Nolan asked into her hair.
 
-She wanted to crack the building open from inside. Board, press, Brooks — everything within these walls spoken from its own floor. The urge rolled through her with his breath on her neck. Quieter was the pull to say one true thing about Vivienne once. A woman on the steps with a small bag and a capped bottle, going somewhere she had chosen.
+She wanted to crack it all open from inside. Board, press, Brooks, everything said out loud, by everyone, at once. The urge rolled through her with his breath on her neck. Quieter was the pull to say one true thing about Vivienne once. A woman on the steps with a small bag and a capped bottle, going somewhere she had chosen.
 
 "I keep thinking about the perfume," she said. Her voice wavered as his mouth found the side of her neck, not kissing, just resting there, warm. "You said she sprayed it at the door."
 
