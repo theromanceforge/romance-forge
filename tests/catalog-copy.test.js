@@ -16,7 +16,7 @@ const BLURB = {
   'what-the-sister-kept':
     "Seven years of Harborwick fog. Then a detective on your doorstep who says your name like it's evidence.",
   'the-living-key':
-    'Ashmere Collegium hums with old wards and older secrets. Tonight you stand your trial before the whole cliff, and the man they send for you does not look away.',
+    'The witch school at Ashmere hums with old wards and older secrets. Tonight you stand your trial before the whole cliff, and the man they send for you does not look away.',
   'the-soft-alibi':
     'Crownspire is all glass and good manners. The wine is open, the hour is late, and the man across the hall needs you to remember tonight exactly his way.',
 };
@@ -28,7 +28,7 @@ const SHORT = {
 };
 const HOOK = {
   'until-the-quiet-breaks': 'Somerton rain. John Shaw still waiting. A quiet that wants to break— on your terms.',
-  'the-living-key': 'Ashmere Collegium. Cassian Rook. The wards are singing wrong.',
+  'the-living-key': 'Ashmere. Cassian Rook. The wards are singing wrong.',
   'what-the-sister-kept': 'Harborwick fog. William Akers at the door. A secret seven years deep.',
   'the-soft-alibi': 'Crownspire glass. Nolan Greer across the hall. A story he needs you to tell his way.',
 };

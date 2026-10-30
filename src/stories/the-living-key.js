@@ -1,6 +1,6 @@
 /**
  * The Living Key — scene loader
- * Female protagonist (she/her). Romance: Cassian Rook (male LI). Ashmere / Calderyn magical romance.
+ * Female protagonist (she/her). Romance: Cassian Rook (male LI). Ashmere coast magical romance.
  */
 import { buildStoryScenes, compareScenes } from "./build.js";
 
