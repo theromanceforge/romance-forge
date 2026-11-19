@@ -72,7 +72,7 @@ Ro spoke from the window. "We'll vote tomorrow. Noon. Nobody in here has slept, 
 
 Pike's jaw moved once. "Fine."
 
-On his way to the door he stopped under the corkboard, close enough to read, and looked at one program for a long moment, a small one near the bottom with a coffee ring on it. He didn't say anything. He just looked. Then he straightened his jacket and went out, and for the first time all morning I couldn't tell what he was thinking.
+On his way to the door he stopped under the corkboard, close enough to read, and looked at one program a little longer, a small one near the bottom with a coffee ring on it. He didn't say anything. He just looked. Then he straightened his jacket and went out, and for the first time all morning I couldn't tell what he was thinking.
 
 ---
 
@@ -163,7 +163,7 @@ Ro spoke from the window. "We'll vote tomorrow. Noon. Nobody in here has slept, 
 
 Pike's jaw moved once. "Fine."
 
-On his way to the door he stopped under the corkboard, close enough to read, and looked at one program for a long moment, a small one near the bottom with a coffee ring on it. He didn't say anything. He just looked. Then he straightened his jacket and went out, and for the first time all morning I couldn't tell what he was thinking.
+On his way to the door he stopped under the corkboard, close enough to read, and looked at one program a little longer, a small one near the bottom with a coffee ring on it. He didn't say anything. He just looked. Then he straightened his jacket and went out, and for the first time all morning I couldn't tell what he was thinking.
 
 ---
 

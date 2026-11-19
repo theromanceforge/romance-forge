@@ -68,7 +68,7 @@ My phone was in my lap. It had been in my lap the whole show, under my hand, fac
 
 Ollie was waiting. Patient. Pen up.
 
-The last shell broke and fell into nothing. The smoke drifted out over center field. The stadium lights came back on all at once with a hard white thunk, and everyone blinked, and the spell broke, and forty thousand people started looking for their car keys.
+The last shell broke and fell into nothing. The smoke drifted out over center field. The stadium lights came back on together with a hard white thunk, and everyone blinked, and the spell broke, and forty thousand people started looking for their car keys.
 
 Down at the rail, Garrity picked up his gear and walked down the steps into the dark of the dugout without turning his head even once.
 
