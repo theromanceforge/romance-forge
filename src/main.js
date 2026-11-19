@@ -465,8 +465,6 @@ const CATALOG = [
   {
     id: 'called-home',
     title: 'Called Home',
-    // Preview-gated: only with ?preview=called-home (Coming-soon card otherwise).
-    preview: true,
     blurb:
       "You've been home thirteen days, and you own your father's ball club. His biggest partner wants the aging catcher gone before he catches a hundred and ten games and locks in next year's salary. Then the team leaves on a twelve-day road trip, and you go with it.",
     /** Phone one-liner (<640px) shown instead of the full blurb. */
@@ -611,6 +609,7 @@ function renderLeadHeroHtml() {
 }
 
 function renderComingSoonRowHtml() {
+  if (!COMING_SOON.length) return '';
   const cardsHtml = COMING_SOON.map(
     (c) => `
       <aside class="soon-card" data-story-id="${escapeHtml(c.id)}" data-testid="soon-${escapeHtml(c.id)}">

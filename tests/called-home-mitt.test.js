@@ -15,24 +15,20 @@ async function loadApp(search = '') {
   window.scrollTo = () => {};
   document.body.innerHTML = '<div id="app"></div>';
   const mod = await import('../src/main.js');
-  mod.setState({ view: 'landing' });
-  return document.querySelector('[data-testid="lead-cover"]');
+  mod.setState({ view: 'landing', storyId: 'called-home' });
+  return {
+    lead: document.querySelector('[data-testid="lead-cover"]'),
+    cover: document.querySelector('[data-testid="story-called-home"] img.story-card-cover'),
+  };
 }
 afterEach(() => { sessionStorage.clear(); window.history.replaceState(null, '', '/'); });
 
-describe('Called Home hero (mitt) preview', () => {
-  it('default landing keeps the current hero', async () => {
-    const img = await loadApp('');
-    expect(img.getAttribute('src')).toMatch(/\/art\/called-home\/palette-test-mood\.jpg$/);
-  });
-  it('?preview=called-home-mitt shows the new hero; persists; ?preview=off clears', async () => {
-    let img = await loadApp('?preview=called-home-mitt');
-    expect(img.getAttribute('src')).toMatch(/\/art\/called-home\/called-home-hero-mitt\.jpg$/);
-    expect(img.getAttribute('alt')).toMatch(/^Called Home — /);
-    img = await loadApp('');
-    expect(img.getAttribute('src')).toMatch(/called-home-hero-mitt\.jpg$/);
-    img = await loadApp('?preview=off');
-    expect(img.getAttribute('src')).toMatch(/palette-test-mood\.jpg$/);
+describe('Called Home hero (mitt) on the public card', () => {
+  it('public landing has no Coming-soon lead; the live card uses the mitt', async () => {
+    const { lead, cover } = await loadApp('');
+    expect(lead).toBeNull();
+    expect(cover).toBeTruthy();
+    expect(cover.getAttribute('src')).toMatch(/\/art\/called-home\/called-home-hero-mitt\.jpg$/);
   });
   it('new file exists, old one untouched, no heavier than the old hero', () => {
     const neu = join(root, 'public/art/called-home/called-home-hero-mitt.jpg');
