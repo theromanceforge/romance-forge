@@ -44,7 +44,7 @@ We won six to one. He caught all nine. He hit a double in the eighth and stood o
 
 After the game I went down the tunnel.
 
-It was full of noise and people. Ballplayers headed for the showers, a clubhouse kid with a laundry cart, a security guard, a camera operator coiling cable on the floor. I went past all of it, around the bend. The long dim stretch beyond ran under the third-base stands, and the caged bulbs on the wall were far apart.
+It was full of noise and people. Ballplayers headed for the showers, a clubhouse attendant with a laundry cart, a security guard, a camera operator coiling cable on the floor. I went past all of it, around the bend. The long dim stretch beyond ran under the third-base stands, and the caged bulbs on the wall were far apart.
 
 He was there. Mask in one hand, cap backward, the sweat still drying on him.
 
@@ -133,7 +133,7 @@ We won six to one. He doubled in the eighth, stood on second, and touched his he
 
 After the handshake line I went down the tunnel.
 
-It was packed. Ballplayers headed for the showers, a clubhouse kid with a cart of wet towels, a security guard, the visiting radio engineer coiling a cable along the wall. I slid past it all and around the bend into the long, dim back stretch under the third-base stands. The bulbs in their cages were thirty feet apart.
+It was packed. Ballplayers headed for the showers, a clubhouse attendant with a cart of wet towels, a security guard, the visiting radio engineer coiling a cable along the wall. I slid past it all and around the bend into the long, dim back stretch under the third-base stands. The bulbs in their cages were thirty feet apart.
 
 He was leaning there under one of them. Cap backward, jersey half unbuttoned, chest protector hooked over one shoulder. When he saw me, he straightened off the wall.
 

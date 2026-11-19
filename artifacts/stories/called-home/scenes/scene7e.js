@@ -101,7 +101,7 @@ He laughed into my hair and his hand moved lower, slow, and I turned my face int
 
 "Like this. Just like this."
 
-He came into me from behind, slow, and we stayed on our sides with the gray light coming in and the rain loud, moving together in long lazy strokes that barely shook the bed. He kept one hand spread low on my stomach and talked to me the whole time, quiet, dry, ridiculous. "Right there. You call it, I catch it." I laughed and then I couldn't, and I came with his hand holding me against him and his breath in my ear, and he followed with a groan he pressed into my shoulder.
+He got the condom from his wallet, and then he came into me from behind, slow, and we stayed on our sides with the gray light coming in and the rain loud, moving together in long lazy strokes that barely shook the bed. He kept one hand spread low on my stomach and talked to me the whole time, quiet, dry, ridiculous. "Right there. You call it, I catch it." I laughed and then I couldn't, and I came with his hand holding me against him and his breath in my ear, and he followed with a groan he pressed into my shoulder.
 
 We lay there afterward until the alarm went off on his phone, and he reached over and killed it, and said, "Five more minutes," and we both knew it was a lie.
 

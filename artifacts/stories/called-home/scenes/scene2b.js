@@ -108,7 +108,7 @@ Out the window, Denver was coming up out of the dark. A grid of orange streetlig
 
 He knew my last tour, my last city, the thing I hated most about my own trade. He knew it the way you know something you've been told over and over by someone who couldn't stop. I knew his knee had a hinge in it and that he wouldn't sit where my father sat.
 
-Wheels touched. The plane full of men woke up all at once, hollering, digging for hats. Garrity waited for the aisle to clear, the way he must have every trip, and stood last. He put a hand on the seatback in front of him and took his weight onto it before the bad knee.
+Wheels touched. The plane full of men woke up together, hollering, digging for hats. Garrity waited for the aisle to clear, the way he must have every trip, and stood last. He put a hand on the seatback in front of him and took his weight onto it before the bad knee.
 
 I had twelve days to even the score.`,
   textHot: `His brace was on the seat, black and hinged, straps hanging off the cushion. I stood over it in the aisle with a bag on my shoulder and a jet full of ballplayers watching me decide.

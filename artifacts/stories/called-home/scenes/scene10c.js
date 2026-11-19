@@ -40,7 +40,7 @@ He didn't move. Then he leaned back and looked at me like I'd thrown him a ball 
 
 ---
 
-Rafa caught the next night. He was terrible for three innings and fine for six, and in the eighth he gunned down a runner at second and looked straight up at the suite, startled, as if he'd expected somebody else to be standing there.
+Rafa caught the next night. He was terrible for three innings and fine for six, and in the eighth he threw a runner out at second and looked straight up at the suite, startled, as if he'd expected somebody else to be standing there.
 
 Buck came up afterward and stood at the rail with me, which he had never once done.
 
@@ -119,7 +119,7 @@ He didn't move. Then he leaned back and looked at me like I'd thrown him a ball 
 
 ---
 
-Rafa caught the next night. He was terrible for three innings and fine for six, and in the eighth he gunned down a runner at second and looked straight up at the suite, startled, as if he'd expected somebody else to be standing there.
+Rafa caught the next night. He was terrible for three innings and fine for six, and in the eighth he threw a runner out at second and looked straight up at the suite, startled, as if he'd expected somebody else to be standing there.
 
 Buck came up afterward and stood at the rail with me, which he had never once done.
 
