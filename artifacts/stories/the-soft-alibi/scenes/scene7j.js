@@ -24,7 +24,7 @@ Pell sat down again and folded his hands on the blotter. Beside them lay a singl
 
 "Where is she, Mr. Pell?"
 
-He smiled. "Travelling."
+He smiled. "Traveling."
 
 "Where?"
 
@@ -54,7 +54,7 @@ Brooks was waiting in an unmarked car round the corner on the river road. [playe
 
 At the end she took the earpiece out.
 
-"Travelling," she said. "He said it four times."
+"Traveling," she said. "He said it four times."
 
 "I'm sorry. I couldn't get anything."
 
@@ -97,7 +97,7 @@ The room was warm, too warm, and she could feel a thin line of sweat gathering u
 
 "Where is she, Mr. Pell?"
 
-He smiled. "Travelling."
+He smiled. "Traveling."
 
 "Where?"
 
@@ -125,7 +125,7 @@ Out on the street the cold hit her flushed face like water. She stood a moment o
 
 Brooks waited in an unmarked car round the corner. She listened to the whole recording through an earpiece, eyes half closed.
 
-"Travelling," she said at the end. "Four times."
+"Traveling," she said at the end. "Four times."
 
 "I couldn't get anything." Her voice came out small. Her hands, now that it was over, had started to shake in her lap, and she trapped them between her knees.
 

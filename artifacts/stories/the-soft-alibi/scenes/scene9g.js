@@ -38,7 +38,7 @@ Nolan read it twice and set the phone down.
 
 Before she could answer, her own phone buzzed. A text from a number she didn't know, but she knew the voice in it at once.
 
-Miss, I'd like to propose a truce. Thursday, my conference room, fortieth floor. Bring Nolan. Everything can be settled quietly, to everyone's benefit. M. Pell.
+Miss, I'd like to propose a truce. Thursday, my conference room at Greer Meridian, fortieth floor. Bring Nolan. Everything can be settled quietly, to everyone's benefit. M. Pell.
 
 She showed him. He read it and laughed, without any humor at all.
 
@@ -95,7 +95,7 @@ His phone buzzed. Brooks. The plane-desk handler had walked out of his flat at t
 
 Her own phone buzzed. A number she didn't know, a voice she did.
 
-Miss, I'd like to propose a truce. Thursday, my conference room, fortieth floor. Bring Nolan. Everything can be settled quietly. M. Pell.
+Miss, I'd like to propose a truce. Thursday, my conference room at Greer Meridian, fortieth floor. Bring Nolan. Everything can be settled quietly. M. Pell.
 
 He read it and laughed without humor. "The minute the handler runs, Marcus wants a signature. The board off my back. Your name out of the papers. Some of the file sealed for good. He'll make it very easy to say yes."
 
