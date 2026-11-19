@@ -155,7 +155,7 @@ He stopped breathing. I watched the word go through his whole body.
 
 "Yes."
 
-He kissed me across the console like he'd been holding it in all day, deep and slow, his hand at my jaw, his thumb under my chin, holding me exactly where he wanted me. A sound escaped me I'd never made in a car. He pulled back an inch and pressed his forehead to mine, breathing hard.
+He kissed me across the console like he'd been holding it in all day, deep and slow. His hand was at my jaw, his thumb under my chin, holding me exactly where he wanted me. I made a sound I'd never made in a car. He pulled back an inch and pressed his forehead to mine, breathing hard.
 
 "If I don't get out of this car now," he said, "I'm never going to answer those phone calls."
 
