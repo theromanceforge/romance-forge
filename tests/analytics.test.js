@@ -166,16 +166,34 @@ describe('analytics tracker', () => {
   it('captures referrer host + UTM only on the first page_view of a session', () => {
     __configureAnalyticsForTests({ enabled: true, client: mockClient().client });
     Object.defineProperty(document, 'referrer', { value: 'https://www.reddit.com/r/romance', configurable: true });
-    window.history.replaceState(null, '', '/romance-forge/?utm_source=tiktok&utm_medium=social&utm_campaign=launch');
+    window.history.replaceState(null, '', '/romance-forge/?utm_source=tiktok&utm_medium=social&utm_campaign=launch&utm_content=creator-cut');
     const first = buildRow('page_view');
     expect(first.referrer_host).toBe('www.reddit.com');
     expect(first.utm_source).toBe('tiktok');
     expect(first.utm_medium).toBe('social');
     expect(first.utm_campaign).toBe('launch');
+    // public.events has no utm_content column; value is stored on jsonb meta.
+    expect(first.utm_content).toBeUndefined();
+    expect(first.meta.utm_content).toBe('creator-cut');
     expect(first.path).toBe('/romance-forge/');
     const second = buildRow('page_view');
     expect(second.referrer_host).toBeNull();
     expect(second.utm_source).toBeNull();
+    expect(second.meta.utm_content).toBeUndefined();
+    window.history.replaceState(null, '', '/');
+  });
+
+  it('omits meta.utm_content when the query has none; caps it at 100 chars', () => {
+    __configureAnalyticsForTests({ enabled: true, client: mockClient().client });
+    window.history.replaceState(null, '', '/romance-forge/?utm_source=x');
+    const bare = buildRow('page_view');
+    expect(bare.utm_source).toBe('x');
+    expect(bare.meta.utm_content).toBeUndefined();
+    sessionStorage.clear();
+    window.history.replaceState(null, '', '/romance-forge/?utm_content=' + 'c'.repeat(160));
+    const long = buildRow('page_view');
+    expect(long.meta.utm_content).toBe('c'.repeat(100));
+    expect(long.utm_content).toBeUndefined();
     window.history.replaceState(null, '', '/');
   });
 
