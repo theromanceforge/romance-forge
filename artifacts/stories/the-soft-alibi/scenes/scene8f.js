@@ -97,7 +97,7 @@ Smaller geography felt like love and like flinching. It felt like this, exactly:
 
 "So what do we do inside the glass?" Nolan asked into her hair.
 
-She wanted to crack it all open from inside. Board, press, Brooks, everything said out loud, by everyone, at once. The urge rolled through her with his breath on her neck. Quieter was the pull to say one true thing about Vivienne once. A woman on the steps with a small bag and a capped bottle, going somewhere she had chosen.
+She wanted to crack it all open from inside. Board, press, Brooks, everything said out loud, by everyone. The urge rolled through her with his breath on her neck. Quieter was the pull to say one true thing about Vivienne once. A woman on the steps with a small bag and a capped bottle, going somewhere she had chosen.
 
 "I keep thinking about the perfume," she said. Her voice wavered as his mouth found the side of her neck, not kissing, just resting there, warm. "You said she sprayed it at the door."
 

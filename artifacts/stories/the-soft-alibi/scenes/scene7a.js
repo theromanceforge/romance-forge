@@ -60,7 +60,7 @@ She thought about Vivienne's side letter, the one in her own sharp slanted handw
 
 Nolan put his hand over hers on the page. His palm was warm. She turned her hand and held on.
 
-She could feel what the file wanted from her. One part of it pulled hard toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was. Then nobody could ever use it again without being seen. Under that ran the quieter pull, the one Pell would be counting on. Go down to his office, sit in his client chair, and bargain for something smaller and safer, with this room still standing around her when it was done.
+She could feel what the file wanted from her. One part of it pulled hard toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was. Then nobody could ever use it again without being seen. Under that ran the quieter pull, the one Pell would be counting on. Go across the street to his office. Sit in his client chair and bargain for something smaller and safer, with this room still standing around her when it was done.
 
 Nolan's thumb moved once across her knuckles.
 
@@ -137,7 +137,7 @@ He leaned his brow on hers, eyes shut.
 
 "Whatever you do with it," he said, "I won't stand in front of you."
 
-She stood in his arms with the file at her back and felt it pulling at her. Part of her burned toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was. Then nobody could use it again unseen. Under that, cooler, ran the pull Pell would be counting on: go down to his office, sit in his client chair, and bargain for something smaller and safer. This room would still be standing when it was done.
+She stood in his arms with the file at her back and felt it pulling at her. Part of her burned toward daylight: walk into Brooks's office, lay both pages on the desk, and say out loud what the method was. Then nobody could use it again unseen. Under that, cooler, ran the pull Pell would be counting on. Go across the street to his office, sit in his client chair, and bargain for something smaller and safer. This room would still be standing when it was done.
 
 The lamp hummed. Under the lamp the sealed envelope lay with its V facing up, waiting for a call that had never come. His mouth was still close to her temple. She wanted to turn her face that inch and stay there, and not decide anything yet.`,
   choices: [
@@ -148,8 +148,8 @@ The lamp hummed. Under the lamp the sealed envelope lay with its V facing up, wa
     },
     {
       "id": "scene8b",
-      "text": "Go down to Pell's office and bargain to keep the file sealed",
-      "textHot": "Go down to Pell's office, his warmth still on your skin, and bargain to keep the file sealed"
+      "text": "Go across the street to Pell's office and bargain to keep the file sealed",
+      "textHot": "Go across the street to Pell's office, his warmth still on your skin, and bargain to keep the file sealed"
     }
   ]
 };

@@ -81,7 +81,7 @@ She opened the car door and got out into the cold, wanting nothing in the world 
 
 The wire was small. A flat gray disc taped below her collarbone, a thinner strip along her ribs that Brooks had pressed into place in the back of an unmarked car at half past nine. Every breath she took, she felt the tape pull at her skin, a constant tiny tug that made her hyperaware of her own body. Keep him talking, Brooks had said. Don't touch your chest.
 
-She had not wanted to do this. She had told Nolan so. In the office tower's elevator he had stood very close and said he would be two floors up, and that if she came out and wanted to go straight home without a word, he would understand. His hand had brushed hers once when the doors opened, and she still felt it.
+She had not wanted to do this. She had told Nolan so. In the office tower's elevator he had stood very close and said he would be two floors up. If she came out and wanted to go straight home without a word, he would understand. His hand had brushed hers once when the doors opened, and she still felt it.
 
 Pell's office was walnut and leather and a wide view of the river. Silver-haired and beautifully dressed, he stood when she came in, as if she were a client.
 

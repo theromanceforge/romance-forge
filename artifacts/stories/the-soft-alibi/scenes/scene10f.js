@@ -2,7 +2,7 @@ export default {
   id: "scene10f",
   layer: 10,
   title: "Pell Bargained",
-  text: `The truce was signed in the board's conference room on the fortieth floor, on a Thursday. Rain streaked the glass. A plate of untouched pastries sat in the middle of the table like a joke nobody wanted to laugh at.
+  text: `The truce was signed in the board's conference room on the fortieth floor of the Greer Meridian offices, on a Thursday. Rain streaked the glass. A plate of untouched pastries sat in the middle of the table like a joke nobody wanted to laugh at.
 
 There were three copies, with three signatures on each. Nolan Greer's was fast and slanted. [player_name]'s was careful. Pell's was small and exact. He had spent thirty years making things disappear on paper. Until now, he had never once had to sign for it with his own name.
 
@@ -14,7 +14,7 @@ Pell smiled his thin attorney's smile. "It protects me second," he said.
 
 The terms were simple, in the way expensive things are simple. [player_name] had given Detective Imani Brooks a statement that was true and incomplete, and she would never add to it. Nolan would never be asked to explain the old holding structure or the payments that had moved through it after the fourteenth. Pell would keep the plane-desk handler's memory selective and his retirement comfortable. In exchange, nobody would go to prison and nobody would lose the tower. [player_name] and Nolan would be allowed to love each other in public, within parameters.
 
-Parameters. That was Pell's word. Her phone was his to audit. Any journalist who called her was referred to his office. There was a quarterly meeting on the fortieth floor. There Pell asked polite questions about who she'd spoken to and what she'd said. He wrote her answers in a leather notebook she was not allowed to read.
+Parameters. That was Pell's word. Her phone was his to audit. Any journalist who called her was referred to his office. There was a quarterly meeting on the fortieth floor of the Greer Meridian offices. There Pell asked polite questions about who she'd spoken to and what she'd said. He wrote her answers in a leather notebook she was not allowed to read.
 
 It meant a gray sedan parked on the street below Crownspire some nights, engine running, not quite hidden.
 
@@ -105,7 +105,7 @@ She came again, crying out. He flipped her onto her back on the sofa and drove i
 
 That became the ritual. Phones in the fridge. The sedan outside. Everything else theirs.
 
-She learned to live with the rest of it, the costly part. Pell's quarterly meetings on the fortieth floor, his leather notebook, his polite questions. Detective Imani Brooks's file staying half-open downtown. Vivienne Greer still officially missing.
+She learned to live with the rest of it, the costly part. Pell's quarterly meetings on the fortieth floor of the Greer Meridian offices, his leather notebook, his polite questions. Detective Imani Brooks's file staying half-open downtown. Vivienne Greer still officially missing.
 
 One Saturday in spring, Brooks called on a personal line. There was a Zurich account in Vivienne's name, opened two months before the fourteenth and funded by a shell company. It was drawn on every month in small cash withdrawals from four countries. "Somebody's spending it," Brooks said. "I hope it's her."
 
