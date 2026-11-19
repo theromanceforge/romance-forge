@@ -2,7 +2,7 @@ export default {
   id: "scene7j",
   layer: 7,
   title: "Pell's Listening Wire",
-  text: `At three that afternoon, [player_name] took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat. Her own heartbeat was so loud she was sure it would be on the tape.
+  text: `At three that afternoon, [player_name] crossed the street to the office tower. She took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in the pocket of her coat. Her own heartbeat was so loud she was sure it would be on the tape.
 
 Marcus Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have.
 
@@ -24,7 +24,7 @@ Pell sat down again and folded his hands on the blotter. Beside them lay a singl
 
 "Where is she, Mr. Pell?"
 
-He smiled. "Travelling."
+He smiled. "Traveling."
 
 "Where?"
 
@@ -54,7 +54,7 @@ Brooks was waiting in an unmarked car round the corner on the river road. [playe
 
 At the end she took the earpiece out.
 
-"Travelling," she said. "He said it four times."
+"Traveling," she said. "He said it four times."
 
 "I'm sorry. I couldn't get anything."
 
@@ -75,7 +75,7 @@ The elevator carried her up. The doors opened onto the twelve steps of carpet. H
 She stood in the corridor with the recorder warm in her pocket. Wednesday was two days away, and Pell would smile at her again across his walnut desk, and maybe this time he would say something real.
 
 And behind that door, tonight, was the man she had been keeping her own last hour from. She could feel the whole of it sitting behind her teeth, waiting to be said.`,
-  textHot: `At three that afternoon, [player_name] took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in her coat pocket. Her heartbeat was so loud she was sure it would be on the tape.
+  textHot: `At three that afternoon, [player_name] crossed the street to the office tower. She took the elevator to the thirty-eighth floor with Detective Imani Brooks's recorder switched on in her coat pocket. Her heartbeat was so loud she was sure it would be on the tape.
 
 Pell's assistant showed her in without asking why she had come. That frightened her more than a question would have, and the skin between her shoulder blades went damp.
 
@@ -97,7 +97,7 @@ The room was warm, too warm, and she could feel a thin line of sweat gathering u
 
 "Where is she, Mr. Pell?"
 
-He smiled. "Travelling."
+He smiled. "Traveling."
 
 "Where?"
 
@@ -125,7 +125,7 @@ Out on the street the cold hit her flushed face like water. She stood a moment o
 
 Brooks waited in an unmarked car round the corner. She listened to the whole recording through an earpiece, eyes half closed.
 
-"Travelling," she said at the end. "Four times."
+"Traveling," she said at the end. "Four times."
 
 "I couldn't get anything." Her voice came out small. Her hands, now that it was over, had started to shake in her lap, and she trapped them between her knees.
 

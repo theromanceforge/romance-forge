@@ -48,7 +48,7 @@ She read it twice. Then she put it on the table, face down, beside her notebook 
 
 She didn't touch the phone.
 
-"And if I go to him?" she said. "Down to his office. Myself."
+"And if I go to him?" she said. "Across the street, to his office. Myself."
 
 Nolan studied her face before he answered. "Then you'd be bargaining with Marcus Pell face to face. He'd respect it. He'd also take everything he could get."
 
@@ -76,7 +76,7 @@ He reached across the table, slowly, and covered her hand with his. His palm was
 
 They sat there while the room grew dark around them and they didn't get up to turn on the lamp. Her notebook lay open with its one line. The board's letter lay face down beside it. Across the hall, through his door and hers, she could hear his phone ringing in the empty penthouse, ringing, ringing, and then stop.
 
-In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. Otherwise she could put on her good coat and take the elevator down to Pell's floor before he was ready for her. She could sit in his client chair and make him look her in the eye while they talked.
+In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. Otherwise she could put on her good coat and cross the street to the office tower. She could ride up to Pell's floor before he was ready for her. She could sit in his client chair and make him look her in the eye while they talked.
 
 She turned her hand over under his and held on, wanting him to stay until she knew which door she meant to walk through.`,
   textHot: `[player_name] put the pen down on the yellow pad, very carefully, beside the empty lines.
@@ -119,7 +119,7 @@ Her face went hot. She read it a second time and her stomach dropped further wit
 
 She didn't touch his phone.
 
-"And going down to his office myself?"
+"And going across the street to his office myself?"
 
 "Then you'd be bargaining with Marcus face to face. He'd respect it. He'd also take everything he could."
 
@@ -149,7 +149,7 @@ She got up and came round the little table and stood between his knees. He put h
 
 The room grew dark around them. Across the hall, through his door and hers, his phone rang in the empty penthouse, and rang, and stopped.
 
-In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. The other road ran down in the elevator to Pell's own floor before he was ready for her, into his client chair, to make him look her in the eye.
+In the morning Pell's lawyers would come up with their folders to his marble table, if she let them. The other road ran across the street to the office tower, and up to Pell's own floor before he was ready for her. It ended in his client chair, where she would make him look her in the eye.
 
 His arms tightened round her. She could feel the heat of his face through the thin cotton at her waist and his fingers spread wide at the small of her back, holding her as if the floor might go. Her own breath was shaking. She let it.
 
@@ -162,8 +162,8 @@ She bent and pressed her lips to the top of his head, and held on, wanting the m
     },
     {
       "id": "scene8b",
-      "text": "Go down to Pell's office yourself and bargain with him face to face",
-      "textHot": "Go down to Pell's office with your pulse still high and bargain with him face to face"
+      "text": "Go across the street to Pell's office yourself and bargain with him face to face",
+      "textHot": "Go across the street to Pell's office with your pulse still high and bargain with him face to face"
     }
   ]
 };
