@@ -99,12 +99,13 @@ export const META_TERMS = [
 
 /**
  * Ending titles used as nouns in prose ("Quiet Resealed was bitter sex…",
- * "that was Leave Free in the Hot register") are meta. Built per story from the
- * last-layer scene titles (text before " — "); matched case-sensitively.
+ * "that was Leave Free in the Hot register") are meta. Built per story from
+ * scenes with no outbound choices (true endings; text before " — ");
+ * matched case-sensitively. A staged tree's current last layer still has
+ * choices, so it is not treated as an ending layer.
  */
 export function endingNamePatterns(scenes) {
-  const maxLayer = Math.max(...scenes.map((s) => s.layer || 0));
-  return scenes.filter((s) => s.layer === maxLayer && s.title)
+  return scenes.filter((s) => s.title && Array.isArray(s.choices) && s.choices.length === 0)
     .map((s) => s.title.split(/\s+[—–-]\s+|:/)[0].trim())
     .filter((n) => n.split(/\s+/).length >= 2)
     .map((n) => new RegExp(`\\b${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`));
