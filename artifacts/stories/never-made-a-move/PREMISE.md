@@ -60,7 +60,7 @@ Every character is an adult, **21 or older**. No character under 21 is named, pr
 
 **The Eastlight Inn** is a fictional historic inn on the island's eastern head: a white clapboard sea-captain's house grown sideways into a long ell, with a lawn that ends in a low stone wall above the rocks, a small ballroom with a sprung floor, a wide front stair Eli will not be able to stop reading, and guest rooms close enough that you hear a door close down the hall. No real inn, island, or Maine town is named. Not Monhegan, not Vinalhaven, not the Outer Banks, not Pelican Shoal, and no other Romance Forge place.
 
-They reach it by ferry from the mainland. Arrival is the Saturday afternoon boat. Departure is the Saturday morning boat, then a drive to the airport. The group outing, planned for Monday, is a coastal walk, or a supper in a lobster shed down the shore, adults from the wedding party. Lena posts the seating on Sunday.
+They reach it by ferry from the mainland. Arrival is the Saturday afternoon boat. Departure is the Saturday morning boat, then a drive to the airport. The wedding week opens Saturday with the afternoon ferry and closes the following Saturday with the morning boat. The group outing, planned for Monday, is a coastal walk, or a supper in a lobster shed down the shore, adults from the wedding party. Lena posts the seating on Sunday. The outing is off-page on most paths; it is on-page in scene5l.
 
 **Her shop,** on the mainland, has the maple counters he built. Thursday coffee is their standing hour, and has been since the counters went in. The book can go home to the shop in the endings; it does not need a city name.
 
@@ -92,7 +92,7 @@ Saturday, September 12, 2026 through Saturday, September 19. The ceremony is Thu
 |-----|------|--------|----------------|
 | **Saturday** | Sep 12 | L1–L3 | Arrival on the afternoon ferry. The empty plus-one, welcome drinks, and Saturday evening at the inn: a walk, a door, a cover story, or a clean confession to the room. |
 | **Sunday** | Sep 13 | L4 | A new morning. He almost says it, or she almost asks. Relatives, errands, a dance, a door left open. No kiss yet. |
-| **Monday** | Sep 14 | — | No scene layer. The group outing falls here, off-page on most paths; Lena's seating is already posted on Sunday. |
+| **Monday** | Sep 14 | — | No layer of its own. The group outing falls here, off-page on most paths (`scene5l` plays it). Lena's seating is already posted on Sunday. |
 | **Tuesday** | Sep 15 | L5 | Midweek. The almost, and on most paths the first kiss or the first unfinished confession. The ex's message is in motion. |
 | **Wednesday** | Sep 16 | L6 | Rehearsal and rehearsal dinner. Continuity groups lock: Together, Wait, or Quiet. Speeches get practiced. |
 | **Thursday, day** | Sep 17 | L7 | Wedding day, in adult-only rooms and in the margins of the ceremony. Children may attend the ceremony off-page and unnamed; they never appear in these scenes. |
@@ -335,5 +335,5 @@ Supporting names, also collision-checked: Lena Mercer, Grant Holloway, Darren, K
 
 - **PREMISE:** this file. Locked 2026-11-22 by CEO Jake (names, place, jobs, the ex, heat and ending range).  
 - **TREE:** `TREE.md`. All 97 IDs, titles, one-line beats, and draft choice labels; continuity groups; full convergence maps; place and names colored to the lock.  
-- **Scenes:** L1–L3 Editor-passed; L4 in draft for the Editor's pass. No catalog wiring until the tree is in and the Editor has signed off.  
+- **Scenes:** L1–L4 Editor-passed; L5 in draft for the Editor's pass. No catalog wiring until the tree is in and the Editor has signed off.  
 - Art / catalog: per Master pipeline after the full tree and the Editor's sign-off. Working art direction for Forge Artist: **evening gold and late blue** (candlelight in a white clapboard inn, a dark jacket, a lawn above the rocks at night), distinct from Called Home's dusk-navy and Off the Clock's storm-blue and sea-glass. Motifs: an unsent note, a crossed-out line in a speech, an empty plus-one chair, one slow dance, a flower box on a wet dock.

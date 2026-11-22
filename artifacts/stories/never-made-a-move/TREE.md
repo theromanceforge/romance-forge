@@ -1,6 +1,6 @@
 # Never Made a Move — Choice tree (Layers 1–10)
 
-**Status:** locked 2026-11-22 (CEO Jake). All 97 IDs, titles, one-line beats, and draft choice labels, colored to the lock. L1–L3 prose is Editor-passed. L4 follows this file, with Sunday-morning openings.  
+**Status:** locked 2026-11-22 (CEO Jake). All 97 IDs, titles, one-line beats, and draft choice labels, colored to the lock. L1–L4 prose is Editor-passed. L5 follows this file.  
 **PREMISE:** locked (names, Kittiwake Island / the Eastlight Inn, jobs, the ex, heat and ending range). **Publish:** held until the full tree is in and the Editor has signed off.
 
 **Total: 97 scenes** across 10 layers. Non-endings: exactly two outbound IDs, always into the next layer. Layer 10: distinct endings (`choices: []`).
@@ -13,7 +13,7 @@ Spice: Warm (`text`) and Hot (`textHot`) share the same choice IDs. The TREE doe
 
 **Romance lock:** No kiss in L1–L4. First kiss in **L5 on 14 of 16 nodes**; `5d` and `5h` are near-misses whose only children are `6f` and `6l`, where the first kiss happens. Confession is spoken by the end of L6 on Together and Wait paths; on Quiet paths it is spoken in L8, at the dance or just after. First night together in **L8** on Together paths (after the reception, adults only); in **L9** on Wait paths; on Quiet paths, not before the L8 confession, and on some routes not before L10. After the first yes, Hot may run more than one night and go further. No danger during sex. Darren never enters the bed. One LI only.
 
-**Timeline:** L1–L3 arrival and Saturday evening, Sat Sep 12, the afternoon ferry into Kittiwake and the first night at the Eastlight Inn → L4 Sunday morning, Sep 13 (a new day: he almost says it, or she almost asks; no kiss) → Monday Sep 14 has no scene layer (the group outing falls here, off-page on most paths; Lena posts seating on Sunday) → L5 midweek almost, Tuesday → L6 rehearsal and rehearsal dinner, Wednesday → L7 wedding day, Thursday afternoon, in the margins → L8 reception after the adult-only hour, Thursday night, slow dance on every path → L9 the day after, Friday → L10 Saturday morning ferry, the mainland airport, and after.
+**Timeline:** The wedding week opens Saturday, September 12, and closes Saturday, September 19. **L1–L3** are Saturday: the afternoon ferry into Kittiwake and the first evening at the Eastlight Inn. **L4** is Sunday, September 13 (he almost says it, or she almost asks; no kiss). **Monday, September 14,** has no layer of its own; the group outing falls here, off-page on most paths (Lena posts seating on Sunday; the outing is on-page in `scene5l`). **L5** is Tuesday midweek, the almost, and on most paths the first kiss or the first unfinished confession. **L6** rehearsal and rehearsal dinner, Wednesday. **L7** wedding day, Thursday afternoon, in the margins. **L8** reception after the adult-only hour, Thursday night, slow dance on every path. **L9** the day after, Friday. **L10** Saturday morning ferry, the mainland airport, and after.
 
 **Minor lock:** Flower girls, nieces, and nephews may exist off-page and unnamed. They are never present, named, or remembered in any romantic or sexual scene. L7 ceremony stays in hallways, getting-ready rooms, and sound from another room. L8 is after that hour of the night when the party is only adults. See PREMISE **Rules**.
 
@@ -109,7 +109,7 @@ Rules that hold on **every** path:
 - **→ scene5d** — Admit you've relied on him for years
 
 ### scene4c — A Minute
-*Sunday morning. She asks him in. They stand in a room with a suitcase and six years. He doesn't sit on the bed. He doesn't touch her.*
+*Saturday night she asked him in; he took one step over the threshold, then Grant called him down the stair. Sunday morning she asks him in again. They stand in a room with a suitcase and six years. He doesn't sit on the bed. He doesn't touch her.*
 - **→ scene5e** — Tell him you don't want to be alone this week
 - **→ scene5f** — Send him to Grant and keep your door for yourself
 
@@ -134,13 +134,13 @@ Rules that hold on **every** path:
 - **→ scene5n** — Ask what he isn't saying now
 
 ### scene4h — Don't Talk About It
-*Sunday morning. The welcome lingers; someone puts music on in the parlor. They dance, not a slow one yet. He's a careful partner.*
+*Sunday morning. The welcome lingers; someone puts music on in the parlor. They dance, not a slow one yet. He's a careful partner. He asks for her hand in his own words and waits for a yes.*
 - **→ scene5o** — Rest your head and let the week start
 - **→ scene5p** — Step back before it means something
 
 ## Layer 5
 
-*(Tuesday, midweek. A first kiss on 14 nodes; `5d` and `5h` are near-misses. The ex's message is in motion. Eight nodes can still hold the friend line and go Quiet.)*
+*(Tuesday, midweek, except `5l`, which plays the Monday outing. A first kiss on 14 nodes; `5d` and `5h` are near-misses. The ex's message is in motion. Eight nodes can still hold the friend line and go Quiet.)*
 
 | ID | Title | Beat | Choice A | Choice B |
 |----|-------|------|----------|----------|
@@ -307,4 +307,4 @@ scene1
 
 Layers 5–10: see tables above. Three threads run through it: **The sentence** (swallowed, then spoken, then answered), **The week** (Lena's wedding, and whether they steal it), and **The wait** (six years, then a day, then whatever she asks for).
 
-Next: L1–L3 prose in the locked voice, then the Editor's line pass before L4.
+Next: L5 prose (scene5a–5p) for the Editor's line pass, then L6.
