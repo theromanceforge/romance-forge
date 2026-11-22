@@ -93,8 +93,8 @@ Saturday, September 12, 2026 through Saturday, September 19. The ceremony is Thu
 | **Saturday** | Sep 12 | L1–L3 | Arrival on the afternoon ferry. The empty plus-one, welcome drinks, and Saturday evening at the inn: a walk, a door, a cover story, or a clean confession to the room. |
 | **Sunday** | Sep 13 | L4 | A new morning. He almost says it, or she almost asks. Relatives, errands, a dance, a door left open. No kiss yet. |
 | **Monday** | Sep 14 | — | No layer of its own. The group outing falls here, off-page on most paths (`scene5l` plays it). Lena's seating is already posted on Sunday. |
-| **Tuesday** | Sep 15 | L5 | Midweek. The almost, and on most paths the first kiss or the first unfinished confession. The ex's message is in motion. |
-| **Wednesday** | Sep 16 | L6 | Rehearsal and rehearsal dinner. Continuity groups lock: Together, Wait, or Quiet. Speeches get practiced. |
+| **Tuesday** | Sep 15 | L5 | Midweek. Finished first kisses only in `5b`, `5e`, `5f`, `5i`, `5j`, and `5l`. Eight nodes end on the brink; `5d` and `5h` are near-misses. The ex's message is in motion. |
+| **Wednesday** | Sep 16 | L6 | Rehearsal and rehearsal dinner (except `6f`, which opens on the Tuesday night of the near-miss). Continuity groups lock: Together, Wait, or Quiet. On brink and near-miss paths, the Together and Wait children carry the first kiss. Speeches get practiced. |
 | **Thursday, day** | Sep 17 | L7 | Wedding day, in adult-only rooms and in the margins of the ceremony. Children may attend the ceremony off-page and unnamed; they never appear in these scenes. |
 | **Thursday, night** | Sep 17 | L8 | Reception after the hour when the party is only adults. The slow dance on every path. On Together paths, "yes tonight" can land here. |
 | **Friday** | Sep 18 | L9 | The day after. On Wait paths, the day she asked for arrives. Last chances before the boat. |
@@ -117,7 +117,7 @@ Eli is **32**, competent with his hands, funny on a delay, and so used to being 
 ### Romance arc (locked)
 
 - **Layers 1–4:** friendship under pressure, care that could be read two ways, and the first swallowed sentences of the week. No kiss. Almost-touches: a bag handed over, a seat saved, a dance that isn't slow yet, a door he doesn't cross. Hot in these layers is a body-level rewrite of the wanting, not a skipped-ahead romance.
-- **First kiss: Layer 5 on 14 of 16 paths.** It is overdue and careful and a little clumsy. **Two Tuesday nodes are near-misses** (`5d`, `5h`). Both lead only to `6f` and `6l`, and the first kiss happens there.
+- **First kiss:** finished in L5 only in `5b`, `5e`, `5f`, `5i`, `5j`, and `5l` (`5l` is Monday, on a grass slope, not a cliff edge). It is overdue and careful and a little clumsy. **Two Tuesday nodes are near-misses** (`5d`, `5h`). Eight other L5 nodes end on the brink. On those paths, the Together and Wait children in L6 carry the first kiss (`6a`, `6d`, `6f`, `6g`, `6h`, `6l`). Quiet paths arrive at L6 unkissed.
 - **Layer 6 splits the paths into three continuity groups (see `TREE.md`):**
   - **Together:** the confession has been spoken, and she met it. They are in it, and they are trying not to steal Lena's week.
   - **Wait:** the confession has been spoken, and she asked him to wait — a day, or until after the wedding. The wanting drives it.
@@ -134,8 +134,8 @@ Branching intent (early layers):
 - **scene2a (she tells him):** the truth about the engagement, and the way he doesn't pounce on it.
 - **scene2b (she waits):** the family asks first, and she decides whether he may cover for her.
 - Layers 3–4: press him or protect the week; lean on him or stand up; tell him how it ended or dance around it.
-- Layer 5: the almost, the first kiss (or the near-miss), and whether she meets the confession, asks for time, or holds the friend line.
-- Layer 6: Together / Wait / Quiet; the rehearsal dinner; the speeches.
+- Layer 5: the almost, a finished first kiss on six paths, a near-miss or a brink on the rest, and whether she meets the confession, asks for time, or holds the friend line.
+- Layer 6: Together / Wait / Quiet; the rehearsal dinner; the speeches; first kisses on the brink and near-miss paths that did not get one in L5.
 - Layers 7–8: wedding day in the margins, then the slow dance, then tonight or not.
 - Layer 9: Friday, the day after, last chances before the boat.
 - Layer 10: the decision and what the months do with it. Distinct endings (`choices: []`).
@@ -335,5 +335,5 @@ Supporting names, also collision-checked: Lena Mercer, Grant Holloway, Darren, K
 
 - **PREMISE:** this file. Locked 2026-11-22 by CEO Jake (names, place, jobs, the ex, heat and ending range).  
 - **TREE:** `TREE.md`. All 97 IDs, titles, one-line beats, and draft choice labels; continuity groups; full convergence maps; place and names colored to the lock.  
-- **Scenes:** L1–L4 Editor-passed; L5 in draft for the Editor's pass. No catalog wiring until the tree is in and the Editor has signed off.  
+- **Scenes:** L1–L5 Editor-passed; L6 follows TREE.md. No catalog wiring until the tree is in and the Editor has signed off.  
 - Art / catalog: per Master pipeline after the full tree and the Editor's sign-off. Working art direction for Forge Artist: **evening gold and late blue** (candlelight in a white clapboard inn, a dark jacket, a lawn above the rocks at night), distinct from Called Home's dusk-navy and Off the Clock's storm-blue and sea-glass. Motifs: an unsent note, a crossed-out line in a speech, an empty plus-one chair, one slow dance, a flower box on a wet dock.
