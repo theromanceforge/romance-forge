@@ -12,13 +12,13 @@ He nods, once. He has been waiting for permission, not for a stage.
 
 He stops. The rest of it is in his face, and he does not cheapen it by adding more.
 
-"The rule holds unless I—"
+"I've heard you. If I stay here I'll—"
 
 I stop. I step in close enough that I could kiss him without taking another step, and I do not, yet. A moth hits the sconce once and falls, then finds the air again. The boards creak when I shift my weight. Ordinary sounds. I am quietly, almost seriously, grateful for every last one of them tonight.
 
-"I've heard you," I say. "I want to kiss you for that, and for me. Then I need a day. Tell me if you want the kiss. If you don't, I will still have heard you, and the day will still stand."
+"Kiss me," I say. "Then I need a day."
 
-"I want the kiss," he says. "I'll give you the day."
+"Yes," he says. "You can have both."
 
 He puts his mouth on mine. The first second is gentle. The rest is not, and I meet it, and the porch rail is at my back, and the rule is already in the air around us, waiting to be kept. When we step apart, I put my hand on his chest, not to push him, only to keep the day where I put it.
 
@@ -36,7 +36,11 @@ Two springs ago my shop awning came loose in a storm, and he waited in his truck
 
 My phone buzzes in my pocket as we leave the floor, a name I know and do not look at. I let it wait. The day is still the day. He is still here, a little apart, not making the wait my work.
 
-The speaker is still on the chair. His hand has already left my back. Tomorrow is already in the room. So is the sentence I have not said yet, if I am going to say it: that the wait is about the wedding, not about him.`,
+The speaker clicks once, a leftover from the last track, and then is only a black box on a chair. Chalk from the marks is still on the floor, a pale scuff near my shoe. I can hear dishes from the far pantry, ordinary, ongoing, as if the inn had not noticed what we just did with a day.
+
+I leave a little more air between his shoulder and mine than the marks would have asked for tonight, honestly.
+
+The speaker is still on the chair. His hand has already left my back. Tomorrow is already in the room. So is the sentence I have not said yet, if I am going to say it: that I am asking him to wait for the week, not because I doubt him.`,
   textHot: `Tuesday night I take him out of the room, out of the noise, to the dark side of the porch where the windows cannot see us. The boards are damp. A moth works at a sconce. The cove is only a sound under the talk from inside. Behind us, someone laughs too loudly, and then the laugh is only weather. I wrap my hand around the rail to have somewhere to put it. I can feel him in the dark, the heat of a person who has been holding a sentence, and I have come out here to let him spend it.
 
 "I want to hear the rest of it. Then I will need a day. I am telling you the day now, so you do not hear it as a punishment after."
@@ -47,15 +51,15 @@ He nods, once. He has been waiting for permission, not for a stage.
 
 He stops. The rest of it is in his face, and he does not cheapen it by adding more.
 
-"The rule holds unless I—"
+"I've heard you. If I stay here I'll—"
 
 I stop. I step in close enough that I could kiss him without taking another step, and I do not, yet. The almost is a heat of its own.
 
-"I've heard you. I want to kiss you for that, and for me. Then I need a day. Tell me if you want the kiss. If you don't, I will still have heard you, and the day will still stand."
+"Kiss me. Then I need a day."
 
-"I want the kiss. I'll give you the day."
+"Yes. You can have both."
 
-He puts his mouth on mine. The first second is gentle. The rest is not, and I meet it with my whole mouth, hungry, unhidden. The porch rail is at my back, and his hand finds my waist, then the small of my back, and the rule is already in the air around us, waiting to be kept. I want more. I do not take more. When we step apart, I put my hand on his chest, not to push him, only to keep the day where I put it, and I can feel his heart, quick, and mine is no slower.
+He puts his mouth on mine. The first second is gentle. The rest is not, and I give it back to him without being careful. The porch rail is at my back, and his hand finds my waist, then the small of my back, and the rule is already in the air around us, waiting to be kept. I want more. I do not take more. When we step apart, I put my hand on his chest, not to push him, only to keep the day where I put it, and I can feel his heart, quick, and mine is no slower.
 
 "Tomorrow. We walk into rehearsal as if this is held, not hidden, and not spent. Can you do that?"
 
@@ -71,7 +75,9 @@ Two springs ago my shop awning came loose in a storm, and he waited in his truck
 
 My phone buzzes in my pocket as we leave the floor, a name I know and do not look at. I let it wait. The day is still the day. He is still here, a little apart, not making the wait my work.
 
-The speaker is still on the chair. His hand has already left my back. Tomorrow is already in the room. So is the sentence I have not said yet, if I am going to say it: that the wait is about the wedding, not about him.`,
+The speaker clicks once, a leftover from the last track, and then is only a black box on a chair. Chalk from the marks is still on the floor, a pale scuff near my shoe. I can hear dishes from the far pantry, ordinary, ongoing, as if the inn had not noticed what we just did with a day.
+
+The speaker is still on the chair. His hand has already left my back. Tomorrow is already in the room. So is the sentence I have not said yet, if I am going to say it: that I am asking him to wait for the week, not because I doubt him.`,
   choices: [
     { id: "scene7h", text: "Hold the rule and get through tomorrow", textHot: "Hold the rule and get through tomorrow" },
     { id: "scene7i", text: "Tell him the wait is about the wedding, not about him", textHot: "Tell him the wait is about the wedding, not about him" }

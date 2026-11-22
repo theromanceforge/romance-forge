@@ -4,7 +4,7 @@ export default {
   title: "The Week Can Be About This",
   text: `Wednesday we have stopped pretending, at least to the people who were already close enough to see it.
 
-Rehearsal took the morning. We walked the marks. I stood where I will stand tomorrow, and he stood where he will stand, and once, in the turn, his hand found the small of my back for a second and then left, as if even a second had to be chosen. The planner clapped. We did it again, cleaner. I changed for the afternoon in my room and sat on the bed with my shoes in my hands. I thought, not for the first time today, that I have already said yes to him, and that saying it to the week is a different kind of work.
+Rehearsal took the morning. We walked the marks. I stood where I will stand tomorrow, and he stood where he will stand, and once, in the turn, his hand found the small of my back for a second and then left, as if even a second had to be chosen. The planner clapped. We did it again, cleaner. I changed for the afternoon in my room and stood at the window and watched a cart go by on the drive. I thought, not for the first time today, that I have already said yes to him, and that saying it to the week is a different kind of work.
 
 Grant is one of them. He does not make a speech about it. After rehearsal he finds us on the side porch with two glasses and a third, as if he had counted, and he sets the third down without looking proud of himself.
 
@@ -22,7 +22,7 @@ Keene stands with his hands on the rail. The cove is a dark sound under the talk
 
 "He has known," Keene says. "Or close enough. He offered, once, to make it easier, and I said no, because I would not make you walk into a thing you had not chosen. Now you have chosen it, or enough of it, and I need to know how carefully you want to walk into tomorrow."
 
-"Don't make tomorrow carry I—"
+"Tomorrow can be hers. I still—"
 
 I stop. I take the rail beside his hands.
 
@@ -38,10 +38,14 @@ I turn my face up. "I want your mouth. Then I want the door you just described."
 
 A moth works at the porch light. Inside, a chair scrapes. Someone laughs, too loud, the way people do when they are trying to start a dinner. My phone buzzes once in my pocket, a name I do not have to look at to know, and I let it wait. Wednesday still has a table to sit at.
 
+A moth works at the porch bulb and gives up. The third glass has a ring of water under it that I keep meaning to wipe and do not. Grant's voice carries once from inside, then is gone, as if the house itself had decided to give us this last strip of quiet.
+
+I press my thumb to the rail until the wood feels real again.
+
 We have not gone in yet. His hand is on the rail next to mine, the third glass sweating on the table. The next thing is whether I ask Grant to help us keep this off the floor tomorrow, or tell Keene I want tonight, and also I want my sister's day left whole, and mean both.`,
   textHot: `Wednesday we have stopped pretending, at least to the people who were already close enough to see it.
 
-Rehearsal took the morning. We walked the marks. I stood where I will stand tomorrow, and he stood where he will stand, and once, in the turn, his hand found the small of my back for a second and then left, as if even a second had to be chosen. The planner clapped. We did it again, cleaner. I changed for the afternoon in my room and sat on the bed with my shoes in my hands. I thought, not for the first time today, that I have already said yes to him, and that saying it to the week is a different kind of work.
+Rehearsal took the morning. We walked the marks. I stood where I will stand tomorrow, and he stood where he will stand, and once, in the turn, his hand found the small of my back for a second and then left, as if even a second had to be chosen. The planner clapped. We did it again, cleaner. I changed for the afternoon in my room and stood at the window and watched a cart go by on the drive. I thought, not for the first time today, that I have already said yes to him, and that saying it to the week is a different kind of work.
 
 Grant is one of them. He does not make a speech about it. After rehearsal he finds us on the side porch with two glasses and a third, as if he had counted, and he sets the third down without looking proud of himself.
 
@@ -59,7 +63,7 @@ Keene stands with his hands on the rail. The cove is a dark sound under the talk
 
 "He has known. Or close enough. He offered, once, to make it easier, and I said no, because I would not make you walk into a thing you had not chosen. Now you have chosen it, or enough of it, and I need to know how carefully you want to walk into tomorrow."
 
-"Don't make tomorrow carry I—"
+"Tomorrow can be hers. I still—"
 
 I stop. I take the rail beside his hands. My arm touches his. The touch is small and it goes through me anyway.
 
@@ -74,6 +78,8 @@ I turn my face up. "I want your mouth. Then I want the door you just described."
 "Yes," he says, simple, and kisses me, not briefly enough to be polite, his mouth open, his hand at my waist. I answer him the same way, hungry, until we both stop, because we asked for near, not for a night we are not taking yet. I am breathing harder than a porch should require. So is he.
 
 A moth works at the porch light. Inside, a chair scrapes. Someone laughs, too loud, the way people do when they are trying to start a dinner. My phone buzzes once in my pocket, a name I do not have to look at to know, and I let it wait. Wednesday still has a table to sit at. I want the nearness. I also want the morning left clean.
+
+A moth works at the porch bulb and gives up. The third glass has a ring of water under it that I keep meaning to wipe and do not. Grant's voice carries once from inside, then is gone, as if the house itself had decided to give us this last strip of quiet.
 
 We have not gone in yet. His hand is on the rail next to mine, the third glass sweating on the table. The next thing is whether I ask Grant to help us keep this off the floor tomorrow, or tell Keene I want tonight, and also I want my sister's day left whole, and mean both.`,
   choices: [

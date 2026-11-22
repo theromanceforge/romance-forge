@@ -10,7 +10,7 @@ The rehearsal dinner is long. Too many courses. Too many glasses. I sit beside h
 
 Grant stands to practice a toast that is not the real one, only a warm-up, he says, so he will not go to pieces tomorrow. The room laughs in the right places. I try to listen. I am too aware of Keene's shoulder an inch from mine, of the fact of his mouth, of the week sitting between us like a third glass.
 
-"Hold the glass still, I—"
+"Hold the glass. Don't—"
 
 I stop, because I have nearly said something I cannot say at a table this full. I take a sip instead. The wine is too cold. It helps less than I wanted. A candle between our place cards drips onto the felt and I watch the wax rather than his hands. Someone asks me about the flowers for tomorrow, and I hear myself answer, correctly, as if I were only the maid of honor, which I also am.
 
@@ -32,11 +32,15 @@ Later, on the porch between courses, the air is colder than the room. A few smok
 
 "That was almost us," I say.
 
-"I know." He watches the dark water. "I can sit next to you and let people look, if that's what you want. I can also put a little space in the seating when we go back, and find you after, if that would be kinder to the table. I am not going to guess."
+"I know." He watches the dark water. "I can sit next to you and let people look, if that's what you want. I can also sit farther down when we go back, and find you after, if that would be kinder to the table. I am not going to guess."
 
-My phone is a weight in my pocket. It buzzed once during the soup, a name I know, and I have not looked. Wednesday is already carrying enough.
+My phone is a weight in my pocket. It buzzed once during the soup, and I have not looked at the name. Wednesday is already carrying enough.
 
-The door behind us opens and a wash of talk comes out, then cuts off again. He waits, one hand on the rail. I put my own hand next to his, not covering it, close enough to be a decision. The dinner is still going on inside. The next thing is whether we walk back in as we are, or as something a little easier to miss.`,
+The door behind us opens and a wash of The rail is wet under my palm. A boat horn, far off, comes in once and fades. Inside, someone drops a fork, and the laugh that follows is ordinary, and it makes the porch feel more private, not less.
+
+I taste salt on the air and do not wipe my hand dry, even now, tonight, here.
+
+talk comes out, then cuts off again. He waits, one hand on the rail. I put my own hand next to his, not covering it, close enough to be a decision. The dinner is still going on inside. The next thing is whether we walk back in as we are, or as something a little easier to miss.`,
   textHot: `Wednesday we have already been a we, quietly, for a day that started before this one. The kiss is a fact I carry in my mouth, and lower, through the rehearsal and into the dinner. I asked him to stay close. I have not hidden it as carefully as a person might. He has taken that as permission to be near, and not as a claim to announce us. My body has taken it as a fact it can feel even when he is only passing the bread.
 
 The rehearsal itself was almost easy. We walked the marks. I kept my hands to myself, which cost more than walking did. Once, in the aisle, his sleeve brushed my wrist, and I did not pull away, and the contact went through me like a second kiss, private, unannounced. Then we were released to change for dinner, and I stood in my room with the door closed and felt the day still on my mouth, and lower.
@@ -45,7 +49,7 @@ The rehearsal dinner is long. Too many courses. Too many glasses. I sit beside h
 
 Grant stands to practice a toast that is not the real one, only a warm-up, he says, so he will not go to pieces tomorrow. The room laughs in the right places. I try to listen. I am too aware of Keene's shoulder an inch from mine, of the heat of his thigh, of the fact of his mouth, of the week sitting between us like a third glass.
 
-"Hold the glass still, I—"
+"Hold the glass. Don't—"
 
 I stop, because I have nearly said something I cannot say at a table this full. I take a sip instead. The wine is too cold. It does not reach the part of me that is still in that kiss.
 
@@ -67,11 +71,13 @@ Later, on the porch between courses, the air is colder than the room. A few smok
 
 "That was almost us."
 
-"I know." He watches the dark water. "I can sit next to you and let people look, if that's what you want. I can also put a little space in the seating when we go back, and find you after, if that would be kinder to the table. I am not going to guess."
+"I know." He watches the dark water. "I can sit next to you and let people look, if that's what you want. I can also sit farther down when we go back, and find you after, if that would be kinder to the table. I am not going to guess."
 
-My phone is a weight in my pocket. It buzzed once during the soup, a name I know, and I have not looked. Wednesday is already carrying enough. I want to kiss him again, out here, and I do not ask, not yet, not with the door this close.
+My phone is a weight in my pocket. It buzzed once during the soup, and I have not looked at the name. Wednesday is already carrying enough. I want to kiss him again, out here, and I do not ask, not yet, not with the door this close.
 
-The door behind us opens and a wash of talk comes out, then cuts off again. He waits, one hand on the rail. I put my own hand next to his, not covering it, close enough to be a decision. The dinner is still going on inside. The next thing is whether we walk back in as we are, or as something a little easier to miss.`,
+The door behind us opens and a wash of The rail is wet under my palm. A boat horn, far off, comes in once and fades. Inside, someone drops a fork, and the laugh that follows is ordinary, and it makes the porch feel more private, not less.
+
+talk comes out, then cuts off again. He waits, one hand on the rail. I put my own hand next to his, not covering it, close enough to be a decision. The dinner is still going on inside. The next thing is whether we walk back in as we are, or as something a little easier to miss.`,
   choices: [
     { id: "scene7b", text: "Stay next to him and let people look", textHot: "Stay next to him and let people look" },
     { id: "scene7c", text: "Put a little space in the seating and find him after", textHot: "Put a little space in the seating and find him after" }

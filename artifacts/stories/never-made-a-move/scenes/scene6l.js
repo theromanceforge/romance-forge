@@ -10,13 +10,13 @@ Yesterday we almost, and then we didn't. I put a rule in the air, or I asked for
 
 He stands where the marks say the party will stand tomorrow, and he waits, because waiting is a thing he knows how to do without making it my work.
 
-"Keep the rest back, I—"
+"We stop at a kiss. After that I—"
 
 I stop. I walk to him across the chalk, and I do not make a joke of it.
 
-"We can have a kiss," I say. "Nothing more until the wedding is over. I need you to want the kiss, and I need you to keep the rest. If you don't want one of those, tell me now, and I will not pretend this room was only about rehearsal."
+"Kiss me," I say. "The rest waits until the wedding is over."
 
-"I want the kiss," he says. "I'll keep the rest. Yes. Both."
+"Yes," he says. "I'll keep it."
 
 He kisses me. It is a decision, not a brush, and I meet it, and the empty room makes a small sound of our shoes on wax, and then is still. His hand finds my waist and stays there, asking nothing the rule does not allow. I put my hand at the back of his neck because I can, because I have said the limit out loud, and because the limit is not the same as no.
 
@@ -30,7 +30,11 @@ The evening he walked me home from a late delivery, he stopped at my steps and d
 
 Rehearsal is already behind us. Dinner is still ahead. I will have to sit at a table with this kiss in my mouth and the rule in my pocket. On the way here my phone buzzed, a name I know, and I turned it over. I will not give last month this room.
 
-A mop bucket has been left in the corner, forgotten. A program has slipped under a chair. I pick the program up and set it on the stack, because I cannot stand a thing left on the floor today. The windows are full of a wet afternoon, the lawn dark from rain, a gull going over and not staying. His hand is at his side, close to mine and not taking it, and the next thing is whether I mean the rule and stay close anyway, or mean the rule and keep some air between us, all the way through tomorrow.`,
+A mop bucket has been left in the corner, forgotten. A program has slipped under a chair. I pick the program up and set it on the stack, because I cannot stand a thing left on the floor today. The windows are full of a The chalk on the floor has smeared where we stood. A stack of extra chairs waits against the far wall, still tied. The room smells of floor wax and rain from the open sash, and of him, close, the way a decision smells when you have just made it and not yet spent the rest of it.
+
+I look at the tied chairs instead of at his mouth, which is not as much of a help as I wanted it to be in this quiet, emptied ballroom tonight, after all this.
+
+wet afternoon, the lawn dark from rain, a gull going over and not staying. His hand is at his side, close to mine and not taking it, and the next thing is whether I mean the rule and stay close anyway, or mean the rule and keep some air between us, all the way through tomorrow.`,
   textHot: `Wednesday, after I have slept, I take him to the empty ballroom. The chairs are still stacked from rehearsal. Chalk marks still on the boards. The planner has gone to argue with a florist who is not me. The room smells like floor wax and cut fir, and it is, for a minute, ours without being a claim. I can feel him from here, the heat of a person who has been honoring a limit, and I have not come here to take the limit back, only to finish what the almost started.
 
 Rehearsal took the morning. We walked the marks. I kept my hands to myself, which cost more than walking did. He was careful, and I was careful, and the care was not cold, only exact. The planner clapped. We did it again. Then she went to argue about flowers, and the room emptied, and I asked him with a look to stay, and he stayed.
@@ -39,13 +43,13 @@ Yesterday we almost, and then we didn't. I put a rule in the air, or I asked for
 
 He stands where the marks say the party will stand tomorrow, and he waits, because waiting is a thing he knows how to do without making it my work.
 
-"Keep the rest back, I—"
+"We stop at a kiss. After that I—"
 
 I stop. I walk to him across the chalk, and I do not make a joke of it.
 
-"We can have a kiss. Nothing more until the wedding is over. I need you to want the kiss, and I need you to keep the rest. If you don't want one of those, tell me now, and I will not pretend this room was only about rehearsal."
+"Kiss me. The rest waits until the wedding is over."
 
-"I want the kiss. I'll keep the rest. Yes. Both."
+"Yes. I'll keep it."
 
 He kisses me. It is a decision, not a brush, and I answer him without being careful, and the empty room makes a small sound of our shoes on wax, and then is still. His hand finds my waist and stays there, then slides a little, asking. I put my hand at the back of his neck and let him closer, because I can, because I have said the limit out loud, and because the limit is not the same as no. I feel him against me, the fact of him, and I make a sound I am not ashamed of. We stop because I asked to stop at a kiss, and he honors that even while we are both breathing like the room has less air than it did.
 
@@ -59,7 +63,9 @@ The evening he walked me home from a late delivery, he stopped at my steps and d
 
 Rehearsal is already behind us. Dinner is still ahead. I will have to sit at a table with this kiss in my mouth and the rule in my pocket. On the way here my phone buzzed, a name I know, and I turned it over. I will not give last month this room. I want him near, and I want the morning left clean, and both of those wants are standing here with us.
 
-A mop bucket has been left in the corner, forgotten. A program has slipped under a chair. I pick the program up and set it on the stack, because I cannot stand a thing left on the floor today. The windows are full of a wet afternoon, the lawn dark from rain, a gull going over and not staying. His hand is at his side, close to mine and not taking it, and the next thing is whether I mean the rule and stay close anyway, or mean the rule and keep some air between us, all the way through tomorrow.`,
+A mop bucket has been left in the corner, forgotten. A program has slipped under a chair. I pick the program up and set it on the stack, because I cannot stand a thing left on the floor today. The windows are full of a The chalk on the floor has smeared where we stood. A stack of extra chairs waits against the far wall, still tied. The room smells of floor wax and rain from the open sash, and of him, close, the way a decision smells when you have just made it and not yet spent the rest of it.
+
+wet afternoon, the lawn dark from rain, a gull going over and not staying. His hand is at his side, close to mine and not taking it, and the next thing is whether I mean the rule and stay close anyway, or mean the rule and keep some air between us, all the way through tomorrow.`,
   choices: [
     { id: "scene7l", text: "Mean the rule, and stay close anyway", textHot: "Mean the rule, and stay close anyway" },
     { id: "scene7g", text: "Mean the rule, and keep some air between you", textHot: "Mean the rule, and keep some air between you" }

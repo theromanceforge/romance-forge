@@ -6,15 +6,15 @@ export default {
 
 He looks at me as if I might send him back.
 
-"I'm not walking away, I—"
+"Don't finish it to the empty hall. I want—"
 
 I stop. I do not want the next word to be a postponement. I have done that already, in other rooms, on other days of this week. I am finished with the half-version of this, the one that leaves both of us standing in a doorway, unfinished and polite. Not today. Not in this hall.
 
-"I heard enough to know what this is," I say. "Kiss me first. Finish the sentence after, if you still want to. If you don't want the kiss, say so now."
+"Kiss me first," I say.
 
 His breath goes out of him, short.
 
-"I still want to," he says. "Both. Yes."
+"Yes," he says. "Then I'll finish."
 
 I step in. He meets me. The kiss is careful at first, then sure, his mouth warm, my hand on the front of his shirt because the hall has no other place to put the week. He kisses me as if a long, unfinished thing has been allowed to land, and I kiss him back the same way. When we stop, his forehead is close to mine. The lemon oil is still the lemon oil. Tuesday is no longer only Tuesday.
 
@@ -46,20 +46,24 @@ Across the room she laughs at something the planner says, head tipped, already h
 
 He is waiting. The rehearsal will start again in a minute. The planner is already clapping her hands, once, not impatient yet. Tuesday's kiss is still a fact under my ribs, and Wednesday has just asked what we are going to do with it before the day that is hers.
 
+The cup has gone lukewarm in my hands. A cart rolls down the corridor and stops, and someone talks about ice, and then the cart goes on, and the hall is ours again. He stands with his back to the wallpaper, a little color still in his mouth, and he waits in the way he waits when he will not hurry me.
+
+I turn the pebble on the sill once with my finger, as if it might tell me which sentence to spend first.
+
 I set the cup on the sill, next to a cracked pebble someone brought in from the lawn, and I look at him, and the next word has to be about her, or about the two of us, and it will not keep.`,
   textHot: `I take him out of other people's hearing before the next errand can find us. A side hall off the first floor, lemon oil and raincoats. A window at the end shows a strip of lawn, still wet. Tuesday still has an hour of light. Whatever was started out there — a sentence, or a thing Grant put in the air — is still sitting in his mouth, and I can feel the heat of it from here.
 
 He looks at me as if I might send him back. I don't.
 
-"I'm not walking away, I—"
+"Don't finish it to the empty hall. I want—"
 
 I stop. I do not want the next word to be a postponement. I have done that already.
 
-"I heard enough to know what this is. Kiss me first. Finish the sentence after, if you still want to. If you don't want the kiss, say so now."
+"Kiss me first."
 
 His breath goes out of him, short, and the sound of it lands in me, unhelpful and clear.
 
-"I still want to. Both. Yes."
+"Yes. Then I'll finish."
 
 I step in. He meets me. The kiss is careful at first, then sure, his mouth warm, and I can't keep the sound in. My hand is on the front of his shirt. Then I am closer, the length of him against me, the hall too narrow for six years and exactly wide enough. He kisses me as if a long, unfinished thing has been allowed to land, and I answer him the same way, hungry, unhidden. When we stop, his forehead is close to mine, and I can feel my pulse in my lip, and lower.
 
@@ -90,6 +94,8 @@ At the break I stand by the window with a paper cup of water I do not want. Cond
 Across the room she laughs at something the planner says, already halfway to being married. The cup sweats in my hand. My phone buzzes once in my pocket, a name I do not have to look at to know, and I let it go still. I want to close the space between us and I do not, not with her in the room.
 
 He is waiting. The rehearsal will start again in a minute. Tuesday's kiss is still a fact under my ribs, and lower, and Wednesday has just asked what we are going to do with it before the day that is hers.
+
+The cup has gone lukewarm in my hands. A cart rolls down the corridor and stops, and someone talks about ice, and then the cart goes on, and the hall is ours again. He stands with his back to the wallpaper, a little color still in his mouth, and he waits in the way he waits when he will not hurry me.
 
 I set the cup on the sill, next to a cracked pebble someone brought in from the path, and I look at him, and the next word has to be about her, or about the two of us, and it will not keep.`,
   choices: [
