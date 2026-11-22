@@ -2,9 +2,9 @@ export default {
   id: "scene4b",
   layer: 4,
   title: "Sister's Errands",
-  text: `Sunday morning smells like coffee and wet grass. I wake later than I meant to, in a room that is still strange, and for a minute I lie still and listen to the inn: a pipe, a door, someone already talking downstairs.
+  text: `Sunday morning smells like coffee and wet grass. I wake later than I meant to, in a room that is still strange. For a minute I lie still and listen to the inn: a pipe, a door, someone already talking downstairs.
 
-Last night I left him on the lawn when a window opened and a voice called for the maid of honor. I went up. I did the work that was asked of me. I did not go back down to the wall. This morning the fog is thinning in patches, and the rocks show through, black and ordinary, as if last night were a thing I could put away with my shoes.
+Last night, when a window opened and a voice called for the maid of honor, I thanked him and left him on the lawn. I went up. I did the work that was asked of me. I did not go back down to the wall. This morning the fog is thinning in patches, and the rocks show through, black and ordinary, as if last night were a thing I could put away with my shoes.
 
 Lena has texted twice. The second message is only a time and a place: sunroom, nine, bring your good handwriting. I go.
 
@@ -50,7 +50,7 @@ She lets the stack go and sits back. Through the windows I can see the side lawn
 
 "I'm not leaning."
 
-"All right." She says it the way I say all right when I do not quite believe myself. "You can tell me he's only being a friend. You can tell me something truer. I would rather have the true thing, even if it is messy, than a pretty story I have to carry through Thursday."
+"All right." She says it the way I say all right when I do not quite believe myself. "I'd just rather have the true thing, even if it's messy, than a pretty story I have to carry through Thursday."
 
 I write another name. The ink is darker than I expected. My handwriting holds.
 
@@ -58,16 +58,18 @@ I write another name. The ink is darker than I expected. My handwriting holds.
 
 "No," she says. "This week is only making him harder to ignore."
 
-She is right, which is irritating, and also a relief. I set the pen down. A card at the edge of the table is mine: Mercer, maid of honor, the second line still blank. Lena has not filled it with a joke, or a dash, or a word of comfort. She has left it, and that is its own kind of care.
+She is right, which is irritating, and also a relief. I set the pen down. A card at the edge of the table is mine: Mercer, maid of honor, the second line still blank. Lena has not filled it with a joke, or a dash, or a word of comfort.
 
-She waits, with the ribbon loose in her hands and the question still on the table, not taking it back. Sunday morning moves past the windows, slow and grey, and I have not told her enough, or I have told her more than I meant to, and she is still looking at me as if the next sentence matters more than the cards.`,
+Outside, Keene comes back across the lawn without the chairs. This time he looks up at the sunroom. Lena sees him do it.
+
+She looks back at me, the ribbon loose in her hands. She does not pick up her pen. She waits, as if the next thing I say matters more than every card on this table.`,
   textHot: `Sunday morning smells like coffee and wet grass, and I am awake too fast, my pulse already doing a thing it has no business doing in an empty room. A pipe knocks. A door shuts downstairs. For a minute I lie still and let the inn be an inn, and it does not help, because I can still feel last night's lawn in my hands.
 
-I left him there when a window opened and someone called for me. I went up. I did the work. I did not go back. The fog is thinning now in patches, rocks showing through, and my body has not agreed that the night is over.
+Last night I thanked him and left him there when a window opened and someone called for me. I went up. I did the work. I did not go back. The fog is thinning now in patches, rocks showing through, and my body has not agreed that the night is over.
 
-A text is waiting, then another: sunroom, nine, bring your good handwriting. I wash my face in water that takes too long to run warm. I go down the stair with the crooked brass, past a hall that still smells like last night's fire, because work is a way to put my hands somewhere honest.
+Two texts from Lena are waiting. The second is only: sunroom, nine, bring your good handwriting. I wash my face in water that takes too long to run warm. I go down the turning stair, past a hall that still smells like last night's fire, because work is a way to put my hands somewhere honest.
 
-The sunroom is all windows and a long table of escort cards, thin ribbon, a list in sharp print. She is already there in a sweater, a mug gone cold, awake in the way of people who have not tried to sleep late. I sit. The card stock is stiff. I write names and keep the letters small.
+The sunroom is all windows and a long table of escort cards, thin ribbon, a list in sharp print. Lena is already there in a sweater, a mug gone cold, awake in the way of people who have not tried to sleep late. I sit. The card stock is stiff. I write names and keep the letters small.
 
 "You disappeared last night," she says. "I thought you'd been eaten by an aunt."
 
@@ -75,7 +77,7 @@ The sunroom is all windows and a long table of escort cards, thin ribbon, a list
 
 "I know. I called you." A smile, gone. "Thank you for the cards until midnight. I owe you a quieter day than you're going to get."
 
-We work. Toast arrives and is eaten without ceremony. The sunroom glass is cold when my sleeve finds it. I leave it there a second, until the chill gives me a cleaner pulse, then I get back to the list. Sunday sounds different from Saturday: fewer bags in the hall, more paper, the wedding still four days off and already taking up the air.
+We work. Toast arrives and is eaten without ceremony. Lena takes the crusts off my plate without asking, the way she has for twenty years. The sunroom glass is cold when my sleeve finds it. I leave it there a second, until the chill gives me a cleaner pulse, then I get back to the list. Sunday sounds different from Saturday: fewer bags in the hall, more paper, the wedding still four days off and already taking up the air.
 
 She slides a stack toward me and keeps her fingers on it.
 
@@ -107,7 +109,7 @@ I look back at the cards. I make myself count a ribbon. I do not look at the law
 
 "I'm not leaning."
 
-"All right." She does not believe me, and she is kind enough not to push with her hands, only with her eyes. "You can tell me he's only being a friend. You can tell me something truer. I would rather have the true thing than a pretty story I have to carry through Thursday."
+"All right." She does not believe me, and she is kind enough not to push with her hands, only with her eyes. "I'd just rather have the true thing than a pretty story I have to carry through Thursday."
 
 I write another name. The ink is darker than I expected. My handwriting holds. The rest of me is less obedient.
 
@@ -115,9 +117,11 @@ I write another name. The ink is darker than I expected. My handwriting holds. T
 
 "No. This week is only making him harder to ignore."
 
-She is right. I set the pen down because my fingers have started to want other work. A card at the edge of the table is mine: Mercer, maid of honor, the second line blank. She has left it empty on purpose. I am more aware of that blank than of the windows, or the ribbon, or the place in my chest that has been awake since the lawn.
+She is right. I set the pen down because my fingers have started to want other work. A card at the edge of the table is mine: Mercer, maid of honor, the second line blank. She has left it empty on purpose. I feel that blank in the place in my chest that has been awake since the lawn.
 
-She waits, ribbon loose in her hands, the question still on the table. Sunday moves past the glass, slow and grey. She does not take the question back. She watches my face as if the next word might change the week, and I have not said it, and my mouth is already shaping something I have not agreed to give her.`,
+Outside, Keene comes back across the lawn without the chairs. This time he looks up at the sunroom, and the look comes through the glass and straight down my spine. Lena sees him do it.
+
+She looks back at me, ribbon loose in her hands, and waits. She does not take the question back. My mouth is already shaping something I have not agreed to give her.`,
   choices: [
     { id: "scene5c", text: "Tell Lena he's only being a friend", textHot: "Tell Lena he's only being a friend, and try to mean it" },
     { id: "scene5d", text: "Admit you've relied on him for years", textHot: "Admit you've relied on him for years, out loud, to her" }

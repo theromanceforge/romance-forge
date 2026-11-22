@@ -2,11 +2,13 @@ export default {
   id: "scene4c",
   layer: 4,
   title: "A Minute",
-  text: `Sunday morning light comes in sideways through the window that sticks, and for a moment I do not remember which room this is. Then I do. The Eastlight, the ell, a brass number that sits crooked. Last night I asked him in. He took one step over the threshold. Then Grant's voice came up the stair, needing the best man for a bottle or a hinge. Keene looked at me and said, "I'll come back if you want." I said, "Go," because I was still expected downstairs, and because I was a coward.
+  text: `Light comes in sideways through the window that sticks, and for a moment I do not remember which room this is, or that it is Sunday. Then I do. The Eastlight, the ell, a brass number that sits crooked.
+
+Last night I asked him in. He took one step over the threshold. Then Grant's voice came up the stair, needing the best man for a bottle or a hinge. Keene looked at me and said, "I'll come back if you want." I said, "Go," because I was still expected downstairs, and because I was a coward.
 
 He went. I went down. I was useful. I slept badly.
 
-It is a new day. The fog over the cove is already tearing in places, a strip of bright water showing, then gone. I sit for a minute with last night still in the room, then get up, because sitting will not finish the conversation I started. I can hear him across the hall: a drawer, a quiet cough, the ordinary sounds of a man getting dressed in a room that is too close to mine.
+The fog over the cove is already tearing in places, a strip of bright water showing, then gone. I sit for a minute with last night still in the room, then get up, because sitting will not finish the conversation I started. I can hear him across the hall: a drawer, a quiet cough, the ordinary sounds of a man getting dressed in a room that is too close to mine.
 
 I stand in my own doorway in a sweater, the suitcase still open at the foot of the bed, a dress for Thursday slung over the chair. I have not finished unpacking. I knock on his frame once, the way he knocks, and when he opens he has a mug in his hand and his hair not quite settled.
 
@@ -48,7 +50,7 @@ We stand. The radiator ticks, cooling, or thinking about starting. Through the w
 
 I don't have a short answer. I wanted him in the room. I wanted to see if last night was a trick of being tired and newly arrived. It is not. He is here, in his socks, and I am too aware of the space between the suitcase and his knees.
 
-"I wanted to say thank you," I say, which is true and also not the whole of it. "For the bag. For not asking a dozen questions I didn't want to answer in a doorway. For coming back this morning when I asked."
+"I wanted to say thank you," I say, which is true and also not the whole of it. "For the bag. For not asking a dozen questions I didn't want to answer in a doorway. For coming over this morning when I knocked."
 
 "You don't have to thank me for walking across a hall."
 
@@ -56,10 +58,14 @@ I don't have a short answer. I wanted him in the room. I wanted to see if last n
 
 He nods, once. He looks at the window, at the strip of water, at me. His hands stay where they are. I do not take the step that would change the shape of the room. He does not either. The unpacked dress on the chair rustles when a draft finds it, and that is the loudest thing in the minute we have asked for.
 
-He is still standing. He has not touched the bed, or me, or the excuse of leaving. The suitcase remains open between us, and Sunday keeps going on the other side of the door, and he looks at me as if the next word I say will tell him whether to pick up his mug and go.`,
-  textHot: `Sunday morning light comes in sideways through the window that sticks, and my first thought is not the room. It is last night: I asked him in, he took one step, a voice came up the stair, and I said go. I said it with my pulse in my throat. He went. I was useful downstairs. I slept like a person waiting for a door that did not open again.
+He is still standing. He has not touched the bed, or me, or the excuse of leaving. The steam has stopped coming off his mug.
 
-It is a new day. Fog tears over the cove, a strip of bright water, then gone. I sit on the edge of the bed for a minute with the suitcase still open and last night still in the room. The goldenrod in the bottle has already started to nod. Then I get up, because sitting will not make me braver. I can hear him across the hall: a drawer, a cough, the sound of a belt. Ordinary sounds. They land anyway, close and unnecessary.
+Down the ell, the stair creaks, and Grant's voice comes up it, calling for the best man, the same as last night. Keene does not turn his head. He keeps his eyes on me, and his hand stays where it is, an inch from the mug.`,
+  textHot: `Light comes in sideways through the window that sticks, and my first thought on Sunday morning is not the room. It is last night: I asked him in, he took one step, a voice came up the stair, and I said go. I said it with my pulse in my throat. He went. I was useful downstairs. I slept like a person waiting for a door that did not open again.
+
+Fog tears over the cove, a strip of bright water, then gone. I sit on the quilt for a minute with the suitcase still open and last night still in the room. The goldenrod in the bottle has already started to nod.
+
+Then I get up, because sitting will not make me braver. I can hear him across the hall: a drawer, a cough, the sound of a belt. Ordinary sounds. They land anyway, close and unnecessary.
 
 I stand in my doorway in a sweater, the suitcase open, the Thursday dress on the chair. I knock once on his frame. When he opens he has a mug and unsettled hair, and I have to look at the mug first.
 
@@ -71,7 +77,7 @@ He looks at me as if the question has weight. "I do."
 
 "In here." I step back.
 
-He crosses slowly and stops just inside, the way he did last night. He does not sit on the bed. He does not touch me. He sets the mug on the dresser beside the goldenrod and leaves his hands empty, and I am aware of those hands the way I am aware of a stove I have not touched.
+He crosses slowly and stops just inside, the way he did last night. He does not sit on the bed. He does not touch me. He sets the mug on the dresser beside the goldenrod and leaves his hands empty, and I am aware of those hands the way I am aware of my own pulse.
 
 "I kept thinking about the door," I say. "After you left. That is a stupid thing to stay awake for, and I did it anyway."
 
@@ -93,7 +99,9 @@ The year I opened the shop, he stayed after everyone had gone. A hinge had been 
 
 "I know. I won't."
 
-We stand. The radiator ticks once, then thinks better of it. A door sounds far down the ell, then nothing. I can hear my own breathing, which is embarrassing, and I hope he cannot. His mug sends up a thin thread of steam, then none. Sunday morning is slower than last night, and worse, because there is no voice on the stair to save us from the fact of a room and two people who have not touched and are thinking about it anyway.
+We stand. The radiator ticks once, then thinks better of it. A door sounds far down the ell, then nothing. I can hear my own breathing, which is embarrassing, and I hope he cannot.
+
+His mug sends up a thin thread of steam, then none. Sunday morning is slower than last night, and worse. There is no voice on the stair to save us from the fact of a room, and two people who have not touched and are thinking about it anyway.
 
 "I didn't ask you in to make you late for chair duty."
 
@@ -101,17 +109,21 @@ We stand. The radiator ticks once, then thinks better of it. A door sounds far d
 
 I wanted him in the room. I wanted to know if last night was only being tired. It was not. He is here in his socks, close enough that I can smell soap and coffee. The space between the suitcase and his knees feels like a held breath. I keep my own hands on the back of the chair, which is a way of not reaching.
 
-"I wanted to say thank you. For the bag. For not asking a dozen questions I didn't want to answer in a doorway. For coming back this morning when I asked."
+"I wanted to say thank you. For the bag. For not asking a dozen questions I didn't want to answer in a doorway. For coming over this morning when I knocked."
 
 "You don't have to thank me for walking across a hall."
 
 "I know. I'm doing it anyway."
 
-He nods. For a second I think he will reach for the mug just to have something in his hands. He doesn't. The mug stays where it is. He looks at the water, then at me, and his eyes hold a second longer than is simple. I do not step. He does not step. The dress on the chair moves in a draft, a small sound, and I feel it along my arms.
+He nods. For a second I think he will reach for the mug just to have something in his hands. He doesn't. The mug stays where it is.
 
-He is still standing. He has not touched the bed, or me, or the excuse of leaving. The suitcase is still open. Sunday is still going on the other side of the door. He looks at me as if my next word might bring him closer, or send him back to his mug, and I have not given it to him yet.`,
+He looks at the water, then at me, and his eyes hold a second longer than is simple. I do not step. He does not step. The dress on the chair moves in a draft, a small sound, and I feel it along my arms.
+
+He is still standing. He has not touched the bed, or me, or the excuse of leaving. The steam has stopped coming off his mug.
+
+Down the ell the stair creaks, and Grant's voice comes up it, calling for the best man, the same as last night. Keene does not turn his head. He keeps his eyes on me, and I feel the not-turning all the way down, until it has nowhere to land but this room.`,
   choices: [
     { id: "scene5e", text: "Tell him you don't want to be alone this week", textHot: "Tell him you don't want to be alone this week, and mean the room" },
-    { id: "scene5f", text: "Send him to Grant and keep your door for yourself", textHot: "Send him to Grant, and keep this door, and the wanting, for yourself" }
+    { id: "scene5f", text: "Send him to Grant and keep your door for yourself", textHot: "Send him to Grant and keep the wanting to yourself" }
   ]
 };
