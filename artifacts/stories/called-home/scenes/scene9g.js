@@ -168,6 +168,6 @@ I could step aside as control person, hand the committee what it wanted, and ask
 Or I could let him waive his 10-and-5 and take Pike's deal, and let the story be about a trade instead of about us. I wanted my father to have said one sentence more, and I played the last ten seconds again to be sure he hadn't.`,
   choices: [
     { id: "scene10i", text: "Step aside as control person, on one condition: he plays", textHot: "Step aside as control person, on one condition: he plays, and tell the league yourself" },
-    { id: "scene10d", text: "Let him waive his 10-and-5 and take Pike's deal", textHot: "Let him waive his 10-and-5 and take Pike's deal, and be at the gate when he leaves" }
+    { id: "scene10d", text: "Let him waive his veto on a trade and take Pike's deal", textHot: "Let him waive his veto on a trade and take Pike's deal, and be at the gate when he leaves" }
   ]
 };

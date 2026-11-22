@@ -63,6 +63,10 @@ He was quiet. The water moved around his chest. The light from below caught in h
 
 "Nobody's looked," he said. "Not since your dad. Everybody's read the sheet."
 
+A plane went over, low enough that the windows behind us hummed. I watched the ripple of it run the length of the pool and break against the far wall. The two in the hot tub had their heads tipped back, eyes shut. The man at the table typed, stopped, and typed again.
+
+Garrity didn't add anything. He just stood there in the water, patient, as if the next thing was mine to start. I stayed where I was and let the night settle back over the roof.
+
 He was very close. I was sitting on the edge with my feet in the water and he was standing between my knees, almost, not touching. The pool light was moving on both of us.
 
 I don't know which of us leaned first. I think it was me. I stopped an inch from his mouth.
