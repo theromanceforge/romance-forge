@@ -2,40 +2,100 @@ export default {
   id: "scene7m",
   layer: 7,
   title: "Lena's Week",
-  text: `The service pantry off the back stair is doing the work a getting-ready room cannot hold. It is a narrow, useful room. The floor is slightly sticky at one tile. Corsage boxes sit on the steel table in two uneven stacks, lids half-on, tissue spilling like unfinished sentences. A tin of pins has lost its lid and will not sit flat. A clipboard hangs from a hook by a piece of twine, the list already messy with ticks and a stain that might be coffee. The small fridge hums. Inside, through the smeared window, pale flowers wait in their boxes, already named, already late enough.
+  text: `Thursday afternoon the service pantry off the back stair is doing the work a getting-ready room cannot hold. Corsage boxes sit on the steel table in two uneven stacks, lids half-on. A tin of pins has lost its lid. A clipboard hangs from a hook by a piece of twine, the list messy with ticks and a stain that might be coffee. The small fridge hums under the window.
 
-I am here because someone has to be. The last two corsages need a pin reset. A leaf has gone limp. A ribbon has twisted. Thursday afternoon does this. It makes small failures, and then it asks you to look competent while you fix them. I can do that. I have done that all week. The week is almost a ceremony now, and I am still in a pantry with a pin in my mouth, which I take out immediately, because I am not going to be the person who bleeds on someone else's flowers.
+I am here because someone has to be. The last two corsages need a pin reset. A leaf has gone limp. A ribbon has twisted. Thursday afternoon makes small failures and then asks you to look competent while you fix them. I can do that. I have done it all week.
 
-He is not in this room. That is the point, and also the problem. The house is full of him at the edges. I heard his voice earlier, once, down a hall, not close enough to be a conversation. I did not follow it. I came here instead, to a list, to a tin, to work I can finish with my hands.
+He is not in this room. That is the point, and also the problem. The house is full of him at the edges. I heard his voice earlier, once, down a hall, not close enough to be a conversation. I did not follow it. I came here instead, to a list and a tin and work I can finish with my hands.
 
-"There is always another pin to fix. That is the point of—"
+"There is always another pin," I tell the tin, under my breath. "That is the whole point of—"
 
-I do not finish it. The fridge kicks into a higher hum, then settles. I straighten the twisted ribbon until it lies, and it lies only because I make it. The clipboard watches me, or I imagine it does, with its ticks and the blank line at the bottom I have not filled.
+I do not finish it. The fridge kicks into a higher hum, then settles. I straighten the twisted ribbon until it lies, and it lies only because I make it. I pin the limp leaf into a shape that will last an hour, maybe two, which is all anyone is asking of a leaf today.
 
-The clipboard would let me stay here until the last tick is done, and call that a day. I do not write the next hour on the list. I pin the limp leaf back into a shape that will last an hour, maybe two, which is all anyone is asking of a leaf today.
+A fall I packed the last of a market load into his van in a hard rain. I handed him the final box and did not talk, because talking would have been an excuse to stand there. He took the box. He shut the door with his hip, carefully, so nothing slid. I went back inside before I could watch him drive away. Work has always been a place I could put a thing I was not ready to name.
 
-A fall I packed the last of a market load into his van in a hard rain. I handed him the final box and did not talk. Talking would have been an excuse to stand there. He took the box. He nodded. He shut the door with his hip, carefully, so nothing slid. I went back inside before I could watch him drive away. I think of that box now, and of these boxes, and of how work has always been a place I could put a thing I was not ready to name.
+Through the pantry's one high window I can see a strip of the lawn. Two men are carrying the last table into the reception tent. One of them is him. I know it from the way he stops to let the other man rest without saying that is what he is doing. I watch until they get the table through the flap. Then I make myself look at the leaf.
 
-The pantry smells of cut stems. Green, a little bitter, the honest smell of work. It also smells of cold plastic, and of a lemon cleaner someone used too heavily this morning. The lemon is trying to be a better room than this one is. I do not hold that against it. I have tried the same trick with lists. Lists do not make a feeling smaller. They only give it margins, neat ones, that I can pretend, for one hour, are the whole useful page today. A metal stool is tucked under the table, one foot wrapped in tape, the tape gray and furred at the edge. I do not sit. Sitting would turn this into a pause. A pause would let me hear the hall again. The hall might have his voice in it. I keep standing. I keep the pin moving. The list still has two ticks left if I am honest, and a note in a hand that is not mine: check the fridge before you go up. I check the fridge. The cold meets my face, brief and useful. The boxes inside are fine, or fine enough. One lid is ajar and I press it shut, as if a lid were a promise. The glass has a fingerprint I wipe with my sleeve, then regret, because the sleeve is the good one. The smear is only wider now. I leave it. Some things do not improve by being touched again.
+The door bumps open, and Lena comes in sideways in her robe, her hair half done and clipped flat like a crown under construction.
 
-From somewhere above, a door shuts, not urgent. A second later, a laugh, also not urgent, also not his. The back stair ticks as someone goes up it. Not him, I think. I do not go to the door to prove it. Proving it would be a kind of looking I have not allowed myself yet. I close the last lid that will close. The one that will not stay closed I bind with a scrap of twine from the hook. The twine leaves a red line on my finger, brief, honest. The clipboard gets a last tick, small, a little crooked. I hang it back. It hangs crooked too, and I straighten the hook, which is a joke the hook does not get. I put the lid on the pin tin and it still will not sit flat. I leave it. A pin has fallen to the floor. I pick it up so no one finds it with a heel. The pantry will be here after the ceremony, with its hum and its mess. The lemon smell will still be too much. The fridge will still hum. None of that will decide the next hour for me. I stand with my hand on the steel table, the edge cold, the next hour already pulling at the door, and the door is still shut, and the next step is still mine.`,
-  textHot: `The service pantry off the back stair is doing the work a getting-ready room cannot hold. It is a narrow, useful room. The floor is slightly sticky at one tile. Corsage boxes sit on the steel table in two uneven stacks, lids half-on, tissue spilling like unfinished sentences. A tin of pins has lost its lid and will not sit flat. A clipboard hangs from a hook by a piece of twine, the list already messy with ticks and a stain that might be coffee. The small fridge hums. Inside, through the smeared window, pale flowers wait in their boxes, already named, already late enough.
+"Hide me," she says. "Grant's mother wants to talk about the receiving line."
 
-I am here because someone has to be. The last two corsages need a pin reset. A leaf has gone limp. A ribbon has twisted. Thursday afternoon does this. It makes small failures, and then it asks you to look competent while you fix them. I can do that. I have done that all week. The week is almost a ceremony now, and I am still in a pantry with a pin in my mouth, which I take out immediately, because I am not going to be the person who bleeds on someone else's flowers.
+"You don't have a receiving line."
 
-He is not in this room. That is the point, and also the problem. The house is full of him at the edges. I heard his voice earlier, once, down a hall, not close enough to be a conversation. I did not follow it. I came here instead, to a list, to a tin, to work I can finish with my hands. The fact of him still sits under my skin, not a kiss, not a confession, only a warmth I am trying not to use as a reason to leave the work.
+"That's what she wants to talk about." She sits on the taped stool under the table and eats a cracker off somebody's abandoned tray.
 
-"There is always another pin to fix. That is the point of—"
+This is her week, and I have kept it hers on purpose. The welcome baskets. The escort cards, every surname spelled right. The night I sat up with her while she rewrote her vows on inn stationery and cried at her own handwriting. I have not let one thing of mine into any of it. Not the shop's bad quarter. Not August, which she would have made about me if I had let her.
 
-I do not finish it. The fridge kicks into a higher hum, then settles. I straighten the twisted ribbon until it lies, and it lies only because I make it. The clipboard watches me, or I imagine it does, with its ticks and the blank line at the bottom I have not filled. Wanting him is not a line I can tick off. I almost laugh at that, and do not, because laughing alone in a pantry would be a little too true.
+"You've been a saint," she says, chewing. "A tired saint. Are you sleeping?"
 
-The clipboard would let me stay here until the last tick is done, and call that a day. I do not write the next hour on the list. I pin the limp leaf back into a shape that will last an hour, maybe two, which is all anyone is asking of a leaf today. My hands are steady. The rest of me is less so, and the pantry does not care.
+"Some. More than you."
 
-A fall I packed the last of a market load into his van in a hard rain. I handed him the final box and did not talk. Talking would have been an excuse to stand there. He took the box. He nodded. He shut the door with his hip, carefully, so nothing slid. I went back inside before I could watch him drive away. I think of that box now, and of these boxes, and of how work has always been a place I could put a thing I was not ready to name.
+"Is it Darren?"
 
-The pantry smells of cut stems and cold plastic and a lemon cleaner someone used too heavily this morning. A metal stool is tucked under the table, one foot wrapped in tape. I do not sit. Sitting would turn this into a pause, and a pause would let me hear the hall again, and the hall might have his voice in it, and I am not sure I would stay with the pins if I heard him clearly. I keep standing. I keep the pin moving. The list still has two ticks left if I am honest, and a note in a hand that is not mine: check the fridge before you go up. I check the fridge. The cold meets my face, brief and useful. The boxes inside are fine, or fine enough. One lid is ajar and I press it shut, as if a lid were a promise. The glass has a fingerprint I wipe with my sleeve, then regret, because the sleeve is the good one. The smear is only wider now. I leave it. Some things do not improve by being touched again.
+"No." It isn't, and it comes out so plainly that she looks at me a second too long, the way she does when she is filing something for later.
 
-From somewhere above, a door shuts, not urgent. A second later, a laugh, also not urgent, also not his. The back stair ticks as someone goes up it. Not him, I think. I do not go to the door to prove it. Proving it would be a kind of looking I have not allowed myself yet. I close the last lid that will close. The one that will not stay closed I bind with a scrap of twine from the hook. The twine leaves a red line on my finger, brief, honest. The clipboard gets a last tick, small, a little crooked. I hang it back. It hangs crooked too, and I straighten the hook, which is a joke the hook does not get. I put the lid on the pin tin and it still will not sit flat. I leave it. A pin has fallen to the floor. I pick it up so no one finds it with a heel. The pantry will be here after the ceremony, with its hum and its mess. The lemon smell will still be too much. The fridge will still hum. None of that will decide the next hour for me. I stand with my hand on the steel table, the edge cold, the next hour already pulling at the door, and the door is still shut, and the next step is still mine.`,
+"Good," she says. "He's not invited. Eli fixed the cellar door this morning, did you hear? Nobody asked him. He just did it."
+
+"I heard," I say, which is not true. I check the corsage in my hand for a fault it does not have.
+
+She brushes crumbs off her robe and stands. "Buttons at three. All forty. Don't be late, or I'm marrying him in a robe."
+
+"You'd still look better than the rest of us."
+
+She presses her cheek to mine, smelling of hairspray and toast, and she is gone up the back stair in a flap of terrycloth.
+
+The list still has two ticks left, and a note in a hand that is not mine: check the fridge before you go up. I check the fridge. The cold meets my face, brief and useful. The flowers inside are mine, the ranunculus and the white sweet peas, and they look the way I hoped they would, which almost never happens. One lid is ajar and I press it shut, as if a lid were a promise. The one that will not stay closed I bind with a scrap of twine from the hook. The twine leaves a red line on my finger.
+
+Above me the back stair ticks as someone goes up it. Not him, I think. I do not check. I keep my hands on the boxes. The clipboard gets its last tick, small and crooked. A pin has fallen to the floor, and I pick it up so no one finds it with a heel. Forty buttons and a ceremony are waiting upstairs.
+
+I stand with my hand on the steel table, the edge cold, the boxes done. All week I have kept him at the edges of the house. The pantry door is still shut, and the next step is mine.`,
+  textHot: `Thursday afternoon the service pantry off the back stair is doing the work a getting-ready room cannot hold. Corsage boxes sit on the steel table in two uneven stacks, lids half-on. A tin of pins has lost its lid. A clipboard hangs from a hook by a piece of twine, the list messy with ticks and a stain that might be coffee. The small fridge hums under the window.
+
+I am here because someone has to be. The last two corsages need a pin reset. A leaf has gone limp. A ribbon has twisted. Thursday afternoon makes small failures and then asks you to look competent while you fix them. I can do that. I have done it all week.
+
+He is not in this room. That is the point, and also the problem. The house is full of him at the edges. I heard his voice earlier, once, down a hall, not close enough to be a conversation. I did not follow it. I came here instead, to a list and a tin and work I can finish with my hands. The fact of him still sits under my skin, a warmth I am trying not to use as a reason to leave the work.
+
+"There is always another pin," I tell the tin, under my breath. "That is the whole point of—"
+
+I do not finish it. The fridge kicks into a higher hum, then settles. I straighten the twisted ribbon until it lies, and it lies only because I make it. Wanting him is not a line I can tick off a clipboard. I pin the limp leaf into a shape that will last an hour, maybe two, which is all anyone is asking of a leaf today. My hands are steady. The rest of me is less so.
+
+A fall I packed the last of a market load into his van in a hard rain. I handed him the final box and did not talk, because talking would have been an excuse to stand there. He took the box. He shut the door with his hip, carefully, so nothing slid. I went back inside before I could watch him drive away. Work has always been a place I could put a thing I was not ready to name.
+
+Through the pantry's one high window I can see a strip of the lawn. Two men are carrying the last table into the reception tent. One of them is him. I know it from the way he stops to let the other man rest without saying that is what he is doing. I watch until they get the table through the flap. Then I make myself look at the leaf.
+
+The door bumps open, and Lena comes in sideways in her robe, her hair half done and clipped flat like a crown under construction.
+
+"Hide me," she says. "Grant's mother wants to talk about the receiving line."
+
+"You don't have a receiving line."
+
+"That's what she wants to talk about." She sits on the taped stool under the table and eats a cracker off somebody's abandoned tray.
+
+This is her week, and I have kept it hers on purpose. The welcome baskets. The escort cards, every surname spelled right. The night I sat up with her while she rewrote her vows on inn stationery and cried at her own handwriting. I have not let one thing of mine into any of it.
+
+"You've been a saint," she says, chewing. "A tired saint. Are you sleeping?"
+
+"Some. More than you."
+
+"Is it Darren?"
+
+"No." It isn't, and it comes out so plainly that she looks at me a second too long, the way she does when she is filing something for later.
+
+"Good," she says. "He's not invited. Eli fixed the cellar door this morning, did you hear? Nobody asked him. He just did it."
+
+"I heard," I say, which is not true. I check the corsage in my hand for a fault it does not have.
+
+She brushes crumbs off her robe and stands. "Buttons at three. All forty. Don't be late, or I'm marrying him in a robe."
+
+"You'd still look better than the rest of us."
+
+She presses her cheek to mine, smelling of hairspray and toast, and she is gone up the back stair in a flap of terrycloth.
+
+The list still has two ticks left, and a note in a hand that is not mine: check the fridge before you go up. I check the fridge. The cold meets my face, brief and useful. One lid is ajar and I press it shut, as if a lid were a promise. The one that will not stay closed I bind with a scrap of twine from the hook. The twine leaves a red line on my finger.
+
+Above me the back stair ticks as someone goes up it. Not him, I think. I do not check. I keep my hands on the boxes. The clipboard gets its last tick, small and crooked. A pin has fallen to the floor, and I pick it up so no one finds it with a heel. Forty buttons and a ceremony are waiting upstairs.
+
+I stand with my hand on the steel table, the edge cold, the boxes done. All week I have kept him at the edges of the house. The door is still shut, and the next step is mine.`,
   choices: [
     { id: "scene8m", text: "Get through the ceremony and deal with him later", textHot: "Get through the ceremony and deal with him later" },
     { id: "scene8n", text: "Find him before it all starts and stop pretending", textHot: "Find him before it all starts and stop pretending" }

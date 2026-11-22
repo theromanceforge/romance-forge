@@ -2,40 +2,104 @@ export default {
   id: "scene7o",
   layer: 7,
   title: "As Planned",
-  text: `The holding alcove behind the ceremony room has been taped into a kind of map. Pale marks on the floor, an X, a second X, a line of tape that means wait here until someone nods. A folding chair holds a stack of spare programs, already curling at one corner. The top one has a crease I did not make. A pitcher of water sits on a crate, sweating, with a stack of paper cups that have begun to stick together. A fly walks the pitcher's rim and leaves, uninterested in the plan. A practice bouquet, already tired, lies on the crate's other edge, as if someone set it down and forgot it was not the real one. The air smells of carpet glue and cut flowers and a little fear, not mine, or not only mine.
+  text: `The holding alcove behind the ballroom has been taped into a kind of map. An X, a second X, a line of tape that means wait here until someone nods. A folding chair holds a stack of spare programs, curling at one corner. A pitcher of water sweats on a crate beside a stack of paper cups that have begun to stick together. The air smells of carpet glue and cut flowers and a little fear, not only mine.
 
-I stand on my mark because that is what the afternoon asked. The X is not centered under me. I adjust, then feel foolish, then leave the adjustment. I practiced this yesterday, in this same alcove, with less tape and more talking. Today the talking has gone thin. Even the planner's voice, when it comes from the far door, is shorter than it was. People come through, check a hem, leave. One of them nods at me as if I were a piece of furniture that had passed inspection. The door to the ceremony room is closed. Sound comes under it anyway. Chairs. A cough. A low instruction I cannot quite catch, which is a mercy. I keep my face easy. That is also what was asked. Easy is a skill I have used all week.
+I stand on my mark because that is what the afternoon asked. I practiced this yesterday, in this same alcove, with less tape and more talking. Today the talking has gone thin. People come through, check a hem, leave. The door to the ballroom is closed. Sound comes under it anyway: chairs, a cough, the quartet finding a key. I keep my face easy. Easy is a skill I have used all week.
 
-He is near a mark of his own, close enough that I can see the crease in his sleeve, not close enough that the alcove has to make a story of us. I do not look at him as if I were deciding how we will walk. I look at the tape. The tape is honest. It does not care who stands next to whom when the nod comes.
+He is on a mark of his own, close enough that I can see the crease in his sleeve, not close enough that the alcove has to make a story of us. I look at the tape. The tape does not care who stands next to whom when the nod comes.
 
-"I practiced this walk yesterday. Today my legs—"
+"I practiced this walk yesterday," I say to the tape, not to him. "Today my legs—"
 
-I cut it off. A paper cup lets go of the stack and rolls to the tape line, then stops, obedient. It leaves a faint white dust on the floor, a cheap, dry trail. I pick it up and put it back, and my hands are almost steady. Almost is an honest word today. I would like more of those, and fewer marks on floors, and I am not going to get that wish in the next hour. I set the cup square on the stack, as if square could stand in for calm. It does not. It is still only a cup. I leave it there anyway, square and useless and mine for one brief second only, and only now. I could use a drink from the pitcher. I do not. Water would be a pause I am not sure I can afford.
+I cut it off. A paper cup lets go of the stack and rolls to the tape line, then stops, obedient. I pick it up and put it back, and my hands are almost steady. I set the cup square on the stack, as if square could stand in for calm. The bouquet is heavy in my other hand, garden roses and white sweet peas, wired at dawn while the kitchen was still dark. It is heavier than it looks. Most things I make are.
 
-He says, quietly, not for the room, "You don't have to look at me. I know how to stand on a mark. If you need air before this starts, take it. I won't make a show of following, if following would make it worse."
+He says, quietly, not for the room, "You don't have to look at me. I know how to stand on a mark."
 
-He has not asked me to answer out loud in front of anyone. He has only put a true thing near the pitcher, and left it. I nod once, which might mean I heard him, and might mean I am still practicing easy. The tired bouquet sheds a petal onto the crate. The petal is a soft, spent pink, already browning at one edge. I do not pick it up. Some falling is allowed, if it is only a petal. The crate has a stencil, half worn, a number I cannot read. I am grateful for things that do not need me to read them.
+"I know you do."
 
-A market afternoon we walked an aisle looking for twine. He kept my pace without comment, even when I doubled back for a different spool. He did not take the basket. He did not fill the quiet with a plan. The twine we bought was the wrong thickness, and we used it anyway, and the work held. I would like this hour to be that simple. It is not. I think of that aisle now, and of this taped floor. Walking beside someone can be a fact or a question. I am not going to settle that here, in an alcove, with a door about to open.
+"Your stems are dripping." He holds out a folded handkerchief. "For the bouquet. Not for anything else."
 
-The programs at the corner keep curling. I smooth one with my thumb and it curls again, slowly, as if it had a memory. I let it. The pitcher sweats a ring onto the crate, dark, spreading. I watch the ring widen, a little, the way time does when you are waiting for a nod. A drop runs down and finds the tape, and the tape does not care. Someone in the next room laughs, then stops, as if laughing were off the list until later. A shoe scuffs on the other side of the door and goes still. My shoes are on the X. The tape is a little lifted at one corner, a pale flap I could press down, and I do not. His are near his mark. The tape between us is only tape. I could invent a meaning for the distance. I do not. Distance, today, is already doing enough work. I keep my face easy because the door will open soon. Easy is what the next minutes will require, if I stay. The crate, and the water, and the tired flowers are all still here, doing their small work. I have not yet stepped off the mark.`,
-  textHot: `The holding alcove behind the ceremony room has been taped into a kind of map. Pale marks on the floor, an X, a second X, a line of tape that means wait here until someone nods. A folding chair holds a stack of spare programs, already curling at one corner. The top one has a crease I did not make. A pitcher of water sits on a crate, sweating, with a stack of paper cups that have begun to stick together. A fly walks the pitcher's rim and leaves, uninterested in the plan. A practice bouquet, already tired, lies on the crate's other edge, as if someone set it down and forgot it was not the real one. The air smells of carpet glue and cut flowers and a little fear, not mine, or not only mine.
+I take it by the corner. I wrap the wet stems, and the ribbon stops darkening, and I feel absurdly grateful to a square of cotton. He has not asked me for anything. He has only put a small useful thing in my hand and gone back to his mark.
 
-I stand on my mark because that is what the afternoon asked. The X is not centered under me. I adjust, then feel foolish, then leave the adjustment. I practiced this yesterday, in this same alcove, with less tape and more talking. Today the talking has gone thin. Even the planner's voice, when it comes from the far door, is shorter than it was. People come through, check a hem, leave. One of them nods at me as if I were a piece of furniture that had passed inspection. The door to the ceremony room is closed. Sound comes under it anyway. Chairs. A cough. A low instruction I cannot quite catch, which is a mercy. I keep my face easy. That is also what was asked. Easy is a skill I have used all week. Easy does not reach the place under my ribs where he is standing, even at this distance.
+At rehearsal yesterday the planner put us side by side and nobody blinked. Why would they? Best man, maid of honor, six years of the same parties. I have been his friend in every room this week, and I have been good at it. I passed him the salt. I laughed at his jokes at a friendly volume. It was easy. It was so easy that I lay awake last night wondering why.
 
-He is near a mark of his own, close enough that I can see the crease in his sleeve, not close enough that the alcove has to make a story of us. I do not look at him as if I were deciding how we will walk. I look at the tape. The tape is honest. It does not care who stands next to whom when the nod comes. I care, and I am not going to let the caring become a touch, not here, not with a door about to open.
+A market afternoon we walked an aisle looking for twine. He kept my pace without comment, even when I doubled back for a different spool. He did not take the basket. The twine we bought was the wrong thickness, and we used it anyway, and the work held. Back at the van he cut the end for me with his pocketknife and handed the knife over handle first. That aisle comes back to me on this taped floor. Walking beside someone can be a fact or a question.
 
-"I practiced this walk yesterday. Today my legs—"
+The planner comes through the far door, counting us with her pencil. "Bride's on the stairs," she says. "Ninety seconds. Maid of honor, chin up. Best man, you have the rings?"
 
-I cut it off. A paper cup lets go of the stack and rolls to the tape line, then stops, obedient. It leaves a faint white dust on the floor, a cheap, dry trail. I pick it up and put it back, and my hands are almost steady, and the almost is doing more work than the cup. I could use a drink from the pitcher. I do not. Water would be a pause I am not sure I can afford.
+He touches his breast pocket. "I have the rings."
 
-He says, quietly, not for the room, "You don't have to look at me. I know how to stand on a mark. If you need air before this starts, take it. I won't make a show of following, if following would make it worse."
+"Show me."
 
-He has not asked me to answer out loud in front of anyone. He has only put a true thing near the pitcher, and left it. I nod once, which might mean I heard him, and might mean I am still practicing easy. The tired bouquet sheds a petal onto the crate. The petal is a soft, spent pink, already browning at one edge. I do not pick it up. Some falling is allowed, if it is only a petal. The crate has a stencil, half worn, a number I cannot read. I am grateful for things that do not need me to read them. Wanting him is not a petal. I leave that on the mark with me, unspent.
+He shows her. She nods as if he has passed a small exam and goes back out, and the door swings and settles. He buttons the pocket over the box, then checks the button. I know that check. He does it to every latch on my van, and he has never once told me he was doing it.
 
-A market afternoon we walked an aisle looking for twine. He kept my pace without comment, even when I doubled back for a different spool. He did not take the basket. He did not fill the quiet with a plan. The twine we bought was the wrong thickness, and we used it anyway, and the work held. I would like this hour to be that simple. It is not. I think of that aisle now, and of this taped floor. Walking beside someone can be a fact or a question. I am not going to settle that here, in an alcove, with a door about to open, and this heat I am not going to spend on a crease in a sleeve.
+"She checked me twice at breakfast," he says.
 
-The programs at the corner keep curling. I smooth one with my thumb and it curls again, slowly, as if it had a memory. I let it. The pitcher sweats a ring onto the crate, dark, spreading. I watch the ring widen, a little, the way time does when you are waiting for a nod. A drop runs down and finds the tape, and the tape does not care. Someone in the next room laughs, then stops, as if laughing were off the list until later. A shoe scuffs on the other side of the door and goes still. My shoes are on the X. The tape is a little lifted at one corner, a pale flap I could press down, and I do not. His are near his mark. The tape between us is only tape. I could invent a meaning for the distance. I do not. Distance, today, is already doing enough work. I keep my face easy because the door will open soon. Easy is what the next minutes will require, if I stay. The crate, and the water, and the tired flowers are all still here, doing their small work. I have not yet stepped off the mark.`,
+"She checked my shoes," I say. "Both of them. Separately."
+
+The aunt in the fox sweater passes through on her way to a seat, sweater over a silk dress, and pats my arm. "You two look like a cake topper," she says, and goes in before either of us can answer.
+
+He studies the floor.
+
+"She said that to the caterer, too," I tell him.
+
+"The caterer is sixty."
+
+"I know."
+
+That gets the corner of his mouth. It is the most either of us has smiled all day, and it is over a planner, which is safe, which is the point.
+
+The programs on the chair keep curling. I smooth one with my thumb and it curls again, slowly, as if it had a memory. The pitcher sweats a ring onto the crate. Someone in the ballroom laughs, then stops, as if laughing were off the list until later. My shoes are on the X. His are on his. I keep my face easy because the door will open soon. Up the stairs, in a dress I helped her into, my sister is taking her last breath as a single woman, and I am going to walk in front of her and not look at him.
+
+The quartet stops. In the gap I can hear Lena laughing somewhere above, high and nervous. The handkerchief is damp in my hand. I have not stepped off the mark.`,
+  textHot: `The holding alcove behind the ballroom has been taped into a kind of map. An X, a second X, a line of tape that means wait here until someone nods. A folding chair holds a stack of spare programs, curling at one corner. A pitcher of water sweats on a crate beside a stack of paper cups that have begun to stick together. The air smells of carpet glue and cut flowers and a little fear, not only mine.
+
+I stand on my mark because that is what the afternoon asked. I practiced this yesterday, in this same alcove, with less tape and more talking. Today the talking has gone thin. People come through, check a hem, leave. The door to the ballroom is closed. Sound comes under it anyway: chairs, a cough, the quartet finding a key. I keep my face easy. Easy is a skill I have used all week. It does not reach the place under my ribs where he is standing, even at this distance.
+
+He is on a mark of his own, close enough that I can see the crease in his sleeve, not close enough that the alcove has to make a story of us. I look at the tape. The tape does not care who stands next to whom when the nod comes. I care, and I am not going to let the caring turn into a touch. Not even the small one I keep imagining, my knuckles against his sleeve.
+
+"I practiced this walk yesterday," I say to the tape, not to him. "Today my legs—"
+
+I cut it off. A paper cup lets go of the stack and rolls to the tape line, then stops, obedient. I pick it up and put it back, and my hands are almost steady. The almost has his name in it. I set the cup square on the stack, as if square could stand in for calm.
+
+He says, quietly, not for the room, "You don't have to look at me. I know how to stand on a mark."
+
+"I know you do."
+
+"Your stems are dripping." He holds out a folded handkerchief. "For the bouquet. Not for anything else."
+
+I take it by the corner. His fingers do not touch mine, and I notice exactly how they don't. I wrap the wet stems, and the ribbon stops darkening, and I feel absurdly grateful to a square of cotton. He has not asked me for anything. He has only put a small useful thing in my hand and gone back to his mark.
+
+At rehearsal yesterday the planner put us side by side and nobody blinked. Why would they? Best man, maid of honor, six years of the same parties. I have been his friend in every room this week, and I have been good at it. I passed him the salt. I laughed at his jokes at a friendly volume. It was easy. It was so easy that I lay awake last night wondering why, and knowing.
+
+A market afternoon we walked an aisle looking for twine. He kept my pace without comment, even when I doubled back for a different spool. He did not take the basket. The twine we bought was the wrong thickness, and we used it anyway, and the work held. That aisle comes back to me on this taped floor. Walking beside someone can be a fact or a question.
+
+The planner comes through the far door, counting us with her pencil. "Bride's on the stairs," she says. "Ninety seconds. Maid of honor, chin up. Best man, you have the rings?"
+
+He touches his breast pocket. "I have the rings."
+
+"Show me."
+
+He shows her. She nods as if he has passed a small exam and goes back out, and the door swings and settles. He buttons the pocket over the box, then checks the button. I know that check. He does it to every latch on my van, and he has never once told me he was doing it.
+
+"She checked me twice at breakfast," he says.
+
+"She checked my shoes," I say. "Both of them. Separately."
+
+The aunt in the fox sweater passes through on her way to a seat, sweater over a silk dress, and pats my arm. "You two look like a cake topper," she says, and goes in before either of us can answer.
+
+He studies the floor.
+
+"She said that to the caterer, too," I tell him.
+
+"The caterer is sixty."
+
+"I know."
+
+That gets the corner of his mouth. It is the most either of us has smiled all day, and it is over a planner, which is safe, which is the point.
+
+The programs on the chair keep curling. I smooth one with my thumb and it curls again, slowly, as if it had a memory. The pitcher sweats a ring onto the crate. Someone in the ballroom laughs, then stops, as if laughing were off the list until later. My shoes are on the X. His are on his. I keep my face easy because the door will open soon. Up the stairs, in a dress I helped her into, my sister is taking her last breath as a single woman, and I am going to walk in front of her and not look at him.
+
+The handkerchief is damp in my hand. I have not stepped off the mark.`,
   choices: [
     { id: "scene8o", text: "Keep your face easy until the dance", textHot: "Keep your face easy until the dance" },
     { id: "scene8p", text: "Step out for air and hope he doesn't follow", textHot: "Step out for air and hope he doesn't follow" }
