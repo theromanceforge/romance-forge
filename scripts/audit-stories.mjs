@@ -55,6 +55,7 @@ const NAMES = {
   'what-the-sister-kept': { li: ['William Akers', 'Will', 'William'], own: ['Akers', 'Renny', 'Mara Ellison', 'Owen Vale', 'Lila Cho', 'Harborwick'] },
   'the-living-key': { li: ['Cassian Rook', 'Cassian'], own: ['Cassian', 'Rook', 'Vesper', 'Thorne', 'Isolde Vane', 'Maris Quill', 'Bram Kestrel', 'Ashmere', 'Calderyn', 'Unmade'] },
   'the-soft-alibi': { li: ['Nolan Greer', 'Nolan'], own: ['Nolan', 'Greer', 'Vivienne', 'Imani Brooks', 'Crownspire'] },
+  'never-made-a-move': { li: ['Eli Keene', 'Eli', 'Keene'], own: ['Eli', 'Keene', 'Mercer', 'Lena Mercer', 'Grant Holloway', 'Darren', 'Kittiwake', 'Eastlight'] },
 };
 // distinctive tokens that must not appear outside their own story
 const CROSS = {
@@ -62,6 +63,7 @@ const CROSS = {
   'what-the-sister-kept': [/\bAkers\b/, /\bRenny\b/, /\bEllison\b/, /\bOwen Vale\b/, /\bLila Cho\b/, /\bHarborwick\b/],
   'the-living-key': [/\bCassian\b/, /\bRook\b/, /\bVesper\b/, /\bThorne\b/, /\bIsolde\b/, /\bMaris\b/, /\bKestrel\b/, /\bAshmere\b/, /\bCalderyn\b/, /\bUnmade\b/],
   'the-soft-alibi': [/\bNolan\b/, /\bGreer\b/, /\bVivienne\b/, /\bImani\b/, /\bCrownspire\b/],
+  'never-made-a-move': [/\bKeene\b/, /\bMercer\b/, /\bKittiwake\b/, /\bEastlight\b/, /\bHolloway\b/],
 };
 const OLD_NAMES = LIB_OLD_NAMES;
 

@@ -39,6 +39,7 @@ export const MINOR_NAMES = {
   "called-home": [], // PREMISE: every character 21+ (heroine 31, Reid 37, Rafa 24); no minors, no children
   "off-the-clock": [], // all adults (heroine 34, Hollis 39, Lonnie 67); no minors in cast
   "null-corridor": [], // PREMISE: two-person crew, both adults (heroine 32, Torren 35); no other living cast; no minors
+  "never-made-a-move": [], // all adults (heroine 29, Eli 32, Lena 31, Grant 33); no minors in cast
 };
 
 /**
@@ -57,6 +58,7 @@ export const FAMILY_NAMES = {
   "called-home": [], // Reid's older-son brother (runs the family orchard) is unnamed: see FAMILY_REFS. Ro is Frank's sister (heroine's aunt), not a sibling.
   "off-the-clock": [], // PREMISE cast: no sibling of Hollis or the heroine (Curtis Mabry's sister is offstage)
   "null-corridor": [], // PREMISE cast: no sibling of Torren or the heroine (Aperture, Solace, Peregrine Nine are not people on stage)
+  "never-made-a-move": ["Lena"], // Lena Mercer, heroine's older sister, 31
 };
 /** Per-story references that put the sibling on stage without her name. */
 export const FAMILY_REFS = {
@@ -64,6 +66,7 @@ export const FAMILY_REFS = {
   "what-the-sister-kept": /\b(?:(?:her|your|my|little|baby|younger) sister)\b/i,
   // Reid's unnamed brother (orchard); "brother-in-law" (security guard) excluded.
   "called-home": /\b(?:(?:his|my|Reid's|Garrity's) brother)\b(?!-)/i,
+  "never-made-a-move": /\b(?:(?:my|her|your|older) sister)\b/i,
 };
 
 /** Per-story indirect references to a minor (pronoun-ish phrases that clearly mean her). */
