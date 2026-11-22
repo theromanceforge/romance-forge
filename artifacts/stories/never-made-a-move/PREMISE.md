@@ -94,7 +94,7 @@ Saturday, September 12, 2026 through Saturday, September 19. The ceremony is Thu
 | **Sunday** | Sep 13 | L4 | A new morning. He almost says it, or she almost asks. Relatives, errands, a dance, a door left open. No kiss yet. |
 | **Monday** | Sep 14 | — | No layer of its own. The group outing falls here, off-page on most paths (`scene5l` plays it). Lena's seating is already posted on Sunday. |
 | **Tuesday** | Sep 15 | L5 | Midweek. Finished first kisses only in `5b`, `5e`, `5f`, `5i`, `5j`, and `5l`. Eight nodes end on the brink; `5d` and `5h` are near-misses. The ex's message is in motion. |
-| **Wednesday** | Sep 16 | L6 | Rehearsal and rehearsal dinner (except `6f`, which opens on the Tuesday night of the near-miss). Continuity groups lock: Together, Wait, or Quiet. On brink and near-miss paths, the Together and Wait children carry the first kiss. Speeches get practiced. |
+| **Wednesday** | Sep 16 | L6 | Rehearsal and rehearsal dinner (except `6f` and `6h`, which open on the Tuesday night of the near-miss and carry into Wednesday). Continuity groups lock: Together, Wait, or Quiet. On brink and near-miss paths, the Together and Wait children carry the first kiss. Speeches get practiced. |
 | **Thursday, day** | Sep 17 | L7 | Wedding day, in adult-only rooms and in the margins of the ceremony. Children may attend the ceremony off-page and unnamed; they never appear in these scenes. |
 | **Thursday, night** | Sep 17 | L8 | Reception after the hour when the party is only adults. The slow dance on every path. On Together paths, "yes tonight" can land here. |
 | **Friday** | Sep 18 | L9 | The day after. On Wait paths, the day she asked for arrives. Last chances before the boat. |
@@ -335,5 +335,5 @@ Supporting names, also collision-checked: Lena Mercer, Grant Holloway, Darren, K
 
 - **PREMISE:** this file. Locked 2026-11-22 by CEO Jake (names, place, jobs, the ex, heat and ending range).  
 - **TREE:** `TREE.md`. All 97 IDs, titles, one-line beats, and draft choice labels; continuity groups; full convergence maps; place and names colored to the lock.  
-- **Scenes:** L1–L5 Editor-passed; L6 follows TREE.md. No catalog wiring until the tree is in and the Editor has signed off.  
+- **Scenes:** L1–L6 Editor-passed; L7 follows TREE.md. No catalog wiring until the tree is in and the Editor has signed off.  
 - Art / catalog: per Master pipeline after the full tree and the Editor's sign-off. Working art direction for Forge Artist: **evening gold and late blue** (candlelight in a white clapboard inn, a dark jacket, a lawn above the rocks at night), distinct from Called Home's dusk-navy and Off the Clock's storm-blue and sea-glass. Motifs: an unsent note, a crossed-out line in a speech, an empty plus-one chair, one slow dance, a flower box on a wet dock.
