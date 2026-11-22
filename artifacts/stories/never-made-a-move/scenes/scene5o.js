@@ -2,7 +2,7 @@ export default {
   id: "scene5o",
   layer: 5,
   title: "Rest Your Head",
-  text: `Sunday we danced in the parlor, and he asked for my hand in spoken words, and I gave it. At the end of the song his shoulder was a few inches from my cheek. Before I could do anything about it, the speaker found something loud, and two groomsmen came in for the parlor chairs. The moment went out with them.
+  text: `Sunday we danced in the parlor, and he asked if he could take my hand, and I let him. At the end of the song his shoulder was a few inches from my cheek. Before I could do anything about it, the speaker found something loud, and two groomsmen came in for the parlor chairs. The moment went out with them.
 
 Monday was the outing. Lena's seating put us at opposite ends of the boat, and she had no idea she was arranging anything. Tuesday was lists. Twice today he passed me in a hallway and touched two fingers to the doorframe as he went, a small knock on wood. I do not think he knows he does it.
 
@@ -59,7 +59,7 @@ His hand is on his own knee, not on me. The fire pops, small. The parlor is ours
 I watch his thumb move once along the seam of his trousers, and stop. My hand is the width of a word away from it.
 
 He waits, breathing with me, his shoulder steady under my cheek, for me to tell him what Sunday was.`,
-  textHot: `Sunday we danced in the parlor, and he asked for my hand in spoken words, and I gave it. At the end of the song his shoulder was a few inches from my cheek. Before I could do anything about it, the speaker found something loud, and two groomsmen came in for the parlor chairs. The moment went out with them.
+  textHot: `Sunday we danced in the parlor, and he asked if he could take my hand, and I let him. At the end of the song his shoulder was a few inches from my cheek. Before I could do anything about it, the speaker found something loud, and two groomsmen came in for the parlor chairs. The moment went out with them.
 
 Monday was the outing. My sister's seating put us at opposite ends of the boat, and she had no idea she was arranging anything. Tuesday was lists. Twice today he passed me in a hallway and touched two fingers to the doorframe as he went, a small knock on wood. I do not think he knows he does it.
 
