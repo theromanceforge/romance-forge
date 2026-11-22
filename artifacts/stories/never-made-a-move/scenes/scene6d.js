@@ -6,7 +6,7 @@ export default {
 
 He is careful with me in the aisle. Not cold. Careful. Whatever we almost said yesterday is still in the air between us, unfinished, and he has not spent it on a room full of people. I am grateful. I am also tired of being careful.
 
-After we are released I catch his sleeve in the servers' corridor behind the dining room. There is a steel rack of glasses and a window on the kitchen court. It is not private, not truly. A cart could come through. For a minute, no cart comes.
+After we are released I catch his sleeve in the servers' corridor behind the dining room. There is a steel rack of glasses and a window on the kitchen court. It is not private, not truly. A cart could come through. For a minute, no cart comes. Somewhere past the swinging door, a pan hits the sink.
 
 "Yesterday I didn't finish what I meant to say," I tell him. "So here it is. Whatever you want, you're allowed to want it now. I want the rest of it, if you still do."
 
