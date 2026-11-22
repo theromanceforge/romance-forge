@@ -1,6 +1,6 @@
 # Never Made a Move — Choice tree (Layers 1–10)
 
-**Status:** locked 2026-11-22 (CEO Jake). All 97 IDs, titles, one-line beats, and draft choice labels, colored to the lock. L1–L3 prose follows this file.  
+**Status:** locked 2026-11-22 (CEO Jake). All 97 IDs, titles, one-line beats, and draft choice labels, colored to the lock. L1–L3 prose is Editor-passed. L4 follows this file, with Sunday-morning openings.  
 **PREMISE:** locked (names, Kittiwake Island / the Eastlight Inn, jobs, the ex, heat and ending range). **Publish:** held until the full tree is in and the Editor has signed off.
 
 **Total: 97 scenes** across 10 layers. Non-endings: exactly two outbound IDs, always into the next layer. Layer 10: distinct endings (`choices: []`).
@@ -13,7 +13,7 @@ Spice: Warm (`text`) and Hot (`textHot`) share the same choice IDs. The TREE doe
 
 **Romance lock:** No kiss in L1–L4. First kiss in **L5 on 14 of 16 nodes**; `5d` and `5h` are near-misses whose only children are `6f` and `6l`, where the first kiss happens. Confession is spoken by the end of L6 on Together and Wait paths; on Quiet paths it is spoken in L8, at the dance or just after. First night together in **L8** on Together paths (after the reception, adults only); in **L9** on Wait paths; on Quiet paths, not before the L8 confession, and on some routes not before L10. After the first yes, Hot may run more than one night and go further. No danger during sex. Darren never enters the bed. One LI only.
 
-**Timeline:** L1–L2 arrival, Sat Sep 12, the afternoon ferry into Kittiwake → L3 welcome day, Sunday, at the Eastlight Inn → L4 group outing, Monday (coastal walk or a lobster-shed supper) → L5 midweek almost, Tuesday → L6 rehearsal and rehearsal dinner, Wednesday → L7 wedding day, Thursday afternoon, in the margins → L8 reception after the adult-only hour, Thursday night, slow dance on every path → L9 the day after, Friday → L10 Saturday morning ferry, the mainland airport, and after.
+**Timeline:** L1–L3 arrival and Saturday evening, Sat Sep 12, the afternoon ferry into Kittiwake and the first night at the Eastlight Inn → L4 Sunday morning, Sep 13 (a new day: he almost says it, or she almost asks; no kiss) → Monday Sep 14 has no scene layer (the group outing falls here, off-page on most paths; Lena posts seating on Sunday) → L5 midweek almost, Tuesday → L6 rehearsal and rehearsal dinner, Wednesday → L7 wedding day, Thursday afternoon, in the margins → L8 reception after the adult-only hour, Thursday night, slow dance on every path → L9 the day after, Friday → L10 Saturday morning ferry, the mainland airport, and after.
 
 **Minor lock:** Flower girls, nieces, and nephews may exist off-page and unnamed. They are never present, named, or remembered in any romantic or sexual scene. L7 ceremony stays in hallways, getting-ready rooms, and sound from another room. L8 is after that hour of the night when the party is only adults. See PREMISE **Rules**.
 
@@ -67,74 +67,74 @@ Rules that hold on **every** path:
 ### scene2a — The Truth in the Truck
 *On the ride up from the landing, she tells him Darren called off the engagement last month. He is kind and careful and does not look glad. She can see him start a line and stop.*
 - **→ scene3a** — Ask him what he almost said
-- **→ scene3b** — Let him get you to the inn and drop it
+- **→ scene3b** — Let him get you inside and drop it
 
 ### scene2b — Plus-One Problem
 *At welcome drinks in the Eastlight's front parlor, an adult relative asks where her date is, in front of him. He starts to cover.*
-- **→ scene3c** — Let him handle the table
+- **→ scene3c** — Let him handle them
 - **→ scene3d** — Tell them yourself, cleanly
 
 ## Layer 3
 
 ### scene3a — The Swallowed Sentence (from 2a)
-*She asks. He says he was sorry to hear it, and that he didn't want to make her week about him. It's true and it's not all of it.*
+*Saturday evening, on the lawn above the rocks. She asks. He says he was sorry to hear it, and that he didn't want to make her week about him. It's true and it's not all of it.*
 - **→ scene4a** — Press him, gently, for the rest
 - **→ scene4b** — Thank him and go help your sister
 
 ### scene3b — Best Man Duty (from 2a)
-*He gets her checked in, carries the bag, and leaves her at her door like a friend. The rooms are close.*
+*Saturday evening. He gets her checked in, carries the bag, and leaves her at her door like a friend. The rooms are close.*
 - **→ scene4c** — Ask him in for a minute
 - **→ scene4d** — Close the door and tell Lena you're fine
 
 ### scene3c — Cover Story (from 2b)
-*He handled the table too well. Later she tells him she can speak for herself. He's sorry; he was trying to be useful, not in charge.*
+*Saturday evening, after welcome drinks. He handled the relatives too well. Later she tells him she can speak for herself. He's sorry; he was trying to be useful, not in charge.*
 - **→ scene4e** — Let him keep the relatives off you
 - **→ scene4f** — Tell him you'll handle your own family
 
 ### scene3d — Cleanly (from 2b)
-*She tells the table she's here alone and it's fine. It is not fine, and he knows. Away from the group, he offers to listen.*
+*Saturday evening. She tells the parlor she's here alone and it's fine. It is not fine, and he knows. Away from the group, he offers to listen.*
 - **→ scene4g** — Tell him how it ended
 - **→ scene4h** — Ask him to dance and not talk about it
 
 ## Layer 4
 
 ### scene4a — The Rest of the Sentence
-*She presses. He almost tells her, and a guest walks up. The sentence dies.*
+*Sunday morning. She presses again. He almost tells her, and a guest walks up. The sentence dies.*
 - **→ scene5a** — Get him alone and ask him to finish it
 - **→ scene5b** — Let the week stay easy, for Lena's sake
 
 ### scene4b — Sister's Errands
-*She goes to help Lena. Lena, who is not a fool, asks if the best man is being a comfort or a problem.*
+*Sunday morning. She is on errands with Lena. Lena, who is not a fool, asks if the best man is being a comfort or a problem.*
 - **→ scene5c** — Tell Lena he's only being a friend
 - **→ scene5d** — Admit you've relied on him for years
 
 ### scene4c — A Minute
-*She asks him in. They stand in a room with a suitcase and six years. He doesn't sit on the bed. He doesn't touch her.*
+*Sunday morning. She asks him in. They stand in a room with a suitcase and six years. He doesn't sit on the bed. He doesn't touch her.*
 - **→ scene5e** — Tell him you don't want to be alone this week
 - **→ scene5f** — Send him to Grant and keep your door for yourself
 
 ### scene4d — I'm Fine
-*She closes the door. She is not fine. That night she sees him in the corridor with Grant.*
+*Sunday morning. She closed the door last night. She is not fine. Later she sees him in the corridor with Grant.*
 - **→ scene5g** — Go be fine in front of Grant
 - **→ scene5h** — Text him something true
 
 ### scene4e — Interference
-*He keeps relatives off her, well. A little too well. She has to decide if protection is what she wants.*
+*Sunday morning, at breakfast. He keeps relatives off her, well. A little too well. Someone asks about the travel trouble. She has to decide if protection is what she wants.*
 - **→ scene5i** — Thank him, and let him keep doing it
 - **→ scene5j** — Tell him the difference between help and a shield
 
 ### scene4f — Your Own Family
-*She handles her family. He's visibly proud, and stays out of it. The outing seats them together anyway, on Lena's chart.*
+*Sunday morning. She handles her family. Someone asks about the travel trouble, and her answer has to hold. He's visibly proud, and stays out of it. Lena's chart for the Monday outing already seats them together.*
 - **→ scene5k** — Ask Lena to move you
 - **→ scene5l** — Stay in the seat she put you in
 
 ### scene4g — How It Ended
-*She tells him how Darren called off the engagement last month, that he wasn't ready. Eli does not bad-mouth anyone. He does not look satisfied. He looks like a man being careful with a glass.*
+*Sunday morning. She tells him how Darren called off the engagement last month, that he wasn't ready. Eli does not bad-mouth anyone. He does not look satisfied. He looks like a man being careful with a glass.*
 - **→ scene5m** — Ask why he never said he disliked him
 - **→ scene5n** — Ask what he isn't saying now
 
 ### scene4h — Don't Talk About It
-*They dance at the welcome party, not a slow one yet. He's a careful partner.*
+*Sunday morning. The welcome lingers; someone puts music on in the parlor. They dance, not a slow one yet. He's a careful partner.*
 - **→ scene5o** — Rest your head and let the week start
 - **→ scene5p** — Step back before it means something
 
