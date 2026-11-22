@@ -1,0 +1,310 @@
+# Never Made a Move — Choice tree (Layers 1–10)
+
+**Status:** skeleton for CEO lock. All 97 IDs, working titles, one-line beats, and draft choice labels. Prose not written.  
+**PREMISE:** draft for CEO lock (brief locked; location, jobs, the ex, heat/endings, and lead names pending). **Publish:** held until CEO Jake / Master says.
+
+**Total: 97 scenes** across 10 layers. Non-endings: exactly two outbound IDs, always into the next layer. Layer 10: distinct endings (`choices: []`).
+
+Spice: Warm (`text`) and Hot (`textHot`) share the same choice IDs. The TREE does not split by heat. LI: **the best man** (32 draft; name **OPEN**). MC: `[player_name]` she/her (**29** draft, maid of honor, freshly single; working surname Mercer), written in **first person, present tense**, with the swallowed sentence (see PREMISE **Voice**). Supporting (working): **Lena Mercer** (bride), **Grant Holloway** (groom), **Darren** (ex, often off-page). Place and jobs stay generic here ("the hotel," "the outing") until Jake picks.
+
+**IP lock:** Original place only, named after lock. Zero bleed from other Romance Forge books.
+
+**Ambiguity lock:** Whether she wants him tonight, tomorrow, later, or not stays open until the last choice of every path. The unsent note's full wording, and the crossed-out line in his speech, are not quoted in full until late, and only on nodes whose parents all share that she has read them.
+
+**Romance lock:** No kiss in L1–L4. First kiss in **L5 on 14 of 16 nodes**; `5d` and `5h` are near-misses whose only children are `6f` and `6l`, where the first kiss happens. Confession is spoken by the end of L6 on Together and Wait paths; on Quiet paths it is spoken in L8, at the dance or just after. First night together in **L8** on Together paths (after the reception, adults only); in **L9** on Wait paths; on Quiet paths, not before the L8 confession, and on some routes not before L10. No danger during sex. The ex never enters the bed. One LI only.
+
+**Timeline:** L1–L2 arrival, Saturday → L3 welcome day, Sunday → L4 group outing, Monday → L5 midweek almost, Tuesday → L6 rehearsal and rehearsal dinner, Wednesday → L7 wedding day, Thursday afternoon, in the margins → L8 reception after the adult-only hour, Thursday night, slow dance on every path → L9 the day after, Friday → L10 Saturday departure and after.
+
+**Minor lock:** Flower girls, nieces, and nephews may exist off-page and unnamed. They are never present, named, or remembered in any romantic or sexual scene. L7 ceremony stays in hallways, getting-ready rooms, and sound from another room. L8 is after that hour of the night when the party is only adults. See PREMISE **Rules**.
+
+## Layer counts
+
+| Layer | Count | IDs | Choices |
+|------:|------:|-----|---------|
+| 1 | 1 | `scene1` | 2 |
+| 2 | 2 | `scene2a`–`2b` | 2 each |
+| 3 | 4 | `scene3a`–`3d` | 2 each |
+| 4 | 8 | `scene4a`–`4h` | 2 each |
+| 5 | 16 | `scene5a`–`5p` | 2 each |
+| 6 | 16 | `scene6a`–`6p` | 2 each |
+| 7 | 16 | `scene7a`–`7p` | 2 each |
+| 8 | 16 | `scene8a`–`8p` | 2 each |
+| 9 | 8 | `scene9a`–`9h` | 2 each |
+| 10 | 10 | `scene10a`–`10j` | none (endings) |
+
+**Convergence:** L1–L4 is a binary tree. L4→L5 is 1:1 (8×2=16). L5→L6 is 32 arrows onto 16 nodes. L6→L7 and L7→L8 are 32 onto 16, each a ring **inside its continuity group**. L8→L9 is 32 onto 8 Friday nodes (4 parents each, still inside groups). L9→L10 is 16 arrows onto 10 endings. Every node from L6 to L9 has a parent, and every ending has at least one.
+
+## Continuity groups (why the merges are safe)
+
+From L6 to L9 every node belongs to one group, and arrows never cross groups. A scene may only lean on history that **all** its parents share. Anything else has to be written history-neutral.
+
+| Group | L6 | L7 | L8 | L9 | Shared history on arrival |
+|-------|----|----|----|----|---------------------------|
+| **T (Together)** | `6a`–`6f` | `7a`–`7f` | `8a`–`8f` | `9a`–`9c` | Confession spoken, and she met it. Kissed on Tuesday (except `6f`, where the first kiss happens in the scene). They are in it, and they are trying not to steal Lena's week. First night together happens in L8, after the reception. |
+| **W (Wait)** | `6g`–`6l` | `7g`–`7l` | `8g`–`8l` | `9d`–`9f` | Confession spoken, and she asked him to wait — a day, or until after the wedding. Kissed on Tuesday (except `6l`, where the first kiss happens in the scene). They don't spend the night before L9, and the wanting drives it. |
+| **Q (Quiet)** | `6m`–`6p` | `7m`–`7p` | `8m`–`8p` | `9g`–`9h` | The confession has not been spoken and there has been no kiss when they arrive at L6. They are still "just friends," including to themselves. The confession is spoken in L8, at the dance or just after, and first night together does not happen in L8. |
+
+Rules that hold on **every** path:
+
+- **The empty plus-one** is set up in scene1, so every path knows she arrived alone and freshly single.  
+- **The ex reaches out midweek** on every path (a text or a voicemail, Tuesday night or Wednesday). L5 nodes that are about the message deal with it on the page; on other paths it arrives in passing by the end of L6. How she handles it can vary; L7+ may only assume that the message exists, not that she answered it, unless every parent shares that she did.  
+- **The unsent note** exists on every path (a draft on his phone, or a line crossed out of the best-man speech). "She has read it" is not assumed except on nodes whose every parent includes that.  
+- **Lena is watchful** on every path. "Lena has been told" is not assumed except on nodes whose every parent includes that.  
+- **Grant notices** and does not gossip, on every path.  
+- **The slow dance** happens on every L8 path, in an adults-only hour of the reception.  
+- **No hindsight.** No "I don't know yet." Each hour is told from inside that hour.  
+- **Endings with parents from more than one group** are written history-neutral (see the L10 notes).
+
+## Layer 1
+
+### scene1 — The Empty Plus-One (900–1200w)
+*Saturday, arrival. She lands with one bag and no plus-one. He is at the curb, or at the desk, with a second room key he no longer has a plan for. The week is a week long. She can tell him now, or she can get through check-in first.*
+- **→ scene2a** — Tell him you're single
+- **→ scene2b** — Get through check-in first
+
+## Layer 2
+
+### scene2a — The Truth in the Car
+*She tells him the relationship is over. He is kind and careful and does not look glad. She can see him swallow a sentence.*
+- **→ scene3a** — Ask him what he almost said
+- **→ scene3b** — Let him get you to the hotel and drop it
+
+### scene2b — Plus-One Problem
+*At welcome drinks, an adult relative asks where her date is, in front of him. He starts to cover.*
+- **→ scene3c** — Let him handle the table
+- **→ scene3d** — Tell them yourself, cleanly
+
+## Layer 3
+
+### scene3a — The Swallowed Sentence (from 2a)
+*She asks. He says he was sorry to hear it, and that he didn't want to make her week about him. It's true and it's not all of it.*
+- **→ scene4a** — Press him, gently, for the rest
+- **→ scene4b** — Thank him and go help your sister
+
+### scene3b — Best Man Duty (from 2a)
+*He gets her checked in, carries the bag, and leaves her at her door like a friend. The rooms are close.*
+- **→ scene4c** — Ask him in for a minute
+- **→ scene4d** — Close the door and tell Lena you're fine
+
+### scene3c — Cover Story (from 2b)
+*He handled the table too well. Later she tells him she can speak for herself. He's sorry; he was trying to be useful, not in charge.*
+- **→ scene4e** — Let him keep the relatives off you
+- **→ scene4f** — Tell him you'll handle your own family
+
+### scene3d — Cleanly (from 2b)
+*She tells the table she's here alone and it's fine. It is not fine, and he knows. Away from the group, he offers to listen.*
+- **→ scene4g** — Tell him how it ended
+- **→ scene4h** — Ask him to dance and not talk about it
+
+## Layer 4
+
+### scene4a — The Rest of the Sentence
+*She presses. He almost tells her, and a guest walks up. The sentence dies.*
+- **→ scene5a** — Get him alone and ask him to finish it
+- **→ scene5b** — Let the week stay easy, for Lena's sake
+
+### scene4b — Sister's Errands
+*She goes to help Lena. Lena, who is not a fool, asks if the best man is being a comfort or a problem.*
+- **→ scene5c** — Tell Lena he's only being a friend
+- **→ scene5d** — Admit you've relied on him for years
+
+### scene4c — A Minute
+*She asks him in. They stand in a room with a suitcase and six years. He doesn't sit on the bed. He doesn't touch her.*
+- **→ scene5e** — Tell him you don't want to be alone this week
+- **→ scene5f** — Send him to Grant and keep your door for yourself
+
+### scene4d — I'm Fine
+*She closes the door. She is not fine. That night she sees him in the corridor with Grant.*
+- **→ scene5g** — Go be fine in front of Grant
+- **→ scene5h** — Text him something true
+
+### scene4e — Interference
+*He keeps relatives off her, well. A little too well. She has to decide if protection is what she wants.*
+- **→ scene5i** — Thank him, and let him keep doing it
+- **→ scene5j** — Tell him the difference between help and a shield
+
+### scene4f — Your Own Family
+*She handles her family. He's visibly proud, and stays out of it. The outing seats them together anyway, on Lena's chart.*
+- **→ scene5k** — Ask Lena to move you
+- **→ scene5l** — Stay in the seat she put you in
+
+### scene4g — How It Ended
+*She tells him what the ex did (details follow the locked version). He does not bad-mouth anyone. He does not look satisfied. He looks like a man being careful with a glass.*
+- **→ scene5m** — Ask why he never said he disliked him
+- **→ scene5n** — Ask what he isn't saying now
+
+### scene4h — Don't Talk About It
+*They dance at the welcome party, not a slow one yet. He's a careful partner.*
+- **→ scene5o** — Rest your head and let the week start
+- **→ scene5p** — Step back before it means something
+
+## Layer 5
+
+*(Tuesday, midweek. A first kiss on 14 nodes; `5d` and `5h` are near-misses. The ex's message is in motion. Eight nodes can still hold the friend line and go Quiet.)*
+
+| ID | Title | Beat | Choice A | Choice B |
+|----|-------|------|----------|----------|
+| `scene5a` | Finish It | She gets him alone on a terrace or a walk. He starts the sentence. | → `scene6a` — Kiss him before he finishes | → `scene6m` — Tell him not here, not this week |
+| `scene5b` | Not That Easy | They try to keep the week easy. It isn't. A fight that's really a confession, and a kiss in the middle of it. | → `scene6e` — Tell him the week can be about this too | → `scene6k` — Tell him you need a day before you answer |
+| `scene5c` | Only a Friend | Lena doesn't quite believe her. Later he starts to say it. She can let him finish, or keep the friend story. | → `scene6g` — Let him finish, then ask him to wait | → `scene6m` — Stop him and keep the friend story |
+| `scene5d` | Relied On You | She admits she has relied on him for years. They're close enough to kiss when a door opens. They both find something else to look at. | → `scene6f` — Find him tonight and finish that | → `scene6l` — Put a rule on it: nothing until after the wedding |
+| `scene5e` | Don't Want to Be Alone | He stays, carefully. A kiss. | → `scene6b` — Ask him to stay | → `scene6i` — Ask him to go, and to come back when you've had a day |
+| `scene5f` | Sent Him to Grant | He goes. Later she finds him, or he comes back. A kiss that's a decision. | → `scene6e` — Let the kiss be your answer | → `scene6k` — Tell him you need a day |
+| `scene5g` | Fine in Front of Grant | Grant says something kind and dangerous: that his friend has been waiting. | → `scene6a` — Take him aside and ask if Grant is right | → `scene6n` — Pretend you didn't hear that |
+| `scene5h` | Something True | She texts "I wish you were here." He's at her door. They nearly kiss; a guest passes in the hall. | → `scene6f` — Open the door again and ask him in | → `scene6l` — Tell him tomorrow, after you've slept |
+| `scene5i` | Walked Back | He walks her back. The hallway is empty. A kiss. | → `scene6c` — Ask him in | → `scene6j` — Kiss him, then send him down the hall for a day |
+| `scene5j` | Help and a Shield | She tells him the difference. He takes it well — no sulk. Then he tells her the truth. A kiss. | → `scene6c` — Tell him you heard him, and you want him | → `scene6j` — Tell him you heard him, and you need a day |
+| `scene5k` | Move Me | Lena will not really move her, or she does and it's worse. [player_name] finds an unsent note — a draft on his phone, or a line of the speech. | → `scene6g` — Ask him to say whatever is in the note, then give you a day | → `scene6n` — Give it back unopened |
+| `scene5l` | The Seat She Put You In | The outing, side by side. A kiss when the group goes ahead. | → `scene6b` — Don't hide it from the group coming back | → `scene6i` — Tell him this waits until the wedding is over |
+| `scene5m` | He Never Said | He says he didn't have the right to dislike a man she chose, and he still doesn't. Then he says the rest. | → `scene6d` — Tell him he's allowed to want something now | → `scene6o` — Tell him you can't hear this in the middle of Lena's week |
+| `scene5n` | What He Isn't Saying | He almost says it. A server interrupts. | → `scene6h` — Take him outside and ask him to finish, then give you a day | → `scene6o` — Let the interruption stand |
+| `scene5o` | Rest Your Head | It meant something. He says so, or she does. | → `scene6d` — Tell him it meant something, and you want the rest | → `scene6p` — Tell him it was only a dance, for now |
+| `scene5p` | Step Back | He respects it immediately. Later they're the last two at the bar. | → `scene6h` — Close the distance and hear him, then ask for a day | → `scene6p` — Leave the bar while you're still friends |
+
+**L5→L6 map:** 6a←5a,5g · 6b←5e,5l · 6c←5i,5j · 6d←5m,5o · 6e←5b,5f · 6f←5d,5h · 6g←5c,5k · 6h←5n,5p · 6i←5e,5l · 6j←5i,5j · 6k←5b,5f · 6l←5d,5h · 6m←5a,5c · 6n←5g,5k · 6o←5m,5n · 6p←5o,5p. Every L6 scene has exactly two parents. `6f` and `6l` are the first-kiss scenes for the two near-misses. Each Quiet node's parents both held the friend line: `6m` she stopped the sentence, `6n` she left a note or a remark untouched, `6o` she would not hear it in Lena's week, `6p` she kept it to a dance and a bar she left.
+
+## Layer 6
+
+*(Wednesday. Rehearsal, then rehearsal dinner. Speeches get practiced. The ex's message has arrived on every path by the end of the night. First night together does not happen in this layer.)*
+
+| ID | Group | Title | Beat | Choice A | Choice B |
+|----|-------|-------|------|----------|----------|
+| `scene6a` | T | Before He Finishes | The kiss from Tuesday, or from Grant's remark, is now a fact they have to carry through a rehearsal. They're in it, and they're trying to be decent about Lena's week. | → `scene7a` — Tell Lena, privately, before the wedding | → `scene7b` — Keep it between the two of you through tomorrow |
+| `scene6b` | T | Ask Him to Stay | They're together, and the rehearsal dinner is a long time to sit on their hands. A toast almost gives them away. | → `scene7b` — Stay next to him and let people look | → `scene7c` — Put a little space in the seating and find him after |
+| `scene6c` | T | Asked Him In | They're in it. The crossed-out line in his speech is about her, and he asks whether to leave it out. | → `scene7c` — Tell him to keep the speech clean | → `scene7d` — Tell him to leave the true line in, carefully |
+| `scene6d` | T | Allowed to Want | She told him he could want something now. Rehearsal makes that real and public-adjacent. The ex's message lights up her phone at dinner. | → `scene7d` — Show him the message and let him stay beside you | → `scene7e` — Handle the message yourself, later |
+| `scene6e` | T | The Week Can Be About This | They've stopped pretending. Grant already knows, or close enough. The question is how carefully they walk into Thursday. | → `scene7e` — Ask Grant to help you keep it off the floor tomorrow | → `scene7f` — Tell him you want tonight, and also you want Lena's day intact |
+| `scene6f` | T | Finish That | The kiss they missed on Tuesday, finally, after rehearsal, in a quiet corridor. They're in it from here. | → `scene7f` — Go back to the dinner as a couple, as much as you dare | → `scene7a` — Take the long way back and tell him what you're afraid of |
+| `scene6g` | W | Then Ask Him to Wait | He said it. She asked for time. The rehearsal dinner is long. He is careful, and it costs him, and he does not make it her problem. | → `scene7g` — Sit with him anyway | → `scene7h` — Give him the space you asked for, and mean it |
+| `scene6h` | W | Hear Him, Then a Day | The confession is out, and so is the wait. A practice pass of the dance, which is not yet the slow one, nearly undoes the rule. | → `scene7h` — Hold the rule and get through tomorrow | → `scene7i` — Tell him the wait is about the wedding, not about him |
+| `scene6i` | W | Come Back in a Day | She sent him away until she'd had a day. Wednesday is that almost-day. The dinner puts them at the same table. | → `scene7i` — Tell him Friday, not Thursday night | → `scene7j` — Admit the wait is getting hard to keep |
+| `scene6j` | W | Down the Hall for a Day | A kiss, then a door, then the length of a hallway. At dinner, someone toasts the wedding party and looks at them too long. | → `scene7j` — Let the toast go by and find him later | → `scene7k` — Leave the room for air, and let him follow if he wants |
+| `scene6k` | W | A Day Before You Answer | She hasn't answered yet, only asked for time. His speech draft still has the line. He shows her, and waits. | → `scene7k` — Ask him to cut the line | → `scene7l` — Ask him to keep it, and to wait for your answer after the wedding |
+| `scene6l` | W | After the Wedding | The kiss they missed on Tuesday, finally, and the rule right after it: nothing more until her sister's day is over. | → `scene7l` — Mean the rule, and stay close anyway | → `scene7g` — Mean the rule, and keep some air between you |
+| `scene6m` | Q | Not This Week | She stopped the sentence, or kept the friend story. Wednesday they have to be in the same rehearsal, still "just friends." He honors it. | → `scene7m` — Be a good maid of honor and let the week be Lena's | → `scene7n` — Ask him if he's all right, and nothing more |
+| `scene6n` | Q | Unopened | She left Grant's remark, or his note, untouched. The note is still in the world. The dinner is loud. | → `scene7n` — Stay on your side of the table | → `scene7o` — Help him with the speech as a friend, and only as a friend |
+| `scene6o` | Q | Lena's Week | She would not hear it in the middle of her sister's week. He accepted that. The rehearsal still puts them in a processional pair. | → `scene7o` — Walk the aisle as planned and keep your face easy | → `scene7p` — Ask the planner to pair you with someone else |
+| `scene6p` | Q | Still Friends | She left the bar, or called it only a dance. They're still friends at dinner. The cover is getting thin. | → `scene7p` — Stick to the friend story in front of Grant | → `scene7m` — Keep busy with Lena and out of his way |
+
+**L6→L7 map (rings inside groups):** 7a←6a,6f · 7b←6a,6b · 7c←6b,6c · 7d←6c,6d · 7e←6d,6e · 7f←6e,6f · 7g←6g,6l · 7h←6g,6h · 7i←6h,6i · 7j←6i,6j · 7k←6j,6k · 7l←6k,6l · 7m←6m,6p · 7n←6m,6n · 7o←6n,6o · 7p←6o,6p.
+
+## Layer 7
+
+*(Thursday, wedding day, in the margins. Getting-ready rooms, a hallway, a terrace, a car, sound from another room. No children on the page. The ceremony happens; these scenes stay beside it.)*
+
+| ID | Group | Title | Beat | Choice A | Choice B |
+|----|-------|-------|------|----------|----------|
+| `scene7a` | T | Tell Lena | She tells her sister, privately, before anyone has to walk anywhere. Lena is surprised, then fierce, then practical. | → `scene8a` — Ask Lena to leave you two out of any toast | → `scene8b` — Let Lena be glad, even if it shows |
+| `scene7b` | T | Through Tomorrow | They've kept it between them. Getting ready, she can hear the hotel coming alive. He sends a single-line text. | → `scene8b` — Answer with the truth: find me after | → `scene8c` — Answer that you'll see him on the dance floor, like everyone else |
+| `scene7c` | T | The Speech Line | He kept the speech clean, or he didn't, depending on last night, and she hears him practice it once, alone, from a doorway. History-neutral on the exact wording. | → `scene8c` — Go in and kiss him for luck | → `scene8d` — Leave him to it, and save it for later |
+| `scene7d` | T | The Message | The ex's message is still on her phone. Thursday is a bad day to let it run her. | → `scene8d` — Delete it and go be in the wedding | → `scene8e` — Answer once, then put the phone away for the night |
+| `scene7e` | T | Off the Floor | Grant is helping them keep it quiet, or they're walking into the day already known. Either way, the afternoon is long. | → `scene8e` — Steal an hour after the ceremony, before the guests come back | → `scene8f` — Wait for the dance, and do this in the open |
+| `scene7f` | T | Lena's Day Intact | They want tonight, and they want to be decent. The afternoon is nerves and stray almosts in empty rooms. | → `scene8f` — Tell him yes, tonight, after this is over | → `scene8a` — Tell him you need the whole day first, even the late part |
+| `scene7g` | W | Sit With Him | She asked him to wait, and she still sits with him while they wait to walk. Nothing happens. Everything is happening. | → `scene8g` — Let the day carry you to the dance | → `scene8h` — Tell him Friday still stands |
+| `scene7h` | W | Hold the Rule | The rule holds through a long afternoon. He is exactly as careful as she asked, which is almost worse. | → `scene8h` — Thank him, and mean the wait | → `scene8i` — Tell him the wait is almost over |
+| `scene7i` | W | Friday, Not Thursday | She names Friday out loud. Thursday becomes a day they have to survive. A getting-ready room, a closed door, a minute they don't use. | → `scene8i` — Keep the door closed and get through the day | → `scene8j` — Open it long enough to say you still mean Friday |
+| `scene7j` | W | Hard to Keep | She admits the wait is hard. He does not take that as a yes for tonight. He asks her to say what she wants, plainly. | → `scene8j` — Tell him you still want Friday | → `scene8k` — Tell him you don't know if you can walk back to your room tonight |
+| `scene7k` | W | Cut the Line | His speech will or won't have the line; she has to hear it later either way. The afternoon is tight with things unsaid. | → `scene8k` — Listen to the speech from the floor like everyone else | → `scene8l` — Ask to hear it once, now, alone |
+| `scene7l` | W | Stay Close Anyway | The rule is still on, and they stay close in the margins of the day. A hand that almost finds another. | → `scene8l` — Take his hand where no one is looking | → `scene8g` — Keep your hands to yourself until Friday |
+| `scene7m` | Q | Lena's Week | She stays a good maid of honor. The day is errands and nerves and a man she is trying not to look at. | → `scene8m` — Get through the ceremony and deal with him later | → `scene8n` — Find him before it all starts and stop pretending |
+| `scene7n` | Q | Nothing More | She asked if he was all right, or stayed on her side of the table. He is all right, and he is not. A hallway, mid-afternoon. | → `scene8n` — Ask him, finally, to say it | → `scene8o` — Let the hallway be only a hallway |
+| `scene7o` | Q | As Planned | She walks as planned, or she asked to be paired with someone else and it didn't really help. The day presses in. | → `scene8o` — Keep your face easy until the dance | → `scene8p` — Step out for air and hope he doesn't follow |
+| `scene7p` | Q | In Front of Grant | The friend story is getting expensive. Grant looks at both of them and doesn't speak. | → `scene8p` — Stick it out as friends through the dance | → `scene8m` — Tell Grant you're fine, and go do your job |
+
+**L7→L8 map (rings inside groups):** 8a←7a,7f · 8b←7a,7b · 8c←7b,7c · 8d←7c,7d · 8e←7d,7e · 8f←7e,7f · 8g←7g,7l · 8h←7g,7h · 8i←7h,7i · 8j←7i,7j · 8k←7j,7k · 8l←7k,7l · 8m←7m,7p · 8n←7m,7n · 8o←7n,7o · 8p←7o,7p.
+
+## Layer 8
+
+*(Thursday night, after the hour when the reception is only adults. The slow dance happens on every path. Together paths: first night together, late, even if she asked for the whole day first. Wait paths: the dance, then separate rooms. Quiet paths: the confession is spoken at the dance or just after; first night does not happen in this layer.)*
+
+| ID | Group | Title | Beat | Choice A | Choice B |
+|----|-------|-------|------|----------|----------|
+| `scene8a` | T | The Whole Day First | She asked for the whole day, even the late part. They have the slow dance anyway, and later still, when the room has thinned, she takes him with her. First night together. | → `scene9a` — Stay through breakfast and let Lena find you | → `scene9b` — Slip out before the hotel is up |
+| `scene8b` | T | Let Lena Be Glad | Lena knows, or can see it on the floor. The slow dance is not a secret. First night together, with the week finally allowed to include them. | → `scene9a` — Tell Lena in the morning, properly | → `scene9c` — Ask him, over breakfast, what home would look like |
+| `scene8c` | T | On the Dance Floor | They dance like everyone else, and not like everyone else. He says her given name, or she says his. First night together. | → `scene9b` — Wake up sure, then second-guess it | → `scene9c` — Wake up sure, and start making plans |
+| `scene8d` | T | Phone Away | The ex is handled or deleted, and then there is only the dance and the night. First night together. Spoken consent, a completed sentence, no danger, no one else in the room. | → `scene9b` — Let Friday be only the two of you | → `scene9a` — Face the morning with the family still in the hotel |
+| `scene8e` | T | An Hour, Then the Dance | They steal time after the ceremony, then come back for the dance, then don't leave each other's side. First night together. | → `scene9c` — Talk about moving, or changing a shift, before you lose your nerve | → `scene9a` — Keep the night as a night, and let morning be morning |
+| `scene8f` | T | Yes, Tonight | She told him yes, tonight, after this was over. The slow dance is the last public hour. First night together; he is done waiting, and he still asks. | → `scene9c` — Tell him you don't want this to be only a wedding week | → `scene9b` — Hold him and don't decide anything yet |
+| `scene8g` | W | Carry You to the Dance | The wait still holds. The slow dance is long, and they go back to separate rooms. Friday is close enough to touch. | → `scene9d` — Go to him in the morning, as you said you would | → `scene9f` — Take the walk to the dock, or the terrace, and think first |
+| `scene8h` | W | Friday Still Stands | She thanks him, or tells him Friday still stands. He walks her to her door and stops. The dance is already in their bodies. | → `scene9d` — Open the door in the morning | → `scene9e` — Ask for one more conversation before you start |
+| `scene8i` | W | Almost Over | The wait is almost over, and Thursday night is still Thursday night. They dance, and they stop at the door. | → `scene9e` — Tell him, in the morning, that you want to start at home | → `scene9d` — Tell him, in the morning, that the wait is done |
+| `scene8j` | W | You Still Want Friday | She says it plainly on the floor, or just after. He takes it. Separate rooms. The night is long. | → `scene9f` — Meet him at breakfast like a couple who are about to begin | → `scene9e` — Meet him at breakfast and slow it down |
+| `scene8k` | W | The Speech from the Floor | She hears the speech with everyone else, line cut or carefully kept, history-neutral. Then the slow dance. Then the door. | → `scene9d` — Answer him in the morning with a yes | → `scene9f` — Answer him in the morning with the truth about the airport |
+| `scene8l` | W | Where No One Is Looking | A hand in a hidden place, a dance in a public one, a rule that still holds until morning. | → `scene9e` — Spend Friday talking about the rest of your lives | → `scene9f` — Spend Friday as if it might be the last easy day |
+| `scene8m` | Q | Deal With Him Later | The day held. The dance does not. One of them says the sentence all the way to the end. They don't spend the night; they need the morning. | → `scene9g` — Find him at breakfast and say yes | → `scene9h` — Find him at breakfast and tell him you need more time than a morning |
+| `scene8n` | Q | Stop Pretending | She asked him to say it, or she found him before the ceremony and the rest spilled into the dance. The confession is out. They part for the night, wrecked and careful. | → `scene9g` — Don't wait any longer than Friday | → `scene9h` — Tell him this can't start in a hotel at your sister's wedding |
+| `scene8o` | Q | Until the Dance | She kept her face easy, or let a hallway be a hallway, until the slow dance took the cover off. He says it. She hears it. Morning will have to hold the answer. | → `scene9h` — Take the night to think, and meet him in the lobby | → `scene9g` — Kiss him at the end of the dance and tell him to find you at dawn |
+| `scene8p` | Q | Through the Dance | They try to get through it as friends. They fail, kindly. The sentence gets finished on the floor, or just off it. Separate rooms. | → `scene9h` — Let morning be a goodbye if it has to be | → `scene9g` — Let morning be a beginning |
+
+**L8→L9 map:** 9a←8a,8b,8d,8e · 9b←8a,8c,8d,8f · 9c←8b,8c,8e,8f · 9d←8g,8h,8i,8k · 9e←8h,8i,8j,8l · 9f←8g,8j,8k,8l · 9g←8m,8n,8o,8p · 9h←8m,8n,8o,8p. Four parents each, all inside their group.
+
+## Layer 9
+
+*(Friday, the day after. Together paths: the morning after. Wait paths: the day she asked for. Quiet paths: the confession is already spoken; Friday holds the answer. Airport is tomorrow.)*
+
+| ID | Group | Title | Beat | Choice A | Choice B |
+|----|-------|-------|------|----------|----------|
+| `scene9a` | T | Morning in the Hotel | The family is still here. Lena will find them, or already has. The night is behind them; the rest of their lives is not. | → `scene10a` — Let the family know, and go home as a couple | → `scene10b` — Ask him to keep it quiet until you're home |
+| `scene9b` | T | Sure, Then Not | She wakes up sure, or she held off deciding, and then the size of it hits her. He does not panic at her panic. | → `scene10i` — Tell him you still want this, just slower | → `scene10f` — Tell him you can't do it this week, and that you will find him |
+| `scene9c` | T | What Home Looks Like | Breakfast, or a walk, and the question of a city, a lease, a shift. They already have each other; they don't yet have a shape. | → `scene10d` — Ask him if one of you can move | → `scene10j` — Tell him the real start has to be at home, not here |
+| `scene9d` | W | The Morning She Promised | Friday, as she said. The wait is over if she wants it to be. First night together can be this morning, or this afternoon, in a quiet room, adults only. | → `scene10c` — Tell him the wait is done | → `scene10g` — Tell him you're not ready, and that he doesn't have to go anywhere |
+| `scene9e` | W | One More Conversation | She wanted to start at home, or to slow it down, or to talk about the rest of their lives before the bed. They talk. The airport is tomorrow. | → `scene10j` — Start at home, and mean it | → `scene10e` — Don't rush this week; ask him for later |
+| `scene9f` | W | The Last Easy Day | A walk to the dock or the terrace, breakfast like a beginning, or the truth about the airport. They have one day left in this place. | → `scene10d` — Ask if one of you can change a city | → `scene10h` — Have the day, and let the week end when you fly |
+| `scene9g` | Q | Friday, Then | He said it last night. She said yes, or asked him to find her at dawn. Friday morning is the first time the sentence has anywhere to go. | → `scene10a` — Say yes, in the open, and let Lena be glad | → `scene10e` — Say you want him, and you want more time than a wedding week |
+| `scene9h` | Q | The Lobby | She needed more time than a morning, or she wouldn't start in a hotel, or she took the night to think. They meet in the lobby with their bags almost packed. | → `scene10f` — Tell him not this week, and that you will come find him | → `scene10h` — Tell him the week is what you can give, and let the goodbye be clean |
+
+**L9→L10 map:** 10a←9a,9g · 10b←9a · 10c←9d · 10d←9c,9f · 10e←9e,9g · 10f←9b,9h · 10g←9d · 10h←9f,9h · 10i←9b · 10j←9c,9e. Sixteen arrows; every ending reached. Every L9 node's two arrows lead to different shapes of a life (together now, later, at home, or not).
+
+## Layer 10 — endings (`choices: []`)
+
+Drafted for heat/ending option 2 in PREMISE. If Jake picks option 1, `10g` and `10h` become hopeful variants. If he picks option 3, `10e` can tighten into an engagement before the flight home.
+
+| ID | Ending | This week | After | Love | Tone | Destination |
+|----|--------|-----------|-------|------|------|-------------|
+| `scene10a` | In the Open | They start here, and the family knows. Lena gets to be glad. | Home as a couple | Together | HEA | A last look at the empty plus-one chair, which is no longer the point. |
+| `scene10b` | Until We're Home | They start here, and they keep it quiet through the last toasts and the flight. | The real start is in their city | Together | HEA | A door that is just their door, and a given name said without a wedding around it. |
+| `scene10c` | The Day She Asked For | Friday was the first morning. Soft, overdue, sure. | Home, already decided | Together | HEA | The wait named once, then put down, then not picked up again. |
+| `scene10d` | One of You Moves | A city, a lease, or a shift changes. Thursday coffee is no longer enough. | A new address, or a new hour of the day | Together | HEA | Boxes, a key, and the first ordinary morning that belongs to both of them. |
+| `scene10e` | Ask Me Later | Not a rush this week. A later question, or their own small wedding, months out. | Time, then a promise | Together, delayed | HEA | A calendar with a date that is theirs, not Lena's. |
+| `scene10f` | I'll Find You | She isn't ready in the hotel. He doesn't sulk. She comes to him when she is. | Months later, she does | Together, later | Bittersweet-HEA | A doorstep at home, no wedding, no audience, a sentence she finishes herself. |
+| `scene10g` | The Open Door | She isn't ready. He stays her friend. There is no deadline on the door. | Unsettled, kind | Open | Bittersweet | A ride from the airport, the old Thursday coffee, and a wait that is no longer a secret. |
+| `scene10h` | At the Airport | They have the week, and they let it end when they fly. | Separate lives, with a week inside them | Ended, clean | Bittersweet | A gate, a last unswallowed sentence, and no promise he has to keep. |
+| `scene10i` | Slower Than We Meant | She said yes, then panicked, and they rebuild it at a speed that can hold. | A slower start, and a real one | Together | Earned HEA | The same city, a little more air, and a night they choose when she is steady. |
+| `scene10j` | Start at Home | She wants him, and she will not have their first chapter be a stolen reception. | The first real day is after they land | Together | HEA | Their city, an ordinary evening, and a dance with no wedding around it. |
+
+**Shared-parent endings (write history-neutral):**
+
+- `10a`: from Together (`9a`) and Quiet (`9g`). Don't assume they spent Thursday night together, or that Lena already knows.
+- `10d`: from Together (`9c`) and Wait (`9f`). Don't assume Thursday night happened; Wait paths can be together for the first time here or just after Friday's talk.
+- `10e`: from Wait (`9e`) and Quiet (`9g`). Neutral on whether they have been in it since midweek, and on whether they have spent a night together.
+- `10f`: from Together (`9b`) and Quiet (`9h`). Neutral on whether they slept together; the later doorstep has to work if they did and if they didn't.
+- `10h`: from Wait (`9f`) and Quiet (`9h`). Neutral on how much of the week was spoken, and on whether Friday was a beginning that they then let end.
+- `10b` is Together only (`9a`). `10c` and `10g` are Wait only (`9d`). `10i` is Together only (`9b`). `10j` is from Together (`9c`) and Wait (`9e`); neutral on Thursday night.
+
+**Ending-title lint:** ending titles of two or more words become case-sensitive prose bans (`endingNamePatterns`). Never write *In the Open, Until We're Home, The Day She Asked For, One of You Moves, Ask Me Later, I'll Find You, The Open Door, At the Airport, Slower Than We Meant,* or *Start at Home* in title case in prose or labels. Sentence case is fine ("start at home," "in the open," "at the airport").
+
+## Path map (Layers 1–4)
+
+```
+scene1
+├─ scene2a ─┬─ scene3a ─┬─ scene4a ─┬─ scene5a
+│           │           │           └─ scene5b
+│           │           └─ scene4b ─┬─ scene5c
+│           │                       └─ scene5d
+│           └─ scene3b ─┬─ scene4c ─┬─ scene5e
+│                       │           └─ scene5f
+│                       └─ scene4d ─┬─ scene5g
+│                                   └─ scene5h
+└─ scene2b ─┬─ scene3c ─┬─ scene4e ─┬─ scene5i
+            │           │           └─ scene5j
+            │           └─ scene4f ─┬─ scene5k
+            │                       └─ scene5l
+            └─ scene3d ─┬─ scene4g ─┬─ scene5m
+                        │           └─ scene5n
+                        └─ scene4h ─┬─ scene5o
+                                    └─ scene5p
+```
+
+Layers 5–10: see tables above. Three threads run through it: **The sentence** (swallowed, then spoken, then answered), **The week** (Lena's wedding, and whether they steal it), and **The wait** (six years, then a day, then whatever she asks for).
+
+Next: CEO Jake locks PREMISE + TREE (names, location, jobs, the ex, heat and ending range), then Layer 1–2 prose in the new voice (no scene JS in this pass).
