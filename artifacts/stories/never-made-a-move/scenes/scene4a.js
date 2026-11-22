@@ -117,7 +117,7 @@ The groomsman is still talking. Keene's hand is on the door, useful already, and
 
 The true sentence is still in his mouth. The porch is no longer ours, and my body has not accepted that yet.`,
   choices: [
-    { id: "scene5a", text: "Get him alone and ask him to finish it", textHot: "Get him alone today and ask him to finish it" },
+    { id: "scene5a", text: "Get him alone and ask him to finish it", textHot: "Get him alone, away from the porch, and ask him to finish it" },
     { id: "scene5b", text: "Let the week stay easy, for Lena's sake", textHot: "Let the week stay easy, for Lena's sake, even if you don't want easy" }
   ]
 };
