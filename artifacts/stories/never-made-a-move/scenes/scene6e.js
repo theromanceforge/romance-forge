@@ -38,7 +38,7 @@ He nods, once. He has heard the limit and has not argued with it. His shoulder i
 
 "Then that's tonight," he says. "Nothing you'd have to explain at breakfast. Do you want me to kiss you before we go in? After that I'll walk you to your door, and I'll go to mine."
 
-I turn my face up. "Yes. Kiss me. Then the door you just described."
+I turn my face up. "Yes. Kiss me. Then walk me to my door."
 
 He does, briefly, like a confirmation of a fact we already have, and then he stops, because we asked for near, not for a night we are not taking yet. His thumb leaves a trace of salt along my jaw. Inside, someone calls for the bread, and he laughs once, under his breath, at how ordinary that is.
 
@@ -85,7 +85,7 @@ He nods, once. He has heard the limit and has not argued with it. His shoulder i
 
 "Then that's tonight. Nothing you'd have to explain at breakfast. Do you want me to kiss you before we go in? After that I'll walk you to your door, and I'll go to mine."
 
-I turn my face up. "Yes. Kiss me. Then the door you just described."
+I turn my face up. "Yes. Kiss me. Then walk me to my door."
 
 He does, not briefly enough to be polite, his mouth open, his hand at my waist. I answer him the same way, hungry, until we both stop, because we asked for near, not for a night we are not taking yet. I am breathing harder than a porch should require, and I do not care who hears. So is he.
 

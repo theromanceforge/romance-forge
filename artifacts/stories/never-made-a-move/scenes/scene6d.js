@@ -8,7 +8,7 @@ He is careful with me in the aisle. Not cold. Careful. Whatever we almost said y
 
 After we are released I catch his sleeve in the servers' corridor behind the dining room. There is a steel rack of glasses and a window on the kitchen court. It is not private, not truly. A cart could come through. For a minute, no cart comes.
 
-"You said wanted," I say. "Past tense. I heard that. I also heard what you did not get to. I am telling you now that you are allowed to want something in the present. I want the rest of it, if you still do."
+"Yesterday I didn't finish what I meant to say," I tell him. "So here it is. Whatever you want, you're allowed to want it now. I want the rest of it, if you still do."
 
 He stops moving in a way I recognize. His hand is on the rack, knuckles pale, and then he lets go, as if he will not use furniture as an excuse to stay or leave.
 
