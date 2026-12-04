@@ -31,9 +31,9 @@ He lets out a breath that seems to come up from the bottom of the stair. His han
 
 The first Thursday after the counters went in, he came back. No reason, no invoice, no loose hinge. He said he wanted to see how the maple was taking the light. He sat at the end of the counter with a coffee for an hour and watched me wrap stems and didn't say much. He came the next Thursday, and the next, and then it was just what Thursdays were. I never asked him why. I think I didn't want the answer to change anything.
 
-"Can we go up now," I ask, "before the day gets any longer?"
+"Do you want the morning, with me, before the house is up?" I ask.
 
-He looks at me steadily. "Are you sure it's me, and not the end of the week?"
+"Yes," he says. He looks at me steadily. "Are you sure it's me, and not the end of the week?"
 
 "It's you." I keep my hand where it is. "Is it me, for you? Not the dance, not the island. Me."
 
@@ -51,7 +51,11 @@ He is gone about ninety seconds. I stand in the middle of my room and listen to 
 
 "Felt longer."
 
-He crosses the room and kisses me properly, the first real one with nothing waiting behind it. We undress in the gray morning light, clumsy with buttons, laughing once when his sleeve catches on his watch. He takes the watch off and sets it on the nightstand. He opens the box with his thumbnail and puts one on, and I watch him do it. Then we are in the bed, on our sides, facing, and he slides into me slowly with my leg over his hip. I hold his face. We move together until I break, and he is right behind me, his forehead against mine.
+He crosses the room and kisses me properly, with nothing waiting behind it. We undress in the gray morning light, clumsy with buttons, laughing once when his sleeve catches on his watch. He takes the watch off and sets it on the nightstand.
+
+He opens the box with his thumbnail and puts one on, and I watch him do it.
+
+Then we are in the bed, on our sides, facing, and he slides into me slowly with my leg over his hip. I hold his face. We move together until I break, and he is right behind me, his forehead against mine.
 
 After, he stays close a while, his weight half on me, his breath slowing in my hair. Then he gets up to deal with the condom and comes back and pulls the quilt over both of us. Below the window, a truck is unloading crates at the kitchen door. The coffee is still sitting on the back stair, getting cold. Someone is going to find it and wonder.
 
@@ -93,9 +97,9 @@ He lets out a breath that seems to come up from the bottom of the stair. His han
 
 The first Thursday after the counters went in, he came back. No reason, no invoice, no loose hinge. He said he wanted to see how the maple was taking the light. He sat at the end of the counter with a coffee for an hour and watched me wrap stems and didn't say much. He came the next Thursday, and the next, and then it was just what Thursdays were. I never asked him why. I think I didn't want the answer to change anything.
 
-"Can we go up now," I ask, "before the day gets any longer?"
+"Do you want the morning, with me, before the house is up?" I ask.
 
-He looks at me steadily. "Are you sure it's me, and not the end of the week?"
+"Yes," he says. He looks at me steadily. "Are you sure it's me, and not the end of the week?"
 
 "It's you." I keep my hand where it is. "Is it me, for you? Not the dance, not the island. Me."
 
@@ -113,7 +117,13 @@ He is gone about ninety seconds. I stand in the middle of my room and listen to 
 
 "Felt longer."
 
-He crosses the room and kisses me properly, the first real one with nothing waiting behind it. It turns deep fast. We undress in the gray morning light, clumsy with buttons, laughing once when his sleeve catches on his watch. He takes the watch off and sets it on the nightstand. Then his hands are everywhere, on my breasts, my waist, between my legs, where I am already wet. He groans at that, low. He gets the cellophane off the box with his thumbnail and rolls a condom on while I watch, his hands not quite steady. We lie down on our sides, facing. I hook my leg over his hip, and he pushes into me slowly, and we both stare at each other at the same time. "All right?" he asks against my mouth. "More," I say. He gives me more. He rocks into me deep, his hand spread on the small of my back to keep me close, his breathing ragged. I reach down and touch myself where we are joined, and he watches me do it and swears softly. I come first, hard, my nails in his shoulder. He rolls me under him then and takes me harder, three, four strokes, and comes with a sound like he has been holding it for six years.
+He crosses the room and kisses me properly, with nothing waiting behind it. It turns deep fast. We undress in the gray morning light, clumsy with buttons, laughing once when his sleeve catches on his watch. He takes the watch off and sets it on the nightstand.
+
+Then his hands are everywhere, on my breasts, my waist, between my legs, where I am already wet. He groans at that, low.
+
+He gets the cellophane off the box with his thumbnail and rolls a condom on while I watch, his hands not quite steady.
+
+We lie down on our sides, facing. I hook my leg over his hip, and he pushes into me slowly, and we both stare at each other at the same time. "All right?" he asks against my mouth. "More," I say. He gives me more. He rocks into me deep, his hand spread on the small of my back to keep me close, his breathing ragged. I reach down and touch myself where we are joined, and he watches me do it and swears softly. I come first, hard, my nails in his shoulder. He rolls me under him then and takes me harder, three, four strokes, and comes with a sound like he has been holding it for six years.
 
 After, he stays close a while, his weight half on me, his breath slowing in my hair. Then he gets up to deal with the condom and comes back and pulls the quilt over both of us. Below the window, a truck is unloading crates at the kitchen door. The coffee is still sitting on the back stair, getting cold. Someone is going to find it and wonder.
 

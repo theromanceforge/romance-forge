@@ -14,7 +14,9 @@ He has two cups of coffee. He holds one out. I take it, and our fingers touch on
 
 "I've had a long night to think about logistics."
 
-The small library is on the second floor at the end of the ell. It smells of old paper and lemon polish and a fire that went out a long time ago. Two leather chairs face a cold hearth. A rolling ladder leans against the shelves, its brass rail dull where hands have held it. A globe stands on a wooden cradle by the window, tilted so that the ocean faces the room. Fog has pressed itself flat against the glass. The harbor is out there somewhere. I can hear the bell buoy, slow, and the gulls, and nothing else.
+The small library is on the second floor at the end of the ell. It smells of old paper and lemon polish and a fire that went out a long time ago. Two leather chairs face a cold hearth.
+
+A rolling ladder leans against the shelves, its brass rail dull where hands have held it. A globe stands on a wooden cradle by the window, tilted so that the ocean faces the room. Fog has pressed itself flat against the glass. The harbor is out there somewhere. I can hear the bell buoy, slow, and the gulls, and nothing else.
 
 I do not sit in a chair. I sit on the arm of one, which feels more honest. He stays standing by the globe, his coffee in his hand, not drinking it.
 
@@ -50,7 +52,7 @@ He takes a step back. Not far. Enough that I can see his whole face, and the lin
 
 The question sits in the room with us, simple and enormous, the way the ocean sits on that globe. Outside the bell buoy rings twice, then once, then not again for a while.
 
-I look at his hands. They are steady. They have always been steady. I look at the globe with his coffee cup parked on the Atlantic, and at the fog, and at the rolling ladder that nobody has climbed this week. I think about every door in this house that he stopped outside of because I asked him to. I think about how much I want to stop asking.
+I look at his hands. They are steady. They have always been steady. I look at the globe with his coffee cup parked on the Atlantic, and at the fog, and at the rolling ladder that nobody has climbed this week. I think about every door in this house that he stopped outside of because I asked him to. I think about the answer I actually have, and I do not spend it yet.
 
 He waits. He does not come closer. The library door is open an inch behind him, a thin line of hall light lying across the floorboards between us. I stand up off the arm of the chair, and I take the breath I need to answer him.`,
   textHot: `Friday morning one of us knocks, and the other is already on the far side of the door. We are both dressed, with shoes on, as if we had each been sitting on the edge of a bed waiting for a decent hour. It is ten past seven. That is apparently what decent means to us now.
@@ -65,7 +67,9 @@ He has two cups of coffee. He holds one out. I take it, and our fingers touch on
 
 "I've had a long night to think about logistics."
 
-The small library is on the second floor at the end of the ell. It smells of old paper and lemon polish and a fire that went out a long time ago. Two leather chairs face a cold hearth. A rolling ladder leans against the shelves, its brass rail dull where hands have held it. A globe stands on a wooden cradle by the window, tilted so that the ocean faces the room. Fog has pressed itself flat against the glass. The harbor is out there somewhere. I can hear the bell buoy, slow, and the gulls, and nothing else.
+The small library is on the second floor at the end of the ell. It smells of old paper and lemon polish and a fire that went out a long time ago. Two leather chairs face a cold hearth.
+
+A rolling ladder leans against the shelves, its brass rail dull where hands have held it. A globe stands on a wooden cradle by the window, tilted so that the ocean faces the room. Fog has pressed itself flat against the glass. The harbor is out there somewhere. I can hear the bell buoy, slow, and the gulls, and nothing else.
 
 I do not sit in a chair. I sit on the arm of one, which feels more honest. He stays standing by the globe, his coffee in his hand, not drinking it.
 
@@ -101,7 +105,7 @@ He takes a step back. Not far. Enough that I can see his whole face, and the lin
 
 The question sits in the room with us, simple and enormous, the way the ocean sits on that globe. Outside the bell buoy rings twice, then once, then not again for a while.
 
-I look at his hands. They are steady. They have always been steady. I look at the globe with his coffee cup parked on the Atlantic, and at the fog, and at the rolling ladder that nobody has climbed this week. I think about every door in this house that he stopped outside of because I asked him to. I think about how much I want to stop asking.
+I look at his hands. They are steady. They have always been steady. I look at the globe with his coffee cup parked on the Atlantic, and at the fog, and at the rolling ladder that nobody has climbed this week. I think about every door in this house that he stopped outside of because I asked him to. I think about the answer I actually have, and I do not spend it yet.
 
 He waits. He does not come closer, though I can see what that costs him, in his jaw and in his hands. The library door is open an inch behind him, a thin line of hall light lying across the floorboards between us. I stand up off the arm of the chair, and I take the breath I need to answer him.`,
   choices: [

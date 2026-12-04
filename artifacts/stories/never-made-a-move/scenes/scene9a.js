@@ -32,7 +32,9 @@ He buttons his cuff and considers that. "Then we go down at the same time."
 
 The October the shop lost power in a storm, he came by with a camping lantern and set it on my counter and went home. He did not stay to see me light it. That night I found a book of matches taped to the handle, in case mine were damp. They were. I used his. The lantern comes back to me while I put my earrings in, because he has always brought the useful thing and then left me to decide what to do with the light.
 
-The breakfast room is long and low, with a sideboard down one wall. Two silver urns sweat on a cloth beside a toast rack that holds four slices standing at attention. Someone has opened the bay window an inch, and the air smells of salt and bacon. Grant's uncle is reading the paper with his glasses on his forehead. Two of Grant's cousins are arguing softly about the ferry times. Nobody turns to look at us, which is almost disappointing.
+The breakfast room is long and low, with a sideboard down one wall. Two silver urns sweat on a cloth beside a toast rack that holds four slices standing at attention. Someone has opened the bay window an inch, and the air smells of salt and bacon.
+
+Grant's uncle is reading the paper with his glasses on his forehead. Two of Grant's cousins are arguing softly about the ferry times. Nobody turns to look at us, which is almost disappointing.
 
 Lena is at the far end of the table in a sweater over her pajamas, with her hair still crimped from yesterday's pins. Grant sits beside her, very calm, buttering toast for both of them. Lena looks up from the urn. Whatever she knew before this minute, she knows now. Her face goes surprised, then fierce, then practical, in the space of one cup.
 
@@ -40,7 +42,7 @@ Lena is at the far end of the table in a sweater over her pajamas, with her hair
 
 I don't sit yet. I stand at the end of the table with my hands on the back of a chair. "He's with me," I say. It is the plainest sentence I have said to my sister in a month, and it comes out steady.
 
-"I know," Lena says. "I've known since Tuesday. I've had to be very quiet about it." She points her butter knife at Keene. "You were a gentleman all week. It was exhausting to watch."
+"I know," Lena says. "I wasn't going to be the one who made you say it in a dining room." She points her butter knife at Keene. "You were a gentleman all week. It was exhausting to watch."
 
 "Sorry," he says.
 
@@ -83,7 +85,9 @@ He buttons his cuff and considers that. "Then we go down at the same time."
 
 The October the shop lost power in a storm, he came by with a camping lantern and set it on my counter and went home. He did not stay to see me light it. That night I found a book of matches taped to the handle, in case mine were damp. They were. I used his. The lantern comes back to me while I put my earrings in, because he has always brought the useful thing and then left me to decide what to do with the light.
 
-The breakfast room is long and low, with a sideboard down one wall. Two silver urns sweat on a cloth beside a toast rack that holds four slices standing at attention. Someone has opened the bay window an inch, and the air smells of salt and bacon. Grant's uncle is reading the paper with his glasses on his forehead. Two of Grant's cousins are arguing softly about the ferry times. Nobody turns to look at us, which is almost disappointing.
+The breakfast room is long and low, with a sideboard down one wall. Two silver urns sweat on a cloth beside a toast rack that holds four slices standing at attention. Someone has opened the bay window an inch, and the air smells of salt and bacon.
+
+Grant's uncle is reading the paper with his glasses on his forehead. Two of Grant's cousins are arguing softly about the ferry times. Nobody turns to look at us, which is almost disappointing.
 
 Lena is at the far end of the table in a sweater over her pajamas, with her hair still crimped from yesterday's pins. Grant sits beside her, very calm, buttering toast for both of them. Lena looks up from the urn. Whatever she knew before this minute, she knows now. Her face goes surprised, then fierce, then practical, in the space of one cup.
 
@@ -91,7 +95,7 @@ Lena is at the far end of the table in a sweater over her pajamas, with her hair
 
 I don't sit yet. I stand at the end of the table with my hands on the back of a chair. "He's with me," I say. It is the plainest sentence I have said to my sister in a month, and it comes out steady.
 
-"I know," Lena says. "I've known since Tuesday. I've had to be very quiet about it." She points her butter knife at Keene. "You were a gentleman all week. It was exhausting to watch."
+"I know," Lena says. "I wasn't going to be the one who made you say it in a dining room." She points her butter knife at Keene. "You were a gentleman all week. It was exhausting to watch."
 
 "Sorry," he says.
 

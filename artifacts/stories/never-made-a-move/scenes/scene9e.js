@@ -34,7 +34,7 @@ He reaches across the gap and takes one. His palm is warm and rough at the base 
 
 The spring I signed the shop's second lease, I made him read the whole thing to me first. He sat on an overturned bucket in the back room and read every clause aloud, even the one about grease traps, in the voice he uses for instructions. When he got to the renewal terms he stopped and said, "They're going to try to raise you here." They did. I was ready. I have never told him that I signed it because of that bucket, and not because of the rent.
 
-"It won't turn into never," he says now. "Never was me not saying anything. I've said it. I'm not taking it back to make slow easier."
+"It won't turn into never," he says now. "Never was me staying quiet. I won't go quiet again to make slow easier."
 
 "Then what does slow cost you?"
 
@@ -62,7 +62,7 @@ He laughs, and the swallows startle out under the roof. Outside the rental men c
 
 We sit like that a while, knees touching, his thumb moving over my knuckles. We talk about smaller things. Whether he still has the bucket. Whether the grease-trap clause was really in there or he made it up. He swears it was. I tell him I'll check when I'm home, and then I hear the word home in my own mouth and let it stay there.
 
-Down in the harbor, the afternoon ferry comes around the point and sounds its horn once, long and low. It is the same boat that will take us across tomorrow. I hear him hear it. I turn on the folding chair to face him straight on, his hand still in mine.`,
+Down in the harbor, the afternoon ferry comes around the point and sounds its horn once, long and low. It is the same boat that will take us across tomorrow. He hears it too. I turn on the folding chair to face him straight on, his hand still in mine.`,
   textHot: `Friday after lunch the rental men start taking the tent apart on the lawn, and I go looking for somewhere quiet that is not a bedroom. He finds me in the old carriage barn. Maybe I wanted him to.
 
 The barn is cool and dim and smells of hay that hasn't been hay for fifty years. Swallows go in and out of a gap under the roof. The rental chairs are stacked against the back wall in towers of ten, white folding chairs, their seats still damp from the lawn. Somebody has left a coil of hose on a nail and a wheelbarrow upside down beside the door. Light comes through the boards in long stripes, and the dust turns gold inside them.
@@ -95,7 +95,7 @@ He reaches across the gap and takes one. His palm is warm and rough at the base 
 
 The spring I signed the shop's second lease, I made him read the whole thing to me first. He sat on an overturned bucket in the back room and read every clause aloud, even the one about grease traps, in the voice he uses for instructions. When he got to the renewal terms he stopped and said, "They're going to try to raise you here." They did. I was ready. I have never told him that I signed it because of that bucket, and not because of the rent.
 
-"It won't turn into never," he says now. "Never was me not saying anything. I've said it. I'm not taking it back to make slow easier."
+"It won't turn into never," he says now. "Never was me staying quiet. I won't go quiet again to make slow easier."
 
 "Then what does slow cost you?"
 
@@ -123,7 +123,7 @@ He laughs, and the swallows startle out under the roof. Outside the rental men c
 
 We sit like that a while, knees touching, his thumb moving over my knuckles. We talk about smaller things. Whether he still has the bucket. Whether the grease-trap clause was really in there or he made it up. He swears it was. I tell him I'll check when I'm home, and then I hear the word home in my own mouth and let it stay there.
 
-Down in the harbor, the afternoon ferry comes around the point and sounds its horn once, long and low. It is the same boat that will take us across tomorrow. I hear him hear it. I turn on the folding chair to face him straight on, his hand still in mine.`,
+Down in the harbor, the afternoon ferry comes around the point and sounds its horn once, long and low. It is the same boat that will take us across tomorrow. He hears it too. I turn on the folding chair to face him straight on, his hand still in mine.`,
   choices: [
     { id: "scene10j", text: "Start at home, and mean it", textHot: "Start at home, and mean it" },
     { id: "scene10e", text: "Ask him now, before the ferry", textHot: "Ask him now, before the ferry" }

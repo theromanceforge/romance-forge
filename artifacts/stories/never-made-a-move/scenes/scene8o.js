@@ -94,6 +94,6 @@ At my door he stays in the hall, close enough that wanting him through it is eas
 He goes down the landing. I go in. I do not spend the words yet.`,
   choices: [
     { id: "scene9h", text: "Take the night to think, and meet him in the lobby", textHot: "Take the night to think, and meet him in the lobby" },
-{ id: "scene9g", text: "Kiss him at the end of the dance and tell him to find you at dawn", textHot: "Kiss him at the end of the dance and tell him to find you at dawn" }
+{ id: "scene9g", text: "Find him in the morning and say yes", textHot: "Find him in the morning and say yes" }
   ]
 };

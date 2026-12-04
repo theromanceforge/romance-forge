@@ -6,7 +6,7 @@ export default {
 
 I am sure for about eleven minutes, measured in coffee. I am sure while we cross the grass, and sure while he holds the cup out so I can sip from his because mine is too hot. I am sure while a gull lands on the far post and looks at us as if we owe it something.
 
-Then a sheet snaps loose from one peg and slaps across the line, and the size of it hits me all at once.
+Then a sheet snaps loose from one peg and slaps across the line, and the size of it arrives, fully, without a warning I can use.
 
 Six years. His workshop on the far side of town. My shop, and Thursday coffee at the maple counter. The way we have always been careful in front of everyone. A month since Darren handed back a ring and a lease and a version of my life. A ferry tomorrow. An airport. A whole city where everybody who knows me knows me as one half of something else. I have slept with my oldest friend, and I want to again, and I cannot see a single step past the dock.
 
@@ -45,7 +45,7 @@ His hand is still open on the wet grass, palm up. Then I set my cold coffee down
 
 I am sure for about eleven minutes, measured in coffee. I am sure while we cross the grass, and sure while he holds the cup out so I can sip from his because mine is too hot. My body is sure the whole time. It remembers his weight and his hands. It remembers the sound he made against my shoulder. It would like to go back upstairs and do every bit of it again. I am sure while a gull lands on the far post and looks at us as if we owe it something.
 
-Then a sheet snaps loose from one peg and slaps across the line, and the size of it hits me all at once.
+Then a sheet snaps loose from one peg and slaps across the line, and the size of it arrives, fully, without a warning I can use.
 
 Six years. His workshop on the far side of town. My shop, and Thursday coffee at the maple counter. The way we have always been careful in front of everyone. A month since Darren handed back a ring and a lease and a version of my life. A ferry tomorrow. An airport. A whole city where everybody who knows me knows me as one half of something else. I have slept with my oldest friend, and I want to again, and I cannot see a single step past the dock.
 

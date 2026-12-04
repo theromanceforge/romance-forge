@@ -18,7 +18,9 @@ He stands when he sees me, the way he stands when a customer walks into his shop
 
 We sit on the bench. There is a foot of polished oak between us, and neither of us closes it.
 
-I tell him what the night gave me. I tell him I believe him, all of it, every word that was said and every year it waited. That is not the problem. The problem is me. I am a month out of something that ended badly. I have not lived alone in four years. I do not know what I want my mornings to look like, and I am not willing to find out by borrowing his. I want to come to him whole, not as someone climbing out of a wreck and grabbing the first steady hand.
+I tell him what the night gave me. I tell him I believe him, all of it, every word that was said and every year it waited. That is not the problem. The problem is me.
+
+I am a month out of something that ended badly. I have not lived alone in four years. I do not know what I want my mornings to look like, and I am not willing to find out by borrowing his. I want to come to him whole, not as someone climbing out of a wreck and grabbing the first steady hand.
 
 "You're not grabbing," he says. "I've watched you grab. This isn't that."
 
@@ -69,7 +71,9 @@ He stands when he sees me, the way he stands when a customer walks into his shop
 
 We sit on the bench. There is a foot of polished oak between us, and neither of us closes it.
 
-I tell him what the night gave me. I tell him I believe him, all of it, every word that was said and every year it waited. That is not the problem. The problem is me. I am a month out of something that ended badly. I have not lived alone in four years. I do not know what I want my mornings to look like, and I am not willing to find out by borrowing his. I want to come to him whole, not as someone climbing out of a wreck and grabbing the first steady hand.
+I tell him what the night gave me. I tell him I believe him, all of it, every word that was said and every year it waited. That is not the problem. The problem is me.
+
+I am a month out of something that ended badly. I have not lived alone in four years. I do not know what I want my mornings to look like, and I am not willing to find out by borrowing his. I want to come to him whole, not as someone climbing out of a wreck and grabbing the first steady hand.
 
 "You're not grabbing," he says. "I've watched you grab. This isn't that."
 

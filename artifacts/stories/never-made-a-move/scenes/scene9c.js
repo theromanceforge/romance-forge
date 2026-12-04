@@ -16,7 +16,7 @@ I turn to face him. "Will you make love to me again before we have to be people?
 
 "Yes." He looks at me carefully. "Are you sore? Is this all right?"
 
-"It's all right," I say. "It's better than all right."
+"I want this," I say. "I'm sure. Better than all right."
 
 The box is on the windowsill, where one of us set it last night. He bought it on the mainland, he told me, the Saturday before the ferry, and called himself a fool the whole way across the water. I reach past him for it. The cardboard is cool from the glass.
 
@@ -24,7 +24,9 @@ The box is on the windowsill, where one of us set it last night. He bought it on
 
 "Yes," he says, and his voice catches on the word.
 
-I take one out and tear the corner with my teeth and put it on him slowly, with more care than skill. He watches my hands the whole time. Then I am over him, and he is inside me, and the morning narrows to the bed and the light and his hands on my hips. It is slower than last night. We have time to look at each other. I hold his gaze until I can't, and then I put my face in his neck and let it take me. He follows soon after, with a low sound against my ear that I feel more than hear.
+I take one from the box, tear the foil, and smooth it on him with both hands, slowly, until it sits right. He watches my hands the whole time.
+
+Then I am over him, and he is inside me, and the morning narrows to the bed and the light and his hands on my hips. It is slower than last night. We have time to look at each other. I hold his gaze until I can't, and then I put my face in his neck and let it take me. He follows soon after, with a low sound against my ear that I feel more than hear.
 
 After, he gets up to take care of the condom, then climbs back under the quilt, and I lie with my ear on his chest. The toast smell has turned to bacon. Somewhere a door shuts, and someone laughs in the hall, and then it is quiet again.
 
@@ -48,7 +50,7 @@ He picks up a flat stone and turns it over in his fingers.
 "If you ever wanted the loft, I'd build—"
 He bites it off and looks at the water instead, as if the sentence had gone ahead of him without asking.
 
-I don't finish it for him. I want to hear him finish it himself, soon, in a room that is ours. For now I put my hand on his knee and leave it there, so he knows the half he said landed.
+I don't finish it for him. I want to hear him finish it himself, soon, when he is ready to. For now I put my hand on his knee and leave it there, so he knows the half he said landed.
 
 "My lease is up in March," I say. "Yours?"
 
@@ -71,7 +73,7 @@ I turn to face him. "Will you make love to me again before we have to be people?
 
 "Yes." He looks at me carefully. "Are you sore? Is this all right?"
 
-"It's all right," I say. "It's better than all right."
+"I want this," I say. "I'm sure. Better than all right."
 
 The box is on the windowsill, where one of us set it last night. He bought it on the mainland, he told me, the Saturday before the ferry, and called himself a fool the whole way across the water. I reach past him for it. The cardboard is cool from the glass.
 
@@ -79,7 +81,9 @@ The box is on the windowsill, where one of us set it last night. He bought it on
 
 "Yes," he says, and his voice catches on the word.
 
-I take one out and tear the corner with my teeth. He is already hard, and I roll it down the length of him slowly, with more care than skill. He watches my hands the whole time, his breath going short. Then I am over him, my knees on either side of his hips, and I sink down onto him an inch at a time. He makes a sound I want to keep. His hands come to my hips and do not steer. He lets me set the pace, and the pace is slow. The light slides across his chest. I rock against him, and he lifts into it, and every stroke drags a little heat higher in me. He puts his thumb where I need it and keeps it there, patient, until I am shaking. I hold his gaze until I can't. Then I come with my face in his neck, gasping, clenched hard around him. He turns us, still inside me, and moves in me deeper, and finishes with a broken groan against my shoulder. We lie tangled and damp. My heart slows against his.
+I take one out and tear the corner with my teeth. He is already hard, and I roll it down the length of him, slowly, watching it catch the light. His breath goes short. He watches my hands the whole time.
+
+Then I am over him, my knees on either side of his hips, and I sink down onto him an inch at a time. He makes a sound I want to keep. His hands come to my hips and do not steer. He lets me set the pace, and the pace is slow. The light slides across his chest. I rock against him, and he lifts into it, and every stroke drags a little heat higher in me. He puts his thumb where I need it and keeps it there, patient, until I am shaking. I hold his gaze until I can't. Then I come with my face in his neck, gasping, clenched hard around him. He turns us, still inside me, and moves in me deeper, and finishes with a broken groan against my shoulder. We lie tangled and damp. My heart slows against his.
 
 After, he gets up to take care of the condom, then climbs back under the quilt, and I lie with my ear on his chest. The toast smell has turned to bacon. Somewhere a door shuts, and someone laughs in the hall, and then it is quiet again.
 
@@ -103,7 +107,7 @@ He picks up a flat stone and turns it over in his fingers.
 "If you ever wanted the loft, I'd build—"
 He bites it off and looks at the water instead, as if the sentence had gone ahead of him without asking.
 
-I don't finish it for him. I want to hear him finish it himself, soon, in a room that is ours. For now I put my hand on his knee and leave it there, so he knows the half he said landed.
+I don't finish it for him. I want to hear him finish it himself, soon, when he is ready to. For now I put my hand on his knee and leave it there, so he knows the half he said landed.
 
 "My lease is up in March," I say. "Yours?"
 
