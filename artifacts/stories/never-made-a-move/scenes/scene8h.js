@@ -36,7 +36,19 @@ I cut it off. He hears the almost, and he does not use it. He waits, and I nod, 
 
 "I thought about it," he says. "I won't."
 
-He goes down the stair, not fast, not slow. I turn the key. I go in. I close the door, and I rest my forehead on it for a second, which is not graceful, and is true. I almost laugh, alone, at having told a cabinetmaker not to fix a stair. The room is dim. The window I left open a crack is still open. A curtain lifts, then falls. The cold is honest. I can live with honest cold until morning. I set the key in the dish I have been using all week, a cheap china thing with a chip of its own. I sit on the mattress first with my shoes still on, then take them off, and stay there a little longer, not ready to lie down, not ready to do anything but have arrived. He asked me to know where he is in the morning, and I do. That is enough to fall asleep on, or it will have to be. I lie down at last, on top of the quilt first, then under it, and I leave the window cracked, and I let Friday stand without my hands on it. I am in a room that is only mine until morning. The kiss is still on my mouth. Friday is still standing. The wait is still doing the work I asked it to do.`,
+He goes down the stair, not fast, not slow. I turn the key. I go in. I close the door, and I rest my forehead on it for a second, which is not graceful, and is true.
+
+I almost laugh, alone, at having told a cabinetmaker not to fix a stair.
+
+The room is dim. The window I left open a crack is still open. A curtain lifts, then falls. The cold is honest. I can live with honest cold until morning.
+
+I set the key in the dish I have been using all week, a cheap china thing with a chip of its own.
+
+I sit on the mattress first with my shoes still on, then take them off, and stay there a little longer, not ready to lie down, not ready to do anything but have arrived.
+
+He asked me to know where he is in the morning, and I do. That is enough to fall asleep on, or it will have to be. I lie down at last, on top of the quilt first, then under it, and I leave the window cracked, and I let Friday stand without my hands on it.
+
+I am in a room that is only mine until morning. The kiss is still on my mouth. Friday is still standing. The wait is still doing the work I asked it to do.`,
   textHot: `Thursday night we dance near the tent's entrance, where a coat rack has been set out with borrowed shawls and a couple of jackets no one has claimed. A silk fringe keeps catching on a hook and then slipping free. The flap is tied back, and the cold from the lawn comes in, and goes, and comes in again. Someone has set a stone on the flap's edge to keep it from snapping. The stone is doing its job. The wait still holds. The dance is already in our bodies. A faster song tried us earlier, and we sat it out on a bench by the flap, not touching, which was its own kind of work. This song is the one we stood up for. I can feel that, and I feel the rule too, and I am going to honor both until we reach a door. Wanting him is a heat under the careful distance, and I let it be a heat, and I do not ask it to become a night.
 
 He has been exactly as careful as I asked. I thank him for that, in my head, and then I thank him out loud, and I let Friday be in the thanking, because both are true.
@@ -71,7 +83,19 @@ I cut it off. He hears the almost, and he does not use it. He waits, and I nod, 
 
 "I thought about it," he says. "I won't."
 
-He goes down the stair, not fast, not slow. I turn the key. I go in. I close the door, and I rest my forehead on it for a second, which is not graceful, and is true. I almost laugh, alone, at having told a cabinetmaker not to fix a stair. The room is dim. The window I left open a crack is still open. A curtain lifts, then falls. The cold is honest. I can live with honest cold until morning. I set the key in the dish I have been using all week, a cheap china thing with a chip of its own. I sit on the mattress first with my shoes still on, then take them off, and stay there a little longer, not ready to lie down, not ready to do anything but have arrived. The chip in the enamel is on the other side now. The brass number is on the other side. He is already off the stair, or still on it. I am in a room that is only mine until morning. The kiss is still on my mouth. Friday is still standing. The wait is still doing the work I asked it to do.`,
+He goes down the stair, not fast, not slow. I turn the key. I go in. I close the door, and I rest my forehead on it for a second, which is not graceful, and is true.
+
+I almost laugh, alone, at having told a cabinetmaker not to fix a stair.
+
+The room is dim. The window I left open a crack is still open. A curtain lifts, then falls. The cold is honest. I can live with honest cold until morning.
+
+I set the key in the dish I have been using all week, a cheap china thing with a chip of its own.
+
+I sit on the mattress first with my shoes still on, then take them off, and stay there a little longer, not ready to lie down, not ready to do anything but have arrived.
+
+The chip in the enamel is on the other side now. The brass number is on the other side. He is already off the stair, or still on it.
+
+I am in a room that is only mine until morning. The kiss is still on my mouth. Friday is still standing. The wait is still doing the work I asked it to do.`,
   choices: [
     { id: "scene9d", text: "Open the door in the morning", textHot: "Open the door in the morning" },
     { id: "scene9e", text: "Ask for one more conversation before you start", textHot: "Ask for one more conversation before you start" }
