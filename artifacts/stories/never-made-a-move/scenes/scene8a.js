@@ -6,9 +6,9 @@ export default {
 
 The ballroom is a dark shape up the slope, closed, finished with us. The day did what a wedding day is supposed to do. We did our jobs. My feet know every hour of it. I am still here, in a slow song, with his hand at my back, and I am not interested in making the next hour belong to anyone else.
 
-We are not hiding the way we stand. We are also not turning it into a toast. The trio has come down to something simple, almost private. A guy line hums when the wind finds it. I rest my temple near his cheek, not quite on it. He smells like clean soap and the cold that lives on the lawn after dark.
+We are not hiding the way we stand. We are also not turning it into a toast. The trio has come down to something simple, almost private. I rest my temple near his cheek, not quite on it. He smells like clean soap and the cold that lives on the lawn after dark.
 
-"I got through the day," I say, close to his ear. "Now I want—"
+Close to his ear I tell him I got through the day, and then I start a thing I cannot finish. "Now I want—"
 
 I stop there. He hears enough. His hand stays where it is, steady, not asking the tent for more than a dance it can hold.
 
@@ -18,7 +18,7 @@ A year he stayed late at the shop to plane a sticky drawer, I locked up around h
 
 "Yes."
 
-The kiss is brief and not shy. When it ends, there are fewer people in the tent than there were. A moth works at a lantern and does not learn. I look at him, and the look is the rest of the sentence I did not say.
+The kiss is brief and not shy. When it ends, there are fewer people in the tent than there were. I look at him, and the look is the rest of the sentence I did not say.
 
 "Come with me."
 
@@ -34,7 +34,7 @@ I take off my shoes. The rug is cool through my stockings. He hangs his jacket o
 
 "I do."
 
-He takes his wallet from the jacket, and a square packet from the wallet, and holds it so I can see it. Not a show. A fact.
+He takes his wallet from the jacket, and a square packet from the wallet, and turns it in his fingers so the print is visible. Not a show. A fact.
 
 "I brought this. All right if I use it?"
 
@@ -51,9 +51,9 @@ He does not leave the bed. I do not ask him to. The window is cracked, and a lit
 
 The ballroom is a dark shape up the slope, closed, finished with us. The day did what a wedding day is supposed to do. We did our jobs. My feet know every hour of it. I am still here, in a slow song, with his hand at my back, and I am not interested in making the next hour belong to anyone else.
 
-We are not hiding the way we stand. We are also not turning it into a toast. The trio has come down to something simple, almost private. A guy line hums when the wind finds it. I rest my temple near his cheek, not quite on it. He smells like clean soap and the cold that lives on the lawn after dark. I can feel the heat of his chest through his shirt, and I let myself have that, here, in public, because the day is over and I am done rationing.
+We are not hiding the way we stand. We are also not turning it into a toast. The trio has come down to something simple, almost private. I rest my temple near his cheek, not quite on it. He smells like clean soap and the cold that lives on the lawn after dark. I can feel the heat of his chest through his shirt, and I let myself have that, here, in public, because the day is over and I am done rationing.
 
-"I got through the day," I say, close to his ear. "Now I want—"
+Close to his ear I tell him I got through the day, and then I start a thing I cannot finish. "Now I want—"
 
 I stop there. He hears enough. His hand stays where it is, steady, not asking the tent for more than a dance it can hold, and my skin still answers the weight of it.
 
@@ -63,7 +63,7 @@ A year he stayed late at the shop to plane a sticky drawer, I locked up around h
 
 "Yes."
 
-He kisses me as if the tent were already a room. His mouth is warm, a little salt from the evening, and I open to it and take the slow pull of his tongue, and my fingers find the back of his collar and stay there. When it ends, there are fewer people in the tent than there were. A moth works at a lantern and does not learn. I look at him, and the look is the rest of the sentence I did not say.
+He kisses me as if the tent were already a room. His mouth is warm, a little salt from the evening, and I open to it and take the slow pull of his tongue, and my fingers find the back of his collar and stay there. When it ends, there are fewer people in the tent than there were. I look at him, and the look is the rest of the sentence I did not say.
 
 "Come with me."
 
@@ -79,7 +79,7 @@ I take off my shoes. The rug is cool through my stockings. He hangs his jacket o
 
 "I do."
 
-He takes his wallet from the jacket, and a square packet from the wallet, and holds it so I can see it. Not a show. A fact.
+He takes his wallet from the jacket, and a square packet from the wallet, and turns it in his fingers so the print is visible. Not a show. A fact.
 
 "I brought this. All right if I use it?"
 
