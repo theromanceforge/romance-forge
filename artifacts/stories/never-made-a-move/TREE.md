@@ -1,6 +1,6 @@
 # Never Made a Move — Choice tree (Layers 1–10)
 
-**Status:** locked 2026-11-22 (CEO Jake). All 97 IDs, titles, one-line beats, and draft choice labels, colored to the lock. L1–L6 prose is Editor-passed. L7 follows this file. L5 and L6 Warm labels match the Editor's files; Hot label tails live only in the scene files.  
+**Status:** locked 2026-11-22 (CEO Jake). All 97 IDs, titles, one-line beats, and draft choice labels, colored to the lock. L1–L7 prose is Editor-passed. L8 follows this file. L5–L7 Warm labels match the Editor's files; Hot label tails live only in the scene files.  
 **PREMISE:** locked (names, Kittiwake Island / the Eastlight Inn, jobs, the ex, heat and ending range). **Publish:** held until the full tree is in and the Editor has signed off.
 
 **Total: 97 scenes** across 10 layers. Non-endings: exactly two outbound IDs, always into the next layer. Layer 10: distinct endings (`choices: []`).
@@ -13,7 +13,7 @@ Spice: Warm (`text`) and Hot (`textHot`) share the same choice IDs. The TREE doe
 
 **Romance lock:** No kiss in L1–L4. Finished first kisses in L5 only in `5b`, `5e`, `5f`, `5i`, `5j`, and `5l` (`5l` is the Monday outing, on a grass slope, not a cliff edge). `5d` and `5h` are near-misses. The other eight L5 nodes end on the brink. On brink and near-miss paths, the Together and Wait children in L6 carry the first kiss: `6a`, `6d`, `6f`, `6g`, `6h`, and `6l`. Quiet paths arrive at L6 with no kiss. Confession is spoken by the end of L6 on Together and Wait paths; on Quiet paths it is spoken in L8, at the dance or just after. First night together in **L8** on Together paths (after the reception, adults only); in **L9** on Wait paths; on Quiet paths, not before the L8 confession, and on some routes not before L10. After the first yes, Hot may run more than one night and go further. No danger during sex. Darren never enters the bed. One LI only.
 
-**Timeline:** The wedding week opens Saturday, September 12, and closes Saturday, September 19. **L1–L3** are Saturday: the afternoon ferry into Kittiwake and the first evening at the Eastlight Inn. **L4** is Sunday, September 13 (he almost says it, or she almost asks; no kiss). **Monday, September 14,** has no layer of its own; the group outing falls here, off-page on most paths (Lena posts seating on Sunday; the outing is on-page in `scene5l`). **L5** is Tuesday midweek, except `5l`, which plays the Monday outing: finished first kisses in six nodes, eight brinks, two near-misses. **L6** is rehearsal and rehearsal dinner, Wednesday, except `6f` and `6h`, which open on the Tuesday night of the near-miss and carry into Wednesday (rehearsal dinner may follow in the same scene). **L7** wedding day, Thursday afternoon, in the margins. **L8** reception after the adult-only hour, Thursday night, slow dance on every path. **L9** the day after, Friday. **L10** Saturday morning ferry, the mainland airport, and after.
+**Timeline:** The wedding week opens Saturday, September 12, and closes Saturday, September 19. **L1–L3** are Saturday: the afternoon ferry into Kittiwake and the first evening at the Eastlight Inn. **L4** is Sunday, September 13 (he almost says it, or she almost asks; no kiss). **Monday, September 14,** has no layer of its own; the group outing falls here, off-page on most paths (Lena posts seating on Sunday; the outing is on-page in `scene5l`). **L5** is Tuesday midweek, except `5l`, which plays the Monday outing: finished first kisses in six nodes, eight brinks, two near-misses. **L6** is rehearsal and rehearsal dinner, Wednesday, except `6f` and `6h`, which open on the Tuesday night of the near-miss and carry into Wednesday (rehearsal dinner may follow in the same scene). **L7** wedding day, Thursday afternoon, in the margins of the ceremony in the ballroom. **L8** reception after the adult-only hour, Thursday night, in the tent on the lawn; slow dance on every path. **L9** the day after, Friday. **L10** Saturday morning ferry, the mainland airport, and after.
 
 **Minor lock:** Flower girls, nieces, and nephews may exist off-page and unnamed. They are never present, named, or remembered in any romantic or sexual scene. L7 ceremony stays in hallways, getting-ready rooms, and sound from another room. L8 is after that hour of the night when the party is only adults. See PREMISE **Rules**.
 
@@ -215,7 +215,19 @@ Rules that hold on **every** path:
 
 ## Layer 8
 
-*(Thursday night, after the hour when the reception is only adults. The slow dance happens on every path. Together paths: first night together, late, even if she asked for the whole day first. Wait paths: the dance, then separate rooms. Quiet paths: the confession is spoken at the dance or just after; first night does not happen in this layer.)*
+*(Thursday night, September 17, after the hour when the reception is only adults. The ceremony was in the ballroom; the reception is in a tent on the lawn. The slow dance happens on every path, in that tent. Together paths: first night together, late, even if she asked for the whole day first. Wait paths: the dance, then separate rooms. Quiet paths: the confession is spoken at the dance or just after; first night does not happen in this layer.)*
+
+**L8 openings are history-neutral** where parents diverge (prose must work from every parent; do not assume the unshared beat):
+- `8a`←`7a`,`7f`: from `7a` she asked Lena to leave them out of any toast; from `7f` she told him she needed the whole day first, even the late part. Shared: they got through the public day, they dance, and later she takes him with her. Do not assume Lena was told, and do not assume she used the words "the whole day first."
+- `8b`←`7a`,`7b`: from `7a` Lena was told and allowed to be glad; from `7b` they had kept it between them, and she answered his text with "find me after." Lena knows, or can see it on the floor. Do not assume a private telling.
+- `8c`←`7b`,`7c`: from `7b` she said she would see him on the dance floor like everyone else; from `7c` she went in and kissed him for luck. Do not assume the luck kiss, and do not assume the text.
+- `8d`←`7c`,`7d`: from `7c` she left him to the speech; from `7d` she deleted the ex's message. The ex is not running the night; do not assume deletion, and do not assume a luck kiss.
+- `8e`←`7d`,`7e`: from `7d` she answered once and put the phone away; from `7e` she chose to steal an hour after the ceremony. The hour may be played in this scene; do not assume it already happened on the page, and do not assume how the message was handled.
+- `8f`←`7e`,`7f`: from `7e` she chose to wait for the dance and do this in the open; from `7f` she already told him yes, tonight, after it was over. Do not assume the spoken "yes, tonight" is already in. He still asks before the night.
+- `8g`←`7g`,`7l`: from `7g` she let the day carry them to the dance; from `7l` she kept her hands to herself until Friday. The wait still holds. Do not assume a hidden hand, and do not assume they sat together waiting to walk.
+- `8h`←`7g`,`7h`: from `7g` she told him Friday still stands; from `7h` she thanked him and meant the wait. He walks her to her door and stops. Do not assume only one of those sentences.
+- Later L8 nodes, when written, stay inside the same rule: lean only on history every parent shares.
+
 
 | ID | Group | Title | Beat | Choice A | Choice B |
 |----|-------|-------|------|----------|----------|
@@ -307,4 +319,4 @@ scene1
 
 Layers 5–10: see tables above. Three threads run through it: **The sentence** (swallowed, then spoken, then answered), **The week** (Lena's wedding, and whether they steal it), and **The wait** (six years, then a day, then whatever she asks for).
 
-Next: L6 prose (scene6a–6p) for the Editor's line pass, then L7.
+Next: L8 prose (scene8a–8p) for the Editor's line pass, then L9.
