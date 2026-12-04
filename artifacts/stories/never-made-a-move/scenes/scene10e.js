@@ -29,7 +29,7 @@ I don't make a speech, because I have heard enough speeches this week to last me
 
 "Will you marry me?" I ask.
 
-For a second he doesn't do anything at all. The tide keeps coming in. The lobster boat's engine changes pitch out by the point. Then his face does something I have never seen it do, in six years of watching it be careful. It stops being careful. All of it, at once.
+For a second he doesn't do anything at all. The tide keeps coming in. The lobster boat's engine changes pitch out by the point. Then his face does something I have never seen it do, in six years of watching it be careful. It stops being careful. All of it, unguarded.
 
 "Yes," he says. His voice cracks right down the middle. "Yes. God. Yes."
 
@@ -49,7 +49,7 @@ He twists the wire around my finger with a cabinetmaker's care, measuring by eye
 
 "It'll rust."
 
-"Then I'll keep the rust," I say, and he looks at me as if I've said something wise, when all I meant was that I'm keeping everything.
+"Then I'll keep the rust," I say, and he looks at the wire as if it were already the real one, when all I meant was that I'm keeping everything.
 
 "May I kiss my fiancée," he asks, "or is that too fast for a Saturday?"
 
@@ -65,7 +65,9 @@ The bakery truck goes back down the hill. A gull lands on the wall a few feet aw
 
 "On the dock. All of them at once. I'm not doing it forty times."
 
-We run. We are not people who run, but we run. Back up the lawn and into the inn for our bags. Down the hall past a cousin who stares at our hands, and out the front door, and down the hill. Lena is already at the bottom by the ticket shed with Grant and the whole wedding party around her, all their suitcases in a heap. She sees us coming at a run and stops talking mid-word. Then she sees the wire.
+We run. We are not people who run, but we run. Back up the lawn and into the inn for our bags. Down the hall past a cousin who stares at our hands, and out the front door, and down the hill.
+
+Lena is already at the bottom by the ticket shed with Grant and the whole wedding party around her, all their suitcases in a heap. She sees us coming at a run and stops talking mid-word. Then she sees the wire.
 
 She screams. Grant drops a duffel. The aunt who has asked about my travel trouble all week says, very loudly, "Well, finally," and the whole dock turns around.
 
@@ -97,7 +99,7 @@ I don't make a speech, because I have heard enough speeches this week to last me
 
 "Will you marry me?" I ask.
 
-For a second he doesn't do anything at all. The tide keeps coming in. The lobster boat's engine changes pitch out by the point. Then his face does something I have never seen it do, in six years of watching it be careful. It stops being careful. All of it, at once.
+For a second he doesn't do anything at all. The tide keeps coming in. The lobster boat's engine changes pitch out by the point. Then his face does something I have never seen it do, in six years of watching it be careful. It stops being careful. All of it, unguarded.
 
 "Yes," he says. His voice cracks right down the middle. "Yes. God. Yes."
 
@@ -117,7 +119,7 @@ He twists the wire around my finger with a cabinetmaker's care, measuring by eye
 
 "It'll rust."
 
-"Then I'll keep the rust," I say, and he looks at me as if I've said something wise, when all I meant was that I'm keeping everything.
+"Then I'll keep the rust," I say, and he looks at the wire as if it were already the real one, when all I meant was that I'm keeping everything.
 
 "May I kiss my fiancée," he asks, "or is that too fast for a Saturday?"
 
@@ -133,7 +135,9 @@ The bakery truck goes back down the hill. A gull lands on the wall a few feet aw
 
 "On the dock. All of them at once. I'm not doing it forty times."
 
-We run. We are not people who run, but we run. Back up the lawn and into the inn for our bags. Down the hall past a cousin who stares at our hands, and out the front door, and down the hill. Lena is already at the bottom by the ticket shed with Grant and the whole wedding party around her, all their suitcases in a heap. She sees us coming at a run and stops talking mid-word. Then she sees the wire.
+We run. We are not people who run, but we run. Back up the lawn and into the inn for our bags. Down the hall past a cousin who stares at our hands, and out the front door, and down the hill.
+
+Lena is already at the bottom by the ticket shed with Grant and the whole wedding party around her, all their suitcases in a heap. She sees us coming at a run and stops talking mid-word. Then she sees the wire.
 
 She screams. Grant drops a duffel. The aunt who has asked about my travel trouble all week says, very loudly, "Well, finally," and the whole dock turns around.
 

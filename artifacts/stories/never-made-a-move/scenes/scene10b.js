@@ -60,7 +60,9 @@ I go into the bathroom and come back with the little box I bought at the airport
 
 "It's more than all right," he says, and he takes my face in his hands.
 
-We go to bed in the rain light. We are slow and quiet and not quiet at all, and he uses one, and my cold bed is warm with both of us. Afterward my cheek is on his chest, and I listen to the rain and his heart, and I say his name one more time, to hear it in this room.
+We go to bed in the rain light. In the bedroom he takes one from the box and gets it on, and then we are slow and quiet and not quiet at all, and my cold bed is warm with both of us.
+
+Afterward my cheek is on his chest, and I listen to the rain and his heart, and I say his name one more time, to hear it in this room.
 
 The rain keeps on. Downstairs, under us, the shop is dark and waiting for Monday. My key is still in the lock on the inside of the door, where I left it, and he gets up, crosses the kitchen in his socks, and hangs his wet jacket on the hook beside mine.`,
   textHot: `Saturday the inn gives the wedding party one last breakfast, early, with the long tables pushed together in the dining room and the windows open to the harbor. There are toasts, because there are always toasts. An uncle toasts the weather. A cousin toasts the band. Grant toasts the cooks, who come out of the kitchen in their aprons and are embarrassed.

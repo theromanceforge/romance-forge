@@ -10,7 +10,7 @@ He has rolled his sleeves to the elbow. His forearms are brown from a summer of 
 
 We eat lunch at the clam shack at the head of the dock, at a picnic table with a gull on the far end of it. Fried clams in a paper boat. Two lemonades. He steals my lemon wedge and I let him. It is the kind of meal we have had a hundred times at the counter, ordinary and easy, and it is not ordinary at all.
 
-"Going home scares me," I tell him, while I still have the nerve. "Not the ferry. The last look. Walking off the boat and back into the week as if this one hadn't happened."
+"Going home scares me," I tell him, while I still have the nerve. "Not the ferry. What comes after. Walking back into the week as if this one hadn't happened."
 
 He nods slowly. He wipes his fingers on a paper napkin and folds it into a neat square.
 
@@ -18,9 +18,9 @@ He nods slowly. He wipes his fingers on a paper napkin and folds it into a neat 
 
 "It's all right," I say. "Tomorrow can have its own words."
 
-But I have started, so I finish my half. I tell him I have pictured it every night this week. The two of us walking off the ramp. His truck and my van in the lot. Me turning around once, because I always turn around, and then watching him go the long way across town to the workshop. I tell him I hate that the last look gets decided by a parking lot.
+But I have started, so I finish my half. I tell him I have pictured it every night this week. The Saturday boat. The mainland airport. The same flight home. Me turning around once after we land, because I always turn around, and then watching him go the long way across town to the workshop. I tell him I hate that the last look gets decided by the curb outside arrivals.
 
-"Then we won't let the lot have the last look," he says. "We'll have it on the boat. Before the ramp. Whatever we need to say, we say it at the rail, like grown people."
+"Then we won't let the curb have the last look," he says. "We'll have it on the boat. Before the ramp. Whatever we need to say, we say it at the rail, like grown people."
 
 I laugh, and it comes out wet. "That's your plan? The rail?"
 
@@ -63,7 +63,7 @@ He has rolled his sleeves to the elbow. His forearms are brown from a summer of 
 
 We eat lunch at the clam shack at the head of the dock, at a picnic table with a gull on the far end of it. Fried clams in a paper boat. Two lemonades. He steals my lemon wedge and I let him. It is the kind of meal we have had a hundred times at the counter, ordinary and easy, and it is not ordinary at all.
 
-"Going home scares me," I tell him, while I still have the nerve. "Not the ferry. The last look. Walking off the boat and back into the week as if this one hadn't happened."
+"Going home scares me," I tell him, while I still have the nerve. "Not the ferry. What comes after. Walking back into the week as if this one hadn't happened."
 
 He nods slowly. He wipes his fingers on a paper napkin and folds it into a neat square.
 
@@ -71,9 +71,9 @@ He nods slowly. He wipes his fingers on a paper napkin and folds it into a neat 
 
 "It's all right," I say. "Tomorrow can have its own words."
 
-But I have started, so I finish my half. I tell him I have pictured it every night this week. The two of us walking off the ramp. His truck and my van in the lot. Me turning around once, because I always turn around, and then watching him go the long way across town to the workshop. I tell him I hate that the last look gets decided by a parking lot.
+But I have started, so I finish my half. I tell him I have pictured it every night this week. The Saturday boat. The mainland airport. The same flight home. Me turning around once after we land, because I always turn around, and then watching him go the long way across town to the workshop. I tell him I hate that the last look gets decided by the curb outside arrivals.
 
-"Then we won't let the lot have the last look," he says. "We'll have it on the boat. Before the ramp. Whatever we need to say, we say it at the rail, like grown people."
+"Then we won't let the curb have the last look," he says. "We'll have it on the boat. Before the ramp. Whatever we need to say, we say it at the rail, like grown people."
 
 I laugh, and it comes out wet. "That's your plan? The rail?"
 
@@ -105,7 +105,7 @@ After, we lie in the slanted light and do not talk for a long time. The window i
 
 The ferry schedule is tucked into the corner of the mirror frame across the room, where I put it on the first day. From the bed I can see that tomorrow's first boat is circled in pencil. He sees me looking at it. He doesn't look away from it either.`,
   choices: [
-    { id: "scene10d", text: "Ask him if one of you can move across town, so it's one address", textHot: "Ask him if one of you can move across town, so it's one address" },
+    { id: "scene10d", text: "Ask if one of you can move, one address", textHot: "Ask if one of you can move, one address" },
     { id: "scene10h", text: "Have the day, and let the week end when you fly", textHot: "Have the day, and let the week end when you fly" }
   ]
 };

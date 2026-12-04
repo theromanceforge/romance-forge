@@ -90,6 +90,6 @@ The hall to my room has a transom over my door that does not latch. It sits open
 He goes. I go in. The hall is quiet behind the door. I will answer him when it is morning, not with the speech still in my head, and not with this heat still in my mouth.`,
   choices: [
     { id: "scene9d", text: "Answer him in the morning with a yes", textHot: "Answer him in the morning with a yes" },
-{ id: "scene9f", text: "Answer him in the morning with the truth about the airport", textHot: "Answer him in the morning with the truth about the airport" }
+{ id: "scene9f", text: "Answer him in the morning with the truth about the ferry home", textHot: "Answer him in the morning with the truth about the ferry home" }
   ]
 };

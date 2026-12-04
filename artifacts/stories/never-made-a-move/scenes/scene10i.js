@@ -8,7 +8,9 @@ That's the new rule, the one we made in September on the drying green behind the
 
 So on Tuesday, at the register, between a sympathy order and a woman who wanted eucalyptus that I didn't have, I looked at the calendar taped to the side of the till. I counted three days. I felt my chest stay quiet. Then I wrote one word on Friday in pencil, small enough that nobody else would notice it. It just says yes.
 
-It has been eight weeks since the island. We have done it slowly, and it has been harder than fast would have been, and better. Sunday dinners at his place, where he cooks badly and I let him. Thursday coffee, which runs long now, past the hour, until a customer clears her throat. A movie we both fell asleep in. Walks by the river in his old canvas coat, because I never bring a warm enough one. Kisses at my door, at his truck, in the cold, always asked for, always stopped before the edge. Some nights I sent him home and cried a little after, not from sadness. From the relief of being allowed to.
+It has been eight weeks since the island. We have done it slowly, and it has been harder than fast would have been, and better. Sunday dinners at his place, where he cooks badly and I let him. Thursday coffee, which runs long now, past the hour, until a customer clears her throat.
+
+A movie we both fell asleep in. Walks by the river in his old canvas coat, because I never bring a warm enough one. Kisses at my door, at his truck, in the cold, always asked for, always stopped before the edge. Some nights I sent him home and cried a little after, not from sadness. From the relief of being allowed to.
 
 I haven't panicked since September. Not once. I check every morning, the way you'd check a cut for heat, and it's just a scar now.
 
@@ -53,7 +55,7 @@ I take the plate and put it in the rack. I turn around. He waits, the dish towel
 
 "Yes," he says. "It's a yes."
 
-In my bedroom I leave the lamp on. We undress each other with a kind of patience I didn't know I had in me. He takes one from the box on my nightstand, where I put it when we got in, and puts it on, and then he comes to me, and it's slow and steady and so sure. I'm here for all of it. I don't drift. I don't flinch. I stay in my own body the whole time, and it's the best place I've ever been.
+In my bedroom I leave the lamp on. We undress each other with a kind of patience I didn't know I had in me. He takes one from the box on my nightstand, where I put it when we got in, and puts it on, and then he comes to me, and it's slow and steady and so sure. I'm here for all of it. I don't drift. I don't flinch.
 
 Afterward he falls asleep first, one arm over me. I lie awake a little while, steady, listening to the radiator and the street. A car goes by with its radio on. Somebody laughs on the sidewalk below. His breathing is slow and even against my neck, and I match mine to it without trying, and nothing in me is running anywhere.
 
@@ -64,7 +66,9 @@ That's the new rule, the one we made in September on the drying green behind the
 
 So on Tuesday, at the register, between a sympathy order and a woman who wanted eucalyptus that I didn't have, I looked at the calendar taped to the side of the till. I counted three days. I felt my chest stay quiet. Then I wrote one word on Friday in pencil, small enough that nobody else would notice it. It just says yes.
 
-It has been eight weeks since the island. We have done it slowly, and it has been harder than fast would have been, and better. Sunday dinners at his place, where he cooks badly and I let him. Thursday coffee, which runs long now, past the hour, until a customer clears her throat. A movie we both fell asleep in. Walks by the river in his old canvas coat, because I never bring a warm enough one. Kisses at my door, at his truck, in the cold, always asked for, always stopped before the edge. Some nights I sent him home and cried a little after, not from sadness. From the relief of being allowed to.
+It has been eight weeks since the island. We have done it slowly, and it has been harder than fast would have been, and better. Sunday dinners at his place, where he cooks badly and I let him. Thursday coffee, which runs long now, past the hour, until a customer clears her throat.
+
+A movie we both fell asleep in. Walks by the river in his old canvas coat, because I never bring a warm enough one. Kisses at my door, at his truck, in the cold, always asked for, always stopped before the edge. Some nights I sent him home and cried a little after, not from sadness. From the relief of being allowed to.
 
 I haven't panicked since September. Not once. I check every morning, the way you'd check a cut for heat, and it's just a scar now.
 

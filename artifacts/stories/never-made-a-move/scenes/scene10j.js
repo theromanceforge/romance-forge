@@ -20,7 +20,9 @@ The man who sells me twine does see us. He raises his eyebrows at me from the do
 
 "Good," I say. "Let it."
 
-We do nothing important all day. That's the plan, and we keep to it. We walk to the river and back. We sit on the bench outside my dark shop in the sun, our shoulders touching, and watch the street go by. We buy a chicken and potatoes and a bunch of parsley at the corner market. The woman at the register has known me for six years, since the week I signed my first lease, and she looks at our joined hands and says, "Well, it's about time," and gives me the parsley free.
+We do nothing important all day. That's the plan, and we keep to it. We walk to the river and back. We sit on the bench outside my dark shop in the sun, our shoulders touching, and watch the street go by.
+
+We buy a chicken and potatoes and a bunch of parsley at the corner market. The woman at the register has known me for six years, since the week I signed my first lease, and she looks at our joined hands and says, "Well, it's about time," and gives me the parsley free.
 
 "Can I ask you something?" he says, on the bench. "Why here? Why did you want the first day to be here, and not there?"
 
@@ -47,7 +49,7 @@ He laughs at himself and puts the potato down. "No. I'm not doing it with a pota
 
 "I know you will. That's the whole thing." He wipes his hands. "That's what I wanted to say. That you'd be here."
 
-The radio goes to a slow song, an old one, a clarinet and a man with a voice like a warm room. He hears it. I see him hear it.
+The radio goes to a slow song, an old one, a clarinet and a man with a voice like a warm room. He hears it too.
 
 He holds out his hand. "Dance with me in the kitchen, with the radio on?"
 
@@ -59,7 +61,13 @@ There's no band, no tent, no string of lights, no one watching. There's a pot ab
 
 He stops dancing for a second. Then he starts again.
 
-The potatoes overcook while we dance, and we eat them anyway, standing at the counter, mashed with a fork. He doesn't go home. He asks first, at the bedroom door, "Is this the night you want, in your own bed, or do you want another evening first?" and I say, "This one. Tonight. Will you stay?" He tells me there's a box in the cabinet over my sink, that he put it there this afternoon so I wouldn't find it like a surprise, and I laugh until I have to lean on the doorframe. He gets it. We take our time.
+The potatoes overcook while we dance, and we eat them anyway, standing at the counter, mashed with a fork.
+
+He doesn't go home. He asks first, at the bedroom door, "Is this the night you want, in your own bed, or do you want another evening first?"
+
+"This one," I say. "Tonight. Will you stay?"
+
+He tells me there's a box in the cabinet over my sink, that he put it there this afternoon so I wouldn't find it like a surprise, and I laugh until I have to lean on the doorframe. He gets it. In the bedroom he takes one out and puts it on, and then we take our time.
 
 The radio is still playing in the kitchen. On the stove, the pot of potatoes sits off the heat, gone soft and cloudy, waiting for somebody to remember it.`,
   textHot: `Sunday is the first ordinary day, and we treat it like a holiday.
@@ -80,7 +88,9 @@ The man who sells me twine does see us. He raises his eyebrows at me from the do
 
 "Good," I say. "Let it."
 
-We do nothing important all day. That's the plan, and we keep to it. We walk to the river and back. We sit on the bench outside my dark shop in the sun, our shoulders touching, and watch the street go by. We buy a chicken and potatoes and a bunch of parsley at the corner market. The woman at the register has known me for six years, since the week I signed my first lease, and she looks at our joined hands and says, "Well, it's about time," and gives me the parsley free.
+We do nothing important all day. That's the plan, and we keep to it. We walk to the river and back. We sit on the bench outside my dark shop in the sun, our shoulders touching, and watch the street go by.
+
+We buy a chicken and potatoes and a bunch of parsley at the corner market. The woman at the register has known me for six years, since the week I signed my first lease, and she looks at our joined hands and says, "Well, it's about time," and gives me the parsley free.
 
 "Can I ask you something?" he says, on the bench. "Why here? Why did you want the first day to be here, and not there?"
 
@@ -107,7 +117,7 @@ He laughs at himself and puts the potato down. "No. I'm not doing it with a pota
 
 "I know you will. That's the whole thing." He wipes his hands. "That's what I wanted to say. That you'd be here."
 
-The radio goes to a slow song, an old one, a clarinet and a man with a voice like a warm room. He hears it. I see him hear it.
+The radio goes to a slow song, an old one, a clarinet and a man with a voice like a warm room. He hears it too.
 
 He holds out his hand. "Dance with me in the kitchen, with the radio on?"
 

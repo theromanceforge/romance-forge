@@ -18,7 +18,9 @@ He looks down at our hands. Then he looks at me, and the corner of his mouth goe
 
 "Here. Now. All the way down the hill."
 
-We walk down that way. The road to the harbor is steep and patched, with rugosa roses gone to hips along the ditches, fat and orange. My florist's eye goes to them out of habit. They would hold in a vase for a week. Behind us I can hear the rest of them coming, the wheels of a dozen roller bags on the asphalt, cousins arguing about seats, someone's uncle singing the last song from the band.
+We walk down that way. The road to the harbor is steep and patched, with rugosa roses gone to hips along the ditches, fat and orange. My florist's eye goes to them out of habit. They would hold in a vase for a week.
+
+Behind us I can hear the rest of them coming, the wheels of a dozen roller bags on the asphalt, cousins arguing about seats, someone's uncle singing the last song from the band.
 
 The aunt who asked about my travel trouble all week catches up with us at the bend. She looks at our hands. She looks at him.
 
@@ -26,7 +28,7 @@ The aunt who asked about my travel trouble all week catches up with us at the be
 
 "Yes," he says, before I can decide how to answer. "And no. We're together."
 
-She considers this for a long moment, her mouth pursed. Then she pats my arm twice and says, "Good. He carries things," and goes on ahead with her bag thumping behind her. I laugh so hard I have to stop walking.
+She considers this for a long moment. Then she pats my arm twice and says, "Good. He carries things," and goes on ahead with her bag thumping behind her. I laugh so hard I have to stop walking.
 
 Lena finds us at the bottom of the hill, by the ticket shed. She is in sunglasses and Grant's sweater, and she has her phone in her hand, and she puts it away when she sees us. She does not say anything for a second. Her face does it for her. Then she puts her arms around my neck and holds on, and I feel her shoulders shake once.
 
@@ -86,7 +88,9 @@ He looks down at our hands. Then he looks at me, and the corner of his mouth goe
 
 "Here. Now. All the way down the hill."
 
-We walk down that way. The road to the harbor is steep and patched, with rugosa roses gone to hips along the ditches, fat and orange. My florist's eye goes to them out of habit. They would hold in a vase for a week. Behind us I can hear the rest of them coming, the wheels of a dozen roller bags on the asphalt, cousins arguing about seats, someone's uncle singing the last song from the band.
+We walk down that way. The road to the harbor is steep and patched, with rugosa roses gone to hips along the ditches, fat and orange. My florist's eye goes to them out of habit. They would hold in a vase for a week.
+
+Behind us I can hear the rest of them coming, the wheels of a dozen roller bags on the asphalt, cousins arguing about seats, someone's uncle singing the last song from the band.
 
 The aunt who asked about my travel trouble all week catches up with us at the bend. She looks at our hands. She looks at him.
 
@@ -94,7 +98,7 @@ The aunt who asked about my travel trouble all week catches up with us at the be
 
 "Yes," he says, before I can decide how to answer. "And no. We're together."
 
-She considers this for a long moment, her mouth pursed. Then she pats my arm twice and says, "Good. He carries things," and goes on ahead with her bag thumping behind her. I laugh so hard I have to stop walking.
+She considers this for a long moment. Then she pats my arm twice and says, "Good. He carries things," and goes on ahead with her bag thumping behind her. I laugh so hard I have to stop walking.
 
 Lena finds us at the bottom of the hill, by the ticket shed. She is in sunglasses and Grant's sweater, and she has her phone in her hand, and she puts it away when she sees us. She does not say anything for a second. Her face does it for her. Then she puts her arms around my neck and holds on, and I feel her shoulders shake once.
 

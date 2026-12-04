@@ -48,11 +48,19 @@ He kisses me, and we undress each other in the gray light, laughing at a stuck b
 "I used to imagine—" he starts, against my temple, and then he laughs at himself and doesn't finish it.
 I don't make him. I already know.
 
-Afterward the fog burns off. We lie in the narrow bed and watch the window go from gray to white to blue. He runs his thumb along my arm from wrist to elbow and back. I can hear the inn waking up below us, chairs scraping, someone laughing in the kitchen. We talk about nothing. The tape measure on the sill. Whether the eaves were added in the twenties. He thinks so. He shows me the seam in the plaster where the old roofline was, and I pretend to be interested, and then I am. We go down for lunch late, and nobody says anything, and I don't care what anybody's face does.
+Afterward the fog burns off. We lie in the narrow bed and watch the window go from gray to white to blue. He runs his thumb along my arm from wrist to elbow and back.
 
-That night, at the last dinner in the long room, we sit together without discussing it, his chair pulled close enough that our shoulders touch when either of us reaches for bread. Nobody makes an announcement. Grant catches my eye across the table, looks at the two of us, and raises his water glass about an inch before he goes back to his fish. I eat the whole dinner and do not taste any of it, because his knee is against mine under the tablecloth, and he keeps it there through dessert.
+I can hear the inn waking up below us, chairs scraping, someone laughing in the kitchen. We talk about nothing. The tape measure on the sill. Whether the eaves were added in the twenties. He thinks so. He shows me the seam in the plaster where the old roofline was, and I pretend to be interested, and then I am.
 
-After dessert we walk out to the stone wall and sit in the dark with the lit windows of the inn behind us. He tells me what his Monday looks like: a kitchen job across town, a delivery in the afternoon, an estimate he has been avoiding. I tell him mine. A funeral order, two standing hotel arrangements, the van that needs two new tires. We fit the two days together like boards, looking for the place where they meet. It turns out to be six in the evening, at my door, with whatever is left of the light.
+We go down for lunch late, and nobody says anything, and I don't care what anybody's face does.
+
+That night, at the last dinner in the long room, we sit together without discussing it, his chair pulled close enough that our shoulders touch when either of us reaches for bread. Nobody makes an announcement.
+
+Grant catches my eye across the table, looks at the two of us, and raises his water glass about an inch before he goes back to his fish. I eat the whole dinner and do not taste any of it, because his knee is against mine under the tablecloth, and he keeps it there through dessert.
+
+After dessert we walk out to the stone wall and sit in the dark with the lit windows of the inn behind us. He tells me what his Monday looks like: a kitchen job across town, a delivery in the afternoon, an estimate he has been avoiding. I tell him mine. A funeral order, two standing hotel arrangements, the van that needs two new tires.
+
+We fit the two days together like boards, looking for the place where they meet. It turns out to be six in the evening, at my door, with whatever is left of the light.
 
 Saturday morning we carry our bags down to the front hall together. On the way past the small library I look in. The fog is gone from the window. The cold hearth is still cold. His cup is still on the globe's cradle, the coffee in it gone cold and filmed over, parked on the blue of the ocean where he set it down.
 
@@ -103,11 +111,19 @@ He kisses me hard enough to back me into the slanted ceiling, and his hand comes
 "I used to imagine—" he starts, against my temple, rough, and then he laughs at himself and doesn't finish it.
 I don't make him. He comes right after, shaking, with his face in my neck.
 
-Afterward the fog burns off. We lie in the narrow bed and watch the window go from gray to white to blue. He runs his thumb along my arm from wrist to elbow and back. I can hear the inn waking up below us, chairs scraping, someone laughing in the kitchen. We talk about nothing. The tape measure on the sill. Whether the eaves were added in the twenties. He thinks so. He shows me the seam in the plaster where the old roofline was, and I pretend to be interested, and then I am. We go down for lunch late, and nobody says anything, and I don't care what anybody's face does.
+Afterward the fog burns off. We lie in the narrow bed and watch the window go from gray to white to blue. He runs his thumb along my arm from wrist to elbow and back.
 
-That night, at the last dinner in the long room, we sit together without discussing it, his chair pulled close enough that our shoulders touch when either of us reaches for bread. Nobody makes an announcement. Grant catches my eye across the table, looks at the two of us, and raises his water glass about an inch before he goes back to his fish. I eat the whole dinner and do not taste any of it, because his knee is against mine under the tablecloth, and he keeps it there through dessert.
+I can hear the inn waking up below us, chairs scraping, someone laughing in the kitchen. We talk about nothing. The tape measure on the sill. Whether the eaves were added in the twenties. He thinks so. He shows me the seam in the plaster where the old roofline was, and I pretend to be interested, and then I am.
 
-After dessert we walk out to the stone wall and sit in the dark with the lit windows of the inn behind us. He tells me what his Monday looks like: a kitchen job across town, a delivery in the afternoon, an estimate he has been avoiding. I tell him mine. A funeral order, two standing hotel arrangements, the van that needs two new tires. We fit the two days together like boards, looking for the place where they meet. It turns out to be six in the evening, at my door, with whatever is left of the light.
+We go down for lunch late, and nobody says anything, and I don't care what anybody's face does.
+
+That night, at the last dinner in the long room, we sit together without discussing it, his chair pulled close enough that our shoulders touch when either of us reaches for bread. Nobody makes an announcement.
+
+Grant catches my eye across the table, looks at the two of us, and raises his water glass about an inch before he goes back to his fish. I eat the whole dinner and do not taste any of it, because his knee is against mine under the tablecloth, and he keeps it there through dessert.
+
+After dessert we walk out to the stone wall and sit in the dark with the lit windows of the inn behind us. He tells me what his Monday looks like: a kitchen job across town, a delivery in the afternoon, an estimate he has been avoiding. I tell him mine. A funeral order, two standing hotel arrangements, the van that needs two new tires.
+
+We fit the two days together like boards, looking for the place where they meet. It turns out to be six in the evening, at my door, with whatever is left of the light.
 
 Saturday morning we carry our bags down to the front hall together. On the way past the small library I look in. The fog is gone from the window. The cold hearth is still cold. His cup is still on the globe's cradle, the coffee in it gone cold and filmed over, parked on the blue of the ocean where he set it down.
 

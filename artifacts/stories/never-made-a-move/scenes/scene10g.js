@@ -20,9 +20,11 @@ He listens to all of it. He doesn't look away once. When I'm done, he nods, slow
 
 "I know I don't have to." He almost smiles. "That's what makes it mine."
 
-Something in my chest unknots that I didn't know was knotted. It isn't a secret anymore. That's the difference. For six years he kept it alone, and now it's out in the room, said, and the two of us know it together, and that turns out to be lighter than either of us expected.
+It isn't a secret anymore. For six years he kept it alone. Now it's out in the room, and the two of us know it together.
 
-Saturday we take the ferry like everyone else, side by side on the bench, and talk about the weather and the cousins. Halfway across, with the mainland coming up gray ahead of us, I tell him the rest. I'm going to learn what my own mornings look like. I'm going to sleep in the middle of the bed. I'm going to find out who I am when nobody is leaving or staying. He listens, and nods, and says it sounds like good work. The flight is long and bumpy and he gives me the window. When we land, he walks me out to the long-term lot, where his truck has a week of leaves on it, and drives me home.
+Saturday we take the ferry like everyone else, side by side on the bench, and talk about the weather and the cousins. Halfway across, with the mainland coming up gray ahead of us, I tell him the rest. I'm going to learn what my own mornings look like. I'm going to sleep in the middle of the bed. I'm going to find out who I am when nobody is leaving or staying. He listens, and nods, and says it sounds like good work.
+
+The flight is long and bumpy and he gives me the window. When we land, he walks me out to the long-term lot, where his truck has a week of leaves on it, and drives me home.
 
 He pulls into the alley behind my shop and cuts the engine. He carries my bag to the foot of my outside stairs and sets it on the bottom step, and doesn't go up them.
 
@@ -46,7 +48,9 @@ He takes his stool at the far end of the maple, the usual one. He puts my cup do
 
 The winter I had the flu, he came on a Thursday and found me gray at the register, and sent me upstairs. He ran the shop for two hours. He didn't know a single price. He wrote every sale on the side of a paper bag in his square capitals, ROSES, RED, SOME, $20?, and the till was off by four dollars, in my favor. I still have the bag in a drawer.
 
-It looks exactly like before. It isn't. Before, he was keeping something from me in plain sight, and I was not looking at it. Now he sits there, and I know, and he knows I know, and nothing is hidden in the hour at all. He talks about a kitchen job. I talk about the anemone woman. When she leaves, he grins at me over his cup.
+It looks exactly like before. It isn't. Before, he was keeping something from me in plain sight, and I was not looking at it. Now he sits there, and I know, and he knows I know, and nothing is hidden in the hour at all.
+
+He talks about a kitchen job. I talk about the anemone woman. When she leaves, he grins at me over his cup.
 
 "Hope," he says. "Which one is it?"
 
@@ -79,9 +83,11 @@ He listens to all of it. He doesn't look away once. When I'm done, he nods, slow
 
 "I know I don't have to." He almost smiles. "That's what makes it mine."
 
-Something in my chest unknots that I didn't know was knotted. It isn't a secret anymore. That's the difference. For six years he kept it alone, and now it's out in the room, said, and the two of us know it together, and that turns out to be lighter than either of us expected.
+It isn't a secret anymore. For six years he kept it alone. Now it's out in the room, and the two of us know it together.
 
-Saturday we take the ferry like everyone else, side by side on the bench, and talk about the weather and the cousins. Halfway across, with the mainland coming up gray ahead of us, I tell him the rest. I'm going to learn what my own mornings look like. I'm going to sleep in the middle of the bed. I'm going to find out who I am when nobody is leaving or staying. He listens, and nods, and says it sounds like good work. The flight is long and bumpy and he gives me the window. When we land, he walks me out to the long-term lot, where his truck has a week of leaves on it, and drives me home.
+Saturday we take the ferry like everyone else, side by side on the bench, and talk about the weather and the cousins. Halfway across, with the mainland coming up gray ahead of us, I tell him the rest. I'm going to learn what my own mornings look like. I'm going to sleep in the middle of the bed. I'm going to find out who I am when nobody is leaving or staying. He listens, and nods, and says it sounds like good work.
+
+The flight is long and bumpy and he gives me the window. When we land, he walks me out to the long-term lot, where his truck has a week of leaves on it, and drives me home.
 
 He pulls into the alley behind my shop and cuts the engine. He carries my bag to the foot of my outside stairs and sets it on the bottom step, and doesn't go up them.
 

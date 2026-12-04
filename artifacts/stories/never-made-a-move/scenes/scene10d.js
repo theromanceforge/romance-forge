@@ -10,7 +10,9 @@ There are not many boxes. He is a man who owns tools, mostly, and the tools are 
 
 "People give you mugs," he says. "I don't know why. I've never bought one."
 
-We decided in December, at my counter, on a Thursday. His one-bedroom across town was costing him money for a bed he slept in three nights a week. My apartment over the shop was too small for two people and exactly the right size for us. My lease renewed in March. He said, "What if I'm the one who moves?" I said yes before he'd finished the question. The woman buying tulips at the register pretended very hard not to have heard.
+We decided in December, at my counter, on a Thursday. His one-bedroom across town was costing him money for a bed he slept in three nights a week. My apartment over the shop was too small for two people and exactly the right size for us. My lease renewed in March.
+
+He said, "What if I'm the one who moves?" I said yes before he'd finished the question. The woman buying tulips at the register pretended very hard not to have heard.
 
 Now it is real. Now there is a pair of his boots by my door.
 
@@ -29,7 +31,9 @@ The spring he built the counters, he cut me a new key for the shop's back door, 
 He looks at the key a long time. Then he puts it on his own ring, between the truck key and the key to the workshop, and the ring is heavier by one.
 "I've wanted to wake up here since the first morning I—" he says, and stops, and puts the kettle on instead.
 
-We unpack until dark. His books go on the shelf beside mine and look like they belong there. His eleven mugs go in the cupboard, and two of mine come down to make room. His pan goes on the stove. I find a drawer for his pencils, and he laughs at me for giving pencils their own drawer, and then he uses it. Dinner is eggs in his pan, eaten standing up at the counter, because the chairs are full of folded shirts.
+We unpack until dark. His books go on the shelf beside mine and look like they belong there. His eleven mugs go in the cupboard, and two of mine come down to make room. His pan goes on the stove.
+
+I find a drawer for his pencils, and he laughs at me for giving pencils their own drawer, and then he uses it. Dinner is eggs in his pan, eaten standing up at the counter, because the chairs are full of folded shirts.
 
 Around seven there is a knock. It is Ruth from the bakery next door, in her coat, holding a loaf wrapped in a dish towel. She looks past me at the boxes and at him, standing at my stove with a spatula.
 
@@ -59,7 +63,7 @@ He reaches past me and opens the shallow drawer of the nightstand he carried up 
 
 "Yes," I say. "I want you to."
 
-He takes one from the tin and gets it on. We make love slowly in the white light, under the heavy quilt. We take our time. Afterward he goes down to the street for the paper and two coffees from the bakery, and comes back with snow on his hair, and gets back into bed with them.
+He takes one from the tin and gets it on, careful in the Sunday light. We make love slowly under the heavy quilt. We take our time. Afterward he goes down to the street for the paper and two coffees from the bakery, and comes back with snow on his hair, and gets back into bed with them.
 
 He hands me mine. He settles against the headboard with the paper and doesn't open it. Downstairs the shop is dark, and the maple counters are under their cloth, and tomorrow at seven I will go down and open the door. He'll be the one coming down the stairs behind me with two cups, instead of across town.`,
   textHot: `The first Saturday in March it snows on the boxes. Not much. It dusts the tops of them where they stand in the bed of his truck in the alley behind the shop. It makes the outside stairs slick. He scatters salt on every step before he lets me carry anything.
@@ -70,7 +74,9 @@ There are not many boxes. He is a man who owns tools, mostly, and the tools are 
 
 "People give you mugs," he says. "I don't know why. I've never bought one."
 
-We decided in December, at my counter, on a Thursday. His one-bedroom across town was costing him money for a bed he slept in three nights a week. My apartment over the shop was too small for two people and exactly the right size for us. My lease renewed in March. He said, "What if I'm the one who moves?" I said yes before he'd finished the question. The woman buying tulips at the register pretended very hard not to have heard.
+We decided in December, at my counter, on a Thursday. His one-bedroom across town was costing him money for a bed he slept in three nights a week. My apartment over the shop was too small for two people and exactly the right size for us. My lease renewed in March.
+
+He said, "What if I'm the one who moves?" I said yes before he'd finished the question. The woman buying tulips at the register pretended very hard not to have heard.
 
 Now it is real. Now there is a pair of his boots by my door.
 
@@ -89,7 +95,9 @@ The spring he built the counters, he cut me a new key for the shop's back door, 
 He looks at the key a long time. Then he puts it on his own ring, between the truck key and the key to the workshop, and the ring is heavier by one.
 "I've wanted to wake up here since the first morning I—" he says, and stops, and puts the kettle on instead.
 
-We unpack until dark. His books go on the shelf beside mine and look like they belong there. His eleven mugs go in the cupboard, and two of mine come down to make room. His pan goes on the stove. I find a drawer for his pencils, and he laughs at me for giving pencils their own drawer, and then he uses it. Dinner is eggs in his pan, eaten standing up at the counter, because the chairs are full of folded shirts.
+We unpack until dark. His books go on the shelf beside mine and look like they belong there. His eleven mugs go in the cupboard, and two of mine come down to make room. His pan goes on the stove.
+
+I find a drawer for his pencils, and he laughs at me for giving pencils their own drawer, and then he uses it. Dinner is eggs in his pan, eaten standing up at the counter, because the chairs are full of folded shirts.
 
 Around seven there is a knock. It is Ruth from the bakery next door, in her coat, holding a loaf wrapped in a dish towel. She looks past me at the boxes and at him, standing at my stove with a spatula.
 

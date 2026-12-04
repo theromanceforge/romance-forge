@@ -20,7 +20,7 @@ He comes around the end of a workbench wiping his hands on a rag. There is sawdu
 
 "I know what day it is."
 
-He looks at the coffees. He looks at my face. I watch him decide not to hope, and then fail.
+He looks at the coffees. He looks at my face. I watch hope land on him before he can stop it.
 "If this is about the cabinet hinges, I can come by Monday and—" he says, and then stops, because he knows it isn't, and he has never been able to lie to me with his face.
 
 "It's not about hinges," I say. "I said I'd find you. I'm here. I'm ready, Keene. Not for a week at a wedding. For this. For the ordinary part. For you with a head cold in March, and me with a funeral order at six in the morning. I want all of it, and I want it with you, and I'm done needing more time."
@@ -82,7 +82,7 @@ He comes around the end of a workbench wiping his hands on a rag. There is sawdu
 
 "I know what day it is."
 
-He looks at the coffees. He looks at my face. I watch him decide not to hope, and then fail.
+He looks at the coffees. He looks at my face. I watch hope land on him before he can stop it.
 "If this is about the cabinet hinges, I can come by Monday and—" he says, and then stops, because he knows it isn't, and he has never been able to lie to me with his face.
 
 "It's not about hinges," I say. "I said I'd find you. I'm here. I'm ready, Keene. Not for a week at a wedding. For this. For the ordinary part. For you with a head cold in March, and me with a funeral order at six in the morning. I want all of it, and I want it with you, and I'm done needing more time."

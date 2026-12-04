@@ -6,7 +6,9 @@ export default {
 
 We booked our seats months ago, separately, the way two friends going to the same wedding would. He's in row nine. I'm in row twenty-three. Neither of us has asked the gate agent to change it, and neither of us is going to.
 
-We decided on the ferry, standing at the rail with the island going small behind us. We didn't fight about it. We talked the way we've always talked over the maple counter, plainly, with long pauses. The week was real. It was the best week either of us has had. And we're going to let it be a week, because home is home. I have a shop to keep open and a life to put back together, on my own, at my own speed. He has his work. We'll be friends. Not the careful kind we were. A newer kind, that has seen this.
+We decided on the ferry, standing at the rail with the island going small behind us. We didn't fight about it. We talked the way we've always talked over the maple counter, plainly, with long pauses.
+
+The week was real. It was the best week either of us has had. And we're going to let it be a week, because home is home. I have a shop to keep open and a life to put back together, on my own, at my own speed. He has his work. We'll be friends. Not the careful kind we were. A newer kind, that has seen this.
 
 He goes to the coffee cart before we sit. He comes back with two cups and hands me mine without asking what I want, because he has never once needed to ask. It is exactly right. Too much milk, no sugar, the lid off so it cools. I hold it in both hands and don't drink it for a while.
 
@@ -46,7 +48,7 @@ We stand and step a little away from the chairs, toward the window, where the li
 
 "Yes," he says. "I'd like that."
 
-He kisses me in front of the long windows, gently, with his hand at my jaw. It's not a goodbye kiss the way they are in movies. It's quieter than that, and longer. It's a kiss that knows where it's going, and goes there, and stops, and the stopping is part of it.
+He kisses me in front of the long windows, gently, with his hand at my jaw. It's quieter than a movie goodbye, and longer. Then it stops, and the stopping is part of it.
 
 Group two is his. The agent says it twice, the second time a little louder, looking at the last few people still in their chairs.
 
@@ -58,14 +60,16 @@ It is a finished sentence, every word of it, and I feel it land somewhere under 
 
 "Thank you for the week," I say. "Thank you for every day of it."
 
-He nods once, and then he turns, and hands his pass to the agent, and walks down the jet bridge without looking back. I know it's a kindness that he doesn't.
+He nods once, and then he turns, and hands his pass to the agent, and walks down the jet bridge without looking back. I don't need him to.
 
 I sit down in the plastic chair again with my blue boarding pass in my lap. Row twenty-three, group five. Outside the window, his plane, our plane, waits on the tarmac with its door still open, and the agent hasn't called my number yet.`,
   textHot: `The mainland airport is one long room with a coffee cart and a wall of windows facing the runway. There are four gates, and three of them are dark. Ours has a dozen people from the wedding sitting in the plastic chairs with their carry-ons between their feet, half asleep, still sunburned from Thursday.
 
 We booked our seats months ago, separately, the way two friends going to the same wedding would. He's in row nine. I'm in row twenty-three. Neither of us has asked the gate agent to change it, and neither of us is going to.
 
-We decided on the ferry, standing at the rail with the island going small behind us. We didn't fight about it. We talked the way we've always talked over the maple counter, plainly, with long pauses. The week was real. It was the best week either of us has had. And we're going to let it be a week, because home is home. I have a shop to keep open and a life to put back together, on my own, at my own speed. He has his work. We'll be friends. Not the careful kind we were. A newer kind, that has seen this.
+We decided on the ferry, standing at the rail with the island going small behind us. We didn't fight about it. We talked the way we've always talked over the maple counter, plainly, with long pauses.
+
+The week was real. It was the best week either of us has had. And we're going to let it be a week, because home is home. I have a shop to keep open and a life to put back together, on my own, at my own speed. He has his work. We'll be friends. Not the careful kind we were. A newer kind, that has seen this.
 
 He goes to the coffee cart before we sit. He comes back with two cups and hands me mine without asking what I want, because he has never once needed to ask. It is exactly right. Too much milk, no sugar, the lid off so it cools. I hold it in both hands and don't drink it for a while.
 
@@ -117,7 +121,7 @@ It is a finished sentence, every word of it, and I feel it land somewhere under 
 
 "Thank you for the week," I say. "Thank you for every day of it."
 
-He nods once, and then he turns, and hands his pass to the agent, and walks down the jet bridge without looking back. I know it's a kindness that he doesn't.
+He nods once, and then he turns, and hands his pass to the agent, and walks down the jet bridge without looking back. I don't need him to.
 
 I sit down in the plastic chair again with my blue boarding pass in my lap. Row twenty-three, group five. Outside the window, his plane, our plane, waits on the tarmac with its door still open, and the agent hasn't called my number yet.`,
   choices: []
