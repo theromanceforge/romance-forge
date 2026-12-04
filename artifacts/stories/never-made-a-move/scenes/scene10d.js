@@ -51,13 +51,15 @@ He opens his eyes and finds me already looking.
 
 He pulls me closer. "Do you want to start the first Sunday properly," he asks, "or do you want coffee first?"
 
-"Properly. Coffee can wait." I kiss the corner of his mouth. "And we said we'd stop using anything once the tests came back. They came back. Do you still want that?"
+"Properly. Coffee can wait." I kiss the corner of his mouth.
 
-"Yes," he says. "If you do."
+He reaches past me and opens the shallow drawer of the nightstand he carried up last night. A small tin sits at the front, the lid dented, the kind that once held mints.
 
-"I do."
+"I unpacked this first," he says, a little red. "Do you want me to use one?"
 
-We make love slowly in the white light, under the heavy quilt, with nothing between us at all, and it is new in a way I didn't expect after all these months. We take our time. Afterward he goes down to the street for the paper and two coffees from the bakery, and comes back with snow on his hair, and gets back into bed with them.
+"Yes," I say. "I want you to."
+
+He takes one from the tin and gets it on. We make love slowly in the white light, under the heavy quilt. We take our time. Afterward he goes down to the street for the paper and two coffees from the bakery, and comes back with snow on his hair, and gets back into bed with them.
 
 He hands me mine. He settles against the headboard with the paper and doesn't open it. Downstairs the shop is dark, and the maple counters are under their cloth, and tomorrow at seven I will go down and open the door. He'll be the one coming down the stairs behind me with two cups, instead of across town.`,
   textHot: `The first Saturday in March it snows on the boxes. Not much. It dusts the tops of them where they stand in the bed of his truck in the alley behind the shop. It makes the outside stairs slick. He scatters salt on every step before he lets me carry anything.
@@ -109,13 +111,15 @@ He opens his eyes and finds me already looking.
 
 He pulls me closer. "Do you want to start the first Sunday properly," he asks, "or do you want coffee first?"
 
-"Properly. Coffee can wait." I kiss the corner of his mouth. "And we said we'd stop using anything once the tests came back. They came back. Do you still want that?"
+"Properly. Coffee can wait." I kiss the corner of his mouth.
 
-"Yes," he says, and his voice drops. "If you do."
+He rolls me under him slowly. His skin is warm from sleep and the quilt is heavy on both of us, and he kisses my throat, my collarbone, until I'm arching up into him. Then he reaches past me and opens the shallow drawer of the nightstand he carried up last night. A small tin sits at the front, the lid dented, the kind that once held mints.
 
-"I do."
+"I unpacked this first," he says, a little red. "Do you want me to use one?"
 
-He rolls me under him slowly. His skin is warm from sleep and the quilt is heavy on both of us, and he kisses my throat, my collarbone, until I'm arching up into him. When he pushes into me with nothing between us, for a second neither of us breathes. It is so much more. I feel all of him, the heat, the drag of it, every slow inch as he moves. "Fuck," he breathes against my mouth, wondering, and I laugh and then I can't laugh. He takes me slow and deep under the quilt until I'm shaking, and comes inside me with a long, broken sound, my name somewhere in it. We lie tangled after. Then he goes down to the street for the paper and two coffees from the bakery, and comes back with snow on his hair, and gets back into bed with them.
+"Yes," I say. "I want you to."
+
+He takes one from the tin and gets it on, watching my face instead of his hands. Then he pushes into me, and for a second neither of us breathes. I feel the heat of him, the slow slide, every inch as he moves. "Fuck," he breathes against my mouth, and I laugh and then I can't laugh. He takes me slow and deep under the quilt until I'm shaking, and comes with a long, broken sound, my name somewhere in it. We lie tangled after. Then he goes down to the street for the paper and two coffees from the bakery, and comes back with snow on his hair, and gets back into bed with them.
 
 He hands me mine. He settles against the headboard with the paper and doesn't open it. Downstairs the shop is dark, and the maple counters are under their cloth, and tomorrow at seven I will go down and open the door. He'll be the one coming down the stairs behind me with two cups, instead of across town.`,
   choices: []
