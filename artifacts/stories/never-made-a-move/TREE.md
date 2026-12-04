@@ -1,6 +1,6 @@
 # Never Made a Move — Choice tree (Layers 1–10)
 
-**Status:** locked 2026-11-22 (CEO Jake). All 97 IDs, titles, one-line beats, and draft choice labels, colored to the lock. L1–L7 prose is Editor-passed. L8 follows this file. L5–L7 Warm labels match the Editor's files; Hot label tails live only in the scene files.  
+**Status:** locked 2026-11-22 (CEO Jake). All 97 IDs, titles, one-line beats, and draft choice labels, colored to the lock. L1–L8 prose is Editor-passed (L8 at `499f543`/`9fa36c8`). L9 follows this file. L5–L7 Warm labels match the Editor's files; Hot label tails live only in the scene files.  
 **PREMISE:** locked (names, Kittiwake Island / the Eastlight Inn, jobs, the ex, heat and ending range). **Publish:** held until the full tree is in and the Editor has signed off.
 
 **Total: 97 scenes** across 10 layers. Non-endings: exactly two outbound IDs, always into the next layer. Layer 10: distinct endings (`choices: []`).
@@ -226,7 +226,14 @@ Rules that hold on **every** path:
 - `8f`←`7e`,`7f`: from `7e` she chose to wait for the dance and do this in the open; from `7f` she already told him yes, tonight, after it was over. Do not assume the spoken "yes, tonight" is already in. He still asks before the night.
 - `8g`←`7g`,`7l`: from `7g` she let the day carry them to the dance; from `7l` she kept her hands to herself until Friday. The wait still holds. Do not assume a hidden hand, and do not assume they sat together waiting to walk.
 - `8h`←`7g`,`7h`: from `7g` she told him Friday still stands; from `7h` she thanked him and meant the wait. He walks her to her door and stops. Do not assume only one of those sentences.
-- Later L8 nodes, when written, stay inside the same rule: lean only on history every parent shares.
+- `8i`←`7h`,`7i`: from `7h` she told him the wait is almost over; from `7i` she kept the getting-ready door closed and got through the day. Shared: Friday is named and the wait holds. Do not assume either sentence was spoken in the afternoon. She asks for the kiss and to be left at the door; he stops there.
+- `8j`←`7i`,`7j`: from `7i` she opened the door to say she still meant Friday; from `7j` she told him she still wants Friday. She says it plainly on the floor; do not assume an earlier telling, and do not assume she said she might not walk back to her room.
+- `8k`←`7j`,`7k`: from `7j` she told him she didn't know if she could walk back to her room; from `7k` she chose to hear the speech from the floor. Do not assume the doubt was spoken, and do not assume a private hearing of the speech. Line cut or kept stays neutral. She offers the one kiss.
+- `8l`←`7k`,`7l`: from `7k` she asked to hear the speech once, alone; from `7l` she took his hand where no one was looking. The hidden hand is played in this scene. Do not assume the private hearing.
+- `8m`←`7m`,`7p`: from `7m` she got through the ceremony to deal with him later; from `7p` she told Grant she was fine and did her job. Do not assume the Grant exchange. He starts and cannot finish; she says the sentence to the end.
+- `8n`←`7m`,`7n`: from `7m` she found him before it all started; from `7n` she asked him, finally, to say it. Do not assume which trigger. She asks for the rest; he says "I love you."
+- `8o`←`7n`,`7o`: from `7n` she let the hallway be a hallway; from `7o` she kept her face easy until the dance. Do not assume a hallway scene on the page. He says he is in love with her; she does not answer on the floor.
+- `8p`←`7o`,`7p`: from `7o` she stepped out for air; from `7p` she stuck it out as friends through the dance. Do not assume he followed her out, and do not assume Grant's look. She finishes it: "So here they are. I want you."
 
 
 | ID | Group | Title | Beat | Choice A | Choice B |
@@ -239,14 +246,26 @@ Rules that hold on **every** path:
 | `scene8f` | T | Yes, Tonight | She told him yes, tonight, after this was over. The slow dance is the last public hour. First night together; he is done waiting, and he still asks. | → `scene9c` — Tell him you don't want this to be only a wedding week | → `scene9b` — Hold him and don't decide anything yet |
 | `scene8g` | W | Carry You to the Dance | The wait still holds. The slow dance is long, and they go back to separate rooms. Friday is close enough to touch. | → `scene9d` — Go to him in the morning, as you said you would | → `scene9f` — Take the walk to the dock, or the terrace, and think first |
 | `scene8h` | W | Friday Still Stands | She thanks him, or tells him Friday still stands. He walks her to her door and stops. The dance is already in their bodies. | → `scene9d` — Open the door in the morning | → `scene9e` — Ask for one more conversation before you start |
-| `scene8i` | W | Almost Over | The wait is almost over, and Thursday night is still Thursday night. They dance, and they stop at the door. | → `scene9e` — Tell him, in the morning, that you want to start at home | → `scene9d` — Tell him, in the morning, that the wait is done |
+| `scene8i` | W | Almost Over | The wait is almost over, and Thursday night is still Thursday night. They dance; she asks for a kiss and to be left at the door, and he stops there. | → `scene9e` — Tell him, in the morning, that you want to start at home | → `scene9d` — Tell him, in the morning, that the wait is done |
 | `scene8j` | W | You Still Want Friday | She says it plainly on the floor, or just after. He takes it. Separate rooms. The night is long. | → `scene9f` — Meet him at breakfast like a couple who are about to begin | → `scene9e` — Meet him at breakfast and slow it down |
-| `scene8k` | W | The Speech from the Floor | She hears the speech with everyone else, line cut or carefully kept, history-neutral. Then the slow dance. Then the door. | → `scene9d` — Answer him in the morning with a yes | → `scene9f` — Answer him in the morning with the truth about the airport |
+| `scene8k` | W | The Speech from the Floor | She hears the speech with everyone else, line cut or carefully kept, history-neutral. Then the slow dance, one kiss she offers, then the door. | → `scene9d` — Answer him in the morning with a yes | → `scene9f` — Answer him in the morning with the truth about the airport |
 | `scene8l` | W | Where No One Is Looking | A hand in a hidden place, a dance in a public one, a rule that still holds until morning. | → `scene9e` — Spend Friday talking about the rest of your lives | → `scene9f` — Spend Friday as if it might be the last easy day |
-| `scene8m` | Q | Deal With Him Later | The day held. The dance does not. One of them says the sentence all the way to the end. They don't spend the night; they need the morning. | → `scene9g` — Find him at breakfast and say yes | → `scene9h` — Find him at breakfast and tell him you need more time than a morning |
-| `scene8n` | Q | Stop Pretending | She asked him to say it, or she found him before the ceremony and the rest spilled into the dance. The confession is out. They part for the night, wrecked and careful. | → `scene9g` — Don't wait any longer than Friday | → `scene9h` — Tell him this can't start in an inn at your sister's wedding |
-| `scene8o` | Q | Until the Dance | She kept her face easy, or let a hallway be a hallway, until the slow dance took the cover off. He says it. She hears it. Morning will have to hold the answer. | → `scene9h` — Take the night to think, and meet him in the lobby | → `scene9g` — Kiss him at the end of the dance and tell him to find you at dawn |
-| `scene8p` | Q | Through the Dance | They try to get through it as friends. They fail, kindly. The sentence gets finished on the floor, or just off it. Separate rooms. | → `scene9h` — Let morning be a goodbye if it has to be | → `scene9g` — Let morning be a beginning |
+| `scene8m` | Q | Deal With Him Later | The day held. The dance does not. He starts the sentence and cannot finish; she says it all the way to the end. They don't spend the night; they need the morning. | → `scene9g` — Find him at breakfast and say yes | → `scene9h` — Find him at breakfast and tell him you need more time than a morning |
+| `scene8n` | Q | Stop Pretending | She asked him to say it, or she found him before the ceremony and the rest spilled into the dance. She asks for the rest; he says he loves her. They part for the night, wrecked and careful. | → `scene9g` — Don't wait any longer than Friday | → `scene9h` — Tell him this can't start in an inn at your sister's wedding |
+| `scene8o` | Q | Until the Dance | She kept her face easy, or let a hallway be a hallway, until the slow dance took the cover off. He says he is in love with her. She hears it and does not answer on the floor. Morning will have to hold the answer. | → `scene9h` — Take the night to think, and meet him in the lobby | → `scene9g` — Kiss him at the end of the dance and tell him to find you at dawn |
+| `scene8p` | Q | Through the Dance | They try to get through it as friends. They fail, kindly. She finishes the sentence just off the floor: "So here they are. I want you." Separate rooms. | → `scene9h` — Let morning be a goodbye if it has to be | → `scene9g` — Let morning be a beginning |
+
+**L9 openings are history-neutral** (lean only on what all four parents share):
+- `9a`←`8a`,`8b`,`8d`,`8e`: they spent Thursday night together in one of their rooms. Do not assume whose room, that Lena already knows, or how the ex's message was handled.
+- `9b`←`8a`,`8c`,`8d`,`8f`: they spent Thursday night together. Do not assume she slipped out, woke sure, or kept Friday to the two of them; the size of it arrives either way.
+- `9c`←`8b`,`8c`,`8e`,`8f`: they spent Thursday night together. Do not assume Lena saw them, that given names were spoken, or that moving was already raised.
+- `9d`←`8g`,`8h`,`8i`,`8k`: Friday morning, she goes to him or opens her door to him. Do not assume which, and do not assume the speech or the wording of her answer.
+- `9e`←`8h`,`8i`,`8j`,`8l`: they talk on Friday. Do not assume which ask started it (one more conversation, start at home, slow it down, the rest of their lives).
+- `9f`←`8g`,`8j`,`8k`,`8l`: one last day in this place. Do not assume the dock walk, the breakfast, or the airport truth came first.
+- `9g`←`8m`,`8n`,`8o`,`8p`: the words were said on Thursday night, by him or by her. Do not assume who said them, or that dawn was named.
+- `9h`←`8m`,`8n`,`8o`,`8p`: same; do not assume which reason she gave for needing more than a morning. Keep the sister's wedding out of every sensual line.
+
+**L9 heat placement** (so each node's two choices stay true): `9c` may run a second, morning time (Together, fresh ask and protection). `9f` is the first time on the Wait paths that land there. `9g` is the first time on the Quiet paths. `9d` ends at the threshold with the question asked, so `10c` can carry the first morning and `10g` can still be "not ready." `9a`, `9b`, `9e`, and `9h` have no sex.
 
 **L8→L9 map:** 9a←8a,8b,8d,8e · 9b←8a,8c,8d,8f · 9c←8b,8c,8e,8f · 9d←8g,8h,8i,8k · 9e←8h,8i,8j,8l · 9f←8g,8j,8k,8l · 9g←8m,8n,8o,8p · 9h←8m,8n,8o,8p. Four parents each, all inside their group.
 
@@ -262,7 +281,7 @@ Rules that hold on **every** path:
 | `scene9d` | W | The Morning She Promised | Friday, as she said. The wait is over if she wants it to be. First night together can be this morning, or this afternoon, in a quiet room, adults only. | → `scene10c` — Tell him the wait is done | → `scene10g` — Tell him you're not ready, and that he doesn't have to go anywhere |
 | `scene9e` | W | One More Conversation | She wanted to start at home, or to slow it down, or to talk about the rest of their lives. They talk. The morning ferry is tomorrow. | → `scene10j` — Start at home, and mean it | → `scene10e` — Ask him now, before the ferry |
 | `scene9f` | W | The Last Easy Day | A walk to the dock or the terrace, breakfast like a beginning, or the truth about the airport. They have one day left in this place. | → `scene10d` — Ask if one of you can change a city | → `scene10h` — Have the day, and let the week end when you fly |
-| `scene9g` | Q | Friday, Then | He said it last night. She said yes, or asked him to find her at dawn. Friday morning is the first time the line has anywhere to go. | → `scene10a` — Say yes, in the open, and let Lena be glad | → `scene10j` — Say you want him, and you want the first day to be at home |
+| `scene9g` | Q | Friday, Then | The words were said last night, by him or by her. She said yes, or asked him to find her at dawn. Friday morning is the first time the line has anywhere to go. | → `scene10a` — Say yes, in the open, and let Lena be glad | → `scene10j` — Say you want him, and you want the first day to be at home |
 | `scene9h` | Q | The Lobby | She needed more time than a morning, or she wouldn't start in the inn, or she took the night to think. They meet in the lobby with their bags almost packed. | → `scene10f` — Tell him not this week, and that you will come find him | → `scene10h` — Tell him the week is what you can give, and let the goodbye be clean |
 
 **L9→L10 map:** 10a←9a,9g · 10b←9a · 10c←9d · 10d←9c,9f · 10e←9c,9e · 10f←9b,9h · 10g←9d · 10h←9f,9h · 10i←9b · 10j←9e,9g. Sixteen arrows; every ending reached. Every L9 node's two arrows lead to different shapes of a life (together now, engaged, later, at home, or not).
@@ -319,4 +338,4 @@ scene1
 
 Layers 5–10: see tables above. Three threads run through it: **The sentence** (swallowed, then spoken, then answered), **The week** (Lena's wedding, and whether they steal it), and **The wait** (six years, then a day, then whatever she asks for).
 
-Next: L8 prose (scene8a–8p) for the Editor's line pass, then L9.
+Next: L9 prose (scene9a–9h) for the Editor's line pass, then L10.
