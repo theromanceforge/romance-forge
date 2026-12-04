@@ -33,7 +33,7 @@ He looks at me as if he is checking that I am still here, still willing to walk 
 
 "Yes," he says.
 
-"Once, then."
+"Just the one, then."
 
 The kiss happens on the grass, with the tent glowing behind us and the guestbook not watching. It is kind, and it is not only kind. When it ends, a drop from the canvas lands on my wrist, cold. I laugh once, surprised, and he does too. That laugh is the most friendly thing we have done all night, and it is not a friend laugh. We go back in only long enough to leave, not long enough to start another song.
 
@@ -92,7 +92,7 @@ He looks at me as if he is checking that I am still here, still willing to walk 
 
 "Yes," he says.
 
-"Once, then."
+"Just the one, then."
 
 The kiss happens on the grass, with the tent glowing behind us and the guestbook not watching. It is kind, and it is not only kind. It is a mouth I have wanted, warm, a little desperate, held to one kiss by a promise we just made. When it ends, a drop from the canvas lands on my wrist, cold. I laugh once, surprised, and he does too. That laugh is the most friendly thing we have done all night, and it is not a friend laugh. We go back in only long enough to leave, not long enough to start another song.
 
