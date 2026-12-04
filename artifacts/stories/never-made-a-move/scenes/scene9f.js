@@ -105,7 +105,7 @@ After, we lie in the slanted light and do not talk for a long time. The window i
 
 The ferry schedule is tucked into the corner of the mirror frame across the room, where I put it on the first day. From the bed I can see that tomorrow's first boat is circled in pencil. He sees me looking at it. He doesn't look away from it either.`,
   choices: [
-    { id: "scene10d", text: "Ask if one of you can change a city", textHot: "Ask if one of you can change a city" },
+    { id: "scene10d", text: "Ask him if one of you can move across town, so it's one address", textHot: "Ask him if one of you can move across town, so it's one address" },
     { id: "scene10h", text: "Have the day, and let the week end when you fly", textHot: "Have the day, and let the week end when you fly" }
   ]
 };
