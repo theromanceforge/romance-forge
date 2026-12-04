@@ -17,19 +17,42 @@ Under my breath, not quite to him:
 "If I keep your hand I will—"
 I do not finish it. He gives my back the smallest pressure, a received message, and we turn under the dead bulb and the live ones, and I let the sentence die in the noise.
 
-"Can I kiss you on this floor?" he asks.
+"This floor can have a kiss," he says. "Do you want it to?"
 
 "Yes," I say. "On the floor. The rest can wait until tomorrow."
 
-The kiss is public and brief, and it still lands. We do not hide it. We also do not explain it. When we part, the dead bulb is still dead, and Friday is still not tonight, and my mouth knows both of those facts at once.
+The kiss is public and brief, and it still lands. We do not hide it. We also do not explain it. When we part, the dead bulb is still dead, and Friday is still not tonight, and my mouth knows both of those facts together.
 
 A hidden hand is not a night. I said that to myself in the boxwood, and I am saying it again under these lanterns, where anyone still dancing could glance over and see only a kiss, not a change of plan. He keeps his hand at my back, public, allowed, and I keep mine at his shoulder. We have already taken the private thing we were going to take. The rest stays where I put it, in the morning, not in his room and not in mine.
 
 The week the cooler gasket failed, he sat on the shop floor with a flashlight in his teeth, talking only about the gasket. I handed him the new one and did not lean down farther than the work required. He got the seal in. The cooler held. He washed his hands in the back sink and left a wet print on the towel, neat, like a person who knows where the towel is. I can hold a hand in a hedge and still go back to my own bed. The work of waiting is still work I asked for.
 
-When the song ends we walk through a service corridor at the side of the inn. I keep a little space between us, on purpose. Not a cold space. A chosen one. He matches it without comment, the way he matches a pace in a shop aisle when I am carrying something breakable. I am carrying this night, and it is breakable, and he seems to know. I almost thank him for that, and then I only walk, because thanking him would start a larger talk than this hall can hold. The rule is still the rule I asked for. I can feel the cost of it in my hands, and I keep paying it anyway, all the way to my door. A rubber mat runs down the middle, curled at one corner. A mop bucket has been left against the wall, the water gray, the mop wrung and leaning. The air smells like lemon cleaner and old gravy. It is an unbeautiful hall, which helps. We do not have to be graceful in it. A paper work order is taped to the wall, the ink smeared where a wet hand touched it. I read the date, which is last week, and I do not fix the tape. My door is at the far end, with a metal kick plate and a key already in my fist. His is the other way, past the kitchen's back swing door, which thumps once as we pass and then is quiet. A crate of empty bottles waits by that door, faintly sweet, and we step around it without comment.
+When the song ends we walk through a service corridor at the side of the inn. I keep a little space between us, on purpose. Not a cold space. A chosen one. He matches it without comment, the way he matches a pace in a shop aisle when I am carrying something breakable.
+
+"You don't have to match this space all the way down the hall," I say.
+
+"I know. I want to."
+
+I keep the space anyway, all the way down the hall. The rule is still the rule I asked for, and I can feel the cost of it in my hands.
+
+I almost thank him for that, and then I only walk, because thanking him would start a larger talk than this hall can hold. The air smells like lemon cleaner and old gravy. It is an unbeautiful hall, which helps.
+
+A line cook comes through the swing door with a tray of rinsed glasses, sees us, and turns back the other way.
+
+"We're obvious," I say.
+
+"Only to people who already knew," he says.
+
+I almost smile at that, and then I don't, because a smile in this hall would ask him closer.
+
+My door is at the far end, a key already in my fist. His is the other way, past the kitchen's back swing door, which thumps once as we pass and then is quiet.
 
 At my door we stop. Our hands hang close and do not find each other again.
+
+"If I start a larger talk now, I won't finish it well," I say.
+
+"Then don't start it."
+
 "Morning," he says.
 
 "Morning," I say.
@@ -50,19 +73,36 @@ Under my breath, not quite to him:
 "If I keep your hand I will—"
 I do not finish it. He gives my back the smallest pressure, a received message, and we turn under the dead bulb and the live ones, and I let the sentence die in the noise.
 
-"Can I kiss you on this floor?" he asks.
+"This floor can have a kiss," he says. "Do you want it to?"
 
 "Yes," I say. "On the floor. The rest can wait until tomorrow."
 
-The kiss is public and brief, and it still lands. It is a warm press that I feel in my throat. We do not hide it. We also do not explain it. When we part, the dead bulb is still dead, and Friday is still not tonight, and my mouth knows both of those facts at once, and would like to forget the second one.
+The kiss is public and brief, and it still lands. It is a warm press that I feel in my throat. We do not hide it. We also do not explain it. When we part, the dead bulb is still dead, and Friday is still not tonight, and my mouth knows both of those facts together, and would like to forget the second one.
 
 A hidden hand is not a night. I said that to myself in the boxwood, and I am saying it again under these lanterns, where anyone still dancing could glance over and see only a kiss, not a change of plan. He keeps his hand at my back, public, allowed. I keep mine at his shoulder, though my skin wants more than a public hold. We have already taken the private thing we were going to take. The rest stays where I put it, in the morning, not in his room and not in mine.
 
 The week the cooler gasket failed, he sat on the shop floor with a flashlight in his teeth, talking only about the gasket. I handed him the new one and did not lean down farther than the work required. He got the seal in. The cooler held. He washed his hands in the back sink and left a wet print on the towel, neat, like a person who knows where the towel is. I can hold a hand in a hedge and still go back to my own bed. The work of waiting is still work I asked for.
 
-When the song ends we walk through a service corridor at the side of the inn. I keep a little space between us, on purpose. Not a cold space. A chosen one. He matches it without comment, the way he matches a pace in a shop aisle when I am carrying something breakable. I am carrying this night, and it is breakable, and he seems to know. I almost thank him for that, and then I only walk, because thanking him would start a larger talk than this hall can hold. A rubber mat runs down the middle, curled at one corner. A mop bucket has been left against the wall, the water gray, the mop wrung and leaning. The air smells like lemon cleaner and old gravy. It is an unbeautiful hall, which helps. We do not have to be graceful in it. A paper work order is taped to the wall, the ink smeared where a wet hand touched it. I read the date, which is last week, and I do not fix the tape. My door is at the far end, with a metal kick plate and a key already in my fist. His is the other way, past the kitchen's back swing door, which thumps once as we pass and then is quiet. A crate of empty bottles waits by that door, faintly sweet, and we step around it without comment. I want to take his hand again in this ugly light. I do not.
+When the song ends we walk through a service corridor at the side of the inn. I keep a little space between us, on purpose. Not a cold space. A chosen one. He matches it without comment, the way he matches a pace in a shop aisle when I am carrying something breakable.
+
+I almost thank him for that, and then I only walk, because thanking him would start a larger talk than this hall can hold. The air smells like lemon cleaner and old gravy. It is an unbeautiful hall, which helps.
+
+A line cook comes through the swing door with a tray of rinsed glasses, sees us, and turns back the other way.
+
+"We're obvious," I say.
+
+"Only to people who already knew," he says.
+
+I almost smile at that, and then I don't, because a smile in this hall would ask him closer.
+
+My door is at the far end, a key already in my fist. His is the other way, past the kitchen's back swing door, which thumps once as we pass and then is quiet. I want to take his hand again in this ugly light, and I leave it at wanting.
 
 At my door we stop. Our hands hang close and do not find each other again, though the wanting in my fingers is not a small thing.
+
+"If I start a larger talk now, I won't finish it well," I say.
+
+"Then don't start it."
+
 "Morning," he says.
 
 "Morning," I say.

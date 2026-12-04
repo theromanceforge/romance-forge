@@ -8,31 +8,59 @@ His hand is light at my back. Mine is at his sleeve. We have gotten through Thur
 
 My mouth gets the plain part out, and then fails the rest.
 "I still want Friday. I just—"
-I stop. He waits, not filling the gap, which is how I know he heard the part that matters. The frosting smear catches the light when we turn. I look at that instead of at his mouth.
+I stop. He waits, not filling the gap, which tells me he heard the part that matters. The frosting smear catches the light when we turn. I watch the smear instead of his mouth.
 
 "I still want Friday," I say again, complete this time. "Not a revision. Not a softer word for tonight. Friday."
 
 "I take that," he says. "I can live on it until morning."
 
+"You can tell me a different word tomorrow if you have to," he adds, quieter.
+
+"I won't bring a different word. Only the hour."
+
 I want to make the hours smaller with some other sentence, a softer one that would let tonight be Friday early. I do not offer that sentence. Plain has to stay plain or it stops meaning anything. He keeps us turning, slow, and he does not ask me to revise it. The wait is still hard. Hard is still not a door I am opening. I say that with how I stay on this floor, and with how I do not ask him down a hall.
 
-"May I kiss you for that?" he asks.
+"Are you going to kiss me for that?" I ask.
 
-"Yes," I say. "You may."
+"Yes," he says, "if you want me to."
 
-The kiss is careful and meant. We do not make a show of it beside a ruined cake stand. When it ends, I keep my hand on his sleeve a second longer than a dance requires. Then I put it back where it was. The listed napkins do not fall. The rule does not either.
+"I want you to."
 
-We finish the song because leaving in the middle would make a story of the kiss. I do not want a story. I want a plain Friday, and a long night that I have already agreed to live through. His sleeve is warm under my hand. I keep the hand there, allowed, and I do not climb it to his neck, which is also a way of meaning what I said. He seems to understand. He always has, in the shop and here, the difference between a want and a change of plan. I am counting on that understanding until morning comes.
+The kiss is careful and meant. We do not make a show of it beside a ruined cake stand.
+
+"That wasn't a revision," I say, when we part.
+
+"I didn't take it as one."
+
+When we part, I keep my hand on his sleeve a second longer than a dance requires. Then I put it back where it was. The listed napkins do not fall. The rule does not either.
+
+We finish the song because leaving in the middle would make a story of the kiss. I do not want a story. I want a plain Friday, and a long night that I have already agreed to live through.
+
+His sleeve is warm under my hand. I keep the hand there, allowed, and I do not climb it to his neck. That is also a way of meaning what I said.
 
 An autumn he built a crate for a tall arrangement and cut the handles too wide. I found him in the alley recutting them, without being asked, the first cuts already in a small pile of scrap. He did not make a story of it. He only wanted the crate to carry what I had made. I can let Friday be that kind of work. It is a thing he will recut if he has to, and not take early.
 
-When the song ends, we leave the stand behind. We walk out through a trellis at the side of the tent. A climbing rose has been tied with twine and has dropped a few petals on the boards. The kitchen garden gate is on the latch, not locked. Someone has left a pair of shears on the post, closed. We do not touch them. The path is packed dirt, damp, smelling of tomato leaves and late basil. A cold frame stands open, the glass fogged on the inside. I watch my step over a hose that has not been coiled. He watches his. We are being decent in a garden, which is almost funny. I do not laugh. If I laugh I might take his hand and not let go.
+When the song ends, we leave the stand behind. A server starts to take the silver stand away, looks at us, and decides to come back later. We give her the room without making her ask, and we go.
 
-The stair behind the parlor has a floral runner and old brass rods, one of them loose in its eye. It ticks when I step on that tread. He steps to the side of it. At the top the hall is papered in a faded stripe, cream and a tired green. A sconce with a cloth shade is burning too low. My door is halfway down, with a paper tag in a metal frame. The number is written in a careful ink that has faded. His is farther on, around the turn. Two rooms. One night that will not be shared.
+We walk out through a trellis at the side of the tent. A climbing rose has dropped a few petals on the boards. The path is packed dirt, damp, smelling of tomato leaves and late basil. I watch my step over a hose that has not been coiled. He watches his.
+
+We are being decent in a garden, which is nearly funny. I keep the laugh in. A laugh might end with his hand in mine, and I would not let go.
+
+"The cake is gone," I say, because I need an ordinary sentence.
+
+"Grant ate two slices. I counted."
+
+"Of course he did."
+
+The stair behind the parlor has a floral runner and a loose brass rod that ticks when I step on that tread. He steps to the side of it. My door is halfway down the hall. His is farther on, around the turn. Two rooms. One night that will not be shared.
 
 He stops at my door and does not reach for the knob.
 
 "Friday," he says, like a place, not like a plea.
+
+"I'll be downstairs before the breakfast service turns over," he says. "You don't have to come at that hour."
+
+"I'll come when I come."
 
 "Friday," I say.
 
@@ -43,29 +71,53 @@ His hand is light at my back, and even that light is a heat I have to manage. Mi
 
 My mouth gets the plain part out, and then fails the rest.
 "I still want Friday. I just—"
-I stop. He waits, not filling the gap, which is how I know he heard the part that matters. The frosting smear catches the light when we turn. I look at that instead of at his mouth. His mouth is a problem I have already decided not to solve tonight.
+I stop. He waits, not filling the gap, which tells me he heard the part that matters. The frosting smear catches the light when we turn. I watch the smear instead of his mouth. His mouth is a problem I have already decided not to solve tonight.
 
 "I still want Friday," I say again, complete this time. "Not a revision. Not a softer word for tonight. Friday."
 
 "I take that," he says. "I can live on it until morning."
 
+"You can tell me a different word tomorrow if you have to," he adds, quieter.
+
+"I won't bring a different word. Only the hour."
+
 I want to make the hours smaller with some other sentence, a softer one that would let tonight be Friday early. I do not offer that sentence. Plain has to stay plain or it stops meaning anything. He keeps us turning, slow, and he does not ask me to revise it. The wait is still hard. Hard is still not a door I am opening, even with this heat under his hand at my back. I say that with how I stay on this floor, and with how I do not ask him down a hall.
 
-"May I kiss you for that?" he asks.
+"Are you going to kiss me for that?" I ask.
 
-"Yes," I say. "You may."
+"Yes," he says, "if you want me to."
+
+"I want you to."
 
 The kiss is meant, and it is warmer than careful. I feel the press of it all the way down my spine. I make a small sound I did not plan, and he eases back, not far, enough. We do not make a show of it beside a ruined cake stand. When it ends, I keep my hand on his sleeve a second longer than a dance requires. Then I put it back where it was. The listed napkins do not fall. The rule does not either, though my mouth would like to argue.
 
+"That wasn't a revision," I say.
+
+"I didn't take it as one."
+
 An autumn he built a crate for a tall arrangement and cut the handles too wide. I found him in the alley recutting them, without being asked, the first cuts already in a small pile of scrap. He did not make a story of it. He only wanted the crate to carry what I had made. I can let Friday be that kind of work. It is a thing he will recut if he has to, and not take early, even when I am this close and this warm.
 
-When the song ends, we leave the stand behind. We walk out through a trellis at the side of the tent. A climbing rose has been tied with twine and has dropped a few petals on the boards. The kitchen garden gate is on the latch, not locked. Someone has left a pair of shears on the post, closed. We do not touch them. The path is packed dirt, damp, smelling of tomato leaves and late basil. A cold frame stands open, the glass fogged on the inside. I watch my step over a hose that has not been coiled. He watches his. We are being decent in a garden, which is almost funny. I do not laugh. If I laugh I might take his hand and not let go. I have already told him what I want, and it is not this path, not all the way.
+When the song ends, we leave the stand behind.
 
-The stair behind the parlor has a floral runner and old brass rods, one of them loose in its eye. It ticks when I step on that tread. He steps to the side of it. At the top the hall is papered in a faded stripe, cream and a tired green. A sconce with a cloth shade is burning too low. My door is halfway down, with a paper tag in a metal frame. The number is written in a careful ink that has faded. His is farther on, around the turn. Two rooms. One night that will not be shared, no matter how my skin votes.
+We walk out through a trellis at the side of the tent. A climbing rose has dropped a few petals on the boards. The path is packed dirt, damp, smelling of tomato leaves and late basil. I watch my step over a hose that has not been coiled. He watches his.
+
+We are being decent in a garden, which is nearly funny. I keep the laugh in. A laugh might end with his hand in mine, and I would not let go.
+
+"The cake is gone," I say, because I need an ordinary sentence.
+
+"Grant ate two slices. I counted."
+
+"Of course he did." I have already told him what I want, and it is not this path, not all the way.
+
+The stair behind the parlor has a floral runner and a loose brass rod that ticks when I step on that tread. He steps to the side of it. My door is halfway down the hall. His is farther on, around the turn. Two rooms. One night that will not be shared, no matter how my skin votes.
 
 He stops at my door and does not reach for the knob.
 
 "Friday," he says, like a place, not like a plea.
+
+"I'll be downstairs before the breakfast service turns over," he says. "You don't have to come at that hour."
+
+"I'll come when I come."
 
 "Friday," I say.
 

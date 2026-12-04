@@ -2,25 +2,29 @@ export default {
   id: "scene8n",
   layer: 8,
   title: "Stop Pretending",
-  text: `Thursday night the pretense is already failing when we reach the edge of the floor. A spare table holds a forgotten program, creased down the middle, and a water glass with a lipstick mark that is not mine. A guy line ticks against a stake when the canvas moves. We stand in that rim of light and dark, not quite on the dance and not quite off it. I am done carrying a friend story that does not fit anymore. It is time to finish it. Around us the reception has gone late and grown smaller. None of that is enough cover.
+  text: `Thursday night the pretense is already failing when we reach the edge of the floor. A spare table holds a forgotten program, creased down the middle, and a water glass with a lipstick mark that is not mine. A guy line ticks against a stake when the canvas moves. We stand in that rim of light and dark, not quite on the dance and not quite off it. The friend story does not fit anymore. It is time to finish it. Around us the reception has gone late and grown smaller. None of that is enough cover.
 
 The cover goes first, in a broken start I do not let the room finish for me.
 "I have been pretending, and I—"
 I stop, and I look at him, and I make the rest a request I can stand behind.
-"Say the rest," I tell him. "I'm done with the cover."
+"Say the rest," I tell him. "I want the rest, not the cover."
 
 He swallows. He does not look away.
 "I love you," he says. "I have for a long time. I didn't want to put that on this week, and I am putting it here anyway."
 
 The words land and stay. I do not make him repeat them. I do not pretend I didn't hear. My throat is tight. My hands are not quite steady. I am still a person who is going to her own room after this. A confession is not the same thing as a night. I will not turn this lawn into a doorway I cannot walk back through.
 
-"I heard you," I say. "I am not going to pretend I didn't. I also cannot do more than hear you tonight. Not all the way. Not on an hour of sleep. In the morning I will have a better sentence for you than this one."
+"I have it," I say. "I am not going to pretend I don't. I also cannot do more than hear you tonight. Not all the way. Not on an hour of sleep. In the morning I will have a better sentence for you than this one."
 
 "I'll take the morning," he says. "I'll take that you heard me. That's already more than I had when the song started."
 
-I stand with that for a moment, because it is a lot to stand with, and because I asked for it. Love is a large word. He did not dress it up, and I will not shrink it for the sake of a smoother night. I also will not use it as a key to a room I have not decided to open. The week behind us looks different now, every careful hour, every time I walked past him and called it friendship. I can see all of that and still choose a closed door tonight. Seeing and choosing are not enemies. They are just both expensive. I tell him I need him to hear that too, not as a rejection, as a timing. He says timing is something he can live with. He has lived with it for years, he says, without the word being spoken, and he can live with it one more night now that it has been. I take that in. I do not make a joke of it. There is nothing funny in a man saying he can wait, and meaning it, after he has just said love out loud.
+I stand with that for a moment, because it is a lot to stand with, and because I asked for it. Love is a large word. He did not dress it up, and I will not shrink it for the sake of a smoother night.
 
-"Will you kiss me?" I ask.
+I also will not use it as a key to a room I have not decided to open. The week behind us looks different now. I can see that and still choose a closed door tonight.
+
+I tell him I need him to hear that too, not as a rejection, as a timing. He says timing is something he can live with. He has lived with it for years, he says, without the word being spoken, and he can live with it one more night now that it has been. I take that in. I do not turn it into a joke. There is nothing funny in a man saying he can wait, and meaning it, after he has just said love out loud.
+
+"I want a kiss before we part," I say. "Do you?"
 
 "Yes," he says.
 
@@ -36,26 +40,34 @@ We walk in through the sunroom, which has been left lit and empty. Wicker, a fog
 
 "In one piece," I say.
 
+"Don't wait in the hall."
+
+"I won't. I'll wait until morning, in my own room."
+
+"That's all I can ask tonight."
+
 I take the left. He takes the right. I lie down later and leave the other side of the bed empty, and I let morning come and ask me for the better sentence I promised.`,
-  textHot: `Thursday night the pretense is already failing when we reach the edge of the floor. A spare table holds a forgotten program, creased down the middle, and a water glass with a lipstick mark that is not mine. A guy line ticks against a stake when the canvas moves. We stand in that rim of light and dark, not quite on the dance and not quite off it, close enough that I can feel the warmth of him. I am done carrying a friend story that does not fit anymore. It is time to finish it. Around us the reception has gone late and grown smaller. None of that is enough cover.
+  textHot: `Thursday night the pretense is already failing when we reach the edge of the floor. A spare table holds a forgotten program, creased down the middle, and a water glass with a lipstick mark that is not mine. A guy line ticks against a stake when the canvas moves. We stand in that rim of light and dark, not quite on the dance and not quite off it, close enough that I can feel the warmth of him. The friend story does not fit anymore. It is time to finish it. Around us the reception has gone late and grown smaller. None of that is enough cover.
 
 The cover goes first, in a broken start I do not let the room finish for me.
 "I have been pretending, and I—"
 I stop, and I look at him, and I make the rest a request I can stand behind.
-"Say the rest," I tell him. "I'm done with the cover."
+"Say the rest," I tell him. "I want the rest, not the cover."
 
 He swallows. He does not look away.
 "I love you," he says. "I have for a long time. I didn't want to put that on this week, and I am putting it here anyway."
 
 The words land and stay. I do not make him repeat them. I do not pretend I didn't hear. My throat is tight. My hands are not quite steady. I am still a person who is going to her own room after this. A confession is not the same thing as a night. I will not turn this lawn into a doorway I cannot walk back through.
 
-"I heard you," I say. "I am not going to pretend I didn't. I also cannot do more than hear you tonight. Not all the way. Not on an hour of sleep. In the morning I will have a better sentence for you than this one."
+"I have it," I say. "I am not going to pretend I don't. I also cannot do more than hear you tonight. Not all the way. Not on an hour of sleep. In the morning I will have a better sentence for you than this one."
 
 "I'll take the morning," he says. "I'll take that you heard me. That's already more than I had when the song started."
 
-I stand with that for a moment, because it is a lot to stand with, and because I asked for it. Love is a large word. He did not dress it up, and I will not shrink it for the sake of a smoother night. I also will not use it as a key to a room I have not decided to open. The week behind us looks different now, every careful hour, every time I walked past him and called it friendship. I can see all of that and still choose a closed door tonight. Seeing and choosing are not enemies. They are just both expensive. I feel the cost in my mouth, and in my hands, and I pay it anyway.
+I stand with that for a moment, because it is a lot to stand with, and because I asked for it. Love is a large word. He did not dress it up, and I will not shrink it for the sake of a smoother night.
 
-"Will you kiss me?" I ask.
+I also will not use it as a key to a room I have not decided to open. The week behind us looks different now. I can see that and still choose a closed door tonight. I feel the cost in my mouth, and in my hands, and I pay it anyway.
+
+"I want a kiss before we part," I say. "Do you?"
 
 "Yes," he says.
 
@@ -71,7 +83,13 @@ We walk in through the sunroom, which has been left lit and empty. Wicker, a fog
 
 "In one piece," I say.
 
-I take the left. He takes the right. I lie down later and leave the other side of the bed empty, and I let morning come and ask me for the better sentence I promised.`,
+"Don't wait in the hall."
+
+"I won't. I'll wait until morning, in my own room."
+
+"That's all I can ask tonight."
+
+I take the left. He takes the right. I lie down later and leave the other side of the bed empty, on purpose, and I let morning come and ask me for the better sentence I promised.`,
   choices: [
     { id: "scene9g", text: "Don't wait any longer than Friday", textHot: "Don't wait any longer than Friday" },
 { id: "scene9h", text: "Tell him this can't start in an inn at your sister's wedding", textHot: "Tell him this can't start in an inn at your sister's wedding" }
