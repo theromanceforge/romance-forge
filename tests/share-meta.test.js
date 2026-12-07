@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import shareMeta, { loadCatalog, imageType, imageSize, storyShareAlt } from '../scripts/share-meta.mjs';
+import shareMeta, { loadCatalog, imageType, imageSize, storyShareAlt, LANDING_TITLE } from '../scripts/share-meta.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = '/romance-forge/';
@@ -45,7 +45,7 @@ describe('share previews (OG + Twitter)', () => {
   it('landing has all tags with absolute https URLs', () => {
     const { landing } = generate();
     for (const k of REQUIRED) expect(meta(landing, k), k).toBeTruthy();
-    expect(meta(landing, 'og:title')).toBe('Romance Forge');
+    expect(meta(landing, 'og:title')).toBe(LANDING_TITLE);
     expect(meta(landing, 'og:url')).toBe(SITE);
     expect(meta(landing, 'og:image')).toBe(`${SITE}brand/hero-branching-fire-tree.jpg`);
     expect(meta(landing, 'twitter:image')).toBe(`${SITE}brand/hero-branching-fire-tree.jpg`);
@@ -53,7 +53,7 @@ describe('share previews (OG + Twitter)', () => {
     expect(meta(landing, 'og:image:width')).toBe('1280');
     expect(meta(landing, 'og:image:height')).toBe('720');
     expect(meta(landing, 'twitter:card')).toBe('summary_large_image');
-    expect(landing).toContain('<title>Romance Forge</title>');
+    expect(landing).toContain(`<title>${LANDING_TITLE}</title>`);
   });
 
   it.each(STORY_IDS)('%s gets its own page with its title, blurb and cover', (id) => {
@@ -89,7 +89,7 @@ describe('share previews (OG + Twitter)', () => {
   it("every share image's bytes match its extension and declared og:image:type", () => {
     const pages = generate();
     const ext = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg' };
-    for (const [name, html] of Object.entries(pages)) {
+    for (const [name, html] of Object.entries(pages).filter(([f]) => f.endsWith('.html'))) {
       const url = meta(html, 'og:image');
       const file = join(root, 'public', url.slice(SITE.length));
       const bytes = readFileSync(file);
