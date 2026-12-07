@@ -500,10 +500,15 @@ const CATALOG = [
     accentSrc: assetUrl('/brand/cover-never-made-a-move.jpg'),
     coverSrc: assetUrl('/brand/cover-never-made-a-move.jpg'),
     coverAlt: 'Never Made a Move — a woman and a man apart on a cliff lawn at dusk, a white clapboard inn behind them, a box of autumn flowers between',
-    // Scene art so far: scene1, 2a, 2b, 3a-3d, 4a-4h; other scenes render no frame (no 404s).
-    sceneArt: ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d', ...['scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h']],
-    // Layer 4 art is web JPEG; scene1-3d stay PNG.
-    sceneArtJpg: ['scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h'],
+    // Scene art so far: scene1, 2a, 2b, 3a-3d, 4a-4h, 5a-5p; other scenes render no frame (no 404s).
+    sceneArt: [
+      'scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d',
+      'scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h', 'scene5a', 'scene5b', 'scene5c', 'scene5d', 'scene5e', 'scene5f', 'scene5g', 'scene5h', 'scene5i', 'scene5j', 'scene5k', 'scene5l', 'scene5m', 'scene5n', 'scene5o', 'scene5p',
+    ],
+    // Layers 4-5 art is web JPEG; scene1-3d stay PNG.
+    sceneArtJpg: [
+      'scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h', 'scene5a', 'scene5b', 'scene5c', 'scene5d', 'scene5e', 'scene5f', 'scene5g', 'scene5h', 'scene5i', 'scene5j', 'scene5k', 'scene5l', 'scene5m', 'scene5n', 'scene5o', 'scene5p',
+    ],
     shareImage: '/brand/cover-never-made-a-move.jpg',
     hook: 'Kittiwake Island in September. Eli Keene on the dock. A week with nowhere to hide.',
     pull: 'He starts a sentence on the dock, and he does not finish it.',
