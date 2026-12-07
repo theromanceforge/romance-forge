@@ -2,7 +2,7 @@ import { describe, it, expect, beforeAll } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { loadRawCatalog } from '../scripts/share-meta.mjs';
+import { loadRawCatalog, imageSize } from '../scripts/share-meta.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ID = 'worth-the-wait';
@@ -43,11 +43,10 @@ describe('Worth the Wait coming-soon teaser', () => {
     expect(existsSync(join(root, 'src/stories', `${ID}.js`))).toBe(false);
   });
 
-  it('art swap: planned cover path first, brand placeholder as fallback that exists', () => {
+  it("uses Artist's teaser art, which ships in public/", () => {
     const img = card.querySelector('img.soon-card-art');
-    expect(img.getAttribute('src')).toMatch(/\/art\/worth-the-wait\/cover\.png$/);
-    expect(img.getAttribute('onerror')).toMatch(/\/brand\/logo-heart-anvil\.png/);
-    expect(existsSync(join(root, 'public/brand/logo-heart-anvil.png'))).toBe(true);
+    expect(img.getAttribute('src')).toMatch(/\/art\/worth-the-wait\/teaser\.png$/);
+    expect(imageSize(join(root, 'public/art/worth-the-wait/teaser.png'))).toEqual({ width: 1280, height: 720 });
     expect(img.getAttribute('alt')).toBeTruthy();
   });
 });

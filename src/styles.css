@@ -2856,10 +2856,10 @@ body {
   height: 4.6rem;
   flex-shrink: 0;
   object-fit: cover;
-  object-position: center 62%;
+  object-position: 75% center;
   border-radius: 8px;
   border: 1px solid var(--ember-rim);
-  background: #f1e3c2;
+  background: var(--ink-soft);
 }
 
 .soon-card[data-story-id="worth-the-wait"] .soon-card-body {
