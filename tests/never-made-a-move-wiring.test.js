@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import shareMeta, { loadCatalog, loadRawCatalog } from '../scripts/share-meta.mjs';
 import { STORIES } from '../src/stories/index.js';
@@ -13,7 +13,9 @@ vi.mock('../src/auth/supabaseClient.js', () => ({
 
 const ID = 'never-made-a-move';
 const COVER = '/brand/cover-never-made-a-move.jpg';
-const SCENE_ART = ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d'];
+const PNG_ART = ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d'];
+const JPG_ART = ['scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h'];
+const SCENE_ART = [...PNG_ART, ...JPG_ART];
 const root = join(__dirname, '..');
 const $ = (sel) => document.querySelector(sel);
 
@@ -39,9 +41,13 @@ describe('Never Made a Move registry', () => {
     expect(isKnownStory(ID)).toBe(true);
     expect(Object.keys(STORIES[ID].scenes)).toHaveLength(97);
     expect(STORIES[ID].scenes.scene1.choices.length).toBeGreaterThanOrEqual(2);
-    for (const s of SCENE_ART) {
-      expect(STORIES[ID].scenes[s], s).toBeTruthy();
-      expect(existsSync(join(root, 'public/art', ID, `${s}.png`)), s).toBe(true);
+    for (const s of SCENE_ART) expect(STORIES[ID].scenes[s], s).toBeTruthy();
+    for (const s of PNG_ART) expect(existsSync(join(root, 'public/art', ID, `${s}.png`)), s).toBe(true);
+    for (const s of JPG_ART) {
+      const file = join(root, 'public/art', ID, `${s}.jpg`);
+      expect(existsSync(file), s).toBe(true);
+      expect(statSync(file).size, `${s} web size`).toBeLessThan(400_000);
+      expect(existsSync(join(root, 'public/art', ID, `${s}.png`)), `${s} has no PNG`).toBe(false);
     }
   });
 });
@@ -54,6 +60,7 @@ describe('Never Made a Move is public', () => {
     expect(entry.available).toBe(true);
     expect(entry.preview).toBeUndefined();
     expect(entry.sceneArt).toEqual(SCENE_ART);
+    expect(entry.sceneArtJpg).toEqual(JPG_ART);
     expect(entry.shareImage).toBe(COVER);
     expect(entry.coverSrc).toMatch(/\/brand\/cover-never-made-a-move\.jpg$/);
     expect(existsSync(join(root, 'public', COVER))).toBe(true);
@@ -101,5 +108,19 @@ describe('Never Made a Move reader', () => {
     expect(btns.length).toBeGreaterThanOrEqual(2);
     /** @type {HTMLButtonElement} */ (btns[0]).click();
     expect(mod.state.sceneId).toMatch(/^scene2[ab]$/);
+  });
+
+  it('mixed extensions: scene3d renders .png, scene4a renders .jpg', async () => {
+    const mod = await loadApp('');
+    const show = (sceneId) => {
+      mod.setState({ view: 'reader', storyId: ID, sceneId, previousSceneId: '', path: [sceneId],
+        playerName: 'Jess', spice: 'warm', whatIfHighlightId: '', savePromptVisible: false });
+      return $('[data-testid="scene-art-img"]').getAttribute('src');
+    };
+    expect(show('scene3d')).toMatch(/\/art\/never-made-a-move\/scene3d\.png$/);
+    expect(show('scene4a')).toMatch(/\/art\/never-made-a-move\/scene4a\.jpg$/);
+    expect(show('scene4h')).toMatch(/\/art\/never-made-a-move\/scene4h\.jpg$/);
+    mod.setState({ sceneId: 'scene5a', path: ['scene5a'] });
+    expect($('[data-testid="scene-art"]')).toBeNull();
   });
 });

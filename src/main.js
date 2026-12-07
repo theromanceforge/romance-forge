@@ -166,6 +166,13 @@ function hasSceneArt(storyId, sceneId) {
   return entry.sceneArt !== false;
 }
 
+/** Scene art URL: `.png` by default; scene ids in CATALOG `sceneArtJpg` ship as `.jpg` (web copies). */
+function sceneArtSrc(storyId, scene) {
+  const path = getSceneArtPath(storyId, scene);
+  const entry = CATALOG.find((c) => c.id === storyId);
+  return entry?.sceneArtJpg?.includes(scene.id) ? path.replace(/\.png$/, '.jpg') : path;
+}
+
 /** Branded ink-and-ember cover stand-in (no image request) for stories without cover art. */
 function coverPlaceholderHtml(entry) {
   return `<div
@@ -354,7 +361,7 @@ function handleGuestPageHide() {
 /** Closing line on the ending screen when a story has no `endingLine` of its own. */
 const DEFAULT_ENDING_LINE = 'Your story ends here — for now.';
 
-/** @type {{ id: string, title: string, blurb: string, blurbShort: string, available: boolean, preview?: boolean, accentSrc?: string, coverSrc: string, sceneArt?: boolean | string[], shareImage?: string, coverAlt: string, hook: string, pull: string, chips: string[], badge: string, endingLine?: string, whatIf?: Array<{ sceneId: string, choiceIndex?: number, target?: string, tease?: string }> }} */
+/** @type {{ id: string, title: string, blurb: string, blurbShort: string, available: boolean, preview?: boolean, accentSrc?: string, coverSrc: string, sceneArt?: boolean | string[], sceneArtJpg?: string[], shareImage?: string, coverAlt: string, hook: string, pull: string, chips: string[], badge: string, endingLine?: string, whatIf?: Array<{ sceneId: string, choiceIndex?: number, target?: string, tease?: string }> }} */
 const CATALOG = [
   {
     id: 'until-the-quiet-breaks',
@@ -493,8 +500,10 @@ const CATALOG = [
     accentSrc: assetUrl('/brand/cover-never-made-a-move.jpg'),
     coverSrc: assetUrl('/brand/cover-never-made-a-move.jpg'),
     coverAlt: 'Never Made a Move — a woman and a man apart on a cliff lawn at dusk, a white clapboard inn behind them, a box of autumn flowers between',
-    // Scene art so far: scene1, 2a, 2b, 3a-3d; other scenes render no frame (no 404s).
-    sceneArt: ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d'],
+    // Scene art so far: scene1, 2a, 2b, 3a-3d, 4a-4h; other scenes render no frame (no 404s).
+    sceneArt: ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d', ...['scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h']],
+    // Layer 4 art is web JPEG; scene1-3d stay PNG.
+    sceneArtJpg: ['scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h'],
     shareImage: '/brand/cover-never-made-a-move.jpg',
     hook: 'Kittiwake Island in September. Eli Keene on the dock. A week with nowhere to hide.',
     pull: 'He starts a sentence on the dock, and he does not finish it.',
@@ -1214,7 +1223,7 @@ function renderReader() {
           >Hot</button>
         </div>`;
 
-  const artSrc = assetUrl(getSceneArtPath(state.storyId || DEFAULT_STORY_ID, scene));
+  const artSrc = assetUrl(sceneArtSrc(state.storyId || DEFAULT_STORY_ID, scene));
   const artAlt = scene.title
     ? `Illustration: ${scene.title}`
     : 'Story illustration';
