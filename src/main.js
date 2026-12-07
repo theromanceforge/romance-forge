@@ -579,7 +579,7 @@ const COMING_SOON = [
     lead: false,
     teaser:
       "Christmas in Cutler Gap, NC. Firefighter Ezra Whitlock has saved himself for ER nurse Tess Marlowe, and he's done waiting.",
-    heroSrc: assetUrl('/art/worth-the-wait/teaser.png'),
+    heroSrc: assetUrl('/art/worth-the-wait/teaser.jpg'),
     heroAlt: 'Worth the Wait — a snowy hillside below a lit barn and farmhouse, engraved in ink',
   },
 ];

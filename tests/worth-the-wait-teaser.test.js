@@ -45,8 +45,8 @@ describe('Worth the Wait coming-soon teaser', () => {
 
   it("uses Artist's teaser art, which ships in public/", () => {
     const img = card.querySelector('img.soon-card-art');
-    expect(img.getAttribute('src')).toMatch(/\/art\/worth-the-wait\/teaser\.png$/);
-    expect(imageSize(join(root, 'public/art/worth-the-wait/teaser.png'))).toEqual({ width: 1280, height: 720 });
+    expect(img.getAttribute('src')).toMatch(/\/art\/worth-the-wait\/teaser\.jpg$/);
+    expect(imageSize(join(root, 'public/art/worth-the-wait/teaser.jpg'))).toEqual({ width: 1280, height: 720 });
     expect(img.getAttribute('alt')).toBeTruthy();
   });
 });
