@@ -24,7 +24,6 @@ describe('Worth the Wait coming-soon teaser', () => {
     expect(card.querySelector('.soon-card-title').textContent).toBe('Worth the Wait');
     const teaser = card.querySelector('.soon-card-teaser').textContent;
     expect(teaser).toMatch(/Ezra Whitlock/);
-    expect(teaser).toMatch(/Tess Marlowe/);
     expect(teaser).toMatch(/Cutler Gap/);
     expect(teaser.split(/\s+/).length).toBeLessThanOrEqual(30);
   });

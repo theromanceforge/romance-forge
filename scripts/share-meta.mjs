@@ -20,7 +20,7 @@ export const SITE_ORIGIN = 'https://theromanceforge.github.io';
 export const SITE_NAME = 'Romance Forge';
 export const LANDING_TITLE = 'Romance Forge — Choose-Your-Path Spicy Romance, Warm or Hot';
 export const LANDING_DESCRIPTION =
-  'Interactive spicy romance you read by choosing. Pick a story, set it to Warm or Hot, and branch through every choice. Each path burns different.';
+  'Interactive spicy romance you read by choosing. Pick a story, set it to Warm or Hot, and branch through every choice. Every path burns differently.';
 export const TWITTER_SITE = '@TheRomanceForge';
 export const LOGO = '/brand/logo-heart-anvil.png';
 // Real JPEG copy of hero-branching-fire-tree.png (that file is JPEG bytes under a .png name).
