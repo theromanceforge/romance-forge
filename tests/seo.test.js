@@ -25,7 +25,7 @@ describe('SEO: every live story has a full share page', () => {
   const pages = generate();
 
   it('there are live stories and none is preview-gated', () => {
-    expect(LIVE_IDS.length).toBeGreaterThanOrEqual(8);
+    expect(LIVE_IDS.length).toBe(9);
     expect(loadRawCatalog().filter((c) => c.preview)).toEqual([]);
   });
 

@@ -482,6 +482,26 @@ const CATALOG = [
     badge: '10 endings · Warm & Hot / Sports romance',
   },
   {
+    id: 'never-made-a-move',
+    title: 'Never Made a Move',
+    // Catalog copy: PREMISE logline facts only (nothing past scene 1; the confession stays hidden).
+    blurb:
+      "You're maid of honor at your sister's wedding on a Maine island, and your engagement ended last month. You came off the ferry alone. Eli Keene, the best man, is waiting on the dock. He has stood beside you for six years, and he has never made a move.",
+    /** Phone one-liner (<640px) shown instead of the full blurb. */
+    blurbShort: 'A wedding week. An empty chair. The best man who never made a move.',
+    available: true,
+    accentSrc: assetUrl('/brand/cover-never-made-a-move.jpg'),
+    coverSrc: assetUrl('/brand/cover-never-made-a-move.jpg'),
+    coverAlt: 'Never Made a Move — a woman and a man apart on a cliff lawn at dusk, a white clapboard inn behind them, a box of autumn flowers between',
+    // Scene art so far: scene1, 2a, 2b, 3a-3d; other scenes render no frame (no 404s).
+    sceneArt: ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d'],
+    shareImage: '/brand/cover-never-made-a-move.jpg',
+    hook: 'Kittiwake Island in September. Eli Keene on the dock. A week with nowhere to hide.',
+    pull: 'He starts a sentence on the dock, and he does not finish it.',
+    chips: ['Kittiwake Island', 'Eli Keene', '10 endings'],
+    badge: '10 endings · Warm & Hot / Wedding-week romance',
+  },
+  {
     id: 'null-corridor',
     title: 'Null Corridor',
     blurb:

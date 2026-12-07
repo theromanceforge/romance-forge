@@ -1,0 +1,105 @@
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+import { readFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import shareMeta, { loadCatalog, loadRawCatalog } from '../scripts/share-meta.mjs';
+import { STORIES } from '../src/stories/index.js';
+import { isKnownStory } from '../src/stories/lazy.js';
+
+vi.mock('../src/auth/supabaseClient.js', () => ({
+  getSupabaseClient: () => null,
+  isSupabaseConfigured: () => false,
+  __resetSupabaseClientForTests: () => {},
+}));
+
+const ID = 'never-made-a-move';
+const COVER = '/brand/cover-never-made-a-move.jpg';
+const SCENE_ART = ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d'];
+const root = join(__dirname, '..');
+const $ = (sel) => document.querySelector(sel);
+
+async function loadApp(search = '') {
+  vi.resetModules();
+  window.history.replaceState(null, '', `/romance-forge/${search}`);
+  window.scrollTo = () => {};
+  Element.prototype.scrollIntoView = () => {};
+  document.body.innerHTML = '<div id="app"></div>';
+  const { preloadAllStories } = await import('../src/stories/lazy.js');
+  await preloadAllStories();
+  return import('../src/main.js');
+}
+
+beforeEach(() => sessionStorage.clear());
+afterEach(() => {
+  sessionStorage.clear();
+  window.history.replaceState(null, '', '/');
+});
+
+describe('Never Made a Move registry', () => {
+  it('loads all 97 scenes; scene1 has choices; every sceneArt id is a real scene with a PNG', () => {
+    expect(isKnownStory(ID)).toBe(true);
+    expect(Object.keys(STORIES[ID].scenes)).toHaveLength(97);
+    expect(STORIES[ID].scenes.scene1.choices.length).toBeGreaterThanOrEqual(2);
+    for (const s of SCENE_ART) {
+      expect(STORIES[ID].scenes[s], s).toBeTruthy();
+      expect(existsSync(join(root, 'public/art', ID, `${s}.png`)), s).toBe(true);
+    }
+  });
+});
+
+describe('Never Made a Move is public', () => {
+  it('is in the public CATALOG, not preview-gated, with the JPEG cover and the explicit sceneArt list', async () => {
+    const mod = await loadApp('');
+    const entry = mod.CATALOG.find((c) => c.id === ID);
+    expect(entry).toBeTruthy();
+    expect(entry.available).toBe(true);
+    expect(entry.preview).toBeUndefined();
+    expect(entry.sceneArt).toEqual(SCENE_ART);
+    expect(entry.shareImage).toBe(COVER);
+    expect(entry.coverSrc).toMatch(/\/brand\/cover-never-made-a-move\.jpg$/);
+    expect(existsSync(join(root, 'public', COVER))).toBe(true);
+    for (const k of ['blurb', 'blurbShort', 'hook', 'pull', 'badge', 'coverAlt']) expect(entry[k], k).toBeTruthy();
+    expect(JSON.stringify(entry)).not.toMatch(/\[player_name\]/);
+    mod.setState({ view: 'landing', storyId: ID });
+    expect($(`[data-testid="story-${ID}"]`)).toBeTruthy();
+    expect($('#story-heading').textContent).toBe('Never Made a Move');
+  });
+
+  it('stays public with ?preview=off and with an unrelated preview id', async () => {
+    for (const q of ['?preview=off', '?preview=nope']) {
+      const mod = await loadApp(q);
+      expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
+    }
+  });
+
+  it('has a full share page and a sitemap entry', () => {
+    expect(loadRawCatalog().some((c) => c.id === ID && !c.preview)).toBe(true);
+    expect(loadCatalog().map((c) => c.id)).toContain(ID);
+    const plugin = shareMeta();
+    plugin.configResolved({ base: '/romance-forge/' });
+    const bundle = { 'index.html': { type: 'asset', source: readFileSync(join(root, 'index.html'), 'utf8') } };
+    const emitted = {};
+    plugin.generateBundle.call({ emitFile: (f) => { emitted[f.fileName] = String(f.source); } }, {}, bundle);
+    const html = emitted[`${ID}/index.html`];
+    expect(html).toMatch(/Never Made a Move/);
+    expect(html).toContain(`<link rel="canonical" href="https://theromanceforge.github.io/romance-forge/${ID}/"`);
+    expect(html).toContain('og:image" content="https://theromanceforge.github.io/romance-forge/brand/cover-never-made-a-move.jpg"');
+    expect(html).toContain('og:image:width" content="1280"');
+    expect(html).toContain('og:image:height" content="720"');
+    expect(html).toContain('twitter:card');
+    expect(emitted['sitemap.xml']).toContain(`/romance-forge/${ID}/</loc>`);
+    expect((emitted['sitemap.xml'].match(/<loc>/g) || []).length).toBe(10);
+  });
+});
+
+describe('Never Made a Move reader', () => {
+  it('plays scene1 (with art) and moves to the next scene', async () => {
+    const mod = await loadApp('');
+    mod.setState({ view: 'reader', storyId: ID, sceneId: 'scene1', previousSceneId: '', path: ['scene1'],
+      playerName: 'Jess', spice: 'warm', whatIfHighlightId: '', savePromptVisible: false });
+    expect($('[data-testid="scene-art-img"]').getAttribute('src')).toContain(`/art/${ID}/scene1.png`);
+    const btns = document.querySelectorAll('[data-action="choose"]');
+    expect(btns.length).toBeGreaterThanOrEqual(2);
+    /** @type {HTMLButtonElement} */ (btns[0]).click();
+    expect(mod.state.sceneId).toMatch(/^scene2[ab]$/);
+  });
+});

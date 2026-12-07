@@ -25,6 +25,8 @@ const BLURB = {
     "You're an ER doctor on forced leave, hiding in a beach cottage on Pelican Shoal after the summer crowds have gone. You've stopped eating. Then Hollis Tillett, the man who manages the place, pockets your phone and cooks you eggs. And a storm is coming.",
   'called-home':
     "You've been home thirteen days, and you own your father's ball club. His biggest partner wants the aging catcher gone before he catches a hundred and ten games and locks in next year's salary. Then the team leaves on a twelve-day road trip, and you go with it.",
+  'never-made-a-move':
+    "You're maid of honor at your sister's wedding on a Maine island, and your engagement ended last month. You came off the ferry alone. Eli Keene, the best man, is waiting on the dock. He has stood beside you for six years, and he has never made a move.",
   'null-corridor':
     'Two surveyors alone on a company ship, mapping a stretch of dark no one has ever crossed. Then the ship starts failing, and something out there answers back.',
 };
@@ -36,6 +38,7 @@ const SHORT = {
   'tin-star-cold-night': 'A murder handbill with your face. A disgraced marshal. A blizzard coming.',
   'off-the-clock': "A doctor who's stopped eating. A man who cooks for her. A storm on the way.",
   'called-home': "Your father's team. His catcher. A hundred and ten games.",
+  'never-made-a-move': 'A wedding week. An empty chair. The best man who never made a move.',
   'null-corridor': 'Two of you. One failing ship. And something in the dark that answers back.',
 };
 const HOOK = {
@@ -46,6 +49,7 @@ const HOOK = {
   'tin-star-cold-night': 'Montana Territory, January 1887. Gideon Pruett at the stove. Riders at the gate, and a blizzard coming in.',
   'off-the-clock': 'Pelican Shoal in October. Hollis Tillett in your kitchen. Your phone in his pocket.',
   'called-home': 'Bellwater in July. Reid Garrity behind the plate. A board that wants him gone by the deadline.',
+  'never-made-a-move': 'Kittiwake Island in September. Eli Keene on the dock. A week with nowhere to hide.',
   'null-corridor': 'Alone on the Solace with Torren Kael, mapping a dark no ship has crossed.',
 };
 

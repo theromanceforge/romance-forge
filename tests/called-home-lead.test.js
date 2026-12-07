@@ -8,7 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const css = readFileSync(join(root, 'src/styles.css'), 'utf8');
 const LIVE = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi'];
 // Stories that went public after the original four (in CATALOG order).
-const CATALOG_IDS = [...LIVE, 'tin-star-cold-night', 'off-the-clock', 'called-home', 'null-corridor'];
+const CATALOG_IDS = [...LIVE, 'tin-star-cold-night', 'off-the-clock', 'called-home', 'never-made-a-move', 'null-corridor'];
 
 let mod;
 let app;
