@@ -4,7 +4,7 @@ export default {
   title: "Frank's Corkboard",
   text: `In San Diego I'd asked him a question about my father, and he'd gone quiet and then said, "Seattle. Ask me again in Seattle." I hadn't known what Seattle had to do with anything.
 
-Thursday morning, at five-forty, with the rain on the window like gravel, he got up to go meet the trainers. He perched at the foot of the bed tying his shoes in the gray light.
+Thursday morning, at five-forty, with the rain on the window like gravel, he got up to go meet the trainers. He sat at the foot of the bed tying his shoes in the gray light.
 
 "Ask me again," he said, without turning around. "Tonight. I mean it."
 
@@ -74,6 +74,8 @@ He nodded once and went out.
 
 Tomorrow we flew home. Saturday at eleven the board would sit down in the conference room next to my father's office, ten steps from that wall. I sat in the armchair and wanted him to knock again, and wanted to have sent him away, and couldn't make the two wants agree.`,
   textHot: `In San Diego I'd asked him something about my father, and he'd said, "Ask me again in Seattle."
+
+---
 
 Thursday, five-forty a.m., rain on the window like gravel. He was supposed to be getting up for the trainers. Instead he was lying on his side in my bed with his hand moving slowly up the inside of my thigh.
 

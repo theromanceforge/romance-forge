@@ -465,8 +465,6 @@ const CATALOG = [
   {
     id: 'called-home',
     title: 'Called Home',
-    // Preview-gated: only with ?preview=called-home (Coming-soon card otherwise).
-    preview: true,
     blurb:
       "You've been home thirteen days, and you own your father's ball club. His biggest partner wants the aging catcher gone before he catches a hundred and ten games and locks in next year's salary. Then the team leaves on a twelve-day road trip, and you go with it.",
     /** Phone one-liner (<640px) shown instead of the full blurb. */
@@ -575,6 +573,15 @@ const COMING_SOON = [
     heroSrc: assetUrl('/art/off-the-clock/palette-test-mood.jpg'),
     heroAlt: 'Off the Clock — storm-gray sea and a lit kitchen window',
   },
+  {
+    id: 'worth-the-wait',
+    title: 'Worth the Wait',
+    lead: false,
+    teaser:
+      "Christmas in Cutler Gap, NC. Firefighter Ezra Whitlock has turned down every woman in three counties. He says he's spoken for. She just hasn't been told yet.",
+    heroSrc: assetUrl('/art/worth-the-wait/teaser.jpg'),
+    heroAlt: 'Worth the Wait — a snowy hillside below a lit barn and farmhouse, engraved in ink',
+  },
 ];
 // A teaser whose story is live in CATALOG (e.g. unlocked via ?preview=) drops its Coming-soon card.
 for (let i = COMING_SOON.length - 1; i >= 0; i -= 1) {
@@ -611,6 +618,7 @@ function renderLeadHeroHtml() {
 }
 
 function renderComingSoonRowHtml() {
+  if (!COMING_SOON.length) return '';
   const cardsHtml = COMING_SOON.map(
     (c) => `
       <aside class="soon-card" data-story-id="${escapeHtml(c.id)}" data-testid="soon-${escapeHtml(c.id)}">

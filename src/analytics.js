@@ -184,6 +184,8 @@ function firstViewContext() {
       utm_source: q.get('utm_source'),
       utm_medium: q.get('utm_medium'),
       utm_campaign: q.get('utm_campaign'),
+      // No utm_content column on public.events; ride in existing jsonb `meta`.
+      utm_content: q.get('utm_content'),
     };
   } catch {
     return null;
@@ -225,6 +227,8 @@ export function buildRow(event, props = {}) {
       row.utm_source = str(ctx.utm_source, 100);
       row.utm_medium = str(ctx.utm_medium, 100);
       row.utm_campaign = str(ctx.utm_campaign, 100);
+      const content = str(ctx.utm_content, 100);
+      if (content) row.meta.utm_content = content;
     }
   }
   return row;

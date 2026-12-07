@@ -18,8 +18,11 @@ import { dirname, join } from 'node:path';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const SITE_ORIGIN = 'https://theromanceforge.github.io';
 export const SITE_NAME = 'Romance Forge';
+export const LANDING_TITLE = 'Romance Forge — Choose-Your-Path Spicy Romance, Warm or Hot';
 export const LANDING_DESCRIPTION =
-  'Interactive branching spicy romance: you read by choosing, and the path burns different each time. Warm or Hot.';
+  'Interactive spicy romance you read by choosing. Pick a story, set it to Warm or Hot, and branch through every choice. Every path burns differently.';
+export const TWITTER_SITE = '@TheRomanceForge';
+export const LOGO = '/brand/logo-heart-anvil.png';
 // Real JPEG copy of hero-branching-fire-tree.png (that file is JPEG bytes under a .png name).
 export const LANDING_IMAGE = '/brand/hero-branching-fire-tree.jpg';
 export const LANDING_IMAGE_ALT = 'Romance Forge — branching fire tree woodcut';
@@ -31,6 +34,9 @@ export const LANDING_IMAGE_ALT = 'Romance Forge — branching fire tree woodcut'
 export function loadCatalog(mainSrc) {
   return loadRawCatalog(mainSrc).filter((c) => !c.preview);
 }
+
+/** Stories that get a share page and a sitemap entry: public and playable. */
+export const liveStories = (catalog) => catalog.filter((c) => c.available && !c.preview);
 
 /** Parse `const CATALOG = [...]` out of src/main.js (assetUrl stubbed to identity). */
 export function loadRawCatalog(mainSrc = readFileSync(join(root, 'src/main.js'), 'utf8')) {
@@ -103,7 +109,7 @@ export function storyShareAlt(story) {
 export function pageMeta(base, story = null) {
   if (!story) {
     return {
-      title: SITE_NAME,
+      title: LANDING_TITLE,
       description: LANDING_DESCRIPTION,
       url: abs(base),
       image: abs(base, LANDING_IMAGE),
@@ -146,12 +152,33 @@ export function metaTags(m) {
         ]
       : []),
     `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:site" content="${TWITTER_SITE}" />`,
     `<meta name="twitter:title" content="${esc(m.title)}" />`,
     `<meta name="twitter:description" content="${esc(m.description)}" />`,
     `<meta name="twitter:image" content="${esc(m.image)}" />`,
     `<meta name="twitter:image:alt" content="${esc(m.imageAlt)}" />`,
   ];
   return tags.map((t) => `    ${t}`).join('\n');
+}
+
+/** WebSite + Organization JSON-LD for the landing page. */
+export function jsonLd(base) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'WebSite', name: SITE_NAME, url: abs(base), description: LANDING_DESCRIPTION, inLanguage: 'en' },
+      { '@type': 'Organization', name: SITE_NAME, url: abs(base), logo: abs(base, LOGO) },
+    ],
+  };
+  const json = JSON.stringify(data).replace(/</g, '\\u003c');
+  return `    <script type="application/ld+json">${json}</script>`;
+}
+
+/** sitemap.xml: the homepage plus one share URL per live story. */
+export function sitemapXml(base, catalog) {
+  const urls = [abs(base), ...liveStories(catalog).map((c) => abs(base, `${c.id}/`))];
+  const body = urls.map((u) => `  <url><loc>${esc(u)}</loc></url>`).join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
 }
 
 /** Put the page's <title> + share tags into a built index.html. */
@@ -174,8 +201,10 @@ export default function shareMeta() {
       const index = bundle['index.html'];
       if (!index || index.type !== 'asset') return;
       const shell = String(index.source);
-      index.source = injectMeta(shell, pageMeta(base));
-      for (const story of loadCatalog().filter((c) => c.available)) {
+      const catalog = loadCatalog();
+      index.source = injectMeta(shell, pageMeta(base)).replace('  </head>', `${jsonLd(base)}\n  </head>`);
+      this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(base, catalog) });
+      for (const story of liveStories(catalog)) {
         this.emitFile({
           type: 'asset',
           fileName: `${story.id}/index.html`,

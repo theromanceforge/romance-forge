@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import shareMeta, { loadCatalog, loadRawCatalog, pageMeta } from '../scripts/share-meta.mjs';
+import shareMeta, { loadCatalog, loadRawCatalog } from '../scripts/share-meta.mjs';
 import { STORIES } from '../src/stories/index.js';
 import { isKnownStory } from '../src/stories/lazy.js';
 
@@ -50,45 +50,62 @@ describe('Called Home registry', () => {
   });
 });
 
-describe('Called Home preview gate — hidden by default', () => {
-  it('not in the public CATALOG or picker; still a Coming-soon lead', async () => {
-    const mod = await loadApp('?preview=off');
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain(ID);
-    expect(mod.COMING_SOON.map((c) => c.id)).toContain(ID);
-    mod.setState({ view: 'landing' });
-    expect($(`[data-testid="story-${ID}"]`)).toBeNull();
+describe('Called Home is public (preview gate removed)', () => {
+  it('in the public CATALOG and picker with the mitt cover, and the start dock', async () => {
+    const mod = await loadApp('');
+    const entry = mod.CATALOG.find((c) => c.id === ID);
+    expect(entry).toBeTruthy();
+    expect(entry.preview).toBeUndefined();
+    mod.setState({ view: 'landing', storyId: ID });
+    const card = $(`[data-testid="story-${ID}"]`);
+    expect(card).toBeTruthy();
+    expect(card.closest('[data-testid="story-picker"]')).toBeTruthy();
+    expect(card.querySelector('img.story-card-cover').getAttribute('src')).toMatch(/\/art\/called-home\/called-home-hero-mitt\.jpg$/);
+    expect($('#story-heading').textContent).toBe('Called Home');
+    expect($('[data-testid="story-cover"]').getAttribute('src')).toMatch(/\/art\/called-home\/called-home-hero-mitt\.jpg$/);
+    expect($('[data-testid="story-cover"]').classList.contains('start-dock-cover')).toBe(true);
+    expect(existsSync(join(root, 'public/art/called-home/called-home-hero-mitt.jpg'))).toBe(true);
   });
 
-  it('no share page / OG tags are generated for it', () => {
-    expect(loadRawCatalog().some((c) => c.id === ID && c.preview === true)).toBe(true);
-    expect(loadCatalog().map((c) => c.id)).not.toContain(ID);
+  it('stays public with ?preview=off and with an unrelated preview id', async () => {
+    let mod = await loadApp('?preview=off');
+    expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
+    mod = await loadApp('?preview=nope');
+    expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
+  });
+
+  it('not in the Coming-soon row or lead teaser', async () => {
+    const mod = await loadApp('');
+    expect(mod.COMING_SOON.map((c) => c.id)).not.toContain(ID);
+    expect(mod.COMING_SOON.map((c) => c.id)).toEqual(['worth-the-wait']);
+    mod.setState({ view: 'landing' });
+    expect($('[data-testid="lead-hero"]')).toBeNull();
+    expect($('[data-testid="soon-called-home"]')).toBeNull();
+    expect($('[data-testid="soon-worth-the-wait"]')).toBeTruthy();
+  });
+
+  it('share page / OG tags are generated for it, with the 1280x720 mitt hero', () => {
+    expect(loadRawCatalog().some((c) => c.id === ID && !c.preview)).toBe(true);
+    expect(loadCatalog().map((c) => c.id)).toContain(ID);
     const plugin = shareMeta();
     plugin.configResolved({ base: '/romance-forge/' });
     const bundle = { 'index.html': { type: 'asset', source: readFileSync(join(root, 'index.html'), 'utf8') } };
     const emitted = {};
     plugin.generateBundle.call({ emitFile: (f) => { emitted[f.fileName] = String(f.source); } }, {}, bundle);
-    expect(Object.keys(emitted)).not.toContain(`${ID}/index.html`);
-    expect(Object.values(emitted).join('\n')).not.toMatch(/Reid Garrity/);
+    expect(Object.keys(emitted)).toContain(`${ID}/index.html`);
+    expect(emitted[`${ID}/index.html`]).toMatch(/Called Home/);
+    expect(emitted[`${ID}/index.html`]).toMatch(/called-home-hero-mitt\.jpg/);
   });
 });
 
-describe('Called Home preview gate — ?preview=called-home', () => {
-  it('shows the playable card with the mitt hero; Coming-soon card drops', async () => {
-    const mod = await loadApp(`?preview=${ID}`);
-    expect(mod.CATALOG.map((c) => c.id)).toContain(ID);
-    expect(mod.COMING_SOON.map((c) => c.id)).not.toContain(ID);
-    mod.setState({ view: 'landing', storyId: ID });
-    const card = $(`[data-testid="story-${ID}"]`);
-    expect(card).toBeTruthy();
-    expect(card.querySelector('img.story-card-cover').getAttribute('src')).toMatch(/\/art\/called-home\/called-home-hero-mitt\.jpg$/);
-    expect($('#story-heading').textContent).toBe('Called Home');
-  });
-
+describe('Called Home reader', () => {
   it('plays scene1 (with art) → first choice → scene2 (with art)', async () => {
-    const mod = await loadApp(`?preview=${ID}`);
+    const mod = await loadApp('');
     enterReader(mod);
     expect($('[data-testid="scene-art"]')).toBeTruthy();
+    expect($('[data-testid="scene-art-img"]').getAttribute('src')).toContain(`/art/${ID}/scene1.png`);
     const btns = document.querySelectorAll('[data-action="choose"]');
+    expect(btns.length).toBeGreaterThanOrEqual(2);
     /** @type {HTMLButtonElement} */ (btns[0]).click();
     expect(mod.state.sceneId).toMatch(/^scene2[ab]$/);
     mod.setState({}); // finish the momentum beat
@@ -96,10 +113,11 @@ describe('Called Home preview gate — ?preview=called-home', () => {
   });
 
   it('catalog copy is present and never leaks [player_name]', async () => {
-    const mod = await loadApp(`?preview=${ID}`);
+    const mod = await loadApp('');
     const entry = mod.CATALOG.find((c) => c.id === ID);
     for (const k of ['title', 'blurb', 'blurbShort', 'hook', 'pull', 'badge', 'coverAlt']) expect(entry[k], k).toBeTruthy();
     expect(JSON.stringify(entry)).not.toMatch(/\[player_name\]/);
     expect(entry.sceneArt).toEqual(['scene1', 'scene2a', 'scene2b']);
+    expect(entry.shareImage).toBe('/art/called-home/called-home-hero-mitt.jpg');
   });
 });

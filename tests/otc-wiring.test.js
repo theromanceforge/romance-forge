@@ -133,7 +133,7 @@ describe('Off the Clock Coming-soon card vs live card', () => {
     expect($(`[data-testid="story-${ID}"]`)).toBeTruthy();
     expect($('[data-testid="soon-off-the-clock"]')).toBeNull();
     expect(mod.COMING_SOON.map((c) => c.id)).not.toContain(ID);
-    expect($('[data-testid="soon-called-home"]')).toBeTruthy();
+    expect($('[data-testid="soon-called-home"]')).toBeNull();
   });
 });
 

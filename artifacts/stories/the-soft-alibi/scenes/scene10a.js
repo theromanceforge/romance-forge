@@ -113,7 +113,7 @@ He laughed, rough. "I want my mouth on you. Here, in the hall, with both doors o
 
 "Yes," she said, already shaking.
 
-He went to his knees right there on the carpet. His door was open, and hers was open behind them. The private lift hummed somewhere in the shaft. He hooked one of her legs over his shoulder. She grabbed the doorframe. The first slow drag of his tongue through her made her knees give. The second made her bite her own wrist so the sound wouldn't carry. He ate her like he'd been thinking about it through a board meeting: patient, thorough, filthy. Two fingers slid into her while he sucked her clit. She was grinding shamelessly against his face, wet on his chin, her heel digging into his back.
+He went to his knees right there on the carpet. His door was open, and hers was open behind them. The private elevator hummed somewhere in the shaft. He hooked one of her legs over his shoulder. She grabbed the doorframe. The first slow drag of his tongue through her made her knees give. The second made her bite her own wrist so the sound wouldn't carry. He ate her like he'd been thinking about it through a board meeting: patient, thorough, filthy. Two fingers slid into her while he sucked her clit. She was grinding shamelessly against his face, wet on his chin, her heel digging into his back.
 
 "Quiet," he murmured into her, not meaning it.
 
@@ -135,7 +135,7 @@ He fucked her against the glass. That was the other ritual. Her palms were flat 
 
 He stilled inside her, buried to the hilt, breath ragged against her neck. Then his hand slid down her belly and found her clit, and he started moving again. He went harder and deeper, the wet slap of it loud in the huge dark room. Soon she was pushing back onto him and begging with her whole body. She came a second time around him with her cheek against the glass and her breath fogging the skyline. He followed with a groan she felt all the way down her spine, hips jerking. He held her so tight she could feel his heart slamming against her shoulder blades.
 
-After, they lay on the floor under the window, sweat cooling, his hand spread over her stomach. She listened to the lift chime below. Some neighbor was coming home. Some story was going on without them.
+After, they lay on the floor under the window, sweat cooling, his hand spread over her stomach. She listened to the elevator chime below. Some neighbor was coming home. Some story was going on without them.
 
 "Nothing true downstairs," he murmured.
 

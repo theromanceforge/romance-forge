@@ -38,7 +38,7 @@ I had never told my father that. Somebody had, and he'd kept it.
 
 "Told you. Frank talked."
 
-"Frank didn't talk," I said. "Frank talked about pitching rotations and attendance and the parking concession. To me he talked about the weather in whatever city I was in, which he looked up first so he'd have something to say. For thirteen years, that was the conversation. It's raining in Lisbon, kiddo. Must be a mess on the load-in."
+"Frank didn't talk," I said. "Frank talked about pitching rotations and attendance and the parking concession. To me he talked about the weather in whatever city I was in, which he looked up first so he'd have something to say. For thirteen years, that was the conversation. It's raining in Lisbon. Must be a mess on the load-in."
 
 Garrity was quiet.
 
@@ -149,7 +149,7 @@ I came down and sat on the top step in the shade. He stayed on the bench behind 
 
 I had. Nobody alive should have known that.
 
-"Frank didn't talk about me," I said. "Frank talked to me about the weather. Thirteen years. It's raining in Lisbon, kiddo."
+"Frank didn't talk about me," I said. "Frank talked to me about the weather. Thirteen years. It's raining in Lisbon."
 
 "He didn't talk to you," Garrity said. "He talked about you. To us. To me, mostly. Catchers can't walk away."
 

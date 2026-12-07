@@ -66,7 +66,7 @@ The rain went on against the tall window.
 
 "Why?"
 
-"He asked. Not at first. The first time was me being nosy about Frank's kid. I tossed the program on his desk thinking he'd grin. He went quiet instead, and then he wanted to know when we'd be in Chicago next." He was quiet a moment. "He couldn't call you. He'd missed too much. He thought you'd hang up. So I went and sat in the dark and watched your lights for him, and he pinned them up where nobody could see."
+"He asked. Not at first. The first time was me being nosy about Frank's daughter. I tossed the program on his desk thinking he'd grin. He went quiet instead, and then he wanted to know when we'd be in Chicago next." He was quiet a moment. "He couldn't call you. He'd missed too much. He thought you'd hang up. So I went and sat in the dark and watched your lights for him, and he pinned them up where nobody could see."
 
 I couldn't speak.
 

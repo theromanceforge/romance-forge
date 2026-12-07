@@ -44,9 +44,9 @@ When she had gone the room was very quiet.
 
 [player_name] put her hands flat on the laminate to stop them shaking. Nolan reached across and laid his own over them. His palm was warm, and she held still under it.
 
-Ten minutes later, Pell came down. He brought no lawyers and no folders, only his phone, and he didn't sit.
+Ten minutes later, Pell came in from the office tower across the street. He brought no lawyers and no folders, only his phone, and he didn't sit.
 
-"The board has convened a conduct review. Thursday, ten o'clock, fortieth floor. Aldous Crane is chairing. They want you both." He looked at [player_name]. "You'll be asked about this morning. I'd advise you to say exactly what you said in the hangar."
+"The board has convened a conduct review. Thursday, ten o'clock, fortieth floor of the Greer Meridian offices. Aldous Crane is chairing. They want you both." He looked at [player_name]. "You'll be asked about this morning. I'd advise you to say exactly what you said in the hangar."
 
 Nolan didn't move. "What else?"
 
@@ -56,7 +56,7 @@ He went out. The door closed behind him with a soft hiss.
 
 [player_name] sat there with Nolan's hand over hers and felt the day settle on her shoulders like a wet coat.
 
-She thought of Thursday. A long table on the fortieth floor, Crane at the head of it, and a chair at the end for her, where she would sit and be asked whether she had lied this morning. She could feel already how her face would burn.
+She thought of Thursday. Across the street, on the fortieth floor of the Greer Meridian offices, a long table would be waiting. Crane would sit at the head of it. She would sit at the end and be asked whether she had lied this morning. She could feel already how her face would burn.
 
 She thought of the evening. Vans on the street, cameras at the doors, her small apartment upstairs with its secondhand rug and its lock, twelve steps across the hall from his.
 
@@ -109,9 +109,9 @@ He reached across and folded both of hers inside his. His palms were hot. He rub
 
 They sat like that and didn't speak. She watched his hands working on hers, the faint white scar across one knuckle, the dark hair on his wrist under the cuff, and felt something in her chest loosen that had been clenched since dawn. Her breathing slowed to match his.
 
-Ten minutes later Pell came down, with no lawyers and no folders, and didn't sit.
+Ten minutes later Pell came in from the office tower across the street, with no lawyers and no folders, and didn't sit.
 
-"The board has convened a conduct review. Thursday at ten, fortieth floor. Aldous Crane is chairing. They want you both. You'll be asked about this morning. I'd advise you to say exactly what you said in the hangar." He put his phone away. "And the press have the raid. It'll be on every channel by six. Vans on the street already. I'd stay out of the lobby tonight."
+"The board has convened a conduct review. Thursday at ten, fortieth floor of the Greer Meridian offices. Aldous Crane is chairing. They want you both. You'll be asked about this morning. I'd advise you to say exactly what you said in the hangar." He put his phone away. "And the press have the raid. It'll be on every channel by six. Vans on the street already. I'd stay out of the lobby tonight."
 
 The door closed behind him with a soft hiss. Nolan's grip on her hands had tightened while Pell talked; she could feel the bones of his fingers pressing hers. She pressed back until it almost hurt.
 

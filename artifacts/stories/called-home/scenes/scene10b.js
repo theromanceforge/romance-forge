@@ -8,7 +8,7 @@ export default {
 
 "You're at a hundred and one."
 
-"I know what I'm at." He ate a bite of pie. "I'm not going to get to a hundred and ten, Boss, and I've decided I don't care. That's the part that surprised me. I don't care at all." He waved the fork at me like a fungo bat. "Nine games. That's what I've got left in me, and I'd like to spend them here, and then I'd like to stand up out of the crouch one last time on purpose, instead of the knee picking the day for me."
+"I know what I'm at." He ate a bite of pie. "I'm not going to get to a hundred and ten, Boss, and I've decided I don't care. That's the part that surprised me. I don't care at all." He waved the fork at me. "Nine games. That's what I've got left in me, and I'd like to spend them here, and then I'd like to stand up out of the crouch one last time on purpose, instead of the knee picking the day for me."
 
 "Okay," I said. "It's yours. It was always yours."
 
@@ -44,7 +44,7 @@ And somewhere in the middle of it, my own voice joining forty thousand others fr
 
 He heard. I don't know how. He turned in the light and found the booth and pointed straight at it with his mitt.
 
-He caught three outs. The last one was a strikeout, the ball smacking into his glove, and he held it there a second longer than he needed to. Then he stood up out of the crouch on purpose, slowly, and took off his mask, and the towers came back up to full all at once on my cue, and the park went white.
+He caught three outs. The last one was a strikeout, the ball smacking into his glove, and he held it there a second longer than he needed to. Then he stood up out of the crouch on purpose, slowly, and took off his mask, and the towers came back up to full on my cue, every bank at the same time, and the park went white.
 
 ---
 
@@ -131,7 +131,7 @@ And somewhere in the middle of it, my own voice joining forty thousand others fr
 
 He heard. I don't know how. He turned in the light and found the booth and pointed straight at it with his mitt.
 
-He caught three outs. The last one was a strikeout, the ball smacking into his glove, and he held it there a second longer than he needed to. Then he stood up out of the crouch on purpose, slowly, and took off his mask, and the towers came back up to full all at once on my cue, and the park went white.
+He caught three outs. The last one was a strikeout, the ball smacking into his glove, and he held it there a second longer than he needed to. Then he stood up out of the crouch on purpose, slowly, and took off his mask, and the towers came back up to full on my cue, every bank at the same time, and the park went white.
 
 ---
 

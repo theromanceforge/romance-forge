@@ -32,7 +32,7 @@ She went out through the glass doors into the gray morning. The doors sighed shu
 
 Through the glass [player_name] watched her cross the pavement to an unmarked car, open the door, and pause there, one hand on the roof, looking back up at the tower. Not at the lobby. Higher. Toward the penthouse floor. Then she got in and the car pulled away from the curb, from the exact place where the black car had waited eleven minutes for Vivienne, and was gone.
 
-[player_name] stood by the post boxes with the card in one hand and her mail in the other. Her heart was going hard. Pell had gone; the elevator doors were closing on him. Rhea looked up from the desk, met her eyes for one second, and looked down again.
+[player_name] stood by the post boxes with the card in one hand and her mail in the other. Her heart was going hard. Pell had gone; the street doors were swinging shut behind him. Rhea looked up from the desk, met her eyes for one second, and looked down again.
 
 She took the stairs instead of the elevator, all the way up, because she couldn't bear to stand still in a small box. By the time she reached her floor her legs were burning and her breath was short. Nolan was waiting at the top, on the twelve steps of carpet between his door and hers. Rhea must have called him.
 

@@ -149,7 +149,7 @@ He turned his phone toward me. A long corkboard in an office. Two dozen tour pro
 
 "Your father's office. Those dates are mine. Whenever I had a free night in a city where you were lighting a show, I sat in the last row. He'd get the program out of it, a setlist, a picture of your rig, the review. Twenty-six. He couldn't stand to walk in himself. So I did it for him. You should have heard this from me weeks ago."
 
-The heat drained out of me all at once, and something steadier came in.
+The heat drained out of me, and something steadier came in.
 
 "Did he ever say anything," I said, "when you brought them?"
 

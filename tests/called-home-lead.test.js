@@ -8,7 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const css = readFileSync(join(root, 'src/styles.css'), 'utf8');
 const LIVE = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi'];
 // Stories that went public after the original four (in CATALOG order).
-const CATALOG_IDS = [...LIVE, 'tin-star-cold-night', 'off-the-clock', 'null-corridor'];
+const CATALOG_IDS = [...LIVE, 'tin-star-cold-night', 'off-the-clock', 'called-home', 'null-corridor'];
 
 let mod;
 let app;
@@ -20,55 +20,39 @@ beforeAll(async () => {
   app = document.getElementById('app');
 });
 
-describe('Called Home lead teaser + Off the Clock coming-soon card', () => {
-  it('CATALOG keeps the live stories, in their existing order, all playable (Tin Star, Off the Clock now public)', () => {
+describe('Called Home is public; Coming-soon lead and card are gone', () => {
+  it('CATALOG keeps the live stories, in their existing order, all playable (Called Home now public)', () => {
     expect(mod.CATALOG.map((c) => c.id)).toEqual(CATALOG_IDS);
     expect(mod.CATALOG.every((c) => c.available)).toBe(true);
-    expect(mod.CATALOG.map((c) => c.id)).not.toContain('called-home');
+    expect(mod.CATALOG.map((c) => c.id)).toContain('called-home');
   });
 
-  it('COMING_SOON: Called Home lead only (live Off the Clock is de-duped out)', () => {
-    expect(mod.COMING_SOON.map((c) => [c.id, c.title, c.lead])).toEqual([
-      ['called-home', 'Called Home', true],
-    ]);
+  it('COMING_SOON holds only Worth the Wait (Called Home and Off the Clock are de-duped out)', () => {
+    expect(mod.COMING_SOON.map((c) => c.id)).toEqual(['worth-the-wait']);
   });
 
-  it('brand header, then Called Home hero (no swatches), then how-it-works, live catalog, coming-soon row', () => {
-    const lead = app.querySelector('[data-testid="lead-hero"]');
-    expect(lead).toBeTruthy();
-    expect(lead.getAttribute('data-story-id')).toBe('called-home');
-    expect(lead.querySelector('.lead-title').textContent).toBe('Called Home');
-    expect(lead.querySelector('[data-testid="lead-teaser"]').textContent).toBe(
-      "The owner's daughter inherits her father's team, and the board wants the aging catcher gone."
-    );
-    expect(lead.querySelector('[data-testid="lead-cover"]').getAttribute('src')).toMatch(
-      /\/art\/called-home\/palette-test-mood\.jpg$/
-    );
-    expect(lead.querySelector('[data-testid="lead-swatches"]')).toBeNull();
+  it('brand header, then how-it-works, live catalog; no lead teaser or coming-soon row', () => {
+    expect(app.querySelector('[data-testid="lead-hero"]')).toBeNull();
+    expect(app.querySelector('[data-testid="soon-called-home"]')).toBeNull();
+    expect(app.querySelectorAll('[data-testid^="soon-"]')).toHaveLength(1);
+    expect(app.querySelector('[data-testid="soon-off-the-clock"]')).toBeNull();
     expect(app.querySelector('.lead-swatches')).toBeNull();
     const order = [...app.querySelectorAll('[data-testid]')].map((n) => n.getAttribute('data-testid'));
     const i = (id) => order.indexOf(id);
     expect(i('site-header')).toBeGreaterThan(-1);
-    expect(i('site-header')).toBeLessThan(i('lead-hero'));
-    expect(i('lead-hero')).toBeLessThan(i('forge-strip'));
+    expect(i('site-header')).toBeLessThan(i('forge-strip'));
     expect(i('forge-strip')).toBeLessThan(i('start-reading'));
-    expect(i('start-reading')).toBeLessThan(i('coming-soon-row'));
-    expect(i('coming-soon-row')).toBeLessThan(i('soon-called-home'));
-    expect(i('soon-off-the-clock')).toBe(-1);
+    expect(i('coming-soon-row')).toBeGreaterThan(i('start-reading'));
+    expect(i('soon-called-home')).toBe(-1);
   });
 
-  it('Called Home cannot be started (no picker card, button, form, or share page)', () => {
-    for (const id of ['called-home']) {
-      expect(app.querySelector(`[data-action="pick-story"][data-story-id="${id}"]`)).toBeNull();
-      expect(app.querySelector(`[data-testid="story-${id}"]`)).toBeNull();
-    }
+  it('Called Home is a playable picker card; no Coming-soon teaser remains', () => {
+    expect(app.querySelector(`[data-action="pick-story"][data-story-id="called-home"]`)).toBeTruthy();
+    expect(app.querySelector(`[data-testid="story-called-home"]`)).toBeTruthy();
     const teasers = app.querySelectorAll(
       '[data-testid="lead-hero"], [data-testid="soon-called-home"], [data-testid="soon-off-the-clock"]'
     );
-    expect(teasers).toHaveLength(2);
-    for (const t of teasers) {
-      expect(t.querySelector('button, form, input, a, [data-action]')).toBeNull();
-    }
+    expect(teasers).toHaveLength(0);
     // picker cards = the live stories in order; selected story still a live story
     const cards = [...app.querySelectorAll('[data-action="pick-story"]')].map((b) => b.getAttribute('data-story-id'));
     expect(cards).toEqual(CATALOG_IDS);
