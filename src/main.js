@@ -573,6 +573,17 @@ const COMING_SOON = [
     heroSrc: assetUrl('/art/off-the-clock/palette-test-mood.jpg'),
     heroAlt: 'Off the Clock — storm-gray sea and a lit kitchen window',
   },
+  {
+    id: 'worth-the-wait',
+    title: 'Worth the Wait',
+    lead: false,
+    teaser:
+      "Christmas in Cutler Gap, NC. Firefighter Ezra Whitlock has saved himself for ER nurse Tess Marlowe, and he's done waiting.",
+    // Artist drops public/art/worth-the-wait/cover.png and it shows on next load; until then the brand placeholder.
+    heroSrc: assetUrl('/art/worth-the-wait/cover.png'),
+    fallbackSrc: assetUrl('/brand/logo-heart-anvil.png'),
+    heroAlt: 'Worth the Wait — Romance Forge heart-on-anvil mark (cover art coming)',
+  },
 ];
 // A teaser whose story is live in CATALOG (e.g. unlocked via ?preview=) drops its Coming-soon card.
 for (let i = COMING_SOON.length - 1; i >= 0; i -= 1) {
@@ -613,7 +624,9 @@ function renderComingSoonRowHtml() {
   const cardsHtml = COMING_SOON.map(
     (c) => `
       <aside class="soon-card" data-story-id="${escapeHtml(c.id)}" data-testid="soon-${escapeHtml(c.id)}">
-        <img class="soon-card-art" src="${escapeHtml(c.heroSrc)}" alt="${escapeHtml(c.heroAlt)}" width="1280" height="720" />
+        <img class="soon-card-art" src="${escapeHtml(c.heroSrc)}" alt="${escapeHtml(c.heroAlt)}" width="1280" height="720"${
+          c.fallbackSrc ? ` onerror="this.onerror=null;this.src='${escapeHtml(c.fallbackSrc)}'"` : ''
+        } />
         <div class="soon-card-body">
           <span class="soon-card-kicker">Coming soon</span>
           <h3 class="soon-card-title">${escapeHtml(c.title)}</h3>
