@@ -500,7 +500,7 @@ const CATALOG = [
     accentSrc: assetUrl('/brand/cover-never-made-a-move.jpg'),
     coverSrc: assetUrl('/brand/cover-never-made-a-move.jpg'),
     coverAlt: 'Never Made a Move — a woman and a man apart on a cliff lawn at dusk, a white clapboard inn behind them, a box of autumn flowers between',
-    // Scene art so far: scene1, 2a, 2b, 3a-3d, 4a-4h, 5a-5p, 6a-6p, 7a-7p, 8a-8p, 9a-9h; other scenes render no frame (no 404s).
+    // Scene art: every scene, scene1-scene10j (97/97). scene1-3d are PNG; L4-L10 are web JPEG.
     sceneArt: [
       'scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d',
       'scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h', 'scene5a', 'scene5b', 'scene5c', 'scene5d', 'scene5e', 'scene5f', 'scene5g', 'scene5h', 'scene5i', 'scene5j', 'scene5k', 'scene5l', 'scene5m', 'scene5n', 'scene5o', 'scene5p',
@@ -508,14 +508,16 @@ const CATALOG = [
       'scene7a', 'scene7b', 'scene7c', 'scene7d', 'scene7e', 'scene7f', 'scene7g', 'scene7h', 'scene7i', 'scene7j', 'scene7k', 'scene7l', 'scene7m', 'scene7n', 'scene7o', 'scene7p',
       'scene8a', 'scene8b', 'scene8c', 'scene8d', 'scene8e', 'scene8f', 'scene8g', 'scene8h', 'scene8i', 'scene8j', 'scene8k', 'scene8l', 'scene8m', 'scene8n', 'scene8o', 'scene8p',
       'scene9a', 'scene9b', 'scene9c', 'scene9d', 'scene9e', 'scene9f', 'scene9g', 'scene9h',
+      'scene10a', 'scene10b', 'scene10c', 'scene10d', 'scene10e', 'scene10f', 'scene10g', 'scene10h', 'scene10i', 'scene10j',
     ],
-    // Layers 4-9 art is web JPEG; scene1-3d stay PNG.
+    // Layers 4-10 art is web JPEG; scene1-3d stay PNG.
     sceneArtJpg: [
       'scene4a', 'scene4b', 'scene4c', 'scene4d', 'scene4e', 'scene4f', 'scene4g', 'scene4h', 'scene5a', 'scene5b', 'scene5c', 'scene5d', 'scene5e', 'scene5f', 'scene5g', 'scene5h', 'scene5i', 'scene5j', 'scene5k', 'scene5l', 'scene5m', 'scene5n', 'scene5o', 'scene5p',
       'scene6a', 'scene6b', 'scene6c', 'scene6d', 'scene6e', 'scene6f', 'scene6g', 'scene6h', 'scene6i', 'scene6j', 'scene6k', 'scene6l', 'scene6m', 'scene6n', 'scene6o', 'scene6p',
       'scene7a', 'scene7b', 'scene7c', 'scene7d', 'scene7e', 'scene7f', 'scene7g', 'scene7h', 'scene7i', 'scene7j', 'scene7k', 'scene7l', 'scene7m', 'scene7n', 'scene7o', 'scene7p',
       'scene8a', 'scene8b', 'scene8c', 'scene8d', 'scene8e', 'scene8f', 'scene8g', 'scene8h', 'scene8i', 'scene8j', 'scene8k', 'scene8l', 'scene8m', 'scene8n', 'scene8o', 'scene8p',
       'scene9a', 'scene9b', 'scene9c', 'scene9d', 'scene9e', 'scene9f', 'scene9g', 'scene9h',
+      'scene10a', 'scene10b', 'scene10c', 'scene10d', 'scene10e', 'scene10f', 'scene10g', 'scene10h', 'scene10i', 'scene10j',
     ],
     shareImage: '/brand/cover-never-made-a-move.jpg',
     hook: 'Kittiwake Island in September. Eli Keene on the dock. A week with nowhere to hide.',
