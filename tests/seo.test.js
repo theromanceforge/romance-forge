@@ -25,7 +25,7 @@ describe('SEO: every live story has a full share page', () => {
   const pages = generate();
 
   it('there are live stories and none is preview-gated', () => {
-    expect(LIVE_IDS.length).toBe(9);
+    expect(LIVE_IDS.length).toBe(10);
     expect(loadRawCatalog().filter((c) => c.preview)).toEqual([]);
   });
 
@@ -96,8 +96,8 @@ describe('SEO: sitemap and robots', () => {
     expect(locs(sitemapXml(BASE, catalog))).toEqual([SITE, `${SITE}live-one/`]);
   });
 
-  it('the Coming-soon teaser is not in the sitemap', () => {
-    expect(generate()['sitemap.xml']).not.toContain('worth-the-wait');
+  it('Worth the Wait is live in the sitemap', () => {
+    expect(generate()['sitemap.xml']).toContain('/romance-forge/worth-the-wait/</loc>');
   });
 
   it('robots.txt allows all and points at the sitemap', () => {

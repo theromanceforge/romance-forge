@@ -40,6 +40,7 @@ export const MINOR_NAMES = {
   "off-the-clock": [], // all adults (heroine 34, Hollis 39, Lonnie 67); no minors in cast
   "null-corridor": [], // PREMISE: two-person crew, both adults (heroine 32, Torren 35); no other living cast; no minors
   "never-made-a-move": [], // all adults (heroine 29, Eli 32, Lena 31, Grant 33); no minors in cast
+  "worth-the-wait": [], // PREMISE: every character an adult (heroine 32, Ezra 33); no children in the cast
 };
 
 /**
@@ -59,6 +60,7 @@ export const FAMILY_NAMES = {
   "off-the-clock": [], // PREMISE cast: no sibling of Hollis or the heroine (Curtis Mabry's sister is offstage)
   "null-corridor": [], // PREMISE cast: no sibling of Torren or the heroine (Aperture, Solace, Peregrine Nine are not people on stage)
   "never-made-a-move": ["Lena"], // Lena Mercer, heroine's older sister, 31
+  "worth-the-wait": [], // PREMISE cast: no sibling of Ezra or the heroine on stage (Peg is her mother, Ruth his)
 };
 /** Per-story references that put the sibling on stage without her name. */
 export const FAMILY_REFS = {

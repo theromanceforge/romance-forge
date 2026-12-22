@@ -212,7 +212,8 @@ describe('first visit: pre-story copy budget', () => {
     // +12 for two more live picker cards (Tin Star, Off the Clock: title + CTA).
     // +2 for Called Home's live picker card (title; CTA is the cover, not words).
     // +7 for Never Made a Move's live picker card (4-word title + "Tap to start").
-    expect(words.length).toBeLessThanOrEqual(141);
+    // +6 for Worth the Wait's live picker card (3-word title + "Tap to start").
+    expect(words.length).toBeLessThanOrEqual(147);
     expect(document.querySelectorAll('.story-card-blurb.blurb-full').length).toBe(1);
     expect(document.querySelectorAll('.story-card-blurb.blurb-short').length).toBe(1);
     expect(document.querySelector('.story-card.selected .blurb-full')).toBeTruthy();

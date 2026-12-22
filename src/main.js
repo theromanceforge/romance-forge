@@ -170,7 +170,7 @@ function hasSceneArt(storyId, sceneId) {
 function sceneArtSrc(storyId, scene) {
   const path = getSceneArtPath(storyId, scene);
   const entry = CATALOG.find((c) => c.id === storyId);
-  return entry?.sceneArtJpg?.includes(scene.id) ? path.replace(/\.png$/, '.jpg') : path;
+  return entry?.sceneArtJpg === true || entry?.sceneArtJpg?.includes(scene.id) ? path.replace(/\.png$/, '.jpg') : path;
 }
 
 /** Branded ink-and-ember cover stand-in (no image request) for stories without cover art. */
@@ -526,6 +526,27 @@ const CATALOG = [
     badge: '10 endings · Warm & Hot / Wedding-week romance',
   },
   {
+    id: 'worth-the-wait',
+    title: 'Worth the Wait',
+    // Catalog copy: Editor-cleared PREMISE logline facts only (no spoilers).
+    blurb:
+      "Every woman in Cutler Gap has tried to get the lieutenant to look up from his saw. He has never so much as taken a casserole. The only woman who hasn't noticed buys her tree from his mother every December and never brings it inside. Six years he's been waiting. Six Decembers she's been working. Christmas Eve is the one night she can't hide, and the one night she's finally off.",
+    /** Phone one-liner (<640px) shown instead of the full blurb. */
+    blurbShort: "Six years of waiting. One tree she's never brought inside.",
+    available: true,
+    accentSrc: assetUrl('/brand/cover-worth-the-wait.jpg'),
+    coverSrc: assetUrl('/brand/cover-worth-the-wait.jpg'),
+    coverAlt: 'Worth the Wait — a snowy mountain hillside below a lit red barn and farmhouse at dusk, engraved in ink',
+    // All 97 scenes ship as progressive web JPEGs.
+    sceneArt: true,
+    sceneArtJpg: true,
+    shareImage: '/brand/cover-worth-the-wait.jpg',
+    hook: 'Cutler Gap in December. Ezra Whitlock on a ladder. A pie, a pager, and a tree that stays on the porch.',
+    pull: "He's turned down every casserole in three counties. She's the only one who never brought one.",
+    chips: ['Cutler Gap', 'Ezra Whitlock', '10 endings'],
+    badge: '10 endings · Warm & Hot / Holiday romance',
+  },
+  {
     id: 'null-corridor',
     title: 'Null Corridor',
     blurb:
@@ -616,15 +637,6 @@ const COMING_SOON = [
     teaser: '',
     heroSrc: assetUrl('/art/off-the-clock/palette-test-mood.jpg'),
     heroAlt: 'Off the Clock — storm-gray sea and a lit kitchen window',
-  },
-  {
-    id: 'worth-the-wait',
-    title: 'Worth the Wait',
-    lead: false,
-    teaser:
-      "Christmas in Cutler Gap, NC. Firefighter Ezra Whitlock has turned down every woman in three counties. He says he's spoken for. She just hasn't been told yet.",
-    heroSrc: assetUrl('/art/worth-the-wait/teaser.jpg'),
-    heroAlt: 'Worth the Wait — a snowy hillside below a lit barn and farmhouse, engraved in ink',
   },
 ];
 // A teaser whose story is live in CATALOG (e.g. unlocked via ?preview=) drops its Coming-soon card.

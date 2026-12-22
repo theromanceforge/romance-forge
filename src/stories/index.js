@@ -9,6 +9,7 @@ import { story as tinStar } from "./tin-star-cold-night.js";
 import { story as offTheClock } from "./off-the-clock.js";
 import { story as calledHome } from "./called-home.js";
 import { story as neverMadeAMove } from "./never-made-a-move.js";
+import { story as worthTheWait } from "./worth-the-wait.js";
 import { story as nullCorridor } from "./null-corridor.js";
 
 /** @type {Record<string, import("../engine.js").Story>} */
@@ -21,6 +22,7 @@ export const STORIES = {
   [offTheClock.id]: offTheClock,
   [calledHome.id]: calledHome,
   [neverMadeAMove.id]: neverMadeAMove,
+  [worthTheWait.id]: worthTheWait,
   [nullCorridor.id]: nullCorridor,
 };
 

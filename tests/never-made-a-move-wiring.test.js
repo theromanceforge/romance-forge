@@ -97,7 +97,7 @@ describe('Never Made a Move is public', () => {
     expect(html).toContain('og:image:height" content="720"');
     expect(html).toContain('twitter:card');
     expect(emitted['sitemap.xml']).toContain(`/romance-forge/${ID}/</loc>`);
-    expect((emitted['sitemap.xml'].match(/<loc>/g) || []).length).toBe(10);
+    expect((emitted['sitemap.xml'].match(/<loc>/g) || []).length).toBe(11);
   });
 });
 

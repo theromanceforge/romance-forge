@@ -8,7 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const css = readFileSync(join(root, 'src/styles.css'), 'utf8');
 const LIVE = ['until-the-quiet-breaks', 'what-the-sister-kept', 'the-living-key', 'the-soft-alibi'];
 // Stories that went public after the original four (in CATALOG order).
-const CATALOG_IDS = [...LIVE, 'tin-star-cold-night', 'off-the-clock', 'called-home', 'never-made-a-move', 'null-corridor'];
+const CATALOG_IDS = [...LIVE, 'tin-star-cold-night', 'off-the-clock', 'called-home', 'never-made-a-move', 'worth-the-wait', 'null-corridor'];
 
 let mod;
 let app;
@@ -27,14 +27,14 @@ describe('Called Home is public; Coming-soon lead and card are gone', () => {
     expect(mod.CATALOG.map((c) => c.id)).toContain('called-home');
   });
 
-  it('COMING_SOON holds only Worth the Wait (Called Home and Off the Clock are de-duped out)', () => {
-    expect(mod.COMING_SOON.map((c) => c.id)).toEqual(['worth-the-wait']);
+  it('COMING_SOON is empty once Worth the Wait is live', () => {
+    expect(mod.COMING_SOON).toEqual([]);
   });
 
   it('brand header, then how-it-works, live catalog; no lead teaser or coming-soon row', () => {
     expect(app.querySelector('[data-testid="lead-hero"]')).toBeNull();
     expect(app.querySelector('[data-testid="soon-called-home"]')).toBeNull();
-    expect(app.querySelectorAll('[data-testid^="soon-"]')).toHaveLength(1);
+    expect(app.querySelectorAll('[data-testid^="soon-"]')).toHaveLength(0);
     expect(app.querySelector('[data-testid="soon-off-the-clock"]')).toBeNull();
     expect(app.querySelector('.lead-swatches')).toBeNull();
     const order = [...app.querySelectorAll('[data-testid]')].map((n) => n.getAttribute('data-testid'));
@@ -42,7 +42,7 @@ describe('Called Home is public; Coming-soon lead and card are gone', () => {
     expect(i('site-header')).toBeGreaterThan(-1);
     expect(i('site-header')).toBeLessThan(i('forge-strip'));
     expect(i('forge-strip')).toBeLessThan(i('start-reading'));
-    expect(i('coming-soon-row')).toBeGreaterThan(i('start-reading'));
+    expect(i('coming-soon-row')).toBe(-1);
     expect(i('soon-called-home')).toBe(-1);
   });
 

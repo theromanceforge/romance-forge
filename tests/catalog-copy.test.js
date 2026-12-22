@@ -27,6 +27,8 @@ const BLURB = {
     "You've been home thirteen days, and you own your father's ball club. His biggest partner wants the aging catcher gone before he catches a hundred and ten games and locks in next year's salary. Then the team leaves on a twelve-day road trip, and you go with it.",
   'never-made-a-move':
     "You're maid of honor at your sister's wedding on a Maine island, and your engagement ended last month. You came off the ferry alone. Eli Keene, the best man, is waiting on the dock. He has stood beside you for six years, and he has never made a move.",
+  'worth-the-wait':
+    "Every woman in Cutler Gap has tried to get the lieutenant to look up from his saw. He has never so much as taken a casserole. The only woman who hasn't noticed buys her tree from his mother every December and never brings it inside. Six years he's been waiting. Six Decembers she's been working. Christmas Eve is the one night she can't hide, and the one night she's finally off.",
   'null-corridor':
     'Two surveyors alone on a company ship, mapping a stretch of dark no one has ever crossed. Then the ship starts failing, and something out there answers back.',
 };
@@ -39,6 +41,7 @@ const SHORT = {
   'off-the-clock': "A doctor who's stopped eating. A man who cooks for her. A storm on the way.",
   'called-home': "Your father's team. His catcher. A hundred and ten games.",
   'never-made-a-move': 'A wedding week. An empty chair. The best man who never made a move.',
+  'worth-the-wait': "Six years of waiting. One tree she's never brought inside.",
   'null-corridor': 'Two of you. One failing ship. And something in the dark that answers back.',
 };
 const HOOK = {
@@ -50,6 +53,7 @@ const HOOK = {
   'off-the-clock': 'Pelican Shoal in October. Hollis Tillett in your kitchen. Your phone in his pocket.',
   'called-home': 'Bellwater in July. Reid Garrity behind the plate. A board that wants him gone by the deadline.',
   'never-made-a-move': 'Kittiwake Island in September. Eli Keene on the dock. A week with nowhere to hide.',
+  'worth-the-wait': 'Cutler Gap in December. Ezra Whitlock on a ladder. A pie, a pager, and a tree that stays on the porch.',
   'null-corridor': 'Alone on the Solace with Torren Kael, mapping a dark no ship has crossed.',
 };
 

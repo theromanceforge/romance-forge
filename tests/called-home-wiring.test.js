@@ -77,11 +77,11 @@ describe('Called Home is public (preview gate removed)', () => {
   it('not in the Coming-soon row or lead teaser', async () => {
     const mod = await loadApp('');
     expect(mod.COMING_SOON.map((c) => c.id)).not.toContain(ID);
-    expect(mod.COMING_SOON.map((c) => c.id)).toEqual(['worth-the-wait']);
+    expect(mod.COMING_SOON).toEqual([]);
     mod.setState({ view: 'landing' });
     expect($('[data-testid="lead-hero"]')).toBeNull();
     expect($('[data-testid="soon-called-home"]')).toBeNull();
-    expect($('[data-testid="soon-worth-the-wait"]')).toBeTruthy();
+    expect($('[data-testid="soon-worth-the-wait"]')).toBeNull();
   });
 
   it('share page / OG tags are generated for it, with the 1280x720 mitt hero', () => {

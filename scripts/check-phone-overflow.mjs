@@ -91,7 +91,7 @@ for (const [width, height] of SIZES) {
   };
   // Preview-gated stories (CATALOG preview:true) need ?preview=<id> to appear.
   const PREVIEW_STORIES = []; // gated stories only (need ?preview=<id>)
-  for (const storyId of ['the-soft-alibi', 'the-living-key', 'tin-star-cold-night', 'off-the-clock', 'called-home', 'never-made-a-move', 'null-corridor', ...PREVIEW_STORIES]) {
+  for (const storyId of ['the-soft-alibi', 'the-living-key', 'tin-star-cold-night', 'off-the-clock', 'called-home', 'never-made-a-move', 'worth-the-wait', 'null-corridor', ...PREVIEW_STORIES]) {
     const url = PREVIEW_STORIES.includes(storyId) ? `${base}?preview=${storyId}` : `${base}?preview=off`;
     await page.goto(url, { waitUntil: 'networkidle' });
     await page.evaluate(() => localStorage.clear());

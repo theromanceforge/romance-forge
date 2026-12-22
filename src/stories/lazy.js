@@ -14,6 +14,7 @@ const LOADERS = {
   'off-the-clock': () => import('./off-the-clock.js'),
   'called-home': () => import('./called-home.js'),
   'never-made-a-move': () => import('./never-made-a-move.js'),
+  'worth-the-wait': () => import('./worth-the-wait.js'),
   'null-corridor': () => import('./null-corridor.js'),
 };
 
