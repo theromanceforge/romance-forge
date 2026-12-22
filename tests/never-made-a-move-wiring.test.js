@@ -14,7 +14,7 @@ vi.mock('../src/auth/supabaseClient.js', () => ({
 const ID = 'never-made-a-move';
 const COVER = '/brand/cover-never-made-a-move.jpg';
 const PNG_ART = ['scene1', 'scene2a', 'scene2b', 'scene3a', 'scene3b', 'scene3c', 'scene3d'];
-const JPG_ART = [...'abcdefgh'].map((c) => `scene4${c}`).concat(...['5', '6', '7', '8'].map((l) => [...'abcdefghijklmnop'].map((c) => `scene${l}${c}`)));
+const JPG_ART = [...'abcdefgh'].map((c) => `scene4${c}`).concat(...['5', '6', '7', '8'].map((l) => [...'abcdefghijklmnop'].map((c) => `scene${l}${c}`)), [...'abcdefgh'].map((c) => `scene9${c}`));
 const SCENE_ART = [...PNG_ART, ...JPG_ART];
 const root = join(__dirname, '..');
 const $ = (sel) => document.querySelector(sel);
@@ -128,7 +128,9 @@ describe('Never Made a Move reader', () => {
     expect(show('scene7p')).toMatch(/\/art\/never-made-a-move\/scene7p\.jpg$/);
     expect(show('scene8a')).toMatch(/\/art\/never-made-a-move\/scene8a\.jpg$/);
     expect(show('scene8p')).toMatch(/\/art\/never-made-a-move\/scene8p\.jpg$/);
-    mod.setState({ sceneId: 'scene9a', path: ['scene9a'] });
+    expect(show('scene9a')).toMatch(/\/art\/never-made-a-move\/scene9a\.jpg$/);
+    expect(show('scene9h')).toMatch(/\/art\/never-made-a-move\/scene9h\.jpg$/);
+    mod.setState({ sceneId: 'scene10a', path: ['scene10a'] });
     expect($('[data-testid="scene-art"]')).toBeNull();
   });
 });
